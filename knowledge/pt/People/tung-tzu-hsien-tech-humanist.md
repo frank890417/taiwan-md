@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:12:38.198095+00:00'
 
 # Tong Tzu-hsien: do Instituto de Tecnologia de Taipé à Pegatron, maior parceira de fabricação da Apple
 
-> **Visão geral em 30 segundos:** Tong Tzu-hsien nasceu em 25 de junho de 1960[^1]. Formou-se em Eletrônica no Instituto de Tecnologia de Taipé (hoje Universidade Nacional de Tecnologia de Taipé), obtendo depois mestrado em Engenharia de Computação e Comunicações na mesma instituição; sua formação não é em Engenharia Elétrica da Universidade Nacional de Taiwan[^2]. Cofundou a ASUS em 1989; em 1º de janeiro de 2008 liderou a cisão entre marca e fabricação, fundando a Pegatron, que se tornou fabricante da Apple, Sony e outras marcas[^1]. Investiu na Livraria Eslite em 2019. Em 2025, ainda defende publicamente a tese de "coexistência nuclear-verde"[^3].
+> **Visão geral em 30 segundos:** Tong Tzu-hsien nasceu em 25 de junho de 1960[^1]. Formou-se em Eletrônica no Instituto de Tecnologia de Taipé (hoje Universidade Nacional de Tecnologia de Taipé), obtendo depois mestrado em Engenharia de Computação e Comunicações na mesma instituição; sua formação não é em Engenharia Elétrica da Universidade Nacional de Taiwan[^2]. Cofundou a ASUS em 1989; em 1º de janeiro de 2008 liderou a cisão entre marca e fabricação, fundando a Pegatron, que se tornou fabricante da Apple, Sony e outras marcas[^1][^7]. Investiu na Livraria Eslite em 2019. Em 2025, ainda defende publicamente a tese de "coexistência nuclear-verde"[^3].
 
 ## O tecnólogo nascido no Instituto de Tecnologia de Taipé
 
@@ -48,7 +48,7 @@ Em 1º de janeiro de 2008, Tong Tzu-hsien liderou a separação dos negócios de
 
 O conflito entre marca e fabricação é um problema estrutural de longa data na indústria eletrônica taiwanesa: a marca responde ao consumidor (design, marketing, pós-venda), a fabricante responde ao cliente (qualidade de fabricação, prazo, custo); seus KPIs e lógicas culturais são fundamentalmente diferentes. A cisão de 2008 liderada por Tong foi um corte limpo nesse conflito.
 
-Sob sua liderança, a Pegatron tornou-se uma das principais fabricantes por encomenda do mundo, com clientes como Apple, Sony e outras marcas conhecidas[^7], produzindo notebooks, smartphones, consoles de jogos, wearables, entre outros.
+Sob sua liderança, a Pegatron tornou-se uma das principais fabricantes por encomenda do mundo, com clientes como Apple, Sony e outras marcas conhecidas[^7], produzindo notebooks, smartphones, consoles de jogos, entre outros.
 
 A relação de fabricação entre Pegatron e Apple é uma das mais importantes relações bilaterais na cadeia de suprimentos global de eletrônicos de consumo. A Pegatron monta parte dos iPhones, fornecendo, fora a Foxconn, outra grande capacidade de montagem. Essa relação torna Taiwan insubstituível na estratégia de cadeia de suprimentos da Apple: mesmo com a Apple diversificando riscos ativamente, as fabricantes taiwanesas continuam sendo elos centrais.
 

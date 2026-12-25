@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T01:50:39.333168+00:00'
 
 # Tong Tzu-hsien: Von der Taipei Institute of Technology zu Apples größtem Zulieferer
 
-> **30-Sekunden-Zusammenfassung:** Tong Tzu-hsien wurde am 25. Juni 1960 geboren[^1]. Er absolvierte das Studium der Elektronik an der Taipei Institute of Technology (heute National Taipei University of Technology) und erwarb später einen Masterabschluss in Computer Communication Engineering an der NTUT, sein Abschluss ist nicht der Elektrotechnik der National Taiwan University[^2]. 1989 gründete er ASUS mit, und am 1. Januar 2008 leitete er die Spaltung von Marke und Fertigung und gründete Pegatron, einen Auftragsfertiger für Marken wie Apple und Sony[^1]. Im Jahr 2019 investierte er in das Bookstore Chunghwa. Bis heute vertritt er die Energieanforderung „Kern-Grün-Koexistenz“[^3].
+> **30-Sekunden-Zusammenfassung:** Tong Tzu-hsien wurde am 25. Juni 1960 geboren[^1]. Er absolvierte das Studium der Elektronik an der Taipei Institute of Technology (heute National Taipei University of Technology) und erwarb später einen Masterabschluss in Computer Communication Engineering an der NTUT, sein Abschluss ist nicht der Elektrotechnik der National Taiwan University[^2]. 1989 gründete er ASUS mit, und am 1. Januar 2008 leitete er die Spaltung von Marke und Fertigung und gründete Pegatron, einen Auftragsfertiger für Marken wie Apple und Sony[^1][^7]. Im Jahr 2019 investierte er in das Bookstore Chunghwa. Bis heute vertritt er die Energieanforderung „Kern-Grün-Koexistenz“[^3].
 
 ## Der Techniker aus der Taipei Institute of Technology
 
@@ -48,7 +48,7 @@ Am 1. Januar 2008 leitete Tong Tzu-hsien die Spaltung der Marken- und Fertigungs
 
 Der Konflikt zwischen Marke und Fertigung ist ein langfristiges strukturelles Problem der taiwanesischen Elektronikindustrie: Die Markenhersteller müssen gegenüber dem Verbraucher verantwortlich sein (Design, Marketing, Kundendienst), während die Auftragsfertiger gegenüber dem Kunden verantwortlich sind (Qualitätsherstellung, Liefertermine, Kosten). Ihre KPIs und kulturellen Logiken unterscheiden sich grundlegend. Die Trennung von Tong Tzu-hsien im Jahr 2008 war ein sauberer Schnitt in diesen Konflikt.
 
-Unter seiner Leitung wurde Pegatron zu einem wichtigen globalen Elektronikauftragsfertiger mit bekannten Kunden wie Apple und Sony[^7]. Die Produkte umfassen Laptops, Smartphones, Spielkonsolen und tragbare Geräte.
+Unter seiner Leitung wurde Pegatron zu einem wichtigen globalen Elektronikauftragsfertiger mit bekannten Kunden wie Apple und Sony[^7]. Die Produkte umfassen Laptops, Smartphones und Spielkonsolen.
 
 Die Auftragsbeziehung zwischen Pegatron und Apple ist eine der wichtigsten bilateralen Beziehungen in der globalen Konsumgüterlieferkette. Pegatron war für die Montage einiger iPhones verantwortlich und bot somit eine weitere große Montagetruppe neben Foxconn. Diese Beziehung gab Taiwan einen unverzichtbaren Platz in Apples Lieferkettenstrategie: selbst im Kontext von Apples Bemühungen zur Risikodiversifizierung blieb der taiwanesische Auftragsfertiger ein Kernstück.
 

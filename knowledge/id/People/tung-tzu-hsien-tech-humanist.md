@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:12:58.440793+00:00'
 
 # Tung Tzu-hsien (童子賢): Dari Institut Teknologi Taipei, Pegatron Menjadi Mitrakode Apple Terbesar
 
-> **Ringkasan 30 Detik:** Tung Tzu-hsien (童子賢) lahir 25 Juni 1960[^1]. Lulus Jurusan Elektronika Institut Teknologi Taipei (kini Universitas Teknologi Nasional Taipei), kemudian meraih gelar Magister di Program Pascasarjana Teknik Komputer & Komunikasi Universitas Teknologi Nasional Taipei, pendidikannya **bukan** Teknik Elektro Universitas Taiwan[^2]. 1989 ikut mendirikan Asus Computer, 1 Januari 2008 memimpin pemisahan bisnis merek dan ODM, mendirikan Pegatron Corporation, menjadi pabrik ODM untuk merek Apple dan Sony[^1]. 2019 berinvestasi Eslite Bookstore. 2025 masih publik mengemukakan kebijakan energi "nuklir-hijau berdampingan"[^3].
+> **Ringkasan 30 Detik:** Tung Tzu-hsien (童子賢) lahir 25 Juni 1960[^1]. Lulus Jurusan Elektronika Institut Teknologi Taipei (kini Universitas Teknologi Nasional Taipei), kemudian meraih gelar Magister di Program Pascasarjana Teknik Komputer & Komunikasi Universitas Teknologi Nasional Taipei, pendidikannya **bukan** Teknik Elektro Universitas Taiwan[^2]. 1989 ikut mendirikan Asus Computer, 1 Januari 2008 memimpin pemisahan bisnis merek dan ODM, mendirikan Pegatron Corporation, menjadi pabrik ODM untuk merek Apple dan Sony[^1][^7]. 2019 berinvestasi Eslite Bookstore. 2025 masih publik mengemukakan kebijakan energi "nuklir-hijau berdampingan"[^3].
 
 ## Lulusan Institut Teknologi Taipei di Bidang Teknologi
 
@@ -48,7 +48,7 @@ Bisnis papan induk Asus era 1990-an adalah salah satu kasus awal industri elektr
 
 Konflik merek dan ODM adalah masalah struktural jangka panjang industri elektronik Taiwan: pabrik merek bertanggung jawab ke konsumen (desain, pemasaran, purna jual), pabrik ODM bertanggung jawab ke klien (kualitas manufaktur, tenggat, biaya), KPI dan logika budaya keduanya **berbeda secara fundamental**. Pemisahan 2008 Tung Tzu-hsien (童子賢), adalah pemotongan bersih terhadap konflik ini.
 
-Di bawah kepemimpinannya, Pegatron menjadi pabrik ODM elektronik global penting, klien utamanya meliputi Apple, Sony dll merek ternama[^7], produk mencakup laptop, smartphone, konsol game, perangkat wearable dll.
+Di bawah kepemimpinannya, Pegatron menjadi pabrik ODM elektronik global penting, klien utamanya meliputi Apple, Sony dll merek ternama[^7], produk mencakup laptop, smartphone, konsol game dll.
 
 Hubungan ODM Pegatron-Apple adalah salah satu hubungan bilateral terpenting di rantai pasok elektronik konsumen global. Pegatron merakit sebagian iPhone, di luar Foxconn menyediakan kapasitas merakit besar kedua. Hubungan ini membuat Taiwan di strategi rantai pasok Apple memiliki posisi tak tergantikan: bahkan di latar belakang Apple aktif menyebarkan risiko, pabrik ODM Taiwan tetap inti krusial.
 

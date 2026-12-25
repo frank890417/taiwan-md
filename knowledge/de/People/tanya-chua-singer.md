@@ -66,7 +66,7 @@ Im Jahr 2006 gewann sie ihren ersten Golden Melody Award: den Preis für die bes
 
 Ihr Vertrag lief noch bei Warner Music und der Agentur Music & Movement (Singapur). Der kommerzielle Druck nahm zu; das Plattenlabel wollte, dass sie sich auf den Mainstream-Pop-Balladen-Weg konzentrierte, mehr Musikvideos drehte und mehr Werbung machte. Sie begann zu zweifeln, ob dies der Weg sei, den sie wollte.
 
-Ende 2005 reiste sie nach Indien. Sie studierte Yoga und suchte nach Selbstfindung. Dann traf sie eine Entscheidung: „Wenn ich auf dem musikalischen Weg weitermachen will, muss ich meine ursprüngliche Leidenschaft für die Musik wiederfinden und zu einer Künstlerin werden, die alles selbst kreiert.“[^6]
+2005, vor der Auszeichnung, reiste sie nach Indien. Sie studierte Yoga und suchte nach Selbstfindung. Dort beschloss sie: Wenn sie den musikalischen Weg weitergehen wollte, musste sie ihre ursprüngliche Motivation wiederfinden und eine Sängerin werden, die alles selbst schreibt.[^6]
 
 Im Oktober 2006 kündigte sie ihren Vertrag mit Warner und Music & Movement. Sie zog allein nach Taipeh. Sie gründete das „Tianya Music Studio“. Die Veröffentlichungsrechte für ihre Mandarin-Alben gab sie an Yasin Music, ein viel kleineres Unternehmen, das ihr kreative Freiheit gewährte.
 
@@ -195,7 +195,7 @@ Und der Preis des Jahresalbum von 2022 war die offizielle Zertifizierung dieser 
 
 [^5]: [Bester weiblicher chinesischsprachiger Sängerin beim Golden Melody Award – Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Offizielle Dokumentation ihres ersten Gewinns mit „Shuangqi Dongwu“ (Amphibie/Zweischichtiger) im Jahr 2006.
 
-[^6]: [Tanya Chua nach Indien 2006 – Wikipedia + Mehrere Quellen](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Originalzitat: „Wenn ich auf dem musikalischen Weg weitermachen will, muss ich meine ursprüngliche Leidenschaft für die Musik wiederfinden und zu einer Künstlerin werden, die alles selbst kreiert.“
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Vollständige Liste der Golden Melody Awards – Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Dokumentation des Doppelgewinns von Tanya Chua bei der 19. Ausgabe im Jahr 2008: beste Mandarin-Sängerin + bester Albumproduzent mit dem Werk „Goodbye & Hello“.
 

@@ -67,7 +67,7 @@ En 2006 ganó su primer Premio Golden Melody: Mejor Cantante Femenina en Idioma 
 
 Su contrato todavía estaba con Warner Music y la agencia Music & Movement (Singapur). La presión comercial se hacía cada vez mayor; la discográfica quería que siguiera una línea de baladas mainstream, haciendo más videos musicales y aceptando más patrocinios. Ella comenzó a dudar si este era el camino que quería.
 
-A finales de 2005, viajó a India. Estudió yoga y se exploró a sí misma. Luego tomó una decisión: "Si quiero seguir adelante en la música, debo recuperar mi intención original con la música y convertirme en una artista totalmente autoral."[^6]
+En 2005, antes del premio, viajó a India. Estudió yoga y se exploró a sí misma. Allí decidió que, si quería seguir adelante en la música, debía recuperar su intención original y convertirse en una cantante que creara todo su repertorio.[^6]
 
 En octubre de 2006, terminó su contrato con Warner y Music & Movement. Se mudó sola a Taipéi. Fundó "Tianya Music Studio". Encargó los derechos de distribución de sus álbumes en idioma chino a Yashen Music: una compañía mucho más pequeña, pero que le daba libertad creativa.
 
@@ -196,7 +196,7 @@ Y el Premio de Álbum del Año de 2022 es la certificación oficial de esta tesi
 
 [^5]: [第 17 屆金曲獎最佳國語女演唱人 — 維基](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Registro oficial de 2006 en que Tanya Chua ganó por primera vez el Mejor Cantante Femenina en Idioma Chino con _Shuangqi Dongwu_
 
-[^6]: [蔡健雅 2006 印度後決定 — 維基百科 + 多源](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Fuente verbatim de "Si quiero seguir adelante en la música, debo recuperar mi intención original con la música y convertirme en una artista totalmente autoral"
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [第 19 屆金曲獎完整名單 — 維基](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Registro completo del 33.º Premios Golden Melody de 2008 en que Tanya Chua ganó tanto el premio de Mejor Cantante Femenina en Idioma Chino como Mejor Productor de Álbum, con la obra _Goodbye & Hello_
 

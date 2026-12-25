@@ -67,7 +67,7 @@ In 2006, she won her first Golden Melody Award: Best Mandarin Female Singer at t
 
 Her contract was still with Warner Music and the agency Music & Movement (Singapore). The commercial pressure was increasing; the record company wanted her to move toward mainstream love songs, requiring more music videos and endorsements. She began to question if this path was what she wanted.
 
-At the end of 2005, she traveled to India. She studied yoga and engaged in self-exploration. Then she made a decision: "If I want to continue on the musical path, I must rediscover my original intention for music and become an artist who creates everything herself."[^6]
+In 2005, before the award, she traveled to India. She studied yoga and engaged in self-exploration. There she decided that if she was to go on in music, she had to recover her original intention and become a singer who writes all her own material.[^6]
 
 In October 2006, she terminated her contract with Warner and Music & Movement. She moved to Taipei alone. She established "Tianya Music Studio." She signed the distribution rights of her Mandarin albums to Yashen Music: a much smaller company, but one that gave her creative freedom.
 
@@ -196,7 +196,7 @@ And the Album of the Year award from 2022 was the official certification of this
 
 [^5]: [Best Mandarin Female Singer at the 17th Golden Melody Awards—Wiki](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Official record of Tanya Chua winning her first award with _Two Species_ in 2006.
 
-[^6]: [Tanya Chua's Decision After India in 2006—Wikipedia + Multiple Sources](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Verbatim source for "If I want to continue on the musical path, I must rediscover my original intention for music and become an artist who creates everything herself."
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Full List of the 19th Golden Melody Awards—Wiki](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Record of Tanya Chua winning both Best Mandarin Female Singer + Best Album Producer with _Goodbye & Hello_ in 2008.
 

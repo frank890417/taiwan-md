@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:28:19.248598+00:00'
 
 # Đồng Tử Hiền: Xuất phát từ Cao Đẳng Kỹ thuật Đài Bắc, Pegatron thành nhà cung cấp lắp ráp lớn nhất của Apple
 
-> **Cái nhìn toàn cảnh 30 giây:** Đồng Tử Hiền sinh ngày 25 tháng 6 năm 1960[^1]. Tốt nghiệp Cao Đẳng Kỹ thuật Đài Bắc (nay là Đại học Khoa học và Công nghệ Quốc lập Đài Bắc) chuyên ngành Điện tử, sau đó có bằng Thạc sĩ Kỹ thuật Máy tính và Viễn thông của Đại học Khoa học và Công nghệ Đài Bắc, học vấn không phải Điện tử viễn thông từ ĐH Quốc gia Đài Loan[^2]. Năm 1989 đồng sáng lập ASUS, ngày 1 tháng 1 năm 2008 dẫn đầu tách thương hiệu khỏi kinh doanh lắp ráp, thành lập Pegatron, trở thành nhà cung cấp lắp ráp cho Apple, Sony và nhiều thương hiệu khác[^1]. Năm 2019 đầu tư vào Eslite Bookstore. Năm 2025 vẫn công khai đưa ra chủ trương "lõi xanh cùng tồn tại" về chính sách năng lượng[^3].
+> **Cái nhìn toàn cảnh 30 giây:** Đồng Tử Hiền sinh ngày 25 tháng 6 năm 1960[^1]. Tốt nghiệp Cao Đẳng Kỹ thuật Đài Bắc (nay là Đại học Khoa học và Công nghệ Quốc lập Đài Bắc) chuyên ngành Điện tử, sau đó có bằng Thạc sĩ Kỹ thuật Máy tính và Viễn thông của Đại học Khoa học và Công nghệ Đài Bắc, học vấn không phải Điện tử viễn thông từ ĐH Quốc gia Đài Loan[^2]. Năm 1989 đồng sáng lập ASUS, ngày 1 tháng 1 năm 2008 dẫn đầu tách thương hiệu khỏi kinh doanh lắp ráp, thành lập Pegatron, trở thành nhà cung cấp lắp ráp cho Apple, Sony và nhiều thương hiệu khác[^1][^7]. Năm 2019 đầu tư vào Eslite Bookstore. Năm 2025 vẫn công khai đưa ra chủ trương "lõi xanh cùng tồn tại" về chính sách năng lượng[^3].
 
 ## Người công nghệ xuất phát từ Cao Đẳng Kỹ thuật Đài Bắc
 
@@ -48,7 +48,7 @@ Ngày 1 tháng 1 năm 2008, Đồng Tử Hiền dẫn đầu tách thương hi�
 
 Xung đột giữa thương hiệu và lắp ráp là một vấn đề cấu trúc lâu dài trong ngành công nghệ điện tử Đài Loan: nhà sản xuất thương hiệu phải chịu trách nhiệm trước người tiêu dùng (thiết kế, tiếp thị, hỗ trợ sau bán hàng), nhà cung cấp lắp ráp phải chịu trách nhiệm trước khách hàng (chất lượng sản xuất, thời gian giao hàng, chi phí), chỉ tiêu hiệu suất chính (KPI) và logic văn hóa của hai bên hoàn toàn khác nhau. Việc tách năm 2008 của Đồng Tử Hiền là một lần cắt dứt sạch sẽ cho xung đột này.
 
-Dưới sự dẫn đầu của anh, Pegatron trở thành một nhà sản xuất lắp ráp điện tử toàn cầu quan trọng, với khách hàng chính bao gồm Apple, Sony và các thương hiệu nổi tiếng khác[^7], sản phẩm bao gồm máy tính xách tay, điện thoại thông minh, máy chơi game, thiết bị đeo.
+Dưới sự dẫn đầu của anh, Pegatron trở thành một nhà sản xuất lắp ráp điện tử toàn cầu quan trọng, với khách hàng chính bao gồm Apple, Sony và các thương hiệu nổi tiếng khác[^7], sản phẩm bao gồm máy tính xách tay, điện thoại thông minh, máy chơi game, v.v.
 
 Mối quan hệ lắp ráp giữa Pegatron và Apple là một trong những mối quan hệ song phương quan trọng nhất trong chuỗi cung ứng điện tử tiêu dùng toàn cầu. Pegatron chịu trách nhiệm lắp ráp một phần iPhone, cung cấp một khả năng lắp ráp lớn khác ngoài Foxconn. Mối quan hệ này cho phép Đài Loan chiếm vị trí không thể thay thế trong chiến lược chuỗi cung ứng của Apple: ngay cả khi Apple đang tích cực phân tán rủi ro, nhà cung cấp lắp ráp Đài Loan vẫn là một khâu chính.
 

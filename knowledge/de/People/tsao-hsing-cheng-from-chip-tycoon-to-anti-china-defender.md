@@ -105,7 +105,7 @@ Der heutige Chao Ching-cheng bleibt ein Stratege, der sich nicht an Regeln hält
 
 [^16]: [Chao Ching-cheng gibt seine singapurische Staatsbürgerschaft auf, um zur Republik China zurückzukehren](https://www.cna.com.tw/news/aipl/202302020351.aspx) — CNA: Chao kehrt 2023 zur taiwanischen Staatsbürgerschaft zurück.
 
-[^17]: [Chronik des He-jian-Falls](https://www.wealth.com.tw/articles/3b27975a-3812-4605-8c0d-e0755ccb05e7) — CaiXun: Zeitleiste des He-jian-Falls.
+[^17]: [曹興誠 — 維基百科](https://zh.wikipedia.org/zh-tw/%E6%9B%B9%E8%88%88%E8%AA%A0) — Wikipedia (Chinesisch): Referendumsvorschlag und die Kritik von Chen Shui-bian.
 
 [^18]: [Chao Ching-cheng: Wenn ich es noch einmal machen könnte, würde ich keine Fabriken in Festlandchina errichten](https://www.sinotrade.com.tw/richclub/news/632ae0a41989be9be4802c95) — Sinopac Securities: Öffentliche Stellungnahme zu den Fehlentscheidungen in China.
 

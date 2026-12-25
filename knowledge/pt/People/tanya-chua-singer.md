@@ -69,7 +69,7 @@ Em 2006, ela ganhou seu primeiro Golden Melody Award: Melhor Cantora Mandopop da
 
 Seu contrato ainda estava com a Warner Music e a agência Music & Movement (Singapura). A pressão comercial estava aumentando; a gravadora queria que ela seguisse uma linha de baladas mainstream, fazendo mais clipes e aceitando mais patrocínios. Ela começou a questionar se aquele era o caminho que ela queria.
 
-No final de 2005, ela foi à Índia. Estudou ioga e autodescoberta. E então tomou uma decisão: "Se eu quisesse continuar na música, precisava redescobrir minha intenção musical e me tornar uma artista totalmente criativa."[^6]
+Em 2005, antes do prêmio, ela foi à Índia. Estudou ioga e buscou se conhecer. Ali decidiu que, para continuar na música, precisava recuperar sua intenção original e se tornar uma cantora que cria todo o seu repertório.[^6]
 
 Em outubro de 2006, ela rescindiu seu contrato com a Warner e a Music & Movement. Mudou-se para Taipé sozinha. Fundou o "Estúdio Musical Tianya". Assinou os direitos de distribuição de seus álbuns nacionais com a Yasin Music (亞神音樂): uma empresa muito menor, mas que lhe dava liberdade criativa.
 
@@ -198,7 +198,7 @@ E o Álbum do Ano em 2022 foi a certificação oficial dessa tese.
 
 [^5]: [Melhor Cantora Mandopop na 17ª Edição do Golden Melody Awards — Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Registro oficial do primeiro prêmio de Tanya Chua com 《Espécie Dupla》 em 2006.
 
-[^6]: [Decisão de Tanya Chua após a Índia em 2006 — Wikipédia + Múltiplas Fontes](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Citação: "Se eu quisesse continuar na música, precisava redescobrir minha intenção musical e me tornar uma artista totalmente criativa".
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Lista Completa da 19ª Edição do Golden Melody Awards — Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Registro de Tanya Chua ganhando os prêmios de Melhor Cantora Mandopop + Melhor Produtora de Álbum em 2008, com o álbum 《Adeus e Olá》.
 

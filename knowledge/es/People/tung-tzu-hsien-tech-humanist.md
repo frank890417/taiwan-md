@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:01:57.496450+00:00'
 
 # Tung Tzu-hsien: de la Taipei Tech a Pegatron, el mayor socio de manufactura de Apple
 
-> **Resumen en 30 segundos:** Tung Tzu-hsien nació el 25 de junio de 1960[^1]. Se graduó en electrónica en la Taipei Tech (hoy Universidad Nacional de Tecnología de Taipei) y posteriormente obtuvo una maestría en ingeniería de computación y comunicaciones en la misma universidad; su formación no proviene de Ingeniería Eléctrica de la NTU[^2]. Cofundó ASUS Computer en 1989 y el 1 de enero de 2008 lideró la escisión entre marca y manufactura bajo contrato, fundando Pegatron, que se convirtió en fabricante bajo contrato de marcas como Apple y Sony[^1]. En 2019 invirtió en la librería Eslite. En 2025 seguía expresando públicamente su postura energética de "coexistencia nuclear-verde"[^3].
+> **Resumen en 30 segundos:** Tung Tzu-hsien nació el 25 de junio de 1960[^1]. Se graduó en electrónica en la Taipei Tech (hoy Universidad Nacional de Tecnología de Taipei) y posteriormente obtuvo una maestría en ingeniería de computación y comunicaciones en la misma universidad; su formación no proviene de Ingeniería Eléctrica de la NTU[^2]. Cofundó ASUS Computer en 1989 y el 1 de enero de 2008 lideró la escisión entre marca y manufactura bajo contrato, fundando Pegatron, que se convirtió en fabricante bajo contrato de marcas como Apple y Sony[^1][^7]. En 2019 invirtió en la librería Eslite. En 2025 seguía expresando públicamente su postura energética de "coexistencia nuclear-verde"[^3].
 
 ## Un tecnólogo formado en la Taipei Tech
 
@@ -48,7 +48,7 @@ El 1 de enero de 2008, Tung Tzu-hsien lideró la separación de los negocios de 
 
 El conflicto entre marca y manufactura bajo contrato ha sido un problema estructural de larga data en la industria electrónica taiwanesa: las empresas de marca deben responder ante los consumidores (diseño, marketing, servicio posventa), mientras que los fabricantes bajo contrato deben responder ante sus clientes (calidad de manufactura, plazos de entrega, costos); los indicadores de desempeño y la lógica cultural de ambos son fundamentalmente distintos. La escisión liderada por Tung Tzu-hsien en 2008 fue un corte limpio de este conflicto.
 
-Bajo su dirección, Pegatron se convirtió en uno de los fabricantes bajo contrato más importantes del mundo, con clientes principales que incluyen a Apple, Sony y otras marcas reconocidas[^7], y productos que abarcan computadoras portátiles, teléfonos inteligentes, consolas de videojuegos, dispositivos vestibles y más.
+Bajo su dirección, Pegatron se convirtió en uno de los fabricantes bajo contrato más importantes del mundo, con clientes principales que incluyen a Apple, Sony y otras marcas reconocidas[^7], y productos que abarcan computadoras portátiles, teléfonos inteligentes, consolas de videojuegos y más.
 
 La relación de manufactura bajo contrato entre Pegatron y Apple es una de las relaciones bilaterales más importantes en la cadena de suministro de electrónica de consumo global. Pegatron se encarga del ensamblaje de una parte de los iPhone, proporcionando una capacidad de ensamblaje a gran escala alternativa a Foxconn. Esta relación otorga a Taiwán una posición insustituible en la estrategia de cadena de suministro de Apple: incluso en el contexto de los esfuerzos activos de Apple por diversificar riesgos, los fabricantes taiwaneses bajo contrato siguen siendo un eslabón central.
 

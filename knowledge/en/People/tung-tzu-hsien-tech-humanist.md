@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:10:39.102400+00:00'
 
 # Tzu-Hsien Tung: From Taipei Tech to Pegatron, Apple's Largest Manufacturing Partner
 
-> **30-second overview:** Tzu-Hsien Tung was born on June 25, 1960[^1]. He graduated from the Department of Electronics at Taipei Tech (now National Taipei University of Technology) and later earned a master's degree in Computer and Communication Engineering from the same institution — not from NTU Electrical Engineering[^2]. He co-founded ASUS Computer in 1989 and led the brand–ODM spin-off on January 1, 2008, founding Pegatron Corporation, which became a contract manufacturer for Apple and Sony, among others[^1]. He invested in Eslite Bookstore in 2019. In 2025, he continued to publicly advocate for a "nuclear–renewables coexistence" energy policy[^3].
+> **30-second overview:** Tzu-Hsien Tung was born on June 25, 1960[^1]. He graduated from the Department of Electronics at Taipei Tech (now National Taipei University of Technology) and later earned a master's degree in Computer and Communication Engineering from the same institution — not from NTU Electrical Engineering[^2]. He co-founded ASUS Computer in 1989 and led the brand–ODM spin-off on January 1, 2008, founding Pegatron Corporation, which became a contract manufacturer for Apple and Sony, among others[^1][^7]. He invested in Eslite Bookstore in 2019. In 2025, he continued to publicly advocate for a "nuclear–renewables coexistence" energy policy[^3].
 
 ## A Technologist Forged at Taipei Tech
 
@@ -48,7 +48,7 @@ On January 1, 2008, Tung led the split of ASUS Group's brand and contract manufa
 
 The conflict between brand and ODM has been a long-standing structural problem in Taiwan's electronics industry: brand companies are accountable to consumers (design, marketing, after-sales service), while contract manufacturers are accountable to clients (manufacturing quality, delivery timelines, cost). The KPIs and cultural logic of the two are fundamentally different. Tung's 2008 spin-off was a clean cut through this conflict.
 
-Under his leadership, Pegatron became a major global electronics contract manufacturer, with key clients including Apple and Sony, producing laptops, smartphones, game consoles, wearable devices, and more[^7].
+Under his leadership, Pegatron became a major global electronics contract manufacturer, with key clients including Apple and Sony, producing laptops, smartphones, game consoles, and more[^7].
 
 Pegatron's manufacturing relationship with Apple is one of the most important bilateral relationships in the global consumer electronics supply chain. Pegatron assembles a portion of iPhones, providing a large-scale assembly capability alongside Foxconn. This relationship gives Taiwan an irreplaceable position in Apple's supply chain strategy: even as Apple actively diversifies risk, Taiwanese contract manufacturers remain a core link.
 

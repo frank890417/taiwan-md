@@ -68,7 +68,7 @@ Pada tahun 2006 ia memenangkan penghargaan Lagu Terbaik pertamanya: Penyanyi Wan
 
 Kontraknya saat itu masih terikat dengan Warner Music dan agensi Music & Movement (Singapura). Tekanan komersial semakin berat; label rekaman ingin dia mengikuti jalur balada arus utama, membuat lebih banyak video musik, dan menerima lebih banyak iklan. Ia mulai meragukan apakah jalan ini adalah jalannya.
 
-Pada akhir tahun 2005, ia pergi ke India. Ia mendalami yoga dan eksplorasi diri. Kemudian ia membuat keputusan: "Jika saya ingin terus maju di jalur musik, saya harus menemukan kembali niat awal saya terhadap musik, menjadi penyanyi yang sepenuhnya kreatif."[^6]
+Pada tahun 2005, sebelum meraih penghargaan itu, ia pergi ke India. Ia mendalami yoga dan eksplorasi diri. Di sana ia memutuskan bahwa jika ingin terus maju di jalur musik, ia harus menemukan kembali niat awalnya dan menjadi penyanyi yang menciptakan semua karyanya sendiri.[^6]
 
 Pada Oktober 2006, ia mengakhiri kontrak dengan Warner dan Music & Movement. Ia pindah ke Taipei sendirian. Ia mendirikan "Tianya Music Studio." Hak rilis album berbahasa Tionghoa diserahkan kepada Yasin Music: sebuah perusahaan yang jauh lebih kecil tetapi memberinya kebebasan kreatif.
 
@@ -197,7 +197,7 @@ Dan penghargaan Album Terbaik Tahun Ini pada tahun 2022 adalah sertifikasi resmi
 
 [^5]: [Penyanyi Wanita Berbahasa Tionghoa Terbaik ke-17 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Catatan resmi kemenangan Tsai Jian-ya dengan 《雙棲動物》 pada tahun 2006.
 
-[^6]: [Keputusan Tsai Jian-ya setelah India Tahun 2006 — Wikipedia + Banyak Sumber](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Sumber verbatim "Jika saya ingin terus maju di jalur musik, saya harus menemukan kembali niat awal saya terhadap musik, menjadi penyanyi yang sepenuhnya kreatif".
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Daftar Lengkap Penghargaan Lagu Terbaik ke-19 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Catatan bahwa Tsai Jian-ya memenangkan dua penghargaan sekaligus pada tahun 2008: Penyanyi Wanita Berbahasa Tionghoa Terbaik + Produser Album Terbaik, dengan karya 《Goodbye & Hello》.
 

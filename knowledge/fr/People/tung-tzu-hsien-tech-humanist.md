@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:11:52.883640+00:00'
 
 # Tung Tzu-hsien : parti du Taipei Tech, Pegatron devient le plus grand partenaire sous-traitant d'Apple
 
-> **En 30 secondes :** Tung Tzu-hsien est né le 25 juin 1960[^1]. Diplômé du département d'électronique du Taipei Tech (aujourd'hui l'Université nationale de technologie de Taipei), il obtient ensuite un master en ingénierie informatique et télécommunications de la même université — et non un diplôme de la faculté d'électrotechnique de l'NTU[^2]. Il cofonde ASUS en 1989, puis dirige la scission marque/sous-traitance le 1er janvier 2008 et fonde Pegatron, devenant sous-traitant d'Apple et Sony[^1]. En 2019, il investit dans la librairie Eslite. En 2025, il continue de défendre publiquement une politique énergétique de « coexistence nucléaire et renouvelable »[^3].
+> **En 30 secondes :** Tung Tzu-hsien est né le 25 juin 1960[^1]. Diplômé du département d'électronique du Taipei Tech (aujourd'hui l'Université nationale de technologie de Taipei), il obtient ensuite un master en ingénierie informatique et télécommunications de la même université — et non un diplôme de la faculté d'électrotechnique de l'NTU[^2]. Il cofonde ASUS en 1989, puis dirige la scission marque/sous-traitance le 1er janvier 2008 et fonde Pegatron, devenant sous-traitant d'Apple et Sony[^1][^7]. En 2019, il investit dans la librairie Eslite. En 2025, il continue de défendre publiquement une politique énergétique de « coexistence nucléaire et renouvelable »[^3].
 
 ## Un technicien formé au Taipei Tech
 
@@ -48,7 +48,7 @@ Le 1er janvier 2008, Tung Tzu-hsien dirige la scission des activités de marque 
 
 Le conflit entre marque et sous-traitance est un problème structurel de longue date dans l'industrie électronique taïwanaise : les entreprises de marque doivent répondre aux consommateurs (design, marketing, service après-vente), les sous-traitants doivent répondre aux clients (qualité de fabrication, délais, coûts), et les indicateurs de performance et logiques culturelles des deux sont fondamentalement différents. La scission menée par Tung Tzu-hsien en 2008 est une coupure nette de ce conflit.
 
-Sous sa direction, Pegatron devient l'un des principaux sous-traitants électroniques mondiaux, avec pour clients Apple, Sony et d'autres marques renommées[^7], couvrant des produits allant des ordinateurs portables aux smartphones, consoles de jeux et appareils portables.
+Sous sa direction, Pegatron devient l'un des principaux sous-traitants électroniques mondiaux, avec pour clients Apple, Sony et d'autres marques renommées[^7], couvrant des produits allant des ordinateurs portables aux smartphones et aux consoles de jeux.
 
 La relation de sous-traitance entre Pegatron et Apple est l'une des relations bilatérales les plus importantes de la chaîne d'approvisionnement mondiale de l'électronique grand public. Pegatron assemble certains iPhone, offrant une capacité d'assemblage majeure en dehors de Foxconn. Cette relation confère à Taïwan une position irremplaçable dans la stratégie d'approvisionnement d'Apple : même dans le contexte d'une diversification active des risques par Apple, les sous-traitants taïwanais restent un maillon central.
 

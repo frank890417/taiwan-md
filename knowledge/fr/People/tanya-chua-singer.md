@@ -68,7 +68,7 @@ En 2006, elle a remporté son premier Golden Melody Award : le prix de meilleure
 
 Son contrat était encore lié à Warner Music et à l'agence Music & Movement (Singapour). La pression commerciale augmentait ; la maison de disques voulait qu'elle se tourne vers les ballades grand public, avec plus de clips vidéo et plus de publicités. Elle commençait à douter si c'était le chemin qu'elle souhaitait.
 
-Fin 2005, elle est allée en Inde. Elle a étudié le yoga et s'est auto-explorée. Puis elle a pris une décision : « Si je voulais continuer sur la voie de la musique, je devais retrouver mon intention initiale pour la musique et devenir une artiste entièrement créative. »[^6]
+En 2005, avant ce prix, elle est allée en Inde. Elle a étudié le yoga et s'est explorée elle-même. Elle y a décidé que, pour continuer dans la musique, elle devait retrouver son intention initiale et devenir une chanteuse qui crée tout son répertoire.[^6]
 
 En octobre 2006, elle a rompu son contrat avec Warner et Music & Movement. Elle s'est installée seule à Taipei. Elle a fondé "Tianya Music Studio". Elle a confié les droits de distribution de ses albums nationaux à Yashen Music : une entreprise beaucoup plus petite, mais qui lui offrait la liberté créative.
 
@@ -197,7 +197,7 @@ Et le prix de l'album de l'année en 2022 est la certification officielle de cet
 
 [^5]: [Meilleure chanteuse nationale au 17e Golden Melody Award - Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Enregistrement officiel du premier prix remporté par Tsai Jian-ya avec _Shuangqi Dongwu_ en 2006.
 
-[^6]: [Décision de Tsai Jian-ya après l'Inde en 2006 - Wikipédia + Multi-sources](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Source verbatim : "Si je voulais continuer sur la voie de la musique, je devais retrouver mon intention initiale pour la musique et devenir une artiste entièrement créative".
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Liste complète des prix du 19e Golden Melody Award - Wikipédia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — Enregistrement de la double victoire de Tsai Jian-ya en 2008 : meilleure chanteuse nationale + meilleur producteur d'album, pour l'œuvre _Goodbye & Hello_.
 
