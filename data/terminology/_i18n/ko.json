@@ -11032,10 +11032,7 @@
   "舉報": {
     "gloss": "신고",
     "glossHash": "123101b86a79",
-    "model": "gemma4:12b",
-    "notes": "출처: caris-events/invade (CC0)",
-    "origin": "어떤 기관이나 사람에게 사건을 「檢舉」(고발) 또는 「告發」(고발)하는 것.",
-    "textHash": "d44951a9e5e4"
+    "model": "gemma4:12b"
   },
   "舔狗": {
     "gloss": "맹목적으로 헌신하는 사람",
