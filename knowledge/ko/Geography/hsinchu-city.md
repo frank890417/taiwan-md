@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:364604d6f06a611b'
-sourceBodyHash: 'sha256:9ec573e685ec042a'
-translatedAt: '2026-12-24T21:01:02.439890+00:00'
+sourceCommitSha: '687677f31'
+sourceContentHash: 'sha256:daffdfe668e5e571'
+sourceBodyHash: 'sha256:22c14927c5281157'
+translatedAt: '2026-12-25T08:28:10.135317+00:00'
 ---
 
 # 신시 시: 1733년 대나무로 성을 쌓은 죽첩, 1980년 TSMC를 낳은 요람

@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:364604d6f06a611b'
-sourceBodyHash: 'sha256:9ec573e685ec042a'
-translatedAt: '2026-12-24T22:18:14+08:00'
+sourceCommitSha: '687677f31'
+sourceContentHash: 'sha256:daffdfe668e5e571'
+sourceBodyHash: 'sha256:22c14927c5281157'
+translatedAt: '2026-12-25T08:28:10.137018+00:00'
 ---
 
 # Kota Hsinchu: Zhūqiàn yang Menanam Bambu untuk Membangun Kota pada 1733, dan Tempat Lahirnya TSMC pada 1980

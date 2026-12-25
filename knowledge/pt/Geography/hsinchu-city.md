@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-02T12:08:36.096646+00:00'
+sourceCommitSha: '687677f31'
+sourceContentHash: 'sha256:daffdfe668e5e571'
+sourceBodyHash: 'sha256:22c14927c5281157'
+translatedAt: '2026-12-25T08:28:10.124230+00:00'
 ---
 
 # Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980
@@ -123,7 +123,7 @@ O contexto desta frase de Sun Yun-suan (孫運璿) é: nos anos 1970, houve prop
 
 No dia da inauguração formal, 15 de dezembro de 1980, entre as primeiras 7 empresas instaladas, **a United Microelectronics Corporation (UMC, 聯華電子) era a primeira**. A UMC foi criada em 22 de maio de 1980 como spin-off do ITRI, primeira empresa de circuitos integrados de Taiwan, 7 anos antes da TSMC[^13].
 
-7 anos depois, em 21 de fevereiro de 1987, o verbete da Wikipédia sobre a TSMC transcreve: "**Taiwan Semiconductor Manufacturing Company, Ltd. (TSMC) foi formalmente estabelecida em 21 de fevereiro de 1987 no Parque Científico Industrial de Hsinchu, Província de Taiwan, China**"[^14]. Em 1985, Morris Chang (張忠謀) atendeu ao convite de Sun Yun-suan para retornar a Taiwan como presidente do ITRI e chairman da UMC; em 1987, com apoio do governo, fundou a TSMC, com capital do ITRI e da Philips.
+Sete anos depois, em 21 de fevereiro de 1987, a TSMC foi fundada no Parque Científico de Hsinchu[^14]. Em 1985, Hsu Hsien-hsiu, presidente do conselho do ITRI, visitou Morris Chang duas vezes em Nova York para convidá-lo a voltar a Taiwan. Chang assumiu a direção do ITRI em agosto daquele ano. Antes, havia recusado os convites de K. T. Li e Sun Yun-suan[^24]. Em 1987, fundou a TSMC com apoio do governo. A Philips era uma das principais acionistas estrangeiras.
 
 Daquele dia em diante, a história do Parque Científico de Hsinchu foi ofuscada pelas três letras "TSMC".
 
@@ -259,7 +259,7 @@ Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão 
 
 [^13]: [United Microelectronics Corporation — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — 22 de maio de 1980 spin-off do ITRI, primeira empresa de circuitos integrados de Taiwan; 1976 ITRI assinou acordo de licenciamento de tecnologia IC com RCA americana; 1995 Robert Tsao (曹興誠) decidiu transformar UMC em pure-play foundry, evolução completa da empresa.
 
-[^14]: [Taiwan Semiconductor Manufacturing — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — "Taiwan Semiconductor Manufacturing Company, Ltd. foi formalmente estabelecida em 21 de fevereiro de 1987 no Parque Científico Industrial de Hsinchu, Província de Taiwan, China" fonte verbatim original; contém 1985 Morris Chang retorna a Taiwan como presidente do ITRI e chairman da UMC; 1987 ITRI + Philips joint venture funda TSMC.
+[^14]: [TSMC, relatório anual de 2014 — Perfil da empresa](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Data de fundação e sede no Parque Científico de Hsinchu.
 
 [^15]: [TSMC processo 2 nm N2 inicia produção — Economic Daily News 2025](https://money.udn.com/) — 4º trimestre 2025 na Fábrica 20 (Fab 20) em Paoshan, Hsinchu, inicia produção em volume; meta capacidade mensal 60 a 65 mil wafers até final de 2026, reportagem industrial.
 
@@ -278,3 +278,5 @@ Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão 
 [^22]: [Evolução da fusão da Universidade Nacional Yang Ming Chiao Tung — Site Oficial da NYCU](https://www.nycu.edu.tw/) — 1º de fevereiro de 2021 fusão formal da Universidade Nacional Chiao Tung com Universidade Nacional Yang Ming formando "Universidade Nacional Yang Ming Chiao Tung"; 1958 Chiao Tung restaurou-se em Taiwan na Rua Kuangfu, Rua Boai, Hsinchu; 1956 Tsing Hua restaurou-se em Taiwan em Chituqi, Distrito Leste, evolução completa do ensino superior.
 
 [^23]: [Canal Longen (Hsinchu) — Wikipédia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — "No 54º ano de Kangxi (1715), Wang Shih-chieh (王世傑) e seu sobrinho, para abrir terras baldias de Nanshih e Peishih, desviaram água do Ribeirão Chiu-chiung-lin (九芎林溪) escavando canal. Inicialmente irrigava 114 chia (甲), depois expandido sucessivamente, até 3º ano de Yongzheng (1725) área irrigada já atingia 400 chia" fonte verbatim original; Canal Longen junto com Canal Taochiang (道將圳) de Chiayi e Canal Pupao (八堡圳) de Changhua chamados "três grandes canais antigos de Taiwan".
+
+[^24]: [Tai Sounds (LINE TODAY) — Os anos de Chang no ITRI](https://today.line.me/tw/v2/article/EX055Vn) — Relato dos convites e das duas visitas de Hsu com base no segundo volume da autobiografia de Chang.
