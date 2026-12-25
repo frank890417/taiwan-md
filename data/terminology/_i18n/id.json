@@ -312,7 +312,13 @@
   "bandaid": {
     "gloss": "plester luka",
     "glossHash": "629de7d952ed",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ec39e554f73d",
+    "notes": "Orang Taiwan yang bertanya di apotek Tiongkok 「有沒有 OK 繃」 (ada plester luka?) akan disambut wajah bingung. Begitu pula sebaliknya.",
+    "origin": "Taiwan menyebutnya 「OK繃」 (plester luka, dari nama merek), Tiongkok 「創口貼」 atau 「創可貼」 (plester luka).",
+    "taiwan_path": "「OK繃」 di Taiwan berasal dari pelokalan merek Band-Aid dan sudah menjadi kata umum; apotek dan minimarket semuanya memakai label ini.",
+    "china_path": "Tiongkok menyebutnya 「創口貼」 (istilah resmi) atau 「創可貼」 (nama merek Bangdi); 「OK繃」 hampir tidak dipakai orang di Tiongkok.",
+    "fork_cause": "Jalur nama merek yang berbeda: Taiwan meneruskan nama merek Jepang OK繃, Tiongkok memilih nama deskriptif 「創口貼」 (tempelan luka)."
   },
   "bandwidth": {
     "gloss": "lebar pita",
@@ -470,7 +476,14 @@
   "buluo-ke": {
     "gloss": "blogger",
     "glossHash": "6bdabc1f0ec6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6ac6a9f0c926",
+    "notes": "「部落客」 (bloger) lawan 「博主」 (bloger) adalah salah satu contoh paling khas istilah internet lokal Taiwan; menemukan 「博主」 dalam artikel hampir merupakan tanda jelas sumber Tiongkok. Catatan: 「網紅」 (selebritas internet, internet celebrity) sudah dipakai luas di Taiwan dan sebagian menggantikan frekuensi 「部落客」.",
+    "origin": "Penerjemahan 「blogger」 dilakukan sendiri-sendiri oleh Taiwan dan Tiongkok pada pertengahan dekade 2000. Taiwan mengambil 「部落」 (suku, komunitas: tribe/community) ditambah 「客」 (tamu, orang), menekankan blog sebagai komunitas daring; 「部落客」 berarti 「在網路部落（部落格）寫作的人」 (orang yang menulis di suku daring, yaitu blog). Tiongkok mengambil 「博」 (singkatan 「博客」, transliterasi blog) ditambah 「主」 (tuan, pemilik), menekankan statusnya sebagai pemilik ruang blog.",
+    "taiwan_path": "Pada 2003-2005 無名小站 (WRETCH) tumbuh di Taiwan dan memicu ledakan budaya blog. 「部落格」 (blog) dipakai luas sebagai terjemahan baku blog di Taiwan, dan 「部落客」 dengan sendirinya menjadi sebutan penulisnya. Sekitar tahun 2005 Kementerian Pendidikan menetapkan 「部落格/部落客」 sebagai terjemahan baku. Seiring tumbuhnya media sosial, pemakaian 「部落格」 menurun, tetapi 「部落客」 masih dipakai sebagai salah satu jenis 「內容創作者」 (kreator konten).",
+    "china_path": "Tiongkok pada masa awal menerjemahkan blog menjadi 「博客」 (transliterasi) dan menyebut penulisnya 「博主」. Kemudian pemakaian 「博客」 berkurang, sedangkan 「博主」 meluas menjadi sebutan kreator konten di berbagai platform media sosial (Weibo, WeChat, dan lainnya), sehingga maknanya lebih luas daripada 「部落客」 di Taiwan.",
+    "fork_cause": "Saat budaya blog masuk, Taiwan dan Tiongkok menerjemahkannya hampir bersamaan tetapi menempuh jalan yang sama sekali berbeda: Taiwan memilih terjemahan makna (konsep suku atau komunitas), Tiongkok memilih transliterasi (博客). Perbedaan ini masih jelas sampai sekarang.",
+    "exceptions": "Sebutan media baru seperti 「YouTuber」, 「Podcaster」, dan 「網紅」 (selebritas internet) juga dipakai luas di Taiwan; 「部落客」 kini khusus berarti kreator yang bentuk karya utamanya blog tulisan panjang, berbeda dari 「網紅」 di media sosial."
   },
   "byte": {
     "gloss": "byte",
@@ -516,7 +529,13 @@
   "channel-pathway": {
     "gloss": "saluran atau kanal",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fe2eff54fd09",
+    "notes": "Orang Taiwan yang mendengar 「溝通渠道」 (saluran komunikasi) sering merasa itu istilah Tiongkok. Bukti ditambahkan dan dua hal diperbaiki pada patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「渠道」 (saluran) ditandai 「陸」 (Tiongkok), dengan arti 「比喻門路；途徑」 (kiasan untuk jalan atau cara), dengan catatan \"di Taiwan 『管道』\"; entri 「管道」 (saluran, pipa) ditandai 「臺」 (Taiwan), dengan catatan \"di Tiongkok 『渠道』\". Dalam 〈兩岸常用詞語對照表〉 (tabel padanan kata umum Taiwan dan Tiongkok) dari 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan), kata Taiwannya 「管道」, kata Tiongkoknya 「渠道」. Tulisan lama 「渠道在台灣僅指實體水渠」 (di Taiwan 渠道 hanya berarti saluran air nyata) bertentangan dengan basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan, yang pada bidang manajemen memuat 「channel｜通路；渠道」 dan pada bidang matematika 「canal｜渠道；管道」, jadi sudah ditulis ulang. Tiap entri di basis data itu tidak punya tahun sendiri, sehingga hanya bisa membuktikan bahwa istilah hasil penetapan Taiwan memuat terjemahan ini. Tulisan lama 「台灣部分媒體也開始出現渠道的抽象用法」 (sebagian media Taiwan juga mulai memakai 渠道 secara abstrak) tidak punya teks asli media Taiwan yang bisa dikutip, dan 「開始出現」 (mulai muncul) juga tidak bisa dibuktikan, jadi sudah dihapus. Siaran pers pemerintah Hong Kong 2023-01-18 memakai 「渠道」 dalam arti abstrak (\"渠道 seperti platform media sosial, video pendek, film promosi, wawancara ahli, kegiatan promosi\"), jadi 「渠道」 dalam arti abstrak tidak hanya ada di Tiongkok; di Hong Kong dan Makau juga pemakaian sehari-hari, tergolong jenis bersumber Hong Kong dan Makau. Pencarian teks lengkap 「渠道」 di basis data peraturan nasional Taiwan menghasilkan 29 temuan; 20 temuan pertama berupa standar fasilitas drainase, undang-undang pencegahan pencemaran air, peraturan pelaksanaan undang-undang pengairan, dan sejenisnya, semuanya dalam arti nyata pengairan dan drainase (9 temuan terakhir tidak dibuka satu per satu). Catatan bukti: golongan A pada fork_type (warisan bahasa Jepang) tidak punya dasar sumber Jepang apa pun; 渠道 adalah kata Tionghoa kuno, kali ini belum diubah dan menunggu pemeriksaan ulang.",
+    "origin": "Taiwan memakai 「管道」 (溝通管道 saluran komunikasi, 銷售管道 saluran penjualan), Tiongkok 「渠道」 (溝通渠道, 銷售渠道).",
+    "taiwan_path": "Dalam konteks sehari-hari Taiwan, 「管道」 (saluran) berarti jalan atau jalur abstrak, seperti 「透過管道聯繫」 (menghubungi lewat saluran tertentu), 「行銷管道」 (saluran pemasaran). 「渠道」 di Taiwan sehari-hari kebanyakan berarti saluran air nyata; arti abstraknya kadang dijumpai dalam istilah akademik dan berita keuangan, dan bidang manajemen dalam basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan memuat 「channel｜通路；渠道」.",
+    "china_path": "Di Tiongkok, 「渠道」 (saluran) dipakai luas dalam arti abstrak; 「銷售渠道」 (saluran penjualan), 「信息渠道」 (saluran informasi), 「溝通渠道」 (saluran komunikasi) semuanya pemakaian baku.",
+    "fork_cause": "Tingkat pemakaian arti abstrak kata 「渠道」 berbeda antara Taiwan dan Tiongkok. Entri 「渠道」 dalam 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) menandai arti abstraknya sebagai \"di Tiongkok diperluas menjadi jalan atau 管道 dalam pekerjaan atau sumber kabar\"; Tiongkok banyak memakainya dalam arti abstrak, sedangkan Taiwan sehari-hari lebih sering memakai 管道 (saluran) dan 通路 (jalur distribusi)."
   },
   "chu-fang-jian": {
     "gloss": "resep medis",
@@ -822,7 +841,14 @@
   "folder": {
     "gloss": "folder atau folder data",
     "glossHash": "fe36034bab6f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "14017b060b66",
+    "notes": "Di desktop ada 「新增資料夾」 (folder baru, Taiwan) dan 「新建文件夾」 (folder baru, Tiongkok). Versi aksara tradisional macOS dan Windows sama-sama memakai 「資料夾」 (folder), sehingga pemakaian di Taiwan sudah mapan.",
+    "origin": "Wadah untuk menata berkas dalam sistem operasi.",
+    "taiwan_path": "Taiwan memakai 「資料夾」 (folder): 「資料」 menekankan isi yang disimpan (data), 「夾」 (penjepit) adalah gambaran fisik map berkas.",
+    "china_path": "Tiongkok memakai 「文件夾」 (folder): 「文件」 (dokumen) lebih luas, mencakup segala macam dokumen, dan 「夾」 sama-sama gambaran fisik.",
+    "fork_cause": "「資料」 di Taiwan sepadan dengan data/files, 「文件」 di Tiongkok dengan document/file; selera pilihan katanya berbeda.",
+    "exceptions": "Tidak ada."
   },
   "foodie": {
     "gloss": "pecinta makanan",
@@ -838,7 +864,14 @@
   "friend_circle": {
     "gloss": "lingkaran sosial atau momen WeChat",
     "glossHash": "0401cc7fdebf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "58f97616db0d",
+    "notes": "Unggahan kedua si pembuat utas (OP) menegaskan: \"Kata 『朋友圈』 (lingkaran teman) itu datangnya dari WeChat, orang Taiwan jelas-jelas bilang 『社交圈』, 『交際圈』 (lingkaran pergaulan)\". Facebook versi Tionghoa memakai 「動態」 (kabar) dan bukan 「朋友圈」, jejak jelas pilihan kata tiap platform.",
+    "origin": "Di Tiongkok, 「朋友圈」 aslinya fitur kabar WeChat (Moments), lalu meluas menjadi lingkaran pergaulan pada umumnya.",
+    "taiwan_path": "Taiwan secara tradisional memakai 「社交圈」, 「交際圈」 (lingkaran pergaulan), 「人脈圈」 (jejaring kenalan).",
+    "china_path": "Pada tahun 2012 WeChat meluncurkan fitur 「朋友圈」 (Moments), yang lambat laun menggantikan sebutan lama di Tiongkok, 「圈子」 (lingkaran) dan 「人脈」 (jejaring kenalan).",
+    "fork_cause": "Penyebaran istilah platform WeChat.",
+    "exceptions": "Saat menjelaskan fitur WeChat itu sendiri, 「朋友圈」 boleh dipertahankan (nama khusus)."
   },
   "fu-jian": {
     "gloss": "rehabilitasi atau terapi fisik",
@@ -877,7 +910,13 @@
   "gong-che-zhan": {
     "gloss": "halte bus",
     "glossHash": "3fbf8881b55d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "96e094d7343e",
+    "notes": "Sistem papan halte di Taiwan menyediakan tampilan waktu nyata; 「等公車」 (menunggu bus) adalah pemandangan harian budaya komuter Taiwan, dan keterbukaan informasi sistem bus Taipei cukup bersaing di antara kota-kota besar Asia.",
+    "origin": "Taiwan menyebut bus umum 「公車」 (bus, singkatan dari 公共汽車) dan haltenya 「公車站」 (halte bus); Tiongkok menyebutnya 「公交車」 (bus) dan 「公交站」 (halte bus).",
+    "taiwan_path": "Di Taiwan, 「公車站」 (halte bus) adalah prasarana angkutan massal kota; beberapa tahun terakhir dipadukan dengan stasiun YouBike sehingga halte menjadi simpul lalu lintas multimoda, dan papan haltenya menampilkan informasi waktu nyata.",
+    "china_path": "「公交站」 (halte bus) di Tiongkok adalah dasar angkutan umum kota; sistem bus di berbagai daerah, dari skala sampai penamaan, semuanya bertumpu pada 「公交」 (angkutan umum).",
+    "fork_cause": "Perbedaan nama 「公車 vs 公交車」 (bus) berlanjut ke nama haltenya."
   },
   "gong-ting-hui": {
     "gloss": "public hearing",
@@ -986,7 +1025,13 @@
   "guo-dao": {
     "gloss": "Jalan raya nasional di Taiwan",
     "glossHash": "afe4626b8730",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0e01a763d94f",
+    "notes": "Sistem jalan tol nasional Taiwan adalah nadi lalu lintas utara-selatan; 「春節國道塞車」 (macet di tol nasional saat Imlek) adalah peristiwa besar tahunan, dan kata 「國道」 (jalan tol nasional) di Taiwan sudah sepenuhnya sama dengan 「高速公路」 (jalan tol).",
+    "origin": "Di Taiwan, 「國道」 khusus berarti jalan tol nasional (nomor 1 sampai 8 dan seterusnya); di Tiongkok, 「國道」 berarti jalan arteri nasional (belum tentu jalan tol), berbeda secara mendasar dari pemakaian Taiwan.",
+    "taiwan_path": "Jalan tol nasional Taiwan dikelola Biro Jalan Tol; 「國道1號（中山高）」 (Tol Nasional 1, Tol Sun Yat-sen) adalah jalan tol utara-selatan terpenting, dan 「走國道」 (lewat tol nasional) adalah ucapan sehari-hari untuk perjalanan jauh di Taiwan.",
+    "china_path": "Di Tiongkok, 「國道」 berarti jalan arteri berskala nasional (misalnya G104), termasuk ruas yang bukan jalan tol; baru 「高速公路」 yang khusus berarti jalan tol, berbeda dari pemakaian Taiwan.",
+    "fork_cause": "Kata sama, cakupan berbeda: 「國道」 di Taiwan = jalan tol; 「國道」 di Tiongkok = jalan arteri nasional (belum tentu jalan tol)."
   },
   "hard_disk": {
     "gloss": "Hard disk",
@@ -1013,12 +1058,24 @@
   "high_probability": {
     "gloss": "kemungkinan besar",
     "glossHash": "f7ad2685801d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "20a33a68b5ec",
+    "notes": "Si pembuat utas (OP) menyebutnya sebagai contoh khas istilah asal Tiongkok yang dibenci: \"Saya benar-benar muak dengan hal aneh seperti 『細思極恐』 (makin dipikir makin seram) dan 『大概率』 (kemungkinan besar)\". Padanan di Taiwan ada beberapa, tergantung nada dan tingkat keformalan: - Lisan: 「八成」 (delapan dari sepuluh), 「多半」 (kebanyakan), 「應該會」 (mestinya) - Netral: 「很可能」 (sangat mungkin), 「大概」 (kira-kira) - Formal: 「極可能」 (amat mungkin), 「機率高」 (peluangnya tinggi)",
+    "origin": "Ungkapan peluang yang beberapa tahun terakhir menjadi bahasa lisan di Tiongkok, meresap dari istilah statistika ke percakapan sehari-hari.",
+    "taiwan_path": "Taiwan secara tradisional memakai 「八成」 (delapan dari sepuluh), 「多半」 (kebanyakan), 「應該」 (mestinya), 「很可能」 (sangat mungkin), 「大概」 (kira-kira).",
+    "china_path": "Setelah dekade 2010, 「大概率」 (kemungkinan besar) populer di Tiongkok, dari istilah teknis menjadi kata sehari-hari.",
+    "fork_cause": "Penyebaran lewat media daring dan media mandiri Tiongkok (terutama artikel ulasan politik dan ekonomi)."
   },
   "hong-bao": {
     "gloss": "amplop merah",
     "glossHash": "e68a1ccdd646",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "987019d6c4f9",
+    "notes": "「紅包行情」 (besaran angpau yang lazim) di Taiwan adalah urusan penting tata krama sosial; kecemasan 「包多少才夠」 (isi berapa baru cukup) adalah gambaran kecil budaya pernikahan Taiwan dan mencerminkan masyarakat yang sangat mementingkan pemeliharaan hubungan antarmanusia.",
+    "origin": "Kata asli bahasa Tionghoa, dipakai sama persis di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana), tetapi konteks budaya 「紅包」 (angpau) di Taiwan sangat berbeda dari pemakaian digital 「微信紅包」 (angpau WeChat) di Tiongkok.",
+    "taiwan_path": "「紅包」 (angpau) di Taiwan adalah hadiah tradisional untuk pernikahan, ulang tahun, dan tahun baru; 「包多少紅包」 (isi angpau berapa) adalah perhitungan tata krama yang penting, dan 「行情」 (jumlah yang pantas) adalah konsep mata uang sosial khas Taiwan.",
+    "china_path": "Di Tiongkok, selain angpau fisik tradisional, 「微信紅包」 (angpau WeChat, diluncurkan tahun 2014) memicu revolusi angpau digital; 「搶紅包」 (berebut angpau) saat Imlek menjadi gejala budaya digital penting, sedangkan Taiwan tidak punya budaya angpau digital dalam skala setara.",
+    "fork_cause": "Kata sama dengan tingkat digitalisasi berbeda; budaya angpau WeChat di Tiongkok adalah gejala yang tidak ada di Taiwan."
   },
   "hong-lu-deng": {
     "notes": "Desain penghitung mundur pada 「紅綠燈」(lampu lalu lintas) untuk pejalan kaki di Taiwan adalah inovasi penting, dan \"budaya 紅綠燈\" mencerminkan lintasan evolusi lalu lintas perkotaan di Taiwan.",
@@ -1069,12 +1126,24 @@
   "hui-lu": {
     "gloss": "nilai tukar",
     "glossHash": "c3a5968d330b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0be3e2bd7e5b",
+    "notes": "Kurs dolar baru Taiwan adalah indikator penting daya saing ekspor dan aliran modal asing; dampak 「台幣升值」 (penguatan dolar Taiwan) terhadap eksportir adalah bahan bahasan jangka panjang media keuangan Taiwan.",
+    "origin": "Kata asli bahasa Tionghoa, dipakai sama persis di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana: 匯/汇), berarti nilai tukar antarmata uang.",
+    "taiwan_path": "「匯率」 (kurs) di Taiwan menyangkut harga dolar Taiwan (TWD) terhadap mata uang utama; bank sentral yang 「靜悄悄干預匯市」 (diam-diam mengintervensi pasar valas) adalah ciri kebijakan valuta Taiwan, dan ekonomi yang berorientasi ekspor membuat kurs menjadi indikator keuangan penting.",
+    "china_path": "「汇率」 (kurs) di Tiongkok menyangkut harga renminbi terhadap dolar AS dan mata uang lain; kebijakan kurs renminbi adalah alat ekonomi makro penting, berbeda dari kurs mengambang bebas Taiwan.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; kebijakan kurs dan tingkat pengendaliannya di Taiwan dan Tiongkok juga berbeda."
   },
   "huo-che-zhan": {
     "gloss": "Stasiun kereta api",
     "glossHash": "b4c98b0a943f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "72cac7c2bcc6",
+    "notes": "Stasiun kereta di Taiwan bukan sekadar simpul lalu lintas, melainkan juga penanda budaya kota; plaza Stasiun Utama Taipei adalah ruang berkumpul publik yang penting, dan pada hari libur sering terlihat berbagai kelompok masyarakat berkumpul di sana.",
+    "origin": "Kata asli bahasa Tionghoa, dipakai sama persis di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana: 車/车), tetapi stasiun kereta Perkeretaapian Taiwan (TRA) punya kedudukan khusus dalam budaya Taiwan.",
+    "taiwan_path": "「火車站」 (stasiun kereta) di Taiwan dikelola TRA (Perkeretaapian Taiwan); Stasiun Utama Taipei adalah simpul lalu lintas terpenting di seluruh Taiwan, stasiun di kabupaten dan kota juga menjadi pusat kehidupan setempat, dan 「在火車站等」 (tunggu di stasiun kereta) adalah tempat janjian yang baku.",
+    "china_path": "「火车站」 (stasiun kereta) di Tiongkok adalah simpul lalu lintas kota; beberapa tahun terakhir stasiun kereta cepat sebagian sudah menggantikan kedudukan stasiun tradisional.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; kedudukan budaya stasiun TRA di Taiwan terjalin erat dengan sejarah kereta api masa penjajahan Jepang."
   },
   "immediately": {
     "gloss": "segera atau segera",
@@ -1201,7 +1270,14 @@
   "jiche": {
     "gloss": "motor atau skuter",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "525d887efc27",
+    "notes": "Jumlah sepeda motor terdaftar di Taiwan lebih dari 14 juta (1,400 dalam satuan 萬), termasuk yang teratas di dunia dalam kepemilikan per seribu penduduk. Kata 「機車」 (sepeda motor) mencerminkan eratnya kehidupan sehari-hari masyarakat Taiwan dengan sepeda motor, dan juga salah satu kata lalu lintas yang paling khas menyimpan warisan bahasa Jepang. Kata sifat 「機車」 (contoh 「他這個人很機車」, \"orangnya menyebalkan sekali\") adalah perluasan makna khas Taiwan, berasal dari rasa terganggu pejalan kaki oleh sepeda motor, dan dipakai luas oleh generasi muda Taiwan.",
+    "origin": "Asal 「機車」 di Taiwan punya dua lapisan. Pertama, singkatan 「機械車輛」 (kendaraan mesin) dari masa penjajahan Jepang: kata Jepang 「機動車」 (きどうしゃ) dalam bahasa lisan Taiwan berkembang menjadi 「機車」, berpasangan dengan kata Jepang 「自動車」 (mobil). Kedua, lapisan dasar Taigi: kata Taigi 「機車」 (ki-tshia) sampai sekarang berarti sepeda motor, dan bunyinya menyimpan ciri serapan Jepang. 「摩托車」 (sepeda motor) adalah transliterasi kata Inggris 「motor」, terjemahan baku yang dipakai Tiongkok setelah tahun 1949.",
+    "taiwan_path": "Pada masa penjajahan Jepang (1895-1945) Taiwan sudah punya kendaraan bermotor, dan dalam Taigi lisan disebut 「機車」. Setelah kekuasaan Jepang berakhir, bahasa Mandarin meneruskan dan membakukan 「機車」. Taiwan adalah salah satu wilayah dengan kepadatan sepeda motor tertinggi di dunia, sehingga banyak kata turunan seperti 「騎機車」 (naik motor), 「機車族」 (kaum pemotor), 「機車行」 (bengkel dan toko motor). Dalam bahasa lisan Taiwan modern, 「機車」 juga dipakai sebagai kata sifat yang berarti 「麻煩、難搞、不講理」 (merepotkan, sulit dihadapi, tidak masuk akal), pergeseran makna khas Taiwan yang tidak ada di Tiongkok.",
+    "china_path": "Setelah 1949 Tiongkok mengikuti standar teknik Uni Soviet, dan 「摩托車」 menjadi nama resmi (kata Rusia мотоциклет juga transliterasi lewat motor Inggris). Setelah sepeda listrik meluas pada dekade 2000, 「電動車」 (kendaraan listrik) menjadi kategori baru; di Tiongkok sepeda motor (bermesin) dan kendaraan listrik (berbaterai) dibedakan dengan ketat.",
+    "fork_cause": "Lapisan dasar kata serapan Jepang ditambah norma bahasa yang berkembang sendiri-sendiri di Taiwan dan Tiongkok setelah terpisahnya pemerintahan membentuk sistem istilah yang sama sekali berbeda. 「機車」 di Taiwan menyimpan warisan Jepang, 「摩托車」 di Tiongkok adalah transliterasi langsung dari bahasa Inggris.",
+    "exceptions": "Peraturan Taiwan kadang memakai 「機器腳踏車」 (sepeda bermesin, nama lengkap), sedangkan bahasa lisan selalu 「機車」. Arti kata sifat 「機車」 (sulit dihadapi) hanya ada dalam bahasa lisan Taiwan, tidak dipakai dalam tulisan formal."
   },
   "jieyun": {
     "gloss": "kereta cepat atau metro",
@@ -1344,7 +1420,14 @@
   "loading": {
     "gloss": "Memuat (載入)",
     "glossHash": "92c816f71f7b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "5d62b0e6ccf5",
+    "notes": "Halaman web menampilkan 「載入中」 (memuat, Taiwan) dan 「加載中」 (memuat, Tiongkok). Gambar menampilkan 「載入失敗」 (gagal memuat, Taiwan) dan 「加載失敗」 (gagal memuat, Tiongkok).",
+    "origin": "Tindakan membaca data atau program dari media penyimpanan ke memori untuk dijalankan.",
+    "taiwan_path": "Taiwan memakai 「載入」 (memuat); 「載」 bermakna mengangkut dan memuat, sehingga 「載入記憶體」 (memuat ke memori) jelas artinya.",
+    "china_path": "Tiongkok memakai 「加載」 (memuat), dengan makna gabungan 「添加＋載入」 (menambah + memuat), dari istilah industri 「加載」 (memberi beban).",
+    "fork_cause": "Pilihan kata saat menerjemahkan berbeda: Taiwan condong ke deskripsi statis (載入), Tiongkok ke gerakan dinamis (加載).",
+    "exceptions": "「loading 畫面」 (layar pemuatan) dalam gim disebut 「讀取中」 (membaca) atau 「載入中」 (memuat), baik di Taiwan maupun Tiongkok."
   },
   "login": {
     "gloss": "masuk atau login",
@@ -1361,7 +1444,14 @@
   "loop": {
     "gloss": "perulangan",
     "glossHash": "0fffae628859",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "be15cbad4f80",
+    "notes": "for 迴圈 dan while 迴圈 (perulangan for dan while) adalah istilah baku pengajaran pemrograman di Taiwan; Tiongkok menyebutnya for 循環 dan while 循環.",
+    "origin": "Struktur kendali yang dijalankan berulang-ulang dalam pemrograman.",
+    "taiwan_path": "Taiwan memakai 「迴圈」 (perulangan); 「迴」 bermakna berputar dan kembali, menggambarkan secara intuitif jalur berputar saat program berjalan.",
+    "china_path": "Tiongkok memakai 「循環」 (siklus), yang lebih umum; tetapi dalam bahasa sehari-hari 「循環」 juga menunjuk segala macam gejala berulang, sehingga konteksnya lebih kabur.",
+    "fork_cause": "Buku ajar pemrograman Taiwan banyak diterjemahkan dari buku komputer berbahasa Inggris dan Jepang, dan 「迴圈」 lebih tepat; Tiongkok meneruskan kata sehari-hari 「循環」.",
+    "exceptions": "Sebagian materi Python di Taiwan terpengaruh Tiongkok dan kadang memakai 「循環」."
   },
   "ma-la-guo": {
     "gloss": "hot pot mala",
@@ -1504,7 +1594,14 @@
   "obasang": {
     "gloss": "panggilan akrab untuk wanita paruh baya",
     "glossHash": "9cde2e9bacdd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "05f05672891d",
+    "notes": "Sebutan untuk laki-laki yang sepadan adalah 「歐吉桑」 (paman; おじさん, ojisan), juga kata serapan Jepang yang umum di Taiwan. Rasa bahasa 「歐巴桑」 (tante, ibu paruh baya) di Taiwan netral bahkan akrab, sedangkan 「大媽」 (ibu-ibu) di Tiongkok dalam konteks tertentu membawa stereotip yang lebih kuat; perbedaan rasa budaya ini patut diperhatikan.",
+    "origin": "「歐巴桑」 berasal dari bahasa Jepang 「おばさん」 (obasan), artinya perempuan paruh baya atau tante, satu lapis lebih muda daripada 「おばあさん」 (obaasan, nenek). Dalam Taigi kata ini juga dipertahankan: kata Taigi 「阿婆仔」 (a-pô-á) dan 「歐巴桑」 berjalan berdampingan; yang pertama condong ke sapaan hormat untuk orang tua, yang kedua netral atau agak bercanda. 「大媽」 (ibu-ibu) adalah ucapan lisan yang tumbuh di Tiongkok beberapa tahun terakhir, kadang bernuansa stereotip budaya tertentu.",
+    "taiwan_path": "Pada masa penjajahan Jepang, masyarakat Taiwan luas memakai kata Jepang 「おばさん」 (obasan); setelah berakhirnya kekuasaan Jepang, kata itu menetap dalam transliterasi aksara Tionghoa 「歐巴桑」. Di Taiwan, 「歐巴桑」 bernuansa netral cenderung akrab, sering dengan nada menertawakan diri (misalnya perempuan berkata 「我已經變成歐巴桑了」, \"aku sudah jadi obasan\"), tanpa stereotip negatif khusus. Salah satu kata serapan Jepang yang paling umum di Taiwan, dipakai luas lintas generasi.",
+    "china_path": "Tiongkok tidak punya padanan 「歐巴桑」; sebutannya menurut usia dan hubungan adalah 「阿姨」 (tante), 「大嬸」 (bibi), 「大媽」 (ibu-ibu). Pada dekade 2010, 「大媽」 mendapat makna khusus di internet Tiongkok (ibu-ibu senam alun-alun, ibu-ibu pemborong emas, dan sebagainya), dengan rasa stereotip yang berbeda dari netralnya 「歐巴桑」 di Taiwan.",
+    "fork_cause": "Sistem kosakata sapaan dan kekerabatan Jepang yang dibawa penjajahan Jepang; 「おばさん」 (obasan) adalah salah satu kata serapan sapaan Jepang yang paling luas diterima di Taiwan.",
+    "exceptions": "Tulisan formal (misalnya berita) jarang memakai 「歐巴桑」, lebih sering 「婦女」 (perempuan), 「女性」 (wanita), atau penyebutan menurut usia. Dalam bahasa lisan, media sosial, dan tulisan santai dipakai luas."
   },
   "object": {
     "gloss": "Objek (OOP)",
@@ -1694,7 +1791,14 @@
   "print": {
     "gloss": "mencetak dokumen",
     "glossHash": "2159e12fdd4f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2733fa340890",
+    "notes": "Windows dan macOS versi aksara tradisional Taiwan sama-sama memakai 「列印」 (cetak), versi aksara sederhana memakai 「打印」 (cetak). Ini salah satu perbedaan paling jelas antara Taiwan dan Tiongkok pada antarmuka sistem operasi.",
+    "origin": "「列印」 (cetak) adalah gabungan kata Jepang 「印刷（いんさつ）」 (percetakan) dan konsep keluaran berupa daftar; 「打印」 (cetak) adalah terjemahan campuran bunyi dan makna dari kata Inggris print.",
+    "taiwan_path": "Di Taiwan, 「列印」 (cetak) adalah istilah baku untuk keluaran komputer lewat pencetak, terlihat pada antarmuka Windows versi Taiwan.",
+    "china_path": "Tiongkok memakai 「打印」 (cetak) sebagai baku: 打印機 (pencetak, printer), 打印店 (tempat fotokopi dan cetak, copy shop).",
+    "fork_cause": "Strategi penerjemahan pelokalan komputer yang berbeda; Taiwan merujuk istilah Jepang.",
+    "exceptions": "Dalam bahasa lisan, pengguna biasa di Taiwan kadang mengatakan 『印一下』 (cetak sebentar) dan bukan 『列印』 (cetak)."
   },
   "probably": {
     "gloss": "mungkin atau kira-kira",
@@ -1826,7 +1930,14 @@
   "ren-she": {
     "gloss": "citra publik / pengaturan karakter",
     "glossHash": "683cf04b6b37",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0ec30e92b3e0",
+    "notes": "「人設」 (persona yang dibangun) adalah contoh khas golongan E (sedang berpisah): istilah asal Tiongkok yang sedang meresap ke Taiwan, tetapi tingkatnya tidak merata; di kalangan muda dan media sosial sudah umum, media formal dan bahasa tulis masih berhati-hati. Sikap Taiwan.md: saat menggambarkan gejalanya boleh memakai 「人設」 disertai penjelasan, sedangkan artikel analitis disarankan memakai 「形象」 (citra) agar bahasa tulisnya konsisten.",
+    "origin": "「人設」 adalah singkatan 「人物設定」 (pengaturan tokoh), berasal dari istilah kalangan ACG (anime, gim, novel ringan) untuk pengaturan tokoh (watak, rupa, latar belakang secara lengkap). Sekitar tahun 2015 komunitas daring Tiongkok membawa kata ini dari kalangan ACG ke dunia hiburan untuk menggambarkan citra publik yang sengaja dibangun dan dipelihara artis dan tokoh publik. 「人設崩塌」 (runtuhnya persona, public persona collapse) menjadi kata berfrekuensi tinggi di dunia hiburan Tiongkok pada 2016-2020, artinya terbongkarnya pertentangan antara perilaku nyata artis dan citra yang dibangun.",
+    "taiwan_path": "Kalangan ACG Taiwan (anime, Cosplay, novel ringan) memakai 「人設」 sejak dekade 2010, dalam konteks yang sama dengan ACG Tiongkok. Pada 2018-2020, seiring anak muda Taiwan banyak terpapar konten hiburan Tiongkok (Weibo, Bilibili, dan lainnya), 「人設」 mulai muncul dalam berita hiburan Taiwan. Keadaan saat ini: anak muda dan media sosial sudah umum memakainya, media tradisional (China Times, United Daily News, Liberty Times) masih condong memakai 「形象」 (citra) dan 「人物設定」 (pengaturan tokoh). Frekuensi 「人設」 di Taiwan masih lebih rendah daripada 「形象」 dan sedang dalam masa peresapan.",
+    "china_path": "Sekitar tahun 2015 meluber dari kalangan ACG ke dunia hiburan, lalu meledak pada 2016-2017. 「人設」 sudah menjadi arus utama mutlak dalam berita hiburan dan media sosial Tiongkok; 「維持人設」 (menjaga persona), 「人設崩塌」 (persona runtuh), 「打造人設」 (membangun persona) adalah padanan tetap. Sudah dimuat sebagai kata baru dalam Kamus Xinhua (edisi 2022).",
+    "fork_cause": "Efek luberan budaya internet Tiongkok. Generasi muda Taiwan menerima konten hiburan Tiongkok sehingga istilah 「人設」 ikut terbawa. Tetapi pemakaian di Taiwan tidak setara; tulisan formal masih condong ke kata lokal yang biasa, 「形象」 (citra).",
+    "exceptions": "Dalam artikel Taiwan.md: - Gaya santai tentang hiburan dan budaya populer → boleh memakai 「人設」 (sudah cukup umum) - Artikel analisis dan ulasan formal → disarankan 「形象」 (citra), 「人物設定」 (pengaturan tokoh), 「公眾形象」 (citra publik) - Menggambarkan konteks ACG → 「人設」 adalah kata yang paling tepat, disarankan dipertahankan."
   },
   "repost": {
     "gloss": "kirim ulang atau bagikan",
@@ -1854,7 +1965,13 @@
   "rich-bumpkin": {
     "gloss": "Orang kaya baru",
     "glossHash": "9ba92232cb26",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1ae99aef50c9",
+    "notes": "Orang Taiwan tahu kata 「土豪」 (orang kaya pamer) tetapi tidak memakainya sendiri. Kata Taigi 「田僑仔」 (orang kaya karena tanah) malah lebih tepat, yaitu orang kaya baru yang punya banyak tanah.",
+    "origin": "Di Tiongkok, 「土豪」 berarti orang kaya yang suka pamer (aslinya merendahkan, kini bernada gurau); Taiwan memakai 「暴發戶」 (orang kaya baru) atau kata Taigi 「田僑仔」 (orang kaya karena tanah).",
+    "taiwan_path": "Taiwan memakai 「暴發戶」 (orang kaya baru, merendahkan) dan kata Taigi 「田僑仔」 (tuan tanah yang pamer, lebih netral dan bergurau), jarang memakai 「土豪」.",
+    "china_path": "Di Tiongkok, 「土豪」 menjadi kata populer setelah tahun 2013: 「土豪金」 (emas orang kaya, warna emas iPhone), 「土豪我們做朋友吧」 (hai orang kaya, mari berteman).",
+    "fork_cause": "Internet Tiongkok memberi arti baru pada kata lama (aslinya jawara setempat yang menindas), sedangkan Taiwan mempertahankan pemakaian tradisional 「暴發戶」."
   },
   "routine-trick": {
     "gloss": "trik atau cara lama",
@@ -1882,7 +1999,14 @@
   "sashimi": {
     "gloss": "irisan ikan mentah",
     "glossHash": "5431408f52d8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f35c6534b2a5",
+    "notes": "Menu restoran Jepang di Taiwan hampir semuanya menulis 「刺身」 (sashimi), sedangkan di supermarket lazim tertulis 「生魚片」 (irisan ikan mentah). Ini mencerminkan perbedaan halus antara santapan formal dan bahasa sehari-hari.",
+    "origin": "Kata Jepang 「刺身（さしみ）」 (sashimi), hidangan Jepang berupa daging ikan segar mentah yang diiris tipis dan langsung dimakan.",
+    "taiwan_path": "Taiwan langsung memakai kata Jepang 「刺身」 (sashimi), mencerminkan pengaruh mendalam budaya makan Jepang.",
+    "china_path": "Tiongkok lebih sering menyebut 「生魚片」 (irisan ikan mentah, nama deskriptif); setelah masakan Jepang meluas beberapa tahun terakhir, 「刺身」 juga dipakai.",
+    "fork_cause": "Warisan bahasa Jepang; budaya makan ikan mentah sudah ada di Taiwan sejak masa penjajahan Jepang, sehingga 「刺身」 wajar menjadi kata baku.",
+    "exceptions": "Menu di Taiwan kadang menulis 「生魚片」, kadang 「刺身」; keduanya dipakai bercampur."
   },
   "saudi_arabia": {
     "gloss": "Arab Saudi",
@@ -1933,7 +2057,14 @@
   "social-community": {
     "gloss": "komunitas atau media sosial",
     "glossHash": "09824de49217",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6cb4e28e47e6",
+    "notes": "Media sosial: 社群媒體 (Taiwan) dan 社交媒體 (Tiongkok). Komunitas sumber terbuka: 開源社群 (Taiwan) dan 開源社區 (Tiongkok). Taiwan membedakan dengan tegas 「社區（地域）」 (lingkungan tempat tinggal) dan 「社群（興趣群體）」 (kelompok seminat).",
+    "origin": "Kelompok orang yang berkumpul karena minat atau platform yang sama.",
+    "taiwan_path": "Taiwan memakai 「社群」 (komunitas); 「群」 (kelompok) menekankan berkumpulnya orang, dan 「社群媒體」 (media sosial), 「社群軟體」 (aplikasi media sosial) adalah istilah baku.",
+    "china_path": "Tiongkok memakai 「社區」 (komunitas); 「區」 (wilayah) menekankan sifat kewilayahan, seperti 「開源社區」 (komunitas sumber terbuka), 「微信社區」 (komunitas WeChat).",
+    "fork_cause": "Saat media sosial tumbuh, Taiwan memilih 「群」 (kelompok) yang menekankan jejaring manusia, Tiongkok memilih 「區」 (wilayah) yang menekankan lingkup ruang.",
+    "exceptions": "Di Taiwan, 「社區」 berarti lingkungan permukiman nyata (residential community), 「社群」 berarti kelompok daring atau kelompok seminat."
   },
   "software": {
     "gloss": "Perangkat lunak (軟體)",
@@ -2007,7 +2138,14 @@
   "stack": {
     "gloss": "tumpukan",
     "glossHash": "6dbf125f67ce",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3c98b42dc3ca",
+    "notes": "call stack di Taiwan disebut 「呼叫堆疊」 (tumpukan panggilan), di Tiongkok 「調用棧」 (tumpukan panggilan). Terjemahan Tionghoa untuk Stack Overflow juga berbeda antara Taiwan dan Tiongkok.",
+    "origin": "Struktur data masuk terakhir keluar pertama (LIFO), atau tumpukan panggilan (呼叫堆疊) saat program berjalan.",
+    "taiwan_path": "Taiwan memakai 「堆疊」 (tumpukan), menggambarkan secara intuitif data yang ditumpuk selapis demi selapis.",
+    "china_path": "Tiongkok meneruskan 「棧」 (tumpukan), berasal dari kata kuno 「棧道」 (jalan yang dibangun di atas penyangga), yang maknanya diperluas menjadi area tertentu dalam memori program.",
+    "fork_cause": "Taiwan menempuh jalur deskripsi intuitif, Tiongkok mempertahankan pemakaian tradisional aksara kuno 「棧」.",
+    "exceptions": "Saat membahas memori, Taiwan kadang memakai 「棧記憶體」 (memori stack) dan 「堆積記憶體」 (memori heap)."
   },
   "su-jiao-dai": {
     "gloss": "kantong plastik",
@@ -2117,12 +2255,25 @@
   "three-views": {
     "gloss": "pandangan atau nilai hidup",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "187a53d3a9e2",
+    "notes": "Orang Taiwan yang melihat 「三觀崩塌」 (tiga pandangan runtuh) mengerti artinya tetapi tidak akan memakainya sendiri; mereka akan bilang 「毀掉我的世界觀」 (menghancurkan pandangan duniaku) atau 「觀念崩壞」 (pandangan runtuh). 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) memuat dua arti untuk 「三觀」 (tiga pandangan): yang pertama adalah pandangan kosong, pandangan semu, dan pandangan tengah dalam aliran Buddha Tiantai; yang kedua 「世界觀、價值觀、人生觀的合稱」 (gabungan pandangan dunia, 價值觀 yaitu nilai-nilai, dan pandangan hidup) ditandai 「陸」 (Tiongkok), contohnya 「此人三觀不正」 (orang ini pandangannya tidak lurus). 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) hanya memuat arti Buddhis. Dalam patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2297) diteruskan sebuah unggahan Threads yang bertanya 「三觀是支語吧」 (三觀 itu istilah Tiongkok, kan); saat dibaca ada 956 suka dan 98 ribu (9.8 萬) tayangan. Penulisnya bilang ketika pertama melihatnya sepuluh tahun lalu ia mengira itu istilah agama Buddha, persis perbedaan kedua kamus: kamus Taiwan hanya punya arti Buddhis.",
+    "origin": "Di Tiongkok, 「三觀」 (tiga pandangan) adalah gabungan pandangan dunia, pandangan hidup, dan nilai-nilai; Taiwan tidak memakai sebutan ini.",
+    "taiwan_path": "Taiwan memakai 「觀念」 (pandangan), 「價值觀」 (nilai-nilai), 「想法」 (pikiran), dan tidak membungkus ketiganya menjadi 「三觀」. 「三觀不正」 (pandangannya tidak lurus) akan terdengar aneh di Taiwan.",
+    "china_path": "Di Tiongkok, 「三觀」 adalah kata sehari-hari berfrekuensi sangat tinggi: 「毀三觀」 (menghancurkan tiga pandangan), 「三觀不合」 (pandangan tidak cocok), 「三觀正」 (pandangan lurus), hampir menjadi pengganti umum untuk 「觀念」 (pandangan).",
+    "fork_cause": "Konsep hasil sistem pendidikan politik Tiongkok (filsafat Marxis) yang meresap ke bahasa lisan sehari-hari."
   },
   "toilet_paper": {
     "gloss": "Tisu toilet",
     "glossHash": "f41b35454e10",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7754aeb0df39",
+    "notes": "Di Taiwan, 「衛生紙」 (tisu toilet) mencakup tisu toilet dan tisu wajah. Di Tiongkok, 「紙巾」 (tisu) cenderung berarti tisu wajah, sedangkan tisu toilet punya nama lain. Saat belanja di supermarket sebaiknya dipastikan dulu.",
+    "origin": "「衛生紙」 (tisu toilet) menekankan fungsi kebersihan, 「紙巾」 (tisu) menekankan bahan dan bentuknya, yaitu kertas berbentuk lap.",
+    "taiwan_path": "Konsep 「衛生紙」 (tisu toilet) masuk pada masa penjajahan Jepang; setelah perang menjadi sebutan umum untuk kertas toilet dan juga mencakup tisu wajah.",
+    "china_path": "Memakai 「紙巾」 (tisu) sebagai sebutan umum tisu wajah; kertas untuk toilet disebut tersendiri 「廁紙」 (kertas toilet) atau 「草紙」 (lisan).",
+    "fork_cause": "Warisan bahasa Jepang (衛生 = hygiene, kebersihan) ditambah perbedaan pembakuan bahasa.",
+    "exceptions": "Di Taiwan, 「面紙」 (tisu wajah) khusus berarti tisu tarik dalam kotak, sejenis Kleenex."
   },
   "tomato": {
     "gloss": "tomat",
@@ -2195,12 +2346,24 @@
   "tutorial": {
     "gloss": "tutorial atau panduan pengajaran",
     "glossHash": "b2bb7ea91be8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ac621f3bad39",
+    "notes": "Orang Taiwan yang melihat 「視頻教程」 (tutorial video) akan merasa itu sangat berbau Tiongkok, karena sekaligus memakai dua kata: 視頻 (video) dan 教程 (tutorial). Taiwan akan berkata 「教學影片」 (video tutorial).",
+    "origin": "Taiwan menyebutnya 「教學」 (tutorial, berupa video atau artikel), Tiongkok 「教程」 (tutorial).",
+    "taiwan_path": "Taiwan memakai 「教學影片」 (video tutorial), 「Python 教學」 (tutorial Python), 「線上教學」 (pengajaran daring); 「教程」 hampir tidak dipakai di Taiwan.",
+    "china_path": "Tiongkok memakai 「教程」 (tutorial), 「視頻教程」 (tutorial video), 「入門教程」 (tutorial pemula); inilah sebutan baku untuk bahan belajar.",
+    "fork_cause": "Taiwan dan Tiongkok punya selera terjemahan berbeda untuk tutorial: Taiwan memakai 「教學」 (mengajar) yang bersifat kata kerja, Tiongkok 「教程」 (rangkaian pelajaran) yang bersifat kata benda."
   },
   "ultrasound": {
     "gloss": "gelombang ultrasonik",
     "glossHash": "13eb578ebc63",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1826ebe8a926",
+    "notes": "Huruf B dalam 「B超」 (USG) berarti Brightness mode (mode kecerahan), mode pencitraan ultrasonik yang paling lazim. Orang Taiwan yang mendengar 「B超」 biasanya perlu berpikir sejenak sebelum sadar bahwa itu USG.",
+    "origin": "Taiwan menyebutnya 「超音波（檢查）」 (pemeriksaan USG), Tiongkok 「B超」 (singkatan ultrasonografi tipe B). 「B超」 adalah istilah harian dalam sistem kesehatan Tiongkok dan hampir tidak dipakai di Taiwan.",
+    "taiwan_path": "Sistem kesehatan Taiwan seragam memakai 「超音波」 (USG), seperti 「腹部超音波」 (USG perut), 「產科超音波」 (USG kebidanan), 「心臟超音波」 (USG jantung); masyarakat juga menyebutnya begitu.",
+    "china_path": "Tiongkok menyingkatnya 「B超」 (B-mode ultrasonography); di rumah sakit sering ada papan 「B超室」 (ruang USG), istilah medis yang sangat sehari-hari.",
+    "fork_cause": "Sistem kesehatan kedua sisi mengembangkan singkatan sendiri-sendiri: Taiwan mengambil istilah fisika 「超音波」 (gelombang ultrasonik), Tiongkok mengambil singkatan menurut tipe teknisnya, 「B超」."
   },
   "usb_drive": {
     "gloss": "USB flash drive",
@@ -2283,12 +2446,26 @@
   "wanglu": {
     "gloss": "internet atau jaringan",
     "glossHash": "0b72bededd9e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c92f2fc3224d",
+    "notes": "「網路」 (jaringan, internet) adalah salah satu kata lokal Taiwan yang paling stabil, sangat seragam dari pelajaran komputer SD sampai berita media teknologi. Generasi muda memang banyak terpapar konten Tiongkok, tetapi pemakaian 「網路」 tetap cukup stabil. Catatan: 「網絡」 (jaringan) jarang berdiri sendiri dalam konteks Taiwan, biasanya muncul dalam konteks teknis tertentu (seperti 「廣播網絡」, jaringan penyiaran) atau saat mengutip berita Tiongkok.",
+    "origin": "「網路」 adalah terjemahan baku yang dipakai Kementerian Pendidikan Taiwan saat menggalakkan pendidikan informatika pada dekade 1990, berasal dari 「網絡」 yang suku katanya disesuaikan dengan kebiasaan bahasa Mandarin Taiwan (路 lebih lazim daripada 絡 untuk konteks sambungan). 「互聯網」 (Interconnected Network, jaringan saling terhubung) adalah nama resmi yang ditetapkan di bawah pimpinan Kementerian Industri Informasi setelah Tiongkok tersambung ke internet internasional tahun 1994, menekankan ciri teknis saling terhubung.",
+    "taiwan_path": "Saat Kementerian Pendidikan memasukkan pendidikan informatika ke kurikulum pada dekade 1990, terjemahannya diseragamkan menjadi 「網路」. Buku pelajaran Lembaga Penyusunan dan Penerjemahan Nasional, ruang komputer, dan budaya BBS semuanya memakai 「網路」 sebagai baku. Komunitas daring Taiwan (PTT dan lainnya) juga meneruskan pemakaian ini.",
+    "china_path": "Pada 1994 Tiongkok resmi tersambung ke internet internasional, dan pemerintah memilih 「互聯網」 (internet) sebagai terjemahan baku. Setelah dekade 2010, 「網絡」 (segala struktur berbentuk jaringan) dan 「互聯網」 berjalan berdampingan; yang terakhir khusus internet publik, yang pertama mencakup pemakaian lebih luas seperti jaringan internal perusahaan dan jaringan telekomunikasi.",
+    "fork_cause": "Taiwan dan Tiongkok membangun prasarana jaringan hampir pada masa yang sama, tetapi terjemahannya ditetapkan lembaga bahasa masing-masing: Taiwan menempuh jalur makna 「路」 (jalan, sambungan), Tiongkok 「聯」 (saling terhubung).",
+    "exceptions": "Dalam dokumen teknis, 「網路拓撲」 (topologi jaringan) dan 「網路架構」 (arsitektur jaringan) adalah pemakaian baku; tetapi untuk 「神經網絡」 (jaringan saraf), karena seringnya pertukaran dengan kalangan akademik Tiongkok dalam pembelajaran mendalam, 「神經網路」 dan 「神經網絡」 hidup berdampingan di dunia akademik Taiwan; disarankan menyeragamkannya menjadi 「神經網路」."
   },
   "wassi": {
     "gloss": "gas untuk bahan bakar",
     "glossHash": "8b4ee844569b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "24049dc8d02e",
+    "notes": "「瓦斯」 (gas) adalah salah satu contoh terlengkap kata serapan Jepang yang bertahan di Taiwan, memperlihatkan jalur peminjaman berlapis Jepang, Belanda, dan Inggris. Di Taiwan, menemukan 「煤氣」 (gas) hampir pasti berarti teksnya bersumber dari Tiongkok. Catatan: di Taiwan 「瓦斯」 mencakup gas alam sekaligus elpiji tabung (LPG), sedangkan di Tiongkok 「天然氣」 (gas alam) dan 「液化氣」 (elpiji) dibedakan dengan jelas.",
+    "origin": "「瓦斯」 adalah penulisan aksara Tionghoa untuk kata Jepang 「ガス」 (gasu), dan 「ガス」 sendiri berasal dari kata Belanda 「gas」 (masuk ke Jepang lewat studi Belanda). Taiwan menerima kata ini pada masa penjajahan Jepang dan terus memakainya setelah kekuasaan Jepang berakhir, menjadi kata serapan Jepang beraksara Tionghoa yang khas Taiwan. Tiongkok memakai 「煤氣」 (awalnya gas dari batu bara) atau 「天然氣」 (gas hasil pengambilan alami), keduanya kata Tionghoa ciptaan sendiri yang tidak melewati jalur Jepang.",
+    "taiwan_path": "Pada masa penjajahan Jepang, kota-kota Taiwan mulai memakai pipa gas, dan pemerintah maupun rakyat menyebutnya 「ガス」 (gasu). Setelah perang, kata itu menetap dalam aksara 「瓦斯」 dan meluas menjadi sebutan umum untuk semua bahan bakar gas, termasuk gas alam dan elpiji tabung (LPG). 「瓦斯行」 (toko gas), 「瓦斯爐」 (kompor gas), 「瓦斯桶」 (tabung gas) semuanya kosakata dasar sehari-hari di Taiwan, dipakai dari kota sampai desa.",
+    "china_path": "Kota-kota Tiongkok pada masa awal memakai 「煤氣」 (gas batu bara); setelah gas alam meluas sejak dekade 1980, mulai dipakai 「天然氣」 (gas alam). 「瓦斯」 hampir tidak dipakai di Tiongkok, kadang dijumpai dalam terjemahan lama atau dokumen teknis tertentu; sehari-hari sepenuhnya digantikan 「煤氣」 atau 「天然氣」.",
+    "fork_cause": "Sistem kata serapan Jepang yang dibawa penjajahan Jepang membentuk lapisan dasar kosakata yang khas di Taiwan. 「瓦斯」 adalah salah satu contoh paling khas, yang menyimpan rantai peminjaman lengkap bahasa Jepang → Belanda → Inggris.",
+    "exceptions": "Dokumen teknis dan akademik kadang memakai istilah khusus seperti 「液化石油氣（LPG）」 (gas minyak cair) dan 「天然氣（NG）」 (gas alam), tetapi kehidupan sehari-hari dan berita media memakai 「瓦斯」 sebagai baku."
   },
   "wax-apple": {
     "gloss": "Buah wax apple atau jambu bolong",
@@ -2316,12 +2493,25 @@
   "window-gui": {
     "gloss": "jendela (GUI)",
     "glossHash": "8d6d980876ec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7463c421ac3a",
+    "notes": "「視窗作業系統」 (sistem operasi jendela) adalah sebutan umum Windows di Taiwan. Jendela sembul: 彈出視窗 (Taiwan) dan 彈窗, 彈出窗口 (Tiongkok). Jendela layar penuh: 全螢幕視窗 (Taiwan) dan 全屏窗口 (Tiongkok).",
+    "origin": "Area tampilan persegi panjang yang dapat dioperasikan sendiri dalam sistem operasi grafis.",
+    "taiwan_path": "Taiwan memakai 「視窗」 (jendela); 「視」 bermakna melihat atau menampilkan, menggambarkan jendela yang dapat dilihat. Versi aksara tradisional Windows OS memakai kata ini.",
+    "china_path": "Tiongkok memakai 「窗口」 (jendela), lebih dekat dengan 「窗口」 (loket) dalam keseharian seperti loket bank, sehingga maknanya lebih luas.",
+    "fork_cause": "Pelokalan Windows di Taiwan memakai 「視窗」, di Tiongkok 「窗口」; keduanya masuk akal dan sudah menjadi baku masing-masing.",
+    "exceptions": "Nama resmi Microsoft Windows di Taiwan memang 「視窗作業系統」 (sistem operasi jendela)."
   },
   "wu-xian-wang-lu": {
     "gloss": "jaringan nirkabel atau Wi-Fi",
     "glossHash": "6d6dda0beedb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "66ee9f2e068a",
+    "notes": "Cakupan Wi-Fi gratis di tempat umum Taiwan termasuk yang teratas di Asia; 「找WiFi」 (mencari WiFi) adalah bagian penting budaya wisata Taiwan dan mencerminkan matangnya prasarana digital Taiwan.",
+    "origin": "Di Taiwan, 「無線網路」 (jaringan nirkabel) mencakup Wi-Fi dan jaringan komunikasi nirkabel pada umumnya; di Tiongkok, 「无线网络」 (aksara sederhana) sama artinya. Keduanya dipakai berdampingan dengan kata Inggris 「Wi-Fi」.",
+    "taiwan_path": "「無線網路」 (jaringan nirkabel) sangat merata di Taiwan; 「有沒有WiFi」 (ada WiFi tidak) adalah pertanyaan pertama orang Taiwan di tempat baru. Pemerintah menyediakan jaringan nirkabel gratis 「iTaiwan」 di tempat umum, dan jaringan nirkabel adalah prasarana dasar kehidupan digital Taiwan.",
+    "china_path": "「无线网络」 (jaringan nirkabel) di Tiongkok juga merata, tetapi lingkungan kebijakannya berbeda (tembok api, kebutuhan VPN), sehingga pengalaman memakainya berbeda dari Taiwan.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; pemerataan jaringan nirkabel di Taiwan dan Tiongkok sama-sama tinggi, tetapi lingkungan kebijakannya berbeda."
   },
   "xi-yi-ji": {
     "gloss": "mesin cuci",
@@ -2370,12 +2560,24 @@
   "xue-fen": {
     "gloss": "kredit akademik",
     "glossHash": "ea4cacc56830",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "e45bf921f7e7",
+    "notes": "Di Taiwan, 「學分」 (SKS) melahirkan ungkapan jenaka: 「這門課我修夠了」 (mata kuliah ini sudah cukup saya ambil) sebagai kiasan sudah paham betul akan suatu hal atau seseorang. Contoh khas meresapnya budaya kampus ke bahasa sehari-hari.",
+    "origin": "Kata asli bahasa Tionghoa, dipakai sama persis di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana); 「學分」 (SKS) adalah satuan kredit akademik yang diperoleh dari mengikuti mata kuliah.",
+    "taiwan_path": "Sistem SKS di universitas Taiwan lengkap; 「修學分」 (mengambil SKS), 「補學分」 (menambal SKS), 「被當掉的學分」 (SKS yang tidak lulus) adalah kosakata harian mahasiswa Taiwan, dan 「學分」 juga menjadi ungkapan populer (「這個人我修夠了」, \"orang ini sudah cukup saya pelajari\").",
+    "china_path": "「学分」 (SKS) di Tiongkok juga satuan inti pendidikan tinggi; sistem 「績點」 (indeks prestasi, GPA) berjalan bersama sistem SKS.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; sistem SKS dipakai umum di pendidikan tinggi Taiwan maupun Tiongkok."
   },
   "ya-sui-qian": {
     "gloss": "Uang keberuntungan Tahun Baru untuk anak-anak",
     "glossHash": "957f8cf9c2ef",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "e1b521a07b1e",
+    "notes": "Membahas besarnya 「壓歲錢」 (angpau tahun baru) adalah topik tetap keluarga saat Imlek di Taiwan; 「收到多少壓歲錢」 (dapat angpau berapa) adalah obrolan pelajar setelah masuk sekolah, mencerminkan makna sosial budaya angpau di Taiwan.",
+    "origin": "Kata asli bahasa Tionghoa, dipakai sama persis di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana); berarti angpau yang diberikan orang tua atau kerabat yang lebih tua kepada yang lebih muda saat Tahun Baru Imlek.",
+    "taiwan_path": "Di Taiwan, 「壓歲錢」 (angpau tahun baru) adalah salah satu tradisi terpenting Tahun Baru Imlek; jumlah uang dalam angpau menjadi ukuran dekat-jauhnya hubungan keluarga, dan 「領壓歲錢」 (menerima angpau) adalah tradisi yang paling ditunggu anak-anak.",
+    "china_path": "「压岁钱」 (angpau tahun baru) juga adat penting Imlek di Tiongkok, jumlahnya berbeda menurut daerah dan keadaan keluarga; beberapa tahun terakhir angpau WeChat juga menjadi wadah angpau digital.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; adatnya mirip, tetapi Taiwan tidak punya budaya angpau digital dalam skala yang setara."
   },
   "yan-jiu-suo": {
     "gloss": "Sekolah pascasarjana",
@@ -2436,7 +2638,13 @@
   "yi-yuan": {
     "gloss": "anggota dewan atau anggota legislatif",
     "glossHash": "3685ec795bb7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "5a6a7ef961b8",
+    "notes": "Anggota dewan daerah di Taiwan adalah jembatan penting antara warga dan pemerintah; 「議員服務處」 (kantor layanan anggota dewan) tersebar di berbagai lingkungan, dan 「陳情議員」 (mengadu ke anggota dewan) adalah cara lazim warga Taiwan menyelesaikan masalah setempat.",
+    "origin": "Di Taiwan, 「議員」 (anggota dewan) berarti wakil terpilih di dewan kabupaten dan kota; di Tiongkok, wakil lembaga legislatif daerah disebut 「人大代表」 (deputi Kongres Rakyat). Sistem politik keduanya berbeda.",
+    "taiwan_path": "Anggota dewan kabupaten dan kota di Taiwan dipilih langsung; 「地方議員服務選民」 (anggota dewan daerah melayani pemilih) adalah dasar demokrasi akar rumput, sedangkan 「議員質詢」 (interpelasi anggota dewan) dan 「議員關說」 (anggota dewan melobi atau menitip urusan) adalah kosakata umum budaya politik Taiwan.",
+    "china_path": "Di Tiongkok, 「人大代表」 (deputi Kongres Rakyat) tingkat kabupaten dan kota lahir dari pemilihan tidak langsung; fungsi politiknya berbeda secara mendasar dari anggota dewan Taiwan yang dipilih langsung.",
+    "fork_cause": "Wakil daerah yang dipilih langsung dalam demokrasi Taiwan berbeda sama sekali dari sistem deputi Kongres Rakyat Tiongkok."
   },
   "yingmu": {
     "gloss": "layar atau monitor",
@@ -2464,7 +2672,13 @@
   "you-tiao": {
     "gloss": "stik adonan goreng",
     "glossHash": "14ecaf63b24f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "544bc3da45e4",
+    "notes": "Warung sarapan ala Tionghoa di Taiwan adalah panggung utama budaya cakwe; 「燒餅夾油條」 (roti wijen isi cakwe) memadukan tradisi makan para pendatang dari utara dan selatan Tiongkok, bukti kuliner bertemunya beragam budaya di Taiwan.",
+    "origin": "Kata asli bahasa Tionghoa untuk makanan berbentuk panjang dari adonan tepung yang digoreng; sebutannya pada dasarnya sama di Taiwan dan Tiongkok (hanya beda aksara tradisional dan sederhana).",
+    "taiwan_path": "Di Taiwan, 油條 (cakwe) adalah bahan utama budaya sarapan; 「豆漿+油條」 (susu kedelai + cakwe) adalah pasangan emas sarapan ala Taiwan, dan 「燒餅夾油條」 (roti wijen isi cakwe) adalah kombinasi khas sarapan ala Tionghoa.",
+    "china_path": "Di Tiongkok cakwe tersebar luas dan ada di lapak sarapan di mana-mana, dimakan dengan bubur encer atau susu kedelai; kedudukan budayanya sama.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; kedudukan budayanya mirip, ciri khas Taiwan terletak pada pelokalan sistem warung sarapan."
   },
   "you-you-fu": {
     "gloss": "EasyWallet (pembayaran seluler Taiwan)",
@@ -2518,7 +2732,13 @@
   "zhen-tou": {
     "gloss": "pertunjukan prosesi upacara Taiwan",
     "glossHash": "17f1c7f90bc6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f42425c8875d",
+    "notes": "Budaya zhentou Taiwan mendapat hidup baru dalam budaya populer masa kini; 「電音三太子」 (Pangeran Ketiga Nezha musik elektronik) menjadi simbol budaya pariwisata Taiwan dan juga tampil di panggung internasional, contoh khas pemodernan budaya tradisional Taiwan.",
+    "origin": "「陣頭」 (zhentou) adalah rombongan pertunjukan dalam arak-arakan dewa kepercayaan rakyat Taiwan, mencakup Delapan Jenderal, barisan Song Jiang, tari naga dan barongsai, Pangeran Ketiga musik elektronik, dan bentuk lain; budaya rakyat yang dinamai langsung dengan kata Taigi.",
+    "taiwan_path": "Budaya zhentou tak terpisahkan dari arak-arakan keagamaan di Taiwan; tiap jenisnya mewakili pengawal dewa dan makna budaya yang berbeda. Beberapa tahun terakhir 「電音陣頭」 (zhentou musik elektronik) memadukan musik elektronik, menyatukan budaya tradisional dengan budaya populer modern dan memicu perbincangan luas.",
+    "china_path": "Daerah Minnan dan Guangdong di Tiongkok punya pertunjukan rakyat serupa, tetapi kata 「陣頭」 khas Taiwan; kegiatan serupa di Tiongkok disebut 「舞獅」 (barongsai), 「遊神」 (arak-arakan dewa), dan sebagainya, tanpa sebutan umum 「陣頭」.",
+    "fork_cause": "Kosakata lapisan dasar Taigi, konsep inti budaya kepercayaan rakyat Taiwan, tanpa padanan langsung di Tiongkok."
   },
   "zhen-zhu-nai-cha": {
     "gloss": "minuman teh susu mutiara",
@@ -2649,7 +2869,13 @@
   "上下文視窗": {
     "gloss": "jendela konteks",
     "glossHash": "933dd67ab4fd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "28404a9548a6",
+    "origin": "Panjang isi yang dapat dibaca model bahasa dalam sekali baca, biasanya dihitung dalam token.",
+    "taiwan_path": "Dokumentasi aksara tradisional Claude menulis 「上下文視窗」 (jendela konteks); dokumentasi aksara tradisional Google Cloud menulis 「脈絡窗口」, dan di halaman yang sama juga muncul 「脈絡視窗」 (keduanya jendela konteks). Basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan belum memuat kata ini.",
+    "china_path": "Dokumentasi aksara sederhana Claude dan laporan Akademi Teknologi Informasi dan Komunikasi Tiongkok sama-sama menulis 「上下文窗口」 (jendela konteks).",
+    "fork_cause": "Dalam istilah komputer, window diterjemahkan 「視窗」 (jendela) di Taiwan dan 「窗口」 (jendela) di Tiongkok.",
+    "exceptions": "Terjemahan di Taiwan belum mapan; dokumentasi aksara tradisional Google Cloud lebih banyak menulis 「脈絡窗口」 (jendela konteks)."
   },
   "上崗": {
     "gloss": "mulai bekerja di lokasi",
@@ -2802,7 +3028,10 @@
   "中古屋": {
     "gloss": "rumah bekas pakai",
     "glossHash": "64d0298e9ad2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "d5e3ae6beead",
+    "notes": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) juga mencatat bahwa di Taiwan ada sebutan 「二手屋」 (rumah bekas); selain itu 「中古屋」 (rumah bekas) di Taiwan punya arti khusus 「完工領照超過三年的房屋」 (rumah yang sudah selesai dan berizin huni lebih dari tiga tahun). 「二手房屋」 (rumah bekas) dan 「二手房東」 (penyewa yang menyewakan lagi) memuat rangkaian 二手房, jadi konverter situs tidak menggantinya secara otomatis.",
+    "origin": "Artinya menurut 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) adalah rumah yang sudah berpindah tangan sekali atau lebih; Tiongkok menyebutnya 「二手房」 atau 「二手樓」 (rumah bekas), Taiwan 「二手屋」 atau 「中古屋」 (rumah bekas). Entri Taiwan juga punya arti khusus untuk 「中古屋」: rumah yang selesai dibangun dan sudah memegang izin huni lebih dari tiga tahun. Artikel pasar properti Taiwan membahas rumah yang dijual sebelum jadi dan rumah bekas secara berdampingan."
   },
   "中國台灣": {
     "gloss": "Taiwan",
@@ -3181,7 +3410,10 @@
   "仲介": {
     "gloss": "Agen perantara atau broker properti.",
     "glossHash": "e78b0f195b51",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "329d6e17cb32",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Contoh kalimat 「中介」 (perantara) dalam 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) berbunyi \"karena transaksi pasar properti ramai, kebutuhan akan 中介人員 (tenaga perantara) ikut naik\"; kamus Taiwan sendiri memakai 「中介人員」 untuk agen properti, jadi di Taiwan 「中介」 bukannya sama sekali tidak bisa berarti agen properti, hanya saja peraturan dan kebiasaan memakai 「仲介」 (makelar, agen). Inilah alasan auto_convert dipasang false. Catatan bukti: teks asli 《城市房地產管理法》 (Undang-Undang Pengelolaan Properti Perkotaan) Tiongkok yang menyebut 「房地產中介服務機構」 (lembaga jasa perantara properti) kali ini belum dibuka, jadi tidak dikutip; sebutan Hong Kong dan Makau 「地產代理」 (agen properti) belum diperiksa, jadi tidak dikutip; tidak ada bukti kapan perbedaan ini bermula, jadi perkembangan sejarahnya tidak digolongkan. Kamus istilah ini juga punya entri 「中介軟體」 (perangkat tengah), yaitu middleware, dengan makna berbeda.",
+    "origin": "Usaha memperkenalkan pembeli dan penjual, menjembatani keduanya, dan mengambil imbalan. Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「仲介」 (makelar, agen) ditandai 「臺」 (Taiwan), dengan catatan \"di Tiongkok 『中介』\"; arti agen properti dari 「中介」 ditandai 「陸」 (Tiongkok), dengan catatan \"di Taiwan 『仲介』\". Peraturan Taiwan juga memakai 仲介: Pasal 4 《不動產經紀業管理條例》 (Peraturan Pengelolaan Usaha Perantara Properti) menulis bahwa usaha perantara adalah \"perusahaan atau toko yang menjalankan usaha 仲介 atau penjualan atas nama pihak lain menurut peraturan ini\", dan 「仲介業務」 (usaha keagenan) didefinisikan sebagai usaha perantaraan atau perwakilan dalam jual beli, tukar-menukar, dan sewa properti. Di Taiwan, 「中介」 juga punya arti umum \"orang atau hal yang berada di antara dua pihak atau lebih dan dapat menjadi penghubung\", jadi kata seperti 「中介軟體」 (perangkat tengah) dipakai biasa di Taiwan."
   },
   "任務欄": {
     "gloss": "taskbar",
@@ -3637,7 +3869,11 @@
   "優酪乳": {
     "gloss": "minuman yogurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4a2cf58ee81d",
+    "notes": "Bukti ditambahkan dan dua hal diperbaiki pada patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Sama-sama menunjuk produk susu fermentasi (yogurt). Pemerintah Taiwan membagi 優格 (yoghurt kental) dan 優酪乳 (yoghurt minum) menjadi dua: Q39 dalam 《食品標示問答集》 (Tanya Jawab Pelabelan Pangan) dari Badan Pengawas Obat dan Makanan Taiwan menulis bahwa susu fermentasi bentuk 『凝態』 (padat) boleh diberi nama 『○○優格』 dan susu fermentasi kental 『○○優酪乳』 tanpa melanggar hukum; artinya bentuk padat untuk 優格, bentuk kental untuk 優酪乳. Tulisan lama 「優格是希臘式較濃」 (優格 adalah gaya Yunani yang lebih kental) tidak cocok dengan penggolongan resmi ini dan sudah dihapus. Ada jarak antara kamus dan penggolongan resmi: 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) mencatat pada 「優格」 \"juga disebut 『酸凝酪』\", dan 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「優格」 \"di Tiongkok 『酸奶酪』\"; kamus menganggap 優格 dan 優酪乳 sinonim, sedangkan label pangan Taiwan membedakannya. 酸奶 (yoghurt) di Tiongkok mencakup 優酪乳 dan 優格 di Taiwan sekaligus, jadi tidak bisa dipadankan satu lawan satu dengan 「優格」. Nama resmi dalam standar nasional Tiongkok GB 19302-2010 adalah 「發酵乳」 (susu fermentasi) dan 「酸乳」 (susu asam), tanpa memakai 「酸奶」. Catatan bukti: tulisan lama 「源自日語ヨーグルト」 (berasal dari kata Jepang ヨーグルト) tidak punya sumber yang bisa dibuka; 《重編國語辭典修訂本》 hanya menandai 「優酪乳」 sebagai kata serapan dari yogurt tanpa menyebut perantara bahasa Jepang, jadi kalimat itu sudah dihapus; golongan A pada fork_type belum diubah dan menunggu sumber.",
+    "taiwan_path": "Taiwan menyebut susu fermentasi 「優酪乳」 (yoghurt minum).",
+    "china_path": "Tiongkok menyebut susu fermentasi 「酸奶」 (yoghurt), artinya susu sapi berasa asam."
   },
   "優養化": {
     "gloss": "eutrofikasi",
@@ -3839,7 +4075,10 @@
   "全壘打": {
     "gloss": "home run",
     "glossHash": "f45402a6da12",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4f465bf6fe04",
+    "notes": "Istilah bisbol Jepang menulis 「本塁打」 (home run), aksaranya sama bentuk dengan 「本壘打」 (home run) di Tiongkok; hubungan keduanya belum ditemukan dalam pustaka, jadi masih perlu diperiksa. 「紅不讓」 adalah transliterasi home run di Taiwan pada masa awal.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「本壘打」 (home run) sebagai pemakaian Tiongkok, dengan arti pukulan dalam bisbol atau sofbol yang melewati garis home run sehingga pemukul bisa mengelilingi semua base dan mencetak angka, dan mencatat bahwa di Taiwan disebut 「紅不讓」 dan 「全壘打」 (home run). Entri Taiwan juga mencantumkan 「紅不讓」 sebagai pemakaian Taiwan. Berita liga bisbol profesional Taiwan selalu menyebutnya 「全壘打」."
   },
   "全家桶": {
     "gloss": "bundle / package",
@@ -3892,7 +4131,10 @@
   "公事包": {
     "gloss": "tas kerja",
     "glossHash": "868e143374f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a3e751509247",
+    "notes": "Dalam bahasa lisan Taiwan, 「公文包」 (tas kerja) juga sering diucapkan, tetapi dalam tulisan resmi lebih banyak dipakai 「公事包」 (tas kerja). Karena keduanya dipakai orang, konverter situs tidak menggantinya secara otomatis.",
+    "origin": "Tas jinjing untuk membawa dokumen, alat tulis, dan sejenisnya. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「公文包」 (tas kerja) sebagai pemakaian Tiongkok, sedangkan di Taiwan 「公事包」 (tas kerja); artinya sama, bedanya pada 「公文」 (dokumen resmi) dan 「公事」 (urusan kantor). Rubrik berita dwibahasa Liberty Times menerjemahkan nuclear briefcase menjadi 「核子公事包」 (koper nuklir) dan mencatat bahwa briefcase adalah 「公事包」."
   },
   "公交": {
     "gloss": "bus",
@@ -4083,7 +4325,10 @@
   "利多": {
     "gloss": "faktor yang menguntungkan",
     "glossHash": "911afc64e3bc",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a8d39035c59d",
+    "notes": "Lawan 「利多」 (faktor pendorong harga) di Taiwan adalah 「利空」 (faktor penekan harga); di Tiongkok selain 「利空」 juga dipakai 「利淡」 (faktor penekan harga). 「便利好用」 (praktis dan mudah dipakai) memuat rangkaian 利好, jadi konverter situs tidak menggantinya secara otomatis. Apakah kata ini masuk ke bahasa Mandarin Tiongkok dari Hong Kong dan Makau masih perlu diperiksa.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「利好」 (faktor pendorong harga) sebagai pemakaian Tiongkok, dengan arti istilah saham untuk sebab yang mendorong naiknya harga saham, juga secara umum keadaan pasar yang menguntungkan, dan mencatat bahwa di Taiwan disebut 「利多」, lawan dari 「利空」. Entri Tiongkok mempertentangkan 「利好」 dengan 「利淡」, entri Taiwan 「利多」 dengan 「利空」. Berita keuangan Taiwan selalu memakai 「利多」 saat membahas saham."
   },
   "利比裡亞": {
     "gloss": "Liberia",
@@ -4315,7 +4560,13 @@
   "包袱": {
     "gloss": "bungkusan kain, beban kiasan, atau lelucon komedi",
     "glossHash": "86ea0a1f0f53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ae218af56d55",
+    "notes": "⚠️ Kasus salah vonis yang sudah dikoreksi: pada 2026-12 ada unggahan yang bilang \"『包袱』 (buntelan) itu istilah Tiongkok, di Taiwan kita bilang 『行李』 (bagasi)\", dan tangkapan layarnya dibagikan di Facebook dengan lebih dari dua ribu suka (patroli istilah asal Tiongkok tahap ketiga, issue #2579). Setelah diperiksa, pernyataan itu tidak benar. Kamus Kementerian Pendidikan memuat ketiga artinya, dan judul siaran pers Kementerian Lingkungan Hidup 2026-12-13 pun 「告別歷史包袱」 (Selamat tinggal beban sejarah). Bagian yang benar adalah kebiasaan sehari-hari: untuk bepergian, orang Taiwan memang bilang 「行李」 (bagasi). Jarang dipakai sehari-hari dan 「不是台灣的詞」 (bukan kata Taiwan) adalah dua hal berbeda.",
+    "origin": "Barang bawaan yang dibungkus kain agar mudah dibawa, sudah ada contohnya dalam 《紅樓夢》 (Impian Kamar Merah) dan 《老殘遊記》 (Catatan Perjalanan Lao Can). Kemudian dipakai sebagai kiasan untuk beban, dan juga untuk bahan lucu dalam lawak xiangsheng. 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan) memuat ketiga artinya, dengan contoh 「收拾包袱起程吧」 (kemasi buntelan dan berangkatlah) dan 「傳統包袱、人情包袱」 (beban tradisi, beban utang budi).",
+    "taiwan_path": "Barang bawaan saat bepergian di Taiwan biasanya disebut 「行李」 (bagasi). 「包袱」 kebanyakan dipakai dalam arti beban, misalnya beban sejarah, beban utang budi; 「收拾包袱」 (mengemasi buntelan) juga dipahami.",
+    "china_path": "Ketiga artinya juga ada. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) hanya mencatat bahwa kain pembungkusnya di Tiongkok juga disebut 「包袱皮兒」 (kain buntelan).",
+    "fork_cause": "Tidak ada perbedaan. Hanya saja, saat membicarakan bagasi sehari-hari, Taiwan lebih jarang memakai kata ini."
   },
   "包郵": {
     "gloss": "termasuk biaya pengiriman",
@@ -4502,7 +4753,10 @@
   "反聖嬰": {
     "gloss": "La Niña",
     "glossHash": "df6832481590",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1a243783851c",
+    "notes": "Berita Taiwan sering menyandingkan 「反聖嬰」 (La Niña, harfiah \"anti-El Niño\") dengan transliterasi 「拉尼娜」 (La Niña). Transliterasinya sendiri tidak salah, tetapi dalam uraian Taiwan biasa memakai 「反聖嬰」. Penulis kolom United Daily News yang dikutip adalah ahli cuaca independen, dan kalimat itu mengutip penjelasan Badan Meteorologi Pusat.",
+    "origin": "Fenomena atmosfer dan laut ketika suhu permukaan laut di Pasifik timur turun di bawah rata-rata. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menjelaskan bahwa 「拉尼娜」 adalah transliterasi dari bahasa Spanyol La Niña, dinamai sebagai lawan 「厄爾尼諾」 (El Niño), dan menandainya sebagai pemakaian Tiongkok. Taiwan memakai terjemahan makna: kebalikan dari 「聖嬰」 (El Niño, harfiah \"Bayi Suci\") disebut 「反聖嬰」."
   },
   "反鏈結": {
     "gloss": "anti-tautan",
@@ -5116,7 +5370,10 @@
   "國中教育會考": {
     "gloss": "Ujian masuk sekolah menengah di Taiwan.",
     "glossHash": "9c5a2d049802",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "72a4d7bbdaed",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315), prioritas rendah. Entri ini hanya membandingkan sistem: penyelenggara dan rancangan sistemnya berbeda, bukan dua nama untuk hal yang sama. Catatan bukti: perbandingan lengkap kedua sistem (penyelenggara ujian, peraturan tentang seragam tidaknya pembuatan soal) kali ini tidak dicocokkan satu per satu; di atas hanya dikutip penyelenggara dan judul halaman resminya. Contoh media Taiwan yang memakai 「中考」 (ujian masuk SMA) untuk kenaikan jenjang dari SMP di Taiwan kali ini tidak ditemukan; 「中考」 di Taiwan bukan nama sistem, tetapi itu berarti tidak ditemukan di halaman resmi Taiwan, dan tidak bisa ditulis 「台灣沒人說」 (di Taiwan tidak ada yang bilang begitu).",
+    "origin": "Keduanya sistem ujian yang berbeda. 「國中教育會考」 (ujian komprehensif pendidikan SMP) di Taiwan diselenggarakan panitia penggerak yang dibentuk Kementerian Pendidikan; 《國中教育會考推動會設置要點》 (Pedoman Pembentukan Panitia Penggerak) menulis bahwa panitia itu dibentuk \"untuk perencanaan, koordinasi, dan pelaksanaan berbagai pekerjaan 國中教育會考\", dan judul situs resminya 「國中教育會考」. 「中考」 (ujian masuk SMA) di Tiongkok ditandai 「陸」 (Tiongkok) dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), dengan arti \"ujian penerimaan bersama bagi lulusan SMP untuk masuk SMA biasa atau sekolah kejuruan menengah\"; pada 2022-04-06 Kantor Umum Kementerian Pendidikan Tiongkok menerbitkan 《關於做好2022年中考命題工作的通知》 (Pemberitahuan tentang Pelaksanaan Pembuatan Soal 中考 Tahun 2022), dan halaman yang sama mengutip 「初中學業水平考試命題工作」 (pembuatan soal ujian tingkat akademik SMP); pelaksananya satuan tingkat provinsi, misalnya 《做好2025年全省初中學業水平考試工作》 (Melaksanakan dengan Baik Ujian Tingkat Akademik SMP Seprovinsi Tahun 2025)."
   },
   "國企": {
     "gloss": "perusahaan milik negara",
@@ -5282,7 +5539,10 @@
   "基因體": {
     "gloss": "genom",
     "glossHash": "092eff0337d2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fc413316836e",
+    "notes": "Kalangan akademik Taiwan dan Institut Penelitian Kesehatan Nasional memakai 「基因體」 (genom), misalnya 「台灣全基因體定序聯盟」 (Konsorsium Pengurutan Genom Utuh Taiwan). 「基因組合」 (kombinasi gen) adalah kata lain yang memuat 基因組, jadi konverter situs tidak menggantinya secara otomatis.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「基因組」 (genom) sebagai pemakaian Tiongkok, dengan arti materi genetik suatu organisme atau virus, mencakup semua gen dan urutan asam nukleat bukan penyandi, dan mencatat bahwa di Taiwan disebut 「基因體」 (genom). Keduanya terjemahan makna dari genome, bedanya pada akhiran 「組」 (kelompok) atau 「體」 (tubuh). Konsorsium yang diumumkan Institut Penelitian Kesehatan Nasional Taiwan memang bernama 「台灣全基因體定序聯盟」."
   },
   "基本類型": {
     "gloss": "tipe dasar",
@@ -5430,7 +5690,10 @@
   "外送": {
     "gloss": "Pesan antar",
     "glossHash": "0f1a726550e7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "69a00883494a",
+    "notes": "Di dunia kuliner Taiwan dulu juga ada kata 「外賣」 dengan arti 「外帶」 (dibawa pulang, lawan dari makan di tempat), berbeda makna dari 「外賣＝外送」 (外賣 = pesan antar) di Tiongkok; jadi ini kata yang punya tiga tafsir.",
+    "origin": "Budaya platform pesan antar di Taiwan (foodpanda, Uber Eats) memantapkan 「外送」 (pesan antar) dan 「外送員」 (kurir pesan antar) sebagai sebutan baku; ekosistem Meituan dan Ele.me di Tiongkok memakai 「外賣」 (pesan antar) dan 「外賣小哥」 (abang kurir). Kedua kata mapan sendiri-sendiri setelah ekonomi platform tumbuh pada dekade 2010, sebagai kosakata sejajar yang lahir dari gaya hidup baru. Saat memberitakan industri pesan antar Tiongkok, media Taiwan sering langsung memakai 「外賣」 sehingga pemakaiannya tercampur."
   },
   "多代理系統": {
     "gloss": "Sistem multi-agen",
@@ -5581,7 +5844,10 @@
   "天花板": {
     "gloss": "batas tertinggi atau standar tertinggi",
     "glossHash": "3b1289946585",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fd065a2ea103",
+    "notes": "Kata dengan asal-usul yang diperdebatkan: perumpamaannya sendiri ada di Taiwan maupun Tiongkok, sedangkan pemakaiannya sebagai pola kalimat yang populer masuk dari Tiongkok. Contoh nyata ketika sumber-sumber pemeriksaan saling bertentangan.",
+    "origin": "Menggambarkan tingkat tertinggi dalam suatu bidang (「演技天花板」, \"langit-langit seni peran\"), berasal dari perumpamaan 「觸及天花板＝到頂」 (menyentuh langit-langit = sampai puncak). Asal-usulnya diperdebatkan: daftar istilah asal Tiongkok di Dcard memuatnya, tetapi ada juga pemeriksaan yang menunjukkan bahwa acara pencarian bakat Taiwan tahun 2022, 《原子少年》 (Atom Boyz), sudah memakai 「天花板」 (langit-langit) untuk menyebut grup papan atas, dan perumpamaan ekonomi 「玻璃天花板」 (langit-langit kaca) sudah jauh lebih dulu lazim di Taiwan dan Tiongkok. Yang bisa dipastikan, ledakan pemakaian pola 「XX天花板」 (langit-langitnya XX) digerakkan oleh internet Tiongkok."
   },
   "太妃糖": {
     "gloss": "permen karamel",
@@ -5593,7 +5859,10 @@
   "太空梭": {
     "gloss": "pesawat ulang-alik",
     "glossHash": "54ea675a0ef5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1f6d004bc3d2",
+    "notes": "Tiongkok menamainya dengan 「航天」 (antariksa) ditambah 「飛機」 (pesawat), Taiwan dengan 「太空」 (luar angkasa) ditambah 「梭」 (gelendong, yang bolak-balik).",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「航天飛機」 (pesawat ulang-alik) sebagai pemakaian Tiongkok, dengan arti wahana mirip pesawat yang didorong roket dan dapat berulang kali pergi-pulang antara Bumi dan orbit, dan mencatat bahwa di Taiwan disebut 「太空梭」 (pesawat ulang-alik). Tiongkok menamainya dengan 「航天」 (antariksa) ditambah 「飛機」 (pesawat), Taiwan dengan 「太空」 (luar angkasa) ditambah 「梭」 (gelendong); kamus itu menyatakan keduanya benda yang sama. Saat memberitakan Endeavour milik Amerika yang sudah pensiun, media Taiwan langsung menyebutnya 太空梭."
   },
   "太陽眼鏡": {
     "gloss": "kacamata hitam",
@@ -6650,7 +6919,10 @@
   "廁所": {
     "gloss": "Toilet atau kamar mandi.",
     "glossHash": "88f193f1f816",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f802b25f41fc",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Dalam teks lengkap 《建築技術規則建築設計施工編》 (Peraturan Teknis Bangunan, Bagian Perancangan dan Pelaksanaan), 「廁所」 (toilet) muncul 24 kali, 「浴廁」 (kamar mandi dan toilet) 2 kali, 「衛生間」 (toilet) 0 kali (versi yang dibuka pada 2026-12-13, dengan tanggal perubahan di halaman 4 Desember tahun 115 kalender Minguo). Catatan bukti: tidak ada bukti bahwa Taiwan sama sekali tidak memakai 「衛生間」; hanya bisa ditulis tidak ditemukan, tidak bisa ditulis 「台灣不用」 (Taiwan tidak memakainya). Apakah tulisan Taiwan masa awal (dari masa penjajahan Jepang sampai pascaperang) pernah memakai 「衛生間」 juga belum diperiksa. 「便所」 (kakus) dalam bahasa lisan Taiwan berasal dari bahasa Jepang (べんじょ), seperti dicatat entri 「便所」 dalam 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan); sebutan ini tidak dimasukkan ke kolom Taiwan entri ini. 「衛浴」 (perlengkapan toilet dan mandi) ada di Taiwan maupun Tiongkok dan mencakup mandi, jadi bukan padanan Taiwan untuk 「衛生間」.",
+    "origin": "Ruangan untuk buang air. Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「衛生間」 (toilet) ditandai 「陸」 (Tiongkok), dengan arti \"ruangan berperlengkapan sanitasi tempat orang buang air\", dengan catatan \"di Taiwan 『廁所』, 『便所』, 『洗手間』\". Dalam kamus yang sama, entri 「廁所」 (toilet) dan 「洗手間」 (kamar kecil) sama-sama mencatat \"di Tiongkok juga 『衛生間』\". Dalam 〈兩岸常用詞語對照表〉 (tabel padanan kata umum Taiwan dan Tiongkok) dari 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan), kolom Taiwan memuat 「廁所」 dan 「洗手間」, kolom Tiongkok memuat empat kata 「便所／廁所／洗手間／衛生間」; artinya Tiongkok juga memakai 廁所 dan 洗手間, dan 衛生間 adalah sebutan arus utama yang ditambahkan di Tiongkok. Peraturan Taiwan juga memakai 廁所: Pasal 47 《建築技術規則建築設計施工編》 menulis bahwa bangunan berruang huni dengan luas lantai tiga puluh meter persegi atau lebih 「應設置廁所」 (wajib dilengkapi toilet)."
   },
   "廣告區": {
     "gloss": "area iklan",
@@ -6675,7 +6947,10 @@
   "延長線": {
     "gloss": "Kabel perpanjangan atau kabel ekstensi.",
     "glossHash": "90cafe869060",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b432277e3936",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Kata kepalanya memakai 「延長線」 (kabel sambungan) dan bukan 「插排」 (terminal stopkontak), karena kamus dan tulisan resmi Tiongkok sama-sama bertumpu pada 「接線板／插線板」 (papan stopkontak). Catatan bukti: di Taiwan, 「插排」 hanya ditemukan dalam satu tumpukan kata kunci di halaman lelang (judul penjual di Yahoo 拍賣, Yahoo Lelang), tanpa contoh yang dapat diandalkan; halaman barang bernama 「插排」 di toko-toko besar Taiwan sudah dicari satu putaran dan tidak ditemukan, dan itu hasil negatif, tidak bisa ditulis 「台灣不用」 (Taiwan tidak memakainya). 「拖板」 dan 「拖蘇」 adalah nama lain yang didaftar Wikipedia; asal dan daerahnya belum diperiksa, jadi tidak dikutip. Tidak ada bukti kapan kelompok kata ini berpisah, jadi tidak digolongkan.",
+    "origin": "Kabel untuk memperpanjang jarak sumber listrik, dengan beberapa lubang stopkontak. Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「延長線」 (kabel sambungan) ditandai 「臺」 (Taiwan), dengan arti \"kabel yang memperpanjang jarak antara sumber listrik dan steker; ujung stopkontaknya biasanya punya beberapa lubang\", dengan catatan \"di Tiongkok 『接線板』, 『線板』, 『插排』, 『排插』\". Entri 「接線板」 (papan stopkontak) ditandai 「陸」 (Tiongkok), dengan catatan \"di Taiwan 『延長線』\". Dalam 〈兩岸常用詞語對照表〉 (tabel padanan kata umum Taiwan dan Tiongkok) dari 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan), kata Taiwannya 「延長線」 dan kata Tiongkoknya 「接線板」. Pilihan kata resmi di Tiongkok tidak tetap: berita CCTV.com 2025-08-29 memakai 「插線板」 dalam judul, dengan 「插线板」 29 kali dan 「插排」 0 kali di seluruh teks; imbauan Administrasi Pengawasan Pasar Shanghai 2025-09-01 memakai 「插排」 dalam judul, dan di halaman yang sama 「插线板」 17 kali, 「插排」 19 kali, keduanya dipakai bersamaan. Taiwan memakai 「延長線」, misalnya PTS 2022-03-02 \"dalam 3 tahun terakhir di Tainan ada 85 kebakaran akibat 延長線\" dan Central News Agency 2024-10-22 \"延長線 yang 『插好插滿』 (dicolok sampai penuh) bisa menjadi 『不定時炸彈』 (bom waktu)\"."
   },
   "建教合作": {
     "gloss": "kerjasama pendidikan dan industri",
@@ -6685,7 +6960,10 @@
   "建案": {
     "gloss": "Proyek pembangunan properti atau perumahan.",
     "glossHash": "096928d923f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4f5c474a0b7e",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Catatan bukti: 「樓盤」 (proyek properti) juga kata umum dunia properti Hong Kong; mungkin asalnya Hong Kong dan Makau, tetapi kali ini tidak ada sumber Hong Kong yang dibuka, jadi hanya bisa ditulis belum diperiksa. Untuk contoh media Taiwan yang memakai 「樓盤」, kali ini dilakukan satu putaran pencarian di domain media utama Taiwan; hasilnya hampir semuanya 「建案」 (proyek perumahan) dan 「推案」 (peluncuran proyek), tanpa 「樓盤」. Ini hasil negatif dari satu putaran pencarian, tidak bisa ditulis sebagai 「台灣不用樓盤」 (Taiwan tidak memakai 樓盤). Taiwan juga punya sebutan 「尾盤」 (sisa unit terakhir yang dijual pengembang); aksara dan maknanya berbeda, jadi tidak digabung. Tidak ada bukti kapan kelompok kata ini berpisah, jadi tidak digolongkan.",
+    "origin": "Proyek properti yang sedang dibangun atau dijual. Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「樓盤」 (proyek properti) ditandai 「陸」 (Tiongkok), dengan arti \"properti yang sedang dibangun atau sedang dijual maupun disewakan; satu 樓盤 bisa berupa satu rumah, satu gedung, dan sebagainya\"; dalam kamus yang sama, entri 「建案」 (proyek perumahan) ditandai 「臺」 (Taiwan), dengan arti 「建築方案」 (rencana bangunan) dan contoh 「房市低迷，建案驟減」 (pasar rumah lesu, proyek anjlok)."
   },
   "建構函式": {
     "gloss": "fungsi konstruktor",
@@ -7158,7 +7436,13 @@
   "應激": {
     "gloss": "stres atau respons stres pada manusia atau hewan",
     "glossHash": "0036300f1fe1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6fa6ea0de264",
+    "notes": "Dilaporkan pada 2026-12 dalam patroli istilah asal Tiongkok tahap kedua (issue #2375). Bukti: artikel beraksara tradisional tahun 2019 di situs pengajaran perilaku hewan PennyAcademy langsung menulis 「Stress（緊迫，在大陸稱為應激）」 (Stress: 緊迫, di Tiongkok disebut 應激); tulisan dokter hewan Taiwan tentang kucing yang berobat dan diskusi papan Kucing PTT tahun 2021 semuanya memakai 「緊迫」 (stres pada hewan). Catatan bukti: 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) memuat 「應激」 (reaksi stres) tanpa penanda daerah; 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) tidak memuat entri ini. Kapan 「應激」 pertama kali masuk ke Taiwan belum ditemukan.",
+    "origin": "Terjemahan akademik Tiongkok untuk kata Inggris stress, dipakai dalam kedokteran, psikologi, dan perawatan hewan, misalnya 「貓咪應激了」 (kucingnya stres), 「創傷後應激障礙」 (gangguan stres pascatrauma). Di Taiwan terjemahannya dibedakan menurut subjeknya: untuk hewan 「緊迫」 (stres), 「緊迫反應」 (reaksi stres), untuk manusia 「壓力」 (tekanan, stres), 「壓力反應」 (reaksi stres), dan PTSD adalah 「創傷後壓力症候群」 (sindrom stres pascatrauma).",
+    "taiwan_path": "Dokter hewan dan pemilik hewan di Taiwan memakai 「緊迫」 (stres pada hewan). 「應激」 masuk beberapa tahun terakhir lewat video hewan peliharaan dan media sosial; pada 2026 sudah ada artikel yang merangkum peringatan dokter hewan: di internet kata ini dipakai dari tegang ringan sampai syok berat, sehingga di ruang periksa tingkat keparahannya tidak bisa diketahui.",
+    "china_path": "Terjemahan akademik → kata sehari-hari perawatan hewan peliharaan (「猫咪应激了怎么办」, \"kucing stres, harus bagaimana\").",
+    "fork_cause": "Kata asing yang sama, diterjemahkan sendiri-sendiri oleh Taiwan dan Tiongkok."
   },
   "應用": {
     "gloss": "Aplikasi atau penggunaan",
@@ -7203,7 +7487,10 @@
   "我對象": {
     "gloss": "Pasangan atau kekasih saya",
     "glossHash": "b6a81727c335",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "62d351eed91b",
+    "notes": "Catatan bukti: (sebagian tergolong jenis yang sudah ada di Taiwan) 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) memuat untuk 「對象」 (objek; pasangan) arti 「戀愛的另一半」 (belahan jiwa dalam percintaan), dan media Taiwan juga menulis 「尋找對象」 (mencari pasangan, TVBS 2026). Sebutan Taiwan dalam entri 「脫單」 (tak lagi jomblo) di kamus istilah ini juga memuat 「交到對象」 (mendapat pasangan). Jadi entri ini hanya memuat pemakaian 「拿對象當稱呼」 (memakai 對象 sebagai sebutan), bukan seluruh katanya. Sehari-hari orang Taiwan menyebut pasangannya sendiri kebanyakan dengan 男朋友 (pacar laki-laki), 女朋友 (pacar perempuan), 另一半 (belahan jiwa), menurut pengamatan Che-Yu pada 2026-12-04. Pada 2026-12, sebuah utas diskusi Threads dengan 120.000 tayangan menambahkan ucapan asli warganet (patroli istilah asal Tiongkok tahap ketiga, issue #2579): ada yang bilang 「我們台灣一直都講『另一半』」 (kami di Taiwan dari dulu bilang belahan jiwa), \"paling tidak bilang pacarku, dong\"; ada yang bilang neneknya bertanya dalam Taigi 「你是有沒有找到對象」 (kamu sudah dapat pasangan belum), sedangkan 「我談了一個對象」 (aku sedang pacaran dengan seseorang) baru pemakaian Tiongkok; ada pula yang menggolongkan 「處對象」 (berpacaran) sebagai istilah Tiongkok dan 「還沒有對象」 (belum punya pasangan) sebagai istilah Taiwan. Di utas yang sama ada juga warganet Taiwan yang merasa 「對象」 praktis karena tidak perlu mengungkap jenis kelamin pasangan. Ini pendapat warganet, bukan statistik korpus, dan seberapa besar selisih proporsinya masih belum ada angkanya. Untuk sebutan 「我對象」 (pasanganku) sendiri, contoh teks aslinya kali ini tidak ditemukan; penanda daerah 「主要用於中國大陸」 (terutama dipakai di Tiongkok) diberikan Wiktionary pada entri 「處對象」. Untuk ucapan lisan di utara dan timur laut, kali ini tidak ada teks asli langsung, jadi tidak ditulis. Bahasa Kanton juga punya ucapan 「你有對象未啊？」 (kamu sudah punya pasangan belum), jadi bukan milik Tiongkok saja.",
+    "origin": "Memakai 「對象」 (objek; pasangan) untuk menyebut langsung kekasih sendiri, misalnya 「我對象」 (pasanganku); 「處對象」 berarti berpacaran. Wiktionary menandai 「處對象」 sebagai ucapan lisan yang terutama dipakai di Tiongkok. Arti 「對象」 ini juga dimuat kamus Kementerian Pendidikan Taiwan (belahan jiwa dalam percintaan), dan Taiwan juga memakai 「尋找對象」 (mencari pasangan), 「交到對象」 (mendapat pasangan); bedanya, untuk pasangan sendiri orang Taiwan sehari-hari kebanyakan langsung bilang 男朋友 (pacar laki-laki), 女朋友 (pacar perempuan), 另一半 (belahan jiwa)."
   },
   "我的文件": {
     "gloss": "Dokumen saya",
@@ -7239,7 +7526,13 @@
   "手搓": {
     "gloss": "dibuat sendiri dari awal secara manual",
     "glossHash": "6b016f6f5d3b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1eaa1d9c1088",
+    "notes": "Kata yang sedang diamati: dilaporkan pada 2026-12 dalam patroli istilah asal Tiongkok tahap ketiga (issue #2579). Catatan bukti: di pihak Taiwan yang terlihat sejauh ini kebanyakan orang yang menunjuk atau mengeluhkan kata ini; belum ditemukan teks asli orang Taiwan yang memakai makna populernya sebagai kata sehari-hari, jadi ditulis 「剛開始被注意到」 (baru mulai diperhatikan). Kamus: 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) tidak memuat entri 「手搓」 (menggosok dengan tangan); 「手作」 (buatan tangan) dimuat, tetapi artinya perajin dan keterampilan, bukan makna 「手作市集」 (pasar kerajinan tangan) masa kini.",
+    "origin": "Arti aslinya menggosok atau memilin berulang-ulang dengan tangan, misalnya memilin bola ketan. Makna populernya di internet Tiongkok adalah 「不套現成模板、不靠 AI 一鍵生成，從頭自己做完」 (tidak memakai templat jadi, tidak mengandalkan AI sekali klik, mengerjakan sendiri dari awal sampai selesai), misalnya membuat poster atau naskah iklan dengan tangan sendiri. Majalah 《咬文嚼字》 (Yaowen Jiaozi) menempatkan 「手搓」 di urutan kedua dalam sepuluh kata populer tahun ini yang diumumkan 1 Desember 2026, dan Xiaohongshu juga memilihnya sebagai kata kunci tahun 2026.",
+    "taiwan_path": "Arti aslinya sudah lama ada di Taiwan. Makna populernya mulai diperhatikan di Threads pada akhir 2026; ada yang bertanya apakah 「在這個AI時代還能看到有人純『手搓』做的招牌」 (di zaman AI ini masih bisa melihat papan nama yang murni dibuat tangan) termasuk istilah Tiongkok, sementara yang pertama terbayang olehnya adalah jeli aiyu yang diremas dengan tangan. Untuk hal yang sama, Taiwan kebanyakan bilang 手作 (buatan tangan), 手工做 (dikerjakan tangan), 自己做 (bikin sendiri).",
+    "china_path": "Gerakan tangan dalam pengolahan makanan → video pendek tentang pembuatan dengan tangan → 「自己動手做」 (mengerjakan sendiri), lawan dari hasil buatan AI.",
+    "fork_cause": "Arti aslinya milik bersama, makna populernya tumbuh baru di internet Tiongkok."
   },
   "手柄": {
     "gloss": "Gagang kendali atau kontroler",
@@ -7284,7 +7577,10 @@
   "打call": {
     "gloss": "dukungan atau sorakan semangat",
     "glossHash": "69d69cbf888f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2297340b475b",
+    "notes": "Kata asal Jepang yang masuk setelah maknanya diperluas di Tiongkok. 「應援」 (menyemangati) di Taiwan dan 「打call」 (menyemangati) di Tiongkok adalah dua kali peminjaman dari budaya Jepang yang sama.",
+    "origin": "Berasal dari 「コール」 (call: penonton meneriakkan yel-yel mengikuti irama musik) dalam budaya idola Jepang. Sekitar tahun 2017, internet Tiongkok memperluas 「打call」 menjadi \"menyemangati atau mendukung seseorang\", terlepas dari konteks sorakan di konser. Kalangan penggemar di Taiwan mempertahankan 「應援」 (menyemangati, juga kata serapan Jepang) yang lebih dekat dengan pemakaian aslinya, di samping 「加油」 (ayo semangat)."
   },
   "打工人": {
     "gloss": "pekerja kantoran atau pekerja keras",
@@ -7389,7 +7685,14 @@
   "抑鬱症": {
     "gloss": "depresi",
     "glossHash": "1d223330aee3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1aa3788d7991",
+    "notes": "Dilengkapi 2026-08-22: di Search Console situs ini ada pembaca yang mencari 「抑鬱」 (depresi), dan ini topik kesehatan jiwa; kata yang keliru memengaruhi apakah orang yang mencari bantuan menemukan sumber yang tepat di Taiwan (diagnosis asuransi kesehatan, Kementerian Kesehatan dan Kesejahteraan, dan sumber swasta semuanya menulis 「憂鬱症」, depresi), jadi akibat praktisnya lebih besar daripada perbedaan istilah biasa. Pada 2026-07 di Threads ada unggahan yang mengaku memblokir seseorang karena ia menulis 「抑鬱症」 (depresi), dan ada pula yang membalas bahwa itu pengawasan bahasa yang berlebihan; saat membahas nama penyakit, hal ini patut diingat benar: orang di seberang mungkin sedang mencari pertolongan.",
+    "origin": "Gangguan suasana hati dengan ciri terus-menerus murung serta kehilangan minat dan rasa senang. Dunia medis dan nama diagnosis asuransi kesehatan Taiwan seragam memakai 「憂鬱症」 (depresi: depresi berat, depresi ringan, depresi pascapersalinan), Tiongkok memakai 「抑鬱症」 (depresi). Kedua tempat membangun sistem terjemahan psikiatri sendiri-sendiri, dan depression yang sama diterjemahkan dengan kata berbeda.",
+    "taiwan_path": "Di Taiwan, dari Kementerian Kesehatan dan Kesejahteraan sampai lembaga swasta (pencegahan depresi Yayasan John Tung) semuanya memakai 「憂鬱」 (depresi); 「抑鬱」 di Taiwan kebanyakan kata sifat sastra (抑鬱寡歡, murung dan jarang gembira), bukan nama penyakit.",
+    "china_path": "Kosakata medis dan sehari-hari Tiongkok seragam memakai 「抑鬱症」 (depresi), dan melahirkan ucapan lisan seperti 「抑鬱了」 (jadi depresi) dan 「emo」 (galau).",
+    "fork_cause": "Hasil pembakuan terjemahan medis sendiri-sendiri di kedua tempat, pemisahan pada tataran lembaga.",
+    "exceptions": "「抑鬱寡歡」 (murung dan jarang gembira) adalah pemakaian sastra yang sudah ada di Taiwan, tidak terkait nama penyakit."
   },
   "投屏": {
     "gloss": "casting atau proyeksi layar",
@@ -7403,7 +7706,10 @@
   "投影機": {
     "gloss": "proyektor",
     "glossHash": "63fd486ee639",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2a9929d963cb",
+    "notes": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) juga mencatat bahwa di Taiwan ada sebutan 「投影器」 (proyektor).",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「投影儀」 (proyektor) sebagai pemakaian Tiongkok, dengan arti alat yang memakai cahaya kuat dan lensa untuk memproyeksikan gambar atau bentuk benda ke suatu permukaan, dan mencatat bahwa di Taiwan disebut 「投影機」 atau 「投影器」 (proyektor). Sebaliknya, entri Taiwan 「投影機」 mencatat bahwa di Tiongkok juga dipakai 「投影儀」. Bedanya pada aksara terakhir: Tiongkok memakai 「儀」 (alat), Taiwan 「機」 (mesin). Berita tentang penggantian proyektor di SD dan SMP Kabupaten Hsinchu memakai 「投影機」 dari awal sampai akhir."
   },
   "投訴電話": {
     "gloss": "nomor pengaduan",
@@ -7664,12 +7970,22 @@
   "推論": {
     "gloss": "inferensi model AI (memproses masukan baru)",
     "glossHash": "141a34c8a937",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8766fea9c056",
+    "notes": "Cara membedakan: untuk tahap komputasi setelah model dipakai, gunakan 「推論」 (inferensi); untuk proses berpikir, gunakan 「推理」 (penalaran).",
+    "origin": "Tahap ketika model yang sudah selesai dilatih dipakai mengolah masukan baru dan menghasilkan keluaran, dalam bahasa Inggris disebut inference.",
+    "taiwan_path": "Dalam basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan, bidang ekonomi menerjemahkan inference menjadi 「推論」 (inferensi), sedangkan bidang matematika dan pendidikan memuat 「推論」 dan 「推理」 sekaligus. Halaman produk di situs NVIDIA Taiwan menulis 「AI 推論」 (inferensi AI).",
+    "china_path": "Laporan tahun 2026 Akademi Teknologi Informasi dan Komunikasi Tiongkok menyebut tahap ini 「大模型推理」 (inferensi model besar), dan situs NVIDIA Tiongkok menulis 「AI 推理」 (inferensi AI).",
+    "fork_cause": "Kedua sisi memilih terjemahan berbeda untuk inference; Taiwan masih harus menerjemahkan reasoning, yang umumnya ditulis 「推理」 (penalaran), sehingga kedua kata bisa dibedakan.",
+    "exceptions": "Untuk reasoning (berpikir selangkah demi selangkah, memecahkan soal), Taiwan juga menulis 「推理」; novel detektif dan penalaran logis semuanya pemakaian wajar, jadi tidak dikonversi otomatis."
   },
   "掩埋場": {
     "gloss": "tempat pembuangan akhir",
     "glossHash": "ab3bcafdf999",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ad3557c85029",
+    "notes": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) mencantumkan 「填埋區」 dan 「堆填場」 (area penimbunan sampah) sebagai sinonim di Tiongkok; tulisan badan lingkungan hidup Taiwan memakai 「衛生掩埋場」 (TPA saniter) dan 「垃圾掩埋場」 (tempat pemrosesan akhir sampah).",
+    "origin": "Tempat pengumpulan sampah dan limbah. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「填埋場」 (tempat penimbunan sampah) sebagai pemakaian Tiongkok, juga disebut 「填埋區」 dan 「堆填場」; di Taiwan disebut 「掩埋場」. Artinya sama, bedanya pada pilihan kata kerja: Tiongkok memakai 「填」 (mengisi), Taiwan 「掩」 (menutupi). Siaran pers badan lingkungan hidup menulis bahwa 「158場已封閉之掩埋場」 (158 tempat penimbunan yang sudah ditutup) dipulihkan menjadi taman dan lapangan olahraga."
   },
   "措施": {
     "gloss": "tindakan atau langkah",
@@ -7794,7 +8110,13 @@
   "擺件": {
     "gloss": "barang pajangan atau dekorasi",
     "glossHash": "6b57dc031068",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9e267862e20c",
+    "notes": "Dilaporkan pada 2026-12 dalam patroli istilah asal Tiongkok tahap kedua (issue #2375), bermula dari catatan di Threads yang mendaftar 「擺件→擺設、擺飾、裝飾品」 (kata-kata untuk pajangan). Catatan bukti: asal-usul dan contoh paling awal 「擺件」 (pajangan) belum ditemukan, jadi tidak bisa disebut kata baru ciptaan Tiongkok. Merek Taiwan sendiri juga memakainya; entri ini mencatat bahwa kedua sebutan hidup berdampingan.",
+    "origin": "Benda yang dipajang sebagai hiasan. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) memuat 「擺件」 (pajangan) dengan contoh 「水晶擺件」 (pajangan kristal), tanpa penanda daerah. 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan) memuat 「擺飾」 (hiasan pajangan) dengan arti \"裝飾品 (barang hiasan) untuk dipajang dan menata ruang\".",
+    "taiwan_path": "Taiwan terbiasa memakai 「擺飾」 dan 「裝飾品」 (barang hiasan). Di toko daring kini kedua kata sama-sama terlihat; ada merek Taiwan yang menamai kategori produknya 「擺飾偶｜擺件｜磁鐵」 (figur hias | pajangan | magnet).",
+    "china_path": "Nama kategori barang yang tetap di e-dagang Tiongkok, misalnya 「桌面擺件」 (pajangan meja) di JD.com.",
+    "fork_cause": "Dua sebutan untuk jenis barang yang sama; toko-toko di Taiwan juga mulai memakai 「擺件」."
   },
   "攝影機": {
     "gloss": "kamera video",
@@ -7831,7 +8153,13 @@
   "支援向量機": {
     "gloss": "support vector machine (SVM)",
     "glossHash": "013f1fcfbe20",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a6e7a46558cb",
+    "origin": "Salah satu metode klasifikasi dalam pembelajaran mesin; support vector adalah titik-titik data yang menentukan letak garis pemisah.",
+    "taiwan_path": "Dalam basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan, tiap bidang tidak seragam: teknik elektronika memuat 「支援向量機」 (mesin vektor pendukung), komputer mencantumkan 「支援向量機；支持向量機」 berdampingan, statistika dan teknik mesin memuat 「支持向量機」, teknik elektro memuat 「支撐向量機」 (semuanya mesin vektor pendukung).",
+    "china_path": "Dokumen aksara sederhana komunitas scikit-learn berbahasa Tionghoa menulis 「支持向量機」 (mesin vektor pendukung).",
+    "fork_cause": "Dalam istilah komputer Taiwan, support umumnya diterjemahkan 「支援」 (dukungan), tetapi untuk kata ini kalangan statistika meneruskan 「支持」 (menyokong).",
+    "exceptions": "Dalam teks statistika dan teknik mesin di Taiwan, menulis 「支持向量機」 adalah pemakaian resmi, jadi tidak dikonversi otomatis."
   },
   "放飛自我": {
     "gloss": "melakukan apa yang diinginkan tanpa batasan",
@@ -7882,7 +8210,13 @@
   "數位分身": {
     "gloss": "kembaran digital",
     "glossHash": "098501975f15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "246693442479",
+    "origin": "Membuat peralatan, bangunan, atau kota nyata menjadi model digital yang diperbarui secara serempak.",
+    "taiwan_path": "Dalam basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan, bidang teknik sipil mencantumkan 「數位分身；數位孿生」 (kembaran digital) berdampingan, bidang komputer memuat 「數位孿生」, bidang seni rupa memuat 「數位雙生」 (semuanya kembaran digital).",
+    "china_path": "Garis besar rencana 「十四五」 (Rencana Lima Tahun ke-14) Tiongkok tahun 2021 menulis 「數字孿生城市」 (kota kembaran digital).",
+    "fork_cause": "Digital diterjemahkan 「數位」 di Taiwan dan 「數字」 di Tiongkok; untuk twin, Taiwan punya tiga tulisan: 「分身」 (jelmaan), 「孿生」 (kembar), 「雙生」 (lahir kembar).",
+    "exceptions": "Taiwan juga sering menulis 「數位孿生」 (kembaran digital), dan situs NVIDIA Taiwan memakai terjemahan ini. 「數位分身」 (jelmaan digital) juga sering berarti sosok manusia virtual buatan AI, jadi saat membahas digital twin sebaiknya bahasa Inggrisnya disertakan."
   },
   "數位化": {
     "gloss": "digitalisasi",
@@ -8052,7 +8386,13 @@
   "文化": {
     "gloss": "budaya; juga pendidikan atau kehalusan budi pekerti",
     "glossHash": "09f83fda7159",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "22265070eb83",
+    "notes": "Pembaca c99388060 mengusulkan entri ini pada 2026-12-14 (issue #2465): di Taiwan 「文化」 (budaya) adalah kata benda netral, sedangkan Tiongkok sering memakai 「沒有文化」 (tidak berbudaya) untuk orang yang kasar atau kurang berpendidikan. Hasil pemeriksaan: pemakaian itu di Tiongkok memang banyak contohnya; di Taiwan pun ditemukan pemakaian yang sama, jadi entri ini ditulis sebagai 「常用程度不同」 (tingkat kelaziman berbeda), bukan 「台灣沒有」 (Taiwan tidak punya). Cara penulisannya mengikuti 〈素質〉 (kualitas diri), sekelompok dengan 〈文明〉 (peradaban).",
+    "origin": "Berarti keseluruhan hasil ciptaan manusia, atau pandangan dan kebiasaan suatu bidang, misalnya budaya kuliner, budaya birokrasi. Makna ini dipakai di Taiwan maupun Tiongkok. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) juga memuat arti 「運用文字及知識的能力」 (kemampuan memakai tulisan dan pengetahuan), contohnya 「有文化的人」 (orang berbudaya), tanpa penanda daerah.",
+    "taiwan_path": "Di Taiwan kebanyakan sebagai kata benda netral. Untuk orang yang kurang ilmu atau tata krama, biasanya dikatakan 沒讀書 (tidak sekolah), 沒水準 (tidak bermutu), 沒教養 (tidak tahu adat). 「沒文化」 (tidak berbudaya) juga ada yang memakainya di Taiwan, misalnya komentar PTT 「不讀書沒文化」 (tidak belajar, tidak berbudaya).",
+    "china_path": "「有文化」 (berbudaya) dan 「沒文化」 (tidak berbudaya) adalah penilaian yang lazim, menyangkut tingkat pendidikan dan wawasan seseorang. 「沒文化真可怕」 (tidak berbudaya itu mengerikan) adalah ungkapan populer internet Tiongkok, dan ada pula lagu berjudul itu, tentang penyesalan setelah putus sekolah.",
+    "fork_cause": "Kata yang sama, hanya Tiongkok lebih sering memakainya untuk menyebut tingkat pendidikan seseorang."
   },
   "文字方塊": {
     "gloss": "kotak teks",
@@ -8081,7 +8421,13 @@
   "文明": {
     "gloss": "peradaban; juga perilaku sopan atau beradab",
     "glossHash": "ad47b50fe0c4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7a3dca77c313",
+    "notes": "Pembaca c99388060 mengusulkan entri ini pada 2026-12-14 (issue #2465): di Taiwan 「文明」 (peradaban) adalah kata benda netral, sedangkan Tiongkok sering memakainya untuk memuji orang yang tertib dan sopan. Pemeriksaan mendukung pengamatan pembaca tentang pemakaian di Tiongkok. Di pihak Taiwan perlu disisakan sedikit ruang: 「文明人」 (orang beradab) dan 「舉止文明」 (berperilaku beradab) juga dipahami dan dipakai sebagian orang Taiwan; bedanya terletak pada lazim tidaknya dan ada tidaknya aturan resmi di belakangnya. Cara penulisannya mengikuti 〈素質〉 (kualitas diri).",
+    "origin": "Berarti hasil dan keadaan yang dikembangkan masyarakat manusia, misalnya peradaban teknologi, negeri berperadaban kuno. Makna ini dipakai di Taiwan maupun Tiongkok. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) juga memuat arti 「言行舉止有教養」 (tutur kata dan perilaku yang santun), contohnya 「舉止文明」 (berperilaku beradab), tanpa penanda daerah.",
+    "taiwan_path": "Di Taiwan kebanyakan dipakai sebagai kata benda tentang zaman, wilayah, atau masyarakat. Untuk perilaku seseorang lebih sering dikatakan 有禮貌 (sopan), 有公德心 (punya kesadaran umum), 有水準 (bermutu); kalau tidak, 沒水準 (tidak bermutu), 沒公德心 (tak punya kesadaran umum).",
+    "china_path": "Di Tiongkok, 「文明」 (beradab) adalah norma perilaku yang digalakkan pemerintah. 《文明行為促進條例》 (Peraturan Penggalakan Perilaku Beradab) yang disahkan Guangxi tahun 2019 punya satu bab penuh berjudul 「不文明行為治理」 (penertiban perilaku tidak beradab); norma warganya mencantumkan antre, tidak meludah sembarangan, tidak berisik, dan juga 「文明如廁」 (buang air dengan beradab).",
+    "fork_cause": "Kata yang sama, dengan satu lapis pemakaian tambahan di Tiongkok yang digalakkan pemerintah dan bisa dipakai menilai pribadi seseorang."
   },
   "文書處理": {
     "gloss": "pemrosesan kata",
@@ -8805,7 +9151,10 @@
   "毛胚屋": {
     "gloss": "Rumah tanpa penyelesaian interior atau bahan mentah.",
     "glossHash": "528c58d76bf8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8eb4e1c07189",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). 「毛坯」 (bahan setengah jadi) sendiri adalah kata industri manufaktur yang dipakai bersama di Taiwan dan Tiongkok: 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) mengartikan 「毛坯」 sebagai \"barang setengah jadi yang sudah berbentuk awal tetapi masih perlu diolah\"; 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) juga memuatnya tanpa penanda daerah, dan dalam pembuatan mesin kebanyakan berarti benda tuang atau benda tempa. Jadi perbedaannya hanya pada pemakaian 「用來指房子」 (untuk menyebut rumah) dan bentuk aksara 「胚／坯」. Catatan bukti: dalam 《兩岸常用詞典》 maupun 《重編國語辭典修訂本》 tidak ditemukan entri 「毛胚屋」 (rumah belum difinis); untuk sebutan Taiwan saat ini hanya ada contoh media, yang paling awal dari 2022, sebelum itu belum diperiksa. Contoh Taiwan yang menulis 「毛坯屋」 kali ini tidak ditemukan. Sebutan Hong Kong dan Makau (mungkin 「清水房」) belum diperiksa, jadi tidak dikutip.",
+    "origin": "Rumah yang sudah selesai dibangun tetapi belum difinis bagian dalamnya. Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「毛坯房」 (rumah belum difinis) ditandai 「陸」 (Tiongkok), dengan arti \"rumah yang sudah selesai dibangun dan belum difinis\", dan pada bagian pelafalan dicatat bacaan Tiongkok máopīfáng. Sebutan Taiwan adalah 「毛胚屋」 (rumah belum difinis), contohnya di Yahoo房地產 (Yahoo Properti) 2022-02-22: \"setelah dilihat langsung ternyata 毛胚屋, seluruh ruangan hanya ada instalasi listrik, pipa air, dan pipa tinja\"; halaman kata kunci Storm Media juga memuat judul 「毛胚屋也搶手？」 (Rumah belum difinis juga laris?), dengan tanggal terbaru di halaman itu 2026-01-04."
   },
   "民政局": {
     "gloss": "Kantor urusan rumah tangga",
@@ -8980,7 +9329,14 @@
   "流量": {
     "gloss": "jumlah penayuan atau popularitas",
     "glossHash": "7df2399a5205",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "21ac3230c2b0",
+    "notes": "Ini perbedaan jenis penempatan makna: katanya sudah ada di Taiwan, lalu dijejali arti baru. Dua unggahan kurator istilah di Threads @thiankiu.to pada 2026-06 (total lebih dari 1,200 suka) merangkum ucapan pengganti yang bisa langsung dipakai sebagai contoh: \"videonya beli klik pakai uang, makanya jumlah tontonannya setinggi itu\", 「他沒買這檔股票，只是貼文跟風炒人氣」 (dia tidak membeli saham ini, cuma mengunggah ikut tren untuk mengejar 人氣, popularitas), 「這篇文章有十萬的瀏覽人次」 (artikel ini dilihat seratus ribu kali). 「聲量」 (volume perbincangan) yang sudah dipakai kalangan pemasaran Taiwan sebenarnya kata lokal yang paling dekat dengan pemakaian 「流量」 untuk orang di Tiongkok.",
+    "origin": "Arti asli 「流量」 (debit, lalu lintas) adalah jumlah yang melewati suatu penampang per satuan waktu; 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) hanya memuat arti fisika ini. Internet Tiongkok memperluasnya menjadi \"seberapa banyak perhatian yang bisa dibawa seseorang atau suatu konten\"; sejak 2014 di dunia hiburan Tiongkok muncul banyak artis muda dengan jumlah penggemar sangat besar, dan kata 「流量明星」 (bintang trafik) pun mapan: artis yang sangat populer tetapi karyanya belum tentu sepadan. Lahirlah serangkaian ungkapan seperti 蹭流量 (menumpang trafik), 流量密碼 (kunci trafik), 流量為王 (trafik adalah raja).",
+    "taiwan_path": "Internet Taiwan masa awal memakai 「衝人氣」 (mendongkrak popularitas), 「炒人氣」 (mengejar popularitas), 「點閱率」 (tingkat klik); kalangan pemasaran memakai 「觸及」 (jangkauan) dan 「聲量」 (volume perbincangan; analisis 聲量 adalah istilah tetap industri pemantauan opini daring Taiwan); di bidang informatika 「網路流量」 (lalu lintas jaringan) mempertahankan arti teknis lebar pita dan jumlah transmisi.",
+    "china_path": "Dari indikator data zaman e-dagang dan Weibo, meluas menjadi sifat untuk menggambarkan orang (流量藝人／流量小生, artis trafik), lalu meluas lagi menjadi penilaian (punya trafik atau tidak).",
+    "fork_cause": "Ekonomi platform Tiongkok menjadikan 「注意力可以計價」 (perhatian bisa dihargai) kosakata sehari-hari; Taiwan meneruskan arti teknisnya dan tidak mengembangkan pemakaian untuk orang.",
+    "exceptions": "Pemakaian teknis dan telekomunikasi seperti 「網路流量」 (lalu lintas jaringan), 「流量計費」 (tarif berdasarkan kuota), 「吃到飽流量」 (kuota tanpa batas) adalah kata baku Taiwan, tidak terkait entri ini."
   },
   "浮水印": {
     "gloss": "tanda air (watermark)",
@@ -9995,7 +10351,10 @@
   "社會保險": {
     "gloss": "Asuransi sosial (jaminan kerja, kesehatan, nasional).",
     "glossHash": "5a067e7b734d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c3d5752b53b0",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). 「勞保」 (asuransi tenaga kerja) tidak bisa menjadi padanan Taiwan untuk 「社保」 (jaminan sosial): dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), 「勞保」 di Taiwan adalah singkatan 「勞工保險」 (asuransi pekerja), sedangkan di Tiongkok singkatan 「勞動保險」 (asuransi tenaga kerja) atau 「勞動保護」 (perlindungan kerja); yang dimaksud berbeda. 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) memuat 「社會保險」 (asuransi sosial: salah satu mata rantai sistem jaminan sosial modern, asuransi wajib yang dijalankan negara), dan tidak memuat 「社保」. Catatan bukti: contoh media Taiwan yang menyebut sistem Taiwan dengan 「社保」 kali ini tidak ditemukan, dan juga tidak ada temuan bahwa Taiwan sama sekali tidak memakainya, jadi tidak bisa ditulis 「台灣不用社保」 (Taiwan tidak memakai 社保). Pasal tentang asuransi ketenagakerjaan Taiwan (tunjangan pengangguran) kali ini belum dibuka, jadi pos pengangguran tidak dibandingkan satu per satu.",
+    "origin": "「社保」 adalah singkatan Tiongkok untuk 「社會保險」 (asuransi sosial). Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「社保」 ditandai 「陸」 (Tiongkok), dengan arti 「社會保險的簡稱」 (singkatan asuransi sosial) dan 「社會保障的簡稱」 (singkatan jaminan sosial). Sistem kedua sisi memang berbeda. Asuransi sosial Taiwan terdiri atas beberapa asuransi yang diatur undang-undang masing-masing: Pasal 1 《勞工保險條例》 (Peraturan Asuransi Tenaga Kerja) \"peraturan ini ditetapkan untuk menjamin kehidupan pekerja dan memajukan jaminan sosial\", Pasal 1 《全民健康保險法》 (Undang-Undang Asuransi Kesehatan Nasional) 「本保險為強制性之社會保險」 (asuransi ini adalah asuransi sosial wajib), Pasal 1 《國民年金法》 (Undang-Undang Pensiun Nasional) \"untuk menjamin keamanan ekonomi dasar warga yang belum cukup terlindungi asuransi sosial terkait saat tua, melahirkan, atau mengalami disabilitas\". Tiongkok punya satu 《社會保險法》 (Undang-Undang Asuransi Sosial), yang pasal keduanya menulis bahwa negara membangun asuransi hari tua dasar, asuransi kesehatan dasar, asuransi kecelakaan kerja, asuransi pengangguran, dan asuransi persalinan, yaitu 「五險」 (lima asuransi) yang sering disebut. Jadi entri ini adalah perbandingan sistem, bukan mengganti 「社保」 dengan 「勞保」."
   },
   "社死": {
     "gloss": "malu luar biasa di depan umum",
@@ -10225,7 +10584,10 @@
   "窩心": {
     "gloss": "menyentuh hati (makna hangat)",
     "glossHash": "448bb5742ba9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c29e69e2db2c",
+    "notes": "⚠️ Kasus salah vonis yang sudah dikoreksi: kata ini sering disangka ciptaan baru internet Tiongkok atau disalahpahami arah pergeseran maknanya. Sebenarnya ini perbedaan rasa bahasa selatan dan utara yang sudah lama berdampingan, dan justru makna 「暖心」 (menghangatkan hati) dari Taiwan yang menyebar ke luar. Entri ini dimuat untuk menyimpan catatan pemeriksaannya.",
+    "origin": "「窩心」 dalam konteks selatan (termasuk Taiwan, Jiangnan, Hong Kong) bermakna positif: menghangatkan hati, penuh perhatian; tetapi dalam bahasa Mandarin utara bermakna negatif: dongkol, murung. 「窩心＝暖心」 (窩心 = menghangatkan hati) di Taiwan adalah kelanjutan pemakaian asli daerah selatan, bukan masuk dari Tiongkok; justru makna Taiwan inilah yang beberapa tahun terakhir menyebar balik ke internet Tiongkok lewat pertukaran Taiwan dan Tiongkok, berlawanan arah dengan anggapan umum 「中國傳入台灣」 (masuk dari Tiongkok ke Taiwan)."
   },
   "立交橋": {
     "gloss": "jalan layang atau jalan persimpangan",
@@ -10365,7 +10727,11 @@
   "米（長度）": {
     "gloss": "meter",
     "glossHash": "24f586970130",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0dd60b648eab",
+    "notes": "⚠️ Kasus salah vonis: 「米是支語」 (米 itu istilah Tiongkok) tidak benar; 米 (meter) adalah nama resmi menurut hukum di Taiwan, dan pedoman pemerintah memakai 米 dalam naskah formalnya. Catatan bukti: \"sebelum tahun 105 kalender Minguo nama resminya hanya 米\" adalah kesimpulan dari pedoman dan kamus; teks asli pengumuman tahun 74 dan 92 belum dibaca. Mana yang lebih banyak dalam kehidupan sehari-hari dan berita, 公尺 atau 米, kali ini tidak ada data korpusnya. Balasan PTT 「米是日據時代來的」 (米 berasal dari masa pendudukan Jepang) belum diperiksa, jadi tidak dipakai. Pengumuman yang sama juga mencantumkan 厘米 (sentimeter), 千米 (kilometer), 毫米 (milimeter) sebagai nama resmi; arah entri 公分, 公里, 公釐 dan sejenisnya dalam kamus istilah ini perlu ditinjau kembali (lihat OBSERVER-QUEUE).",
+    "origin": "Nama satuan panjang metrik meter. Pada Juli 2026 ada yang menulis di PTT 〈脆熱議：米是支語，台灣叫公尺！〉 (Ramai di Threads: 米 istilah Tiongkok, di Taiwan namanya 公尺!), dengan alasan 「明明就有公尺可以用」 (jelas-jelas ada 公尺 yang bisa dipakai). Jawaban dalam peraturan Taiwan ada di pengumuman Kementerian Ekonomi 《法定度量衡單位及其所用之倍數、分數之名稱、定義及代號》 (Satuan Ukur Resmi serta Nama, Definisi, dan Lambang Kelipatan dan Pecahannya): satuan dasar panjang ditulis 「米或公尺 (meter)」 (米 atau 公尺), lambangnya 「m（米或公尺）」. 《法定度量衡單位使用指南》 (Pedoman Pemakaian Satuan Ukur Resmi) edisi tahun 113 dari Biro Standar, Metrologi, dan Inspeksi menyatakan bahwa sejak tahun 105 satuan dasar panjang 『m』 memakai 『米』 atau 『公尺』 berdampingan, dan pedoman itu sendiri selalu menulis 「米」 kecuali 「如非另有必要」 (bila tidak ada keperluan lain). Kamus Bahasa Nasional edisi revisi 《重編國語辭典》 pun menjelaskan 「公尺」 sebagai 「法制單位『米』的俗稱」 (sebutan umum bagi satuan resmi 『米』).",
+    "fork_cause": "Keduanya sah di Taiwan; bedanya pada kebiasaan sehari-hari. Bahasa lisan Taiwan lebih sering memakai 公尺, peraturan dan dokumen standar mencantumkan 公尺 dan 米 berdampingan, sedangkan Tiongkok hanya memakai 米."
   },
   "粉絲": {
     "gloss": "mie (makanan)",
@@ -10425,7 +10791,10 @@
   "紅血球": {
     "gloss": "sel darah merah",
     "glossHash": "67f8ca7f4c78",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f9def0a98f4b",
+    "notes": "Di Taiwan dibaca hóngxiěqiú, di Tiongkok hóngxuèqiú; tulisan edukasi kesehatan Taiwan juga menulis 「紅血球細胞」 (sel darah merah).",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「紅細胞」 (sel darah merah, harfiah \"sel merah\") sebagai pemakaian Tiongkok, dengan arti sel darah tanpa inti berbentuk cakram bikonkaf yang mengandung hemoglobin dan bertugas mengangkut oksigen, dan mencatat bahwa di Taiwan disebut 「紅血球」 (sel darah merah). Entri Taiwan dibaca hóngxiěqiú; kamus itu juga mencatat bacaan Tiongkok hóngxuèqiú. Tiongkok memakai sebutan umum 「細胞」 (sel), Taiwan meneruskan 「血球」 (butir darah) untuk sel dalam darah. Halaman edukasi gizi Kementerian Kesehatan dan Kesejahteraan Taiwan menulis 「紅血球細胞」, jadi tulisan Taiwan pun kadang menambahkan kata sel."
   },
   "紋理": {
     "gloss": "tekstur atau pola permukaan",
@@ -10783,7 +11152,13 @@
   "繃不住": {
     "gloss": "tidak tahan",
     "glossHash": "3c866c7f9e53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6527abce12e0",
+    "notes": "Pada 2026-11-14 ditambahkan rasa bahasa dan silsilah kata, pada 2026-11-19 rentang emosi dan bedanya dengan 「破防」 (pertahanan jebol): 破防 condong ke tersentuh titik sakit, sedangkan 「繃不住」 menekankan gagal mengendalikan diri setelah menahan sekuat tenaga. Sekeluarga dengan 「難繃」 (sulit menahan tawa) dan 「繃住」 (menahan), lihat entrinya.",
+    "origin": "Keadaan jebolnya 「繃住」 (menahan otot wajah atau emosi tetap kencang, seperti menarik napas penuh lalu menahannya): tidak sanggup lagi mempertahankan ketegangan itu, sehingga tertawa, menangis, atau meledak karena amarah yang tak tertahan.",
+    "taiwan_path": "Ucapan asli Taiwan adalah 「忍不住」 (tak tahan) dan 「憋不住」 (tak bisa menahan); 「繃不住」 bisa dipahami dari aksaranya, dan beberapa tahun terakhir masuk ke bahasa lisan anak muda Taiwan bersama siaran langsung Tiongkok.",
+    "china_path": "Kata berfrekuensi tinggi di internet Tiongkok; sejak 2021 「蚌埠住了」 (plesetan bunyi) populer luas, dan muncul pemakaian 「繃」 sebagai satu aksara (難繃, 繃了). Maknanya bukan hanya menahan tawa: Moegirlpedia mencatat arti aslinya 「忍不住（笑／哭／激動）」 (tak tahan tertawa, menangis, terharu), dan orang yang menahan marah sampai ambruk juga sering berkata 「我繃不住了」 (aku tak kuat lagi).",
+    "fork_cause": "Plesetan bunyi dalam budaya video pendek dan siaran langsung Tiongkok membesarkan 「繃不住」 menjadi kata umum."
   },
   "繃住": {
     "gloss": "menahan diri",
@@ -10909,7 +11284,10 @@
   "考研究所": {
     "gloss": "Ujian masuk program pascasarjana.",
     "glossHash": "e3825e75dbca",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9233ea1b3d6a",
+    "notes": "Kata calon dari patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Kamus istilah ini sudah punya entri 「研究所」 (sekolah pascasarjana, 研究所.yaml); kalimat china_path-nya memang menyinggung 「考研」 (ujian masuk pascasarjana), tetapi kolom display memadankan 研究所 (sekolah pascasarjana) dengan 研究生院 (sekolah pascasarjana), tidak membahas pemakaian 「考研」 sebagai kata kerja. Entri ini melengkapi padanan 「考研究所」 (ujian masuk pascasarjana); keduanya saling terkait. Catatan bukti: sehari-hari di Taiwan juga ada yang bilang 「考研」; kali ini hanya terdengar di bimbingan belajar dan media sosial tanpa teks asli langsung, jadi tidak ditulis 「台灣不說考研」 (Taiwan tidak memakai 考研). Contoh teks asli Taiwan yang memakai 「考研」 sebagai istilah dalam negeri tanpa tanda kutip belum ditemukan. Contoh 「考研」 dalam teks resmi Tiongkok kali ini belum dibuka.",
+    "origin": "Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「考研」 (ujian masuk pascasarjana) ditandai 「陸」 (Tiongkok), dengan arti 「參加研究生招生考試」 (mengikuti ujian penerimaan mahasiswa pascasarjana), contohnya \"ia mengikuti 考研 dua tahun berturut-turut, sayangnya selalu gagal\". Saat membahas masuk program magister di Taiwan, United Daily News 2025-02-13 memakai 「碩班」 (program magister), 「甄試」 (seleksi), 「筆試」 (ujian tulis); 「考研究所」 di kolom Taiwan entri ini adalah sebutan untuk perbandingan, dan contoh teks asli langsungnya belum ditemukan (lihat daftar kekurangan di bawah). 「考研」 di Tiongkok adalah ujian nasional penerimaan mahasiswa magister, sedangkan di Taiwan tiap universitas menyelenggarakan sendiri penerimaannya. Saat membahas Tiongkok, media Taiwan memberi tanda kutip pada 「考研」 sebagai nama khusus Tiongkok, misalnya Central News Agency 2020-12-26 menulis 「這股『考研』熱潮」 (gelombang 『考研』 ini)."
   },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint Kitts and Nevis",
@@ -10924,7 +11302,10 @@
   "聖嬰": {
     "gloss": "El Niño",
     "glossHash": "365f552f4e15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3da0a186a66a",
+    "notes": "Dalam bahasa Tionghoa, 「聖嬰」 (Bayi Suci) juga punya arti Kristen 「聖嬰耶穌」 (Kanak-kanak Yesus); nama cuaca ini justru diambil dari arti asli bahasa Spanyol El Niño.",
+    "origin": "Fenomena penghangatan tidak normal air laut khatulistiwa di Pasifik tengah dan timur ini berasal dari bahasa Spanyol El Niño, yang arti aslinya Bayi Suci. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「厄爾尼諾」 (El Niño, transliterasi) sebagai pemakaian Tiongkok; di Taiwan disebut 「聖嬰」 (Bayi Suci) atau 「聖嬰現象」 (fenomena El Niño). Tiongkok memakai transliterasi, Taiwan terjemahan makna; kamus itu juga mencatat bahwa nelayan Peru melihat gejala ini sering muncul sekitar Natal, dan dari situlah namanya. Saat mengutip penjelasan badan meteorologi, media Taiwan langsung menulis 「聖嬰現象」."
   },
   "聖文森乖格瑞那丁": {
     "gloss": "Saint Vincent and the Grenadines",
@@ -11020,7 +11401,14 @@
   "肯定": {
     "gloss": "pasti / mutlak (dia 肯定 masih tidur)",
     "glossHash": "0039683f5067",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "98fef61a034b",
+    "notes": "⚠️ Pemeriksaannya bercabang, Catatan bukti: kata ini ada dasarnya dalam kamus Taiwan; yang diperdebatkan adalah rasa bahasa dan frekuensinya. Kurator istilah di Threads @thiankiu.to pada 2026-07-17 memakai kata ini sebagai contoh metode: \"Taiwan punya 『肯定』, Tiongkok juga punya 『肯定』, tetapi memakai 『肯定』 dalam arti 'pasti' itulah istilah Tiongkok\", disertai kalimat pembanding 「他一定還在睡覺（臺灣用法）／他肯定還在睡覺（中國用法）」 (dia pasti masih tidur: pemakaian Taiwan / pemakaian Tiongkok). Entri ini memuat pasangan kalimat pembanding itu sendiri dan tidak memutuskan 「算不算支語」 (termasuk istilah Tiongkok atau bukan); inilah yang paling dibutuhkan pembaca yang sampai di sini: mengetahui rasa bahasa tiap ucapan, lalu memutuskan sendiri mau memakai yang mana.",
+    "origin": "「肯定」 sebagai kata keterangan berarti 「必定、毫無疑問」 (pasti, tanpa ragu). Arti ini memang sudah ada dalam kamus Taiwan: entri 「肯定」 dalam 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) mencantumkan 「必定、毫無疑問」, dengan contoh \"petir menyambar-nyambar, tampaknya 肯定 akan turun hujan deras\". Perbedaannya bukan pada ada tidaknya kata, melainkan apakah kata itu keluar secara alami dalam percakapan sehari-hari.",
+    "taiwan_path": "Untuk menyatakan 「必定」 (pasti), bahasa lisan Taiwan secara baku memakai 「一定」 (pasti), 「絕對」 (mutlak), 「鐵定」 (sudah pasti), sedangkan 「肯定」 lebih sering muncul sebagai kata kerja 「給予正面評價」 (memberi penilaian positif), seperti 「肯定某人的貢獻」 (mengakui jasa seseorang) dan 「備受肯定」 (sangat diakui).",
+    "china_path": "Bahasa lisan Tiongkok memakai 「肯定」 (pasti) sebagai kata keterangan kepastian berfrekuensi tinggi; 「肯定會」 (pasti akan) dan 「肯定沒有」 (pasti tidak ada) adalah ucapan sehari-hari.",
+    "fork_cause": "Perbedaan selera arti pada satu kata bermakna banyak: arti keterangannya berporsi besar dalam bahasa lisan Tiongkok dan kecil di Taiwan.",
+    "exceptions": "Pemakaian penilaian dan tata bahasa seperti 「他的努力值得肯定」 (usahanya patut diakui) dan 「肯定句」 (kalimat afirmatif) adalah kata baku Taiwan, tidak terkait entri ini."
   },
   "育幼院": {
     "gloss": "tempat penitipan anak",
@@ -11045,7 +11433,10 @@
   "胺基酸": {
     "gloss": "asam amino",
     "glossHash": "b17ae4417de2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "19fe37e9ed50",
+    "notes": "Perbedaannya berasal dari aksara penamaan kimia: Taiwan memakai 「胺」 (dibaca ān) untuk gugus amina yang mengandung nitrogen, Tiongkok memakai 「氨」 (dibaca àn).",
+    "origin": "Senyawa organik yang molekulnya mengandung gugus amino sekaligus gugus karboksil, dan menyusun protein. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「氨基酸」 (asam amino) sebagai pemakaian Tiongkok, di Taiwan 「胺基酸」 (asam amino); rumusan artinya di kedua sisi sama persis, bedanya pada aksara dan bunyi gugus nitrogen 「-NH2」: Tiongkok memakai 「氨」, Taiwan 「胺」; menurut kamus itu Taiwan membacanya ān, Tiongkok àn. Artikel edukasi Rumah Sakit Universitas Nasional Taiwan menulis \"ada lebih dari 20 jenis asam amino yang menyusun protein tubuh manusia\"."
   },
   "脫單": {
     "gloss": "mendapatkan pasangan / tidak lagi lajang",
@@ -11068,7 +11459,10 @@
   "腦力激盪": {
     "gloss": "curah pendapat atau brainstorming",
     "glossHash": "d0521bd1a540",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a98d5936245e",
+    "notes": "《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan) memuat 「腦力激盪」 (curah pendapat) dengan contoh kalimat \"memecahkan masalah lewat curah pendapat sering menghasilkan lebih banyak gagasan baru dan kreatif\".",
+    "origin": "Cara berpikir ketika sekelompok orang saling berdiskusi untuk memunculkan banyak gagasan dan solusi. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「頭腦風暴」 (badai otak) sebagai pemakaian Tiongkok dan mencatat bahwa di Taiwan disebut 「腦力激盪」 (curah pendapat). Kamus Kementerian Pendidikan Taiwan memuat 「腦力激盪」 dengan contoh \"memecahkan masalah lewat curah pendapat sering menghasilkan lebih banyak gagasan baru dan kreatif\"."
   },
   "腦子": {
     "gloss": "kepala (kepala pintar, otak kemasukan air)",
@@ -11138,7 +11532,13 @@
   "自洽": {
     "gloss": "konsisten dan masuk akal",
     "glossHash": "0a3823f39a46",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "31a57d0237c6",
+    "notes": "Dilaporkan pada 2026-12 dalam patroli istilah asal Tiongkok tahap kedua (issue #2375). Catatan bukti: ini kata yang diperdebatkan. Dalam utas PTT itu ada yang bilang istilah Tiongkok, ada yang bilang bukan, ada pula yang merasa Taiwan tidak punya padanan yang benar-benar pas. Saat ini belum ada bukti langsung apakah makna sehari-harinya masuk dari Tiongkok.",
+    "origin": "Terjemahan self-consistent dalam fisika dan matematika, artinya suatu rangkaian pernyataan tidak mengandung pertentangan di dalamnya. Kemudian keluar dari dunia akademik dan dipakai untuk menyebut pikiran atau alasan seseorang 「前後說得通」 (masuk akal dari awal sampai akhir). 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) dan 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) sama-sama tidak memuat entri ini.",
+    "taiwan_path": "Ucapan sehari-harinya 「說得通」 (masuk akal), 「前後一致」 (konsisten), 「自圓其說」 (bisa menjelaskan sendiri secara utuh). Pada Agustus 2025 ada yang bertanya di PTT \"dulu sama sekali tidak ada kata ini, belakangan sering muncul\"; di bawahnya ada yang bilang itu istilah Tiongkok, ada yang bilang bukan, ada juga yang bilang dulu lebih sering memakai 「一致性」 (konsistensi).",
+    "china_path": "Istilah akademik → 「邏輯自洽」 (logikanya konsisten) dalam ulasan dan pembahasan sehari-hari.",
+    "fork_cause": "Makna istilahnya milik bersama, makna sehari-harinya baru lazim beberapa tahun terakhir."
   },
   "自然搜尋流量": {
     "gloss": "Lalu lintas pencarian organik",
@@ -11163,7 +11563,13 @@
   "舉報": {
     "gloss": "Melaporkan",
     "glossHash": "123101b86a79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "eaf48c813c86",
+    "notes": "Contoh ditambahkan pada 2026-12-22 menurut patroli istilah asal Tiongkok tahap ketiga (issue #2579). Di Threads ada yang menulis 「在台灣，我們說『檢舉』」 (di Taiwan kita bilang 『檢舉』, melaporkan); komentarnya menyebut bahwa situs cek fakta dan takarir film juga memakai 「舉報」 (melaporkan), dan ada pula yang bilang Hong Kong juga memakai 舉報; di papan politik PTT (政黑) 2026-12-15 ada yang membahas pejalan kaki dalam video jalanan yang berkata 「我之前才舉報了像你這樣的人」 (baru saja dulu saya melaporkan orang sepertimu). Hubungannya dengan entri 〈體現〉 (mewujudkan) dan 〈具體〉 (konkret): kedua entri itu mencatat sebuah daftar yang memasukkan seluruh kelompok 「體現、具體、關注、舉報」 sebagai istilah Tiongkok, dan yang dikoreksi hanya 「體現」 dan 「具體」. 「舉報」 tidak termasuk yang dikoreksi; pada kata ini Taiwan dan Tiongkok memang berbeda.",
+    "origin": "Melaporkan hal yang melanggar hukum atau tidak patut kepada instansi berwenang. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) memuat 「舉報」 dengan arti 「向有關部門檢舉報告」 (melapor kepada instansi terkait), tanpa penanda daerah; 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) tidak memuat entri ini, yang dimuat adalah 「檢舉」 (melaporkan), contohnya 「檢舉匪諜，人人有責」 (melaporkan mata-mata adalah tanggung jawab semua orang).",
+    "taiwan_path": "Sebutan resmi dan sehari-hari di Taiwan adalah 「檢舉」 (melaporkan), misalnya melaporkan politik uang atau penggelapan pajak. Dalam hukum ada juga 「告發」 (pelaporan pidana). Beberapa tahun terakhir 「舉報」 juga muncul di tayangan berita, takarir, dan percakapan jalanan di Taiwan, dan sering ada yang tampil mengoreksinya.",
+    "china_path": "Istilah baku dalam peraturan dan antarmuka platform di Tiongkok, misalnya peraturan Guangxi menulis 「舉報、投訴不文明行為」 (melaporkan dan mengadukan perilaku tidak beradab), dan tombol lapor di halaman NetEase bertuliskan 「舉報」.",
+    "fork_cause": "Dua sebutan untuk tindakan yang sama; istilah resmi di Taiwan adalah 「檢舉」."
   },
   "舔狗": {
     "gloss": "Penggemar yang terlalu berdedikasi",
@@ -11373,7 +11779,10 @@
   "薩克斯風": {
     "gloss": "saksofon",
     "glossHash": "603d4c967860",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "714b48bc67f2",
+    "notes": "Di Taiwan juga dipakai 「薩克斯」 atau 「薩克管」 (saksofon).",
+    "origin": "Saksofon adalah alat musik tiup kayu ciptaan orang Belgia Adolphe Sax; dalam bahasa Inggris saxophone. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「薩克斯管」 (saksofon) sebagai pemakaian Tiongkok; di Taiwan disebut 「薩克斯風」 (saksofon), bisa disingkat 「薩克斯」 atau 「薩克管」. Keduanya transliterasi nama Sax, bedanya pada aksara terakhir: Tiongkok memakai 「管」 (pipa), Taiwan 「風」 (angin). Platform seni pertunjukan Teater dan Gedung Konser Nasional Taiwan memakai 「薩克斯風」 di seluruh tulisan tentang kuartet."
   },
   "薯條": {
     "gloss": "Kentang goreng",
@@ -11977,7 +12386,14 @@
   "訊息": {
     "gloss": "pesan",
     "glossHash": "7a77e79bab0a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "d10415f657ee",
+    "notes": "Kasus salah vonis yang sudah dikoreksi (issue #1733, dilaporkan pembaca J L): entri ini semula ditandai fork_type golongan B 「1949 分流」 (berpisah sejak 1949), sehingga halaman memunculkan pernyataan untuk seluruh kata seperti 「是中國大陸的常見說法」 (ucapan yang lazim di Tiongkok) terhadap 「消息」 (kabar). Pembaca mengutip 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) dan menunjukkan bahwa pemakaian 「消息」 dalam arti 「音信、訊息」 (kabar, informasi) sudah ada sejak dulu (dengan contoh bab ketiga 《文明小史》, Sejarah Kecil Peradaban, akhir Dinasti Qing), jadi bukan istilah Tiongkok. Setelah diperiksa, itu benar: isi utama kamus MoE memang memuat entri 「消息」 (ID 106393) dan belasan entri turunannya. Golongannya sudah diubah menjadi F 「同詞不同語感」 (kata sama, rasa berbeda) dan usage.exceptions ditambahkan untuk menjelaskan ruang lingkupnya, agar halaman tidak lagi membuat pernyataan berlebihan tentang seluruh kata. Sejalan dengan 「串流」 (streaming), 「踩雷」 (menginjak ranjau, kena barang jelek), dan 「痛點」 (titik masalah), yaitu kelompok yang arahnya tertukar; bedanya, kali ini data kami sendiri yang salah menandai arah.",
+    "origin": "「消息」 (kabar) adalah kata asli bahasa Tionghoa yang dipakai bersama di Taiwan dan Tiongkok, bukan ucapan yang baru masuk dari Tiongkok setelah 1949. Perbedaannya bukan pada kata itu sendiri melainkan pada cakupannya: untuk 「即時通訊軟體裡收到的那一則」 (satu pesan yang diterima di aplikasi perpesanan), Taiwan terbiasa memakai 「訊息」 (pesan), Tiongkok 「消息」.",
+    "taiwan_path": "「消息」 (kabar) di Taiwan adalah bahasa Mandarin baku yang lazim: selain entri 「消息」 sendiri, 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) juga memuat 「好消息」 (kabar baik), 「小道消息」 (kabar burung), 「走漏消息」 (membocorkan kabar), 「杳無消息」 (tanpa kabar), 「內幕消息」 (kabar orang dalam), 「馬路消息」 (kabar jalanan), 「探消息」 (mencari kabar), 「透消息」 (membocorkan kabar), 「春消息」 (kabar musim semi), 「與時消息」 (pasang surut menurut zaman), 「消息兒」 (kabar) dan entri lain, yang dipakai setiap hari dalam percakapan dan berita. Selain itu, Taiwan mengembangkan 「訊息」 (pesan) menjadi sebutan utama dalam konteks komunikasi elektronik (mengirim pesan, pesan sudah dibaca, pesan sistem).",
+    "china_path": "Tiongkok juga memakai 「消息」 dalam konteks perpesanan dan notifikasi (pesan WeChat, pesan belum dibaca), dan tidak mengembangkan 「訊息」 menjadi kata utama dalam konteks itu.",
+    "fork_cause": "Perbedaan ruang lingkup, bukan penggantian kosakata: Taiwan dan Tiongkok sama-sama memakai 「消息」, bedanya dalam konteks komunikasi elektronik Taiwan beralih ke 「訊息」.",
+    "exceptions": "「消息」 sendiri adalah bahasa Mandarin baku Taiwan dan tidak tergolong istilah Tiongkok; isi utama 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) memuat entri ini dan belasan entri yang dibentuk darinya (kabar baik, kabar burung, membocorkan kabar, tanpa kabar...). Hanya untuk satu pesan di aplikasi perpesanan (「我傳一則消息給你」, \"aku kirim satu pesan kepadamu\") Taiwan jarang berkata begitu dan terbiasa memakai 「訊息」. Kalau melihat 「消息」, tidak perlu diganti."
   },
   "訊息佇列": {
     "gloss": "antrean pesan",
@@ -12098,7 +12514,11 @@
   "誤區": {
     "gloss": "kesalahpahaman atau konsep yang salah",
     "glossHash": "b228dc38bf57",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "45180fca11bb",
+    "notes": "Ada yang menunjuknya sebagai istilah asing dan ada pula yang memakainya sendiri; kata ini masih dalam proses meresap. Catatan bukti: untuk 「迷思」 (mitos) sebagai padanan Taiwan, kali ini hanya ada ringkasan hasil pencarian (uptogo, halaman tag 「迷思」 di SETN), halaman aslinya belum dibaca, jadi belum dimasukkan sebagai padanan; 「錯誤」 (kesalahan) didukung kutipan asli dari balasan warganet.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「誤區」 (kekeliruan umum) sebagai pemakaian Tiongkok, dengan arti pemahaman atau cara keliru yang terbentuk lama, contohnya 「走出誤區」 (keluar dari kekeliruan). Warganet Taiwan sudah memakainya: pada Oktober 2025 ada yang menulis di PTT \"merasa ke luar negeri itu murah sebenarnya 誤區 perasaan, kan\", dan langsung dibalas 「錯誤就錯誤，三小誤區，又是哪來的支語」 (salah ya salah, 誤區 apaan, istilah Tiongkok dari mana lagi ini); pada Mei tahun yang sama, di bawah tulisan lain berjudul 「進入了減肥的誤區?」 (terjebak kekeliruan diet?) tidak ada yang mempersoalkannya.",
+    "fork_cause": "Konten kesehatan, keuangan, dan pendidikan di Tiongkok banyak memakai 「走出誤區」 (keluar dari kekeliruan) dan 「X 大誤區」 (X kekeliruan besar) sebagai judul, dan pembaca Taiwan ikut menyerapnya."
   },
   "說明文件": {
     "gloss": "dokumen panduan",
@@ -12217,7 +12637,10 @@
   "谷子": {
     "gloss": "merchandise karakter",
     "glossHash": "aab9c1bf76de",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a95ec016ed5b",
+    "notes": "Jalur khas kata asal Jepang yang diolah ulang di Tiongkok lalu masuk lagi (sejenis dengan 佛系, 打call, 課金→氪金). Kalangan penggemar Taiwan aslinya memakai 「周邊」 (merchandise); kata ini terus meresap lewat komunitas anime dan manga.",
+    "origin": "Transliterasi bahasa Inggris \"goods\" yang masuk lewat bahasa Jepang 「グッズ」 (guzzu, merchandise anime dan manga), jadi turunan budaya ACG Jepang, bukan ciptaan Tiongkok. Beberapa tahun terakhir, komunitas penggemar dan anime di Tiongkok membuat pemakaian turunannya sangat ramai: 「谷子」 (merchandise), 「吃谷」 (membeli merchandise), 「谷店」 (toko merchandise), menyebar lewat Xiaohongshu dan Bilibili; di kalangan ACG Taiwan sudah ada warganet yang mengeluh kata itu 「換成聽不懂的支語」 (diganti istilah Tiongkok yang tidak dimengerti)."
   },
   "谷底": {
     "gloss": "titik terendah",
@@ -12726,7 +13149,10 @@
   "躺平": {
     "gloss": "Berhenti berusaha atau pasrah (擺爛 / 我就爛)",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3e61cb651aed",
+    "notes": "Catatan bukti ditambahkan pada patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Catatan bukti: 「擺爛」 (membiarkan semuanya berantakan) kini dipakai di Taiwan maupun Tiongkok; 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) memuat 「擺爛」 dengan arti \"melihat suatu hal sudah tak tertolong, lalu lepas tangan dan membiarkannya memburuk\", tanpa penanda daerah. Maknanya lepas tangan, berbeda dari 「躺平」 (rebahan: berhenti bersaing, menurunkan keinginan), jadi 「擺爛」 bukan padanan Taiwan untuk 「躺平」, hanya mendekati. Kolom Taiwan sementara dibiarkan seperti semula. Siapa yang lebih dulu memakai 「擺爛」 belum bisa dipastikan: contoh bertanggal paling awal yang ditemukan di Taiwan adalah tulisan The News Lens 2017-07-28 〈你可以因為不喜歡，就開始擺爛嗎？〉 (Bolehkah kamu mulai lepas tangan hanya karena tidak suka?); Wiktionary menyebutnya plesetan bunyi dalam bahasa Mandarin Taiwan dari kata Minnan 「白爛」 (konyol dan menyebalkan), dan itu dugaan kamus; di Language Log tahun 2022 ada komentar bahwa bahasa Mandarin Taiwan sudah memakainya beberapa tahun, tetapi itu komentar, tidak dijadikan bukti.",
+    "origin": "Kata populer Tiongkok tahun 2021, artinya melepaskan persaingan dan tidak lagi berusaha mengejar harapan masyarakat. Berlawanan makna dengan 「內卷」 (persaingan berlebihan tanpa hasil). Padanannya di Taiwan 「擺爛」 (membiarkan semuanya berantakan) atau 「我就爛」 (aku memang payah). Kata ini mencerminkan perlawanan pasif generasi muda Tiongkok terhadap budaya kerja 996."
   },
   "車掌": {
     "gloss": "Petugas kereta (車掌)",
@@ -12864,7 +13290,10 @@
   "辦公大樓": {
     "gloss": "gedung kantor",
     "glossHash": "b8d615dc3baa",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9a16fcf2f721",
+    "notes": "「寫字樓」 (gedung perkantoran) juga lazim dalam bahasa Kanton di Hong Kong; mungkin masuk ke bahasa Mandarin Tiongkok dari Hong Kong dan Makau, tetapi pustakanya belum ditemukan, jadi masih perlu diperiksa.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「寫字樓」 (gedung perkantoran) sebagai pemakaian Tiongkok, dengan arti bangunan tempat instansi dan perusahaan mengurus administrasi, dan mencatat bahwa di Taiwan disebut 「辦公大樓」 (gedung perkantoran). Tulisan pemerintah maupun tulisan umum di Taiwan langsung menyebut bangunan semacam ini 「辦公大樓」; saat memperkenalkan bangunan bekas pemerintah provinsi di Zhongxing New Village, situs resmi Yuan Eksekutif menulis bahwa bangunan itu menjadi 「行政院辦公大樓」 (gedung kantor Yuan Eksekutif). Kedua sisi merujuk jenis bangunan yang sama; bedanya, yang satu dinamai menurut tindakan 「寫字」 (menulis), yang lain menggabungkan 「辦公」 (bekerja kantor) dan 「大樓」 (gedung besar)."
   },
   "辨識": {
     "gloss": "identifikasi",
@@ -13136,7 +13565,14 @@
   "遞迴神經網路": {
     "gloss": "jaringan saraf berulang",
     "glossHash": "ce4aa68ba140",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9b309f7aeea1",
+    "notes": "recursive neural network adalah arsitektur lain yang oleh sebagian orang juga diterjemahkan 「遞迴神經網路」 (jaringan saraf rekursif), jadi saat menulis sebaiknya bahasa Inggrisnya disertakan.",
+    "origin": "Jaringan saraf yang membawa keadaan langkah sebelumnya ke langkah berikutnya, dipakai untuk mengolah data berurutan seperti teks dan suara.",
+    "taiwan_path": "Dalam basis data istilah Akademi Nasional Penelitian Pendidikan Taiwan, teknik elektro memuat 「遞迴神經網路」, bidang survei dan grafika memuat 「循環神經網路」, bidang pelayaran mencantumkan keduanya berdampingan, bidang komputer memuat 「循環類神經網路」 (semuanya jaringan saraf berulang).",
+    "china_path": "Buku ajar beraksara sederhana 《動手學深度學習》 (Belajar Pembelajaran Mendalam dengan Praktik) menulis 「循環神經網絡」 (jaringan saraf berulang).",
+    "fork_cause": "Untuk recurrent ada dua terjemahan, 「遞迴」 (rekursif) dan 「循環」 (berulang); network ditulis 「網路」 di Taiwan dan 「網絡」 di Tiongkok.",
+    "exceptions": "Di Taiwan, menulis 「循環神經網路」 (jaringan saraf berulang) juga pemakaian resmi; perbedaan yang benar-benar stabil ada pada 「網路／網絡」 (jaringan)."
   },
   "遠端": {
     "gloss": "jarak jauh",
@@ -13654,12 +14090,18 @@
   "阿斯匹靈": {
     "gloss": "aspirin",
     "glossHash": "426476a20e64",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4415df5b089d",
+    "notes": "Di Taiwan juga dijumpai ejaan 「阿司匹靈」 (aspirin); 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) mencantumkan keduanya sebagai pemakaian Taiwan.",
+    "origin": "Obat Barat umum yang sama, transliterasi dari bahasa Inggris aspirin; Taiwan dan Tiongkok memilih aksara berbeda. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「阿司匹林」 (aspirin) sebagai pemakaian Tiongkok, dengan arti obat umum yang meredakan nyeri, melawan radang, dan menurunkan demam, dan mencatat bahwa di Taiwan disebut 「阿斯匹靈」 atau 「阿司匹靈」 (aspirin). Materi edukasi Departemen Neurologi Rumah Sakit Universitas Nasional Taiwan menulis \"di dalam negeri, aspirin umumnya dipakai dengan dosis 100 miligram per hari\"."
   },
   "阿茲海默症": {
     "gloss": "penyakit Alzheimer",
     "glossHash": "5c59f008e01e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "030e4b56a568",
+    "notes": "「阿茲海默症」 (penyakit Alzheimer) adalah satu penyakit; 「失智症」 (demensia) adalah kategori yang lebih luas, jadi keduanya tidak bisa saling menggantikan sebagai sinonim.",
+    "origin": "Penyakit ini dinamai menurut dokter Alzheimer, dan ditransliterasikan sendiri-sendiri oleh Taiwan dan Tiongkok. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「阿爾茨海默病」 (penyakit Alzheimer) sebagai pemakaian Tiongkok, dengan arti kelainan akibat penuaan yang membuat jaringan otak merosot; di Taiwan disebut 「阿茲海默症」 (penyakit Alzheimer), dengan varian 「阿滋海默症」 dan 「阿茨海默症」. Selain aksara transliterasinya, akhirannya juga berbeda: Tiongkok memakai 「病」 (penyakit), Taiwan 「症」 (sindrom). Nama acara resmi di Taiwan pun 「阿茲海默症論壇」 (Forum Alzheimer)."
   },
   "附加元件": {
     "gloss": "komponen tambahan",
@@ -13709,7 +14151,13 @@
   "陰陽怪氣": {
     "gloss": "ucapan yang sinis",
     "glossHash": "b5e6e574b18e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8e113feba0fe",
+    "origin": "Nada atau sikap yang di permukaan tenang tetapi sebenarnya berisi sindiran dan ejekan. 「陰陽怪氣」 (bernada menyindir) sendiri adalah kata lama milik bersama Taiwan dan Tiongkok; perbedaannya ada pada kelas kata: pemakaian sebagai kata sifat adalah warisan bersama, pemakaian sebagai kata kerja adalah perkembangan baru zaman internet Tiongkok.",
+    "taiwan_path": "Pemakaian sebagai kata sifat (「這個人陰陽怪氣的」, \"orang ini aneh dan sulit ditebak\") dimuat dalam 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan), dengan arti 「性情古怪，令人捉摸不定」 (berwatak ganjil dan sulit ditebak), dan merupakan bahasa Mandarin baku.",
+    "china_path": "Internet Tiongkok menjadikan 「陰陽怪氣」 kata kerja: 「別陰陽怪氣我」 (jangan menyindirku), 「他又在陰陽怪氣」 (dia menyindir lagi), artinya mengejek dengan kata-kata terbalik, dan melahirkan singkatan 「yygq」.",
+    "fork_cause": "Perbedaan kelas kata: kata sifat adalah pemakaian lama milik bersama Taiwan dan Tiongkok; memakainya langsung sebagai kata kerja (「陰陽怪氣某人」, \"menyindir seseorang\") adalah pemakaian baru komunitas internet Tiongkok.",
+    "exceptions": "Hanya pemakaian sebagai kata kerja (「別陰陽怪氣我」, \"jangan menyindirku\") yang tergolong istilah internet Tiongkok; pemakaian sebagai kata sifat (「這個人陰陽怪氣的」, \"orang ini aneh dan sulit ditebak\") adalah bahasa Mandarin baku yang dimuat 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) (artinya 「性情古怪，令人捉摸不定」, berwatak ganjil dan sulit ditebak), dan tidak termasuk cakupan penandaan."
   },
   "階層式分群": {
     "gloss": "pengelompokan hierarkis",
@@ -13826,7 +14274,13 @@
   "難繃": {
     "gloss": "tidak bisa menahan tawa",
     "glossHash": "19efb5c9a360",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "41f1f7661c15",
+    "notes": "Entri aslinya (invade, CC0) memadankannya dengan 「難受」 (tidak enak rasanya), dan itu salah terjemah: 「難繃」 adalah varian 「繃不住」 (tak bisa menahan, yaitu gagal menahan tawa), bukan tidak enak rasanya. Dikoreksi pada 2026-11-14 berdasarkan penelitian korpus.",
+    "origin": "Turunan bermakna kebalikan dari 「繃住」 (menahan tetap kencang), singkatan dari 「難以繃住（面部肌肉／情緒）」 (sulit menahan otot wajah atau emosi): semula ingin tetap memasang wajah serius, tetapi terkena konten yang sangat lucu, absurd, atau keterlaluan sehingga tertawa dan tidak bisa mempertahankan raut serius.",
+    "taiwan_path": "Taiwan memakai 「忍不住（笑）」 (tak tahan ingin tertawa), 「笑到不行」 (tertawa sampai tak kuat), 「憋不住」 (tak bisa menahan); 「難繃」 masuk bersama budaya siaran langsung dan video pendek Tiongkok, dan dipahami pengguna muda di kalangan siaran gim.",
+    "china_path": "Kata populer internet Tiongkok, lazim dalam 「難繃住了」 dan 「難繃爆了」 (benar-benar tak tahan tertawa), kebanyakan di siaran gim, komentar video pendek, dan media sosial.",
+    "fork_cause": "Budaya siaran langsung dan video pendek Tiongkok menjadikan 「繃」 (menahan raut wajah) kata mandiri satu aksara, lalu melahirkan keluarga kata 難繃, 繃不住, 蚌埠住了 (plesetan bunyi)."
   },
   "雪梨歌劇院": {
     "gloss": "Sydney Opera House",
@@ -13983,7 +14437,9 @@
   "電鍋": {
     "gloss": "Panci listrik atau penanak nasi listrik.",
     "glossHash": "2c978b4e3679",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9a29c5ba99c6",
+    "notes": "Bukti ditambahkan pada patroli istilah asal Tiongkok tanggal 2026-12-13 (issue #2315). Dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok), entri 「電飯煲」 (penanak nasi listrik) ditandai 「陸」 (Tiongkok), dengan arti \"alat masak berbentuk silinder yang memasak dengan listrik dan dapat menjaga makanan tetap hangat\", dengan catatan \"juga ditulis 『電飯鍋』; di Taiwan 『電鍋』\"; entri 「電鍋」 (panci listrik) ditandai 「臺」 (Taiwan), dengan catatan \"di Tiongkok 『電飯鍋』, 『電飯煲』\". Dalam 〈兩岸常用詞語對照表〉 (tabel padanan kata umum Taiwan dan Tiongkok) dari 《國語辭典簡編本》 (Kamus Bahasa Nasional edisi ringkas, Kementerian Pendidikan Taiwan), kata Taiwannya 「電鍋」 dan kata Tiongkoknya 「電鍋／電飯煲」, jadi kolom Tiongkok juga mencantumkan 電鍋. 「煲」 adalah kata Kanton, dan judul majalah 《選擇》 (Pilihan) nomor 448 (2019.01) dari Dewan Konsumen Hong Kong juga memakai 「電飯煲」, sehingga 「電飯煲」 tergolong jenis bersumber Hong Kong dan Makau dan tidak bisa sepihak dicap kata Tiongkok. Di Taiwan, 電鍋 (jenis tradisional yang diberi air di panci luar; halaman 電鍋 di situs resmi Tatung punya panci luar dan panci dalam) dan 電子鍋 (menurut 《重編國語辭典修訂本》 「較新式的電鍋」, panci listrik model lebih baru; toko Taiwan memisahkannya dalam dua kategori) adalah dua barang berbeda. Fungsi 電飯煲 di Tiongkok lebih dekat ke 電子鍋 bermikrokomputer, tetapi kedua kamus langsung memadankannya dengan 電鍋. Catatan bukti: golongan B pada fork_type tidak punya bukti tahun (teks asli 「電鍋」 di Taiwan maupun 「電飯煲」 di Hong Kong dari dekade 1960 sama-sama belum ditemukan), jadi penggolongannya belum diubah. Nama Jepangnya belum diperiksa."
   },
   "震央": {
     "gloss": "pusat gempa",
@@ -14300,7 +14756,13 @@
   "颯": {
     "gloss": "keren dan bergaya",
     "glossHash": "030c8505eb5d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "042b2a93563a",
+    "notes": "Dilaporkan pada 2026-12 dalam patroli istilah asal Tiongkok tahap kedua (issue #2375). Catatan bukti: contoh pemakaian satu aksara yang ditemukan di pihak Taiwan adalah artikel tahun 2020 yang memperkenalkan drama televisi Tiongkok (「這種有點颯颯的女主」, \"tokoh utama perempuan yang agak keren gagah begini\"); contoh asli Taiwan yang tidak terkait film dan drama Tiongkok belum ditemukan. Tahun kemunculan pertamanya juga belum ditemukan.",
+    "origin": "「颯」 aslinya menggambarkan bunyi angin; 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) memuat tiga arti: bunyi angin, angin kencang yang menyibak, dan layu, tanpa arti 「帥氣」 (keren). Media hiburan dan internet Tiongkok memendekkan 「英姿颯爽」 (gagah dan tangkas) menjadi satu aksara untuk memuji orang yang tangkas dan keren, misalnya berita acara pencarian bakat tahun 2020 menulis 「又A又飒气场全开」 (gagah sekaligus keren, auranya terpancar penuh).",
+    "taiwan_path": "Taiwan memakai 帥 (keren), 帥氣 (keren, gagah), 瀟灑 (luwes dan bebas), dan dalam tulisan 「英姿颯爽」 (gagah dan tangkas). 「颯」 yang berdiri sendiri kebanyakan muncul dalam artikel tentang film dan drama Tiongkok. Pada Desember 2026 ada warganet Taiwan yang mengeluh di Threads: \"tidak bisakah memakai 『帥』 atau 『瀟灑』 yang biasa saja?\", dan di antara balasannya ada yang bilang 「單個颯真的很怪」 (颯 sendirian benar-benar aneh).",
+    "china_path": "英姿颯爽 (gagah dan tangkas) → aksara tunggal 「颯」 → 「又美又颯」 (cantik sekaligus keren) menjadi pujian tetap.",
+    "fork_cause": "Kata klasik yang sama, yang di Tiongkok dipendekkan menjadi satu aksara dan dipakai sebagai kata sifat."
   },
   "飛航模式": {
     "gloss": "mode pesawat",
@@ -14397,7 +14859,13 @@
   "體現": {
     "gloss": "mencerminkan / menunjukkan",
     "glossHash": "028b4cf684c3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "950abab05ed2",
+    "notes": "⚠️ Kasus salah vonis yang sudah dikoreksi: pada 2026-08 sebuah komentar Threads yang banyak dibagikan (@nataliegreenday) mendaftar seluruh kelompok 「體現、具體、關注、舉報」 sebagai 「無庸置疑的中國用語」 (tak diragukan lagi istilah Tiongkok), dengan padanan menurut ingatannya sendiri 「呈現、明確、焦點、檢舉」 (menampilkan, jelas, fokus, melaporkan). Hasil pemeriksaan: 「體現」 punya arti dan contoh kalimat lengkap dalam kamus Kementerian Pendidikan; menyebutnya bukan bahasa Tionghoa atau bukan kata Taiwan tidak bisa dibenarkan. Bagian yang benar adalah pengamatan rasa bahasanya: dalam percakapan sehari-hari orang Taiwan memang jarang memakai 「體現」, kebanyakan dalam tulisan, dan rumusan birokratis seperti 「充分體現」 (mewujudkan sepenuhnya) memang beraroma dokumen Tiongkok. Kepemilikan kata dan aroma padu-padannya adalah dua hal berbeda. Perhatikan juga bahwa 「關注」 (mengikuti, memperhatikan) dan 「舉報」 (melaporkan) yang ditunjuk dalam kelompok yang sama sudah punya entri sendiri (關注→追蹤, 舉報→檢舉), termasuk perbedaan pada lapisan kata fungsi media sosial.",
+    "origin": "「體現」 (mewujudkan) berarti menampilkan secara nyata suatu teori atau inti gagasan; 《重編國語辭典修訂本》 (Kamus Bahasa Nasional edisi revisi, Kementerian Pendidikan Taiwan) memuatnya dengan contoh 「這本書深切體現了儒家思想」 (buku ini sungguh mewujudkan pemikiran Konfusianisme). Jadi ini kata yang berdasar dalam kamus Taiwan, bukan ciptaan baru Tiongkok. Bedanya pada frekuensi dan padu-padan: bahasa tulis dan dokumen resmi Tiongkok banyak memakai padanan tetap seperti 「充分體現」 (mewujudkan sepenuhnya) dan 「集中體現」 (mewujudkan secara terpusat), sedangkan Taiwan di tempat yang sama lebih sering memakai 「展現」 (menunjukkan), 「呈現」 (menampilkan), 「反映」 (mencerminkan).",
+    "taiwan_path": "Bahasa tulis Taiwan lebih menyukai 「展現」 (menunjukkan), 「呈現」 (menampilkan), 「反映出」 (mencerminkan); 「體現」 muncul dalam gaya akademik dan ulasan, jarang dalam percakapan sehari-hari.",
+    "china_path": "「體現」 (mewujudkan) adalah kata kerja berfrekuensi tinggi dalam bahasa dokumen dan media Tiongkok, sering dipadukan dengan 「充分」 (sepenuhnya), 「集中」 (terpusat), 「深刻」 (mendalam) menjadi rumusan baku.",
+    "fork_cause": "Kata yang sama tersebar dalam ragam yang berbeda: di Taiwan kata tulis akademik, di Tiongkok kata dokumen umum."
   },
   "高亮": {
     "gloss": "sorotan / bercahaya",

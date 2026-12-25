@@ -248,7 +248,14 @@
   "ashari": {
     "gloss": "hào phóng, thẳng thắn",
     "glossHash": "7710e671bacb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c60e4dd2654d",
+    "notes": "「阿莎力」 (sảng khoái, dứt khoát) là một trong những trường hợp chuyển nghĩa thú vị nhất trong các từ mượn tiếng Nhật ở Đài Loan: từ tính từ tả món ăn trong tiếng Nhật (thanh đạm) → tính từ tả tính cách trong tiếng Đài (sảng khoái, hào phóng). Sự chuyển nghĩa này phản ánh bối cảnh văn hóa trong đó người Đài Loan coi 「不拖泥帶水」 (không dây dưa) là phẩm chất tốt. Miền Trung và miền Nam Đài Loan dùng nhiều hơn miền Bắc; đây là một trong những từ đặc trưng giúp nhận ra khẩu ngữ Đài Loan.",
+    "origin": "「阿莎力」 bắt nguồn từ tiếng Nhật 「あっさり」 (assari), nghĩa là thanh nhẹ, không dây dưa, gọn gàng dứt khoát. Tiếng Đài mượn âm thành 「阿莎力」 (a-sha-li), cảm nhận mở rộng từ \"thanh đạm, không phức tạp\" sang \"sảng khoái, hào phóng, không tính toán\", đặc biệt chỉ người làm việc dứt khoát, không lằng nhằng. Trung Quốc không có từ tương ứng, mà dùng các từ Hán bản địa như 「爽快」 (sảng khoái), 「大方」 (hào phóng), 「豪氣」 (hào sảng) để tả khái niệm gần giống.",
+    "taiwan_path": "Thời Nhật trị, từ này theo tiếng Nhật thường ngày đi vào khẩu ngữ tiếng Đài, âm 「あっさり」 (assari) được Đài hóa thành 「阿莎力」. Sau chiến tranh vẫn tiếp tục dùng trong khẩu ngữ Đài Loan, nhất là khi khen ai làm việc dứt khoát, không so đo chuyện nhỏ: \"Anh ấy là người rất 阿莎力, xưa nay không bao giờ tính toán chi li.\" Cũng dùng để tả việc hào phóng đãi khách, làm việc không lằng nhằng.",
+    "china_path": "Nghĩa của 「あっさり」 (assari) không có đường vay mượn vào Trung Quốc; khái niệm gần giống được tả bằng từ bản địa như 「爽快」 (nhận lời dứt khoát), 「大方」 (không keo kiệt), 「豪氣」 (hào sảng, không tính toán).",
+    "fork_cause": "Trường hợp điển hình của hệ thống từ mượn tiếng Nhật trong khẩu ngữ Đài Loan. 「あっさり」 (assari) nghĩa gốc là 「清淡不濃膩」 (thanh đạm, không béo ngậy), trong ngữ cảnh Đài Loan đã chuyển nghĩa, từ tả vị món ăn sang tả tính cách và cách làm việc của con người.",
+    "exceptions": "Văn viết trang trọng không dùng 「阿莎力」, thay bằng 「爽快」 (sảng khoái), 「大方」 (hào phóng), 「直爽」 (thẳng thắn). Khẩu ngữ và thể văn thoải mái dùng rộng rãi, nhất là ở miền Nam Đài Loan tần suất cao hơn."
   },
   "awesome": {
     "gloss": "Tuyệt vời, giỏi, hay",
@@ -272,7 +279,13 @@
   "ba-jia-jiang": {
     "gloss": "Bát Gia Tướng (tám vị tướng)",
     "glossHash": "67d213990b75",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6739b5048e55",
+    "notes": "Văn hóa Bát Gia Tướng của Đài Loan có vị trí quan trọng trong ngành dân tục học và nghiên cứu văn hóa; hình thức trình diễn giàu tính thị giác cũng trở thành chất liệu quan trọng của nghệ thuật đương đại và văn hóa đại chúng Đài Loan, là biểu tượng quan trọng của bản sắc văn hóa bản địa.",
+    "origin": "「八家將」 (Bát Gia Tướng) là văn hóa thần tướng trong tín ngưỡng dân gian Mân Nam ở Đài Loan: đội hộ vệ gồm tám vị thần, là hộ pháp của Thành Hoàng. Tên gọi và nghi thức bắt nguồn từ văn hóa Mân Nam và phát triển thành hình thái riêng ở Đài Loan.",
+    "taiwan_path": "「八家將」 (Bát Gia Tướng) của Đài Loan nổi bật với mặt vẽ, trang phục và bước nhảy mang tính nghi lễ cao; đây là phần quan trọng của các lễ rước thần trong tín ngưỡng dân gian và là một trong những màn trình diễn văn hóa gây ấn tượng thị giác mạnh nhất Đài Loan.",
+    "china_path": "Vùng Mân Nam và Quảng Đông của Trung Quốc có văn hóa thần tướng tương tự, nhưng Bát Gia Tướng của Đài Loan đã phát triển hình thái bản địa riêng, khác rõ rệt với nguyên mẫu ở Trung Quốc.",
+    "fork_cause": "Từ thuộc lớp nền tiếng Đài; tín ngưỡng dân gian Mân Nam phát triển theo hướng bản địa hóa ở Đài Loan, và phiên bản Đài Loan đã thành một hệ thống văn hóa độc lập."
   },
   "ba-mian": {
     "gloss": "bãi miễn (công chức được bầu)",
@@ -349,7 +362,13 @@
   "bi-ye-dian-li": {
     "gloss": "Lễ tốt nghiệp",
     "glossHash": "848ffc66cd79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "d4789cd0332c",
+    "notes": "Trong lễ tốt nghiệp đại học ở Đài Loan, 「撥穗禮」 (nghi thức gạt tua mũ) là nghi thức quan trọng của cả cha mẹ và con cái, cho thấy giáo dục Đài Loan coi trọng tính nghi lễ; những năm gần đây các trường còn phát triển truyền thống mừng tốt nghiệp mang nét riêng.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể); chỉ nghi lễ chính thức khi hoàn thành việc học.",
+    "taiwan_path": "Lễ tốt nghiệp ở Đài Loan là ngày hội lớn hằng năm của nhà trường, biểu trưng là áo cử nhân (mũ vuông); lễ tốt nghiệp của trường trung học phổ thông và đại học đều có nét riêng, và 「撥穗」 (gạt tua mũ cử nhân) là động tác tượng trưng của việc tốt nghiệp đại học.",
+    "china_path": "Trung Quốc cũng tổ chức lễ tốt nghiệp với hình thức gần giống Đài Loan; 「撥穗禮」 (nghi thức gạt tua mũ) cũng là thông lệ ở các đại học Trung Quốc.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; nội dung nghi lễ rất giống nhau."
   },
   "bicycle": {
     "gloss": "xe đạp",
@@ -457,7 +476,14 @@
   "buluo-ke": {
     "gloss": "blogger",
     "glossHash": "6bdabc1f0ec6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6ac6a9f0c926",
+    "notes": "「部落客」 (blogger) so với 「博主」 (blogger) là một trong những trường hợp điển hình nhất của từ ngữ mạng bản địa Đài Loan; thấy 「博主」 trong bài viết gần như là dấu hiệu rõ ràng của nguồn Trung Quốc. Lưu ý: 「網紅」 (người nổi tiếng trên mạng, internet celebrity) đã được dùng rộng rãi ở Đài Loan, phần nào thay thế tần suất của 「部落客」.",
+    "origin": "Từ 「blogger」 được Đài Loan và Trung Quốc dịch riêng vào giữa thập niên 2000. Đài Loan lấy 「部落」 (bộ lạc, cộng đồng: tribe/community) cộng 「客」 (khách, người), nhấn mạnh ý nghĩa blog là cộng đồng trên mạng; 「部落客」 nghĩa là 「在網路部落（部落格）寫作的人」 (người viết trong bộ lạc trên mạng, tức blog). Trung Quốc lấy 「博」 (rút gọn của 「博客」, vốn phiên âm blog) cộng 「主」 (chủ), nhấn mạnh tư cách chủ nhân của không gian blog.",
+    "taiwan_path": "Năm 2003-2005, 無名小站 (WRETCH) nổi lên ở Đài Loan, kéo theo sự bùng nổ của văn hóa blog. 「部落格」 (blog) được dùng rộng rãi làm từ dịch chuẩn của blog ở Đài Loan, và 「部落客」 tự nhiên sinh ra để gọi người viết. Khoảng năm 2005, Bộ Giáo dục xác nhận 「部落格/部落客」 là từ dịch chuẩn. Khi mạng xã hội nổi lên, lượng dùng 「部落格」 giảm, nhưng 「部落客」 vẫn được dùng như một kiểu 「內容創作者」 (người sáng tạo nội dung).",
+    "china_path": "Trung Quốc thời đầu dịch blog là 「博客」 (phiên âm), gọi người viết blog là 「博主」. Về sau từ 「博客」 ít dùng đi, còn 「博主」 mở rộng để chỉ người sáng tạo nội dung trên mọi nền tảng mạng xã hội (Weibo, WeChat...), nghĩa rộng hơn 「部落客」 của Đài Loan.",
+    "fork_cause": "Khi văn hóa blog du nhập, Đài Loan và Trung Quốc dịch gần như cùng lúc nhưng đi hai con đường hoàn toàn khác: Đài Loan chọn dịch nghĩa (khái niệm bộ lạc, cộng đồng), Trung Quốc chọn phiên âm (博客). Khác biệt này đến nay vẫn rõ ràng.",
+    "exceptions": "Những cách gọi của truyền thông mới như 「YouTuber」, 「Podcaster」, 「網紅」 (người nổi tiếng trên mạng) cũng được dùng rộng rãi ở Đài Loan; 「部落客」 nay chỉ riêng người sáng tạo lấy blog bài dài làm hình thức chính, khác với 「網紅」 trên mạng xã hội."
   },
   "byte": {
     "gloss": "byte",
@@ -503,7 +529,13 @@
   "channel-pathway": {
     "gloss": "Channel",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fe2eff54fd09",
+    "notes": "Người Đài Loan nghe 「溝通渠道」 (kênh giao tiếp) thường thấy là từ Trung Quốc. Bổ sung bằng chứng và sửa hai chỗ trong đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「渠道」 (kênh) có dấu 「陸」 (Trung Quốc), giải thích là 「比喻門路；途徑」 (ví với cách thức, con đường), chú \"Đài Loan là 『管道』\"; mục 「管道」 (kênh, đường ống) có dấu 「臺」 (Đài Loan), chú \"Trung Quốc là 『渠道』\". Trong 〈兩岸常用詞語對照表〉 (bảng đối chiếu từ thông dụng Đài Loan và Trung Quốc) của 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan), phía Đài Loan là 「管道」, phía Trung Quốc là 「渠道」. Câu cũ 「渠道在台灣僅指實體水渠」 (ở Đài Loan 渠道 chỉ dùng cho kênh nước thực tế) mâu thuẫn với kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan: ngành quản lý ghi 「channel｜通路；渠道」, ngành toán học ghi 「canal｜渠道；管道」, nên đã viết lại. Từng mục từ trong kho thuật ngữ không ghi năm riêng, chỉ chứng minh được rằng danh từ do Đài Loan thẩm định đã thu nhận cách dịch này. Câu cũ 「台灣部分媒體也開始出現渠道的抽象用法」 (một số truyền thông Đài Loan cũng bắt đầu dùng 渠道 theo nghĩa trừu tượng) không tìm được nguyên văn truyền thông Đài Loan để dẫn, cũng không chứng minh được 「開始出現」 (bắt đầu xuất hiện), nên đã xóa. Thông cáo ngày 2023-01-18 của chính quyền Hồng Kông dùng 「渠道」 theo nghĩa trừu tượng (\"các 渠道 như nền tảng mạng xã hội, video ngắn, phim quảng bá, phỏng vấn chuyên gia, hoạt động quảng bá\"), nên 「渠道」 nghĩa trừu tượng không chỉ có ở Trung Quốc, ở Hồng Kông và Macau cũng là cách dùng hằng ngày, thuộc loại có nguồn Hồng Kông và Macau. Tra toàn văn 「渠道」 trong cơ sở dữ liệu pháp quy toàn quốc của Đài Loan có 29 kết quả; 20 kết quả đầu là các văn bản như tiêu chuẩn thiết kế công trình thoát nước, Luật Phòng chống ô nhiễm nước, quy định chi tiết thi hành Luật Thủy lợi, đều theo nghĩa thực thể về thủy lợi, thoát nước (9 kết quả sau chưa mở từng cái). Ghi chú về bằng chứng: phân loại A của fork_type (di sản tiếng Nhật) không tìm được căn cứ nào về nguồn tiếng Nhật; 渠道 là từ Hán cổ, lần này chưa đổi, chờ xem lại.",
+    "origin": "Đài Loan nói 「管道」 (溝通管道 kênh giao tiếp, 銷售管道 kênh bán hàng), Trung Quốc nói 「渠道」 (溝通渠道, 銷售渠道).",
+    "taiwan_path": "Trong ngữ cảnh hằng ngày ở Đài Loan, 「管道」 (kênh) chỉ con đường, lối tiếp cận trừu tượng, như 「透過管道聯繫」 (liên lạc qua kênh quen biết), 「行銷管道」 (kênh tiếp thị). 「渠道」 ở Đài Loan hằng ngày phần nhiều chỉ kênh nước thực tế; nghĩa trừu tượng đôi khi thấy trong thuật ngữ học thuật và tin tài chính, ngành quản lý trong kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan có ghi 「channel｜通路；渠道」.",
+    "china_path": "Ở Trung Quốc, 「渠道」 (kênh) dùng rộng rãi theo nghĩa trừu tượng; 「銷售渠道」 (kênh bán hàng), 「信息渠道」 (kênh thông tin), 「溝通渠道」 (kênh giao tiếp) đều là cách dùng chuẩn.",
+    "fork_cause": "Mức độ dùng nghĩa trừu tượng của từ 「渠道」 ở Đài Loan và Trung Quốc khác nhau. Mục 「渠道」 trong 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) ghi nghĩa trừu tượng là \"ở Trung Quốc mở rộng nghĩa thành cách thức, 管道 của công việc hoặc nguồn tin\"; Trung Quốc dùng nhiều theo nghĩa trừu tượng, còn Đài Loan hằng ngày phần nhiều dùng 管道 (kênh), 通路 (kênh phân phối)."
   },
   "chu-fang-jian": {
     "gloss": "Đơn thuốc y tế",
@@ -627,7 +659,14 @@
   "convenience_store": {
     "gloss": "cửa hàng tiện lợi",
     "glossHash": "61f2a22f71c5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "41d1fe068a99",
+    "notes": "Mật độ cửa hàng tiện lợi ở Đài Loan (cứ 2300 người có một cửa hàng) cao nhất thế giới, là trung tâm của đời sống đô thị. Tại đó có thể trả hóa đơn, nhận hàng, photo, rút tiền ATM, thu hộ..., chức năng vượt xa khái niệm 「便利店」 (cửa hàng tiện lợi) của Trung Quốc.",
+    "origin": "Dịch nghĩa từ convenience store. Đài Loan dùng dạng đầy đủ 「便利商店」 (cửa hàng tiện lợi); Trung Quốc và Hồng Kông rút gọn thành 「便利店」.",
+    "taiwan_path": "Văn hóa 「便利商店」 (cửa hàng tiện lợi) ở Đài Loan (7-ELEVEN, FamilyMart, Hi-Life, OK) có mật độ cao nhất thế giới, mở 24 giờ và bao gồm mọi loại dịch vụ.",
+    "china_path": "Văn hóa 「便利店」 (cửa hàng tiện lợi) ở Trung Quốc phát triển muộn hơn, dịch vụ và mật độ tương đối hạn chế.",
+    "fork_cause": "Văn hóa cửa hàng tiện lợi ở Đài Loan rất phát triển, 「便利商店」 đã trở thành hạ tầng của xã hội Đài Loan.",
+    "exceptions": "Trong khẩu ngữ Đài Loan đôi khi gọi thẳng tên thương hiệu (7-11, FamilyMart)."
   },
   "database": {
     "gloss": "Cơ sở dữ liệu",
@@ -702,7 +741,13 @@
   "dou-jiang": {
     "gloss": "sữa đậu nành",
     "glossHash": "46f121947226",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1ca706044bac",
+    "notes": "Văn hóa 「永和豆漿」 (sữa đậu nành Vĩnh Hòa) có mặt khắp Đài Loan; quán sữa đậu nành mở 24 giờ là khung cảnh quan trọng của ẩm thực đêm, và 「鹹豆漿」 (sữa đậu nành mặn) là món ăn sáng chỉ Đài Loan mới có.",
+    "origin": "Từ vốn có của tiếng Hán; Đài Loan và Trung Quốc đều dùng 「豆漿」 (sữa đậu nành, chỉ khác chữ phồn thể và giản thể), nhưng nó có vị trí đặc biệt trong văn hóa bữa sáng của Đài Loan.",
+    "taiwan_path": "「豆漿店」 (quán sữa đậu nành) là trung tâm của văn hóa bữa sáng Đài Loan; 「鹹豆漿」 (sữa đậu nành cho giấm để kết đông) là món riêng của bữa sáng Đài Loan, và 「豆漿油條」 (sữa đậu nành với quẩy) là cặp đôi kinh điển.",
+    "china_path": "Trung Quốc cũng uống sữa đậu nành vào bữa sáng; 「豆奶」 (sữa đậu) ở Trung Quốc đôi khi chỉ loại sữa đậu đóng gói công nghiệp, khác với loại xay tại chỗ.",
+    "fork_cause": "Cùng một từ nhưng bối cảnh ẩm thực khác nhau; nét riêng của Đài Loan là quán ăn sáng bán sữa đậu nành."
   },
   "down-to-earth": {
     "gloss": "Gần gũi với mọi người",
@@ -796,7 +841,14 @@
   "folder": {
     "gloss": "thư mục",
     "glossHash": "fe36034bab6f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "14017b060b66",
+    "notes": "Trên màn hình nền có 「新增資料夾」 (thư mục mới, Đài Loan) và 「新建文件夾」 (thư mục mới, Trung Quốc). Bản tiếng Trung phồn thể của macOS và Windows đều dùng 「資料夾」 (thư mục), nên cách dùng ở Đài Loan đã cố định.",
+    "origin": "Vật chứa dùng để sắp xếp tập tin trong hệ điều hành.",
+    "taiwan_path": "Đài Loan dùng 「資料夾」 (thư mục): 「資料」 (dữ liệu) nhấn mạnh nội dung được lưu (data), 「夾」 (kẹp) gợi hình ảnh cụ thể của bìa kẹp hồ sơ.",
+    "china_path": "Trung Quốc dùng 「文件夾」 (thư mục): 「文件」 (tài liệu) chỉ chung các loại giấy tờ, nghĩa rộng hơn, còn 「夾」 cũng gợi hình ảnh cụ thể ấy.",
+    "fork_cause": "「資料」 của Đài Loan ứng với data/files, 「文件」 của Trung Quốc ứng với document/file; hai bên ưa chọn chữ khác nhau.",
+    "exceptions": "Không có."
   },
   "foodie": {
     "gloss": "Người thích ăn uống",
@@ -812,7 +864,14 @@
   "friend_circle": {
     "gloss": "vòng bạn bè hoặc WeChat moments",
     "glossHash": "0401cc7fdebf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "58f97616db0d",
+    "notes": "Bài đăng thứ hai của người viết đầu tiên (OP) nhấn mạnh: \"Từ 『朋友圈』 (vòng bạn bè) là từ WeChat mà ra, người Đài Loan rõ ràng nói 『社交圈』, 『交際圈』 (giới giao thiệp)\". Bản tiếng Trung của Facebook dùng 「動態」 (bài đăng) chứ không dùng 「朋友圈」, dấu ấn rõ rệt cho thấy mỗi nền tảng chọn từ ra sao.",
+    "origin": "Ở Trung Quốc, 「朋友圈」 vốn chỉ tính năng bài đăng của WeChat (Moments), rồi mở rộng thành nghĩa giới giao thiệp nói chung.",
+    "taiwan_path": "Đài Loan theo truyền thống nói 「社交圈」, 「交際圈」 (giới giao thiệp), 「人脈圈」 (mạng lưới quen biết).",
+    "china_path": "Năm 2012 WeChat ra mắt tính năng 「朋友圈」 (Moments), dần thay thế các cách nói vốn có ở Trung Quốc là 「圈子」 (giới) và 「人脈」 (quan hệ).",
+    "fork_cause": "Từ ngữ của nền tảng WeChat lan rộng.",
+    "exceptions": "Khi mô tả chính tính năng của WeChat thì có thể giữ 「朋友圈」 (tên riêng)."
   },
   "fu-jian": {
     "gloss": "phục hồi chức năng",
@@ -966,7 +1025,13 @@
   "guo-dao": {
     "gloss": "đường cao tốc quốc gia",
     "glossHash": "afe4626b8730",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0e01a763d94f",
+    "notes": "Hệ thống quốc đạo của Đài Loan là trục giao thông chính nối bắc nam; 「春節國道塞車」 (kẹt xe trên quốc đạo dịp Tết) là chuyện lớn hằng năm, và từ 「國道」 (quốc đạo) ở Đài Loan đã hoàn toàn đồng nghĩa với 「高速公路」 (đường cao tốc).",
+    "origin": "Ở Đài Loan, 「國道」 chỉ riêng đường cao tốc quốc gia (quốc đạo số 1 đến số 8...); ở Trung Quốc, 「國道」 chỉ quốc lộ, tức đường trục quốc gia (không nhất thiết là cao tốc), khác về bản chất so với cách dùng ở Đài Loan.",
+    "taiwan_path": "Quốc đạo ở Đài Loan do Cục Đường cao tốc quản lý; 「國道1號（中山高）」 (quốc đạo số 1, cao tốc Trung Sơn) là đường cao tốc bắc nam quan trọng nhất, và 「走國道」 (đi quốc đạo) là lời nói hằng ngày khi đi xa ở Đài Loan.",
+    "china_path": "Ở Trung Quốc, 「國道」 chỉ các đường trục toàn quốc (như G104), gồm cả những đoạn không phải cao tốc; chỉ 「高速公路」 mới chỉ riêng đường cao tốc, khác với cách dùng ở Đài Loan.",
+    "fork_cause": "Cùng một từ nhưng phạm vi khác nhau: 「國道」 ở Đài Loan = đường cao tốc; 「國道」 ở Trung Quốc = đường trục quốc gia (không nhất thiết là cao tốc)."
   },
   "hard_disk": {
     "gloss": "ổ cứng",
@@ -1004,7 +1069,13 @@
   "hong-bao": {
     "gloss": "bao lì xì",
     "glossHash": "e68a1ccdd646",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "987019d6c4f9",
+    "notes": "「紅包行情」 (mức tiền mừng thông thường) ở Đài Loan là đề tài quan trọng của phép xã giao; nỗi lo 「包多少才夠」 (mừng bao nhiêu mới đủ) là hình ảnh thu nhỏ của văn hóa đám cưới Đài Loan và cho thấy xã hội Đài Loan rất coi trọng việc giữ gìn quan hệ.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể), nhưng bối cảnh văn hóa của 「紅包」 (bao lì xì) ở Đài Loan khác rõ rệt với cách dùng số hóa 「微信紅包」 (lì xì WeChat) của Trung Quốc.",
+    "taiwan_path": "「紅包」 (bao lì xì) ở Đài Loan là quà mừng truyền thống trong đám cưới, sinh nhật và Tết; 「包多少紅包」 (mừng bao nhiêu tiền) là phép tính lễ nghĩa quan trọng, và 「行情」 (số tiền phù hợp) là khái niệm về thước đo xã giao riêng của Đài Loan.",
+    "china_path": "Ở Trung Quốc, ngoài bao lì xì truyền thống, 「微信紅包」 (lì xì WeChat, ra mắt năm 2014) đã tạo nên cuộc cách mạng lì xì số; 「搶紅包」 (giành lì xì) dịp Tết trở thành hiện tượng văn hóa số quan trọng, còn Đài Loan không có văn hóa lì xì số ở quy mô tương đương.",
+    "fork_cause": "Cùng một từ nhưng mức độ số hóa khác nhau; văn hóa lì xì WeChat của Trung Quốc là hiện tượng Đài Loan không có."
   },
   "hong-lu-deng": {
     "gloss": "Đèn giao thông",
@@ -1055,12 +1126,24 @@
   "hui-lu": {
     "gloss": "tỷ lệ hối đoái",
     "glossHash": "c3a5968d330b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0be3e2bd7e5b",
+    "notes": "Tỷ giá đồng Đài tệ mới là chỉ báo quan trọng về sức cạnh tranh xuất khẩu và dòng vốn nước ngoài; tác động của 「台幣升值」 (Đài tệ lên giá) đối với doanh nghiệp xuất khẩu là đề tài lâu dài của báo tài chính Đài Loan.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể: 匯/汇), chỉ tỷ lệ quy đổi giữa các đồng tiền.",
+    "taiwan_path": "「匯率」 (tỷ giá) ở Đài Loan liên quan đến giá của Đài tệ (TWD) so với các đồng tiền chính; việc ngân hàng trung ương 「靜悄悄干預匯市」 (lặng lẽ can thiệp thị trường ngoại hối) là nét riêng của chính sách ngoại hối, và nền kinh tế hướng xuất khẩu khiến tỷ giá trở thành chỉ số tài chính quan trọng.",
+    "china_path": "「汇率」 (tỷ giá) ở Trung Quốc liên quan đến giá của nhân dân tệ so với đô la Mỹ và các đồng tiền khác; chính sách tỷ giá nhân dân tệ là công cụ kinh tế vĩ mô quan trọng, khác với tỷ giá thả nổi tự do của Đài Loan.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; chính sách tỷ giá và mức độ kiểm soát của Đài Loan và Trung Quốc cũng khác nhau."
   },
   "huo-che-zhan": {
     "gloss": "ga tàu hỏa",
     "glossHash": "b4c98b0a943f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "72cac7c2bcc6",
+    "notes": "Ga tàu ở Đài Loan không chỉ là đầu mối giao thông mà còn là địa danh văn hóa của thành phố; quảng trường ga Đài Bắc là không gian tụ họp công cộng quan trọng, ngày nghỉ thường thấy nhiều cộng đồng khác nhau gặp gỡ ở đó.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể: 車/车), nhưng ga tàu của Đường sắt Đài Loan (TRA) có vị trí đặc biệt trong văn hóa Đài Loan.",
+    "taiwan_path": "Ở Đài Loan, 「火車站」 (ga tàu) do TRA (Đường sắt Đài Loan) quản lý; ga Đài Bắc là đầu mối giao thông quan trọng nhất cả nước, ga ở các huyện, thành phố cũng là trung tâm đời sống địa phương, và 「在火車站等」 (đợi ở ga tàu nhé) là điểm hẹn quen thuộc.",
+    "china_path": "「火车站」 (ga tàu) ở Trung Quốc là đầu mối giao thông đô thị; những năm gần đây ga tàu cao tốc đã phần nào thay thế vị trí của ga truyền thống.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; vị trí văn hóa của ga tàu TRA gắn chặt với lịch sử đường sắt thời Nhật trị ở Đài Loan."
   },
   "immediately": {
     "gloss": "ngay lập tức",
@@ -1245,7 +1328,13 @@
   "kua-nian": {
     "gloss": "đếm ngược giao thừa",
     "glossHash": "23ba451eb078",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "166214d69831",
+    "notes": "Pháo hoa đón năm mới ở tòa nhà Đài Bắc 101 là lễ hội thường niên được quốc tế biết đến nhiều nhất của Đài Loan, mỗi năm thu hút hàng trăm nghìn người đến xem, được truyền hình trực tiếp toàn cầu, là một trong những biểu tượng thị giác quan trọng nhất của thương hiệu đô thị Đài Loan.",
+    "origin": "「跨年」 (đón năm mới) chỉ hoạt động vượt qua ranh giới giữa hai năm, đặc biệt là đêm từ 31 tháng 12 sang 1 tháng 1 dương lịch; đây là văn hóa lễ hội hiện đại Đài Loan phát triển sau thập niên 1990, nổi tiếng nhất là pháo hoa đón năm mới ở Đài Bắc 101.",
+    "taiwan_path": "「跨年」 (đón năm mới) ở Đài Loan đã thành lễ hội hiện đại quan trọng; pháo hoa Đài Bắc 101 là lễ hội thường niên nổi tiếng quốc tế nhất của Đài Loan, 「跨年演唱會」 (đại nhạc hội đón năm mới) là sự kiện lớn hằng năm của ngành giải trí, và 「去哪裡跨年」 (đi đâu đón năm mới) là đề tài nóng nhất cuối năm.",
+    "china_path": "Từ 「跨年」 gần đây cũng phổ biến ở Trung Quốc, nhưng mỗi nơi ăn mừng một kiểu; 「元旦倒計時」 (đếm ngược đón Tết Dương lịch) và 「跨年晚會」 (dạ hội đón năm mới) là cách nói thường gặp, quy mô chung và mức phong phú của hoạt động đô thị khác với Đài Loan.",
+    "fork_cause": "Văn hóa 「跨年」 (đón năm mới) của Đài Loan là một sáng tạo bản địa của lễ hội đô thị hiện đại; pháo hoa Đài Bắc 101 khiến việc đón năm mới ở Đài Loan thành sự kiện quốc tế được truyền hình trực tiếp toàn cầu."
   },
   "lan-ya": {
     "gloss": "Bluetooth",
@@ -1308,17 +1397,37 @@
   "li-wei": {
     "gloss": "dành cho đại biểu lập pháp",
     "glossHash": "1a90678902c0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "e65f73bed873",
+    "notes": "「立委」 (ủy viên lập pháp) là từ tiêu biểu nhất của nền chính trị dân chủ Đài Loan; việc truyền hình trực tiếp 「立委質詢」 (ủy viên lập pháp chất vấn) tại Viện Lập pháp là cảnh tượng chính trị chỉ Đài Loan mới có, và cũng là cơ chế quan trọng để xã hội dân sự Đài Loan buộc chính phủ chịu trách nhiệm.",
+    "origin": "「立委」 là dạng rút gọn của 「立法委員」 (ủy viên lập pháp), chỉ nghị sĩ dân cử của Viện Lập pháp Đài Loan; 「人大代表」 (đại biểu Đại hội đại biểu nhân dân) của Trung Quốc chỉ đại biểu Đại hội đại biểu nhân dân toàn quốc. Hai bên khác nhau căn bản về chế độ chính trị.",
+    "taiwan_path": "Ủy viên lập pháp Đài Loan do toàn dân bầu trực tiếp, nhiệm kỳ bốn năm; 「選立委」 (bầu ủy viên lập pháp) và 「立委問政」 (ủy viên lập pháp tham gia chất vấn chính sách) là từ ngữ cốt lõi của chính trị dân chủ Đài Loan, còn 「立委選區服務」 (phục vụ khu vực bầu cử) là nét riêng quan trọng của văn hóa chính trị.",
+    "china_path": "「人大代表」 (đại biểu Đại hội đại biểu nhân dân) ở Trung Quốc do đại hội đại biểu nhân dân các cấp bầu ra; khung thể chế khác căn bản với ủy viên lập pháp được bầu trực tiếp ở Đài Loan, dù chức năng lập pháp có phần tương tự.",
+    "fork_cause": "Ủy viên lập pháp được bầu trực tiếp trong nền dân chủ Đài Loan khác hẳn chế độ đại biểu Đại hội đại biểu nhân dân của Trung Quốc."
   },
   "lingdao": {
     "gloss": "cấp trên / lãnh đạo",
     "glossHash": "987316118130",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "109333075279",
+    "notes": "「領導」 (lãnh đạo) là ví dụ điển hình nhất của loại F (cùng từ, khác cảm nhận): không phải chuyện dùng từ đúng hay sai, mà cùng một từ mang sức nặng khác nhau trong bối cảnh xã hội khác nhau. Cách phán đoán: nếu bài viết mô tả giao tiếp công sở hằng ngày của người Đài Loan mà 「領導」 xuất hiện dày đặc, rất có thể là thói quen dùng từ của Trung Quốc thấm vào, hoặc do hệ thống AI tạo ra. Đặc biệt lưu ý: 「台灣地區領導人」 (nhà lãnh đạo khu vực Đài Loan) là từ mang tính chính sách của Trung Quốc để thay cho 「台灣總統」 (Tổng thống Đài Loan); bài viết của Taiwan.md tuyệt đối không dùng cách diễn đạt này (xem TERMINOLOGY.md chính).",
+    "origin": "「領導」 (lãnh đạo) làm danh từ và động từ thì Đài Loan và Trung Quốc đều có, nhưng tần suất và cảm nhận khác hẳn nhau. Đây là trường hợp điển hình của loại F (cùng từ, khác cảm nhận): cùng một từ nhưng ở Đài Loan và Trung Quốc mang sức nặng, bối cảnh sử dụng và ý nghĩa xã hội khác nhau.",
+    "taiwan_path": "Ở Đài Loan, dùng 「領導」 làm động từ (người lãnh đạo, đội ngũ lãnh đạo) là hoàn toàn tự nhiên, nhưng dùng làm danh từ để gọi cấp trên hay thủ trưởng (「你好，領導！」, \"chào lãnh đạo!\") thì rất gượng, người Đài Loan hằng ngày không nói như vậy. Cách gọi người trên ở Đài Loan chia theo hoàn cảnh: trong chính trị dùng chức danh như 「總統」 (tổng thống), 「院長」 (viện trưởng), 「部長」 (bộ trưởng); trong doanh nghiệp dùng 「董事長」 (chủ tịch hội đồng quản trị), 「總經理」 (tổng giám đốc), 「主管」 (quản lý), 「老闆」 (sếp); trong quân đội, cảnh sát dùng 「長官」 (thủ trưởng); thân mật dùng 「大哥」 (anh cả), 「老大」 (đại ca). Gọi thẳng 「領導」 ở Đài Loan sẽ khiến người ta thấy 「有點奇怪」 (hơi lạ), thường chỉ xuất hiện trong tin mô tả thể chế chính trị Trung Quốc.",
+    "china_path": "Ở Trung Quốc, 「領導」 là từ hằng ngày tần suất cao, có thể chỉ chung bất kỳ ai ở vị trí trên trong công việc. 「你好，領導！」 (chào lãnh đạo!), 「請領導指示」 (xin lãnh đạo chỉ thị), 「感謝領導關心」 (cảm ơn lãnh đạo quan tâm) là cách nói hoàn toàn tự nhiên. Trong thể chế đảng và nhà nước, 「各級領導幹部」 (cán bộ lãnh đạo các cấp), 「領導班子」 (ban lãnh đạo) là từ chính thức, cảm nhận rõ ý thức thứ bậc và tính trang trọng. Trong bối cảnh không trang trọng cũng có thể gọi cấp trên là 「領導」 để đùa hoặc châm biếm.",
+    "fork_cause": "Thể chế đảng và nhà nước của Trung Quốc dùng từ 「領導」 rất nhiều, lâu ngày thấm vào ngôn ngữ thường ngày, khiến 「領導」 thành cách gọi người trên tự nhiên nhất ở Trung Quốc. Đài Loan thì giữ nhiều phân biệt chức danh hơn, và chức năng xưng hô hằng ngày của 「領導」 chưa bao giờ phát triển như thế.",
+    "exceptions": "Quy tắc cho bài viết của Taiwan.md: - Mô tả doanh nghiệp, chính trị Đài Loan → không dùng 「領導」 để gọi nhân vật cụ thể, dùng chức danh hoặc 「領袖」 (thủ lĩnh) - Mô tả thể chế đảng và nhà nước Trung Quốc → 「領導」 là từ chính xác nhất, bắt buộc giữ - Bàn luận trừu tượng (「領導力」 năng lực lãnh đạo, 「領導風格」 phong cách lãnh đạo) → Đài Loan và Trung Quốc đều tự nhiên, có thể dùng."
   },
   "loading": {
     "gloss": "Đang tải dữ liệu",
     "glossHash": "92c816f71f7b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "5d62b0e6ccf5",
+    "notes": "Trang web hiện 「載入中」 (đang tải, Đài Loan) và 「加載中」 (đang tải, Trung Quốc). Hình ảnh báo 「載入失敗」 (tải thất bại, Đài Loan) và 「加載失敗」 (tải thất bại, Trung Quốc).",
+    "origin": "Thao tác đọc dữ liệu hoặc chương trình từ thiết bị lưu trữ vào bộ nhớ để chạy.",
+    "taiwan_path": "Đài Loan dùng 「載入」 (tải vào); 「載」 có nghĩa chở, chất lên, nên 「載入記憶體」 (nạp vào bộ nhớ) rất rõ nghĩa.",
+    "china_path": "Trung Quốc dùng 「加載」 (tải), mang nghĩa ghép 「添加＋載入」 (thêm + nạp), bắt nguồn từ thuật ngữ công nghiệp 「加載」 (đặt tải trọng).",
+    "fork_cause": "Khi dịch, hai bên chọn từ khác nhau; Đài Loan nghiêng về mô tả tĩnh (載入), Trung Quốc nghiêng về hành động (加載).",
+    "exceptions": "「loading 畫面」 (màn hình chờ tải) trong trò chơi thì Đài Loan và Trung Quốc đều gọi là 「讀取中」 (đang đọc) hoặc 「載入中」 (đang tải)."
   },
   "login": {
     "gloss": "Đăng nhập",
@@ -1335,7 +1444,14 @@
   "loop": {
     "gloss": "Vòng lặp",
     "glossHash": "0fffae628859",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "be15cbad4f80",
+    "notes": "for 迴圈 và while 迴圈 (vòng lặp for, vòng lặp while) là thuật ngữ chuẩn trong dạy lập trình ở Đài Loan; Trung Quốc nói for 循環 và while 循環.",
+    "origin": "Cấu trúc điều khiển được thực thi lặp đi lặp lại trong lập trình.",
+    "taiwan_path": "Đài Loan dùng 「迴圈」 (vòng lặp); 「迴」 có nghĩa xoay vòng, quay lại, mô tả trực quan đường đi vòng của chương trình khi chạy.",
+    "china_path": "Trung Quốc dùng 「循環」 (tuần hoàn), từ này phổ thông hơn; nhưng trong lời nói hằng ngày 「循環」 cũng chỉ mọi hiện tượng tuần hoàn, nên ngữ cảnh kém rõ ràng hơn.",
+    "fork_cause": "Giáo trình lập trình của Đài Loan phần lớn dịch từ sách máy tính tiếng Anh và tiếng Nhật, 「迴圈」 chính xác hơn; Trung Quốc giữ từ hằng ngày 「循環」.",
+    "exceptions": "Một số tài liệu Python ở Đài Loan chịu ảnh hưởng Trung Quốc nên đôi khi dùng 「循環」."
   },
   "ma-la-guo": {
     "gloss": "Lẩu Mala",
@@ -1351,7 +1467,13 @@
   "ma-zu": {
     "gloss": "Mazu (nữ thần biển)",
     "glossHash": "6eba9a86c76b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "458da1c53328",
+    "notes": "Tín ngưỡng Mã Tổ là hạt nhân quan trọng của bản sắc văn hóa Đài Loan; cảnh tượng hùng tráng của lễ rước Mã Tổ Đại Giáp kéo dài chín ngày tám đêm là kỳ quan dân tục tiêu biểu nhất Đài Loan và cũng là biểu tượng quan trọng khi giới thiệu văn hóa tôn giáo Đài Loan ra bên ngoài.",
+    "origin": "「媽祖」 (Mã Tổ) là nữ thần quan trọng nhất trong tín ngưỡng dân gian Đài Loan, bắt nguồn từ tín ngưỡng thần biển ở Phủ Điền, Phúc Kiến; sau khi theo di dân sang Đài Loan, tín ngưỡng này được bản địa hóa cao độ và trở thành biểu tượng cốt lõi của tín ngưỡng dân gian Đài Loan.",
+    "taiwan_path": "Tín ngưỡng Mã Tổ có mặt khắp Đài Loan; 「大甲媽祖遶境」 (lễ rước Mã Tổ Đại Giáp) là hoạt động tôn giáo lớn nhất Đài Loan (được UNESCO ghi vào danh mục di sản văn hóa phi vật thể), còn 「拜媽祖」 (cúng Mã Tổ) và 「媽祖托夢」 (Mã Tổ báo mộng) là những từ ngữ văn hóa quan trọng trong đời sống dân gian.",
+    "china_path": "Đảo Mi Châu ở Phúc Kiến, Trung Quốc là nơi phát nguyên của tín ngưỡng Mã Tổ, miếu Mã Tổ Mi Châu là trung tâm tín ngưỡng; mối liên hệ nguồn gốc giữa tín ngưỡng Mã Tổ ở Đài Loan và Trung Quốc cũng trở thành cầu nối văn hóa cho giao lưu giữa hai bên.",
+    "fork_cause": "Từ thuộc lớp nền tiếng Đài; tín ngưỡng dân gian Mân Nam được bản địa hóa cao độ ở Đài Loan, và lễ rước Mã Tổ Đại Giáp là hoạt động dân tục quy mô lớn nhất Đài Loan."
   },
   "marketing": {
     "gloss": "Tiếp thị",
@@ -1484,7 +1606,14 @@
   "object": {
     "gloss": "Đối tượng (trong lập trình)",
     "glossHash": "c6d9e1a8e5d6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "98a2ce05f44a",
+    "notes": "Đây là một trong những thuật ngữ tin học dễ gây hiểu lầm nhất giữa Đài Loan và Trung Quốc. Người Đài Loan thấy 「對象導向程式設計」 (lập trình hướng đối tượng) sẽ khựng lại một chút, vì ở Đài Loan 「對象」 thường chỉ người yêu đang hẹn hò.",
+    "origin": "Đơn vị cơ bản đóng gói dữ liệu và hành vi trong lập trình hướng đối tượng (OOP).",
+    "taiwan_path": "Đài Loan dùng 「物件」 (đối tượng), chuyển sang chữ Hán từ tiếng Nhật 「オブジェクト」 (đối tượng), nhấn mạnh 「具體可操作的事物」 (sự vật cụ thể có thể thao tác).",
+    "china_path": "Trung Quốc dùng 「對象」 (đối tượng), lấy từ khái niệm triết học 「認識對象」 (đối tượng nhận thức), mở rộng thành đơn vị cơ bản của lập trình.",
+    "fork_cause": "Đài Loan chịu ảnh hưởng của sách máy tính Nhật (「オブジェクト指向」 → 「物件導向」, hướng đối tượng); Trung Quốc dịch theo ngữ cảnh triết học.",
+    "exceptions": "Ở Đài Loan, 「對象」 chỉ có nghĩa 「伴侶」 (bạn đời, người yêu) hoặc 「目標人物」 (người mình nhắm tới), nên đọc bài tiếng Trung về OOP rất dễ lẫn lộn."
   },
   "optimization": {
     "gloss": "tối ưu hóa",
@@ -1569,7 +1698,13 @@
   "photocopy": {
     "gloss": "Photo hoặc sao chép tài liệu",
     "glossHash": "55759969fdaa",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "cb86a2154e30",
+    "notes": "「去影印一份」 và 「去複印一份」 (đi photo một bản) là một trong những khác biệt điển hình trong lời nói hằng ngày giúp nhận ra người nói đến từ đâu. Các tiệm photo ở Đài Loan (cửa hàng tiện lợi) dùng 「影印」 (photo).",
+    "origin": "Dịch nghĩa từ photocopy. 「影印」 (photo) lấy ý 「影像印製」 (in hình ảnh, chịu ảnh hưởng tiếng Nhật); 「複印」 (photo) lấy ý 「複製印刷」 (sao chép và in).",
+    "taiwan_path": "Ở Đài Loan, 「影印」 (photo) là từ chuẩn hằng ngày; 「影印機」 (máy photo, copier) được dùng rộng rãi.",
+    "china_path": "Trung Quốc dùng 「複印」 (photo), 「複印機」 (máy photo) là từ chuẩn; 「影印」 không thông dụng ở Trung Quốc.",
+    "fork_cause": "Di sản tiếng Nhật (「影印」 của Đài Loan) so với cách dịch riêng của Trung Quốc (複印)."
   },
   "pineapple": {
     "gloss": "Quả dứa",
@@ -1656,7 +1791,14 @@
   "print": {
     "gloss": "in ấn",
     "glossHash": "2159e12fdd4f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2733fa340890",
+    "notes": "Bản phồn thể cho Đài Loan của Windows và macOS đều dùng 「列印」 (in), bản giản thể dùng 「打印」 (in). Đây là một trong những khác biệt rõ nhất giữa Đài Loan và Trung Quốc trên giao diện hệ điều hành.",
+    "origin": "「列印」 (in) kết hợp từ tiếng Nhật 「印刷（いんさつ）」 (in ấn) với ý xuất ra danh sách; 「打印」 (in) là cách dịch pha cả âm lẫn nghĩa từ tiếng Anh print.",
+    "taiwan_path": "Ở Đài Loan, 「列印」 (in) là từ chuẩn cho việc máy tính xuất ra máy in, thấy trong giao diện Windows bản Đài Loan.",
+    "china_path": "Trung Quốc lấy 「打印」 (in) làm chuẩn: 打印機 (máy in, printer), 打印店 (tiệm in, copy shop).",
+    "fork_cause": "Chiến lược bản địa hóa phần mềm khác nhau; Đài Loan tham khảo từ ngữ tiếng Nhật.",
+    "exceptions": "Trong khẩu ngữ, người dùng Đài Loan đôi khi nói 『印一下』 (in cái này đi) thay vì 『列印』 (in)."
   },
   "probably": {
     "gloss": "khoảng / ước tính",
@@ -1788,7 +1930,14 @@
   "ren-she": {
     "gloss": "hình tượng / thiết lập nhân vật",
     "glossHash": "683cf04b6b37",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "0ec30e92b3e0",
+    "notes": "「人設」 (hình tượng dựng sẵn) là ví dụ điển hình của loại E (đang rẽ nhánh): một từ gốc Trung Quốc đang thấm vào Đài Loan nhưng mức độ không đều; thế hệ trẻ và mạng xã hội đã phổ biến, truyền thông chính thống và văn viết vẫn dè dặt. Lập trường của Taiwan.md: khi mô tả hiện tượng có thể dùng 「人設」 kèm giải thích; bài phân tích nên dùng 「形象」 (hình ảnh) để giữ văn viết nhất quán.",
+    "origin": "「人設」 là dạng rút gọn của 「人物設定」 (thiết lập nhân vật), bắt nguồn từ từ ngữ giới ACG (anime, trò chơi, light novel), chỉ thiết lập của nhân vật (trọn bộ tính cách, ngoại hình, lai lịch...). Khoảng năm 2015, mạng Trung Quốc đưa từ này từ giới ACG sang giới giải trí, dùng để tả hình ảnh trước công chúng mà nghệ sĩ và người của công chúng cố ý xây dựng, duy trì. 「人設崩塌」 (sụp đổ hình tượng, public persona collapse) thành từ tần suất cao của giới giải trí Trung Quốc trong giai đoạn 2016-2020, chỉ việc lộ ra mâu thuẫn giữa hành vi thật và hình ảnh được dựng của nghệ sĩ.",
+    "taiwan_path": "Giới ACG Đài Loan (anime, Cosplay, light novel) dùng 「人設」 từ thập niên 2010, cùng ngữ cảnh với giới ACG Trung Quốc. Trong giai đoạn 2018-2020, khi người trẻ Đài Loan tiếp xúc nhiều nội dung giải trí Trung Quốc (Weibo, Bilibili...), 「人設」 bắt đầu xuất hiện trong tin giải trí Đài Loan. Tình hình hiện nay: người trẻ và mạng xã hội đã dùng phổ biến, truyền thông truyền thống (中時, United Daily News, Liberty Times) vẫn nghiêng về 「形象」 (hình ảnh), 「人物設定」 (thiết lập nhân vật). Tần suất của 「人設」 ở Đài Loan vẫn thấp hơn 「形象」, đang trong giai đoạn thâm nhập.",
+    "china_path": "Khoảng năm 2015 tràn từ giới ACG sang giới giải trí, bùng nổ trong 2016-2017. 「人設」 đã là từ chủ đạo tuyệt đối trong tin giải trí và mạng xã hội Trung Quốc; 「維持人設」 (giữ hình tượng), 「人設崩塌」 (sụp đổ hình tượng), 「打造人設」 (xây dựng hình tượng) là các cụm cố định. Đã được từ điển Tân Hoa (bản năm 2022) thu nhận làm từ mới.",
+    "fork_cause": "Hiệu ứng tràn của văn hóa internet Trung Quốc. Thế hệ trẻ Đài Loan tiếp nhận nội dung giải trí Trung Quốc nên tự nhiên mang theo từ 「人設」. Nhưng cách dùng ở Đài Loan không tương đương, văn viết trang trọng vẫn nghiêng về từ quen dùng bản địa 「形象」 (hình ảnh).",
+    "exceptions": "Trong bài viết của Taiwan.md: - Thể văn nhẹ nhàng về giải trí, văn hóa đại chúng → có thể dùng 「人設」 (đã đủ phổ biến) - Bài phân tích, bình luận trang trọng → nên dùng 「形象」 (hình ảnh), 「人物設定」 (thiết lập nhân vật), 「公眾形象」 (hình ảnh trước công chúng) - Mô tả ngữ cảnh ACG → 「人設」 là từ chính xác nhất, nên giữ."
   },
   "repost": {
     "gloss": "Chia sẻ lại",
@@ -1816,7 +1965,13 @@
   "rich-bumpkin": {
     "gloss": "người mới giàu / kẻ khoe của",
     "glossHash": "9ba92232cb26",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1ae99aef50c9",
+    "notes": "Người Đài Loan biết từ 「土豪」 (đại gia khoe của) nhưng không tự dùng. Từ tiếng Đài 「田僑仔」 (người giàu nhờ ruộng đất) còn chính xác hơn: người mới phất có rất nhiều đất.",
+    "origin": "Ở Trung Quốc, 「土豪」 chỉ người giàu thích khoe của (vốn mang nghĩa chê, nay có ý đùa); Đài Loan nói 「暴發戶」 (người mới phất) hoặc tiếng Đài 「田僑仔」 (người giàu nhờ ruộng đất).",
+    "taiwan_path": "Đài Loan nói 「暴發戶」 (người mới phất, nghĩa chê) và tiếng Đài 「田僑仔」 (địa chủ khoe của, trung tính và đùa vui hơn), ít khi nói 「土豪」.",
+    "china_path": "Ở Trung Quốc, 「土豪」 thành từ thịnh hành từ sau năm 2013: 「土豪金」 (màu vàng đại gia, chỉ iPhone màu vàng), 「土豪我們做朋友吧」 (đại gia ơi, mình làm bạn nhé).",
+    "fork_cause": "Mạng Trung Quốc định nghĩa lại một từ cũ (vốn chỉ cường hào địa phương); Đài Loan giữ cách dùng truyền thống 「暴發戶」."
   },
   "routine-trick": {
     "gloss": "mưu mẹo, thủ đoạn hoặc cách làm cũ",
@@ -1844,7 +1999,14 @@
   "sashimi": {
     "gloss": "cá sống thái lát",
     "glossHash": "5431408f52d8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f35c6534b2a5",
+    "notes": "Thực đơn các nhà hàng Nhật ở Đài Loan hầu như đều viết 「刺身」 (sashimi), còn siêu thị thường ghi 「生魚片」 (cá sống thái lát). Điều này phản ánh khác biệt tinh tế giữa ẩm thực trang trọng và lời nói hằng ngày.",
+    "origin": "Từ tiếng Nhật 「刺身（さしみ）」 (sashimi), chỉ món Nhật làm từ thịt cá tươi sống thái mỏng rồi ăn ngay.",
+    "taiwan_path": "Đài Loan dùng thẳng từ tiếng Nhật 「刺身」 (sashimi), cho thấy ảnh hưởng sâu đậm của văn hóa ẩm thực Nhật.",
+    "china_path": "Trung Quốc phần nhiều nói 「生魚片」 (cá sống thái lát, tên miêu tả); gần đây khi món Nhật phổ biến, họ cũng dùng 「刺身」.",
+    "fork_cause": "Di sản tiếng Nhật; ngay từ thời Nhật trị Đài Loan đã có thói quen ăn cá sống, nên 「刺身」 tự nhiên trở thành từ chuẩn.",
+    "exceptions": "Thực đơn ở Đài Loan khi thì ghi 「生魚片」, khi thì ghi 「刺身」, hai từ dùng lẫn lộn."
   },
   "saudi_arabia": {
     "gloss": "Ảo Lan (Saudi Arabia)",
@@ -1895,7 +2057,14 @@
   "social-community": {
     "gloss": "Cộng đồng",
     "glossHash": "09824de49217",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6cb4e28e47e6",
+    "notes": "Mạng xã hội: 社群媒體 (Đài Loan) và 社交媒體 (Trung Quốc). Cộng đồng mã nguồn mở: 開源社群 (Đài Loan) và 開源社區 (Trung Quốc). Đài Loan phân biệt chặt chẽ 「社區（地域）」 (khu dân cư, theo địa bàn) và 「社群（興趣群體）」 (cộng đồng cùng sở thích).",
+    "origin": "Nhóm người tụ họp vì cùng sở thích hoặc trên cùng một nền tảng.",
+    "taiwan_path": "Đài Loan dùng 「社群」 (cộng đồng); 「群」 (nhóm) nhấn mạnh sự tụ họp của con người, 「社群媒體」 (mạng xã hội) và 「社群軟體」 (ứng dụng mạng xã hội) là từ chuẩn.",
+    "china_path": "Trung Quốc dùng 「社區」 (cộng đồng); 「區」 (khu) nhấn mạnh địa bàn, phạm vi, như 「開源社區」 (cộng đồng mã nguồn mở), 「微信社區」 (cộng đồng WeChat).",
+    "fork_cause": "Khi mạng xã hội nổi lên, Đài Loan chọn 「群」 (nhóm) để nhấn mạnh mạng lưới con người, Trung Quốc chọn 「區」 (khu) để nhấn mạnh phạm vi không gian.",
+    "exceptions": "Ở Đài Loan, 「社區」 chỉ khu dân cư thực tế (residential community), 「社群」 chỉ nhóm trên mạng hoặc nhóm cùng sở thích."
   },
   "software": {
     "gloss": "Phần mềm máy tính",
@@ -1969,7 +2138,14 @@
   "stack": {
     "gloss": "ngăn xếp",
     "glossHash": "6dbf125f67ce",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3c98b42dc3ca",
+    "notes": "call stack ở Đài Loan gọi là 「呼叫堆疊」 (ngăn xếp lời gọi), ở Trung Quốc gọi là 「調用棧」 (ngăn xếp lời gọi). Tên dịch tiếng Trung của Stack Overflow ở Đài Loan và Trung Quốc cũng khác nhau.",
+    "origin": "Cấu trúc dữ liệu vào sau ra trước (LIFO), hoặc ngăn xếp lời gọi (呼叫堆疊) khi chương trình chạy.",
+    "taiwan_path": "Đài Loan dùng 「堆疊」 (xếp chồng), mô tả trực quan việc dữ liệu chồng lên nhau từng lớp.",
+    "china_path": "Trung Quốc giữ chữ 「棧」 (ngăn xếp), bắt nguồn từ chữ cổ 「棧道」 (lối đi dựng trên giá đỡ), mở rộng nghĩa thành một vùng nhất định trong bộ nhớ của chương trình.",
+    "fork_cause": "Đài Loan đi theo hướng mô tả trực quan, Trung Quốc giữ cách dùng truyền thống của chữ cổ 「棧」.",
+    "exceptions": "Khi nói về bộ nhớ, Đài Loan đôi khi dùng 「棧記憶體」 (bộ nhớ stack) và 「堆積記憶體」 (bộ nhớ heap)."
   },
   "su-jiao-dai": {
     "gloss": "túi nilon",
@@ -2079,12 +2255,25 @@
   "three-views": {
     "gloss": "Quan niệm / Giá trị quan",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "187a53d3a9e2",
+    "notes": "Người Đài Loan thấy 「三觀崩塌」 (tam quan sụp đổ) thì hiểu nhưng không tự nói như vậy, mà sẽ nói 「毀掉我的世界觀」 (phá nát thế giới quan của tôi) hoặc 「觀念崩壞」 (quan niệm sụp đổ). 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi hai nghĩa cho 「三觀」 (tam quan): nghĩa thứ nhất là không quán, giả quán, trung quán của tông Thiên Thai trong Phật giáo; nghĩa thứ hai 「世界觀、價值觀、人生觀的合稱」 (gọi chung thế giới quan, 價值觀 tức giá trị quan, và nhân sinh quan) có dấu 「陸」 (Trung Quốc), ví dụ là 「此人三觀不正」 (người này tam quan lệch lạc). 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) chỉ ghi nghĩa Phật giáo. đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2297) chuyển đến một bài Threads hỏi 「三觀是支語吧」 (tam quan là từ Trung Quốc phải không); lúc đọc có 956 lượt thích, 9.8 vạn (98 nghìn) lượt xem. Tác giả nói mười năm trước lần đầu thấy còn tưởng là từ Phật học, đúng là khác biệt giữa hai bộ từ điển: từ điển Đài Loan chỉ có nghĩa Phật giáo.",
+    "origin": "Ở Trung Quốc, 「三觀」 (tam quan) gọi chung thế giới quan, nhân sinh quan và giá trị quan; Đài Loan không dùng cách nói này.",
+    "taiwan_path": "Đài Loan nói 「觀念」 (quan niệm), 「價值觀」 (giá trị quan), 「想法」 (suy nghĩ), không gộp cả ba thành 「三觀」. Nói 「三觀不正」 (tam quan lệch lạc) ở Đài Loan nghe sẽ lạ.",
+    "china_path": "Ở Trung Quốc, 「三觀」 là từ hằng ngày tần suất rất cao: 「毀三觀」 (phá nát tam quan), 「三觀不合」 (tam quan không hợp), 「三觀正」 (tam quan đúng đắn), gần như là từ thay thế chung cho 「觀念」 (quan niệm).",
+    "fork_cause": "Khái niệm sinh ra từ hệ thống giáo dục chính trị Trung Quốc (triết học Mác-xít), thấm vào khẩu ngữ hằng ngày."
   },
   "toilet_paper": {
     "gloss": "Giấy vệ sinh",
     "glossHash": "f41b35454e10",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7754aeb0df39",
+    "notes": "Ở Đài Loan, 「衛生紙」 (giấy vệ sinh) gồm cả giấy dùng trong nhà vệ sinh lẫn khăn giấy. Ở Trung Quốc, 「紙巾」 (khăn giấy) nghiêng về khăn giấy lau mặt, giấy vệ sinh có tên khác. Khi mua ở siêu thị nên hỏi lại cho chắc.",
+    "origin": "「衛生紙」 (giấy vệ sinh) nhấn mạnh chức năng vệ sinh; 「紙巾」 (khăn giấy) nhấn mạnh chất liệu và hình dạng, tức giấy dạng khăn.",
+    "taiwan_path": "Khái niệm 「衛生紙」 (giấy vệ sinh) du nhập thời Nhật trị; sau chiến tranh trở thành tên chung của giấy dùng trong nhà vệ sinh và cũng gồm cả khăn giấy.",
+    "china_path": "Dùng 「紙巾」 (khăn giấy) làm tên chung cho khăn giấy lau mặt; giấy dùng trong nhà vệ sinh gọi riêng là 「廁紙」 (giấy vệ sinh) hoặc 「草紙」 (khẩu ngữ).",
+    "fork_cause": "Di sản tiếng Nhật (衛生 = hygiene, vệ sinh) cộng với chuẩn ngôn ngữ rẽ thành hai hướng.",
+    "exceptions": "Ở Đài Loan, 「面紙」 (khăn giấy lau mặt) chỉ riêng loại khăn giấy rút đóng hộp, kiểu Kleenex."
   },
   "tomato": {
     "gloss": "Cà chua",
@@ -2157,12 +2346,24 @@
   "tutorial": {
     "gloss": "hướng dẫn",
     "glossHash": "b2bb7ea91be8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ac621f3bad39",
+    "notes": "Người Đài Loan thấy 「視頻教程」 (video hướng dẫn) sẽ cảm thấy rất Trung Quốc, vì có đến hai từ của Trung Quốc: 視頻 (video) và 教程 (bài hướng dẫn). Đài Loan sẽ nói 「教學影片」 (video dạy học).",
+    "origin": "Đài Loan nói 「教學」 (hướng dẫn, dạng video hoặc bài viết), Trung Quốc nói 「教程」 (bài hướng dẫn).",
+    "taiwan_path": "Đài Loan nói 「教學影片」 (video dạy học), 「Python 教學」 (hướng dẫn Python), 「線上教學」 (dạy học trực tuyến); 「教程」 hầu như không dùng.",
+    "china_path": "Trung Quốc nói 「教程」 (bài hướng dẫn), 「視頻教程」 (video hướng dẫn), 「入門教程」 (hướng dẫn nhập môn); đây là tên gọi chuẩn của tài liệu học tập.",
+    "fork_cause": "Đài Loan và Trung Quốc ưa cách dịch khác nhau cho từ tutorial: Đài Loan dùng 「教學」 (dạy học) mang tính động từ, Trung Quốc dùng 「教程」 (giáo trình) mang tính danh từ."
   },
   "ultrasound": {
     "gloss": "siêu âm",
     "glossHash": "13eb578ebc63",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1826ebe8a926",
+    "notes": "Chữ B trong 「B超」 (siêu âm) chỉ Brightness mode (chế độ độ sáng), là chế độ thường gặp nhất của siêu âm. Người Đài Loan nghe 「B超」 thường phải nghĩ một chút mới hiểu là siêu âm.",
+    "origin": "Đài Loan gọi là 「超音波（檢查）」 (khám siêu âm), Trung Quốc gọi là 「B超」 (gọi tắt của siêu âm kiểu B). 「B超」 là từ hằng ngày trong hệ thống y tế Trung Quốc, ở Đài Loan hầu như không dùng.",
+    "taiwan_path": "Hệ thống y tế Đài Loan thống nhất dùng 「超音波」 (siêu âm), như 「腹部超音波」 (siêu âm bụng), 「產科超音波」 (siêu âm sản khoa), 「心臟超音波」 (siêu âm tim); người dân cũng gọi như vậy.",
+    "china_path": "Trung Quốc gọi tắt là 「B超」 (B-mode ultrasonography); các khoa trong bệnh viện thường ghi biển 「B超室」 (phòng siêu âm), là từ y tế rất đời thường.",
+    "fork_cause": "Hệ thống y tế hai bên tự phát triển cách gọi tắt riêng: Đài Loan lấy danh từ vật lý 「超音波」 (sóng siêu âm), Trung Quốc lấy dạng rút gọn theo kiểu kỹ thuật 「B超」."
   },
   "usb_drive": {
     "gloss": "Ổ lưu trữ USB",
@@ -2245,7 +2446,14 @@
   "wanglu": {
     "gloss": "mạng, internet",
     "glossHash": "0b72bededd9e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c92f2fc3224d",
+    "notes": "「網路」 (mạng) là một trong những từ bản địa ổn định nhất của Đài Loan, thống nhất cao từ môn máy tính ở tiểu học đến tin tức của truyền thông công nghệ. Thế hệ trẻ tuy tiếp xúc nhiều nội dung Trung Quốc nhưng cách dùng 「網路」 vẫn khá ổn định. Lưu ý: 「網絡」 (mạng) ít đứng một mình trong ngữ cảnh Đài Loan, thường xuất hiện trong một số ngữ cảnh kỹ thuật (như 「廣播網絡」, mạng phát thanh) hoặc khi dẫn tin của Trung Quốc.",
+    "origin": "「網路」 (mạng) là từ dịch chuẩn Bộ Giáo dục Đài Loan áp dụng khi phổ biến giáo dục tin học trong thập niên 1990, lấy từ 「網絡」 đổi âm tiết cho hợp thói quen tiếng Quốc ngữ ở Đài Loan (路 quen dùng hơn 絡 khi nói về kết nối). 「互聯網」 (Interconnected Network, mạng kết nối lẫn nhau) là tên dịch chính thức do Bộ Công nghiệp Thông tin chủ trì sau khi Trung Quốc kết nối internet quốc tế năm 1994, nhấn mạnh đặc trưng kỹ thuật là kết nối lẫn nhau.",
+    "taiwan_path": "Khi đưa giáo dục tin học vào chương trình trong thập niên 1990, Bộ Giáo dục thống nhất dịch là 「網路」. Sách giáo khoa của Viện Biên dịch Quốc lập, phòng máy tính và văn hóa BBS đều lấy 「網路」 làm chuẩn. Cộng đồng mạng Đài Loan (PTT...) cũng tiếp nối cách dùng này.",
+    "china_path": "Năm 1994 Trung Quốc chính thức kết nối internet quốc tế, nhà nước chọn 「互聯網」 (internet) làm từ dịch chuẩn. Sau thập niên 2010, 「網絡」 (chỉ chung các cấu trúc dạng mạng) song hành với 「互聯網」; từ sau chỉ riêng internet công cộng, từ trước bao gồm nghĩa rộng hơn như mạng nội bộ doanh nghiệp, mạng viễn thông.",
+    "fork_cause": "Đài Loan và Trung Quốc xây dựng hạ tầng mạng gần như cùng thời kỳ, nhưng từ dịch do cơ quan ngôn ngữ mỗi bên đặt ra: Đài Loan đi theo nghĩa 「路」 (đường, kết nối), Trung Quốc đi theo nghĩa 「聯」 (kết nối lẫn nhau).",
+    "exceptions": "Trong tài liệu kỹ thuật, 「網路拓撲」 (cấu trúc liên kết mạng) và 「網路架構」 (kiến trúc mạng) là cách dùng chuẩn, nhưng với 「神經網絡」 (mạng nơ-ron), do giao lưu thường xuyên với giới học thuật Trung Quốc trong lĩnh vực học sâu, 「神經網路」 và 「神經網絡」 cùng tồn tại trong giới học thuật Đài Loan; nên thống nhất dùng 「神經網路」."
   },
   "wassi": {
     "gloss": "khí gas",
@@ -2285,12 +2493,25 @@
   "window-gui": {
     "gloss": "window (GUI)",
     "glossHash": "8d6d980876ec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7463c421ac3a",
+    "notes": "「視窗作業系統」 (hệ điều hành cửa sổ) là tên gọi chung của Windows ở Đài Loan. Cửa sổ bật lên: 彈出視窗 (Đài Loan) và 彈窗, 彈出窗口 (Trung Quốc). Cửa sổ toàn màn hình: 全螢幕視窗 (Đài Loan) và 全屏窗口 (Trung Quốc).",
+    "origin": "Vùng hiển thị hình chữ nhật có thể thao tác độc lập trong hệ điều hành đồ họa.",
+    "taiwan_path": "Đài Loan dùng 「視窗」 (cửa sổ); 「視」 có nghĩa nhìn, hiển thị, mô tả sinh động một ô cửa nhìn thấy được. Bản tiếng Trung phồn thể của Windows OS dùng từ này.",
+    "china_path": "Trung Quốc dùng 「窗口」 (cửa sổ), gần với 「窗口」 (quầy giao dịch) trong đời thường như ở ngân hàng, nghĩa rộng hơn.",
+    "fork_cause": "Bản địa hóa Windows ở Đài Loan dùng 「視窗」, ở Trung Quốc dùng 「窗口」; cả hai đều hợp lý nhưng mỗi bên đã thành chuẩn riêng.",
+    "exceptions": "Tên chính thức của Microsoft Windows ở Đài Loan chính là 「視窗作業系統」 (hệ điều hành cửa sổ)."
   },
   "wu-xian-wang-lu": {
     "gloss": "mạng không dây hoặc Wi-Fi",
     "glossHash": "6d6dda0beedb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "66ee9f2e068a",
+    "notes": "Độ phủ Wi-Fi miễn phí nơi công cộng ở Đài Loan thuộc nhóm đầu châu Á; 「找WiFi」 (tìm WiFi) là một thói quen quan trọng trong văn hóa du lịch Đài Loan và cũng cho thấy hạ tầng số của Đài Loan đã trưởng thành.",
+    "origin": "Ở Đài Loan, 「無線網路」 (mạng không dây) chỉ chung Wi-Fi và các mạng truyền thông không dây; ở Trung Quốc, 「无线网络」 (chữ giản thể) đồng nghĩa. Cả hai đều được dùng song song với từ tiếng Anh 「Wi-Fi」.",
+    "taiwan_path": "「無線網路」 (mạng không dây) rất phổ biến ở Đài Loan; 「有沒有WiFi」 (có WiFi không) là câu đầu tiên người Đài Loan hỏi khi đến nơi mới. Chính phủ triển khai mạng không dây miễn phí 「iTaiwan」 ở nơi công cộng, và mạng không dây là hạ tầng cơ bản của đời sống số Đài Loan.",
+    "china_path": "「无线网络」 (mạng không dây) ở Trung Quốc cũng phổ biến, nhưng môi trường chính sách khác (tường lửa, nhu cầu dùng VPN) khiến trải nghiệm sử dụng khác với Đài Loan.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; tỷ lệ phổ cập mạng không dây ở Đài Loan và Trung Quốc đều cao, nhưng môi trường chính sách khác nhau."
   },
   "xi-yi-ji": {
     "gloss": "máy giặt",
@@ -2339,12 +2560,24 @@
   "xue-fen": {
     "gloss": "tín chỉ học thuật",
     "glossHash": "ea4cacc56830",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "e45bf921f7e7",
+    "notes": "Ở Đài Loan, 「學分」 (tín chỉ) nảy sinh cách nói hài hước: 「這門課我修夠了」 (môn này tôi học đủ rồi) ví với việc đã hiểu quá rõ một chuyện hay một người. Đây là ví dụ điển hình về văn hóa đại học thấm vào lời nói hằng ngày.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể); 「學分」 (tín chỉ) chỉ đơn vị học thuật nhận được khi học một môn.",
+    "taiwan_path": "Chế độ tín chỉ ở các đại học Đài Loan rất hoàn chỉnh; 「修學分」 (học tín chỉ), 「補學分」 (học bù tín chỉ), 「被當掉的學分」 (tín chỉ bị đánh trượt) là lời nói hằng ngày của sinh viên, và 「學分」 còn thành câu nói thịnh hành (「這個人我修夠了」, \"người này tôi học đủ rồi\").",
+    "china_path": "「学分」 (tín chỉ) ở Trung Quốc cũng là đơn vị cốt lõi của giáo dục đại học; chế độ 「績點」 (điểm trung bình, GPA) song hành với chế độ tín chỉ.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; chế độ tín chỉ phổ biến trong giáo dục đại học ở cả Đài Loan và Trung Quốc."
   },
   "ya-sui-qian": {
     "gloss": "Tiền lì xì đầu năm cho trẻ em",
     "glossHash": "957f8cf9c2ef",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "e1b521a07b1e",
+    "notes": "Bàn chuyện số tiền 「壓歲錢」 (tiền mừng tuổi) là đề tài cố định của gia đình Đài Loan dịp Tết; 「收到多少壓歲錢」 (được mừng tuổi bao nhiêu) là chuyện ở trường sau khi khai giảng, phản ánh ý nghĩa xã giao của văn hóa bao lì xì ở Đài Loan.",
+    "origin": "Từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng hoàn toàn giống nhau (chỉ khác chữ phồn thể và giản thể); chỉ bao lì xì người lớn cho con cháu dịp Tết Nguyên đán.",
+    "taiwan_path": "「壓歲錢」 (tiền mừng tuổi) là một trong những truyền thống quan trọng nhất của Tết Nguyên đán ở Đài Loan; số tiền trong bao được coi là thước đo thân sơ trong họ hàng, và 「領壓歲錢」 (nhận tiền mừng tuổi) là tục lệ trẻ em mong nhất.",
+    "china_path": "「压岁钱」 (tiền mừng tuổi) cũng là tục lệ quan trọng ngày Tết ở Trung Quốc, số tiền tùy địa phương và điều kiện gia đình; gần đây bao lì xì WeChat cũng trở thành phương tiện mừng tuổi số.",
+    "fork_cause": "Khác nhau ở chữ phồn thể và giản thể; phong tục gần giống nhau, nhưng Đài Loan không có văn hóa mừng tuổi số ở quy mô tương đương."
   },
   "yan-jiu-suo": {
     "gloss": "trường sau đại học",
@@ -2360,7 +2593,14 @@
   "yansuan-fa": {
     "gloss": "thuật toán",
     "glossHash": "8b66a26c878b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7e90ef17ae69",
+    "notes": "Trong tin tức về AI và khoa học máy tính, 「演算法 vs 算法」 (thuật toán) là dấu hiệu trực tiếp nhất để nhận ra nguồn Đài Loan hay Trung Quốc. Mọi bài liên quan của truyền thông công nghệ Đài Loan (科技報橘TechOrange, 數位時代 Business Next...) đều dùng 「演算法」. 「推薦演算法」 (thuật toán đề xuất) và 「機器學習演算法」 (thuật toán học máy) là từ chuẩn khi bàn về AI ở Đài Loan.",
+    "origin": "Từ dịch tiếng Trung của Algorithm ở Đài Loan và Trung Quốc đều lấy khái niệm cốt lõi 「算」 (tính toán), nhưng Đài Loan thêm 「演」 (diễn dịch, suy diễn) để nhấn mạnh tính quá trình, thành 「演算法」 (phương pháp diễn toán), còn Trung Quốc diễn đạt gọn trong hai chữ 「算法」 (phương pháp tính). Cả hai đều dịch nghĩa, khác ở chỗ có nhấn mạnh khái niệm động về 「演算過程」 (quá trình diễn toán) hay không.",
+    "taiwan_path": "Giáo dục khoa học thông tin ở Đài Loan đặt chuẩn thuật ngữ từ thập niên 1980, 「演算法」 (thuật toán) được đưa vào từ ngữ chuẩn của giáo trình khoa học máy tính bậc đại học. Môn thuật toán, sách giáo khoa và tài liệu kỹ thuật ở các đại học Đài Loan (Đại học Quốc gia Đài Loan, Giao thông, Thành Công...) đều dùng 「演算法」. Truyền thông và tin tức về AI, học máy ở Đài Loan tiếp nối chuẩn này.",
+    "china_path": "Giáo dục khoa học máy tính ở Trung Quốc dùng 「算法」 (thuật toán), gọn hơn. Trong làn sóng học sâu và nghiên cứu AI (từ thập niên 2010), 「算法」 có tần suất rất cao trên internet Trung Quốc (「推薦算法」 thuật toán đề xuất, 「算法黑箱」 hộp đen thuật toán, 「算法歧視」 phân biệt đối xử do thuật toán...).",
+    "fork_cause": "Đài Loan nghiêng về giữ trọn tính quá trình (chữ 「演」 trong 演算), Trung Quốc nghiêng về ngắn gọn (算法), phản ánh phong cách khác nhau khi đặt thuật ngữ.",
+    "exceptions": "Khi đọc bài nghiên cứu AI ở Đài Loan hoặc sách tiếng Trung của học giả Trung Quốc, có thể gặp 「算法」, nhưng bài viết trên Taiwan.md luôn dùng 「演算法」."
   },
   "yao-kong-qi": {
     "gloss": "thiết bị điều khiển từ xa",
@@ -2398,7 +2638,13 @@
   "yi-yuan": {
     "gloss": "nghị sĩ hoặc đại biểu",
     "glossHash": "3685ec795bb7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "5a6a7ef961b8",
+    "notes": "Nghị viên địa phương ở Đài Loan là cầu nối quan trọng giữa người dân và chính quyền; 「議員服務處」 (văn phòng tiếp dân của nghị viên) có ở khắp các khu dân cư, và 「陳情議員」 (gửi kiến nghị đến nghị viên) là cách thường gặp để giải quyết vấn đề địa phương.",
+    "origin": "Ở Đài Loan, 「議員」 (nghị viên) chỉ đại biểu dân cử của hội đồng huyện, thành phố; ở Trung Quốc, đại biểu của cơ quan lập pháp địa phương gọi là 「人大代表」 (đại biểu Đại hội đại biểu nhân dân). Hai hệ thống chính trị khác nhau.",
+    "taiwan_path": "Nghị viên hội đồng huyện, thành phố ở Đài Loan do dân bầu trực tiếp; 「地方議員服務選民」 (nghị viên địa phương phục vụ cử tri) là nền tảng của dân chủ cơ sở, còn 「議員質詢」 (nghị viên chất vấn) và 「議員關說」 (nghị viên can thiệp, gửi gắm) là những từ thường gặp trong văn hóa chính trị.",
+    "china_path": "Ở Trung Quốc, 「人大代表」 (đại biểu Đại hội đại biểu nhân dân) cấp huyện, thành phố được bầu gián tiếp; chức năng chính trị khác về bản chất so với nghị viên dân bầu trực tiếp của Đài Loan.",
+    "fork_cause": "Đại biểu địa phương được bầu trực tiếp trong nền dân chủ Đài Loan khác hẳn chế độ đại biểu Đại hội đại biểu nhân dân của Trung Quốc."
   },
   "yingmu": {
     "gloss": "Màn hình hiển thị",
@@ -2486,7 +2732,13 @@
   "zhen-tou": {
     "gloss": "biểu diễn đoàn rước lễ hội",
     "glossHash": "17f1c7f90bc6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f42425c8875d",
+    "notes": "Văn hóa trận đầu của Đài Loan có sức sống mới trong văn hóa đại chúng đương đại; 「電音三太子」 (Tam Thái Tử nhạc điện tử) đã trở thành biểu tượng văn hóa của du lịch Đài Loan, xuất hiện cả trên sân khấu quốc tế, là ví dụ tiêu biểu cho việc hiện đại hóa văn hóa truyền thống Đài Loan.",
+    "origin": "「陣頭」 (trận đầu) là các đội trình diễn trong lễ rước thần của tín ngưỡng dân gian Đài Loan, gồm nhiều hình thức như Bát Gia Tướng, Tống Giang Trận, múa rồng múa lân, Tam Thái Tử nhạc điện tử; đây là văn hóa dân tục được đặt tên trực tiếp bằng từ tiếng Đài.",
+    "taiwan_path": "Văn hóa trận đầu không thể thiếu trong các lễ rước thần ở Đài Loan; mỗi loại đại diện cho một đoàn hộ vệ thần linh và ý nghĩa văn hóa riêng. Những năm gần đây, 「電音陣頭」 (trận đầu nhạc điện tử) kết hợp nhạc điện tử, đưa văn hóa truyền thống đến với văn hóa đại chúng hiện đại và gây nhiều tranh luận.",
+    "china_path": "Vùng Mân Nam và Quảng Đông của Trung Quốc có hình thức trình diễn dân gian tương tự, nhưng từ 「陣頭」 là từ riêng của Đài Loan; hoạt động tương tự ở Trung Quốc gọi là 「舞獅」 (múa lân), 「遊神」 (rước thần)..., không gọi chung là 「陣頭」.",
+    "fork_cause": "Từ thuộc lớp nền tiếng Đài, là khái niệm cốt lõi của văn hóa tín ngưỡng dân gian Đài Loan, không có từ tương ứng trực tiếp ở Trung Quốc."
   },
   "zhen-zhu-nai-cha": {
     "gloss": "trà sữa trân châu",
@@ -2617,7 +2869,13 @@
   "上下文視窗": {
     "gloss": "cửa sổ ngữ cảnh",
     "glossHash": "933dd67ab4fd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "28404a9548a6",
+    "origin": "Độ dài nội dung mà mô hình ngôn ngữ đọc được trong một lần, thường tính bằng token.",
+    "taiwan_path": "Tài liệu tiếng Trung phồn thể của Claude viết 「上下文視窗」 (cửa sổ ngữ cảnh); tài liệu tiếng Trung phồn thể của Google Cloud viết 「脈絡窗口」, cùng trang đó cũng có 「脈絡視窗」 (đều là cửa sổ ngữ cảnh). Kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan chưa có từ này.",
+    "china_path": "Tài liệu tiếng Trung giản thể của Claude và báo cáo của Viện Nghiên cứu Thông tin và Truyền thông Trung Quốc đều viết 「上下文窗口」 (cửa sổ ngữ cảnh).",
+    "fork_cause": "Trong tin học, window ở Đài Loan dịch là 「視窗」 (cửa sổ), ở Trung Quốc dịch là 「窗口」 (cửa sổ).",
+    "exceptions": "Tên dịch ở Đài Loan chưa ổn định; tài liệu tiếng Trung phồn thể của Google Cloud phần nhiều viết 「脈絡窗口」 (cửa sổ ngữ cảnh)."
   },
   "上崗": {
     "gloss": "Bắt đầu làm việc",
@@ -2687,7 +2945,9 @@
   "不客氣": {
     "gloss": "Không có gì",
     "glossHash": "0fb86b23b7d9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f5723d0dba1a",
+    "notes": "⚠️ Khác biệt ghi ở mục này đang chờ xét lại (đợt theo dõi xu hướng từ ngữ 2026-12-05): trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), nghĩa đáp lại lời cảm ơn của 「不客氣」 (không có chi) không có dấu 「陸」 (Trung Quốc); Đài Loan và Trung Quốc chỉ khác nhau ở phần chú âm. Khi được cảm ơn, người Đài Loan hay nói 「不會」 (không có gì đâu, ứng với tiếng Đài 「免客氣」), nhưng 「不客氣」 Đài Loan cũng nói; dưới một bài năm 2024 của trang tin United Daily News có bình luận của người Đài Loan: \"Đúng, chúng tôi đều nói 不會 hoặc 不用謝, 不客氣...\". Trang hiện tại lại nói 不客氣 là cách nói thường gặp của Trung Quốc; câu này không đứng vững. Cả mục nên phán lại hay gỡ xuống là do người quan sát quyết định (OBSERVER-QUEUE). Đợt này tắt bộ chuyển đổi trước, để tránh câu 「他不客氣地吃起來」 (anh ấy ăn luôn chẳng khách sáo) bị đổi thành 「他不會地吃起來」 (câu vô nghĩa)."
   },
   "不斷電系統": {
     "gloss": "Hệ thống nguồn điện liên tục",
@@ -2767,7 +3027,10 @@
   "中古屋": {
     "gloss": "nhà cũ đã qua sử dụng",
     "glossHash": "64d0298e9ad2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "d5e3ae6beead",
+    "notes": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) cũng ghi rằng Đài Loan có cách nói 「二手屋」 (nhà cũ bán lại); ngoài ra 「中古屋」 (nhà cũ) ở Đài Loan còn có nghĩa chuyên biệt là 「完工領照超過三年的房屋」 (nhà đã hoàn công và được cấp phép hơn ba năm). 「二手房屋」 (nhà cũ bán lại) và 「二手房東」 (người thuê rồi cho thuê lại) có chứa chuỗi 二手房, nên bộ chuyển đổi của trang không tự động thay thế.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) giải thích là nhà đã qua ít nhất một lần mua bán lại; Trung Quốc nói 「二手房」 hoặc 「二手樓」 (nhà cũ bán lại), Đài Loan nói 「二手屋」 hoặc 「中古屋」 (nhà cũ). Mục từ phía Đài Loan còn có nghĩa chuyên biệt của 「中古屋」: nhà đã xây xong và nhận giấy phép sử dụng hơn ba năm. Các bài viết về thị trường nhà ở Đài Loan thường bàn song song nhà bán trước khi xây và nhà cũ."
   },
   "中國台灣": {
     "model": "gemma4:12b",
@@ -3146,7 +3409,10 @@
   "仲介": {
     "gloss": "Người môi giới (bất động sản)",
     "glossHash": "e78b0f195b51",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "329d6e17cb32",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Câu ví dụ của 「中介」 (trung gian, môi giới) trong 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) là \"vì thị trường nhà đất giao dịch sôi động, nhu cầu về 中介人員 (nhân viên môi giới) cũng tăng theo\"; chính từ điển Đài Loan dùng 「中介人員」 để chỉ người môi giới nhà đất, nên ở Đài Loan 「中介」 không hẳn là không thể chỉ môi giới nhà đất, chỉ là pháp quy và thói quen dùng 「仲介」 (môi giới). Đây là lý do auto_convert đặt là false. Ghi chú về bằng chứng: nguyên văn 《城市房地產管理法》 (Luật Quản lý bất động sản đô thị) của Trung Quốc gọi 「房地產中介服務機構」 (tổ chức dịch vụ môi giới bất động sản) đợt này chưa mở được nên không dẫn; cách gọi 「地產代理」 (đại lý địa ốc) ở Hồng Kông và Macau chưa kiểm chứng nên không dẫn; niên đại của khác biệt này không có bằng chứng nên không phân loại diễn biến lịch sử. Kho từ này còn có mục 「中介軟體」 (phần mềm trung gian), đó là middleware, nghĩa khác.",
+    "origin": "Nghề giới thiệu cho hai bên mua bán, đứng giữa kết nối và nhận thù lao. Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「仲介」 (môi giới) có dấu 「臺」 (Đài Loan), chú \"Trung Quốc là 『中介』\"; nghĩa môi giới bất động sản của 「中介」 có dấu 「陸」 (Trung Quốc), chú \"Đài Loan là 『仲介』\". Pháp quy Đài Loan cũng dùng 仲介: Điều 4 《不動產經紀業管理條例》 (Điều lệ quản lý ngành môi giới bất động sản) viết rằng ngành này là \"công ty hoặc cửa hiệu kinh doanh nghiệp vụ 仲介 hoặc bán thay theo quy định của điều lệ này\", và 「仲介業務」 (nghiệp vụ môi giới) được định nghĩa là nghiệp vụ trung gian hoặc đại lý trong mua bán, trao đổi, cho thuê bất động sản. 「中介」 ở Đài Loan còn có nghĩa chung là \"người hoặc sự vật ở giữa hai hay nhiều bên, có thể tạo sự kết nối\", nên những từ như 「中介軟體」 (phần mềm trung gian) vẫn dùng bình thường ở Đài Loan."
   },
   "任務欄": {
     "gloss": "thanh tác vụ (taskbar)",
@@ -3602,7 +3868,11 @@
   "優酪乳": {
     "gloss": "sữa chua",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4a2cf58ee81d",
+    "notes": "Bổ sung bằng chứng và sửa hai chỗ trong đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Cùng chỉ sản phẩm sữa lên men (yogurt). Cơ quan nhà nước Đài Loan chia 優格 (sữa chua đặc) và 優酪乳 (sữa chua uống) thành hai loại: câu Q39 trong 《食品標示問答集》 (Hỏi đáp về ghi nhãn thực phẩm) của Cục Quản lý Thực phẩm và Dược phẩm thuộc Bộ Y tế và Phúc lợi viết rằng sữa lên men 『凝態』 (dạng đông) đặt tên là 『○○優格』, sữa lên men dạng sánh đặt tên là 『○○優酪乳』 thì không vi phạm pháp luật; nghĩa là dạng đông ứng với 優格, dạng sánh ứng với 優酪乳. Câu cũ 「優格是希臘式較濃」 (優格 là kiểu Hy Lạp, đặc hơn) không khớp với cách phân loại chính thức này nên đã bỏ. Từ điển và cách phân loại chính thức có chỗ vênh nhau: 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) chú 「優格」 \"còn gọi là 『酸凝酪』\", 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「優格」 \"Trung Quốc là 『酸奶酪』\"; từ điển coi 優格 và 優酪乳 là đồng nghĩa, còn nhãn thực phẩm Đài Loan chia hai loại. 酸奶 (sữa chua) của Trung Quốc bao gồm cả 優酪乳 lẫn 優格 của Đài Loan, nên không thể ghép một đối một với 「優格」. Tên chính thức trong tiêu chuẩn quốc gia Trung Quốc GB 19302-2010 là 「發酵乳」 (sữa lên men) và 「酸乳」 (sữa chua), không dùng 「酸奶」. Ghi chú về bằng chứng: câu cũ 「源自日語ヨーグルト」 (bắt nguồn từ tiếng Nhật ヨーグルト) không tìm được nguồn mở ra được; 《重編國語辭典修訂本》 chỉ ghi 「優酪乳」 là từ ngoại lai của yogurt, không nói qua trung gian tiếng Nhật, nên câu này đã xóa; phân loại A của fork_type tạm chưa đổi, chờ bổ sung nguồn.",
+    "taiwan_path": "Đài Loan gọi sữa lên men là 「優酪乳」 (sữa chua uống).",
+    "china_path": "Trung Quốc gọi sữa lên men là 「酸奶」 (sữa chua), tức sữa bò có vị chua."
   },
   "優養化": {
     "gloss": "hiện tượng phú dưỡng",
@@ -3804,7 +4074,10 @@
   "全壘打": {
     "gloss": "cú đánh bóng vượt qua cả 4 căn cứ",
     "glossHash": "f45402a6da12",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4f465bf6fe04",
+    "notes": "Trong bóng chày, tiếng Nhật viết 「本塁打」 (cú home run), cùng dạng chữ với 「本壘打」 (cú home run) của Trung Quốc; chưa tìm được tài liệu về mối liên hệ giữa hai từ, nên còn phải kiểm chứng. 「紅不讓」 là cách phiên âm home run thời trước ở Đài Loan.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「本壘打」 (cú home run) là cách nói của Trung Quốc, giải thích là cú đánh trong bóng chày hoặc bóng mềm bay qua vạch home run, cho phép chạy hết các chốt để ghi điểm, và chú rằng Đài Loan gọi là 「紅不讓」 và 「全壘打」 (cú home run). Mục từ phía Đài Loan ghi thêm 「紅不讓」 cũng là cách nói của Đài Loan. Tin tức về giải bóng chày nhà nghề Đài Loan luôn viết 「全壘打」."
   },
   "全家桶": {
     "gloss": "gói giải pháp hoặc gói dịch vụ",
@@ -3857,7 +4130,10 @@
   "公事包": {
     "gloss": "cặp tài liệu",
     "glossHash": "868e143374f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a3e751509247",
+    "notes": "Khẩu ngữ Đài Loan cũng hay nói 「公文包」 (cặp đựng tài liệu), nhưng văn viết trang trọng phần nhiều dùng 「公事包」 (cặp đựng tài liệu). Vì cả hai đều có người dùng nên bộ chuyển đổi của trang không tự động thay thế.",
+    "origin": "Túi xách tay đựng giấy tờ, văn phòng phẩm và những thứ tương tự. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「公文包」 (cặp đựng tài liệu) là cách nói của Trung Quốc, Đài Loan là 「公事包」 (cặp đựng tài liệu); nghĩa giống nhau, khác ở 「公文」 (công văn) và 「公事」 (việc công). Mục đọc tin song ngữ của Liberty Times dịch nuclear briefcase là 「核子公事包」 (vali hạt nhân) và chú rằng briefcase chính là 「公事包」."
   },
   "公交": {
     "gloss": "xe buýt",
@@ -4048,7 +4324,10 @@
   "利多": {
     "gloss": "yếu tố tích cực cho thị trường",
     "glossHash": "911afc64e3bc",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a8d39035c59d",
+    "notes": "Trái với 「利多」 (yếu tố có lợi cho giá), Đài Loan nói 「利空」 (yếu tố bất lợi cho giá); Trung Quốc ngoài 「利空」 còn nói 「利淡」 (yếu tố bất lợi cho giá). 「便利好用」 (tiện và dễ dùng) có chứa chuỗi 利好, nên bộ chuyển đổi của trang không tự động thay thế. Việc từ này có phải từ Hồng Kông và Macau đi vào tiếng phổ thông Trung Quốc hay không còn chờ kiểm chứng.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「利好」 (yếu tố có lợi cho giá) là cách nói của Trung Quốc, giải thích là thuật ngữ chứng khoán chỉ nguyên nhân thuận lợi khiến giá cổ phiếu tăng, cũng chỉ chung tình hình có lợi cho thị trường, và chú rằng Đài Loan gọi là 「利多」, trái với 「利空」. Mục từ của Trung Quốc đặt 「利好」 đối với 「利淡」, mục từ của Đài Loan đặt 「利多」 đối với 「利空」. Báo tài chính Đài Loan khi nói về chứng khoán luôn dùng 「利多」."
   },
   "利比裡亞": {
     "gloss": "Liberia",
@@ -4280,7 +4559,13 @@
   "包袱": {
     "gloss": "gói đồ bọc vải, gánh nặng theo nghĩa bóng hoặc miếng hài",
     "glossHash": "86ea0a1f0f53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ae218af56d55",
+    "notes": "⚠️ Trường hợp bị gán nhầm, nay đã đính chính: tháng 2026-12 có bài đăng nói \"『包袱』 (tay nải) là từ Trung Quốc, ở Đài Loan chúng ta nói 『行李』 (hành lý)\", ảnh chụp màn hình được chia sẻ trên Facebook với hơn hai nghìn lượt thích (đợt rà soát từ ngữ gốc Trung Quốc kỳ ba, issue #2579). Kiểm chứng cho thấy không đúng. Từ điển của Bộ Giáo dục ghi cả ba nghĩa, và tiêu đề thông cáo ngày 2026-12-13 của Bộ Môi trường chính là 「告別歷史包袱」 (Từ biệt gánh nặng lịch sử). Phần bài đăng nói đúng là thói quen hằng ngày: khi đi du lịch, người Đài Loan quả thật nói 「行李」 (hành lý). Ít dùng hằng ngày và 「不是台灣的詞」 (không phải từ của Đài Loan) là hai chuyện khác nhau.",
+    "origin": "Hành lý gói bằng vải cho dễ mang, đã có ví dụ trong 《紅樓夢》 (Hồng lâu mộng) và 《老殘遊記》 (Lão Tàn du ký). Về sau mượn để chỉ gánh nặng, cũng chỉ mảng miếng gây cười trong tấu hài. 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan) ghi cả ba nghĩa, câu ví dụ là 「收拾包袱起程吧」 (thu xếp tay nải lên đường thôi) và 「傳統包袱、人情包袱」 (gánh nặng truyền thống, gánh nặng ân tình).",
+    "taiwan_path": "Đồ mang theo khi ra ngoài, Đài Loan thường nói 「行李」 (hành lý). 「包袱」 phần nhiều dùng với nghĩa gánh nặng, ví dụ gánh nặng lịch sử, gánh nặng ân tình; nói 「收拾包袱」 (thu xếp tay nải) người ta cũng hiểu.",
+    "china_path": "Cũng có đủ ba nghĩa. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) chỉ chú thêm rằng tấm vải dùng để gói đồ ở Trung Quốc còn gọi là 「包袱皮兒」 (vải gói).",
+    "fork_cause": "Không có khác biệt. Chỉ là khi nói về hành lý hằng ngày, Đài Loan ít dùng từ này hơn."
   },
   "包郵": {
     "gloss": "bao phí vận chuyển",
@@ -4466,7 +4751,10 @@
   "反聖嬰": {
     "gloss": "hiện tượng La Niña",
     "glossHash": "df6832481590",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1a243783851c",
+    "notes": "Tin tức Đài Loan thường đặt 「反聖嬰」 (La Niña, nghĩa đen là \"phản El Niño\") cạnh từ phiên âm 「拉尼娜」 (La Niña). Bản thân từ phiên âm không sai, nhưng khi viết thông thường Đài Loan quen dùng 「反聖嬰」. Tác giả bài bình luận trên United Daily News được trích dẫn là chuyên gia khí tượng độc lập; câu này dẫn lại lời của Cục Khí tượng Trung ương.",
+    "origin": "Hiện tượng khí quyển và đại dương trong đó nhiệt độ nước bề mặt ở đông Thái Bình Dương giảm so với trung bình. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) giải thích 「拉尼娜」 là phiên âm của tiếng Tây Ban Nha La Niña, đặt tên theo thế đối lập với 「厄爾尼諾」 (El Niño), và ghi đó là cách nói của Trung Quốc. Đài Loan thì dịch nghĩa: hiện tượng ngược với 「聖嬰」 (El Niño, nghĩa đen là \"Hài nhi thánh\") được gọi là 「反聖嬰」."
   },
   "反鏈結": {
     "gloss": "gỡ bỏ liên kết",
@@ -5080,7 +5368,10 @@
   "國中教育會考": {
     "gloss": "Kỳ thi tuyển sinh vào cấp ba",
     "glossHash": "9c5a2d049802",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "72a4d7bbdaed",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315), độ ưu tiên thấp. Mục này chỉ đối chiếu chế độ: đơn vị tổ chức và cách thiết kế hai bên khác nhau, không phải hai tên gọi của cùng một thứ. Ghi chú về bằng chứng: đợt này chưa đối chiếu từng mục để so sánh đầy đủ hai chế độ (chủ thể tổ chức, quy định về việc có ra đề thống nhất không); ở trên chỉ dẫn đơn vị tổ chức và tiêu đề trang chính thức. Đợt này chưa tìm được ví dụ truyền thông Đài Loan dùng 「中考」 (kỳ thi vào trung học phổ thông) cho việc lên cấp từ trung học cơ sở ở Đài Loan; 「中考」 không phải tên chế độ ở Đài Loan, nhưng đó là không thấy trên các trang chính thức của Đài Loan, không thể viết 「台灣沒人說」 (ở Đài Loan không ai nói).",
+    "origin": "Hai bên là hai chế độ thi khác nhau. 「國中教育會考」 (kỳ thi đánh giá chung bậc trung học cơ sở) của Đài Loan do Bộ Giáo dục lập ban thúc đẩy để tổ chức; 《國中教育會考推動會設置要點》 (Quy định thành lập ban thúc đẩy kỳ thi) ghi rõ lập ra để \"lập kế hoạch, điều phối và thực hiện các công việc của 國中教育會考\", và tiêu đề trang web chính thức là 「國中教育會考」. 「中考」 (kỳ thi vào trung học phổ thông) của Trung Quốc trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) có dấu 「陸」 (Trung Quốc), giải thích là \"kỳ thi tuyển sinh chung để học sinh tốt nghiệp trung học cơ sở vào trường trung học phổ thông hoặc trường trung cấp chuyên nghiệp\"; ngày 2022-04-06, Văn phòng Bộ Giáo dục Trung Quốc ban hành 《關於做好2022年中考命題工作的通知》 (Thông báo về việc làm tốt công tác ra đề thi 中考 năm 2022), cùng trang dẫn 「初中學業水平考試命題工作」 (công tác ra đề kỳ thi trình độ học tập bậc trung học cơ sở); do đơn vị cấp tỉnh tổ chức, ví dụ 《做好2025年全省初中學業水平考試工作》 (Làm tốt kỳ thi trình độ học tập bậc trung học cơ sở toàn tỉnh năm 2025)."
   },
   "國企": {
     "gloss": "doanh nghiệp nhà nước",
@@ -5246,7 +5537,10 @@
   "基因體": {
     "gloss": "bộ gen",
     "glossHash": "092eff0337d2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fc413316836e",
+    "notes": "Giới học thuật Đài Loan và Viện Nghiên cứu Y tế Quốc gia dùng 「基因體」 (bộ gen), ví dụ 「台灣全基因體定序聯盟」 (Liên minh giải trình tự toàn bộ hệ gen Đài Loan). 「基因組合」 (tổ hợp gen) là một từ khác, có chứa 基因組, nên bộ chuyển đổi của trang không tự động thay thế.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「基因組」 (bộ gen) là cách nói của Trung Quốc, giải thích là vật chất di truyền của một sinh vật hoặc virus, gồm toàn bộ gen và các trình tự axit nucleic không mã hóa, và chú rằng Đài Loan gọi là 「基因體」 (bộ gen). Cả hai đều dịch nghĩa từ genome, khác ở chữ cuối là 「組」 (nhóm) hay 「體」 (thể). Liên minh mà Viện Nghiên cứu Y tế Quốc gia Đài Loan tuyên bố thành lập có tên chính là 「台灣全基因體定序聯盟」."
   },
   "基本類型": {
     "gloss": "kiểu cơ bản",
@@ -5549,7 +5843,10 @@
   "天花板": {
     "gloss": "mức cao nhất",
     "glossHash": "3b1289946585",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "fd065a2ea103",
+    "notes": "Từ có nguồn gốc gây tranh cãi: bản thân phép ví von này Đài Loan và Trung Quốc đều có, còn trào lưu dùng nó thành mẫu câu là từ Trung Quốc đưa vào. Đây là ví dụ sống về việc các nguồn kiểm chứng cho kết luận trái ngược nhau.",
+    "origin": "Chỉ trình độ cao nhất trong một lĩnh vực (「演技天花板」, \"trần nhà của diễn xuất\"), xuất phát từ phép ví 「觸及天花板＝到頂」 (chạm trần = đến đỉnh). Nguồn gốc còn tranh cãi: danh sách từ Trung Quốc trên Dcard có ghi từ này, nhưng cũng có người kiểm chứng rằng chương trình tuyển chọn năm 2022 của Đài Loan 《原子少年》 (Atom Boyz) đã dùng 「天花板」 (trần nhà) để tả nhóm hàng đầu, còn phép ví 「玻璃天花板」 (trần kính) trong kinh tế học đã phổ biến ở Đài Loan và Trung Quốc từ lâu trước đó. Điều chắc chắn là việc dùng ồ ạt mẫu câu 「XX天花板」 (trần nhà của XX) do mạng Trung Quốc khởi xướng."
   },
   "太妃糖": {
     "gloss": "kẹo bơ",
@@ -5561,7 +5858,10 @@
   "太空梭": {
     "gloss": "con tàu vũ trụ",
     "glossHash": "54ea675a0ef5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1f6d004bc3d2",
+    "notes": "Trung Quốc đặt tên bằng 「航天」 (hàng không vũ trụ) cộng 「飛機」 (máy bay), Đài Loan bằng 「太空」 (vũ trụ) cộng 「梭」 (con thoi).",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「航天飛機」 (tàu con thoi) là cách nói của Trung Quốc, giải thích là phương tiện bay giống máy bay, dùng tên lửa đẩy, có thể đi lại nhiều lần giữa Trái Đất và quỹ đạo, và chú rằng Đài Loan gọi là 「太空梭」 (tàu con thoi). Trung Quốc đặt tên bằng 「航天」 (hàng không vũ trụ) cộng 「飛機」 (máy bay), Đài Loan bằng 「太空」 (vũ trụ) cộng 「梭」 (con thoi); từ điển cho biết hai từ chỉ cùng một vật. Khi đưa tin về tàu Endeavour đã nghỉ hưu của Mỹ, báo chí Đài Loan gọi thẳng là 太空梭."
   },
   "太陽眼鏡": {
     "gloss": "kính râm",
@@ -6594,7 +6894,10 @@
   "座標": {
     "gloss": "tọa độ",
     "glossHash": "664593a51d65",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "23f4e1020f24",
+    "notes": "Bổ sung lớp nghĩa ngày 2026-08-22: mục gốc chỉ ghi khác biệt về dạng chữ (座標／坐標, tọa độ). Tháng 2026-08, một bài trên Threads có hơn 2,000 lượt xem chỉ ra lớp thứ hai: cách viết 「座標：臺中」 (tọa độ: Đài Trung) là cách dùng của Trung Quốc; Đài Loan nói địa điểm, huyện thành phố, vị trí. Kiểu thâm nhập 「同字形、被塞進新義項」 (cùng dạng chữ nhưng bị nhét thêm nghĩa mới) kín đáo hơn nhiều so với khác biệt dạng chữ; trường hợp cùng kiểu có thể xem [流量](流量.yaml) (đại lượng vật lý → độ nổi tiếng).",
+    "origin": "Hai lớp khác biệt chồng lên cùng một từ. Lớp dạng chữ: Đài Loan viết 「座標」, Trung Quốc viết 「坐標」 (tọa độ), khác biệt lâu đời đã được 《大陸用語檢索手冊》 (Sổ tay tra cứu từ ngữ Trung Quốc) ghi lại từ năm 1997. Lớp nghĩa: mạng Trung Quốc dùng 「座標」 với nghĩa 「所在地」 (nơi đang ở), khi tự giới thiệu trên mạng xã hội viết 「座標：北京」 (tọa độ: Bắc Kinh); Đài Loan thì nói 「地點」 (địa điểm), 「位置」 (vị trí), 「人在台中」 (đang ở Đài Trung). Ở Đài Loan, 座標 vẫn là thứ phải có trị số (kinh vĩ độ, tọa độ phẳng)."
   },
   "庫存出清": {
     "gloss": "xả kho hàng tồn",
@@ -6614,7 +6917,10 @@
   "廁所": {
     "gloss": "Nhà vệ sinh",
     "glossHash": "88f193f1f816",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f802b25f41fc",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Toàn văn 《建築技術規則建築設計施工編》 (Quy tắc kỹ thuật xây dựng, phần thiết kế và thi công) có 「廁所」 (nhà vệ sinh) 24 lần, 「浴廁」 (phòng tắm kèm nhà vệ sinh) 2 lần, 「衛生間」 (phòng vệ sinh) 0 lần (tra ngày 2026-12-13, bản có ngày sửa đổi trên trang là ngày 4 tháng 12 năm Dân Quốc 115). Ghi chú về bằng chứng: không có bằng chứng rằng Đài Loan hoàn toàn không dùng 「衛生間」, chỉ có thể viết là không tìm thấy, không thể viết 「台灣不用」 (Đài Loan không dùng). Cũng chưa tra xem tài liệu Đài Loan thời kỳ đầu (từ thời Nhật trị đến sau chiến tranh) có dùng 「衛生間」 không. 「便所」 (nhà xí) trong khẩu ngữ Đài Loan bắt nguồn từ tiếng Nhật (べんじょ), mục 「便所」 của 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) có ghi; cách nói này không đưa vào cột Đài Loan của mục này. 「衛浴」 (thiết bị vệ sinh và tắm) Đài Loan và Trung Quốc đều có, phạm vi gồm cả tắm rửa, không phải từ tương ứng của Đài Loan cho 「衛生間」.",
+    "origin": "Phòng để đi vệ sinh. Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「衛生間」 (phòng vệ sinh) có dấu 「陸」 (Trung Quốc), giải thích là \"phòng có thiết bị vệ sinh, để người ta đại tiểu tiện\", chú \"Đài Loan là 『廁所』, 『便所』, 『洗手間』\". Cùng từ điển, hai mục 「廁所」 (nhà vệ sinh) và 「洗手間」 (phòng rửa tay) đều chú \"Trung Quốc cũng viết 『衛生間』\". Trong 〈兩岸常用詞語對照表〉 (bảng đối chiếu từ thông dụng Đài Loan và Trung Quốc) của 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan), phía Đài Loan liệt kê 「廁所」, 「洗手間」, phía Trung Quốc liệt kê bốn từ 「便所／廁所／洗手間／衛生間」; nghĩa là Trung Quốc cũng nói 廁所 và 洗手間, còn 衛生間 là cách nói chủ đạo mà Trung Quốc có thêm. Pháp quy Đài Loan cũng dùng 廁所: Điều 47 《建築技術規則建築設計施工編》 viết \"công trình có phòng ở mà diện tích sàn từ ba mươi mét vuông trở lên thì phải bố trí 廁所\"."
   },
   "廣告區": {
     "gloss": "khu vực quảng cáo",
@@ -6639,7 +6945,10 @@
   "延長線": {
     "gloss": "Dây nối dài hoặc ổ cắm điện",
     "glossHash": "90cafe869060",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b432277e3936",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Từ đầu mục dùng 「延長線」 (dây nối dài), không dùng 「插排」 (ổ cắm nhiều lỗ), vì từ điển và văn bản chính thức của Trung Quốc đều lấy 「接線板／插線板」 (bảng ổ cắm) làm chính. Ghi chú về bằng chứng: ở Đài Loan, 「插排」 chỉ tìm được một chuỗi từ khóa nhồi trong trang đấu giá (tiêu đề của người bán trên Yahoo 拍賣, Yahoo Đấu giá), không có ví dụ đáng tin; đã tìm một lượt các trang sản phẩm có tên 「插排」 ở những nơi bán hàng lớn của Đài Loan mà không thấy, đây là kết quả phủ định, không thể viết thành 「台灣不用」 (Đài Loan không dùng). 「拖板」 và 「拖蘇」 là tên khác do Wikipedia liệt kê, chưa tra nguồn gốc và khu vực nên không dẫn. Thời điểm rẽ nhánh của nhóm từ này không có bằng chứng nên không phân loại.",
+    "origin": "Dây điện dùng để kéo dài khoảng cách tới nguồn, có gắn nhiều ổ cắm. Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「延長線」 (dây nối dài) có dấu 「臺」 (Đài Loan), giải thích là \"dây điện kéo dài khoảng cách giữa nguồn điện và phích cắm; đầu ổ cắm thường có nhiều ổ\", chú \"Trung Quốc là 『接線板』, 『線板』, 『插排』, 『排插』\". Mục 「接線板」 (bảng ổ cắm) có dấu 「陸」 (Trung Quốc), chú \"Đài Loan là 『延長線』\". Trong 〈兩岸常用詞語對照表〉 (bảng đối chiếu từ thông dụng Đài Loan và Trung Quốc) của 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan), phía Đài Loan là 「延長線」, phía Trung Quốc là 「接線板」. Chữ dùng trong văn bản chính thức của Trung Quốc không cố định: bài của CCTV.com ngày 2025-08-29 dùng 「插線板」 ở tiêu đề, toàn bài có 「插线板」 29 lần, 「插排」 0 lần; khuyến cáo của Cục Quản lý Thị trường Thượng Hải ngày 2025-09-01 dùng 「插排」 ở tiêu đề, cùng trang có 「插线板」 17 lần, 「插排」 19 lần, dùng song song cả hai. Đài Loan dùng 「延長線」, ví dụ PTS ngày 2022-03-02 \"ở Đài Nam, trong gần 3 năm có 85 vụ cháy do 延長線\", và Central News Agency ngày 2024-10-22 \"延長線 『插好插滿』 (cắm kín mọi ổ) có thể thành 『不定時炸彈』 (bom nổ chậm)\"."
   },
   "建教合作": {
     "gloss": "hợp tác giáo dục và đào tạo",
@@ -6649,7 +6958,10 @@
   "建案": {
     "gloss": "Dự án xây dựng nhà ở",
     "glossHash": "096928d923f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4f5c474a0b7e",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Ghi chú về bằng chứng: 「樓盤」 (dự án nhà đất) đồng thời là từ thông dụng trong ngành địa ốc Hồng Kông; có thể nguồn gốc là Hồng Kông và Macau, nhưng đợt này chưa mở nguồn Hồng Kông nào nên chỉ có thể ghi là chưa kiểm chứng. Về ví dụ truyền thông Đài Loan dùng 「樓盤」, đợt này đã tìm một lượt trong tên miền của các báo lớn, kết quả hầu như đều là 「建案」 (dự án nhà ở) và 「推案」 (đưa dự án ra bán), không thấy 「樓盤」. Đây là kết quả phủ định của một lượt tìm kiếm, không thể viết thành 「台灣不用樓盤」 (Đài Loan không dùng 樓盤). Đài Loan còn có từ 「尾盤」 (những căn cuối của dự án), khác dạng chữ và khác nghĩa, nên không gộp vào. Chưa có bằng chứng về thời điểm rẽ nhánh của nhóm từ này nên không phân loại.",
+    "origin": "Dự án nhà đất đang xây hoặc đang bán. Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「樓盤」 (dự án nhà đất) có dấu 「陸」 (Trung Quốc), giải thích là \"chỉ nhà đất đang xây hoặc đang bán, cho thuê; một 樓盤 có thể là một căn nhà, một tòa cao ốc...\"; cùng từ điển, mục 「建案」 (dự án nhà ở) có dấu 「臺」 (Đài Loan), giải thích là 「建築方案」 (phương án xây dựng), câu ví dụ là 「房市低迷，建案驟減」 (thị trường nhà ảm đạm, dự án giảm mạnh)."
   },
   "建構函式": {
     "gloss": "hàm khởi tạo",
@@ -6962,7 +7274,11 @@
   "忽悠": {
     "gloss": "lừa gạt",
     "glossHash": "87c39a09e9ad",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "866807262b93",
+    "notes": "Thuộc nguồn gốc phương ngữ Trung Quốc, không phải từ mới trên mạng; khác biệt chỉ nằm ở nghĩa lừa gạt, nghĩa 「晃動」 (lắc lư) không tính. Ghi chú về bằng chứng: 《重編》 (bản chỉnh lý) không có mục 「唬弄」 (lừa phỉnh), nhưng 《兩岸常用詞典》 thì có (cũng viết 「糊弄」). Cột Đài Loan hiện thiếu nguyên văn lời cư dân mạng Đài Loan, đã ghi ở mục còn thiếu bên dưới. Bổ sung 2026-12-05: ngày 2010-04-24, trên bảng HuGe của PTT, có cư dân mạng đưa 「忽悠: 欺騙」 (忽悠: lừa gạt) vào bảng đối chiếu 「內地／大陸用詞」 (từ dùng ở Trung Quốc); mười sáu năm trước, cư dân mạng Đài Loan đã coi nó là từ ngoại lai cần giải thích. 「唬爛」 (nói phét) trong 《兩岸常用詞典》 có dấu 「臺」 (Đài Loan), nghĩa là khoác lác, phóng đại, chỉ trùng một phần với nghĩa lừa gạt nên không ghi vào cột Đài Loan; 「晃點」 (cho leo cây) thì cả ba từ điển đều không có.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) cho 「忽悠」 hai nghĩa: 「晃動；搖擺」 (lắc lư, đung đưa) không ghi khu vực, còn 「說謊話蒙騙」 (nói dối để lừa) có dấu 「陸」 (Trung Quốc). 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) không có từ này. Cách giải thích thường gặp cho rằng đây là từ của Quan thoại Đông Bắc, nổi lên nhờ tiểu phẩm của Triệu Bản Sơn trong chương trình đón xuân năm 2001; đoạn này đợt này mới chỉ thấy bản tóm tắt, chưa đọc được từ điển phương ngữ.",
+    "fork_cause": "Khẩu ngữ miền Bắc nổi khắp Trung Quốc nhờ tiểu phẩm chương trình đón xuân; nghĩa lừa gạt ở Đài Loan có những cách nói khác như 「唬弄」 (lừa phỉnh)."
   },
   "怎麼回事": {
     "gloss": "có chuyện gì vậy",
@@ -7119,7 +7435,13 @@
   "應激": {
     "gloss": "phản ứng với căng thẳng ở người hoặc động vật",
     "glossHash": "0036300f1fe1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6fa6ea0de264",
+    "notes": "Được báo về vào tháng 2026-12 trong đợt rà soát từ ngữ gốc Trung Quốc kỳ hai (issue #2375). Bằng chứng: bài tiếng Trung phồn thể năm 2019 trên trang dạy hành vi động vật PennyAcademy viết thẳng 「Stress（緊迫，在大陸稱為應激）」 (Stress: căng thẳng, ở Trung Quốc gọi là 應激); bài của bác sĩ thú y Đài Loan về việc đưa mèo đi khám và thảo luận năm 2021 trên bảng Mèo của PTT đều nói 「緊迫」 (căng thẳng ở động vật). Ghi chú về bằng chứng: 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) có mục 「應激」 (phản ứng stress), không ghi khu vực; 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) không có mục từ này. Chưa tra được 「應激」 vào Đài Loan sớm nhất từ khi nào.",
+    "origin": "Từ dịch học thuật của Trung Quốc cho stress trong tiếng Anh, dùng trong y học, tâm lý học và chăm sóc động vật, ví dụ 「貓咪應激了」 (mèo bị stress), 「創傷後應激障礙」 (rối loạn stress sau sang chấn). Đài Loan dịch khác nhau tùy đối tượng: với động vật nói 「緊迫」 (căng thẳng), 「緊迫反應」 (phản ứng căng thẳng); với người nói 「壓力」 (áp lực), 「壓力反應」 (phản ứng áp lực); PTSD là 「創傷後壓力症候群」 (hội chứng căng thẳng sau sang chấn).",
+    "taiwan_path": "Bác sĩ thú y và người nuôi thú ở Đài Loan nói 「緊迫」 (căng thẳng). 「應激」 những năm gần đây vào theo video thú cưng và mạng xã hội; năm 2026 đã có bài tổng hợp lời nhắc của bác sĩ thú y: trên mạng từ này được dùng cho mọi mức, từ hơi căng thẳng đến sốc nặng, nên trong phòng khám nghe không biết nặng nhẹ ra sao.",
+    "china_path": "Từ dịch học thuật → từ hằng ngày trong chăm sóc thú cưng (「猫咪应激了怎么办」, \"mèo bị stress thì làm sao\").",
+    "fork_cause": "Cùng một từ nước ngoài, Đài Loan và Trung Quốc mỗi bên dịch một cách."
   },
   "應用": {
     "gloss": "Ứng dụng",
@@ -7164,7 +7486,10 @@
   "我對象": {
     "gloss": "Bạn trai / Bạn gái / Người yêu",
     "glossHash": "b6a81727c335",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "62d351eed91b",
+    "notes": "Ghi chú về bằng chứng: (trúng một phần kiểu Đài Loan vốn có) 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) ghi cho 「對象」 (đối tượng) nghĩa 「戀愛的另一半」 (nửa kia trong tình yêu), truyền thông Đài Loan cũng viết 「尋找對象」 (tìm người yêu, TVBS 2026). Cách nói của Đài Loan trong mục 「脫單」 (hết độc thân) của kho này cũng có 「交到對象」 (có người yêu). Vì vậy mục này chỉ thu nhận cách 「拿對象當稱呼」 (dùng 對象 làm từ xưng hô), không thu nhận cả từ. Hằng ngày người Đài Loan gọi người yêu của mình phần nhiều là 男朋友 (bạn trai), 女朋友 (bạn gái), 另一半 (nửa kia); đây là quan sát của Che-Yu ngày 2026-12-04. Tháng 2026-12, một chuỗi thảo luận trên Threads có 120.000 lượt xem đã bổ sung nguyên văn lời cư dân mạng (đợt rà soát từ ngữ gốc Trung Quốc kỳ ba, issue #2579): có người nói 「我們台灣一直都講『另一半』」 (ở Đài Loan chúng tôi vẫn luôn nói nửa kia), \"ít nhất cũng nói bạn trai/bạn gái tôi chứ\"; có người nói bà ngoại hay hỏi bằng tiếng Đài 「你是有沒有找到對象」 (cháu tìm được ai chưa), còn 「我談了一個對象」 (tôi đang quen một người) mới là cách dùng của Trung Quốc; cũng có người xếp 「處對象」 (hẹn hò) vào từ Trung Quốc và 「還沒有對象」 (chưa có người yêu) vào từ Đài Loan. Trong cùng chuỗi, cũng có cư dân mạng Đài Loan thấy 「對象」 rất tiện vì không phải tiết lộ giới tính của người yêu. Đây là ý kiến cư dân mạng, không phải thống kê ngữ liệu, tỷ lệ chênh bao nhiêu vẫn chưa có con số. Bản thân cách nói 「我對象」 (người yêu tôi) đợt này chưa tìm được ví dụ nguyên văn; ghi chú khu vực 「主要用於中國大陸」 (chủ yếu dùng ở Trung Quốc) là của Wiktionary ở mục 「處對象」. Cách nói trong khẩu ngữ miền Bắc và Đông Bắc đợt này không có nguyên văn trực tiếp nên không viết. Tiếng Quảng Đông cũng có câu 「你有對象未啊？」 (bạn có người yêu chưa), không phải riêng Trung Quốc mới có.",
+    "origin": "Dùng 「對象」 (đối tượng) để gọi thẳng người yêu đang hẹn hò của mình, ví dụ 「我對象」 (người yêu tôi); 「處對象」 thì là yêu đương, hẹn hò. Wiktionary ghi 「處對象」 là khẩu ngữ chủ yếu dùng ở Trung Quốc. Nghĩa này của 「對象」 từ điển của Bộ Giáo dục Đài Loan cũng có (nửa kia trong tình yêu), Đài Loan cũng nói 「尋找對象」 (tìm người yêu), 「交到對象」 (có người yêu); khác ở chỗ khi nói về người yêu của mình, người Đài Loan hằng ngày phần nhiều nói thẳng 男朋友 (bạn trai), 女朋友 (bạn gái), 另一半 (nửa kia)."
   },
   "我的文件": {
     "gloss": "Tài liệu của tôi",
@@ -7200,7 +7525,13 @@
   "手搓": {
     "gloss": "tự tay làm từ đầu",
     "glossHash": "6b016f6f5d3b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "1eaa1d9c1088",
+    "notes": "Từ đang quan sát: được báo về vào tháng 2026-12 trong đợt rà soát từ ngữ gốc Trung Quốc kỳ ba (issue #2579). Ghi chú về bằng chứng: phía Đài Loan hiện phần nhiều chỉ thấy người chỉ ra hoặc than phiền về từ này, chưa tìm được nguyên văn người Đài Loan dùng nghĩa thịnh hành như từ hằng ngày, nên viết là 「剛開始被注意到」 (mới bắt đầu được chú ý). Từ điển: 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) không có mục 「手搓」 (vê tay); 「手作」 (làm thủ công) thì có, nhưng giải thích là thợ thủ công và tay nghề, không phải nghĩa của 「手作市集」 (chợ đồ thủ công) ngày nay.",
+    "origin": "Nghĩa gốc là dùng tay vò, vê nhiều lần, ví dụ vê bánh trôi. Nghĩa thịnh hành trên mạng Trung Quốc là 「不套現成模板、不靠 AI 一鍵生成，從頭自己做完」 (không dùng mẫu có sẵn, không nhờ AI tạo bằng một nút bấm, tự làm từ đầu đến cuối), ví dụ tự tay làm áp phích, tự tay viết lời quảng cáo. Danh sách mười từ thịnh hành của năm do tạp chí 《咬文嚼字》 (Yaowen Jiaozi) công bố ngày 1 tháng 12 năm 2026 xếp 「手搓」 thứ hai; Xiaohongshu cũng chọn nó làm từ khóa của năm 2026.",
+    "taiwan_path": "Nghĩa gốc ở Đài Loan xưa nay vẫn có. Nghĩa thịnh hành bắt đầu được chú ý trên Threads từ cuối năm 2026; có người hỏi câu 「在這個AI時代還能看到有人純『手搓』做的招牌」 (thời AI này mà còn thấy biển hiệu làm hoàn toàn bằng tay) có phải từ Trung Quốc không, còn bản thân họ nghĩ ngay đến thạch aiyu vò bằng tay. Nói cùng việc ấy, Đài Loan phần nhiều nói 手作 (làm thủ công), 手工做 (làm bằng tay), 自己做 (tự làm).",
+    "china_path": "Động tác thủ công khi chế biến thực phẩm → video ngắn về đồ làm bằng tay → 「自己動手做」 (tự tay làm), đối lập với nội dung do AI tạo ra.",
+    "fork_cause": "Nghĩa gốc là chung, nghĩa thịnh hành mới nảy sinh trên mạng Trung Quốc."
   },
   "手柄": {
     "gloss": "Tay cầm điều khiển",
@@ -7246,7 +7577,10 @@
   "打call": {
     "gloss": "cổ vũ / ủng hộ",
     "glossHash": "69d69cbf888f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2297340b475b",
+    "notes": "Từ gốc Nhật, du nhập sau khi cách dùng ở Trung Quốc đã mở rộng nghĩa. 「應援」 (cổ vũ) của Đài Loan và 「打call」 (cổ vũ, ủng hộ) của Trung Quốc là hai lần vay mượn riêng từ cùng một nền văn hóa Nhật.",
+    "origin": "Bắt nguồn từ 「コール」 (call: khán giả hô khẩu hiệu theo nhịp nhạc) trong văn hóa thần tượng Nhật. Khoảng năm 2017, mạng Trung Quốc mở rộng 「打call」 thành \"cổ vũ, ủng hộ ai đó\", tách khỏi bối cảnh cổ vũ tại buổi diễn ban đầu. Giới hâm mộ ở Đài Loan giữ từ 「應援」 (cổ vũ, cũng là từ mượn tiếng Nhật), gần với cách dùng gốc hơn là chỉ nói 「加油」 (cố lên)."
   },
   "打工人": {
     "gloss": "người làm công / nhân viên văn phòng",
@@ -7371,7 +7705,10 @@
   "投影機": {
     "gloss": "máy chiếu",
     "glossHash": "63fd486ee639",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "2a9929d963cb",
+    "notes": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) cũng ghi rằng Đài Loan có cách nói 「投影器」 (máy chiếu).",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「投影儀」 (máy chiếu) là cách nói của Trung Quốc, giải thích là thiết bị dùng ánh sáng mạnh và thấu kính để chiếu hình ảnh hoặc hình dạng vật thể lên một bề mặt, và chú rằng Đài Loan gọi là 「投影機」 hoặc 「投影器」 (máy chiếu). Ngược lại, mục 「投影機」 phía Đài Loan ghi rằng Trung Quốc cũng nói 「投影儀」. Khác biệt nằm ở chữ cuối: Trung Quốc dùng 「儀」 (dụng cụ), Đài Loan dùng 「機」 (máy). Bài báo về việc thay máy chiếu ở các trường tiểu học, trung học cơ sở huyện Tân Trúc viết 「投影機」 từ đầu đến cuối."
   },
   "投訴電話": {
     "gloss": "số điện thoại khiếu nại",
@@ -7632,12 +7969,22 @@
   "推論": {
     "gloss": "suy luận của mô hình AI trên dữ liệu đầu vào mới sau huấn luyện",
     "glossHash": "141a34c8a937",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8766fea9c056",
+    "notes": "Cách phân biệt: nói về giai đoạn tính toán sau khi mô hình được đưa vào sử dụng thì dùng 「推論」 (suy luận, inference), nói về quá trình suy nghĩ thì dùng 「推理」 (lập luận).",
+    "origin": "Giai đoạn dùng mô hình đã huấn luyện xong để xử lý đầu vào mới và cho ra kết quả, tiếng Anh gọi là inference.",
+    "taiwan_path": "Trong kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan, ngành kinh tế học dịch inference là 「推論」 (suy luận), ngành toán học và giáo dục học ghi cả 「推論」 và 「推理」. Trang sản phẩm trên trang web NVIDIA Đài Loan viết 「AI 推論」 (suy luận AI).",
+    "china_path": "Báo cáo năm 2026 của Viện Nghiên cứu Thông tin và Truyền thông Trung Quốc gọi giai đoạn này là 「大模型推理」 (suy luận mô hình lớn), trang web NVIDIA Trung Quốc viết 「AI 推理」 (suy luận AI).",
+    "fork_cause": "Hai bên chọn từ dịch khác nhau cho inference; Đài Loan còn phải dịch thêm reasoning và phần nhiều viết 「推理」 (lập luận), nhờ đó tách được hai từ.",
+    "exceptions": "Khi chỉ reasoning (suy nghĩ từng bước, giải bài), Đài Loan cũng viết 「推理」; tiểu thuyết trinh thám và suy luận logic đều là cách dùng bình thường, nên không tự động chuyển đổi."
   },
   "掩埋場": {
     "gloss": "bãi rác",
     "glossHash": "ab3bcafdf999",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ad3557c85029",
+    "notes": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) liệt kê 「填埋區」 (khu chôn lấp) và 「堆填場」 (bãi đổ rác) là các cách nói đồng nghĩa của Trung Quốc; văn bản của cơ quan bảo vệ môi trường Đài Loan dùng 「衛生掩埋場」 (bãi chôn lấp hợp vệ sinh) và 「垃圾掩埋場」 (bãi chôn lấp rác).",
+    "origin": "Nơi tập trung rác và chất thải. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「填埋場」 (bãi chôn lấp) là cách nói của Trung Quốc, còn gọi là 「填埋區」, 「堆填場」, và Đài Loan gọi là 「掩埋場」 (bãi chôn lấp). Nghĩa giống nhau, chỉ khác động từ: Trung Quốc dùng 「填」 (lấp đầy), Đài Loan dùng 「掩」 (che phủ). Thông cáo của cơ quan bảo vệ môi trường viết 「158場已封閉之掩埋場」 (158 bãi chôn lấp đã đóng cửa) được phục hồi thành công viên và sân thể thao."
   },
   "措施": {
     "gloss": "Biện pháp",
@@ -7762,7 +8109,13 @@
   "擺件": {
     "gloss": "đồ trang trí để bàn",
     "glossHash": "6b57dc031068",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9e267862e20c",
+    "notes": "Được báo về vào tháng 2026-12 trong đợt rà soát từ ngữ gốc Trung Quốc kỳ hai (issue #2375), khởi nguồn từ một ghi chú trên Threads liệt kê 「擺件→擺設、擺飾、裝飾品」 (các từ chỉ đồ trang trí). Ghi chú về bằng chứng: chưa tìm được nguồn gốc và ví dụ sớm nhất của 「擺件」 (đồ bày trang trí), nên không thể nói đây là từ mới do Trung Quốc tạo ra. Thương hiệu Đài Loan cũng tự dùng từ này; mục này ghi lại việc hai cách nói cùng tồn tại.",
+    "origin": "Đồ vật bày ra để trang trí. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) có mục 「擺件」 (đồ bày trang trí) với ví dụ 「水晶擺件」 (đồ bày bằng pha lê), không ghi khu vực. 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan) thì có mục 「擺飾」 (đồ trang trí), giải thích là \"裝飾品 (đồ trang trí) dùng để trưng bày, bài trí\".",
+    "taiwan_path": "Đài Loan quen nói 「擺飾」, 「裝飾品」 (đồ trang trí). Trên các trang bán hàng nay thấy cả hai từ; có thương hiệu Đài Loan đặt tên nhóm sản phẩm là 「擺飾偶｜擺件｜磁鐵」 (tượng trang trí | đồ bày | nam châm).",
+    "china_path": "Tên nhóm hàng cố định trong thương mại điện tử Trung Quốc, ví dụ 「桌面擺件」 (đồ bày trên bàn) của JD.com.",
+    "fork_cause": "Hai cách gọi cho cùng một loại đồ vật; các gian hàng ở Đài Loan cũng bắt đầu dùng 「擺件」."
   },
   "攝影機": {
     "gloss": "máy quay phim",
@@ -7799,7 +8152,13 @@
   "支援向量機": {
     "gloss": "máy vectơ hỗ trợ (SVM)",
     "glossHash": "013f1fcfbe20",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a6e7a46558cb",
+    "origin": "Một phương pháp phân loại của học máy; support vector chỉ những điểm dữ liệu quyết định vị trí của đường phân chia.",
+    "taiwan_path": "Trong kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan, các ngành không thống nhất: kỹ thuật điện tử ghi 「支援向量機」 (máy vectơ hỗ trợ), tin học ghi song song 「支援向量機；支持向量機」, thống kê và cơ khí ghi 「支持向量機」, kỹ thuật điện ghi 「支撐向量機」 (đều là máy vectơ hỗ trợ).",
+    "china_path": "Tài liệu tiếng Trung giản thể của cộng đồng scikit-learn tiếng Trung viết 「支持向量機」 (máy vectơ hỗ trợ).",
+    "fork_cause": "Trong tin học Đài Loan, support phần nhiều dịch là 「支援」 (hỗ trợ), nhưng giới thống kê giữ cách dịch 「支持」 (ủng hộ, đỡ) cho từ này.",
+    "exceptions": "Trong văn bản thống kê và cơ khí ở Đài Loan, viết 「支持向量機」 là cách dùng chính thức, nên không tự động chuyển đổi."
   },
   "放飛自我": {
     "gloss": "tự do làm điều mình muốn",
@@ -7850,7 +8209,13 @@
   "數位分身": {
     "gloss": "bản sao kỹ thuật số",
     "glossHash": "098501975f15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "246693442479",
+    "origin": "Dựng thiết bị, công trình hoặc thành phố ngoài đời thành mô hình số được cập nhật đồng bộ.",
+    "taiwan_path": "Trong kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan, ngành xây dựng ghi song song 「數位分身；數位孿生」 (phân thân số; bản sao số), tin học ghi 「數位孿生」 (bản sao số), mỹ thuật thị giác ghi 「數位雙生」 (bản sao số).",
+    "china_path": "Ở Trung Quốc, đề cương kế hoạch 「十四五」 (Kế hoạch 5 năm lần thứ 14) năm 2021 viết 「數字孿生城市」 (thành phố bản sao số).",
+    "fork_cause": "Digital ở Đài Loan dịch là 「數位」, ở Trung Quốc là 「數字」; từ twin ở Đài Loan có ba cách viết: 「分身」 (phân thân), 「孿生」 (sinh đôi), 「雙生」 (song sinh).",
+    "exceptions": "Đài Loan cũng thường viết 「數位孿生」 (bản sao số), trang NVIDIA dành cho Đài Loan dùng cách dịch này. 「數位分身」 (phân thân số) còn hay dùng để chỉ hình ảnh người ảo do AI tạo; khi nói về digital twin, tốt nhất nên ghi kèm tiếng Anh."
   },
   "數位化": {
     "gloss": "số hóa",
@@ -7900,7 +8265,13 @@
   "數位游民": {
     "gloss": "người du mục kỹ thuật số",
     "glossHash": "e66195a09ea3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "858b654ba867",
+    "notes": "Trường hợp dịch chuyển tần suất: hai cách dịch về bản chất là từ đồng nghĩa; cách dùng của cơ quan nhà nước và đa số ở Đài Loan nghiêng rõ về 「數位遊牧」 (du mục số). Có thể dùng làm một dấu hiệu tham khảo để người đọc nhận ra bài viết đến từ đâu, nhưng không phải 「誤用」 (dùng sai) theo nghĩa chặt chẽ.",
+    "origin": "Cả hai đều là cách dịch tiếng Trung của từ tiếng Anh 「Digital Nomad」, chỉ lối sống tạo thu nhập qua mạng và không bị ràng buộc bởi nơi làm việc cố định. Cơ quan nhà nước và các nền tảng liên quan ở Đài Loan mặc định dùng 「數位遊牧」 (du mục số), như nền tảng quảng bá chính thức 「遊牧台灣（Nomad Taiwan）」 (Du mục Đài Loan) do Ủy ban Phát triển Quốc gia lập ra; Trung Quốc và một phần cộng đồng nói tiếng Hoa quen dùng 「數位游民」, 「數字游民」 (dân du mục số).",
+    "taiwan_path": "Truyền thông, ngành du lịch và tài liệu quảng bá của chính phủ Đài Loan thống nhất dùng 「數位遊牧」 (du mục số) và 「數位遊牧者」 (người du mục số).",
+    "china_path": "Mạng xã hội và truyền thông Trung Quốc phần nhiều dùng 「數字游民」 (dân du mục số); ở Hồng Kông, Macau và một phần cộng đồng nói tiếng Hoa ở Đông Nam Á cũng thường thấy 「數位游民」.",
+    "fork_cause": "Cùng một từ tiếng Anh, mỗi cộng đồng tiếng Hoa định hình cách dịch ưa dùng riêng; đây là khác biệt dịch thuật song song, không phải du nhập một chiều."
   },
   "數位無線電視": {
     "gloss": "truyền hình kỹ thuật số",
@@ -8014,7 +8385,13 @@
   "文化": {
     "gloss": "văn hóa; học thức hoặc sự giáo dục",
     "glossHash": "09f83fda7159",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "22265070eb83",
+    "notes": "Độc giả c99388060 đề nghị thu nhận ngày 2026-12-14 (issue #2465): ở Đài Loan 「文化」 (văn hóa) là danh từ trung tính, còn Trung Quốc hay dùng 「沒有文化」 (không có văn hóa) để nói người thô lỗ hoặc ít học. Kết quả kiểm chứng: Trung Quốc quả có rất nhiều ví dụ dùng như vậy; Đài Loan cũng tìm thấy cách dùng giống thế, nên mục này viết là 「常用程度不同」 (mức độ thường dùng khác nhau), không viết là 「台灣沒有」 (Đài Loan không có). Cách viết theo mục 〈素質〉 (tố chất), cùng nhóm với 〈文明〉 (văn minh).",
+    "origin": "Chỉ tổng thể thành quả do con người sáng tạo, hoặc quan niệm và tập quán của một lĩnh vực, ví dụ văn hóa ẩm thực, văn hóa quan trường. Nghĩa này Đài Loan và Trung Quốc đều dùng. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) còn ghi thêm nghĩa 「運用文字及知識的能力」 (năng lực vận dụng chữ nghĩa và tri thức), ví dụ là 「有文化的人」 (người có văn hóa), không ghi khu vực.",
+    "taiwan_path": "Đài Loan phần nhiều dùng như danh từ trung tính. Khi nói ai thiếu học thức hay giáo dưỡng, thường nói 沒讀書 (không học hành), 沒水準 (kém văn minh), 沒教養 (vô giáo dục). 「沒文化」 (không có văn hóa) ở Đài Loan cũng có người nói, như bình luận trên PTT 「不讀書沒文化」 (không đọc sách nên không có văn hóa).",
+    "china_path": "「有文化」 (có văn hóa) và 「沒文化」 (không có văn hóa) là lời đánh giá thường gặp, chỉ trình độ học vấn và hiểu biết của một người. 「沒文化真可怕」 (không có văn hóa thật đáng sợ) là câu thịnh hành trên mạng Trung Quốc, cũng có bài hát lấy làm tên, hát về nỗi hối hận sau khi bỏ học.",
+    "fork_cause": "Cùng một từ, nhưng Trung Quốc hay dùng để nói về trình độ học vấn của một người hơn."
   },
   "文字方塊": {
     "gloss": "khung văn bản",
@@ -8043,7 +8420,13 @@
   "文明": {
     "gloss": "văn minh; hành vi lịch sự, có văn hóa",
     "glossHash": "ad47b50fe0c4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "7a3dca77c313",
+    "notes": "Độc giả c99388060 đề nghị thu nhận ngày 2026-12-14 (issue #2465): ở Đài Loan 「文明」 (văn minh) là danh từ trung tính, còn Trung Quốc hay dùng để khen người giữ quy tắc, lịch sự. Kiểm chứng ủng hộ quan sát của độc giả về cách dùng ở Trung Quốc. Phía Đài Loan thì cần chừa một chút: 「文明人」 (người văn minh), 「舉止文明」 (cử chỉ văn minh) người Đài Loan cũng hiểu và cũng có người dùng; khác biệt nằm ở có hay dùng không và có quy phạm của nhà nước đứng sau hay không. Cách viết theo mục 〈素質〉 (tố chất).",
+    "origin": "Chỉ thành quả và trạng thái do xã hội loài người phát triển nên, ví dụ văn minh khoa học kỹ thuật, nước có nền văn minh cổ. Nghĩa này Đài Loan và Trung Quốc đều dùng. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) còn ghi thêm nghĩa 「言行舉止有教養」 (lời nói cử chỉ có giáo dưỡng), ví dụ là 「舉止文明」 (cử chỉ văn minh), không ghi khu vực.",
+    "taiwan_path": "Đài Loan phần nhiều dùng làm danh từ, nói về thời đại, khu vực hoặc xã hội. Nói về lời ăn tiếng nói, hành vi của một người thì thường nói 有禮貌 (lễ phép), 有公德心 (có ý thức công cộng), 有水準 (có văn minh); không làm được thì nói 沒水準 (kém văn minh), 沒公德心 (thiếu ý thức công cộng).",
+    "china_path": "Ở Trung Quốc, 「文明」 (văn minh) là quy phạm hành vi do nhà nước thúc đẩy. 《文明行為促進條例》 (Điều lệ thúc đẩy hành vi văn minh) được Quảng Tây thông qua năm 2019 có cả một chương tên 「不文明行為治理」 (xử lý hành vi thiếu văn minh); quy phạm công dân liệt kê xếp hàng, không khạc nhổ bừa bãi, không làm ồn, và cũng viết 「文明如廁」 (đi vệ sinh văn minh).",
+    "fork_cause": "Cùng một từ, nhưng Trung Quốc có thêm một lớp cách dùng do chính quyền cổ xúy và có thể dùng để đánh giá cá nhân."
   },
   "文書處理": {
     "gloss": "xử lý văn bản",
@@ -8767,7 +9150,10 @@
   "毛胚屋": {
     "gloss": "Nhà thô chưa hoàn thiện nội thất",
     "glossHash": "528c58d76bf8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8eb4e1c07189",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Bản thân 「毛坯」 (phôi thô) là từ của ngành chế tạo, Đài Loan và Trung Quốc dùng chung: 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) giải thích 「毛坯」 là \"bán thành phẩm đã có hình dạng ban đầu, còn cần gia công chế tạo\"; 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) cũng có, không ghi khu vực, trong chế tạo máy phần nhiều chỉ vật đúc hoặc vật rèn. Vì vậy khác biệt chỉ nằm ở cách dùng 「用來指房子」 (để chỉ nhà) và dạng chữ 「胚／坯」. Ghi chú về bằng chứng: đợt này tra 《兩岸常用詞典》 và 《重編國語辭典修訂本》 đều không thấy mục 「毛胚屋」 (nhà thô), cách nói của Đài Loan hiện chỉ có ví dụ trên truyền thông, sớm nhất là năm 2022, trước đó chưa tra. Đợt này không tìm được ví dụ Đài Loan viết 「毛坯屋」. Cách gọi ở Hồng Kông và Macau (có thể là 「清水房」) chưa kiểm chứng nên không dẫn.",
+    "origin": "Nhà xây xong nhưng chưa hoàn thiện nội thất. Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「毛坯房」 (nhà thô) có dấu 「陸」 (Trung Quốc), giải thích là \"nhà xây xong, chưa qua hoàn thiện nội thất\", phần chú âm còn ghi cách đọc của Trung Quốc là máopīfáng. Cách nói của Đài Loan là 「毛胚屋」 (nhà thô), ví dụ trên Yahoo房地產 (Yahoo Bất động sản) ngày 2022-02-22: \"đến tận nơi xem mới biết hóa ra là 毛胚屋, cả căn chỉ có đường điện, ống nước và ống thải\"; trang từ khóa của Storm Media cũng có tiêu đề 「毛胚屋也搶手？」 (Nhà thô cũng đắt hàng?), ngày mới nhất trên trang là 2026-01-04."
   },
   "民政局": {
     "gloss": "Văn phòng hộ tịch",
@@ -8942,7 +9328,14 @@
   "流量": {
     "gloss": "lượt xem / lượt truy cập / độ hot",
     "glossHash": "7df2399a5205",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "21ac3230c2b0",
+    "notes": "Đây là khác biệt kiểu chiếm chỗ nghĩa: từ này Đài Loan vốn có, rồi bị nhét thêm một nghĩa mới. Hai bài đăng tháng 2026-06 của @thiankiu.to, người tuyển chọn từ ngữ trên Threads (tổng cộng hơn 1,200 lượt thích), tổng hợp những cách nói thay thế có thể dùng ngay làm câu ví dụ: \"video của anh ấy bỏ tiền mua lượt nhấp nên mới có số xem cao vậy\", 「他沒買這檔股票，只是貼文跟風炒人氣」 (anh ấy không mua cổ phiếu này, chỉ đăng bài theo trào lưu để kéo 人氣, độ nổi tiếng), 「這篇文章有十萬的瀏覽人次」 (bài này có một trăm nghìn lượt xem). Từ 「聲量」 (mức độ được nhắc đến) mà giới tiếp thị Đài Loan đã dùng thực ra là từ bản địa gần nhất với cách dùng 「流量」 gắn cho con người của Trung Quốc.",
+    "origin": "Nghĩa gốc của 「流量」 (lưu lượng) là lượng đi qua một mặt cắt trong một đơn vị thời gian; 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) chỉ ghi nghĩa vật lý này. Mạng Trung Quốc mở rộng thành 「一個人或一則內容能帶來多少注意力」 (một người hay một nội dung mang lại bao nhiêu sự chú ý); từ năm 2014, giới giải trí Trung Quốc xuất hiện hàng loạt nghệ sĩ trẻ có lượng người hâm mộ cực lớn, từ 「流量明星」 (ngôi sao lưu lượng) định hình, chỉ nghệ sĩ rất nổi tiếng nhưng tác phẩm chưa chắc tương xứng, rồi sinh ra cả nhóm từ 蹭流量 (ăn theo độ nổi tiếng), 流量密碼 (bí quyết hút người xem), 流量為王 (lưu lượng là vua).",
+    "taiwan_path": "Mạng Đài Loan thời đầu nói 「衝人氣」 (đẩy độ nổi tiếng), 「炒人氣」 (tạo sức hút), 「點閱率」 (tỷ lệ nhấp xem); giới tiếp thị dùng 「觸及」 (độ tiếp cận) và 「聲量」 (mức độ được nhắc đến; phân tích 聲量 là từ cố định của ngành theo dõi dư luận mạng Đài Loan); trong lĩnh vực tin học, 「網路流量」 (lưu lượng mạng) giữ nghĩa kỹ thuật về băng thông và lượng truyền tải.",
+    "china_path": "Từ chỉ số dữ liệu thời thương mại điện tử và Weibo, mở rộng thành thuộc tính mô tả con người (流量藝人／流量小生, nghệ sĩ lưu lượng), rồi mở rộng thành phán đoán giá trị (có hay không có lưu lượng).",
+    "fork_cause": "Nền kinh tế nền tảng ở Trung Quốc biến ý 「注意力可以計價」 (sự chú ý có thể định giá) thành từ ngữ hằng ngày; Đài Loan tiếp tục dùng nghĩa kỹ thuật và không phát triển cách dùng gắn cho con người tương ứng.",
+    "exceptions": "Các cách dùng kỹ thuật và viễn thông như 「網路流量」 (lưu lượng mạng), 「流量計費」 (tính phí theo dung lượng), 「吃到飽流量」 (dung lượng không giới hạn) là từ chuẩn của Đài Loan, không liên quan đến mục này."
   },
   "浮水印": {
     "gloss": "hình mờ (watermark)",
@@ -9959,7 +10352,10 @@
   "社會保險": {
     "gloss": "Bảo hiểm xã hội",
     "glossHash": "5a067e7b734d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c3d5752b53b0",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). 「勞保」 (bảo hiểm lao động) không thể làm từ tương ứng của Đài Loan cho 「社保」 (bảo hiểm xã hội): trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), 「勞保」 ở Đài Loan là dạng rút gọn của 「勞工保險」 (bảo hiểm người lao động), ở Trung Quốc là dạng rút gọn của 「勞動保險」 (bảo hiểm lao động) hoặc 「勞動保護」 (bảo hộ lao động); hai bên chỉ hai thứ khác nhau. 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) có mục 「社會保險」 (bảo hiểm xã hội: một mắt xích của chế độ an sinh xã hội hiện đại, do nhà nước thi hành bảo hiểm bắt buộc), không có 「社保」. Ghi chú về bằng chứng: đợt này chưa tìm được ví dụ truyền thông Đài Loan gọi chế độ của Đài Loan là 「社保」, cũng chưa có căn cứ là Đài Loan hoàn toàn không dùng, nên không thể viết 「台灣不用社保」 (Đài Loan không dùng 社保). Điều luật về bảo hiểm việc làm (trợ cấp thất nghiệp) của Đài Loan đợt này chưa mở, nên không so sánh từng hạng mục thất nghiệp.",
+    "origin": "「社保」 là cách Trung Quốc gọi tắt 「社會保險」 (bảo hiểm xã hội). Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「社保」 có dấu 「陸」 (Trung Quốc), các nghĩa là 「社會保險的簡稱」 (gọi tắt của bảo hiểm xã hội) và 「社會保障的簡稱」 (gọi tắt của an sinh xã hội). Bản thân chế độ hai bên khác nhau. Bảo hiểm xã hội của Đài Loan gồm mấy loại bảo hiểm lập pháp riêng: Điều 1 《勞工保險條例》 (Điều lệ bảo hiểm lao động) \"ban hành điều lệ này nhằm bảo đảm đời sống người lao động, thúc đẩy an sinh xã hội\"; Điều 1 《全民健康保險法》 (Luật Bảo hiểm y tế toàn dân) 「本保險為強制性之社會保險」 (bảo hiểm này là bảo hiểm xã hội bắt buộc); Điều 1 《國民年金法》 (Luật Lương hưu quốc dân) \"nhằm bảo đảm an toàn kinh tế cơ bản khi già, sinh con hoặc khuyết tật cho những quốc dân chưa được bảo hiểm xã hội liên quan bảo đảm thích đáng\". Trung Quốc có một bộ 《社會保險法》 (Luật Bảo hiểm xã hội), Điều 2 viết rằng nhà nước lập các chế độ bảo hiểm dưỡng lão cơ bản, bảo hiểm y tế cơ bản, bảo hiểm tai nạn lao động, bảo hiểm thất nghiệp, bảo hiểm thai sản, tức 「五險」 (năm loại bảo hiểm) thường nói. Vì vậy mục này là đối chiếu chế độ, không phải đổi 「社保」 thành 「勞保」."
   },
   "社死": {
     "gloss": "Xấu hổ đến mức muốn độn thổ",
@@ -10189,7 +10585,10 @@
   "窩心": {
     "gloss": "ấm lòng (nghĩa tích cực)",
     "glossHash": "448bb5742ba9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "c29e69e2db2c",
+    "notes": "⚠️ Trường hợp bị gán nhầm, nay đã đính chính: từ này hay bị tưởng là từ mới của mạng Trung Quốc, hoặc bị hiểu ngược hướng biến đổi nghĩa. Thực ra đây là khác biệt lâu đời giữa cảm nhận ngôn ngữ miền Nam và miền Bắc, và nghĩa 「暖心」 (ấm lòng) của Đài Loan mới là phía lan ra ngoài. Mục từ này nhằm lưu lại kết quả kiểm chứng.",
+    "origin": "Ở miền Nam (gồm Đài Loan, Giang Nam, Hồng Kông), 「窩心」 mang nghĩa khen: ấm lòng, chu đáo; trong tiếng Quan thoại miền Bắc lại mang nghĩa chê: tủi thân, uất ức. Cách dùng 「窩心＝暖心」 (窩心 = ấm lòng) của Đài Loan tiếp nối cách dùng vốn có của miền Nam, không phải từ Trung Quốc truyền vào; trái lại, những năm gần đây nghĩa này của Đài Loan theo giao lưu giữa Đài Loan và Trung Quốc lan ngược về mạng Trung Quốc, ngược với giả định thường gặp 「中國傳入台灣」 (từ Trung Quốc truyền vào Đài Loan)."
   },
   "立交橋": {
     "gloss": "cầu vượt hoặc nút giao",
@@ -10393,7 +10792,10 @@
   "紅血球": {
     "gloss": "hồng cầu",
     "glossHash": "67f8ca7f4c78",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "f9def0a98f4b",
+    "notes": "Đài Loan đọc là hóngxiěqiú, Trung Quốc đọc là hóngxuèqiú; tài liệu giáo dục sức khỏe ở Đài Loan cũng viết 「紅血球細胞」 (tế bào hồng cầu).",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「紅細胞」 (hồng cầu, nghĩa đen \"tế bào đỏ\") là cách nói của Trung Quốc, giải thích là tế bào máu không nhân, hình đĩa lõm hai mặt, chứa huyết sắc tố, đảm nhận vận chuyển oxy, và chú rằng Đài Loan gọi là 「紅血球」 (hồng cầu). Mục từ của Đài Loan đọc là hóngxiěqiú; từ điển còn chú rằng Trung Quốc đọc hóngxuèqiú. Trung Quốc dùng tên chung 「細胞」 (tế bào), Đài Loan giữ cách gọi 「血球」 (huyết cầu) cho tế bào trong máu. Trang giáo dục dinh dưỡng của Bộ Y tế và Phúc lợi Đài Loan viết 「紅血球細胞」, cho thấy văn bản Đài Loan đôi khi cũng viết thêm chữ tế bào."
   },
   "紋理": {
     "gloss": "vân bề mặt hoặc hoa văn",
@@ -10751,7 +11153,13 @@
   "繃不住": {
     "gloss": "không nhịn được",
     "glossHash": "3c866c7f9e53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "6527abce12e0",
+    "notes": "Bổ sung cảm nhận ngôn ngữ và phả hệ từ ngày 2026-11-14, bổ sung phổ cảm xúc và khác biệt với 「破防」 (bị chạm đúng chỗ đau) ngày 2026-11-19: 破防 thiên về bị chọc trúng chỗ đau, còn 「繃不住」 nhấn mạnh cố nhịn rồi mất kiểm soát. Cùng họ với 「難繃」 (không nhịn cười nổi) và 「繃住」 (giữ căng), xem mục từ đó.",
+    "origin": "Trạng thái thất thủ của 「繃住」 (giữ căng cơ mặt hoặc cảm xúc, như hít đầy hơi rồi nín lại): không duy trì được trạng thái căng nữa, không nhịn nổi nên bật cười, bật khóc, hoặc nén giận không được mà bùng nổ.",
+    "taiwan_path": "Cách nói vốn có của Đài Loan là 「忍不住」 (không nhịn được) và 「憋不住」 (không nén nổi); 「繃不住」 hiểu được theo mặt chữ, những năm gần đây theo nội dung phát trực tiếp của Trung Quốc đi vào khẩu ngữ người trẻ Đài Loan.",
+    "china_path": "Từ tần suất cao trên mạng Trung Quốc; từ năm 2021, 「蚌埠住了」 (chơi chữ đồng âm) lan rộng và sinh ra cách dùng 「繃」 một chữ (難繃, 繃了). Nghĩa không chỉ là nhịn cười: Moegirlpedia chú nghĩa gốc là 「忍不住（笑／哭／激動）」 (không nhịn được cười, khóc, xúc động), và người nén giận đến mức suy sụp cũng hay nói 「我繃不住了」 (tôi không chịu nổi nữa).",
+    "fork_cause": "Trò chơi chữ đồng âm trong văn hóa video ngắn và phát trực tiếp của Trung Quốc đã khuếch đại 「繃不住」 thành từ thông dụng."
   },
   "繃住": {
     "gloss": "nhẫn nhịn / cầm cự",
@@ -10877,7 +11285,10 @@
   "考研究所": {
     "gloss": "Thi cao học",
     "glossHash": "e3825e75dbca",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9233ea1b3d6a",
+    "notes": "Từ ứng viên của đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Kho từ này đã có mục 「研究所」 (viện sau đại học, 研究所.yaml), phần china_path của mục đó có nhắc đến 「考研」 (thi cao học), nhưng cột display ứng với 研究所 (viện sau đại học) và 研究生院 (trường sau đại học), không nhắm vào cách dùng động từ 「考研」. Mục này bổ sung đối chiếu 「考研究所」 (thi vào viện sau đại học); hai mục liên quan lẫn nhau. Ghi chú về bằng chứng: hằng ngày Đài Loan cũng có người nói 「考研」; đợt này chỉ nghe ở lớp luyện thi và mạng xã hội, không có nguyên văn trực tiếp, nên không viết 「台灣不說考研」 (Đài Loan không nói 考研). Chưa tìm được ví dụ nguyên văn Đài Loan dùng 「考研」 như từ trong nước mà không để trong ngoặc. Ví dụ 「考研」 trong nguyên văn chính thức của Trung Quốc đợt này chưa mở.",
+    "origin": "Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「考研」 (thi cao học) có dấu 「陸」 (Trung Quốc), giải thích là 「參加研究生招生考試」 (tham gia kỳ thi tuyển sinh sau đại học), câu ví dụ \"anh ấy thi 考研 hai năm liền, tiếc là đều trượt\". Khi nói về việc vào chương trình thạc sĩ ở Đài Loan, United Daily News ngày 2025-02-13 dùng 「碩班」 (lớp thạc sĩ), 「甄試」 (xét tuyển), 「筆試」 (thi viết); 「考研究所」 (thi vào viện sau đại học) ở cột Đài Loan của mục này là cách nói dùng để đối chiếu, chưa tìm được ví dụ nguyên văn trực tiếp (xem mục còn thiếu bên dưới). 「考研」 của Trung Quốc là kỳ thi tuyển sinh thạc sĩ toàn quốc, còn Đài Loan do từng trường tự tổ chức tuyển sinh thạc sĩ. Khi nói về Trung Quốc, truyền thông Đài Loan để 「考研」 trong ngoặc như tên riêng của Trung Quốc, ví dụ Central News Agency ngày 2020-12-26 viết 「這股『考研』熱潮」 (cơn sốt 『考研』 này)."
   },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint Kitts and Nevis",
@@ -10892,7 +11303,10 @@
   "聖嬰": {
     "gloss": "hiện tượng El Niño",
     "glossHash": "365f552f4e15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3da0a186a66a",
+    "notes": "Trong tiếng Trung, 「聖嬰」 (Hài nhi thánh) còn có nghĩa Kitô giáo là 「聖嬰耶穌」 (Chúa Hài Đồng); tên gọi khí tượng này lấy đúng từ nghĩa gốc của tiếng Tây Ban Nha El Niño.",
+    "origin": "Hiện tượng nước biển xích đạo ở trung và đông Thái Bình Dương ấm lên bất thường này có tên từ tiếng Tây Ban Nha El Niño, nghĩa gốc là Hài nhi thánh. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「厄爾尼諾」 (El Niño, phiên âm) là cách nói của Trung Quốc; Đài Loan gọi là 「聖嬰」 (Hài nhi thánh) hoặc 「聖嬰現象」 (hiện tượng El Niño). Trung Quốc phiên âm, Đài Loan dịch nghĩa; từ điển còn ghi rằng ngư dân Peru nhận thấy hiện tượng này thường xuất hiện quanh lễ Giáng sinh nên đặt tên như vậy. Khi dẫn lời cơ quan khí tượng, báo chí Đài Loan viết thẳng 「聖嬰現象」."
   },
   "聖文森乖格瑞那丁": {
     "gloss": "Saint Vincent and the Grenadines",
@@ -11020,7 +11434,10 @@
   "胺基酸": {
     "gloss": "axit amin",
     "glossHash": "b17ae4417de2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "19fe37e9ed50",
+    "notes": "Khác biệt đến từ chữ dùng trong danh pháp hóa học: Đài Loan dùng 「胺」 (đọc là ān) cho nhóm amin chứa nitơ, Trung Quốc dùng 「氨」 (đọc là àn).",
+    "origin": "Hợp chất hữu cơ mà phân tử có cả nhóm amin và nhóm carboxyl, là thành phần tạo nên protein. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「氨基酸」 (axit amin) là cách nói của Trung Quốc, Đài Loan là 「胺基酸」 (axit amin); lời giải thích hai bên giống hệt nhau, khác ở chữ và âm đọc của nhóm chứa nitơ 「-NH2」: Trung Quốc dùng 「氨」, Đài Loan dùng 「胺」; từ điển ghi Đài Loan đọc ān, Trung Quốc đọc àn. Bài hướng dẫn sức khỏe của Bệnh viện Đại học Quốc gia Đài Loan viết \"có hơn 20 loại axit amin cấu thành protein trong cơ thể người\"."
   },
   "脫單": {
     "gloss": "tìm được đối tượng / thoát đời độc thân",
@@ -11043,7 +11460,10 @@
   "腦力激盪": {
     "gloss": "động não",
     "glossHash": "d0521bd1a540",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a98d5936245e",
+    "notes": "《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan) có mục 「腦力激盪」 (động não), câu ví dụ là \"dùng cách động não để giải quyết vấn đề thường thu được nhiều ý kiến mới mẻ, sáng tạo hơn\".",
+    "origin": "Cách suy nghĩ trong đó cả nhóm thảo luận với nhau để bật ra thật nhiều ý tưởng và giải pháp. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「頭腦風暴」 (cơn bão trong đầu) là cách nói của Trung Quốc và chú rằng Đài Loan gọi là 「腦力激盪」 (động não). Từ điển Quốc ngữ của Bộ Giáo dục Đài Loan có mục 「腦力激盪」 với câu ví dụ \"dùng cách động não để giải quyết vấn đề thường thu được nhiều ý kiến mới mẻ, sáng tạo hơn\"."
   },
   "腦子": {
     "gloss": "đầu / não (não hoạt động tốt, não bị úng nước)",
@@ -11113,7 +11533,13 @@
   "自洽": {
     "gloss": "Logic nhất quán, hợp lý",
     "glossHash": "0a3823f39a46",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "31a57d0237c6",
+    "notes": "Được báo về vào tháng 2026-12 trong đợt rà soát từ ngữ gốc Trung Quốc kỳ hai (issue #2375). Ghi chú về bằng chứng: đây là từ còn tranh cãi. Trong chuỗi bài trên PTT, có người nói đó là từ Trung Quốc, có người nói không phải, cũng có người cho rằng Đài Loan không có từ tương ứng hoàn toàn. Hiện chưa có bằng chứng trực tiếp cho biết nghĩa thường ngày có phải từ Trung Quốc truyền vào hay không.",
+    "origin": "Từ dịch của self-consistent trong vật lý và toán học, nghĩa là một hệ thống lập luận không có mâu thuẫn bên trong. Về sau từ này bước ra khỏi giới học thuật, dùng để nói ý nghĩ hay lý lẽ của một người 「前後說得通」 (trước sau hợp lý). 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) và 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) đều không có mục từ này.",
+    "taiwan_path": "Cách nói thường ngày là 「說得通」 (nghe hợp lý), 「前後一致」 (trước sau nhất quán), 「自圓其說」 (tự biện giải cho xuôi). Tháng 8 năm 2025, có người hỏi trên PTT: \"Trước đây hoàn toàn không có từ này, gần đây xuất hiện liên tục\"; bên dưới có người nói là từ Trung Quốc, có người nói không phải, còn có người nói trước đây hay dùng 「一致性」 (tính nhất quán) hơn.",
+    "china_path": "Thuật ngữ học thuật → 「邏輯自洽」 (logic tự nhất quán) trong bình luận và lập luận thường ngày.",
+    "fork_cause": "Nghĩa thuật ngữ là chung, nghĩa thường ngày mới phổ biến những năm gần đây."
   },
   "自然搜尋流量": {
     "gloss": "lưu lượng tìm kiếm tự nhiên",
@@ -11138,7 +11564,13 @@
   "舉報": {
     "gloss": "tố cáo",
     "glossHash": "123101b86a79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "eaf48c813c86",
+    "notes": "Bổ sung ví dụ ngày 2026-12-22 theo đợt rà soát từ ngữ gốc Trung Quốc kỳ ba (issue #2579). Trên Threads có người viết 「在台灣，我們說『檢舉』」 (ở Đài Loan chúng ta nói 『檢舉』, tố giác); bình luận nhắc rằng trang kiểm chứng tin và phụ đề phim cũng dùng 「舉報」 (tố giác), cũng có người nói Hồng Kông cũng nói 舉報; trên bảng chính trị (政黑) của PTT ngày 2026-12-15, có người bàn về việc người đi đường trong video cảnh phố nói 「我之前才舉報了像你這樣的人」 (trước đây tôi mới tố giác một người như anh). Quan hệ với hai mục 〈體現〉 (thể hiện) và 〈具體〉 (cụ thể): hai mục ấy ghi lại một danh sách xếp cả nhóm 「體現、具體、關注、舉報」 là từ Trung Quốc, trong đó chỉ 「體現」 và 「具體」 được đính chính. 「舉報」 không thuộc diện đính chính; ở từ này Đài Loan và Trung Quốc quả có khác biệt.",
+    "origin": "Báo cho cơ quan chủ quản về việc trái pháp luật hoặc không đúng đắn. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) có 「舉報」, giải thích là 「向有關部門檢舉報告」 (tố giác, báo cáo với cơ quan liên quan), không ghi khu vực; 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) không có mục từ này, mà có 「檢舉」 (tố giác), câu ví dụ là 「檢舉匪諜，人人有責」 (tố giác gián điệp là trách nhiệm của mọi người).",
+    "taiwan_path": "Cách nói chính thức và hằng ngày ở Đài Loan là 「檢舉」 (tố giác), ví dụ tố giác mua phiếu, tố giác trốn thuế. Trong pháp luật còn có 「告發」 (tố cáo). Những năm gần đây 「舉報」 cũng xuất hiện trên hình ảnh tin tức, phụ đề và lời nói ngoài phố ở Đài Loan, thường có người lên tiếng đính chính.",
+    "china_path": "Từ chuẩn trong pháp quy và giao diện nền tảng ở Trung Quốc, ví dụ điều lệ của Quảng Tây viết 「舉報、投訴不文明行為」 (tố giác, khiếu nại hành vi thiếu văn minh), và nút báo cáo trên trang NetEase ghi 「舉報」.",
+    "fork_cause": "Hai cách nói cho cùng một hành động; từ dùng trong thể chế của Đài Loan là 「檢舉」."
   },
   "舔狗": {
     "gloss": "người lụy tình",
@@ -11348,7 +11780,10 @@
   "薩克斯風": {
     "gloss": "kèn saxophone",
     "glossHash": "603d4c967860",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "714b48bc67f2",
+    "notes": "Đài Loan cũng nói 「薩克斯」 hoặc 「薩克管」 (kèn saxophone).",
+    "origin": "Saxophone là nhạc cụ thuộc bộ hơi gỗ do Adolphe Sax, người Bỉ, sáng chế; tiếng Anh là saxophone. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「薩克斯管」 (kèn saxophone) là cách nói của Trung Quốc; Đài Loan gọi là 「薩克斯風」 (kèn saxophone), có thể gọi tắt là 「薩克斯」 hoặc 「薩克管」. Cả hai đều phiên âm tên Sax, chỉ khác chữ cuối: Trung Quốc dùng 「管」 (ống), Đài Loan dùng 「風」 (gió). Trang nghệ thuật biểu diễn của Nhà hát và Phòng hòa nhạc Quốc gia Đài Loan viết 「薩克斯風」 trong suốt bài giới thiệu tứ tấu."
   },
   "薯條": {
     "gloss": "khoai tây chiên",
@@ -11951,7 +12386,14 @@
   "訊息": {
     "gloss": "thông điệp",
     "glossHash": "7a77e79bab0a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "d10415f657ee",
+    "notes": "Trường hợp bị gán nhầm, nay đã đính chính (issue #1733, độc giả J L báo): mục này trước đây ghi phân loại B của fork_type 「1949 分流」 (rẽ nhánh năm 1949), nên trang đưa ra khẳng định cho cả từ kiểu 「是中國大陸的常見說法」 (là cách nói thường gặp ở Trung Quốc) đối với 「消息」 (tin tức). Độc giả dẫn 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) chỉ ra rằng 「消息」 với nghĩa 「音信、訊息」 (tin tức, thông tin) đã có từ xưa (và nêu ví dụ hồi thứ ba của 《文明小史》, Lịch sử nhỏ về văn minh, cuối thời Thanh), không phải từ của Trung Quốc. Kiểm chứng đúng như vậy: chính văn từ điển MoE quả có mục 「消息」 (ID 106393) và hơn mười mục từ phái sinh. Đã đổi sang F 「同詞不同語感」 (cùng từ, khác cảm nhận) và bổ sung usage.exceptions để nêu rõ phạm vi áp dụng, để trang không còn khẳng định quá mức về cả từ. Cùng hướng với 「串流」 (phát trực tuyến), 「踩雷」 (giẫm mìn, gặp phải đồ dở), 「痛點」 (điểm đau) là nhóm bị hiểu ngược hướng; khác ở chỗ lần này chính dữ liệu của chúng tôi ghi sai hướng.",
+    "origin": "「消息」 (tin tức) là từ vốn có của tiếng Hán, Đài Loan và Trung Quốc dùng chung, không phải cách nói mới truyền từ Trung Quốc sang sau năm 1949. Khác biệt không nằm ở bản thân từ mà ở phạm vi nó bao trùm: khi chỉ 「即時通訊軟體裡收到的那一則」 (một tin nhận được trong ứng dụng nhắn tin), Đài Loan quen nói 「訊息」 (tin nhắn), Trung Quốc quen nói 「消息」.",
+    "taiwan_path": "「消息」 (tin tức) ở Đài Loan là tiếng Quốc ngữ chuẩn và thông dụng: ngoài mục 「消息」, 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) còn có các mục 「好消息」 (tin tốt), 「小道消息」 (tin vỉa hè), 「走漏消息」 (lộ tin), 「杳無消息」 (bặt vô âm tín), 「內幕消息」 (tin nội bộ), 「馬路消息」 (tin đồn ngoài đường), 「探消息」 (dò tin), 「透消息」 (tiết lộ tin), 「春消息」 (tin xuân), 「與時消息」 (thịnh suy theo thời), 「消息兒」 (lẫy, chốt máy)..., và ngày nào cũng được dùng trong đời thường và tin tức. Ngoài ra Đài Loan phát triển 「訊息」 (tin nhắn) thành cách nói chính trong ngữ cảnh truyền thông điện tử (gửi tin nhắn, tin nhắn đã đọc, tin nhắn hệ thống).",
+    "china_path": "Trung Quốc trong ngữ cảnh nhắn tin và thông báo cũng dùng 「消息」 (tin nhắn WeChat, tin chưa đọc), không phát triển 「訊息」 thành từ chính của ngữ cảnh đó.",
+    "fork_cause": "Khác biệt về phạm vi áp dụng, không phải thay thế từ vựng: Đài Loan và Trung Quốc đều dùng 「消息」, chỉ khác là trong ngữ cảnh truyền thông điện tử, Đài Loan chuyển sang dùng 「訊息」.",
+    "exceptions": "Bản thân 「消息」 là tiếng Quốc ngữ chuẩn của Đài Loan, không thuộc từ ngữ Trung Quốc; chính văn 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) có mục này và hơn mười mục từ được cấu tạo từ nó (tin tốt, tin vỉa hè, lộ tin, bặt vô âm tín...). Chỉ khi nói về một tin trong ứng dụng nhắn tin (「我傳一則消息給你」, \"tôi gửi bạn một tin\") thì Đài Loan ít nói như vậy, mà quen nói 「訊息」. Thấy 「消息」 thì không cần sửa."
   },
   "訊息佇列": {
     "gloss": "hàng đợi thông điệp",
@@ -12195,7 +12637,10 @@
   "谷子": {
     "gloss": "đồ lưu niệm (merchandise)",
     "glossHash": "aab9c1bf76de",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "a95ec016ed5b",
+    "notes": "Con đường điển hình của một từ gốc Nhật được Trung Quốc chế biến lại rồi du nhập lần nữa (cùng loại với 佛系, 打call, 課金→氪金). Giới người hâm mộ ở Đài Loan vốn dùng 「周邊」 (hàng ăn theo); từ này vẫn đang tiếp tục thâm nhập qua các cộng đồng anime và manga.",
+    "origin": "Phiên âm tiếng Anh \"goods\", đi qua tiếng Nhật 「グッズ」 (guzzu, hàng ăn theo anime và manga), nên là từ phái sinh của văn hóa ACG Nhật chứ không phải do Trung Quốc sáng tạo. Những năm gần đây, cộng đồng người hâm mộ và anime ở Trung Quốc làm cho 「谷子」 (hàng ăn theo), 「吃谷」 (mua hàng ăn theo), 「谷店」 (cửa hàng bán đồ ăn theo) trở nên rất thịnh hành, lan qua Xiaohongshu và Bilibili; trong giới ACG Đài Loan đã có người than là bị 「換成聽不懂的支語」 (đổi thành từ Trung Quốc nghe không hiểu)."
   },
   "谷底": {
     "gloss": "đáy vực hoặc điểm thấp nhất",
@@ -12704,7 +13149,10 @@
   "躺平": {
     "gloss": "Từ bỏ nỗ lực, sống thụ động",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "3e61cb651aed",
+    "notes": "Bổ sung ghi chú bằng chứng trong đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Ghi chú về bằng chứng: 「擺爛」 (buông xuôi mặc kệ) hiện Đài Loan và Trung Quốc đều dùng; 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) có 「擺爛」, giải thích là \"chỉ việc thấy sự việc đã không thể cứu vãn, đành buông tay, mặc cho nó phát triển theo hướng xấu\", không ghi khu vực. Nghĩa là buông tay mặc kệ, khác với 「躺平」 (nằm thẳng: bỏ cạnh tranh, giảm ham muốn), nên 「擺爛」 không phải từ tương ứng của Đài Loan cho 「躺平」, chỉ là gần nghĩa. Cột Đài Loan tạm giữ nguyên. Ai dùng 「擺爛」 trước chưa có kết luận: ví dụ có ngày tháng sớm nhất tìm được ở Đài Loan là bài trên The News Lens ngày 2017-07-28 〈你可以因為不喜歡，就開始擺爛嗎？〉 (Chỉ vì không thích mà bạn bắt đầu buông xuôi được sao?); Wiktionary nói đó là cách đọc trại trong tiếng Hoa Đài Loan từ tiếng Mân Nam 「白爛」 (lố lăng, nhảm), đây là suy đoán của từ điển; trên Language Log năm 2022 có bình luận nói tiếng Hoa Đài Loan đã dùng nhiều năm, nhưng đó là bình luận nên không coi là bằng chứng.",
+    "origin": "Từ thịnh hành ở Trung Quốc năm 2021, chỉ việc bỏ cạnh tranh, không còn cố gắng theo đuổi kỳ vọng của xã hội. Trái nghĩa với 「內卷」 (cạnh tranh quá mức). Đài Loan có cách nói tương ứng là 「擺爛」 (buông xuôi mặc kệ) hoặc 「我就爛」 (tôi dở vậy đó). Từ này phản ánh sự phản kháng thụ động của giới trẻ Trung Quốc trước văn hóa làm việc 996."
   },
   "車掌": {
     "gloss": "Nhân viên soát vé trên tàu",
@@ -12842,7 +13290,10 @@
   "辦公大樓": {
     "gloss": "tòa nhà văn phòng",
     "glossHash": "b8d615dc3baa",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9a16fcf2f721",
+    "notes": "「寫字樓」 (tòa nhà văn phòng) cũng thông dụng trong tiếng Quảng Đông ở Hồng Kông; có thể nó từ Hồng Kông và Macau đi vào tiếng phổ thông Trung Quốc, nhưng chưa tìm được tài liệu nên còn phải kiểm chứng.",
+    "origin": "《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「寫字樓」 (tòa nhà văn phòng) là cách nói của Trung Quốc, giải thích là công trình để cơ quan, doanh nghiệp xử lý công việc hành chính, và chú rằng Đài Loan gọi là 「辦公大樓」 (tòa nhà văn phòng). Văn bản nhà nước và văn bản thông thường ở Đài Loan đều gọi loại công trình này là 「辦公大樓」; trang web của Viện Hành chính khi giới thiệu các tòa nhà của chính quyền tỉnh cũ ở Trung Hưng tân thôn viết rằng chúng trở thành 「行政院辦公大樓」 (tòa nhà văn phòng của Viện Hành chính). Hai bên nói về cùng một loại công trình: một bên đặt tên theo hành động 「寫字」 (viết chữ), một bên ghép 「辦公」 (làm việc văn phòng) với 「大樓」 (tòa nhà lớn)."
   },
   "辨識": {
     "gloss": "Nhận diện",
@@ -13114,7 +13565,14 @@
   "遞迴神經網路": {
     "gloss": "Mạng thần kinh hồi quy",
     "glossHash": "ce4aa68ba140",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9b309f7aeea1",
+    "notes": "recursive neural network là một kiến trúc khác, cũng có người dịch là 「遞迴神經網路」 (mạng nơ-ron đệ quy), nên khi viết tốt nhất nên ghi kèm tiếng Anh.",
+    "origin": "Loại mạng nơ-ron mang trạng thái của bước trước sang bước sau, dùng để xử lý dữ liệu có thứ tự như văn bản và giọng nói.",
+    "taiwan_path": "Trong kho thuật ngữ của Viện Nghiên cứu Giáo dục Quốc gia Đài Loan, ngành kỹ thuật điện ghi 「遞迴神經網路」, ngành trắc địa và đồ họa ghi 「循環神經網路」, ngành hàng hải ghi song song cả hai, ngành tin học ghi 「循環類神經網路」 (đều là mạng nơ-ron hồi quy).",
+    "china_path": "Giáo trình tiếng Trung giản thể 《動手學深度學習》 (Thực hành học sâu) viết 「循環神經網絡」 (mạng nơ-ron hồi quy).",
+    "fork_cause": "Từ recurrent có hai cách dịch là 「遞迴」 (đệ quy) và 「循環」 (tuần hoàn); network ở Đài Loan viết 「網路」, ở Trung Quốc viết 「網絡」 (mạng).",
+    "exceptions": "Ở Đài Loan, viết 「循環神經網路」 (mạng nơ-ron hồi quy) cũng là cách dùng chính thức; khác biệt thật sự ổn định nằm ở 「網路／網絡」 (mạng)."
   },
   "遠端": {
     "gloss": "từ xa",
@@ -13632,12 +14090,18 @@
   "阿斯匹靈": {
     "gloss": "aspirin",
     "glossHash": "426476a20e64",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4415df5b089d",
+    "notes": "Ở Đài Loan cũng thấy cách viết 「阿司匹靈」 (aspirin); 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) xếp cả hai là cách dùng của Đài Loan.",
+    "origin": "Cùng một loại thuốc tây thông dụng, phiên âm từ tiếng Anh aspirin; Đài Loan và Trung Quốc chọn chữ khác nhau. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「阿司匹林」 (aspirin) là cách nói của Trung Quốc, giải thích là thuốc thông dụng có tác dụng giảm đau, chống viêm, hạ sốt, và chú rằng Đài Loan gọi là 「阿斯匹靈」 hoặc 「阿司匹靈」 (aspirin). Bài hướng dẫn sức khỏe của Khoa Thần kinh, Bệnh viện Đại học Quốc gia Đài Loan viết \"ở nước ta, aspirin phần lớn được dùng với liều 100 miligam mỗi ngày\"."
   },
   "阿茲海默症": {
     "gloss": "bệnh Alzheimer",
     "glossHash": "5c59f008e01e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "030e4b56a568",
+    "notes": "「阿茲海默症」 (bệnh Alzheimer) là một căn bệnh; 「失智症」 (sa sút trí tuệ) là phạm trù rộng hơn, không thể dùng thay cho nhau như từ đồng nghĩa.",
+    "origin": "Căn bệnh mang tên bác sĩ Alzheimer, được Đài Loan và Trung Quốc phiên âm riêng. 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc) ghi 「阿爾茨海默病」 (bệnh Alzheimer) là cách nói của Trung Quốc, giải thích là bệnh do tuổi già làm mô não thoái hóa; Đài Loan gọi là 「阿茲海默症」 (bệnh Alzheimer), ngoài ra còn các cách viết 「阿滋海默症」, 「阿茨海默症」. Ngoài chữ phiên âm, chữ cuối cũng khác: Trung Quốc gọi là 「病」 (bệnh), Đài Loan gọi là 「症」 (chứng). Tên một sự kiện chính thức ở Đài Loan cũng là 「阿茲海默症論壇」 (diễn đàn về bệnh Alzheimer)."
   },
   "附加元件": {
     "gloss": "thành phần bổ sung",
@@ -13687,7 +14151,13 @@
   "陰陽怪氣": {
     "gloss": "lời lẽ mỉa mai",
     "glossHash": "b5e6e574b18e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8e113feba0fe",
+    "origin": "Chỉ giọng điệu hoặc thái độ bề ngoài ôn hòa nhưng thực ra kèm theo châm chọc, mỉa mai. Bản thân 「陰陽怪氣」 (giọng mỉa mai bóng gió) là từ cũ Đài Loan và Trung Quốc đều có; khác biệt nằm ở từ loại: dùng làm tính từ là di sản chung, dùng làm động từ là phát triển mới của thời đại mạng Trung Quốc.",
+    "taiwan_path": "Cách dùng làm tính từ (「這個人陰陽怪氣的」, \"người này quái gở khó đoán\") có trong 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan), giải thích là 「性情古怪，令人捉摸不定」 (tính tình kỳ quặc, khó đoán), là tiếng Quốc ngữ chuẩn.",
+    "china_path": "Mạng Trung Quốc biến 「陰陽怪氣」 thành động từ: 「別陰陽怪氣我」 (đừng mỉa mai tôi), 「他又在陰陽怪氣」 (anh ta lại mỉa mai nữa), chỉ việc dùng lời nói ngược để chế giễu, và sinh ra dạng viết tắt 「yygq」.",
+    "fork_cause": "Khác biệt về từ loại: tính từ là cách dùng có sẵn chung của Đài Loan và Trung Quốc; dùng thẳng làm động từ (「陰陽怪氣某人」, \"mỉa mai ai đó\") là cách dùng mới của cộng đồng mạng Trung Quốc.",
+    "exceptions": "Chỉ cách dùng làm động từ (「別陰陽怪氣我」, \"đừng mỉa mai tôi\") mới thuộc từ ngữ mạng Trung Quốc; cách dùng làm tính từ (「這個人陰陽怪氣的」, \"người này quái gở khó đoán\") là tiếng Quốc ngữ chuẩn được 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) thu nhận (giải thích là 「性情古怪，令人捉摸不定」, tính tình kỳ quặc, khó đoán), không thuộc phạm vi đánh dấu."
   },
   "階層式分群": {
     "gloss": "phân nhóm phân cấp",
@@ -13804,7 +14274,13 @@
   "難繃": {
     "gloss": "Không thể nhịn được cười",
     "glossHash": "19efb5c9a360",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "41f1f7661c15",
+    "notes": "Mục từ gốc (invade, CC0) đối chiếu với 「難受」 (khó chịu) là dịch sai: 「難繃」 là biến thể của 「繃不住」 (không nhịn nổi, tức nhịn cười thất bại), không phải khó chịu. Đã sửa ngày 2026-11-14 theo nghiên cứu ngữ liệu.",
+    "origin": "Từ phái sinh mang nghĩa ngược của 「繃住」 (giữ căng), rút gọn từ 「難以繃住（面部肌肉／情緒）」 (khó giữ căng cơ mặt hay cảm xúc): vốn định giữ vẻ nghiêm, nhưng bị nội dung cực kỳ buồn cười, phi lý hoặc quá đà đánh trúng nên bật cười, không giữ nổi vẻ mặt nghiêm túc.",
+    "taiwan_path": "Đài Loan nói 「忍不住（笑）」 (không nhịn được cười), 「笑到不行」 (cười không chịu nổi), 「憋不住」 (không nén nổi); 「難繃」 theo văn hóa phát trực tiếp và video ngắn của Trung Quốc du nhập, người trẻ trong giới xem stream trò chơi hiểu được.",
+    "china_path": "Từ thịnh hành trên mạng Trung Quốc, thường gặp trong 「難繃住了」 và 「難繃爆了」 (không nhịn cười nổi), phần nhiều ở stream trò chơi, bình luận video ngắn và mạng xã hội.",
+    "fork_cause": "Văn hóa phát trực tiếp và video ngắn của Trung Quốc tách 「繃」 (giữ căng nét mặt) thành từ một chữ, rồi sinh ra cả họ từ 難繃, 繃不住, 蚌埠住了 (chơi chữ đồng âm)."
   },
   "雪梨歌劇院": {
     "gloss": "Nhà hát Opera Sydney",
@@ -13962,7 +14438,9 @@
   "電鍋": {
     "gloss": "Nồi cơm điện",
     "glossHash": "2c978b4e3679",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "9a29c5ba99c6",
+    "notes": "Bổ sung bằng chứng trong đợt rà soát từ ngữ gốc Trung Quốc ngày 2026-12-13 (issue #2315). Trong 《兩岸常用詞典》 (Từ điển từ thông dụng Đài Loan và Trung Quốc), mục 「電飯煲」 (nồi cơm điện) có dấu 「陸」 (Trung Quốc), giải thích là \"dụng cụ nấu hình trụ dùng điện để nấu thức ăn và có chức năng giữ ấm\", chú \"cũng viết 『電飯鍋』; Đài Loan là 『電鍋』\"; mục 「電鍋」 (nồi điện) có dấu 「臺」 (Đài Loan), chú \"Trung Quốc là 『電飯鍋』, 『電飯煲』\". Trong 〈兩岸常用詞語對照表〉 (bảng đối chiếu từ thông dụng Đài Loan và Trung Quốc) của 《國語辭典簡編本》 (Từ điển Quốc ngữ bản giản lược, Bộ Giáo dục Đài Loan), từ phía Đài Loan là 「電鍋」, phía Trung Quốc là 「電鍋／電飯煲」, tức cột Trung Quốc cũng có 電鍋. 「煲」 là từ tiếng Quảng Đông, và tiêu đề số 448 (2019.01) của tạp chí 《選擇》 (Lựa chọn) thuộc Hội đồng Người tiêu dùng Hồng Kông cũng dùng 「電飯煲」, nên 「電飯煲」 thuộc loại có nguồn Hồng Kông và Macau, không thể một chiều coi là từ của Trung Quốc. Ở Đài Loan, 電鍋 (kiểu truyền thống đổ nước vào nồi ngoài; trang 電鍋 trên trang web chính thức của Tatung có nồi ngoài và nồi trong) và 電子鍋 (nồi cơm điện tử, 《重編國語辭典修訂本》 ghi là 「較新式的電鍋」, nồi điện kiểu mới hơn; cửa hàng Đài Loan xếp thành hai loại) là hai thứ khác nhau. 電飯煲 của Trung Quốc về chức năng gần với 電子鍋 có vi xử lý hơn, nhưng hai bộ từ điển đối chiếu thẳng nó với 電鍋. Ghi chú về bằng chứng: phân loại B của fork_type không có bằng chứng về niên đại (chưa tra được nguyên văn 「電鍋」 ở Đài Loan thập niên 1960 lẫn nguyên văn 「電飯煲」 ở Hồng Kông), nên mục này tạm chưa đổi phân loại. Chưa tra tên tiếng Nhật."
   },
   "震央": {
     "gloss": "tâm chấn",
@@ -14279,7 +14757,13 @@
   "颯": {
     "gloss": "Phong cách, sành điệu và đẹp",
     "glossHash": "030c8505eb5d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "042b2a93563a",
+    "notes": "Được báo về vào tháng 2026-12 trong đợt rà soát từ ngữ gốc Trung Quốc kỳ hai (issue #2375). Ghi chú về bằng chứng: ví dụ dùng một chữ này tìm được phía Đài Loan là bài năm 2020 giới thiệu phim truyền hình Trung Quốc (「這種有點颯颯的女主」, \"kiểu nữ chính hơi ngầu như thế này\"), chưa tìm được ví dụ tự nhiên của Đài Loan không liên quan phim ảnh Trung Quốc. Cũng chưa tra được năm xuất hiện đầu tiên.",
+    "origin": "「颯」 vốn tả tiếng gió; 《重編國語辭典修訂本》 (Từ điển Quốc ngữ bản chỉnh lý, Bộ Giáo dục Đài Loan) ghi ba nghĩa là tiếng gió, gió lớn giật tung và suy tàn, không có nghĩa 「帥氣」 (bảnh, ngầu). Truyền thông giải trí và mạng Trung Quốc rút 「英姿颯爽」 (dáng vẻ oai phong lanh lợi) thành một chữ để khen người gọn gàng, bảnh bao, ví dụ bài báo năm 2020 về chương trình tuyển chọn viết 「又A又飒气场全开」 (vừa ngầu vừa oai, khí chất ngời ngời).",
+    "taiwan_path": "Đài Loan nói 帥 (đẹp trai, ngầu), 帥氣 (bảnh bao), 瀟灑 (phóng khoáng), văn viết dùng 「英姿颯爽」 (dáng vẻ oai phong lanh lợi). Chữ 「颯」 đứng một mình phần nhiều xuất hiện trong bài nói về phim ảnh Trung Quốc. Tháng 12 năm 2026, có cư dân mạng Đài Loan than trên Threads: \"Không thể dùng 『帥』 hay 『瀟灑』 cho bình thường được à\"; trong phần trả lời có người nói 「單個颯真的很怪」 (chữ 颯 đứng một mình nghe kỳ thật).",
+    "china_path": "英姿颯爽 (oai phong lanh lợi) → chữ đơn 「颯」 → 「又美又颯」 (vừa đẹp vừa ngầu) thành lời khen cố định.",
+    "fork_cause": "Cùng một từ cổ, Trung Quốc rút thành một chữ để dùng làm tính từ."
   },
   "飛航模式": {
     "gloss": "chế độ máy bay",
