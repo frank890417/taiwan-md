@@ -2541,6 +2541,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "context window",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "starting work",
     "glossHash": "eb342ba8d9aa",
@@ -4177,6 +4182,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "cloth bundle, figurative burden, or comedy gag",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "free shipping",
     "glossHash": "1403db030037",
@@ -5335,6 +5345,11 @@
   "大區塊": {
     "gloss": "macroblock",
     "glossHash": "a9677c4f2e9f",
+    "model": "gemma4:12b"
+  },
+  "大型語言模型": {
+    "gloss": "large language model (LLM)",
+    "glossHash": "852d197d7a2d",
     "model": "gemma4:12b"
   },
   "大型電腦": {
@@ -6938,6 +6953,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "stress or stress response in people/animals",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "application",
     "glossHash": "50697616c47f",
@@ -7008,6 +7028,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Refers to vehicles with a manual transmission, as opposed to automatic transmissions.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "made from scratch by hand",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "controller",
@@ -7420,6 +7445,11 @@
     "origin": "Translation divergence for 'push notification': Taiwan translates it as 「推播通知」 (push notification), while China translates it as 「推送」 (push message). Taiwan mobile interfaces (Traditional Chinese versions of Apple and Google) have standardized on 「推播」, while Chinese apps and Simplified Chinese interfaces use 「推送」. Taiwanese users who use Chinese apps (such as Xiaohongshu or Douyin) will see 「推送」 in the settings pages.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "AI model inference (processing new inputs)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "landfill",
     "glossHash": "ab3bcafdf999",
@@ -7543,6 +7573,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "decorative ornament",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "camera / video camera",
     "glossHash": "097da6c26279",
@@ -7574,6 +7609,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Having sufficient capability to use a certain function.",
     "textHash": "da29f99fe9d0"
+  },
+  "支援向量機": {
+    "gloss": "support vector machine (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
   },
   "放飛自我": {
     "gloss": "acting freely / uninhibited / doing as one pleases",
@@ -7619,6 +7659,11 @@
   "整合裝置電路": {
     "gloss": "integrated circuit (IC)",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "digital twin",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -7786,6 +7831,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "culture; education or refinement of a person",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "text box",
     "glossHash": "7aae9a744832",
@@ -7809,6 +7859,11 @@
     "origin": "Madou 「文旦」 (Wendan) around the Mid-Autumn Festival. In September 2024, someone on Threads said, \"In Taiwan, please say 「柚子」 (Yuzi); we don't have anything called 「文旦」 (Wendan).\" Fengchuan Media reported this as \"'In Taiwan, please say 柚子!' 文旦 is pointed out as a Chinese-origined term,\" to which a pomelo farmer replied that \"Madou 文旦 is the formal name.\" In September 2026, NOWnews revisited the issue, citing the statement from the Agriculture and Food Research Agency: 文旦 is a type of pomelo, and the commonly used term 「柚子」 (Yuzi) mostly refers to 文旦, but 文旦 is only one of the types of 柚子 (Yuzi). The *Revised National Language Dictionary* includes 「文旦」 (Wendan), explaining it as a cultivated variety of pomelo widely grown in Taiwan; the Ministry of Education's *Dictionary of Commonly Used Taiwanese Terms* also includes 「文旦 bûn-tàn」.",
     "fork_cause": "No discrepancy. The identification points to a confusion between a specific variety name and a general collective term.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "civilization; civilized or courteous conduct",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "word processing",
@@ -10849,6 +10904,11 @@
     "glossHash": "45c30cb48f7d",
     "model": "gemma4:12b"
   },
+  "自洽": {
+    "gloss": "logically consistent",
+    "glossHash": "0a3823f39a46",
+    "model": "gemma4:12b"
+  },
   "自然搜尋流量": {
     "gloss": "organic search traffic",
     "glossHash": "62bdb1d047bd",
@@ -11776,6 +11836,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "speech recognition",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "misconception",
     "glossHash": "b228dc38bf57",
@@ -12103,6 +12168,11 @@
   "資料鏈結": {
     "gloss": "data link",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "dataset",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12500,6 +12570,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "transfer learning",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12777,6 +12852,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "recurrent neural network (RNN)",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "remote",
     "glossHash": "65c9022ead55",
@@ -12860,6 +12940,11 @@
     "notes": "An extension of the \"N+感\" (N + sense) word-formation formula (similar terms: 「鬆弛感」(sense of relaxation), 「活人感」(sense of being a real person)). It was listed on the Xiaohongshu hot words list for the first half of 2026 and is included for observation.",
     "origin": "One of the 2026 annual hot words on Xiaohongshu in China. It refers to a social attitude of refusing others (especially family elders) from crossing boundaries to interfere in one's personal life, and is often discussed alongside topics of intergenerational family conflict (such as being pressured about life milestones during Lunar New Year). The concept is similar to 「界線」(boundaries) or 「分寸」(sense of propriety/moderation) in Taiwan, but as a fixed phrase, it is not yet commonly used on Taiwanese social media.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "edge computing",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "marginal statistics",
@@ -13912,6 +13997,11 @@
   "風濕科": {
     "gloss": "rheumatology department",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "cool and stylish",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

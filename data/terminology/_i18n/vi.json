@@ -2579,6 +2579,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "cửa sổ ngữ cảnh",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Bắt đầu làm việc",
     "glossHash": "eb342ba8d9aa",
@@ -4221,6 +4226,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "gói đồ bọc vải, gánh nặng theo nghĩa bóng hoặc miếng hài",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "bao phí vận chuyển",
     "glossHash": "1403db030037",
@@ -5385,6 +5395,11 @@
   "大區塊": {
     "gloss": "Khối lớn",
     "glossHash": "a9677c4f2e9f",
+    "model": "gemma4:12b"
+  },
+  "大型語言模型": {
+    "gloss": "mô hình ngôn ngữ lớn (LLM)",
+    "glossHash": "852d197d7a2d",
     "model": "gemma4:12b"
   },
   "大型電腦": {
@@ -6997,6 +7012,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "phản ứng với căng thẳng ở người hoặc động vật",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "Ứng dụng",
     "glossHash": "50697616c47f",
@@ -7067,6 +7087,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Chỉ những phương tiện có hộp số sàn, đối lập với hộp số tự động.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "tự tay làm từ đầu",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "Tay cầm điều khiển",
@@ -7486,6 +7511,11 @@
     "origin": "Phân tách dịch thuật cho 'push notification': Đài Loan dịch là 「推播通知」 (推播), Trung Quốc dịch là 「推送」 (消息推送). Giao diện điện thoại tại Đài Loan (phiên bản tiếng Hoa giản thể của Apple, Google) đã cố định là 「推播」, các ứng dụng và giao diện tiếng Hoa giản thể tại Trung Quốc sử dụng 「推送」. Người dùng tại Đài Loan khi sử dụng các ứng dụng của Trung Quốc (như 小紅書, 抖音) sẽ nhìn thấy 「推送」 trong trang cài đặt.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "suy luận của mô hình AI trên dữ liệu đầu vào mới sau huấn luyện",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "bãi rác",
     "glossHash": "ab3bcafdf999",
@@ -7609,6 +7639,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "đồ trang trí để bàn",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "máy quay phim",
     "glossHash": "097da6c26279",
@@ -7640,6 +7675,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Có đủ khả năng để sử dụng một chức năng nào đó.",
     "textHash": "da29f99fe9d0"
+  },
+  "支援向量機": {
+    "gloss": "máy vectơ hỗ trợ (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
   },
   "放飛自我": {
     "gloss": "tự do làm điều mình muốn",
@@ -7685,6 +7725,11 @@
   "整合裝置電路": {
     "gloss": "mạch tích hợp (IC)",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "bản sao kỹ thuật số",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -7846,6 +7891,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "văn hóa; học thức hoặc sự giáo dục",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "khung văn bản",
     "glossHash": "7aae9a744832",
@@ -7869,6 +7919,11 @@
     "origin": "Quả 文旦 (Văn Đán) ở Mạ Đấu vào khoảng thời gian trước và sau Tết Trung Thu. Vào tháng 9 năm 2024 trên Threads, có người nói rằng \"Ở Đài Loan xin hãy gọi là 柚子 (Dữu Tử), chúng tôi không có thứ gì gọi là 文旦\". Tòa soạn Phong Truyền Truyền thông đã đưa tin với tiêu đề \"『Ở Đài Loan xin hãy gọi là 柚子!』 文旦 bị chỉ trích là 支語 (từ ngữ của Trung Quốc)\", các nông dân trồng bưởi phản hồi rằng \"麻豆文旦 là tên học thuật\". Vào tháng 9 năm 2026, NOWnews đã nhắc lại sự việc cũ, trích dẫn ý kiến của Cục Nông nghiệp và Lương thực: 文旦 là một loại trong họ bưởi, 柚子 thường gọi là bưởi đa số đều chỉ 文旦, nhưng 文旦 chỉ là một trong những loại của 柚子. 《重編國語辭典》 (Từ điển Quốc ngữ biên soạn lại) có thu nhận \"文旦\", giải thích đây là giống bưởi được trồng, được trồng rộng rãi tại Đài Loan; Bộ Giáo dục trong 《臺灣台語常用詞辭典》 (Từ điển từ vựng thông dụng tiếng Đài Loan tại Đài Loan) cũng thu nhận \"文旦 bûn-tàn\".",
     "fork_cause": "Không có sự khác biệt. Việc chỉ trích bắt nguồn từ việc nhầm lẫn giữa tên giống cây và tên gọi chung.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "văn minh; hành vi lịch sự, có văn hóa",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "xử lý văn bản",
@@ -10912,6 +10967,11 @@
     "glossHash": "45c30cb48f7d",
     "model": "gemma4:12b"
   },
+  "自洽": {
+    "gloss": "Logic nhất quán, hợp lý",
+    "glossHash": "0a3823f39a46",
+    "model": "gemma4:12b"
+  },
   "自然搜尋流量": {
     "gloss": "lưu lượng tìm kiếm tự nhiên",
     "glossHash": "62bdb1d047bd",
@@ -11839,6 +11899,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "Nhận dạng giọng nói",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "quan niệm sai lầm",
     "glossHash": "b228dc38bf57",
@@ -12169,6 +12234,11 @@
   "資料鏈結": {
     "gloss": "Liên kết dữ liệu",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "Bộ dữ liệu",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12566,6 +12636,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "Học chuyển giao",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12843,6 +12918,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "Mạng thần kinh hồi quy",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "từ xa",
     "glossHash": "65c9022ead55",
@@ -12926,6 +13006,11 @@
     "notes": "Mở rộng của công thức tạo từ 「N＋感」 (cùng loại: 鬆弛感, 活人感), thuộc danh sách từ khóa hot trên Xiaohongshu nửa đầu năm 2026, được đưa vào danh mục quan sát.",
     "origin": "Một trong những từ khóa hot năm 2026 trên Xiaohongshu của Trung Quốc, chỉ thái độ giao tiếp từ chối sự can thiệp quá mức của người khác (đặc biệt là trưởng bối trong gia đình) vào đời sống cá nhân, thường được thảo luận cùng với các chủ đề xung đột giữa các thế hệ trong gia đình (như bị ép hỏi về chuyện đại sự cả đời vào dịp Tết). Khái niệm tại Đài Loan gần tương đồng với 「界線」(giới hạn), 「分寸」(phân mực), nhưng với tư cách là một cụm từ cố định thì vẫn chưa thấy sử dụng phổ biến trên mạng tại Đài Loan.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "Tính toán biên",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "số liệu thống kê lề",
@@ -13977,6 +14062,11 @@
   "風濕科": {
     "gloss": "khoa thấp khớp",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "Phong cách, sành điệu và đẹp",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {
