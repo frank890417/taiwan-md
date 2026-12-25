@@ -42,7 +42,7 @@ If avoiding "four" is about warding off bad luck, then competing for auspicious 
 
 The most popular is "8888," because "eight" (bā) sounds similar to "prosper" (fā), representing wealth. In 2017, a vehicle owner bid 889,000 TWD for the "AMG-8888" plate, setting a record price at the time. "5888" (meaning "I prosper, prosper, prosper") and "9999" (meaning "long-lasting, long-lasting, long-lasting") are also highly sought after.
 
-Interestingly, homophonic culture also undergoes "dynastic changes." In recent years, "8787" has begun to gain popularity because it is interpreted as "don't want" (in Taiwanese/Hokkien, _m̄-iàu m̄-iàu_), which in certain contexts becomes a good omen for rejecting bad luck.
+Interestingly, homophonic culture also undergoes "dynastic changes." "87" sounds close to the Taiwanese word for "idiot" (白癡, _pe̍h-tshi_) and is often used to tease people, yet some drivers are fond of "8787" license plates.
 
 ## The Numerology of Red Envelope Amounts
 
@@ -82,6 +82,7 @@ On this island filled with homophonic taboos, numbers are more than just numbers
 
 - [Taboo of Four - Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Learn something new! License plate homophones also undergo "dynastic changes": 8888 is too old-fashioned, 8787 is loved by some](https://theme.udn.com/theme/story/6774/2816580)
+- [Taipei Songshan District Office's phone number is "87878787", and the internet is snickering](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 2026-03-29: "87" sounds like the Taiwanese word for "idiot"
 - [How much to give in a wedding red envelope in 2026? A complete guide to the latest red envelope market rates, numerical taboos, and congratulatory wording](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Is Guishan actually Linkou? The truth behind the integration of Taoyuan and New Taipei](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - ["Linkou Chang Gung Memorial Hospital" is actually located in Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

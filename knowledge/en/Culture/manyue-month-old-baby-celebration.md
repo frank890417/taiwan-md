@@ -28,7 +28,7 @@ translatedAt: '2026-08-04T17:32:11+08:00'
 
 "The owl (eagle) flies to the mountain, may the baby soon become an official; the owl flies high, may the baby be the top scholar."
 
-In the rural Taiwan of the 1950s, on a baby's full month anniversary, elders would carry the child outdoors, tapping the ground with bamboo poles while shouting loudly toward the sky. This ritual, known as _hǎn lì-yú_ (喊利<0xE9><0xB7><0x82>) or _hǎn chī-xiāo_ (喊鴟<0xE9><0xB4><0x9E>), sounds like a boisterous celebration, but for parents of that era, it was more of a "survival negotiation" with nature. In an age of underdeveloped medicine, surviving the first month was considered the baby's first major hurdle in life.
+In the rural Taiwan of the 1950s, on a baby's full month anniversary, elders would carry the child outdoors, tapping the ground with bamboo poles while shouting loudly toward the sky. This ritual, known as _hǎn lì-yú_ (喊利鷂) or _hǎn chī-xiāo_ (喊鴟鴞), sounds like a boisterous celebration, but for parents of that era, it was more of a "survival negotiation" with nature. In an age of underdeveloped medicine, surviving the first month was considered the baby's first major hurdle in life.
 
 📝 Curator's Note: Every ritual in full moon customs acts like an ancient "life insurance policy," contending against unknown perils.
 

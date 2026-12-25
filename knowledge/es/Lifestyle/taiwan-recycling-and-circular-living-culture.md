@@ -68,7 +68,7 @@ Independientemente del origen, el resultado fue que 23 millones de personas en t
 
 La política de «basura cero en el suelo» cambió el comportamiento, pero lo que realmente provocó la caída drástica en el volumen de residuos fue la política de «pago por bolsa» (Pay-As-You-Throw, PAYT) implementada en Taipéi en el año 2000.
 
-La lógica es intuitiva: la basura solo se recoge si se deposita en bolsas especiales designadas por el gobierno, las cuales deben comprarse. La bolsa más pequeña de 3 litros cuesta aproximadamente 1 TWD (unos 0<0xC2>,03 USD), mientras que la más grande de 120 litros cuesta unos 43 TWD. Cuanto más tires, más pagas. Sin embargo, los materiales reciclables no requieren bolsas especiales y su recogida es gratuita.
+La lógica es intuitiva: la basura solo se recoge si se deposita en bolsas especiales designadas por el gobierno, las cuales deben comprarse. La bolsa más pequeña de 3 litros cuesta aproximadamente 1 TWD (unos 0,03 USD), mientras que la más grande de 120 litros cuesta unos 43 TWD. Cuanto más tires, más pagas. Sin embargo, los materiales reciclables no requieren bolsas especiales y su recogida es gratuita.
 
 El incentivo económico surtió efecto de inmediato. La cantidad diaria de basura en Taipéi descendió de 2.970 toneladas en el año 2000 a 1.018 toneladas en 2011, una reducción del 66%. La generación de residuos per cápita diaria bajó de 1,26 kg en 1997 a 0,87 kg en 2015. Los residentes empezaron a enjuagar con esmero las botellas de plástico, a aplastar las cajas de cartón y a separar los restos orgánicos, porque cada gramo depositado en la bolsa especial representaba un coste.
 

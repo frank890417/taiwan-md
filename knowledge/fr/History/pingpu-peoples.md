@@ -63,7 +63,7 @@ La reconnaissance des Siraya n'est que la première étape. Actuellement, huit a
 | :----------------------------------- | :--------------------------------------------- | :---------------------------------------------------------------------------------------------------------------- |
 | **Pazeh (巴宰)**                     | _Zou-biao_, _Qian-tian_                        | Le _Zou-biao_ est un rite de passage traditionnel ; la réussite de l'épreuve conditionne le droit au mariage[^12] |
 | **Taokas (道卡斯)**                  | _Ju-qi_, rituel de récolte                     | Organisé après la récolte d'automne pour ramener les ancêtres au village via la levée de drapeaux[^13]            |
-| **Taivoan (大武<0xE5><0xA3><0xA0>)** | _Xiang-gang_, interdiction du _Xiang_          | Rituel annuel le 15e jour du 9e mois lunaire ; l'eau sacrée est conservée dans des jarres (_Xiang-gang_)[^6]      |
+| **Taivoan (大武壠)** | _Xiang-gang_, interdiction du _Xiang_          | Rituel annuel le 15e jour du 9e mois lunaire ; l'eau sacrée est conservée dans des jarres (_Xiang-gang_)[^6]      |
 | **Makatao (馬卡道)**                 | Fête nocturne de Gingang, théâtre traditionnel | Festival traditionnel à Jiayipu (Pingtung), préservant d'anciennes chansons austronésiennes                       |
 | **Kaxabu (噶哈巫)**                  | Rituel des tombes, rituel _Alami_              | Conserve une proportion significative de compétences linguées ; modèle de revitalisation                          |
 
