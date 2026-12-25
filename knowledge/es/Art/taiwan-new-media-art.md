@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T09:05:36.520410+00:00'
 
 # El arte de nuevos medios en Taiwán
 
-> **Resumen en 30 segundos:** En 1984, Kuang-Yu Yuan tomó su primera cámara de video. En 2017, Hsin-Chien Huang ganó el primer premio mundial de mejor experiencia de RV en Venecia. En 2024, Kuang-Yu Yuan volvió a representar a Taiwán en la Bienal de Venecia. Cuarenta años en los que Taiwán, con 16 artistas y una estética singular de "dar alma a las máquinas", ha grabado su nombre en los campos de la realidad virtual, el arte generativo, las instalaciones mecánicas y el arte biológico. El motor no es el capital, es el gen cultural.
+> **Resumen en 30 segundos:** En 1984, Kuang-Yu Yuan comenzó a crear con video[^17]. En 2017, Hsin-Chien Huang ganó el primer premio mundial de mejor experiencia de RV en Venecia. En 2024, Kuang-Yu Yuan volvió a representar a Taiwán en la Bienal de Venecia. Cuarenta años en los que Taiwán, con 16 artistas y una estética singular de "dar alma a las máquinas", ha grabado su nombre en los campos de la realidad virtual, el arte generativo, las instalaciones mecánicas y el arte biológico. El motor no es el capital, es el gen cultural.
 
 ## De la cámara de video al metaverso: cuarenta años de revolución del arte digital
 
@@ -193,3 +193,4 @@ Cuando el nombre de Yang Yu-hsien apareció en la lista de jurados del Festival 
 [^15]: [Entrevista con Yuan Goang-Ming, revista Modern Art del Museo de Bellas Artes de Taipéi](https://map.tfam.museum/content/MA0198_11) — Cuenta que en segundo de carrera ahorró el dinero del alquiler, sumó lo ganado en un puesto callejero y compró su primera cámara de video
 
 [^16]: [Museo Nacional de Bellas Artes de Taiwán: retos de la conservación del arte basado en el tiempo](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Artículo de 2020 que fecha en 1987 la obra _Dislocation_ (離位) de Yuan Goang-Ming
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

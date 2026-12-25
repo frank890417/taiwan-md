@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T07:10:01.141672+00:00'
 
 # Nghệ thuật đa phương tiện mới của Đài Loan
 
-> **Tóm lược 30 giây:** Năm 1984, Viên Quảng Minh lấy máy quay video đầu tiên; năm 2017, Hoàng Tâm Kiện nhận Giải thưởng VR Trải nghiệm Tốt nhất lần đầu tiên trên thế giới tại Venice; năm 2024, Viên Quảng Minh lại đại diện Đài Loan tại Biennale Venice. Bốn mươi năm, Đài Loan dùng 16 nghệ sĩ, một thẩm mỹ học độc đáo là "cho máy móc có linh hồn", khắc tên mình lên các chiến trường VR, nghệ thuật sinh thành, cài đặt cơ khí và nghệ thuật sinh học. Động lực không phải tư bản, mà là gen văn hóa.
+> **Tóm lược 30 giây:** Năm 1984, Viên Quảng Minh bắt đầu làm nghệ thuật video[^17]; năm 2017, Hoàng Tâm Kiện nhận Giải thưởng VR Trải nghiệm Tốt nhất lần đầu tiên trên thế giới tại Venice; năm 2024, Viên Quảng Minh lại đại diện Đài Loan tại Biennale Venice. Bốn mươi năm, Đài Loan dùng 16 nghệ sĩ, một thẩm mỹ học độc đáo là "cho máy móc có linh hồn", khắc tên mình lên các chiến trường VR, nghệ thuật sinh thành, cài đặt cơ khí và nghệ thuật sinh học. Động lực không phải tư bản, mà là gen văn hóa.
 
 ## Từ máy quay video đến Metaverse: Cuộc cách mạng Nghệ thuật số 40 năm
 
@@ -193,3 +193,4 @@ Khi cái tên Dương Vũ Hiền (Yang Yu-hsien) xuất hiện trong danh sách 
 [^15]: [Phỏng vấn Viên Quảng Minh, tạp chí Modern Art, Bảo tàng Mỹ thuật Đài Bắc](https://map.tfam.museum/content/MA0198_11) — Ông kể rằng năm thứ hai đại học đã dành dụm tiền thuê nhà, cộng với tiền bán hàng rong, để mua chiếc máy quay video đầu tiên
 
 [^16]: [Bảo tàng Mỹ thuật Quốc gia Đài Loan: thách thức trong bảo tồn nghệ thuật dựa trên thời gian](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Bài viết năm 2020 ghi tác phẩm _Lìa chỗ_ (離位) của Viên Quảng Minh là năm 1987
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).
