@@ -67,10 +67,10 @@
 {"n": 15, "url": "https://www.cbc.gov.tw/tw/cp-302-20375-B7BBD-1.html", "quote": "突破1兆：79年12月，儲金總額1兆20億元"}
 {"n": 15, "url": "https://www.cbc.gov.tw/tw/cp-302-20375-B7BBD-1.html", "quote": "佔儲金總額74.52％"}
 {"n": 15, "url": "https://www.cbc.gov.tw/tw/cp-302-20375-B7BBD-1.html", "quote": "轉存比率由79年12月底之75％，降為90年6月底之37％，係因自八十一年起，新增儲金得由郵匯局自由運用，不再限定轉存央行所致"}
-{"n": 16, "url": "https://6laws.net/6law/laws/郵政儲金匯兌法.html", "quote": "轉存中央銀行以外之其他金融機構"}
-{"n": 16, "url": "https://6laws.net/6law/laws/郵政儲金匯兌法.html", "quote": "投資公債、公司債、金融債券及短期票券"}
-{"n": 16, "url": "https://6laws.net/6law/laws/郵政儲金匯兌法.html", "quote": "投資受益憑證及上市（櫃）股票"}
-{"n": 16, "url": "https://6laws.net/6law/laws/郵政儲金匯兌法.html", "quote": "轉存金融機構辦理政府核准之重大建設及民間投資計畫"}
+{"n": 16, "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050015&flno=18", "quote": "轉存中央銀行以外之其他金融機構"}
+{"n": 16, "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050015&flno=18", "quote": "投資公債、公司債、金融債券及短期票券"}
+{"n": 16, "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050015&flno=18", "quote": "投資受益憑證及上市（櫃）股票"}
+{"n": 16, "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0050015&flno=18", "quote": "轉存金融機構辦理政府核准之重大建設及民間投資計畫"}
 {"n": 17, "url": "https://udn.com/news/story/7266/9571812", "quote": "由銀行依融資計畫提供資金給台電，中華郵政僅收取定存利息，角色與一般定存戶無異，並非直接借款給台電"}
 {"n": 17, "url": "https://udn.com/news/story/7266/9571812", "quote": "台電因長期虧損需辦理3000億元融資，但相關計畫並未出現在中華郵政預算書中"}
 {"n": 18, "url": "https://udn.com/news/story/7241/9224883", "quote": "2021年因匯率因素，獲利一度超過190億元；2023年則首度轉虧，年虧損16.5億元，2024年回升至小賺26.5億元"}
@@ -157,3 +157,13 @@
 {"n": 48, "url": "https://money.udn.com/money/story/7307/9084573", "quote": "目前已有3630輛電動機車執行投遞作業，占比46.1%"}
 {"n": 48, "url": "https://money.udn.com/money/story/7307/9084573", "quote": "共44部"}
 {"n": 48, "url": "https://money.udn.com/money/story/7307/9084573", "quote": "受限兩輪機車承載空間不足"}
+{"n": 1, "url": "https://www.gvm.com.tw/article/131295", "quote": "投遞退輔會發行的《榮光雙週刊》或其他郵件"}
+{"n": 1, "url": "https://www.gvm.com.tw/article/131295", "quote": "也一再叮嚀「跑山一定要注意安全」"}
+{"n": 2, "url": "https://www.cmmedia.com.tw/home/articles/46061", "quote": "第1年摸索期"}
+{"n": 4, "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050001", "quote": "遞送普及服務之服務標準，由主管機關定之"}
+{"n": 17, "url": "https://udn.com/news/story/7266/9571812", "quote": "將部分資金轉存至八大公股銀行"}
+{"n": 25, "url": "https://www.ctee.com.tw/news/20260525701258-430104", "quote": "交寄郵件時，稅費及郵資應併同繳納"}
+{"n": 26, "url": "https://www.taipeitimes.com/News/taiwan/archives/2007/02/10/2003348406", "quote": "there was nothing good about changing the name of the company in business terms"}
+{"n": 26, "url": "https://www.taipeitimes.com/News/taiwan/archives/2007/02/10/2003348406", "quote": "the KMT would slash the budget of the state-owned enterprise during the next legislative session"}
+{"n": 33, "url": "https://news.pts.org.tw/article/434856", "quote": "另外將主管加給一致"}
+{"n": 42, "url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%83%B5%E6%94%BF%E6%8E%A820%E7%A2%BC%E9%83%B5%E4%BB%B6%E6%83%B9%E8%AD%B0-%E7%8E%8B%E5%9C%8B%E6%9D%90%E7%99%BC%E5%85%A7%E9%83%A8%E4%BF%A1-042316901.html", "quote": "將傳統14碼郵件加入寄達地郵遞區號，配合自動化分揀設備"}
