@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T15:47:17+08:00",
-    "zhCommitHead": "3cae6c8965",
+    "lastUpdated": "2026-12-25T16:34:13+08:00",
+    "zhCommitHead": "12ea59f9b5",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1513,
-        "fresh": 1017,
-        "stale": 270,
+        "fresh": 1018,
+        "stale": 269,
         "metadata_stale": 29,
         "missing": 197,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1513,
-        "fresh": 1023,
-        "stale": 270,
+        "fresh": 1025,
+        "stale": 268,
         "metadata_stale": 26,
         "missing": 194,
         "orphan": 0
       },
       "de": {
         "total_zh": 1513,
-        "fresh": 970,
-        "stale": 289,
+        "fresh": 971,
+        "stale": 288,
         "metadata_stale": 58,
         "missing": 196,
         "orphan": 0
@@ -38678,19 +38678,19 @@
         "ru": {
           "path": "ru/Technology/taiwan-5g-digital-transformation.md",
           "translatedFrom": "Technology/台灣5G網路建設與數位轉型.md",
-          "sourceCommitSha": "02a02dd2a7",
-          "sourceContentHash": "sha256:8ae63a433505bef3",
-          "sourceBodyHash": "sha256:07f01705cabacd50",
-          "translatedAt": "2026-12-16T07:51:33.418467+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:fe528ba938eb4460",
+          "sourceBodyHash": "sha256:fd90d4f212f523bb",
+          "translatedAt": "2026-12-25T07:54:57.702050+00:00",
           "translationLastCommit": "a68e18e1",
           "translationLastModified": "2026-12-16T15:59:48+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 42246,
+          "footnoteDefs": 62,
+          "bytes": 80186,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taiwan-5g-digital-transformation.md",
@@ -52822,19 +52822,19 @@
         "en": {
           "path": "en/Art/contemporary-art.md",
           "translatedFrom": "Art/當代藝術.md",
-          "sourceCommitSha": "e70aa70f00",
-          "sourceContentHash": "sha256:3041eabbe02feebf",
-          "sourceBodyHash": "sha256:71f7a0b38a49387b",
-          "translatedAt": "2026-12-16T05:35:33.471546+00:00",
+          "sourceCommitSha": "1cc65997b3",
+          "sourceContentHash": "sha256:3b7a012ba4ddcf56",
+          "sourceBodyHash": "sha256:69b5674d9e77a7ad",
+          "translatedAt": "2026-12-25T07:47:42.361518+00:00",
           "translationLastCommit": "fa208737",
           "translationLastModified": "2026-12-16T13:39:15+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 13359,
+          "footnoteDefs": 57,
+          "bytes": 45810,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/contemporary-art.md",
@@ -174322,8 +174322,8 @@
           "sourceContentHash": "sha256:9bf47c4c219b3b86",
           "sourceBodyHash": "sha256:d671031d66cbdb87",
           "translatedAt": "2026-12-25T05:59:29.454674+00:00",
-          "translationLastCommit": "821d59fa",
-          "translationLastModified": "2026-12-19T18:17:58+08:00",
+          "translationLastCommit": "12ea59f9",
+          "translationLastModified": "2026-12-25T15:47:17+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 48085,
@@ -269293,19 +269293,19 @@
         "de": {
           "path": "de/Culture/mid-autumn-festival.md",
           "translatedFrom": "Culture/中秋.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:7cd741adb82e8c2f",
-          "sourceBodyHash": "sha256:2e97e9085815c5e8",
-          "translatedAt": "2026-09-12T19:24:15+08:00",
+          "sourceCommitSha": "39abfe7e26",
+          "sourceContentHash": "sha256:eda76f93558997df",
+          "sourceBodyHash": "sha256:9e4e9d503842ea3f",
+          "translatedAt": "2026-12-25T08:04:36.657731+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
-          "footnoteDefs": 4,
-          "bytes": 12485,
+          "footnoteDefs": 79,
+          "bytes": 60329,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (79→4)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -272890,19 +272890,19 @@
         "ru": {
           "path": "ru/Culture/taiwan-street-art-and-graffiti-culture.md",
           "translatedFrom": "Culture/台灣街頭藝術與塗鴉文化.md",
-          "sourceCommitSha": "dee2cd3140",
-          "sourceContentHash": "sha256:5867a6777eac5ba6",
-          "sourceBodyHash": "sha256:0ba43d232ca8dafd",
-          "translatedAt": "2026-12-14T09:24:32+08:00",
+          "sourceCommitSha": "62b021c13b",
+          "sourceContentHash": "sha256:928375e572b1cdfd",
+          "sourceBodyHash": "sha256:5cc1949a57a26162",
+          "translatedAt": "2026-12-25T08:23:31.417567+00:00",
           "translationLastCommit": "1b31110b",
           "translationLastModified": "2026-12-14T16:41:07+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 12640,
+          "footnoteDefs": 46,
+          "bytes": 78907,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→12)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/taiwan-street-art-and-graffiti-culture.md",
