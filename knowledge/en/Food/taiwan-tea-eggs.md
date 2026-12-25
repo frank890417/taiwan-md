@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-09T22:08:54+08:00'
+sourceCommitSha: '7d429f6e7'
+sourceContentHash: 'sha256:e8401185af969ff9'
+sourceBodyHash: 'sha256:9407453991b9b0af'
+translatedAt: '2026-12-25T05:25:48.831739+00:00'
 ---
 
 # Tea Eggs: How a Cracked Egg Became the Scent of Taiwan’s Convenience Stores
 
-> **30-Second Overview:** In 1987, Taiwan’s 7-ELEVEN began selling tea eggs; three years later, rice balls and oden were added to its hot food lineup. The U.S. parent company expected Taiwanese stores to sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. Not unique to Taiwan, they became a concrete example of how Taiwan cooked foreign convenience store formats into local daily life. Reading this, you will see how a single egg connects street-side snacks, store supply chains, food safety, price costs, and local brands.
+> **30-Second Overview:** In 1987, Taiwan’s 7-ELEVEN began selling tea eggs; in 1997, rice balls and oden were added to its hot food lineup. The U.S. parent company expected Taiwanese stores to sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. Not unique to Taiwan, they became a concrete example of how Taiwan cooked foreign convenience store formats into local daily life. Reading this, you will see how a single egg connects street-side snacks, store supply chains, food safety, price costs, and local brands.
 
-In 1987, Taiwan’s 7-ELEVEN began selling tea eggs. Three years later, rice balls and oden joined its hot food lineup. At the time, the U.S. parent company hoped Taiwan would sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. [^1] [^2]
+In 1987, Taiwan’s 7-ELEVEN began selling tea eggs. In 1997, rice balls and oden joined its hot food lineup. At the time, the U.S. parent company hoped Taiwan would sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. [^1] [^2]
 
 Today, walking into a Taiwanese convenience store, the first thing you might recognize is not the sign, but the steam rising from the hot food pot, mixing tea, soy sauce, and star anise. Tea eggs are not a food invented in Taiwan; they have different practices and local versions across the Chinese-speaking culinary world. However, Taiwan placed them in a retail space originally from the United States, turning an egg that requires waiting for flavors to absorb into something you can grab on the go.
 
@@ -53,7 +53,7 @@ _Caption: Tea eggs in the hot food pot of a Taiwanese convenience store. Photo b
 
 ### The Breakfast That Defied American Expectations
 
-The early mission of Taiwan’s 7-ELEVEN was not to invent a new snack, but to transform the chain convenience store from a "place to buy things" into a "place where you can eat immediately." Hsu Chung-jen first tried selling coffee in line with the parent company’s direction, but Taiwan’s eating habits and dining-out patterns differed from the context of American truck drivers’ breakfasts. Coffee did not generate demand, but tea eggs were purchased because they were familiar, affordable, and warm. [^1]
+The early mission of Taiwan’s 7-ELEVEN was not to invent a new snack, but to transform the chain convenience store from a "place to buy things" into a "place where you can eat immediately." Hsu Chung-jen introduced tea eggs first and later tried selling coffee at the American supervisor’s request, but Taiwan’s eating habits and dining-out patterns differed from the context of American truck drivers’ breakfasts. Coffee did not generate demand, but tea eggs were purchased because they were familiar, affordable, and warm. [^1]
 
 The method for making tea eggs seems simple: first, crack the shells of cooked eggs, then slowly simmer them in a braising liquid containing tea leaves, soy sauce, alcohol, and spices. Different shops use different teas such as jasmine, oolong, black tea, or pu-erh; flavors may lean sweet, salty, or carry the aroma of star anise and cinnamon. The cracks allow color and flavor to penetrate the egg white, ensuring that the pattern on each egg is never exactly the same. [^1] [^3]
 

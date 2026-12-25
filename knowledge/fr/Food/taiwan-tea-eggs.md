@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-09T22:08:55+08:00'
+sourceCommitSha: '7d429f6e7'
+sourceContentHash: 'sha256:e8401185af969ff9'
+sourceBodyHash: 'sha256:9407453991b9b0af'
+translatedAt: '2026-12-25T05:25:48.853160+00:00'
 ---
 
 # L'œuf au thé : comment une œuf fissuré est devenu l'odeur des dépanneurs taïwanais
 
-> **En bref (30 secondes) :** En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé, et ce n'est que trois ans plus tard que les _onigiri_ (boulettes de riz) et le _oden_ ont rejoint leur offre de plats cuisinés. La société mère américaine espérait que les succursales taïwanaises vendraient du café, des sandwichs et des hamburgers ; le café n'a survécu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a persisté. Il n'est pas une invention taïwanaise, mais il constitue un exemple concret de la façon dont Taïwan a fait bouillir un format de dépanneur étranger pour en faire un quotidien local. En lisant cet article, vous verrez comment un œuf relie les snacks de rue, la chaîne d'approvisionnement des succursales, la sécurité alimentaire, les coûts des prix et les marques locales.
+> **En bref (30 secondes) :** En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé, et ce n'est qu’en 1997 que les _onigiri_ (boulettes de riz) et le _oden_ ont rejoint leur offre de plats cuisinés. La société mère américaine espérait que les succursales taïwanaises vendraient du café, des sandwichs et des hamburgers ; le café n'a survécu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a persisté. Il n'est pas une invention taïwanaise, mais il constitue un exemple concret de la façon dont Taïwan a fait bouillir un format de dépanneur étranger pour en faire un quotidien local. En lisant cet article, vous verrez comment un œuf relie les snacks de rue, la chaîne d'approvisionnement des succursales, la sécurité alimentaire, les coûts des prix et les marques locales.
 
-En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé. Trois ans plus tard, les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont rejoint leur équipe de plats cuisinés. À l'époque, la société mère américaine souhaitait que Taïwan vende du café, des sandwichs et des hamburgers ; le café n'a tenu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a finalement perduré. [^1] [^2]
+En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé. En 1997, les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont rejoint leur gamme de plats cuisinés. À l'époque, la société mère américaine souhaitait que Taïwan vende du café, des sandwichs et des hamburgers ; le café n'a tenu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a finalement perduré. [^1] [^2]
 
 Aujourd'hui, en pénétrant dans un dépanneur taïwanais, ce que l'on reconnaît peut-être en premier n'est pas l'enseigne, mais la vapeur mêlant thé, sauce soja et étoile de braise qui s'échappe près de la marmite de plats cuisinés. L'œuf au thé n'est pas un aliment inventé à Taïwan ; il existe sous différentes formes et versions locales dans le cercle culinaire sino-phone. Cependant, Taïwan l'a intégré dans un espace de vente au détail originairement venu des États-Unis, transformant un œuf nécessitant un temps d'infusion en un quotidien disponible à tout moment.
 
@@ -53,7 +53,7 @@ _Légende : Œufs au thé dans la marmite de plats cuisinés d'un dépanneur ta�
 
 ### Le petit-déjeuner qui ne correspondait pas à l'imagination américaine
 
-La mission initiale des 7-ELEVEN de Taïwan n'était pas d'inventer une nouvelle collation, mais de transformer le dépanneur de chaîne de « lieu d'achat » en « lieu où l'on peut manger immédiatement ». Hsu Chung-jen (徐重仁) a d'abord tenté de vendre du café selon les directives de la société mère, mais les habitudes alimentaires taïwanaises, les modes de restauration externe et le contexte du petit-déjeuner des chauffeurs de camions américains étaient différents. Le café n'a pas généré de demande ; l'œuf au thé, en revanche, a été acheté pour sa familiarité, son bon marché et sa chaleur. [^1]
+La mission initiale des 7-ELEVEN de Taïwan n'était pas d'inventer une nouvelle collation, mais de transformer le dépanneur de chaîne de « lieu d'achat » en « lieu où l'on peut manger immédiatement ». Hsu Chung-jen (徐重仁) a d’abord lancé les œufs au thé, puis testé la vente de café à la demande du superviseur américain, mais les habitudes alimentaires taïwanaises, les modes de restauration externe et le contexte du petit-déjeuner des chauffeurs de camions américains étaient différents. Le café n'a pas généré de demande ; l'œuf au thé, en revanche, a été acheté pour sa familiarité, son bon marché et sa chaleur. [^1]
 
 La préparation de l'œuf au thé semble simple : il faut d'abord faire bouillir l'œuf, fissurer sa coquille, puis le faire mijoter lentement dans une marinade contenant du thé, de la sauce soja, de l'alcool et des épices. Différents vendeurs utilisent du thé Xiangpian (香片), du thé Oolong, du thé rouge ou du thé Pu'er ; le goût peut être plus sucré, plus salé ou aromatisé à l'étoile de braise et à la cannelle. Les fissures permettent à la couleur et à la saveur de pénétrer dans le blanc d'œuf, et rendent les motifs de chaque œuf uniques. [^1] [^3]
 

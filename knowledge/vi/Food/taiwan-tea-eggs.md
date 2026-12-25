@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: incubating
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-09T15:01:50+08:00'
+sourceCommitSha: '7d429f6e7'
+sourceContentHash: 'sha256:e8401185af969ff9'
+sourceBodyHash: 'sha256:9407453991b9b0af'
+translatedAt: '2026-12-25T05:25:48.931434+00:00'
 ---
 
 Trứng trà: Một quả trứng nứt, làm sao thành mùi của cửa hàng tiện lợi Đài Loan
 
-> 30 giây tổng quan: Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà, ba năm sau mới thêm cơm nắm và bánh hầm. Công ty mẹ người Mỹ kỳ vọng cửa hàng Đài Loan bán cà phê, bánh mì và hamburger, nhưng cà phê chỉ bán được một năm, trứng trà với vỏ nứt ngâm trong nước dùng sẫm màu lại tồn tại. Nó không phải là phát minh của Đài Loan, nhưng nó trở thành một ví dụ cụ thể về cách Đài Loan nấu nên định dạng cửa hàng tiện lợi nước ngoài thành hàng ngày địa phương. Đọc bài này, bạn sẽ thấy một quả trứng làm sao kết nối khu vực ẩm thực đường phố, chuỗi cung ứng cửa hàng, an toàn thực phẩm, chi phí giá cả và thương hiệu địa phương.
+> 30 giây tổng quan: Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà, năm 1997 mới thêm cơm nắm và bánh hầm. Công ty mẹ người Mỹ kỳ vọng cửa hàng Đài Loan bán cà phê, bánh mì và hamburger, nhưng cà phê chỉ bán được một năm, trứng trà với vỏ nứt ngâm trong nước dùng sẫm màu lại tồn tại. Nó không phải là phát minh của Đài Loan, nhưng nó trở thành một ví dụ cụ thể về cách Đài Loan nấu nên định dạng cửa hàng tiện lợi nước ngoài thành hàng ngày địa phương. Đọc bài này, bạn sẽ thấy một quả trứng làm sao kết nối khu vực ẩm thực đường phố, chuỗi cung ứng cửa hàng, an toàn thực phẩm, chi phí giá cả và thương hiệu địa phương.
 
-Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Ba năm sau, cơm nắm và bánh hầm mới bổ sung vào đội ngũ thực phẩm nấu nóng của nó. Lúc đó, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
+Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Năm 1997, cơm nắm và bánh hầm mới bổ sung vào đội ngũ thực phẩm nấu nóng của nó. Lúc đó, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
 
 Hôm nay, khi bước vào cửa hàng tiện lợi Đài Loan, cái đầu tiên bạn nhận ra có thể không phải là hiệu ký, mà là làn khí từ nồi thực phẩm nấu nóng — một hỗn hợp của trà, nước tương và hồi echoed lên nóng bỏng. Trứng trà không phải là thức ăn phát minh của Đài Loan, nó có những cách làm và phiên bản địa phương khác nhau trong vòng ẩm thực của người Hoa. Nhưng Đài Loan đặt nó vào một không gian bán lẻ ban đầu xuất phát từ Mỹ, khiến một quả trứng cần đợi để thấm nước, trở thành hàng ngày có thể lấy đi bất kỳ lúc nào.
 
@@ -53,7 +53,7 @@ _Chú thích hình ảnh: Trứng trà trong nồi thực phẩm nấu nóng c�
 
 Cái sáng nào không tương ứng với tưởng tượng của người Mỹ
 
-Nhiệm vụ ban đầu của 7-ELEVEN Đài Loan không phải là phát minh một loại thức ăn nhẹ mới, mà là biến cửa hàng tiện lợi chuỗi từ \"nơi mua đồ\" thành \"nơi có thể ăn ngay\". Từ Trọng Nhân trước tiên cố gắng bán cà phê theo hướng của công ty mẹ, nhưng thói quen ăn uống lúc đó của Đài Loan, hình thức ăn ngoài và bối cảnh bữa sáng của tài xế xe tải người Mỹ là khác nhau. Cà phê không tạo thành nhu cầu, trứng trà lại được mua vì nó quen thuộc, rẻ tiền, nóng. [^1]
+Nhiệm vụ ban đầu của 7-ELEVEN Đài Loan không phải là phát minh một loại thức ăn nhẹ mới, mà là biến cửa hàng tiện lợi chuỗi từ \"nơi mua đồ\" thành \"nơi có thể ăn ngay\". Từ Trọng Nhân bán trứng trà trước, sau đó mới thử bán cà phê theo yêu cầu của giám sát viên người Mỹ, nhưng thói quen ăn uống lúc đó của Đài Loan, hình thức ăn ngoài và bối cảnh bữa sáng của tài xế xe tải người Mỹ là khác nhau. Cà phê không tạo thành nhu cầu, trứng trà lại được mua vì nó quen thuộc, rẻ tiền, nóng. [^1]
 
 Cách làm trứng trà có vẻ đơn giản, trước hết vỗ nứt vỏ trứng nấu chín, sau đó nhúng vào nước dùng pha trà, nước tương, rượu và gia vị nóng rồi nấu chậm. Các cửa hàng khác nhau sẽ sử dụng trà mạnh, trà ô long, trà đỏ hoặc trà Phổ Nhĩ, hương vị cũng có thể ngả về ngọt, mặn hoặc có mùi hồi và quế. Các vết nứt cho phép màu sắc và hương vị xâm nhập vào lòng trắng trứng, cũng khiến mỗi quả trứng có sơ đồ không hoàn toàn giống nhau. [^1] [^3]
 
