@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T15:17:42+08:00",
-    "zhCommitHead": "d017e3dfe5",
+    "lastUpdated": "2026-12-25T15:34:11+08:00",
+    "zhCommitHead": "29f556e168",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1513,
-        "fresh": 1022,
-        "stale": 271,
+        "fresh": 1023,
+        "stale": 270,
         "metadata_stale": 26,
         "missing": 194,
         "orphan": 0
@@ -40176,19 +40176,19 @@
         "ru": {
           "path": "ru/Technology/digital-id-and-digital-government.md",
           "translatedFrom": "Technology/數位身分證與數位政府.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b266b1831a82667c",
-          "sourceBodyHash": "sha256:557151344a289bcc",
-          "translatedAt": "2026-11-17T17:49:46.290370+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:82fcbda44cd64f08",
+          "sourceBodyHash": "sha256:4021138193bca9f0",
+          "translatedAt": "2026-12-25T07:25:06.949771+00:00",
           "translationLastCommit": "cda597e6",
           "translationLastModified": "2026-11-18T02:09:52+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 35911,
+          "footnoteDefs": 41,
+          "bytes": 83514,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→13)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/digital-id-and-digital-government.md",
@@ -123041,8 +123041,8 @@
           "sourceContentHash": "sha256:338accd4d79f2369",
           "sourceBodyHash": "sha256:267c9dd0d6b674ad",
           "translatedAt": "2026-12-25T05:37:37.104130+00:00",
-          "translationLastCommit": "75f82c5e",
-          "translationLastModified": "2026-11-25T11:44:08+08:00",
+          "translationLastCommit": "29f556e1",
+          "translationLastModified": "2026-12-25T15:17:42+08:00",
           "inferred": false,
           "footnoteDefs": 98,
           "bytes": 54595,
@@ -269161,8 +269161,8 @@
           "sourceContentHash": "sha256:eda76f93558997df",
           "sourceBodyHash": "sha256:9e4e9d503842ea3f",
           "translatedAt": "2026-12-25T06:36:50.097558+00:00",
-          "translationLastCommit": "03d69ef6",
-          "translationLastModified": "2026-08-09T18:41:15+08:00",
+          "translationLastCommit": "29f556e1",
+          "translationLastModified": "2026-12-25T15:17:42+08:00",
           "inferred": false,
           "footnoteDefs": 79,
           "bytes": 62054,
