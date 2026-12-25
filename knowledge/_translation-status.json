@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T03:37:39+08:00",
-    "zhCommitHead": "03d8ce59fa",
+    "lastUpdated": "2026-12-26T03:48:42+08:00",
+    "zhCommitHead": "b6e37f0b58",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1017,
-        "stale": 273,
+        "fresh": 1018,
+        "stale": 272,
         "metadata_stale": 25,
         "missing": 211,
         "orphan": 0
@@ -60953,8 +60953,8 @@
           "sourceContentHash": "sha256:e16ef71375df641d",
           "sourceBodyHash": "sha256:336e916eda09b456",
           "translatedAt": "2026-12-25T17:50:25.574281+00:00",
-          "translationLastCommit": "b0ca073b",
-          "translationLastModified": "2026-11-29T05:23:48+08:00",
+          "translationLastCommit": "b6e37f0b",
+          "translationLastModified": "2026-12-26T03:37:39+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 52917,
@@ -273267,19 +273267,19 @@
         "vi": {
           "path": "vi/Culture/taiwan-street-art-and-graffiti-culture.md",
           "translatedFrom": "Culture/台灣街頭藝術與塗鴉文化.md",
-          "sourceCommitSha": "dee2cd3140",
-          "sourceContentHash": "sha256:5867a6777eac5ba6",
-          "sourceBodyHash": "sha256:0ba43d232ca8dafd",
-          "translatedAt": "2026-12-14T09:24:16+08:00",
+          "sourceCommitSha": "62b021c13b",
+          "sourceContentHash": "sha256:928375e572b1cdfd",
+          "sourceBodyHash": "sha256:5cc1949a57a26162",
+          "translatedAt": "2026-12-25T19:38:05.276525+00:00",
           "translationLastCommit": "18396024",
           "translationLastModified": "2026-12-14T15:49:50+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 10248,
+          "footnoteDefs": 46,
+          "bytes": 60199,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→12)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-street-art-and-graffiti-culture.md",
