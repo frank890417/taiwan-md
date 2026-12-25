@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T01:33:03+08:00",
-    "zhCommitHead": "1f175bd986",
+    "lastUpdated": "2026-12-26T01:41:52+08:00",
+    "zhCommitHead": "41b572f77e",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1526,
-        "fresh": 1017,
-        "stale": 270,
+        "fresh": 1018,
+        "stale": 269,
         "metadata_stale": 28,
         "missing": 211,
         "orphan": 0
@@ -155493,19 +155493,19 @@
         "es": {
           "path": "es/People/a-mei.md",
           "translatedFrom": "People/張惠妹.md",
-          "sourceCommitSha": "fc0798f30d",
-          "sourceContentHash": "sha256:aebfe56ef8181ee0",
-          "sourceBodyHash": "sha256:2548692a01191648",
-          "translatedAt": "2026-11-27T05:11:13.192392+00:00",
+          "sourceCommitSha": "29ae86a3a9",
+          "sourceContentHash": "sha256:5a267f533bfab440",
+          "sourceBodyHash": "sha256:7ffdd70e857a9801",
+          "translatedAt": "2026-12-25T17:32:50.989154+00:00",
           "translationLastCommit": "9e19483b",
           "translationLastModified": "2026-12-21T11:34:26+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 11239,
+          "footnoteDefs": 57,
+          "bytes": 50558,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/a-mei.md",
@@ -181362,8 +181362,8 @@
           "sourceContentHash": "sha256:09508783c6cb88c7",
           "sourceBodyHash": "sha256:d6c334a05958a296",
           "translatedAt": "2026-12-25T09:05:03+08:00",
-          "translationLastCommit": "46b16e3e",
-          "translationLastModified": "2026-12-05T05:06:54+08:00",
+          "translationLastCommit": "41b572f7",
+          "translationLastModified": "2026-12-26T01:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 19229,
@@ -269056,8 +269056,8 @@
           "sourceContentHash": "sha256:19c05588d79606a5",
           "sourceBodyHash": "sha256:ae84cddab35581e9",
           "translatedAt": "2026-12-25T09:05:03+08:00",
-          "translationLastCommit": "a1d9826d",
-          "translationLastModified": "2026-12-19T16:34:45+08:00",
+          "translationLastCommit": "41b572f7",
+          "translationLastModified": "2026-12-26T01:33:03+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 18371,
