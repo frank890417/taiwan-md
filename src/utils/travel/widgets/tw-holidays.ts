@@ -2,6 +2,7 @@
  * tw-holidays — 2027 節日時間軸。日期取自事實的 dates 欄，連假畫成區間。
  * 上方一條 12 個月的軸（標記位置＝日期），下方依日期排序的清單。
  */
+import { fmtDateFor, pickLoc, tx } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 
 const MO_EN = [
@@ -70,7 +71,7 @@ const widget: TravelWidget = {
       const ds: string[] = f.dates;
       if (h.range) {
         evs.push({
-          name: ctx.zh ? h.names[0][0] : h.names[0][1],
+          name: pickLoc({ zh: h.names[0][0], en: h.names[0][1] }, ctx.lang),
           from: ds[0],
           to: ds[ds.length - 1],
           id: h.id,
@@ -78,7 +79,12 @@ const widget: TravelWidget = {
       } else {
         ds.forEach((d, i) => {
           const nm = h.names[Math.min(i, h.names.length - 1)];
-          evs.push({ name: ctx.zh ? nm[0] : nm[1], from: d, to: d, id: h.id });
+          evs.push({
+            name: pickLoc({ zh: nm[0], en: nm[1] }, ctx.lang),
+            from: d,
+            to: d,
+            id: h.id,
+          });
         });
       }
     }
@@ -86,7 +92,11 @@ const widget: TravelWidget = {
     evs.sort((a, b) => (a.from < b.from ? -1 : 1));
     const fmt = (d: string) => {
       const [, m, dd] = d.split('-').map(Number);
-      return ctx.zh ? `${m}/${dd}` : `${MO_EN[m - 1]} ${dd}`;
+      return ctx.zh
+        ? `${m}/${dd}`
+        : ctx.lang === 'en'
+          ? `${MO_EN[m - 1]} ${dd}`
+          : fmtDateFor(d, ctx.lang, { month: 'short', day: 'numeric' });
     };
     const days = (e: Ev) => doy(e.to) - doy(e.from) + 1;
     const ticks = evs
@@ -98,7 +108,7 @@ const widget: TravelWidget = {
       .join('');
     const months = Array.from(
       { length: 12 },
-      (_, i) => `<span>${ctx.zh ? i + 1 : MO_EN[i][0]}</span>`,
+      (_, i) => `<span>${ctx.lang === 'en' ? MO_EN[i][0] : i + 1}</span>`,
     ).join('');
     const li = evs
       .map((e, i) => {
@@ -108,13 +118,13 @@ const widget: TravelWidget = {
           days(e) > 1 ? `${fmt(e.from)} – ${fmt(e.to)}` : fmt(e.from);
         const n =
           days(e) > 1
-            ? `<span class="tv-h-days">${days(e)} ${ctx.zh ? '天' : 'days'}</span>`
+            ? `<span class="tv-h-days">${days(e)} ${ctx.zh ? '天' : tx('days', ctx.lang, '天')}</span>`
             : '';
         return (
           `<li class="tv-h-item" data-fact-id="${esc(e.id)}" ${ctx.staleAttrs(f)}><span class="tv-h-n">${i + 1}</span>` +
           `<span class="tv-h-name">${esc(e.name)}</span><span class="tv-h-date">${esc(date)}</span>${n}` +
           `<sup class="tv-ref"><a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener" title="${esc(src)}" aria-label="${esc(src)}"></a></sup>` +
-          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></li>`
+          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span></li>`
         );
       })
       .join('');

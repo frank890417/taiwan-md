@@ -28,7 +28,7 @@ translatedAt: '2026-12-12T12:15:08.349240+00:00'
 
 # Taiwan AI Labs
 
-> **Ringkasan 30 detik:** Taiwan AI Labs didirikan oleh "Bapak PTT" Tu I-Chin pada Maret 2017, sebagai lembaga penelitian AI non-profit pertama di Asia. [^1] Latar belakang Tu I-Chin: pada 1995 saat mahasiswa tahun kedua, ia mendirikan PTT menggunakan komputer 486 di asrama; 2006 bergabung dengan Microsoft; 2012 masuk divisi AI Microsoft (deskripsi jabatan Asia-Pasifik lihat P0⚠️). [^2] Model bahasa: bersama mitra strategis Yating Intelligence mengembangkan FedGPT kelas enterprise, dilatih dengan lebih dari 60 miliar token korpus bahasa Tionghoa tradisional. [^3] Bidang inti: kesehatan cerdas, pencegahan perang kognitif, aplikasi jarak sosial COVID-19 (Bluetooth terdesentralisasi). [^4]
+> **Ringkasan 30 detik:** Taiwan AI Labs didirikan oleh "Bapak PTT" Tu I-Chin pada Maret 2017, sebagai lembaga penelitian AI non-profit pertama di Asia. [^1] Latar belakang Tu I-Chin: pada 1995 saat mahasiswa tahun kedua, ia mendirikan PTT menggunakan komputer 486 di asrama; 2006 bergabung dengan Microsoft; 2012 masuk divisi AI Microsoft. [^2] Model bahasa: bersama mitra strategis Yating Intelligence mengembangkan FedGPT kelas enterprise, dilatih dengan lebih dari 60 miliar token korpus bahasa Tionghoa tradisional. [^3] Bidang inti: kesehatan cerdas, pencegahan perang kognitif, aplikasi jarak sosial COVID-19 (Bluetooth terdesentralisasi). [^4]
 
 ---
 
@@ -36,7 +36,7 @@ translatedAt: '2026-12-12T12:15:08.349240+00:00'
 
 Taiwan AI Labs didirikan oleh Tu I-Chin pada Maret 2017. [^1] Pada saat itu, perkembangan AI global banyak didominasi oleh raksasa teknologi multinasional besar. Tu I-Chin melihat keunggulan unik Taiwan dalam hal perangkat keras semikonduktor, talenta perangkat lunak, dan basis data asuransi kesehatan nasional, sehingga memutuskan untuk kembali ke Taiwan untuk mendirikan laboratorium ini.
 
-Jabatan Tu I-Chin: Dalam siaran pers TSMC dan sebagian media, ia disebut sebagai "Mantan Direktur Riset Wilayah Asia Pasifik Microsoft AI", namun Wikipedia mencatatnya sebagai "Departemen AI Microsoft". Deskripsi jabatan yang tepat (P0⚠️) memiliki perbedaan, disarankan untuk merujuk pada LinkedIn resmi atau pengumuman situs web Taiwan AI Labs. [^2]
+Jabatan Tu I-Chin: Dalam siaran pers TSMC dan sebagian media, ia disebut sebagai "Mantan Direktur Riset Wilayah Asia Pasifik Microsoft AI", namun Wikipedia mencatatnya sebagai "Departemen AI Microsoft". Deskripsi jabatan yang tepat memiliki perbedaan, disarankan untuk merujuk pada LinkedIn resmi atau pengumuman situs web Taiwan AI Labs. [^2]
 
 Konsep inti: "Teknologi untuk Kebaikan (Tech for Good)" dan "Semangat Open Source" — tidak menjadikan keuntungan komersial sebagai satu-satunya tujuan, tetapi berfokus pada titik nyeri sosial, dan berbagi hasil penelitian dengan sektor industri, pemerintah, dan akademis melalui metode open source atau kolaborasi.
 
@@ -90,7 +90,7 @@ _Artikel ini ditulis oleh kontributor komunitas @idlccp02, diperbarui pada 2026-
 
 [^1]: [Taiwan AI Labs: Tentang Kami](https://ailabs.tw/zh/關於我們/) — Mengonfirmasi Du Yijin mendirikan pada Maret 2017, posisi sebagai institusi penelitian AI nirlaba pertama di Asia.
 
-[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Mengonfirmasi mendirikan PTT dengan komputer 486 di asrama tahun kedua kuliah 1995; masuk Microsoft 2006; masuk divisi AI Microsoft 2012 (jabatan pasti 'Direktur Penelitian Asia-Pasifik' deskripsi P0⚠️ memiliki perbedaan).
+[^2]: [Wikipedia: Du Yijin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Mengonfirmasi mendirikan PTT dengan komputer 486 di asrama tahun kedua kuliah 1995; masuk Microsoft 2006; masuk divisi AI Microsoft 2012.
 
 [^3]: [Laboratorium Kecerdasan Buatan Taiwan: Tentang Kami](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Milestone situs web mencatat FedGPT dilatih dengan korpus bahasa Cina tradisional lebih dari 60 miliar token, dikembangkan oleh mitra strategis Yating Intelligence, serta Du Yijin berbagi model bahasa open-source buatan Taiwan sendiri TAIDE, TAME di AI Expo AS.
 

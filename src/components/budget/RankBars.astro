@@ -5,7 +5,16 @@
  * v2：寬 760／窄 400 兩套幾何；圖例依第一項估寬動態排；`shareOf` 給資料表加占比欄；
  * `unit="%"` 時值本身是百分比（例：四大支出十年成長率），不畫起點標記。
  */
-import { scaleLinear, niceTicks, fmtAxis, fmtYi, fmtPct, estTextW, CHART_WIDTHS } from '../../utils/budgetViz';
+import { tx } from '../../i18n/overlay';
+import {
+  scaleLinear,
+  niceTicks,
+  fmtAxis,
+  fmtYi,
+  fmtPct,
+  estTextW,
+  CHART_WIDTHS,
+} from '../../utils/budgetViz';
 
 export interface Row {
   id: string;
@@ -52,17 +61,24 @@ const {
 const zh = lang === 'zh-TW';
 const uid =
   id ||
-  `rb-${Array.from(title).reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7).toString(36)}`;
+  `rb-${Array.from(title)
+    .reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7)
+    .toString(36)}`;
 const max = Math.max(...rows.map((r) => Math.max(r.now, r.then ?? 0)));
 const ticks = niceTicks(max, 4);
 const top = ticks[ticks.length - 1];
 const showThen = unit !== '%' && !!thenLabel;
-const fmtV = (v: number) => (unit === '%' ? fmtPct(v, 0) : fmtAxis(v, '億', lang));
+const fmtV = (v: number) =>
+  unit === '%' ? fmtPct(v, 0) : fmtAxis(v, '億', lang);
 const fmtFull = (v: number) => (unit === '%' ? fmtPct(v, 1) : fmtYi(v, lang));
-const deltaOf = (r: Row) => (r.then != null && r.then > 0 ? ((r.now - r.then) / r.then) * 100 : null);
+const deltaOf = (r: Row) =>
+  r.then != null && r.then > 0 ? ((r.now - r.then) / r.then) * 100 : null;
 
 function layout(W: number, narrow: boolean) {
-  const longestLab = Math.max(0, ...rows.map((r) => estTextW(r.label, 12, 6.5)));
+  const longestLab = Math.max(
+    0,
+    ...rows.map((r) => estTextW(r.label, 12, 6.5)),
+  );
   const maxL = narrow ? 126 : 176;
   // 標籤放不進左欄（en 全名、手機窄版）：改「標籤在條上方」的兩行列，不截字
   const labelTop = longestLab + 14 > maxL;
@@ -98,14 +114,26 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
         <title>{title}</title>
         {ticks.map((t) => (
           <g class="bg-grid">
-            <line x1={L.x(t)} x2={L.x(t)} y1={L.M.t - 6} y2={L.M.t + rows.length * L.rh} />
-            <text x={L.x(t)} y={L.M.t - 10} text-anchor="middle" class="bg-tick">
+            <line
+              x1={L.x(t)}
+              x2={L.x(t)}
+              y1={L.M.t - 6}
+              y2={L.M.t + rows.length * L.rh}
+            />
+            <text
+              x={L.x(t)}
+              y={L.M.t - 10}
+              text-anchor="middle"
+              class="bg-tick"
+            >
               {unit === '%' ? `${t}%` : fmtAxis(t, '億', lang)}
             </text>
           </g>
         ))}
         {rows.map((r, i) => {
-          const cy = L.labelTop ? L.M.t + i * L.rh + L.rh - 10 : L.M.t + i * L.rh + L.rh / 2;
+          const cy = L.labelTop
+            ? L.M.t + i * L.rh + L.rh - 10
+            : L.M.t + i * L.rh + L.rh / 2;
           const delta = showThen ? deltaOf(r) : null;
           const tipX = L.x(Math.max(r.now, showThen ? (r.then ?? 0) : 0)) + 6;
           return (
@@ -115,19 +143,42 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
                   {r.label}
                 </text>
               ) : (
-                <text x={L.M.l - 10} y={cy + 4} text-anchor="end" class="bg-rowlab">
+                <text
+                  x={L.M.l - 10}
+                  y={cy + 4}
+                  text-anchor="end"
+                  class="bg-rowlab"
+                >
                   {r.label}
                 </text>
               )}
-              <rect x={L.x(0)} y={cy - L.barH / 2} width={Math.max(0, L.x(r.now) - L.x(0))} height={L.barH} rx={3} class="bg-bar">
+              <rect
+                x={L.x(0)}
+                y={cy - L.barH / 2}
+                width={Math.max(0, L.x(r.now) - L.x(0))}
+                height={L.barH}
+                rx={3}
+                class="bg-bar"
+              >
                 <title>{`${r.label} · ${nowLabel}：${fmtFull(r.now)}${showThen && r.then != null ? `｜${thenLabel}：${fmtFull(r.then)}` : ''}`}</title>
               </rect>
               {showThen && r.then != null && (
-                <line x1={L.x(r.then)} x2={L.x(r.then)} y1={cy - L.barH / 2 - 3} y2={cy + L.barH / 2 + 3} class="bg-then" />
+                <line
+                  x1={L.x(r.then)}
+                  x2={L.x(r.then)}
+                  y1={cy - L.barH / 2 - 3}
+                  y2={cy + L.barH / 2 + 3}
+                  class="bg-then"
+                />
               )}
               <text x={tipX} y={cy + 4} class="bg-val">
                 {fmtV(r.now)}
-                {delta !== null && <tspan class={delta >= 0 ? 'bg-up' : 'bg-down'}> {fmtPct(delta, 0)}</tspan>}
+                {delta !== null && (
+                  <tspan class={delta >= 0 ? 'bg-up' : 'bg-down'}>
+                    {' '}
+                    {fmtPct(delta, 0)}
+                  </tspan>
+                )}
               </text>
             </g>
           );
@@ -136,26 +187,53 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
         {showThen && (
           <g class="bg-legend" transform={`translate(${L.M.l}, ${L.H - 6})`}>
             <rect x={0} y={-9} width={14} height={8} rx={2} class="bg-bar" />
-            <text x={18} y={-2} class="bg-tick">{nowLabel}</text>
-            <line x1={L.legendGap} x2={L.legendGap} y1={-12} y2={2} class="bg-then" />
-            <text x={L.legendGap + 6} y={-2} class="bg-tick">{thenLabel}</text>
+            <text x={18} y={-2} class="bg-tick">
+              {nowLabel}
+            </text>
+            <line
+              x1={L.legendGap}
+              x2={L.legendGap}
+              y1={-12}
+              y2={2}
+              class="bg-then"
+            />
+            <text x={L.legendGap + 6} y={-2} class="bg-tick">
+              {thenLabel}
+            </text>
           </g>
         )}
       </svg>
     ))
   }
-  {source && <figcaption class="bg-chart-src">{zh ? '來源：' : 'Source: '}{source}</figcaption>}
+  {
+    source && (
+      <figcaption class="bg-chart-src">
+        {zh ? '來源：' : tx('Source: ', lang, '來源：')}
+        {source}
+      </figcaption>
+    )
+  }
   <details class="bg-table">
-    <summary>{zh ? '資料表' : 'Data table'}</summary>
+    <summary>{zh ? '資料表' : tx('Data table', lang, '資料表')}</summary>
     <div class="bg-table-wrap">
       <table>
         <thead>
           <tr>
-            <th>{zh ? '項目' : 'Item'}</th>
+            <th>{zh ? '項目' : tx('Item', lang, '項目')}</th>
             {showThen && <th class="num">{thenLabel}</th>}
             <th class="num">{nowLabel}</th>
-            {shareOf && <th class="num">{shareLabel || (zh ? '占比' : 'Share')}</th>}
-            {showThen && <th class="num">{zh ? '增減' : 'Change'}</th>}
+            {
+              shareOf && (
+                <th class="num">
+                  {shareLabel || (zh ? '占比' : tx('Share', lang, '占比'))}
+                </th>
+              )
+            }
+            {
+              showThen && (
+                <th class="num">{zh ? '增減' : tx('Change', lang, '增減')}</th>
+              )
+            }
           </tr>
         </thead>
         <tbody>
@@ -164,11 +242,30 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
               const delta = deltaOf(r);
               return (
                 <tr>
-                  <td>{r.label}{r.note && <small class="bg-note"> {r.note}</small>}</td>
-                  {showThen && <td class="num">{r.then != null ? Math.round(r.then).toLocaleString('en-US') : '—'}</td>}
-                  <td class="num">{unit === '%' ? fmtPct(r.now, 1) : Math.round(r.now).toLocaleString('en-US')}</td>
-                  {shareOf && <td class="num">{((r.now / shareOf) * 100).toFixed(2)}%</td>}
-                  {showThen && <td class="num">{delta === null ? '—' : fmtPct(delta, 1)}</td>}
+                  <td>
+                    {r.label}
+                    {r.note && <small class="bg-note"> {r.note}</small>}
+                  </td>
+                  {showThen && (
+                    <td class="num">
+                      {r.then != null
+                        ? Math.round(r.then).toLocaleString('en-US')
+                        : '—'}
+                    </td>
+                  )}
+                  <td class="num">
+                    {unit === '%'
+                      ? fmtPct(r.now, 1)
+                      : Math.round(r.now).toLocaleString('en-US')}
+                  </td>
+                  {shareOf && (
+                    <td class="num">{((r.now / shareOf) * 100).toFixed(2)}%</td>
+                  )}
+                  {showThen && (
+                    <td class="num">
+                      {delta === null ? '—' : fmtPct(delta, 1)}
+                    </td>
+                  )}
                 </tr>
               );
             })

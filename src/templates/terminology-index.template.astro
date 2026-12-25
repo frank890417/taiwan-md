@@ -171,11 +171,6 @@ const scrubNotes = (s: string): string =>
     : (s || '').trim();
 
 // Returns the per-term page slug for an entry, or '' if no page exists for it.
-// NB: no first-wins dedup here (unlike getStaticPaths) — on the lone duplicate-id
-// collision (給力/讚 both id=awesome) both cards simply link to the one page that
-// id resolves to. The page is guaranteed to exist because both entries clear the
-// same content filter, so there's no 404 risk; worst case a sibling term's card
-// points at the winner's page.
 // 外語版一律回 ''：/terminology/{詞} 是中文詞條頁，外語卡片只就地展開（第三期才有外語詞條頁）。
 function resolvePageSlug(t: TermEntry): string {
   if (!isZh) return '';

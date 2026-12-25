@@ -1,19 +1,19 @@
 ---
-title: 'Taiwans Verkehrssystem: Wie eine Insel sich selbst auf 90 Minuten komprimierte'
-description: '1946 wechselte Taiwan über Nacht von Links- auf Rechtsverkehr. Der Zentralgebirgszug durchzieht die Insel 273 Kilometer nord-südlich und teilt 36.000 Quadratkilometer in Ost und West. Sechzig Jahre später presste der Hochgeschwindigkeitszug 394 Kilometer in 90 Minuten, der Xueshan-Tunnel verkürzte die Fahrt nach Yilan von zwei Stunden auf 40 Minuten. Noch einmal zehn Jahre später verstopften 14 Millionen Motorroller jede Kreuzung. Die Verkehrsgeschichte dieser Insel ist ihre Identitätsgeschichte.'
+title: 'Taiwans Verkehrssystem: Wie eine Insel sich auf 90 Minuten komprimiert'
+description: '1946 wechselte Taiwan über Nacht von Links- auf Rechtsverkehr. Das Zentralgebirge durchzieht die Insel von Nord nach Süd und teilt die 36.000 Quadratkilometer große Landmasse in zwei Hälften. Sechzig Jahre später komprimierte der Hochgeschwindigkeitszug (HSR) 394 Kilometer auf 90 Minuten, und der Xueshan-Tunnel verkürzte die Fahrtzeit nach Yilan von 2 Stunden auf 40 Minuten. Zehn Jahre später füllen 14 Millionen Motorroller jede Kreuzung. Die Verkehrsgeschichte dieser Insel ist ihre Identitätsgeschichte.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
   [
     'Verkehr',
     'Hochgeschwindigkeitszug',
-    'U-Bahn',
+    'MRT',
     'Motorroller',
     'YouBike',
     'Gogoro',
     'EasyCard',
     'Luftfahrt',
-    'Seeverkehr',
+    'Seeschifffahrt',
     'Xueshan-Tunnel',
   ]
 subcategory: '交通與移動'
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-03T20:05:24+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-24T13:36:25.189951+00:00'
 ---
 
 # Taiwans Verkehrssystem: Wie eine Insel sich selbst auf 90 Minuten komprimierte
@@ -58,28 +58,28 @@ Am Vortag fuhr die Insel noch links: fünfzig Jahre japanische Herrschaft hatten
 
 Diese spiegelbildliche Kehrtwende ist der brutalste Moment in Taiwans Verkehrsgeschichte. Doch sie ist auch eine Metapher: Das Verkehrssystem dieser Insel ist nie organisch gewachsen, es wurde durch eine Entscheidung nach der anderen immer wieder neu geformt.
 
-## Der Zentralgebirgszug: Die Mauer, die die Insel in zwei Hälften teilt
+## Das Zentralgebirge: Die Wand, die die Insel teilt
 
-Um Taiwans Verkehr zu verstehen, muss man zuerst die Form der Insel verstehen.
+Um Taiwans Verkehrswesen zu verstehen, muss man zuerst die Form dieser Insel begreifen.
 
-394 Kilometer lang, 144 Kilometer breit, 36.193 Quadratkilometer Fläche. Der Zentralgebirgszug zieht sich rund 273 Kilometer nord-südlich, durchschnittlich über 2.000 Meter hoch, und schneidet die Insel in zwei völlig verschiedene Hälften[^21]. Der Westen ist ein unter 100 Meter liegender Ebenengürtel, von Keelung bis Kaohsiung durchgehend flach, hier leben 90 % der Bevölkerung, fünf der sechs Sondergemeinden, alle fortschrittlichen Fertigungsstätten von TSMC. Der Osten besteht aus den beiden Landkreisen Hualien und Taitung, zusammen unter 600.000 Einwohner, gehalten durch eine Bahnstrecke (Nord-/Südquerbahn) und eine Strasse (Suhua/Südquer).
+Die Hauptinsel ist 394 Kilometer lang, 144 Kilometer breit und hat eine Fläche von 35.808 km²[^21]. Das Zentralgebirge erstreckt sich in einer Luftlinie von etwa 320 Kilometern von Su'ao im Norden bis nach Eluanbi im Süden und teilt die Insel in zwei völlig unterschiedliche Hälften[^29]. Der Westen ist ein Korridor aus Ebenen unterhalb von 100 Metern über dem Meeresspiegel, der sich flach von Keelung bis Kaohsiung zieht. Hier sind 90 % der Bevölkerung Taiwans konzentriert, fünf der sechs Metropolregionen sowie alle fortschrittlichen Fertigungsstätten von TSMC. Der Osten besteht aus den beiden Landkreisen Hualien und Taitung mit einer kombinierten Bevölkerung von weniger als 600.000 Menschen; die Anbindung nach außen erfolgt lediglich über eine Eisenbahnlinie (die Nord- bzw. Südumgehungsstrecke) und eine Fernstraße (Suhua- oder Südumgehungsstraße).
 
-![Portal des Xueshan-Tunnels der Nationalen Autobahn Nr. 5, ein Fahrzeug fährt in den Tunnel ein, daneben rot-weisses Verwaltungsgebäude am Hang](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![Eingang des Xueshan-Tunnels an der Nationalstraße 5; ein Auto fährt gerade in den Tunnel ein, neben dem Tunnelmund befinden sich rot-weiß gestreifte Verwaltungsgebäude am Hang](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_Portal des Xueshan-Tunnels 2008, zwei Jahre nach Eröffnung. 12,9 Kilometer Berginneres verwandelten die Fahrt Taipeh–Yilan vom Über-die-Berge- zum Durch-den-Berg-Fahren. Foto: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_Der Eingang des Xueshan-Tunnels im Jahr 2008, zwei Jahre nach der Eröffnung. Die 12,9 Kilometer lange Passage durch das Berginnere hat die Strecke von Taipeh nach Yilan von einer Überquerung der Berge zu einer Durchfahrt durch den Berg gemacht. Foto: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-Diese geografische Mauer bestimmte die Priorität aller grossen Verkehrsprojekte. Vor der Eröffnung des Xueshan-Tunnels 2006 führte der Weg Taipeh–Yilan über die Nord-Yilan-Strasse oder die Nordquerbahn – Fahrzeit knapp zwei Stunden. Der 12,9 Kilometer lange Xueshan-Tunnel, damals Asiens zweitlängster Strassentunnel, presste diesen Abschnitt auf 40 Minuten[^22]. 2020 wurde die Suhua-Verbesserung vollständig eröffnet, der gefährliche Küstenabschnitt zwischen Su'ao und Chongde wurde begradigt und getunnelt, von 2,5 Stunden auf eine Stunde verkürzt – doch gleichzeitig entbrannte ein Umweltschutzstreit: Wie viel Natur darf für Verkehrsbequemlichkeit geopfert werden, darüber gibt es keinen Konsens[^23].
+Diese geografische Barriere bestimmt die Prioritäten aller bedeutenden Verkehrsprojekte. Vor der Eröffnung des Xueshan-Tunnels im Jahr 2006 dauerte die Fahrt von Taipeh nach Yilan über die Beiyi-Autobahn oder die Nordumgehungsbahnlinie fast zwei Stunden. Der 12,9 Kilometer lange Xueshan-Tunnel war damals der zweitlängste Straßentunnel Asiens und verkürzte diese Strecke auf etwa 40 Minuten[^22]. Mit der vollständigen Eröffnung des Suhua-Verbesserungsprojekts im Jahr 2020 wurde die gefährliche Küstenstraße von Su'ao nach Chongde durch Abkürzungen und Tunnel ersetzt, wodurch die Fahrzeit von 2,5 Stunden auf eine Stunde sank. Dies löste jedoch gleichzeitig Umweltkontroversen aus: Es herrscht kein Konsens darüber, wie viel Preis die Natur für die verkehrstechnische Erleichterung zahlen sollte[^23].
 
 ```tw-slope
-Xueshan-Tunnel (2006) und Suhua-Verbesserung (2020), beide verkürzten die Fahrzeit um über 60 % (Minuten)
+Xueshan-Tunnel (2006) und Suhua-Verbesserungsprojekt (2020): Reduzierung der Fahrzeit um jeweils über 60 % (in Minuten)
 Vor Eröffnung | Nach Eröffnung
 Taipeh → Yilan | 120 | 40
 Su'ao → Chongde | 150 | 60
-Quelle: Daten zum Xueshan-Tunnel der Nationalen Autobahn Nr. 5, zum Suhua-Ausbau der Provinzstrasse 9 (aus Wikipedia-Artikeln zusammengestellt)
+Quelle: Daten zum Xueshan-Tunnel (Nationalstraße 5) und zum Suhua-Verbesserungsprojekt (Taiwan Provincial Highway 9) (Zusammenfassung aus Wikipedia-Artikeln)
 ```
 
-> **📝 Kuratorische Anmerkung**
-> Der Zentralgebirgszug ist der „nicht verhandelbare Parameter“ im taiwanischen Verkehrsbau. Jeder Transtunnel multipliziert Kosten und verlängert Bauzeiten um zehn Jahre und mehr. Deshalb verläuft der Hochgeschwindigkeitszug im westlichen Korridor (Ebene), deshalb ist Nord-Süd-Geschwindigkeit weit höher als Ost-West-Geschwindigkeit, deshalb gibt es in Hualien und Taitung bis heute keine Autobahn. Geografie bestimmte die Pfadabhängigkeit.
+> **📝 Kuratorische Notiz**
+> Das Zentralgebirge ist der „unverhandelbare Parameter“ der taiwanischen Verkehrsinfrastruktur. Die Schwierigkeit jedes Tunnelprojekts durch die Berge vervielfacht die Baukosten und verlängert die Bauzeit um mehr als zehn Jahre. Deshalb verläuft der Hochgeschwindigkeitszug (HSR) entlang des westlichen Korridors (Flachland), weshalb die Nord-Süd-Verbindungen weitaus schneller sind als die Ost-West-Verbindungen und weshalb es in Hualien und Taitung bis heute keine Autobahn gibt. Die Geografie bestimmt die Pfadabhängigkeit.
 
 ## Hochgeschwindigkeitszug: Ein politisches Wagnis auf Japan
 
@@ -244,60 +244,62 @@ Alle 5 CC-/Public-Domain-Bilder dieses Artikels sind gecacht unter `public/artic
 - [Motorroller-Masse an der Kreuzung Guanqian bei Rot](https://commons.wikimedia.org/wiki/File:Scooters_waiting_on_Guanqian_Road,_Taipei_City_20070515.jpg) — Foto: Jim Epler, 2007-05-15, CC BY 2.0, Wikimedia Commons (ursprünglich Flickr)
 - [Gogoro GoStation Wechselstation](<https://commons.wikimedia.org/wiki/File:Gogoro_GoStation_(49728919753).jpg>) — Foto: 玄史生, 2020-04-03, CC0, Wikimedia Commons (ursprünglich Flickr)
 
-## Quellen
+## Referenzen
 
-[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Am 8. Juni 1946 Wechsel Taiwans von Links- auf Rechtsverkehr, angepasst an Vereinheitlichung der Nationalregierung
+[^1]: [Linksverkehr — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Am 8. Juni 1946 stellte Taiwan von Linkslenkung auf Rechtslenkung um, um den einheitlichen Vorschriften der Nationalregierung zu entsprechen.
 
-[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Entscheidungsprozess 2000: Abkehr vom europäischen TGV-System hin zum japanischen Shinkansen
+[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Der Entscheidungsprozess bei der Wahl des japanischen Shinkansen-Systems anstelle des europäischen TGV-Systems im Jahr 2000.
 
-[^3]: [Economic Daily News: HSR-Zahlen explodieren, übertreffen Vor-Pandemie-Hoch](https://money.udn.com/money/story/8888/7723056) — 2024 Gesamtfahrgäste 78,25 Mio., Tagesdurchschnitt 214.000
+[^3]: [Economic Daily: Hochgeschwindigkeitszug-Kapazität explodiert und übertrifft das Vor-Pandemie-Niveau](https://money.udn.com/money/story/8888/7723056) — Im Jahr 2024 wurden insgesamt 78,25 Millionen Fahrten verzeichnet, was einem Durchschnitt von 214.000 Personen pro Tag entspricht.
 
-[^4]: [Offizielle Website Taiwan High Speed Rail: Unternehmensinfo](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Kumulierte Fahrgäste knapp 1 Milliarde (Stand Anfang 2026)
+[^4]: [Offizielle Website der Taiwan High Speed Rail: Unternehmensinformationen](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Die kumulierte Anzahl der Passagiere nähert sich der Marke von 1 Milliarde (Stand Anfang 2026).
 
-[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — 28. März 1996 Eröffnung der Muzha-Linie
+[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Eröffnung der Wuzhi-Linie am 28. März 1996.
 
-[^6]: [Offizielle Website Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 Stationen, 131,1 km, Tagesfahrgäste über 2 Mio.
+[^6]: [Offizielle Website der Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 Stationen, 131,1 km Länge, durchschnittlich über 2 Millionen Passagiere pro Tag.
 
-[^7]: Taipeh-U-Bahn Verbot von Essen/Trinken gilt seit Eröffnung 1996, Verstoss Strafe NT$1.500–7.500. Langjähriger gesellschaftlicher Konsens in Taiwan
+[^7]: Das Verbot von Essen und Trinken in der Taipei Metro gilt seit der Eröffnung im Jahr 1996; Verstöße werden mit einer Geldstrafe von NT$1.500 bis NT$7.500 geahndet. Dies ist ein langfristiger gesellschaftlicher Konsens in Taiwan.
 
-[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Ringförmige Leichtbahn, Streckenverlauf und Betriebsübersicht
+[^8]: [Kaohsiung Light Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Ringlinie und Betriebsübersicht.
 
-[^9]: Taiwan Roller-Zulassungen ca. 14 Mio., ca. 678 pro 1.000 Einwohner. Quelle: Statistik der Direktion für Autobahnen
+[^9]: Die Anzahl der registrierten Motorroller in Taiwan beträgt etwa 14 Millionen, was ca. 678 Fahrzeugen pro tausend Einwohner entspricht. Quelle: Statistiken des Bureau of Highways, Verkehrsministerium.
 
-[^10]: „Scooter waterfall“ (Motorroller-Wasserfall) gängige Bezeichnung ausländischer Touristen und in sozialen Medien für taiwanische Kreuzungsszenen, entsprechende Videos auf YouTube weit verbreitet
+[^10]: „Scooter Waterfall“ (Motorroller-Wasserfall) ist eine gängige Bezeichnung ausländischer Touristen und in sozialen Medien für die Ansammlung von Motorrollern an taiwanesischen Kreuzungen; entsprechende Videos sind auf YouTube weit verbreitet.
 
-[^11]: [Legal Plain Talk: Motorroller-Wegerecht-Special — Ende des Motorroller-Kriegsrechts?](https://opinion.udn.com/opinion/story/10043/6442871) — Analyse historischer Hintergründe und Reformdebatte zu Taiwans Motorroller-Wegerechtsbeschränkungen
+[^11]: [Legal Plain Language: Thema Vorrang für Motorroller – Ende der Einschränkungen?](https://opinion.udn.com/opinion/story/10043/6442871) — Analyse des historischen Kontextes und der Reformdebatten bezüglich der Einschränkungen des Vorrangs von Motorrollern in Taiwan.
 
-[^12]: 2023 ca. 3.000 Verkehrstote in Taiwan, unter entwickelten Ländern hoher Wert. Rollerunfälle stellen Grossteil. Konkrete Zahlen gemäss Verkehrsministerium Verkehrssicherheits-Abfrageportal
+[^12]: Im Jahr 2023 lag die Zahl der Verkehrstoten in Taiwan bei etwa 3.000, was ein vergleichsweise hohes Niveau unter den entwickelten Ländern darstellt. Motorrollerunfälle machen den Großteil aus. Die genauen Zahlen sind dem Informationssystem für Verkehrssicherheit des Verkehrsministeriums zu entnehmen.
 
-[^13]: [Gogoro Offizielle Website](https://www.gogoro.com/) — Batterie-Wechselsystem-Erklärung und GoStation-Ausbauinfo
+[^13]: [Offizielle Website von Gogoro](https://www.gogoro.com/) — Erläuterungen zum Batteriewechselsystem und Informationen zum Ausbau der GoStations.
 
-[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Horace Lukes Werdegang: Nike → Microsoft Xbox → HTC Innovationschef → 2011 Gründung Gogoro
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Werdegang von Horace Luke: Nike → Microsoft Xbox → Innovationschef bei HTC → Gründung von Gogoro im Jahr 2011.
 
-[^15]: Gogoro GoStation-Anzahl Stand 2025 über 2.500. Quelle: Offizielle Gogoro-Daten
+[^15]: Die Anzahl der Gogoro GoStation-Batteriewechselstationen überschritt bis 2025 die Marke von 2.500 Stationen. Quelle: Offizielle Daten von Gogoro.
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — April 2022 Nasdaq-Börsengang, erstes taiwanisches Einhorn mit US-Listing
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Im April 2022 an der Nasdaq in den USA gelistet; das erste „Unicorn“-Startup aus Taiwan, das ein US-Börsenlisting erreichte.
 
-[^17]: Taiwan Elektroroller-Marktanteil ca. 10 % (Schätzung 2024), Gogoro anhaltende Verluste laut veröffentlichten Finanzberichten
+[^17]: Der Marktanteil von Elektro-Motorrollern in Taiwan liegt bei etwa 10 % (Schätzung für 2024); die anhaltenden Verluste von Gogoro sind aus den veröffentlichten Finanzberichten bekannt.
 
-[^18]: [YouBike Offizielle Website](https://www.youbike.com.tw/) — Systemvorstellung und Stationsinfo: siehe Originalinhalt
+[^18]: [Offizielle Website von YouBike](https://www.youbike.com.tw/) — Systemvorstellung und Stationsinformationen: Details siehe Originaltext im Link.
 
-[^19]: [YouBike Betriebsresultate](https://www.youbike.com.tw/region/taipei/operation/) — Taipeh Stationszahl Stand März 2026 ca. 1.745
+[^19]: [Betriebsergebnisse von YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Anzahl der Stationen in Taipeh bis März 2026 beträgt etwa 1.745.
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — 2002 Einführung, Integration U-Bahn, Bus, Convenience Stores u. a.
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Eingeführt im Jahr 2002, integriert diverse Zahlungen wie Metro, Busse und Convenience Stores.
 
-[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Zentralgebirgszug Länge ca. 273 km, Fläche 36.193 km², Ost-West-Breite ca. 144 km etc. geografische Basisdaten
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Die Hauptinsel Taiwans ist 394 km lang, 144 km breit und hat eine Fläche von 35.808 km².
 
-[^22]: [Xueshan Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km lang, 2006 Eröffnung, Kernprojekt der Nationalen Autobahn Nr. 5 (Chiang Wei-shui Freeway), verkürzte Taipeh–Yilan von ca. 2 Stunden auf 40 Minuten
+[^22]: [Xueshan-Tunnel — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — 12,9 km lang, eröffnet im Jahr 2006; er ist das Kernprojekt des National Highway 5 (Chiang Wei-shui Expressway) und verkürzte die Fahrzeit von Taipeh nach Yilan von etwa 2 Stunden auf 40 Minuten.
 
-[^23]: [Suhua Improvement — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — 2020 Volleröffnung, Su'ao–Chongde von 2,5 Stunden auf 1 Stunde, inkl. Bau- und Umweltschutzkontroversen
+[^23]: [Suhua Highway Improvement Project — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Vollständige Eröffnung im Jahr 2020; die Fahrzeit zwischen Suao und Chongde wurde von 2,5 Stunden auf 1 Stunde verkürzt, einschließlich Kontroversen über Umweltschutz während der Bauphase.
 
-[^24]: [Taoyuan International Airport — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — 2024 Passagiere ca. 44 Mio., grösster internationaler Flughafen Taiwans
+[^24]: [Internationaler Flughafen Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Das Passagieraufkommen im Jahr 2024 betrug etwa 44 Millionen; es ist der größte internationale Flughafen Taiwans.
 
-[^25]: [Taoyuan International Airport Terminal 3 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Baufortschritt und Planung Kapazitätssteigerung auf 82 Mio. nach Vollendung
+[^25]: [Terminal 3 des Internationalen Flughafens Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Enthält Informationen zum Baufortschritt und zur Planung, nach deren Abschluss die Kapazität des Flughafens auf 82 Millionen Passagiere steigen soll.
 
-[^26]: [Port of Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Enthält historische Erzählung: 1980er–2000er weltweit drittgrösster Containerhafen
+[^26]: [Hafen von Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Beinhaltet die historische Erzählung, dass der Hafen in den 1980er bis 2000er Jahren zeitweise der drittgrößte Containerhafen der Welt war.
 
-[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Weltweiter Containerhafen-Ranking, 2024 Kaohsiung Rang 18, Jahresumschlag ca. 9,43 Mio. TEU (konkreter Jahresrang nach offizieller Veröffentlichung)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Weltweites Ranking der Containerhäfen; im Jahr 2024 belegte der Hafen von Kaohsiung den 18. Platz mit einem jährlichen Umschlag von etwa 9,43 Millionen TEU (die genauen jährlichen Rankings richten sich nach offiziellen Bekanntmachungen).
 
-[^28]: [Port of Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Enthält Kreuzfahrt-Heimathafen-Strategie und 2024 internationale Anlaufzahlen
+[^28]: [Hafen von Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Beinhaltet die Strategie zur Transformation zum Kreuzfahrthafen und Rekorde für internationale Kreuzfahrtschiffe im Jahr 2024.
+
+[^29]: [Zentrales Gebirge — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Gebirgsbereich mit einer Nord-Süd-Distanz von etwa 320 km.

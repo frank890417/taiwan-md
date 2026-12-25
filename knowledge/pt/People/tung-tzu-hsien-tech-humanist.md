@@ -1,6 +1,6 @@
 ---
 title: 'Tung-Jen (Tung) Yeh: De Taipei Tech para tornar a Pegatron a maior parceira de fabricação da Apple'
-description: 'Empreendedor do setor eletrônico de Taiwan, graduado em Eletrônica pela Taipei Tech, e não em Engenharia Elétrica pela NTU. Em 1988, juntou-se à ASUS; no Ano Novo de 2008, liderou a separação entre as divisões de marca e fabricação para fundar a Pegatron Corporation, tornando-se fornecedora de marcas como Apple, Sony e Nintendo. Em 2019, tornou-se acionista da Eslite Bookstore, acreditando que "uma sociedade precisa de livrarias assim como precisa de hospitais"; ele também é um dos empresários do setor tecnológico com as posições mais públicas sobre políticas energéticas, defendendo há muito tempo a "coexistência de energia nuclear e renovável".'
+description: 'Empreendedor do setor eletrônico de Taiwan, graduado em Eletrônica pela Taipei Tech, e não em Engenharia Elétrica pela NTU. Em 1989, cofundou a ASUS; no Ano Novo de 2008, liderou a separação entre as divisões de marca e fabricação para fundar a Pegatron Corporation, tornando-se fornecedora de marcas como Apple e Sony. Em 2019, tornou-se acionista da Eslite Bookstore, acreditando que "uma sociedade precisa de livrarias assim como precisa de hospitais"; ele também é um dos empresários do setor tecnológico com as posições mais públicas sobre políticas energéticas, defendendo há muito tempo a "coexistência de energia nuclear e renovável".'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:12:38.198095+00:00'
 
 # Tong Tzu-hsien: do Instituto de Tecnologia de Taipé à Pegatron, maior parceira de fabricação da Apple
 
-> **Visão geral em 30 segundos:** Tong Tzu-hsien nasceu em 25 de junho de 1960[^1]. Formou-se em Eletrônica no Instituto de Tecnologia de Taipé (hoje Universidade Nacional de Tecnologia de Taipé), obtendo depois mestrado em Engenharia de Computação e Comunicações na mesma instituição; sua formação não é em Engenharia Elétrica da Universidade Nacional de Taiwan[^2]. Entrou na ASUS em 1988; em 1º de janeiro de 2008 liderou a cisão entre marca e fabricação, fundando a Pegatron, que se tornou fabricante da Apple, Sony, Nintendo e outras marcas[^1]. Investiu na Livraria Eslite em 2019. Em 2025, ainda defende publicamente a tese de "coexistência nuclear-verde"[^3].
+> **Visão geral em 30 segundos:** Tong Tzu-hsien nasceu em 25 de junho de 1960[^1]. Formou-se em Eletrônica no Instituto de Tecnologia de Taipé (hoje Universidade Nacional de Tecnologia de Taipé), obtendo depois mestrado em Engenharia de Computação e Comunicações na mesma instituição; sua formação não é em Engenharia Elétrica da Universidade Nacional de Taiwan[^2]. Cofundou a ASUS em 1989; em 1º de janeiro de 2008 liderou a cisão entre marca e fabricação, fundando a Pegatron, que se tornou fabricante da Apple, Sony e outras marcas[^1][^7]. Investiu na Livraria Eslite em 2019. Em 2025, ainda defende publicamente a tese de "coexistência nuclear-verde"[^3].
 
 ## O tecnólogo nascido no Instituto de Tecnologia de Taipé
 
@@ -36,9 +36,9 @@ Em 25 de junho de 1960, Tong Tzu-hsien nasceu[^1]. Sua formação não é no Dep
 
 A diferença entre o curso de Eletrônica do Instituto de Tecnologia de Taipé (hoje Universidade Nacional de Tecnologia de Taipé) e a Engenharia Elétrica da NTU naquela época não estava na profundidade do treinamento técnico, mas na rede de recursos e no efeito de marca. A trajetória posterior de Tong (de engenheiro a fundador de empresa a defensor de políticas públicas) mostra que sua formação no instituto técnico foi um ponto de partida, não um ponto final. A combinação de capacidade técnica e visão gerencial não depende do nome da escola frequentada.
 
-## 1988: entrada na ASUS, engenheiro de placas-mãe
+## 1989: cofundador da ASUS, engenheiro de placas-mãe
 
-Após entrar na ASUS, Tong Tzu-hsien participou do projeto inicial de placas-mãe e desenvolvimento de produtos da empresa. A ASUS ganhou reputação internacional nos anos 1990 graças às placas-mãe, e ele acumulou nesse ambiente de rápido crescimento uma experiência completa, da engenharia à gestão.
+Após cofundar a ASUS em 1989 com três colegas da Acer[^6], Tong Tzu-hsien participou do projeto inicial de placas-mãe e desenvolvimento de produtos da empresa. A ASUS ganhou reputação internacional nos anos 1990 graças às placas-mãe, e ele acumulou nesse ambiente de rápido crescimento uma experiência completa, da engenharia à gestão.
 
 O negócio de placas-mãe da ASUS nos anos 1990 é um dos primeiros casos de transição da indústria eletrônica taiwanesa, da fabricação por encomenda para marca própria. Tong esteve no centro dessa transição por vinte anos, testemunhando e participando da fase-chave em que Taiwan passou de "fabricação sob encomenda" para "liderança pelo design". Esse acúmulo é a razão fundamental pela qual ele pôde, ao liderar a cisão da Pegatron, julgar com precisão que "marca" e "fabricação" só poderiam se desenvolver plenamente se separadas.
 
@@ -48,9 +48,9 @@ Em 1º de janeiro de 2008, Tong Tzu-hsien liderou a separação dos negócios de
 
 O conflito entre marca e fabricação é um problema estrutural de longa data na indústria eletrônica taiwanesa: a marca responde ao consumidor (design, marketing, pós-venda), a fabricante responde ao cliente (qualidade de fabricação, prazo, custo); seus KPIs e lógicas culturais são fundamentalmente diferentes. A cisão de 2008 liderada por Tong foi um corte limpo nesse conflito.
 
-Sob sua liderança, a Pegatron tornou-se uma das principais fabricantes por encomenda do mundo, com clientes como Apple, Sony, Nintendo e outras marcas conhecidas, produzindo notebooks, smartphones, consoles de jogos, wearables, entre outros.
+Sob sua liderança, a Pegatron tornou-se uma das principais fabricantes por encomenda do mundo, com clientes como Apple, Sony e outras marcas conhecidas[^7], produzindo notebooks, smartphones, consoles de jogos, entre outros.
 
-A relação de fabricação entre Pegatron e Apple é uma das mais importantes relações bilaterais na cadeia de suprimentos global de eletrônicos de consumo. A Pegatron monta parte dos iPhones e MacBooks, fornecendo, fora a Foxconn, outra grande capacidade de montagem. Essa relação torna Taiwan insubstituível na estratégia de cadeia de suprimentos da Apple: mesmo com a Apple diversificando riscos ativamente, as fabricantes taiwanesas continuam sendo elos centrais.
+A relação de fabricação entre Pegatron e Apple é uma das mais importantes relações bilaterais na cadeia de suprimentos global de eletrônicos de consumo. A Pegatron monta parte dos iPhones, fornecendo, fora a Foxconn, outra grande capacidade de montagem. Essa relação torna Taiwan insubstituível na estratégia de cadeia de suprimentos da Apple: mesmo com a Apple diversificando riscos ativamente, as fabricantes taiwanesas continuam sendo elos centrais.
 
 ## Investimento na Eslite: "Livraria é infraestrutura urbana"
 
@@ -84,7 +84,7 @@ Do curso de Eletrônica do Instituto de Tecnologia de Taipé à presidência da 
 
 Suas três direções (negócio de fabricação, investimento cultural, defesa energética) parecem dispersas na superfície, mas compartilham uma estrutura de julgamento consistente: ele tem um critério coerente sobre "como um sistema sobrevive no longo prazo". Marca e fabricação separadas para que cada uma seja saudável; livraria precisa de apoio externo para existir no mercado; rede elétrica precisa de carga base para fornecimento estável. Esses três julgamentos são de nível sistêmico, não reações a eventos isolados.
 
-O portfólio de clientes da Pegatron — Apple, Sony, Nintendo, entre outros — faz com que ela não dependa das oscilações de um único cliente de marca. Essa estratégia de clientes diversificados é a chave para que uma fabricante por encomenda mantenha capacidade de lucro relativamente estável sob o forte poder de negociação dos clientes de marca; Tong escolheu incorporar essa diversificação na estrutura de negócio da Pegatron desde o início, mostrando que sua lógica de fabricação é, desde o começo, "fabricação de gestão de risco", não apenas "fabricação de aceitação de encomendas".
+A Pegatron, porém, não se livrou da dependência de um grande cliente. No quarto trimestre de 2025, 62% de sua receita veio de produtos de comunicação, principalmente da montagem de iPhones para a Apple.[^8]
 
 **Leitura complementar**: [Tong Tzu-hsien — Wikipédia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Site oficial da Pegatron](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ O portfólio de clientes da Pegatron — Apple, Sony, Nintendo, entre outros —
 [^4]: [Livraria Eslite: apresentação dos membros do conselho](https://www.eslite.com/about/board-members) — Informação oficial do conselho da Eslite, incluindo o contexto da entrada de Tong como acionista.
 
 [^5]: [Site oficial da Pegatron: perfil da empresa](https://www.pegatroncorp.com/about) — Dados oficiais da Pegatron, incluindo escopo do negócio de fabricação e principais clientes.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

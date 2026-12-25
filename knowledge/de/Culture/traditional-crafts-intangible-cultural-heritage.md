@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-09-21T00:58:38+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:42:21.896593+00:00'
 ---
 
 # Taiwan.traditionelle Handwerkskunst und immaterielles Kulturerbe: Anerkennung durch das System, aber keine Lehrlinge mehr
@@ -216,31 +216,30 @@ Die andere Seite dieser Aussage ist: Wer heute nicht innoviert, ist morgen versc
 
 ---
 
-## Gemeinsam mit der Familie Kalkstein
+## Großvater und Enkel verputzen gemeinsam mit Weißkalk
 
-Im Jahr 2022, als Su Qingliang im Alter von 87 Jahren anerkannt wurde, begann sein Enkelsohn Su Jianming offiziell eine Ausbildung und erhielt die traditionelle Handwerkerlizenz des Ministeriums. In diesem Jahr arbeiteten Groß- und Enkel zusammen an der Reparatur der Türmitte des Kaohsiung Historischen Museums. Der 86-jährige Su Qingliang gab Anweisungen vor Ort, während der junge Su Jianming Kalkstein mischte und Dächer reparierte.[^1]
+Im Dezember 2022, als Su Qingliang im Alter von 87 Jahren anerkannt wurde, hatte sein Enkel Su Chien-ming gerade die Qualifikation als traditioneller Handwerker vom Kulturministerium erhalten. In jenem Jahr übernahmen Großvater und Enkel gemeinsam die Reparaturarbeiten am Turmdach des Kaohsiung Museum of History. Der 86-jährige Su Qingliang begab sich auf die Baustelle, um anzuleiten, während der junge Su Chien-ming Weißkalk verputzte und Ziegel ausbesserte.[^1]
 
-Die 100-jährige Wang Qingshuang (geboren 1922, noch lebendig im Jahr 2025) arbeitet täglich 5–6 Stunden an neuen Werken. Ihr Sohn Wang Xianmin und Wang Xianzhi folgten ihm in die Familie, und ihr Enkelsohn Wang Junwei ist die dritte Generation. Eine Familie mit drei Generationen ist eine seltene Ausnahme, die das Lehrlingsverhältnis nicht unterbrach. Wang Xianmin erzählte die Worte seines Vaters:
+Der hundertjährige Wang Ching-shuang (geboren 1922, 2025 noch am Leben) schafft täglich 5 bis 6 Stunden. Seine Söhne Wang Hsien-min und Wang Hsien-chih haben die Nachfolge angetreten, der Enkel Wang Chun-wei ist die dritte Generation. Eine Familie über drei Generationen gehört zu den wenigen Handwerksfamilien, in denen die Lehrlingsausbildung nicht unterbrochen wurde. Wang Hsien-min gibt die Worte seines Vaters wieder:
 
-> „Um gute Lackarbeit zu machen, musst du lange leben.“[^29]
+> „Um Lackkunst gut zu machen, muss man länger leben.“[^29]
 
-Die taiwanesische Version dieses Satzes lautet: „Um ein gutes System zu haben, musst du schnell handeln.“ Taiwan erst 2005 das Kulturgüterschutzgesetz geändert, 50 Jahre nach Japan; 2016, als das System in fünf Kategorien unterteilt wurde, war es 13 Jahre nach dem UNESCO-Übereinkommen von 2003. Das Gesetz war vorhanden, aber die Menschen, die noch lebendig waren und arbeiteten und unterrichten konnten, waren begrenzt. Su Qingliang starb sechs Monate nach seiner Anerkennung, und Huang Tubu starb zehn Jahre nach seiner Anerkennung. Beide gehörten zur Generation, die 1925–1935 geboren wurde. Wie sah es mit der Generation von 1945–1965 aus? In den 1970er Jahren, als das Lehrlingsverhältnis zusammenbrach, waren sie gerade erst beginnend als Lehrlinge, und die meisten wechselten den Beruf.
+Die taiwanische Version des Satzes „Um Lackkunst gut zu machen, muss man länger leben“ lautet: „Will man das System gut machen, muss man es schnell machen.“ Taiwan schrieb Erhaltungstechniken erst 2005 in das Kulturgüterschutzgesetz ein, 50 Jahre später als Japan; erst 2016 gliederte es das immaterielle Kulturerbe in fünf Kategorien auf, 13 Jahre nach der UNESCO-Konvention von 2003. Das Gesetz existiert, aber die Menschen, die noch leben, noch können und noch lehren können, sind begrenzt. Su Qingliang verstarb ein halbes Jahr nach seiner Anerkennung, Huang Tu-shan zehn Jahre nach seiner – sie gehörten alle zur Generation von 1925–35. Und die Generation von 1945–65? In den 1970er Jahren, als das Lehrlingssystem zusammenbrach, sollten sie gerade lernen; die meisten wechselten den Beruf.
 
-Die Dörfer sind noch da. Der Boden ist noch da. Die Kiefern wachsen immer noch. Die Bambusplantagen schießen immer noch nach. Aber das Lehrlingsverhältnis erfordert zwei Personen, die sich gegenüberstehen, und der Meister korrigiert die Fehler des Schülers mit seiner eigenen Hand. Als Su Qingliangs Enkelsohn den Kalkstein mischte, war unter dieser Schicht der Kalkstein der letzte verbliebene Anschluss der taiwanesischen traditionellen Handwerkskunst.
+Die Siedlungen sind noch da. Die Erde ist noch da. Der Kampferbaum wächst noch. Der Bambushain treibt noch aus. Doch die Lehrlingsausbildung braucht zwei Menschen, die sich gegenüberstehen, der Meister korrigiert Fehler Hand in Hand. Als Su Qingliangs Enkel auf dem Turmdach jenen Strich Weißkalk verputzte, lag unter jenem Strich Weißkalk eine der wenigen Ketten des traditionellen taiwanischen Handwerks, die noch nicht abgerissen ist.
 
-Je länger die Liste, desto weniger Menschen können noch unterrichten. Beim nächsten Besuch in einem Kulturgeschäft, wenn man auf die Rückseite jedes Produkts schaut und den Namen des Menschlichen Nationallisten sieht, könnte dieser Name noch Nachfolger haben, oder er könnte bereits verschwunden sein.
+Je länger die Liste, desto weniger Menschen können lehren. Beim nächsten Besuch in einem Designladen, wenn man hinter jedem Produkt den Namen eines „menschlichen Nationalschatzes“ sieht, hinter jenem Namen – vielleicht gibt es noch jemanden, vielleicht aber auch nicht mehr.
 
 ---
 
 **Weiterführende Literatur**:
 
-- [Blaue Farbe](/de/culture/taiwan-indigo-dyeing) — Von der Exportgroßpackung in der Qing-Dynastie bis zum nahezu vollständigen Verschwinden im Jahr 1940, die vollständige Geschichte der Wiederbelebung in Sanshi, Miaoli, Taiping und Jincheng
-- [Taiwanische Blumenziegel](/de/culture/taiwan-floral-fabric) — Die Reise der Hakka-Rotblume von einem produzierten Produkt der Kolonialfabrik zur kulturellen Identität
-- [Papierregenschirm](/de/culture/taiwan-paper-umbrella) — Der Weg des Papierregenschirms von einem nützlichen Alltagsgegenstand zu einem Kunstwerk
-- [Sonnenschutz](/de/culture/bamboo-hat-craft) — Die Raffinger Weberei und das repräsentative Werkzeug der taiwanesischen ländlichen Handwerkskunst
-- [Traditionelle Feste und Feiern](/de/culture/traditional-festivals-and-celebrations) — Die Handwerkskunst als materielle Träger der Feste (Papiergegenstände in den Feuerfesten von Yanshui, göttliche Zelte in den Wallfahrten von Mazu)
-
----
+- [Indigofärberei](/de/culture/taiwan-indigo-dyeing) — Die Indigofärberei vom wichtigsten Exportgut der Qing-Zeit bis zum fast vollständigen Verschwinden 1940 und ihre heute in Sanxia, Miaoli, Taiping und Jingliao jeweils wiederbelebte vollständige Handwerksgeschichte
+- [Taiwanesische Blumenstoffe](/de/culture/taiwan-floral-fabric) — Die Identitätsreise der hakka-roten Blumenstoffe von Fabrikprodukten der japanischen Kolonialzeit zu Symbolen der lokalen Kultur
+- [Papierschirme](/de/culture/taiwan-paper-umbrella) — Der Wandel der Meinong-Papierschirme von Regenschutz-Gebrauchsgegenständen zu Kunstwerken
+- [Kegelhüte](/de/culture/bamboo-hat-craft) — Vertretenes Gerät der Rushweberei und des taiwanischen ländlichen Handwerks
+- [Traditionelle Feste und Zeremonien](/de/culture/traditional-festivals-and-celebrations) — Handwerk ist der materielle Träger von Festen (Papierkunst der Yanshui-Bienenkorb-Raketen, Göttersänfte der Mazu-Umzüge)
+- [Taiwanesische Blumenfliesen](/de/culture/taiwan-flower-tiles) — Buntglasierte Keramikfliesen, die in der japanischen Kolonialzeit teilweise Kiennian und Schnitzereien ersetzten, sowie von Kiennian-Meistern handbemalte Fliesenbilder
 
 ## Bildnachweise
 

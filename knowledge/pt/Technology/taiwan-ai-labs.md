@@ -28,7 +28,7 @@ translatedAt: '2026-12-12T12:15:00.038106+00:00'
 
 # Taiwan AI Labs
 
-> **Resumo de 30 segundos:** O Taiwan AI Labs foi fundado em março de 2017 por Ethan Tu, o "pai do PTT", sendo a primeira instituição de pesquisa de IA com orientação não lucrativa na Ásia. [^1] Histórico de Ethan Tu: criou o PTT em seu dormitório universitário usando um computador 486 durante o segundo ano da faculdade em 1995; ingressou na Microsoft em 2006 e, em 2012, passou a integrar o departamento de inteligência artificial da Microsoft (ver descrição do cargo para a região Ásia-Pacífico em P0⚠️). [^2] Modelos de linguagem: desenvolveu o **FedGPT** de nível empresarial em parceria estratégica com a Yating Intelligence, treinado com um corpus de mais de 60 bilhões de tokens em chinês tradicional. [^3] Áreas principais: saúde inteligente, defesa contra guerra cognitiva e o aplicativo de distanciamento social para COVID-19 (via Bluetooth descentralizado). [^4]
+> **Resumo de 30 segundos:** O Taiwan AI Labs foi fundado em março de 2017 por Ethan Tu, o "pai do PTT", sendo a primeira instituição de pesquisa de IA com orientação não lucrativa na Ásia. [^1] Histórico de Ethan Tu: criou o PTT em seu dormitório universitário usando um computador 486 durante o segundo ano da faculdade em 1995; ingressou na Microsoft em 2006 e, em 2012, passou a integrar o departamento de inteligência artificial da Microsoft. [^2] Modelos de linguagem: desenvolveu o **FedGPT** de nível empresarial em parceria estratégica com a Yating Intelligence, treinado com um corpus de mais de 60 bilhões de tokens em chinês tradicional. [^3] Áreas principais: saúde inteligente, defesa contra guerra cognitiva e o aplicativo de distanciamento social para COVID-19 (via Bluetooth descentralizado). [^4]
 
 ---
 
@@ -36,7 +36,7 @@ translatedAt: '2026-12-12T12:15:00.038106+00:00'
 
 O Taiwan AI Labs foi fundado por Ethan Tu em março de 2017. [^1] Na época, o desenvolvimento global de IA era majoritariamente dominado por grandes gigantes da tecnologia multinacionais. Ethan Tu reconheceu as vantagens únicas de Taiwan em hardware de semicondutores, talentos em software e no banco de dados do Seguro Nacional de Saúde, decidindo retornar ao Taiwan para fundar o laboratório.
 
-O cargo de Ethan Tu: em comunicados de imprensa da TSMC e em algumas mídias, é descrito como "ex-diretor de pesquisa da região Ásia-Pacífico da Microsoft em IA", mas a Wikipedia registra como "departamento de IA da Microsoft". A descrição exata do cargo apresenta divergências (P0⚠️), sendo recomendável consultar o LinkedIn oficial ou os comunicados do site do Taiwan AI Labs. [^2]
+O cargo de Ethan Tu: em comunicados de imprensa da TSMC e em algumas mídias, é descrito como "ex-diretor de pesquisa da região Ásia-Pacífico da Microsoft em IA", mas a Wikipedia registra como "departamento de IA da Microsoft". A descrição exata do cargo apresenta divergências, sendo recomendável consultar o LinkedIn oficial ou os comunicados do site do Taiwan AI Labs. [^2]
 
 Princípios fundamentais: "Tecnologia para o Bem (Tech for Good)" e "Espírito de Código Aberto" — não tendo o lucro comercial como único objetivo, foca nas dores sociais e compartilha os resultados da pesquisa com o setor industrial, governo e academia por meio de código aberto ou cooperação.
 
@@ -90,7 +90,7 @@ _Este artigo foi escrito pelo colaborador da comunidade @idlccp02 e atualizado e
 
 [^1]: [Taiwan AI Labs: Sobre nós](https://ailabs.tw/zh/關於我們/) — Confirma o posicionamento como a primeira instituição de pesquisa de IA sem fins lucrativos da Ásia, fundada em março de 2017 por Du Yi-chin.
 
-[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que ele fundou o PTT no dormitório da universidade em 1995 usando um computador 486; ingressou na Microsoft em 2006; e entrou no departamento de inteligência artificial da Microsoft em 2012 (há uma divergência na descrição exata do cargo de "Diretor de Pesquisa da Ásia-Pacífico" no P0⚠️).
+[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirma que ele fundou o PTT no dormitório da universidade em 1995 usando um computador 486; ingressou na Microsoft em 2006; e entrou no departamento de inteligência artificial da Microsoft em 2012.
 
 [^3]: [Taiwan AI Labs: Sobre nós](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — O registro de marcos no site oficial descreve o FedGPT, treinado com mais de 60 bilhões de tokens de corpus em chinês tradicional e desenvolvido pelo parceiro estratégico Yating Intelligence, bem como a apresentação de Du Yi-chin na AI Expo nos EUA sobre os modelos de linguagem de código aberto desenvolvidos em Taiwan, TAIDE e TAME.
 

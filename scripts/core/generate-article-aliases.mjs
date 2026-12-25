@@ -31,6 +31,8 @@
  *
  * ── 輸入 / 輸出 ──────────────────────────────────────────────────────────
  * 輸入：knowledge/_translations.json（en 那半邊 = zh 檔 → en 檔的對照）
+ *       knowledge/_slug-map.json（還沒英譯的文章：預先登記的英文 slug，2026-12-23 起當後備，
+ *       讓新文章上線當天發孢子就有英文網址可用）
  *       knowledge/{Category}/*.md（真實存在的中文文章，ground truth）
  *       config/article-aliases.json（既有 registry，可能不存在）
  * 輸出：config/article-aliases.json
@@ -53,6 +55,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO = join(__dirname, '../..');
 
 const TRANSLATIONS_PATH = join(REPO, 'knowledge/_translations.json');
+const SLUG_MAP_PATH = join(REPO, 'knowledge/_slug-map.json');
 const REGISTRY_PATH = join(REPO, 'config/article-aliases.json');
 const KNOWLEDGE_DIR = join(REPO, 'knowledge');
 
@@ -104,6 +107,15 @@ async function readEnSlugMap() {
     const enSlug = rest.slice(slashAt + 1).replace(/\.md$/, '');
     const zhKey = source.replace(/\.md$/, '');
     map.set(zhKey, enSlug);
+  }
+  // 後備：還沒有 en 譯本，但已登記英文 slug。真實 en 檔名優先，這裡只補空的。
+  if (existsSync(SLUG_MAP_PATH)) {
+    const slugMap = JSON.parse(await readFile(SLUG_MAP_PATH, 'utf-8'));
+    for (const [source, slug] of Object.entries(slugMap)) {
+      const zhKey = source.replace(/\.md$/, '');
+      if (typeof slug !== 'string' || !/^[a-z0-9-]+$/.test(slug)) continue;
+      if (!map.has(zhKey)) map.set(zhKey, slug);
+    }
   }
   return map;
 }
@@ -206,7 +218,7 @@ async function main() {
     log(
       `   registry          ${summary.registry_before} → ${summary.registry_after}（新增 ${summary.added}）`,
     );
-    log(`   跳過（無 en 譯本）  ${summary.skipped_no_en_translation}`);
+    log(`   跳過（無英文 slug） ${summary.skipped_no_en_translation}`);
     if (skippedCollision.length) {
       log(`   ⚠️  跳過（衝突）     ${summary.skipped_collision}`);
       for (const c of skippedCollision.slice(0, 10))

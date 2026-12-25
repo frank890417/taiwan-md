@@ -86,7 +86,7 @@ Sau Sự kiện 228, nỗi sợ hãi không kết thúc.
 
 Trong năm năm đầu của những năm 1950, có từ 4.000 đến 5.000 người bị xử tử tại Đài Loan, thêm 8.000 người trở lên bị tuyên án từ mười năm đến chung thân. Những người bị hại tuổi từ 17 đến 84, người bản tỉnh khoảng 60%, người ngoại tỉnh khoảng 40%—tỷ lệ người ngoại tỉnh bị hại cao hơn, vì họ chỉ chiếm 15% dân số tại thời điểm đó. (Nguồn: Trang điều kiện Khủng bố Trắng Đài Loan trên Wikipedia, trích dẫn thống kê từ "Quỹ Bồi thường Vụ án Xét xử Nội loạn và Gián điệp Bất công thời Thiết quân luật")[^2]
 
-Diễn đàn "Hãy Nghĩ về Đài Loan" cho thấy, Tưởng Giới Thạch đóng vai trò "vị thẩm phán tối cao" trong các cuộc xét xử chính trị[^15]—cơ quan tình báo trình bài, cuối cùng thường do ông quyết định sinh tử. Ông dùng _Động viên Kháng Quân thời kỳ tạm thời điều luật_ năm 1948 để phá vỡ Hiến pháp, sau đó dùng _Luật thiết quân luật_, _Luật phạt nội loạn_, _Luật thanh trừ gián điệp thời kỳ kháng quân_ làm vũ khí, thiết lập một bộ máy khủng bố được đặt tên là "chống cộng".
+Ông dùng _Động viên Kháng Quân thời kỳ tạm thời điều luật_ năm 1948 để phá vỡ Hiến pháp, sau đó dùng _Luật thiết quân luật_, _Luật phạt nội loạn_, _Luật thanh trừ gián điệp thời kỳ kháng quân_ làm vũ khí, thiết lập một bộ máy khủng bố được đặt tên là "chống cộng".
 
 Hai vị tù chính trị chung thân cuối cùng của những năm 1950 Lâm Thư Dương và Lý Kim Mộc, sau khi ngồi tù hơn 34 năm 6 tháng, cho tới năm 1984 mới được thả ra.[^11]
 
@@ -239,4 +239,3 @@ Tượng đồng của ông đang được dỡ đi. Nhưng những con đườn
 
 [^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — （The Diplomat, 2024）
 
-[^15]: Đợi bổ sung nguồn tài liệu （liên kết bài viết gốc của diễn đàn "Hãy Nghĩ về Đài Loan"）

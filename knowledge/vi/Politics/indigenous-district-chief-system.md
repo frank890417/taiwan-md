@@ -1,335 +1,264 @@
 ---
-title: 'Trưởng quận nguyên dân sở hữu địa hình núi đông bắc của các thành phố trực thuộc: vị trí tự trị dân cử được giữ lại trong sửa luật năm 2014'
-description: 'Ngày 25 tháng 12 năm 2014, ngày Taoyuan nâng cấp thành thành phố trực thuộc, ngành dài của xã Phục Hưng sắp mất địa vị dân cử — tác dụng phụ của nâng cấp là tước đoạt quyền tự trị của các dân tộc nguyên dân. Viện Lập pháp nhanh chóng sửa đổi Luật Chế độ địa phương, tạo ra vị trí mới là quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, cho phép tất cả các xã núi tây cũ trong sáu thành phố trực thuộc tiếp tục bầu chọn quận trưởng và đại biểu quận. Có 6 quận trên toàn quốc, bao gồm các bộ lạc rừng nơi người Thái Á, Bunun, Tsou, Rukai, người Khách Gia, và người Mân Nam đan xen sinh sống. Đây là sự hiện thực hóa cụ thể ở tầng chế độ địa phương của điều khoản Hiến pháp tích cực bảo vệ và phát triển văn hóa các dân tộc nguyên dân.'
+title: 'Chủ tịch khu vực dân tộc thiểu số miền núi tại các thành phố trực thuộc trung ương: Người đứng đầu do người dân bầu ra, ngân sách do chính quyền thành phố cấp'
+description: 'Tại Đài Loan, có sáu khu vực mà chủ tịch khu được cư dân bầu chọn: Wulai, Fuxing, Heping, Maolin, Taoyuan và Namasia. Sau khi cải cách hành chính cấp huyện lên thành phố vào năm 2010, chủ tịch của năm khu vực này đã chuyển sang do Thị trưởng bổ nhiệm; mãi đến khi sửa đổi luật vào năm 2014, hình thức bầu cử mới được khôi phục, riêng Fuxing đã có chủ tịch dân cử ngay từ ngày cải cách. Các vấn đề tự trị của khu không bao gồm thuế và nợ công, luật pháp quy định thành phố trực thuộc trung ương sẽ thiết lập các khoản trợ cấp cho nguồn tài chính tự trị. Vào năm 2025, Lập pháp viện đã thay đổi công thức trợ cấp, và vào cuối năm 2026, sáu chủ tịch khu nhiệm kỳ mới sẽ nhậm chức với công thức tính toán mới này.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'quận trưởng nguyên dân núi',
-    'tự trị các dân tộc nguyên dân',
-    'luật chế độ địa phương',
-    'nâng cấp 2014',
-    'bầu cử 2026',
+    'Khu vực dân tộc thiểu số miền núi tại thành phố trực thuộc trung ương',
+    'Chủ tịch khu',
+    'Dân tộc thiểu số',
+    'Luật Chế độ Địa phương',
+    'Tự trị địa phương',
+    'Hệ thống bầu cử',
+    'Bầu cử năm 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-05-27
+readingTime: 14
+lastVerified: 2026-12-23
 lastHumanReview: false
-readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從 2012 年一位里長反問官派區長會不會帶族人抗議開場，因為「區長聽誰的」這個問題，比條號更快讓人懂得民選與任用的差別。'
+  whats_excluded: '不寫歷屆得票沿革、涉案的前區長與地方派系，也不評價 2026 年的六位當選人。'
+  where_it_hedges: '改制後補助變多或變少沒有統一計算，各方數字並列地區、年度與口徑。新算式的實際增額還沒有公布的結果。'
+  whos_pushing_back: '主張補助逐年增加的財政部、擔心重複補助的直轄市政府，以及認為身分限制違憲的非山地原住民參選人。'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/直轄市山地原住民區長.md'
+image: '/article-images/politics/fuxing-township-office-2008.webp'
+imageAlt: 'Tòa nhà hành chính treo biển tên Văn phòng Hương Fuxing và Hội đồng Đại biểu Hương Fuxing, năm 2008'
+imageCredit: 'Mnb（Chinese Wikipedia）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg'
 translatedFrom: 'Politics/直轄市山地原住民區長.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:529adc4e4a8cd340'
-sourceBodyHash: 'sha256:4dad7b27d2c04ae8'
-translatedAt: '2026-08-09T11:16:34+08:00'
+sourceCommitSha: '850ec0d46c'
+sourceContentHash: 'sha256:fa0240fa05a6fad2'
+sourceBodyHash: 'sha256:e0ca809b78af183b'
+translatedAt: '2026-12-22T22:29:58.258872+00:00'
 ---
 
-# Trưởng quận nguyên dân sở hữu địa hình núi của các thành phố trực thuộc: vị trí tự trị dân cử được giữ lại trong sửa luật năm 2014
+> **Tóm tắt trong 30 giây:** Quận trưởng của hầu hết các thành phố trực thuộc trung ương đều do Thị trưởng bổ nhiệm, ngoại trừ sáu quận gồm Wulai (Vũ Lai), Fuxing (Phục Hưng), Heping (Hòa Bình), Maolin (Mậu Lâm), Taoyuan (Đào Nguyên) và Namaxia (Na Mã Hạ) có quận trưởng do người dân bầu chọn. Sáu quận này vốn là các hương miền núi, trong đó có năm hương đã ngừng tổ chức bầu cử sau đợt cải cách hành chính năm 2010 và chỉ được khôi phục thông qua sửa đổi luật vào năm 2014; riêng Fuxing đã có quận trưởng do dân bầu ngay từ ngày cải cách. Các quận này có hội đồng đại biểu riêng, nhưng trong các hạng mục tự trị lại không bao gồm thuế và nợ công như ở cấp hương; nguồn tài chính tự trị do thành phố trực thuộc trung ương lập ngân sách hỗ trợ. Năm 2025, Lập pháp viện đã thay đổi công thức tính toán khoản hỗ trợ này, nhưng đơn vị cấp tiền vẫn là chính quyền thành phố.
 
-> **Cái nhìn 30 giây:** Ngày 25 tháng 12 năm 2014, ngày Taoyuan nâng cấp thành thành phố trực thuộc, quận trưởng của xã Phục Hưng sắp mất địa vị dân cử — nâng cấp tương đương với tước đoạt quyền tự trị của các dân tộc nguyên dân. Viện Lập pháp nhanh chóng ba lần thông qua sửa đổi Luật Chế độ địa phương, thêm các điều 83-1 đến 83-12, tạo ra vị trí mới: "Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc" — cho phép tất cả các quận nằm trong các xã núi tây cũ của sáu thành phố trực thuộc **tiếp tục duy trì việc bầu chọn quận trưởng và đại biểu quận**. Có tổng cộng 6 quận trên toàn quốc: quận Wulai thuộc Tân Bắc, quận Fuxing thuộc Taoyuan, quận Heping thuộc Đài Trung, quận Namasia, quận Taoyuan, và quận Maolin thuộc Cao Hùng. Đây là sự hiện thực hóa cụ thể ở tầng chế độ địa phương của điều khoản Hiến pháp "tích cực bảo vệ và phát triển ngôn ngữ và văn hóa các dân tộc nguyên dân", đồng thời là một trong những thiết kế chế độ ít được thảo luận nhất nhưng lại quan trọng nhất trong bầu cử tại Đài Loan.
+Vào ngày 2 tháng 7 năm 2012, ông Lai Wen-te (Lại Văn Đức), Trưởng thôn Cao Trung Lý thuộc quận Taoyuan, thành phố Cao Hùng, trong một cuộc phỏng vấn đã chia sẻ rằng quyền lợi của tộc người phải do chính họ tự giành lấy. Vị trưởng thôn người dân tộc Bunun này đặt câu hỏi ngược lại: "Vậy liệu quận trưởng hiện tại có sẵn lòng dẫn dắt chúng tôi đi biểu tình hay không?"
 
----
+Ông tiếp tục suy xét về hậu quả đối với vị quận trưởng: "Nếu ông ấy thực sự dẫn dắt chúng tôi đến chính quyền thành phố Cao Hùng để biểu tình, thì ngày mai ông ấy sẽ không còn ở vị trí đó nữa, bởi vì ông ấy là quan chức do bổ nhiệm nên đương nhiên sẽ nghiêng về phía chính quyền thành phố." [^1]
 
-## Ngày 25 tháng 12 năm 2014
+Lời của ông Lai Wen-te chỉ là giả định, ông không đưa ra ví dụ cụ thể về một quận trưởng nào thực sự mất chức vì lý do này. Tuy nhiên, việc ai là người quyết định người đứng đầu quận Taoyuan quả thực vừa mới có sự thay đổi. Cách đây một năm rưỡi, nơi này vẫn còn gọi là hương Taoyuan, với hương trưởng do người dân bầu ra và trong hương cũng có hội đồng đại biểu riêng.
 
-Ngày 25 tháng 12 năm 2014, tỉnh Taoyuan chính thức nâng cấp thành thành phố Taoyuan — thành phố trực thuộ thứ sáu của Trung Hoa Dân Quốc[^1]. Lễ nâng cấp được tổ chức tại quảng trường trước tòa nhà Hội đồng thành phố Taoyuan, với pháo nổ, múa lân, bài phát biểu nhậm chức của thị trưởng lần đầu, và những người đại diện từ các xã huyện bắt tay chào. Ống kính tin tức tập trung vào hình ảnh nhậm chức của thị trưởng thành phố trực thuộ lần đầu tiên.
+## Năm thủ trưởng hương miền núi sẽ do Thị trưởng bổ nhiệm
 
-Nhưng ngày hôm đó, trong trụ sở xã Phục Hưng của tỉnh Taoyuan, bản sắc của quận trưởng được dân cử bầu chọn đang bị một logic pháp luật tái định nghĩa một cách im lặng.
+Vào ngày 14 tháng 12 năm 2010, các đại diện người Nguyên dân từ khắp nơi đã tập trung trước Lập pháp viện. Mười một ngày sau đó, huyện Đài Bắc sẽ được cải chế thành thành phố Tân Bắc, các huyện và thành phố Đài Trung, Cao Hùng cũng sẽ lần lượt sáp nhập; năm hương miền núi gồm Wulai (Ô Lai), Hèpíng (Hòa Bình), Maolin (Mậu Lâm), Taoyuan (Đào Nguyên) và Namaxia (Na Mã Hạ) sẽ cùng trở thành các khu thuộc thành phố trực thuộc trung ương. Thủ lĩnh của Maolin, ông Xue Zhiyong (Tiết Chí Dũng), lo ngại rằng sau khi sáp nhập vào thành phố trực thuộc trung ương, các quyền lợi, phúc lợi, đất đai và lãnh thổ truyền thống của người Nguyên dân sẽ biến mất. Người phát ngôn cùng tham gia là Ba Shang (Bạt Thượng) lại lo lắng về quyền quyết định: Trước đây, dân hương có thể bầu ra Hương trưởng, có hội đồng đại biểu riêng và nắm giữ các nguồn lực sản xuất của hương; nhưng sau khi đổi thành khu, các vấn đề về [đất đai](/vi/society/indigenous-land-justice-and-traditional-territories) sẽ phải do Hội đồng thành phố quyết định. Những người biểu tình yêu cầu Lập pháp viện nhanh chóng sửa luật để giữ các hương miền núi nằm ngoài phạm vi cải chế[^2].
 
-Theo Luật Chế độ địa phương mục 58 ban đầu, "quận" dưới các thành phố trực thuộc là một cơ quan phái cử, **quận trưởng được thị trưởng thành phố trực thuộc bổ nhiệm, không phải dân cử**[^2]. Nâng cấp Taoyuan có nghĩa là 12 quận trưởng được bầu chọn ban đầu (bao gồm quận trưởng Phục Hưng) sẽ mất địa vị dân cử vào ngày hôm đó, thay vào đó sẽ do thị trưởng thành phố bổ nhiệm.
+Việc sửa đổi luật này đã không kịp tiến độ cải chế. Từ ngày 25 tháng 12, năm hương này đã trở thành các khu dưới quyền quản lý của chính quyền thành phố; theo cách giải thích của Bộ Nội vụ là "không còn thực hiện chế độ tự trị theo luật định"[^3]. Khu trưởng sẽ do Thị trưởng bổ nhiệm theo quy định của pháp luật. Những Hương trưởng đang tại chức trước khi cải chế có thể được Thị trưởng giữ lại làm Khu trưởng trong bốn năm dưới hình thức nhân viên cơ yếu, ngoại trừ những trường hợp đã tái đắc cử hai nhiệm kỳ, bị truy tố liên quan đến các tội danh cụ thể, hoặc chỉ là người đại diện hương theo luật định[^4]. Hội đồng đại biểu dân cư của hương ngừng hoạt động, các đại biểu cũ được thuê lại làm Ủy viên tư vấn chính quyền khu, không hưởng lương, với chức trách là cung cấp tư vấn và đề xuất cải cách cho chính quyền khu[^5]. Luật pháp vẫn giữ lại một hạn chế về thân phận: Đối với các khu được cải chế từ hương miền núi, Khu trưởng vẫn phải là người Nguyên dân miền núi[^4].
 
-Đối với 11 xã huyện khác, đây là một vấn đề kỹ thuật hành chính — quận trưởng thay đổi thành quận trưởng, dân cử thay đổi thành bổ nhiệm, chức vụ tiếp tục hoạt động.
+Trong cùng một cuộc phỏng vấn, ông Lai Wende (Lại Văn Đức) đã đề cập rằng sau khi cải chế, địa phương "không còn sân khấu chính trị và cơ chế giám sát". Trước đây, cấp hương có thể trực tiếp lập ngân sách, nhưng sau khi sáp nhập, việc lập ngân sách phải gửi đến các bộ phận liên quan của chính quyền thành phố để phối hợp xử lý; ông cho biết "rất nhiều khoản ngân sách được đề xuất đã bị cắt giảm"[^1].
 
-Nhưng xã Phục Hưng khác. Xã Phục Hưng là một trong 30 xã dân tộc nguyên dân của Đài Loan, là xã núi tây nơi các bộ lạc người Thái Á tập trung[^3]. Các ứng cử viên chức vụ quận trưởng phải đáp ứng yêu cầu có bản sắc dân tộc nguyên dân theo Mục 57 của Luật Chế độ địa phương; các vấn đề trong xã liên quan đến cuộc họp bộ lạc, lãnh thổ truyền thống, bảo tồn ngôn ngữ dân tộc nguyên dân, phối hợp giữa tập quán truyền thống và pháp luật hiện đại. Nếu nâng cấp sau đó thay đổi thành bổ nhiệm, điều đó có nghĩa là **thị trưởng thành phố trực thuộc có quyền bổ nhiệm một người không được bầu chọn, có thể không có bản sắc dân tộc nguyên dân để quản lý bộ lạc người Thái Á này**.
+Ông Yu Defang (Úc Đức Phương) từ bộ lạc Dona thuộc Maolin, khi đó là ủy viên Ủy ban Nguyên dân thành phố Cao Hùng, đã lấy việc sửa đường ra so sánh trong cuộc phỏng vấn vào tháng 7 năm 2012: Trước đây, sau khi thiên tai kết thúc, văn phòng hương có thể khảo sát xong là tiến hành đấu thầu ngay; "hiện nay đều phải trông chờ vào sự quan tâm của chính quyền thành phố, lại còn phải qua nhiều tầng kiểm soát, khiến hiệu quả giảm đi đáng kể"[^6].
 
-Đây không phải là chi tiết kỹ thuật, đây là **nâng cấp tước đoạt quyền tự trị của các dân tộc nguyên dân**.
+Cảm nhận của ông Gao Yu (Cao Dự), Giám đốc Bảo tàng Văn vật khu Taoyuan, thì có chút khác biệt. Ông cho rằng việc cải chế có cả mặt tốt lẫn mặt xấu, nhưng tính ra lợi ích nhiều hơn, vì thời còn là hương "đều là chính trị dựa vào nhà thầu", còn công văn điện tử sau khi cải chế thì có tính thời điểm rõ rệt[^7]. Bà Chen Yumei (Trần Ngọc Mai), từng là đại biểu của Namaxia, cho biết về mặt hành chính bà "về cơ bản là hài lòng", nhưng cũng cảm thấy quyền lực của Khu trưởng bị thu hẹp, khiến việc thực hiện công việc trở nên khó khăn hơn[^8].
 
-Cuộc tranh cãi lúc bấy giờ đã nổi lên vào nửa cuối năm 2014[^4]. Các tổ chức dân tộc nguyên dân, các đại biểu quốc hội (đặc biệt là các đại biểu quốc hội dân tộc nguyên dân), các học giả, những người đứng đầu bộ lạc đều đã đặt ra những câu hỏi mạnh mẽ về cấu trúc quản lý của xã Phục Hưng sau nâng cấp. Ủy ban Nội vụ của Viện Lập pháp sắp xếp ngay việc xem xét Sửa đổi Luật Chế độ địa phương, được ba lần thông qua vào ngày 14 tháng 1 năm 2014, thêm các mục 83-1 đến 83-12, tạo ra một vị trí hoàn toàn mới: "**Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc**"[^5].
+Ông Yu Defang cũng thừa nhận rằng bầu cử sẽ để lại những tranh chấp tại địa phương, chỉ là ông không muốn vì thế mà từ bỏ quyền bỏ phiếu: "Hương trưởng và đại biểu là kênh truyền tải ý chí của người dân Nguyên dân tại địa phương; mặc dù bầu cử mang lại tranh chấp, nhưng chúng ta không thể vì sợ hóc mà bỏ ngô"[^6].
 
-Logic cốt lõi của vị trí này chỉ có một câu: **Quận dân tộc nguyên dân dưới các thành phố trực thuộc được coi là một tổ chức tự trị địa phương, quận trưởng và đại biểu quận được cư dân bầu chọn theo pháp luật**[^5].
+![Bộ lạc Taoyuan (Ngani) tại khu Taoyuan, thành phố Cao Hùng, tháng 12 năm 2023](/article-images/politics/ngani-taoyuan-kaohsiung-2023.webp)
+_Bộ lạc Taoyuan (Ngani) tại khu Taoyuan, thành phố Cao Hùng, tháng 12 năm 2023. Ảnh: Taiwankengo, CC BY 4.0._
 
-Nói cách khác — tác dụng phụ của nâng cấp đã được tầng lập pháp đón nhận.
+## Sửa đổi luật năm 2014, sáu khu tự trị tự bầu Trưởng khu
 
----
+Vào ngày 14 tháng 01 năm 2014, Lập pháp viện đã thông qua lần ba dự thảo sửa đổi 《Luật Chế độ Địa phương》, bổ sung thêm chương về "Khu dân tộc thiểu số miền núi thuộc thành phố trực thuộc trung ương" [^3]. Chế độ mới có hiệu lực từ ngày 28 tháng 05, quy định rằng các khu được cải tổ từ hương miền núi sẽ là các thực thể tự trị địa phương, có thiết lập văn phòng khu (khu công sở) và hội đồng đại biểu dân cư khu; nhiều quy định cũng được áp dụng tương tự như đối với các hương, trấn, thị [^9].
 
-## Sáu quận nguyên dân sở hữu địa hình núi của các thành phố trực thuộc trên toàn quốc
+Hương Phục Hưng thuộc huyện Đào Viên cũng nằm trong chương này, nhưng trải qua quá trình khác biệt so với năm khu còn lại. Đến ngày 25 tháng 12 năm 2014, Đào Viên mới được nâng cấp lên thành phố trực thuộc trung ương; vào ngày đó, Phục Hưng chuyển từ hương sang khu mà không trải qua giai đoạn bốn năm do Thị trưởng bổ nhiệm Trưởng khu. Theo thiết kế của chế độ mới, cả sáu khu đều chuyển đổi thành thực thể tự trị vào ngày này, và Trưởng khu cùng đại biểu dân cư khu phải được bầu chọn trước đó [^10].
 
-Sau khi sửa đổi được thông qua, tổng cộng có 6 quận trên toàn quốc đáp ứng tiêu chuẩn là "Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc", phân tán ở bốn thành phố trực thuộc[^6]:
+Đài Loan có 30 hương và khu dân tộc thiểu số miền núi, trong đó 24 là hương thuộc quyền quản lý của huyện, và 6 còn lại chính là các khu nằm trong các thành phố trực thuộc trung ương [^11]. Sau khi sửa đổi luật, cư dân của cả hai bên đều bỏ phiếu bầu người đứng đầu; nhiệm kỳ của Trưởng khu cũng là bốn năm giống như Hương trưởng, và có thể tái cử một nhiệm kỳ [^12]. Nhìn vào địa chỉ thì không thấy sự khác biệt này, ví dụ cách viết "Khu Đào Viên, thành phố Đào Viên" và "Khu Phục Hưng, thành phố Đào Viên" là như nhau, nhưng nguồn gốc của hai vị Trưởng khu lại hoàn toàn khác biệt.
 
-| Thành phố trực thuộc | Quận         | Dân tộc nguyên dân chính                                   | Thời gian nâng cấp |
-| -------------------- | ------------ | ---------------------------------------------------------- | ------------------ |
-| Tân Bắc              | Quận Wulai   | Người Thái Á                                               | 2010-12-25         |
-| Taoyuan              | Quận Fuxing  | Người Thái Á                                               | 2014-12-25         |
-| Đài Trung            | Quận Heping  | Người Thái Á (cùng với người Khách Gia và Mân Nam hỗn hợp) | 2010-12-25         |
-| Cao Hùng             | Quận Namasia | Người Bunun, người Tsou                                    | 2010-12-25         |
-| Cao Hùng             | Quận Taoyuan | Người Bunun                                                | 2010-12-25         |
-| Cao Hùng             | Quận Maolin  | Người Rukai, người Bunun (bao gồm ba cộng đồng dưới)       | 2010-12-25         |
+```tw-versus
+Cùng gọi là 「khu」, nhưng nguồn gốc Trưởng khu Phục Hưng và Đào Viên là khác nhau
+Khu thông thường | Khu dân tộc thiểu số miền núi
+Thị trưởng bổ nhiệm Trưởng khu theo luật | Cư dân bầu Trưởng khu, nhiệm kỳ 4 năm, có thể tái cử một lần
+Không có hội đồng đại biểu dân cư khu | Có hội đồng đại biểu dân cư khu
+Là đơn vị hành chính thuộc thành phố | Là thực thể tự trị địa phương, có các vấn đề tự trị riêng
+Ví dụ: Khu Đào Viên, Khu Trung Lịch | Urai, Phục Hưng, Hòa Bình, Mậu Lâm, Đào Nguyên, Na Mã Hạ
+Nguồn: Điều 5, 57, 58, 83-2 của Luật Chế độ Địa phương, bản ngày 03/12/2025
+```
 
-Phạm vi địa lý địa lý của 6 quận này thực sự rất lớn. Quận Wulai có diện tích 321 km², gần gấp 1,2 lần diện tích toàn bộ thành phố Đài Bắc[^7]. Quận Heping có diện tích 1.037 km², là khu hành chính có diện tích lớn nhất của thành phố Đài Trung, vượt quá một phần tư tổng diện tích thành phố[^8]. Ba quận ở Cao Hùng (Namasia, Taoyuan, Maolin) có diện tích kết hợp khoảng 1.500 km², gần như bao phủ toàn bộ vùng núi của thành phố Cao Hùng[^9].
+Phạm vi cử tri và ứng cử viên không giống nhau. Cư dân khu đáp ứng đủ tư cách cử tri, không phân biệt sắc tộc, đều có thể bỏ phiếu bầu Trưởng khu; tuy nhiên, ứng cử viên Trưởng khu bắt buộc phải là người dân tộc thiểu số miền núi. Tại Khu Hòa Bình thuộc thành phố Đài Trung, người dân tộc thiểu số chiếm khoảng 42% dân số [^13]. Vào ngày 03 tháng 09 năm 2026, đại biểu dân cư khu địa phương Ngô Thiên Hữu (Wu Tian-you) đã đến văn phòng khu để đăng ký tranh cử chức Trưởng khu. Ông Ngô Thiên Hữu không có thân phận là người dân tộc thiểu số miền núi, nên đã lập luận rằng sự hạn chế về thân phận này là vi hiến, đồng thời cho rằng Điều 83-8 đã loại trừ việc áp dụng Điều 58, do đó các hạn chế cũ cũng được bãi bỏ theo [^14].
 
-Nhưng dân số so với diện tích đất đai lại cực kỳ không cân xứng. Quận Heping chỉ có khoảng 11.000 dân, Quận Namasia chỉ khoảng 3.000 người, Quận Taoyuan khoảng 4.300 người, Quận Maolin chỉ khoảng 1.800 người[^10]. Quận Wulai cũng chỉ khoảng 6.000 người. Một quận trưởng quản lý phạm vi địa lý có thể trải dài qua nhiều đỉnh núi, nhiều thung lũng sông, nhưng cử tri chỉ có vài ngàn người.
+Ủy ban Bầu cử thành phố Đài Trung đã dẫn chứng văn bản hướng dẫn từ Bộ Nội vụ vào tháng 7 để giải thích rằng chức danh Trưởng khu vẫn chỉ giới hạn trong phạm vi người dân tộc thiểu số miền núi [^14]. Dựa trên hai điều khoản khác: Điều 83-2 cho phép sáu khu này áp dụng tương tự các quy định của hương, trấn, thị; và Điều 57 quy định Hương trưởng của các hương miền núi cũng chỉ giới hạn trong phạm vi người dân tộc thiểu số miền núi [^9][^12]. Lý do lập pháp năm 2014 cũng nêu rõ rằng việc Điều 83-8 loại trừ các quy định cũ là vì phương thức hình thành Trưởng khu đã được áp dụng tương tự theo Điều 57 [^15]. Cuối cùng, Ủy ban Bầu cử Trung ương công bố có năm ứng cử viên cho chức Trưởng khu Hòa Bình, và ông Ngô Thiên Hữu không nằm trong số đó [^16].
 
-Cấu trúc "**diện tích lớn, dân số ít, độ cao lớn, đa dân tộc**" này là đặc điểm quản lý chung của 6 quận.
+> **📝 Ghi chú của người biên soạn**
+>
+> Bầu cử Trưởng khu và tự trị dân tộc là hai vấn đề khác nhau. Đối tượng được trao địa vị tự trị theo Điều 83-2 là một vùng hành chính, cư dân không phải người bản địa trong khu đó cũng tham gia bỏ phiếu. Điều 4 của 《Luật Cơ bản về Các dân tộc thiểu số》 viết về việc 「thực hiện quyền tự trị của các dân tộc thiểu số」, lấy dân tộc làm chủ thể [^17], và phạm vi này không nhất thiết phải trùng khớp với ranh giới của sáu khu nêu trên. Việc bầu ra Trưởng khu chỉ giải quyết được vấn đề thứ nhất.
 
----
+![Lý Sơn, Khu Hòa Bình, thành phố Đài Trung, tháng 7 năm 2018](/article-images/politics/lishan-heping-taichung-2018.webp)
+_Lý Sơn, Khu Hòa Bình, thành phố Đài Trung, tháng 7 năm 2018. Ảnh: De-Shao Liu (Terry850324), CC BY-SA 4.0._
 
-## Cốt lõi sửa đổi: bốn cấu trúc dân cử được kế thừa
+## Các vấn đề tự trị của sáu khu: Thiếu hụt thuế và công trái
 
-Từ mục 83-1 đến 83-12 của Luật Chế độ địa phương có tổng cộng 12 mục, logic tổng thể là "**chuyển toàn bộ cấu trúc tự trị của xã núi tây ban đầu sang dưới các thành phố trực thuộc**"[^5]. Có bốn điểm kế thừa cốt lõi:
+Các Trưởng khu (District Chief) được bầu ra có trách nhiệm quản lý không ít công việc. Điều 83-3 của 《Luật Chế độ Địa phương》 liệt kê các hạng mục như phúc lợi xã hội, đường sá, cơ sở mai táng, thu gom rác thải, du lịch và phòng chống thiên tai; các hạng mục này gần như tương đồng với các hương, trấn, thị. Khi đối chiếu từng mục với danh sách của các hương, trấn, thị tại Điều 20, phần tài chính bị thiếu mất hai khoản: thuế và công trái (nợ công) [^18][^19].
 
-**Kế thừa thứ nhất: Quận trưởng dân cử, ứng cử viên cần có bản sắc dân tộc nguyên dân**
+Trong bản giải trình sửa đổi luật năm 2014, Hành chính viện đã nêu lý do: "Để tránh gây ảnh hưởng đến việc phân chia thuế và phân bổ thuế điều tiết của các thành phố trực thuộc trung ương đối với các khu Nguyên dân, các khu Nguyên dân không áp dụng các điều khoản liên quan đến thu nhập từ thuế và thu nhập từ vay nợ của Luật Phân chia Thu chi Tài chính cũng như Biện pháp Phân bổ Thuế điều tiết của Trung ương." [^15] Cái gọi là "thuế điều tiết" (统筹分配税款) là khoản tiền mà sau khi Trung ương thu thuế, sẽ phân bổ cho các chính quyền địa phương theo quy định.
 
-Mục 83-4 quy định, mỗi quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc có một quận trưởng, được bầu chọn bởi cư dân quận theo pháp luật, nhiệm kỳ bốn năm, có thể tái tranh cử một lần[^5]. Mục 83-5 quy định ứng cử viên quận trưởng **phải có bản sắc dân tộc nguyên dân**.
+Dân biểu Ngũ Lệ Hoa (Wu Li-hua, Saidhai Tahovecahe) quê ở Maolin, mười một năm sau đã đưa ra một cách giải thích khác. Tại cuộc họp liên tịch vào tháng 6 năm 2025, bà đã cảm ơn các dân biểu thời đó vì đã khôi phục tư cách pháp nhân công cho các khu, sau đó nói tiếp: "Lúc đó đã có một sai sót nghiêm trọng, đó là quên không khôi phục quyền tự trị về tài chính." [^20] Văn bản của Hành chính viện cho thấy cơ quan đề xuất đã biết rõ hai hạng mục này bị loại trừ ngay từ khi soạn thảo dự luật.
 
-Điều này tạo thành sự đối lập cấu trúc với quận trưởng của 5 quận không phải dân tộc nguyên dân khác (bổ nhiệm, không giới hạn bản sắc) — cùng gọi là "quận trưởng", vị thế pháp lý hoàn toàn khác nhau.
+Các đề xuất nhằm đưa hai hạng mục này trở lại cũng đã xuất hiện vào năm 2025. Các dân biểu Ngũ Lệ Hoa, Cao Kim Tố Mai (Kao Chin-su-mei) và Lư Huyện Nhất (Lu Hsien-yi) đã lần lượt đứng tên đề xuất việc đưa thuế và công trái vào các hạng mục tự trị của sáu khu. Trong báo cáo bằng văn bản vào tháng 5, Bộ Nội vụ cho biết điều này sẽ ảnh hưởng đến nguồn thu và dư địa vay nợ của các thành phố trực thuộc trung ương; một số chính quyền thành phố trực thuộc trung ương cũng lo ngại rằng nếu các khu có thể tự đánh thuế, tự vay tiền mà vẫn nhận trợ cấp từ chính quyền thành phố như cũ, thì sẽ dẫn đến tình trạng chi trả trùng lặp [^21]. Vào ngày họp, Bộ Tài chính đã kiến nghị chỉ xử lý các điều khoản về trợ cấp và tạm thời không thảo luận Điều 83-3; Cao Kim Tố Mai đã đồng ý với điều kiện là các điều khoản về trợ cấp phải bao quát được các yêu cầu ban đầu [^21].
 
-**Kế thừa thứ hai: Đại biểu quận dân cử**
+Nguồn tiền được quy định riêng tại Điều 83-7, do thành phố trực thuộc trung ương lập dự toán trợ cấp. Các điều khoản năm 2014 yêu cầu thành phố trực thuộc trung ương xem xét ba yếu tố: những việc mà khu cần thực hiện, mức thu nhập thuế trung bình trong ba năm trước khi cải cách, và các yếu tố liên quan khác. Khoản trợ cấp cũng phải duy trì mức nguồn tài chính điều tiết được phân bổ cho các hương miền núi trước khi cải cách [^22]. Ngũ Lệ Hoa sau đó đã chỉ trích rằng, với cách viết này, dù kinh phí hàng năm có tăng lên thì kết quả vẫn "mãi mãi dừng lại ở mức của ba năm trước khi cải cách" [^20]. Khi Ủy ban thẩm tra, đã có người đề xuất để Trung ương bù đắp phần chênh lệch, nhưng câu nói này đã không được đưa vào các điều khoản thông qua lần đọc thứ ba [^15].
 
-Mục 83-2 quy định mỗi quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc có một hội đồng đại biểu quận, bao gồm 7 đến 11 đại biểu quận, thay đổi theo dân số[^5]. Các đại biểu quận được cử dân bầu chọn. Cấu trúc này kế thừa từ hội đồng dân cử ban đầu của xã núi tây.
+Vào tháng 1 năm 2025, Trưởng khu Na Mã Hạ (Na Ma Xia) Khổng Hiền Kiệt (Kong Hsien-chieh) đã chia sẻ với Đài truyền hình Dân tộc thiểu số về kinh phí của văn phòng khu: "80 triệu NT$ sau khi trừ chi phí nhân sự thì chỉ còn lại hơn 30 triệu NT$ để làm phúc lợi xã hội, dân chính và văn hóa." Trưởng khu Đào Nguyên (Tao Yuan) thời điểm đó là Đỗ Tư Vĩ (Du Si-wei) cũng nói: "Những kinh phí này chỉ đủ để duy trì việc tu sửa chắp vá" [^23].
 
-Tổng số đại biểu quận của 6 quận trên toàn quốc khoảng 50 người, vào cuộc bầu cử chín hợp nhất năm 2022, thực tế bầu chọn được 49 vị đại biểu quận[^11]. Ghế bảo đảm cho phụ nữ theo quy định của Mục 33 của Luật Chế độ địa phương, **cứ bốn ghế phải có một ghế dành cho nữ giới**[^12], điều này đối với phạm vi bầu cử nhỏ 7-11 người có nghĩa là tối thiểu một ghế, tối đa ba ghế được dành cho nữ ứng cử viên.
+## Cao Kim Tố Mai và Bộ Tài chính: Hai thước đo khác nhau cho các khoản trợ cấp
 
-**Kế thừa thứ ba: Văn phòng quận có ngân sách độc lập**
+Việc trợ cấp có đủ hay không đã là câu hỏi mà Lập pháp viện đặt ra từ tháng 1 năm 2025. Tại phiên họp liên tịch ngày 19 tháng 5, Nghị sĩ Cao Kim Tố Mai (Kao Chin-su-mei) cho biết sáu trưởng khu đã cùng nhau kiến nghị với các nghị sĩ gốc Nguyên dân, hy vọng khôi phục lại tiềm lực tài chính xứng đáng của các khu tự trị[^21]. Bà đã so sánh chi tiêu ngân sách trước và sau khi cải cách, tức là tổng mức chi tiêu trong một năm của công sở, bắt đầu từ năm tài chính 2010. Đến phiên họp viện vào tháng 11, bà cho biết sau khi thành phố Cao Hùng thực hiện cải cách, ngân sách của ba khu Nguyên dân đã giảm 1,09 tỷ NT$, "chỉ còn lại một phần tư so với trước đây"[^24].
 
-Mục 83-7 quy định quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc là tổ chức tự trị địa phương, **có địa vị pháp nhân công pháp**[^5]. Điều này có nghĩa rằng văn phòng quận không chỉ là một cơ quan phái cử của chính phủ thành phố trực thuộc, mà là một tổ chức tự trị có quyền lập ngân sách độc lập.
+Thứ trưởng Bộ Tài chính Nguyễn Thanh Hoa (Ruan Ching-hua) trong cuộc họp tháng 5 đã giải thích rằng Cao Kim Tố Mai đang sử dụng số liệu chi tiêu ngân sách, trong khi Bộ Tài chính "tính toán dựa trên doanh thu thuế, chúng tôi thực hiện theo đúng quy định của pháp luật". Các điều khoản vào thời điểm đó quả thực ghi là doanh thu thuế, và bảng biểu của Bộ Tài chính cũng chỉ liệt kê từ năm 2015, sau khi chế độ mới được áp dụng[^21].
 
-Trong thực tế, chi phí văn phòng quận vẫn chủ yếu phụ thuộc vào bổ cấp được lập ngân sách bởi chính phủ thành phố trực thuộc, nhưng có ngân sách của riêng mình, các mục chi tiêu riêng của nó, quy trình kiểm toán riêng[^13]. Điều này khác với cấu trúc của các quận bổ nhiệm khác, trong đó "toàn bộ được hợp nhất vào ngân sách thành phố trực thuộc".
+Nghị sĩ Ngô Tư Dao (Wu Szu-yao) đã dùng ngay bảng biểu của Bộ Tài chính để tính toán tại chỗ. Từ năm tài chính 2015 đến 2023, nếu cộng nguồn tài chính tự chủ với các khoản trợ cấp khác, thì các khu Wulai, Hòa Bình, Mậu Lâm, Đào Nguyên và Na Mã Hạ đều có mức nhận được tăng lên, chỉ có khu Phục Hưng là giảm khoảng 70 triệu NT$. Tiếp đó, Nghị sĩ Trịnh Thiên Tài (Cheng Tien-tsai), Sra Kacaw, chỉ ra rằng vì bảng biểu không có năm tài chính 2010 nên không thể thấy được sự chênh lệch trước và sau khi cải cách[^21]. Bảng này chỉ có thể so sánh mức trợ cấp giữa năm 2015 và 2023, chứ không thể phán đoán được mức tăng giảm trước và sau khi cải cách là bao nhiêu.
 
-**Kế thừa thứ tư: Quyền lập các điều lệ tự trị**
+Nghị sĩ Lư Huyện Nhất (Lu Hsien-yi) đã sử dụng một phương pháp so sánh khác bằng cách lấy các hương miền núi trong huyện để đối chiếu. Ông Lư Huyện Nhất cho biết, thu nhập và chi tiêu ngân sách hàng năm của hương Kim Phong, huyện Đài Đông vào khoảng 300 triệu NT$, trong khi khu Đào Nguyên của thành phố Cao Hùng chỉ có 200 triệu NT$, còn khu Na Mã Hạ thì chưa tới 100 triệu NT$, tuy nhiên ông không nêu rõ đây là số liệu của năm nào[^21].
 
-Mục 83-9 quy định quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc có thể lập các điều lệ tự trị, nội dung bao gồm tập quán truyền thống của dân tộc nguyên dân, quản lý đất đai, truyền thừa văn hóa, ngôn ngữ giáo dục, hoạt động của hội đồng bộ lạc v.v.[^5].
+Trong cuộc họp tiếp theo vào ngày 2 tháng 6, ông Nguyễn Thanh Hoa đã giải thích lý do tại sao năm tài chính 2010 không phù hợp để làm điểm bắt đầu. Theo lời ông Nguyễn Thanh Hoa, năm đó có yếu tố đặc biệt là ảnh hưởng từ cơn bão số 8 (bão 88), khiến kinh phí cao hơn bình thường, "nếu chúng ta so sánh với năm Dân Quốc thứ 98 (năm 2009), thì hầu như tất cả các thành phố trực thuộc trung ương đều tăng"[^20]. Năm Dân Quốc thứ 98 chính là năm 2009.
 
-Trong hoạt động thực tế, 6 quận đều dần dần lập được các dự thảo điều lệ tự trị liên quan — ví dụ như điều lệ tự trị lãnh thổ truyền thống của quận Wulai, điều lệ hoạt động hội đồng bộ lạc của quận Namasia, điều lệ truyền thừa văn hóa truyền thống của quận Taoyuan — nhưng **từ dự thảo đến thực tế có hiệu lực pháp luật**có khoảng cách. Nhiều điều lệ tự trị sau khi được lập ra lại khó được thực hiện vì sự phân chia trách nhiệm không rõ ràng giữa luật trung ương (Luật cơ bản dân tộc nguyên dân, Luật bảo vệ động vật hoang dã, Luật rừng)[^14].
+Ý kiến của chính quyền thành phố đã được các quan chức trung ương truyền đạt lại trong hai cuộc họp này. Bộ trưởng Bộ Nội vụ Lưu Thế Phương (Liu Shih-fang) cho biết, khi tham vấn đề xuất của các ủy viên khác trước đó, cả sáu công sở khu đều bày tỏ không có ý kiến hoặc ủng hộ; trong khi đó, chính quyền bốn thành phố Tân Bắc, Đào Viên, Đài Trung và Cao Hùng đều giữ thái độ dè dặt, đa số đề cập đến việc tránh trợ cấp trùng lặp. Ông Nguyễn Thanh Hoa cũng nhắc đến việc thành phố Cao Hùng đã tiếp quản các trường mầm non trong khu, và kế hoạch cải thiện đường sá tại Đào Nguyên cũng do chính quyền thành phố đảm nhận[^21]. Do một số công việc đã được chuyển giao cho chính quyền thành phố, nên ngân sách của công sở giữa hai năm trước và sau khi chuyển giao không còn thuộc cùng một nhóm nghiệp vụ chi tiêu. Quan điểm của ông Trịnh Thiên Tài là sau khi các khoản trợ cấp tăng lên, chính quyền thành phố sẽ trả lại các nghiệp vụ này cho công sở khu[^21].
 
-Bốn điểm kế thừa này kết hợp lại tạo thành một tổ chức tự trị cấu trúc tương đương — quận dân tộc nguyên dân dưới các thành phố trực thuộc, **về mặt pháp luật tương đương với xã núi tây ngoài các thành phố trực thuộc**, chỉ là cơ thể mẹ ở tầng trên thay đổi.
+## Lập pháp viện thay đổi công thức tính, nhưng bên chi tiền vẫn là chính quyền thành phố
 
----
+Ngày 21 tháng 11 năm 2025, Lập pháp viện đã thông qua lần ba việc sửa đổi Điều 83-7, và sẽ được công bố thực hiện vào ngày 03 tháng 12[^25][^26]. Tiêu chuẩn trợ cấp đã thay đổi từ mức trung bình thu nhập thuế trong ba năm trước khi cải cách sang mức trung bình chi ngân sách tổng thể trong cùng giai đoạn đó. Khoản chi này không được tính nguyên khối, mà phải trừ đi mức trung bình của các khoản hỗ trợ bổ sung từ chính quyền cấp trên, cũng như trừ đi kinh phí nghiệp vụ đã chuyển giao cho các thành phố trực thuộc trung ương quản lý sau khi cải cách[^26].
 
-## So sánh với các xã dân tộc nguyên dân ngoài các thành phố trực thuộc
+Việc thay đổi điểm khởi đầu sang chi ngân sách là do các hương miền núi vốn dĩ không thu được nhiều thuế. Trong bản giải trình đề xuất của nhóm đại biểu huyện Lô (Lú), họ viết rằng thu nhập hàng năm của các hương miền núi trước khi cải cách đã rất eo hẹp, nếu chỉ căn cứ vào thu nhập thuế để tính trung bình thì việc trợ cấp sẽ "không mang lại hiệu quả thực chất" cho khu vực[^27]. Vào tháng 5, Bộ Nội vụ đã bày tỏ sự dè dặt đối với đề xuất ban đầu này, chỉ ra rằng các thị trấn, xã và thành phố khác cũng như các hương miền núi trước cải cách đều không có cơ chế bảo đảm tương tự[^21]. Tuy nhiên, trong thông cáo báo chí vào ngày thông qua lần ba, Bộ Nội vụ cho biết quy định mới có thể giúp các khu vực người dân tộc thiểu số miền núi sở hữu nhiều nguồn lực hơn[^25].
 
-Để hiểu ý nghĩa của vị trí này, cần phải so sánh với cấu trúc của 30 xã dân tộc nguyên dân trên toàn quốc[^15]:
+Vào tháng 6, bà Ngũ Lệ Hoa (Wu Li-hua) còn từng đấu tranh cho một cách viết cứng rắn hơn. Bà hy vọng nội dung chính của điều khoản sẽ ghi rõ mức trợ cấp "không được thấp hơn" số tiền trung bình chi ngân sách ba năm trước cải cách sau khi đã trừ đi các khoản hỗ trợ bổ sung, nhằm biến nó thành một mức sàn cố định[^20]. Tuy nhiên, điều khoản thông qua lần ba không viết như vậy; mức chi ngân sách trung bình chỉ là một trong bốn yếu tố mà thành phố trực thuộc trung ương phải xem xét khi thiết lập tính toán, còn thứ duy nhất được ghi là mức sàn chính là mức nguồn tài chính phân bổ thống nhất trước khi cải cách[^26].
 
-| Loại                                                            | Số lượng   | Nguồn pháp lý                      | Bản sắc người đứng đầu       | Dân cử / Bổ nhiệm |
-| --------------------------------------------------------------- | ---------- | ---------------------------------- | ---------------------------- | ----------------- |
-| Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc    | 6          | Luật Chế độ địa phương §83-1~83-12 | Quận trưởng (nguyên dân)     | Dân cử            |
-| Xã núi tây ngoài các thành phố trực thuộc                       | 17         | Luật Chế độ địa phương §57         | Quận trưởng (nguyên dân)     | Dân cử            |
-| Xã dân tộc nguyên dân bằng phẳng ngoài các thành phố trực thuộc | 7          | Luật Chế độ địa phương §57         | Quận trưởng (nguyên dân)     | Dân cử            |
-| Quận không phải dân tộc nguyên dân của thành phố trực thuộc     | khoảng 170 | Luật Chế độ địa phương §58         | Quận trưởng (không giới hạn) | Bổ nhiệm          |
+Điều khoản mới cũng tính cả số tiền mà các thành phố trực thuộc trung ương nhận thêm sau đó. Nếu khoản thuế phân bổ thống nhất thông thường mà Trung ương thực tế cấp cho thành phố trực thuộc trung ương cao hơn con số thông báo ban đầu, thì thành phố đó nên "tăng thêm một cách hợp lý" (酌增) khoản trợ cấp cho sáu khu vực theo tỷ lệ tăng thêm vào năm tiếp theo hoặc các năm sau đó[^26].
 
-Từ bảng này có thể thấy hai điều:
+Vào tháng 5, bà Cao Kim Tố Mai (Kao Chin-su-mei) cũng đưa ra kiến nghị sửa đổi, cũng lấy chi ngân sách làm tiêu chuẩn. Theo lời bà tại cuộc họp, các thuật ngữ về "chi ngân sách" và "khoản phân bổ thống nhất" đều được đưa vào dựa trên nghiên cứu của Bộ Tài chính. Khi thảo luận về việc phải làm gì nếu khoản phân bổ thống nhất tăng lên, ông Nguyễn Thanh Hoa (Ruan Qing-hua) cho rằng viết là "tăng thêm" sẽ trở thành quy định cứng nhắc, nên đề xuất dùng cụm từ "tăng thêm một cách hợp lý" để giữ không gian xem xét tổng thể cho các thành phố trực thuộc trung ương. Kiến nghị này cũng muốn giao chi tiết về trợ cấp cho cơ quan quản lý tài chính Trung ương quyết định, nhưng Bộ Tài chính lại khẳng định đây thuộc về quyền tự trị địa phương, nên duy trì việc thương thảo giữa thành phố trực thuộc trung ương và các khu[^21]. Phiên bản cuối cùng được thông qua là do nhóm đảng Cường quốc dân (KMT) và nhóm đảng Dân tâm (TPP) cùng đề xuất, và không có ý kiến phản đối nào trong lần đọc thứ hai[^24].
 
-**Thứ nhất**, tất cả người đứng đầu xã dân tộc nguyên dân ban đầu trên toàn quốc (bất kể nâng cấp hay không) đều được bầu chọn — sự cân bằng cấu trúc được duy trì.
+Vào tháng 6, bà Cao Kim Tố Mai đã truy vấn rằng nếu chính quyền thành phố Cao Hùng vẫn không bù đắp đủ thì Trung ương sẽ có cách gì. Ông Nguyễn Thanh Hoa trả lời: "Bởi vì đây là vấn đề của tự trị địa phương mà"[^20]. Điều khoản thông qua lần ba theo kiến nghị của Bộ Tài chính, các hạng mục, quy trình và phương thức trợ cấp vẫn do "thành phố trực thuộc trung ương thương thảo với các khu dân tộc thiểu số miền núi để quyết định". Điều 83-3 không được sửa đổi theo, nên thuế và nợ công vẫn không nằm trong danh sách này[^18][^26].
 
-**Thứ hai**, **"nâng cấp" hành động này về mặt kỹ thuật ban đầu sẽ phá vỡ sự cân bằng này**. Nếu không có sửa đổi năm 2014 để cứu vãn, quận trưởng Fuxing của Taoyuan sẽ trở thành quận trưởng bổ nhiệm, quyền tự trị dân tộc nguyên dân trong thành phố trực thuộc bị tước đoạt. Sự tồn tại của sửa đổi có nghĩa là tầng lập pháp của Đài Loan **đã đạt được sự nhất trí về "nâng cấp không thể hy sinh quyền tự trị dân tộc nguyên dân"**.
+Điều khoản đã chỉ định tiêu chuẩn tham chiếu cho việc tăng thêm một cách hợp lý, đó chính là tỷ lệ tăng thêm của khoản thuế phân bổ thống nhất. Việc mỗi khu thực tế tăng bao nhiêu, hay phải trừ đi bao nhiêu kinh phí nghiệp vụ đã bàn giao thì điều khoản không ghi rõ con số cụ thể, mà phải xem thành phố trực thuộc trung ương thiết lập tính toán như thế nào và kết quả thương thảo giữa hai bên.
 
-Sự nhất trí này không phải tự phát sinh. Nó có gốc rễ trong điều khoản 10 Hiến pháp Trung Hoa Dân Quốc được thông qua năm 1991: "**Quốc gia khẳng định đa văn hóa, và tích cực bảo vệ phát triển ngôn ngữ và văn hóa dân tộc nguyên dân**" "**Quốc gia nên đảm bảo vị thế và sự tham gia chính trị của các dân tộc nguyên dân theo ý muốn dân tộc**"[^16].
+```tw-versus
+Điểm khởi đầu của trợ cấp chuyển từ thu thuế sang chi ngân sách, chi tiết trợ cấp vẫn do thành phố trực thuộc trung ương thương thảo
+Điều khoản năm 2014 | Điều khoản năm 2025
+Xem mức trung bình thu nhập thuế trong ba năm trước cải cách | Xem mức trung bình chi ngân sách tổng thể trong ba năm trước cải cách, trừ đi các khoản hỗ trợ bổ sung và kinh phí nghiệp vụ đã bàn giao
+Không ghi cách xử lý khi khoản phân bổ thống nhất tăng thêm | Khi phân bổ thực tế cao hơn số thông báo, thành phố trực thuộc trung ương nên tăng thêm trợ cấp theo tỷ lệ
+Duy trì mức nguồn tài chính phân bổ thống nhất trước cải cách | Vẫn duy trì mức này
+Do thành phố trực thuộc trung ương thương thảo với các khu dân tộc thiểu số miền núi để quyết định | Vẫn do thành phố trực thuộc trung ương thương thảo với các khu dân tộc thiểu số miền núi để quyết định
+Nguồn: Điều 83-7 Luật Chế độ Địa phương, phiên bản công bố ngày 29 tháng 01 năm 2014 và ngày 03 tháng 12 năm 2025
+```
 
-Từ cam kết tầng hiến pháp, đến khuôn khổ của Luật cơ bản dân tộc nguyên dân (2005), đến sự hiện thực hóa cụ thể của mục 83-1 Luật Chế độ địa phương, đây là một con đường 23 năm.
+![Nhìn từ núi Vĩ Liêu về thung lũng và các khu dân cư thuộc khu Maolin, thành phố Cao Hùng, tháng 2 năm 2024](/article-images/politics/maolin-from-weiliao-2024.webp)
+_Nhìn từ núi Vĩ Liêu về khu Maolin, thành phố Cao Hùng, tháng 2 năm 2024. Ảnh: Tiouraren (Y.-C. Tsai), CC BY-SA 4.0._
 
----
+## Sáu vị Trưởng khu tiếp nhận công thức tính mới vào ngày 25 tháng 12
 
-## Từ 1999 đến 2014: Chuỗi thời gian tác dụng phụ của nâng cấp
+Trong [cuộc bầu cử cửu hợp nhất năm 2026](/vi/politics/2026-local-elections-taiwan), sáu khu đã bầu ra các Trưởng khu khóa IV sau khi cải cách, tất cả các ứng cử viên đắc cử đều tranh cử với tư cách là người không đảng phái[^16][^28][^29][^30][^31][^32]. Các khu Phục Hưng (Fuxing), Mậu Lâm (Maolin) và Na Mã Hạ (Namasia) mỗi khu chỉ có một ứng cử viên. Tại khu Đào Nguyên (Taoyuan), ông Trần Đức Phúc (Chen De-fu) dẫn trước người đứng thứ hai 2 phiếu; sau khi Tòa án địa phương Kiều Đầu (Qiaotou) thực hiện kiểm phiếu lại, kết quả số phiếu vẫn không thay đổi[^33].
 
-Để hiểu quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, cần phải đặt nó vào chuỗi thời gian của lịch sử chế độ địa phương của Đài Loan[^17]:
+| Khu (thuộc thành phố trực thuộc trung ương) | Dân số tháng 11/2026 | Tỷ lệ người Nguyên dân | Trưởng khu đắc cử               | Số phiếu                |
+| ------------------------------------------- | -------------------- | ---------------------- | ------------------------------- | ----------------------- |
+| Wulai (Tân Bắc)                             | 6,133                | 49.4%                  | Thi Tuấn Hùng (Shi Jun-xiong)   | 1,986[^28]              |
+| Phục Hưng (Đào Viên)                        | 13,287               | 73.1%                  | Tô Tá Tỉ (Su Zuo-xi)            | 6,571 (bằng phiếu)[^29] |
+| Hòa Bình (Đài Trung)                        | 10,382               | 42.0%                  | Trần Văn Thư (Chen Wen-shu)     | 2,931[^16]              |
+| Mậu Lâm (Cao Hùng)                          | 1,893                | 95.4%                  | Lạc Vi Chí (Luo Wei-zhi)        | 1,272 (bằng phiếu)[^30] |
+| Đào Nguyên (Cao Hùng)                       | 4,155                | 92.9%                  | Trần Đức Phúc (Chen De-fu)      | 737[^31]                |
+| Na Mã Hạ (Cao Hùng)                         | 3,087                | 87.1%                  | Khổng Hiền Kiệt (Kong Xian-jie) | 1,778 (bằng phiếu)[^32] |
 
-**Tháng 1 năm 1999**: Luật Chế độ địa phương được thông qua. Lúc bấy giờ Đài Loan chỉ có hai thành phố trực thuộc (Đài Bắc, Cao Hùng), phần còn lại đều là tỉnh. Cấu trúc tự trị của xã dân tộc nguyên dân núi tây được an bài ở mục 57 (quận trưởng dân cử, cần bản sắc dân tộc nguyên dân) — cấu trúc rõ ràng.
+_Nguồn dân số và tỷ lệ người Nguyên dân: Cục Hộ tịch thuộc Bộ Nội vụ, tháng 11 năm 2026[^13]._
 
-**Ngày 25 tháng 12 năm 2010**: Làn sóng nâng cấp năm thành phố đầu tiên. Tỉnh Đài Bắc nâng cấp thành Tân Bắc, Tỉnh Đài Trung và thành phố Đài Trung hợp nhất nâng cấp thành Đài Trung, Tỉnh Tainan và thành phố Tainan hợp nhất nâng cấp thành Đài Nam, Tỉnh Cao Hùng và thành phố Cao Hùng hợp nhất nâng cấp thành Cao Hùng, cộng với Đài Bắc và Cao Hùng ban đầu, tổng cộng năm thành phố trực thuộc[^18].
+Tổng dân số của sáu khu chưa tới 39.000 người, có sự chênh lệch rất lớn giữa các khu; trong khi Phục Hưng có hơn 13.000 người thì Mậu Lâm lại chưa đến 2.000 người. Các yếu tố thiết lập tính toán theo Điều 83-7 không liệt kê riêng biệt dân số và diện tích[^26], việc các thành phố có đưa hai hạng mục này vào khi tính toán trợ cấp hay không, cũng như cách thức phản ánh chúng ra sao, sẽ tùy thuộc vào kết quả thiết lập và thương thảo của từng thành phố.
 
-Lần nâng cấp này lần đầu tiên xuất hiện tranh cãi "**xã dân tộc nguyên dân sở hữu địa hình núi biến thành quận bổ nhiệm**". Quận Wulai của Tân Bắc (người Thái Á), quận Heping của Đài Trung (người Thái Á / Khách Gia / Mân Nam hỗn hợp), quận Namasia của Cao Hùng (người Bunun / Tsou), quận Taoyuan (người Bunun), quận Maolin (người Rukai / người Bunun) — năm xã núi tây vì nâng cấp mà được chuyển thành quận, quận trưởng mất địa vị dân cử[^19].
+Cùng ngày hôm đó, sáu khu cũng bầu ra 50 đại biểu dân cư, trong đó Phục Hưng và Hòa Bình mỗi khu có 11 ghế, bốn khu còn lại mỗi khu có 7 ghế[^34]. Theo quy định áp dụng, các đại biểu dân cư sẽ có quyền nghị quyết về ngân sách của khu[^35]. Trong số đó, hội đồng đại biểu của năm khu từng bị đình chỉ khi thực hiện cải cách vào năm 2010.
 
-Vào thời gian đó đã có các tổ chức dân tộc nguyên dân, đại biểu quốc hội đưa ra yêu cầu sửa đổi luật, nhưng vì thời gian gấp, luật phức tạp, độ ưu tiên chính trị v.v., **không kịp hoàn thành sửa đổi trước khi nâng cấp năm 2010 có hiệu lực**. Từ cuối năm 2010 đến cuối năm 2014, năm quận này thực tế trải qua gần bốn năm của "giai đoạn quá độ quận trưởng bổ nhiệm".
+Sáu vị đắc cử sẽ nhậm chức vào ngày 25 tháng 12 với nhiệm kỳ bốn năm. Theo tính toán dựa trên luật pháp hiện hành, đây sẽ là nhiệm kỳ đầy đủ đầu tiên áp dụng công thức tính mới ngay từ ngày đầu tiên nhậm chức. Sách ngân sách của các thành phố sẽ liệt kê khoản trợ cấp cho từng khu, trong đó bao nhiêu đến từ công thức tính mới còn phải xem xét kết quả thiết lập được công bố bởi mỗi thành phố.
 
-**Ngày 14 tháng 1 năm 2014**: Viện Lập pháp ba lần thông qua sửa đổi Luật Chế độ địa phương, thêm các mục 83-1 đến 83-12, tạo ra chế độ "Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc"[^5].
+Vào tháng 1 năm 2025, khi công thức vẫn chưa được sửa đổi, Trưởng khu Mậu Lâm Lạc Vi Chí đã chia sẻ với Đài Truyền hình Nguyên dân về tình cảnh tranh thủ kinh phí từ cấp trên: "Có những lúc chúng tôi phải nhìn sắc mặt người khác để xin tiền, đây là một nghịch cảnh chính trị mà chúng tôi buộc phải cúi đầu."[^23]
 
-**Ngày 25 tháng 12 năm 2014**: Taoyuan nâng cấp thành thành phố trực thuộc, quận Fuxing của Taoyuan đồng thời được xem xét là quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc theo luật mới. Vào cùng ngày, quận Wulai của Tân Bắc, quận Heping của Đài Trung, ba quận của Cao Hùng (Namasia, Taoyuan, Maolin) cũng chính thức khôi phục địa vị dân cử.
+Ông Lạc Vi Chí tiếp tục tái đắc cử vào năm 2026, và những người bầu cho ông chính là cư dân Mậu Lâm. Năm 2012, ông Lại Văn Đức (Lai Wen-de) từng nói rằng Trưởng khu là do quan chức bổ nhiệm, nên việc thiên hướng về phía chính quyền thành phố cũng là điều đương nhiên. Tuy nhiên, quy định về việc Thị trưởng bổ nhiệm Trưởng khu hiện nay không còn áp dụng cho sáu khu này[^36]. Để tranh thủ khoản trợ cấp cho năm tiếp theo, các Văn phòng Khu vẫn phải đến thương thảo với Chính quyền Thành phố Cao Hùng.
 
-**Ngày 29 tháng 11 năm 2014**: Ngay trước khi nâng cấp có hiệu lực, sáu quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc tiến hành cuộc bầu chọn quận trưởng và đại biểu quận lần đầu tiên theo luật mới[^20]. Đây là **cuộc bầu chọn lần đầu tiên** của vị trí "Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc".
+**Đọc thêm**:
 
-**Các năm 2018, 2022, 2026**: Cuộc bầu chọn thứ hai, ba, bốn.
+- [Bầu cử cửu hợp nhất là gì](/vi/politics/nine-in-one-elections-explained) — Trưởng khu vùng núi và đại biểu dân cư là hai trong số chín loại chức danh công vụ địa phương được bầu cùng một ngày.
+- [Chế độ Nghị sĩ](/vi/politics/city-councilor-system-taiwan) — Thẩm quyền, số ghế của Nghị sĩ thành phố trực thuộc trung ương và các huyện/thành phố, cũng như cách họ giám sát chính quyền thành phố.
+- [Chính danh cho người Nguyên dân](/vi/politics/indigenous-name-rectification) — Quá trình các tộc người đấu tranh cho tên gọi và quyền tập thể, từ thuật ngữ "Sơn bào" (người vùng núi) đến cụm từ "Người Nguyên dân" được đưa vào Hiến pháp.
 
-Từ 1999 đến 2014, chuỗi thời gian này cho thấy một điều — **luật sẽ bị phá vỡ bởi nâng cấp, cũng sẽ được cứu vãn bởi sửa đổi luật**. Sửa đổi năm 2014 không phải là thiết kế trước, mà là cứu vãn sau; không phải do trung ương chủ động thúc đẩy, mà là kết quả của nhiều năm vận động của các tổ chức dân tộc nguyên dân và đại biểu quốc hội dân tộc nguyên dân[^21].
+## Tài liệu tham khảo
 
----
+## Nguồn ảnh
 
-## Wulai: quận nguyên dân sở hữu địa hình núi đầu tiên nâng cấp
+- [Tòa nhà hành chính cũ của Văn phòng Hương Phục Hưng](https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg): Mnb (Wikipedia tiếng Trung), ngày 1 tháng 6 năm 2008, CC BY-SA 3.0
+- [Bộ lạc Đào Nguyên](https://commons.wikimedia.org/wiki/File:2023_Ngani,_Taoyuan_District,_Kaohsiung,_Taiwan_D.jpg): Taiwankengo, ngày 8 tháng 12 năm 2023, CC BY 4.0
+- [Lý Sơn, khu Hòa Bình](https://commons.wikimedia.org/wiki/File:台中市和平區梨山-01.jpg): De-Shao Liu (Terry850324), ngày 13 tháng 7 năm 2018, CC BY-SA 4.0
+- [Nhìn về Mậu Lâm từ núi Vĩ Liêu](https://commons.wikimedia.org/wiki/File:Maolin_viewed_from_Mount_Weiliao_February_2024.jpg): Tiouraren (Y.-C. Tsai), ngày 28 tháng 2 năm 2024, CC BY-SA 4.0
 
-Để biến khái niệm pháp luật trừu tượng của "quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc" thành cụ thể, có thể nhìn vào Wulai.
+[^1]: [Nghiên cứu phân tích ảnh hưởng của việc thiết lập "Khu tự trị Nguyên dân" đối với thành phố Cao Hùng](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Nghiên cứu do Hội đồng Nghiên cứu Cao Hùng ủy thác, tháng 10 năm 2012; phụ lục phỏng vấn Lại Văn Đức, trang in từ 197 đến 199, thực hiện phỏng vấn vào ngày 2 tháng 7 năm 2012.
 
-Wulai nằm ở phía nam cùng của Tân Bắc, giáp với quận Fuxing của Taoyuan và huyện Dà Đồng của Nghi Lan, toàn bộ lãnh thổ nằm trên nhánh phụ của dãy núi Tuyết Sơn[^22]. Độ cao từ thung lũng Sông Đông Thế ở 150 mét đến hệ thống núi Lala trên 1.500 mét, độ chênh lệch vượt quá 1.300 mét. Bên trong có sáu cộng đồng lớn của người Thái Á, một trong số đó là cộng đồng Khat Chia, cộng đồng Fukushan, cộng đồng Xinxian, cộng đồng Zhongzhi, cộng đồng Wulai và các bộ lạc khác.
+[^2]: [Trung tâm Thông tin Môi trường: Các đoàn thể Nguyên dân phản đối việc sáp nhập năm hương miền núi vào thành phố trực thuộc trung ương](https://e-info.org.tw/node/61931) — Ghi lại các yêu sách trước Tòa án lập pháp vào một ngày trước khi đưa tin vào ngày 15 tháng 12 năm 2010, liệt kê năm hương miền núi và phát biểu của Tiết Chí Dũng.
 
-Wulai được nâng cấp từ xã Wulai thành quận Wulai vào ngày 25 tháng 12 năm 2010, lúc bấy giờ theo Luật Chế độ địa phương cũ quận trưởng được bổ nhiệm. Từ 2010 đến 2014, quận trưởng Wulai được thị trưởng Tân Bắc bổ nhiệm. Mặc dù quận trưởng được bổ nhiệm vẫn có bản sắc người Thái Á (đây là lựa chọn chính trị của chính phủ Tân Bắc lúc bấy giờ), nhưng **"dân cử" cấu trúc này về quyền lực đã bị lấy mất**.
+[^3]: [Thông cáo báo chí của Bộ Nội vụ: Dự thảo sửa đổi một số điều khoản của Luật Chế độ Địa phương đã được thông qua lần ba](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585) — Phát hành ngày 14 tháng 1 năm 2014, giải thích tình trạng của năm hương miền núi sau khi cải chế vào năm 2010 và nội dung các chương mới được bổ sung.
 
-Ngày 25 tháng 12 năm 2014, Wulai được khôi phục vị trí "Quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc", quận trưởng và đại biểu quận lại được bầu chọn[^23]. Vào ngày 29 tháng 11 năm 2014 đã diễn ra cuộc bầu chọn quận trưởng lần đầu tiên.
+[^4]: [Luật Chế độ Địa phương Điều 58](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58) — Cơ sở dữ liệu pháp luật toàn quốc; quy định về việc Khu trưởng do Thị trưởng bổ nhiệm, điều kiện để Hương trưởng đương nhiệm được tuyển dụng dưới dạng nhân viên cơ yếu, cũng như các hạn chế về thân phận Nguyên dân miền núi.
 
-Hội đồng đại biểu quận Wulai bao gồm 7 vị đại biểu quận, theo mục 33 của Luật Chế độ địa phương có ít nhất 1 ghế bảo đảm cho phụ nữ[^24]. Mô hình cạnh tranh chính đảng trong các cuộc bầu chọn lịch sử cho thấy một đặc điểm rõ ràng — **tỷ lệ ứng cử viên không đảng phần cao**, tương tự như sinh thái bầu chọn chức vụ làng xã nhưng cực đoan hơn. các nhóm địa phương trong bộ lạc nguyên dân (các cộng đồng khác nhau, các nhà thờ khác nhau, các hệ thống trưởng bộ lạc khác nhau) có ảnh hưởng lớn hơn các đảng chính trị hiện đại.
+[^5]: [Luật Chế độ Địa phương Điều 58-1](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58-1) — Cơ sở dữ liệu pháp luật toàn quốc; quy định đại biểu hương dân trước khi cải chế được bổ nhiệm làm Ủy viên Tư vấn Khu chính, và quy định đây là vị trí không hưởng lương.
 
-Tháng 8 năm 2015, Wulai phải chịu tác động nặng nề của bão Sudal, nước sông Đông Thế sôi trào làm hỏng hầu hết đường liên ngoài và khu phố mua sắm, lúc bấy giờ văn phòng quận là trung tâm chỉ huy hàng đầu sau thảm họa[^25]. Thảm họa này làm nổi bật vai trò của quận trưởng và đại biểu quận trong quản lý khủng hoảng hiện đại — không chỉ là các vấn đề bộ lạc truyền thống, mà còn phải đối mặt với ứng phó thảm họa, phục hồi du lịch, tranh thủ ngân sách, phối hợp đa dân tộc.
+[^6]: [Nghiên cứu phân tích ảnh hưởng của việc thiết lập "Khu tự trị Nguyên dân" đối với thành phố Cao Hùng: Phỏng vấn Úc Đức Phương](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Phụ lục của cùng một nghiên cứu được ủy thác, trang in 209, thực hiện phỏng vấn vào ngày 10 tháng 7 năm 2012, thảo luận về việc sửa chữa đường sá và đại biểu dân ý.
 
-Trường hợp của Wulai cho thấy một điều — quận trưởng của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc phải đồng thời là **đại diện bộ lạc, trưởng chính quyền địa phương, người phối hợp đa dân tộc**. Ba bản sắc xếp chồng trong một chức vụ.
+[^7]: [Nghiên cứu phân tích ảnh hưởng của việc thiết lập "Khu tự trị Nguyên dân" đối với thành phố Cao Hùng: Phỏng vấn Cao Dự](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Phụ lục của cùng một nghiên cứu được ủy thác, trang in 191, thực hiện phỏng vấn vào ngày 3 tháng 7 năm 2012, thảo luận về chính trị nhà thầu và công văn điện tử.
 
----
+[^8]: [Nghiên cứu phân tích ảnh hưởng của việc thiết lập "Khu tự trị Nguyên dân" đối với thành phố Cao Hùng: Phỏng vấn Trần Ngọc Mai](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Phụ lục của cùng một nghiên cứu được ủy thác, trang in 205, thực hiện phỏng vấn vào ngày 15 tháng 7 năm 2012, thảo luận về mức độ hài lòng hành chính và quyền hạn của Khu trưởng.
 
-## Namasia: bộ lạc người Bununtái sinh sau bão Morakot năm 2009
+[^9]: [Luật Chế độ Địa phương Điều 83-2](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Cơ sở dữ liệu pháp luật toàn quốc; Khu Nguyên dân miền núi là một đoàn thể tự trị địa phương, có thiết lập Hội đồng đại biểu khu và Văn phòng khu, áp dụng tương tự các quy định về hương, trấn, thị.
 
-Nếu Wulai đại diện cho vấn đề pháp lý của nâng cấp, Namasia đại diện cho thách thức kép của nâng cấpxếp chồngthảm họa.
+[^10]: [Luật Chế độ Địa phương Điều 83-4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-4) — Cơ sở dữ liệu pháp luật toàn quốc; lấy ngày kết thúc nhiệm kỳ của Thị trưởng trực thuộc đương nhiệm làm ngày cải chế, và quy định thời hạn cho cuộc bầu cử khóa đầu tiên.
 
-Namasia nằm ở phía đông bắc khu vực núi của Cao Hùng, bao gồm ba li là Maia, Dakanowa, Nansalu, dân cư chính là người Bunun và người Tsou[^26]. Ban đầu là xã Tân Dân (để tưởng nhớ "Chủ nghĩa tam dân" của Tôn Trung Sơn), năm 2008 được đổi tên thành xã Namasia, lấy tên từ tên của sông Nanzixian người Bunun"Namasia" (Namasia) — là tên của một thanh niên người Bununtrong truyền thuyết đã hy sinh để cứu nạn bộ lạc[^27].
+[^11]: [Bộ Y tế và Phúc lợi: Danh sách các hương Nguyên dân miền núi và hương Nguyên dân bình địa](https://www.mohw.gov.tw/dl-43099-1e66c710-951e-492c-afed-55b00d4ce67b.html) — Phụ lục của các điểm chính về trợ cấp, liệt kê lần lượt 30 khu vực hương trấn thị Nguyên dân miền núi và 25 khu vực Nguyên dân bình địa; sáu Khu Nguyên dân miền núi thuộc thành phố trực thuộc trung ương nằm trong danh sách miền núi.
 
-Ngày 8 tháng 8 năm 2009, bão Morakot tấn công đặc biệt vào miền nam Đài Loan, làng Tiểu Lâm của xã Namasia gần như bị diệt chủng (làng Tiểu Lâm thuộc xã Giá Tuyên không phải Namasia, nhưng gần về mặt địa lý); Namasia tự nó cũng trải qua một trận sạt lở đất quy mô lớn, li Nansalu gần như bị phá hủy hoàn toàn[^28]. Thảm họa này thay đổi cấu trúc dân số, phân bố khu dân cư, mô hình sinh kế của Namasia.
+[^12]: [Luật Chế độ Địa phương Điều 57](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=57) — Cơ sở dữ liệu pháp luật toàn quốc; Thị trưởng hương trấn do cư dân bầu ra, nhiệm kỳ bốn năm, nếu được bầu lại thì được liên nhiệm một nhiệm kỳ, Hương trưởng của hương miền núi giới hạn là Nguyên dân miền núi.
 
-Ngày 25 tháng 12 năm 2010, xã Namasia cùng với sự sáp nhập huyện Cao Hùng nâng cấp thành quận Namasia của Cao Hùng. Bộ lạc vừa phục hồi từ thảm họa, lại phải trải qua một biến động cấp độ hành chính lần nữa — quận trưởng thay đổi thành bổ nhiệm, hệ thống ngân sách được tổ chức lại, quy trình hành chính thay đổi theo chính phủ Cao Hùng.
+[^13]: [Dữ liệu mở của Cục Hộ tịch thuộc Bộ Nội vụ: Số hộ gia đình theo thôn lý, dân số theo độ tuổi đơn lẻ](https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11511) — Dân số các thôn lý và dân số Nguyên dân vào tháng 11 năm 2026, con số của sáu khu được tính toán bằng cách tổng hợp dữ liệu từ các thôn lý để tính tỷ lệ.
 
-Ngày 29 tháng 11 năm 2014, Namasia tiến hành cuộc bầu chọn quận trưởng của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc lần đầu tiên[^29]. Ý nghĩa của cuộc bầu chọn này với cư dân Namasia vượt quá kỹ thuật hành chính — **quyền quyết định tái thiết sau thảm họa quay trở lại tay bộ lạc**.
+[^14]: [Tự do Thời báo: Người bình địa đại diện Hòa Bình khu đăng ký tranh cử Khu trưởng](https://news.ltn.com.tw/news/politics/breakingnews/5561486) — Báo cáo ngày 3 tháng 9 năm 2026, liệt kê song song quan điểm của Ngô Thiên Hữu và văn bản hướng dẫn của Bộ Nội vụ do Ủy ban Bầu cử thành phố Đài Trung trích dẫn.
 
-Hội đồng đại biểu quận Namasia bao gồm 7 vị đại biểu, bao trùm hai dân tộc người Bunun và người Tsou. Phối hợp giữa các dân tộc là bình thường của hoạt động quận — ví dụ như ngôn ngữ của cuộc họp bộ lạc, phân chia lãnh thổ truyền thống, chọn lựa ngôn ngữ chính sách giáo dục (tiếng Bunun, tiếng Tsou, tiếng Hoa ba thứ tiếng), đều cần phối hợp đa dân tộc giữa quận trưởng và đại biểu quận[^30].
+[^15]: [Báo cáo thẩm tra của Ủy ban Nội chính thuộc Tòa án lập pháp: Dự thảo sửa đổi Luật Chế độ Địa phương](https://v2.ly.govapi.tw/bills/1030107070300100/doc_html) — Báo cáo thẩm tra tháng 1 năm 2014, bao gồm giải trình đề xuất của Hành chính viện, các kiến nghị của ủy viên và quá trình thẩm tra.
 
-Trường hợp Namasia cho thấy — căng thẳng quản lý của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, không chỉ là "phối hợp với chính phủ thành phố trực thuộc", mà là "**đa dân tộc, đa thế hệ, đa chấn thương sau thảm họa**" sự phối hợp tổng hợp.
+[^16]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Hèpíng, thành phố Đài Trung năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/66000002900000000.html) — Số phiếu bầu và tỷ lệ phiếu bầu của năm ứng cử viên, trong đó Trần Văn Thư nhận được 2.931 phiếu, chiếm tỷ lệ 46,68%.
 
----
+[^17]: [Luật Cơ bản về Các dân tộc thiểu số, Điều 4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130003&flno=4) — Cơ sở dữ liệu pháp luật toàn quốc; Chính phủ nên dựa trên nguyện vọng của các dân tộc thiểu số để bảo đảm địa vị bình đẳng và phát triển tự chủ, thực hiện quyền tự trị của các dân tộc thiểu số.
 
-## Căng thẳng cấu trúc
+[^18]: [Luật Chế độ Địa phương, Điều 83-3](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-3) — Cơ sở dữ liệu pháp luật toàn quốc; Các hạng mục tự trị của khu vực dân tộc thiểu số vùng núi, thuộc lĩnh vực tài chính là quản lý thu chi tài chính và kinh doanh, định đoạt tài sản.
 
-Chế độ quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc đã hoạt động mười hai năm, tích lũy một số căng thẳng cấu trúc chưa được giải quyết hoàn toàn[^31]:
+[^19]: [Luật Chế độ Địa phương, Điều 20](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=20) — Cơ sở dữ liệu pháp luật toàn quốc; Các hạng mục tự trị của hương, trấn, thị, thuộc lĩnh vực tài chính bao gồm thuế và nợ công.
 
-**Mâu thuẫn giữa cuộc sống thành thị và bộ lạc**: Quận trưởng phải cân bằng giữa "logic hành chính hiện đại của chính phủ thành phố trực thuộc" và "logic tập quán truyền thống của hội đồng bộ lạc" ở hai đầu. Văn phòng quận họp dùng PowerPoint và Excel báo cáo ngân sách; hội đồng bộ lạc dùng ngôn ngữ bộ lạc, có quy trình nghi lễ, phương thức quyết định tuỳ theo tập quán của từng dân tộc. Một quận trưởng phải thành thạo cả hai hệ thống ngôn ngữ.
+[^20]: [Công báo Lập pháp viện: Biên bản họp liên tịch ngày 02 tháng 06 năm 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145601_00003/txt) — Ghi chép phát biểu của Ngũ Lệ Hoa, Cao Kim Tố Mai và Thứ trưởng Bộ Tài chính Nguyễn Thanh Hoa về Điều 83-7.
 
-**Phân chia trách nhiệm giữa Ủy ban dân tộc nguyên dân và chính phủ thành phố trực thuộc**: Các vấn đề liên quan đến dân tộc nguyên dân, một số thuộc về trách nhiệm của Ủy ban dân tộc nguyên dân trung ương (phân chia lãnh thổ truyền thống, bổ cấp văn hóa, quảng bá ngôn ngữ), một số thuộc về chính phủ thành phố trực thuộc (cơ sở hạ tầng, phúc lợi xã hội, giáo dục), một số thuộc về văn phòng quận tự nó (hội đồng bộ lạc, tập quán truyền thống). Ranh giới trách nhiệm thường mơ hồ — cùng một vấn đề có thể có ba cơ quan đều có tiếng nói nhưng không ai có quyền quyết định cuối cùng[^32].
+[^21]: [Công báo Lập pháp viện: Biên bản họp liên tịch ngày 19 tháng 05 năm 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145001_00009/txt) — Ghi chép thảo luận của Cao Kim Tố Mai, Ngô Tư Dao, Trịnh Thiên Tài, Nguyễn Thanh Hoa và Lưu Thế Phương về quan điểm dữ liệu trợ cấp và câu chữ trong điều khoản.
 
-**Khoảng cách giữa hiệu lực pháp lý thực tế của các điều lệ tự trị**: 6 quận đều lập được nhiều dự thảo điều lệ tự trị, nhưng thực tế có hiệu lực pháp luật và có thể thi hành không nhiều. Nguyên nhân bao gồm: mâu thuẫn với Luật bảo vệ động vật hoang dã, Luật rừng, Luật công viên quốc gia, thiếu nhân lực thi hành, ngân sách không đủ, khi mâu thuẫn với các quy định pháp luật trung ương thì điều lệ tự trị có vị thế thấp hơn[^14].
+[^22]: [Luật Chế độ Địa phương, phiên bản sửa đổi tháng 01 năm 2014](https://v2.ly.govapi.tw/law_contents?版本編號=04818:2014-01-14-修正) — Phiên bản lịch sử của dữ liệu pháp luật thuộc Lập pháp viện, có thể đọc được các yếu tố trợ cấp trước khi Điều 83-7 được sửa đổi.
 
-**Lưu xuất dân số và khoảng cách trở về quê hương**: 6 quận đều đối mặt với vấn đề trẻ thanh niên di cư ra ngoài. Dân số quận Maolin giảm từ khoảng 2.000 người lúc nâng cấp xuống còn khoảng 1.800 người vào năm 2024; Namasia khoảng 3.000 người; Taoyuan khoảng 4.300 người[^10]. Di cư của thanh niên có nghĩa là hồ chứa ứng cử viên để tranh cử quận trưởng và đại biểu quận ngày càng thu hẹp, sự truyền thừa giữa các thế hệ của hội đồng bộ lạc cũng đối mặt với thách thức.
+[^23]: [Đài truyền hình Dân tộc thiểu số: Ba trưởng khu vùng dân tộc thiểu số vùng núi bàn về nguồn tài chính](https://news.ipcf.org.tw/153322) — Báo cáo ngày 14 tháng 01 năm 2025, bao gồm phát biểu của Lạc Vi Chí, Khổng Hiền Kiệt và Đỗ Tư Vĩ.
 
-**Ý nghĩa thực chất của ghế bảo đảm cho phụ nữ**: Theo mục 33 của Luật Chế độ địa phương, cứ bốn ghế đại biểu quận phải có ít nhất một ghế cho nữ giới[^12]. Quận có 7 vị đại biểu nên ít nhất 1 ghế nữ, 11 vị nên ít nhất 2-3 ghế. Trong hoạt động thực tế, ghế bảo đảm cho phụ nữ thường vừa đúng mức tối thiểu theo pháp luật, cần phải bước qua từ "đại diện thực chất" vẫn còn khoảng cách.
+[^24]: [Công báo Lập pháp viện: Biên bản họp viện ngày 21 tháng 11 năm 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1149701_00004/txt) — Phát biểu thảo luận rộng rãi của Cao Kim Tố Mai, cùng các điều khoản và quy trình đọc lần hai, lần ba của Điều 83-7.
 
-Những căng thẳng này sẽ không biến mất chỉ vì chế độ thiết kế hoàn hảo — nó là sản phẩm cấu trúc của ba tầngxếp chồng"tác dụng phụ của nâng cấp + quyền tự trị dân tộc nguyên dân + hành chính hiện đại".
+[^25]: [Thông cáo báo chí của Bộ Nội vụ: Sửa đổi Luật Chế độ Địa phương](https://www.moi.gov.tw/News_Content.aspx?n=4&s=333628) — Giải thích về việc sửa đổi luật năm 2025, bao gồm việc điều chỉnh tính toán trợ cấp nguồn tài chính cho các khu vực dân tộc thiểu số vùng núi.
 
----
+[^26]: [Luật Chế độ Địa phương, Điều 83-7](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-7) — Cơ sở dữ liệu pháp luật toàn quốc; Điều khoản hiện hành được công bố ngày 03 tháng 12 năm 2025, liệt kê bốn loại yếu tố tính toán và quy định thương thảo.
 
-## Điểm quan sát năm 2026
+[^27]: [Đề án của 18 đại biểu cấp một thuộc huyện Lô: Dự thảo sửa đổi một số điều của Luật Chế độ Địa phương](https://v2.ly.govapi.tw/bills/202110080350000/doc_html) — Văn bản liên quan đến đề án tại Lập pháp viện, cột giải thích của Điều 83-7 nêu rõ vấn đề chỉ tính toán giá trị trung bình dựa trên thu nhập từ thuế.
 
-Còn sáu tháng cho đến ngày bầu chọn chín hợp nhất 28 tháng 11 năm 2026. Một số chỉ số đáng chú ý của cuộc bầu chọn quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc:
+[^28]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Wulai, thành phố Tân Bắc năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html) — Số phiếu bầu và tỷ lệ phiếu bầu của các ứng cử viên, trong đó Thi Tuấn Hùng nhận được 1.986 phiếu, chiếm tỷ lệ 55,77%.
 
-**Bầu chọn lại 6 quận trưởng**: Theo quy định của mục 83-4 Luật Chế độ địa phương, quận trưởng có thể tái tranh cử một lần. Nhiều quận trưởng hiện tại đang ở điểm then chốt về việc có thể tiếp tục tranh cử hay không. Chiến lược bầu chọn, dự án chính đảng, nền tảng thế hệ của 6 quận trưởng của Wulai, Fuxing, Heping, Namasia, Taoyuan, Maolin, kết hợp lại sẽ phản ánh tình trạng chung của chính trị căn cơ dân tộc nguyên dân.
+[^29]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Fuxing, thành phố Đào Viên năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html) — Bầu cử cùng mức phí, ứng cử viên duy nhất Tô Tá Tỉ nhận được 6.571 phiếu, cột đảng phái đề cử là không đảng phái.
 
-**Khoảng 50 vị đại biểu quận bầu chọn lại**: Các cuộc bầu chọn lịch sử đều duy trì khoảng 49-50 người. Tỷ lệ phụ nữ, màu sắc chính đảng, tỷ lệ không đảng phần, phân bố thế hệ, là các chỉ số quan sát cụ thể.
+[^30]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Maolin, thành phố Cao Hùng năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html) — Bầu cử cùng mức phí, ứng cử viên duy nhất Lạc Vi Chí nhận được 1.272 phiếu, cột đảng phái đề cử là không đảng phái.
 
-**Cạnh tranh chính đảng của từng quận**: Quan sát lịch sử thể hiện pattern — không đảng phần dominant, Đảng Dân chủ Tiến bộ có cơ sở địa phương nhất định trong các vấn đề dân tộc nguyên dân, Quốc Dân Đảng vẫn còn cơ sở truyền thống trong một số dân tộc (như hệ thống dân tộc nguyên dân núi), các đảng mới nổi (Đảng Sức mạnh Thời đại, Đảng Nhân dân) có bố trí giáp xanh trong thanh niên dân tộc nguyên dân[^33]. Năm 2026 sẽ phá vỡ hay tiếp tục pattern này?
+[^31]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Đào Nguyên, thành phố Cao Hùng năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003700000000.html) — Trần Đức Phúc nhận được 737 phiếu, Trương Chí Thành nhận được 735 phiếu, hai người cách biệt nhau 2 phiếu.
 
-**Tỷ lệ phụ nữ**: Ghế bảo đảm cho phụ nữ là mức tối thiểu theo pháp luật. Thực tế có thể vượt quá mức cao hơn (đặc biệt ở tầng quận trưởng, hiện tại trong 6 vị quận trưởng tỷ lệ nữ giới vẫn thấp) đáng để theo dõi.
+[^32]: [Ủy ban Bầu cử Trung ương: Kết quả bầu cử Trưởng khu Na Mã Hạ, thành phố Cao Hùng năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003800000000.html) — Cuộc bầu cử cùng số lượng ứng viên, ứng cử viên duy nhất Khổng Hiền Kiệt nhận được 1.778 phiếu, cột đảng phái đề cử là không đảng phái.
 
-**Thanh niên nguyên dân trở về quê hương tham gia bầu cử**: Xu hướng mới được quan sát trong những năm gần đây — thanh niên nguyên dân từng học đại học ở thành phố, có kinh nghiệm hoạt động xã hội hoặc từng làm việc cho tổ chức phi chính phủ, dần dần trở về quê tham gia bầu chọn quận trưởng hoặc đại biểu quận[^34]. Nhóm ứng cử viên này thường 30-40 tuổi, khác với phong cách bầu chọn của thế hệ truyền thống 50-60 tuổi (sử dụng mạng xã hội, nhấn mạnh phục hồi kiến thức truyền thống, kết nối đa dân tộc, hợp tác với các tổ chức môi trường). Năm 2026 sẽ thấy nhiều thanh niên trở về quê này chiến thắng hơn?
+[^33]: [Trung ương Xã: Kết quả kiểm phiếu Trưởng khu Đào Nguyên, Cao Hùng đã có](https://www.cna.com.tw/news/aloc/202612070260.aspx) — Báo cáo ngày 07 tháng 12 năm 2026, Tòa án Địa phương Kiều Đầu đã hoàn tất việc kiểm phiếu lại, Trần Đức Phúc vẫn giành chiến thắng với cách biệt 2 phiếu.
 
-**Quan hệ giữa hội đồng bộ lạc và bầu cử**: Nhiều quận có hội đồng bộ lạc thảo luận về sự đồng thuận ứng cử viên trước cuộc bầu chọn, cơ chế không chính thức này có ảnh hưởng thực chất đến kết quả bầu chọn nhưng không nằm trong pháp luật. Các học giả và chính bộ lạc có thảo luận về "**sự đồng thuận của hội đồng bộ lạc vs quyền tự do bầu chọn cá nhân**" của mối quan hệ có tiến triển mới vào năm 2026?
+[^34]: [Ủy ban Bầu cử Trung ương: Kết quả kiểm phiếu Khu vực bầu cử số 1, Đại biểu dân cư khu Phục Hưng năm 2026](https://vote.cec.gov.tw/2026-local/zh-TW/T6/68000011300000000.html) — Đại biểu dân cư được công bố theo từng trang khu vực bầu cử, gồm 16 khu vực bầu cử thuộc 6 khu; trang này là Khu vực bầu cử số 1 của khu Phục Hưng, có 5 ghế trúng cử, tổng cộng các trang là 50 ghế.
 
-Những điểm quan sát này sẽ không lên tin tức chính. Cuộc bầu chọn quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, tổng số phiếu bầu chỉ có vài vạn, trải dài bốn thành phố trực thuộc, bao trùm năm dân tộc nguyên dân chính (người Thái Á, người Bunun, người Tsou, người Rukai, cộng với hỗn hợp đa dân tộc của quận Heping). Tín hiệu của nó tinh tế hơn, nhưng đối với con đường dài hạn của quyền tự trị dân tộc nguyên dân của Đài Loan là một điểm đo lường then chốt.
+[^35]: [Toàn văn Luật Chế độ Địa phương](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Cơ sở dữ liệu quy định pháp luật toàn quốc; Điều 33 quy định về hạn mức số lượng đại biểu tính theo dân số, Điều 37 quy định về việc quyết định ngân sách của Hội nghị Đại biểu Dân cư Hương, Trấn, Thị trấn, áp dụng tương tự cho các khu vực miền núi và người dân tộc thiểu số.
 
----
-
-## Lời kết: Tác dụng phụ của nâng cấp, phản ứng của lập pháp
-
-Sự tồn tại của vị trí quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, về bản chất là một **cứu vãn lập pháp cho "tác dụng phụ của nâng cấp"**.
-
-Vào lần nâng cấp năm thành phố đầu tiên năm 2010, năm xã dân tộc nguyên dân sở hữu địa hình núi biến thành quận bổ nhiệm, quyền tự trị được tước đoạt bằng kỹ thuật. Trước khi nâng cấp thành phố trực thuộc thứ sáu Taoyuan năm 2014, Viện Lập pháp nhanh chóng sửa đổi luật, thêm các mục 83-1 đến 83-12, đưa cấu trúc tự trị này trở lại dân cử. Từ sự bỏ sót năm 2010 đến cứu vãn năm 2014, giữa đó là bốn năm hoạt động chính trị, vận động của các tổ chức dân tộc nguyên dân, thương thuyết của đại biểu quốc hội.
-
-Sau sửa đổi, quận trưởng và đại biểu quận của 6 quận được bầu chọn lại — Wulai (người Thái Á), Fuxing (người Thái Á), Heping (người Thái Á / Khách Gia / Mân Nam hỗn hợp), Namasia (người Bunun / Tsou), Taoyuan (người Bunun), Maolin (người Rukai / người Bunun). 50 chức vụ, khoảng 50.000 cử tri, 4 thành phố trực thuộc, 5 hệ thống dân tộc nguyên dân — đây là phần ít được thảo luận nhất nhưng lại quan trọng nhất về mặt cấu trúc trong bầu cử của Đài Loan.
-
-Ý nghĩa của nó không nằm ở quy mô, mà nằm ở nguyên tắc — **"nâng cấp không thể hy sinh quyền tự trị dân tộc nguyên dân" vấn đề này được viết cụ thể vào pháp luật ở tầng lập pháp**.
-
-Điều khoản 10 Hiến pháp Trung Hoa Dân Quốc viết rằng "Quốc gia khẳng định đa văn hóa, và tích cực bảo vệ phát triển ngôn ngữ và văn hóa dân tộc nguyên dân" "bảo đảm vị thế và sự tham gia chính trị của các dân tộc nguyên dân"[^16]. Cam kết của Hiến pháp muốn hiện thực hóa ở tầng chế độ địa phương, không chỉ cần tuyên bố, cần các điều khoản cụ thể như các mục 83-1 đến 83-12.
-
-Ngày 28 tháng 11 năm 2026, quận trưởng và 50 vị đại biểu quận của 6 quận sẽ lại nhận được kiểm tra của cử tri bộ lạc. Đa số người dân Đài Loan sẽ không chú ý đến cuộc bầu chọn này — nó không có trong tiêu điểm của phương tiện truyền thông, không ở những buổi vận động quy mô lớn, không trong các cuộc tranh luận chương trình phát thanh[^34].
-
-Nhưng cuộc bầu chọn này là quyền tự trị dân tộc nguyên dân của Đài Loan, là sự thực hiện cụ thể của "nâng cấp không bằng tước đoạt", là thần kinh cuối cùng của cam kết đa văn hóa của Hiến pháp.
-
-Nó hoạt động mười hai năm. Năm 2026 là khởi đầu của bốn năm tiếp theo.
-
----
-
-## Đọc thêm
-
-- [Trung tâm chính trị](/politics) — Trung tâm kiến thức chính trị bầu cử của Taiwan.md
-- [Bầu cử chín hợp nhất 2026](/politics/2026-nine-in-one-election) — Chế độ hoàn chỉnh và lịch trình
-- [Bầu cử chín hợp nhất là gì](/politics/what-is-nine-in-one-election) — Phân tích chín loại chức vụ
-- [Chế độ trưởng phường xã](/vi/politics/village-chief-system) — 7.748 chức vụ trưởng địa phương được bầu chọn, đơn vị chính trị cấp cơ sở nhất
-- [Chế độ nghị viên](/politics/council-member-system) — Quyền lực được quy định pháp luật và hoạt động thực tế của nghị viên thành phố trực thuộc và nghị viên quận tỉnh
-- [Chế độ Ủy ban Bầu cử Trung ương](/politics/central-election-commission-system) — Thiết kế chế độ hành chính bầu cử
-- [Dân chủ hóa](/history/democratization) — Quá trình Đài Loan từ chế độ độc tài đến dân chủ
-
----
-
-## Chú thích
-
-[^1]: [Nền tảng Tin tức Công báo Hành chính — Công bố Taoyuan tỉnh được sửa đổi thành thành phố trực thuộc](https://gazette.nat.gov.tw/) — Ngày 25 tháng 12 năm 2014, tỉnh Taoyuan nâng cấp thành thành phố Taoyuan, tổng số thành phố trực thuộc của Đài Loan tăng lên sáu.
-
-[^2]: [Cơ sở dữ liệu Pháp luật Toàn quốc — Luật Chế độ địa phương mục 58](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Văn phòng quận của các thành phố trực thuộc hoặc thành phố là cơ quan phái cử của chính phủ thành phố, đặt một quận trưởng được thị trưởng thành phố bổ nhiệm theo pháp luật.
-
-[^3]: [Ủy ban Dân tộc nguyên dân — Giới thiệu các khu hành chính dân tộc nguyên dân](https://www.cip.gov.tw/) — Phân bố của 30 xã dân tộc nguyên dân trên toàn quốc và cấu trúc dân tộc.
-
-[^4]: [Viện Lập pháp — Hồ sơ xem xét Ủy ban Nội vụ kỳ họp thứ sáu bộ tám](https://www.ly.gov.tw/) — Quá trình xem xét Sửa đổi Luật Chế độ địa phương trong 2013-2014 và hồ sơ yêu cầu của các tổ chức dân tộc nguyên dân.
-
-[^5]: [Cơ sở dữ liệu Pháp luật Toàn quốc — Luật Chế độ địa phương các mục 83-1 đến 83-12](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Vị thế pháp lý của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, bầu chọn quận trưởng, hội đồng đại biểu quận, quyền lập điều lệ tự trị v.v.
-
-[^6]: [Bộ Nội vụ — Danh sách quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc](https://www.moi.gov.tw/) — Dữ liệu hành chính 6 quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc trên toàn quốc.
-
-[^7]: [Phòng chính quyền quận Wulai thành phố Tân Bắc — Giới thiệu tình hình quận](https://www.wulai.ntpc.gov.tw/) — Diện tích quận Wulai 321,13 km², dân số, vị trí địa lý và các dữ liệu cơ bản khác.
-
-[^8]: [Phòng chính quyền quận Heping thành phố Đài Trung — Giới thiệu tình hình quận](https://www.heping.taichung.gov.tw/) — Diện tích quận Heping 1.037 km², là khu hành chính có diện tích lớn nhất của thành phố Đài Trung.
-
-[^9]: [Chính phủ thành phố Cao Hùng — Bản đồ hành chính](https://www.kcg.gov.tw/) — Dữ liệu diện tích của 38 quận hành chính của thành phố Cao Hùng, bao gồm ba quận nguyên dân sở hữu địa hình núi.
-
-[^10]: [Bộ Nội vụ, Cục Hộ tịch — Báo cáo thống kê dân số hàng tháng các xã huyện](https://www.ris.gov.tw/) — Dữ liệu thống kê dân số của cuối năm 2024 của mỗi quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc.
-
-[^11]: [Ủy ban Bầu cử Trung ương — Dữ liệu bầu cử công chức địa phương 2022](https://www.cec.gov.tw/) — Kết quả bầu chọn quận trưởng và đại biểu quận dân tộc nguyên dân sở hữu địa hình núi của thành phố trực thuộc lần thứ ba.
-
-[^12]: [Cơ sở dữ liệu Pháp luật Toàn quốc — Luật Chế độ địa phương mục 33](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Quy định ghế bảo đảm cho phụ nữ của các đại biểu dân cử ở mỗi cấp.
-
-[^13]: [Bộ Kiểm toán — Báo cáo kiểm toán quyết toán chi chi tiêu của chính phủ địa phương](https://www.audit.gov.tw/) — Trường hợp kiểm toán chi tiêu của văn phòng quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc và cấu trúc.
-
-[^14]: [Ủy ban Dân tộc nguyên dân — Báo cáo nghiên cứu điều lệ tự trị dân tộc nguyên dân](https://www.cip.gov.tw/) — Tình hình lập và hiệu lực triển khai của các điều lệ tự trị của 6 quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc.
-
-[^15]: [Ủy ban Dân tộc nguyên dân — Danh sách các xã dân tộc nguyên dân trên toàn quốc](https://www.cip.gov.tw/) — Thống kê tổng thể 30 xã dân tộc nguyên dân (gồm 6 quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc, 17 xã núi tây ngoài các thành phố trực thuộc, 7 xã dân tộc nguyên dân bằng phẳng ngoài các thành phố trực thuộc).
-
-[^16]: [Cơ sở dữ liệu Pháp luật Toàn quốc — Hiến pháp Trung Hoa Dân Quốc Điều khoản Sửa đổi mục 10](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002) — Đa văn hóa, ngôn ngữ và văn hóa dân tộc nguyên dân, sự tham gia chính trị của dân tộc nguyên dân v.v. các điều khoản cơ bản.
-
-[^17]: [Bộ Nội vụ — Lịch sử pháp luật chế độ địa phương](https://www.moi.gov.tw/) — Lịch sử chuỗi thời gian từ lập pháp 1999, nâng cấp năm thành phố 2010, đến nâng cấp Taoyuan 2014 và sửa đổi mục 83-1.
-
-[^18]: [Bộ Nội vụ — Dữ liệu nâng cấp năm thành phố](https://www.moi.gov.tw/) — Nội dung tổ chức lại quận hành chính ngày 25 tháng 12 năm 2010 khi nâng cấp năm thành phố.
-
-[^19]: [Hiệp hội Phát triển Văn hóa Dân tộc nguyên dân Trung Hoa Dân Quốc — Đánh giá ảnh hưởng của chính sách nâng cấp đối với các xã dân tộc nguyên dân](https://www.tipd.org.tw/) — Phân tích tác động xã hội khi năm xã núi tây dân tộc nguyên dân biến thành quận bổ nhiệm lúc nâng cấp năm thành phố.
-
-[^20]: [Ủy ban Bầu cử Trung ương — Dữ liệu bầu cử công chức địa phương 2014](https://www.cec.gov.tw/) — Kết quả bầu chọn quận trưởng và đại biểu quận lần đầu tiên của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc (ngày 29 tháng 11 năm 2014).
-
-[^21]: [Viện Lập pháp — Hồ sơ hỏi đáp của đại biểu quốc hội dân tộc nguyên dân](https://www.ly.gov.tw/) — Hồ sơ đề án và phát biểu trong 2013-2014 của các đại biểu quốc hội dân tộc nguyên dân như Cao Kim Tố Mỹ, Liêu Quốc Đông, Khổng Văn Cát đối với Sửa đổi Luật Chế độ địa phương.
-
-[^22]: [Wikipedia — Quận Wulai](https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E5%8D%80) — Dữ liệu tổng hợp địa lý, lịch sử, dân số, cấu trúc dân tộc quận Wulai.
-
-[^23]: [Phòng chính quyền quận Wulai thành phố Tân Bắc — Quận trưởng từng nhiệm kỳ](https://www.wulai.ntpc.gov.tw/) — Dữ liệu thay đổi quận trưởng của quận Wulai từ nâng cấp đến khôi phục dân cử.
-
-[^24]: [Bộ Dân chính chính phủ thành phố Tân Bắc — Dữ liệu hội đồng đại biểu quận](https://www.cab.ntpc.gov.tw/) — Cấu hình ghế hội đồng đại biểu quận Wulai và ghế bảo đảm cho phụ nữ.
-
-[^25]: [Bộ Khí tượng Trung ương — Hồ sơ bão Sudal](https://www.cwa.gov.tw/) — Hồ sơ khí tượng và thảm họa khi bão Sudal tấn công Wulai năm 2015.
-
-[^26]: [Phòng chính quyền quận Namasia thành phố Cao Hùng — Giới thiệu tình hình quận](https://namasia.kcg.gov.tw/) — Lịch sử, dân tộc (người Bunun, Tsou), vị trí địa lý và các dữ liệu cơ bản khác của quận Namasia.
-
-[^27]: [Ủy ban Dân tộc nguyên dân — Công bố đổi tên xã Tân Dân thành xã Namasia](https://www.cip.gov.tw/) — Lịch sử đổi tên và nền tảng truyền thuyết người Bunun của xã Namasia năm 2008.
-
-[^28]: [Ủy ban Thúc đẩy Tái thiết sau thảm họa bão Morakot Bộ Hành chính — Hồ sơ tái thiết sau thảm họa Namasia](https://www.morakot.ndc.gov.tw/) — Tình trạng bị thiệt hại của Namasia khi bão Morakot năm 2009 và kế hoạch tái thiết.
-
-[^29]: [Bộ Dân chính chính phủ thành phố Cao Hùng — Dữ liệu quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc](https://cabu.kcg.gov.tw/) — Dữ liệu hành chính và bầu cử của ba quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc (Namasia, Taoyuan, Maolin).
-
-[^30]: [Phòng chính quyền quận Namasia — Quy định hoạt động hội đồng bộ lạc](https://namasia.kcg.gov.tw/) — Cơ chế hoạt động của hội đồng bộ lạc đa dân tộc người Bunun, Tsou của quận Namasia.
-
-[^31]: [Tạp chí Nghiên cứu Dân tộc nguyên dân Đài Loan — Đánh giá hoạt động mười năm của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc](https://www.airitilibrary.com/) — Đánh giá học thuật về tình hình hoạt động của sáu quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc 2014-2024.
-
-[^32]: [Ủy ban Dân tộc nguyên dân — Nghiên cứu phân chia trách nhiệm giữa Luật cơ bản dân tộc nguyên dân và Luật chế độ địa phương](https://www.cip.gov.tw/) — Thảo luận ranh giới trách nhiệm ba tầng của trung ương, thành phố trực thuộc, văn phòng quận.
-
-[^33]: [Ủy ban Bầu cử Trung ương — Thống kê bầu cử công chức địa phương các đợt](https://www.cec.gov.tw/) — Cạnh tranh chính đảng lịch sử của quận nguyên dân sở hữu địa hình núi của thành phố trực thuộc và phân bố số phiếu.
-
-[^34]: [Phong trào Thanh niên Dân tộc nguyên dân — Điều tra thanh niên trở về quê tham gia chính trị địa phương](https://www.facebook.com/IndigenousYouthFront/) — Báo cáo quan sát về thanh niên dân tộc nguyên dân trở về quê tham gia bầu chọn quận trưởng và đại biểu quận trong những năm gần đây.
-
----
-
-_Cập nhật lần cuối: 2026-05-27 — một trong các bài viết chuỗi bầu cử chín hợp nhất 2026_
+[^36]: [Luật Chế độ Địa phương, Điều 83-8](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-8) — Cơ sở dữ liệu quy định pháp luật toàn quốc; Các quy định tại Điều 58 và Điều 58-1 không áp dụng đối với các khu vực miền núi và người dân tộc thiểu số.

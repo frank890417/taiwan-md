@@ -1,6 +1,6 @@
 ---
 title: 'Industri Musik Taiwan dan Era Streaming: Perjalanan Transformasi dari Toko Kaset ke Platform Digital'
-description: 'Pada tahun 1997, nilai produksi tahunan musik Taiwan mencapai NT$12,3 miliar, namun menyusut menjadi NT$4,5 miliar pada tahun 2003 akibat pembajakan; pada awal tahun 2000-an, internet dan pembajakan P2P memberikan dampak buruk bagi toko kaset fisik. KKBOX meluncur di Taiwan pada Oktober 2005 dengan menyediakan layanan streaming legal berbasis biaya bulanan; Spotify memasuki Taiwan pada tahun 2013, diikuti oleh peluncuran Apple Music pada Februari 2016. Di era streaming, musisi independen dapat merilis karya mereka secara langsung, seperti MV lagu 〈Da Feng Chui〉 dari No Party For Cao Dong yang telah mengumpulkan sekitar 16 juta penayangan; konser daring Mayday pada 31 Mei 2020 mencatat akumulasi sekitar 42,44 juta penonton dalam satu hari.'
+description: 'Pada tahun 1997, nilai produksi tahunan musik Taiwan mencapai NT$12,3 miliar, namun menyusut menjadi NT$4,5 miliar pada tahun 2003 akibat pembajakan; pada awal tahun 2000-an, internet dan pembajakan P2P memberikan dampak buruk bagi toko kaset fisik. KKBOX meluncur di Taiwan pada Oktober 2004 dengan menyediakan layanan streaming legal berbasis biaya bulanan; Spotify memasuki Taiwan pada tahun 2013, diikuti oleh peluncuran Apple Music pada Februari 2016. Di era streaming, musisi independen dapat merilis karya mereka secara langsung, seperti MV lagu 〈Da Feng Chui〉 dari No Party For Cao Dong yang telah mengumpulkan sekitar 16 juta penayangan; konser daring Mayday pada 31 Mei 2020 mencatat akumulasi sekitar 42,44 juta penonton dalam satu hari.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-18T12:47:07.323575+00:00'
 
 ## Sekilas Pandang (30 Detik)
 
-Industri musik Taiwan telah melalui masa kejayaan toko rekaman (tahun 1990-an), guncangan krisis pembajakan, peluncuran streaming legal berbayar oleh KKBOX pada tahun 2005 di Taiwan, hingga kedatangan platform internasional seperti Spotify dan Apple Music saat ini. Proses transisi ini mengubah kebiasaan konsumsi pendengar dan membentuk kembali ekosistem kreatif musisi, dari ketergantungan pada penjualan fisik menjadi pendapatan dari data streaming dan pertunjukan langsung.
+Industri musik Taiwan telah melalui masa kejayaan toko rekaman (tahun 1990-an), guncangan krisis pembajakan, peluncuran streaming legal berbayar oleh KKBOX pada tahun 2004 di Taiwan, hingga kedatangan platform internasional seperti Spotify dan Apple Music saat ini. Proses transisi ini mengubah kebiasaan konsumsi pendengar dan membentuk kembali ekosistem kreatif musisi, dari ketergantungan pada penjualan fisik menjadi pendapatan dari data streaming dan pertunjukan langsung.
 
 Pengalaman Taiwan ini memiliki relevansi dalam kisah transformasi digital yang serupa di berbagai belahan Asia. Teks ini dimulai dari masa puncak rekaman pada tahun 1990-an dan melacaknya hingga ekosistem streaming saat ini.
 
@@ -80,11 +80,11 @@ Menghadapi krisis, industri rekaman mencoba berbagai solusi:
 
 Namun, semua langkah ini tidak mampu menghentikan banjir pembajakan. Industri rekaman tradisional sangat membutuhkan model bisnis baru.
 
-## Inovasi Musik Streaming Taiwan (2005-2010)
+## Inovasi Musik Streaming Taiwan (2004-2010)
 
 ### KKBOX: Streaming Berlangganan yang Diciptakan di Taiwan
 
-Pada Oktober 2005, **KKBOX**, didirikan oleh Jian Minyi (簡民一), Lin Guanqin (林冠羣), dan Hsu Ande (許安德), diluncurkan di Taiwan, menawarkan musik streaming legal dengan sistem berlangganan bulanan. Setelah itu, layanan ini berkembang ke Hong Kong, Macau, Singapura, Malaysia, dan Jepang.[^3] Layanan streaming langganan pilihan pertama secara global adalah Rhapsody dari Amerika Serikat (Desember 2001),[^4] KKBOX terlambat empat tahun darinya, tetapi tiga tahun lebih awal dari Spotify.
+Pada Oktober 2004, **KKBOX**, didirikan oleh Jian Minyi (簡民一), Lin Guanqin (林冠羣), dan Hsu Ande (許安德), diluncurkan di Taiwan, menawarkan musik streaming legal dengan sistem berlangganan bulanan. Setelah itu, layanan ini berkembang ke Hong Kong, Macau, Singapura, Malaysia, dan Jepang.[^3][^8] Layanan streaming langganan pilihan pertama secara global adalah Rhapsody dari Amerika Serikat (Desember 2001),[^4] KKBOX hadir hampir tiga tahun setelahnya, tetapi empat tahun lebih awal dari Spotify.
 
 Konsep inti KKBOX adalah "mendengarkan musik kapan saja dan di mana saja": dengan membayar biaya bulanan tetap, pengguna dapat mendengarkan sesuka hati.
 
@@ -228,7 +228,7 @@ Bagi pendengar, pilihan musik jauh lebih banyak daripada di era manapun, namun k
 
 [^2]: [Farandian Magazine — Pembajakan Merusak Industri Rekaman](https://www.gvm.com.tw/article/9602) — Nilai produksi musik nasional menyusut dari puncak NT$12,3 miliar pada tahun 1997 menjadi NT$4,5 miliar pada tahun 2003.
 
-[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Diluncurkan di Taiwan pada Oktober 2005, didirikan oleh Jian Minyi (簡民一), Lin Guanqin (林冠羣), dan Hsu Ande (許安德); _Windfall List_ dimulai pada tahun 2006; pertama kali meluncurkan kualitas lossless di Taiwan pada Juli 2020, ditingkatkan ke Hi-Res pada tahun 2021.
+[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Didirikan oleh Jian Minyi (簡民一), Lin Guanqin (林冠羣), dan Hsu Ande (許安德); _Windfall List_ dimulai pada tahun 2006; pertama kali meluncurkan kualitas lossless di Taiwan pada Juli 2020, ditingkatkan ke Hi-Res pada tahun 2021.
 
 [^4]: [Rhapsody (online music service) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Diluncurkan pada 3 Desember 2001, layanan musik streaming pertama yang menawarkan langganan pilihan tak terbatas.
 
@@ -237,3 +237,5 @@ Bagi pendengar, pilihan musik jauh lebih banyak daripada di era manapun, namun k
 [^6]: [MV Resmi Grassong No Party "Da Feng Chui" — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Diunggah pada Februari 2018, mencapai sekitar 15,97 juta penayangan pada Oktober 2026.
 
 [^7]: [Konser Daring 五月天 — TechNews](https://technews.tw/2020/07/04/online-concert-by-mayday/) — "Sudden Good to See You" pada 31 Mei, dengan total sekitar 42,44 juta penayangan di lebih dari sepuluh platform dalam sehari.
+
+[^8]: [Business Next: laporan tentang model KKBOX (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Laporan November 2005: peramban musik diuji pada Juni 2004, peluncuran resmi pada Oktober tahun yang sama

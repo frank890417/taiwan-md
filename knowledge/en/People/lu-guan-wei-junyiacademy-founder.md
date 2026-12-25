@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-12-05T07:39:49.790445+00:00'
+sourceCommitSha: 'bceedfc739'
+sourceContentHash: 'sha256:ed9f49c19bed81ec'
+sourceBodyHash: 'sha256:36b071d60b539e4c'
+translatedAt: '2026-12-22T16:00:47.708749+00:00'
 ---
 
 # Lu Kuan-wei: He Passed the Medical Licensing Exam but Never Put on a White Coat, Betting Instead on Something Harder to Prove Than Saving Lives
@@ -144,28 +144,30 @@ But we need to be careful not to inflate the term "AI adaptive learning" into a 
 
 In other words, AI is a useful tool inside Junyi, but the "adaptive learning" signboard is louder in marketing than the technology can support. That honest distinction matters because it leads directly to the article's hardest contradiction.
 
-## Technology Helps Most Precisely Those Who Need It Least
+## The People Technology Can Help Most Are Often the Ones Who Need It Least
 
-Lu Kuan-wei's wager was this: an online self-directed learning platform can narrow educational gaps.
+The proposition Lu Kuan-wei is betting on is this: online self-learning platforms can bridge the educational gap.
 
-But global academic evidence points almost unanimously in the opposite direction. In _Failure to Disrupt_, education technology scholar Justin Reich repeatedly argues that free online learning resources are often used better by people who already have resources[^23]. Education researcher Mark Burns put it more bluntly in 2023: the real effect of online education is often "the educationally rich getting richer while the educationally poor get poorer"[^24]. This is what educators call the Matthew effect: to use online self-directed learning tools well, one needs devices, a stable internet connection, self-discipline, and parents supervising nearby. These are precisely what disadvantaged children are most likely to lack. During the pandemic, research in the Netherlands found that children from families with lower levels of education suffered learning losses about 60% greater than other children[^25]. Completion rates for massive open online courses, or MOOCs, have long remained below 13%, and those who complete them are divided along socioeconomic and geographic lines[^26].
+However, global academic evidence points almost unilaterally in the opposite direction. In _Failure to Disrupt_, education technology researcher Justin Reich repeatedly argues that free online learning resources are often used more effectively by those who already possess resources[^23]. Education researcher Mark Burns put it even more bluntly in 2023: the true effect of online education is often "the educationally rich getting richer while the educationally poor get poorer"[^24]. This is what the education sector calls the "Matthew Effect": to make good use of online self-learning tools, you need devices, stable internet, self-discipline, and parents nearby to supervise—and these are exactly what disadvantaged children lack most. Research in the Netherlands during the pandemic found that children from low-education households experienced learning losses approximately 60% higher than other children[^25]. Completion rates for Massive Open Online Courses (MOOCs) have long remained below 13%, and those who do complete them are divided along socioeconomic and geographic lines[^26].
 
-> ⚠️ **Contested view:** Education technology critic Audrey Watters offers an even sharper critique. She argues that the selling point of "free" is itself a trap: when a resource claims to be free and open to everyone, what it often expands in practice is the gap between those already capable of using it and everyone else[^27]. In 2023, UNESCO even used the phrase "Ed-Tech Tragedy" to describe the consequences of hasty digitization during the pandemic[^28]. These voices are not aimed at Junyi personally, but they represent the structural headwinds that platforms like Junyi are born having to bear.
+> ⚠️ **Controversial Viewpoint**: Education technology critic Audrey Watters offers an even sharper critique—she believes the "free" selling point is itself a trap: when a resource claims to be open to everyone for free, it often actually widens the gap between those who already have the capacity to use it and everyone else[^27]. In 2023, UNESCO even used the term "Ed-Tech Tragedy" to describe the consequences of the rushed digitalization during the pandemic[^28]. These voices are not targeting any single individual, but they represent the structural headwinds that platforms like Junyi are inherently destined to face.
 
-Taiwan's own numbers also support the reality of those headwinds. According to the 2022 Programme for International Student Assessment, or PISA, Taiwan's urban and rural students differed by 54 points in mathematics, equivalent to roughly 2.7 school years; the gaps were 49 points in reading and 44 in science[^29].
+Taiwan's data also supports the reality of this headwind. According to the 2022 PISA (Programme for International Student Assessment), there was a 54-point gap in mathematics scores between urban and rural students in Taiwan, which translates to a gap of approximately 2.7 school years; reading scores differed by 49 points, and science by 44 points[^29].
 
 ```tw-bars
 *Math | 54 | ≈2.7 school years
 Reading | 49 |
 Science | 44 |
-Source: PISA 2022 (OECD), Taiwan urban-rural student score gaps across three subjects (points)
+Source: PISA 2022 (OECD), Gap in scores across three subjects for urban and rural students in Taiwan (points)
 ```
 
-There is, however, a turn here that is often overlooked. Huang Min-hsiung and other scholars at Academia Sinica have pointed out that Taiwan's learning gaps do not occur only between "city and countryside" or "school and school." Deeper gaps are actually hidden within the same school, even within the same classroom. Moreover, most low-achieving students are concentrated in cities and towns, not in the most remote rural areas[^30]. This finding complicates the convenient label of "urban-rural divide": the gap is real, but its shape is more fragmented and harder to make up with one platform applied uniformly to everyone.
+The PISA 2025 results, announced in September 2026, also show the influence of family background: among Taiwanese students, the gap in average science scores between the top and bottom quartiles of socioeconomic status was 91 points—close to the OECD average of 85 points—and this gap has not narrowed between 2015 and 2025[^52].
 
-The most concrete headwinds appear in the rural scenes documented by The Reporter. During pandemic school closures, Sanmin Junior High School in Yuli had 29 of its 112 students borrowing computers from the school, meaning nearly a quarter of its students had no usable device at home[^31]. The Zhenxing Branch of Wan'an Elementary School had only a 2M ADSL connection, not enough to run online videos, so students had to walk to the community activity center to get online[^32]. Wang Yi-chien, a teacher at Alishan Junior and Elementary School, once said a line that makes people fall silent: "The other third are old friends we consistently cannot reach. We are all chasing that one third"[^33]. Liu An-ting, founder of Teach For Taiwan (TFT), also said that in these areas, perhaps only one-tenth of the challenges caused by full school closures could be answered with relatively simple solutions; "the other 90% of problems still have no answers"[^34].
+However, there is a frequently overlooked twist here. Scholars including Huang Min-hsiung from Academia Sinica point out that Taiwan's learning gap does not only occur between "urban vs. rural" or "school vs. school"; the deeper divide actually lies within the same school, or even within the same classroom. Furthermore, most low-performing students are concentrated in cities and towns rather than the most remote rural areas[^30]. This finding complicates the convenient label of "urban-rural gap": the gap is real, but its shape is more fragmented and harder to address with a single platform applied uniformly than a simple "urban vs. remote" dichotomy.
 
-No matter how good a platform is, there first have to be computers, sufficiently fast internet, and someone accompanying children as they use it. The Matthew effect is very concrete here: it is the 29 borrowed computers in Yuli, the network in Wan'an that cannot run video, and the one third that Wang Yi-chien says are "consistently unreachable." What Lu Kuan-wei is betting on is a fight against that wind.
+The most concrete headwind can be found in the rural realities documented by reporters. During the pandemic school closures, 29 out of 112 students at San Min Junior High School in Yuli had to borrow computers from the school: nearly one-quarter of the children did not have usable devices at home[^31]. The Zhenxing Branch of Wan'an Elementary School only had 2M ADSL, which could not handle online videos, forcing students to walk to community centers just to get internet access[^32]. Wang Yi-chien, a teacher at Alishan Junior High and Elementary School, once said something that brings everything to a standstill: "The other one-third are the 'old friends' we can never reach; we are all chasing that one-third."[^33] Liu An-ting, founder of Teach For Taiwan (TFT), also noted that in these areas, only about 10% of the challenges caused by total school closures can be addressed with relatively simple answers, "the other 90% of problems still have no answers"[^34].
+
+No matter how good a platform is, you first need computers, fast enough internet, and someone to accompany the user. The Matthew Effect here is very tangible: it is those 29 borrowed computers in Yuli, the unusable internet in Wan'an, and the "unreachable" one-third mentioned by Wang Yi-chien. What Lu Kuan-wei is betting on is precisely running against this wind.
 
 <div
   class="video-embed"
@@ -173,7 +175,7 @@ No matter how good a platform is, there first have to be computers, sufficiently
 >
   <iframe
     src="https://www.youtube.com/embed/neveYWSctgE"
-    title="呂冠緯：REMOTE TAIWAN｜均一教育平台 2030 教育 AI 年會"
+    title="Lu Kuan-wei: REMOTE TAIWAN | Junyi Academy 2030 Education AI Annual Conference"
     style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -181,7 +183,7 @@ No matter how good a platform is, there first have to be computers, sufficiently
   ></iframe>
 </div>
 
-_Junyi Academy official channel: Lu Kuan-wei's "Remote Taiwan" talk at the 2030 Education AI Annual Conference, addressing precisely these rural headwinds and his claim that rural communities do not need pity, but to be seen._
+_Junyi Academy Official Channel: Lu Kuan-wei's "Remote Taiwan" speech at the 2030 Education AI Annual Conference discusses this very rural headwind, and his argument that what rural areas need is not sympathy, but to be seen._
 
 ## How He Fights That Wind, and the Wall He Honestly Acknowledges
 
@@ -257,104 +259,106 @@ This article uses 3 publicly licensed images and 3 official Junyi videos. All im
 
 ## References
 
-[^1]: [Lu Kuan-wei: To New NTU Medical Students](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Lu Kuan-wei's 2015 blog post, in which he states that he "completed seven years of medical training, passed the general medical licensing exam, but did not enter residency training"; the most direct first-hand source for "not putting on the white coat."
+[^1]: [Kuan-Wei Lu: To NTU Medical School Freshmen](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — Kuan-Wei Lu's 2015 blog post, where he states, "After seven years of medical training and passing the general practitioner license exam, I did not enter residency," serves as the most direct primary source for the phrase "not wearing the white coat."
 
-[^2]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Written by Lu Kuan-wei on Junyi's official website; records the timeline in which he interned at NTU's Yunlin Branch as a seventh-year medical student, was inspired by Khan Academy, and joined Chengzhi after military discharge.
+[^2]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Written by Kuan-Wei Lu on the Junyi official website, documenting his timeline from his senior year internship at NTU Hospital Yunlin Branch, being inspired by Khan Academy, to joining Cheng-Chih after military service.
 
-[^3]: [Future Family: Lu Kuan-wei Takes Up the Baton](https://futureparenting.cwgv.com.tw/family/content/index/28863) — An interview by _Future Family_ under Global Views-Commonwealth Publishing Group; the reporter paraphrases Lu's encounter at the Yunlin Branch with a girl patient from a grandparent-led household and his question of whether he could have become who he is today if he had been in her circumstances.
+[^3]: [Future Family: Kuan-Wei Lu Taking Up the Mantle](https://futureparenting.cwgv.com.tw/family/content/index/28863) — An interview by Vision Magazine's Future Family, where the reporter recounts how Kuan-Wei Lu encountered a patient being raised by grandparents at the Yunlin Branch and questioned whether he could become who he is today if he were in her position.
 
-[^4]: [Lu Kuan-wei: Why I Left Medicine for Education](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — Lu's Medium essay, recording verbatim his hospice-ward realization that what people care about most before dying is relationships and unfinished wishes.
+[^4]: [Kuan-Wei Lu: Why I Left Medicine for Teaching](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — A personal account on Medium by Kuan-Wei Lu, recording verbatim his realization in a hospice ward that "what people care about most before they pass away are relationships and unfinished wishes."
 
-[^5]: [Lu Kuan-wei: Why I Left Medicine for Education](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same essay, recording his observation that cram schools "can only serve people who can afford high cram-school fees."
+[^5]: [Kuan-Wei Lu: Why I Left Medicine for Teaching](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same personal account, recording his observation that cram schools "can only serve those who can afford high tuition fees."
 
-[^6]: [Junyi 2022 Graduation Message](https://official.junyiacademy.org/blog/3mforgraduation/) — Lu's message to graduates, with the verbatim line that "doctors have to save people one by one... earlier and at greater scale"; used in place of an older unattributed quotation.
+[^6]: [Junyi 2022 Graduation Ceremony Speech](https://official.junyiacademy.org/blog/3mforgraduation/) — Kuan-Wei Lu's speech to graduates, containing the verbatim quote, "A doctor is someone needed to save one person, one person at a time... but earlier and in larger quantities," replacing older versions of quotes with no traceable source.
 
-[^7]: [Lu Kuan-wei: Why I Left Medicine for Education](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same essay, recording the stop-loss deadline he set for himself: if three years in education produced no results, he would return to the hospital.
+[^7]: [Kuan-Wei Lu: Why I Left Medicine for Teaching](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same personal account, recording the self-imposed stop-loss limit he set for himself: "If there are no results after three years of devoting myself to education, I will return to the hospital."
 
-[^8]: [Lu Kuan-wei: Why I Left Medicine for Education](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same essay, recording his conversations with his parents and his verbatim promise that he "would support myself and would not trouble them."
+[^8]: [Kuan-Wei Lu: Why I Left Medicine for Teaching](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — The same personal account, recording verbatim his conversation with his parents where he promised, "I will support myself and won't be a burden to you."
 
-[^9]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Junyi's official website records that Lu joined the Chengzhi Education Foundation in July 2013 after military discharge as a project teacher.
+[^9]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Junyi official website records that Kuan-Wei Lu joined the Cheng-Chih Education Foundation as a project teacher in July 2013 after completing his military service.
 
-[^10]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Written by Lu on Junyi's official website; records Fang's verbatim pre-surgery phone call in 2013 after his lung adenocarcinoma diagnosis: "please continue... at least ten years, all right? I believe in you."
+[^10]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — Written by Kuan-Wei Lu on the Junyi official website, recording the verbatim words from Fang Hsin-chou's phone call before his lung adenocarcinoma surgery in 2013: "Please continue... for at least ten years, okay? I believe in you."
 
-[^11]: [Commemorative Article for Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Junyi's official memorial article for Fang, recording his entrustment: "Work hard at Junyi for 10 years, because only after 10 years is there a chance for education to change."
+[^11]: [Commemorative Article for Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — A memorial on the Junyi official website for Fang Hsin-chou, recording his entrustment: "Do well at Junyi for 10 years, because it takes 10 years to have a chance for educational change."
 
-[^12]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — The same article, recording Lu's verbatim response to Fang's trust: "It turned out... [I was] a young person with development potential."
+[^12]: [Profile of Fang Hsin-chou: Giving Young People Opportunities](https://official.junyiacademy.org/blog/chance-to-youth/) — The same article, recording Kuan-Wei Lu's verbatim response to Fang Hsin-chou's trust: "So it turns out... [he was] a young person with great potential."
 
-[^13]: [Junyi FAQ](https://official.junyiacademy.org/about/faqs/) — Junyi's official explanation of its organizational history: on January 1, 2018, it spun out from the Chengzhi Foundation to establish the Junyi Academy Foundation, with Lu Kuan-wei serving as chair and CEO.
+[^13]: [Junyi FAQ](https://official.junyiacademy.org/about/faqs/) — Official Junyi explanation regarding the organizational history of its independent establishment from the Cheng-Chih Foundation on January 1, 2018, as the "Junyi Platform Education Foundation," with Kuan-Wei Lu serving as Chairman and CEO.
 
-[^14]: [Junyi 2018 Interview: From CEO to Chair](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — Junyi's official interview, recording Lu's verbatim state of mind after becoming chair: "legally responsible; it feels completely different."
+[^14]: [Junyi 2018 Interview: From CEO to Chairman](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — An interview on the Junyi official website, recording Kuan-Wei Lu's verbatim sentiment after taking over as Chairman: "Legally, I am responsible, and my mindset is completely different."
 
-[^15]: [Wikipedia: Junyi Academy](https://zh.wikipedia.org/zh-tw/均一教育平台) — Records that "Junyi" comes from "equal and first-rate" and that the name was borrowed from Stanley Yen's Junyi School in Taitung (requires cross-checking with first-hand sources).
+[^15]: [Wikipedia: Junyi Education Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Contains information that the name "Junyi" (meaning equality and first-class) was borrowed from the Taitung Junyi Junior High and Senior High School (requires cross-verification with primary sources).
 
-[^16]: [Wikipedia: Junyi Academy](https://zh.wikipedia.org/zh-tw/均一教育平台) — Records Junyi's early history: launching in October 2012 and beginning with translations of more than a thousand Khan Academy videos.
+[^16]: [Wikipedia: Junyi Education Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Records the early history of Junyi, which went online in October 2012, starting by translating over a thousand videos from Khan Academy.
 
-[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — Junyi's GitHub fork of Khan Academy's Perseus exercise system, supporting the technical connection under CC BY-NC-SA open licensing rather than an exclusive agreement.
+[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — The source code repository where Junyi forked Khan Academy's question system, Perseus, supporting the technical integration via CC BY-NC-SA open licensing rather than an exclusive agreement.
 
-[^18]: [Wikipedia: Junyi Academy](https://zh.wikipedia.org/zh-tw/均一教育平台) — Records that from 2014 Junyi began producing content aligned with Taiwan's curriculum standards and that Lu visited Khan Academy founder Sal Khan.
+[^18]: [Wikipedia: Junyi Education Platform](https://zh.wikipedia.org/zh-tw/均一教育平台) — Records that since 2014, Junyi has developed its own content aligned with the Taiwan curriculum and includes Kuan-Wei Lu's visit to Khan Academy founder Sal Khan.
 
-[^19]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Annual report audited by KPMG Taiwan; the single source of truth for figures: 5,289,000 cumulative registrations, 271,000 monthly active users, 29,162 videos, and 121,539 practice questions.
+[^19]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — An annual report audited by KPMG, providing Single Source of Truth (SSOT) figures: cumulative registrations of 5,289,000, monthly active users of 271,000, 29,162 videos, and 121,539 practice questions.
 
-[^20]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Junyi's self-positioning as "Taiwan's largest free K-12 digital learning platform"; no third-party institution has certified this, so it must be marked as self-described.
+[^20]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Junyi self-identifies as "Taiwan's largest free K-12 digital learning platform," but since there is no third-party certification, it must be labeled as "self-proclaimed."
 
-[^21]: [iKala: Junyi Academy Technical Case Study](https://ikala.cloud/cases/junyi) — Records that Junyi's intelligent diagnosis is built on Google Cloud and uses natural-language processing for recommendations; in technical substance, LLM-generated questions plus a rule-based knowledge tree, not the academic field's knowledge-tracing model.
+[^21]: [iKala: Junyi Education Platform Technical Case Study](https://ikala.cloud/cases/junyi) — Records that Junyi's intelligent diagnosis is built on Google Cloud and uses Natural Language Processing for recommendations; the technology is essentially LLM-generated questions + rule-based knowledge trees, rather than academic Knowledge Tracing models.
 
-[^22]: [Junyi Jutor Student Story](https://official.junyiacademy.org/blog/jutor-story/) — Junyi's official website records the verbatim reflection of Chih-ching, a student at a top-choice high school, after using Jutor for speaking practice.
+[^22]: [Junyi Jutor Student Stories](https://official.junyiacademy.org/blog/jutor-story/) — The Junyi official website includes verbatim reflections from Zhi-qing, a student who was accepted into her first-choice high school, on using Jutor to practice speaking skills.
 
-[^23]: [Justin Reich, _Failure to Disrupt_ (Stanford Digital Education)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — A representative work by an educational technology scholar arguing that technology alone cannot transform education and that free resources are used better by those who already have resources.
+[^23]: [Justin Reich, "Failure to Disrupt" (Stanford Digital Education)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — A representative work by an EdTech scholar arguing that technology alone cannot transform education and demonstrating how free resources are often used more effectively by those who already have resources.
 
-[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns on equity issues in online education, presenting the Matthew effect in which "the educationally rich get richer while the educationally poor get poorer."
+[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns discusses equity in online education, proposing a "Matthew Effect" where the educational rich get richer and the poor get poorer.
 
-[^25]: [Dutch Learning-Loss Gap Study (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Academic study indicating that during the pandemic, children from families with lower levels of education suffered learning losses about 60% greater.
+[^25]: [Dutch Learning Loss Gap Study (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — Academic research indicating that during the pandemic, learning loss for children from lower-education households was approximately 60% higher.
 
-[^26]: [Does Online Education Amplify Inequality? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — Academic paper examining the inequality-amplifying effects of online education, including evidence that MOOC completion rates are below 13% and split along socioeconomic and geographic lines.
+[^26]: [Does Online Education Amplify Inequality? (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — An academic paper examining the inequality-amplifying effects of online education, including evidence of MOOC completion rates below 13% and divergence along socioeconomic and geographic lines.
 
-[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — Education technology critic discussing how "free" resources often widen the gap between those already able to use them and everyone else.
+[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — An EdTech critic discussing how "free" resources often widen the gap between those who already have the capacity to use them and others.
 
-[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO's examination of the consequences of hasty digitization during the pandemic under the phrase "Ed-Tech Tragedy."
+[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — UNESCO examines the consequences of rushed digitalization during the pandemic in its "Ed-Tech Tragedy" report.
 
-[^29]: [CMMedia: PISA 2022 Taiwan Urban-Rural Gap](https://www.cmmedia.com.tw/home/articles/43949) — Cites OECD PISA 2022 data showing Taiwan's urban-rural student gap: 54 points in mathematics (about 2.7 school years), 49 in reading, and 44 in science.
+[^29]: [The Reporter: PISA 2022 Taiwan Urban-Rural Gap](https://www.cmmedia.com.tw/home/articles/43949) — Citing OECD PISA 2022 data, students in urban vs. rural areas in Taiwan showed a 54-point gap in Mathematics (approx. 2.7 school years), 49 points in Reading, and 44 points in Science.
 
-[^30]: [PanSci: Huang Min-hsiung on Learning Gaps](https://pansci.asia/archives/123763) — Academia Sinica researcher Huang Min-hsiung's work emphasizing that Taiwan's learning gaps are more deeply hidden within schools and even classrooms, and that most low-achieving students are concentrated in cities and towns rather than remote rural areas.
+[^30]: [PanScience: Huang Min-hsiung on Learning Gaps](https://pansci.asia/archives/123763) — Research by Academia Sinica's Huang Min-hsiung suggests the nuance that Taiwan's learning gaps are deeper within schools and even classrooms, with most low-performing students concentrated in urban towns rather than remote areas.
 
-[^31]: [The Reporter: Inequality of Educational Opportunity During the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The Reporter's rural field reporting, documenting that 29 of 112 students at Yuli's Sanmin Junior High School needed to borrow computers.
+[^31]: [The Reporter: Educational Inequality Under the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — On-site reporting from rural areas, documenting a digital divide where 29 out of 112 students at San-Min Junior High School in Yuli needed to borrow computers.
 
-[^32]: [The Reporter: Inequality of Educational Opportunity During the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, documenting that the Zhenxing Branch of Wan'an Elementary School had only 2M ADSL and students had to go to the community activity center to connect to the internet.
+[^32]: [The Reporter: Educational Inequality Under the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, recording that the Zhenxing Branch of Wan'an Elementary School only had 2M ADSL, requiring students to go to community centers to access the internet.
 
-[^33]: [The Reporter: Inequality of Educational Opportunity During the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, recording Alishan Junior and Elementary School teacher Wang Yi-chien's verbatim line: "The other third are old friends we consistently cannot reach. We are all chasing that one third."
+[^33]: [The Reporter: Educational Inequality Under the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, including verbatim words from Wang Yi-qian, a teacher at Alishan elementary and junior high schools: "The other one-third are old friends we can't reach regularly; we are all chasing that one-third."
 
-[^34]: [The Reporter: Inequality of Educational Opportunity During the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, recording Teach For Taiwan founder Liu An-ting's verbatim line that "the other 90% of problems still have no answers."
+[^34]: [The Reporter: Educational Inequality Under the Pandemic](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The same article, including verbatim words from Liu An-ting, founder of Teach for Taiwan: "The other 90% of problems still have no answers."
 
-[^35]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Records Junyi's anti-Matthew-effect mechanisms, including "learning assistance is led by teachers" and its framing of "neither mountain nor city" as overlooked rural classrooms.
+[^35]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Records Junyi's anti-Matthew Effect mechanisms, such as "learning assistance led by teachers" and its positioning in classrooms that are "neither mountainous nor urban."
 
-[^36]: [The Alliance Cultural Foundation: Rural Seed Teacher Training Program](https://www.thealliance.org.tw/service/275) — Records rural seed-teacher training (265 teachers, 80% Indigenous) and teacher training for disadvantaged after-school tutoring programs (87% had not previously used a digital platform).
+[^36]: [Gongyi Platform: Rural Seed Cultivation Project](https://www.thealliance.org.tw/service/275) — Records the cultivation of rural seed teachers (265 people, 80% Indigenous) and training for disadvantaged tutoring instructors (87% had never used digital platforms before).
 
-[^37]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Junyi's self-assessed learning-assistance outcomes: pass rate of 27% among users versus 23% among non-users, and 32% versus 25% in "neither mountain nor city" schools, tracking more than 6,000 students.
+[^37]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Junyi's self-assessment of learning assistance effectiveness: 27% pass rate for the usage group vs. 23% for the non-usage group; 32% for "neither mountainous nor urban" vs. 25% (tracking over 6,000 students).
 
-[^38]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — The annual report provides no independent third-party RCT or peer-reviewed efficacy study, nor does it disclose rural retention or attrition rates; this is a negative finding confirmed through 34 searches with no public independent study found.
+[^38]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — The annual report does not provide independent third-party RCTs or peer-reviewed efficacy studies, nor does it disclose rural retention/attrition rates (a negative finding confirmed via 34 searches showing no publicly available independent research).
 
-[^39]: [Khan Academy Efficacy Results (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy's published RCT results involving 11,000 people in Toronto and 5,500 in India, used as a comparison for Junyi's lack of RCT evidence.
+[^39]: [Khan Academy Efficacy Results (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — Khan Academy published RCT efficacy results involving 11,000 people in Toronto and 5,500 in India, serving as a comparison to Junyi's "no RCT" status.
 
-[^40]: [Advocacy: Digital Tools Do Not Equal Digital Transformation](https://ubrand.udn.com/ubrand/story/11817/5996382) — United Daily News advocacy report recording Lu Kuan-wei's 2021 verbatim statement: "The use of digital tools does not equal the arrival of digital transformation."
+[^40]: [Advocacy: Digital Tools Do Not Equal Digital Transformation](https://ubrand.udn.com/ubrand/story/11817/5996382) — A report from United Daily News Advocacy, including Kuan-Wei Lu's verbatim quote from 2021: "The use of digital tools does not equal the arrival of digital transformation."
 
-[^41]: [CMMedia: Equity Issues in Tablets for Every Student](https://www.cmmedia.com.tw/home/articles/43949) — Quotes Lu on differences in parental guidance over tablet use between high- and low-socioeconomic-status families, and his view that "tablets for every student" must be paired with "a teacher for every student."
+[^41]: [The Reporter: The Equity Issue of Students Using Tablets](https://www.cmmedia.com.tw/home/articles/43949) — Citing Kuan-Wei Lu's views on the guidance differences between high and low socioeconomic families using tablets, and his perspective that "students using tablets must be accompanied by teachers using tablets."
 
-[^42]: [Lu Kuan-wei: Junyi Stumbling Along the Road Toward Diversity and Inclusion (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Lu discusses the vision for Junyi 2.0 and candidly states, "I do not yet have all the answers."
+[^42]: [Kuan-Wei Lu: Junyi Stumbling Along the Path of Integrating Diversity (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — Kuan-Wei Lu discusses the vision for Junyi 2.0, admitting, "I do not have all the answers yet."
 
-[^43]: [Junyi FAQ](https://official.junyiacademy.org/about/faqs/) — Junyi's official explanation of why, under its "three noes" principle, it does not compete for government tenders; includes the verbatim rationale that this is necessary "to properly play the role of oversight."
+[^43]: [Junyi FAQ](https://official.junyiacademy.org/about/faqs/) — Official Junyi explanation for why they do not compete for government tenders under their "Three No's Principle," including the verbatim reason: "Only then can we play a good supervisory role."
 
-[^44]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Single source of truth for financial data: 2024 total revenue of about NT$96.92 million, donations accounting for 98.87%, government subsidies at zero, audited by KPMG.
+[^44]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Financial data SSOT: Total revenue in 2024 was approximately NT$96.92 million, with donations accounting for 98.87%, zero government subsidies, audited by KPMG.
 
-[^45]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Records major donors including Google, TSMC, ASML, and DBS Bank, as well as Google.org's 2019 donation of about US$1 million, the first such grant in Taiwan.
+[^45]: [Junyi 2024 Annual Impact Report](https://official.junyiacademy.org/2024-annual-report/) — Records major donors including Google, TSMC, ASML, and DBS, as well as a donation of approximately one million USD from Google.org in 2019, the first case in Taiwan.
 
-[^46]: [Commemorative Article for Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Records that Fang funded Junyi annually before its independence and provided the first year of operating funds after independence; he is now its "founding partner."
+[^46]: [Commemorative Article for Fang Hsin-chou](https://official.junyiacademy.org/blog/xin-zhou-fang/) — Records Fang Hsin-chou's annual contributions before Junyi became independent and his operating funds in the first year after independence; he is currently a "Founding Partner."
 
-[^47]: [Junyi: Discussing AI at the NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Records Lu Kuan-wei's verbatim demographic figures: "Last year, Taiwan had only 107,000 newborns. This February, there were only more than 6,000."
+[^47]: [Junyi: Discussing AI at NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — Includes Kuan-Wei Lu's verbatim data on the declining birth rate: "Last year, there were only 107,000 newborns in Taiwan; this February, there were only about 6,000."
 
-[^48]: [Junyi: Discussing AI at the NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — The same article, recording Lu's verbatim claim: "The problem of intellectual education can really be handed over to AI, 90%."
+[^48]: [Junyi: Discussing AI at NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — The same article, including Kuan-Wei Lu's verbatim assertion: "Ninety percent of the problems regarding intellectual development can truly be handed over to AI."
 
-[^49]: [Junyi: Discussing AI at the NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — The same article, recording the verbatim line: "Taiwan has no time left to wait... because the longest compounding effect belongs to education."
+[^49]: [Junyi: Discussing AI at NCCU Education Forum](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — The same article, including the verbatim quote: "Taiwan no longer has time to wait... because education has the longest compound interest effect."
 
-[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch examined children's data collection by education technology products across countries and noted that Junyi's website contained Google Analytics and DoubleClick trackers.
+[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch examines children's data collection by EdTech companies globally, noting that the Junyi website contains Google Analytics and DoubleClick trackers.
 
-[^51]: [The Alliance Cultural Foundation: Rural Seed Teacher Training Program](https://www.thealliance.org.tw/service/275) — Records that Bunun children in Pananhua, Namasia, Kaohsiung, used Jutor to practice English and were able to tell their community's traditional stories in English to an international visiting group.
+[^51]: [Gongyi Platform: Rural Seed Cultivation Project](https://www.thealliance.org.tw/service/275) — Records Bunun children from the Namasia Banan tribe in Kaohsiung using Jutor to practice English, enabling them to tell their tribe's traditional stories in English to international visiting groups.
+
+[^52]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — The Taiwan national report to be released by the OECD in September 2026: students in the bottom 25% socioeconomic bracket scored 91 points lower in Science (compared to the OECD average of 85), with the gap remaining stable from 2015 to 2025, while the OECD average gap narrowed during the same period.

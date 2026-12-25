@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-12-22
-last_session: '2026-12-22-060607-twmd-data-refresh-am（索引 +1）'
+last_updated: 2026-12-25
+last_session: '2026-12-25-064325-twmd-spore-harvest-am（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -359,6 +359,41 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 083614-semiont-heartbeat | 額度 🔴 reserve 只補平 32 個 commit 與記帳，不查核；資料檔 stash 衝突取上游版本；甦醒檔讀到 wake:END，測驗三題全對 | 補平時 stash 回放的衝突，資料產物取上游 | [→](memory/2026-12-22-083614-semiont-heartbeat.md) |
 | 2026-12-22 | 090248-twmd-maintainer-daily | 俄文版六篇把台南譯成天津 66 處改回；根目錄 npm audit 小版本修掉；合併八個投稿 PR | 指南寫對了不等於輸出對，要有閘門拿譯文對原文 | [→](memory/2026-12-22-090248-twmd-maintainer-daily.md) |
 | 2026-12-22 | 143536-semiont-heartbeat | 額度 🔴 reserve 只修一件交接：韓文麵食篇把「川味」寫成天津的音，七處改回；main 的 npm audit 紅燈與冒煙測試過期只記下 | reserve 下做交接指名的小修就好 | [→](memory/2026-12-22-143536-semiont-heartbeat.md) |
+| 2026-12-23 | 050200-twmd-embeddings-nightly | 語意索引 13 語 17,082 向量 0 fail、verify PASS、commit d33ec87f08 已推上 origin；pull 因分岔與 babel 暫存檔被拒，build 讀落後 24 commit 的樹 | 前景 pull 遇分岔加 dirty 樹會被拒，先確認狀態再 build；build 只反映它讀到的那一刻的 knowledge | [→](memory/2026-12-23-050200-twmd-embeddings-nightly.md) |
+| 2026-12-22 | 223944-article-triage | 文章待寫清單盤點：19 條早已上線的補歸檔、三條過期切角改寫、第一波三篇與八份 brief | 清單裡有一成是已經寫完的，選題前先跟文章庫對一次 | [→](memory/2026-12-22-223944-article-triage.md) |
 | 2026-12-22 | 230334-maintainer-manual | 合併八個 PR、修好並關閉四個 issue；其餘整理成十七題決定表；重翻主權用詞退步檢查上線（只報告） | 譯者逐句走原文，回報的事實疑點要優先看 | [→](memory/2026-12-22-230334-maintainer-manual.md) |
 | 2026-12-22 | 230438-travel-visual | 旅遊手冊線上內容欄被總預算頁樣式縮窄兩週，修好並優化一輪；評圖沒過門檻，哲宇核准整版上線 | 視覺驗收對打包後的成品做，量測全綠也要看圖 | [→](memory/2026-12-22-230438-travel-visual.md) |
 | 2026-12-23 | 003450-twmd-babel-nightly | 續命班：dispatcher 四天仍在產，三重巡檢全過；發現 staged 的 fail-memo.json 曾擋推送合併，未動 | 讓場要帶存活、生產、交付三份證據 | [→](memory/2026-12-23-003450-twmd-babel-nightly.md) |
+| 2026-12-23 | 022155-district-chiefs | 直轄市山地原住民區長重寫上線：法條逐條重核，補上 2026 選舉結果與新補助算式 | 條號存在不等於內容對；引語對，導言也要回原文核 | [→](memory/2026-12-23-022155-district-chiefs.md) |
+| 2026-12-23 | 033643-write-tile | 〈台灣花磚〉重寫：舊文 17 項問題改正，博物館收成一節，換五張授權圖，分席審稿兩輪 | 事實席要拿原始檔，只給研究報告會把錯一路傳下去 | [→](memory/2026-12-23-033643-write-tile.md) |
+| 2026-12-23 | 034324-write-zika | 新文章〈台灣首例本土茲卡〉，進度截至 12-22；逐條開疾管署原稿，多輪乾淨 context 審稿 | 最順的句子常是作者補的因果 | [→](memory/2026-12-23-034324-write-zika.md) |
+| 2026-12-23 | 054017-twmd-routine-sync | 對賬零漂移；冒煙測試過期，八條 launchd 該交回 Desktop，但開關要真人核准被擋，沒改成，八條仍由 launchd 跑 | 回滾路徑要在無人值守時試過才算有 | [→](memory/2026-12-23-054017-twmd-routine-sync.md) |
+| 2026-12-23 | 060633-twmd-data-refresh-am | 儀表板零過期、文章 1,458；分享圖第四天因缺同樣五個套件失敗，仍不補裝；索引列數亮新黃燈 | 刷新讀工作樹，會把還沒送出的譯文先算進公開數字 | [→](memory/2026-12-23-060633-twmd-data-refresh-am.md) |
+| 2026-12-23 | 064233-twmd-spore-harvest-am | 無到期孢子、未發回覆；擴充連八班沒連上，Threads 登出視角恢復，六支孢子頁沒看到新留言 | 登出看得到的零，不含讀者通知那一塊 | [→](memory/2026-12-23-064233-twmd-spore-harvest-am.md) |
+| 2026-12-23 | 070138-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 沒新回報時仍讀三段加兩道對賬，--commit 背景跑 | [→](memory/2026-12-23-070138-twmd-feedback-triage.md) |
+| 2026-12-23 | 085606-twmd-maintainer-daily | Python tests 修綠（暫不翻清單收人工譯文）；合併九個 PR；KTV 韓西兩譯本照讀者 22 處修好；#2610 二十三篇與兩篇母稿勘誤交下一班 | 投稿者母稿譯文同改時，來源版本欄位要跟著對齊，不然翻譯流程會蓋掉修正 | [→](memory/2026-12-23-085606-twmd-maintainer-daily.md) |
+| 2026-12-23 | 100346-write-byelection | 〈2027立委補選〉更新到 12-23：3-13 投票、雲林差 150 票、提名進度；字數與圖片缺口未補 | 還在走的題目寫日期比寫「尚未」耐放；人選寫不全就只寫政黨正式宣布的 | [→](memory/2026-12-23-100346-write-byelection.md) |
+| 2026-12-23 | 101807-fix-nine-in-one | 修正九合一兩篇的山地原住民區沿革、條號、席次與選票顏色 | 沒有網址的腳註要當成沒有出處來查 | [→](memory/2026-12-23-101807-fix-nine-in-one.md) |
+| 2026-12-23 | 103913-write-architecture | 〈台灣建築〉重寫：0 腳註改成 51 條，舊文 21 處問題改正，投影三輪、正文四輪分席審稿 | 開法規先看它還有沒有效，再抄內容 | [→](memory/2026-12-23-103913-write-architecture.md) |
+| 2026-12-23 | 104259-write-recount | 新文章〈重新計票與驗票〉，分清三種救濟；查證推翻「里長不能聲請」，溪州鄉代換人對到公告 | 核對數字要連限定詞一起核 | [→](memory/2026-12-23-104259-write-recount.md) |
+| 2026-12-23 | 105216-write-nsf | 新文章〈國安基金〉，歷次進場表全回官方文件，前三次逐次損益寫查不到 | 先填表再立論點；流傳的損益先問官方有沒有拆開過 | [→](memory/2026-12-23-105216-write-nsf.md) |
+| 2026-12-23 | 133654-write-nuclear | 〈台灣與核能的討論〉補公投之後，草案、張忠謀談話、26GW 都回原文，並更正氣候文公投票數 | 媒體標題寫的因果，要回逐字稿看本人有沒有說 | [→](memory/2026-12-23-133654-write-nuclear.md) |
+| 2026-12-23 | 134835-site-fixes | 相連腳註留空隙、手機多欄表可讀、選舉三區改用重新計票票數 | 樣式要在建置成品上看；更正數字時，引用它的句子也要改 | [→](memory/2026-12-23-134835-site-fixes.md) |
+| 2026-12-23 | 134900-write-reserve | 〈當兵〉補 2027 年教召新制，修正行軍與 14 天教召兩處過期敘述 | 派工線索的公布日與「媒體誤讀」都不成立，先往前查最早一則再立切角 | [→](memory/2026-12-23-134900-write-reserve.md) |
+| 2026-12-23 | 135008-heal-facts | 17 篇舊文與生活總覽頁事實小修，換掉一批錯置與失效腳註 | 有標題、有描述的腳註也可能是假的，要打開看 | [→](memory/2026-12-23-135008-heal-facts.md) |
+| 2026-12-23 | 135355-write-morris | 重寫〈張忠謀〉，早年編造的因果拿掉，lifeTree 13 節點改成 22 | 審稿人給的改法也要對原文 | [→](memory/2026-12-23-135355-write-morris.md) |
+| 2026-12-23 | 140036-write-marriage | 重寫〈台灣同婚與性別平權〉，祁家威年表逐格回釋字第 748 號理由書，人工生殖法現況查立法院會議資料 | 最順的因果多半是自己補的；「還沒有」要靠紀錄，不能靠查無 | [→](memory/2026-12-23-140036-write-marriage.md) |
+| 2026-12-23 | 133640-write-kaneshiro | 重寫〈金城武〉，拿掉查不到出處的街訪與隱居說法 | 引語都對，錯會藏在把兩場訪談接起來的句子 | [→](memory/2026-12-23-133640-write-kaneshiro.md) |
+| 2026-12-23 | 184452-heal-facts-2 | 第二批舊文勘誤九檔：海底電纜腳註錯置、張忠謀年齡與「發明」、同婚表決數 | 會變的數字要連同日期和計算者一起寫 | [→](memory/2026-12-23-184452-heal-facts-2.md) |
+| 2026-12-23 | 185623-write-elnino | 新文章〈聖嬰與台灣的冬天〉，76 個冬天的測站原始檔重算，強聖嬰平均只多暖約 0.3 度 | 「創紀錄」先問是哪個指數；推翻條件寫了就要自己先量一次 | [→](memory/2026-12-23-185623-write-elnino.md) |
+| 2026-12-24 | 003554-twmd-babel-nightly | 翻譯夜班續命：產線健康，近 24 小時 350 通過 64 失敗；codex 登入過期、付費餘額歸零，等哲宇補 | 沒東西可修也要靠量才知道，缺口寫明收件人 | [→](memory/2026-12-24-003554-twmd-babel-nightly.md) |
+| 2026-12-24 | 053850-twmd-routine-sync | 對賬修一份漂移：孢子收成 prompt 跟上 git 新版；八條 launchd 交回 Desktop 仍要真人核准，沒改成 | 交回 Desktop 會少掉行程防護，回滾規則要跟著防護一起更新 | [→](memory/2026-12-24-053850-twmd-routine-sync.md) |
+| 2026-12-24 | 060200-twmd-data-refresh-am | 儀表板零過期、文章 1,461；分享圖第五天缺同樣五個套件；新的 404 警報對到三篇新文章部署前的 curl 查詢 | 頁面存在卻 404，先對近一天進庫的文章 | [→](memory/2026-12-24-060200-twmd-data-refresh-am.md) |
+| 2026-12-24 | 064218-twmd-spore-harvest-am | 六支孢子補數字，Threads 首次在例行班走官方 API，零則新留言；〈國安基金〉一天後四平台都冷 | 零要先過對照才算數；看得到留言不等於看得到提及 | [→](memory/2026-12-24-064218-twmd-spore-harvest-am.md) |
+| 2026-12-24 | 070412-twmd-feedback-triage | 兩筆新回報開成 #2636、#2637，archive 對賬 215/215、留言對賬 214/215 | 質疑文章取向的回報先查證，不直接照讀者說法改 | [→](memory/2026-12-24-070412-twmd-feedback-triage.md) |
+| 2026-12-24 | 083241-twmd-maintainer-daily | 七 PR 合併；韓文十篇照讀者校讀改好；`<0xNN>` 殘渣補產線閘、73 篇排重翻；發現主權避用詞表幾乎沒送進 prompt（佇列 #178） | 閘門有輸出不等於消費者照它行動 | [→](memory/2026-12-24-083241-twmd-maintainer-daily.md) |
+| 2026-12-24 | 151958-semiont-mainline | 收完 15 支投稿 PR：hansai-art 34 篇裡 22 篇修後成頁、11 篇併入既有條目；#2567、#2569 只收報告與檢查 | 格式全過的稿子常是數字對、句子錯；審稿建議也要開來源再採用 | [→](memory/2026-12-24-151958-semiont-mainline.md) |
+| 2026-12-25 | 054005-twmd-routine-sync | 對賬零漂移；主工作樹跟 origin 分岔 75 對 822、推送連擋 502 次，未動，交維護班；八條 launchd 維持原狀等哲宇 | 綠燈只講它量的那一格，旁邊那一格要另外說 | [→](memory/2026-12-25-054005-twmd-routine-sync.md) |
+| 2026-12-25 | 060200-twmd-data-refresh-am | 主工作樹落後 889 個 commit，改在隔離工作樹刷新；文章 1,506、零過期；分享圖第六天缺同樣五個套件 | 換地方跑，先問哪些只在本機的輸入沒跟過來 | [→](memory/2026-12-25-060200-twmd-data-refresh-am.md) |
+| 2026-12-25 | 064325-twmd-spore-harvest-am | 六支孢子補數字，零則新留言；〈聖嬰與台灣的冬天〉第一天 209 次瀏覽，補強回覆草稿等哲宇；修好 Threads 掃描遇逾時整支中斷 | 對照查詢除了驗零，也會驗到工具自己 | [→](memory/2026-12-25-064325-twmd-spore-harvest-am.md) |
+| 2026-12-25 | 091848-twmd-maintainer-daily | 合併 86 對 1,288 的分岔（擋路的是昨天沒 commit 的維護紀錄）；收 15 支投稿 PR，關 9 則對應回報 | 寫好的紀錄沒 commit，會擋住共用工作樹上別人的推送 | [→](memory/2026-12-25-091848-twmd-maintainer-daily.md) |

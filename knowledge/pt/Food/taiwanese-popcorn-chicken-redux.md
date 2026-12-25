@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T14:17:13.887544+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T18:20:04.882816+00:00'
 ---
 
 > **Resumo em 30 segundos:** O frango frito com sal e pimenta é o petisco frito mais representativo da comida de rua taiwanesa. Em 1975, Chen Ting-chih montou a primeira banca em Ximending, Taipé, fritando pedaços de frango com um tempero especial, salpicando sal e pimenta e manjericão tailandês, e fez sucesso imediato[^1]. Cinquenta anos depois, as bancas de frango frito com sal e pimenta espalham-se por cada esquina, mercado noturno e bairro residencial de Taiwan. A CNN incluiu-o duas vezes na lista das «comidas sem as quais Taiwan não pode viver»[^2], mas o seu traço mais único não é o sabor — é a sua existência como uma «infraestrutura noturna»: não precisa de loja, não precisa de letreiro, basta um carrinho, uma panela de óleo e um punhado de manjericão tailandês para abrir o negócio.
@@ -43,15 +43,15 @@ No norte, usa-se mais «鹽酥雞»; no sul e no centro, muitos chamam «鹹酥�
 
 Mas o debate persiste porque ambos os caracteres fazem sentido: «sal» refere-se ao modo de temperar (sal e pimenta), «salgado» refere-se ao sabor. A seriedade com que os taiwaneses levam esta questão é provavelmente comparável à dos italianos a discutir qual cidade tem a pizza mais autêntica.
 
-## Um bufê dentro de uma panela de óleo
+## Um buffet num único tacho de óleo
 
-O verdadeiramente único no frango frito com sal e pimenta não é só o frango.
+O que torna o _yan su ji_ verdadeiramente único não é apenas o frango.
 
-Ao chegar a uma banca, vê-se uma fileira inteira de ingredientes: pedaços de frango, pele de frango, tempura doce (甜不辣), couve-flor, vagem, cogumelo eryngii, bolo de sangue de arroz (米血糕), pão de vapor prateado (銀絲卷), tofu folhado (百頁豆腐), ponta de asa de frango, lula… Você escolhe com a pinça, coloca no cesto, entrega ao dono, e tudo vai junto para a panela. Antes de tirar, joga-se um punhado de manjericão tailandês para perfumar, escorre-se o óleo, salpica-se sal e pimenta, mistura-se alho picado, e enfia-se tudo no saco de papel[^6].
+Ao aproximar-se de uma banca de _yan su ji_, verá uma fileira inteira de ingredientes: pedaços de frango, pele de frango, _oden_ (tempura de massa de peixe), brócolos, feijão verde, cogumelos eryngii, bolinhos de sangue (_mi xue gao_), rolinhos de massa fritos, tofu de seda, pedaços de cartilagem, lula... Você escolhe o que quer comer e entrega ao proprietário; tudo é colocado no tacho para fritar junto. Antes de retirar do óleo, joga-se um punhado de manjericão taiwanês (_jiu ceng ta_) para perfumar, escorre-se o óleo, polvilha-se sal e pimenta e mistura-se alho picado, servindo tudo num saco de papel[^6].
 
-> **📝 Nota da curadoria:** Este modelo de «você escolhe, eu frito» é quase impossível de encontrar noutra parte do mundo na comida de rua. Não é uma loja de frango frito (onde só pede do cardápio), nem um bufê (onde você se serve e come). É uma loja de fritura personalizada na hora — cada saco que sai tem uma combinação diferente.
+> **📝 Ponto de vista da curadoria:** Este método de "você escolhe, eu frito" situa-se entre uma loja de frango frito e um buffet: numa loja de frango frito, pede-se conforme o menu; num buffet, pega-se na comida e come-se; numa banca de _yan su ji_, escolhe-se primeiro para depois fritar. A combinação em cada saco que cada pessoa recebe é sempre diferente.
 
-O manjericão tailandês é a alma. O manjericão tailandês de Taiwan tem aroma mais intenso que o manjericão italiano; ao cair no óleo quente, o perfume herbáceo mistura-se a um leve picante e explode — é a chave que distingue o frango frito com sal e pimenta de Taiwan de todos os frangos fritos do mundo. O momento de o adicionar também tem ciência: cedo demais perde o aroma, tarde demais não infunde; os veteranos jogam-no logo após tirar da panela, usando o calor residual para libertar o perfume. Frango frito com sal e pimenta sem manjericão tailandês é como hambúrguer sem cebola: tecnicamente possível, espiritualmente incompleto.
+O manjericão taiwanês (_jiu ceng ta_) é a alma do prato. O aroma do manjericão taiwanês é mais intenso do que o do manjericão italiano; no momento em que é lançado no óleo quente, o aroma herbáceo mistura-se com um toque ligeiramente picante e explode. Este é o elemento crucial que distingue o _yan su ji_ de todos os frangos fritos do mundo. O momento da adição também é rigoroso: se for demasiado cedo, o aroma perde-se; se for demasiado tarde, não se integra. Os veteranos adicionam-no imediatamente após retirar do óleo, usando o calor residual para libertar todo o perfume. Um _yan su ji_ sem manjericão taiwanês é como um hambúrguer sem cebola: tecnicamente possível, mas espiritualmente incompleto.
 
 ## Frango frito salgado vs. karaage japonês: duas filosofias numa só fritura
 

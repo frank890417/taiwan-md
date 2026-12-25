@@ -8009,6 +8009,42 @@
       "source": "harvest"
     },
     {
+      "spore": 177,
+      "dPlus": 21,
+      "at": "2026-12-23 13:09",
+      "batch": "batch-2026-12-23-3-spores",
+      "views": 1790,
+      "likes": 74,
+      "reposts": 16,
+      "comments": 4,
+      "shares": 9,
+      "source": "threads_api"
+    },
+    {
+      "spore": 177,
+      "dPlus": 22,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": 1791,
+      "likes": 74,
+      "reposts": 16,
+      "comments": 4,
+      "shares": 9,
+      "source": "threads_api"
+    },
+    {
+      "spore": 177,
+      "dPlus": 23,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": 1793,
+      "likes": 74,
+      "reposts": 16,
+      "comments": 4,
+      "shares": 9,
+      "source": "threads_api"
+    },
+    {
       "spore": 178,
       "dPlus": 4,
       "at": "2026-12-06 06:40",
@@ -8165,6 +8201,42 @@
       "source": "harvest"
     },
     {
+      "spore": 179,
+      "dPlus": 19,
+      "at": "2026-12-23 13:09",
+      "batch": "batch-2026-12-23-3-spores",
+      "views": 6439,
+      "likes": 434,
+      "reposts": 58,
+      "comments": 20,
+      "shares": 43,
+      "source": "threads_api"
+    },
+    {
+      "spore": 179,
+      "dPlus": 20,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": 6441,
+      "likes": 434,
+      "reposts": 58,
+      "comments": 20,
+      "shares": 43,
+      "source": "threads_api"
+    },
+    {
+      "spore": 179,
+      "dPlus": 21,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": 6446,
+      "likes": 434,
+      "reposts": 58,
+      "comments": 20,
+      "shares": 43,
+      "source": "threads_api"
+    },
+    {
       "spore": 180,
       "dPlus": 2,
       "at": "2026-12-06 06:40",
@@ -8237,6 +8309,18 @@
       "source": "harvest"
     },
     {
+      "spore": 180,
+      "dPlus": 20,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": 18248,
+      "likes": 948,
+      "reposts": 142,
+      "comments": 3,
+      "shares": 148,
+      "source": "harvest"
+    },
+    {
       "spore": 181,
       "dPlus": 14,
       "at": "2026-12-18 06:41",
@@ -8259,6 +8343,102 @@
       "comments": 0,
       "shares": null,
       "source": "harvest"
+    },
+    {
+      "spore": 183,
+      "dPlus": 0,
+      "at": "2026-12-23 13:09",
+      "batch": "batch-2026-12-23-3-spores",
+      "views": 217,
+      "likes": 1,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
+      "spore": 183,
+      "dPlus": 1,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": 518,
+      "likes": 1,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
+      "spore": 183,
+      "dPlus": 2,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": 541,
+      "likes": 1,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
+      "spore": 184,
+      "dPlus": 1,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": 154,
+      "likes": 1,
+      "reposts": 1,
+      "comments": 0,
+      "shares": 1,
+      "source": "harvest"
+    },
+    {
+      "spore": 184,
+      "dPlus": 2,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": 195,
+      "likes": 1,
+      "reposts": 1,
+      "comments": 0,
+      "shares": 1,
+      "source": "harvest"
+    },
+    {
+      "spore": 185,
+      "dPlus": 1,
+      "at": "2026-12-24 06:42",
+      "batch": "batch-2026-12-24-6-spores",
+      "views": null,
+      "likes": 0,
+      "reposts": null,
+      "comments": 0,
+      "shares": null,
+      "source": "harvest"
+    },
+    {
+      "spore": 185,
+      "dPlus": 2,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": null,
+      "likes": 0,
+      "reposts": null,
+      "comments": 0,
+      "shares": null,
+      "source": "harvest"
+    },
+    {
+      "spore": 187,
+      "dPlus": 1,
+      "at": "2026-12-25 06:43",
+      "batch": "batch-2026-12-25-6-spores",
+      "views": 209,
+      "likes": 1,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
     }
   ]
 }

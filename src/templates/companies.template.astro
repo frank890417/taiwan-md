@@ -1,4 +1,5 @@
 ---
+import { tx } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import {
@@ -69,6 +70,14 @@ const money = (v: number) =>
     : (v / 10).toLocaleString(undefined, { maximumFractionDigits: 1 });
 
 const ti = useIndustryT(lang);
+// 泡泡圖提示框的字：瀏覽器端沒有譯文表，在這裡取好傳進去
+const tipCopy = {
+  marketCap: tx('Market Cap', lang, '市值'),
+  revenue: tx('Revenue', lang, '營收'),
+  employees: tx('Employees', lang, '員工'),
+  founded: tx('Founded', lang, '成立'),
+  link: tx('→ Read article', lang, '→ 看公司條目'),
+};
 // 歷年年底前十名（證交所歷史股數 × 收盤價；資料與 /industry 第五節同一份）
 const mh = (industrySeries as any).marketHistory as any | undefined;
 const mhCols = mh
@@ -395,7 +404,7 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
   </main>
 
   <!-- D3 Bubble Chart -->
-  <script define:vars={{ companies, sectorColors, lang }}>
+  <script define:vars={{ companies, sectorColors, lang, tipCopy }}>
     const data = companies;
     const colors = sectorColors;
     const currentLang = lang;
@@ -563,14 +572,14 @@ const chainsHref = translatePath('/industry/supply-chain-map/');
       renderLabels();
 
       const tooltipData = {
-        marketCap: lang === 'zh-TW' ? '市值' : 'Market Cap',
-        revenue: lang === 'zh-TW' ? '營收' : 'Revenue',
-        employees: lang === 'zh-TW' ? '員工' : 'Employees',
-        founded: lang === 'zh-TW' ? '成立' : 'Founded',
+        marketCap: tipCopy.marketCap,
+        revenue: tipCopy.revenue,
+        employees: tipCopy.employees,
+        founded: tipCopy.founded,
         unit: isZh ? '億 TWD' : 'B TWD',
         people: lang === 'zh-TW' ? '人' : '',
         year: lang === 'zh-TW' ? '年' : '',
-        link: lang === 'zh-TW' ? '→ 看公司條目' : '→ Read article',
+        link: tipCopy.link,
       };
       // Same 億→B conversion as the bubble labels; tooltip and label must not
       // disagree about the same company (#1317).

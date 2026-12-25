@@ -26,6 +26,7 @@
  *    their wishlist — that's the "help us collect this" pattern.
  */
 
+import { tx } from '../i18n/overlay.ts';
 import type { Lang } from '../types';
 import { getFallbackChain } from '../i18n/utils';
 
@@ -76,6 +77,8 @@ export function localize(field: Localized, lang: Lang): string {
   // ru/de → en, pt → es → en) like `t()` does. It used to jump straight to
   // zh-TW, so /ar/ /ru/ /de/ soundscape rendered Chinese under an Arabic,
   // Russian or German <html lang>.
+  if (lang !== 'zh-TW' && !field[lang] && field.en)
+    return tx(field.en, lang, field['zh-TW']);
   for (const code of getFallbackChain(lang)) {
     const val = field[code];
     if (val !== undefined && val !== '') return val;
@@ -432,7 +435,7 @@ export const categories: SoundCategory[] = [
         },
         description: {
           'zh-TW': '在全家便利商店購買飲料時店內錄製的聲音',
-          en: 'Sounds recorded in Familymart while buying drinks'
+          en: 'Sounds recorded in Familymart while buying drinks',
         },
         contributor: 'iigmir',
         date: '2026-09',
@@ -442,11 +445,11 @@ export const categories: SoundCategory[] = [
         file: 'taichung-south-taichung-south-hoshinchun-truck.mp3',
         location: {
           'zh-TW': '台中南區',
-          en: 'South District, Taichung'
+          en: 'South District, Taichung',
         },
         description: {
           'zh-TW': '街頭的選舉宣傳車，以國語和臺語發音',
-          en: 'An election campaign truck'
+          en: 'An election campaign truck',
         },
         contributor: 'iigmir',
         date: '2026-10',
@@ -456,11 +459,11 @@ export const categories: SoundCategory[] = [
         file: 'taichung-west-changyiantong-truck.mp3',
         location: {
           'zh-TW': '台中南屯',
-          en: 'Nantun District, Taichung'
+          en: 'Nantun District, Taichung',
         },
         description: {
           'zh-TW': '街頭的選舉宣傳車、被宣傳車嚇哭的小朋友、以及安撫小孩的媽媽',
-          en: 'An election campaign truck, a child scared by the truck, and his mother appeasing him'
+          en: 'An election campaign truck, a child scared by the truck, and his mother appeasing him',
         },
         contributor: 'iigmir',
         date: '2026-10',

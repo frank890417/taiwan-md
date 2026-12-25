@@ -246,9 +246,7 @@
   "awesome": {
     "gloss": "대만은 厲害 / 讚, 중국은 給力",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b",
-    "notes": "중국 「贊」= 대만 「讚」(칭찬/훌륭하다는 의미). 대만은 「讚」이라는 글자를 사용하며, 중국은 이를 간체자로 「赞」이라 쓰고 번체로 돌아오면 「贊」이 됩니다.",
-    "textHash": "156fc8ba9723"
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "너무 좋아서 죽을 것 같다는 감탄사",
@@ -2614,6 +2612,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "문맥 창",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Starting work / On duty",
     "glossHash": "eb342ba8d9aa",
@@ -4255,6 +4258,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "보따리, 비유적 부담, 또는 만담의 웃음 소재",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "배송비 포함",
     "glossHash": "1403db030037",
@@ -5419,6 +5427,11 @@
   "大區塊": {
     "gloss": "매크로 블록",
     "glossHash": "a9677c4f2e9f",
+    "model": "gemma4:12b"
+  },
+  "大型語言模型": {
+    "gloss": "대규모 언어 모델 (LLM)",
+    "glossHash": "852d197d7a2d",
     "model": "gemma4:12b"
   },
   "大型電腦": {
@@ -7031,6 +7044,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "사람이나 동물의 스트레스 또는 스트레스 반응",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "응용 프로그램",
     "glossHash": "50697616c47f",
@@ -7101,6 +7119,11 @@
     "notes": "출처: caris-events/invade (CC0)",
     "origin": "수동 변속기 차량을 의미하며, 자동 변속기와 대비되는 표현입니다.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "처음부터 직접 손으로 만드는 것",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "게임 컨트롤러",
@@ -7516,6 +7539,11 @@
     "origin": "push notification 번역의 분화: 대만은 「推播通知」(Push Notification)로 번역하고(「推播」), 중국은 「推送」(Push)로 번역합니다(「推送」). 대만 휴대폰 인터페이스(Apple, Google 번체 버전)는 「推播」로 고정되어 있으며, 중국 앱 및 간체 인터페이스에서는 「推送」을 사용합니다. 중국 앱(샤오홍슈, 틱톡)을 사용하는 대만 사용자는 설정 페이지에서 「推送」을 볼 수 있습니다.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "AI 모델의 추론 (학습 후 입력 처리)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "매립지",
     "glossHash": "ab3bcafdf999",
@@ -7639,6 +7667,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "장식품",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "카메라",
     "glossHash": "097da6c26279",
@@ -7670,6 +7703,11 @@
     "notes": "출처: caris-events/invade (CC0)",
     "origin": "어떤 기능을 사용할 수 있는 능력이 충분함.",
     "textHash": "da29f99fe9d0"
+  },
+  "支援向量機": {
+    "gloss": "서포트 벡터 머신 (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
   },
   "放飛自我": {
     "gloss": "자유롭게 행동하거나 제약 없이 행동함",
@@ -7715,6 +7753,11 @@
   "整合裝置電路": {
     "gloss": "집적 회로",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "디지털 트윈",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -7882,6 +7925,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "문화, 또는 개인의 학식과 교양",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "텍스트 박스",
     "glossHash": "7aae9a744832",
@@ -7905,6 +7953,11 @@
     "origin": "추석 전후의 마두(麻豆) 文旦. 2024년 9월 Threads에서 누군가 「在台灣請說柚子，我們沒有叫文旦的東西」(대만에서는 유즈라고 말해달라, 우리는 문단이라고 부르는 것이 없다)라고 말함. 풍전매(風傳媒)는 〈「在台灣請說柚子！」文旦被指是支語〉라는 제목으로 보도했고, 유자 농가는 「麻豆文旦是學名」(마두 문단은 학명이다)라고 답변함. 2026년 9월 NOWnews가 이 과거 사건을 다시 언급하며 농량서(農糧署)의 설명을 인용함: 文旦은 유즈 종류 중 하나이며, 통칭되는 柚子는 대부분 文旦을 가리키지만, 文旦은 柚子 중 하나일 뿐임. 《重編國語辭典》에 「文旦」이 수록되어 있으며, 이는 유즈의 재배 품종이며 대만에서 널리 재배됨을 설명함. 교육부의 《臺灣台語常用詞辭典》에도 「文旦 bûn-tàn」이 수록되어 있음.",
     "fork_cause": "분분함 없음. 품종명과 통칭을 혼동한 것을 지적함.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "문명, 또는 예의 바르고 품격 있는 행동",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "문서 처리",
@@ -10951,6 +11004,11 @@
     "glossHash": "45c30cb48f7d",
     "model": "gemma4:12b"
   },
+  "自洽": {
+    "gloss": "논리적으로 앞뒤가 맞음",
+    "glossHash": "0a3823f39a46",
+    "model": "gemma4:12b"
+  },
   "自然搜尋流量": {
     "gloss": "자연 검색 유입량",
     "glossHash": "62bdb1d047bd",
@@ -11884,6 +11942,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "음성 인식",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "오해 / 잘못된 개념",
     "glossHash": "b228dc38bf57",
@@ -11999,6 +12062,13 @@
     "gloss": "분산",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "model": "gemma4:12b",
+    "notes": "중국 「贊」= 대만 「讚」(칭찬/훌륭하다는 의미). 대만은 「讚」이라는 글자를 사용하며, 중국은 이를 간체자로 「赞」이라 쓰고 번체로 돌아오면 「贊」이 됩니다.",
+    "textHash": "156fc8ba9723",
+    "gloss": "최고, 멋지다",
+    "glossHash": "e2dc6ff2b5a5"
   },
   "谷子": {
     "gloss": "굿즈",
@@ -12207,6 +12277,11 @@
   "資料鏈結": {
     "gloss": "데이터 링크",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "데이터셋",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12604,6 +12679,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "전이 학습",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "짐바브웨",
     "glossHash": "e277ced0b907",
@@ -12884,6 +12964,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "순환 신경망 (RNN)",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "원격",
     "glossHash": "65c9022ead55",
@@ -12967,6 +13052,11 @@
     "notes": "「N＋感」조어 공식의 확장(동일 유형: 鬆弛感, 活人感), 2026년 상반기 샤오홍슈(小紅書) 핫 트렌드 단어로 선정되어 관찰 목록에 포함됨.",
     "origin": "중국 샤오홍슈 2026년 올해의 핫 트렌드 단어 중 하나로, 타인(특히 가족 어른)이 개인의 삶에 과도하게 개입하는 것을 거부하는 사교적 태도를 의미하며, 주로 가족 세대 갈등 주제(예: 설날에 결혼 등 개인적인 일에 대해 질문받는 상황)와 함께 논의됨. 대만 개념으로는 「界線」(경계) 또는 「分寸」(분수/정도)와 유사하나, 고정된 단어로서 대만 인터넷에서 널리 사용되는 사례는 아직 확인되지 않음.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "엣지 컴퓨팅",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "주변부 통계량",
@@ -14019,6 +14109,11 @@
   "風濕科": {
     "gloss": "류마티스 내과",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "멋지고 세련된 모습",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

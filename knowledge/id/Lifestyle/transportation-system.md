@@ -1,6 +1,6 @@
 ---
-title: 'Sistem Transportasi Taiwan: Bagaimana Sebuah Pulau Memampatkan Diri Menjadi 90 Menit'
-description: 'Pada tahun 1946, Taiwan tiba-tiba berubah dari mengemudi di kiri ke kanan. Pegunungan Tengah melintang dari utara ke selatan sepanjang 273 kilometer, membelah pulau seluas 36.000 kilometer persegi menjadi dua bagian timur dan barat. Enam puluh tahun kemudian, kereta cepat memampatkan jarak 394 kilometer menjadi 90 menit, dan Terowongan Xueshan mempersingkat perjalanan ke Yilan dari 2 jam menjadi 40 menit. Sepuluh tahun lagi, empat belas juta sepeda motor menyumbati setiap persimpangan. Kisah transportasi pulau ini adalah kisah identitasnya.'
+title: 'Sistem Transportasi Taiwan: Bagaimana Sebuah Pulau Mengompres Dirinya Menjadi 90 Menit'
+description: 'Pada tahun 1946, Taiwan berubah dari setir kiri ke setir kanan dalam semalam. Pegunungan Tengah membentang dari utara ke selatan, membelah pulau seluas 36.000 kilometer persegi ini menjadi dua bagian timur dan barat. Enam puluh tahun kemudian, Kereta Cepat (HSR) mengompres jarak 394 km menjadi 90 menit, dan Terowongan Xueshan memangkas perjalanan ke Yilan dari 2 jam menjadi 40 menit. Sepuluh tahun kemudian, 14 juta sepeda motor memenuhi setiap persimpangan jalan. Kisah transportasi pulau ini adalah kisah identitasnya.'
 date: 2026-04-26
 category: 'Lifestyle'
 tags:
@@ -13,7 +13,7 @@ tags:
     'Gogoro',
     'EasyCard',
     'Penerbangan',
-    'Angkutan Laut',
+    'Pelayaran',
     'Terowongan Xueshan',
   ]
 subcategory: '交通與移動'
@@ -42,10 +42,10 @@ datasets:
     why: '文中「2023 年死亡超過 3,000 人」是全國數字，這是同一條曲線的單一直轄市 24 年序列'
     verified: 2026-06-10
 translatedFrom: 'Lifestyle/台灣交通系統.md'
-sourceCommitSha: '43e4f0bd21'
-sourceContentHash: 'sha256:4d9178ed213c2c69'
-sourceBodyHash: 'sha256:6af5218200c9be2b'
-translatedAt: '2026-12-04T07:12:54.867301+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:9d80f7c305c5c614'
+sourceBodyHash: 'sha256:747cb56177e76717'
+translatedAt: '2026-12-24T13:12:09.909269+00:00'
 ---
 
 # Sistem Transportasi Taiwan: Bagaimana Sebuah Pulau Memperkecil Diri Menjadi 90 Menit
@@ -60,28 +60,28 @@ Tidak ada masa transisi, tidak ada area uji coba. Pengemudi di jalan yang sama, 
 
 Pembalikan cermin ini adalah momen paling kasar dalam sejarah transportasi Taiwan. Namun ini juga merupakan metafora: sistem transportasi pulau ini tidak pernah tumbuh perlahan, melainkan dibentuk ulang berulang kali oleh keputusan-keputusan.
 
-## Pegunungan Tengah: Dinding yang Membelah Pulau Menjadi Dua Bagian
+## Pegunungan Central: Tembok yang Membelah Pulau Menjadi Dua
 
-Untuk memahami transportasi Taiwan, harus memahami bentuk pulau ini terlebih dahulu.
+Untuk memahami transportasi di Taiwan, seseorang harus terlebih dahulu memahami bentuk pulau ini.
 
-Panjang 394 km, lebar 144 km, luas 36.193 km². Pegunungan Tengah melintang dari utara ke selatan sekitar 273 km, dengan ketinggian rata-rata melebihi 2.000 meter, membelah pulau ini menjadi dua bagian yang sama sekali berbeda[^21]. Bagian barat adalah koridor dataran rendah di bawah ketinggian 100 meter, dari Keelung hingga Kaohsiung datar sepanjang jalan, menampung 90% populasi Taiwan, lima dari enam kota metropolitan, dan semua pabrik proses lanjutan TSMC. Bagian timur adalah dua kabupaten Hualien dan Taitung, populasi gabungan kurang dari 600 ribu, bergantung pada satu jalur kereta api (Linha Utara / Linha Selatan) dan satu jalan raya (Suhua / Linha Selatan) untuk menjaga koneksi ke luar.
+Pulau ini memiliki panjang 394 kilometer, lebar 144 kilometer, dan luas wilayah 35.808 kilometer persegi[^21]. Pegunungan Central membentang dari Suao di utara hingga Eluanbi di selatan dengan jarak garis lurus sekitar 320 kilometer, membelah pulau ini menjadi dua bagian yang sepenuhnya berbeda[^29]. Bagian barat adalah koridor dataran rendah dengan ketinggian di bawah 100 meter di atas permukaan laut, membentang datar dari Keelung hingga Kaohsiung; wilayah ini menampung 90% populasi Taiwan, lima dari enam kota metropolitan, serta seluruh pabrik proses canggih milik TSMC. Bagian timur terdiri dari dua kabupaten, Hualien dan Taitung, dengan total populasi kurang dari 600.000 jiwa, yang bergantung pada satu jalur kereta api (jalur melingkar utara/selatan) dan satu jalur jalan raya (Suhua / jalur melingkar selatan) untuk menjaga konektivitas ke luar.
 
-![Mulut Terowongan Xueshan Jalan Tol Nasional Nomor 5, sebuah kendaraan sedang memasuki terowongan, di samping mulut terowongan ada gedung manajemen bergaris merah-putih dan lereng bukit](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
+![Mulut Terowongan Xueshan di Jalan Nasional No. 5, sebuah mobil sedang memasuki terowongan, di samping mulut terowongan terdapat bangunan manajemen berwarna merah putih dan lereng gunung](/article-images/lifestyle/hsuehshan-tunnel-portal-2008.webp)
 
-_Mulut Terowongan Xueshan tahun 2008, dua tahun setelah dibuka. 12,9 km perut gunung, mengubah rute Taipei ke Yilan dari melintasi gunung menjadi menembus gunung. Foto: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
+_Mulut Terowongan Xueshan pada tahun 2008, dua tahun setelah mulai beroperasi. Terowongan sepanjang 12,9 km di perut gunung ini mengubah perjalanan dari Taipei ke Yilan yang semula harus melewati gunung menjadi menembus gunung. Photo: pacificmorningpost. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_25,_2008_Hsuehshan_Tunnel.jpg)._
 
-Dinding geografis ini membentuk prioritas semua proyek transportasi besar. Sebelum Terowongan Xueshan dibuka pada 2006, perjalanan dari Taipei ke Yilan harus melewati Jalan Raya Bei-Yi atau naik Kereta Api Linha Utara, tempuh hampir 2 jam. Terowongan Xueshan sepanjang 12,9 km, terowongan jalan raya terpanjang kedua di Asia saat itu, memendekkan perjalanan itu menjadi 40 menit[^22]. Pada 2020 seluruh jalur Perbaikan Suhua dibuka, segar pantai berbahaya dari Su'ao ke Chongde diluruskan dan ditutupi terowongan, dari 2,5 jam dipendekkan menjadi 1 jam, namun sekaligus memicu kontroversi lingkungan: berapa biaya alam yang harus dibayar untuk kenyamanan transportasi, tidak ada konsensus[^23].
+Tembok geografis ini membentuk prioritas semua pembangunan transportasi besar. Sebelum Terowongan Xueshan dibuka pada tahun 2006, perjalanan dari Taipei ke Yilan harus memutar melalui Jalan Raya Bei-Yi atau menggunakan jalur kereta api melingkar utara, dengan waktu tempuh hampir 2 jam. Terowongan Xueshan yang sepanjang 12,9 km—merupakan terowongan jalan raya terpanjang kedua di Asia pada saat itu—memangkas waktu perjalanan tersebut menjadi hanya 40 menit[^22]. Pada tahun 2020, seluruh jalur peningkatan Suhua (Suhua Improvement Project) resmi dibuka, di mana rute pesisir yang berbahaya dari Suao ke Chongde telah diluruskan dan dilengkapi dengan terowongan, memangkas waktu tempuh dari 2,5 jam menjadi 1 jam. Namun, hal ini juga memicu kontroversi lingkungan: belum ada konsensus mengenai seberapa besar biaya alam yang harus dibayar demi kenyamanan transportasi[^23].
 
 ```tw-slope
-Terowongan Xueshan (2006) dan Perbaikan Suhua (2020), masing-masing memotong waktu tempuh lebih dari 60% (menit)
-Sebelum Dibuka | Sesudah Dibuka
+Terowongan Xueshan (2006) dan Peningkatan Suhua (2020), masing-masing memangkas waktu tempuh lebih dari 60% (menit)
+Sebelum Dibuka | Setelah Dibuka
 Taipei → Yilan | 120 | 40
-Su'ao → Chongde | 150 | 60
-Sumber: Terowongan Xueshan Jalan Tol Nasional Nomor 5, Data Proyek Perbaikan Suhua Jalur Provinsi 9 (disusun dari entri Wikipedia)
+Suao → Chongde | 150 | 60
+Sumber: Data proyek Terowongan Xueshan Jalan Nasional No. 5 dan Peningkatan Suhua Jalur Taiwan 9 (disusun dari entri Wikipedia)
 ```
 
 > **📝 Catatan Kurator**
-> Pegunungan Tengah adalah 'parameter tidak bisa dikompromikan' dalam pembangunan transportasi Taiwan. Setiap terowongan lintas gunung memiliki tingkat kesulitan teknik yang membuat biaya konstruksi melonjak dan masa pembangunan berpanjangan lebih dari sepuluh tahun. Itulah mengapa Kereta Cepat melewati koridor barat (dataran rendah), kecepatan utara-selatan jauh lebih cepat dari timur-barat, dan wilayah Hualien-Taitung hingga kini tidak memiliki jalan tol. Geografi menentukan ketergantungan rute.
+> Pegunungan Central adalah "parameter yang tidak dapat dikompromikan" dalam pembangunan transportasi Taiwan. Tingkat kesulitan setiap proyek terowongan lintas gunung melipatgandakan biaya konstruksi dan memperpanjang masa pengerjaan hingga lebih dari sepuluh tahun. Itulah sebabnya Kereta Cepat melewati koridor barat (dataran rendah), itulah sebabnya kecepatan perjalanan utara-selatan jauh lebih cepat daripada timur-barat, dan itulah sebabnya wilayah Hualien-Taitung hingga kini belum memiliki jalan tol. Geografi menentukan ketergantungan pada rute (_path dependency_).
 
 ## Kereta Cepat: Sebuah Taruhan Politik Memilih Jepang
 
@@ -248,58 +248,60 @@ Kelima gambar CC/domain publik dalam artikel ini di-cache di `public/article-ima
 
 ## Referensi
 
-[^1]: [Lalu lintas kiri dan kanan — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Pada 8 Juni 1946, Taiwan beralih dari mengemudi di kiri ke kanan, mengikuti peraturan terpadu Pemerintah Nasional
+[^1]: [Left- and right-hand traffic — Wikipedia](https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic) — Pada 8 Juni 1946, Taiwan beralih dari kemudi kiri ke kemudi kanan untuk menyesuaikan dengan peraturan seragam Pemerintah Nasional
 
-[^2]: [Kereta Cepat Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Proses keputusan pada 2000 beralih dari sistem TGV Eropa ke Shinkansen Jepang
+[^2]: [Taiwan High Speed Rail — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%AB%98%E9%90%B5) — Proses pengambilan keputusan untuk mengubah pilihan dari sistem TGV Eropa ke Shinkansen Jepang pada tahun 2000
 
-[^3]: [Economic Daily: Penumpang Kereta Cepat Melonjak Melebihi Puncak Pra-Pandemi](https://money.udn.com/money/story/8888/7723056) — Seluruh tahun 2024 mengangkut 78,25 juta penumpang, rata-rata 214.000 per hari
+[^3]: [Economic Daily: Volume Penumpang HSR Meledak, Melampaui Puncak Pra-Pandemi](https://money.udn.com/money/story/8888/7723056) — Total perjalanan tahunan 2024 mencapai 78,25 juta orang, dengan rata-rata harian 214.000 orang
 
-[^4]: [Situs Resmi Kereta Cepat Taiwan: Informasi Perusahaan](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Kumulatif mendekati 1 miliar penumpang (per awal 2026)
+[^4]: [Situs Resmi Taiwan High Speed Rail: Informasi Perusahaan](https://www.thsrc.com.tw/corp/9571df11-8524-4935-8a46-0d5a72e6bc7c) — Akumulasi penumpang mendekati 1 miliar orang (hingga awal tahun 2026)
 
-[^5]: [MRT Taipei — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Linha Muzha mulai beroperasi pada 28 Maret 1996
+[^5]: [Taipei Metro — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E6%8D%B7%E9%81%8B) — Jalur Wuzhou dibuka pada 28 Maret 1996
 
-[^6]: [Situs Resmi Perusahaan MRT Massal Taipei](https://www.metro.taipei/) — 117 stasiun, 131,1 km, rata-rata harian melebihi 2 juta penumpang
+[^6]: [Situs Resmi Taipei Rapid Transit Corporation](https://www.metro.taipei/) — 117 stasiun, 131,1 km, rata-rata penumpang harian melebihi 2 juta orang
 
-[^7]: Larangan makan-minum di MRT Taipei diberlakukan sejak mulai operasi 1996, pelanggar didenda NT$1,500–7,500. Ini konsensus jangka panjang masyarakat Taiwan.
+[^7]: Peraturan larangan makan dan minum di Taipei Metro telah diterapkan sejak pembukaan pada tahun 1996; pelanggar dikenakan denda NT$1.500-NT$7.500. Hal ini merupakan konsensus jangka panjang dalam masyarakat Taiwan
 
-[^8]: [LRT Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Ringkasan rute dan operasi LRT Lingkaran
+[^8]: [Kaohsiung LRT — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E8%BC%95%E8%BB%8C) — Rute trem melingkar dan gambaran operasional
 
-[^9]: Jumlah motor terdaftar di Taiwan sekitar 14 juta unit, sekitar 678 per 1.000 orang. Sumber: Statistik Biro Jalan Raya Kementerian Perhubungan.
+[^9]: Jumlah registrasi sepeda motor di Taiwan sekitar 14 juta unit, atau sekitar 678 unit per seribu orang. Sumber data: Statistik Biro Jalan Raya Kementerian Perhubungan
 
-[^10]: “Air terjun motor” (scooter waterfall) adalah sebutan umum wisatawan asing dan media sosial untuk rombongan motor di persimpangan Taiwan, video terkait tersebar luas di YouTube.
+[^10]: 'Scooter waterfall' adalah istilah umum yang digunakan oleh turis asing dan media sosial untuk menyebut kerumunan sepeda motor di persimpangan jalan di Taiwan; video terkait tersebar luas di YouTube
 
-[^11]: [Hukum Bahasa Sehari-hari: Khusus Hak Jalan Motor — Mengakhiri “Hukum Darurat Motor”?](https://opinion.udn.com/opinion/story/10043/6442871) — Menganalisis konteks historis dan perdebatan reformasi batasan hak jalan motor di Taiwan.
+[^11]: [Legal Plain Language: Topik Hak Jalan Sepeda Motor — Mematahkan Darurat Sepeda Motor?](https://opinion.udn.com/opinion/story/10043/6442871) — Analisis konteks sejarah dan debat reformasi mengenai pembatasan hak jalan sepeda motor di Taiwan
 
-[^12]: Korban jiwa kecelakaan lalu lintas Taiwan 2023 sekitar 3.000 orang, tingkat tinggi di antara negara maju. Kecelakaan motor mendominasi. Angka pasti merujuk Situs Informasi Keselamatan Jalan Kementerian Perhubungan.
+[^12]: Jumlah kematian akibat kecelakaan lalu lintas di Taiwan pada tahun 2023 adalah sekitar 3.000 orang, yang termasuk tingkat tinggi di antara negara-negara maju. Kecelakaan sepeda motor merupakan penyumbang terbesar. Angka spesifik harus mengacu pada Situs Pencarian Informasi Keselamatan Jalan Kementerian Perhubungan
 
-[^13]: [Situs Resmi Gogoro](https://www.gogoro.com/) — Penjelasan sistem pertukaran baterai dan informasi penempatan GoStation.
+[^13]: [Situs Resmi Gogoro](https://www.gogoro.com/) — Penjelasan sistem pertukaran baterai dan informasi penyebaran GoStation
 
-[^14]: [Hubungan Investor Gogoro: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Riwayat Horace Luke: Nike → Microsoft Xbox → Kepala Inovasi HTC → mendirikan Gogoro 2011.
+[^14]: [Gogoro Investor Relations: Horace Luke](https://investor.gogoro.com/management/horace-luke) — Riwayat Horace Luke: Nike → Microsoft Xbox → Chief Innovation Officer HTC → Mendirikan Gogoro pada tahun 2011
 
-[^15]: Jumlah stasiun pertukaran baterai Gogoro GoStation per 2025 melebihi 2.500 unit. Sumber: Data resmi Gogoro.
+[^15]: Jumlah stasiun pertukaran baterai Gogoro GoStation telah melebihi 2.500 unit hingga tahun 2025. Sumber data: Data resmi Gogoro
 
-[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Meluncur di Nasdaq AS pada April 2022, menjadi startup unicorn pertama Taiwan yang listing di AS
+[^16]: [Gogoro — Wikipedia](https://en.wikipedia.org/wiki/Gogoro) — Melantai di Nasdaq Amerika Serikat pada April 2022, menjadikannya startup unicorn pertama dari Taiwan yang melantai di bursa AS
 
-[^17]: Pangsa pasar sepeda motor listrik Taiwan sekitar 10% (perkiraan 2024), Gogoro terus mengalami kerugian berdasarkan informasi laporan keuangan publik
+[^17]: Pangsa pasar sepeda motor listrik di Taiwan sekitar 10% (estimasi tahun 2024); kerugian berkelanjutan Gogoro adalah informasi dalam laporan keuangan publik
 
-[^18]: [Situs Resmi YouBike Smile Bike](https://www.youbike.com.tw/) — Pengantar sistem dan informasi stasiun: lihat isi tautan asli
+[^18]: [Situs Resmi YouBike Smile Bike](https://www.youbike.com.tw/) — Pengenalan sistem dan informasi stasiun: Lihat detail lebih lanjut di dalam tautan asli
 
-[^19]: [Hasil Operasional YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Jumlah stasiun di Kota Taipei per Maret 2026 sekitar 1.745 unit
+[^19]: [Hasil Operasional YouBike](https://www.youbike.com.tw/region/taipei/operation/) — Jumlah stasiun di Kota Taipei hingga Maret 2026 adalah sekitar 1.745 unit
 
-[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Diluncurkan pada 2002, mengintegrasikan pembayaran multifungsi seperti MRT, bus, minimarket, dll.
+[^20]: [EasyCard — Wikipedia](https://zh.wikipedia.org/wiki/%E6%82%A0%E9%81%8A%E5%8D%A1) — Diluncurkan pada tahun 2002, mengintegrasikan berbagai pembayaran seperti MRT, bus, dan minimarket
 
-[^21]: [Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3) — Data geografis dasar: Pegunungan Tengah panjang ~273 km, luas 36.193 km², lebar timur-barat ~144 km
+[^21]: [Geography of Taiwan — Wikipedia](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Pulau utama Taiwan memiliki panjang 394 km, lebar 144 km, dan luas area 35.808 km²
 
-[^22]: [Terowongan Xueshan — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Panjang 12,9 km, dibuka 2006, proyek inti Tol Nasional No. 5 Chiang Wei-shui, mempersingkat perjalanan Taipei–Yilan dari ~2 jam jadi 40 menit
+[^22]: [Terowongan Xueshan — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%AA%E5%B1%B1%E9%9A%A7%E9%81%93) — Panjang 12,9 km, dibuka pada tahun 2006; merupakan proyek inti dari Jalan Tol Nasional No. 5 (Jang Wei-shui), yang memangkas waktu perjalanan dari Taipei ke Yilan dari sekitar 2 jam menjadi 40 menit
 
-[^23]: [Peningkatan Suhua — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Seluruh jalur dibuka 2020, perjalanan Su'ao–Chongde dari 2,5 jam jadi 1 jam, termasuk kontroversi lingkungan proyek
+[^23]: [Suhua Highway Improvement Project — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E9%84%A89%E7%B7%9A%E8%98%87%E8%8A%B1%E5%85%AC%E8%B7%AF%E5%B1%B1%E5%8D%80%E8%B7%AF%E5%BB%8A%E6%94%B9%E5%96%84%E8%A8%88%E7%95%AB) — Seluruh jalur dibuka pada tahun 2020, memangkas waktu perjalanan dari Suao ke bagian Chongde dari 2,5 jam menjadi 1 jam, termasuk kontroversi lingkungan terkait proyek
 
-[^24]: [Bandara Internasional Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Penumpang ~44 juta orang pada 2024, bandara internasional terbesar Taiwan
+[^24]: [Bandara Internasional Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4) — Volume penumpang pada tahun 2024 sekitar 44 juta orang, menjadikannya bandara internasional terbesar di Taiwan
 
-[^25]: [Terminal 3 Bandara Internasional Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Termasuk kemajuan proyek dan rencana kapasitas bandara naik jadi 82 juta penumpang setelah selesai
+[^25]: [Terminal 3 Bandara Internasional Taoyuan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%A1%83%E5%9C%92%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4%E7%AC%AC%E4%B8%89%E8%88%AA%E5%BB%88) — Termasuk kemajuan proyek dan perencanaan peningkatan kapasitas bandara menjadi 82 juta orang setelah selesai sepenuhnya
 
-[^26]: [Pelabuhan Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Termasuk narasi historis pernah jadi pelabuhan kontainer ketiga terbesar dunia pada 1980-an–2000-an
+[^26]: [Pelabuhan Kaohsiung — Wikipedia](https://zh.wikipedia.org/wiki/%E9%AB%98%E9%9B%84%E6%B8%AF) — Termasuk narasi sejarah saat pernah menjadi pelabuhan peti kemas terbesar ketiga di dunia pada periode 1980-2000an
 
-[^27]: [Lloyd's List Top 100 Pelabuhan Kontainer 2024](https://lloydslist.com/) — Peringkat pelabuhan kontainer global, 2024 Pelabuhan Kaohsiung peringkat 18, throughput ~9,43 juta TEU (peringkat tahunan pasti mengikuti pengumuman resmi)
+[^27]: [Lloyd's List Top 100 Container Ports 2024](https://lloydslist.com/) — Peringkat pelabuhan peti kemas global; pada tahun 2024 Pelabuhan Kaohsiung menempati peringkat ke-18 dengan volume throughput tahunan sekitar 9,43 juta TEU (peringkat tahunan spesifik mengacu pada pengumuman resmi)
 
-[^28]: [Pelabuhan Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Termasuk strategi transformasi homeport kruiser dan catatan kedatangan kruiser internasional 2024
+[^28]: [Pelabuhan Keelung — Wikipedia](https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%B8%AF) — Termasuk strategi transformasi menjadi pelabuhan utama kapal pesiar dan catatan sandar kapal pesiar internasional pada tahun 2024
+
+[^29]: [Pegunungan Central — Wikipedia](https://zh.wikipedia.org/zh-tw/%E4%B8%AD%E5%A4%AE%E5%B1%B1%E8%84%88) — Cakupan pegunungan dengan jarak garis lurus utara-selatan sekitar 320 km.

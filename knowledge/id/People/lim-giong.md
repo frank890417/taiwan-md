@@ -66,7 +66,7 @@ Film tentang generasi batas milenium, klub malam, dan malam Taipei berkabut ini,
 Sejak itu, hampir semua film Hou Hsiao-hsien ada nama Lim Giong. 2015 "Ci Ke Nie Yin Niang" di Cannes meraih Penghargaan Sutradara Terbaik, soundtrack Lim Giong juga mendapat pengakuan di "Penghargaan Original Soundtrack Film" di luar kompetisi utama——itu pengakuan internasional Cannes atas musik film elektronik Taiwan.[^12]
 
 > **💡 Tahukah Kamu**
-> Debut akting Lim Giong juga film Hou Hsiao-hsien. 1993 "Shao Nian Wo, An La!", ia memerankan orang pinggiran mafia Taiwan. Penampilan itu membuat Hou Hsiao-hsien mengingatnya; ia juga memastikan dirinya lebih ingin di balik kamera.
+> Penampilan film pertama Lim Giong juga terkait dengan Hou Hsiao-hsien. Pada Desember 1991, ia dan Lo Ta-yu, yang belum pernah bermain film, tampil sebagai cameo penyanyi dalam _Dust of Angels_ (少年吔，安啦！), hanya satu hari syuting.[^19] Film ini disutradarai Hsu Hsiao-ming, diproduseri Hou Hsiao-hsien, dan selesai pada 1992.[^20]
 
 ## Dari Taipei ke Shanxi: Lima Belas Tahun Jia Zhangke di Tiongkok
 
@@ -146,3 +146,7 @@ Kereta itu sudah meninggalkan peron Stasiun Taipei lama sekali. Remaja rambut ke
 [^17]: [Storm Media — Pindah Belakang 10 Lebih Tahun, Lim Giong: Tidak Akan Keluar Nyanyi Lagi](https://www.storm.mg/lifestyle/325203) — Wawancara 2017. Lim Giong tegas tidak keluar nyanyi alasan, sikap terhadap soundtrack komersial dan pandangan kerja.
 
 [^18]: [Kreator Musik Film Lim Giong — Halaman Pemenang Yayasan Kebudayaan dan Seni Nasional Ke-20](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — 2018 Ke-20 Penghargaan Seni Nasional pemenang, evaluasi resmi: "Di musik film Asia kontemporer bergaya khas, dan aktif terlibat kreasi lintas disiplin."
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

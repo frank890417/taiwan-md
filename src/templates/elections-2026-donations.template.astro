@@ -1,4 +1,5 @@
 ---
+import { pickLoc, txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import donationsDataRaw from '../data/elections-2026-donations.json';
@@ -1061,8 +1062,8 @@ const copyAll: Record<string, DonationsCopy> = {
 
 const lang = getLangFromUrl(Astro.url);
 const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
-const cl = lang in copyAll ? lang : 'en';
-const c = copyAll[cl];
+const cl = lang;
+const c = copyAll[lang] ?? txTree(copyAll.en, lang, copyAll['zh-TW']);
 const isZh = cl === 'zh-TW';
 
 // 日期：中文 2026/4/22、日文 2026年4月22日、其他 Apr 22, 2026
@@ -1101,7 +1102,7 @@ const timelineRows = data.timeline.map((t, i) => ({
 }));
 
 const areaLabel = (area: string) =>
-  isZh ? area : (areaI18n[area]?.[cl === 'ja' ? 'ja' : 'en'] ?? area);
+  isZh ? area : pickLoc({ zh: area, ...areaI18n[area] }, lang);
 const capFmt = (n: number) => n.toLocaleString('en-US');
 
 // 出處列：法條逐條連結＋公告文件

@@ -9,34 +9,34 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
-readingTime: 8
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp'
 imageCredit: '台灣新生報 / Wikimedia Commons'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E9%95%B7%E6%9D%8E%E7%99%BB%E8%BC%9D%E5%B7%A1%E8%A6%96%E6%B0%B4%E6%BA%90%E5%BF%AB%E9%80%9F%E9%81%93%E8%B7%AF%E5%B7%A5%E7%A8%8B_01.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:24+08:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:19:03.780988+00:00'
 ---
 
 > **30-Second Overview:** An agricultural economics PhD who was born during the Japanese colonial period and grew up speaking Japanese, eventually becoming the first democratic leader in the Chinese-speaking world. Over 12 years, he transitioned Taiwan from an authoritarian system to a democracy through peaceful means, though at the cost of triggering the Third Taiwan Strait Crisis and being labeled the "Godfather of Black Gold."
 
-## From Iwasato Masao to Lee Teng-hui
+## From Lee Teng-hui to Iwasato Masao, and Back to Lee Teng-hui
 
-On the afternoon of June 9, 1995, at the Cornell University Olin Lecture, a 72-year-old man delivered a speech in English titled "What the People Desire is Always in My Heart." The audience was filled with American political and academic figures; CNN broadcast it live, and the whole world was watching.
+On the afternoon of June 9, 1995, at an Olin Lecture at Cornell University in the United States, a 72-year-old man delivered a speech in English titled "The Will of the People is Always in My Heart." The audience was filled with figures from American politics and academia; CNN broadcast it live, and the whole world was watching.
 
-But few knew that this man's first language was actually Japanese. At birth, his name was **Iwasato Masao** (岩里政男), a son of a farming family in Taiwan during the Japanese colonial period in 1923. He spoke Japanese and received a Japanese education from childhood to adulthood, even earning a scholarship to Kyoto Imperial University—a feat that was nearly impossible for a Taiwanese person at that time.
+But few knew that this man spoke Japanese and grew up under a Japanese education. He was born in 1923 in Sanzhi, Taipei Prefecture, during the Japanese colonial period, and his name was Lee Teng-hui; his father was a policeman. The year before he was admitted to Taipei Higher School, the colonial government implemented a movement to change names, and he changed his name to **Iwasato Masao**.[^iwasato] Later, he even secured a scholarship to Kyoto Imperial University—an almost impossible feat for a Taiwanese person in that era.
 
 > **💡 Did You Know?**
-> Lee Teng-hui was one of the very few local-born (_benxing_) students in Taiwan to receive a scholarship from a Japanese Imperial University. He chose agricultural economics because he witnessed the social injustice where farmers' labor was disproportionate to their harvest.
+> Lee Teng-hui was one of the very few students of local Taiwanese descent to receive a scholarship from a Japanese Imperial University. He chose agricultural economics because he witnessed the social injustice where farmers' labor was disproportionate to their harvests.
 
-However, war changed everything. After Japan's defeat in 1945 and Taiwan's "retrocession," Iwasato Masao was forced to leave Kyoto Imperial University and return to a Chinese-speaking Taiwan. From then on, he became Lee Teng-hui.
+However, war changed everything. His studies at Kyoto Imperial University were interrupted by conscription; he first served in an anti-aircraft unit in Kaohsiung, and then underwent reserve officer training in Chiba, Japan. After Japan's defeat in 1945, he returned the following year to a Taiwan that had transitioned to speaking Chinese, enrolling as a transfer student in the Department of Agricultural Economics at National Taiwan University.[^iwasato] He became Lee Teng-hui once again.
 
-This sense of identity fragmentation would follow him for the rest of his life.
+This sense of fractured identity would follow him for the rest of his life.
 
 ## The Scholar's Political Ambition
 
@@ -167,11 +167,14 @@ Perhaps this is his most important political legacy: imperfect but real; controv
 
 ## References
 
-[^term]: [Central Election Commission - Summary of Previous Presidential and Vice Presidential Elections](https://web.cec.gov.tw/central/article/19170) — The fourth constitutional amendment in 1997 shortened the presidential term from six years to four, applicable starting from the ninth presidency. Thanks to @kidmoon0087 for the correction (Issue #331).
-
-- [Lee Teng-hui passes away: The "Mr. Democracy" who led the "Quiet Revolution" and the pro-Japanese faction accused of "losing sovereignty"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [Lee Teng-hui's 1995 Presidential Visit to Cornell University - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lee Teng-hui passes away: The "Mr. Democracy" who led the "Quiet Revolution" and the pro-Japanese faction accused of "ceding sovereignty"
+  ](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [1995 President Lee Teng-hui's visit to Cornell University - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
 - [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
 - [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
 - [Quiet Revolution - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Taiwan Black Gold Politics - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Black Gold Politics in Taiwan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+
+[^iwasato]: [CNA: Lee Teng-hui's upbringing involved a century of historical entanglements](https://www.cna.com.tw/news/aipl/202007300332.aspx) — Birthplace and family, his name change during the name-rectification movement to Ivasato Masao, his wartime military service, and returning to Taiwan in 1946 to enroll in National Taiwan University.
+
+[^term]: [Central Election Commission - Summary of Presidential and Vice Presidential Elections](https://web.cec.gov.tw/central/article/19170) — The fourth constitutional amendment in 1997 shortened the presidential term from six years to four, applicable starting from the ninth president. Thanks to @kidmoon0087 for the correction (Issue #331).

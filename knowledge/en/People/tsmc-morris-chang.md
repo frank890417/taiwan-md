@@ -1,6 +1,6 @@
 ---
-title: 'Morris Chang'
-description: "A Taiwanese entrepreneur hailed as the Godfather of Semiconductors. After serving as General Manager of Texas Instruments' Semiconductor Group, he returned to Taiwan in 1985 to serve as President of ITRI. In 1987, he founded TSMC and pioneered the pure-play foundry model, allowing chip design companies to operate without building their own fabrication plants. This move completely reshaped the global semiconductor industry ecosystem and established Taiwan as a core node in the world's technology supply chain. At age 78 in 2009, he returned to lead during the financial crisis, and in 2018, he completed TSMC's generational succession through a dual-leadership system."
+title: 'Morris Chang: The Student Who Wanted to Be a Writer, Taking Over ITRI at 54'
+description: "Morris Chang dreamed of being a writer in his youth; later, he managed global semiconductors at Texas Instruments and didn't take the helm of ITRI until age 54. This piece begins with his negotiation phone call to Ford, follows his journey through two failed attempts, leaving TI, reforming ITRI, the differing accounts of who funded TSMC and who first conceived of the foundry model, his return as CEO following the 2009 employee protests, and concludes with the second volume of his autobiography completed at age 93."
 date: 2026-03-17
 category: 'People'
 tags:
@@ -8,28 +8,39 @@ tags:
     'People',
     'Morris Chang',
     'TSMC',
-    'Semiconductor',
+    'Semiconductors',
     'Entrepreneur',
-    'Foundry',
-    'Protector of the Nation',
+    'Wafer Foundry',
+    'ITRI',
   ]
 subcategory: '科技與企業'
 author: 'Taiwan.md Contributors'
 featured: true
-lastVerified: 2026-09-18
+lastVerified: 2026-12-23
 lastHumanReview: false
+researchReport: 'reports/research/2026-12/張忠謀.md'
+image: '/article-images/people/morris-chang-2018-apec-portrait.webp'
+imageCredit: '中華民國總統府'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Morris_Chang_2018-11-12.jpg'
+rationale:
+  why_this_hook: '用 1955 年打給福特的講價電話開場，因為這是他在自傳裡親手寫下、有對話有動作的一幕，也讓「一件事由誰說了算」先以畫面出現。沒有選台積電成立或退休當開場，那兩幕讀者多半已經知道。'
+  whats_excluded: '製程、市占、客戶名單、地緣政治與海外設廠不在這篇範疇，交給〈台灣企業：台積電〉。婚姻、健康與勳章清單對論點幫助薄弱。黃仁勳寫信的故事各方年份不一，沒有收。'
+  where_it_hedges: '代工構想的三個版本各自標明由誰說出，不判定先後功過。考績末段的比例有 3%與 2%兩說，並陳。1988 年離開工研院只寫先後。2009 年的段落公司、張忠謀與自救會三方說法並列。'
+  whos_pushing_back: '曹興誠認為代工構想由聯電先提出，張忠謀強調政府只是不甘願的投資者，林子堯認為半導體的功勞不該算在一個人頭上。前台積電員工也可能覺得 2009 年的篇幅偏向資方，因此第六節保留沒有回任者的說法。'
+  which_framing: '人物立體群像，讓每一節都有一個替他做決定、或回絕他的人在場，最後一節只剩他自己。'
 lifeTree:
   protagonist: '張忠謀（Morris Chang）'
   birthYear: 1931
   span: '1931–'
   source:
     article: 'knowledge/People/張忠謀.md'
-    commit: '2acf410b'
-    commitDate: '2026-03-17'
-    extractedBy: 'Taiwan.md (Semiont) β-r5'
-    extractedAt: '2026-04-26 13:30 +0800'
-    note: '原文無 footnote，source 推測基於 §參考資料區（自傳 / TSMC 年報 / 維基 / 工研院 / 清大）+ 公開歷史紀錄。少數心理動機 alternative 標 [推測]。'
-  intro: '一個 17 歲流亡到香港、18 歲進哈佛、19 歲轉 MIT 工程的中國銀行家之子，54 歲離開美國副總職位回台灣創立台積電。這棵樹列出他每次跨界（地理、技能、商業模式、世代）選的路，也列出他沒選的——從哈佛文學的延續到留美安全路徑到 IDM 模式的延續。'
+    commit: '5815643aca'
+    commitDate: '2026-12-23'
+    extractedBy: 'Taiwan.md (Semiont) write-morris'
+    extractedAt: '2026-12-23 13:50 +0800'
+    note: '節點依自傳上下冊的公開摘錄、2007 年電腦歷史博物館口述、總統府與台積電新聞稿重整。年齡一律用實歲。沒走的路多數有來源可查；標「結構性替代」的，是整理者依當時處境列出的選項，不推想後果。'
+  intro: '十八歲以前跟著家人住過六個城市，十八歲去哈佛，隔年轉到麻省理工念機械；五十二歲辭掉做了二十五年的德州儀器，五十四歲到台灣。這棵樹列出他每次跨界時的處境、選擇，和沒走的路。'
   themes:
     - id: 'homeland'
       label: '海外 vs 故土'
@@ -46,617 +57,506 @@ lifeTree:
   nodes:
     - id: 'birth'
       year: 1931
+      month: 7
       age: 0
       type: 'given'
       theme: 'homeland'
       label: '出生於浙江寧波'
-      scene: '父親張蔚觀是銀行家，母親徐君偉出身書香門第。動盪年代的書香家庭。'
+      scene: '出生於浙江寧波，家裡的獨子。父親張蔚觀曾任寧波縣政府財政局長，後來在銀行任職；母親徐君偉。'
+      sources: ['法務部《日新》專訪', '自由時報', 'TVBS']
     - id: 'hong-kong'
       year: 1948
       age: 17
-      type: 'choice'
+      type: 'given'
       theme: 'homeland'
-      scene: '童年在寧波 → 南京 → 廣州 → 香港 → 重慶 → 上海 → 香港之間遷徙。1948 年國共內戰，17 歲隨家人再度遷往香港'
-      chose:
-        label: '從香港赴美求學'
-        consequence: '中學讀的是重慶南開與上海南洋模範；1949 年從香港赴美進哈佛。少年時代一路遷徙，讓他對「邊緣身份在大國體制內運作」有早期感覺。'
-      alternatives:
-        - label: '留在中國大陸'
-          plausibility: 'structural'
-          note: '同代多數家庭沒能跟著遷移到香港。1949 後留在中國的銀行家後代命運與張忠謀完全分流，不會出現在矽谷。'
-        - label: '直接赴美'
-          plausibility: 'structural'
-          note: '少數富裕家庭 1940 年代末就直接送孩子赴美。沒有香港四年，英文與國際化基礎會更弱，哈佛申請會更難。'
+      label: '第二次到香港避難'
+      scene: '在上海念大學銀行系兩個多月後，1948 年底隨家人第二次到香港避難。這時他已住過寧波、南京、廣州、香港、重慶、上海六個城市。'
+      sources: ['自傳上冊摘錄（遠見）']
+    - id: 'writer-dream'
+      year: 1949
+      age: 17
+      type: 'event'
+      theme: 'expert-leader'
+      label: '從商科改讀理工'
+      scene: '少年時代想當作家，高中畢業前被父親一句「會餓肚子的」打消。到香港以後，父親要他改讀理工，畢業後才能謀生。'
+      sources: ['自傳上冊摘錄（遠見）']
+    - id: 'harvard'
+      year: 1949
+      month: 7
+      age: 18
+      type: 'event'
+      theme: 'homeland'
+      label: '赴美念哈佛'
+      scene: '從香港搭機赴美。在波士頓教書的三叔替他選了哈佛，說讓他有一段緩衝時期。大一同學一千多人，他說自己是唯一的中國人。'
+      sources: ['自傳上冊摘錄（遠見）']
     - id: 'harvard-mit'
       year: 1950
       age: 19
       type: 'choice'
       theme: 'expert-leader'
-      scene: '1949 年進哈佛念文學。一年後因對文學缺乏熱情、加上經濟考量'
+      scene: '哈佛念完一年，他想的是畢業後能不能找到工作'
       chose:
-        label: '轉學 MIT 機械工程'
-        consequence: 'MIT 嚴謹工程教育培養邏輯思維與解決問題能力。1952 拿機械工程學士。這個轉軌是「藝術 → 技術」的關鍵 fork。'
+        label: '轉到麻省理工學院念機械工程'
+        consequence: '1952 年拿到學士，1953 年拿到碩士。'
       alternatives:
-        - label: '留在哈佛念文學'
-          plausibility: 'speculative'
-          note: '[推測] 如果留下，可能走學術或文學路徑。完全不會出現半導體事業。但「為什麼一個對文學有興趣的人能在 MIT 工程系成功」這個張力，後來變成他能用人文視角看技術產業的原因。'
-        - label: '轉去念商學'
+        - label: '留在哈佛'
           plausibility: 'structural'
-          note: '同代華人留學生有人選哈佛商學院。但少了 engineering hands-on，後來 TI 的技術職位無法擔任，也無法理解半導體製程的精密性。'
-    - id: 'korea-war-civilian'
-      year: 1952
-      age: 21
+          note: '他後來說，哈佛那一年是一生最難忘、最興奮的一年。'
+      sources:
+        ['電腦歷史博物館口述（2007）', '自傳上冊摘錄（遠見）', 'MIT News']
+    - id: 'qualifying-exam'
+      year: 1955
+      age: 23
       type: 'event'
-      theme: 'homeland'
-      label: 'MIT 畢業遇韓戰，外國學生身份無法進美國軍方相關工作'
-      scene: '畢業時正值韓戰期間，國防工業對外籍生關閉。'
+      theme: 'expert-leader'
+      label: '博士資格考第二次落榜'
+      scene: '1954、1955 年兩度沒通過麻省理工的博士資格考，他決定開始找工作。他說這是有生以來最大的打擊。'
+      sources: ['今周刊（2019 年演講）', '自傳上冊摘錄（英文網誌轉載）']
     - id: 'sylvania'
       year: 1955
-      age: 24
+      age: 23
       type: 'choice'
       theme: 'expert-leader'
-      scene: '畢業三年後找工作機會'
+      scene: '手上有四家公司的聘書，他幾乎決定去福特，打電話想把月薪談高一點，被人事經理一口回絕'
       chose:
-        label: '進希凡尼亞做半導體三年'
-        consequence: '首次接觸半導體行業。當時這個產業還在起步階段，但他敏銳察覺巨大潛力。學到半導體製程基礎，也培養對技術細節的關注。'
+        label: '去希凡尼亞做電晶體，月薪 480 美元'
+        consequence: '他原本連電晶體這個詞都沒聽過，從此進了半導體這一行。'
       alternatives:
-        - label: '進其他成熟產業'
+        - label: '去福特汽車研發部門，月薪 479 美元'
+          plausibility: 'actual-attempted'
+          note: '跟他念的機械最對口。議薪不成，他想了幾天才改變主意。'
+        - label: '去「金屬與控制」公司，月薪 420 美元'
           plausibility: 'structural'
-          note: '1950 年代的主流選擇是汽車、機械、化工。如果選成熟產業，不會在半導體萌芽期就累積經驗，後來 TI 的機會不會降臨。'
+          note: '也給了聘書，他嫌月薪低，對主管也有保留。這家公司幾年後被德州儀器買下。'
+      sources: ['自傳上冊摘錄（遠見）']
     - id: 'ti-1958'
       year: 1958
       age: 27
       type: 'choice'
       theme: 'expert-leader'
-      scene: '德州儀器（TI）正積極發展半導體業務'
+      scene: '在希凡尼亞做了三年，他認為這家公司在半導體沒有前途'
       chose:
-        label: '加入 TI 從半導體工程師做起'
-        consequence: '改善公司製程、提高良率、節省成本。25 年從工程師升到副總，是 TI 改變他一生的舞台。'
+        label: '進德州儀器，管一條替 IBM 做電晶體的產線'
+        consequence: '良率從近乎零拉到兩成以上。他在德儀待了二十五年。'
       alternatives:
         - label: '留在希凡尼亞'
           plausibility: 'structural'
-          note: '希凡尼亞後來逐漸退出半導體領域。如果留下，事業天花板會非常明顯。'
-        - label: '創業'
-          plausibility: 'structural'
-          note: '同期有人選擇離開大公司創業（如 Intel 創辦人 Noyce / Moore 1968 年離開 Fairchild）。但張忠謀走「大公司內部成長」路徑長達 25 年，這個耐性後來反而成為台積電「打長期仗」文化的根。'
+          note: '他在口述裡說，希凡尼亞的半導體走不出去。'
+      sources: ['電腦歷史博物館口述（2007）', 'IEEE Spectrum', '遠見']
     - id: 'stanford-phd'
       year: 1961
       age: 30
       type: 'choice'
       theme: 'expert-leader'
-      scene: 'TI 支持他前往史丹佛攻讀電機工程博士'
+      scene: '德儀主管說要栽培他，薪水照發，學費也由公司付'
       chose:
-        label: '念博士'
-        consequence: '1964 年拿史丹佛 EE PhD。回 TI 後升上重要管理職（鍺、矽電晶體、IC 部門總經理）。技術 + 管理雙軌。'
-      alternatives:
-        - label: '只當工程師不念博士'
-          plausibility: 'structural'
-          note: '同代很多工程師不念博士，職涯天花板大致是 senior engineer / staff engineer。對於走技術管理線、後來坐到副總，PhD 是隱形必需品。'
+        label: '到史丹佛念電機博士'
+        consequence: '1964 年拿到學位，回德儀先接管電晶體部門，1967 年起管積體電路部門。'
+      sources: ['電腦歷史博物館口述（2007）', 'IEEE Spectrum']
     - id: 'vp-1972'
       year: 1972
       age: 41
+      type: 'event'
+      theme: 'expert-leader'
+      label: '掌管德儀全球半導體事業'
+      scene: '升任德儀集團副總裁，掌管全球半導體事業。'
+      sources: ['IEEE Spectrum', '電腦歷史博物館口述（2007）', 'TVBS']
+    - id: 'consumer-1978'
+      year: 1978
+      type: 'event'
+      theme: 'expert-leader'
+      label: '被調離半導體'
+      scene: '公司把他調去消費產品部門。他後來說，1976 年起執行長對他的態度就變了。'
+      sources: ['IEEE Spectrum', '遠見專訪（2024）']
+    - id: 'decline-1982'
+      year: 1982
+      month: 5
+      age: 50
+      type: 'choice'
+      theme: 'homeland'
+      scene: '李國鼎與行政院長孫運璿請他到台灣，當科技顧問或工研院院長。他的德儀股票承購權還沒到期'
+      chose:
+        label: '沒有答應，留在德儀'
+        consequence: '1983 年 10 月底，承購權到手，他辭職離開德儀。'
+      alternatives:
+        - label: '接下科技顧問或工研院院長'
+          plausibility: 'structural'
+          note: '三年後他接了工研院院長，找他的人換成徐賢修。'
+      sources: ['太報轉述自傳下冊']
+    - id: 'leave-ti-1983'
+      year: 1983
+      age: 52
       type: 'choice'
       theme: 'expert-leader'
-      scene: '在 TI 從工程師一路升上去 14 年後'
+      scene: '他認定自己在德儀不會再往上升，手上的工作也引不起興趣'
       chose:
-        label: '升任德儀集團副總經理 + 半導體集團總經理'
-        consequence: '當時美國大型企業中最高階的華人高管之一。突破種族天花板。負責 TI 最重要的業務部門。'
+        label: '辭職，離開待了二十五年的德州儀器'
+        consequence: '辭職時沒有下一份工作。'
       alternatives:
-        - label: '跳槽到競爭對手'
+        - label: '留在德儀，保有職稱'
           plausibility: 'structural'
-          note: '70 年代 Intel / AMD / Motorola 都在搶半導體高管。如果跳槽，可能拿到 CEO 級職位但失去 TI 累積的政治資本與人脈。'
+          note: '他自己說，留下來還是會有一份頭銜不錯的工作。'
+      sources: ['電腦歷史博物館口述（2007）', '太報轉述自傳下冊']
+    - id: 'general-instrument'
+      year: 1984
+      type: 'event'
+      theme: 'expert-leader'
+      label: '通用器材總經理兼營運長'
+      scene: '在紐約擔任通用器材總經理兼營運長，前後一年多。他說這家公司主要在做併購，1985 年離開。'
+      sources:
+        ['電腦歷史博物館口述（2007）', '太報轉述自傳下冊', 'IEEE Spectrum']
     - id: 'itri-call'
       year: 1985
       age: 54
       type: 'choice'
       theme: 'homeland'
-      scene: '工研院董事長徐賢修、行政院長俞國華、政委李國鼎力邀'
+      scene: '離開通用器材後，工研院董事長徐賢修兩度到紐約找他'
       chose:
-        label: '回台灣擔任工研院院長'
-        consequence: '54 歲，在美國有成功事業與優渥生活。回台是充滿風險的決定。但這是台積電誕生的前提——沒有工研院院長身份，沒有後來的政府支持與股權結構。'
+        label: '到台灣擔任工研院院長'
+        consequence: '8 月到任，薪水比在美國少得多。他推動三項改革，據太報整理，只有創辦台積電算是成功。'
       alternatives:
-        - label: '留在美國'
-          plausibility: 'structural'
-          note: '同代華人高管多數選擇留美直到退休。如果留下，職涯穩定但不會有台積電。台灣半導體產業發展軌跡會完全不同。'
-        - label: '回中國大陸'
-          plausibility: 'structural'
-          note: '1985 年中國改革開放第七年，亦曾邀請海外華人技術領袖。如果選大陸，會被綁進國家半導體計畫（如後來的中芯），路徑與商業模式自由度都不同。'
+        - label: '留在紐約當企業顧問'
+          plausibility: 'actual-attempted'
+          note: '離開通用器材後，他接過兩件顧問案。'
+      sources: ['太報轉述自傳下冊', '自由時報', '電腦歷史博物館口述（2007）']
     - id: 'tsmc-foundry'
-      year: 1987
-      age: 56
+      year: 1985
+      month: 9
+      age: 54
       type: 'choice'
       theme: 'business-model'
-      scene: '工研院院長期間，思考一個革命性商業模式'
+      scene: '三家晶片設計公司各自要求政府出錢蓋晶圓廠。他評估工研院的強項，只有生產線的良率。構想起源另有說法：曹興誠說，聯電 1984 年就向政府提過代工計畫'
       chose:
-        label: '創立台積電 + 提出「專業晶圓代工」純代工模式'
-        consequence: '1987/2/21 成立，總投資約 1.45 億美元。打破當時 IDM（整合元件製造商）主流模式。客戶不必投入巨資建廠就能設計晶片。後來重塑全球半導體產業生態，催生 fabless 產業。'
+        label: '提議蓋一座共同的晶圓廠，只替客戶製造'
+        consequence: '三天後，李國鼎找來開發基金與交通銀行的主管，要他把構想再講一次。'
       alternatives:
-        - label: '走傳統 IDM 模式（自己設計+製造）'
+        - label: '替三家公司各蓋一座'
           plausibility: 'structural'
-          note: '當時主流模式（Intel、TI、Motorola 都是 IDM）。如果選 IDM，台積電會跟韓國三星、日本 NEC 同象限競爭，多半會輸。代工模式才是繞過西方 IDM 主場的關鍵。'
-        - label: '只做設計不做製造'
+          note: '這是三家公司原本的要求，三座廠要一億美元以上。'
+        - label: '設計、製造、行銷都自己做'
           plausibility: 'structural'
-          note: '另一個方向：台版 fabless（如後來的聯發科）。但 1987 年台灣設計能力遠不及製造潛力，這條路會起步太晚。'
-        - label: '不創公司，留在工研院做政策'
-          plausibility: 'structural'
-          note: '部分海外回國技術領袖選擇純政策角色。如果如此，台積電不會出現，台灣半導體會多十年才追上韓國。'
+          note: '當時大型半導體公司的做法。他評估工研院設計能力低，也沒有世界行銷能力。'
+      sources:
+        ['自傳下冊摘錄（商業周刊）', '曹興誠口述（電腦歷史博物館，2011）']
+    - id: 'tsmc-chairman'
+      year: 1987
+      month: 2
+      age: 55
+      type: 'event'
+      theme: 'business-model'
+      label: '台積電成立，出任董事長'
+      scene: '台積電成立，他擔任董事長，總經理另外聘人，1997 年到 1998 年才自己兼過。政府的開發基金占 48.3%，飛利浦占 27.5%。'
+      sources: ['鏡週刊', '電腦歷史博物館對談（2007）', '風傳媒轉述自傳下冊']
+    - id: 'leave-itri'
+      year: 1988
+      month: 11
+      age: 57
+      type: 'event'
+      theme: 'expert-leader'
+      label: '卸任工研院院長'
+      scene: '約五年間第三次辭職。他說眼前只剩下台積電這條路。'
+      sources: ['數位時代轉述遠見專訪', '太報轉述自傳下冊']
     - id: 'retire-2005'
       year: 2005
-      age: 74
+      month: 7
+      age: 73
       type: 'choice'
       theme: 'succession'
-      scene: '台積電已是全球代工龍頭'
+      scene: '台積電成立滿十八年'
       chose:
-        label: '第一次退休 / 執行長交給蔡力行 / 自己保留董事長'
-        consequence: '精心準備的接班計畫。為企業永續發展鋪路。但留住董事長職位讓他保有戰略決策權。'
+        label: '把執行長交給蔡力行，自己專任董事長'
+        consequence: '這次交棒維持了將近四年。'
       alternatives:
-        - label: '完全退出'
+        - label: '繼續兼任執行長'
           plausibility: 'structural'
-          note: '完全退休是「乾淨退出」典範（如 Bill Gates 2008 退出微軟日常）。但 2008 金融危機如果張忠謀完全離場，台積電可能找不到回神能力。保留董事長是後來能復出的關鍵。'
+          note: '交棒之前，兩個職務都在他身上。'
+      sources: ['台積電新聞稿']
     - id: 'comeback-2009'
       year: 2009
-      age: 78
+      month: 6
+      age: 77
       type: 'choice'
       theme: 'succession'
-      scene: '2008 全球金融危機重創台積電。業績下滑、競爭加劇'
+      scene: '台積電以績效為由讓數百名員工離職，他的自傳寫 840 人。他後來說，這個案子沒有送到董事會'
       chose:
-        label: '78 歲復出重新擔任執行長'
-        consequence: '穩定市場信心、領導公司度過困難。順便培養劉德音與魏哲家。「老將回鍋救火」的經典案例。'
+        label: '收回執行長，自己兼任'
+        consequence: '公司對外的說法，是要派最優秀的經理人去開拓新事業。蔡力行改任新事業組織總經理。'
       alternatives:
-        - label: '不復出讓蔡力行硬撐'
+        - label: '讓蔡力行繼續擔任執行長'
           plausibility: 'structural'
-          note: '尊重既定接班計畫的另一條路。但金融危機 + 接班人威信不足的雙重壓力，台積電可能失去 28nm 製程的關鍵機會窗。'
+          note: '他在自傳裡說，蔡力行是這次事件的受害者。'
+      sources:
+        [
+          '太報轉述自傳下冊',
+          '遠見轉引自傳下冊',
+          'Acquired 訪談（2025）',
+          '台積電新聞稿',
+        ]
     - id: 'retire-2018'
       year: 2018
-      age: 87
+      month: 6
+      age: 86
       type: 'choice'
       theme: 'succession'
-      scene: '台積電在他第二輪 9 年領導後達到製程全球領先'
+      scene: '這一屆董事任滿'
       chose:
-        label: '正式退休 + 建立雙首長制（劉德音董事長 / 魏哲家 CEO）'
-        consequence: '功成身退典範。雙首長制平衡對外與對內。31 年傳奇生涯結束。被視為企業接班的教科書案例。'
+        label: '退休，由劉德音任董事長、魏哲家任總裁'
+        consequence: '他卸下董事長和董事，不留任何職務。'
       alternatives:
-        - label: '單一接班人'
+        - label: '再做一屆董事'
           plausibility: 'structural'
-          note: '美國企業傳統路徑（Apple Cook / Microsoft Nadella 都是單一接班）。但台積電規模 + 兩位接班人都很強，雙首長制避免「兩虎相爭」也讓彼此互補。'
-        - label: '繼續任 90 歲'
+          note: '他在 2017 年宣布時說，想把餘年留給自己和家庭。'
+      sources: ['台積電新聞稿', '今周刊']
+    - id: 'memoir-2024'
+      year: 2024
+      month: 11
+      age: 93
+      type: 'choice'
+      theme: 'succession'
+      scene: '自傳上冊出版二十六年後，下冊出版'
+      chose:
+        label: '自己動筆，從 87 歲寫到 93 歲'
+        consequence: '他說這是為自己寫的，沒有讀者也不在乎。有些事太痛苦，他沒有寫。'
+      alternatives:
+        - label: '口述，由記者代筆'
           plausibility: 'structural'
-          note: 'Berkshire Hathaway 巴菲特模式。但張忠謀選擇主動退場，避免「老人政治」的風險，這個自我克制本身是傳承品質的一部分。'
+          note: '寫上冊時出版人高希均提過。他覺得那樣的傳記少了傳主的感情。'
+      sources: ['遠見專訪（2024）', '自傳上冊自序（遠見）']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張忠謀.md'
-sourceCommitSha: 'f2b48b60c5'
-sourceContentHash: 'sha256:a6a3cf2441fdbe3c'
-sourceBodyHash: 'sha256:0b0d1fd6c8d63d0e'
-translatedAt: '2026-11-24T03:38:25.709440+00:00'
+sourceCommitSha: '872ccdba48'
+sourceContentHash: 'sha256:8704ecabc85e7b4a'
+sourceBodyHash: 'sha256:8395245f1c340b2c'
+translatedAt: '2026-12-23T12:51:35.072194+00:00'
 ---
 
-# Morris Chang (Zhang Zhongmou)
+> **30-Second Overview:** Morris Chang was born in Ningbo in 1931 and worked in the United States for thirty years. In 1985, he came to Taiwan to serve as the director of ITRI. Two years later, TSMC was founded with him as chairman. This company, which specializes in manufacturing chips for customers, was established through government intervention combined with investment from Philips and other shareholders. Regarding who originated the foundry business model, both he and UMC's曹興誠 (Tsao Ching-cheng) have their own versions of the story. In 2009, the company laid off hundreds of employees citing performance issues, leading employees to form a self-help group; he subsequently resumed his role as CEO. After retiring in 2018, he spent six years completing the second volume of his autobiography.
 
-Morris Chang, hailed as the legendary "semiconductor patriarch," is the founder of Taiwan Semiconductor Manufacturing Company (TSMC). He created the world's first dedicated wafer foundry company, pioneering a business model that reshaped the global tech industry ecosystem. From a Chinese-American executive at Texas Instruments to returning to Taiwan to found TSMC, his life trajectory witnessed the development of the global semiconductor industry and established Taiwan's key position in the global tech supply chain.
+In 1955, having just left MIT, Morris Chang received four job offers and was ultimately deciding between two. Ford Motor Company's R&D department offered a monthly salary of \$479, while Sylvania's semiconductor laboratory offered \$480. He had almost decided to go to Ford, but he felt slightly slighted by that one-dollar difference, so he picked up the phone to try and negotiate with Ford. [^1]
 
-## 30-Second Overview
+The first call he made was via a collect call; after consulting with her superior, the secretary informed him that Ford policy did not allow for such calls. He called again from his parents' house—this time with his parents covering the cost—and respectfully explained that he very much wanted to join, but another company offered a higher salary, and asked if they could consider increasing their offer. The person on the other end was the HR manager who had interviewed him, but the response was cold: "We do not negotiate. The company has decided on your monthly salary. If you want to come, come. If not, feel free to decline." [^1]
 
-**Why the world should know Morris Chang?**
+Thirty years later, he received another invitation, this time in Taiwan. What Taiwan offered him in the 1980s was the opportunity to turn pure-play foundry services into a company—a project where he would propose the idea, find investors, and serve as the first chairman. This opportunity required government intervention and capital from Philips and other shareholders to be realized; there are also differing accounts of where the original concept came from. UMC's 曹興誠 (Tsao Ching-cheng) stated that the idea originated from UMC, while Morris Chang said that within the government, only 李國鼎 (Lee Kwoh-ting) believed in him. Meanwhile, researcher 林子堯 (Lin Tzu-yao) reminds us that this mountain was built by many people together. [^2][^3][^4]
 
-The TSMC founded by Morris Chang is the highest-valued wafer foundry company in the world and a crucial cornerstone of modern digital civilization. From smartphones and computers to AI chips, the vast majority of advanced semiconductors worldwide are manufactured by TSMC. He pioneered the "pure foundry" business model, allowing countless tech companies to focus on chip design without investing massive amounts of capital in building wafer fabs, fundamentally reshaping the global tech industry ecosystem.
+## Father Said Being a Writer Would Lead to Starvation
 
-TSMC is hailed as Taiwan's "National Guardian Mountain," holding an irreplaceable strategic position in geopolitics. Morris Chang is one of the few people in the 20th century who truly changed the industry structure—he redefined the business boundaries of the semiconductor industry, enabling Taiwan to start from foundry services and become a core node in the global tech supply chain.
+Before the age of 18, Morris Chang had survived three major crises and lived in six different cities. [^5] In his autobiography, he wrote in detail about one particular journey: walking from Shanghai to Chongqing. In March 1943, at the age of 11, he set off with his parents, traveling by train, truck, and rickshaw in succession; when there were no vehicles available, they walked—including a segment across the front lines that was entirely on foot. The train passing through Tongguan would turn off its lights and speed through the night because Japanese artillery positions were located just across the Yellow River. It took the family over fifty days to arrive. [^6]
 
-Born in 1931 in Ningbo, Zhejiang Province, China, and founded TSMC in Taiwan in 1987: Morris Chang's life itself is a microcosm of Asia's rise in technology in the 20th century.
+After arriving in Chongqing, he wrote about this journey in an essay, which his parents proudly shared with their friends. During those years, he was determined to pursue writing as a profession, producing many diaries and articles. However, before he graduated from high school, his father remarked nonchalantly, "You'll starve," and the idea was abandoned. [^7]
 
-## Early Life and Education
+His father had originally suggested he study business, even offering to teach him himself. He was admitted to Hujiang University in Shanghai, but after studying there for just over two months, the war approached. His father first sent his grandmother, mother, and him to Hong Kong, before following later. Once in Hong Kong, his father changed his mind, insisting he study engineering so that he could make a living after graduation. The family could only guarantee coverage for the first year's expenses, and the school was to be chosen by his third uncle, Chang Ssu-hou, who was teaching in Boston. His uncle chose Harvard instead of the more specialized MIT. [^8]
 
-### Growing Up in Turbulent Times
+Morris Chang later asked his uncle why. His uncle laughed and said that he knew his nephew loved the liberal arts, then heard he wanted to study business, and finally heard he had to study engineering; "It's better to let you have a buffer period at Harvard." [^8] In July 1949, he flew to the United States, having just turned 18. Among more than a thousand freshmen, he was "the only Chinese person." Decades later, when writing his autobiography, he still described that year as "the most unforgettable and exciting year of my life." [^5]
 
-**Birth and Family Background:**
-On July 10, 1931, Morris Chang was born in Ningbo City, Zhejiang Province, China[^1]. His father, Zhang Weiguan, was a banker, and his mother, Xu Junwei, came from a scholarly family. In those turbulent times, his father Zhang Weiguan was well-versed in literature and history, and the family had a rich collection of books, giving him a humanistic vision throughout his engineering journey.
+He stayed at Harvard for only one year before transferring to MIT for his sophomore year. During an interview with the Computer History Museum in 2007, he explained that if he wanted to find a good job after graduation, he needed to train at a more specialized school. [^9] He chose mechanical engineering for pragmatic reasons: among those specialized departments, mechanical engineering seemed to have the broadest applications. [^10]
 
-**Childhood Migration Experience:**
-Due to the war, Morris Chang's childhood was filled with migrations. From Ningbo to Shanghai, Nanjing, Chongqing, Shanghai again, then to Guangzhou, Hong Kong, and finally to the United States, this journey of hardship cultivated his adaptability and international perspective.
+![A black-and-white portrait of Morris Chang in the 1951 MIT yearbook, with side-parted hair, wearing a suit and patterned tie, looking toward the right of the frame](/article-images/people/morris-chang-1951-mit-yearbook.webp)
 
-**Schooling in Hong Kong:**
-In 1945, after the victory of the War of Resistance, his family moved to Shanghai, where he entered Nanyang Model Middle School; in 1948, during the Chinese Civil War, 17-year-old Morris Chang moved with his family to Hong Kong[^1]. The following year, he left Hong Kong for the United States to study.
+_Morris Chang in the 1951 MIT yearbook; he was around 20 years old at the time, having recently transferred from Harvard. Photo: MIT Yearbook, public domain._
 
-### Key Turning Point in American Studies
+## His Name Was Not on the List
 
-**Harvard University Experience:**
-In 1949, 18-year-old Morris Chang entered Harvard University[^2], initially studying literature. However, after a year, due to a lack of passion for literature and economic considerations, he transferred to the Massachusetts Institute of Technology (MIT).
+The PhD qualifying exams at MIT can be taken twice. Morris Chang took his first attempt in 1954 and failed; he tried again the following year and failed once more. In the first volume of his autobiography, he described the moment he checked the results for the second time: "Standing before the list, staring blankly at the names that did not include mine, my self-esteem and self-confidence vanished in an instant." He called this the "greatest blow of my life." [^11]
 
-**Engineering Education at MIT:**
-At MIT, Morris Chang chose mechanical engineering as his major. This choice seemed coincidental but gave him first-hand engineering intuition in the core of semiconductor manufacturing (precision mechanical processes), which became an important foundation for later leading TSMC's process improvements.
+He later discussed this failure from two different perspectives. To a reporter from _IEEE Spectrum_, he said he simply hadn't worked hard enough. [^10] During a speech at Chung Cheng University in 2019, his self-reflection focused on something else: he stated that he had "no strong interest or desire" for mechanical engineering. That day, he also told the audience that when he was writing about this failure twenty years prior, "I wrote it with tears flowing." [^11]
 
-**Bachelor's Degree in 1952:**
-Morris Chang received his Bachelor's degree in Mechanical Engineering from MIT in 1952[^3]. At the time of graduation, the Korean War was ongoing, and due to his status as a foreign student, he could not obtain relevant jobs with the U.S. military, which ironically led him to the civilian industry.
+It was only after failing the exams that he began looking for work, receiving offers from four companies within two months. His decision to interview at Sylvania came entirely from a chance remark by his third uncle. His uncle mentioned a Chinese friend who had just joined the company to work on transistors, saying, "You might as well give it a try." At the time, Chang had heard the term "semiconductor" in class but knew nothing else; he had never even heard the word "transistor." A transistor is a small component that controls electrical current and acts as a switch—the fundamental building block of the chips of the future. [^1]
 
-## Career Start: Sylvania Company
+After hanging up the phone with Ford, he said he felt "indignant out of embarrassment" and began weighing his options one by one. He was confident about the job at Ford, but if the personnel manager was so cold, how reliable would the good impression from the interview be? He knew nothing about semiconductors, but perhaps he could learn faster there. After thinking it over for a few days, he chose Sylvania. Years later, he described this event as "the impulsive emotions of youth" that "forged a lifelong bond" between him and the semiconductor industry. [^1]
 
-### First Entry into the Semiconductor Industry
+After joining the company, Chang lived in a hotel in Ipswich, Massachusetts, spending two hours every night poring over semiconductor textbooks written by William Shockley. There was a senior engineer at the company who drank at the same hotel bar every night. Chang would go downstairs to find him with specific questions. While the man couldn't answer everything, he provided enough information to keep Chang reading. He told _IEEE Spectrum_ that this individual was his primary teacher. [^10]
 
-**Opportunity in 1955:**
-After graduation, Morris Chang worked at Sylvania for about three years[^4], which was his first contact with the semiconductor industry. At that time, the semiconductor industry was still in its early stages, but Morris Chang keenly sensed the enormous potential of this emerging industry.
+## Texas Instruments Sent Him to Study, Then Moved Him Away from Semiconductors
 
-**Technical Skills Development:**
-At Sylvania, Morris Chang was responsible for semiconductor device manufacturing, learning the basic knowledge of semiconductor processes. This experience helped him understand the complexity and precision of semiconductor manufacturing and cultivated his attention to technical details.
+In 1958, a 27-year-old Morris Chang drove for four days to reach Dallas to report for duty at Texas Instruments. [^12] The company was producing four types of transistors for IBM; both the design and the manufacturing processes were provided by IBM, and he was responsible for one that was particularly difficult to make. On IBM's own pilot production line, at most one out of ten would be successful. His line produced almost nothing but scrap. He repeatedly adjusted furnace temperatures, heating times, and material formulas; after about four months, more than two out of every ten units were qualified. [^10]
 
-**Initial Display of Management Talent:**
-Even in grassroots technical positions, Morris Chang showed excellent management capabilities. He was good at organizing teams and solving technical problems. This three-year experience made him realize the precision requirements of semiconductor manufacturing.
+Chang remembers being so excited that night he couldn't sleep. [^9] Even President Pat Haggerty knew his name, and IBM sent engineers to ask him how he had done it. [^10] Wally Rhines, a junior at TI who did not join the company until 1972, did not witness this personally, but in his memoirs, he wrote about this story that circulated within the company, noting that Chang became a hero from that point on. [^13]
 
-## Texas Instruments Period: Display of Management Talent
+His supervisor told him that if he wanted to become a VP of R&D, it would be best to have a doctoral degree, as people in the R&D department cared about such things. In 1961, TI continued to pay his full salary and also covered his tuition and living expenses to send him to Stanford. In the spring of 1964, he returned to Texas with a PhD in electrical engineering. By 1972, he was in charge of the entire company's semiconductor business, and he began thinking about becoming CEO one day. [^10]
 
-### Important Turning Point in 1958
+"1976 was my watershed year. Suddenly, at that time, my CEO's attitude toward me changed." During a 2024 interview with _Vision_, he described the latter half of his time at TI in this way. [^14] In 1978, the company assigned him to manage consumer products, making calculators, watches, and talking spelling toys. CEO Mark Shepherd believed that a good manager could handle anything well. Chang said this idea was wrong; the customers, markets, and required skills for consumer products were entirely different from those in semiconductors. [^10]
 
-**Joining Texas Instruments:**
-In 1958, Morris Chang joined Texas Instruments (TI)[^5], which was a key turning point in his career. At that time, Texas Instruments was expanding its semiconductor business and needed talents who could bridge engineering and management.
+His final position at TI was responsible for quality and personnel performance. [^10] He resigned in 1983 at the age of 52, without another job lined up. Explaining his reason for leaving in English, he said he "had been put out in the pasture," meaning he had been sidelined. With only the CEO position remaining above him, he judged that he would not have the opportunity. [^9]
 
-**From Engineer to Manager:**
-At Texas Instruments, Morris Chang started as a semiconductor engineer, responsible for wafer production. He performed excellently in technology and showed outstanding management talent, quickly gaining the attention of superiors.
+## Shi Chin-tai remembers people being unable to eat after the meetings
 
-**Contributions to Process Improvement:**
-During his time at Texas Instruments, Morris Chang greatly improved the company's semiconductor processes, increasing product yield and production efficiency. These technical improvements saved the company a lot of costs and won him a reputation.
+While he was still at General Instrument, there were people in Taiwan who wanted to invite him over. According to a report by _Taipei Times_ summarizing the second volume of his autobiography, Li Kuo-ding first borrowed him from General Instrument, allowing him to visit factories in Taiwan for ten days; Executive Yuan Premier Sun Yun-sun also sent Pan Wen-yuan as a lobbyist to invite him to serve as a technology consultant or as the President of ITRI. In May 1982, he declined because his stock options at General Instrument had not yet vested. On October 31 of the following year, once the options were in hand, he called Li Kuo-ding the day after resigning. That phone call led to nothing; he wrote that the reason "remains a mystery to me even today." [^15]
 
-### Advanced Studies at Stanford University
+He went to New York to serve as General Manager and COO at General Instrument, but left after just over a year. He noted that the company grew primarily through acquisitions, which was very different from General Instrument. [^9] Shortly after his resignation, ITRI Chairman Hsu Hsien-hsiu sought him out and visited New York twice, later using the idiom "three visits to the thatched cottage" (_san gu mao lu_) to describe the persistence of these efforts. Morris Chang corrected this in his autobiography, stating, "In fact, he only came twice," noting that since he was living on the 53rd floor of Trump Tower at the time, it "definitely could not be called a 'thatched cottage'." [^15]
 
-**Learning Opportunity in 1961:**
-In 1961, Texas Instruments supported Morris Chang to study at Stanford University for a doctoral degree in electrical engineering. This was the company's recognition of his abilities and also showed American companies' emphasis on talent cultivation.
+In July 1985, he accepted. His phrasing in the autobiography was: "Let's take a crack at the world! At 54, if I don't try now, I never will." On August 18, he flew to Taipei. [^15]
 
-**Harvest of Doctoral Degree:**
-In 1964, Morris Chang received his doctoral degree in electrical engineering from Stanford University.[^6] This study period enhanced his theoretical depth and industry connections, and upon returning to TI, he was immediately promoted.
+After taking office, Chang pushed three initiatives: first, to ensure that half of ITRI's funding would come from private enterprises within ten years; second, to transfer technology along with personnel to establish new companies; and third, to place the small group of employees with the lowest annual performance reviews on probation. [^15] Regarding the size of this group, the _Taipei Times_ report on his autobiography says 3%, while _IEEE Spectrum_ writes 2%. [^10]
 
-**New Role Upon Return:**
-After obtaining his doctorate, Morris Chang returned to Texas Instruments and took on higher-level management positions. He successively served as general manager of the germanium department, silicon department, and integrated circuit department, and his status at TI rose year by year with performance.
+Shi Chin-tai, former Chairman of ITRI, was the Director of the Institute of Electronics at the time Chang took office. [^12] He later spoke to TVBS about Chang's management style, saying it was more like an American's: "After a meeting ended, many people would come out looking as if they couldn't even eat." [^16] Lin Chui-jou, who also served as President of ITRI, recalled that in government agencies, it was customary for everyone to take turns receiving a "C" grade; when the policy shifted to cutting those with the worst evaluations, people didn't know what to do, and anonymous attack letters flew everywhere. [^17] According to _IEEE Spectrum_, even legislators received letters attacking him. Chang said that in the eyes of those people, he was a foreigner who had suddenly become their boss. [^10]
 
-### Breaking Through the Glass Ceiling
+![The gate with "Industrial Technology Research Institute" written on a white beam; behind the blue gate are trees and campus buildings](/article-images/technology/itri-chung-hsing-main-gate-2006.webp)
 
-**Historic Promotion in 1972:**
-In 1972, Morris Chang was promoted to deputy general manager of Texas Instruments Group[^7], becoming one of the highest-ranking Chinese-American executives in American large companies at that time. This promotion was a rare achievement in the American business environment at that time.
+_Main gate of ITRI's Chung-Hsing campus, 2006. Morris Chang served as President from 1985 to 1988. Photo: briston, Public Domain._
 
-**General Manager of Semiconductor Group:**
-Morris Chang also served as general manager of Texas Instruments' semiconductor group, responsible for the company's core business departments. Under his leadership, Texas Instruments' semiconductor business developed rapidly and became a major global semiconductor supplier.
+According to the _Taipei Times_ summary, only the founding of TSMC was considered a success among the three reforms; the other two ended in failure. [^15] In November 1988, he resigned as President. _Digital Age_ quoted his summary of those three years: "I wasn't wrong; I just lost!" [^18] From General Instrument to General Instrument and then to ITRI, he resigned three times in approximately five years, reaching age 57. Looking back, he said, "Actually, I had retreated to only one path left: TSMC." [^14]
 
-**Summary of 25 Years in America:**
-In 25 years at Texas Instruments, Morris Chang rose from a grassroots engineer to a senior executive, deeply understanding the technical rhythms and business logic of the semiconductor industry. This experience made his market judgment far more accurate than any purely academic background person when he returned to Taiwan to start a business in 1987.
+## Three Companies All Wanted the Government to Build Wafer Fabs
 
-## Call of Taiwan: Director of Industrial Technology Research Institute
+On August 21, 1985, on his second day as the President of ITRI, Morris Chang was handed a "to-do list" by his predecessor, Fang Hsien-tse. At the top of the list were requests from three chip design companies—Kuo Shan, Macronix, and Hua-Chih—all of which wanted to ask the government to fund the construction of their own wafer fabrication plants to manufacture the chips they designed. Each plant would have required over US$100 million. Chang's initial reaction was to refuse, but Hu Ting-hua and Shih Chin-tai told him that he couldn't just say no; he had to provide an explanation. [^12]
 
-### Life Turning Point in 1985
+Two weeks later, Li Kwoh-ting requested a meeting and immediately brought up the matter. Chang proposed building a single wafer fab for shared use, which would only manufacture for customers without producing its own products. In his autobiography, he reviewed ITRI's assets: low design capability, outdated processes, and no ability to market on the global stage; its only strength was high production line yields—meaning a high percentage of chips produced were functional. Following this logic, the new company should focus on manufacturing for customers. He called these fourteen days "the two most innovative weeks of my life." [^12]
 
-**Invitation from Sun Yun-suan:**
-In 1985, Morris Chang was invited by former Premier Sun Yun-suan[^8], Industrial Technology Research Institute Chairman Xu Xiansheng, Premier Yu Guohua, and Political Affairs Commissioner Li Guoding to serve as director of the Industrial Technology Research Institute. Sun Yun-suan had long been promoting the development of high-tech industries in Taiwan and was an important force in inviting Morris Chang back to Taiwan. This decision changed his life trajectory and also changed the fate of Taiwan's tech industry.
+There are three different accounts regarding where the foundry concept originated, told by different people:
 
-**Courage to Leave the Comfort Zone:**
-At that time, 54-year-old Morris Chang had already achieved business success and a comfortable life in the United States. Choosing to return to Taiwan was a decision full of risks and challenges, demonstrating his sense of mission for Taiwan's tech development.
+| Year | Occasion of Proposal                                          | Content                                                                       | Source                                                         |
+| ---- | ------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| 1976 | Proposed to Texas Instruments executives                      | Chang suggested producing chips designed by customers, but it was not adopted | Described in Miller's _Chip War_ [^19]                         |
+| 1984 | Tsao Hsing-cheng claims UMC proposed a plan to the government | Taiwan builds large wafer fabs; design companies are established overseas     | Tsao Hsing-cheng's 1999 speech and 2011 oral history [^2][^20] |
+| 1985 | During his tenure as ITRI President                           | Three design companies share one fab, focusing only on manufacturing          | Morris Chang's autobiography, Volume 2 [^12]                   |
 
-**Reform of the Industrial Technology Research Institute:**
-During his tenure as director of the Industrial Technology Research Institute, Morris Chang promoted the close integration of research and industry, using American management thinking to reorganize the institute's research direction. His international perspective turned the Industrial Technology Research Institute from a government research institution into a more commercially conscious technology incubator.
+In May 1999, during a lecture at National Taiwan University's Department of Electrical Engineering, Tsao Hsing-cheng stated that UMC had submitted a foundry plan to the government in 1984, and he still kept a thick copy of it. He said the government asked him to go to the United States to consult Morris Chang; after reading it, Chang reportedly said, "It's well-written, but not very practical," believing that Taiwan should instead focus on DRAM (Dynamic Random Access Memory) for computers. [^2] In 2011, speaking to the Computer History Museum, Tsao added that someone later passed him a letter written by Morris Chang to Li Kwoh-ting. According to his memory, the letter stated that "this plan is not feasible." This letter exists only in Tsao's oral testimony. [^20]
 
-### Assessment of Taiwan's Semiconductor Industry
+More than two weeks before that lecture, Morris Chang also gave a speech at NTU regarding how TSMC would find investors. He mentioned that several large foreign companies shook their heads after hearing his pitch and even told him, "This is a bad idea." A _Common Week_ reporter compared the two speeches, noting discrepancies in the accounts of both sides, writing that they "were not necessarily lying, but clearly had not revealed the full picture." Tsao also remarked that day that Morris Chang's contributions to Taiwan's semiconductor industry were undeniable. [^2] In 2004, _Digital Age_ wrote about this incident, noting that Chang had never clarified it, and "to this day, it remains unverified." [^21]
 
-**Analysis of Industrial Environment:**
-Morris Chang carefully assessed Taiwan's industrial environment and advantages. He believed that Taiwan had excellent engineer talent, relatively low costs, and flexible manufacturing capabilities, all of which were suitable for developing the semiconductor manufacturing industry.
+Chang described the funding process in great detail during interviews. Yu Kuo-hua, then Premier, asked him to first find a multinational corporation with technical expertise to take an equity stake. Chang wrote over a dozen letters to companies in the United States, Europe, and Japan. He visited Texas Instruments twice, but they expressed no interest; Intel also declined to invest. The most proactive was Philips, which finally agreed the following summer. For domestic investors, Li Kwoh-ting, Chao Yao-tung, and Li Ta-hai made initial phone calls before Chang delivered presentations. He recalled that Formosa Plastics' Wang Yung-ching originally declined to invest, but Yu Kuo-hua personally called him to remind him that the government had helped the company in the past. [^22]
 
-**Concept of Foundry Model:**
-During his time at the Industrial Technology Research Institute, Morris Chang began to think about a revolutionary business model—dedicated wafer foundry. This concept came from his deep insight into industry trends and was also the culmination of his years of industry experience.
+According to proportions listed by _Mirror Media_, the government's development fund eventually contributed 48.3%, Philips contributed 27.5%, and the remaining 24.2% came from private enterprises. [^23] Chang recalled that, in addition to private companies like Formosa Plastics, he also sought investment from Chung Hwa, a state-owned enterprise's investment arm, as well as two KMT-affiliated enterprises, Yaohua Glass and Chung Yang Investment, to complete the required private equity portion. [^22] TSMC was established in February 1987 with Morris Chang as Chairman; he hired a separate General Manager. [^24] For the next ten years, the role of General Manager was held by others; it was only from 1997 to 1998 that he concurrently held the position himself. [^25]
 
-**Importance of Government Support:**
-Morris Chang realized that developing the semiconductor industry required full government support, including funding investment, policy coordination, and talent cultivation. He communicated closely with government officials and fought for the special structure of Industrial Technology Research Institute technical authorization and government equity investment for the establishment of TSMC.
+![The exterior of TSMC Fab 5, with multi-story buildings standing beside a road in Hsinchu Science Park](/article-images/technology/tsmc-fab5-hsinchu-2010.webp)
 
-## Birth of TSMC: Innovation in 1987
+_TSMC Fab 5 in Hsinchu Science Park, 2010. Photo: Peellden, CC BY-SA 3.0._
 
-### Innovation of Professional Foundry Model
+Regarding the government, _Taipei Times_ quoted Chang saying, "Without the government's investment and assistance, TSMC would not have been able to succeed." [^15] In 2023, while commenting on _Chip War_, he felt the book overemphasized the government. According to _Liberty Times_, he said the government was merely an investor and did so somewhat reluctantly; the key was Li Kwoh-ting, stating, "In the government, only he believed in me." [^3] Lin Tzu-yao, a PhD student in the Department of Political Science at NTU, discussed this from another perspective. Writing in the _Taipei Times_ in 2025, he noted, "Taiwan’s semiconductor mountain was not built by one man or one agency." He also credited technicians and production line workers for the success. [^4]
 
-**Breakthrough of Foundry Concept:**
-In 1987, Morris Chang proposed the innovative concept of "dedicated wafer foundry"[^11]. Unlike the traditional integrated device manufacturer (IDM) model, TSMC focused on providing wafer foundry services to customers without designing its own products.
+To learn more about how the company grew, you can read "[Taiwanese Enterprises: TSMC](/en/economy/tsmc)."
 
-**Revolutionary Business Model:**
-The revolutionary nature of this model was that it allowed many companies without the ability to build wafer fabs to design advanced chips, greatly lowering the threshold for entering the semiconductor industry and enabling chip design companies to grow exponentially from the 1990s to the 2020s.
+<div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
+ <iframe src="https://www.youtube.com/embed/u-x7PdnvCyI" title="Morris Chang, in conversation with Jen-Hsun Huang" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
 
-**Impact on Industrial Ecosystem:**
-The professional foundry model created a brand-new industrial ecosystem, allowing design companies to focus on innovation, foundry companies to focus on manufacturing, achieving professional division of labor, and improving the overall efficiency of the industry.
+_From the Computer History Museum YouTube channel, "Morris Chang, in conversation with Jen-Hsun Huang," a 2007 conversation between Morris Chang and Jen-Hsun Huang (English)._
 
-### Process of TSMC Establishment
+## Morris Chang Says the Layoff Plan Was Never Submitted to the Board
 
-**Historic Moment on February 21, 1987:**
-On February 21, 1987, Taiwan Semiconductor Manufacturing Company was officially established with a total investment of approximately $14.5 million: government investment of $70 million accounting for 48.3%, Dutch Philips $40 million accounting for 27.5%, and private sectors $35 million accounting for 24.2%[^9]. This was the result of cooperation between the government, private enterprises, and foreign investors.
+In July 2005, at the age of 73, Morris Chang handed over the role of CEO to C.C. Wei and focused solely on his position as Chairman. [^26] According to excerpts from his autobiography in _The Storm Media_, he believed that a Chairman should act as the final gatekeeper for the company's most important decisions; at that time, this required the Board to appoint "a CEO in name and in fact." [^25]
 
-**Design of Equity Structure:**
-TSMC's equity structure included the Industrial Technology Research Institute, Dutch Philips Company, and Taiwan's private enterprises[^10]. This diversified equity structure brought technology, funds, and market resources to TSMC.
+After the global financial crisis hit, the company sought to let go of a group of employees between late 2008 and early 2009, citing poor performance. Morris Chang wrote in his autobiography that the number was 840 people, but the self-help group at the time estimated it was nearly one thousand. [^27][^28] They formed a self-help group, and on April 9, approximately 120 people went to protest in front of Morris Chang's residence in Dazhi, chanting the slogan "Fake elimination, real layoff." They returned at the end of the month, setting up tents to spend the night in a nearby small park. [^27]
 
-**Dual Identity of Morris Chang:**
-Morris Chang served as chairman and general manager (later changed to CEO) of TSMC, responsible for the company's overall strategy and daily operations. His leadership style combined the efficiency of American management with the wisdom of Chinese culture.
+On May 13, company executives held an explanatory meeting and invited everyone to return to work. [^27] A week later, Morris Chang delivered a recorded address to all employees, stating that during the process, the company "did not appropriately respect the personal dignity of colleagues, nor did it fully consider the difficulty of finding work during an economic downturn." He also stated that performance reviews should not be used as a tool for severance and that those unwilling to return would receive a separate "care allowance." [^28]
 
-## Development History of TSMC
+In a statement released by the self-help group on the same day, they expressed gratitude to Morris Chang for "negotiating with the self-help group based on the principle of integrity," while simultaneously expressing regret, noting that for the vast majority, it was not their performance that was poor as previously claimed by the company—an issue that "has never been publicly vindicated." [^29] Ultimately, only about 30% returned. [^27] Chung Hui-chi, who was just a few days away from completing twenty years of service, told _Labor News_ that returning would require first refunding the money she had received, and since she did not know how much longer she could stay, she chose not to return. The group's president, Yao Chin-yi, said that returning meant facing former supervisors, which was inevitably awkward. [^30]
 
-### Early Challenges and Breakthroughs
+On June 11, the Board of Directors resolved that Morris Chang would resume the role of CEO, effective the following day, while C.C. Wei would take charge of new business ventures. A company press release quoted Morris Chang as saying that exploring opportunities for long-term growth requires the most capable managers to be in charge. In the same press release, C.C. Wei stated, "I am honored to be given this new opportunity and challenge." [^31] Morris Chang was 77 years old at the time; he emphasized to foreign media, "This is absolutely not a demotion." [^32]
 
-**1987-1990: Startup Difficulties:**
-In the early days of TSMC's establishment, it faced huge challenges. Professional foundry was a brand-new business model, and the market was skeptical, requiring time for customers to accept this concept. Morris Chang had to simultaneously build manufacturing capabilities and convince customers.
+His autobiography, published fifteen years later, provided another layer of reasoning. According to _Vision_, Morris Chang believed that all major decisions should pass through the Board, questioning: "Is a layoff plan not more important than a capital investment project?" [^33] In 2025, while recalling the events on the US podcast _Acquired_, he mentioned that he had told C.C. Wei beforehand that if there were to be layoffs, the matter must be submitted to the Board—and that he did not intend to let the Board approve it; subsequently, the proposal was never submitted. [^34] These are accounts from Morris Chang's side. He also wrote in his autobiography, "C.C. Wei was a victim of this incident." After C.C. Wei transitioned to his new role, his salary and rank remained unchanged. [^33]
 
-**Establishment of Technical Capabilities:**
-TSMC's early technology came from the transfer of Industrial Technology Research Institute and cooperation with Philips. Under Morris Chang's leadership, the team quickly learned and improved process technology, establishing reliable manufacturing capabilities.
+After resuming the CEO role, he wanted to increase capital expenditure—the money used for building plants and buying equipment—which required first convincing the Board. He recalled proposing an increase to approximately three times the previous amount; while directors had concerns, they eventually agreed. The actual amounts spent were US$2.671 billion in 2009 and US$5.936 billion in 2010. [^35]
 
-**Development of First Customers:**
-TSMC's first customers were mainly American fabless semiconductor companies. These companies just needed professional foundry services, providing an early business foundation for TSMC.
+## Morris Chang Finishes His Autobiography
 
-### Rapid Development in the 1990s
+On June 5, 2018, the 86-year-old Morris Chang presided over his final shareholders' meeting. He quoted Xu Zhimo's poem "Saying Goodbye to Cambridge Again" to describe his departure, then joked: "I am not 'saying goodbye again,' I am just 'saying goodbye'!" Longtime employees came forward to present him with flowers; among them were those with employee numbers in the 100s or 200s, to whom he said, "I remember you!" [^36]
 
-**Technology Leadership Strategy:**
-In the 1990s, Morris Chang formulated a "technology leadership" strategy, investing heavily in R&D to ensure that TSMC would not lag behind competitors in each process generation. TSMC successively built multiple wafer fabs in Taiwan, and its customer base expanded from early American fabless companies to global major design companies such as Qualcomm, Broadcom, and NVIDIA.
+![Inside the Presidential Office, Morris Chang, wearing blue and green medal ribbons, stands between Chang Shu-fen and Tsai Ing-wen. He is speaking while Tsai Ing-wen responds with a smile and an open hand gesture.](/article-images/people/morris-sophie-chang-2018-order-of-propitious-clouds.webp)
 
-### Leadership Position in the 21st Century
+_On September 14, 2018, Morris Chang talks with Tsai Ing-wen after receiving a medal at the Presidential Office; on the left is his wife, Chang Shu-fen. In November of the same year, he represented Taiwan at APEC. Photo: Presidential Office, CC BY 2.0._
 
-**Competition in Advanced Processes:**
-Entering the 21st century, semiconductor process technology became increasingly difficult and expensive. Relying on R&D investment higher than the industry average every year, TSMC maintained its leadership in advanced processes.
+After retiring, he returned to his desk to write the autobiography he had set aside for twenty years. The first volume was published in 1998 and only covered his life up to age 33. At that time, publisher Kao Hsi-chun had approached him for a manuscript, suggesting that if he did not want to write it himself, he could dictate it to a reporter to write on his behalf. Morris Chang disliked dictation, feeling that such biographies lacked the subject's true emotion, yet he was unsure if he had the ability or the time to write it himself. For several weeks, he gave no answer to Kao Hsi-chun. [^7]
 
-**Breakthrough from 28nm to 5nm:**
-From 28nm to 16nm, 7nm, then to 5nm and 3nm, TSMC maintained technological leadership in each generation of advanced processes, consolidating its position in the high-end market.
+He eventually agreed, but regretted picking up the pen every time. "Many nights and weekends, I would sit at my desk, holding a pen, staring blankly at a sheet of white paper." Since moving to the United States, he had rarely written in Chinese; his diaries and essays from before age 18 were mostly lost during several instances of fleeing for safety and moving house. What he regretted most was a travelogue of Chongqing that his parents had once shown to friends. [^7]
 
-**Milestone of Cooperation with Apple:**
-Starting from the A-series chips in 2013, TSMC provided foundry services for the core processors of iPhone and iPad, bringing huge order volumes and enabling TSMC's advanced process capabilities to be verified by the most stringent commercial standards.[^12]
+The second volume covers his life from age 87 to 93. During this period, he encountered the pandemic and health issues, causing him to write intermittently. In total, it took six years to complete nearly 200,000 words. [^37] At the book launch in December 2024, he mentioned his father's words once more: "My dream of being a writer was crushed by a single sentence from my father when I was 17." He said those fragments never truly disappeared and could be found in every chapter of the autobiography; he then read aloud an excerpt about traveling along the Huangpu River on the night of his high school graduation. [^38]
 
-## Business Philosophy and Management Philosophy
+When _Vision_ magazine asked if there was any chapter that was particularly painful to write, he replied: "I won't write it; it's too painful." Writing an autobiography is akin to living through one's life all over again, but he did not write down everything he relived. Both volumes were written for himself; he said, "Even if there are no readers, I don't care." [^14]
 
-### Persistence in Technological Innovation
+That interview took place in the Taipei office he shares with his wife, by which time the manuscript had already been submitted. He said: "It's finished, so I feel a bit more relieved!" [^14]
 
-**Emphasis on R&D Investment:**
-Morris Chang always emphasized the importance of technological innovation, with TSMC investing about 8% of its revenue in R&D every year to ensure that it would not fall behind competitors in technology.[^13] In the era when Moore's Law faced physical limits, during his tenure, TSMC completed 7nm mass production, and 5nm (2020) and 3nm (2022) were the achievements of the successor team after his retirement; the advanced processes pushed down generation by generation provided manufacturing capabilities for the development of the entire semiconductor industry.
+## Further Reading
 
-**Balance Between Technology and Market:**
-Morris Chang was good at finding a balance point between technological leadership and market demand, both maintaining technological advantages and ensuring the commercial value of technology, avoiding excessive advancement leading to high costs.
+- [Taiwanese Companies: TSMC](/en/economy/tsmc): Processes, customers, overseas manufacturing plants, and geopolitics following the company's establishment; the parts not expanded upon here are covered there.
+- [Tsao, Chin-Cheng](/en/people/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender): The complete experience of the UMC founder, which can be read in conjunction with the section on the foundry concept.
+- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry): From the introduction of technology via ITRI to the Hsinchu Science Park, see which individuals supported the entire industry.
+- [The Makers' Century Bet](/en/art/mountain-makers-tsmc-documentary): The documentary reviewed by Lin Tzu-yao, featuring interviews with over eighty participants.
+- [C.C. Wei](/en/people/cc-wei): The person who took over and led TSMC after Morris Chang retired.
 
-### Talent Cultivation and Corporate Culture
+## Image Sources
 
-**Corporate Culture of Integrity:**
-Morris Chang established a corporate culture centered on integrity at TSMC. He emphasized the core values of "integrity, commitment, innovation, and customer trust," which became the cultural foundation of TSMC.
-
-**Emphasis on Talent Development:**
-Morris Chang attached great importance to talent cultivation and established a systematic engineer training and promotion system at TSMC. He believed that talent is the core competitiveness of enterprises. While TSMC's employee turnover rate was far lower than the industry average, it also cultivated Liu Deyin and Wei Zhejia, who later led TSMC.
-
-**Internationalized Management Style:**
-Morris Chang introduced the efficiency and transparency of American management to TSMC, establishing a modern corporate governance structure. He also incorporated the wisdom of Chinese culture, creating a unique corporate culture.
-
-### Strategic Thinking and Execution
-
-**Long-term Strategy Formulation:**
-Morris Chang had outstanding strategic thinking, able to perceive industry trends and forecast future development directions. TSMC's "technology leadership" strategy was a reflection of his strategic vision.
-
-**Emphasis on Execution:**
-In addition to strategic planning, Morris Chang also attached great importance to execution. He established a precise management system that allowed technological blueprints to go from decision-making to wafer factory landing, which was the key reason why TSMC could keep up with the pace of each process generation.
-
-**Wisdom in Crisis Response:**
-When facing various crises and challenges, Morris Chang showed excellent leadership and crisis response wisdom, leading TSMC through many difficult periods and maintaining the company's stable development.
-
-## Retirement and Succession
-
-### First Retirement in 2005
-
-**Initiation of Succession Plan:**
-In 2005, 74-year-old Morris Chang announced his retirement and handed over the CEO position to Cai Lixing[^14]. This was part of his carefully prepared succession plan, reflecting his sense of responsibility for the company's sustainable development.
-
-**Retention of Chairman Position:**
-Although he stepped down as CEO, Morris Chang still retained the chairman position and continued to participate in the company's major strategic decisions, providing guidance and support for the successor team.
-
-**Arrangement of Retirement Life:**
-After retirement, Morris Chang did not completely leave business activities. He attended international forums such as APEC as a representative of Taiwan and shared his views on geopolitics and the future of semiconductors at many speeches.
-
-### Return in 2009
-
-**Challenges of Financial Crisis:**
-The 2008 global financial crisis had a significant impact on TSMC, with the company facing the dual challenges of declining performance and intensified competition. At this critical moment, Morris Chang decided to return.
-
-**Reappointment as CEO:**
-In 2009, 78-year-old Morris Chang returned to serve as CEO of TSMC[^15], personally leading the company through a difficult period. His return stabilized market confidence and provided leadership for the company's recovery.
-
-**Cultivation of Liu Deyin and Wei Zhejia:**
-During his second term, Morris Chang focused on cultivating successor candidates such as Liu Deyin and Wei Zhejia, preparing talent for the company's future development.
-
-### Formal Retirement in 2018
-
-**Completion of Succession Plan:**
-In June 2018, 87-year-old Morris Chang officially retired, ending his legendary 31-year tenure at TSMC[^16]. He passed the chairman position to Liu Deyin and the CEO position to Wei Zhejia.
-
-**Establishment of Dual Leadership System:**
-Morris Chang established a "dual leadership system," with Liu Deyin serving as chairman responsible for external affairs and Wei Zhejia serving as CEO responsible for internal affairs, which was conducive to the company's stable development.
-
-**Model of Retirement:**
-Morris Chang's retirement was seen as a model for corporate succession, retiring at the right time to give the new generation of leaders sufficient space to play, while also ensuring a stable transition for the company.
-
-## Impact on Global Semiconductor Industry
-
-### Innovation of Business Model
-
-**Popularization of Professional Foundry Model:**
-The professional foundry model created by Morris Chang has become one of the standard business models in the semiconductor industry. Hundreds of fabless semiconductor companies worldwide rely on foundry services, and this model has greatly promoted the development of the industry.
-
-**Reconstruction of Industrial Ecosystem:**
-The professional foundry model reconstructed the ecosystem of the semiconductor industry, promoting professional division of labor, improving industrial efficiency, and lowering the threshold for innovation, allowing more companies to participate in chip design.
-
-**Establishment of Global Supply Chain:**
-TSMC became a key node in the global semiconductor supply chain, providing manufacturing services to tech companies around the world and establishing a truly globalized semiconductor industry supply chain.
-
-### Promotion of Technological Progress
-
-**Leading Process Technology:**
-Under Morris Chang's leadership, TSMC maintained global leadership in process technology, driving the technological progress of the entire semiconductor industry and extending the life of Moore's Law.
-
-**Democratization of Advanced Processes:**
-TSMC's advanced process services allowed smaller design companies to use the latest technology, realizing the "democratization" of advanced processes—a fabless startup with only a few dozen people could have TSMC mass-produce 7nm chips.
-
-**Exploration of New Technology Fields:**
-TSMC's manufacturing capabilities cover digital chips, AI accelerators, automotive semiconductors, and other application fields, providing manufacturing foundations for various emerging technologies.
-
-## Significance to Taiwan: Founder of the Technology Island
-
-### Development of Tech Industry
-
-**Establishment of National Guardian Mountain:**
-TSMC is hailed as Taiwan's "National Guardian Mountain," not only because of its huge economic value but also because of its key position in the global tech supply chain. Morris Chang established this most irreplaceable strategic asset for Taiwan beyond national defense.
-
-**Cultivation of Tech Talent:**
-The development of TSMC cultivated a large number of semiconductor professionals, who not only supported the development of TSMC but also provided a talent foundation for Taiwan's entire tech industry.
-
-**Formation of Industrial Cluster:**
-Taking TSMC as the center, Taiwan formed a semiconductor industry cluster covering equipment suppliers, material suppliers, and packaging testing factories, creating huge industrial value.
-
-### Contribution to Economic Development
-
-**Important Contribution to GDP:**
-TSMC has become Taiwan's largest company and makes a very important contribution to Taiwan's GDP. The company's success also drove the development of related industries and created a large number of jobs.
-
-**Pillar of Export Trade:**
-Semiconductors account for about one-third of Taiwan's total exports, and TSMC's success greatly enhanced Taiwan's position in global trade and enhanced Taiwan's economic competitiveness.[^17]
-
-**Improvement of Investment Environment:**
-TSMC's success case attracted more international investment, improved Taiwan's investment environment, and enhanced Taiwan's position in the hearts of global investors.
-
-### Geopolitical Influence
-
-**Importance of Tech Sovereignty:**
-In the current geopolitical environment, semiconductor technology has become a core asset for major powers to compete for. TSMC mastering the world's most advanced processes gives Taiwan an irreplaceable strategic position in international society.
-
-**Strategic Asset in International Relations:**
-TSMC's key position in the global tech supply chain gives Taiwan a voice in semiconductor issues that major powers must pay attention to. The United States, the European Union, and Japan successively offered subsidies to invite TSMC to build factories, proving the real value of this position.
-
-**Security Strategy Considerations:**
-The attention of various countries to semiconductor technology also brought new security challenges and opportunities to Taiwan. How to balance the interests of all parties, maintain TSMC's competitive advantage, is one of the core issues of Taiwan's diplomatic and security policies.
-
-## Personal Characteristics and Leadership Style
-
-### Combination of Vision and Execution
-
-**Excellent Strategic Vision:**
-Morris Chang's biggest characteristic is his excellent strategic vision. He can perceive industry trends and foresee future development directions, and this vision is a key factor in TSMC's success.
-
-**Practical Execution Ability:**
-In addition to vision, Morris Chang also had excellent execution ability. He could turn strategic concepts into concrete action plans and track every detail of execution, which is a rare combination of strategic thinking and execution in the business world.
-
-**Attitude of Lifelong Learning:**
-Even in old age, Morris Chang still maintained the habit of reading widely and paying attention to industry development. He maintained the habit of reading two English books per month, and The New Yorker had never stopped for seventy years; he himself said those books "are not literature." This attitude kept his thinking sharp in his later years.
-
-### Characteristics of Leadership Style
-
-**Charismatic Leadership:**
-Morris Chang had strong personal charisma and persuasion, able to inspire the team to strive for common goals. His speeches and articles always managed to clearly express complex concepts, earning respect from employees and industry insiders.
-
-**Insistence on Rational Decision-Making:**
-When facing major decisions, Morris Chang always insisted on rational analysis, making judgments based on facts and data, avoiding emotional or political considerations affecting the correctness of decisions.
-
-**Practice of Long-term Thinking:**
-Morris Chang always insisted on long-term thinking, not being affected by short-term difficulties or interests. Even at the deepest point of the 2008 financial crisis, he still approved the R&D budget for advanced processes, and this long-term perspective allowed TSMC to pull ahead of competitors after the crisis.
-
-## Honors and Recognition
-
-### International Awards and Recognition
-
-**IEEE Honorary Medal:**
-Morris Chang received multiple honorary medals from the Institute of Electrical and Electronics Engineers (IEEE), which is an important recognition of his contributions to semiconductor technology development.
-
-**Honorary Doctorates from Various Countries:**
-Including Tsing Hua University, National Chiao Tung University, National Taiwan University, and other universities awarded Morris Chang honorary doctoral degrees, commending his contributions to the tech industry and education.
-
-**Selection by International Business Magazines:**
-Morris Chang was repeatedly selected by international business magazines such as Fortune and Business Week as one of the top tech industry leaders of the times, establishing his status in the global business community.
-
-### Recognition in Taiwan
-
-**Government Awards:**
-The Taiwan government awarded Morris Chang multiple important medals, commending his outstanding contributions to Taiwan's economic development and technological progress.
-
-**Respect from the Industry:**
-Morris Chang was respected by the Taiwan industry as the "semiconductor patriarch," and his experience and wisdom became a model for later entrepreneurs to learn from.
-
-**Social Influence Recognition:**
-In addition to business achievements, Morris Chang's social influence was widely recognized, and his contributions to Taiwan's social development were highly evaluated by all sectors.
-
-## Philosophical Thinking and Life Wisdom
-
-### Understanding of Success
-
-**Combination of Strength and Opportunity:**
-Morris Chang believed that success requires the combination of strength and opportunity, strength is the foundation, but also needs to seize the opportunity. He emphasized the importance of preparation, and opportunities always wait for those who are prepared.
-
-**Value of Long-term Persistence:**
-He emphasized the importance of long-term persistence, believing that true success needs the accumulation of time and cannot be achieved overnight. TSMC's success was the result of long-term persistence.
-
-**Necessity of Innovation:**
-Morris Chang believed that in the tech industry, innovation is a necessary condition for survival. TSMC's history shows: as long as you stop making breakthroughs in processes, competitors will fill the gap.
-
-### Insights on Life
-
-**Balance Between Work and Life:**
-Although his business was very successful, Morris Chang also emphasized the importance of work-life balance. He liked reading and listening to music, and these hobbies provided spiritual sustenance for him.
-
-**Sense of Social Responsibility:**
-Morris Chang believed that successful entrepreneurs have a responsibility to give back to society. He led TSMC to donate to Tsing Hua University and other academic institutions and participated in discussions on educational policies, making specific suggestions for the reform of Taiwan's higher education. [^18]
-
-**Importance of Succession:**
-He attached great importance to the inheritance of knowledge and experience, not only cultivating successors within the company but also sharing his own experience and wisdom through various channels.
-
-## Historical Evaluation
-
-When Morris Chang retired in 2018, TSMC's market value surpassed Intel, becoming the world's most valuable semiconductor company.[^19] He spent 31 years verifying an counterintuitive proposition: a foundry that does not design its own chips can become the manufacturing foundation of the entire digital era.
-
-From Ningbo, Zhejiang to Harvard, MIT, and then from Texas Instruments executives to 54 years old, giving up the comfortable life in the United States to return to Taiwan, every turn of his was not a mainstream choice, but the results all pointed in the same direction. TSMC's current status is both the result of semiconductor technology competition and the result of his bet on the business model in 1987 that few people believed in.
-
-TSMC's market value first exceeded NT$10 trillion on July 21, 2020, and exceeded NT$20 trillion on March 8, 2024, becoming one of the highest-valued tech companies in Asia.[^20] This is a scale that was difficult to imagine when he made that bet in 1987, and also the clearest footnote to his life.
-
-## Extended Reading
-
-- [Taiwan Enterprises: TSMC](/en/economy/tsmc) — The National Guardian Mountain he founded in 1987 with the wafer foundry model, now worth over NT$60 trillion, is itself Morris Chang's most complete footnote
-- [Shi Zhenrong](/en/people/stan-shih) — The founder of Acer who served as a TSMC director for 21 years, also the author of the "smiling curve"; what TSMC did with "mid-stage manufacturing" was the most valuable part of that curve that was criticized and reality
-- [Guo Tai-ming](/en/people/terry-gou) — Another Taiwanese entrepreneur who changed the world through "foundry," Foxconn's assembly foundry and TSMC's wafer foundry are the two paths of Taiwan manufacturing going global
-- [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry) — From RCA's technology transfer in 1976 to the National Guardian Mountain, Morris Chang personally brought Taiwan into the entire industry battlefield
-- [Huang Zhongren](/en/people/frank-huang-psmc) — The person who came to find Morris Chang when Lanji was almost acquired by United Microelectronics in the late 1990s, walking on another cliff-like path of Taiwan's semiconductors
-- [Taiwan Industry Transformation and Upgrade](/en/economy/industrial-transformation-from-manufacturing-to-innovation) — TSMC is the most concrete case of Taiwan transforming from a "foundry island" to a "technology island," and also the core coordinate of this 40-year transformation
-
----
+- Cover photo: [Morris Chang 2018-11-12](https://commons.wikimedia.org/wiki/File:Morris_Chang_2018-11-12.jpg), Presidential Office, CC BY 2.0. Morris Chang speaking with a microphone on November 12, 2018.
+- Yearbook portrait: [Morris Chang 1951 MIT yearbook portrait](https://commons.wikimedia.org/wiki/File:Morris_Chang_1951_MIT_yearbook_portrait.jpg), MIT 1951 yearbook, public domain.
+- ITRI main gate: [ITRI Chung Hsing Compound main gate](https://commons.wikimedia.org/wiki/File:ITRI_Chung_Hsing_Compound_main_gate_20060226.jpg), briston, 2006, public domain.
+- TSMC Fab 5: [TSMC Fab5](https://commons.wikimedia.org/wiki/File:TSMC_Fab5.JPG), Peellden, 2010, CC BY-SA 3.0.
+- Award ceremony: [09.14 President awards Mr. Morris Chang the Order of Propitious Clouds, First Class](https://commons.wikimedia.org/wiki/File:09.14_%E7%B8%BD%E7%B5%B1%E9%A0%92%E6%8E%88%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%89%B5%E8%BE%A6%E4%BA%BA%E5%BC%B5%E5%BF%A0%E8%AC%80%E5%85%88%E7%94%9F%E3%80%8C%E4%B8%80%E7%AD%89%E5%8D%BF%E9%9B%B2%E5%8B%B3%E7%AB%A0%E3%80%8D_-_44688859011.jpg), Presidential Office, CC BY 2.0.
 
 ## References
 
-[^1]: Morris Chang was born on July 10, 1931, in Ningbo City, Zhejiang Province, China. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^1]: [View Magazine: Excerpts from "The Autobiography of Morris Chang (Volume 1)": Entering the Semiconductor Industry](https://www.gvm.com.tw/article/116459) — Excerpts from the autobiography, covering job offers from four companies, a single sentence from his third uncle, two phone calls to Ford, and the process of changing Sylvania's management.
 
-[^2]: In 1949, he entered Harvard University to study literature, and transferred to MIT mechanical engineering after one year. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^2]: [Common Week: The Strategy of "Strategically Teasing Competitors"](https://www.businesstoday.com.tw/article/category/154685/post/199905060029/) — A May 1999 report comparing the different views on the foundry concept presented by Morris Chang on April 16 and Cao Xing-cheng on May 3 during their speeches at National Taiwan University.
 
-[^3]: In 1952, he received a bachelor's degree in mechanical engineering from MIT. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^3]: [Liberty Times: Even the Government Didn't Believe in TSMC Back Then](https://ec.ltn.com.tw/article/breakingnews/4241755) — A March 2023 report where a reporter relays Morris Chang's opinions on "Chip War," as well as his evaluation of the roles played by the government and Li Kuo-ting.
 
-[^4]: From 1955, he worked in semiconductor manufacturing at Sylvania for about three years. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^4]: [Taipei Times: The rise of Taiwan’s chip industry](https://www.taipeitimes.com/News/editorials/archives/2025/06/29/2003839414) — A commentary by Lin Tzu-yao in June 2025, arguing that semiconductor achievements stem from collective cooperation across all levels and cannot be attributed to a few individuals.
 
-[^5]: In 1958, he joined Texas Instruments as a semiconductor engineer. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^5]: [View Magazine: Excerpts from the Preface of "The Autobiography of Morris Chang"](https://www.gvm.com.tw/article/40364) — Excerpts from the autobiography, covering his escape and migration before age 18, his feelings during a year at Harvard, and how Volume 1 only writes up to age 33.
 
-[^6]: In 1964, he received a doctoral degree in electrical engineering from Stanford University. See: English Wikipedia "Morris Chang" entry <https://en.wikipedia.org/wiki/Morris_Chang>
+[^6]: [View Magazine: Excerpts from "The Autobiography of Morris Chang": From Shanghai to Chongqing](https://www.gvm.com.tw/article/117350) — Excerpts from the autobiography, detailing his family's route through the war zone in 1943, their modes of transport, the Tongguan night train, and the fifty-day journey.
 
-[^7]: In 1972, he was promoted to deputy general manager of Texas Instruments Group and general manager of the semiconductor group. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^7]: [View Magazine: Morris Chang on the Long-term and Short-term Reasons for Writing His Autobiography](https://www.gvm.com.tw/article/117339) — The preface to Volume 1, covering how his dream of being a writer was crushed by his father, the invitation from Kao Hsi-chun, staring at blank paper, and his lost Chongqing travel journal.
 
-[^8]: Sun Yun-suan (1913–2006), former Premier (1978–1984), promoted semiconductors and tech industries during his tenure. See: Wikipedia "Sun Yun-suan" entry <https://zh.wikipedia.org/wiki/%E5%AD%AB%E9%81%8B%E7%92%87>
+[^8]: [View Magazine: Excerpts from "The Autobiography of Morris Chang": Studying in the United States](https://www.gvm.com.tw/article/117364) — Excerpts from the autobiography, covering Hu Jiang University, seeking refuge in Hong Kong, his father's demand that he study science and engineering, and the reason his third uncle chose Harvard for him.
 
-[^9]: On February 21, 1987, TSMC was established; government investment of $70 million accounting for 48.3%, Philips $40 million accounting for 27.5%, and private sectors $35 million accounting for 24.2%. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^9]: [Computer History Museum: Oral History of Morris Chang](https://archive.computerhistory.org/resources/access/text/2013/05/102658129-05-01-acc.pdf) — A 2007 English oral history discussing his school transfer, the night yield improved, and the reasons for leaving DeArco and General器材 (General器材).
 
-[^10]: TSMC's early shareholders included Dutch Philips Company. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^10]: [IEEE Spectrum: Morris Chang: Foundry Father](https://spectrum.ieee.org/morris-chang-foundry-father-2650254724) — A 2011 interview covering his selection of mechanical engineering, teachers at hotel bars, promotions and transfers at DeArco, and the backlash from ITRI employees.
 
-[^11]: In 1987, Morris Chang proposed the "dedicated wafer foundry" pure foundry business model. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^11]: [Common Week: Morris Chang's Speech at Chung Cheng University "My Successes and Failures"](https://www.businesstoday.com.tw/article/category/80398/post/201910220028/) — An October 2019 report quoting the failed exam passages from his autobiography and his reflections on failing two professional qualification exams.
 
-[^12]: Since the 2010s, TSMC has been providing foundry services for Apple's A-series mobile processors, and since 2013, it has become the main supplier of iPhone core chips. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^12]: [Business Weekly: Excerpts from "The Autobiography of Morris Chang (Volume 2)": Advocating for TSMC](https://www.businessweekly.com.tw/business/blog/3017310) — Excerpts from the autobiography, covering factory construction requirements from three design companies, the proposal for a shared foundry, and an inventory of ITRI's capabilities.
 
-[^13]: TSMC has long invested about 8% of its revenue in R&D (the proportion varies slightly each year according to the annual report). See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^13]: [Wally Rhines Memoir (SemiWiki)](https://www.semiwiki.com/forum/images/BookCovers/Wally_Memoir_Digital_0321.pdf) — An English memoir by a former colleague at DeArco, recording the story of how Morris Chang became famous in the company after analyzing data late at night to solve yield problems.
 
-[^14]: In 2005, Morris Chang resigned as CEO and was succeeded by Cai Lixing. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^14]: [View Magazine: Exclusive Interview with Morris Chang](https://www.gvm.com.tw/article/117418) — A 2024 exclusive interview discussing the turning point at DeArco, his three resignations, his feelings about writing his autobiography, and the chapters he did not write down.
 
-[^15]: In 2009, 78-year-old Morris Chang returned to serve as CEO of TSMC due to the global financial crisis. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^15]: [Taipei Times (LINE TODAY): The ITRI Years in Morris Chang's Autobiography](https://today.line.me/tw/v2/article/EX055Vn) — A reporter relays parts of Volume 2 of the autobiography, including invitations from Li Kuo-ting and Sun Yun-suan, two visits from Hsu Hsien-hsiu, the decision to come to Taiwan, and the results of three reforms.
 
-[^16]: On June 5, 2018, Morris Chang officially retired, with Liu Deyin as chairman and Wei Zhejia as CEO. See: Wikipedia "Morris Chang" entry <https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80>
+[^16]: [TVBS: Morris Chang's Management Style](https://news.tvbs.com.tw/tech/2618920) — A television news transcript containing descriptions from Shi Chin-tai and others regarding Morris Chang's meeting style.
 
-[^17]: [Taiwan Economy - Chinese Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%B6%93%E6%BF%9F) — Semiconductors account for about 30% of Taiwan's exports year after year.
+[^17]: [Common Week: Lin Chui-jou on ITRI's System](https://www.businesstoday.com.tw/article/category/183015/post/202308210029/) — A 2023 interview recount where Lin Chui-jou recalls the internal reaction at ITRI when Morris Chang demanded the dismissal of employees with the worst performance reviews.
 
-[^18]: [The Joy of Enterprise Learning: "TSMC Building" of the College of Technology Management at National Tsing Hua University](https://www.nthu.edu.tw/hotNews/content/708) — TSMC donated NT$180 million to build the "TSMC Building" of the College of Technology Management at National Tsing Hua University, completed in April 2008; the donor is TSMC, not Morris Chang personally.
+[^18]: [Digital Age: The Three Life Stages in Morris Chang's Autobiography (Volume 2)](https://www.bnext.com.tw/article/81448/morris-chang-2024-tsmc-bio) — A January 2025 report, quoting his summary of the three-year reform at ITRI and his three resignations within five years from a Business Weekly interview.
 
-[^19]: In 2018, when Morris Chang retired, TSMC's market value had already surpassed Intel. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^19]: [Business Weekly: Excerpts from "Chip War"](https://www.businessweekly.com.tw/business/blog/3011906) — In Miller's book, it describes how Morris Chang proposed the foundry model within Mentor in March 1976, which was not accepted by other executives.
 
-[^20]: TSMC's market value first exceeded NT$10 trillion on July 21, 2020, and exceeded NT$20 trillion on March 8, 2024. See: Wikipedia "Taiwan Semiconductor Manufacturing" entry <https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0>
+[^20]: [Computer History Museum: Taiwanese IT Pioneers: Robert H. C. Tsao](https://archive.computerhistory.org/resources/access/text/2012/02/102746012-05-02-acc.pdf) — A 2011 oral history in Chinese, where Robert T. Morris discusses the 1984 plan and his trip to New York to meet Morris Chang and the letter involved.
 
-_References:_
+[^21]: [Digital Age: Changों Ru-jing vs. Morris Chang](https://www.bnext.com.tw/article/5674/BN-ARTICLE-5674) — An April 2004 report mentioning that Robert T. Morris had advocated for the foundry concept multiple times beforehand, whereas Morris Chang had not explained it at that time.
 
-- [Morris Chang's Autobiography (Volume 1 + Volume 2)](https://www.books.com.tw/products/0010784799)
-- [TSMC Company Annual Report and Official Data](https://investor.tsmc.com/english/annual-reports)
-- [Industrial Technology Research Institute](https://www.itri.org.tw/)
-- [Wikipedia "Morris Chang" Entry](https://zh.wikipedia.org/zh-hant/%E5%BC%B5%E5%BF%A0%E8%AC%80)
-- [National Tsing Hua University Morris Chang Related Data](https://www.nthu.edu.tw/)
+[^22]: [Commercial Times: Wang Pai-lu Interviews Morris Chang on TSMC's Fundraising History](https://www.ctee.com.tw/news/20230109700513-431001) — A first-person interview from a book covering Yu Kuo-hua's conditions, the dozen or so letters sent out, responses from Mentor and Intel, and the process of persuading Formosa Plastics Group.
+
+[^23]: [Mirror Media: TSMC's Original Shareholders](https://www.mirrormedia.mg/story/20200202fin05) — A 2020 report listing the shareholding proportions of the development fund, Philips, and private enterprises at the time of TSMC's establishment.
+
+[^24]: [Computer History Museum: Morris Chang and Jen-Hsun Huang](https://archive.computerhistory.org/resources/access/text/2012/05/102658254-05-01-acc.pdf) — A 2007 English verbatim transcript of a conversation where Morris Chang explains that he served as Chairman during the founding and hired a General Manager.
+
+[^25]: [The Storm Media: Morris Chang's Autobiography on the 2005 Leadership Handover](https://www.storm.mg/article/5282865) — A November 2024 summary of the second volume of his autobiography, covering arrangements for successive General Managers, the responsibilities of the Chairman, and considerations for selecting a CEO.
+
+[^26]: [TSMC Press Release: Appointment of C.C. Wei as CEO](https://pr.tsmc.com/chinese/news/1333) — An official press release from May 10, 2005, announcing that C.C. Wei would take over as CEO on July 1, and Morris Chang would serve as Chairman full-time.
+
+[^27]: [Taipei Times (via LINE TODAY): TSMC Laid Off 840 People Back Then](https://today.line.me/tw/v2/article/0MgPJE2) — A reporter's recount of the second volume of his autobiography, detailing the dates of the 2009 self-help group actions, briefing sessions, reinstatement proportions, and subsequent statements.
+
+[^28]: [China Times (reprinted by Labor News): Morris Chang's Apology](https://www.coolloud.org.tw/node/40375) — A May 21, 2009 report quoting Morris Chang's video remarks and the remedial measures and care funds proposed by the company.
+
+[^29]: [Statement from the TSMC Affected Employees Self-Help Group (Labor News)](https://www.coolloud.org.tw/node/40276) — The full text of the self-help group's statement on May 20, 2009, expressing both gratitude and regret over not receiving a public vindication.
+
+[^30]: [Labor News: TSMC Affected Employees' "Graduation Ceremony"](https://www.coolloud.org.tw/node/40838) — A May 27, 2009 report where Yao Chin-yi, Chung Hui-chi, and others explain their considerations regarding whether to return to the factory.
+
+[^31]: [TSMC Press Release: Board of Directors Re-elects Morris Chang as Chairman](https://pr.tsmc.com/chinese/news/1555) — Official press release from June 11, 2009, announcing the effective date for Morris Chang concurrently serving as CEO and C.C. Wei's transition to a new business unit.
+
+[^32]: [Next Magazine: Morris Chang and C.C. Wei](https://www.businesstoday.com.tw/article/category/80394/post/201307170234/) — Report from June 18, 2009, recording Morris Chang's denial of being demoted to foreign media during the personnel adjustments.
+
+[^33]: [Vision: Morris Chang's Autobiography Discusses C.C. Wei](https://www.gvm.com.tw/article/117484) — Summarizes views on the layoffs and board authority from the second volume of his autobiography, details C.C. Wei's new role arrangements, and records the 2019 NCTU ceremony.
+
+[^34]: [Acquired: TSMC Founder Morris Chang](https://www.acquired.fm/episodes/tsmc-founder-morris-chang) — 2025 English podcast transcript, where he recalls requesting that the layoff plan be submitted to the board and why he later rescinded the CEO role.
+
+[^35]: [Manager: Investment Decisions After Morris Chang Returned as CEO](https://www.managertoday.com.tw/articles/view/70364) — Summarizes his process of persuading the board to increase capital expenditure and lists the amounts for 2009 and 2010.
+
+[^36]: [Next Magazine: Morris Chang's Last Shareholders' Meeting](https://www.businesstoday.com.tw/article/category/80392/post/201806050034/) — On-site report from June 5, 2018, recording his jokes quoting Xu Zhimo's poetry and veteran employees presenting flowers.
+
+[^37]: [Next Magazine: The Second Volume of Morris Chang's Autobiography is Released](https://www.businesstoday.com.tw/article/category/183015/post/202411270036/) — Report from November 2024, explaining the reasons behind the six-year writing process with interruptions and its length of nearly 200,000 words.
+
+[^38]: [Vision: Morris Chang on His Autobiography, Fragments of a Writer's Dream](https://www.gvm.com.tw/article/117699) — Report from the new book launch on December 9, 2024, containing his discussion on his dream of becoming a writer and his live reading of excerpts from the autobiography.

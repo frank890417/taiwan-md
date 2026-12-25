@@ -1,17 +1,17 @@
 ---
-title: 'Đèn trời: Tín hiệu bình an từ năm 1820, rác thải 326 kilogram của rừng vào năm 2019, hai thân phận của người Bình Tây'
-description: 'Từ những năm 1820, gia đình Hồ phóng ra chiếc đèn trời đầu tiên báo bình an ở Thập Phần Liêu. 200 năm sau, vào tối mùng một Tết Nguyên Tiêu 2019, 25 tình nguyện viên người Mỹ nhặt được 326 kilogram rác từ chiếc đèn trời trong hai tiếng. Một bên kiếm, một bên tốn, một bên dọn dẹp — chủ tịch hiệp hội đèn trời cũng họ Hồ, người mất nhà vì bị đèn trời đốt cũng họ Hồ, cô bán hàng 88 tuổi Thái mẹ và người dẫn đầu Liên minh bảo vệ sông Cơ Long uống cùng một dòng nước. Năm 2025 luật tự quản ba lần thông qua, người Bình Tây đang thử một con đường thứ tư cho chuyển hóa lễ hội.'
+title: 'Thiên đăng: Tín hiệu báo bình an năm 1820 và 326 kg rác rừng núi năm 2019, cùng một nhóm người Bình Khê gánh vác hai thân phận'
+description: 'Vào những năm 1820, gia tộc họ Hồ đã thả chiếc thiên đăng báo bình an đầu tiên tại Thập Phân Liêu. 200 năm sau, vào Tết Nguyên tiêu năm 2019, các tình nguyện viên Mỹ đã thu gom được 326 kg mảnh vụn thiên đăng quanh khu vực đường sắt Bình Khê chỉ trong hai giờ. Vừa kiếm tiền, vừa thua lỗ, lại vừa phải dọn dẹp — Chủ tịch Hiệp hội Thiên đăng họ Hồ, và nạn nhân bị thiêu rụi nhà cửa cũng họ Hồ; bà Thái 88 tuổi, một tiểu thương tại phố cổ, cùng ông Trần Kiến Chí từ Liên minh Bảo vệ Sông Cơ Long đều uống chung một dòng nước suối. Với việc Điều lệ Tự trị được thông qua lần đọc thứ ba vào năm 2025, người dân Bình Khê đang thử nghiệm con đường thứ tư trong quá trình chuyển đổi lễ hội.'
 date: 2026-05-27
 category: 'Culture'
 tags:
   [
-    'Đèn trời',
-    'Bình Tây',
-    'Thập Phần',
-    'Tết Nguyên Tiêu',
+    'Thiên đăng',
+    'Bình Khê',
+    'Thập Phân',
+    'Tết Nguyên tiêu',
     'Du lịch bền vững',
     'Di sản văn hóa phi vật thể',
-    'Chuyển hóa lễ hội',
+    'Chuyển đổi lễ hội',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md Contributors'
@@ -33,260 +33,260 @@ sporeLinks:
     date: '2026-06-03'
     url: 'https://x.com/taiwandotmd/status/2061992719715795224'
 rationale:
-  why_this_hook: 'Từ sự kiện 326 kilogram rác của tình nguyện viên người Mỹ năm 2019 để tách ra: 200 năm báo bình an → 1988 du lịch hóa → 2019 nhãn thảm họa môi trường → 2025 luật tự quản → 2026 quy tắc có hiệu lực. Móc không phải "đèn trời rất đẹp" hay "đèn trời gây ô nhiễm" nhị nguyên, mà là "cùng một nhóm người Bình Tây gánh hai thân phận" D hypothesis.'
-  whats_excluded: 'Chi tiết địa điểm phóng đèn trời ở miền Đông / Trung (Thanh Cảnh, Thanh Đông Tây, Cửu Phần) — Bình Tây là điểm neo, những nơi khác dành cho bài riêng; trình tự từng bước sản xuất đèn trời hoàn chỉnh (chi tiết kỹ năng thủ công có giá trị thấp cho độc giả, chỉ đề cập ở điểm neo Lâm Quốc Hòa); mã hiệu / màu sắc đèn trời (ý nghĩa ký hiệu văn hóa khác nhau cho từng màu, dành cho bài di sản văn hóa riêng); danh sách đầy đủ các listicle truyền thông quốc tế (CNN / Discovery / NHK / National Geographic đã là đại diện 2-3 cái).'
-  where_it_hedges: 'Discovery Channel "Lễ hội carnaval lớn thứ hai thế giới" nguồn gốc khó theo dõi (nhiều tờ báo trích dẫn nhưng không có tệp gốc Discovery), bài viết dùng "Discovery và các phương tiện truyền thông quốc tế khác đề xuất" để tổng quát thay vì trích dẫn xếp hạng cụ thể. Đoạn "gia đình Hồ Điển Súc khai phá từ 1795" hai nguồn wiki vs havefunday có sự không nhất quán về năm (1778 vs 1795), bài viết dùng "thời Đạo Quang nhà Thanh" + "gia đình Hồ" theo hai hướng, không đi sâu vào năm cụ thể.'
-  whos_pushing_back: 'P派địa phương Hồ Dân Thụ chủ tịch hiệp hội đèn trời ("người ngoài lợi dụng danh nghĩa bảo vệ môi trường để hại địa phương"); p派nạn nhân Hồ Duy Minh 72 tuổi ("tiền là họ kiếm, khổ là chúng tôi chịu"); nhóm môi trường Liên minh bảo vệ sông Cơ Long Trần Kiến Chí ("phải kiểm soát tổng số lượng"); thế hệ tiếp theo học sinh tiểu học Thập Phần ("đèn trời bền vững cũng là đèn trời") — bốn phía đều có chú thích trích dẫn.'
+  why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
+  whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
+  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清道光年間」+「胡氏家族」雙錨，不細究具體年份。'
+  whos_pushing_back: '在地產業派天燈協會理事長胡民樹（「外來者以環保之名傷害地方」）；受害者派 72 歲胡維銘（「錢是他們賺，苦是我們受」）；環團派基隆河守護聯盟陳建志（「必須總量管制」）；下一代派十分國小學生（「永續天燈也是天燈」）— 四方都有 footnote 引用。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f8bd2efe9c0ce5ef'
-sourceBodyHash: 'sha256:1f654961432cc687'
-translatedAt: '2026-08-09T10:41:15+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:8470312b4c27dab8'
+sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
+translatedAt: '2026-12-23T14:34:25.641255+00:00'
 ---
 
-> **Tổng quan 30 giây:**
-> Từ những năm 1820, gia đình Hồ phóng ra chiếc đèn trời đầu tiên báo bình an ở Thập Phần Liêu, để thông báo với gia đình ở trên núi rằng "những kẻ cướp đã đi mất".
-> 200 năm sau, vào sáng hôm sau tối mùng một Tết Nguyên Tiêu 2019, 25 tình nguyện viên người Mỹ nhặt được 326 kilogram rác từ chiếc đèn trời quanh đường sắt Bình Tây trong hai tiếng; cùng năm tháng 6, Hồ Duy Minh 72 tuổi, một người thợ mỏ về hưu, thấy ngôi nhà ở được 50 năm của mình bị một chiếc đèn trời chưa cháy hết đốt phá.
-> Một bên kiếm, một bên tốn, một bên dọn dẹp. Chủ tịch hiệp hội đèn trời họ Hồ, nạn nhân cũng họ Hồ. Cô bán hàng 88 tuổi Thái mẹ ở phố cổ và Trần Kiến Chí từ Liên minh bảo vệ sông Cơ Long uống cùng một dòng nước. 200 năm từ báo bình an đến rác thải rừng, giai điệu chính là cùng một nhóm người Bình Tây gánh hai thân phận.
+> **Tóm tắt trong 30 giây:**
+> Vào những năm 1820, gia tộc họ Hồ đã thả chiếc đèn trời đầu tiên tại Thập Phân Liêu để báo bình an cho người thân đang trốn trên núi rằng "giặc thổ phỉ đã đi rồi".
+> 200 năm sau, vào ngày ngay sau Tết Nguyên tiêu năm 2019, 25 tình nguyện viên Mỹ đã nhặt được 326 kg tàn tích đèn trời quanh khu vực đường sắt Bình Khê chỉ trong hai giờ; cũng trong tháng 6 năm đó, ngôi nhà ông Hồ Duy Minh (Hu Weiming), một thợ mỏ đã nghỉ hưu 72 tuổi, đã bị thiêu rụi sau 50 năm sinh sống bởi một chiếc đèn trời chưa cháy hết.
+> Một bên là kiếm tiền, một bên là thua lỗ, và một bên là dọn dẹp. Chủ tịch Hiệp hội Đèn trời họ Hồ, còn nạn nhân cũng họ Hồ. Bà Thái (Cai Mama) 88 tuổi, một tiểu thương tại phố cổ, và ông Trần Kiến Chí (Chen Jianzhi) thuộc Liên minh Bảo vệ Sông Cơ Long đang cùng uống chung một dòng nước suối. Lịch sử chuyển mình suốt 200 năm từ việc báo bình an thành rác thải rừng núi, chủ đề chính vẫn là một nhóm người Bình Khê đang phải gánh vác hai thân phận.
 
-Ngày 19 tháng 2 năm 2019, sáng hôm sau tối mùng một Tết Nguyên Tiêu. 25 tình nguyện viên nước ngoài cùng với Ryan Hevern, giám đốc điều hành công ty trải nghiệm ngoài trời Đài Loan _Taiwan Adventure Outings_, bước vào những ngọn đồi và lòng sông quanh đường sắt Bình Tây[^1].
+Sáng sớm ngày 19 tháng 2 năm 2019, ngay sau Tết Nguyên tiêu. 25 tình nguyện viên nước ngoài cùng với Ryan Hevern, Giám đốc điều hành của công ty trải nghiệm ngoài trời Đài Loan Taiwan Adventure Outings, tiến vào các đồi núi và lòng sông quanh khu vực đường sắt Bình Khê[^1].
 
-Trong hai tiếng, họ nhặt được 326,15 kilogram rác từ chiếc đèn trời — khung cứng dây sắt cong vênh, giấy dán ướt bởi mưa, giấy vàng cháy nửa vời, bao đầu thuốc, chai lọ nhựa[^1] [^2]. Bài báo do Davina Tham viết trên _Taipei Times_ được nhiều tờ báo quốc tế như BBC Tiếng Trung, _The Guardian_ Anh, _New York Times_, Tập đoàn Tin tức Pháp trích dẫn, nhãn "thảm họa môi trường" từ đó được dán chặt lên lễ hội đèn trời Bình Tây[^1] [^2].
+Trong hai giờ đồng hồ, họ đã nhặt được 326,15 kg tàn tích đèn trời từ rừng trúc, thung lũng sông và hai bên đường ray — bao gồm khung thép bị vặn xoắn, giấy dán bị mưa làm ướt, vàng mã cháy dở, vỏ hộp thuốc lá và chai lọ nhựa[^1] [^2]. Bài báo của Davina Tham trên tờ _Taipei Times_ đã được nhiều cơ quan truyền thông quốc tế như BBC Trung văn, _The Guardian_, _The New York Times_ và AFP trích dẫn; kể từ đó, nhãn dán "thảm họa môi trường" (an environmental disaster) đã bị đóng dấu lên Lễ hội Đèn trời Bình Khê[^1] [^2].
 
-Đó không phải nhãn được dán vào sáng hôm sau tối mùng một Tết Nguyên Tiêu 2019. Nó bắt đầu tích lũy từ năm 2013 khi CNN xếp Bình Tây vào "52 địa điểm phải đến trên thế giới", đạt đỉnh cao tiếp xúc quốc tế năm 2016 khi _National Geographic_ chọn vào "mười điểm du lịch mùa đông hàng đầu thế giới", rồi đến năm 2019 khi con số cụ thể 326 kilogram rác đổ bộ[^3] [^4] [^5].
+Nhưng nhãn dán đó không phải mới chỉ xuất hiện sau Tết Nguyên tiêu năm 2019. Nó đã bắt đầu tích tụ từ khi CNN đưa Bình Khê vào danh sách "52 địa điểm nhất định phải đến trên thế giới" năm 2013, đạt đỉnh cao về độ phủ sóng quốc tế khi được _National Geographic_ chọn là "Top 10 điểm du lịch mùa đông toàn cầu" vào năm 2016, và rồi con số cụ thể 326 kg đã hiện hữu vào năm 2019[^3] [^4] [^5].
 
-Nhưng 326 kilogram không phải điểm khởi đầu của câu chuyện này, cũng không phải điểm kết thúc.
+Và 326 kg đó không phải là khởi đầu, cũng không phải là kết thúc của câu chuyện này.
 
-## Năm 1820, một chiếc đèn trời báo bình an
+## Những năm 1820, chiếc đèn trời báo bình an
 
-Đèn trời Bình Tây không phải sự tiếp nối của nghi lễ Tết Nguyên Tiêu, mà là sự phát triển của một tín hiệu tháo chạy từ 200 năm trước.
+Đèn trời Bình Khê không phải là sự tiếp nối của các nghi lễ Tết Nguyên tiêu, mà là sự tiến hóa từ một tín hiệu lánh nạn của 200 năm trước.
 
-Thời Đạo Quang nhà Thanh, gia đình Hồ Điển Súc từ huyện An Tây, tỉnh Tuyền Châu sang khai phá ở Thập Phần Liêu (nay là quận Bình Tây, thành phố Tân Bắc). Một tài liệu địa phương ghi lại gia đình Hồ Điển Súc vượt biển sang Đài Loan năm 1778, năm 1788 đón tượng nữ thần Thiên Hậu từ Phúc Kiến, năm 1790 xây miếu đá nhỏ[^6]. Một ghi chép địa phương khác lại ghi năm 1795 bốn anh em Hồ Điển Súc, Hồ Điển Yến, Hồ Điển Anh, Hồ Văn Huân từ Tuyền Châu vượt sang Thập Phần Liêu khai phá cây chỉ (nhân vật sử dụng trong nhuộm chỉ), năm 1798 từ Phúc Kiến đón Ma Tổ, năm 1800 từ đại lục vận chuyển đá xây miếu đá (tổ tiên của thành An Cung)[^7] [^8]. Hai phiên bản có sự không nhất quán về năm, nhưng cùng chỉ tới một sự kiện: gia đình Hồ là gia đình đầu tiên khai phá thung lũng này thành cộng đồng sinh cư.
+Vào niên hiệu Đạo Quang thời nhà Thanh, gia tộc Hồ Điển Chí (Hu Dianchi) từ huyện An Khê, phủ Tuyền Châu đã đến vùng Thập Phân Liêu (nay là thôn Thập Phân, quận Bình Khê, thành phố Tân Bắc) để khai khẩn đất đai. Một tài liệu địa phương ghi chép rằng gia tộc Hồ Điển Chí đã vượt biển đến Đài Loan vào năm 1778, đón tượng Mẫu thần Thiên Hậu Mã Tổ về vào năm 1788, và xây dựng ngôi miếu đá nhỏ vào năm 1790[^6]. Một ghi chép địa phương khác lại cho biết vào năm 1795, bốn anh em Hồ Điển Chí, Hồ Điển Hiệp (Hu Dianxie), Hồ Điển Áo (Hu Dian'ao) và Hồ Văn Huân (Hu Wenxun) đã từ Tuyền Châu đến Thập Phân Liêu để khai khẩn vùng Đại Thanh (vùng trồng cây chàm) [^7] [^8]. Mặc dù hai phiên bản có sự khác biệt về mốc thời gian, nhưng đều cùng chỉ về một sự thật: gia tộc họ Hồ chính là thế hệ đầu tiên đã khai phá thung lũng này thành một khu dân cư.
 
-Vào thời đó, vùng núi phía bắc Đài Loan thường bị đảo quân quấy rầu, mỗi khi đảo quân tới, cư dân mang theo gia đình trốn vào rừng. **Những chiến sĩ ở lại làng phóng đèn trời như một tín hiệu báo bình an với những người ở trên núi**[^9]. "Những kẻ cướp đã đi mất, có thể về nhà được rồi" — chiếc đèn trời đầu tiên thắp sáng ở Thập Phần Liêu, những người ở làng không phải đang cầu phúc, mà đang chờ gia đình trở về nhà.
+Có nhiều giả thuyết về nguồn gốc của đèn trời tại đây, một trong số đó có liên quan đến nạn cướp bóc: vào những năm đầu, vùng Thập Phân thường xuyên có toán cướp lảng vảng, khiến người dân buộc phải trốn vào núi sâu. **Sau khi bọn cướp rời đi, cư dân sẽ thả đèn trời để báo bình an, thông báo cho những người đang lánh nạn rằng đã có thể xuống núi trở về nhà**[^9]. Theo cách giải thích này, ý nghĩa của việc thả đèn lên không trung là "có thể về nhà rồi", còn việc cầu phúc là sự bổ sung về sau.
 
-Chức năng báo bình an này của tín hiệu tháo chạy kết nối với tục lệ phóng đèn trời đã tồn tại từ lâu ở vùng Huệ An / An Tây quê hương Phúc Kiến (được suy đoán là công cụ truyền tải thông tin)[^9].
+Chức năng tín hiệu lánh nạn này cũng có liên quan đến quê hương cũ: theo tổng hợp từ Bộ Nội vụ, việc thả đèn trời vốn là phong tục lâu đời của những tiền nhân vùng Huệ An, Phúc Kiến[^9].
 
-📝 **Ghi chú của người sắp xếp:** Ý nghĩa đầu tiên của đèn trời Bình Tây 200 năm trước không phải lãng mạn, mà là sinh tồn. "Báo bình an" hành động này sau được đơn giản hóa thành "cầu phúc", nhưng kết nối cảm xúc cơ bản vẫn nhất quán — là sự quan tâm đến an nguy của gia đình. Viết lời chúc phúc vào lúc đó, người hiện đại viết về đỗ đạo, sức khỏe, tình cảm, công việc; chiến sĩ gia đình Hồ năm 1820, có thể chỉ viết một câu đơn giản "chúng tôi vẫn còn đây".
+📝 **Ghi chú của giám tuyển:** Ý nghĩa đầu tiên của đèn trời Bình Khê từ 200 năm trước không phải là sự lãng mạn, mà là sự sinh tồn. Hành động "báo bình an" sau này đã được giản lược thành "cầu phúc", nhưng sợi dây liên kết cảm xúc cốt lõi vẫn nhất quán — đó là sự lo lắng cho sự an nguy của người thân. Vào khoảnh khắc viết những lời chúc, người hiện đại viết về học vấn, sức khỏe, tình cảm hay công việc; còn điều mà cư dân Thập Phân Liêu năm xưa muốn nói, có lẽ chỉ đơn giản là: "Chúng tôi vẫn bình an".
 
-Năm 1988 (năm Dân quốc 77), Bình Tây lần đầu tiên tổ chức lễ hội đèn trời ra công chúng — trước đó, đây chỉ là tục lệ địa phương[^9]. Năm 1998 tên gọi "Lễ hội đèn trời Bình Tây" được đề xuất chính thức. Năm 2008, đăng ký như di sản văn hóa phi vật thể của thành phố Tân Bắc[^9].
+Năm 1988 (năm Dân Quốc thứ 77), Bình Khê lần đầu tiên tổ chức hoạt động đèn trời ra bên ngoài — trước đó, đây thuần túy là một phong tục địa phương[^9]. Năm 1998, tên gọi "Lễ hội Đèn trời Bình Khê" chính thức được đưa ra. Đến năm 2008, lễ hội này đã được đăng ký là Di sản văn hóa phi vật thể của thành phố Tân Bắc[^9].
 
-## "Rỏm pháo phía Nam, đèn trời phía Bắc" — từ xây dựng thương hiệu đến đỉnh cao quốc tế hóa
+## "Nam Phong Pháo, Bắc Thiên Đăng": Từ xây dựng thương hiệu đến đỉnh cao quốc tế
 
-![Cảnh ban ngày phố cổ Thập Phần, đường sắt Bình Tây chạy qua giữa phố cổ, hai bên có quầy bán đèn trời và cửa hàng lân cận](/article-images/culture/shifen-old-street-2017.webp)
-_Cảnh ban ngày phố cổ Thập Phần, đường sắt Bình Tây chạy qua giữa phố cổ, hai bên có quầy bán đèn trời và cửa hàng lân cận. Nền kinh tế du lịch dọc tuyến đường sắt là nền tảng ngành công nghiệp địa phương tích lũy trong 30 năm sau khi xây dựng thương hiệu "Rỏm pháo phía Nam, đèn trời phía Bắc". Ảnh: Xiquinho Silva. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg).\_
+![Cảnh ban ngày tại phố cổ Thập Phân, đường sắt tuyến Bình Khê chạy xuyên qua giữa phố cổ, hai bên là các gian hàng đèn trời và cửa tiệm san sát](/article-images/culture/shifen-old-street-2017.webp)
+_Cảnh ban ngày tại phố cổ Thập Phân, đường sắt tuyến Bình Khê chạy xuyên qua giữa phố cổ, hai bên là các gian hàng đèn trời và cửa tiệm san sát. Nền tảng công nghiệp địa phương dọc theo tuyến đường sắt này là thành quả tích lũy trong 30 năm kể từ khi thương hiệu "Nam Phong Pháo, Bắc Thiên Đăng" được thiết lập. Photo: Xiquinho Silva. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg\_
 
-Từ năm 1988 đến những năm 2010, lễ hội đèn trời Bình Tây đi theo một con đường điển hình là "tục lệ địa phương → thương hiệu du lịch tỉnh → được phương tiện truyền thông quốc tế đề xuất".
+Từ năm 1988 đến những năm 2010, Lễ hội Đèn trời Bình Khê đã đi theo một lộ trình điển hình: "Phong tục địa phương $\rightarrow$ Thương hiệu du lịch cấp tỉnh/thành phố $\rightarrow$ Truyền thông quốc tế đề xuất".
 
-Cuối những năm 1990, "Rỏm pháo Đài Nam (Diêm Thủy), đèn trời phía Bắc (Bình Tây)" trở thành thương hiệu lễ hội Đài Loan Nam Bắc lưỡng thành[^10].
+Vào cuối thập niên 1990, cụm từ "Nam Phong Pháo (pháo hoa Yến Thủy, Đài Nam), Bắc Thiên Đăng (đèn trời Bình Khê, Tân Bắc)" đã trở thành thương hiệu song hành đại diện cho hai miền Nam - Bắc của các lễ hội tại Đài Loan[^10].
 
-Năm 2013, CNN Travel đưa lễ hội đèn trời Bình Tây vào "52 địa điểm phải thăm trên thế giới"[^3]. Năm 2016 tháng 1, kênh National Geographic chọn vào "mười điểm du lịch mùa đông hàng đầu thế giới"[^4]. Tạp chí du lịch Fodor's xếp Bình Tây vào "14 lễ hội trên thế giới không thể bỏ qua trong đời"[^11]. Discovery Channel và các phương tiện truyền thông quốc tế khác cũng liên tục đề xuất lễ hội đèn trời Bình Tây với những nhãn hiệu như "lễ hội carnaval lớn thứ hai thế giới"[^11].
+Năm 2013, CNN Travel đã đưa Lễ hội Đèn trời Bình Khê vào danh sách "52 địa điểm nhất định phải đến trên thế giới"[^3]. Tháng 1 năm 2016, National Geographic đã bình chọn đây là một trong "10 điểm du lịch mùa đông toàn cầu"[^4]. Fodor's Travel cũng đưa Bình Khê vào danh sách "14 lễ hội nhất định phải trải nghiệm một lần trong đời trên thế giới"[^11]. Các phương tiện truyền thông quốc tế khác như Discovery Channel cũng liên tục đề xuất Lễ hội Đèn trời Bình Khê với những nhãn dán như "Lễ hội Carnival lớn thứ hai thế giới"[^11].
 
-Con đường thương hiệu hóa này mang lại không chỉ du khách, mà là quy mô cụ thể của du khách. Đại biểu quốc hội thành phố Tân Bắc Lâm Dịch Tình năm 2025 tháng 6 trích dẫn thống kê cục du lịch khi nói: "Ước tính cẩn thận, vùng Bình Tây mỗi tháng phóng ít nhất 50.000 chiếc đèn trời, một năm hơn 600.000 chiếc"[^12]. Suy tính của học giả thì là "hàng năm lên tới 400.000 chiếc"[^13].
+Lộ trình thương hiệu hóa này không chỉ mang lại khách du lịch, mà còn mang lại quy mô du lịch cụ thể. Khi trích dẫn số liệu thống kê từ Cục Du lịch vào tháng 6 năm 2025, Nghị sĩ Hội đồng Thành phố Tân Bắc Lâm Duệ Kỳ (Lin Yi-chi) cho biết: "Ước tính thận trọng mỗi tháng khu vực Bình Khê thả ít nhất 50.000 chiếc đèn trời, một năm vượt quá 600.000 chiếc"[^12]". Trong khi đó, các học giả ước tính con số này đạt "lên tới 400.000 chiếc mỗi năm"[^13].
 
-> **Số liệu baseline**: Mỗi năm 400.000-600.000 chiếc đèn trời thắp sáng trên bầu trời thung lũng Bình Tây, tháng 5 năm 2025 chính phủ thành phố Tân Bắc công bố tích lũy thu hồi 2.030.417 chiếc giấy đèn trời[^12]. Trung bình mỗi ngày khoảng 1.100-1.650 chiếc.
+> **Số liệu cơ sở**: Mỗi năm có khoảng 400.000 đến 600.000 chiếc đèn trời bay lên bầu trời thung lũng Bình Khê; theo thông báo của chính quyền thành phố Tân Bắc vào tháng 5 năm 2025, tổng số giấy đèn trời thu hồi được lũy kế là 2.030.417 tờ[^12]. Trung bình mỗi ngày khoảng 1.100 - 1.650 chiếc.
 
-Đường sắt dọc theo đó, nhà ga Thanh Đông, phố cổ Thập Phần, những quầy bán đèn trời — tất cả chúng trong 30 năm này từ ngành công nghiệp địa phương trở thành ký hiệu văn hóa Đài Loan đối với bên ngoài.
+Dọc theo tuyến đường sắt đó, ga tàu hỏa Thanh Đồng đó, phố cổ Thập Phân đó, và những gian hàng đèn trời đó — tất cả đã chuyển mình từ những ngành nghề địa phương trở thành biểu tượng văn hóa của Đài Loan đối với thế giới trong suốt 30 năm qua.
 
-## 326 kilogram rác và ngôi nhà của Hồ Duy Minh
+## 326 kg rác thải và ngôi nhà của Hồ Duy Minh (Hu Weiming)
 
-Sự kiện 326 kilogram vào ngày 19 tháng 2 năm 2019 đã đẩy nhãn "thảm họa môi trường" từ những bài báo học thuật và tuyên bố của nhóm môi trường lên trang đầu của phương tiện truyền thông quốc tế.
+Sự cố 326 kg vào ngày 19 tháng 2 năm 2019 đã đẩy nhãn dán "thảm họa môi trường" từ các luận văn học thuật và tuyên bố của các nhóm môi trường lên trang nhất của truyền thông quốc tế.
 
-Nhưng tổn thương cụ thể hơn xảy ra vào tháng 6 năm 2019 — một sự kiện khác mãi đến năm 2022 mới được ETtoday báo chí đầy đủ[^14].
+Tuy nhiên, một tổn thất cụ thể hơn đã xảy ra trong một sự kiện khác vào tháng 6 năm 2019 — mãi đến năm 2022 mới được ETtoday đưa tin đầy đủ[^14].
 
-Hồ Duy Minh, 72 tuổi, một người thợ mỏ về hưu ở Bình Tây, có ngôi nhà ở được 50 năm. Hôm đó sáng sớm anh ấy ra ngoài đến bệnh viện để lắp ghép stent động mạch, chiều hôm đó hàng xóm gọi điện nói "nhà anh bị cháy rồi". Điều tra nguyên nhân cháy xác nhận là do một chiếc đèn trời chưa cháy hoàn toàn rơi vào nhà dân. 15 vạn đồng tiền tiết kiệm y tế về hưu ấp trong tủ giày, bàn thờ cha mẹ, tất cả đều thành tro[^14].
+Ông Hồ Duy Minh (Hu Weiming), một thợ mỏ đã nghỉ hưu 72 tuổi tại Bình Khê, đã sống trong ngôi nhà của mình suốt 50 năm. Sáng hôm đó, ông rời nhà để đến bệnh viện đặt stent tim, thì đến chiều, hàng xóm gọi điện báo cho ông rằng: "Nhà của ông đang cháy". Điều tra hỏa hoạn xác nhận nguyên nhân là do một chiếc đèn thiên đăng chưa cháy hết rơi vào nhà dân. 150.000 Đài đô tiền tiết kiệm y tế dưỡng già cất trong tủ giày cùng bài vị của cha mẹ ông đều đã bị thiêu rụi hoàn toàn[^14].
 
-"Tiền là họ kiếm, khổ là chúng tôi chịu, bây giờ nhìn thấy đèn trời là chán lắm." Hồ Duy Minh nói với phóng viên ETtoday[^14].
+"Họ kiếm tiền, còn chúng tôi chịu khổ, giờ nhìn thấy đèn thiên đăng thực sự rất tồi tệ," ông Hồ Duy Minh nói với phóng viên ETtoday[^14].
 
-Anh ấy xin huyện cấp tiền bộ sung tái xây dựng 1 tỉ 800 triệu, bị từ chối — "quỹ phát triển bền vững đèn trời" khi đó tài chính đã cạn kiệt, tháng 11 năm 2019 còn 6.000 đồng, độ sẵn sàng quyên góp của các chủ hàng sau những lần bồi thường liên tiếp giảm xuống rất thấp[^14]. Ông hiện nay mỗi tháng nhận lương hưu dân quốc 4.700 đồng, không đủ tiêu chuẩn hộ gia đình thu nhập thấp, bàn thờ cha mẹ tạm để ở miếu gần đó, ông không thể tiếp tục thờ cúng.
+Ông đã nộp đơn lên văn phòng quận để xin bồi thường tái thiết 1,8 triệu Đài đô nhưng bị từ chối — "Quỹ phát triển bền vững đèn thiên đăng" vào thời điểm đó đã cạn kiệt nguồn vốn; đến tháng 11 năm 2019 chỉ còn lại hơn 6.000 Đài đô, do ý muốn quyên góp của các doanh nghiệp đã giảm xuống mức cực thấp sau chuỗi các vụ bồi thường liên tiếp[^14]. Hiện tại, mỗi tháng ông Hồ nhận 4.700 Đài đô từ lương hưu quốc gia, không đủ điều kiện để được hưởng chế độ hộ nghèo; bài vị của cha mẹ ông tạm thời được gửi tại một ngôi miếu gần đó vì ông không thể tiếp tục thờ cúng tại nhà.
 
-📝 **Ghi chú của người sắp xếp:** Ý chính của câu "tiền là họ kiếm, khổ là chúng tôi chịu" không nằm ở "họ vs chúng tôi" — mà nằm ở **"họ" và "chúng tôi" đều là người Bình Tây**. Đoạn tiếp theo sẽ giải mã kết này.
+📝 **Ghi chú của người biên tập:** Điểm mấu chốt của câu nói "Họ kiếm tiền, còn chúng tôi chịu khổ" không nằm ở sự đối lập giữa "họ và chúng tôi" — mà ở chỗ cả "họ" và "chúng tôi" **đều là người Bình Khê**. Đoạn tiếp theo sẽ tháo gỡ nút thắt này.
 
-Chính phủ thành phố Tân Bắc sau đó công bố 2018-2025 tích lũy tổn thất từ đèn trời là 35 vụ, đã bồi thường 16 vụ tổng 1 tỉ 450 triệu đồng, chờ bồi thường 15 vụ khoảng 950 triệu đồng[^15]. Từ năm 2020 đến tháng 11 năm 2023, Bình Tây xảy ra 14 vụ cháy do đèn trời (1 vụ nhà ở, 12 vụ cỏ cây)[^15].
+Chính quyền thành phố Tân Bắc sau đó đã công bố trong giai đoạn 2018-2025 có tổng cộng 35 vụ thiệt hại do đèn thiên đăng gây ra; đã bồi thường cho 16 trường hợp với tổng số tiền là 1,45 triệu Đài đô, và còn 15 trường hợp đang chờ bồi thường với khoảng 950.000 Đài đô[^15]. Từ năm 2020 đến tháng 11 năm 2023, tại Bình Khê đã xảy ra tổng cộng 14 vụ hỏa hoạn do đèn thiên đăng gây ra (1 vụ tại nhà dân, 12 vụ tại bãi cỏ)[^15].
 
-## Hai người họ Hồ, hai người liên quan tới tiểu học Thập Phần, hai người uống nước sông Cơ Long
+## Hai người họ Hồ, hai người liên quan đến Trường Tiểu học Thập Phân, và hai người uống nước sông Cơ Long
 
-![Đèn trời Bình Tây bắn lên ban đêm, những du khách lần đầu tiên chạm vào chiếc đèn trời được viết đầy chúc phúc rồi thả bay](/article-images/culture/pingxi-lantern-release-2023.webp)
-_Đèn trời Bình Tây bắn lên ban đêm, những du khách lần đầu tiên chạm vào chiếc đèn trời được viết đầy chúc phúc rồi thả bay. Phía sau mỗi chiếc đèn trời thắp sáng, là một người bán hàng ở phố cổ Thập Phần — một nét chữ cọ, một tờ giấy dán, một câu hỏi trách nhiệm môi trường. Ảnh: Trịnh Huệ Nhiên Vickie399. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg).\_
+![Cận cảnh những chiếc đèn trời bay lên trong Lễ hội Đèn trời Bình Khê, du khách tự tay thắp sáng và thả những chiếc đèn mang đầy lời chúc phúc](/article-images/culture/pingxi-lantern-release-2023.webp)
+_Cận cảnh những chiếc đèn trời bay lên trong Lễ hội Đèn trời Bình Khê năm 2023, du khách tự tay thắp sáng và thả những chiếc đèn mang đầy lời chúc phúc. Đằng sau mỗi chiếc đèn bay lên là một nét chữ thư pháp của một gian hàng tại phố cổ Thập Phân, một tờ giấy bồi, hay một câu hỏi về trách nhiệm môi trường. Photo: Trịnh Huệ Lánh (Vickie399). [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg).\_
 
-Nếu dừng lại ở "326 kilogram" và "ngôi nhà Hồ Duy Minh", câu chuyện sẽ rơi lại vào phễu tiêu chuẩn là "nhóm môi trường vs nhóm văn hóa".
+Nếu chỉ dừng lại ở con số "326 kg" và "ngôi nhà của Hồ Duy Minh", câu chuyện sẽ rơi vào cái phễu định kiến quen thuộc giữa "phe môi trường vs phe văn hóa".
 
-Nhưng hình dáng thực tế của câu chuyện này là:
+Nhưng hình thái thực sự của câu chuyện này là:
 
-**Hai người họ Hồ, lập trường đối lập.**
+**Hai người họ Hồ, với lập trường đối lập.**
 
-Hồ Dân Thụ chủ tịch hiệp hội đèn trời, đại diện nhóm công nghiệp địa phương Bình Tây. Trong những cuộc phỏng vấn với bản tin Xuất bản mạng và _Tập chí Bình luận Quan trọng_, một số phát biểu của ông đặc biệt sắc nét: "Đèn trời được tập hợp vốn để phát triển, nên là để giúp đỡ công nghiệp địa phương, chứ không phải biến thành tổn hại công nghiệp địa phương! Thế giới có quá nhiều thứ sản sinh ô nhiễm, bao gồm cả nhà máy, phương tiện, sử dụng điện, v.v., chỉ có điều là chỉ bắn mũi tên vào đèn trời, thật là chọc tức từ quả trứng. Một chiếc đèn trời được tái chế mang lại tám đồng, từ trẻ em 5-6 tuổi đến 8-9 mươi tuổi đều đang nhặt đèn trời, tỷ lệ tái chế hơn 95%."[^16] [^17]
+Hồ Dân Thụ (Hu Minshu), Chủ tịch Hiệp hội Đèn trời, đại diện cho phái phát triển công nghiệp địa phương tại Bình Khê. Trong các cuộc phỏng vấn với tờ _Upstream_ và _The News Rou_, ông đã có những phát ngôn đặc biệt sắc bén: "Đèn trời được huy động vốn để phát triển nên phải là thứ giúp đỡ ngành công nghiệp địa phương, chứ không phải trở thành thứ gây hại cho nó!", "Trên thế giới có quá nhiều thứ gây ô nhiễm, từ nhà máy, xe cộ đến việc sử dụng điện; nếu chỉ nhắm vào đèn trời làm bia đỡ đạn thì chẳng khác nào bới lông tìm vết", "Mỗi chiếc đèn trời được thu mua với giá 8 Đài tệ, từ những đứa trẻ năm sáu tuổi đến những cụ già tám chín mươi tuổi đều đi nhặt đèn trời, tỷ lệ thu hồi đạt trên 95%".[^16] [^17]
 
-Hồ Dân Thụ và Hồ Duy Minh cùng họ Hồ. Một người kiếm, một người tốn.
+Hồ Dân Thụ và Hồ Duy Minh cùng họ Hồ. Một người kiếm được tiền, một người lại mất mát.
 
-**Hai người liên quan tới tiểu học Thập Phần, làm những điều đối lập.**
+**Hai người liên quan đến Trường Tiểu học Thập Phân, làm những việc trái ngược nhau.**
 
-Lâm Quốc Hòa, thợ làm đèn trời Bình Tây, trước khi về hưu là **giáo viên tiểu học Thập Phần**[^17]. Sau khi về hưu, anh ấy kế thừa cửa hàng của cha mình, cùng với vợ hai người tay nào, miệng nào dán đèn trời, tìm ra đèn trời bền vững bằng giấy nano. Thái độ của anh không phải phủ nhận vấn đề: "Đèn trời ở đây thực sự có vấn đề bảo vệ môi trường, điều này không thể nói dối được. Nhưng cân bằng giữa bảo vệ môi trường của 'bảo', với no bụng của 'no', đó mới là điểm chính."[^17]
+Nghệ nhân đèn trời Bình Khê Lâm Quốc Hòa (Lin Guohe), trước khi nghỉ hưu là **giáo viên tại Trường Tiểu học Thập Phân**[^17]. Sau khi về hưu, ông kế thừa cửa hàng của cha, cùng vợ tỉ mẩn làm ra những chiếc đèn trời thân thiện với môi trường bằng bìa giấy nano. Thái độ của ông không hề phủ nhận vấn đề: "Đèn trời ở đây thực sự có vấn đề về môi trường, điều này không thể lừa dối mọi người. Nhưng làm thế nào để cân bằng giữa việc 'bảo vệ' (bảo) môi trường và việc 'no bụng' (bão) của người dân, đó mới là trọng tâm".[^17]
 
-Cùng trường mà Lâm Quốc Hòa về hưu, năm 2025 tháng 3 được hiệu trưởng Ngô Trung Lâm lập ra với "đèn LIGHT" là khóa học đặc sắc do trường soạn, toàn bộ học sinh chưa tới 50 người, phát triển được đèn trời bền vững[^18]. Học sinh Giản Hồng Triết nói: "Sau khi tham gia sản xuất đèn trời bền vững, tôi mới biết rằng phóng đèn trời cũng ảnh hưởng đến rừng và môi trường산林 của núi."[^18] Lần đầu tiên đèn trời bền vững thắp sáng: ngày 3 tháng 3 năm 2025 lễ hội đèn trời Bình Tây lần thứ 2, ở quảng trường Thập Phần cùng với đèn trời truyền thống. Được phối hợp với trung tâm công nghệ Kim Sơn, "đèn trời bền vững cải tiến kiểu" được cấp bằng sáng chế mới của bộ kinh tế[^18].
+Cũng tại ngôi trường mà ông Lâm Quốc Hòa đã nghỉ hưu, vào tháng 3 năm 2025, Hiệu trưởng đương nhiệm Ngô Trung Lâm (Wu Zhonglin) đã đưa "Thiên LIGHT" trở thành chương trình đặc trưng của trường. Dù toàn trường có chưa đầy 50 học sinh, họ đã nghiên cứu thành công loại đèn trời bền vững[^18]. Học sinh Giản Hoành Triết (Jian Hongzhe) chia sẻ: "Sau khi tham gia chế tạo đèn trời bền vững, em mới biết rằng việc thả đèn cũng gây ảnh hưởng đến môi trường rừng núi".[^18] Những chiếc đèn trời bền vững đầu tiên đã bay lên vào ngày 3 tháng 3 năm 2025, trong đợt thứ hai của Lễ hội Đèn trời Bình Khê, được thả cùng lúc với đèn trời truyền thống tại quảng trường Thập Phân. Loại "đèn trời thân thiện môi trường cải tiến" hợp tác với Trung tâm Khoa học Kỹ thuật Kim Sơn đã nhận được bằng sáng chế kiểu mới từ Bộ Kinh tế[^18].
 
-Lâm Quốc Hòa (giáo viên về hưu, thợ làm đèn trời) và Ngô Trung Lâm (hiệu trưởng hiện tại, người thúc đẩy giáo dục bền vững) — hai thế hệ của cùng một trường, làm cùng một việc, từ những vị trí khác nhau.
+Lâm Quốc Hòa (nghỉ hưu, nghệ nhân đèn trời) và Ngô Trung Lâm (hiệu trưởng đương nhiệm, người thúc đẩy giáo dục bền vững) — hai thế hệ của cùng một ngôi trường, làm cùng một việc nhưng từ những vị trí khác nhau.
 
-**Hai người uống nước sông Cơ Long, lập trường tương phản nhau.**
+**Hai người uống nước sông Cơ Long, với lập trường cực đoan.**
 
-Cô bán hàng ở quầy đèn trời "Bậc thầy đèn trời Bình Tây" ở phố cổ là Trần Tú Nguyệt, 88 tuổi, khách hàng gọi bà là "Thái mẹ"[^19]. Những năm trước, chính phủ thúc đẩy "một quận một đặc sắc", Bình Tây tập trung vào đèn trời, Trần Tú Nguyệt vừa về hưu liền bàn bạc với chồng Thái Nghĩa Hùng, mở cửa hàng ở phố cổ bán đèn trời. Bà ấy nói kinh doanh ngồi im sau COVID-19 trở nên lạnh lẽo, nhiều cửa hàng đã bỏ đi, bây giờ lúc nào ngồi nhìn cửa hàng, "mở cửa hàng chỉ là để cho mình có thể tiếp xúc với khách hàng, giữ cho đầu óc sáng suốt"[^19].
+Bà Trần Tú Nguyệt (Chen Xiuyue), 88 tuổi, chủ gian hàng "Chuyên gia Đèn trời Bình Khê" tại phố cổ, được thực khách gọi thân mật là "Mẹ Thái"[^19]. Những năm đầu khi chính phủ đẩy mạnh chính sách "mỗi xã một đặc sản", Bình Khê tập trung vào đèn trời. Ngay khi vừa nghỉ hưu, bà Trần Tú Nguyệt đã bàn với chồng là Thái Nghĩa Hùng (Cai Yixiong) mở cửa hàng bán đèn trời ngay tại nhà ở phố cổ. Bà cho biết việc kinh doanh trở nên ảm đạm sau đại dịch COVID-19, số lượng cửa hàng đã giảm đi đáng kể, bình thường bà tự trông tiệm, "mở cửa là để được tiếp xúc với khách hàng, giữ cho đầu óc tỉnh táo"[^19].
 
-Trần Kiến Chí, nhân viên gọi tên của Liên minh bảo vệ sông Cơ Long, từ thời đại học 1992 đã tham gia hoạt động quan tâm đến sông Đạm Thủy, sau gọi tập hợp đại học xã hội và nhóm môi trường thành lập Liên minh bảo vệ sông Đạm Thủy[^16]. Ông nói với bản tin Xuất bản mạng: "Bình Tây là điểm cấp nước của vùng Thạch Phong, Cơ Long, mỗi tháng 30.000 chiếc đèn trời cháy lượng, nếu không thể tái chế 100%, tất yếu sẽ phát sinh gánh nặng môi trường. Việc phóng mỗi chiếc đèn trời đều có chi phí môi trường và xã hội, phải được phản ánh trong giá cả."[^16]
+Trần Kiến Chí (Chen Jianzhi), người triệu tập Liên minh Bảo vệ Sông Cơ Long, đã tham gia các hoạt động chăm sóc sông Đạm Thủy từ thời đại học năm 1992, sau đó kêu gọi các cộng đồng và nhóm môi trường thành lập Liên minh Bảo vệ Sông Đạm Thủy[^16]. Ông nói với tờ _Upstream_: "Bình Khê là thượng nguồn nước của khu vực Thụy Phương và Cơ Long. Với lượng tiêu thụ ba vạn chiếc đèn trời mỗi tháng, trong điều kiện không thể thu hồi 100%, việc phát sinh gánh nặng môi trường là tất yếu", "Đằng sau việc thả mỗi chiếc đèn trời đều có chi phí về môi trường và xã hội, và những chi phí này phải được phản ánh vào giá thành".[^16]
 
-Trần Tú Nguyệt đã bán đèn trời ở phố cổ Thập Phần hơn 20 năm. Trần Kiến Chí bảo vệ sông Cơ Long hơn 30 năm. Hai người đều uống nước dòng sông này — một người sống sót dựa vào nó tiếp tục phóng, một người lập trường giá trị nhân văn nó phải được quản lý.
+Bà Trần Tú Nguyệt đã bán đèn trời tại phố cổ Thập Phân hơn 20 năm. Ông Trần Kiến Chí đã bảo vệ chất lượng nước sông Cơ Long hơn 30 năm. Cả hai đều uống nước từ dòng sông này — một người dựa vào nó để duy trì sinh kế thông qua việc tiếp tục thả đèn, một người kiên trì giá trị của việc phải quản lý nó.
 
-📝 **Ghi chú của người sắp xếp:** 200 năm, người Bình Tây gánh hai thân phận. Trước là người báo bình an, sau là người kiếm tiền du lịch; bây giờ lại bắt đầu là người dọn dẹp rừng. Một bên kiếm, một bên tốn, một bên dọn dẹp.
+📝 **Ghi chú của người giám tuyển:** Trong suốt 200 năm qua, người dân Bình Khê đã gánh vác hai thân phận. Đầu tiên là những người báo bình an, sau đó là những người kiếm tiền từ du lịch; và giờ đây, họ lại bắt đầu trở thành những người làm sạch rừng núi. Một bên vừa kiếm được tiền, một bên vừa chịu tổn thất, và một bên đang dọn dẹp môi trường.
 
-## Luật tự quản, quy tắc phạt, đèn trời bền vững
+## Điều lệ tự quản, chế tài xử phạt và thiên đăng bền vững
 
-Từ năm 2020 trở đi, "Luật tự quản phát triển bền vững đèn trời thành phố Tân Bắc" sa lầy ở hội đồng thành phố Tân Bắc hai năm[^20]. Cho tới tháng 7 năm 2025, ba lần thông qua[^21].
+Kể từ năm 2020, "Điều lệ Tự quản về Phát triển Bền vững Thiên đăng Thành phố Tân Bắc" đã bị đình trệ tại Hội đồng Thành phố Tân Bắc trong suốt hai năm[^20]. Mãi đến tháng 7 năm 2025, điều lệ này mới chính thức được thông qua sau lần đọc thứ ba[^21].
 
-Thị trưởng thành phố Tân Bắc Hầu Hữu Nghi diễn đạt ý kiến với udn: "Dù là sáng hay tối đều phóng đèn trời, khiến ông cảm thấy 'hơi tức giận', cũng là nỗi đau của nhiều người Bình Tây." "'Luật tự quản phát triển bền vững đèn trời thành phố Tân Bắc' là dự luật ưu tiên mà ông rất quan tâm" "Tôi phải thông qua trong nhiệm kỳ của tôi." "Đèn trời nhất định phải có quy tắc phạt."[^12]
+Thị trưởng Tân Bắc Hầu Hữu Nghi (Hou You-yi) đã bày tỏ ý kiến với tờ _udn_: "Việc thả thiên đăng bất kể ngày hay đêm khiến tôi cảm thấy 'có chút tức giận', và đó cũng là nỗi đau của rất nhiều người dân Bình Khê." "『Điều lệ Tự quản về Phát triển Bền vững Thiên đăng Thành phố Tân Bắc』 là dự luật ưu tiên mà ông vô cùng quan tâm," "Tôi phải thông qua nó trong nhiệm kỳ của mình," "Thiên đăng nhất định phải có chế tài xử phạt."[^12]
 
-Sau khi luật sắc có hiệu lực vào nửa đầu năm 2026, dự kiến làm những việc:
+Sau khi điều lệ có hiệu lực vào nửa đầu năm 2026, các kế hoạch dự kiến bao gồm:
 
-1. **Giới hạn khu vực phóng**: Chỉ có thể phóng ở những khu được chỉ định (một phần phố cổ Thập Phần, một phần Thanh Đông)
-2. **Giới hạn vật liệu**: Phải sử dụng đèn trời bảo vệ môi trường
-3. **Quy tắc phạt**: Vi phạm phóng, bị phạt tiền Tân Bắc X đồng (chi tiết theo sắc lệnh phụ công bố)
-4. **Kiểm soát giá cách**: Đèn trời truyền thống 100-150 đồng / đèn trời bền vững màu đơn 350 đồng, sai lệch giá do chính phủ địa phương và các chủ hàng thương lượng[^22]
-5. **Kiểm soát tổng số**: Giới hạn số lượng phóng mỗi lần sự kiện
+1. **Giới hạn khu vực thả**: Chỉ được phép thả tại các khu vực chỉ định (một phần phố cổ Thập Phân, một phần Thanh Đồng).
+2. **Giới hạn chất liệu**: Bắt buộc phải sử dụng thiên đăng thân thiện với môi trường.
+3. **Chế tài xử phạt**: Vi phạm quy định thả thiên đăng sẽ bị phạt NT$ X (chi tiết sẽ được công bố theo các văn bản hướng dẫn dưới luật).
+4. **Kiểm soát số lượng bằng giá cả**: Thiên đăng truyền thống có giá 100-150 Đài tệ / thiên đăng bền vững đơn sắc có giá 350 Đài tệ; mức chênh lệch giá sẽ do chính quyền địa phương thương thảo với các doanh nghiệp[^22].
+5. **Kiểm soát tổng lượng**: Quy định hạn mức số lượng thả cho mỗi phiên.
 
-Nhưng con đường này có hai lực cản thực tiễn.
+Tuy nhiên, con đường này đang vấp phải hai trở ngại thực tế.
 
-Thứ nhất là **vấn đề chi phí đèn trời bền vững**: Đèn trời bền vững màu đơn của Ngân hàng văn hóa là 350 đồng một chiếc, mắc hơn 200 đồng so với đèn trời truyền thống[^22]. Thợ Lâm Quốc Hòa mỗi tuần tay nào, miệng nào dán 7-8 chiếc đèn trời bền vững xuất hàng, Bình Tây một tháng phóng khoảng 30.000 chiếc[^22] — tỉ lệ đèn trời bền vững hiện nay chưa tới một phần nghìn.
+Thứ nhất là **vấn đề chi phí của thiên đăng bền vững**: Một chiếc thiên đăng bền vững đơn sắc của Ngân hàng Văn hóa có giá 350 Đài tệ, đắt hơn 200 Đài tệ so với thiên đăng truyền thống[^22]. Nghệ nhân Lâm Quốc Hòa (Lin Guo-he) mỗi tuần chỉ dán tay ra được khoảng 7-8 chiếc thiên đăng bền vững, trong khi Bình Khê thả khoảng 30.000 chiếc mỗi tháng[^22] — tỷ lệ thiên đăng bền vững hiện tại chiếm chưa đến một phần nghìn.
 
-Thứ hai là **áp lực kinh tế địa phương**: Dân số Bình Tây tháng 3 năm 2025 tạo kỷ lục mới 3.882 người, hơn 1.400 người từ 65 tuổi trở lên, năm 2024 chỉ có 11 trẻ sơ sinh[^23]. Tỷ lệ người cao tuổi 36% cao nhất cả nước[^24]. Thập Phần 20 nhiều năm trước có hơn 1.300 người, bây giờ còn 799 người, giảm 4 chục[^23]. Thời kỳ khai thác than 1960 còn hơn 20.000 người, học sinh cấp hai 1.000 nhiều người — đó là lần cao nhất cuối cùng của "kinh tế địa phương" ở Bình Tây[^23].
+Thứ hai là **áp lực kinh tế địa phương**: Vào tháng 3 năm 2025, dân số quận Bình Khê đã chạm mức thấp kỷ lục là 3.882 người, trong đó hơn 1.400 người trên 65 tuổi, và năm 2024 chỉ có 11 trẻ sơ sinh[^23]. Tỷ lệ người già chiếm 36%, cao nhất toàn quốc[^24]. Tại phường Thập Phân, từ hơn 1.300 người cách đây hơn 20 năm, nay chỉ còn lại 799 người, giảm tới 40%[^23]. Vào những năm 1960 thời kỳ khai thác than, nơi đây từng có hơn 20.000 dân và hơn 1.000 học sinh trung học — đó là đỉnh cao cuối cùng của "kinh tế địa phương" tại Bình Khê[^23].
 
-Mất đèn trời, mất không chỉ là doanh thu du lịch. Là thế hệ tiếp theo trong 3.882 người còn lại trong thung lũng này có lý do tiếp tục sống lại không. Thời kỳ than đen có 20.000 người tập hợp là vì ngành công nghiệp quặng tối; thời kỳ du lịch là vì đèn trời. Nếu ngành công nghiệp kế tiếp không tiếp nhận được, "thôn bỏ hoang" ở Bình Tây sẽ không chỉ là tình huống bi quan, là phép toán ắt của đường cong dân số năm 2026 tiếp tục vẽ xuống. Đó cũng là lý do tại sao thiết kế luật tự quản không phải "toàn bộ cấm" mà là "kiểm soát giá + quản lý khu vực + yêu cầu vật liệu" ba tầng — đặt lực kiểm soát vào công nghiệp thay vì cắt đứt công nghiệp, để kinh tế địa phương và trách nhiệm môi trường có thể cùng nhau trong một vòng tuần hoàn vốn.
+Mất đi thiên đăng không chỉ là mất đi nguồn thu du lịch. Đó còn là câu hỏi liệu thế hệ tiếp theo của 3.882 con người còn sót lại trong thung lũng này có lý do gì để ở lại hay không. Thời kỳ khai thác than, 20.000 dân tụ họp nhờ ngành công nghiệp "vàng đen"; thời kỳ du lịch, họ dựa vào thiên đăng. Nếu ngành công nghiệp tiếp theo không thể tiếp nối, việc "diệt vong làng mạc" tại Bình Khê sẽ không còn là một kịch bản bi quan, mà là một tất yếu toán học khi đường cong dân số tiếp tục đi xuống vào năm 2026. Đây cũng là lý do tại sao thiết kế của điều lệ tự quản không phải là "cấm đoán toàn diện" mà là mô hình ba lớp: "kiểm soát số lượng bằng giá cả + quản lý khu vực + yêu cầu chất liệu" — nhằm đưa khả năng tiết chế vào trong chính ngành công nghiệp thay vì cắt đứt nó, giúp kinh tế địa phương và trách nhiệm môi trường có thể tồn tại trong cùng một vòng tuần hoàn vốn.
 
-📝 **Ghi chú của người sắp xếp:** Quỹ phát triển bền vững tháng 11 năm 2019 còn 6.000 đồng, đèn trời bền vững mỗi tuần bán 7-8 chiếc, dân số Bình Tây tạo kỷ lục mới 3.882 người — xếp ba con số này cạnh nhau, chủ đề nhị nguyên "bảo tồn vs bảo vệ môi trường" tự động sụp đổ. Còn lại là: làm sao để 3.882 người Bình Tây có cách gánh hai thân phận và sống tiếp.
+📝 **Ghi chú của người biên tập:** Quỹ phát triển bền vững chỉ còn 6.000 Đài tệ vào tháng 11 năm 2019, thiên đăng bền vững mỗi tuần chỉ bán được 7-8 chiếc, dân số Bình Khê chạm mức thấp kỷ lục 3.882 người — khi đặt ba con số này cạnh nhau, bài toán nhị nguyên giữa "bảo tồn vs môi trường" tự động bị phá vỡ. Những gì còn lại là: làm thế nào để 3.882 người dân Bình Khê có thể vừa gánh vác cả hai thân phận để tiếp tục sinh tồn.
 
-## Thái Lan cấm bay, Hàn Quốc dùng LED, Bồ Đào Nha dùng búa nhựa
+## Lệnh cấm bay tại Thái Lan, đèn LED tại Hàn Quốc và búa nhựa tại Bồ Đào Nha
 
-Cùng chịu căng thẳng với Bình Tây, có ít nhất ba nơi.
+Có ít nhất ba nơi cũng đang đối mặt với sự giằng co tương tự như Bình Khê.
 
-**Loi Krathong / Yi Peng ở Chiang Mai Thái Lan**: Mỗi năm tháng 11 phóng khinh khí cầu và đèn nước của lễ hội. Nhưng năm 2022 vì lý do an toàn hàng không, cơ quan Sân bay Thái Lan cấm bay đèn trời trong vòng quanh 6 sân bay lớn[^25]. Sáu quận Chiang Mai (bao gồm Muang Chiang Mai, Hang Dong, Saraphi) cấm bay cả tháng, dẫn đến 53 chuyến bị hủy, 24 chuyến đổi đường[^25]. Ở tầng pháp luật, Luật Điều hướng hàng không quy định "phóng đèn trời, tên lửa, pháo hoa, tia laser ở khu vực an toàn hàng không" là tội hình sự — **"gây hại máy bay, đe dọa an toàn bay" có thể bị xử tử hình hoặc bản án vô kỳ hạn, cộng với phạt tiền 600.000-800.000 baht Thái**[^26]. Giải pháp của Thái Lan là "cấm toàn bộ cứng vì lý do an toàn hàng không".
+**Lễ hội Loi Krathong / Yi Peng tại Chiang Mai, Thái Lan**: Đây là lễ hội thả đèn trời và hoa đăng trên nước diễn ra vào tháng 11 hàng năm. Tuy nhiên, vì lý do an toàn hàng không, vào năm 2022, Cơ quan Quản lý Cảng hàng không Thái Lan (Airports of Thailand) đã ban hành lệnh cấm bay đối với đèn thiên đăng tại khu vực xung quanh 6 sân bay lớn[^25]. Việc cấm bay kéo dài cả tháng tại 6 quận của Chiang Mai (bao gồm Muang Chiang Mai, Hang Dong, Saraphi) đã khiến 53 chuyến bay bị hủy và 24 chuyến phải thay đổi lộ trình[^25]. Về mặt pháp lý, Đạo luật Hàng không (_Air Navigation Act_) quy định việc "thả đèn thiên đăng, tên lửa, pháo hoa hoặc sử dụng tia laser trong khu vực an toàn hàng không" là tội hình sự — **hành vi "gây hư hại máy bay hoặc đe dọa an toàn bay có thể bị tuyên án tử hình hoặc tù chung thân, kèm theo khoản phạt từ 600.000 đến 800.000 Baht"**[^26]. Giải pháp của Thái Lan là "lệnh cấm nghiêm ngặt dựa trên lý do an toàn hàng không".
 
-**Yeondeunghoe (Lễ hội thắp đèn) ở Hàn Quốc**: Năm 2020 được UNESCO đưa vào di sản văn hóa phi vật thể[^27]. Đường phát triển rất cụ thể — truyền thống dùng nến để thắp sáng các cái đèn hoa sen gỗ truyền thống, bây giờ thay bằng LED + pin điện. Lý do là an toàn (sẽ không bị cháy), bền bỏ, duy trì hình thù truyền thống[^28]. Mỗi năm hơn 100.000 cái đèn lồng đi qua đường phố TSeoul, mỗi cái đều là LED — nhưng UNESCO công nhận nó là di sản văn hóa phi vật thể. "Cảm giác lễ nghi" và "ô nhiễm vật chất" có thể tách rời nhau, Hàn Quốc chứng minh qua.
+**Lễ hội Yeondeunghoe (Lễ hội thắp đèn) tại Hàn Quốc**: Năm 2020, lễ hội này đã được UNESCO công nhận là Di sản Văn hóa Phi vật thể[^27]. Quá trình tiến hóa của nó rất cụ thể — thay vì dùng nến để thắp sáng đèn hoa sen truyền thống, hiện nay họ chuyển sang dùng đèn LED kết hợp với bộ pin. Lý do là để đảm bảo an toàn (không gây hỏa hoạn), độ bền cao và vẫn duy trì được diện mạo truyền thống[^28]. Mỗi năm có hơn 100.000 chiếc đèn đi qua các đường phố Seoul, tất cả đều là đèn LED — nhưng UNESCO vẫn công nhận đây là di sản văn hóa phi vật thể. Hàn Quốc đã chứng minh rằng "cảm giác nghi lễ" và "ô nhiễm vật chất" có thể tách rời nhau.
 
-**Festa de São João do Porto ở Bồ Đào Nha**: Đêm trước ngày 23 tháng 6 ngày Thánh Gioan, **lịch sử 600 năm trở lên**[^29]. Truyền thống bao gồm nhảy qua đống lửa (_saltar a fogueira_, thanh lọc linh hồn) và phóng khinh khí cầu (khinh khí cầu nhỏ _balão_). Nhưng những năm 1960, một nhà máy đồ chơi địa phương cải thiện truyền thống "đập đầu nhau" thành **búa mềm nhựa**[^29]. Lần thành công "bảo tồn ký hiệu, thay thế nguyên liệu". Bồ Đào Nha không dừng lễ Thánh Gioan, không cấm phóng khinh khí cầu, không cấm nhảy qua lửa, nhưng để những chi tiết nào đó tự động phát triển thành phiên bản không làm tổn thương con người.
+**Lễ hội Festa de São João do Porto tại Porto, Bồ Đào Nha**: Diễn ra vào đêm trước ngày lễ Thánh John (23 tháng 6), với **lịch sử hơn 600 năm**[^29]. Các truyền thống bao gồm nhảy qua đống lửa (_saltar a fogueira_, để thanh tẩy linh hồn) và thả đèn trời (loại khinh khí cầu nhỏ _balão_). Tuy nhiên, vào những năm 1960, một nhà máy đồ chơi tại địa phương đã cải tiến nghi thức truyền thống "gõ đầu nhau" bằng cách sử dụng **búa nhựa mềm** (thay thế cho tỏi thật)[^29]. Đây là một ví dụ thành công về sự tiến hóa theo hướng "giữ lại biểu tượng, thay đổi vật liệu". Bồ Đào Nha vẫn tổ chức lễ hội Thánh John đều đặn, không cấm thả đèn trời hay nhảy qua lửa, nhưng họ để các chi tiết nhỏ tự động tiến hóa thành những phiên bản không gây thương tích cho con người.
 
-Ba nhóm đối chiếu tương ứng với ba con đường khác nhau: Thái Lan đi **cấm lệnh pháp lực mạnh**, Hàn Quốc đi **thay thế vật liệu điện tử**, Bồ Đào Nha đi **dần biến nguyên liệu lễ nghi**.
+Ba nhóm đối chiếu này tương ứng với ba con đường khác nhau: Thái Lan chọn **cấm đoán bằng pháp luật**, Hàn Quốc chọn **thay thế bằng vật liệu điện tử**, và Bồ Đào Nha chọn **biến đổi dần dần các vật liệu nghi lễ**.
 
-📝 **Ghi chú của người sắp xếp:** Sau khi luật tự quản Bình Tây có hiệu lực năm 2026, Đài Loan sẽ chọn con đường nào? Hiện tại nhìn ra có vẻ như đi "kết hợp Hàn Quốc + Bồ Đào Nha" — bảo vệ môi trường vật liệu (đèn trời bền vững, bằng sáng chế chuyên biệt tiểu học Thập Phần) + thay thế vật liệu cục bộ (sử dụng phòng đèn trời điện tử thử nghiệm) + quản lý khu vực / thời gian (giới hạn khu vực phóng + quy tắc phạt). Không phải cách Thái Lan "toàn bộ cấm + lời dọa tử hình".
+📝 **Ghi chú của người giám tuyển:** Sau khi Điều lệ Tự quản Bình Khê có hiệu lực vào năm 2026, Đài Loan sẽ chọn con đường nào? Hiện tại có vẻ như đang đi theo hướng "kết hợp giữa Hàn Quốc + Bồ Đào Nha" — xanh hóa vật liệu (đèn thiên đăng bền vững, bằng sáng chế của Trường Tiểu học Thập Phân) + thay thế một phần vật liệu (thử nghiệm tại Bảo tàng Đèn Thiên đăng Điện tử) + kiểm soát khu vực/thời gian (giới hạn khu vực thả đèn + các hình phạt). Đây không phải là kiểu "cấm bay toàn diện + đe dọa án tử hình" như Thái Lan.
 
-Bên cạnh nhà ga Thanh Đông có một tòa nhà do cảnh sát cũ đóng lại được cải tạo thành "phòng trưng bày đèn trời điện tử", bên trong lắp đặt 200.000 chiếc LED mô phỏng hiệu ứng đèn trời thắp sáng, chi phí sản xuất mỗi chiếc 150 đồng, mỗi giờ 3 lần sóng, mỗi sóng 10 chiếc[^30]. Đèn trời thực tế tăng cường, phương án tái chế bằng máy bay không người lái (Đại học Hoa Phong thử nghiệm máy bay không người lái 3,5 kilogram, có thể mang 2 kilogram rác, bay 350 mét / 4 kilômét, thời gian hoạt động 32 phút, cái đắt nhất chưa tới 20.000 đồng)[^31] — tất cả đều là "con đường thứ tư" do chính Đài Loan thử nghiệm.
+Bên cạnh ga Thanh Đồng có một "Bảo tàng Đèn Thiên đăng Điện tử" được cải tạo từ một đồn cảnh sát cũ. Bên trong lắp đặt 200.000 bóng đèn LED để mô phỏng hiệu ứng đèn thiên đăng bay lên, chi phí mỗi bóng là NT$150, mỗi giờ có 3 đợt, mỗi đợt 10 bóng[^30]. Các phương án khác như đèn thiên đăng AR (thực tế tăng cường), giải pháp thu hồi bằng drone (Đại học Hoa Phạn đã thử nghiệm loại drone nặng 3,5 kg, có thể mang theo 2 kg mảnh vụn, bay được 350 mét / 4 km, thời gian bay 32 phút, chiếc đắt nhất chưa tới NT$20.000)[^31] — tất cả đều là những ứng cử viên cho "con đường thứ tư" mà Đài Loan đang tự thử nghiệm.
 
-## Người Bình Tây gánh hai thân phận
+## Người Bình Khê gánh vác hai thân phận
 
-Quay trở lại vụ cháy tháng 6 năm 2019.
+Quay trở lại vụ hỏa hoạn vào tháng 6 năm 2019.
 
-Hồ Duy Minh 72 tuổi, Hồ Dân Thụ là chủ tịch hiệp hội đèn trời — cùng họ.
+Hồ Duy Minh (Hu Weiming), 72 tuổi, và Hồ Dân Thụ là Chủ tịch Hiệp hội Thiên đăng — cùng họ.
 
-Lâm Quốc Hòa trước khi về hưu dạy sách ở tiểu học Thập Phần, bây giờ hiệu trưởng tiểu học Thập Phần Ngô Trung Lâm dạy học sinh phát triển đèn trời bền vững — cùng trường của hai thế hệ.
+Lâm Quốc Hòa trước khi nghỉ hưu từng dạy học tại Trường Tiểu học Thập Phân, còn Ngô Trung Lâm, Hiệu trưởng đương nhiệm của trường này, đang dẫn dắt học sinh nghiên cứu phát triển thiên đăng bền vững — hai thế hệ thuộc cùng một ngôi trường.
 
-Thái mẹ 88 tuổi bán đèn trời ở phố cổ Thập Phần hơn 20 năm, Trần Kiến Chí từ Liên minh bảo vệ sông Cơ Long bảo vệ 30 nhiều năm — cùng một dòng sông.
+Bà mẹ họ Thái (Cai Mama), 88 tuổi, đã bán thiên đăng tại phố cổ Thập Phân hơn 20 năm, còn Trần Kiến Chí từ Liên minh Bảo vệ Sông Cơ Long đã gắn bó với dòng sông này hơn 30 năm — cùng một dòng nước.
 
-200 năm lịch sử chuyển hóa viết đến năm 2026, không có "nhóm môi trường vs văn hóa", không có "ngoài nước vs địa phương" — chỉ có cùng một nhóm người gánh hai thân phận.
+Lịch sử chuyển mình kéo dài 200 năm được viết tiếp đến năm 2026, không có cuộc chiến giữa "nhóm môi trường vs văn hóa", cũng không có sự đối đầu giữa "địa phương vs bên ngoài" — mà chỉ có cùng một nhóm người đang gánh vác hai thân phận.
 
-Luật tự quản đã thông qua năm 2025. Quy tắc phạt đến năm 2026. Những chiếc đèn trời thắp sáng trong lần Tết Nguyên Tiêu tiếp theo, sẽ không còn là 326 kilogram rác như năm 2019. Nhưng chiếc đèn trời đó có còn là chiếc đèn trời giống chiếc đầu tiên thắp sáng thung lũng từ thời 1820 không, phụ thuộc vào ai là người viết chữ chúc phúc, viết trên chất liệu gì.
+Các điều lệ tự quản đã được thông qua vào năm 2025. Các chế tài xử phạt sẽ bắt đầu áp dụng từ năm 2026. Những chiếc thiên đăng bay lên trong kỳ Lễ Nguyên tiêu tới đây sẽ không còn là loại "thiên đăng rác" nặng 326 kg như năm 2019 nữa. Thế nhưng, liệu ngọn đèn ấy có còn là ngọn đèn duy nhất đã thắp sáng thung lũng từ những năm 1820 hay không, điều đó còn tùy thuộc vào việc đứa trẻ viết lời cầu nguyện là ai và dùng loại giấy gì để viết.
 
-200 năm của đèn trời, không phải "bảo tồn vs bảo vệ môi trường" lựa chọn một. Là Đài Loan có tìm được con đường thứ tư cho lễ hội — không phải bảo tồn thuần túy (ô nhiễm tích lũy), không phải cải tổ thuần túy (truyền thống đứt gãy), không phải chấm dứt thuần túy (di sản văn hóa mất đi).
+Trong suốt 200 năm qua, thiên đăng không phải là sự lựa chọn một mất một còn giữa "bảo tồn vs bảo vệ môi trường". Đó là câu hỏi liệu các lễ hội của Đài Loan có thể tìm ra con đường thứ tư hay không — không phải chỉ thuần túy bảo tồn (dẫn đến tích tụ ô nhiễm), không phải chỉ thuần túy cách tân (làm đứt gãy truyền thống), cũng không phải là chấm dứt hoàn toàn (khiến di sản văn hóa biến mất).
 
-**Con đường thứ tư là: cùng một nhóm người gánh hai thân phận. Công nghiệp địa phương và trách nhiệm môi trường không chia rẽ, không đối lập, mà là đồng thời thúc đẩy, lẫn nhau hiệu chỉnh, thế hệ kế thừa.**
+Con đường thứ tư chính là: **Cùng một nhóm người gánh vác hai thân phận. Ngành công nghiệp địa phương và trách nhiệm môi trường không tách rời, không đối lập, mà cùng tiến bước, tự điều chỉnh lẫn nhau và được kế thừa qua các thế hệ.**
 
-Hàn Quốc thắp đèn dùng LED + UNESCO chứng minh qua. Bồ Đào Nha dùng búa nhựa + nhảy lửa chứng minh qua.
+Lễ hội thắp đèn Yeondeunghoe của Hàn Quốc đã chứng minh điều đó bằng sự kết hợp giữa đèn LED và sự công nhận của UNESCO. Lễ hội Festa de São João do Porto của Bồ Đào Nha cũng đã chứng minh bằng việc sử dụng búa nhựa và nhảy qua đống lửa.
 
-Bình Tây đang thử con đường thứ tư, thung lũng tiếp theo Tết Nguyên Tiêu chính là câu trả lời.
+Bình Khê đang thử nghiệm con đường thứ tư này, và thung lũng trong kỳ Lễ Nguyên tiêu tới sẽ chính là câu trả lời.
 
-**Bài đọc thêm**:
+**Đọc thêm**:
 
-- [Lễ hội đền và đội hình Đài Loan](/vi/culture/taiwan-temple-festivals-and-performance-troupes) — cùng với đèn trời là lễ hội dân gian, kéo co giữa di sản văn hóa vs vấn đề môi trường trong một case khác
-- [Lễ hội truyền thống và lễ kỷ niệm](/vi/culture/traditional-festivals-and-celebrations) — panorama lễ hội Đài Loan toàn bộ, nhìn thấy vị trí của đèn trời trong Tết Nguyên Tiêu và các lễ hội khác
-- [Tôn giáo Đài Loan và văn hóa miếu](/vi/culture/taiwan-religion-and-temple-culture) — từ tín ngưỡng Ma Tổ của thành An Cung đến tiếp tục ký hiệu cầu phúc
-- [Lịch sử đường sắt Đài Loan](/vi/history/taiwan-railway-history) — tại sao đường sắt Bình Tây của thung lũng có thể biến lễ hội đèn trời thành thương hiệu quốc tế
-- [Hệ thống sinh thái rừng Đài Loan](/vi/nature/taiwan-forest-ecosystems) — tác động thực tế của rác đèn trời đối với hệ thống rừng
+- [Văn hóa lễ hội đình chùa và đội múa lân tại Đài Loan](/vi/culture/taiwan-temple-festivals-and-performance-troupes) — Một trường hợp khác về sự giằng co giữa di sản văn hóa và các vấn đề môi trường, tương tự như thiên đăng.
+- [Các lễ hội và ngày kỷ niệm truyền thống](/vi/culture/traditional-festivals-and-celebrations) — Toàn cảnh bản đồ lễ hội Đài Loan, xem vị trí của thiên đăng trong Lễ Nguyên tiêu so với các lễ hội khác.
+- [Văn hóa tôn giáo và đền chùa tại Đài Loan](/vi/culture/taiwan-religion-and-temple-culture) — Từ tín ngưỡng Mẫu Tổ tại Thành An Cung đến sự tiếp nối của các biểu tượng cầu phúc.
+- [Lịch sử đường sắt Đài Loan](/vi/history/taiwan-railway-history) — Tại sao tuyến đường sắt Bình Khê có thể biến lễ hội thiên đăng tại thung lũng này thành một thương hiệu quốc tế.
+- [Hệ sinh thái rừng tại Đài Loan](/vi/nature/taiwan-forest-ecosystems) — Tác động thực tế của tàn tích thiên đăng đối với hệ thống rừng núi.
 
-## Nguồn gốc hình ảnh
+## Nguồn ảnh
 
-Bài viết sử dụng 3 hình ảnh có giấy phép CC trên Wikimedia Commons, tất cả được lưu trữ tại `public/article-images/culture/` để tránh liên kết nóng:
+Bài viết này sử dụng 3 hình ảnh được cấp phép CC từ Wikimedia Commons, tất cả đã được lưu bộ nhớ đệm (cache) tại `public/article-images/culture/` để tránh liên kết trực tiếp (hotlinking):
 
-- **Cảnh đêm lễ hội đèn trời Bình Tây thắp sáng** (hero) — Tác giả Jirka Matousek ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg)), năm 2014. Giấy phép: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-- **Phố cổ Thập Phần ban ngày** (scene-mid 1) — Tác giả Xiquinho Silva ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg>)), năm 2017. Giấy phép: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-- **Đèn trời thắp sáng từng chiếc** (scene-mid 2) — Tác giả Trịnh Huệ Nhiên Vickie399 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg)), năm 2023. Giấy phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Cảnh đêm thiên đăng bay lên trong Lễ hội Đèn trời Bình Khê** (hero) — Nhiếp ảnh gia Jirka Matousek ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg)), năm 2014. Bản quyền: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- **Phố cổ Thập Phân vào ban ngày** (scene-mid 1) — Nhiếp ảnh gia Xiquinho Silva ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Shifen_Old_Street_48013-Shifen_(30606697197).jpg>)), năm 2017. Bản quyền: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- **Cận cảnh thiên đăng bay lên** (scene-mid 2) — Nhiếp ảnh gia Trịnh Huệ Huỳnh Vickie399 ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%80_%E9%84%AD%E6%83%A0%E9%9C%99.jpg)), năm 2023. Bản quyền: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Tài liệu tham khảo
 
-[^1]: [Taipei Times — What happens when sky lanterns fall?](https://www.taipeitimes.com/News/feat/archives/2019/02/28/2003710540) — Davina Tham báo chí 2019-02-28 báo cáo 25 tình nguyện viên người Mỹ nhặt 326,15 kilogram rác hoàn toàn hiện trường, bao gồm trích dẫn Ryan Hevern và hồ sơ hành động.
+[^1]: [Taipei Times — Điều gì xảy ra khi đèn trời rơi xuống?](https://www.taipeitimes.com/News/feat/archives/2019/02/28/2003710540) — Báo cáo của Davina Tham ngày 28-02-2019 về việc 25 tình nguyện viên người Mỹ đã thu gom được 326,15 kg rác trong hai giờ, bao gồm các trích dẫn từ Ryan Hevern và hồ sơ hành động tại hiện trường.
 
-[^2]: [BBC Tiếng Trung — Tình nguyện viên người Mỹ nhặt 326 kilogram rác đèn trời](https://www.bbc.com/zhongwen/trad/chinese-news-47442782) — BBC Tiếng Trung báo chí năm 2019 báo cáo sự kiện tình nguyện viên nước ngoài dọn dẹp rác đèn trời, nguồn gốc nhãn "thảm họa môi trường" trích dẫn phương tiện truyền thông quốc tế.
+[^2]: [BBC Trung văn — Các tình nguyện viên Mỹ nhặt được 326 kg tàn tích đèn trời](https://www.bbc.com/zhongwen/trad/chinese-news-47442782) — Báo cáo năm 2019 của BBC Trung văn về sự việc tình nguyện viên nước ngoài dọn dẹp tàn tích đèn trời, là nguồn dẫn cho truyền thông quốc tế gắn nhãn "thảm họa môi trường".
 
-[^3]: [CNN — At Pingxi Lantern Festival, wishes light up the Taiwan sky](https://edition.cnn.com/travel/article/taiwan-pingxi-lanterns/index.html) — CNN Travel 2013 đưa Bình Tây vào "52 địa điểm phải thăm trên thế giới" văn bản gốc.
+[^3]: [CNN — Tại Lễ hội Đèn trời Bình Khê, những điều ước thắp sáng bầu trời Đài Loan](https://edition.cnn.com/travel/article/taiwan-pingxi-lanterns/index.html) — Nguyên văn từ CNN Travel năm 2013 đưa Bình Khê vào danh sách "52 điểm đến nhất định phải ghé thăm trên thế giới".
 
-[^4]: [Focus Taiwan — National Geographic best winter trips](https://focustaiwan.tw/society/201601140005) — Bản tiếng Anh Trung ương xã hội báo chí 2016-01 báo cáo tin mừng National Geographic "mười điểm du lịch mùa đông hàng đầu thế giới" được chọn.
+[^4]: [Focus Taiwan — National Geographic bình chọn những chuyến du lịch mùa đông tốt nhất](https://focustaiwan.tw/society/201601140005) — Tin tức từ bản tiếng Anh của Trung ương Xã (CNA) tháng 01-2016 về việc được National Geographic đưa vào danh sách "Top 10 điểm du lịch mùa đông toàn cầu".
 
-[^5]: [Wikipedia — Pingxi Sky Lantern Festival](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — Wikipedia tiếng Anh lễ hội đèn trời Bình Tây, hợp nhất danh sách đề xuất phương tiện truyền thông quốc tế CNN, National Geographic, Fodor's, Discovery.
+[^5]: [Wikipedia — Lễ hội Đèn trời Bình Khê](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — Trang Wikipedia tiếng Anh về Lễ hội Đèn trời Bình Khê, tổng hợp các danh sách đề xuất từ nhiều phương tiện truyền thông quốc tế như CNN, National Geographic, Fodor's và Discovery.
 
-[^6]: [Wikipedia — Thành An Cung Thập Phần Liêu](https://zh.wikipedia.org/zh-tw/%E5%8D%81%E5%88%86%E5%AF%AE%E6%88%90%E5%AE%89%E5%AE%AE) — Hồi ký lịch sử gia đình Hồ Điển Súc năm 1778 vượt biển sang Đài Loan, 1788 đón Ma Tổ, 1790 xây miếu nhỏ.
+[^6]: [Wikipedia — Thành An Cung Thập Phân Liêu](https://zh.wikipedia.org/zh-tw/%E5%8D%81%E5%88%86%E5%AF%AE%E6%88%90%E5%AE%89%E5%AE%AE) — Các ghi chép lịch sử về việc gia tộc Hồ Điển Siết vượt biển đến Đài Loan năm 1778, đón Mẫu Tổ năm 1788 và xây dựng ngôi miếu nhỏ vào năm 1790.
 
-[^7]: [Haifunday — Hướng dẫn thăm quan Thành An Cung Thập Phần Liêu](https://havefunday.com/taiwan-temple-post/shifen-cheng-an-temple-01/) — Du lịch sâu địa phương viết rõ năm 1795 bốn anh em Hồ Điển Súc từ Tuyền Châu vượt sang, 1798 đón Ma Tổ, 1800 từ đại lục vận chuyển đá xây miếu đá.
+[^7]: [Hi-Bang — Cẩm nang đi lễ Thành An Cung Thập Phân Liêu](https://havefunday.com/taiwan-temple-post/shifen-cheng-an-temple-01/) — Hướng dẫn chuyên sâu tại địa phương ghi rõ bốn anh em Hồ Điển Siết từ Tuyền Châu vượt biển đến Đài Loan năm 1795, đón Mẫu Tổ năm 1798 và vận chuyển vật liệu đá từ đại lục về xây dựng miếu đá nhỏ vào năm 1800.
 
-[^8]: [Bản đồ văn hóa tôn giáo Đài Loan — Lễ hội đèn trời Bình Tây](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Ghi chép chính thức bộ nội vụ Đài Loan lễ hội đèn trời Bình Tây "Theo lời kể của những người lớn tuổi bắt đầu từ thời Đạo Quang nhà Thanh" (dữ liệu chính phủ tay nhất).
+[^8]: [Bản đồ Văn hóa Tôn giáo Đài Loan — Lễ hội Đèn trời Bình Khê](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Ghi chép chính thức của Bộ Nội vụ về nguồn gốc Lễ hội Đèn trời Bình Khê "theo lời kể của các bậc cao niên là bắt đầu từ thời Đạo Quang" (tài liệu sơ cấp của chính phủ).
 
-[^9]: [Bản đồ văn hóa tôn giáo Đài Loan — Lễ hội đèn trời Bình Tây (cùng với trên)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Cùng nguồn bao gồm 1988 tổ chức công khai lần đầu tiên, 1998 đặt tên, 2008 đăng ký di sản văn hóa phi vật thể trình tự thời gian hoàn chỉnh.
+[^9]: [Bản đồ Văn hóa Tôn giáo Đài Loan — Lễ hội Đèn trời Bình Khê (như trên)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Cùng nguồn, bao gồm trình tự thời gian đầy đủ: lần đầu ra mắt công chúng năm 1988, đặt tên vào năm 1998 và đăng ký là di sản văn hóa phi vật thể vào năm 2008.
 
-[^10]: [PanSci Khoa học phổ thông — Những chiếc đèn trời chúng ta phóng từ đâu tới?](https://pansci.asia/archives/106206) — Báo chí sâu PanSci Khoa học phổ thông quá trình lễ hội đèn trời Bình Tây văn hóa hóa lễ hội, bao gồm xây dựng thương hiệu "Rỏm pháo phía Nam, đèn trời phía Bắc".
+[^10]: [PanSci — Những chiếc đèn trời chúng ta thả năm ấy đến từ đâu?](https://pansci.asia/archives/106206) — Báo cáo chuyên sâu của PanSci về quá trình văn hóa hóa lễ hội Lễ hội Đèn trời Bình Khê, bao gồm việc xây dựng thương hiệu "Nam Phong Pháo, Bắc Thiên Đăng".
 
-[^11]: [Wikipedia — Pingxi Sky Lantern Festival (cùng với trên)](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — Fodor's Travel "14 lễ hội trên thế giới không thể bỏ qua trong đời" + Discovery Channel "lễ hội carnaval lớn thứ hai thế giới" danh sách phương tiện truyền thông quốc tế hoàn chỉnh sắp xếp.
+[^11]: [Wikipedia — Lễ hội Đèn trời Bình Khê (như trên)](https://en.wikipedia.org/wiki/Pingxi_Sky_Lantern_Festival) — Tổng hợp đầy đủ danh sách truyền thông quốc tế: Fodor's Travel với "14 lễ hội nhất định phải ghé thăm một lần trong đời trên thế giới" và Discovery Channel với "Lễ hội Carnival lớn thứ hai thế giới".
 
-[^12]: [udn — Bình Tây phóng 50.000 chiếc đèn trời mỗi tháng Hầu Hữu Nghi không thể nhìn thấy](https://udn.com/news/story/7323/8803135) — 2025-06-12 udn báo chí Lâm Dịch Tình đại biểu hỏi Hầu Hữu Nghi, bao gồm 50.000 chiếc / năm hơn 600.000 chiếc / tích lũy thu hồi 2.030.417 chiếc / luật tự quản + quy tắc phạt trích dẫn hoàn chỉnh.
+[^12]: [udn — Bình Khê thả 50.000 chiếc đèn trời mỗi tháng, Hầu Hữu Nghi cũng không thể làm ngơ](https://udn.com/news/story/7323/8803135) — Báo cáo của udn ngày 12-06-2025 về việc nghị sĩ Lâm Duệ Khởi chất vấn Hầu Hữu Nghi, bao gồm các trích dẫn đầy đủ về con số 50.000 chiếc/tháng / hơn 600.000 chiếc/năm / tích lũy thu hồi 2,03 triệu chiếc / quy định tự quản + hình phạt.
 
-[^13]: [Chủ trương gia — Mỗi năm phóng 400.000 chiếc đèn trời, rừng Bình Tây thành bãi rác](https://ubrand.udn.com/ubrand/story/123637/8630304) — Suy tính học giả mỗi năm 400.000 chiếc đèn trời phóng lên và phân tích vấn đề ô nhiễm rừng.
+[^13]: [Nhà Vận động — Mỗi năm thả 400.000 chiếc đèn trời, rừng núi Bình Khê trở thành bãi rác](https://ubrand.udn.com/ubrand/story/123637/8630304) — Phân tích của các học giả về lượng đèn trời thả ra khoảng 400.000 chiếc mỗi năm và vấn đề ô nhiễm rừng núi.
 
-[^14]: [ETtoday — Người Bình Tây 50 năm gia tài bị cháy hết](https://www.ettoday.net/news/20220411/2226813.htm) — 2022-04-11 báo chí hoàn chỉnh sự kiện Hồ Duy Minh 72 tuổi nhà ở bị đèn trời đốt phá, bao gồm ba đoạn trích dẫn trực tiếp và chi tiết huyện từ chối hỗ trợ 180 vạn, quỹ bền vững cạn kiệt 6.000 đồng.
+[^14]: [ETtoday — Người dân Bình Khê mất trắng nhà cửa sau 50 năm](https://www.ettoday.net/news/20220411/2226813.htm) — Báo cáo đầy đủ ngày 11-04-2022 về sự việc ngôi nhà của ông Hồ Duy Minh, 72 tuổi, bị đèn trời thiêu rụi, bao gồm ba đoạn trích dẫn trực tiếp và chi tiết về việc bị từ chối khoản bồi thường 1,8 triệu New Taiwan dollar từ văn phòng khu vực, cũng như quỹ bền vững đã cạn kiệt chỉ còn NT$6.000.
 
-[^15]: [udn — Đèn trời Bình Tây gây 35 vụ tổn thất Quỹ phát triển bền vững cạn kiệt](https://udn.com/news/story/7323/8842272) — Chính phủ thành phố Tân Bắc công bố 2018-2025 tích lũy 35 vụ tổn thất + 2020-2023/11 tổng cộng 14 vụ cháy (1 nhà ở 12 cỏ cây) dữ liệu.
+[^15]: [udn — Đèn trời Bình Khê gây ra 35 vụ thiệt hại, quỹ phát triển bền vững đã cạn kiệt](https://udn.com/news/story/7323/8842272) — Thông báo của chính quyền thành phố Tân Bắc về dữ liệu tích lũy 35 vụ thiệt hại từ năm 2018-2025 + tổng cộng 14 vụ hỏa hoạn (1 nhà dân, 12 bãi cỏ) trong giai đoạn 2020 đến tháng 11-2023.
 
-[^16]: [Xuất bản mạng — Đèn trời thắp sáng tình yêu và hận thù Bình Tây, đèn trời bền vững đẩy không động](https://www.newsmarket.com.tw/blog/128626/) — Báo chí sâu Xuất bản mạng, bao gồm Hồ Dân Thụ (chủ tịch hiệp hội) + Lâm Quốc Hòa (thợ làm) + Trần Kiến Chí (nhóm môi trường) ba phía đầy đủ trích dẫn.
+[^16]: [Thượng nguồn và hạ nguồn — Yêu hận tình thù khi thắp sáng thiên đăng, việc thúc đẩy thiên đăng bảo vệ môi trường tại Bình Khê gặp khó khăn](https://www.newsmarket.com.tw/blog/128626/) — Phóng sự chuyên sâu của Thượng nguồn và hạ nguồn (上下游), bao gồm đầy đủ trích dẫn từ ba bên: Hồ Dân Thụ (Chủ tịch hiệp hội), Lâm Quốc Hòa (người thợ lành nghề) và Trần Kiến Chí (nhóm môi trường).
 
-[^17]: [Bình luận Quan trọng — Phỏng vấn thợ làm đèn trời cũ ở Bình Tây](https://www.thenewslens.com/article/61764) — Phỏng vấn kế thừa gia đình thợ làm Lâm Quốc Hòa, bao gồm trước khi về hưu công việc ở tiểu học Thập Phần, luận thuyết "bảo / no" đầy đủ văn bản gốc.
+[^17]: [Komology — Phỏng vấn nghệ nhân thiên đăng Bình Khê](https://www.thenewslens.com/article/61764) — Phỏng vấn về sự kế thừa gia đình của nghệ nhân Lâm Quốc Hòa, bao gồm nguyên văn các luận điểm đầy đủ về việc ông từng công tác tại Trường Tiểu học Thập Phân trước khi nghỉ hưu và vấn đề "bảo vệ / no bụng".
 
-[^18]: [Tự do lần 1 — Tiểu học Thập Phần phát triển đèn trời bền vững tối nay thắp sáng](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5357333) — 2025-03 báo chí tiểu học Thập Phần "đèn LIGHT" khóa học đặc sắc trường soạn và phối hợp với trung tâm công nghệ Kim Sơn phát triển đèn trời bền vững, bao gồm trích dẫn hiệu trưởng Ngô Trung Lâm + học sinh Giản Hồng Triết.
+[^18]: [Tự Do Thời Báo — Chương trình thiên đăng bền vững của Trường Tiểu học Thập Phân sẽ được thả lên trời tối nay](https://news.ltn.com.tw/news/NewTaipei/breakingnews/5357333) — Bản tin tháng 03/2025 về chương trình giảng dạy "Thiên LIGHT" của Trường Tiểu học Thập Phân hợp tác với Trung tâm Khoa học Kim Sơn để nghiên cứu phát triển thiên đăng bền vững, bao gồm trích dẫn từ Hiệu trưởng Ngô Trung Lâm và học sinh Giản Hoành Triết.
 
-[^19]: [udn — Lãnh đạo đèn trời 3 thương mại khu](https://udn.com/news/story/7323/9424392) — 2026-04-06 udn báo chí 88 tuổi "Thái mẹ" Trần Tú Nguyệt bán đèn trời ở phố cổ Thập Phần hơn 20 năm phỏng vấn, bao gồm quá trình thúc đẩy "một quận một đặc sắc" công nghiệp đèn trời bối cảnh lịch sử.
+[^19]: [udn — Quê hương thiên đăng và 3 khu thương mại](https://udn.com/news/story/7323/9424392) — Bản tin udn ngày 06/04/2026 phỏng vấn bà "Thái Ma Ma" Trần Tú Nguyệt, 88 tuổi, người đã bán thiên đăng tại phố cổ Thập Phân hơn 20 năm, bao gồm bối cảnh lịch sử thúc đẩy ngành công nghiệp thiên đăng theo mô hình "mỗi làng một đặc sắc".
 
-[^20]: [udn — Ảnh hưởng đèn trời tới môi trường / luật tự quản bị kẹt](https://udn.com/news/story/7314/7741946) — udn báo chí "Luật tự quản phát triển bền vững đèn trời thành phố Tân Bắc" năm 2020 ba lần thông qua trước bị kẹt ở hội đồng lịch sử chính trị.
+[^20]: [udn — Tác động của thiên đăng đối với môi trường / Sự bế tắc của các điều lệ tự quản](https://udn.com/news/story/7314/7741946) — udn đưa tin về lịch sử chính trị khi "Điều lệ phát triển bền vững thiên đăng thành phố Tân Bắc" bị đình trệ tại nghị viện trong hai năm trước khi được thông qua lần đọc thứ ba vào năm 2020.
 
-[^21]: [udn — Luật tự quản đèn trời Bình Tây ba lần thông qua (2025/7)](https://udn.com/news/story/7323/8803135) — Cùng báo chí udn bao gồm cam kết Hầu Hữu Nghi "tôi phải thông qua trong nhiệm kỳ của tôi" và thời gian luật tự quản 2025 ba lần thông qua.
+[^21]: [udn — Điều lệ tự quản thiên đăng Bình Khê được thông qua lần đọc thứ ba (07/2025)](https://udn.com/news/story/7323/8803135) — Cùng một nguồn tin, udn đưa tin về cam kết "Tôi sẽ thông qua trong nhiệm kỳ của mình" của Hầu Hữu Nghi và lộ trình thông qua lần đọc thứ ba của Điều lệ tự quản vào năm 2025.
 
-[^22]: [Bình luận Quan trọng — Chiếc đèn trời bền vững không có khí thải lần đầu tiên 2.0 phải tốn bao nhiêu tiền](https://www.thenewslens.com/article/90702) — Giá đèn trời bền vững 350 đồng vs truyền thống 100-150 đồng so sánh chi phí và phân tích vấn đề mức độ chấp nhận.
+[^22]: [Komology — Chi phí cho chiếc thiên đăng bảo vệ môi trường không phát thải carbon đầu tiên 2.0 là bao nhiêu?](https://www.thenewslens.com/article/90702) — Phân tích về sự tranh cãi trong mức độ chấp nhận và so sánh chi phí giữa giá định giá thiên đăng bảo vệ môi trường là NT$350 so với mức truyền thống từ NT$100 đến NT$150.
 
-[^23]: [udn — Vùng ngoại thành teo tàn / ánh sáng biến mất](https://udn.com/news/story/7266/9423969) — Dân số Bình Tây 2025-03 tạo kỷ lục mới 3.882 người, Thập Phần giảm 4 chục, thời kỳ khai thác than 1960 hơn 20.000 người đối chiếu.
+[^23]: [udn — Sự trống rỗng của vùng nông thôn / Ánh đèn dần tan biến](https://udn.com/news/story/7266/9423969) — Dân số Bình Khê vào tháng 03/2025 chạm mức thấp kỷ lục là 3.882 người, khu vực Thập Phân giảm 40%, đối chiếu với hơn 20.000 người trong thời kỳ khai thác than năm 1960.
 
-[^24]: [udn — Bình Tây người cao tuổi vượt quá 36%](https://udn.com/news/story/7266/9173488) — Tỷ lệ người cao tuổi Bình Tây 36% cao nhất cả nước, chỉ số lão hóa tương ứng áp lực công nghiệp địa phương.
+[^24]: [udn — Tỷ lệ người già tại Bình Khê vượt mức 36%](https://udn.com/news/story/7266/9173488) — Tỷ lệ người già tại Bình Khê chiếm 36%, cao nhất cả nước, chỉ số già hóa gây áp lực lên các ngành công nghiệp địa phương.
 
-[^25]: [Bangkok Post — Công bố lệnh cấm đèn lồng lễ hội (2022)](https://www.bangkokpost.com/thailand/general/2430254/festival-lantern-ban-announced) — 2022 Sân bay Thái Lan cấm bay đèn trời vòng quanh 6 sân bay lớn, Chiang Mai 6 quận cấm bay cả tháng, 53 chuyến bị hủy / 24 chuyến đổi đường dữ liệu cụ thể.
+[^25]: [Bangkok Post — Thông báo lệnh cấm đèn lồng lễ hội (2022)](https://www.bangkokpost.com/thailand/general/2430254/festival-lantern-ban-announced) — Năm 2022, Cơ quan Sân bay Thái Lan (Airports of Thailand) đã ban hành lệnh cấm thả đèn lồng quanh 6 sân bay lớn, cấm bay toàn bộ 6 khu vực tại Chiang Mai trong một tháng, với dữ liệu cụ thể là 53 chuyến bay bị hủy và 24 chuyến bay phải thay đổi lộ trình.
 
-[^26]: [Thethaiger — Phóng đèn trời gần sân bay Thái Lan có thể bị phạt tử hình cảnh báo chính phủ](https://thethaiger.com/news/national/flying-lanterns-near-airports-in-thailand-is-punishable-by-death-penalty-warns-govt) — Luật hành động điều hướng hàng không Thái Lan quy định phóng đèn trời vòng quanh sân bay có thể bị xử tử hình + phạt tiền 600.000-800.000 baht Thái khung pháp luật.
+[^26]: [Thaiger — Thả đèn lồng gần sân bay có thể bị tử hình](https://thethaiger.com/news/national/flying-lanterns-near-airports-in-thailand-is-punishable-by-death-penalty-warns-govt) — Khung pháp lý của "Luật Hàng không" Thái Lan quy định việc thả đèn lồng quanh khu vực sân bay có thể đối mặt với án tử hình và mức phạt tiền từ 600.000 đến 800.000 Baht.
 
-[^27]: [UNESCO ICH — Lễ hội thắp đèn Yeondeunghoe ở Cộng hòa Hàn Quốc](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882) — UNESCO 2020 đưa lễ hội thắp đèn Hàn Quốc vào di sản văn hóa phi vật thể ghi chép chính thức (dữ liệu tổ chức quốc tế tay nhất).
+[^27]: [UNESCO ICH — Lễ hội thắp đèn Yeondeunghoe](https://ich.unesco.org/en/RL/yeondeunghoe-lantern-lighting-festival-in-the-republic-of-korea-00882) — Hồ sơ chính thức của UNESCO năm 2020 ghi nhận Lễ hội thắp đèn Yeondeunghoe của Hàn Quốc là Di sản văn hóa phi vật thể (tài liệu gốc từ tổ chức quốc tế).
 
-[^28]: [Wikipedia — Yeondeunghoe](https://en.wikipedia.org/wiki/Yeondeunghoe) — Lễ hội thắp đèn Hàn Quốc đường phát triển từ nến truyền thống sang LED pin điện, hơn 100.000 cái đèn lồng LED đi qua đường phố Seoul nghi lễ hiện trạng.
+[^28]: [Wikipedia — Yeondeunghoe](https://en.wikipedia.org/wiki/Yeondeunghoe) — Lộ trình tiến hóa từ nến truyền thống sang sử dụng bộ pin LED trong Lễ hội thắp đèn Hàn Quốc, và hiện trạng nghi lễ với hơn 100.000 chiếc đèn lồng LED đi qua các đường phố Seoul.
 
-[^29]: [Wikipedia — Festa de São João do Porto](https://en.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto) — Lễ hội Thánh Gioan Bồ Đào Nha Bồ Đào Nha hơn 600 năm lịch sử, năm 1960 nhà máy đồ chơi địa phương cải thiện truyền thống "đập đầu nhau" thành búa mềm nhựa trường hợp tiến hóa.
+[^29]: [Wikipedia — Festa de São João do Porto](https://en.wikipedia.org/wiki/Festa_de_S%C3%A3o_Jo%C3%A3o_do_Porto) — Lịch sử hơn 600 năm của Lễ hội Thánh John tại Porto, Bồ Đào Nha, và trường hợp tiến hóa từ nghi lễ "gõ đầu" sang việc các nhà máy đồ chơi địa phương cải tiến thành búa nhựa mềm vào thập niên 1960.
 
-[^30]: [Trang du lịch quan sát thành phố Tân Bắc — Phòng đèn trời điện tử Thanh Đông](https://newtaipei.travel/zh-tw/attractions/detail/112529) — Phòng trưng bày đèn trời điện tử Thanh Đông được cải tạo từ cảnh sát cũ 200.000 chiếc LED mô phỏng hiệu ứng đèn trời thắp sáng, mỗi chiếc 150 đồng, mỗi giờ 3 lần sóng, mỗi sóng 10 chiếc.
+[^30]: [Mạng Du lịch Tân Bắc — Nhà triển lãm thiên đăng điện tử Thanh Đồng](https://newtaipei.travel/zh-tw/attractions/detail/112529) — Nhà triển lãm thiên đăng điện tử Thanh Đồng được cải tạo từ đồn cảnh sát cũ, mô phỏng hiệu ứng 200.000 chiếc thiên đăng LED bay lên trời, giá NT$150 mỗi chiếc, mỗi giờ có 3 đợt, mỗi đợt 10 chiếc.
 
-[^31]: [Chủ trương gia — Máy bay không người lái Hoa Phong tái chế đèn trời](https://udn.com/news/story/7323/8629970) — Đại học Hoa Phong máy bay không người lái 3,5 kilogram có thể mang 2 kilogram rác, bay 350 mét / 4 kilômét, thời gian hoạt động 32 phút, cái đắt nhất chưa tới 20.000 đồng phương án làm sạch rừng sáng tạo.
+[^31]: [Người khởi xướng — Drone của Đại học Hoa Phạn thu hồi đèn thiên đăng](https://udn.com/news/story/7323/8629970) — Giải pháp sáng tạo làm sạch rừng núi với drone nặng 3,5 kg của Đại học Hoa Phạn có thể mang theo 2 kg mảnh vụn, bay cao 350 m / quãng đường 4 km, thời gian bay 32 phút, với chi phí đắt nhất chưa tới NT$20.000 mỗi chiếc.
 
-[^32]: [Wikipedia — Lễ hội Yi Peng](https://en.wikipedia.org/wiki/Yi_Peng_festival) — Lễ hội phóng đèn trời phía bắc Thái Lan Yi Peng (cùng với Loi Krathong) nền tảng lịch sử hoàn chỉnh, đối chiếu với lễ hội đèn trời Bình Tây.
+[^32]: [Wikipedia — Lễ hội Yi Peng](https://en.wikipedia.org/wiki/Yi_Peng_festival) — Bối cảnh đầy đủ về lễ hội thả đèn thiên đăng Yi Peng (tương tự Loi Krathong) tại miền Bắc Thái Lan, dùng để đối chiếu với Lễ hội đèn thiên đăng Bình Khê.
 
-[^33]: [Bản đồ văn hóa tôn giáo Đài Loan — Lễ hội đèn trời Bình Tây (cùng với ^8)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Bản đồ văn hóa tôn giáo chính phủ ghi chép thời kỳ Đạo Quang nhà Thanh "báo bình an" nguồn gốc tường thuật hoàn chỉnh phiên bản (dữ liệu chính phủ tay nhất).
+[^33]: [Bản đồ Văn hóa Tôn giáo Đài Loan — Lễ hội đèn thiên đăng Bình Khê (tương tự ^8)](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=6) — Phiên bản đầy đủ về nguồn gốc của nghi thức "báo bình an" vào những năm 1820 thời Đạo Quang được ghi chép trong Bản đồ Văn hóa Tôn giáo của chính phủ (tài liệu sơ cấp từ chính phủ).
 
-[^34]: [Trang thông tin tái chế tài nguyên thành phố Tân Bắc — Lễ hội đèn trời Bình Tây](https://recycle.ntpc.gov.tw/Article/Index/category24) — Chính phủ thành phố Tân Bắc thúc đẩy thông tin chính sách chính thức tái chế đèn trời (dữ liệu chính phủ tay nhất).
+[^34]: [Mạng thông tin tái chế tài nguyên Thành phố Tân Bắc — Lễ hội đèn thiên đăng Bình Khê](https://recycle.ntpc.gov.tw/Article/Index/category24) — Thông tin chính sách chính thức về việc thúc đẩy thu hồi đèn thiên đăng của Chính quyền Thành phố Tân Bắc (tài liệu sơ cấp từ chính phủ).
 
-[^35]: [Trang web chính thức lễ hội đèn trời Bình Tây 2026](https://skylantern.ntpc.gov.tw/) — Trang web chính thức lễ hội đèn trời Bình Tây 2026 (dữ liệu chính phủ tay nhất), bao gồm quy mô sự kiện và sắp xếp lần.
+[^35]: [Trang web chính thức Lễ hội đèn thiên đăng Bình Khê Tân Bắc 2026](https://skylantern.ntpc.gov.tw/) — Trang web chính thức của Lễ hội đèn thiên đăng Bình Khê 2026 (tài liệu sơ cấp từ chính phủ), bao gồm quy mô hoạt động và lịch trình các buổi lễ.
 
-[^36]: [PanSci Khoa học phổ thông — Đèn trời có nên được quản lý không?](https://pansci.asia/archives/106791) — Khoa học phổ thông thảo luận sâu vấn đề quản lý đèn trời, ba phía kéo co văn hóa / kinh tế / bảo vệ môi trường phân tích hoàn chỉnh.
+[^36]: [PanSci — Có nên kiểm soát đèn thiên đăng?](https://pansci.asia/archives/106791) — Bài thảo luận chuyên sâu của PanSci về vấn đề kiểm soát đèn thiên đăng, phân tích đầy đủ sự giằng co giữa ba bên: văn hóa, kinh tế và bảo vệ môi trường.

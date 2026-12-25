@@ -1,6 +1,6 @@
 ---
 title: 'Taiwanese Architecture'
-description: 'The dry-stone slab houses of the Paiwan and Rukai peoples can sway during earthquakes without collapsing; the Dutch rebuilt Fort San Domingo using bastion systems; Matsunosuke Moriyama left behind over twenty red-brick government buildings; Wang Da-hong laid the foundation for modern architecture with his Harvard training; Taipei 101 stands firm in a seismic zone thanks to its 660-ton tuned mass damper; and Huang Sheng-yuan builds wall-less public structures amidst the rice fields of Yilan. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as "insisting on locality within globalization."'
+description: 'The dry-stone slab houses of the Paiwan and Rukai peoples can sway during earthquakes without collapsing; the Dutch rebuilt Fort San Domingo using bastion systems; Moriyama Matsunosuke left behind over twenty red-brick government buildings; Wang Da-hong laid the foundation for modern architecture with his Harvard training; Taipei 101 stands firm in a seismic zone thanks to its 660-ton tuned mass damper; and Huang Sheng-yuan builds wall-less public structures amidst the rice fields of Yilan. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as "insisting on locality within globalization."'
 date: 2026-03-28
 category: 'Art'
 tags:
@@ -18,15 +18,15 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:24:51.938936+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:00:02.097668+00:00'
 ---
 
 # Taiwanese Architecture: A Layered Poem of Cultural Convergence
 
-> **30-second overview:** Taiwanese architecture is a geological cross-section left by the collision of multiple civilizations. From the mountain wisdom encoded in Paiwan slate houses, to the red-brick grandeur of Moriyama Matsunosauke during the [Japanese colonial era](/en/history/japanese-colonial-era/), to Wang Da-hong laying the foundations of Taiwan's modern architecture with hands trained at Harvard, and on to contemporary architect Huang Sheng-yuan building roofless public buildings amid Yilan's rice paddies — each era has inscribed its own architectural grammar on this island. The Venice Architecture Biennale once praised Taiwanese architecture for "insisting on locality amid globalization," and it is precisely this cultural hybridity that gives Taiwanese architecture a distinctive presence on the world stage.
+> **30-second overview:** Taiwanese architecture is a geological cross-section left by the collision of multiple civilizations. From the mountain wisdom encoded in Paiwan slate houses, to the red-brick grandeur of Moriyama Matsunosuke during the [Japanese colonial era](/en/history/japanese-colonial-era/), to Wang Da-hong laying the foundations of Taiwan's modern architecture with hands trained at Harvard, and on to contemporary architect Huang Sheng-yuan building roofless public buildings amid Yilan's rice paddies — each era has inscribed its own architectural grammar on this island. The Venice Architecture Biennale once praised Taiwanese architecture for "insisting on locality amid globalization," and it is precisely this cultural hybridity that gives Taiwanese architecture a distinctive presence on the world stage.
 
 Over four centuries, this island has witnessed the architectural traditions of [indigenous peoples](/en/history/indigenous-peoples-history-and-naming-movement/), the Dutch, the Japanese, and Han Chinese collide and fuse here. Slate houses, temples, the Presidential Office Building, [Taipei 101](/en/geography/taipei-101/) — each architectural language is a sentence from a particular era, and reading them is reading the island's own story.
 
@@ -51,11 +51,11 @@ In 1867, Britain obtained usage rights through a lease and added a Victorian-sty
 
 When Britain and the Republic of China severed diplomatic relations in 1972, the British government first handed the keys of Fort San Domingo to the Australian embassy for safekeeping; it was not until 1980 that the Republic of China government formally reclaimed it. This building has belonged to the Spanish, the Dutch, the British, and Taiwan. If Taiwan is a place of cultural hybridity, Fort San Domingo is the most tangible evidence — every layer of brick records a different owner, a different era, a different imperial logic.
 
-## Moriyama Matsunosauke: The Imperial Architect's Taiwanese Legacy
+## Moriyama Matsunosuke: The Imperial Architect's Taiwanese Legacy
 
-In 1907, a 38-year-old Japanese architect arrived by ship at Keelung Harbor. His name was Moriyama Matsunosauke; he had trained under Tatsuno Kingo, "the father of Japanese architecture," and in his pocket was a commission from the Taiwan Governor-General's Office. He did not know he would stay on this island for 14 years, or that he would leave behind more than 20 buildings, imprinting Taipei's skyline for an entire century.
+In 1907, a 38-year-old Japanese architect arrived by ship at Keelung Harbor. His name was Moriyama Matsunosuke; he had trained under Tatsuno Kingo, "the father of Japanese architecture," and in his pocket was a commission from the Taiwan Governor-General's Office. He did not know he would stay on this island for 14 years, or that he would leave behind more than 20 buildings, imprinting Taipei's skyline for an entire century.
 
-The Presidential Office Building (then the Taiwan Governor-General's Office) was his masterwork. Construction began in 1912 and was not completed until seven years later, at a cost exceeding 2.8 million yen (roughly NT$5 billion in today's terms). The "回"-shaped floor plan allowed the central 60-meter tower to be visible from every direction — the consistent language of colonial architecture: make power visible, make it omnipresent. But Moriyama's brilliance lay in the details: he added tropical arcades at the base to prevent direct sunlight on the corridors, adapting to Taiwan's subtropical heat and humidity. European classicism was bent in his hands into a version suited to the southern climate — this "southern aesthetics" was the true starting point of Taiwan's modern architectural vocabulary.
+The building that now houses the Presidential Office was built for the Japanese Governor-General of Taiwan. The design competition awarded no first prize. Moriyama adapted Nagano Uheiji's second-place proposal, raising the central tower from six to eleven stories. Construction began in 1912 and was completed in 1919 at a cost of 2.8 million yen.[^1]
 
 The Taichung State Hall, completed in 1934, is the most mature expression of Moriyama's late design philosophy. The building employs a "Japanese-Western juxtaposition" approach: one side is a Western-style administrative hall, the other a Japanese-style meeting space. The two styles do not conflict, because Moriyama did not try to make one eliminate the other; instead, he allowed both to maintain their full grammatical integrity under the same roof. This is architectural politics, and also an early rehearsal of the "hybrid coexistence" cultural temperament that would define Taiwan for the next century.
 
@@ -63,9 +63,9 @@ The Taichung State Hall, completed in 1934, is the most mature expression of Mor
 
 In 1952, an architect who had just returned to Taiwan from Harvard University built a house for himself on Jianguo South Road in Taipei. The house was small — just two stories — but its spatial language was wholly unlike anything else in Taipei at the time: lines so clean as to be almost severe, the light admitted through wooden lattice windows intended not to impress but to create quiet. The neighbors did not quite understand what it was "saying," but architectural history would later tell us it was Taiwan's first truly modern building.
 
-This architect was Wang Da-hong, born in 1917 in Beijing, his father Wang Chonghui a minister of foreign affairs of the Republic of China. His educational path was a condensed history of 20th-century East-West learning: engineering at Cambridge, architecture at Harvard, studying under Walter Gropius, the Bauhaus founder and master of modern architecture. Armed with this training, he returned to Taiwan and took on a commission at once important and heavily constrained: the National Sun Yat-sen Memorial Hall. The client wanted an imposing traditional palace-style building with a grand roof; society expected solemnity and permanence.
+This architect was Wang Da-hong, born in 1917 in Beijing, his father Wang Chonghui a minister of foreign affairs of the Republic of China. His educational path was a condensed history of 20th-century East-West learning: engineering at Cambridge, architecture at Harvard, studying under Walter Gropius, the Bauhaus founder and master of modern architecture. After returning to Taiwan, he entered the competition to design the National Sun Yat-sen Memorial Hall.
 
-Wang's first proposal had almost no traditional elements and was rejected. The revised proposal added upturned eaves onto a modern structure — but these eaves were not replicas; they were re-abstracted forms. You can see that they are "about" tradition without being copies of it. The National Sun Yat-sen Memorial Hall opened in 1972 and became one of Taipei's most important landmarks.
+Wang's design won the competition. At Chiang Kai-shek's request, he revised the exterior to give it more distinctly Chinese architectural features. The revised design was approved on August 10, 1967. Construction began on March 12, 1968, and the hall was inaugurated on May 16, 1972.[^4] In a later interview, Wang recalled that his aim was to create a modern form of Chinese architecture. The curved eaves on the steel-framed building took several revisions on site.[^5]
 
 > **✦** "My design philosophy is: architecture must reflect contemporary culture. Not imitation of the ancient, not reproduction of the West, but growing from present-day life and land." — Wang Da-hong, interviewed in Taiwan Architecture Magazine (1985)
 
@@ -88,7 +88,7 @@ In 1999, construction began on a site in Taipei's Xinyi District. The brief give
 
 The engineering was carried out by the KTRT joint venture, whose members included Kumagai Gumi (Taiwan), Hua Hsiung Construction, the Retired Servicemen's Engineering Agency, and Korea's Daewoo Construction and Samsung C&T. From the 1999 groundbreaking to the 2004 completion, the project took five years and ultimately cost NT$60 billion. The geological complexity encountered while excavating the basement — high groundwater table and thick alluvial layers in the Taipei Basin, every additional meter of depth a negotiation with the stratigraphy — was frequently cited by the engineers involved.
 
-What truly stabilizes the building is the damper ball installed between the 88th and 92nd floors: a 660-metric-ton steel sphere suspended from four hydraulic shock absorbers. When strong winds or earthquakes cause the building to sway, the sphere swings in the opposite direction, absorbing the kinetic energy. This is the world's largest wind damper, and also the most forthright element of the building: it is not hidden away but made into an exhibit inside the tower, allowing every visitor to see directly this 660-ton honesty.
+To limit the sway people feel in strong winds, Taipei 101 uses a 660-metric-ton steel sphere suspended by cables. Eight hydraulic dampers underneath the sphere dissipate energy as it moves relative to the building.[^2] During Typhoon Soudelor in 2015, the sphere moved about one meter in either direction.[^3] Visitors can see the damper from the observatory.[^2]
 
 When it was completed in 2004, Taipei 101 became the world's tallest building — a record it held until 2009, when the Burj Khalifa in Dubai surpassed it. But in 2011, it earned another certification: LEED Platinum, the strictest green building rating in the world. Taipei 101 achieved this, and to this day remains one of the few supertall buildings globally to combine height with sustainability certification.
 
@@ -125,24 +125,35 @@ The National Cheng Kung University Green Magic School, completed in 2011, is one
 
 Taiwan's indigenous traditional architecture is also being re-examined in this context. Slate houses were never "an environmentally unfriendly ancient way of living" — they are an extremely sophisticated system of local climate adaptation. In recent years, researchers and designers have begun systematically documenting the architectural knowledge of the Paiwan, Rukai, Puyuma, and other ethnic groups, attempting to translate the thermodynamic intuition accumulated over millennia into the vocabulary of modern architecture. Architects such as Kris Yao and Lin You-han are also, in their respective practices, exploring the juncture between Taiwan's locality and global vocabulary: not imitating foreign masters, not copying traditional motifs, but setting out from their own land, their own climate, their own way of life — finding an architectural language that could only have grown in Taiwan.
 
-## An Island's Architectural Reverberations
+## Architectural Afterglow of an Island
 
-Standing at any vantage point in Taipei, you can see three centuries of architectural time at once: Japanese-era red brick halls, 1970s apartment water towers, 1990s glass curtain wall office towers, and in the distance the 508-meter bamboo-joint silhouette. This temporal layering exists in many cities worldwide, but Taiwan's version is especially dense, especially haphazard, especially like the traces left by an island that tried everything within a few hundred years.
+Standing at any high point in Taipei, you can simultaneously witness three centuries of architectural time: the red-brick government buildings from the Japanese colonial period, the apartment water towers of the 1970s, the glass-curtain office buildings of the 1990s, and the bamboo-like silhouette of Taipei 101 standing 508 meters away. This overlapping of time exists in many cities around the world, but Taiwan's version is particularly dense, particularly disorganized—as if it were the traces left behind after an island tried everything possible within a few short centuries.
 
-Moriyama Matsunosuke left the grammar of empire; Wang Da-hong brought back the spirit of modern architecture; Toyo Ito used 58 curved walls to draw out the potential of Taiwan's craftsmen; Huang Sheng-yuan, amid Yilan's rice paddies, reminds us that architecture is not just shelter, but a way to change how people see the world. And deep in the mountains of Wutai, Pingtung, an old _hocha_ (traditional Rukai stone house) stands uninhabited — its stone slabs remain, its hearth cold, the clanspeople say the ancestral spirits there have not yet left.
+Moriyama Matsunosuke left behind the grammar of empire; Wang Da-hong brought back the spirit of modern architecture; Toyo Ito pushed the potential of Taiwanese craftsmen through 58 curved walls; and Huang Sheng-yuan, amidst the rice fields of Yilan, reminds us that architecture is not just about shelter, but about changing the way people see the world. And in the deep mountains of Wutai, Pingtung, in an uninhabited old house, the stone slabs remain and the hearth has grown cold, yet the indigenous people say the ancestral spirits have not yet left.
 
-Taiwan's architectural history is not a straight line; it is more like multiple rivers converging on the same land, sometimes blending, sometimes clashing, but never has any one completely disappeared. Each era brought a new architectural language, each language leaving details visible only to those who draw near — in brick joints, rooftops, curved walls. Standing before Taiwan's architecture, the scent you sense — is the trace of real lives lived, the accumulation of hundreds of years of human lives, not landscapes built for display.
+Taiwan's architectural history is not a straight line; it is more like multiple rivers converging on the same land—sometimes blending, sometimes clashing, but never having one stream completely disappear. Every era brought a new architectural language, and every language left behind details in brick crevices, rooftops, and curved walls that can only be seen upon closer inspection. Standing before the architecture of Taiwan, the scent you perceive is the trace of real life lived—the accumulation of hundreds of years of human existence—rather than a landscape built merely for display.
 
 **Further Reading**:
 
-- [Taiwanese Sensibility: Do We Need Koreans to Like It First Before We Dare Say Our Old Houses Are Beautiful?](/en/culture/taiwanese-sensibility) — The architectural context behind iron window grilles, _qilou_ (arcades), and old apartment façades; Taiwanese people themselves rediscovering these old houses actually came eleven years before Korea's "daeman gamseong"
+- [Taiwanese Sensibility: Do we have to wait for Koreans to "like" it first before we dare say our old houses are beautiful?](/en/culture/taiwanese-sensibility) — The architectural context behind iron window flowers, _qilou_ (arcades), and the exterior walls of old apartments; Taiwanese people rediscovering these old houses actually happened eleven years earlier than the Korean "대만감성" (Taiwanese vibe).
+- [Taiwanese Patterned Tiles](/en/culture/taiwan-flower-tiles) — From tiles Japanese people used in bathrooms to those applied to roof ridges, door frames, and exterior walls in Taiwan.
 
 ## References
 
 - [Bureau of Cultural Heritage, Ministry of Culture: World Heritage Potential Sites (Kucapungane)](https://www.boch.gov.tw/information_250_51161.html)
 - [Tamsui Historical Museum: Historical Records of Fort San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0G234367245556013088)
-- [StoryStudio: Special Feature on Moriyama Matsunosauke](https://storystudio.tw/article/gushi/moliyama-matsunosuke)
+- [StoryStudio: Special Feature on Moriyama Matsunosuke](https://storystudio.tw/article/gushi/moliyama-matsunosuke)
 - [Arup: National Taichung Theater Project Case](https://www.arup.com/projects/national-taichung-theater)
 - [Field Office Architects Official Website](https://fieldoffice.tw/)
 - [Diancan ARTouch: In-depth Profile of Huang Sheng-yuan](https://artouch.com/people/content-41461.html)
 - [Taiwan Architecture Center: Green Building Label System](https://www.tabc.org.tw/)
+
+[^1]: [Office of the President: History of the Presidential Office Building](https://english.president.gov.tw/Page/45) — Competition, changes to Nagano’s design, construction dates, and cost.
+
+[^2]: [Taipei 101 Observatory: Wind Damper](https://www.taipei-101.com.tw/en/observatory/feature/damper) — Purpose, weight, suspension cables, and hydraulic dampers.
+
+[^3]: [Central News Agency: Taipei 101 damper movement](https://www.cna.com.tw/news/ahel/201908080069.aspx) — Reports the one-meter movement on either side during Typhoon Soudelor in 2015.
+
+[^4]: [National Dr. Sun Yat-sen Memorial Hall: Founding history](https://www.yatsen.gov.tw/cp.aspx?n=6493) — The hall's account of the design competition, Chiang Kai-shek's request, approval of the revised design, construction, and inauguration.
+
+[^5]: [The News Lens: Cheng Han's interview with Wang Da-hong](https://www.thenewslens.com/article/254094) — Wang's account of his design aims and the repeated changes to the eaves during construction.

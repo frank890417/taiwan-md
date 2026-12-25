@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-09-09T15:32:33+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 > Pada 13 Januari 2017, sebuah permainan horor yang menggunakan Teror Putih tahun 1960-an Taiwan sebagai latar belakang, Detention (返校), diluncurkan di Steam. Dua tahun kemudian, sekuel Devotion (還願) dihapuskan sepenuhnya dari Tiongkok karena sebuah mantra yang berisi karakter "Xi Jinping teddy bear", dan hingga hari ini tidak dapat dibeli di Steam. Lima tahun kemudian, tim yang sama menjual 800.000 salinan Nine Sols (九日) dan memenangkan Penghargaan Game Indie Sony 2025. Sepuluh tahun Red Candle Games adalah busur paling dramatis dalam permainan indie Taiwan: menggunakan sejarah mereka sendiri untuk bercerita, dilarang oleh pasar terbesar, kemudian dengan karya berikutnya membuktikan mereka masih di sini.
@@ -61,7 +61,7 @@ Satu permainan → satu film → satu serial televisi. Detention (返校) menyel
 
 Pada 19 Februari 2019, Red Candle meluncurkan karya kedua mereka, Devotion (還願), sebuah permainan horor orang pertama untuk pemecahan teka-teki, latar belakangnya ditetapkan di apartemen Taiwan tahun 1980-an, menceritakan kisah seorang ayah yang tenggelam dalam kepercayaan rakyat yang membawa tragedi keluarga.
 
-Pada hari pertama peluncuran, jumlah penonton bersamaan di Twitch melampaui seratus ribu. Penjualan dalam beberapa hari melampaui satu juta salinan.[^6]
+Pada hari pertama peluncuran, jumlah penonton bersamaan di Twitch melampaui seratus ribu.[^twitch-launch] SteamSpy memperkirakan penjualan melampaui satu juta kopi, tetapi pada 25 Februari 2019 Red Candle Games menyatakan bahwa angka perkiraan tersebut jauh melebihi penjualan sebenarnya.[^6]
 
 Kemudian seseorang menemukan sebuah mantra di dalam adegan permainan.
 
@@ -98,7 +98,7 @@ Red Candle melakukan satu hal dengan Nine Sols (九日): membuktikan bahwa setel
 
 Busur sepuluh tahun Red Candle Games merangkum semua kemungkinan dan semua risiko yang dihadapi permainan indie Taiwan.
 
-Detention (返校) membuktikan sejarah Taiwan dapat menjadi tema permainan, dan seluruh dunia akan membeli. Devotion (還願) membuktikan satu mantra dapat membuat permainan dengan penjualan jutaan menghilang dari planet ini. Nine Sols (九日) membuktikan tim yang dilarang dapat kembali berdiri dengan karya berikutnya.
+Detention (返校) membuktikan sejarah Taiwan dapat menjadi tema permainan, dan seluruh dunia akan membeli. Devotion (還願) ditarik dari Steam setelah kontroversi mengenai jimat kertas. Nine Sols (九日) membuktikan tim yang dilarang dapat kembali berdiri dengan karya berikutnya.
 
 Red Candle pada 2026, skala tim tetap ringkas, tidak terdaftar, tidak dibeli, tidak berubah menjadi permainan mobile. Mereka masih studio yang dimulai oleh enam orang itu, hanya karya mereka telah diakui oleh Golden Horse Awards, diberi penghargaan oleh Sony.
 
@@ -127,7 +127,9 @@ Devotion (還願) tetap tidak di Steam. Tetapi Red Candle masih di sini.
 
 [^5]: [La Vie: Dari Detention hingga Devotion, Red Candle Menceritakan Cerita Taiwan dengan Rasa](https://www.wowlavie.com/article/ae1702163) — Koleksi Harvard-Yenching Library: lihat isi di tautan asli
 
-[^6]: [Cool3c: Penjualan Devotion Steam Melompat Juta](https://www.cool3c.com/article/141256) — Seratus ribu penonton bersamaan Twitch pada hari pertama, penjualan melampaui satu juta
+[^6]: [4Gamers: Red Candle Games menanggapi perkiraan penjualan Devotion](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy memperkirakan penjualan melampaui satu juta kopi, tetapi pada 25 Februari 2019 Red Candle Games menyatakan bahwa angka perkiraan tersebut jauh melebihi penjualan sebenarnya.
+
+[^twitch-launch]: [4Gamers: Penonton Devotion di Twitch melampaui 100.000 pada malam peluncuran](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Mengutip puncak jumlah penonton malam peluncuran dari Twitch Tracker.
 
 [^7]: [Cool3c: Red Candle Secara Aktif Dihapuskan dari Steam Devotion, Ciptakan Daftar Kendala](https://www.cool3c.com/article/141357) — Isi mantra, garis waktu penghapusan
 

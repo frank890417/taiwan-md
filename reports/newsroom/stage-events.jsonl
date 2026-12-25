@@ -1101,3 +1101,188 @@
 {"ts": "2026-12-19T22:05:04Z", "slug": "inbox:首例本土茲卡 NEW — 台灣監測二十三年來第一次", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-19T22:05:04Z", "slug": "2027立委補選", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-19T22:05:04Z", "slug": "inbox:民眾黨與黃國昌 NEW — 連任主席、藍白談 2028（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "write", "status": "staged", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "ship", "status": "done", "source": "observed", "sha": "57308e8cbe60"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "ship", "status": "done", "source": "observed", "sha": "0949c7c396fd"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "ship", "status": "done", "source": "observed", "sha": "ddc7f0ae5ea7"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "ship", "status": "done", "source": "observed", "sha": "acb5bee06b90"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:台北上海雙城論壇 NEW — 一個城市對城市的論壇怎麼走到今天（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:驗票 NEW — 只差一百多票的時候，票會被重新數一次", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:貢獻者薄稿加深 batch EVOLVE — 八篇 INBOX 題目已由投稿補上", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "ship", "status": "done", "source": "observed", "sha": "728dbba20c2b"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "ship", "status": "done", "source": "observed", "sha": "4d0fcbeeaa7d"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "ship", "status": "done", "source": "observed", "sha": "6c491cb989ac"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "room_projection", "status": "unknown", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "ship", "status": "done", "source": "observed", "sha": "2fddab0b7450"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "ship", "status": "done", "source": "observed", "sha": "0c006215bd75"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "ship", "status": "done", "source": "observed", "sha": "3f78c4e54494"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "room_projection", "status": "pass", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "ship", "status": "done", "source": "observed", "sha": "e0a27c7f9b9f"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣與核能的討論", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "inbox:舊文勘誤第二批留下的兩句 EVOLVE — 找到出處，找不到就刪", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-08", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-08", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-08", "stage": "ship", "status": "done", "source": "observed", "sha": "4ad913c984cc"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-06", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-06", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-06", "stage": "ship", "status": "done", "source": "observed", "sha": "f7e516132a05"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-02", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-02", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-02", "stage": "ship", "status": "done", "source": "observed", "sha": "4cabd9d8f9cb"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-09", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-09", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-09", "stage": "ship", "status": "done", "source": "observed", "sha": "9f28d264217f"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-19", "stage": "viewpoint", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-19", "stage": "research", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-19", "stage": "ship", "status": "done", "source": "observed", "sha": "705c3d9af6c4"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-09", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-09", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-09", "stage": "ship", "status": "done", "source": "observed", "sha": "73f6ee8d1c2b"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-06", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-06", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-06", "stage": "ship", "status": "done", "source": "observed", "sha": "e8efb58f66e8"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-08", "stage": "viewpoint", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-08", "stage": "research", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-08", "stage": "ship", "status": "done", "source": "observed", "sha": "af29112232b2"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-09", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-09", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-09", "stage": "ship", "status": "done", "source": "observed", "sha": "ba45b2dc485e"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-07", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-07", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-07", "stage": "ship", "status": "done", "source": "observed", "sha": "39e4482abb18"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-03", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-03", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-03", "stage": "ship", "status": "done", "source": "observed", "sha": "b355cdef564d"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-17", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-17", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-17", "stage": "ship", "status": "done", "source": "observed", "sha": "5dbcb7ab42bb"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-02", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-02", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-02", "stage": "ship", "status": "done", "source": "observed", "sha": "5f4a6ba4b81f"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-07", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-07", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-07", "stage": "ship", "status": "done", "source": "observed", "sha": "20982b90250f"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-08", "stage": "viewpoint", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-08", "stage": "research", "status": "in-progress", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-08", "stage": "ship", "status": "done", "source": "observed", "sha": "51eef64e1715"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-27", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-27", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-27", "stage": "ship", "status": "done", "source": "observed", "sha": "986d426096d5"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-06", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-06", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-06", "stage": "ship", "status": "done", "source": "observed", "sha": "4c240c733271"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-03", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-03", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-03", "stage": "ship", "status": "done", "source": "observed", "sha": "347746bd6ec6"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-03", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-03", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-03", "stage": "ship", "status": "done", "source": "observed", "sha": "e341af5e5432"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-09", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-09", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-09", "stage": "ship", "status": "done", "source": "observed", "sha": "45e2a5a8b90a"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-16", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-16", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-16", "stage": "ship", "status": "done", "source": "observed", "sha": "9e95d5ef60c6"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-04", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-04", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-04", "stage": "ship", "status": "done", "source": "observed", "sha": "9d7ae2c0063c"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-01", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-01", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-01", "stage": "ship", "status": "done", "source": "observed", "sha": "7e49c50936f8"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-15", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-15", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-15", "stage": "ship", "status": "done", "source": "observed", "sha": "39d177b30d85"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-21", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-21", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-21", "stage": "ship", "status": "done", "source": "observed", "sha": "fa2073ce74ff"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-05", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-05", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b4-05", "stage": "ship", "status": "done", "source": "observed", "sha": "0929251d3984"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-05", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-05", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-05", "stage": "ship", "status": "done", "source": "observed", "sha": "3455da227da8"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "聖嬰與台灣的冬天", "stage": "ship", "status": "done", "source": "observed", "sha": "ed1037c1bf44"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-01", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-01", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b2-01", "stage": "ship", "status": "done", "source": "observed", "sha": "23b3f89a3df4"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-20", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-20", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-20", "stage": "ship", "status": "done", "source": "observed", "sha": "a9bc7919dcd8"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-04", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-04", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "n-04", "stage": "ship", "status": "done", "source": "observed", "sha": "aec267032388"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "國安基金", "stage": "ship", "status": "done", "source": "observed", "sha": "ef8e412a2d3e"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-10", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-10", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-10", "stage": "ship", "status": "done", "source": "observed", "sha": "f8ef7a304faf"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-04", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-04", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-04", "stage": "ship", "status": "done", "source": "observed", "sha": "045841faadae"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-04", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-04", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-04", "stage": "ship", "status": "done", "source": "observed", "sha": "93b725813025"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-10", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-10", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-10", "stage": "ship", "status": "done", "source": "observed", "sha": "5f3629ceffaf"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-05", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-05", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-05", "stage": "ship", "status": "done", "source": "observed", "sha": "582b718c2827"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "computex-rewrite-2026-12-02", "stage": "ship", "status": "done", "source": "observed", "sha": "67ab28a04745"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-01", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-01", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-01", "stage": "ship", "status": "done", "source": "observed", "sha": "af517f410a94"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-01", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-01", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b3-01", "stage": "ship", "status": "done", "source": "observed", "sha": "d9055632a68b"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-05", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-05", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "b1-05", "stage": "ship", "status": "done", "source": "observed", "sha": "bd4070ffa9c9"}
+{"ts": "2026-12-24T22:07:13Z", "slug": "囧星人", "stage": "inbox", "status": "pending", "source": "observed"}

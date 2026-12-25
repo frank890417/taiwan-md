@@ -6,6 +6,7 @@
  * 青安 3.0 是否續排除 72-2，資料檔 openQuestions 寫「沒有讀到 2026 年官方文件」，這裡照實顯示。
  * 件數與金額從資料檔的事件文字取出（parsePending），取不到就顯示全文。
  */
+import { tx } from '../../../i18n/overlay';
 import SrcLine from '../sections/SrcLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { fill } from '../../../utils/housing/format';
@@ -52,7 +53,9 @@ const cards = (
 const orig = ['2024-09-20', '2024-10-09']
   .map(ctlRow)
   .filter((x) => !!x) as any[];
-const open0: string = zh ? q.openQuestions[0] : EN_DATA.open[0];
+const open0: string = zh
+  ? q.openQuestions[0]
+  : tx(EN_DATA.open[0], lang, q.openQuestions[0]);
 const origSrcs = orig.flatMap((r) =>
   (r.sources ?? []).map((s: any) => ({
     agency: s.agency,

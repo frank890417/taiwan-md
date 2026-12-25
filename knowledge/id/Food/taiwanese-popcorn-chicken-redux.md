@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T14:16:28.825407+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T18:19:33.921444+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Ayam goreng garam adalah makanan ringan gorengan rakyat paling representatif Taiwan. Tahun 1975 Chen Ting-chih membuka gerobak pertamanya di Ximending Taipei, menggoreng potongan ayam dengan bumbu khusus lalu menaburi garam lada dan kemangi, langsung laris manis[^1]. Lima puluh tahun kemudian, gerobak ayam goreng garam tersebar di setiap tikungan, pasar malam, dan kompleks perumahan di seluruh Taiwan, CNN dua kali memilihnya masuk daftar "Makanan yang Taiwan Tidak Bisa Tanpanya"[^2], namun keunikan paling menonjolnya bukan rasanya—melainkan keberadaannya sebagai "infrastruktur tengah malam": tidak butuh toko, tidak butuh papan nama, satu gerobak, satu wajan minyak, segenggam kemangi sudah bisa buka usaha.
@@ -43,15 +43,15 @@ Bagian utara lebih pakai "Ayam Goreng Garam", selatan dan tengah banyak yang bil
 
 Tapi perdebatan ini berlanjut karena dua karakter itu sama-sama masuk akal: "Garam" merujuk cara bumbui (garam lada), "Asin" merujuk rasa. Kegigihan orang Taiwan soal ini, kira-kira setara orang Italia memperdebatkan kota mana yang punya pizza paling asli.
 
-## Bufet di Dalam Satu Wajan Minyak
+## Prasmanan dalam Satu Wajan Minyak
 
-Yang bikin ayam goreng garam benar-benar unik bukan cuma ayamnya.
+Yang membuat ayam goreng garam (_yan su ji_) benar-benar unik bukan hanya ayamnya.
 
-Datang ke gerobak ayam goreng garam, kamu lihat deretan bahan: potongan ayam, kulit ayam, tempura, bunga kol, kacang panjang, jamur tiram king, kue darah beras, roti gulung, tofu lapis, tulang segitiga, cumi-cumi⋯⋯ Kamu pilih pakai jepit, masukkan ke keranjang, serahkan ke bos, semuanya sekaligus digoreng. Sebelum diangkat, ditaburi segenggam kemangi biar wangi, ditiriskan, ditaburi garam lada, diaduk bawang putih cincang, masukkan ke kantong kertas[^6].
+Saat mendatangi sebuah kedai ayam goreng garam, Anda akan melihat deretan bahan makanan: potongan ayam, kulit ayam, _oden_ (tempura), brokoli, buncis, jamur eryngii, kue darah (_mi xue gao_), gulungan serat telur, tahu sutra, tulang segitiga (_san jiao gu_), cumi-cumi, dan lain sebagainya⋯⋯ Anda memilih apa yang ingin dimakan lalu menyerahkannya kepada penjual, kemudian semua bahan tersebut digoreng bersamaan dalam satu wajan. Sebelum diangkat, segenggam basil Taiwan (_jiu ceng ta_) dimasukkan untuk memberikan aroma harum, ditiriskan minyaknya, ditaburi garam lada, dicampur dengan cincangan bawang putih, lalu dimasukkan ke dalam kantong kertas[^6].
 
-> **📝 Pandangan Kurator:** Model "kamu pilih aku goreng" ini hampir tidak ketemu di makanan jalanan manapun di dunia. Bukan toko ayam goreng (kamu cuma bisa pesen dari menu), juga bukan bufet (kamu ambil sendiri lalu makan). Ini toko gorengan kustomisasi instan—setiap kantong yang diterima orang, isinya beda-beda.
+> **📝 Sudut Pandang Kurasi:** Metode "Anda pilih, saya goreng" ini berada di antara toko ayam goreng dan prasmanan: di toko ayam goreng Anda memesan sesuai menu, di prasmanan Anda mengambil makanan lalu langsung dimakan, sedangkan di kedai ayam goreng garam Anda memilih bahan-bahannya terlebih dahulu sebelum digoreng. Kombinasi dalam setiap kantong yang diterima setiap orang pun akan selalu berbeda.
 
-Kemangi adalah jiwanya. Kemangi Taiwan aromanya lebih kaya dari basil Italia, dilempar ke minyak panas, aroma herbal bercampur pedas halus meledak sekaligus, inilah kunci beda ayam goreng garam Taiwan dengan semua ayam goreng di dunia. Waktu masukkan juga penting: terlalu awal aroma hilang, terlalu akhir gak meresap, yang jago tabur pas setelah diangkat, pakai sisa panas buat keluarin aromanya. Ayam goreng garam tanpa kemangi, ibarat burger tanpa bawang, teknis bisa, tapi secara semangat tidak lengkap.
+Basil Taiwan adalah jiwanya. Aroma basil Taiwan lebih kuat dibandingkan kemangi (_basil_) Italia; saat dimasukkan ke dalam minyak panas, aroma herbal yang bercampur dengan sedikit rasa pedas langsung meledak—inilah kunci yang membedakan ayam goreng garam dengan semua jenis ayam goreng di seluruh dunia. Waktu memasukkannya pun sangat krusial: jika terlalu dini, aromanya akan hilang; jika terlalu lambat, aromanya tidak akan menyatu. Para ahli biasanya segera menaburkannya sesaat setelah diangkat dari wajan, menggunakan sisa panas untuk mengeluarkan aroma maksimalnya. Ayam goreng garam tanpa basil Taiwan ibarat hamburger tanpa bawang bombay; secara teknis mungkin saja, namun secara esensi tidak lengkap.
 
 ## Ayam Goreng Asin vs Karaage Jepang: Dua Falsafah Satu Potong Ayam Goreng
 

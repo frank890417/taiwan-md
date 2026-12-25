@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T02:35:05.132114+00:00'
 
 # Hứa Văn Long: Sinh năm 1928 tại Đài Nam, người sáng lập bảo tàng sở hữu số lượng đàn violin lớn nhất thế giới từ Công ty Qí Mỹ (Kemei) thành lập năm 1959
 
-> **Tóm tắt trong 30 giây:** Hứa Văn Long sinh ngày 25/02/1928 tại Đài Nam, qua đời ngày 18/11/2023, hưởng thọ 95 tuổi. [^1] Ông thành lập Công ty Qí Mỹ với vốn 2 triệu tệ vào tháng 10/1959, ban đầu sản xuất nguyên liệu nhựa. [^2] Từ năm 1990 bắt đầu thu mua đàn cổ một cách có hệ thống, cuối cùng tích lũy được 1362 chiếc, là số lượng cá nhân lớn nhất thế giới. [^3] Ngày 01/01/2015, Bảo tàng Qí Mỹ chính thức khai trương tại Công viên Đô thị Đài Nam. [^4] Ban đầu bảo tàng tuyên bố mở cửa miễn phí (chính sách hiện hành P0⚠️ đề nghị tham khảo thông báo mới nhất của trang web chính thức để xác nhận).
+> **Tóm tắt trong 30 giây:** Hứa Văn Long sinh ngày 25/02/1928 tại Đài Nam, qua đời ngày 18/11/2023, hưởng thọ 95 tuổi. [^1] Ông thành lập Công ty Qí Mỹ với vốn 2 triệu tệ vào tháng 10/1959, ban đầu sản xuất nguyên liệu nhựa. [^2] Từ năm 1990 bắt đầu thu mua đàn cổ một cách có hệ thống, cuối cùng tích lũy được 1362 chiếc, là số lượng cá nhân lớn nhất thế giới. [^3] Ngày 01/01/2015, Bảo tàng Qí Mỹ chính thức khai trương tại Công viên Đô thị Đài Nam. [^4] Ban đầu bảo tàng tuyên bố mở cửa miễn phí.
 
 ## Tuổi thơ ở Đài Nam và trưởng thành trong thời kỳ Nhật cai trị
 
@@ -72,7 +72,7 @@ Trong giai đoạn đỉnh cao của ngành tấm nền, Hứa Văn Long dần r
 
 Vào ngày 01/01/2015, Bảo tàng Qí Mỹ chính thức khai trương tại Công viên Đô thị Đài Nam. [^4] Tòa nhà bảo tàng mang phong cách cung điện châu Âu, với diện tích rộng ba hecta, trưng bày các bộ sưu tập tranh phương Tây (bản sao), điêu khắc, vũ khí cổ và đàn violin.
 
-Ban đầu tuyên bố mở cửa miễn phí (chính sách hiện hành P0⚠️ đề nghị tham khảo [Trang web chính thức của Bảo tàng Qí Mỹ](https://www.chimeimuseum.org) để xác nhận). Ý tưởng thành lập bảo tàng của Hứa Văn Long là để trẻ em ở bất kỳ nơi nào tại Đài Loan cũng có thể chiêm ngưỡng nghệ thuật phương Tây đỉnh cao, chứ không phải chỉ là nơi dành cho người giàu. [^4]
+Ban đầu tuyên bố mở cửa miễn phí. Ý tưởng thành lập bảo tàng của Hứa Văn Long là để trẻ em ở bất kỳ nơi nào tại Đài Loan cũng có thể chiêm ngưỡng nghệ thuật phương Tây đỉnh cao, chứ không phải chỉ là nơi dành cho người giàu. [^4]
 
 ## Qua đời năm 95 tuổi và hai di sản để lại
 

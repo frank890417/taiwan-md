@@ -40,3 +40,5 @@ Closes #
 ## 📸 截圖（如果是視覺改動）
 
 <!-- 可選：貼上前後對比截圖 -->
+
+> 新文章或大幅改寫請先看 [投稿標準](../blob/main/docs/editorial/SUBMISSION-STANDARD.md)（腳註 30、配圖 3 等），PR 會自動檢查並留言。

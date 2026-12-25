@@ -1,6 +1,6 @@
 ---
 title: 'Long Ứng Đài: Cao Hùng 1952, từ "Tập Lửa Dã" đến Bộ trưởng Văn hóa đầu tiên của Đài Loan — nhà trí thức công cộng'
-description: 'Sinh năm 1952, ngày 13 tháng 2, tại Cao Hùng. Thạc sĩ Văn học Anh-Mỹ tại Đại học Bang Kansas, bằng tiến sĩ có sự khác biệt mô tả (P0⚠️). "Tập Lửa Dã" lần đầu năm 1985 tháng 12, tái bản 24 lần trong 21 ngày, vượt quá một trăm nghìn bản trong 4 tháng. Bộ trưởng Văn hóa đầu tiên của Đài Loan (2012–2014, do tổng thống Mã Anh Cửu bổ nhiệm). "Những câu chuyện lớn năm 1949" xuất bản năm 2009.'
+description: 'Sinh năm 1952, ngày 13 tháng 2, tại Cao Hùng. Thạc sĩ Văn học Anh-Mỹ tại Đại học Bang Kansas, bằng tiến sĩ có sự khác biệt mô tả. "Tập Lửa Dã" lần đầu năm 1985 tháng 12, tái bản 24 lần trong 21 ngày, vượt quá một trăm nghìn bản trong 4 tháng. Bộ trưởng Văn hóa đầu tiên của Đài Loan (2012–2014, do tổng thống Mã Anh Cửu bổ nhiệm). "Những câu chuyện lớn năm 1949" xuất bản năm 2009.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,7 +28,7 @@ translatedAt: '2026-08-09T12:06:28+08:00'
 
 # Long Ứng Đài: Cao Hùng 1952, từ "Tập Lửa Dã" đến Bộ trưởng Văn hóa đầu tiên của Đài Loan — nhà trí thức công cộng
 
-> **Tổng quan 30 giây:** Long Ứng Đài sinh ngày 13 tháng 2 năm 1952 tại huyện Cao Hùng, Cao Hùng (nay là quận Cao Hùng, thành phố Cao Hùng), quê gốc từ Huyền Sơn, Hồ Nam. Cha là Long Sàm Sinh, người Hồ Nam, mẹ là Ứng Mỹ Quân, người Thuần An, Chiết Giang.[^1] Thạc sĩ Văn học Anh-Mỹ tại Đại học Bang Kansas; bằng tiến sĩ có hai phiên bản khác nhau (tiến sĩ Tiếng Anh tại Đại học Bang Kansas hoặc tiến sĩ Văn học Đức tại Đại học New York), P0⚠️ đề nghị xác nhận thêm.[^1] Tháng 12 năm 1985, "Tập Lửa Dã" lần đầu ra bản sách, tái bản 24 lần trong 21 ngày, vượt quá một trăm nghìn bản trong 4 tháng.[^2] Năm 2009 xuất bản "Những câu chuyện lớn năm 1949".[^3] Năm 2012, Long Ứng Đài chấp nhận lệnh bổ nhiệm của Tổng thống Mã Anh Cửu, trở thành Bộ trưởng Văn hóa đầu tiên của Đài Loan, giữ chức này đến năm 2014.[^4]
+> **Tổng quan 30 giây:** Long Ứng Đài sinh ngày 13 tháng 2 năm 1952 tại huyện Cao Hùng, Cao Hùng (nay là quận Cao Hùng, thành phố Cao Hùng), quê gốc từ Huyền Sơn, Hồ Nam. Cha là Long Sàm Sinh, người Hồ Nam, mẹ là Ứng Mỹ Quân, người Thuần An, Chiết Giang.[^1] Thạc sĩ Văn học Anh-Mỹ tại Đại học Bang Kansas; Tháng 12 năm 1985, "Tập Lửa Dã" lần đầu ra bản sách, tái bản 24 lần trong 21 ngày, vượt quá một trăm nghìn bản trong 4 tháng.[^2] Năm 2009 xuất bản "Những câu chuyện lớn năm 1949".[^3] Năm 2012, Long Ứng Đài chấp nhận lệnh bổ nhiệm của Tổng thống Mã Anh Cửu, trở thành Bộ trưởng Văn hóa đầu tiên của Đài Loan, giữ chức này đến năm 2014.[^4]
 
 ## Xuất thân từ thôn quân nhân Cao Hùng: Điểm khởi đầu phản tư dưới thể chế độc tài
 
@@ -36,7 +36,7 @@ Long Ứng Đài sinh ngày 13 tháng 2 năm 1952 tại huyện Cao Hùng, Cao H
 
 (Chú thích: Một số tài liệu ghi nhầm địa điểm sinh tại "Tả Vinh, Cao Hùng", P0 xác nhận địa điểm sinh chính xác là "huyện Cao Hùng, Cao Hùng (nay là quận Cao Hùng, thành phố Cao Hùng)".)
 
-Cô học tại khoa Ngoại ngữ Đại học Thành Công, sau đó ra nước ngoài học tiếp tại Đại học Bang Kansas, nhận bằng thạc sĩ Văn học Anh-Mỹ. Bằng tiến sĩ có hai phiên bản: tiến sĩ Tiếng Anh tại Đại học Bang Kansas, hoặc tiến sĩ Văn học Đức tại Đại học New York. P0⚠️ đề nghị tra cứu hồ sơ cựu sinh viên của Đại học Thành Công/Đại học Bang Kansas để xác nhận phiên bản chính xác.[^1]
+Cô học tại khoa Ngoại ngữ Đại học Thành Công, sau đó ra nước ngoài học tiếp tại Đại học Bang Kansas, nhận bằng thạc sĩ Văn học Anh-Mỹ. Bằng tiến sĩ có hai phiên bản: tiến sĩ Tiếng Anh tại Đại học Bang Kansas, hoặc tiến sĩ Văn học Đức tại Đại học New York.
 
 Năm 1982, Long Ứng Đài quay trở về Đài Loan làm giáo viên tại khoa Ngoại ngữ Đại học Trung Ương, bắt đầu con đường kép giữa học thuật và sáng tác. Cô lớn lên trong một thôn quân nhân, cha là quân nhân ngoại tỉnh, nên cô có một mối quan hệ phức tạp — vừa gần gũi vừa xa cách — với khái niệm "Trung Hoa Dân Quốc". Cô vừa là người hưởng lợi từ thể chế đó (giáo dục, nhận dạng), vừa là người có khả năng chỉ trích nó một cách trực thẳng nhất sau này.
 

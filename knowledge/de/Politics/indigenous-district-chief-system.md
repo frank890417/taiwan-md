@@ -1,317 +1,262 @@
 ---
-title: 'Bezirksleiter der bergigen Ureinwohnergebiete in Sonderverwaltungsstädten: Gewählte Autonomieposition aus der Gesetzesänderung 2014'
-description: 'Am 25. Dezember 2014, als Taoyuan zur Sonderverwaltungsstadt aufgewertet wurde, sollte der Bürgermeister von Fuxing Township seine gewählte Position verlieren — eine Nebenwirkung der Aufwertung war die Entziehung der Autonomie der Ureinwohner. Das Legislativ-Yuan änderte schnell das Gesetz über das lokale Verwaltungssystem und schuf die neue Position des „Bezirksleiters in bergigen Ureinwohnergebieten von Sonderverwaltungsstädten“, damit alle ursprünglichen bergigen Gemeinden in den sechs Sonderverwaltungsstädten weiterhin gewählte Bezirksleiter und Bezirksvertreter haben konnten. Insgesamt 6 Bezirke, die Bergdörfer mit gemischter Bevölkerung von Atayal, Bunun, Tsou, Rukai, Hakka und Hoklo abdecken. Dies ist die konkrete Umsetzung des Verfassungszusatzes zur „aktiven Förderung und Entwicklung der Kultur der Ureinwohner“ auf der Ebene des lokalen Verwaltungssystems.'
+title: 'Distriktvorsteher in Bergregionen der regierten Städte: Das vom Stadtrat bereitgestellte Geld für gewählte Vertreter'
+description: 'In Taiwan werden die Distriktvorsteher von sechs Distrikten durch die Bewohner gewählt: Wulai, Fuxing, Heping, Maolin, Taoyuan und Namasia. Nach der Umstrukturierung der Landkreise und Städte im Jahr 2010 wurden die Distriktvorsteher in fünf dieser Distrikte durch den Bürgermeister ernannt; erst nach einer Gesetzesänderung im Jahr 2014 wurde die Wahl wieder eingeführt, während Fuxing bereits am Tag der Umstrukturierung über einen gewählten Distriktvorsteher verfügte. Die Angelegenheiten der lokalen Selbstverwaltung umfassen keine Steuern und öffentlichen Schulden; das Gesetz sieht nun vor, dass die regierten Städte die finanziellen Ressourcen für die Selbstverwaltung durch Zuschüsse bereitstellen. Das Legislative Yuan hat im Jahr 2025 die Formel für diese Zuschüsse geändert, sodass die neue Amtsperiode der sechs Distriktvorsteher Ende 2026 mit dem neuen Berechnungsmodell beginnt.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Bezirksleiter bergiger Ureinwohnergebiete',
-    'Autonomie der Ureinwohner',
-    'Gesetz über das lokale Verwaltungssystem',
-    'Aufwertung 2014',
+    'Bergregionen der regierten Städte',
+    'Distriktvorsteher',
+    'Indigene Völker',
+    'Gesetz über die lokale Verwaltung',
+    'Lokale Selbstverwaltung',
+    'Wahlsystem',
     'Wahl 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-05-27
+readingTime: 14
+lastVerified: 2026-12-23
 lastHumanReview: false
-readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從 2012 年一位里長反問官派區長會不會帶族人抗議開場，因為「區長聽誰的」這個問題，比條號更快讓人懂得民選與任用的差別。'
+  whats_excluded: '不寫歷屆得票沿革、涉案的前區長與地方派系，也不評價 2026 年的六位當選人。'
+  where_it_hedges: '改制後補助變多或變少沒有統一計算，各方數字並列地區、年度與口徑。新算式的實際增額還沒有公布的結果。'
+  whos_pushing_back: '主張補助逐年增加的財政部、擔心重複補助的直轄市政府，以及認為身分限制違憲的非山地原住民參選人。'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/直轄市山地原住民區長.md'
+image: '/article-images/politics/fuxing-township-office-2008.webp'
+imageAlt: 'Ein Verwaltungsgebäude mit Schildern des Fuxing-Gemeindeamtes und des Fuxing-Gemeinderats, 2008'
+imageCredit: 'Mnb（Chinese Wikipedia）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg'
 translatedFrom: 'Politics/直轄市山地原住民區長.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:529adc4e4a8cd340'
-sourceBodyHash: 'sha256:4dad7b27d2c04ae8'
-translatedAt: '2026-09-26T14:12:43.997121+00:00'
+sourceCommitSha: '850ec0d46c'
+sourceContentHash: 'sha256:fa0240fa05a6fad2'
+sourceBodyHash: 'sha256:e0ca809b78af183b'
+translatedAt: '2026-12-22T23:25:13.421669+00:00'
 ---
 
-# Bürgermeister der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten: Gewählte Selbstverwaltungsposition, bewahrt durch die Reformgesetzgebung von 2014
+> **30-Sekunden-Überblick:** In den meisten regierten Städten werden die Bezirksvorsteher von den jeweiligen Bürgermeistern ernannt; in den sechs Bezirken Wulai, Fuxing, Heping, Maolin, Taoyuan und Namaxia hingegen werden sie von den Bewohnern gewählt. Diese sechs Bezirke waren ursprünglich Berglandgemeinden (Highland Townships), von denen fünf nach der Verwaltungsreform im Jahr 2010 keine Wahlen mehr abhielten und erst durch eine Gesetzesänderung im Jahr 2014 die Wahl wieder eingeführt wurde; Fuxing hingegen verfügte bereits am Tag der Reform über einen gewählten Bezirksvorsteher. Die Bezirke verfügen über eigene Bezirksräte, doch in ihren autonomen Angelegenheiten fehlen die Steuern und die öffentliche Verschuldung, die früher auf Gemeindeebene (Township) geregelt waren; die autonomen Finanzmittel werden durch Zuweisungen der regierten Stadt festgelegt. Im Jahr 2025 änderte das Legislative Yuan die Formel für diese Zuweisungen, wobei die Auszahlung weiterhin über die Stadtverwaltung erfolgt.
 
-> **30-Sekunden-Überblick:** Am 25. Dezember 2014, als Taoyuan zur regierungsunmittelbaren Stadt aufgewertet wurde, sollte der Bürgermeister des Taoyuan-Landkreises Fuxing sein Wahlamt verlieren — nach der Umwandlung von Landkreisen in Bezirke hätte das Gesetz über die lokale Verwaltungsstruktur eine Ernennung vorgesehen. Doch Fuxing war ein Berglandkreis mit konzentrierten Siedlungen des Atayal-Volkes, die Aufwertung hätte die Selbstverwaltungsrechte der Indigenen Völker gefährdet. Das Legislativ-Yuan verabschiedete in Schnellverfahren eine Änderung des Gesetzes über die lokale Verwaltungsstruktur und fügte die Artikel 83-1 bis 83-12 hinzu, die eine neue Kategorie „Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten" schufen — damit alle Bezirke, die ehemals Berglandkreise waren, **weiterhin gewählte Bürgermeister und Bezirksvertreter behielten**. Insgesamt gibt es sechs solcher Bezirke in Taiwan: Wulai-Bezirk in Neu-Taipeh, Fuxing-Bezirk in Taoyuan, Heping-Bezirk in Taichung, Namasia-Bezirk in Kaohsiung, Taoyuan-Bezirk und Maolin-Bezirk. Dies ist die konkrete Umsetzung auf der Ebene der lokalen Verwaltungsstruktur des Zusatzartikels 10 der Verfassung der Republik China — „aktive Förderung und Entwicklung der Sprachen und Kulturen der Indigenen Völker" — und eines der am wenigsten diskutierten, aber wichtigsten institutionellen Designs in Taiwans Wahlsystem.
+Am 2. Juli 2012 wurde Lai Wen-de, der Dorfvorsteher von Gaosunli im Bezirk Taoyuan, Kaohsiung, interviewt. Er sprach darüber, dass die Rechte des Volkes selbst erkämpft werden müssten, und fragte als Dorfvorsteher des Bunun-Volkes rhetorisch: „Wäre der derzeitige Bezirksvorsteher hier bereit, uns bei einem Protest anzuführen?“
 
----
+Er setzte die Konsequenzen für den Bezirksvorsteher fort: „Wenn er uns tatsächlich zum Protest vor das Rathaus von Kaohsiung führen würde, wäre er morgen nicht mehr an dieser Stelle, denn da er ernannt ist, neigt er natürlich zur Stadtverwaltung.“ [^1]
 
-## 25. Dezember 2014
+Lai Wen-de sprach hypothetisch und nannte keinen konkreten Fall eines Bezirksvorstehers, der deshalb sein Amt verloren hätte. Wer jedoch die Führung in Taoyuan innehat, hat sich tatsächlich erst kürzlich geändert. Vor anderthalb Jahren hieß dieser Ort noch Taoyuan Township, wobei der Gemeindevorsteher (Township Mayor) von den Bewohnern gewählt wurde und es im Ort einen eigenen Gemeinderat gab.
 
-Am 25. Dezember 2014 wurde der Landkreis Taoyuan offiziell zur regierungsunmittelbaren Stadt Taoyuan erhoben — zur sechsten regierungsunmittelbaren Stadt der Republik China[^1]. Die Erhebungszeremonie fand auf dem Platz vor dem Rathaus von Taoyuan statt, mit Feuerwerk, Löwentänzen, der Amtsantrittsrede des Bürgermeisters und Handschlägen zwischen Vertretern aus den verschiedenen Gemeinden. Die Nachrichtenmedien konzentrierten sich auf die Aufnahmen der Amtseinführung des ersten regierungsunmittelbaren Stadtbürgermeisters.
+## Die Vorsteher von fünf Bergregionen werden nun vom Bürgermeister ernannt
 
-Doch an diesem Tag wurde in der Gemeindebehörde von Fuxing in Taoyuan die Identität des ursprünglich gewählten Gemeindevorstehers durch eine Gesetzeslogik stillschweigend neu definiert.
+Am 14. Dezember 2010 versammelten sich indigene Vertreter aus verschiedenen Regionen vor dem Legislativ-Yuan. Elf Tage später sollte der Landkreis Taipeh in die New Taipei City umgewandelt werden, und die Landkreise sowie Städte Taichung und Kaohsiung sollten jeweils fusionieren. Die fünf Bergregionen Wulai, Heping, Maolin, Taoyuan und Namaxia würden dabei zu Distrikten der jeweiligen regierten Städte werden. Xue Zhiyong, ein Anführer aus Maolin, äußerte die Sorge, dass nach dem Anschluss an die regierten Städte die Rechte, Sozialleistungen, das Land und die traditionellen Gebiete der indigenen Völker verloren gehen könnten. Der Sprecher Bashang sorgte sich um die Entscheidungsgewalt: Ursprünglich konnten die Dorfbewohner ihren eigenen Bürgermeister wählen und verfügten über einen eigenen Rat sowie die Kontrolle über lokale Ressourcen; nach der Umwandlung zu Distrikten müssten Entscheidungen über [Land](/de/society/indigenous-land-justice-and-traditional-territories) vom Stadtrat getroffen werden. Die Protestierenden forderten den Legislativ-Yuan auf, das Gesetz schnellstmöglich zu ändern, um die Bergregionen vom Umstrukturierungsprozess auszunehmen[^2].
 
-Nach dem ursprünglichen Artikel 58 des Gesetzes über die lokale Verwaltungsstruktur waren die „Bezirke" unter einer regierungsunmittelbaren Stadt Außenstellen, **deren Bezirksvorstände von dem Bürgermeister der regierungsunmittelbaren Stadt ernannt wurden und nicht gewählt waren**[^2]. Die Erhebung Taoyuans bedeutete, dass die 12 ursprünglich gewählten Gemeinde- und Stadtvorstände (einschließlich des Vorstands von Fuxing) an diesem Tag ihre gewählte Stellung verlieren und stattdessen von dem Stadtbürgermeister ernannt werden würden.
+Diese Gesetzesänderung kam nicht rechtzeitig vor der Umstrukturierung. Ab dem 25. Dezember wurden die fünf Regionen zu Distrikten unter der Verwaltung der Stadtverwaltungen; laut dem Innenministerium wurde „die Selbstverwaltung gemäß dem Gesetz nicht mehr praktiziert“[^3]. Die Distriktvorsteher werden vom Bürgermeister gemäß den gesetzlichen Bestimmungen ernannt. Die Bürgermeister, die vor der Umstrukturierung im Amt waren, können vom Bürgermeister als besonderes Personal (機要人員) für vier Jahre als Distriktvorsteher im Dienst bleiben, es sei denn, sie haben bereits zwei Amtszeiten absolviert, sind wegen bestimmter Straftaten angeklagt oder fungieren lediglich als gesetzliche Stellvertreter des Bürgermeisters[^4]. Die Versammlungen der Dorfbewohner (鄉民代表會) wurden eingestellt; die ursprünglichen Vertreter wurden zu unbezahlten beratenden Ausschussmitgliedlingen für Distriktangelegenheiten ernannt, deren Aufgabe es ist, Beratung und Vorschläge für Reformen in Distriktfragen zu leisten[^5]. Das Gesetz behielt eine Identitätsbeschränkung bei: Bei Distrikten, die aus Bergregionen hervorgegangen sind, muss der Distriktvorsteher ein Angehöriger der indigenen Völker der Bergregionen sein[^4].
 
-Für die anderen 11 Gemeinden und Städte war dies ein verwaltungstechnisches Problem — der Gemeindevorstand wurde zum Bezirksvorstand, die Wahl zur Ernennung, die Amtsposition lief weiter.
+Lai Wende erwähnte in demselben Interview, dass es nach der Umstrukturierung auf lokaler Ebene „keine Bühne für politische Fragen und keine Kontrollmechanismen“ mehr gebe. Früher konnte die Gemeinde direkt Budgets aufstellen; nach der Fusion müssen Budgetvorschläge zur Prüfung an die entsprechenden Abteilungen der Stadtverwaltung gesendet werden. Er sagte: „Viele vorgeschlagene Budgets wurden gestrichen“[^1].
 
-Aber Fuxing war anders. Fuxing war eine der 30 Berglandgemeinden der Ureinwohner Taiwans, eine Berglandgemeinde mit konzentrierter Besiedlung durch Atayal-Stämme[^3]. Kandidaten für das Amt des Gemeindevorstands mussten nach Artikel 57 des Gesetzes über die lokale Verwaltungsstruktur die Identität eines Ureinwohners besitzen; die Angelegenheiten der Gemeinde betrafen Stammeskonferenzen, traditionelle Territorien, die Bewahrung der Sprachen der Ureinwohner, traditionelle Bräuche und die Verbindung zwischen Gewohnheitsrecht und modernem Recht. Wenn die Struktur nach der Erhebung zur Ernennung übergehen würde, bedeutete dies, dass **der Bürgermeister der regierungsunmittelbaren Stadt berechtigt wäre, eine nicht gewählte Person, möglicherweise ohne Ureinwohner-Identität, zur Verwaltung dieser Atayal-Stammesgemeinschaft zu ernennen**.
+Yu Defang aus dem Duona-Stamm in Maolin war zu diesem Zeitpunkt Mitglied des Komitees für indigene Angelegenheiten der Stadt Kaohsiung. Bei einem Interview im Juli 2012 nutzte er den Straßenbau als Vergleich: Früher konnte das Gemeindebüro nach einer Besichtigung nach einem Windschaden direkt Aufträge vergeben; „jetzt muss man auf die Fürsorge der Stadtverwaltung angewiesen sein, und durch die bürokratischen Hürden in jeder Ebene sinkt die Effizienz erheblich“[^6].
 
-Dies war kein technisches Detail, dies war eine **Erhebung, die die Selbstverwaltung der Ureinwohner beraubte**.
+Gao Yu, Leiter des Kulturmuseums im Distrikt Taoyuan, empfand es etwas anders. Er sagte, die Umstrukturierung habe sowohl Vor- als auch Nachteile, wobei die Vorteile überwiegen würden, da die Ära der Gemeinden „von Auftragnehmer-Politik geprägt war“, während die elektronische Korrespondenz nach der Umstrukturierung eine gewisse Effizienz biete[^7]. Chen Yumei, eine ehemalige Vertreterin von Namaxia, sagte, sie sei mit der Verwaltung „im Großen und Ganzen zufrieden“, empfand aber auch, dass die Macht der Distriktvorsteher geschrumpft sei und es ihnen schwerfalle, Aufgaben effektiv umzusetzen[^8].
 
-Die Kontroverse war bereits in der zweiten Hälfte 2014 aufgetaucht[^4]. Ureinwohner-Organisationen, Legislatoren (besonders Legislatoren der Ureinwohner), Wissenschaftler und lokale Stammesführer äußerten starke Bedenken gegen die Verwaltungsstruktur von Fuxing nach der Erhebung. Der Innenausschuss des Legislativ-Yuan ordnete eine Notfallberatung einer Änderung des Gesetzes über die lokale Verwaltungsstruktur an; am 14. Januar 2014 wurde sie in dritter Lesung verabschiedet und fügte die neuen Artikel 83-1 bis 83-12 hinzu, die eine völlig neue Verwaltungsebene schufen: die „**Berglandgemeinde der Ureinwohner unter einer regierungsunmittelbaren Stadt**"[^5].
+Yu Defang räumte ebenfalls ein, dass Wahlen lokale Konflikte verursachen können, betonte jedoch, dass er deshalb nicht bereit sei, das Wahlrecht aufzugeben: „Der Bürgermeister und die Vertreter sind die Kanäle für den Willen der indigenen Bevölkerung; obwohl Wahlen Streit bringen, darf man nicht das Kind mit dem Bade ausschütten.“[^6]
 
-Die Kernlogik dieser Ebene bestand aus nur einem Satz: **Berglandgemeinden der Ureinwohner unter einer regierungsunmittelbaren Stadt gelten als lokale Selbstverwaltungskörperschaften, deren Bezirksvorstände und Bezirksvertreter von den Bezirksbewohnern gemäß Gesetz gewählt werden**[^5].
+![Der Taoyuan-Stamm (Ngani) im Distrikt Taoyuan, Kaohsiung, Dezember 2023](/article-images/politics/ngani-taoyuan-kaohsiung-2023.webp)
+_Der Taoyuan-Stamm (Ngani) im Distrikt Taoyuan, Kaohsiung, im Dezember 2023. Foto: Taiwankengo, CC BY 4.0._
 
-Mit anderen Worten — die Nebenwirkung der Erhebung wurde auf der Gesetzgebungsebene abgefangen.
+## Gesetzesänderung 2014: Sechs Distrikte wählen ihre Vorsteher selbst
 
-## Sechs regierungsunmittelbare Bergbezirke für Indigene Völker in Taiwan
+Am 14. Januar 2014 verabschiedete der Legislativ-Yuuan die Änderung des „Gesetzes über lokale Verwaltungssysteme“ in dritter Lesung, wobei ein neues Kapitel über „Berg-Ureinwohnerdistrikte in regierten Städten“ hinzugefügt wurde[^3]. Das neue System trat am 28. Mai in Kraft und legte fest, dass die durch Berg-Gemeinden (Mountain Townships) umgewandelten Distrikte lokale Autonomieorganisationen sind. Sie verfügen über ein Distriktbüro sowie einen Distriktrat, wobei viele Regelungen analog zu den Bestimmungen für Gemeinden, Städte und Landkreise angewendet werden[^9].
 
-Nach der Gesetzesänderung erfüllen landesweit insgesamt 6 Bezirke die Kriterien für „Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten", verteilt auf vier regierungsunmittelbare Städte[^6]:
+Auch die Gemeinde Fuxing im Landkreis Taoyuan ist in diesem Kapitel aufgeführt, hat jedoch eine andere Entwicklung genommen als die anderen fünf Distrikte. Da Taoyuan erst am 25. Dezember 2014 zum regierten Stadtgebiet erhoben wurde, wandelte sich Fuxing an diesem Tag direkt von einer Gemeinde in einen Distrikt um, ohne die vierjährige Phase zu durchlaufen, in der der Distriktvorsteher vom Bürgermeister ernannt wird. Nach dem Design des neuen Systems wurden alle sechs Distrikte an diesem Tag zu Autonomieorganisationen umgewandelt; die Distriktvorsteher und die Distrikträte mussten vorab gewählt werden[^10].
 
-| Regierungsunmittelbare Stadt | Bezirk  | Hauptindigenous-Volk                                  | Erhebungsdatum |
-| ---------------------------- | ------- | ----------------------------------------------------- | -------------- |
-| Neue Taipei-Stadt            | Wulai   | Atayal                                                | 2010-12-25     |
-| Taoyuan                      | Fuxing  | Atayal                                                | 2014-12-25     |
-| Taichung                     | Heping  | Atayal (mit Hakka- und Minnan-Bevölkerung vermischt)  | 2010-12-25     |
-| Kaohsiung                    | Namasia | Bunun, Tsou                                           | 2010-12-25     |
-| Kaohsiung                    | Taoyuan | Bunun                                                 | 2010-12-25     |
-| Kaohsiung                    | Maolin  | Rukai, Bunun (einschließlich der unteren drei Stämme) | 2010-12-25     |
+In Taiwan gibt es insgesamt dreißig Berg-Ureinwohnergemeinden und -distrikte, wovon vierundzwanzig Gemeinden sind, die unter der Verwaltung eines Landkreises stehen, während die restlichen sechs die oben genannten Distrikte innerhalb der regierten Städte bilden[^11]. Nach der Gesetzesänderung wählen die Bewohner auf beiden Seiten (der Gemeinden und der Distrikte) ihre Oberhäupter durch Wahlen. Die Amtszeit eines Distriktvorstehers beträgt wie die eines Gemeindevorstehers vier Jahre und kann einmal verlängert werden[^12]. An den Adressen lässt sich dieser Unterschied nicht erkennen: Sowohl der Distrikt Taoyuan in der Stadt Taoyuan als auch der Distrikt Fuxing in der Stadt Taoyuan werden identisch geschrieben, doch die Herkunft ihrer jeweiligen Distriktvorsteher ist völlig verschieden.
 
-Die geografische Abdeckung dieser 6 Bezirke ist tatsächlich sehr ausgedehnt. Der Bezirk Wulai hat eine Fläche von 321 Quadratkilometern, fast das 1,2-Fache der Gesamtfläche Taipehs[^7]. Der Bezirk Heping hat eine Fläche von 1.037 Quadratkilometern und ist der flächenmäßig größte Verwaltungsbezirk Taichungs, der über ein Viertel der Gesamtfläche der Stadt ausmacht[^8]. Die drei Kaohsiung-Bezirke (Namasia, Taoyuan, Maolin) haben zusammen eine Fläche von etwa 1.500 Quadratkilometern und bedecken fast das gesamte Berggebiet Kaohsiungs[^9].
+```tw-versus
+Beide heißen „Distrikt“, aber die Herkunft der Vorsteher von Fuxing und Taoyuan unterscheidet sich
+Allgemeiner Distrikt | Berg-Ureinwohnerdistrikt
+Distriktvorsteher wird vom Bürgermeister gemäß Gesetz ernannt | Distriktvorsteher wird von den Bewohnern gewählt, Amtszeit 4 Jahre, einmal wiederwählbar
+Kein Distriktrat | Mit Distriktrat
+Ist ein Verwaltungsbezirk der Stadtverwaltung | Ist eine lokale Autonomieorganisation mit eigenen autonomen Angelegenheiten
+Beispiel: Distrikt Taoyuan, Distrikt Zhongli | Wulai, Fuxing, Heping, Maolin, Taoyuan, Namaxia
+Quelle: Artikel 5, 57, 58, 83-2 des Gesetzes über lokale Verwaltungssysteme, Fassung vom 3. Dezember 2025
+```
 
-Das Bevölkerungsverhältnis steht jedoch in extremem Missverhältnis zur Landfläche. Der Bezirk Heping hat nur etwa 11.000 Einwohner, der Bezirk Namasia nur etwa 3.000, der Bezirk Taoyuan etwa 4.300 und der Bezirk Maolin nur etwa 1.800[^10]. Der Bezirk Wulai hat auch nur etwa 6.000 Einwohner. Ein Bezirksbürgermeister verwaltet möglicherweise ein geografisches Gebiet, das sich über mehrere Bergketten und mehrere Flusstäler erstreckt, während die Wählerzahl nur wenige Tausend beträgt.
+Der Kreis der Wähler und der Kandidaten ist nicht identisch. Alle wahlberechtigten Distriktbewohner können unabhängig von ihrer ethnischen Zugehörigkeit den Distriktvorsteher wählen, doch die Kandidaten für das Amt müssen Berg-Ureinwohner sein. In dem Distrikt Heping der Stadt Taichung machen Ureinwohner etwa 42 % der Bevölkerung aus[^13]. Am 3. September 2026 registrierte sich der örtliche Distriktrat Wu Tian-you beim Distriktbüro als Kandidat für das Amt des Distriktvorstehers. Da Wu Tian-you nicht die Identität eines Berg-Ureinwohners besitzt, macht er geltend, dass die Identitätsbeschränkung verfassungswidrig sei. Er argumentiert zudem, dass Artikel 83-8 die Anwendung von Artikel 58 bereits ausgeschlossen habe, wodurch die ursprünglichen Beschränkungen aufgehoben seien[^14].
 
-Diese Struktur – „**große Fläche, kleine Bevölkerung, hohe Höhenlage, mehrere Völker**" – ist das gemeinsame Verwaltungsmerkmal dieser 6 Bezirke.
+Das Wahlamt der Stadt Taichung verwies auf ein Schreiben des Innenministeriums aus dem Juli und erklärte, dass das Amt des Distriktvorstehers weiterhin auf Berg-Ureinwohner beschränkt bleibe[^14]. Dies stütze sich auf zwei weitere Artikel: Artikel 83-2 erlaubt diesen sechs Distrikten die Anwendung der Bestimmungen für Gemeinden, Städte und Landkreise, während Artikel 57 festlegt, dass die Vorsteher von Berg-Gemeinden Berg-Ureinwohner sein müssen[^9][^12]. Die Begründung für die Gesetzgebung im Jahr 2014 stellte ebenfalls klar, dass Artikel 83-8 die alten Bestimmungen ausschloss, weil die Art und Weise der Wahl des Distriktvorstehers bereits gemäß Artikel 57 geregelt sei[^15]. Die Zentrale Wahlkommission gab schließlich bekannt, dass es fünf Kandidaten für das Amt des Distriktvorstehers von Heping gab, unter denen Wu Tian-you nicht vertreten war[^16].
 
----
+> **📝 Kuratorische Notiz**
+>
+> Die Wahl des Distriktvorstehers und die ethnische Selbstverwaltung sind zwei verschiedene Angelegenheiten. Artikel 83-2 verleiht einem administrativen Gebiet den Status der Autonomie, wobei auch nicht-indigene Bewohner im Distrikt wählen dürfen. Artikel 4 des „Gesetzes über die Grundlagen der indigenen Völker“ spricht von der „Ausübung der Selbstverwaltung der indigenen Völker“, wobei das Volk das Subjekt ist[^17]; der Umfang muss dabei nicht mit den Grenzen der sechs Distrikte übereinstimmen. Die Wahl eines Distriktvorstehers beantwortet lediglich die erstgenannte Frage.
 
-## Kernpunkte der Gesetzesreform: Vier vererbte demokratisch gewählte Strukturen
+![Lishan im Distrikt Heping, Taichung, Juli 2018](/article-images/politics/lishan-heping-taichung-2018.webp)
+_Lishan im Distrikt Heping, Taichung, Juli 2018. Fotografie: De-Shao Liu (Terry850324), CC BY-SA 4.0._
 
-Die Artikel 83-1 bis 83-12 des Gesetzes über die lokale Verwaltungsstruktur (insgesamt 12 Artikel) folgen einer einheitlichen Logik: Sie verlagern die bisherige Selbstverwaltungsstruktur der Berglandkreise **vollständig unter die Verwaltung der regierungsunmittelbaren Städte**[^5]. Die Reform umfasst vier Kernelemente:
+## Die autonomen Angelegenheiten der sechs Bezirke: Ohne Steuern und Staatsanleihen
 
-**Vererbtes Element eins: Demokratisch gewählte Bezirksleiter mit Anforderung der Indigenen-Abstammung**
+Die gewählten Bezirksvorsteher haben eine beachtliche Menge an Aufgaben zu bewältigen. Artikel 83-3 des Gesetzes über lokale Verwaltungssysteme führt Sozialwesen, Straßenbau, Bestattungseinrichtungen, Müllabfuhr, Tourismus sowie Katastrophenschutz auf – die Liste der Zuständigkeiten ist nahezu identisch mit der von Gemeinden und Städten. Vergleicht man dies Punkt für Punkt mit der Liste für Gemeinden und Städte in Artikel 20, fehlen im Bereich Finanzen zwei wesentliche Punkte: Steuern und öffentliche Schulden[^18][^19].
 
-Artikel 83-4 bestimmt, dass jeder Berglandkreis der Indigenen Völker in einer regierungsunmittelbaren Stadt einen Bezirksleiter erhält, der von den Bezirksbewohnern nach Gesetz gewählt wird und eine Amtszeit von vier Jahren hat, mit Möglichkeit einer Wiederwahl[^5]. Artikel 83-5 legt fest, dass Kandidaten für das Amt des Bezirksleiters **Angehörige eines Indigenen Volkes sein müssen**.
+In der Erläuterung zur Gesetzesänderung des Exekutiv-Yuans aus dem Jahr 2014 wurde die Begründung wie folgt formuliert: „Um zu vermeiden, dass die indigenen Bezirke Auswirkungen auf die Steueranteile und die koordinierte Zuweisung von Steuereinnahmen der regierten Städte haben, finden die Bestimmungen des Gesetzes über die Aufteilung der Einnahmen und Ausgaben im Bereich der Steuer- und Kreditaufnahme sowie die Verfahren zur Verteilung der zentral koordinierten Steuereinnahmen auf die indigenen Bezirke keine Anwendung.“[^15] Mit den sogenannten „koordinierten Steuereinnahmen“ sind Gelder gemeint, die nach der Erhebung durch die Zentralregierung gemäß den Vorschriften an die verschiedenen Lokalregierungen verteilt werden.
 
-Dies steht in strukturellem Gegensatz zu den fünf anderen Bezirksleitern in Nicht-Indigenen-Bezirken (ernannt, keine Abstammungsanforderung) – obwohl beide „Bezirksleiter" genannt werden, ist ihre rechtliche Stellung völlig unterschiedlich.
+Wu Li-hua (Saidhai Tahovecahe), die Abgeordnete für Maolin, lieferte elf Jahre später eine andere Erklärung. Während einer gemeinsamen Sitzung im Juni 2025 dankte sie den damaligen Abgeordneten dafür, dass sie den Status der Bezirke als juristische Personen wiederhergestellt hatten, und fügte hinzu: „Damals gab es ein schwerwiegendes Versäumnis, nämlich dass man vergessen hat, die Finanzautonomie wieder einzuführen.“[^20] Die Formulierungen des Exekutiv-Yuans deuten darauf hin, dass der vorlegende Ausschuss bereits beim Entwurf des Gesetzes wusste, dass diese beiden Punkte ausgeschlossen werden.
 
-**Vererbtes Element zwei: Demokratisch gewählte Bezirksvertretungen**
+Auch im Jahr 2025 tauchten Vorschläge auf, um diese beiden Punkte wieder aufzunehmen. Wu Li-hua, Kao Chin-su-mei und Lu Hsien-yi führten jeweils eigene Anträge an, um Steuern und öffentliche Schulden in die autonomen Angelegenheiten der sechs Bezirke aufzunehmen. Das Innenministerium erklärte in einem schriftlichen Bericht im Mai, dass dies die Finanzierungsquellen und den Spielraum für Schuldenaufnahmen der regierten Städte beeinflussen würde. Einige Stadtverwaltungen der regierten Städte äußerten zudem die Sorge, dass es zu Doppelzahlungen käme, wenn Bezirke selbst Steuern erheben oder Kredite aufnehmen könnten und gleichzeitig weiterhin Subventionen von der Stadtverwaltung erhielten[^21]. Am Tag der Sitzung empfahl das Finanzministerium, nur die Bestimmungen über die Subventionen zu behandeln und Artikel 83-3 vorerst nicht zu diskutieren. Kao Chin-su-mei stimmte dem unter der Bedingung zu, dass die Bestimmungen über die Subventionen die ursprünglichen Forderungen abdecken müssen[^21].
 
-Artikel 83-2 bestimmt, dass jeder Berglandkreis der Indigenen Völker in einer regierungsunmittelbaren Stadt eine Bezirksvertretung erhält, mit 7 bis 11 Bezirksvertretern, deren Zahl sich nach der Bevölkerungsgröße richtet[^5]. Die Bezirksvertreter werden von den Bezirksbewohnern nach Gesetz gewählt. Diese Struktur ist vom bisherigen Gemeinderat der Berglandkreise übernommen.
+Die Finanzierungsquelle ist in Artikel 83-7 separat geregelt und wird durch Subventionen der regierten Städte bereitgestellt. Die Bestimmung aus dem Jahr 2014 sieht vor, dass die regierten Städte drei Faktoren berücksichtigen müssen: welche Aufgaben der Bezirk übernimmt, die durchschnittlichen Steuereinnahmen der drei Jahre vor der Umstrukturierung sowie andere relevante Faktoren. Die Subventionen sollen zudem das Niveau der koordinierten Finanzmittel halten, das den Berg-Gemeinden vor der Umstrukturierung zustand[^22]. Wu Li-hua kritisierte später, dass bei dieser Form der Formulierung die jährlichen Mittel zwar steigen mögen, das Ergebnis jedoch „immer auf dem Stand der drei Jahre vor der Umstrukturierung verharren“ würde[^20]. Während der Prüfung durch den Ausschuss wurde vorgeschlagen, dass die Zentralregierung die Differenz ausgleichen sollte; dieser Satz wurde jedoch nicht in den Text aufgenommen, der die drei Lesungen durchlief[^15].
 
-Die Gesamtzahl der Bezirksvertreter in allen sechs Bezirken liegt bei etwa 50 Personen; bei der Neunfach-Wahl 2022 wurden tatsächlich 49 Bezirksvertreter gewählt[^11]. Die Frauenquote folgt Artikel 33 des Gesetzes über die lokale Verwaltungsstruktur: **auf je vier Sitze muss ein Sitz für weibliche Kandidaten reserviert sein**[^12]. Bei Wahlkreisen mit 7–11 Mandaten bedeutet dies mindestens einen, höchstens drei für Frauen reservierte Sitze.
+Im Januar 2025 rechnete der Bezirksvorsteher von Namaxia, Kung Hsien-chieh, gegenüber dem Indigenous Peoples Television die Mittel des Bezirksamtes vor: „Von 80 Millionen NT$ bleiben nach Abzug der Personalkosten nur noch etwas mehr als 30 Millionen NT$ übrig, um Sozialwesen, Verwaltungsaufgaben und Kultur zu bewältigen.“ Der damalige Bezirksvorsteher von Taoyuan, Tu Si-wei, sagte dazu: „Diese Mittel reichen lediglich für ständige Ausbesserungen aus.“[^23]
 
-**Vererbtes Element drei: Unabhängiger Haushalt des Bezirksamts**
+## Kao Chin-su Mei und das Finanzministerium: Zwei verschiedene Maßstäbe für Subventionen
 
-Artikel 83-7 bestimmt, dass der Berglandkreis der Indigenen Völker in einer regierungsunmittelbaren Stadt eine **Körperschaft des öffentlichen Rechts** ist[^5]. Dies bedeutet, dass das Bezirksamt nicht nur eine Außenstelle der Stadtverwaltung ist, sondern eine Selbstverwaltungseinheit mit eigenem Haushaltsrecht.
+Seit Januar 2025 stellt der Legislativ-Yuuan die Frage, ob die Subventionen ausreichend sind. Während einer gemeinsamen Sitzung am 19. Mai erklärte die Abgeordnete Kao Chin-su Mei, dass sechs Distriktvorsteher gemeinsam bei indigenen Abgeordneten interveniert hätten, um die finanzielle Autonomie zurückzufordern, die autonomen Bezirken zusteht[^21]. Sie verglich die Ausgaben vor und nach der Verwaltungsreform, also das gesamte jährliche Budget der Gemeindeverwaltungen (Gongsuo), beginnend mit dem Geschäftsjahr 2010. In einer Plenarsitzung im November erklärte sie, dass nach der Reform in Kaohsiung die Budgets der drei indigenen Distrikte um NT$1,09 Milliarden gesunken seien und „nur noch ein Viertel des ursprünglichen Betrags“ übrig geblieben sei[^24].
 
-In der Praxis wird der Haushalt des Bezirksamts hauptsächlich durch Zuschüsse der Stadtverwaltung finanziert, verfügt aber über eigene Haushaltsplan, eigene Einnahmen- und Ausgabepositionen sowie eigene Prüfverfahren[^13]. Dies unterscheidet sich von der Struktur der anderen ernannten Bezirke, deren Haushalte vollständig in den Gesamthaushalt der regierungsunmittelbaren Stadt aufgehen.
+Ruan Ching-hua, stellvertretender Minister im Finanzministerium, erläuterte in der Sitzung im Mai, dass Kao Chin-su Mei die Gesamtausgaben als Maßstab ansetze, das Finanzministerium jedoch „auf Basis der Steuereinnahmen rechnet; wir halten uns an die gesetzlichen Bestimmungen“. Die damaligen Gesetzestexte bezogen sich tatsächlich auf die Steuereinnahmen, und die Tabellen des Finanzministeriums begannen erst mit dem Geschäftsjahr 2015, nachdem das neue System in Kraft getreten war[^21].
 
-**Vererbtes Element vier: Recht zur Erstellung von Selbstverwaltungssatzungen**
+Die Abgeordnete Wu Szu-yao rechnete unter Verwendung der Tabelle des Finanzministeriums direkt vor Ort nach. Von 2015 bis zum Geschäftsjahr 2023 stiegen die Einnahmen aus autonomen Finanzquellen plus andere Subventionen in Wulai, Heping, Maolin, Taoyuan und Namaxia an; nur in Fuxing gab es einen Rückgang von etwa NT$70 Millionen. Der Abgeordnete Cheng Tien-tsai (Sra Kacaw) wies darauf hin, dass das Jahr 2010 in der Tabelle fehlte, weshalb die Differenz vor und nach der Reform nicht ersichtlich sei[^21]. Diese Tabelle könne zwar die Subventionen von 2015 und 2023 vergleichen, aber keine Aussage darüber treffen, wie stark sie sich durch die Reform verändert haben.
 
-Artikel 83-9 bestimmt, dass der Berglandkreis der Indigenen Völker in einer regierungsunmittelbaren Stadt Selbstverwaltungssatzungen erlassen kann, deren Inhalte traditionelle Gebräuche der Indigenen Völker, Landverwaltung, Kulturbewahrung, Unterrichtssprache und Betrieb von Stammeskonferenzen umfassen[^5].
+Die Abgeordnete Lu Hsien-yi wählte eine andere Vergleichsmethode und zog Berggemeinden (Shan-di-xiang) aus Landkreisen heran. Lu Hsien-yi gab an, dass die jährlichen Einnahmen und Ausgaben der Gemeinde Jinfeng im Landkreis Taitung etwa NT$300 Millionen betragen, während der Distrikt Taoyuan in Kaohsiung nur NT$200 Millionen und der Distrikt Namaxia weniger als NT$100 Millionen aufweise, ohne jedoch anzugeben, auf welches Geschäftsjahr sich diese Zahlen beziehen[^21].
 
-In der Praxis haben alle sechs Bezirke schrittweise entsprechende Satzungsentwürfe erarbeitet – etwa Wulai mit einer Satzung zu traditionellen Territorien, Namasia mit einer Satzung zum Betrieb von Stammeskonferenzen, Taoyuan mit einer Satzung zur Bewahrung traditioneller Kultur – doch **zwischen dem Entwurfsstadium und der tatsächlichen rechtlichen Geltung und Umsetzung** bestehen Lücken. Viele Selbstverwaltungssatzungen sind nach ihrer Verabschiedung schwer umzusetzen, weil die Zuständigkeitsverteilung zwischen Zentralgesetzen (Grundgesetz für Indigene Völker, Wildschutzgesetz, Forstgesetz) unklar ist[^14].
+In einer weiteren Sitzung am 2. Juni erklärte Ruan Ching-hua, warum das Jahr 2010 nicht als Ausgangspunkt geeignet sei. In jenem Jahr gab es laut Ruan aufgrund des Taifuns Morakot (88-Fu) besondere Faktoren, wodurch die Mittel höher waren als üblich: „Wenn wir sie mit dem Jahr 98 [2009] vergleichen, sind fast alle regierten Städte gestiegen“[^20]. Das Jahr 98 der Republik China entspricht dem Jahr 2009.
 
-Diese vier vererbten Elemente bilden zusammen eine strukturell gleichberechtigte Selbstverwaltungseinheit – der Berglandkreis der Indigenen Völker in einer regierungsunmittelbaren Stadt ist **rechtlich einem Berglandkreis außerhalb einer regierungsunmittelbaren Stadt gleichgestellt**, nur dass die übergeordnete Verwaltungsebene eine andere ist.
+Die Meinungen der Stadtverwaltung wurden in diesen beiden Sitzungen durch Regierungsbeamte der Zentralregierung wiedergegeben. Innenministerin Liu Shih-fang sagte, dass bei der vorherigen Konsultation anderer Abgeordnetenvorschläge alle sechs Distriktverwaltungen (Gongsuo) angegeben hätten, keine Einwände zu haben oder die Reform zu unterstützen. Die Stadtverwaltungen von New Taipei, Taoyuan, Taichung und Kaohsiung behielten sich jedoch eine Entscheidung vor; die meisten verwiesen darauf, Doppelzahlungen vermeiden zu wollen. Ruan Ching-hua erwähnte zudem, dass die Stadtverwaltung Kaohsiung bereits die Kindergärten in den Distrikten übernommen habe und auch das Straßenverbesserungsprojekt in Taoyuan nun von der Stadtverwaltung durchgeführt werde[^21]. Da einige Aufgaben an die Stadtverwaltung übertragen wurden, stellen die Budgets der Distriktverwaltungen für die jeweiligen Jahre nicht mehr dieselbe Art von Aufgaben dar. Cheng Tien-tsai vertritt hingegen die Ansicht, dass die Stadtverwaltung nach einer Erhöhung der Subventionen diese Aufgaben wieder an die Distriktverwaltungen zurückgeben werde[^21].
 
-## Gegenüberstellung mit Berglandkreisen außerhalb von regierungsunmittelbaren Städten
+## Der Legislativ-Yuan hat die Formel geändert, die Auszahlung erfolgt weiterhin durch die Stadtverwaltung
 
-Um die Bedeutung dieses Amtes zu verstehen, muss man die Struktur aller 30 Berglandkreise der Indigenen Völker in Taiwan vergleichen[^15]:
+Am 21. November 2025 verabschiedete der Legislativ-Yuan in dritter Lesung die Änderung von Artikel 83-7, die am 3. Dezember bekannt gegeben wurde und in Kraft trat[^25][^26]. Die Grundlage für die Subventionen wurde geändert: Statt des Durchschnitts der Steuereinnahmen aus den drei Jahren vor der Umstrukturierung wird nun der Durchschnitt der Gesamtausgaben des Haushalts im gleichen Zeitraum herangezogen. Die Ausgaben dürfen nicht einfach eins zu eins übernommen werden; man muss den Durchschnitt der zusätzlichen Subventionen der übergeordneten Regierung sowie die Budgetmittel für Aufgaben abziehen, die nach der Umstrukturierung an die regierten Städte übertragen wurden[^26].
 
-| Kategorie                                                                     | Anzahl  | Rechtsgrundlage                    | Amtsträger                   | Wahl / Ernennung |
-| ----------------------------------------------------------------------------- | ------- | ---------------------------------- | ---------------------------- | ---------------- |
-| Berglandkreise in regierungsunmittelbaren Städten                             | 6       | Lokalverwaltungsgesetz §83-1~83-12 | Bezirksleiter (Indigene)     | Gewählt          |
-| Berglandkreise außerhalb regierungsunmittelbarer Städte                       | 17      | Lokalverwaltungsgesetz §57         | Landkreisleiter (Indigene)   | Gewählt          |
-| Flachlandkreise der Indigenen Völker außerhalb regierungsunmittelbarer Städte | 7       | Lokalverwaltungsgesetz §57         | Landkreisleiter (Indigene)   | Gewählt          |
-| Nicht-Indigene Bezirke in regierungsunmittelbaren Städten                     | ca. 170 | Lokalverwaltungsgesetz §58         | Bezirksleiter (unbeschränkt) | Ernannt          |
+Durch den Wechsel zum Ausgangspunkt „Ausgaben“ wird berücksichtigt, dass Berglandgemeinden (Mountain Townships) ohnehin nur geringe Steuern einnehmen. In der Erläuterung des Vorschlags von Abgeordneten aus dem Landkreis Lu hieß es, dass die jährlichen Einnahmen der Berglandgemeinden vor der Umstrukturierung bereits sehr knapp waren. Wenn man nur den Durchschnitt der Steuereinnahmen betrüge, hätten die Subventionen „keinen praktischen Nutzen“ für die Bezirke[^27]. Das Innenministerium äußerte im Mai Vorbehalte gegenüber diesem ursprünglichen Vorschlag und wies darauf hin, dass andere Gemeinden und Städte sowie die Berglandgemeinden vor der Umstrukturierung über keine ähnlichen Garantiemechanismen verfügten[^21]. In einer Pressemitteilung des Innenministeriums am Tag der dritten Lesung hieß es hingegen, die neue Regelung ermögliche es den Gebieten mit indigenen Bewohnern in den Bergen, über mehr Ressourcen zu verfügen[^25].
 
-Aus dieser Tabelle ergeben sich zwei Erkenntnisse:
+Wu Li-hua setzte sich im Juni zudem für eine strengere Formulierung ein. Sie wünschte sich, dass im Haupttext des Artikels direkt festgelegt wird, dass die Subventionen „nicht niedriger als“ der Betrag der durchschnittlichen Ausgaben der drei Jahre vor der Umstrukturierung abzüglich der zusätzlichen Subventionen sein dürfen, um eine feste Untergrenze zu schaffen[^20]. Der Text der dritten Lesung sieht dies jedoch nicht vor. Die durchschnittlichen Ausgaben sind lediglich einer von vier Faktoren, die die regierten Städte bei der Berechnung berücksichtigen müssen; als feste Untergrenze dient nur das Niveau der zuvor zugewiesenen allgemeinen Steuerzuteilungen (General Allocation Tax Revenue)[^26].
 
-**Erstens** sind die Amtsträger aller ursprünglichen Berglandkreise der Indigenen Völker in Taiwan (unabhängig von einer Statuserhebung) gewählt — die strukturelle Gleichstellung bleibt erhalten.
+Die neue Bestimmung berücksichtigt auch zusätzliche Mittel, die die regierten Städte später erhalten. Wenn die tatsächlich von der Zentralregierung an die regierten Städte verteilten allgemeinen Steuerzuteilungen höher ausfallen als die ursprünglich mitgeteilten Zahlen, sollten die regierten Städte im folgenden oder in den darauffolgenden Jahren die Subventionen für die sechs Bezirke „angemessen erhöhen“ (酌增), basierend auf der Steigerungsrate[^26].
 
-**Zweitens** hätte die technische Maßnahme der „Statuserhebung" diese Gleichstellung ursprünglich zerstört. Ohne die Gesetzesänderung von 2014 wäre der Landkreisleiter des Bezirks Fuxing in Taoyuan zu einem ernannten Bezirksleiter geworden, und die Selbstverwaltungsrechte der Indigenen Völker in regierungsunmittelbaren Städten wären aufgehoben worden. Die Existenz dieser Gesetzesänderung bedeutet, dass die taiwanische Legislative auf legislativer Ebene **einen Konsens darüber erreicht hat, dass eine Statuserhebung nicht auf Kosten der Selbstverwaltung der Indigenen Völker gehen darf**.
+Kao Chin-su-mei brachte im Mai ebenfalls einen Änderungsantrag ein, der ebenfalls die Ausgaben als Maßstab festlegte. Nach ihren Angaben in der Sitzung wurden die Begriffe „Ausgaben“ und „allgemeine Steuerzuteilungen“ (統籌款) gemäß den Untersuchungen des Finanzministeriums in den Text aufgenommen. Als es darum ging, was zu tun sei, wenn die allgemeinen Steuerzuteilungen höher ausfallen, vertrat Ruan Ching-hua die Ansicht, dass die Formulierung „Erhöhung“ einer starren Vorschrift gleichkäme, und schlug stattdessen „angemessene Erhöhung“ vor, um den regierten Städten Raum für eine Gesamtabwägung zu lassen. Der Antrag sah zudem vor, die Details der Subventionen der zentralen Finanzbehörde zu übertragen; das Finanzministerium hingegen vertrat die Auffassung, dass dies zur lokalen Selbstverwaltung gehöre und durch Verhandlungen zwischen den regierten Städten und den Bezirken geregelt werden sollte[^21]. Die letztlich verabschiedete Fassung wurde gemeinsam von der Fraktion der Kuomintang (KMT) und der Fraktion der Taiwan People's Party (TPP) eingebracht und stieß in der zweiten Lesung auf keinen Widerstand[^24].
 
-Dieser Konsens entstand nicht aus dem Nichts. Er wurzelt in Zusatzartikel 10 der Verfassung der Republik China, der 1991 verabschiedet wurde: „**Der Staat würdigt die Vielfalt der Kulturen und schützt und fördert aktiv die Sprachen und Kulturen der Indigenen Völker**" und „**Der Staat soll gemäß dem Willen der Völker die Stellung und politische Partizipation der Indigenen Völker schützen**"[^16].
+Im Juni hakte Kao Chin-su-mei nach, welche Möglichkeiten die Zentralregierung habe, falls die Stadtverwaltung von Kaohsiung die Differenz weiterhin nicht ausgleiche. Ruan Ching-hua antwortete: „Weil dies eine Frage der lokalen Selbstverwaltung ist.“[^20] Der Text der dritten Lesung folgt dem Vorschlag des Finanzministeriums: Die Posten, Verfahren und Methoden der Subventionen werden weiterhin „durch Verhandlungen zwischen den regierten Städten und den Gebieten mit indigenen Bewohnern in den Bergen festgelegt“. Artikel 83-3 wurde nicht geändert; Steuern und öffentliche Schulden stehen weiterhin nicht auf der Liste[^18][^26].
 
-Von der verfassungsrechtlichen Zusage über das Rahmenwerk des Grundgesetzes der Indigenen Völker (2005) bis zur konkreten Umsetzung in Artikel 83-1 des Lokalverwaltungsgesetzes — dies ist ein 23 Jahre andauernder institutioneller Weg.
+Der Text legt einen Referenzstandard für die angemessene Erhöhung fest, nämlich die Rate der zusätzlichen allgemeinen Steuerzuteilungen. Wie viel die einzelnen Bezirke tatsächlich mehr erhalten und wie viel von den übertragenen Aufgaben abgezogen werden muss, wird nicht in Beträgen festgelegt; dies hängt davon ab, wie die regierten Städte die Berechnung vornehmen und was das Ergebnis der Verhandlungen zwischen beiden Seiten ist.
 
-## Von 1999 bis 2014: Die Chronologie der Nebeneffekte der Statuserhebung
+```tw-versus
+Der Ausgangspunkt der Subventionen wechselt von Steuereinnahmen zu Ausgaben; Details werden weiterhin durch Verhandlungen mit den regierten Städten geregelt.
+Text von 2014 | Text von 2025
+Durchschnitt der Steuereinnahmen der drei Jahre vor der Umstrukturierung | Durchschnitt der Gesamtausgaben des Haushalts der drei Jahre vor der Umstrukturierung, abzüglich zusätzlicher Subventionen und übertragener Aufgabenbudgets
+Keine Regelung für den Fall höherer allgemeiner Steuerzuteilungen | Wenn die tatsächliche Zuteilung höher ist als die mitgeteilte Zahl, sollen regierte Städte die Subventionen proportional angemessen erhöhen
+Beibehaltung des Niveaus der zuvor zugewiesenen allgemeinen Steuerzuteilungen | Beibehaltung dieses Niveaus
+Durch Verhandlungen zwischen den regierten Städten und den Gebieten mit indigenen Bewohnern in den Bergen festgelegt | Wird weiterhin durch Verhandlungen zwischen den regierten Städten und den Gebieten mit indigenen Bewohnern in den Bergen festgelegt
+Quelle: Artikel 83-7 des Gesetzes über lokale Verwaltungssysteme, Fassungen vom 29. Januar 2014 und vom 3. Dezember 2025
+```
 
-Um die Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten zu verstehen, muss man sie in die zeitliche Abfolge der taiwanischen Verwaltungsgeschichte einordnen[^17]:
+![Blick von Weiliaoshan auf die Täler und Siedlungen des Maolin-Distrikts in Kaohsiung, Februar 2024](/article-images/politics/maolin-from-weiliao-2024.webp)
+_Blick von Weiliaoshan auf den Maolin-Distrikt in Kaohsiung, Februar 2024. Fotografie: Tiouraren (Y.-C. Tsai), CC BY-SA 4.0._
 
-**Januar 1999**: Das Gesetz über die lokale Verwaltungsstruktur wird verabschiedet. Taiwan hat damals nur zwei regierungsunmittelbare Städte (Taipei und Kaohsiung), alle anderen sind Landkreise. Die Selbstverwaltungsstruktur der Berglandkreise der Indigenen Völker wird in Artikel 57 verankert (Landkreisbürgermeister durch Wahl, muss indigener Herkunft sein) – eine saubere Struktur.
+## Sechs Distriktvorsteher übernehmen am 25. Dezember die neue Formel
 
-**25. Dezember 2010**: Erste Welle der Statuserhebung zu fünf Metropolen. Der Landkreis Taipei wird zur Stadt Neu-Taipeh erhoben, die Landkreise und die Stadt Taichung werden zur Stadt Taichung zusammengelegt und erhoben, die Landkreise und die Stadt Tainan werden zur Stadt Tainan zusammengelegt und erhoben, die Landkreise und die Stadt Kaohsiung werden zur Stadt Kaohsiung zusammengelegt und erhoben. Zusammen mit der bestehenden Stadt Taipei und Stadt Kaohsiung entstehen fünf Metropolen[^18].
+Bei den [Kommunalwahlen am 28. November 2026](/de/politics/2026-local-elections-taiwan) wurden für die sechs Distrikte die neu strukturierten Distriktvorsteher der vierten Amtsperiode gewählt, wobei alle Kandidaten als parteilose Bewerber antraten[^16][^28][^29][^30][^31][^32]. In Fuxing, Maolin und Namaxia gab es jeweils nur einen Kandidaten. Chen Defu aus Taoyuan erhielt zwei Stimmen mehr als der Zweitplatzierte; nach einer Neuauszählung durch das Bezirksgericht Kaohsiung blieb das Ergebnis unverändert[^33].
 
-Bei dieser Statuserhebung tritt erstmals die Kontroverse „**Berglandkreise der Indigenen Völker werden zu ernannten Bezirken**" auf. Der Bezirk Wulai (Atayal) in Neu-Taipeh, der Bezirk Heping (Atayal / Hakka / Hoklo gemischt) in Taichung, die Bezirke Namasia (Bunun / Tsou), Taoyuan (Bunun) und Maolin (Rukai / Bunun) in Kaohsiung – insgesamt fünf Berglandkreise werden durch die Statuserhebung in Bezirke umgewandelt, die Landkreisbürgermeister verlieren ihren gewählten Status[^19].
+| Distrikt (zugehörige Stadt) | Bevölkerung Nov. 2026 | Anteil Indigener | Gewählter Distriktvorsteher | Stimmen                  |
+| --------------------------- | --------------------- | ---------------- | --------------------------- | ------------------------ |
+| Wulai (New Taipei City)     | 6.133                 | 49,4 %           | Shi Junxiong                | 1.986[^28]               |
+| Fuxing (Taoyuan City)       | 13.287                | 73,1 %           | Su Zuoxi                    | 6.571 (Gleichstand)[^29] |
+| Heping (Taichung City)      | 10.382                | 42,0 %           | Chen Wenshu                 | 2.931[^16]               |
+| Maolin (Kaohsiung City)     | 1.893                 | 95,4 %           | Luo Weizhi                  | 1.272 (Gleichstand)[^30] |
+| Taoyuan (Kaohsiung City)    | 4.155                 | 92,9 %           | Chen Defu                   | 737[^31]                 |
+| Namaxia (Kaohsiung City)    | 3.087                 | 87,1 %           | Kong Xianjie                | 1.778 (Gleichstand)[^32] |
 
-Damals brachten indigene Völkerorganisationen und Legislatoren Anträge auf Gesetzesänderung ein, aber wegen Zeitdruck, Komplexität der Gesetzesvorlage und politischen Prioritäten **kam es nicht zu einer Gesetzesänderung vor der Wirksamkeit der Statuserhebung 2010**. Von Ende 2010 bis Ende 2014 durchliefen diese fünf Bezirke tatsächlich eine knapp vierjährige Übergangsphase mit „ernannten Bezirksbürgermeistern".
+_Quelle für Bevölkerung und Anteil der Indigenen: Department of Household Registration des Innenministeriums, November 2026[^13]._
 
-**14. Januar 2014**: Das Legislativ-Yuan verabschiedet in dritter Lesung die Änderung des Gesetzes über die lokale Verwaltungsstruktur und schafft die Artikel 83-1 bis 83-12, wodurch das System der „Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten" etabliert wird[^5].
+Die Gesamtbevölkerung der sechs Distrikte beläuft sich auf weniger als 39.000 Menschen, wobei die Unterschiede zwischen den Distrikten enorm sind: Fuxing hat über 13.000 Einwohner, während Maolin weniger als 2.000 umfasst. Die Berechnungsfaktoren gemäß Artikel 83-7 führen Bevölkerung und Fläche nicht separat auf[^26]. Ob und wie diese beiden Faktoren bei der Berechnung der Subventionen durch die jeweiligen Städte berücksichtigt werden, hängt von den Berechnungs- und Verhandlungsresultaten der einzelnen Kommunen ab.
 
-**25. Dezember 2014**: Taoyuan wird zur regierungsunmittelbaren Stadt erhoben, der Bezirk Fuxing wird gleichzeitig gemäß dem neuen Gesetz zum Bergbezirk der Indigenen Völker in einer regierungsunmittelbaren Stadt. Am selben Tag erhalten auch der Bezirk Wulai in Neu-Taipeh, der Bezirk Heping in Taichung und die drei Bezirke in Kaohsiung (Namasia, Taoyuan, Maolin) offiziell ihren gewählten Status zurück.
+Am selben Tag wurden in den sechs Distrikten auch fünfzig Distriktvertreter gewählt: Fuxing und Heping jeweils 11 Sitze, die anderen vier Distrikte jeweils 7 Sitze[^34]. Gemäß den geltenden Bestimmungen sind die Distriktvertreter befugt, über das Budget des Distrikts zu entscheiden[^35]. In fünf der Distrikte waren die Vertretungsgremien infolge der Umstrukturierung im Jahr 2010 zuvor aufgelöst worden.
 
-**29. November 2014**: Kurz vor Wirksamkeit der Statuserhebung führen die sechs Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten gemäß dem neuen Gesetz die erste Wahl von Bezirksbürgermeistern und Bezirksräten durch[^20]. Dies ist die **erste Wahl** dieser Verwaltungsebene der „Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten".
+Die sechs Gewählten treten am 25. Dezember ihr Amt an; die Amtszeit beträgt vier Jahre. Nach aktueller Gesetzeslage wird dies die erste vollständige Amtszeit sein, die vom ersten Tag an der neuen Berechnungsformel unterliegt. Die Haushaltspläne der Städte werden die Subventionen für die einzelnen Distrikte auflisten, wobei die Höhe des Anteils aus der neuen Formel von den veröffentlichten Berechnungsresultaten der jeweiligen Stadt abhängt.
 
-**2018, 2022, 2026**: Zweite, dritte und vierte Wahlperiode.
+Im Januar 2025, bevor die Formel geändert wurde, sprach der Distriktvorsteher von Maolin, Luo Weizhi, gegenüber dem Indigenous Peoples Television über die schwierige Lage bei der Einwerbung von Geldern bei den vorgesetzten Behörden: „Manchmal muss man beim Geldbeantragen wirklich um Gnade bitten; das ist eine politische Sackgasse, in der man sich beugen muss.“[^23]
 
-Von 1999 bis 2014 zeigt diese Chronologie eine Tatsache – **Gesetze können durch Statuserhebung beschädigt werden, und sie können auch durch Gesetzesänderung repariert werden**. Die Gesetzesänderung von 2014 war keine Vorausplanung, sondern eine nachträgliche Reparatur; sie war nicht von der Zentralregierung aktiv vorangetrieben, sondern das Ergebnis jahrelanger Advocacy durch indigene Völkerorganisationen und indigene Legislatoren[^21].
+Luo Weizhi wurde 2026 erneut gewählt, und die Bewohner von Maolin haben ihn entsandt. Lai Wende sagte bereits im Jahr 2012, dass Distriktvorsteher ernannte Beamte seien und es daher natürlich sei, dass sie sich zur Stadtverwaltung neigen. Die Bestimmung, nach der der Bürgermeister den Distriktvorsteher ernennen kann, findet auf diese sechs Distrikte nun keine Anwendung mehr[^36]. Wenn die Distriktverwaltungen Subventionen für das nächste Jahr beantragen wollen, müssen sie weiterhin Verhandlungen mit der Stadtverwaltung von Kaohsiung führen.
 
-## Wulai: Der erste Bezirk der Ureinwohner, der zur Stadtebene aufgewertet wurde
+**Weiterführende Literatur**:
 
-Um das abstrakte Rechtskonzept des „Bergland-Ureinwohner-Bezirks einer regierungsunmittelbaren Stadt" konkret zu machen, kann man Wulai betrachten.
+- [Was sind die Kommunalwahlen?](/de/politics/nine-in-one-elections-explained) — Die Distriktvorsteher und Distriktvertreter der Bergregionen für indigene Völker gehören zu den neun Arten lokaler Ämter, die am selben Tag gewählt werden.
+- [System der Ratsmitglieder](/de/politics/city-councilor-system-taiwan) — Befugnisse und Sitze von Mitgliedern der Stadträte und Gemeinderäte sowie deren Aufsicht über die Stadtverwaltung.
+- [Anerkennung indigener Völker](/de/politics/indigenous-name-rectification) — Der Prozess, in dem die indigenen Völker von der Bezeichnung „Shanbao“ (Bergvolk) zur verfassungsrechtlich verankerten Bezeichnung „indigene Völker“ gelangten und dabei um ihre Identität und kollektiven Rechte kämpften.
 
-Wulai liegt am südlichen Ende der Stadt Neu-Taipeh und grenzt an den Bezirk Fuxing der Stadt Taoyuan sowie an die Gemeinde Datong des Landkreises Yilan an. Das gesamte Gebiet erstreckt sich über Ausläufer der Schneeberg-Bergkette[^22]. Die Höhenlage reicht vom Tal des Nanshi-Baches mit 150 Metern bis zu über 1.500 Metern in der Lala-Bergkette, mit einem Höhenunterschied von über 1.300 Metern. Im Gebiet befinden sich mehrere Dörfer der Atayal, darunter eines der sechs großen Atayal-Gemeinschaften — Quchieh, Fushan, Xinxian, Zhongzhi und Wulai.
+## Bildquellen
 
-Wulai wurde am 25. Dezember 2010 von der Gemeinde Wulai in den Bezirk Wulai umgewandelt und unterstand damals noch dem Gesetz über die lokale Verwaltungsstruktur, wonach der Bezirksbürgermeister ernannt wurde. In den vier Jahren von 2010 bis 2014 wurde der Bezirksbürgermeister von Wulai von der Stadtregierung Neu-Taipeh ernannt. Obwohl der ernannte Bezirksbürgermeister weiterhin Atayal-Abstammung hatte (dies war eine politische Entscheidung der Stadtregierung Neu-Taipeh damals), war **die strukturelle Macht der „demokratischen Wahl"** bereits entzogen worden.
+- [Altes Verwaltungsgebäude des Fuxing-Gemeindeamtes](https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg): Mnb (Chinesische Wikipedia), 1. Juni 2008, CC BY-SA 3.0
+- [Taoyuan-Stamm](https://commons.wikimedia.org/wiki/File:2023_Ngani,_Taoyuan_District,_Kaohsiung,_Taiwan_D.jpg): Taiwankengo, 8. Dezember 2023, CC BY 4.0
+- [Lishan im Heping-Distrikt](https://commons.wikimedia.org/wiki/File:台中市和平區梨山-01.jpg): De-Shao Liu (Terry850324), 13. Juli 2018, CC BY-SA 4.0
+- [Blick vom Weiliaoshan auf Wulin](https://commons.wikimedia.org/wiki/File:Maolin_viewed_from_Mount_Weiliao_February_2024.jpg): Tiouraren (Y.-C. Tsai), 28. Februar 2024, CC BY-SA 4.0
 
-Am 25. Dezember 2014 wurde Wulai zur Ebene eines „Bergland-Ureinwohner-Bezirks einer regierungsunmittelbaren Stadt" wiederhergestellt, und der Bezirksbürgermeister sowie die Bezirksräte wurden erneut demokratisch gewählt[^23]. Am 29. November 2014 fand die erste Wahl zum Bezirksbürgermeister statt.
+[^1]: [Studie zur Analyse der Auswirkungen der Einrichtung von „Autonomen Bezirken für Ureinwohner“ auf die Stadt Kaohsiung](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — In Auftrag gegeben vom Forschungsinstitut der Stadt Kaohsiung, Oktober 2012; Anhang mit dem Interview mit Lai Wen-de, gedruckte Seiten 197 bis 199, durchgeführt am 2. Juli 2012.
 
-Der Bezirksrat von Wulai besteht aus 7 Bezirksräten, von denen gemäß Artikel 33 des Gesetzes über die lokale Verwaltungsstruktur mindestens 1 Sitz für Frauen reserviert ist[^24]. Die Parteikonkurrenz bei den Wahlen zeigt ein deutliches Merkmal — **der Anteil unabhängiger Kandidaten ist hoch**, ähnlich wie bei den Wahlen zu Dorf- und Straßenältesten, aber noch extremer. Der Einfluss von Faktionen innerhalb der Atayal-Dörfer (verschiedene Gemeinschaften, verschiedene Kirchen, verschiedene Häuptlingsfamilien) ist weitaus größer als der moderner politischer Parteien.
+[^2]: [Umweltinformationszentrum: Ureinwohnerorganisationen lehnen Eingliederung von fünf Berggebieten in die regierten Städte ab](https://e-info.org.tw/node/61931) — Berichtet über Forderungen vor dem Legislativ-Yuan am Tag vor der Meldung am 15. Dezember 2010, listet die fünf Berggemeinden und Aussagen von Xue Zhiyong auf.
 
-Im August 2015 wurde Wulai durch den Taifun Soudelor schwer getroffen. Der Nanshi-Bach schwoll an und zerstörte die meisten Verbindungsstraßen und Geschäftsstraßen. Das Bezirksamt war damals das erste Kommandozentrum nach der Katastrophe[^25]. Diese Katastrophe verdeutlichte die Rolle des Bezirksbürgermeisters und der Bezirksräte in der modernen Krisenbewältigung — nicht nur traditionelle Stammesangelegenheiten, sondern auch Schnittstellen zu Katastrophenschutz, Tourismuswiederherstellung, Haushaltsanforderungen und interkommunale Koordination.
+[^3]: [Pressemitteilung des Innenministeriums: Dritter Durchgang des Gesetzesentwurfs zur Änderung bestimmter Bestimmungen des Gesetzes über lokale Verwaltungssysteme](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585) — Veröffentlicht am 14. Januar 2014, erläutert den Status der fünf Berggemeinden nach der Umstrukturierung im Jahr 2010 und den Inhalt der neu hinzugefügten Kapitel.
 
-Das Beispiel Wulai zeigt eines — der Bezirksbürgermeister eines Bergland-Ureinwohner-Bezirks einer regierungsunmittelbaren Stadt muss gleichzeitig **Stammesvertreter, lokaler Verwaltungsleiter und interkommunaler Koordinator** sein. Drei Identitäten überlagern sich in einer Position.
+[^4]: [Artikel 58 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58) — Nationale Rechtsdatenbank; regelt die Ernennung von Bezirksleitern durch den Bürgermeister, die Anstellung von amtierenden Gemeindevorstehern als Personal mit besonderem Status sowie Beschränkungen bezüglich der Identität als Berg-Ureinwohner.
 
-## Namasia: Das Bunun-Dorf nach der Wiedergeburt durch Taifun Morakot
+[^5]: [Artikel 58-1 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58-1) — Nationale Rechtsdatenbank; regelt die Ernennung von Gemeindevertretern vor der Umstrukturierung zu beratenden Mitgliedern des Bezirksverwaltungsausschusses auf ehrenamtlicher Basis.
 
-Wenn Wulai die rechtlichen Fragen der Erhebung darstellt, verkörpert Namasia die doppelte Herausforderung der Erhebung überlagert mit einer Katastrophe.
+[^6]: [Studie zur Analyse der Auswirkungen der Einrichtung von „Autonomen Bezirken für Ureinwohner“ auf die Stadt Kaohsiung: Interview mit Yu Defang](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Anhang derselben Auftragsstudie, gedruckte Seite 209, durchgeführt am 10. Juli 2012, behandelt Straßenreparaturen und Volksvertreter.
 
-Namasia liegt im Berggebiet im Nordosten von Kaohsiung und besteht aus drei Bezirken: Mayah, Takanua und Nansalu, deren Hauptbevölkerung aus Bunun und Tsou besteht[^26]. Das Gebiet war ursprünglich als Sanmin Township bekannt (benannt nach Sun Yat-sens „Drei Prinzipien des Volkes"), wurde 2008 in Namasia Township umbenannt und leitet seinen Namen vom Bunun-Namen des lokalen Nanzi Xian-Baches ab – „Namasia" (Namasia) – der Name eines jungen Mannes aus der Bunun-Legende, der sich für sein Volk opferte[^27].
+[^7]: [Studie zur Analyse der Auswirkungen der Einrichtung von „Autonomen Bezirken für Ureinwohner“ auf die Stadt Kaohsiung: Interview mit Gao Yu](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Anhang derselben Auftragsstudie, gedruckte Seite 191, durchgeführt am 3. Juli 2012, behandelt politische Verflechtungen mit Bauunternehmern und elektronische Behördendokumente.
 
-Am 8. August 2009 verwüstete Taifun Morakot Südtaiwan schwer. Das Dorf Xiaolinvillage in Namasia wurde fast vollständig zerstört (Xiaolinvillage gehört administrativ zu Jiaxian Township, liegt aber geografisch in der Nähe); Namasia selbst erlebte massive Erdrutsche, und der Bezirk Nansalu wurde fast völlig zerstört[^28]. Diese Katastrophe veränderte die Bevölkerungsstruktur, die Siedlungsverteilung und die Lebensgrundlagen von Namasia.
+[^8]: [Studie zur Analyse der Auswirkungen der Einrichtung von „Autonomen Bezirken für Ureinwohner“ auf die Stadt Kaohsiung: Interview mit Chen Yumei](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Anhang derselben Auftragsstudie, gedruckte Seite 205, durchgeführt am 15. Juli 2012, behandelt die Zufriedenheit mit der Verwaltung und die Befugnisse der Bezirksleiter.
 
-Am 25. Dezember 2010 wurde Namasia Township durch die Fusion von Kaohsiung County und Kaohsiung City zur Namasia District der Stadt Kaohsiung erhoben. Das Dorf, das gerade aus der Katastrophe wiederhergestellt worden war, durchlebte erneut einen drastischen Wandel der Verwaltungsebene – der Bürgermeister wurde durch einen ernannten Bezirksleiter ersetzt, das Haushaltsystem wurde umgestellt, und die Verwaltungsabläufe änderten sich nach den Vorgaben der Stadtverwaltung Kaohsiung.
+[^9]: [Artikel 83-2 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Nationale Rechtsdatenbank; legt fest, dass autonome Bezirke für Berg-Ureinwohner lokale Selbstverwaltungskörperschaften sind, die einen Bezirksvertretungsausschuss und ein Bezirksamt unter Anwendung der Bestimmungen für Gemeinden, Städte und Landkreise besitzen.
 
-Am 29. November 2014 fand in Namasia die erste Direktwahl für einen Bezirksleiter eines bergigen Ureinwohner-Bezirks einer regierungsunmittelbaren Stadt statt[^29]. Die Bedeutung dieser Wahl für die Bewohner von Namasia ging weit über administrative Technik hinaus – **die Entscheidungsgewalt über den Wiederaufbau nach der Katastrophe kehrte in die Hände der Gemeinde selbst zurück**.
+[^10]: [Artikel 83-4 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-4) — Nationale Rechtsdatenbank; legt das Ende der Amtszeit des amtierenden Bürgers einer regierten Stadt als Umstrukturierungsdatum fest und bestimmt die Frist für die erste Wahl.
 
-Der Bezirksrat von Namasia hat 7 Vertreter, die beide ethnischen Gruppen – Bunun und Tsou – vertreten. Die Koordination zwischen den Ethnien ist ein normales Merkmal der Bezirksverwaltung – beispielsweise die Sprache der Stammeskonferenzen, die Abgrenzung traditioneller Territorien und die Sprachenwahl in der Bildungspolitik (Bunun, Tsou und Chinesisch) erfordern alle eine ethnienübergreifende Abstimmung zwischen dem Bezirksleiter und den Bezirksvertretern[^30].
+[^11]: [Ministerium für Gesundheit und Soziales: Liste der Berg-Ureinwohnergemeinden und Flachland-Ureinwohnergemeinden](https://www.mohw.gov.tw/dl-43099-1e66c710-951e-492c-afed-55b00d4ce67b.html) — Anhang zu den Förderrichtlinien, listet einzeln dreißig Berg- und fünfundzwanzig Flachland-Ureinwohnergemeinden auf; die sechs autonomen Bezirke für Berg-Ureinwohner der regierten Städte sind in der Bergliste enthalten.
 
-Der Fall Namasia zeigt, dass die Verwaltungsspannungen in bergigen Ureinwohner-Bezirken regierungsunmittelbarer Städte nicht nur „Koordination mit der Stadtverwaltung" bedeuten, sondern vielmehr eine **ethnienübergreifende, generationenübergreifende und traumabewältigungsübergreifende** Gesamtkoordination.
+[^12]: [Artikel 57 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=57) — Nationale Rechtsdatenbank; Bürgermeister von Gemeinden und Städten werden von den Bewohnern gewählt, die Amtszeit beträgt vier Jahre mit Möglichkeit einer einmaligen Wiederwahl; Gemeindevorsteher in Berggebieten müssen Berg-Ureinwohner sein.
 
-## Strukturelle Spannungen
+[^13]: [Offene Daten des Bevölkerungsregistrierungsamtes des Innenministeriums: Anzahl der Haushalte pro Dorf/Viertel, Bevölkerung nach Alter im Einzeljahr](https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11511) — Bevölkerung der Dörfer und Ureinwohnerbevölkerung für November 2026; die Zahlen der sechs Bezirke werden durch Summierung der Dorfdaten zur Berechnung des Anteils ermittelt.
 
-Das Verwaltungssystem der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten ist zwölf Jahre nach seiner Einführung mit mehreren strukturellen Spannungen konfrontiert, die nicht vollständig gelöst wurden[^31]:
+[^14]: [Liberty Times: Vertreter von Flachland-Ureinwohnern registriert für die Kandidatur als Bezirksleiter im Heping-Distrikt](https://news.ltn.com.tw/news/politics/breakingnews/5561486) — Bericht vom 3. September 2026, stellt die Forderungen von Wu Tianyou und das vom Wahlausschuss der Stadt Taichung zitierte Schreiben des Innenministeriums gegenüber.
 
-**Konflikt zwischen städtischem Leben und Stammesgemeinschaft**: Der Bezirksbürgermeister muss zwischen der „modernen Verwaltungslogik der regierungsunmittelbaren Stadtregierung" und der „traditionellen Gewohnheitslogik der Stammeskonferenz" vermitteln. Die Bezirksverwaltung arbeitet mit PowerPoint und Excel-Budgetberichten; die Stammeskonferenz verwendet Stammessprachen, hat rituelle Verfahrensabläufe und trifft Entscheidungen nach den Gewohnheiten der jeweiligen Volksgruppe. Ein Bezirksbürgermeister muss beide Sprachsysteme beherrschen.
+[^15]: [Prüfbericht des Innenpolitischen Ausschusses des Legislativ-Yuans: Gesetzesentwurf zur Änderung des Gesetzes über lokale Verwaltungssysteme](https://v2.ly.govapi.tw/bills/1030107070300100/doc_html) — Prüfbericht vom Januar 2014, enthält die Erläuterungen des Exekutiv-Yuans, Anträge der Ausschussmitglieder und den Verlauf der Prüfung.
 
-**Aufgabenteilung zwischen dem Rat der Indigenen Völker und der regierungsunmittelbaren Stadtregierung**: Einige Angelegenheiten der Indigenen Völker fallen in die Zuständigkeit des zentralen Rates der Indigenen Völker (Abgrenzung traditioneller Territorien, Kulturförderung, Sprachförderung), andere in die Zuständigkeit der regierungsunmittelbaren Stadtregierung (Infrastruktur, Sozialwesen, Bildung), und wieder andere in die Zuständigkeit der Bezirksverwaltung selbst (Stammeskonferenzen, traditionelle Gewohnheiten). Die Grenzen der Zuständigkeit sind häufig unklar – dieselbe Angelegenheit kann mehrere Behörden betreffen, ohne dass eine von ihnen die endgültige Entscheidungsbefugnis hat[^32].
+[^16]: [Zentrale Wahlkommission: Wahlergebnisse der Distriktvorsteherwahl im Bezirk Heping, Taichung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/66000002900000000.html) — Stimmenanzahl und Stimmenanteil der fünf Kandidaten; Chen Wen-shu erhielt 2.931 Stimmen, was einem Anteil von 46,68 % entspricht.
 
-**Diskrepanz zwischen Geltungsanspruch und praktischer Wirksamkeit von Selbstverwaltungssatzungen**: Alle 6 Bezirke haben mehrere Entwürfe von Selbstverwaltungssatzungen verabschiedet, aber nur wenige haben tatsächliche Rechtskraft und sind durchsetzbar. Die Gründe sind vielfältig: Kompetenzkonfikte mit dem Wildschutzgesetz, dem Forstgesetz und dem Nationalpark-Gesetz, Mangel an Durchsetzungspersonal, unzureichende Budgets und die niedrigere Rechtsposition von Selbstverwaltungssatzungen im Konflikt mit zentralen Gesetzen[^14].
+[^17]: [Artikel 4 des Basisgesetzes für indigene Völker](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130003&flno=4) — Nationale Rechtsdatenbank; Die Regierung soll den gleichberechtigten Status und die autonome Entwicklung der indigenen Völker gemäß deren Willen gewährleisten und die Selbstverwaltung der indigenen Völker umsetzen.
 
-**Bevölkerungsverlust und Bruch bei der Rückkehr**: Alle 6 Bezirke sind mit dem Problem der Abwanderung von Jugendlichen konfrontiert. Die Bevölkerung des Bezirks Maolin ist von etwa 2.000 Personen zur Zeit der Erhebung auf etwa 1.800 Personen im Jahr 2024 gesunken; Namasia hat etwa 3.000 Einwohner; Taoyuan etwa 4.300[^10]. Die Abwanderung von Jugendlichen bedeutet, dass der Kandidatenpool für Bezirksbürgermeister und Bezirksräte jährlich schrumpft, und die generationenübergreifende Weitergabe in den Stammeskonferenzen ist ebenfalls gefährdet.
+[^18]: [Artikel 83-3 des Kommunalorganisationsgesetzes](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-3) — Nationale Rechtsdatenbank; Angelegenheiten der Selbstverwaltung in Bergregionen mit indigenen Bewohnern, unter dem Punkt Finanzen: Verwaltung von Einnahmen und Ausgaben sowie die Bewirtschaftung und Verfügung über Vermögenswerte.
 
-**Substantielle Bedeutung der Frauenquote**: Nach Artikel 33 des Gesetzes über die lokale Verwaltungsstruktur muss mindestens einer von vier Bezirksräten eine Frau sein[^12]. In Bezirken mit 7 Räten sollte mindestens 1 Sitz weiblich besetzt sein, in solchen mit 11 Räten mindestens 2–3 Sitze. In der Praxis wird die Frauenquote häufig gerade eben erfüllt, und es besteht noch ein weiter Weg zu einer „substantiellen Repräsentation".
+[^19]: [Artikel 20 des Kommunalorganisationsgesetzes](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=20) — Nationale Rechtsdatenbank; Angelegenheiten der Selbstverwaltung von Städten, Landkreisen und Gemeinden, unter dem Punkt Finanzen: gesonderte Auflistung von Steuern und öffentlichen Schulden.
 
-Diese Spannungen werden nicht durch ein perfektes Verwaltungssystem verschwinden – sie sind ein strukturelles Produkt der dreifachen Überlagerung von „Nebenwirkungen der Erhebung + Selbstverwaltung der Indigenen Völker + moderne Verwaltung".
+[^20]: [Parlamentsprotokoll: Sitzungsprotokoll der gemeinsamen Sitzung vom 2. Juni 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145601_00003/txt) — Protokoll der Aussagen von Wu Li-hua, Kao Chin-su-mei und dem Staatssekretär des Finanzministeriums, Ruan Ching-hua, zu Artikel 83-7.
 
-## Beobachtungspunkte für 2026
+[^21]: [Parlamentsprotokoll: Sitzungsprotokoll der gemeinsamen Sitzung vom 19. Mai 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145001_00009/txt) — Protokoll der Diskussion von Kao Chin-su-mei, Wu Szu-yao, Cheng Tien-tsai, Ruan Ching-hua und Liu Shih-fang über die Argumentation zu Subventionsdaten und den Wortlaut der Bestimmungen.
 
-Noch sechs Monate bis zur Wahl am 28. November 2026. Bei den Wahlen in den Bergbezirken der Indigenen Völker in den regierungsunmittelbaren Städten gibt es mehrere bemerkenswerte Indikatoren:
+[^22]: [Kommunalorganisationsgesetz, Fassung der Änderung vom Januar 2014](https://v2.ly.govapi.tw/law_contents?版本編號=04818:2014-01-14-修正) — Historische Version der Rechtsdaten des Parlaments; enthält die Förderfaktoren vor der Änderung von Artikel 83-7.
 
-**6 Bezirksbürgermeisterwahlen**: Gemäß Artikel 83-4 des Gesetzes über die lokale Verwaltungsstruktur können Bezirksbürgermeister einmal wiedergewählt werden. Viele amtierende Bezirksbürgermeister befinden sich an einem kritischen Punkt, ob sie erneut kandidieren können. Die Wahlstrategien, Parteizugehörigkeiten und generationalen Hintergründe der sechs Bezirksbürgermeister von Wulai, Fuxing, Heping, Namasia, Taoyuan und Maolin werden zusammengenommen den Gesamtzustand der Basispolitik der Indigenen Völker widerspiegeln.
+[^23]: [Indigenous Peoples Television: Drei Distriktvorsteher aus Bergregionen mit indigenen Bewohnern über Finanzquellen](https://news.ipcf.org.tw/153322) — Bericht vom 14. Januar 2025, enthält die Aussagen von Luo Wei-zhi, Kung Hsien-chieh und Tu Szu-wei.
 
-**Etwa 50 Bezirksräte zur Neuwahl**: In bisherigen Wahlen blieb die Zahl konstant bei etwa 49–50. Der Frauenanteil, die Parteienvielfalt, der Anteil der Unabhängigen und die Altersverteilung sind konkrete Beobachtungsindikatoren.
+[^24]: [Parlamentsprotokoll: Sitzungsprotokoll der Plenarsitzung vom 21. November 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1149701_00004/txt) — Umfangreiche Diskussionsbeiträge von Kao Chin-su-mei sowie die Bestimmungen und das Verfahren zur zweiten und dritten Lesung von Artikel 83-7.
 
-**Parteiliche Konkurrenz in den einzelnen Bezirken**: Das Muster aus bisherigen Beobachtungen — Unabhängige dominieren, die Demokratische Fortschrittspartei hat eine gewisse Basis bei Fragen der Indigenen Völker, die Kuomintang behält traditionelle Unterstützung in bestimmten Ethnien (wie den Bergbewohnern unter den Indigenen), neue Parteien (Zeittschrift der Macht, Volksbewegungspartei) haben sporadische Präsenz unter jungen Wählern der Indigenen Völker[^33]. Wird 2026 dieses Muster durchbrechen oder fortsetzen?
+[^25]: [Pressemitteilung des Innenministeriums: Änderung des Kommunalorganisationsgesetzes](https://www.moi.gov.tw/News_Content.aspx?n=4&s=333628) — Erläuterung der Gesetzesänderung von 2025, einschließlich der Anpassung der Berechnung von Subventionen für Finanzquellen in Bergregionen mit indigenen Bewohnern.
 
-**Frauenanteil**: Frauenquoten sind gesetzlich vorgeschrieben. Ob der tatsächliche Anteil darüber hinaus steigen kann — besonders auf Bezirksbürgermeisterebene, wo der Frauenanteil unter den sechs amtierenden Bezirksbürgermeistern noch niedrig ist — ist beobachtenswert.
+[^26]: [Artikel 83-7 des Kommunalorganisationsgesetzes](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-7) — Nationale Rechtsdatenbank; geltende Bestimmung, veröffentlicht am 3. Dezember 2025, listet vier Arten von Berechnungsfaktoren und Konsultationsvorschriften auf.
 
-**Rückkehr von Jugendlichen der Indigenen Völker zur Teilnahme an Wahlen**: Ein in jüngster Zeit beobachteter neuer Trend — in Städten ausgebildete, mit Erfahrung in sozialen Bewegungen oder NGO-Arbeit versehene Jugendliche der Indigenen Völker kehren schrittweise in ihre Heimatbezirke zurück, um bei Wahlen für Bezirksbürgermeister oder Bezirksräte zu kandidieren[^34]. Diese Kandidaten sind typischerweise 30–40 Jahre alt und unterscheiden sich im Wahlstil von der traditionellen Generation der 50–60-Jährigen (Nutzung sozialer Medien, Betonung der Wiederbelebung traditionellen Wissens, ethnienübergreifende Verbindungen, Zusammenarbeit mit Umweltgruppen). Werden 2026 mehr dieser zurückgekehrten Jugendlichen Wahlsiege erringen?
+[^27]: [Ein Vorschlag von 18 Abgeordneten des Landkreises Lu: Entwurf zur Änderung bestimmter Bestimmungen des Kommunalorganisationsgesetzes](https://v2.ly.govapi.tw/bills/202110080350000/doc_html) — Zugehörige Dokumente zum Parlamentsentwurf; in der Erläuterung zu Artikel 83-7 wird das Problem angeführt, dass der Durchschnitt nur auf Basis von Steuereinnahmen berechnet wird.
 
-**Stammeskonferenzen und Wahlbeteiligung**: In vielen Bezirken diskutieren Stammeskonferenzen vor Wahlen Kandidatenkonsens — dieser informelle Mechanismus hat wesentliche Auswirkungen auf Wahlergebnisse, liegt aber außerhalb des rechtlichen Rahmens. Werden akademische Kreise und die Gemeinden selbst 2026 neue Fortschritte in der Diskussion über die Beziehung zwischen „**Stammeskonsensfindung vs. individueller Wahlautonomie**" erzielen?
+[^28]: [Zentrale Wahlkommission: Wahlergebnisse der Distriktvorsteherwahl im Bezirk Wulai, New Taipei City, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html) — Stimmenanzahl und Stimmenanteil der Kandidaten; Shih Chun-hsiung erhielt 1.986 Stimmen, was einem Anteil von 55,77 % entspricht.
 
-Diese Beobachtungspunkte werden keine Schlagzeilen machen. Die Wahlen in den Bergbezirken der Indigenen Völker in den regierungsunmittelbaren Städten umfassen nur einige zehntausend Stimmen, erstrecken sich über vier regierungsunmittelbare Städte und umfassen fünf große Indigene Völker (Atayal, Bunun, Tsou, Rukai, plus die ethnische Vielfalt im Bezirk Heping). Die Signale sind feiner, aber für die langfristige Entwicklung der Selbstverwaltung der Indigenen Völker Taiwans sind sie ein entscheidender Messwert.
+[^29]: [Zentrale Wahlkommission: Wahlergebnisse der Distriktvorsteherwahl im Bezirk Fuxing, Taoyuan City, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html) — Wahl mit gleichem Stimmenwert; der einzige Kandidat Su Tso-hsi erhielt 6.571 Stimmen, unter der Spalte der empfohlenen Parteien ist 'parteilos' angegeben.
 
-## Fazit: Nebenwirkungen der Höherstufung und gesetzliche Reaktion
+[^30]: [Zentrale Wahlkommission: Wahlergebnisse der Distriktvorsteherwahl im Bezirk Maolin, Kaohsiung City, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html) — Wahl mit gleichem Stimmenwert; der einzige Kandidat Luo Wei-zhi erhielt 1.272 Stimmen, unter der Spalte der empfohlenen Parteien ist 'parteilos' angegeben.
 
-Die Existenz der Position eines Bezirksleiters in den Berggebieten der Ureinwohner in regierungsunmittelbaren Städten ist im Wesen eine **gesetzliche Abhilfemaßnahme gegen die „Nebenwirkungen der Höherstufung"**.
+[^31]: [Zentrale Wahlkommission: Wahlergebnis für das Amt des Bezirksvorstehers von Taoyuan, Kaohsiung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003700000000.html) — Chen Defu erhielt 737 Stimmen, Zhang Zhicheng erhielt 735 Stimmen, der Unterschied zwischen beiden betrug 2 Stimmen.
 
-Bei der ersten Welle der Höherstufung zu fünf Metropolen im Jahr 2010 wurden fünf Ureinwohner-Gemeinden in ernannte Bezirke umgewandelt, und ihre Selbstverwaltungsrechte wurden technisch entzogen. Kurz vor der Höherstufung Taoyuans zur sechsten Metropole 2014 verabschiedete der Legislativ-Yuan in aller Eile eine Gesetzesänderung, die die neuen Artikel 83-1 bis 83-12 hinzufügte und diese Selbstverwaltungsstruktur zur demokratischen Wahl zurückführte. Zwischen der Vernachlässigung von 2010 und der Abhilfe von 2014 lagen vier Jahre politischer Aktivitäten, Advocacy durch Ureinwohner-Organisationen und Verhandlungen zwischen Legislatoren.
+[^32]: [Zentrale Wahlkommission: Wahlergebnis für das Amt des Bezirksvorstehers von Namaxia, Kaohsiung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003800000000.html) — Wahl mit gleicher Anzahl an Kandidaten; der einzige Kandidat Kong Xianjie erhielt 1.778 Stimmen, die Spalte der empfohlenen Partei ist als parteilos angegeben.
 
-Nach der Gesetzesänderung wurden die Bezirksleiter und Bezirksräte in 6 Bezirken neu gewählt — Wulai (Atayal), Fuxing (Atayal), Heping (Atayal / Hakka / Hoklo gemischt), Namasia (Bunun / Tsou), Taoyuan (Bunun), Maolin (Rukai / Bunun). 50 Positionen, etwa 50.000 Wähler, 4 regierungsunmittelbare Städte, 5 Ureinwohner-Volkssysteme — dies ist der am wenigsten diskutierte, aber strukturell kritischste Teil der taiwanischen Wahlen.
+[^33]: [Central News Agency: Ergebnisse der Stimmenauszählung für den Bezirksvorsteher von Taoyuan, Kaohsiung, veröffentlicht](https://www.cna.com.tw/news/aloc/202612070260.aspx) — Bericht vom 7. Dezember 2026; das Bezirksgericht Qiaotou hat die Neuauszählung abgeschlossen, wobei Chen Defu weiterhin mit einem Vorsprung von 2 Stimmen gewann.
 
-Seine Bedeutung liegt nicht in der Größenordnung, sondern im Prinzip — **„die Höherstufung darf die Selbstverwaltung der Ureinwohner nicht opfern", diese Aussage wurde auf Gesetzesebene konkret in Rechtsnormen verankert**.
+[^34]: [Zentrale Wahlkommission: Ergebnisse der Stimmenauszählung für den 1. Wahlbezirk der Volksvertreter von Fuxing, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/T6/68000011300000000.html) — Die Volksvertreter werden nach Wahlbezirken aufgeteilt; es gibt insgesamt 16 Wahlbezirke in sechs Bezirken. Diese Seite betrifft den 1. Wahlbezirk von Fuxing mit 5 gewählten Mandaten; die Summe aller Seiten ergibt 50 Mandate.
 
-Die Zusatzartikel 10 der Verfassung der Republik China besagen „der Staat würdigt die Vielfalt der Kulturen und fördert aktiv die Sprache und Kultur der Ureinwohner" und „schützt den Status und die politische Partizipation der Ureinwohner"[^16]. Damit die Verfassungsversprechen auf der Ebene der lokalen Verwaltungsstruktur Wirklichkeit werden, braucht es nicht nur Erklärungen, sondern konkrete Bestimmungen wie die Artikel 83-1 bis 83-12.
+[^35]: [Volltext des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Nationale Rechtsdatenbank; Artikel 33 legt die Obergrenze für die Anzahl der Vertreter basierend auf der Bevölkerungszahl fest, Artikel 37 regelt die Budgetentscheidungen der Versammlungen von Stadt- und Gemeindevertretern, was für Gebiete der Bergbevölkerung und Ureinwohner analog gilt.
 
-Am 28. November 2026 werden sich die Bezirksleiter der 6 Bezirke und die 50 Bezirksräte erneut der Überprüfung durch die Stammeswahlberechtigten stellen. Die meisten Taiwaner werden diese Wahl nicht bemerken — sie steht nicht im Medienrampenlicht, nicht bei großen Wahlkampfveranstaltungen, nicht in Diskussionen von Politiktalkshows.
-
-Aber diese Wahl ist die konkrete Umsetzung der Selbstverwaltung der Ureinwohner Taiwans, ist „Höherstufung bedeutet nicht Enteignung", ist die äußerste Nervenfaser des Verfassungsversprechens der Multikulturalität.
-
-Sie funktioniert seit zwölf Jahren. 2026 ist der Beginn des nächsten vierjährigen Zyklus.
-
-## Weiterführende Lektüre
-
-- [Politik Hub](/politics) — Taiwan.md Wissenszentrum für Politik und Wahlen
-- [Kommunalwahlen 2026](/politics/2026 九合一選舉) — Vollständiges System und Zeitplan
-- [Was sind Kommunalwahlen](/de/politics/nine-in-one-elections-explained) — Aufschlüsselung der neun Wahlämter
-- [System der Dorf- und Linsenbezirksvorsteher](/de/politics/village-chief-system) — 7.748 gewählte Amtsträger, die unterste politische Ebene
-- [Ratssystem](/de/politics/city-councilor-system-taiwan) — Gesetzliche Befugnisse und praktische Funktionsweise von Stadträten und Kreisräten
-- [System der Zentralen Wahlkommission](/de/politics/central-election-commission) — Institutionelles Design der Wahlverwaltung
-- [Demokratisierung](/de/history/taiwan-democratization-history) — Taiwans Weg von der Autokratie zur Demokratie
-
----
-
-## Fußnoten
-
----
-
-_Zuletzt aktualisiert: 2026-05-27 — Teil der Serie zu den Kommunalwahlen 2026_
-
-[^1]: [Informationsportal der Exekutive Yuan — Ankündigung der Umwandlung des Landkreises Taoyuan in eine regierungsunmittelbare Stadt](https://gazette.nat.gov.tw/) — Am 25. Dezember 2014 wurde der Landkreis Taoyuan zur regierungsunmittelbaren Stadt Taoyuan erhoben, wodurch die Gesamtzahl der regierungsunmittelbaren Städte in Taiwan auf sechs anstieg.
-
-[^2]: [Nationale Rechtsdatenbank — Artikel 58 des Gesetzes über die lokale Verwaltungsstruktur](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Die Bezirksämter der regierungsunmittelbaren Städte und Städte sind Außenstellen der Stadtregierung; jedes Bezirksamt wird von einem Bezirksbürgermeister geleitet, der vom Bürgermeister gemäß Gesetz ernannt wird.
-
-[^3]: [Rat der Indigenen Völker — Einführung in die Verwaltungsregionen der Indigenen Völker](https://www.cip.gov.tw/) — Verteilung und ethnische Zusammensetzung der 30 Verwaltungsregionen der Indigenen Völker in Taiwan.
-
-[^4]: [Legislativ-Yuan — Sitzungsprotokoll des Innenausschusses in der 8. Legislaturperiode, 6. Sitzungsperiode](https://www.ly.gov.tw/) — Überprüfungsprozess der Änderungen des Gesetzes über die lokale Verwaltungsstruktur 2013–2014 und Eingaben von Organisationen der Indigenen Völker.
-
-[^5]: [Nationale Rechtsdatenbank — Artikel 83-1 bis 83-12 des Gesetzes über die lokale Verwaltungsstruktur](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Regelungen zum rechtlichen Status der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten, Bezirksbürgermeisterwahlen, Bezirksvertretungen, Befugnisse zur Erstellung von Selbstverwaltungssatzungen und weitere Bestimmungen.
-
-[^6]: [Innenministerium — Übersicht der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten](https://www.moi.gov.tw/) — Verwaltungsdaten der 6 Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten in Taiwan.
-
-[^7]: [Bezirksamt Wulai der Stadt Neu-Taipeh — Bezirksinformation](https://www.wulai.ntpc.gov.tw/) — Grunddaten des Bezirks Wulai: Fläche 321,13 Quadratkilometer, Bevölkerung, geografische Lage und weitere Informationen.
-
-[^8]: [Bezirksamt Heping der Stadt Taichung — Bezirksinformation](https://www.heping.taichung.gov.tw/) — Der Bezirk Heping hat eine Fläche von 1.037 Quadratkilometern und ist der flächenmäßig größte Verwaltungsbezirk der Stadt Taichung.
-
-[^9]: [Stadtverwaltung Kaohsiung — Verwaltungsgliederung](https://www.kcg.gov.tw/) — Flächendaten der 38 Verwaltungsbezirke der Stadt Kaohsiung, einschließlich der drei Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten.
-
-[^10]: [Abteilung für Haushaltsregistrierung des Innenministeriums — Monatsbericht zur Bevölkerungsstatistik der Bezirke und Gemeinden](https://www.ris.gov.tw/) — Bevölkerungsstatistiken der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten Ende 2024.
-
-[^11]: [Zentrale Wahlkommission — Daten der Wahlen für lokale Ämter 2022](https://www.cec.gov.tw/) — Wahlergebnisse der dritten Amtszeit für Bezirksbürgermeister und Bezirksvertreter der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten.
-
-[^12]: [Nationale Rechtsdatenbank — Artikel 33 des Gesetzes über die lokale Verwaltungsstruktur](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Bestimmungen zur Frauenquote bei Volkvertretern auf allen Ebenen.
-
-[^13]: [Rechnungshof — Prüfbericht über Haushalte und Rechnungsabschlüsse lokaler Regierungen](https://www.audit.gov.tw/) — Prüffälle und Struktur der Haushalte der Bezirksämter der Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten.
-
-[^14]: [Rat der Indigenen Völker — Forschungsbericht zu Selbstverwaltungssatzungen der Indigenen Völker](https://www.cip.gov.tw/) — Status der Erstellung von Selbstverwaltungssatzungen in den 6 Bergbezirken der Indigenen Völker in regierungsunmittelbaren Städten und Analyse der Umsetzungslücken.
-
-[^15]: [Rat der Indigenen Völker — Übersicht der Verwaltungsregionen der Indigenen Völker](https://www.cip.gov.tw/) — Gesamtstatistik der 30 Verwaltungsregionen der Indigenen Völker in Taiwan (einschließlich 6 Bergbezirke der Indigenen Völker in regierungsunmittelbaren Städten, 17 Bergbezirke außerhalb regierungsunmittelbarer Städte und 7 Flachland-Indigenen-Gemeinden und -Städte).
-
-[^16]: [Nationale Rechtsdatenbank — Zusatzartikel 10 der Verfassung der Republik China](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002) — Grundbestimmungen zu Multikulturalismus, Sprache und Kultur der Ureinwohner sowie politische Partizipation der Ureinwohner.
-
-[^17]: [Ministerium des Innern — Entwicklungsgeschichte des Gesetzes über die lokale Verwaltungsstruktur](https://www.moi.gov.tw/) — Chronologische Abfolge der Gesetzgebung 1999, der Erhebung der fünf Metropolen 2010, der Erhebung Taoyuans 2014 und der Änderung von Artikel 83-1.
-
-[^18]: [Ministerium des Innern — Daten zur Erhebung der fünf Metropolen](https://www.moi.gov.tw/) — Verwaltungsbezirksreform bei der Erhebung der fünf Metropolen am 25. Dezember 2010.
-
-[^19]: [Verband für Kulturentwicklung der Ureinwohner der Republik China — Bewertung der Auswirkungen der Erhebungspolitik auf Ureinwohner-Berglandkreise](https://www.tipd.org.tw/) — Analyse der sozialen Auswirkungen der Umwandlung von fünf Ureinwohner-Berglandkreisen in ernannte Bezirke bei der Erhebung 2010.
-
-[^20]: [Zentrale Wahlkommission — Wahldaten für lokale Beamte 2014](https://www.cec.gov.tw/) — Wahlergebnisse der ersten Amtszeit von Bezirksbürgermeistern und Bezirksräten in Bergland-Ureinwohner-Bezirken der Metropolen (29. November 2014).
-
-[^21]: [Legislativ-Yuan — Fragenaufzeichnungen von Legislatoren der Ureinwohner](https://www.ly.gov.tw/) — Anträge und Reden von Ureinwohner-Legislatoren wie Kao Chin-shu-mei, Liao Kuo-tung und Kung Wen-chi zur Änderung des Gesetzes über die lokale Verwaltungsstruktur 2013–2014.
-
-[^22]: [Wikipedia — Bezirk Wulai](https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E5%8D%80) — Umfassende Daten zu Geographie, Geschichte, Bevölkerung und ethnischer Zusammensetzung des Bezirks Wulai.
-
-[^23]: [Bezirksamt Wulai, Neue Taipei-Stadt — Amtsträger des Bezirksbürgermeisters](https://www.wulai.ntpc.gov.tw/) — Daten zum Wechsel der Bezirksbürgermeister in Wulai von der Erhebung bis zur Wiederherstellung der Direktwahl.
-
-[^24]: [Abteilung für Zivilangelegenheiten, Regierung der Neuen Taipei-Stadt — Daten zum Bezirksrat](https://www.cab.ntpc.gov.tw/) — Sitzverteilung und Frauenschutzplätze im Bezirksrat von Wulai.
-
-[^25]: [Zentrales Meteorologisches Büro — Aufzeichnungen zum Taifun Soudelor](https://www.cwa.gov.tw/) — Meteorologische Aufzeichnungen und Schadensberichte des Taifuns Soudelor 2015, der Wulai schwer traf.
-
-[^26]: [Bezirksamt Namasia, Kaohsiung — Bezirksprofil](https://namasia.kcg.gov.tw/) — Grunddaten zu Geschichte, Ethnien (Bunun, Tsou) und geografischer Lage des Bezirks Namasia.
-
-[^27]: [Rat der Ureinwohner — Ankündigung der Umbenennung von Sanmin Township in Namasia Township](https://www.cip.gov.tw/) — Geschichte der Umbenennung von Namasia Township 2008 und Hintergrund der Bunun-Legende.
-
-[^28]: [Förderungsausschuss für die Wiederaufbau nach dem Taifun Morakot des Exekutiv-Yuan — Aufzeichnungen zum Wiederaufbau nach der Katastrophe in Namasia](https://www.morakot.ndc.gov.tw/) — Schadensumfang und Wiederaufbaupläne für Namasia nach dem Taifun 88 (Morakot) 2009.
-
-[^29]: [Abteilung für Zivilangelegenheiten, Regierung Kaohsiung — Daten zu Bergland-Ureinwohner-Bezirken der Metropole](https://cabu.kcg.gov.tw/) — Verwaltungs- und Wahldaten der drei Bergland-Ureinwohner-Bezirke der Metropole Kaohsiung (Namasia, Taoyuan, Maolin).
-
-[^30]: [Bezirksamt Namasia — Betriebsordnung für Stammeskonferenzen](https://namasia.kcg.gov.tw/) — Betriebsmechanismus der Stammeskonferenzen in Namasia, die Bunun und Tsou übergreifend tätig sind.
-
-[^31]: [Taiwan Indigenous Peoples Research Quarterly — Zehn-Jahres-Betriebsbewertung der Berggebiete der Direkten Munizipien für Ureinwohner](https://www.airitilibrary.com/) — Akademische Bewertung des institutionellen Betriebs von sechs Berggebieten der Direkten Munizipien für Ureinwohner von 2014–2024.
-
-[^32]: [Rat für Ureinwohner-Angelegenheiten — Forschung zur Aufgabenverteilung zwischen dem Grundgesetz für Ureinwohner-Völker und dem Gesetz über das lokale System](https://www.cip.gov.tw/) — Diskussion der Aufgabengrenzen zwischen Zentralregierung, Direkten Munizipien und Bezirksverwaltungen.
-
-[^33]: [Zentrale Wahlkommission — Statistiken der Wahlen lokaler Amtsträger in den einzelnen Amtszeiten](https://www.cec.gov.tw/) — Parteienwettbewerb und Stimmverteilung bei den Wahlen in den Berggebieten der Direkten Munizipien für Ureinwohner in den einzelnen Amtszeiten.
-
-[^34]: [Ureinwohner-Jugendfront — Umfrage zur politischen Partizipation von Rückkehrjugendlichen auf lokaler Ebene](https://www.facebook.com/IndigenousYouthFront/) — Beobachtungsbericht über die jüngsten Aktivitäten von Ureinwohner-Jugendlichen, die in ihre Heimat zurückkehren und sich an Wahlen für Bezirksleiter und Bezirksvertreter beteiligen.
+[^36]: [Artikel 83-8 des Gesetzes über lokale Verwaltungssysteme](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-8) — Nationale Rechtsdatenbank; die Bestimmungen der Artikel 58 und 58-1 finden in Gebieten der Bergbevölkerung und Ureinwohner keine Anwendung.

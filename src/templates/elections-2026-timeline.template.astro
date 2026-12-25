@@ -10,6 +10,7 @@
  *   next = 開始日最近的未來節點（同一天的都算）；其餘 upcoming。
  * 分類篩選按鈕無 JS 時維持 hidden，時間軸全部顯示。
  */
+import { hasOwnLang, fmtDateFor, pickLoc, txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import timelineDataRaw from '../data/elections-2026-timeline.json';
@@ -500,13 +501,15 @@ const copyAll: Record<string, PageCopy> = {
 
 const lang = getLangFromUrl(Astro.url);
 const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
-const cl = lang in copyAll ? lang : 'en';
-const c = copyAll[cl];
+const cl = lang;
+const c = copyAll[lang] ?? txTree(copyAll.en, lang, copyAll['zh-TW']);
 const fill = (tpl: string, vars: Record<string, string | number>) =>
   tpl.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
 
 const textOf = (item: TimelineItem): ItemText =>
-  (item[cl] ?? item.en) as ItemText;
+  (hasOwnLang(item, lang)
+    ? item[lang]
+    : txTree(item.en, lang, item['zh-TW'])) as ItemText;
 
 // ── meta title / description 的日期：從時程資料取，不在文案裡寫死 ────────
 // 搜尋查詢是「選舉抽號碼時間」「2026選舉日期」，標題與描述第一句直接給投票日
@@ -518,16 +521,22 @@ const shortDate = (iso: string) => {
   const [, m, d] = parts(iso);
   if (cl === 'zh-TW') return `${m}/${d}`;
   if (cl === 'ja') return `${m}月${d}日`;
+  if (cl !== 'en')
+    return fmtDateFor(iso, lang, { month: 'short', day: 'numeric' });
   return `${EN_MONTHS[m - 1].slice(0, 3)} ${d}`;
 };
 const longDate = (iso: string) => {
   const [, m, d] = parts(iso);
   if (cl === 'zh-TW') return `${m} 月 ${d} 日`;
   if (cl === 'ja') return `${m}月${d}日`;
+  if (cl !== 'en')
+    return fmtDateFor(iso, lang, { month: 'long', day: 'numeric' });
   return `${EN_MONTHS[m - 1]} ${d}`;
 };
 const shortRange = (i: TimelineItem) => {
   if (i.start === i.end) return shortDate(i.start);
+  if (!['zh-TW', 'ja', 'en'].includes(cl))
+    return `${shortDate(i.start)}–${shortDate(i.end)}`;
   const [, m1] = parts(i.start);
   const [, m2, d2] = parts(i.end);
   const endPart =
@@ -544,6 +553,7 @@ const longRange = (i: TimelineItem) => {
   if (cl === 'zh-TW' || cl === 'ja' || i.start === i.end) {
     return i.start === i.end ? longDate(i.start) : shortRange(i);
   }
+  if (cl !== 'en') return `${longDate(i.start)}–${longDate(i.end)}`;
   const [, m1] = parts(i.start);
   const [, m2, d2] = parts(i.end);
   return `${longDate(i.start)}–${m1 === m2 ? d2 : longDate(i.end)}`;
@@ -576,7 +586,7 @@ const mv = metaVars();
 const sourceOf = (key: string) => {
   const s = data.sources[key];
   if (!s) return null;
-  return { url: s.url, label: s[cl] ?? s.en ?? key };
+  return { url: s.url, label: pickLoc(s, lang) || key };
 };
 
 // ── 狀態：build 時用台北日期判斷 ─────────────────────────────────────

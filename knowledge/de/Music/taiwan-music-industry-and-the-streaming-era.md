@@ -1,6 +1,6 @@
 ---
 title: 'Die taiwanische Musikindustrie und das Streaming-Zeitalter: Der Transformationsweg von Plattenläden zu digitalen Plattformen'
-description: 'Im Jahr 1997 erreichte der jährliche Produktionswert der taiwanischen Musikindustrie NT$ 12,3 Milliarden, schrumpfte jedoch bis 2003 aufgrund von Piraterie auf NT$ 4,5 Milliarden; Anfang der 2000er Jahre schwächten das Internet und P2P-Piraterie die physischen Plattenläden massiv. Im Oktober 2005 ging KKBOX in Taiwan online und bot legales Streaming im Abonnementmodell an; 2013 trat Spotify in den taiwanischen Markt ein, gefolgt vom Start von Apple Music im Februar 2016. Im Streaming-Zeitalter können unabhängige Musiker ihre Werke direkt veröffentlichen; das Musikvideo zu „Da Feng Chui“ von No Party For Cao Dong aus dem Album „Chou Nu Er“ erreichte etwa 16 Millionen Aufrufe; am 31. Mai 2020 verzeichnete das Online-Konzert von Mayday innerhalb eines Tages kumuliert etwa 42,44 Millionen Zuschauer.'
+description: 'Im Jahr 1997 erreichte der jährliche Produktionswert der taiwanischen Musikindustrie NT$ 12,3 Milliarden, schrumpfte jedoch bis 2003 aufgrund von Piraterie auf NT$ 4,5 Milliarden; Anfang der 2000er Jahre schwächten das Internet und P2P-Piraterie die physischen Plattenläden massiv. Im Oktober 2004 ging KKBOX in Taiwan online und bot legales Streaming im Abonnementmodell an; 2013 trat Spotify in den taiwanischen Markt ein, gefolgt vom Start von Apple Music im Februar 2016. Im Streaming-Zeitalter können unabhängige Musiker ihre Werke direkt veröffentlichen; das Musikvideo zu „Da Feng Chui“ von No Party For Cao Dong aus dem Album „Chou Nu Er“ erreichte etwa 16 Millionen Aufrufe; am 31. Mai 2020 verzeichnete das Online-Konzert von Mayday innerhalb eines Tages kumuliert etwa 42,44 Millionen Zuschauer.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-18T20:38:08.601438+00:00'
 
 ## 30-Sekunden-Überblick
 
-Taiwans Musikindustrie durchlief das goldene Zeitalter der Plattenläden (1990er), den Schlag durch die Piraterie-Krise, bis 2005 KKBOX in Taiwan ein monatliches legales Streaming-Angebot startete, und schließlich zum heutigen Eintritt internationaler Plattformen wie Spotify und Apple Music. Dieser Transformationsprozess veränderte die Konsumgewohnheiten des Publikums und formte die kreative Ökologie der Musiker neu – von der Abhängigkeit von Plattenverkäufen hin zu Streaming-Daten und Live-Einnahmen.
+Taiwans Musikindustrie durchlief das goldene Zeitalter der Plattenläden (1990er), den Schlag durch die Piraterie-Krise, bis 2004 KKBOX in Taiwan ein monatliches legales Streaming-Angebot startete, und schließlich zum heutigen Eintritt internationaler Plattformen wie Spotify und Apple Music. Dieser Transformationsprozess veränderte die Konsumgewohnheiten des Publikums und formte die kreative Ökologie der Musiker neu – von der Abhängigkeit von Plattenverkäufen hin zu Streaming-Daten und Live-Einnahmen.
 
 Taiwans Erfahrung besitzt in den ähnlichen digitalen Transformationsgeschichten Asiens Referenzwert. Der Text beginnt in den 1990ern zur Blütezeit der Platten und verfolgt den Weg bis zum heutigen Streaming-Ökosystem.
 
@@ -80,11 +80,11 @@ Angesichts der Krise versuchte die Plattenindustrie verschiedene Gegenmaßnahmen
 
 Doch keine dieser Maßnahmen konnte die Pirateriewelle aufhalten. Die traditionelle Plattenindustrie brauchte dringend ein neues Geschäftsmodell.
 
-## Taiwans Pionierleistung beim Streaming (2005–2010)
+## Taiwans Pionierleistung beim Streaming (2004–2010)
 
 ### KKBOX: Taiwans eigengewachsenes Monatsabo-Streaming
 
-Im Oktober 2005 ging **KKBOX**, gegründet von Chien Min-yi, Lin Kuan-chun und Hsu An-te, in Taiwan online und bot per Monatsabo legales Musik-Streaming an, später expandierte es nach Hongkong, Macau, Singapur, Malaysia und Japan. [^3] Der weltweit erste On-Demand-Abo-Streaming-Dienst war der US-amerikanische Rhapsody (Dezember 2001) [^4]; KKBOX kam vier Jahre später, aber drei Jahre vor Spotify.
+Im Oktober 2004 ging **KKBOX**, gegründet von Chien Min-yi, Lin Kuan-chun und Hsu An-te, in Taiwan online und bot per Monatsabo legales Musik-Streaming an, später expandierte es nach Hongkong, Macau, Singapur, Malaysia und Japan. [^3][^8] Der weltweit erste On-Demand-Abo-Streaming-Dienst war der US-amerikanische Rhapsody (Dezember 2001) [^4]; KKBOX kam knapp drei Jahre später, aber vier Jahre vor Spotify.
 
 KKBOX' Kernkonzept war „jederzeit, überall Musik hören“: Man zahlt einen festen Monatsbeitrag und kann sofort hören, was man will.
 
@@ -228,7 +228,7 @@ Für Hörer steht mehr Musik zur Auswahl als in jeder Epoche zuvor, doch dieser 
 
 [^2]: [CommonWealth Magazine — Piraterie trifft Plattenindustrie hart](https://www.gvm.com.tw/article/9602) — Der inländische Musikjahreswert schrumpfte vom Höchststand 1997 von 12,3 Mrd. NT$ auf 4,5 Mrd. NT$ 2003.
 
-[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Start Oktober 2005 in Taiwan, gegründet von Chien Min-yi, Lin Kuan-chun, Hsu An-te; 2006 Start der Music Awards; Juli 2020 zuerst in Taiwan Lossless, 2021 Upgrade auf Hi-Res.
+[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Gegründet von Chien Min-yi, Lin Kuan-chun, Hsu An-te; 2006 Start der Music Awards; Juli 2020 zuerst in Taiwan Lossless, 2021 Upgrade auf Hi-Res.
 
 [^4]: [Rhapsody (Online-Musikdienst) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Online am 3. Dezember 2001, erster Dienst mit unbegrenztem On-Demand-Abo-Streaming.
 
@@ -237,3 +237,5 @@ Für Hörer steht mehr Musik zur Auswahl als in jeder Epoche zuvor, doch dieser 
 [^6]: [No Party for Cao Dong 〈大風吹〉 offizielles MV — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Hochgeladen Februar 2018, ca. 15,97 Mio. Aufrufe Stand Oktober 2026.
 
 [^7]: [Mayday Online-Konzert — TechNews, 2020-07-04](https://technews.tw/2020/07/04/online-concert-by-mayday/) — 31. Mai „Plötzlich möchte ich dich so sehr sehen“, über zehn Plattformen, an einem Tag kumulativ ca. 42,44 Mio. Aufrufe.
+
+[^8]: [Business Next: Bericht über das KKBOX-Modell (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Bericht vom November 2005: Test des Musikbrowsers im Juni 2004, offizieller Start im Oktober desselben Jahres

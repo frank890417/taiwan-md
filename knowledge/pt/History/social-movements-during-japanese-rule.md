@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-17T03:16:05.602106+00:00'
 ---
 
@@ -164,7 +164,7 @@ Esses 677 documentos de vigilância policial japonesa hoje repousam no Museu de 
 
 Registram como as pessoas de uma era tentaram, nas frestas do colonialismo, abrir espaço para seus próprios assuntos — com petições, com prontuários, com assembleias fundadoras, com comícios no campo, com declarações em salas fechadas. Registram também como esses esforços se esgotaram na desconfiança mútua, antes mesmo de o império ter chance de agir.
 
-No funeral de massa de 5.000 pessoas por Chiang Wei-shui, ninguém sabia da outra guinada brusca no destino de Taiwan em 1945; ninguém sabia que o grito "Os compatriotas devem unir-se" reapareceria meio século depois em comícios políticos de contexto totalmente diverso. O treinamento organizativo e a consciência política deixados por aquele movimento continuaram submersos após o [Incidente 2-28](/knowledge/History/二二八事件), para ressurgir sob outra forma na [transição democrática de Taiwan](/knowledge/History/台灣民主轉型).
+No funeral de massa de 5.000 pessoas por Chiang Wei-shui, ninguém sabia da outra guinada brusca no destino de Taiwan em 1945; ninguém sabia que o grito "Os compatriotas devem unir-se" reapareceria meio século depois em comícios políticos de contexto totalmente diverso. O treinamento organizativo e a consciência política deixados por aquele movimento continuaram submersos após o [Incidente 2-28](/pt/history/228-incident/), para ressurgir sob outra forma na [transição democrática de Taiwan](/pt/history/taiwan-democratization/).
 
 A história raramente avança como as pessoas imaginam. Os homens e mulheres daquele tempo usaram todos os meios que conheciam, deixando estes documentos, estas fraturas, e o fato inegável de 5.000 pessoas surgindo espontaneamente numa tarde. Isso, talvez, seja a última coisa que aquela era legou — e que não se pode falsificar.
 

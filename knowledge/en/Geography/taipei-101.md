@@ -1,22 +1,22 @@
 ---
-title: 'Taipei 101: From "Watchdog" to "Golden Snake," the Political, Economic, and Feng Shui Gamble of a Landmark'
-description: "During the earthquake on March 31, 2002, a construction crane at the site, which had already reached the 56th floor, snapped, claiming the lives of five workers. Taipei 101 was Taiwan's first major BOT project; standing 508 meters tall, it held the title of the world's tallest building for six years after its completion in 2004. A 660-ton Tuned Mass Damper, 5.5 meters in diameter, is suspended between the 87th and 92nd floors, reducing sway by 30% to 40%. In 2014, Ting Hsin's attempt to sell shares to Malaysia's IOI Group failed due to government opposition. With a total construction cost of approximately NT$58 billion and a 70-year operating concession, it received dual Platinum certification for LEED v5 and WELL v2 in 2025. In January 2026, Alex Honnold completed a free solo ascent in 92 minutes."
+title: 'Taipei 101: From "Watchdog" to "Golden Snake"—The Political, Economic, and Feng Shui Gamble of a Landmark'
+description: "During the March 31, 2002 earthquake, a construction crane snapped at the 56th floor, killing five workers. Taipei 101 was Taiwan's first major BOT project; standing 508 meters tall, it was the world's tallest building for six years after its 2004 completion. It features a 660-ton Tuned Mass Damper between floors 87 and 92 to reduce sway by 30–40%. In 2014, a proposed share sale by Ting Hsin to Malaysia's IOI Group was blocked by the government. The building holds a 70-year surface right; in 2025, it achieved dual LEED v5 and WELL v2 Platinum certifications. In January 2026, Alex Honnold completed a free solo ascent in 92 minutes."
 date: 2026-05-04
 category: 'Geography'
 tags:
   [
     'Taipei 101',
-    'C.Y. Lee',
+    'Kris Yao',
     'Chen Shui-bian',
-    'Feng Shui Architecture',
+    'Feng Shui architecture',
     'BOT',
-    'Equity Dispute',
+    'equity dispute',
     'Alex Honnold',
-    'Damper',
-    'Green Building',
-    'World Record',
-    "New Year's Eve Fireworks",
-    'Social Cost',
+    'Tuned Mass Damper',
+    'green building',
+    'world record',
+    "New Year's fireworks",
+    'social cost',
   ]
 subcategory: '地標'
 author: 'Taiwan.md Contributors'
@@ -27,140 +27,144 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'bbd36e9211'
-sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
-sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-12-18T16:05:02.764556+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:a8119284312d2bfb'
+sourceBodyHash: 'sha256:76f3a4cbb2c1da88'
+translatedAt: '2026-12-24T16:28:49+08:00'
 ---
 
-# Taipei 101: From "Watchdog" to "Golden Snake" — The Political Economy and Feng Shui Gamble of a Landmark
+# Taipei 101: From "Watchdog" to "Golden Snake"—The Political, Economic, and Feng Shui Gamble of a Landmark
 
-At 2:52 PM on March 31, 2002, a magnitude 6.8 earthquake struck Taipei. At the Taipei 101 construction site, which had already risen to the 56th floor, two tower cranes over 200 meters tall snapped and crashed to the ground, killing five workers[^1]. This tragedy nearly ended the audacious plan to build the world's tallest building in an earthquake zone. Yet the tower not only stood firm — in January 2026, it welcomed American climbing legend Alex Honnold, who free-soloed to the summit in just 92 minutes, giving a global livestream audience an intimate look at every inch of this "treasure basin"[^2].
+At 2:52 PM on March 31, 2002, a magnitude 6.8 earthquake struck Taipei. At the Taipei 101 construction site, which had already reached the 56th floor, two tower cranes over 200 meters high snapped and crashed to the ground, claiming the lives of five workers[^1]. This tragedy nearly aborted the project to "build the world's tallest building in an earthquake zone." However, this tower ultimately not only stood firm but also welcomed American climbing legend Alex Honnold in January 2026; he completed a free solo ascent in just 92 minutes, allowing a global live audience to see every inch of this "treasure bowl"[^2].
 
-> **At a glance (30 seconds):** Taipei 101 stands 508 meters tall and held the title of world's tallest building from 2004 to 2010. It is not merely an engineering masterpiece but also Taiwan's first large-scale BOT project. Its planning evolved from an original 59-floor "one tall, two low" configuration into the 101-floor monolithic tower seen today, shaped by political and economic maneuvering. The building is deeply rooted in Eastern feng shui logic, and its shifting equity stakes reflect the political sensitivity of owning a national landmark. Honnold's 2026 extreme ascent once again thrust this "feng shui tower" — blending mysterious upper-level spaces with modern green building technology — into the global spotlight.
+> **30-Second Overview:** Standing 508 meters tall, Taipei 101 held the title of the world's tallest building from 2004 to 2010. It is not merely an engineering masterpiece but also Taiwan's first major Build-Operate-Transfer (BOT) project. Its design evolved through political and economic maneuvering from an initial 59-story "one high, two low" configuration into a single massive tower of 101 stories. Deeply rooted in Eastern _feng shui_ logic, the building's ownership history also reflects the political sensitivity surrounding this landmark. Honnold's extreme climb in 2026 once again thrust this "Feng Shui Tower"—a fusion of mystical high-altitude space and modern green building technology—into the international spotlight.
 
-## From "Watchdog" to 101: The Vanishing Two Buildings and the Airspace Battle
+## From "Watchdog" to 101: The Disappearing Buildings and Aviation Height Gambles
 
-The original form of Taipei 101 was not the solitary bamboo-stalk tower we know today. In the early 1990s, under the name "Taipei International Financial Center," the initial design called for just 59 floors in a "one tall, two medium" configuration — a central high-rise flanked by two approximately 20-story buildings[^3].
+The original appearance of Taipei 101 was not the solitary bamboo-stalk shape we see today. In the early 1990s, it was planned as the "Taipei International Financial Center," with an original design consisting of only 59 floors in a "one high, two middle" configuration—a central skyscraper flanked by two approximately 20-story buildings[^3].
 
-This design drew criticism from figures such as Jeffrey Koo Jr., chairman of Chinatrust Financial Holding, who remarked that the three-building layout resembled a "watchdog" guarding the Xinyi Special District[^4]. A more practical challenge came from Songshan Airport's height restrictions. Then-Mayor Chen Shui-bian, acting on advice from Central Bank Vice Governor Peng Huan-nan, argued that building public housing on such prime land was a waste and that an international financial landmark should be erected instead[^5].
+This design was criticized at the time by figures such as Ku Chung-liang, Chairman of CTBC Financial Holding, who argued that the arrangement of the three buildings looked like a "watchdog" guarding the Xinyi Planning District[^4]. More practical challenges arose from the flight height restrictions of Songshan Airport. Then-Taipei Mayor Chen Shui-bian (陳水便) took advice from Peng Huai-nan (彭淮南), then Deputy Governor of the Central Bank, believing it would be a waste to build government housing in such a prime district and that an international financial landmark should be constructed instead[^5].
 
-To break through the height limit, Chen coordinated with the central government on a strategy of "keeping the runway, changing the flight path," successfully relaxing airspace restrictions over the Xinyi District[^6]. The building plan then jumped from 59 floors to 66 (symbolizing "double prosperity" in Chinese numerology), then to 77 as proposed by Lin Hung-ming (Lucky 7), and finally settled on 101 floors to convey the meaning of "surpassing a hundred — a new century, a new beginning." The floor area originally allocated to the two flanking buildings was consolidated entirely into the main tower, creating the singular giant column on Taipei's skyline today[^7].
+To break through the height restrictions, Chen Shui-bian coordinated with the central government. Through a strategy of "keeping the runway unchanged but altering the flight path," they successfully relaxed the aviation height limits for the Xinyi District[^6]. The building plan subsequently jumped from 59 floors to 66 floors—symbolizing "smooth progress" (_liù liù dà shùn_)—and then to a 77-floor proposal by Lin Hung-ming (林鴻明) representing "Lucky 7." Ultimately, to pursue the meaning of "surpassing one hundred and new millennium rebirth," the plan was finalized at 101 floors. The volume of the original flanking buildings was consolidated into the main tower, creating the singular giant pillar on today's Taipei skyline[^7].
 
-> 📝 **Curator's note:** The height of Taipei 101 was not calculated — it was the result of political will and cultural symbolism being continuously stacked on top of each other.
+> 📝 **Curator's Note:** The height of Taipei 101 was not merely calculated; it was the result of continuous increments driven by political will and cultural symbolism.
 
-## The Political Sensitivity Behind the Equity: Who Gets to Own Taiwan's Landmark?
+## Political Sensitivity Behind Equity: Who Can Own Taiwan's Landmark?
 
-As a BOT project, Taipei 101's 70-year operating rights sit atop a complex web of political-business maneuvering. The evolution of the building's ownership structure is often more dramatic than the architecture itself.
+As a BOT project, the 70-year operating rights behind Taipei 101 involve complex political and business maneuvering. The evolution of the building's ownership structure has often been more dramatic than the architecture itself.
 
-In 2014, the Ting Hsin International Group, then a major shareholder, attempted to sell its stake to Malaysia's IOI Group amid public backlash over food safety scandals. The deal was met with fierce opposition from the Taiwanese government, with financial authorities unanimously declaring that "a national landmark cannot be sold to foreign investors," fearing the loss of sovereign control over a national symbol. The transaction ultimately collapsed[^8].
+In 2014, the Ting Hsin (頂新) Group, which held a major stake, faced intense public pressure due to food safety scandals and attempted to sell its shares to Malaysia's IOI Group. However, this transaction was met with strong opposition from the Taiwan government. Financial leaders collectively emphasized that "a landmark cannot be sold to foreign capital," fearing a loss of control over a national symbol; ultimately, the deal fell through[^8].
 
-Japan's ITOCHU Corporation subsequently stepped in, at one point holding nearly 37% of shares. In 2025, ITOCHU reduced its holdings for financial reporting reasons, selling shares to Taiwanese public-sector banks and pushing public ownership back above 70%[^9]. In early 2026, an affiliate of the Hung Tai Group acquired approximately 15.1% of shares at auction for NT$8.6 billion, becoming the largest domestic private shareholder and continuing to influence the landmark's operational control[^10].
+Subsequently, Japan's ITOCHU Corporation intervened and at one point held nearly 37% of the shares. As of 2025, ITOCHU reduced its holdings due to financial reporting considerations, selling shares to Taiwan's state-owned banks, which brought the public sector's shareholding ratio back above 70%[^9]. In early 2026, an affiliate of the Hung Tai (宏泰) Group acquired approximately 15.1% of the shares in an auction for NT$8.6 billion, becoming the largest local private shareholder and continuing to influence the operational control of this landmark[^10].
 
-## The Heart of the Engineering Marvel: The 660-Ton Tuned Mass Damper and World Records
+## The Core of Engineering Miracles: The 660-Ton Tuned Mass Damper and World Records
 
-Taipei 101 is not only a vessel of culture and politics — it is a pinnacle of engineering. Its most famous feature is the golden sphere suspended between the 87th and 92nd floors: the **660-ton Tuned Mass Damper (TMD)**[^11].
+Taipei 101 is not only a vessel for culture and politics but also a pinnacle of engineering technology. Its most famous feature is the golden sphere suspended between the 87th and 92nd floors—the **660-ton Tuned Mass Damper (TMD)**[^11].
 
-- **The Giant Damper:** This 5.5-meter-diameter, 660-ton steel ball, welded from 41 steel plates, was the world's largest damper at the time of installation. It effectively reduces building oscillation during strong winds or earthquakes by 30% to 40%[^11]. During Typhoon Soudelor in 2015, the damper recorded a lateral swing of up to 1 meter[^12].
-- **Tourism and Culture:** Taipei 101 is one of the few buildings in the world that opens its damper to visitors. It even spawned the adorable "Damper Baby" mascot series, transforming serious engineering into an approachable cultural icon[^11].
+- **Giant Damper**: This steel sphere, 5.5 meters in diameter and weighing 660 tons, was welded from 41 steel plates and was the largest damper in the world at the time. It effectively reduces building sway by 30% to 40% during strong winds or earthquakes[^11]. During Typhoon Soudelor in 2015, the damper recorded a lateral swing of up to 1 meter[^12].
+- **Tourism and Culture**: Taipei 101 is one of the few buildings globally that allows tourists to view the damper, even spawning a cute "Damper Baby" mascot series, transforming serious engineering into an approachable cultural symbol[^11].
 
-Beyond the damper, Taipei 101 has set numerous world records and technical milestones:
+Beyond the damper, Taipei 101 has set several world records and technical achievements:
 
-- **World's Tallest Building:** Upon completion in 2004, at a height of 508 meters, it held the title of world's tallest building for six years (2004–2010)[^1].
-- **World's Fastest Elevator:** It once held the record for the world's fastest observation elevator, traveling at 1,010 meters per minute (approximately 60.6 km/h), reaching the 89th-floor observatory from the 5th floor in just 37 seconds[^13].
-- **Green Building Benchmark:** In 2025, Taipei 101 earned dual Platinum certifications under LEED v5 and WELL v2, becoming the only supertall building in the world to hold both top honors simultaneously, with a goal of achieving full-building net-zero carbon emissions by 2045[^14].
-- **Seismic Design:** The overall structural structure is designed to withstand a once-in-2,500-year earthquake and winds of up to 60 meters per second[^11].
+- **World's Tallest Building**: Upon completion in 2004, it held the title of the world's tallest building for six years (2004–2010) at a height of 508 meters[^1].
+- **World's Fastest Elevator**: It once featured the world's fastest tourist elevator, reaching speeds of 1,010 meters per minute (approx. 60.6 km/h), traveling from the 5th floor to the 89th-floor observatory in just 37 seconds[^13].
+- **Green Building Benchmark**: In 2025, Taipei 101 received dual Platinum certifications for LEED v5 and WELL v2, making it the only supertall building globally to hold both top honors, with a goal of achieving net-zero carbon emissions by 2045[^14].
+- **Seismic Design**: The overall structural design is capable of withstanding a "once-in-2,500-years" earthquake and winds of 60 meters per second[^11].
 
-## C. Y. Lee's Feng Shui Laboratory: The Treasure Basin and the Rounded Corners That Dissipate Sha
+## Lee Zu-yuan's Feng Shui Laboratory: Treasure Bowls and Rounded Corners
 
-Architect C. Y. Lee explicitly engaged feng shui consultants during the design of Taipei 101. This was not mere superstition but an attempt to deeply integrate traditional Chinese aesthetics with modern engineering[^2].
+When architect Kris Yao (李祖原) designed 101, he explicitly hired _feng shui_ masters to consult on the details. This was not mere superstition, but an attempt to deeply integrate traditional Chinese aesthetics with modern engineering[^2].
 
-- **Treasure Basin Imagery:** The tower is segmented into sections of 8 floors each, forming an "inverted trapezoid" profile. In feng shui, this symbolizes a "treasure basin," but in climbing terms, it increases the difficulty — Honnold had to maintain a constant "leaning back" posture as he ascended[^2].
-- **Ancient Coins and Ruyi Scepters:** The 26th-floor exterior is adorned with giant ancient coin and ruyi (wish-granting scepter) motifs, intended to guard Taipei's financial artery and to soften the sharp visual impression of the glass curtain wall[^2].
-- **Rounded Corners to Dissipate Sha:** All corners of Taipei 101 are rounded. Physically, this reduces wind-induced oscillation; in feng shui terms, it neutralizes the "blade sha" (sharp-edge negative energy) generated by supertall buildings, embodying a posture of coexistence with the urban environment[^2].
+- **Treasure Bowl Imagery**: The building is divided into sections of eight floors each, presenting an "inverted trapezoid" structure. In _feng shui_, this symbolizes a _jùbǎopén_ (treasure bowl), though in engineering terms, it increased climbing difficulty, forcing Honnold to remain in a constant "leaning back" position during his ascent[^2].
+- **Ancient Coins and Ruyi**: The exterior walls of the 26th floor are decorated with large ancient coins and _rúyì_ (scepter) patterns, intended to protect Taipei's financial arteries and visually soften the sharpness of the glass curtain wall[^2].
+- **Rounding to Neutralize Sha**: The corners of 101 are designed with curves. Physically, this reduces sway caused by wind pressure; in _feng shui_, it neutralizes the "blade _sha_" (sharp energy) generated by ultra-tall buildings, demonstrating a posture of coexistence with the city[^2].
 
-## The Mystery Zone Above the 92nd Floor: Summit 101 and Honnold's Rappel
+## The Mysterious Zone Above Floor 92: Summit 101 and Honnold's Rappel
 
-For most visitors, the journey ends at the 89th-floor observatory. But floors 92 through 101 have long been known as the "Mystery Zone." This area includes communication floors and the interior of the spire, accessible only to authorized personnel. Rumors persist that the 101st floor houses an extremely exclusive VIP club called "Summit 101," which hosts only the world's top political leaders and dignitaries — its details have never been publicly disclosed[^15].
+While most tourists end their journey at the 89th-floor observatory, floors 92 through 101 have long been known as the "mysterious zone." This area includes telecommunications floors and the interior of the spire, accessible only to authorized personnel. Rumors suggest that the 101st floor houses an extremely secretive VIP club called "Summit 101," which exclusively hosts top global dignitaries and guests, with details never disclosed to the public[^15].
 
-In January 2026, after Alex Honnold reached the summit, he did not climb back down. Instead, he donned safety gear and **rappelled** the full 508 meters to the ground[^2]. He later revealed that despite the global spectacle of the livestream, Netflix had paid him an "embarrassing amount," adding that "I would have done it for free, just to be allowed up there"[^16].
+In January 2026, after reaching the summit, Alex Honnold did not free solo his way down; instead, he donned safety gear and **rappelled** all the way down from the 508-meter height[^2]. He later revealed that although the livestream shocked the world, the payment from Netflix was an "embarrassing amount," even stating, "I would climb for free just to let me go up"[^16].
 
 ## Financial and Operational Status of the BOT Project
 
-As Taiwan's first large-scale BOT project, Taipei 101 had a total construction cost of approximately NT$58 billion (roughly US$1.9 billion), with a 70-year operating concession that will end with a gratuitous transfer to the Taipei City Government[^1][^17]. The project was not only an engineering challenge but also a financial and operational success story.
+As Taiwan's first major BOT project, the winning team secured the project for NT$20.68889 billion. The Taipei City Government provided the land and established a surface right, granting operating rights for the building for 70 years[^1][^24]. While official final construction costs were not found, Wikipedia records the cost at approximately NT$60 billion, which was roughly US$1.9 billion at the time[^25]. This project was not only an engineering challenge but also a model of financial and operational success.
 
-- **King of Land Prices:** Taipei 101 and its surrounding land have repeatedly been crowned the "King of Land Prices" (地王), the most expensive real estate in Taiwan, reflecting its commercial value and catalytic role in the development of the Xinyi District[^18].
-- **Revenue Performance:** Its shopping center has long led all department stores in Taiwan by revenue, generating over NT$20 billion annually, with tenants dominated by financial and technology firms including international companies such as Google[^19].
-- **Demonstration Effect:** The success of Taipei 101 provided valuable experience and a model for subsequent large-scale public infrastructure projects in Taiwan adopting the BOT model.
+- **Real Estate Dominance**: Taipei 101 and its surrounding land have held the title of "land king" (highest value) for consecutive years, reflecting its commercial value and its role in driving development in the Xinyi District[^18].
+- **Revenue Performance**: The shopping mall's revenue has long led Taiwan's department store industry, with annual revenues exceeding NT$20 billion. Tenants are primarily financial and technology companies, including international corporations like Google[^19].
+- **Demonstrative Significance**: The success of Taipei 101 provided valuable experience and a template for subsequent large-scale public construction projects in Taiwan using the BOT model.
 
-## The Controversy and Social Cost of Honnold's Ascent
+## Controversies and Social Costs of Honnold's Climb
 
-While Alex Honnold's free solo of Taipei 101 captured global attention, it was not without controversy:
+While Alex Honnold's free solo ascent of Taipei 101 garnered global attention, it also brought controversy:
 
-- **Ethical Debate:** Some in the climbing community and among viewers criticized his actions as "reckless" and "selfish," particularly given that he is a father of two, raising questions about the ethical boundaries of livestreamed extreme sports[^20].
-- **Climbing Difficulty:** Although the route was relatively "controllable" for Honnold (approximately grade 5.11), the custom-designed sections — including the bamboo-steel dragon features — combined with livestream delays and shifting weather, kept the challenge full of variables[^2].
+- **Ethical Debate**: Some members of the climbing community and viewers criticized his actions as "reckless" and "selfish," especially considering he is a father of two, questioning the ethical boundaries of livestreaming extreme sports[^20].
+- **Climbing Difficulty**: Although the route was relatively "controllable" for Honnold (approximately 5.11 grade), customized features like bamboo joints and steel dragons, combined with livestream delays and weather changes, made the challenge full of variables[^2].
 
-Additionally, the early development of Taipei 101 also involved social costs:
+Furthermore, the early development of Taipei 101 faced considerations regarding social costs:
 
-- **Relocation and Land Disputes:** During the initial development of the Xinyi Special District, there were relocation issues involving some military dependents' villages (眷村) and Army housing. Although the Taipei 101 site itself was not directly on a village, the broader district development still entailed land acquisition and resident resettlement costs[^21].
+- **Relocation and Land Disputes**: During the early stages of the Xinyi Planning District development, there were issues regarding the relocation of certain military dependents' villages (_juàncūn_) and army housing. Although the Taipei 101 site was not directly located on a village, the development of the entire area involved social costs related to land expropriation and resident resettlement[^21].
 
-## Other Notable Dimensions
+## Other Notable Aspects
 
-- **Fireworks and Cultural Events:** Taipei 101's New Year's Eve fireworks show has become a world-famous annual event, drawing crowds of hundreds of thousands. It was among the first skyscraper-based fireworks displays in the world, transforming the building itself into a massive platform for artistic performance[^22].
-- **Underground and Podium:** Beyond the soaring tower, Taipei 101's podium houses a large shopping mall and food court featuring international luxury brands and specialty dining, making it a major commercial and tourist landmark in Taipei[^23].
-- **Environmental Challenges:** Despite its engineering excellence, Taipei 101 sits in an earthquake zone approximately 200 meters from the Mountain Foot Fault, making its seismic design and ongoing maintenance all the more critical and complex[^1].
-- **Recent Developments:** The observatory continues to undergo upgrades, and there have been reports that the 101st-floor VIP club "Summit 101" may open on a limited basis in the future, giving more people a chance to glimpse this mysterious space[^15].
+- **Fireworks and Cultural Events**: Taipei 101's New Year's Eve fireworks show has become a world-renowned annual event, attracting hundreds of thousands of people. It was one of the first examples of skyscraper-style fireworks, transforming the building itself into a massive artistic performance platform[^22].
+- **Underground and Podium Levels**: In addition to the soaring tower, the podium of Taipei 101 houses a large shopping mall and food courts, gathering international luxury brands and specialty dining, making it a vital commercial and tourist landmark in Taipei[^23].
+- **Environmental Challenges**: Despite its excellent engineering, Taipei 101 is located in an earthquake zone only about 200 meters from the foot of a mountain fault, making its seismic design and maintenance even more critical and complex[^1].
+- **Recent Developments**: The observatory continues to upgrade, and there have been reports that the "Summit 101" VIP club on the 101st floor may eventually open with limited access, offering more people a chance to glimpse this mysterious space[^15].
 
-## Coda: The Golden Snake at Sunset
+## Afterglow: The Golden Snake Under the Sunset
 
-Standing on the 89th-floor observatory as the sun sets in the west, you can see the Tamsui River winding through the Taipei Basin, its shimmering surface transforming into a "golden snake." This image captures the essence of Taipei 101: it is a stable fulcrum built atop shifting geology and complex political economy, and simultaneously a fusion of engineering miracle and cultural symbol.
+Standing on the 89th-floor observatory as the sun sets, you can see the Tamsui River winding through the Taipei Basin, shimmering like a "golden snake." This sight encapsulates the essence of Taipei 101: it is a stable fulcrum built upon shifting geology and complex politics, as well as a fusion of engineering miracles and cultural symbols.
 
-The number 101 represents a beginning in binary and transcendence in culture. It is not merely a tower that can "fly" — it is a living, evolving chronicle of political economy and culture, symbolizing Taiwan's soft power of constantly rising and pursuing excellence in the face of challenge.
+The number 101 represents a beginning in binary and transcendence in culture. It is not just a tower that can "fly," but a living history of evolving politics, economics, and culture, symbolizing Taiwan's soft power—constantly moving upward and pursuing excellence amidst challenges.
 
 ## References
 
-[^1]: [Office of the President: President Attends Taipei 101 Opening Ceremony](https://www.president.gov.tw/NEWS/9106) — Official record from the Office of the President, Republic of China (Taiwan), detailing the 2004 opening ceremony and the impact of the 3/31 earthquake on construction.
+[^1]: [Presidential Office News: President Attends Taipei 101 Opening Ceremony](https://www.president.gov.tw/NEWS/9106) — Official record from the Republic of China Presidential Office, detailing the background of the 2004 opening ceremony and the impact of the 331 earthquake on engineering.
 
-[^2]: [City Magazine: Honnold's Taipei 101 Climb Broadcasts Feng Shui Ingenuity to the World!](https://city.gvm.com.tw/article/127661) — In-depth analysis of Alex Honnold's 2026 ascent details, C. Y. Lee's feng shui design logic, and architectural craftsmanship.
+[^2]: [Urban Studies: Honnold Climbs Taipei 101 with Hidden Feng Shui Ingenuity, Broadcast Globally!](https://city.gvm.com.tw/article/127661) — In-depth analysis of Alex Honnold's 2026 climb details, Kris Yao's _feng shui_ design logic, and architectural craftsmanship.
 
-[^3]: [Medium: "From 0 to 101" — The Trials of the Tallest Building](https://medium.com/%E5%AD%90%E8%BF%82%E7%9A%84%E8%A0%B9%E9%85%B8%E9%BD%8B/%E5%BE%9E0%E5%88%B0101-%E7%AC%AC%E4%B8%80%E9%AB%98%E6%A8%93%E7%9A%84%E7%A8%AE%E7%A8%AE%E8%80%83%E9%A9%97-16e06a2d51d6) — Documents the evolution of Taipei 101 from the original "one tall, two low" plan to the final monolithic tower.
+[^3]: [Medium: "From 0 to 101"—The Various Trials of the World's Tallest Building](https://medium.com/%E5%AD%90%E8%BF%82%E7%9A%84%E8%A0%B9%E9%85%B8%E9%BD%8B/%E5%BE%9E0%E5%88%B0101-%E7%AC%AC%E4%B8%80%E9%AB%98%E6%A8%93%E7%9A%84%E7%A8%AE%E7%A8%AE%E8%80%83%E9%A9%97-16e06a2d51d6) — Records the evolution of Taipei 101 from its original "one high, two low" plan to the final single structure.
 
-[^4]: [Threads: I Bet No One in Taiwan Has Seen the Original 101](https://www.threads.com/@ben_lin0621/post/DUSvHFRknLZ/) — Reveals the historical anecdote of the early plan being rejected by the business community for resembling a "watchdog."
+[^4]: [Threads: I Bet No One in Taiwan Has Seen the Predecessor of 101](https://www.threads.com/@ben_lin0621/post/DUSvHFRknLZ/) — Reveals historical anecdotes regarding early plans being rejected by the business community because the shape resembled a "watchdog."
 
-[^5]: [Mirror Media: The Past and Present Life of Taipei 101](https://www.mirrormedia.mg/story/20250103cul001) — Details how Mayor Chen Shui-bian adopted Peng Huan-nan's advice to convert public housing land into an international financial center.
+[^5]: [Mirror Media: The Past and Present of Taipei 101](https://www.mirrormedia.mg/story/20250103cul001) — Details how Mayor Chen Shui-bian adopted Peng Huai-nan's suggestions to convert government housing land into an international financial center.
 
-[^6]: [Threads: 101 Groundbreaking Was January 1998, Mayor Was Chen Shui-bian](https://www.threads.com/@yeye9999/post/DUAERMljwZJ/) — Records Chen Shui-bian's coordination with the central government to relax airspace restrictions, elevating the plan from 66 to 101 floors.
+[^6]: [Threads: 101 Groundbreaking was in January 1998, the Mayor was Chen Shui-bian](https://www.threads.com/@yeye9999/post/DUAERMljwZJ/) — Records the key decision where Chen Shui-bian coordinated with the central government to relax height limits, raising the plan from 66 floors to 101.
 
-[^7]: [Liberty Times Finance: Why Is Taipei 101 101 Floors? Lin Hung-ming Reveals the Secret](https://ec.ltn.com.tw/article/breakingnews/3834325) — Interview with Taipei 101 catalyst Lin Hung-ming, revealing the cultural significance behind the change from 77 to 101 floors.
+[^7]: [Liberty Times Finance: Why is Taipei 101 101 Floors? Lin Hung-ming Reveals Secrets](https://ec.ltn.com.tw/article/breakingnews/3834325) — An interview with Taipei 101 catalyst Lin Hung-ming, uncovering the cultural significance of changing the floor count from 77 to 101.
 
-[^8]: [The News Lens: Ting Hsin's Sale of 101 Stake in Jeopardy? Three Financial Chiefs Oppose Sale to Foreign Investors](https://www.thenewslens.com/article/10113) — Reports on the political and economic background of the government blocking Ting Hsin's attempted sale of shares to Malaysia's IOI Group in 2014.
+[^8]: [The News Lens: Will Ting Hsin's Sale of 101 Change? Three Financial Giants Oppose Equity Sale to Foreign Capital](https://www.thenewslens.com/article/10113) — Reports on the political and economic background of the 2014 attempt by Ting Hsin to sell shares to Malaysia's IOI Group, which was blocked by the government.
 
-[^9]: [Threads: 101 Valuation and Equity Structure, March 2025](https://www.threads.com/@marktosay/post/DT-N_M7FIlQ/) — Analyzes the 2025 equity shift as Japanese firm ITOCHU sold shares to public-sector financial groups and the financial considerations involved.
+[^9]: [Threads: 101 Valuation and Equity Structure March 2025](https://www.threads.com/@marktosay/post/DT-N_M7FIlQ/) — Analyzes the equity changes and financial considerations of the Japanese firm ITOCHU selling shares to the quasi-state-owned group in 2025.
 
-[^10]: [Economic Daily News: Hung Tai Wins Taipei 101 Equity Auction](https://money.udn.com/money/story/5613/9322341) — Reports on the February 2026 acquisition of a 15.1% stake by the Hung Tai Group, making it the largest domestic private shareholder.
+[^10]: [Economic Daily News: Hung Tai Wins Taipei 101 Equity Auction](https://money.udn.com/money/story/5613/9322341) — Reports on the latest developments in February 2026, where Hung Tai Group acquired a 15.1% stake to become the largest local private shareholder.
 
-[^11]: [Taipei 101 Official Website: Tuned Mass Damper](https://www.taipei-101.com.tw/tw/story/damper.aspx) — Official Taipei 101 introduction to the damper, including its function, dimensions, and cultural significance.
+[^11]: [Taipei 101 Official Website: Tuned Mass Damper](https://www.taipei-101.com.tw/tw/story/damper.aspx) — Introduction to the damper on the Taipei 101 official website, including its function, dimensions, and cultural significance.
 
-[^12]: [NTDTV: Taipei 101 Damper Swings 100 cm During Typhoon Soudelor, Setting Record](https://www.ntdtv.com.tw/b5/20150808/video/153910.html) — Reports the historical record of Taipei 101's damper oscillation during Typhoon Soudelor in 2015.
+[^12]: [NTDTV: 101 Damper Sets Record with 1-Meter Sway During Typhoon Soudelor](https://www.ntdtv.com.tw/b5/20150808/video/153910.html) — Reports on the historical record of the Taipei 101 damper's movement during Typhoon Soudelor in 2015.
 
-[^13]: [Taipei 101 Official Website: World's Fastest Elevator](https://www.taipei-101.com.tw/tw/story/elevator.aspx) — Official Taipei 101 introduction to elevator speed and world records.
+[^13]: [Taipei 101 Official Website: World's Fastest Elevator](https://www.taipei-101.com.tw/tw/story/elevator.aspx) — Introduction to elevator speeds and world records on the Taipei 101 official website.
 
-[^14]: [Business Weekly: Taipei 101 Earns LEED v5 Platinum Certification with World's Highest Score](https://www.businessweekly.com.tw/business/indep/1005824) — Reports on the process and significance of Taipei 101 obtaining dual LEED v5 and WELL v2 Platinum certifications.
+[^14]: [Business Weekly: Taipei 101 Earns LEED v5 Platinum Certification with Highest Global Score](https://www.businessweekly.com.tw/business/indep/1005824) — Reports on the process and significance of Taipei 101 receiving dual LEED v5 and WELL v2 Platinum certifications.
 
-[^15]: [Tatler Asia: Without a Grandmother's Divination, There Would Be No Taipei 101?](https://www.tatlerasia.com/power-purpose/business/taipei-101-building-new-book) — Explores behind-the-scenes stories of Taipei 101, including the mysterious 101st-floor space and the social costs of early development.
+[^15]: [Tatler Asia: Without Grandma's Divination, There Would Be No Taipei 101?](https://www.tatlerasia.com/power-purpose/business/taipei-101-building-new-book) — Explores the secrets behind Taipei 101, including the mysterious space on the 101st floor and early development social costs.
 
-[^16]: [Yahoo News: Alex Honnold Says Netflix Paid "Embarrassing Amount"](https://sports.yahoo.com/articles/alex-honnold-says-netflix-paid-165959336.html) — Cites Alex Honnold's post-climb interview, revealing the compensation controversy and personal motivation behind his Taipei 101 ascent.
+[^16]: [Yahoo News: Alex Honnold Says Netflix Paid “Embarrassing Amount”](https://sports.yahoo.com/articles/alex-honnold-says-netflix-paid-165959336.html) — Quotes Alex Honnold's post-climb interview, revealing controversy over his payment for climbing Taipei 101 and his personal motivation.
 
-[^17]: [Ministry of the Interior, Construction and Planning Agency: Taipei 101 Structural Construction Supervision Record](https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/646/14479298321.pdf) — Official Ministry document noting Taipei 101 as a BOT project and related planning details.
+[^17]: [Ministry of the Interior Construction and Planning Agency: Taipei 101 Building Structural Engineering Supervision Records](https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/646/14479298321.pdf) — Official Ministry of the Interior document mentioning Taipei 101 as a BOT project and related planning.
 
-[^18]: [Liberty Times: Taipei 101 Titles as King of Land Prices for 11 Consecutive Years](https://ec.ltn.com.tw/article/breakingnews/3805898) — Reports on Taipei 101 and its surrounding land repeatedly claiming the highest land price designation in Taiwan.
+[^18]: [Liberty Times: Taipei 101 Holds "Land King" Title for 11 Consecutive Years](https://ec.ltn.com.tw/article/breakingnews/3805898) — Reports on Taipei 101 and its surrounding land consistently ranking as the highest value area.
 
-[^19]: [Economic Daily News: Taipei 101 Mall Revenue Hits New High](https://money.udn.com/money/story/5612/7689000) — Reports on the revenue performance and tenant profile of the Taipei 101 shopping mall.
+[^19]: [Economic Daily News: Taipei 101 Mall Revenue Hits New High](https://money.udn.com/money/story/5612/7689000) — Reports on the revenue performance and tenant overview of the Taipei 101 mall.
 
-[^20]: [Daily Mail: 'Reckless' and 'Selfish' Alex Honnold Faces Backlash](https://www.dailymail.co.uk/sport/football/article-15500969/Alex-Honnold-skycraper-Netflix-free-solo-climb-Sanni-family.html) — Reports criticism from some quarters of public opinion following Alex Honnold's Taipei 101 climb.
+[^20]: [Daily Mail: 'Reckless' and 'selfish' Alex Honnold faces backlash](https://www.dailymail.co.uk/sport/football/article-15500969/Alex-Honnold-skycraper-Netflix-free-solo-climb-Sanni-family.html) — Reports on public criticism following Alex Honnold's climb of Taipei 101.
 
-[^21]: [Watchinese Magazine: Historical Footsteps Framed with 101 — Taipei's First Military Dependents' Village "44 South Village"](https://www.watchinese.com/article/2026/28357) — Mentions the historical connection between Xinyi Special District development and 44 South Village, indirectly reflecting early land use and resident resettlement issues.
+[^21]: [Look Magazine: Historical Footprints in 101—Taipei's First Military Village "Si Si Nan Cun"](https://www.watchinese.com/article/2026/28357) — Mentions the historical link between Xinyi District development and Si Si Nan Cun, indirectly reflecting early land use and resident resettlement issues.
 
-[^22]: [Taipei 101 Official Website: New Year's Eve Fireworks](https://www.taipei-101.com.tw/tw/story/fireworks.aspx) — Official Taipei 101 introduction to the New Year's Eve fireworks event.
+[^22]: [Taipei 101 Official Website: New Year's Eve Fireworks](https://www.taipei-101.com.tw/tw/story/fireworks.aspx) — Introduction to the New Year's Eve fireworks event on the Taipei 101 official website.
 
-[^23]: [Taipei 101 Official Website: Shopping Mall](https://www.taipei-101.com.tw/tw/shopping-mall/index.aspx) — Official Taipei 101 introduction to the shopping mall, food court, and brand tenants.
+[^23]: [Taipei 101 Official Website: Shopping Mall](https://www.taipei-101.com.tw/tw/shopping-mall/index.aspx) — Introduction to the shopping mall, food courts, and brands on the Taipei 101 official website.
+
+[^24]: [The World's Tallest Building: A 12-Year History of Changes](https://www.ctee.com.tw/news/20090707700171-439901) — Commercial Times, July 7, 2009; reviews the NT$20.68889 billion winning bid and the 70-year surface/operating right regulations.
+
+[^25]: [Taipei 101 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97101) — Infobox entry recording construction costs of approximately NT$60 billion (US$1.9 billion at the time).

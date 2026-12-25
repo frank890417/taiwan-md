@@ -43,10 +43,10 @@ relatedDiary: ['2026-07-10-224934-elections-refresh']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/2026 九合一選舉.md'
-sourceCommitSha: '979985e91d'
-sourceContentHash: 'sha256:57b8751916b8f704'
-sourceBodyHash: 'sha256:c8c39491cfe61765'
-translatedAt: '2026-12-02T19:03:43.083518+00:00'
+sourceCommitSha: 'be3647e106'
+sourceContentHash: 'sha256:aa63b329cf32d85f'
+sourceBodyHash: 'sha256:9bb511a66297ccec'
+translatedAt: '2026-12-23T06:31:00.957700+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 28 November 2026, sembilan jenis jabatan dipilih secara serentak di seluruh Taiwan dengan sekitar 11.000 kursi — pemilihan walikota kota terpilih ke-9 sejak pemilihan langsung pertama pada tahun 1994, di mana 13 dari 22 kota/kabupaten dipastikan akan berganti kepemimpinan. Perbedaannya dengan masa lalu terletak pada lingkungannya: perang kognitif berbasis AI oleh Tiongkok telah terindustrialisasi, tim investigasi telah dibentuk setengah tahun sebelum pemilu, dan referendum kemungkinan besar akan kembali diikat dengan pemilihan umum. Artikel ini adalah "bab utama" untuk pemilu 2026 — posisi historis, tekanan struktural, dan variabel baru dalam sistem, ditulis bagi mereka yang ingin memahami mengapa tahun ini menjadi sangat krusial lima tahun kemudian.
@@ -224,41 +224,39 @@ Detail selengkapnya lihat: [Geography Hub](/geography) · Kumpulan artikel 22 Ka
 
 ## VI. Signifikansi Historis dari Sembilan Jabatan
 
-Istilah "sembilan-dalam-satu" tampak seolah hanya penggabungan sembilan jenis pemilihan umum, namun setiap jabatan memiliki sejarah institusionalnya masing-masing.
+Istilah "Sembilan-dalam-Satu" tampak seolah hanya penggabungan sembilan jenis pemilihan umum, namun setiap jabatan memiliki sejarah institusionalnya masing-masing.
 
-### Walikota Kota Terpilih (Spesial): Ke-4 Setelah Stabilitas Struktur Enam Kota Besar
+### Walikota Kota Terpimpin: Ke-4 Kali Setelah Stabilitas Struktur Enam Kota Besar
 
-Jabatan Walikota Kota Terpilih (Spesial) lahir saat Taipei diangkat statusnya pada tahun 1967, diperluas saat Kaohsiung diangkat pada tahun 1979, berlipat ganda saat lima kota besar diangkat statusnya pada tahun 2010, dan menjadi struktur enam kota besar seperti sekarang setelah Taoyuan diangkat statusnya pada tahun 2014[^14]. Tahun 2026 adalah kali ke-4 pemilihan serentak dilakukan setelah struktur enam kota besar ini stabil — sistem telah memasuki fase stabil, namun ekspektasi pemilih terhadap enam kota besar berbeda secara struktural dengan ekspektasi terhadap 16 kabupaten/kota lainnya: enam kota besar dianggap sebagai "tingkat semi-pusat", di mana para kandidatnya sering kali dipandang sebagai salah satu calon potensial untuk pemilihan umum 2028.
+Jabatan Walikota Kota Terpimpin lahir saat Taipei ditingkatkan statusnya pada 1967, diperluas saat Kaohsiung ditingkatkan statusnya pada 1979, berlipat ganda saat lima kota besar ditingkatkan statusnya pada 2010, dan menjadi struktur enam kota besar seperti sekarang setelah Taoyuan ditingkatkan statusnya pada 2014[^14]. Tahun 2026 adalah kali ke-4 pemilihan serentak dilakukan setelah struktur enam kota besar ini stabil — sistem telah memasuki tahap mapan, namun ekspektasi pemilih terhadap enam kota besar secara struktural berbeda dengan ekspektasi terhadap 16 kabupaten (kota). Enam kota besar dianggap sebagai "tingkat semi-pusat", di mana para kandidatnya sering kali dipandang sebagai salah satu calon potensial untuk pemilihan umum 2028.
 
-### Bupati/Walikota Kabupaten: Peta Politik 16 Wilayah Non-Kota Spesial
+### Bupati/Walikota: Peta Politik 16 Wilayah Non-Kota Terpimpin
 
-Bupati atau Walikota dari 16 kabupaten (kota) non-kota spesial — angka ini secara garis besar telah ditetapkan sejak awal implementasi otonomi daerah pada tahun 1950[^15]. Selain penyesuaian saat pengangkatan lima kota besar pada tahun 2010, peta politik 16 kabupaten/kota ini tidak mengalami perubahan besar selama lebih dari setengah abad terakhir. Hasil pemilihan dari 16 jabatan ini sering kali lebih mampu mencerminkan struktur aktual politik akar rumput di Taiwan dibandingkan dengan enam kota besar — seperti faksi lokal, jaringan kekerabatan, kepentingan industri, dan jaringan keagamaan.
+Bupati atau Walikota dari 16 kabupaten (kota) non-kota terpimpin — angka ini secara garis besar telah ditetapkan sejak awal implementasi otonomi daerah pada tahun 1950[^15]. Selain penyesuaian saat peningkatan status lima kota besar pada 2010, peta politik 16 kabupaten (kota) ini tidak mengalami perubahan besar selama lebih dari setengah abad terakhir. Hasil pemilihan dari 16 jabatan ini sering kali lebih mencerminkan struktur aktual politik akar rumput di Taiwan dibandingkan enam kota besar — seperti faksi lokal, jaringan kekerabatan, kepentingan industri, dan jaringan keagamaan.
 
 ### Anggota Dewan: Kelanjutan Sistem SNTV (Single Non-Transferable Vote) di Daerah Pemilihan Jamak
 
-Sistem anggota dewan berbeda dengan anggota legislatif (parlemen). Sejak tahun 2008, anggota legislatif telah beralih ke sistem dua suara di daerah pemilihan tunggal (wilayah + daftar proporsional), namun anggota dewan kabupaten/kota serta anggota dewan kota spesial hingga kini masih menggunakan sistem **Single Non-Transferable Vote (SNTV) di daerah pemilihan jamak** — di mana beberapa orang dipilih dari satu daerah pemilihan, pemilih hanya dapat memberikan satu suara, dan kandidat dengan perolehan suara tertinggi terpilih secara berurutan[^16]. SNTV adalah sistem lama yang ditetapkan pada tahun 1992; sementara anggota legislatif telah mengalami satu kali perubahan, sistem anggota dewan belum mengikutinya.
+Sistem anggota dewan berbeda dengan anggota legislatif (Legislator). Sejak 2008, anggota legislatif telah beralih ke sistem dua suara di daerah pemilihan tunggal (distrik + proporsional), namun anggota dewan kabupaten (kota) maupun anggota dewan kota terpimpin hingga kini masih menggunakan sistem **Single Non-Transferable Vote (SNTV) di Daerah Pemilihan Jamak** — sebuah sistem di mana satu daerah pemilihan memilih banyak orang, pemilih hanya bisa memberikan satu suara, dan mereka dengan perolehan suara tertinggi akan terpilih secara berurutan[^16]. SNTV adalah sistem lama yang ditetapkan pada tahun 1992; meskipun anggota legislatif telah mengalami satu kali perubahan, sistem anggota dewan belum mengikutinya.
 
-Desain sistem ini mendorong "persaingan antar rekan separtai" — kandidat dari partai yang sama saling berebut suara di daerah pemilihan yang sama. Bagi pemilih, sistem ini menciptakan strategi pemungutan suara yang unik: apakah akan memberikan suara kepada "kandidat pinggiran" dalam partai yang paling mungkin kalah? Inilah alasan mengapa pemilihan anggota dewan terasa sangat berbeda dengan pemilihan presiden atau anggota legislatif.
+Desain sistem ini mendorong "persaingan internal partai" — di mana kandidat dari partai yang sama saling berebut suara di daerah pemilihan yang sama. Bagi pemilih, sistem ini menciptakan strategi pemungutan suara yang unik: apakah akan memberikan suara kepada "kandidat pinggiran" dalam partai yang paling mungkin kalah? Inilah alasan mengapa pemilihan anggota dewan terasa sangat berbeda dengan pemilihan Presiden atau Legislator.
 
 Detail selengkapnya lihat: [Sistem Anggota Dewan](/id/politics/city-councilor-system-taiwan/)
 
 ### Kepala Desa/Kelurahan: Pemimpin Terpilih Paling Akar Rumput di Taiwan
 
-Terdapat 7.748 kepala desa (kelurahan) di seluruh Taiwan — jumlah ini lebih banyak daripada 6.600 gerai 7-Eleven. Sejarah jabatan ini dapat ditelusuri hingga sistem Baojia pada era penjajahan Jepang, yang kemudian berganti nama dan diteruskan setelah perang[^17]. Kepala desa/kelurahan adalah satu-satunya jabatan dalam pemilihan di Taiwan di mana **kandidat non-partai sangat dominan** — hubungan faksi dan personal jauh lebih penting daripada afiliasi partai.
+Terdapat 7.748 kepala desa (kelurahan) di seluruh Taiwan — jumlah ini lebih banyak daripada 6.600 gerai 7-Eleven. Sejarah jabatan ini dapat ditelusuri kembali ke sistem _Baojia_ pada era penjajahan Jepang, yang kemudian langsung berganti nama dan diteruskan setelah perang[^17]. Kepala desa/kelurahan adalah satu-satunya jabatan dalam pemilihan di Taiwan di mana **kandidat non-partai sangat dominan** — hubungan faksi dan personal jauh lebih penting daripada afiliasi partai.
 
-Hasil pemilihan kepala desa/kelurahan jarang masuk ke media nasional, namun ini merupakan titik kontak paling dasar dari layanan publik di Taiwan. Perhatian terhadap lansia yang tinggal sendiri, perselisihan rute truk sampah, pengelolaan pusat kegiatan komunitas, mediasi konflik antar tetangga, penyaluran tunjangan lansia, hingga penyampaian informasi pemerintah — semua pekerjaan tata kelola harian ini berada di tangan kepala desa/kelurahan.
+Hasil pemilihan kepala desa/kelurahan jarang masuk ke media nasional, namun ini adalah titik kontak paling dasar dari layanan publik di Taiwan. Perhatian terhadap lansia yang tinggal sendiri, perselisihan rute truk sampah, pengelolaan pusat kegiatan komunitas, mediasi konflik tetangga, pembagian tunjangan lansia, hingga penyampaian pesan pemerintah — semua pekerjaan tata kelola harian ini berada di tangan kepala desa/kelurahan.
 
 Detail selengkapnya lihat: [Sistem Kepala Desa/Kelurahan](/id/politics/village-chief-system/)
 
-### Kepala Distrik Masyarakat Adat: Respons Institusional agar Otonomi Tidak Dikorbankan demi Perubahan Status Wilayah
+### Kepala Distrik Penduduk Asli Pegunungan: Respons Institusional agar Peningkatan Status Tidak Mengorbankan Hak Otonomi
 
-Jabatan Kepala Distrik Masyarakat Adat Pegunungan di Kota Spesial adalah jabatan baru yang dibentuk saat Taoyuan diangkat statusnya menjadi kota spesial pada tahun 2014[^18]. Sebelumnya, posisi kepala kecamatan (鄉長) yang dipilih secara demokratis di kecamatan pegunungan akan dicabut setelah wilayah tersebut naik status menjadi kota spesial (setelah kenaikan status, kecamatan akan digantikan oleh kepala distrik yang ditunjuk). Agar hak otonomi masyarakat adat tidak hilang akibat perubahan sistem urbanisasi, Legislatif mengesahkan amandemen 《Undang-Undang Sistem Pemerintahan Daerah》 untuk membentuk jabatan baru ini — sehingga distrik masyarakat adat pegunungan di kota spesial tetap mempertahankan pemilihan otonom. Ini adalah respons institusional Taiwan terhadap prinsip bahwa "kenaikan status wilayah tidak boleh mengorbankan otonomi masyarakat adat".
+Dasar hukum bagi Kepala Distrik Penduduk Asli Pegunungan di kota terpimpin adalah amandemen "Undang-Undang Sistem Lokal" yang disahkan pada Januari 2014[^18]. Saat peningkatan status lima kota besar pada 2010, lima kecamatan pegunungan yaitu Wulai, Heping, Namasia, Taoyuan, dan Maolin diubah menjadi distrik, sehingga status pemilihan langsung bupati/camat hilang dan kepala distrik dialihkan menjadi penunjukan oleh walikota. Agar hak otonomi penduduk asli tidak tergerus akibat perubahan status administratif perkotaan, Legislatif mengamandemen undang-undang untuk menciptakan jabatan baru ini; lima distrik tersebut kembali dipilih secara langsung, sementara Distrik Fuxing langsung dipilih secara langsung pada Desember 2014 saat Taoyuan ditingkatkan statusnya. Ini adalah respons institusional Taiwan terhadap prinsip bahwa "peningkatan status tidak boleh mengorbankan otonomi penduduk asli".
 
-Saat ini, terdapat 6 distrik masyarakat adat pegunungan di kota spesial (Wulai di New Taipei, Fuxing di Taoyuan, Heping di Taichung, Namasia di Kaohsiung, Taoyuan di Kaohsiung, dan Maolin di Kaohsiung) yang akan memilih kepala distrik dan perwakilan warga distrik. Meskipun 50 kursi perwakilan warga tidaklah banyak, keberadaan sistem ini jauh lebih penting daripada jumlah kursinya — hal ini mewakili komitmen terhadap kerangka demokrasi masyarakat multietnis di Taiwan.
+Saat ini terdapat 6 distrik penduduk asli pegunungan di kota terpimpin (Wulai di New Taipei, Fuxing di Taoyuan, Heping di Taichung, Namasia di Kaohsiung, Taoyuan di Kaohsiung, dan Maolin di Kaohsiung) yang akan memilih kepala distrik dan perwakilan warga distrik. Meskipun 50 kursi perwakilan warga tidaklah banyak, keberadaan sistem ini jauh lebih penting daripada jumlah kursinya — hal ini mewakili komitmen terhadap struktur demokrasi masyarakat majemuk di Taiwan.
 
-Detail selengkapnya lihat: [Kepala Distrik Masyarakat Adat Pegunungan di Kota Spesial](/id/politics/indigenous-district-chief-system/)
-
----
+Detail selengkapnya lihat: [Kepala Distrik Penduduk Asli Pegunungan di Kota Terpimpin](/id/politics/indigenous-district-chief-system/)
 
 ## VII. Posisi Taiwan.md dalam Pemilihan Ini
 
@@ -410,86 +408,86 @@ Data terbuka pemerintah di bawah ini dapat Anda gunakan untuk memverifikasi atau
 
 [^1]: [Pemilihan Pejabat Publik Daerah Republik Tiongkok 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Total sekitar 11.000+ kepala daerah terpilih dan perwakilan rakyat dari sembilan jenis jabatan
 
-[^2]: [Komisi Pemilihan Umum Pusat](https://web.cec.gov.tw/) — Lembaga penyelenggara pemilu yang sah, semua angka jumlah anggota mengacu pada pengumuman Komisi Pemilihan Umum Pusat
+[^2]: [Komisi Pemilihan Umum Pusat](https://web.cec.gov.tw/) — Lembaga penyelenggara pemilu yang sah, semua angka jumlah anggota mengacu pada pengumuman Komisi Pemilihan Umum (CEC)
 
-[^3]: [Tiongkok Menggunakan "Manipulasi Opini Publik oleh AI" untuk Intervensi Pemilu Taiwan](https://www.fountmedia.io/article/338076) — Ringkasan laporan OpenAI Februari 2026 oleh Fount Media
+[^3]: [Tiongkok 'Memanipulasi Opini Publik' dalam Intervensi Pemilihan Taiwan](https://www.fountmedia.io/article/338076) — Ringkasan laporan OpenAI 2026/02 oleh Fount Media
 
-[^4]: [Citizen Lab Mengungkap Operasi Global Situs Berita Palsu](https://citizenlab.ca/) — Citizen Lab Universitas Toronto
+[^4]: [Citizen Lab Mengungkap Aksi Global Situs Berita Palsu](https://citizenlab.ca/) — Citizen Lab, Universitas Toronto
 
-[^5]: [Peresmian "Tim Investigasi Penghalangan Pelaksanaan Pemilu" oleh Kejaksaan Agung Menargetkan Empat Fokus Utama](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Liberty Times 2026-05-25: Menyelidiki dengan ketat suap dan kekerasan, memutus taruhan pemilu, mencegah gangguan informasi palsu, dan menghalangi intervensi kekuatan asing; hadiah pelaporan intervensi asing maksimal NT$20 juta
+[^5]: [Kantor Kejaksaan Agung Meresmikan 'Tim Investigasi Penghambat Pelaksanaan Pemilu', Menargetkan Empat Fokus Utama](https://news.ltn.com.tw/news/society/breakingnews/5448593) — Liberty Times 2026-05-25: Memeriksa ketat suap dan kekerasan, memutus taruhan pemilu, mencegah gangguan disinformasi, dan menghalangi intervensi kekuatan asing; hadiah pelaporan intervensi asing maksimal NT$20 juta
 
-[^6]: [Xi Jinping Menargetkan Penghalangan Lai untuk Mencalonkan Kembali pada 2028, Menganggap 2026 sebagai Pertempuran Pendahuluan](https://www.yomiuri.co.jp/) — Laporan surat kabar Yomiuri Shimbun Jepang
+[^6]: [Xi Jinping Menargetkan Penghalangan Pemilihan Kembali Lai pada 2028, Menganggap 2026 sebagai Pertempuran Pendahulu](https://www.yomiuri.co.jp/) — Dilaporkan oleh Yomiuri Shimbun Jepang
 
-[^7]: [Jadwal Hari Pemungutan Suara dan Prosedur Kerja Pemilihan Pejabat Publik Daerah Tahun 115](https://www.cna.com.tw/news/aipl/202510310261.aspx) — CNA 2025-10-31: Resolusi rapat komite ke-622 Komisi Pemilihan Umum Pusat, pengumuman 20/8, pendaftaran 31/8-4/9, penetapan sebelum 16/10, pengundian 23/10, pemungutan suara 28/11
+[^7]: [Jadwal Hari Pemungutan Suara dan Prosedur Kerja Pemilihan Pejabat Publik Daerah Tahun ke-115](https://www.cna.com.tw/news/aipl/202510310261.aspx) — CNA 2025-10-31: Resolusi rapat komite ke-622 CEC; pengumuman 8/20, pendaftaran 8/31-9/4, penetapan sebelum 10/16, pengundian 10/23, pemungutan suara 11/28
 
-[^8]: [Ringkasan Pemilihan Walikota Kota Terpilih dan Bupati Kabupaten Tahun 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Sumber data resmi ringkasan pemilihan walikota kota terpilih dan bupati kabupaten tahun 2026
+[^8]: [Ringkasan Pemilihan Walikota Kota Terpusat dan Bupati Kabupaten 2026](https://zh.wikipedia.org/wiki/2026年中華民國直轄市長及縣市長選舉) — Sumber data resmi Ringkasan Pemilihan Walikota Kota Terpusat dan Bupati Kabupaten 2026
 
-[^9]: [Desain Sistem Kecepatan Penghitungan Suara Pemilu Taiwan](https://www.twreporter.org/) — Sumber data resmi desain sistem kecepatan penghitungan suara pemilu Taiwan
+[^9]: [Desain Sistem Kecepatan Penghitungan Suara Pemilu Taiwan](https://www.twreporter.org/) — Sumber data resmi Desain Sistem Kecepatan Penghitungan Suara Pemilu Taiwan
 
-[^10]: [Sejarah Pemilihan Walikota Kota Terpilih di Taiwan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — Dari pemilihan pertama Taipei dan Kaohsiung pada 1994 hingga peningkatan status Taoyuan pada 2014
+[^10]: [Sejarah Pemilihan Demokratis Walikota Kota Terpusat di Taiwan](https://zh.wikipedia.org/wiki/中華民國直轄市長) — Dari pemilihan demokratis pertama di Taipei dan Kaohsiung pada 1994 hingga peningkatan status Taoyuan pada 2014
 
-[^11]: [Aksi Recall Terbesar dalam Sejarah](https://newtalk.tw/) — Laporan Sing Tao mengenai total tanda tangan recall besar tahun 2025
+[^11]: [Aksi Recall Terbesar dalam Sejarah](https://newtalk.tw/) — Laporan Sing Tao mengenai total petisi recall besar tahun 2025
 
-[^12]: [Bangkitnya AI dalam Perang Pengaruh di Tiongkok — Sembilan Poin Utama dari Dokumen Zhongke Tianji](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — DoubleThink Lab, Taiwan Democracy Lab
+[^12]: [Kebangkitan AI dalam Operasi Pengaruh Tiongkok — Sembilan Poin Utama dari Dokumen Zhongke Tianji](https://medium.com/doublethinklab-tw/ai-在中國影響力作戰中的崛起-從中科天璣文件中得出的九大要點-0547560a3aea) — DoubleThink Lab, Taiwan Democracy Lab
 
-[^13]: [KMT dan Partai Rakyat Taiwan Menyetujui Perjanjian Kerja Sama Pemerintahan Bersama dan Pemilu Daerah 2026](https://www.cna.com.tw/news/aipl/202603180245.aspx) — CNA 2026-03-18: Nominasi terlebih dahulu, kemudian integrasi, bersama-sama mencalonkan satu orang; tim kerja negosiasi untuk tiga wilayah New Taipei, Kota Chiayi, dan Yilan telah dimulai
+[^13]: [KMT dan Partai Rakyat Taiwan Menyetujui Perjanjian Kerja Sama Pemerintahan Bersama dan Pemilu Daerah 2026](https://www.cna.com.tw/news/aipl/202603180245.aspx) — CNA 2026-03-18: Nominasi terlebih dahulu, kemudian integrasi, bersama-sama merekomendasikan satu orang; tim kerja negosiasi untuk tiga wilayah yaitu New Taipei, Kota Chiayi, dan Yilan telah dimulai
 
-[^14]: [Sejarah Sistem Kota Terpilih di Taiwan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Evolusi sistem dari peningkatan status Taipei pada 1967 hingga Taoyuan pada 2014
+[^14]: [Sejarah Sistem Kota Terpusat di Taiwan](https://zh.wikipedia.org/wiki/中華民國直轄市) — Evolusi sistem dari peningkatan status Kota Taipei pada 1967 hingga peningkatan status Taoyuan pada 2014
 
 [^15]: [Sejarah Otonomi Daerah Taiwan](https://zh.wikipedia.org/wiki/中華民國地方自治) — Struktur 16 kabupaten dan kota sejak tahun 1950-an
 
-[^16]: [Sistem Pemungutan Suara Satu Transfer Non-Preferensi di Daerah Pemilihan Jamak (SNTV)](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Sumber data resmi Sistem Pemungutan Suara Satu Transfer Non-Preferensi di Daerah Pemilihan Jamak (SNTV)
+[^16]: [Sistem Pemungutan Suara Single Non-Transferable Vote (SNTV) di Distrik Multi-Anggota](https://zh.wikipedia.org/wiki/單記非讓渡投票制) — Sumber data resmi Sistem Pemungutan Suara Single Non-Transferable Vote (SNTV) di Distrik Multi-Anggota
 
-[^17]: [Evolusi Sistem Desa dan Kelurahan dari Sistem Baojia Era Penjajahan Jepang hingga Pasca-Perang](https://zh.wikipedia.org/wiki/村里) — Sumber data resmi evolusi sistem desa dan kelurahan dari sistem Baojia era penjajahan Jepang hingga pasca-perang
+[^17]: [Evolusi Sistem Desa dan Kelurahan dari Baojia Masa Penjajahan Jepang hingga Pasca-Perang](https://zh.wikipedia.org/wiki/村里) — Sumber data resmi Evolusi Sistem Desa dan Kelurahan dari Baojia Masa Penjajahan Jepang hingga Pasca-Perang
 
-[^18]: [Sistem Otonomi Wilayah Penduduk Asli Pegunungan di Kota Terpimpin](https://law.moj.gov.tw/) — Database Peraturan Nasional 《Undang-Undang Sistem Lokal》 §83-2 hingga §83-8
+[^18]: [Undang-Undang Sistem Pemerintahan Daerah Pasal 83-2](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Database Peraturan Nasional, ketentuan untuk area penduduk asli pegunungan di kota terpusat terdapat pada §83-2 hingga §83-8; proses restrukturisasi tahun 2010 dan revisi hukum tahun 2014 dapat dilihat pada [Siaran Pers Kementerian Dalam Negeri](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
 
-[^19]: [Platform Peninjauan Publik Kontribusi Politik Control Yuan](https://ardata.cy.gov.tw/) — Platform pengungkapan resmi sumbangan politik kandidat
+[^19]: [Platform Penelusuran Publik Kontribusi Politik Control Yuan](https://ardata.cy.gov.tw/) — Platform pengungkapan wajib untuk kontribusi politik kandidat
 
 [^20]: [g0v councilor-voter-guide](https://github.com/g0v/councilor-voter-guide) — Proyek sumber terbuka panduan pemilih g0v
 
-[^21]: [Taiwan FactCheck Center](https://tfc-taiwan.org.tw/) — Organisasi pemeriksa fakta bersertifikasi IFCN
+[^21]: [Taiwan FactCheck Center](https://tfc-taiwan.org.tw/) — Organisasi verifikasi bersertifikat IFCN
 
-[^22]: [Cofacts 真的假的 (Benar atau Salah)](https://cofacts.tw/) — Crowdsourcing verifikasi g0v + chatbot LINE
+[^22]: [Cofacts 真的假的 (Benar atau Salah)](https://cofacts.tw/) — Crowdsourced fact-checking g0v + chatbot LINE
 
-[^23]: [Taiwan Democracy Lab DoubleThink Lab](https://doublethinklab.org/) — Organisasi penelitian operasi kognitif dan pengaruh asing
+[^23]: [DoubleThink Lab, Taiwan Democracy Lab](https://doublethinklab.org/) — Organisasi penelitian operasi kognitif dan pengaruh asing
 
-[^24]: [Topik Khusus Pemilu PNN PTS](https://pnn.pts.org.tw/) — Kumpulan laporan terkait pemilu dari platform PNN Public Television
+[^24]: [Edisi Khusus Pemilu PNN PTSP](https://pnn.pts.org.tw/) — Kumpulan laporan terkait pemilu di platform PNN Public Television
 
-[^25]: [Komisi Pemilihan Umum Pusat](https://web.cec.gov.tw/) — Waktu mulai dan berakhirnya pemungutan suara tercantum dalam pengumuman pemilu yang diterbitkan pada 20-08-2026; kebiasaan pemilihan pejabat lokal sebelumnya adalah pukul 08:00 hingga 16:00
+[^25]: [Komisi Pemilihan Umum Pusat](https://web.cec.gov.tw/) — Waktu mulai dan berakhirnya pemungutan suara tercantum dalam pengumuman pemilu yang diterbitkan pada 2026-08-20; konvensi pemilihan daerah sebelumnya adalah pukul 08:00 hingga 16:00
 
-[^26]: [Kejaksaan Distrik Taipei Membentuk Pusat Penanganan Informasi Palsu Deepfake Skala Nasional](https://udn.com/news/story/7321/9547729) — United Daily News 05-06-2026: Pembentukan jaksa khusus, serta membangun jendela forensik dan pelacakan deepfake dengan Biro Investigasi dan Biro Kepolisian
+[^26]: [Kejaksaan Distrik Taipei Membentuk Pusat Penanganan Informasi Palsu Deepfake Skala Nasional](https://udn.com/news/story/7321/9547729) — United Daily News 2026-06-05: Pembentukan jaksa khusus, membangun jendela forensik dan pelacakan deepfake bersama Biro Investigasi dan Biro Kepolisian
 
-[^27]: [Kejaksaan Distrik Taoyuan Menyelesaikan Kasus Pertama Perjudian Pemilu Kripto Luar Negeri](https://udn.com/news/story/7321/9552434) — United Daily News 08-06-2026: Polymarket membuka pasar 'Pemilihan Lokal Taiwan 2026' dengan taruhan menggunakan stablecoin, 4 orang menerima penangguhan penuntutan
+[^27]: [Kejaksaan Distrik Taoyuan Menyelesaikan Kasus Pertama Taruhan Pemilu Kripto Asing](https://udn.com/news/story/7321/9552434) — United Daily News 2026-06-08: Polymarket membuka pasar 'Pemilihan Daerah Taiwan 2026', bertaruh dengan stablecoin, 4 orang menerima penangguhan penuntutan
 
-[^28]: [Kejaksaan Distrik Taipei Telah Menerima 37 Informasi Gangguan Pemilu](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Liberty Times 30-06-2026: Menyelesaikan penyidikan 7 kasus, dan merilis video kampanye anti-suap yang berfokus pada informasi palsu
+[^28]: [Kejaksaan Distrik Taipei Telah Menerima 37 Informasi Gangguan Pemilu](https://news.ltn.com.tw/news/society/breakingnews/5488825) — Liberty Times 2026-06-30: Menyelesaikan investigasi 7 kasus, dan merilis video kampanye anti-suap yang berfokus pada disinformasi
 
-[^29]: [Insiden Spam Berita Palsu Dianalisis Pakar Keamanan Siber sebagai Persiapan Operasi Kognitif Pemilu 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — CNA 20-06-2026: 383 unggahan, 163 halaman penggemar, frekuensi tertinggi 34 unggahan dalam 5 menit, dikaitkan dengan grup content farm di Hebei, Tiongkok; analisis bahwa ini 'persiapan untuk pemilu' bukanlah kesimpulan pasti
+[^29]: [Insiden Spam Berita Palsu Dianalisis Pakar Keamanan Siber sebagai Bagian dari Operasi Kognitif Pemilu 2026](https://www.cna.com.tw/news/aipl/202606200060.aspx) — CNA 2026-06-20: 383 postingan, 163 halaman penggemar, frekuensi tertinggi 34 postingan dalam 5 menit, diatribusikan ke grup content farm di Hebei, Tiongkok; kesimpulan bahwa ini 'persiapan untuk pemilu' masih merupakan analisis dan bukan kepastian
 
-[^30]: [Chinese Network Launches Hundreds of Fake Dating Accounts](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard 25-06-2026: 294 akun kencan palsu, 118 pola penamaan yang sama dengan serangan terhadap DPP di internet pada bulan Februari; lembaga menganalisis adanya transisi ke operasi politik menjelang pemilu
+[^30]: [Chinese Network Launches Hundreds of Fake Dating Accounts](https://www.newsguardtech.com/special-reports/chinese-network-launches-hundreds-of-fake-dating-accounts-to-influence-the-next-taiwanese-election/) — NewsGuard 2026-06-25: 294 akun kencan palsu, 118 pola penamaan yang sama dengan serangan terhadap DPP di internet pada bulan Februari; analisis lembaga menunjukkan transisi menjadi operasi politik menjelang pemilu
 
-[^31]: [Pemeriksaan Fakta Rumor "Kurangnya Suara" dalam Pemilihan Lokal Korea Selatan](https://www.mygopen.com/2026/06/election.html) — MyGoPen 2026-06: Narasi pemalsuan administrasi pemilihan Korea Selatan pada 3 Juni ditransplantasikan ke komunitas Taiwan, organisasi pemeriksa fakta melakukan klarifikasi.
+[^31]: [Verifikasi Rumor 'Kurangnya Suara' dalam Pemilihan Daerah Korea Selatan](https://www.mygopen.com/2026/06/election.html) — MyGoPen 2026-06: Narasi penipuan penyelenggara pemilu dari pemilihan Korea pada 3/6 ditransplantasikan ke komunitas Taiwan, telah dibantah oleh organisasi verifikasi
 
-[^32]: [Jajak Pendapat Biru-Putih di Kota Chiayi Diumumkan, Menghasilkan Kasus Pertama Kandidat Bersama secara Nasional](https://news.pts.org.tw/article/802486) — PTS 07-04-2026: Jajak pendapat integrasi pertama setelah kesepakatan; dua jajak pendapat lainnya di New Taipei (28/4) dan Yilan (04/5) dapat dilihat dalam laporan CNA dan PTS.
+[^32]: [Jajak Pendapat Biru-Putih di Kota Chiayi Diumumkan, Menghasilkan Kandidat Bersama Pertama Secara Nasional](https://news.pts.org.tw/article/802486) — PTS 2026-04-07: Jajak pendapat integrasi pertama setelah perjanjian; dua jajak pendapat lainnya di New Taipei (4/28) dan Yilan (5/04) dapat dilihat dalam laporan CNA dan PTS
 
-[^33]: [KMT Mengumumkan Pengalahannya kepada Kandidat Non-Partai di Kabupaten Chiayi](https://www.chinatimes.com/realtimenews/20260526003976-260407) — China Times 26-05-2026: Pertama kalinya pengalah pada tingkat bupati untuk kandidat non-partai, perluasan dari "Aliansi Oposisi".
+[^33]: [KMT Mengumumkan Pengalahannya kepada Kandidat Independen di Kabupaten Chiayi](https://www.chinatimes.com/realtimenews/20260526003976-260407) — China Times 2026-05-26: Pertama kalinya pengalihan dukungan untuk kandidat independen di tingkat bupati, perluasan dari 'Aliansi Oposisi'
 
-[^34]: [Amandemen "Undang-Undang Referendum" Lolos Pembacaan Ketiga, "Referendum Terikat Pemilu" Kembali Diterapkan](https://news.pts.org.tw/article/782387) — PTS 21-11-2025: Kasus referendum yang diumumkan telah dibentuk akan diadakan pada hari yang sama dengan pemilihan nasional dalam waktu 3-6 bulan; diumumkan oleh Presiden pada 03-12-2025.
+[^34]: [Amandemen 'Undang-Undang Referendum' Disetujui dalam Pembacaan Ketiga, 'Referendum Terikat Pemilu Umum' Kembali Berlaku](https://news.pts.org.tw/article/782387) — PTS 2025-11-21: Jika referendum yang diumumkan diadakan pada hari yang sama dengan pemilu nasional dalam waktu 3-6 bulan; diumumkan oleh Presiden pada 2025-12-03
 
-[^35]: [Referendum Anti-Penghapusan Hukuman Mati Langsung ke Pembacaan Kedua, Paling Lambat Harus Lolos pada Agustus agar Dapat Terikat dengan Pemilu](https://www.cna.com.tw/news/aipl/202606260163.aspx) — CNA 26-06-2026: Bagian latar belakang mencakup preseden di mana referendum anti-penghapusan hukuman mati Mei 2025, setelah disetujui oleh Yuan Legislatif, dinyatakan tidak sesuai dengan "Undang-Undang Referendum" dan sulit dilaksanakan oleh Komisi Pemilihan Umum.
+[^35]: [Referendum Anti-Penghapusan Hukuman Mati Segera Masuk Pembacaan Kedua, Harus Disetujui Paling Lambat Agustus agar Dapat Terikat Pemilu Umum](https://www.cna.com.tw/news/aipl/202606260163.aspx) — CNA 2026-06-26: Latar belakang mencakup preseden di mana referendum anti-penghapusan hukuman mati tahun 2025-05 yang disetujui oleh Yuan Legislatif dinyatakan tidak memenuhi syarat untuk dilaksanakan berdasarkan Undang-Undang Referendum oleh CEC
 
-[^36]: [Dengar Pendapat Undang-Undang Pemungutan Suara Tidak Hadir, KPU Memperkirakan Ada 8.896 Jenis Surat Suara pada 2026](https://www.cna.com.tw/news/aipl/202601260228.aspx) — CNA 26-01-2026: Versi umum "Undang-Undang Pemungutan Suara Tidak Hadir" belum lolos pembacaan ketiga; ketentuan bahwa penduduk asli tidak dibatasi oleh domisili kependudukan telah lolos pembacaan ketiga pada 26-12-2025 dan diumumkan pada 21-01-2026 (Amandemen Pasal 57, 70-71, 73 "Undang-Undang Pemilihan dan Pemecatan").
+[^36]: [Dengar Pendapat UU Pemungutan Suara Luar Domisili, CEC Memperkirakan Ada 8.896 Jenis Surat Suara pada 2026](https://www.cna.com.tw/news/aipl/202601260228.aspx) — CNA 2026-01-26: Versi umum 'UU Pemungutan Suara Luar Domisili' belum melewati pembacaan ketiga; ketentuan mengenai pengecualian batasan domisili bagi penduduk asli telah melewati pembacaan ketiga pada 2025-12-26 dan diumumkan pada 2026-01-21 (Amandemen Pasal 57, 70-71, 73 UU Pemilu)
 
-[^37]: [Legislatif Lolos Pembacaan Ketiga Amandemen UU Pemilihan dan Pemecatan, Penerima Hukuman Percobaan atau Kerja Sosial Dapat Mencalonkan Diri](https://udn.com/news/story/6656/9562278) — United Daily News 12-06-2026: Media menyebutnya sebagai "Klausul Kao Hung-an", diumumkan oleh Presiden pada 01-07-2026 untuk mulai berlaku.
+[^37]: [Legislatif Menyelesaikan Pembacaan Ketiga Amandemen UU Pemilu, Penerima Hukuman Percobaan atau Kerja Sosial Dapat Mencalonkan Diri](https://udn.com/news/story/6656/9562278) — United Daily News 2026-06-12: Media menyebutnya sebagai 'Klausul Kao Hung-an', diumumkan oleh Presiden pada 2026-07-01 untuk mulai berlaku
 
-[^38]: [Enam Kota/Kabupaten yang Saat Ini Dipegang KMT Dijadwalkan untuk Mobilisasi Sekaligus dalam Rapat Komite Pusat pada 22 Juli](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — iNews 06-07-2026: Hingga awal Juli, ini masih merupakan rencana dan belum menjadi kenyataan; kemajuan nominasi DPP dapat dilihat dalam pengumuman berkala komite eksekutifnya.
+[^38]: [Enam Kabupaten/Kota yang Saat Ini Dipegang KMT Diperkirakan Akan Dipanggil Sekaligus dalam Rapat Komite Pusat pada 22/7](https://news.nextapple.com/politics/20260706/411D654E645E97EBC98BD301EBA5AF25) — Ettoday 2026-07-06: Hingga awal Juli ini masih berupa rencana dan belum menjadi kenyataan; progres nominasi DPP dapat dilihat pada pengumuman komite eksekutif sebelumnya
 
-[^39]: [Pasal 53 "Undang-Undang Pemilihan dan Pemecatan Pejabat Publik"](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Database Peraturan Nasional: Partai politik maupun siapa pun dilarang merilis data jajak pendapat dengan cara apa pun mulai sepuluh hari sebelum hari pemungutan suara hingga batas waktu pemungutan suara.
+[^39]: [Undang-Undang Pemilihan dan Pemberhentian Pejabat Publik Pasal 53](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Database Peraturan Nasional: Partai politik maupun siapa pun tidak boleh merilis data jajak pendapat dengan cara apa pun mulai sepuluh hari sebelum pemungutan suara hingga batas waktu pemungutan suara
 
-[^40]: [Diagram Hasil Pemilihan Lokal Sembilan-dalam-Satu 2026: Hijau Membalikkan Zhuxian, Taichung, dan Biru Mempertahankan Beibei Tao (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611295001.aspx) — DPP memenangkan 10 kota/kabupaten, KMT 11 kota/kabupaten, non-partai 1 kota/kabupaten; persentase suara nasional DPP 48%, KMT 46,9%, tingkat mobilisasi suara 30,8% berbanding 30,1%; tingkat partisipasi pemilih Wali Kota Metropolitan 65,04%, Bupati/Wali Kota 64,99%, Kota Taipei 72,14%; enam kota besar masing-masing memiliki 3 kursi Biru dan Hijau; He Xin-chun di Taichung menang sekitar NT$25.000 suara, Li Si-chuan di New Taipei menang sekitar NT$70.000 suara, Chang Shan-cheng di Taoyuan terpilih kembali, Chen Ting-fei di Tainan, Lai Jui-lung di Kaohsiung; anggota legislatif nasional KMT 344, DPP 309, TPP 34 (14 pada periode sebelumnya), wali kota/bupati tingkat kota/kecamatan non-partai 99, KMT 66, DPP 33.
+[^40]: [Ilustrasi Hasil Pemilu Sembilan-dalam-Satu 2026: Hijau Merebut Zhubei dan Taichung, Biru Mempertahankan Taipei, New Taipei, Keelung, dan Taoyuan (CNA, 2026-11-29)](https://www.cna.com.tw/news/aipl/202611295001.aspx) — DPP memenangkan 10 kabupaten/kota, KMT 11 kabupaten/kota, Independen 1 kabupaten/kota; tingkat perolehan suara nasional DPP 48%, KMT 46,9%, tingkat partisipasi kampanye 30,8% berbanding 30,1%; tingkat partisipasi pemilih Walikota Kota Terpusat 65,04%, Bupati Kabupaten 64,99%, Taipei 72,14%; enam kota besar masing-masing memiliki 3 kursi Biru dan Hijau; He Xin-chun di Taichung menang sekitar 25.000 suara, Li Chia-sheng di New Taipei menang sekitar 70.000 suara, Chang Shan-cheng di Taoyuan terpilih kembali, Chen Ting-fei di Tainan, Lai Jui-lung di Kaohsiung; anggota legislatif nasional: KMT 344, DPP 309, TPP 34 (sebelumnya 14), Walikota/Bupati Kecamatan: Independen 99, KMT 66, DPP 33.
 
-[^41]: [Referendum Penghapusan Rumah Tanpa Nuklir Lolos dengan 7.434.677 Suara Setuju (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290009.aspx) — Kasus referendum yang diadakan bersamaan dengan pemilihan lokal sembilan-dalam-satu tahun 2026, lolos dengan 7.434.677 suara setuju.
+[^41]: [Referendum Penghapusan Rumah Tanpa Nuklir Disetujui, Suara Setuju 7.434.677 (CNA, 2026-11-29)](https://www.cna.com.tw/news/aipl/202611290009.aspx) — Kasus referendum yang diadakan bersamaan dengan pemilu sembilan-dalam-satu tahun 2026, disetujui dengan 7.434.677 suara setuju.
 
-[^42]: [8 Anggota Legislatif Distrik Terpilih Menjadi Bupati/Wali Kota, Kekosongan Kursi Harus Diisi melalui Pemilihan Tambahan dalam 3 Bulan (CNA, 28-11-2026)](https://www.cna.com.tw/news/aipl/202611280240.aspx) — 8 anggota legislatif distrik terpilih menjadi bupati/wali kota, sesuai hukum kekosongan kursi harus diselesaikan melalui pemilihan tambahan dalam waktu 3 bulan.
+[^42]: [8 Anggota Legislatif Distrik Terpilih Menjadi Bupati/Walikota, Kekosongan Harus Diisi Melalui Pemilu Tambahan dalam 3 Bulan (CNA, 2026-11-28)](https://www.cna.com.tw/news/aipl/202611280240.aspx) — 8 anggota legislatif distrik terpilih menjadi bupati/walikota, sesuai hukum kekosongan jabatan harus diselesaikan melalui pemilu tambahan dalam waktu 3 bulan.
 
-[^43]: [Peta Baru Setelah Pemilihan Sembilan-dalam-Satu: Biru 11, Hijau 10, Non-partai 1; Hualien dan Yunlin Akan Melakukan Penghitungan Ulang Suara (CNA, 29-11-2026)](https://www.cna.com.tw/news/aipl/202611290011.aspx) — Peta baru dengan komposisi Biru 11, Hijau 10, dan Non-partai 1; Kabupaten Hualien dan Kabupaten Yunlin akan melakukan penghitungan ulang suara karena selisih yang sangat tipis.
+[^43]: [Peta Baru Setelah Pemilu Sembilan-dalam-Satu: Biru 11, Hijau 10, Independen 1; Hualien dan Yunlin Akan Melakukan Penghitungan Ulang (CNA, 2026-11-29)](https://www.cna.com.tw/news/aipl/202611290011.aspx) — Peta baru dengan komposisi Biru 11, Hijau 10, dan Independen 1; Kabupaten Hualien dan Kabupaten Yunlin akan melakukan penghitungan ulang karena selisih suara yang sangat tipis.

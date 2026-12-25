@@ -1,16 +1,16 @@
 ---
-title: 'Taiwanesisches Salzhähnchen'
-description: '1975 stellte der Tainaner Chen Ting-chih, dessen Restaurant gescheitert war, in Ximending einen Wagen auf und frittierte Hähnchenstücke mit einer familieneigenen Marinade. Fünfzig Jahre später wurde das Salzhähnchen zu einem der wenigen taiwanesischen Snacks, die ohne Nachtmarkt, ohne Ladenlokal, nur mit einem Wagen und einem Topf Öl überleben – CNN führte es zweimal auf die Liste der taiwanesischen Gerichte, die man probieren muss, doch seine authentischste Art, es zu essen, bleibt für immer, mitten in der Nacht am Straßenrand auf die Papiertüte zu warten.'
+title: 'Taiwanese Yánsūjī (Frittiertes Hähnchen mit Basilikum)'
+description: '1975 stellte der Tainaner Chen Ting-chih nach einem gescheiterten Restaurantgeschäft in Ximending einen Verkaufsstand auf, um mit Familienrezepten mariniertes Hähnchen zu frittieren. Fünfzig Jahre später ist Yánsūjī ein taiwanesisches Streetfood, das ohne Nachtmarkt oder Laden auskommt – CNN listete es bereits zweimal als Muss für Taiwan auf, doch der authentischste Genuss bleibt die Papiertüte am Straßenrand mitten in der Nacht.'
 date: 2026-04-01
 category: 'Food'
 tags:
   [
-    'Salzhähnchen',
-    'Salzhähnchen',
-    'Snack',
+    'Yánsūjī',
+    'Xiansūjī',
+    'Streetfood',
     'Nachtmarkt',
     'Frittiertes',
-    'Nachtsnack-Kultur',
+    'Mitternachtssnack-Kultur',
     'Thai-Basilikum',
   ]
 subcategory: '經典小吃'
@@ -19,101 +19,101 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-05T18:09:09.235368+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-24T22:18:22+08:00'
 ---
 
-> **30-Sekunden-Überblick:** Yansuji ist einer der repräsentativsten Volksfrittiergerichte Taiwans. 1975 eröffnete Chen Ting-chih (陳廷智) den ersten Stand in Ximending, indem er mit speziellen Marinaden frittierte Fleischstücke zubereitete und diese mit Pfeffer und Basilikum bestreute[^1]. Fünfzig Jahre später sind Yansuji-Stände an jeder Ecke, auf jedem Nachtmarkt und in Wohngebieten Taiwans zu finden. CNN hat ihn zweimal als „essenwichtige Spezialität Taiwans“ bezeichnet[^2], doch sein besonderer Reiz liegt nicht im Geschmack – sondern in seiner Existenzform als „Nachtinfrastruktur“: Er benötigt kein Restaurant, keine Schilder, nur einen Wagen, eine Pfanne und etwas Basilikum.
+> **30-Sekunden-Überblick:** Yánsūjī (鹽酥雞) ist eines der repräsentativsten Streetfood-Gerichte des taiwanesischen Volkes. Nachdem Chen Ting-chih 1975 seinen ersten Stand in Taipehs Stadtteil Ximending eröffnete und mit speziell mariniertem Hähnchen, Pfeffer-Salz und Thai-Basilikum (九層塔) einen Erfolg feierte[^1], verbreitete sich das Gericht in den folgenden fünfzig Jahren an jeder Straßenecke, auf jedem Nachtmarkt und in jedem Wohnviertel Taiwans. CNN wählte es bereits zweimal als „Lebensmittel, ohne die Taiwan nicht existieren könnte“ aus[^2]. Das Einzigartige ist jedoch nicht nur der Geschmack, sondern seine Rolle als „Mitternachts-Infrastruktur“: Ohne festes Ladenlokal oder großes Werbeschild kann man mit einem Karren, einer Pfanne voll Öl und etwas Basilikum bereits erfolgreich sein.
 
-1975 errichtete Chen Ting-chih (陳廷智) einen Stand auf der Straße in Ximending, Taipeh.
+1975 stellte Chen Ting-chih in den Straßen von Ximending in Taipeh einen Verkaufsstand auf.
 
-Er hatte zuvor ein Restaurant geführt, das gescheitert war. Alles, was ihm blieb, waren einige Hähnchenbruststücke und die Mariniertechniken, die er von seiner Mutter gelernt hatte[^3]. Er schnitt das Fleisch in kleine Stücke, marinierte es nach Familienrezepten, panierte es und frittierte es goldbraun. Nach dem Herausnehmen bestäubte man es mit Pfeffer und Salz – eine Aktion, die später von Zehntausenden von Verkäufern in ganz Taiwan Milliarden Mal wiederholt wurde.
+Er hatte zuvor ein Restaurant geführt, das jedoch scheiterte. Was ihm blieb, waren etwas Hähnchenbrust und die Mariniermethoden, die er von seiner Mutter gelernt hatte[^3]. Er schnitt das Fleisch in kleine Stücke, marinierte es nach einem Familiengeheimnis, wendete es in Mehl und frittierte es goldgelb. Zum Schluss streute er Pfeffer-Salz darüber – ein Vorgang, der später von zehntausenden Verkäufern in ganz Taiwan Milliarden Male wiederholt wurde.
 
-Chen Ting-chih (陳廷智) gründete später „Taiwan’s erstes Yansuji“ und vermarktete sein eigenes Gewürzpulver durch ein Franchise-Modell[^4]. Dieses Modell erscheint heute vielleicht nicht revolutionär, aber in den 1970er Jahren war es in Taiwan äußerst selten, dass ein Straßenstand ein nationales Franchisesystem aufbaute.
+Chen Ting-chih gründete später die Marke „Taiwans erste Yánsūjī“ und förderte sein eigenes Gewürzpulver durch ein kostenloses Franchise-Modell[^4]. Was heute unbedeutend erscheinen mag, war im Taiwan der 1970er Jahre außergewöhnlich: Ein Straßenstand, der sich zu einem landesweiten Franchise-System entwickelte.
 
-> **📝 Kuratorische Anmerkung:** Es gibt zwei Theorien über die Herkunft von Yansuji: entweder Ximending im Jahr 1975 durch Chen Ting-chih (陳廷智), oder das „Youai Yansuji“ (友愛鹽酥雞) an der Ecke von Ximen Road und Youai Street in Tainan, etwa 1979[^5]. Die Nord-Süd-Debatte ist anhaltend, aber das Fazit ist dasselbe: Dieser Snack war von Anfang an ein Straßenessen und nie Teil eines Restaurants.
+> **📝 Kuratorische Anmerkung:** Über den Ursprung von Yánsūjī gibt es zwei Theorien: Entweder Chen Ting-chih in Ximending im Jahr 1975 oder „You'ai Yánsūjī“ an der Kreuzung Ximen Road und You'ai Street in Tainan um das Jahr 1979[^5]. Beide Seiten beharren auf ihrem Standpunkt, doch die Schlussfolgerung bleibt gleich: Dieses Streetfood war vom ersten Tag an ein Produkt der Straße und gehörte nie einem Restaurant.
 
-## „Salz“ oder „Würze“? Ein Krieg ohne Antwort
+## „Yán“ (Salz) oder „Xián“ (Salzig)? Ein Krieg ohne Antwort
 
-Ein Streit, den die Taiwanesen seit Jahrzehnten führen: Ist es „Yansuji“ (鹽酥雞) oder „Xiansuji“ (鹹酥雞)?
+Eine Frage, über die Taiwaner seit Jahrzehnten streiten: Heißt es nun „Yánsūjī“ (鹽酥雞) oder „Xiánsūjī“ (鹹酥雞)?
 
-Im Norden wird häufig „Yansuji“ verwendet, während viele Orte im Süden und Zentrum „Xiansuji“ nennen. Einige Recherchen zeigen, dass die beiden ersten Gründungsstätten – „Taiwan’s erstes Yansuji“ in Ximending und „Youai Yansuji“ in Tainan – beide das Zeichen „鹽“ (Yán/Salz) verwendeten; „鹹“ (Xián/Würze) ist eine spätere umgangssprachliche Schreibweise[^5].
+Im Norden wird meist „Yánsūjī“ verwendet, während im Süden und Zentrum oft „Xiánsūjī“ gesagt wird. Untersuchungen legen nahe, dass die beiden ursprünglichen Pionierbetriebe – die „Taiwan erste **Yán**sūjī“ in Ximending und die „You'ai **Yán**sūjī“ in Tainan – beide das Schriftzeichen für Salz (鹽) verwendeten; die Schreibweise für salzig (鹹) sei eine spätere volkstümliche Entwicklung[^5].
 
-Doch die Debatte hält an, weil beide Begriffe Sinn ergeben: „鹽“ bezieht sich auf die Würzmethode (Pfeffer und Salz), während „鹹“ den Geschmack meint. Die Ernsthaftigkeit der Taiwanesen bei dieser Angelegenheit ist vergleichbar mit dem Streit der Italiener darüber, welche Stadt die authentischste Pizza macht.
+Doch die Debatte hält an, weil beide Begriffe logisch sind: „Yán“ bezieht sich auf die Art der Würzung (Pfeffer-Salz), während „Xián“ den Geschmack beschreibt. Die Ernsthaftigkeit, mit der Taiwaner dieses Thema behandeln, erinnert fast an die italienische Debatte darüber, welche Stadt die authentischste Pizza besitzt.
 
-## Ein Selbstbedienungsbuffet in einer Pfanne
+## Ein Buffet in einer Pfanne voll Öl
 
-Das Besondere an Yansuji ist nicht nur das Huhn.
+Das Besondere an Yánsūjī ist nicht nur das Hähnchen.
 
-Wenn man vor einem Yansuji-Stand steht, sieht man eine ganze Reihe von Zutaten: Fleischstücke, Haut, Süßkartoffelchips (Tiantoula), Blumenkohl, Buschbohnen, Austernpilze, Reisblutkuchen (Mihue), Silberstreifen (Yin Si Juan), Tofu mit Hundert Seiten (Baiye Doufu), Dreiecksknochen (San Jiao Gu), und Garnelen... Man wählt sie mit einer Zange aus und legt sie in einen Korb, gibt ihn dem Besitzer, und alle werden zusammen frittiert. Kurz vor dem Servieren wird eine Handvoll Basilikum hinzugefügt, um es aromatisch zu machen, dann wird das Öl abgetropft und der Pfeffer/Salz-Mix hinzugefügt und mit gehacktem Knoblauch vermischt, bevor es in einen Papiersack gepackt wird[^6].
+Tritt man an einen Stand, sieht man eine ganze Reihe von Zutaten: Hähnchenstücke, Hähnchenhaut, Bentō-Style Fishcakes (甜不辣), Blumenkohl, grüne Bohnen, Kräuterseitlinge, Klebreis-Kuchen (米血糕), Silberfaden-Rollen (銀絲卷), Tofu (百頁豆腐), Triangel-Knochen (三角骨), Tintenfisch⋯⋯ Man wählt seine Zutaten aus und übergibt sie dem Verkäufer, der alles gemeinsam in die Pfanne wirft. Kurz vor Ende gibt man eine Handvoll Thai-Basilikum hinzu, um das Aroma zu intensivieren, lässt das Öl abtropfen, streut Pfeffer-Salz und Knoblauch darüber und füllt alles in eine Papiertüte[^6].
 
-> **📝 Kuratorische Anmerkung:** Dieses „Du wählst, ich frittiere“-Modell ist weltweit kaum zu finden. Es ist weder ein Frittiergeschäft (wo man nur das bestellt, was auf der Speisekarte steht) noch ein Selbstbedienungsrestaurant. Es ist ein Echtzeit-maßgeschneidertes Frittierwarenhaus – jeder Beutel, den jemand erhält, ist einzigartig zusammengestellt.
+> **📝 Kuratorische Anmerkung:** Diese „Du wählst, ich frittiere“-Methode liegt zwischen einem Fried Chicken Laden und einem Buffet: Im Restaurant bestellt man nach Karte, beim Buffet nimmt man sich direkt etwas; bei Yánsūjī wird erst ausgewählt und dann frisch frittiert. Jede Papiertüte enthält eine individuelle Kombination.
 
-Der Basilikum ist die Seele. Der Duft des taiwanesischen Basilikums ist intensiver als der italienische Basilikum; im Moment, in dem er in das heiße Öl geworfen wird, explodieren der Kräuterduft und eine leichte Schärfe – dies ist der Schlüssel, der Yansuji von allen anderen frittierten Hähnchen weltweit unterscheidet. Der Zeitpunkt des Hinzufügens ist ebenfalls wichtig: Zu früh verfliegt der Duft, zu spät kann er nicht richtig einziehen. Die Profis streuen ihn sofort nach dem Herausnehmen und lassen die Wärme den Duft entfalten. Ein Yansuji ohne Basilikum ist wie ein Hamburger ohne Zwiebeln – technisch machbar, aber seelisch unvollständig.
+Das Thai-Basilikum ist die Seele des Gerichts. Das Aroma des in Taiwan verwendeten Basilikums ist intensiver als das der italienischen Basilikum-Sorten. In dem Moment, in dem es ins heiße Öl fällt, entfaltet sich ein Kräuterduft mit einer leichten Schärfe – dies ist der entscheidende Unterschied zu fast allen anderen frittierten Hähnchen weltweit. Auch der Zeitpunkt ist entscheidend: Zu früh verfliegt das Aroma, zu spät verbindet es sich nicht mit dem Fleisch. Profis streuen es sofort nach dem Frittieren darüber, um die restliche Hitze zu nutzen, um den Duft freizusetzen. Yánsūjī ohne Basilikum wäre wie ein Hamburger ohne Zwiebeln: technisch möglich, aber spirituell unvollständig.
 
-## Xiansuji vs. japanisches Karaage: Zwei Philosophien eines frittierten Hähnchens
+## Xiánsūjī vs. Japanisches Karaage: Zwei Philosophien des Frittierens
 
-Obwohl es sich um frittiertes Huhn handelt, folgen Yansuji in Taiwan und das japanische Karaage (からあげ) fast entgegengesetzten Wegen.
+Obwohl es sich bei beiden um frittiertes Hähnchen handelt, verfolgen das taiwanesische Yánsūjī und das japanische Karaage (からあげ) fast gegensätzliche Ansätze.
 
-Das japanische Karaage strebt die Reinheit der Zutat an: Das Huhn wird mit Sojasauce, Ingwerpaste und Knoblauchpaste mariniert, leicht paniert und frittiert bis zur knusprigen Textur innen zart. Die Würzung ist zurückhaltend, um den natürlichen Geschmack des Hähnchens in den Vordergrund zu stellen. Es wird normalerweise als Teil eines Setmeals gegessen, ruhig im Restaurant.
+Japanisches Karaage strebt nach der Reinheit der Zutat: Das Fleisch wird mit Sojasauce, Ingwer und Knoblauch mariniert, mit einer dünnen Schicht Mehl überzogen und so frittiert, dass es außen knusprig und innen saftig bleibt. Die Würzung ist zurückhaltend, damit der Eigengeschmack des Fleisches im Vordergrund steht. Es ist meist Teil eines Menüs, das ruhig in einem Restaurant verzehrt wird.
 
-Yansuji geht einen anderen Weg. Es ist eine sinnesorientierte Gesamtdarbietung: die Schärfe des Pfeffer/Salz-Mixes, der Duft des Basilikums, die Schärfe des Knoblauchs – die Geschmacksrichtungen werden übereinandergeschichtet und sollen intensiv sein. Und es taucht fast nie allein auf; man isst es beim Gehen, teilt einen Beutel mit Freunden auf dem Nachtmarkt oder dazu ein Getränk aus einem Selbstbedienungsautomaten. Das eine ist ein Gericht am Esstisch, das andere ist ein soziales Medium in der Hand.
+Yánsūjī hingegen ist eine sensorische Gesamterfahrung: Die Schärfe des Pfeffer-Salzes, der Duft des Basilikums und die Würze des Knoblauchs bauen sich in Schichten auf – es geht um Intensität. Zudem tritt es selten allein auf; man isst es im Gehen, teilt sich eine Tüte mit Freunden auf einem Nachtmarkt oder kombiniert es mit einem Bubble Tea. Das eine ist ein Gericht auf dem Tisch, das andere ein soziales Medium in der Hand.
 
-## Die nächtliche Infrastruktur
+## Mitternachts-Infrastruktur
 
-Yansuji ist einer der wenigen Snacks Taiwans, die ohne einen Nachtmarkt überleben können[^6].
+Yánsūjī gehört zu den wenigen taiwanesischen Snacks, die auch ohne Nachtmärkte überleben können[^6].
 
-An jeder Gasse in Wohngebieten, neben Schulen oder an den Ausgängen von U-Bahn-Stationen – überall dort, wo Menschen vorbeigehen –, kann ein Yansuji-Stand auftauchen. Die Geschäftszeiten beginnen normalerweise am Abend und erreichen ihren Höhepunkt zwischen 22:00 Uhr und 1:00 Uhr morgens. In Taiwan ist die Frage „Ich möchte nach der Arbeit Yansuji essen“ keine Suchanfrage, denn in einem Radius von 500 Metern gibt es fast immer einen Stand.
+An Straßenecken in Wohngebieten, neben Schulen oder an Ausgängen von U-Bahn-Stationen – überall dort, wo Menschen vorbeikommen, taucht ein Yánsūjī-Karren auf. Die Geschäftszeiten beginnen meist am Abend, mit dem Höhepunkt zwischen 22:00 Uhr und 01:00 Uhr morgens. In Taiwan ist die Suche nach „Yánsūjī nach der Arbeit“ keine Frage des Suchens, sondern der Gewissheit, da sich im Umkreis von 500 Metern fast immer ein Stand befindet.
 
-Die Marke „Taiwanese Yansuji“ (nicht das Chen Ting-chih-System) hat dieses Straßenhandwerk sogar auf drei Läden mit einem Jahresumsatz von über 150 Millionen TWD gebracht und ein Zentralküchenzentrum in Daizhong, Taipeh, erworben[^7]. Aber die meisten Yansuji-Stände sind immer noch im Maßstab einer Person, eines Wagens und einer Pfanne.
+Die Marke „Taiwan Yánsūjī“ (ein separates System von Chen Ting-chih) hat das Streetfood-Geschäft sogar so weit professionalisiert, dass drei Filialen einen Jahresumsatz von über NT$150 Millionen erzielen und in Taipeh-Dazhi Land für eine Zentralküche gekauft wurde[^7]. Die meisten Stände bleiben jedoch im Maßstab „eine Person, ein Karren, eine Pfanne“ bestehen.
 
-## Die Gesundheitsdebatte im Papiersack
+## Die Debatte um die Gesundheit in der Papiertüte
 
-Die Sicherheitskontroverse um Yansuji ist nie vorbei.
+Die Diskussionen über die Lebensmittelsicherheit von Yánsūjī reißen nie ab.
 
-Das wiederverwendete Frittieröl ist das häufigste Thema: Verkäufer verwenden das Öl mehrmals, und bei hoher Hitze können sich krebserregende Stoffe durch die Alterung des Fettes bilden. Die Ernährungsexpertin Chang Bang-ni (張邦妮) weist darauf hin, dass neben dem wiederverwendeten Frittieröl auch der hohe Fettgehalt durch das Paniermehl sowie mögliche Zusatzstoffe in den Gewürzmischungen ein Gesundheitsrisiko darstellen[^8].
+Das am häufigsten genannte Problem ist das wiederverwendete Öl: Verkäufer nutzen dasselbe Öl immer wieder, was bei hohen Temperaturen zur Bildung krebserregender Stoffe führen kann. Die Lebensmittelsicherheitsexpertin Chang Pang-ni weist darauf hin, dass neben dem Altöl auch die hohe Fettaufnahme der Panade und mögliche künstliche Farbstoffe in den Gewürzen gesundheitliche Risiken darstellen[^8].
 
-> „Einige Läden, die angeben, kein wiederverwendetes Öl zu verwenden, haben pro Kilogramm weniger Kalorien als Yansuji-Stücke.“ – Ernährungsexpertin Chang Bang-ni[^8]
+> „Wer Läden wählt, die explizit auf Altöl verzichten, erhält ein Hähnchen mit weniger Kalorien als bei herkömmlichen Yánsūjī-Stücken (bei gleichem Gewicht).“ — Lebensmittelsicherheitsexpertin Chang Pang-ni[^8]
 
-Doch die Beziehung der Taiwanesen zu Yansuji basiert nie auf Gesundheit. Wenn man mitten in der Nacht Schlange steht und auf den dampfenden Papiersack wartet, denkt man nicht an Oxidationswerte des Fettes, sondern daran: „Mit oder ohne Schärfe heute?“
+Doch die Beziehung der Taiwaner zu Yánsūjī basiert nie auf gesundheitlichen Aspekten. Wenn man mitten in der Nacht für eine heiße Papiertüte ansteht, denkt man nicht über den Oxidationswert des Öls nach, sondern darüber, ob man heute „extra scharf“ bestellt.
 
-## Von Ximending zur ganzen Welt
+## Von Ximending in die Welt
 
-Im Jahr 1992 brachte KFC „Chicken McNuggets“ heraus – kleine frittierte Fleischstücke[^6]. Viele Taiwanesen reagierten auf dieses Produkt mit der Frage: „Ist das nicht Yansuji?“
+Als KFC 1992 „Popcorn Chicken“ auf den Markt brachte – mundgerechte Hähnchenstücke[^6] –, war die erste Reaktion vieler Taiwaner: „Ist das nicht einfach Yánsūjī?“
 
-CNN führte Yansuji zweimal in seinen Listen von „40 Must-Eat Foods of Taiwan“ und „Best Food of Taiwan“ im Jahr 2015 auf, wobei es als „gefährlich süchtig machend“ beschrieben wurde[^2]. Auch BBC nannte das knusprig frittierte taiwanesische Popcorn-Hähnchen in seinem Reiseführer für die taiwanische Politik im Jahr 2024 als Nachtmarkt-Must-Eat[^9]. In der chinesischen Diaspora wird Yansuji von einem Straßenessen in Chinatown zu einer eigenständigen Marke weiterentwickelt; das Wort „Taiwanese Xiansuji“ ist selbst ein Verkaufsargument.
+CNN nahm Yánsūjī sowohl in die Liste der „40 besten Lebensmittel und Getränke Taiwans“ (2015) als auch in die Liste der „besten Lebensmittel Taiwans“ auf und beschrieb es als „gefährlich süchtig machend“ (dangerously addictive)[^2]. Auch die BBC listete in ihrem politischen Food-Guide für Taiwan im Jahr 2024 das „crispy-fried Taiwanese popcorn chicken“ als Muss auf jedem Nachtmarkt auf[^9]. In Übersee-Chinesischen Gemeinschaften entwickelt sich Yánsūjī von einem einfachen Chinatown-Snack zu einer eigenständigen Marke; der Begriff „Taiwanese Yánsūjī“ ist selbst zum Verkaufsargument geworden.
 
-Ein kritischer Blog auf Englisch lieferte einen weiteren Hinweis: Der englische Name des Gerichts, „popcorn chicken“, ist bereits eine weltweit anerkannte Kategoriebezeichnung, aber die meisten Leute wissen nicht, dass sein Ursprung in Taiwan liegt[^10].
+Eine Kolumne der englischsprachigen Ausgabe von _The News Lens_ liefert einen weiteren Hinweis: Der englische Name „popcorn chicken“ ist mittlerweile ein weltweit gebräuchlicher Gattungsname, doch die meisten wissen nicht, dass das Original aus Taiwan stammt[^10].
 
-Fünfzig Jahre zuvor hätte Chen Ting-chih (陳廷智) wahrscheinlich nicht gedacht, dass der Straßenstand seines gescheiterten Restaurants zur zuverlässigsten nächtlichen Trostquelle auf einer ganzen Insel werden würde. Yansuji ist kein raffiniertes Gericht; seine Existenzberechtigung besteht darin, dass er egal wie spät es ist und wo man sich befindet, immer in dieser Pfanne an der Gasse wartet.
+Vor fünfzig Jahren hätte Chen Ting-chih wohl kaum gedacht, dass sein Karren – das Überbleibsel eines gescheiterten Restaurantbesitzers – zum zuverlässigsten Trost in der tiefen Nacht einer ganzen Insel werden würde. Yánsūjī ist keine exquisite Delikatesse; seine Bedeutung liegt darin, dass – egal wie spät es ist und wo man sich befindet – die Pfanne an der Straßenecke immer auf einen wartet.
 
-## Weiterführende Links
+## Weiterführende Literatur
 
-- [Nachtmarktkultur](/de/food/night-market-culture) — Hauptvertriebsort von Yansuji, Kernbühne des taiwanesischen Mitternachtssnack-Ökosystems
-- [Taiwanesische Frühstückskultur](/de/food/taiwan-breakfast-culture) — Vom frühen Morgen bis spät in die Nacht: Gegenüberstellung der zwei wichtigen Essenszeiten Taiwans
-- [Taiwanesische Convenience-Store-Kultur](/de/lifestyle/convenience-store-culture) — Yansuji-Stände und Convenience Stores bilden gemeinsam Taiwans 24-Stunden-Essenslandschaft
-- [Süßkartoffelbällchen](/de/food/sweet-potato-balls) — Ein weiterer Topf Öl in derselben Nachtmarktstraße: Die Hohlheit der Süßkartoffelbällchen wird von den Händlern mit dem Schaumlöffel Topf für Topf herausgedrückt
+- [Nachtmarktkultur](/de/food/night-market-culture) — Das primäre Umfeld für Yánsūjī und die zentrale Bühne des taiwanesischen Mitternachtssnack-Ökosystems
+- [Taiwanesische Frühstückskultur](/de/food/taiwan-breakfast-culture) — Ein Vergleich der zwei wichtigsten Essenszeiten Taiwans, vom frühen Morgen bis spät in die Nacht
+- [Taiwanesische Convenience-Store-Kultur](/de/lifestyle/convenience-store-culture) — Yánsūjī-Stände und Convenience Stores bilden gemeinsam die 24-Stunden-Ernährungslandschaft Taiwans
+- [Süßkartoffelbällchen (Dìguāqiú)](/de/food/sweet-potato-balls) — Eine weitere Pfanne auf demselben Nachtmarkt: Die hohle Struktur der Bällchen entsteht, wenn Verkäufer sie mit einer Schaumkelle einzeln pressen
 
 ## Referenzen
 
-[^1]: [Der Vater des authentischen Yansuji, Chen Ting-chih – Financial Weekly](https://www.moneyweekly.com.tw/Magazine/Info/%E7%90%86%E8%B2%A1%E5%91%A8%E5%88%8A/20800) — (2013)
+[^1]: [Der authentische Vater des ersten Yánsūjī, Chen Ting-chih — Financial Weekly](https://www.moneyweekly.com.tw/Magazine/Info/%E7%90%86%E8%B2%A1%E5%91%A8%E5%88%8A/20800) — (2013)
 
 [^2]: [Taiwan's 40 best foods and drinks — CNN Travel](http://www.cnn.com/travel/article/40-taiwan-food/index.html) — (2015)
 
-[^3]: [Der Vater des Yansuji aus Ximending: Kostenloses Franchise nur mit „Taiwan’s erstes“ Gewürzpulver – Sili News](https://www.setn.com/News.aspx?NewsID=72928) — (2015)
+[^3]: [Vater des Yánsūjī startete in Ximending, nutzt kostenloses Franchise für „Taiwans erste“ Gewürze — Sanli News](https://www.setn.com/News.aspx?NewsID=72928) — (2015)
 
-[^4]: [Kreative Explosion der taiwanesischen Frittierwaren! Wer hat Yansuji und Fried Chicken erfunden? – Shang Bao](https://www.upmedia.mg/news_info.php?Type=5&SerialNo=108758) — (2021)
+[^4]: [Kreative Explosion beim taiwanesischen Frittierten! Wer hat Yánsūjī und Hähnchensteaks erfunden? — Uppers](https://www.upmedia.mg/news_info.php?Type=5&SerialNo=108758) — (2021)
 
-[^5]: [„Yansuji“ oder „Xiansuji“? Insider sind sich sicher, die richtige Antwort haut einen um – NOWnews](https://www.nownews.com/news/5769646) — (2022)
+[^5]: [„Yán“sūjī oder „Xián“sūjī? Expertenantwort überrascht — NOWnews](https://www.nownews.com/news/5769646) — (2022)
 
-[^6]: [Xiansuji — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%B9%B9%E9%85%A5%E9%9B%9E) — Wikipedia-Eintrag
+[^6]: [Xiánsūjī — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%B9%B9%E9%85%A5%E9%9B%9E) — Wikipedia-Eintrag
 
-[^7]: [Yansuji-Legende Taiwan! Er verdiente 150 Millionen TWD pro Jahr – CTi News](https://www.chinatimes.com/realtimenews/20241011001135-260405) — (2024)
+[^7]: [Die Legende von Taiwan Yánsūjī! Mit 150 Millionen Jahresumsatz — China Times News](https://www.chinatimes.com/realtimenews/20241011001135-260405) — (2024)
 
-[^8]: [Nicht nur das wiederverwendete Öl ist furchtbar! Experten enthüllen „3 Gründe“, warum Yansuji ein Gesundheitskiller ist – ETtoday](https://health.ettoday.net/news/1519768) — (2019)
+[^8]: [Nicht nur Altöl ist gefährlich! Experten enthüllen „3 Gründe“, warum Yánsūjī ein Gesundheitsrisiko sein kann — ETtoday](https://health.ettoday.net/news/1519768) — (2019)
 
 [^9]: [General Tso's chicken to bento bowls: A food guide to Taiwan politics — BBC](https://www.bbc.com/news/world-asia-67874131) — (2024)
 
-[^10]: [RECIPE: Taiwanese Popcorn Chicken — The News Lens International Edition](https://international.thenewslens.com/article/61547) — Details siehe ergänzende Informationen im Originallink
+[^10]: [RECIPE: Taiwanese Popcorn Chicken — The News Lens International Edition](https://international.thenewslens.com/article/61547) — Details siehe ergänzende Informationen im Original-Link

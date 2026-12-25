@@ -1,335 +1,264 @@
 ---
-title: 'Chefs de district autochtone de montagne des municipalités spéciales : un poste démocratique préservé par la réforme de 2014'
-description: "Le 25 décembre 2014, le jour où Taoyuan a été élevée au rang de municipalité spéciale, le chef du canton de Fuxing était sur le point de perdre son statut d'élu — l'effet secondaire de la promotion étant de priver les peuples autochtones de leur autonomie. L'Assemblée législative a adopté en urgence un amendement à la Loi sur l'organisation locale, créant le nouveau statut de « district autochtone de montagne de municipalité spéciale », permettant à tous les anciens cantons de montagne autochtones situés dans les six municipalités spéciales de continuer à élire démocratiquement leurs chefs de district et représentants. Six districts au total à travers Taïwan, couvrant des communautés forestières mixtes où cohabitent Tayal, Bunun, Tsou, Rukai, Hakka et Minnan. C'est la traduction concrète, au niveau de l'organisation locale, de l'article additionnel de la Constitution stipulant le « maintien et le développement actifs de la culture des peuples autochtones »."
+title: 'Chefs de district des districts autochtones de montagne des municipalités spéciales : chefs élus par les résidents du district, fonds alloués par le gouvernement municipal'
+description: "Taïwan compte six districts dont les chefs sont élus au suffrage universel par les résidents : Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia. Dans cinq districts, après la réorganisation des comtés et villes en 2010, les chefs de district ont été nommés par le maire, et ce n'est qu'après une modification législative en 2014 que les élections ont été rétablies ; quant à Fuxing, il a eu un chef élu dès le jour de la réorganisation. Les compétences autonomes des districts n'incluent ni les impôts ni la dette publique ; la loi prévoit désormais que les municipalités spéciales calculent et allouent des subventions pour les finances autonomes. En 2025, le Yuan législatif a modifié la formule de subvention, et à la fin de 2026, les six nouveaux chefs de district entreront en fonction avec cette nouvelle formule."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
-subcategory: '選舉制度'
 tags:
   [
-    'chefs de district autochtone de montagne',
-    'autonomie des peuples autochtones',
-    "Loi sur l'organisation locale",
-    'promotion de 2014',
-    'élections de 2026',
+    'Districts autochtones de montagne des municipalités spéciales',
+    'Chefs de district',
+    'Peuples autochtones',
+    'Loi sur le système local',
+    'Autonomie locale',
+    'Système électoral',
+    'Élections 2026',
   ]
-readingTime: 12
-lastVerified: 2026-05-27
-lastHumanReview: false
+subcategory: '選舉制度'
+author: 'Taiwan.md'
 featured: false
+readingTime: 14
+lastVerified: 2026-12-23
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
+rationale:
+  why_this_hook: '從 2012 年一位里長反問官派區長會不會帶族人抗議開場，因為「區長聽誰的」這個問題，比條號更快讓人懂得民選與任用的差別。'
+  whats_excluded: '不寫歷屆得票沿革、涉案的前區長與地方派系，也不評價 2026 年的六位當選人。'
+  where_it_hedges: '改制後補助變多或變少沒有統一計算，各方數字並列地區、年度與口徑。新算式的實際增額還沒有公布的結果。'
+  whos_pushing_back: '主張補助逐年增加的財政部、擔心重複補助的直轄市政府，以及認為身分限制違憲的非山地原住民參選人。'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/直轄市山地原住民區長.md'
+image: '/article-images/politics/fuxing-township-office-2008.webp'
+imageAlt: 'Bâtiment administratif arborant les plaques du bureau du canton de Fuxing et du conseil des représentants du canton de Fuxing, 2008'
+imageCredit: 'Mnb（Chinese Wikipedia）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg'
 translatedFrom: 'Politics/直轄市山地原住民區長.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:529adc4e4a8cd340'
-sourceBodyHash: 'sha256:4dad7b27d2c04ae8'
-translatedAt: '2026-05-28T05:08:35+08:00'
+sourceCommitSha: '850ec0d46c'
+sourceContentHash: 'sha256:fa0240fa05a6fad2'
+sourceBodyHash: 'sha256:e0ca809b78af183b'
+translatedAt: '2026-12-22T22:58:23.613097+00:00'
 ---
 
-# Chefs de district autochtone de montagne des municipalités spéciales : un poste démocratique préservé par la réforme de 2014
+**Aperçu en 30 secondes :** Dans la plupart des municipalités spéciales, les chefs de district sont nommés par le maire. Les chefs de district des six districts de Wulai, Fuxing, Heping, Maolin, Taoyuan et Namasia sont élus par les habitants du district. Ces six districts étaient à l'origine des townships de montagne, parmi lesquels cinq ont cessé d'élire leur chef après la restructuration de 2010, et n'ont rétabli l'élection qu'avec la modification législative de 2014, tandis que Fuxing a eu un chef de district élu dès le jour de la restructuration. Les districts disposent de leur propre conseil de représentants, mais leurs compétences autonomes n'incluent ni les impôts ni la dette publique dont disposent les townships ; leurs ressources financières autonomes proviennent de subventions calculées par la municipalité spéciale. En 2025, le Yuan législatif a modifié la formule de calcul de ces subventions, mais c'est toujours le gouvernement municipal qui verse les fonds.
 
-> **En 30 secondes :** Le 25 décembre 2014, le jour où Taoyuan a été élevée au rang de municipalité spéciale, le chef du canton de Fuxing était sur le point de perdre son statut d'élu — lorsqu'un canton est converti en district, la Loi sur l'organisation locale prévoyait à l'origine une nomination par le maire. Mais Fuxing est un canton de montagne peuplé de communautés Tayal, et la promotion équivalait à une privation du droit à l'autonomie des peuples autochtones. L'Assemblée législative a adopté en urgence un amendement à la Loi sur l'organisation locale, ajoutant les articles 83-1 à 83-12, créant un tout nouveau statut : « district autochtone de montagne de municipalité spéciale » — permettant à tous les districts qui étaient auparavant des cantons de montagne autochtones au sein des six municipalités spéciales de **maintenir l'élection démocratique de leurs chefs de district et représentants**. Six districts au total : Wulai (Nouveau Taipei), Fuxing (Taoyuan), Heping (Taichung), Namasia, Maolin et Taoyuan (Kaohsiung). C'est la traduction concrète, au niveau de l'organisation locale, de l'article 10 de l'amendement constitutionnel de la République de Chine stipulant le « maintien et le développement actifs de la langue et de la culture des peuples autochtones », et l'un des mécanismes institutionnels les moins discutés mais les plus importants des élections taïwanaises.
+Le 2 juillet 2012, Lai Wen-de, chef de village du village Gaojhong dans le district de Taoyuan à Kaohsiung, a accordé une interview. Évoquant la nécessité pour son peuple de conquérir ses droits par ses propres moyens, ce chef de village _Bunun_ a rétorqué : « L'actuel chef de district ici, serait-il prêt à nous mener manifester ? »
 
----
+Il a ensuite imaginé les conséquences pour le chef de district : « S'il nous menait vraiment manifester devant le gouvernement de la ville de Kaohsiung, il ne serait plus à son poste demain, car étant nommé par l'administration, il penche naturellement du côté de la mairie. »[^1]
 
-## Le 25 décembre 2014
+Lai Wen-de formulait une hypothèse ; il n'a cité aucun chef de district ayant réellement perdu son poste pour cette raison. Pourtant, la désignation du chef de Taoyuan vient tout juste de changer. Il y a un an et demi, ce lieu s'appelait encore le township de Taoyuan, dont le chef était élu au suffrage universel par les habitants du township, et qui disposait de son propre conseil de représentants.
 
-Le 25 décembre 2014, le comté de Taoyuan a été officiellement élevé au rang de municipalité spéciale de Taoyuan — la sixième municipalité spéciale de la République de Chine[^1]. La cérémonie de promotion s'est tenue sur la place devant l'hôtel de ville de Taoyuan, avec feux d'artifice, danses du lion, discours d'investiture du maire et poignées de main des représentants de chaque canton et ville. Les caméras des médias se sont concentrées sur la scène de l'investiture du premier maire de la municipalité spéciale.
+## Les chefs des cinq townships de montagne sont désormais nommés par le maire
 
-Mais ce jour-là, dans le bâtiment administratif du canton de Fuxing, le statut d'élu du chef du canton était en train d'être silencieusement redéfini par une logique juridique.
+Le 14 décembre 2010, des représentants autochtones de diverses régions se sont rassemblés devant le Yuan législatif. Dans onze jours, le comté de Taipei allait devenir la municipalité de New Taipei, les comtés et villes de Taichung et de Kaohsiung allaient fusionner respectivement, et les cinq townships de montagne de Wulai, Heping, Maolin, Taoyuan et Namasia allaient tous devenir des districts de municipalités spéciales. Le chef de Maolin, Xue Zhi-yong, craignait qu'après l'intégration dans la municipalité, les droits, le bien-être, les terres et les territoires traditionnels des autochtones ne disparaissent. Le porte-parole présent sur place, Ba Shang, s'inquiétait du pouvoir de décision : à l'origine, les habitants du township pouvaient élire le chef de township, avaient leur propre conseil de représentants, et les biens du township restaient entre les mains du township ; une fois transformés en district, les affaires [foncières](/fr/society/indigenous-land-justice-and-traditional-territories) devraient être décidées par le conseil municipal. Les manifestants demandaient au Yuan législatif de modifier la loi rapidement pour exclure les townships de montagne du périmètre de la restructuration[^2].
 
-Selon l'article 58 de la Loi sur l'organisation locale en vigueur à l'époque, les « districts » relevant d'une municipalité spéciale sont des organes déconcentrés, et **les chefs de district sont nommés par le maire de la municipalité spéciale, sans élection**[^2]. La promotion de Taoyuan signifiait que les 12 chefs de canton et de ville élus du comté de Taoyuan (y compris le chef du canton de Fuxing) perdraient leur statut d'élu ce jour-là et deviendraient des fonctionnaires nommés par le maire.
+Cette modification législative n'a pas été adoptée à temps pour la restructuration ; à partir du 25 décembre, les cinq townships sont devenus des districts sous l'autorité des gouvernements municipaux, le ministère de l'Intérieur affirmant qu'ils « ne mettent plus en œuvre l'autonomie conformément à la loi »[^3]. Les chefs de district sont nommés par le maire conformément à la loi ; les chefs de township encore en fonction avant la restructuration peuvent être maintenus comme chefs de district par le maire en tant que personnel de confiance pour quatre ans, à l'exception de ceux qui ont déjà effectué deux mandats, qui sont poursuivis pour des infractions spécifiques, ou qui ne font qu'assurer l'intérim conformément à la loi[^4]. Les conseils de représentants de township cessent de fonctionner ; les anciens représentants sont nommés conseillers consultatifs de district, sans rémunération, leur rôle étant de fournir des avis consultatifs et des suggestions d'innovation pour l'administration du district[^5]. La loi conserve une restriction d'identité : pour les districts issus de townships de montagne, le chef de district doit toujours être un autochtone de montagne[^4].
 
-Pour les 11 autres cantons et villes, il s'agissait d'une question technique — le chef de canton devenait chef de district, l'élection devenait nomination, et la fonction continuait de fonctionner.
+Lai Wen-de a déclaré dans la même interview qu'après la restructuration, le niveau local « n'a plus de tribune pour l'interpellation ni de mécanisme de contrôle ». Auparavant, le township pouvait établir son budget directement ; après la fusion, l'élaboration du budget doit être soumise aux départements concernés de la mairie pour examen conjoint, et il a dit : « Beaucoup des budgets proposés ont été taillés »[^1].
 
-Mais Fuxing était différent. Fuxing est l'un des 30 cantons de peuples autochtones de Taïwan, un canton de montagne peuplé de communautés Tayal[^3]. Les candidats au poste de chef de canton devaient, conformément à l'article 57 de la Loi sur l'organisation locale, posséder le statut de membre d'un peuple autochtone ; les affaires du canton impliquaient les conseils de tribu, les territoires traditionnels, la préservation des langues autochtones, et l'articulation entre les coutumes traditionnelles et le droit moderne. Si, après la promotion, le poste devenait une nomination, cela signifiait que **le maire de la municipalité spéciale aurait le pouvoir de nommer une personne non élue, potentiellement non autochtone, pour gouverner cette communauté Tayal**.
+Yu De-fang de la tribu Dona de Maolin était alors membre du Conseil des affaires autochtones de Kaohsiung ; interrogée en juillet 2012, elle a comparé la réparation des routes : auparavant, après une tempête, le bureau du township pouvait lancer l'appel d'offres dès l'inspection terminée ; « maintenant, tout dépend de la bienveillance de la mairie, avec des contrôles à chaque niveau, l'efficacité est grandement réduite »[^6].
 
-Ce n'était pas un détail technique — c'était **la privation du droit à l'autonomie des peuples autochtones par la promotion**.
+Le directeur du musée de Taoyuan, Gao Yu, a un ressenti assez différent. Il dit que la restructuration a du bon et du mauvais, mais que les avantages l'emportent, car à l'époque du township « c'était entièrement la politique des entrepreneurs », alors qu'après la restructuration, les documents administratifs électroniques ont des délais[^7]. Chen Yu-mei, ancienne représentante de Namasia, dit que sur le plan administratif « c'est globalement satisfaisant », mais elle trouve aussi que le pouvoir du chef de district a diminué, ce qui la laisse impuissante pour faire avancer les choses[^8].
 
-La controverse avait déjà émergé au second semestre de 2014[^4]. Les organisations de peuples autochtones, les législateurs (en particulier les législateurs autochtones), les universitaires et les chefs locaux avaient soulevé de fortes interrogations sur la structure de gouvernance de Fuxing après la promotion. La commission des affaires intérieures de l'Assemblée législative a inscrit en urgence l'amendement à la Loi sur l'organisation locale à son ordre du jour, et celui-ci a été adopté en troisième lecture le 14 janvier 2014, ajoutant les articles 83-1 à 83-12 et créant un tout nouveau statut : **« district autochtone de montagne de municipalité spéciale »**[^5].
+Yu De-fang admet aussi que les élections laissent des conflits au niveau local, mais elle refuse d'y renoncer pour autant : « Le chef de township et les représentants sont le canal de l'opinion publique autochtone locale ; même si les élections apportent des conflits, on ne peut pas jeter le bébé avec l'eau du bain. »[^6]
 
-La logique centrale de ce statut tient en une seule phrase : **les districts autochtones de montagne relevant d'une municipalité spéciale sont considérés comme des collectivités locales autonomes, et leurs chefs de district et représentants sont élus conformément à la loi par les résidents du district**[^5].
+![Le village de Taoyuan (Ngani) dans le district de Taoyuan, Kaohsiung, décembre 2023](/article-images/politics/ngani-taoyuan-kaohsiung-2023.webp)
+_Le village de Taoyuan (Ngani) dans le district de Taoyuan, Kaohsiung, décembre 2023. Photo : Taiwankengo, CC BY 4.0._
 
-En d'autres termes — l'effet secondaire de la promotion a été absorbé au niveau législatif.
+## La réforme de 2014 : six districts élisent leurs propres chefs de district
 
----
+Le 14 janvier 2014, le Yuan législatif a adopté en troisième lecture un amendement à la Loi sur le système local, ajoutant un chapitre sur les « districts autochtones de montagne des municipalités spéciales »[^3]. Le nouveau système est entré en vigueur le 28 mai, stipulant que les districts issus de la réforme de townships autochtones de montagne sont des entités d'autonomie locale, dotés d'un bureau de district et d'un conseil de représentants de district, de nombreuses dispositions étant appliquées par analogie aux townships et villes[^9].
 
-## Les six districts autochtones de montagne de municipalités spéciales
+Le township de Fuxing du comté de Taoyuan figure également dans ce chapitre, mais son parcours diffère de celui des cinq autres districts. Taoyuan n'a été élevée au rang de municipalité spéciale que le 25 décembre 2014 ; ce jour-là, Fuxing est passé de township à district, sans passer par les quatre années de chef de district nommé par le maire. Selon la conception du nouveau système, les six districts devaient tous devenir des entités d'autonomie locale ce jour-là, et les chefs de district et représentants de district devaient être élus à l'avance[^10].
 
-Après l'adoption de l'amendement, six districts au total à travers Taïwan remplissaient les conditions du statut de « district autochtone de montagne de municipalité spéciale », répartis entre quatre municipalités spéciales[^6] :
+Taïwan compte trente townships et districts autochtones de montagne, dont vingt-quatre sont des townships placés sous la juridiction de comtés, les six autres étant ces districts situés dans des municipalités spéciales[^11]. Après la réforme, les résidents des deux côtés votent pour élire le chef de l'exécutif local ; le mandat du chef de district est également de quatre ans, avec une possibilité de réélection une fois[^12]. Cette différence ne se voit pas dans l'adresse : le district de Taoyuan et le district de Fuxing de la ville de Taoyuan s'écrivent de la même façon, mais l'origine de leurs deux chefs de district est totalement différente.
 
-| Municipalité spéciale | District | Peuples autochtones principaux                                        | Date de promotion |
-| --------------------- | -------- | --------------------------------------------------------------------- | ----------------- |
-| Nouveau Taipei        | Wulai    | Tayal                                                                 | 2010-12-25        |
-| Taoyuan               | Fuxing   | Tayal                                                                 | 2014-12-25        |
-| Taichung              | Heping   | Tayal (avec mixité Hakka et Minnan)                                   | 2010-12-25        |
-| Kaohsiung             | Namasia  | Bunun, Tsou                                                           | 2010-12-25        |
-| Kaohsiung             | Taoyuan  | Bunun                                                                 | 2010-12-25        |
-| Kaohsiung             | Maolin   | Rukai, Bunun (incluant les communautés des Trois-Villages-Inférieurs) | 2010-12-25        |
+```tw-versus
+Bien qu'appelés tous deux « district », l'origine des chefs de district de Fuxing et du district de Taoyuan diffère
+District ordinaire | District autochtone de montagne
+Le maire nomme le chef de district conformément à la loi | Les habitants du district élisent le chef de district au suffrage, mandat de quatre ans, rééligible une fois
+Pas de conseil de représentants de district | Conseil de représentants de district
+Est un district administratif sous le gouvernement municipal | Est une entité d'autonomie locale, avec ses propres compétences autonomes
+Ex. : district de Taoyuan, district de Zhongli | Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia
+Source : Loi sur le système local, art. 5, 57, 58, 83-2, version du 3 décembre 2025
+```
 
-La couverture géographique de ces six districts est en réalité très étendue. Le district de Wulai couvre 321 km², soit presque 1,2 fois la superficie totale de la ville de Taipei[^7]. Le district de Heping couvre 1 037 km², ce qui en fait le plus grand district de Taichung, dépassant un quart de la superficie totale de la ville[^8]. Les trois districts de Kaohsiung (Namasia, Taoyuan, Maolin) couvrent ensemble environ 1 500 km², englobant presque toutes les zones montagneuses de Kaohsiung[^9].
+L'électorat et le bassin de candidats ne sont pas identiques. Tout résident du district remplissant les conditions d'électeur peut voter pour le chef de district, quelle que soit son appartenance ethnique, mais les candidats au poste de chef de district doivent être des autochtones de montagne. Les autochtones représentent environ 42 % de la population du district de Heping de la ville de Taichung[^13]. Le 3 septembre 2026, Wu Tien-yu, représentant de district local, s'est inscrit au bureau de district pour se présenter à l'élection de chef de district. Wu Tien-yu ne possède pas la qualité d'autochtone de montagne ; il soutient que la restriction d'identité est inconstitutionnelle et estime que l'article 83-8 a déjà exclu l'application de l'article 58, de sorte que la restriction d'origine est levée[^14].
 
-Mais le nombre d'habitants est totalement disproportionné par rapport à la superficie. Heping ne compte qu'environ 11 000 habitants, Namasia environ 3 000, Taoyuan environ 4 300 et Maolin seulement environ 1 800[^10]. Wulai ne compte également qu'environ 6 000 habitants. Un chef de district peut gouverner un territoire s'étendant sur plusieurs crêtes et vallées, mais n'avoir que quelques milliers d'électeurs.
+La commission électorale de la ville de Taichung a cité une directive du ministère de l'Intérieur de juillet pour expliquer que le poste de chef de district reste réservé aux autochtones de montagne[^14]. La justification repose sur deux autres articles : l'article 83-2 fait appliquer à ces six districts les dispositions relatives aux townships et villes, et l'article 57 stipule que le chef de township autochtone de montagne doit être un autochtone de montagne[^9][^12]. La raison législative de 2014 précise également que l'article 83-8 exclut les anciennes dispositions parce que le mode de désignation du chef de district applique déjà l'article 57[^15]. La Commission électorale centrale a finalement publié une liste de cinq candidats au poste de chef de district de Heping ; Wu Tien-yu n'y figure pas[^16].
 
-Cette structure « **vaste superficie, faible population, haute altitude, multiethnique** » est la caractéristique commune de gouvernance de ces six districts.
+> **📝 Note du curateur**
+>
+> L'élection du chef de district et l'autonomie ethnique sont deux choses distinctes. L'article 83-2 confère le statut d'autonomie à un territoire administratif ; les résidents non autochtones du district votent également. L'article 4 de la Loi fondamentale des peuples autochtones prévoit la « mise en œuvre de l'autonomie des peuples autochtones », prenant le peuple comme sujet[^17], et son périmètre n'a pas à coïncider avec les limites des six districts. L'élection d'un chef de district ne répond qu'à la première question.
 
----
+![Lishan, district de Heping, ville de Taichung, juillet 2018](/article-images/politics/lishan-heping-taichung-2018.webp)
+_Lishan, district de Heping, ville de Taichung, juillet 2018. Photographie : De-Shao Liu (Terry850324), CC BY-SA 4.0._
 
-## Le cœur de la réforme : quatre héritages de la structure électorale
+## Les six districts ont des compétences d'autonomie, mais sans les impôts ni l'emprunt public
 
-Les articles 83-1 à 83-12 de la Loi sur l'organisation locale, soit 12 articles au total, reposent sur une logique consistant à « **transférer intégralement la structure d'autonomie des anciens cantons de montagne dans le cadre de la municipalité spéciale** »[^5]. Quatre héritages constituent le cœur de ce dispositif :
+Les chefs de district élus ont beaucoup de choses à gérer. L'**article 83-3 de la Loi sur le système local** énumère l'aide sociale, les routes, les installations funéraires, la collecte des ordures, le tourisme, la prévention et le secours en cas de catastrophe — des postes presque identiques à ceux des townships selon l'**article 20**. En comparant point par point avec la liste de l'article 20, il manque deux items sous la rubrique finances : les impôts et la dette publique[^18][^19].
 
-**Héritage 1 : Le chef de district est élu, les candidats doivent être autochtones**
+Dans les explications accompagnant l'amendement de 2014, l'Exécutif Yuan écrivait : « Afin d'éviter que les districts autochtones n'affectent le partage des recettes fiscales des municipalités spéciales et la répartition des taxes gérées centralement, les districts autochtones ne sont pas soumis aux dispositions de la Loi sur la répartition des recettes et dépenses fiscales relatives aux recettes fiscales et d'emprunt, ni aux modalités de répartition des taxes gérées centralement par le pouvoir central. »[^15] Les taxes gérées centralement sont l'argent que le pouvoir central perçoit puis répartit aux gouvernements locaux selon des règles fixes.
 
-L'article 83-4 stipule que chaque district autochtone de montagne de municipalité spéciale est doté d'un chef de district, élu conformément à la loi par les résidents du district, pour un mandat de quatre ans, renouvelable une fois[^5]. L'article 83-5 stipule que les candidats au poste de chef de district **doivent posséder le statut de membre d'un peuple autochtone**.
+La députée **Wu Li-hua Saidhai Tahovecahe**, native de **Maolin**, a donné une autre explication onze ans plus tard. Lors de la réunion conjointe de juin 2025, elle a remercié les députés d'alors d'avoir rétabli la personnalité morale de droit public des districts, puis a ajouté : « À l'époque, il y a eu un oubli grave : on a omis de rétablir l'autonomie financière. »[^20] Les termes du texte de l'Exécutif Yuan montrent que l'organe proposant le texte savait, en rédigeant le projet, que ces deux postes étaient exclus.
 
-Cela crée un contraste structurel avec les chefs des cinq autres districts non autochtones (nommés, sans restriction de statut) — bien que portant le même titre de « chef de district », leur statut juridique est entièrement différent.
+Des propositions pour les réintégrer sont aussi apparues en 2025. **Wu Li-hua**, **Kao Chin Su-mei** et **Lu Hsien-yi** ont chacune déposé une proposition visant à inscrire les impôts et la dette publique dans les compétences d'autonomie des six districts. Dans un rapport écrit de mai, le **Ministère de l'Intérieur** a indiqué que cela affecterait les ressources financières et la marge d'emprunt des municipalités spéciales ; certains gouvernements de municipalités spéciales craignent aussi que, si les districts peuvent lever leurs propres impôts et emprunter tout en continuant de toucher les subventions de la ville, l'argent soit versé en double[^21]. Le jour de la séance, le **Ministère des Finances** a suggéré de ne traiter que les dispositions sur les subventions et de ne pas discuter de l'article 83-3 pour l'instant ; **Kao Chin Su-mei** a accepté, à condition que les dispositions sur les subventions puissent couvrir les revendications initiales[^21].
 
-**Héritage 2 : Le conseil des représentants du district est élu**
+La source de l'argent est prévue par l'**article 83-7** : la municipalité spéciale calcule et verse une allocation. Le texte de 2014 exigeait que la municipalité prenne en compte trois catégories de facteurs : les affaires que le district doit gérer, la moyenne des recettes fiscales des trois années précédant la réorganisation, ainsi que d'autres facteurs pertinents. L'allocation doit en outre maintenir le niveau de ressources issues de la répartition centralisée que les townships de montagne recevaient avant la réorganisation[^22]. **Wu Li-hua** a critiqué par la suite cette rédaction : calculée ainsi, la dotation annuelle augmente, mais « reste à jamais bloquée au niveau des trois années d'avant la réorganisation »[^20]. En commission, une proposition a été faite pour que le pouvoir central comble l'écart, mais cette phrase n'a pas été retenue dans le texte adopté en troisième lecture[^15].
 
-L'article 83-2 stipule que chaque district autochtone de montagne de municipalité spéciale est doté d'un conseil des représentants du district, composé de 7 à 11 représentants, le nombre variant en fonction de la population[^5]. Les représentants du district sont élus conformément à la loi par les résidents du district. Cette structure hérite de l'ancien conseil des représentants des cantons de montagne.
+En janvier 2025, le chef de district de **Namasia**, **Kong Hsien-chieh**, a détaillé le budget de son bureau de district à la Télévision des peuples autochtones : « 80 millions, une fois déduits les coûts de personnel, il ne reste que 30 millions et quelques ; il faut faire du social, de l'administration civile, de la culture. » Le chef de district de **Taoyuan** (Kaohsiung) de l'époque, **Tu Szu-wei**, a dit : « Ces budgets ne permettent que de colmater les brèches. »[^23]
 
-Le nombre total de représentants des six districts est d'environ 50, et 49 représentants ont été effectivement élus lors des élections unifiées de 2022[^11]. Les sièges réservés aux femmes, conformément à l'article 33 de la Loi sur l'organisation locale, prévoient qu'**un siège sur quatre doit être occupé par une femme**[^12], ce qui, pour des circonscriptions de 7 à 11 membres, signifie qu'un minimum d'un siège et un maximum de trois sièges sont réservés aux candidates féminines.
+## Kao Chin Su-mei et le ministère des Finances : deux poids, deux mesures pour les subventions
 
-**Héritage 3 : Le bureau de district dispose d'un budget indépendant**
+La question de savoir si les subventions sont suffisantes est posée au Yuan législatif depuis janvier 2025. Lors de la réunion conjointe du 19 mai, la députée Kao Chin Su-mei a déclaré que six chefs de district avaient conjointement pétitionné auprès des députés d'origine autochtone, espérant récupérer les finances dues aux zones d'autonomie[^21]. Elle comparait les dépenses avant et après la réorganisation, c'est-à-dire le montant total des dépenses budgétées par les bureaux de district sur une année, en prenant comme point de départ l'exercice 2010. Lors de la séance plénière de novembre, elle a affirmé qu'après la réorganisation de la ville de Kaohsiung, le budget des trois districts autochtones avait diminué de NT$1,09 milliard, « ne laissant plus qu'un quart de l'original »[^24].
 
-L'article 83-7 stipule que les districts autochtones de montagne de municipalités spéciales sont des collectivités locales autonomes, **dotées de la personnalité juridique**[^5]. Cela signifie que le bureau de district n'est pas simplement un organe déconcentré de la municipalité spéciale, mais une entité autonome disposant d'un pouvoir budgétaire propre.
+Lors de la réunion de mai, le vice-ministre des Finances Juan Ching-hua a expliqué que Kao Chin Su-mei utilisait les dépenses, tandis que le ministère des Finances « calcule sur la base des revenus fiscaux, nous calculons conformément à la loi ». Le texte légal de l'époque prévoyait effectivement les revenus fiscaux, et le tableau du ministère des Finances commençait à l'exercice 2015, après l'entrée en vigueur du nouveau système[^21].
 
-En pratique, les fonds du bureau de district dépendent toujours principalement des subventions allouées par la municipalité spéciale, mais il possède son propre budget, ses propres recettes et dépenses, et son propre processus d'audit[^13]. Cela diffère de la structure des autres districts nommés, dont le budget est entièrement intégré au budget général de la municipalité spéciale.
+La députée Wu Szu-yao a calculé sur place à partir du tableau du ministère des Finances. De l'exercice 2015 à 2023, les ressources financières autonomes plus les autres subventions ont toutes augmenté pour Wulai, Heping, Maolin, Taoyuan et Namasia ; seul Fuxing a vu une diminution d'environ NT$70 million. Le député Sra Kacaw (Cheng Tian-tsai) a ensuite souligné que le tableau ne comportait pas l'exercice 2010, ne permettant pas de voir l'écart avant et après la réorganisation[^21]. Ce tableau permet de comparer les subventions des exercices 2015 et 2023, mais ne permet pas de juger de l'augmentation ou de la diminution avant et après la réorganisation.
 
-**Héritage 4 : Le pouvoir de réglementation autonome**
+Le député Lu Hsien-i a changé de méthode de comparaison, en prenant pour référence les townships de montagne des comtés. Lu Hsien-i a déclaré que le township de Jinfeng dans le comté de Taitung avait des revenus et des dépenses annuels d'environ NT$300 million, tandis que le district de Taoyuan à Kaohsiung n'en avait que NT$200 million, et le district de Namasia moins de NT$100 million, sans préciser de quel exercice provenaient ces chiffres[^21].
 
-L'article 83-9 stipule que les districts autochtones de montagne de municipalités spéciales peuvent édicter des règlements autonomes portant sur les coutumes traditionnelles autochtones, la gestion foncière, la transmission culturelle, l'éducation linguistique, le fonctionnement des conseils de tribu, etc[^5].
+Le 2 juin, une nouvelle réunion a eu lieu, au cours de laquelle Juan Ching-hua a expliqué pourquoi l'exercice 2010 ne convenait pas comme point de départ. Cette année-là, selon Juan Ching-hua, le typhon Morakot constituait un facteur exceptionnel, les dépenses étant plus élevées que la normale : « Si nous comparons avec l'exercice 98, presque toutes les municipalités spéciales ont vu une augmentation »[^20]. L'exercice 98 de la République de Chine correspond à l'exercice 2009.
 
-En pratique, les six districts ont progressivement élaboré des projets de règlements autonomes — par exemple, le règlement sur les territoires traditionnels de Wulai, le règlement sur le fonctionnement des conseils de tribu de Namasia, le règlement sur la transmission culturelle traditionnelle de Taoyuan — mais **un écart subsiste entre l'élaboration des projets et leur mise en œuvre effective avec force de loi**. De nombreux règlements autonomes, une fois élaborés, sont difficiles à appliquer en raison de chevauchements de compétences avec la législation centrale (Loi fondamentale sur les peuples autochtones, Loi sur la conservation de la faune sauvage, Loi sur les forêts)[^14].
+L'avis des gouvernements municipaux a été relayé par des officiels centraux lors de ces deux réunions. La ministre de l'Intérieur Liu Shih-fang a déclaré que lors de la consultation préalable sur les propositions de plusieurs autres députés, les six bureaux de district avaient tous indiqué n'avoir pas d'objection ou soutenir, tandis que les quatre gouvernements municipaux de New Taipei, Taoyuan, Taichung et Kaohsiung avaient une attitude réservée, la plupart mentionnant qu'il ne fallait pas de subventions redondantes. Juan Ching-hua a mentionné que la ville de Kaohsiung avait déjà repris les maternelles des districts, et que le plan d'amélioration des routes de Taoyuan était également pris en charge par le gouvernement municipal[^21]. Certains travaux ayant été transférés au gouvernement municipal, les budgets des bureaux de district des deux exercices concernés ne portent pas sur le même ensemble de dépenses. Selon Cheng Tian-tsai, une fois les subventions augmentées, le gouvernement municipal restituerait ces compétences aux bureaux de district[^21].
 
-Ces quatre héritages combinés forment une structure d'autonomie équivalente — un district autochtone de montagne au sein d'une municipalité spéciale est **juridiquement assimilé à un canton de montagne hors municipalité spéciale**, la seule différence étant l'entité supérieure dont il relève.
+## Le Yuan législatif a changé la formule, mais c'est toujours la municipalité qui paie
 
----
+Le 21 novembre 2025, le Yuan législatif a adopté en troisième lecture la modification de l'article 83-7, promulguée et entrée en vigueur le 3 décembre[^25][^26]. Le critère de subvention passe de la moyenne des recettes fiscales des trois années précédant la réorganisation à la moyenne des dépenses du budget général sur la même période. Les dépenses ne peuvent pas être reprises en bloc : il faut déduire la moyenne des subventions supplémentaires du gouvernement supérieur, ainsi que les frais des affaires transférées à la municipalité après la réorganisation[^26].
 
-## Comparaison avec les cantons autochtones hors municipalités spéciales
+Le passage aux dépenses comme point de départ fait une différence car les townships de montagne ne percevaient de toute façon pas beaucoup d'impôts. L'exposé des motifs de la proposition de Lu Hsien-i et d'autres indique que les revenus annuels des townships de montagne avant la réorganisation étaient déjà très précaires ; si l'on ne fait la moyenne que sur les recettes fiscales, la subvention pour les districts « n'a pas d'effet réel »[^27]. En mai, le ministère de l'Intérieur a émis des réserves sur cette proposition initiale, soulignant que ni les autres townships ni les townships de montagne avant la réorganisation ne disposaient de mécanisme de garantie similaire[^21]. Le jour de la troisième lecture, le communiqué de presse du ministère de l'Intérieur affirmait que le nouveau règlement permettrait aux districts autochtones de montagne de disposer de plus de ressources[^25].
 
-Pour comprendre la signification de ce poste, il faut le comparer à la structure des 30 cantons de peuples autochtones de Taïwan[^15] :
+En juin, Wu Li-hua a encore milité pour une formulation plus contraignante. Elle souhaitait que le texte principal de l'article stipule explicitement que la subvention « ne peut être inférieure à » la moyenne des dépenses des trois années précédant la réorganisation, après déduction des subventions supplémentaires, en en faisant un plancher fixe[^20]. Le texte adopté en troisième lecture ne le prévoit pas : la moyenne des dépenses n'est que l'un des quatre facteurs que la municipalité doit prendre en compte dans son calcul ; seul le niveau des ressources de répartition avant la réorganisation est fixé comme plancher[^26].
 
-| Catégorie                                                            | Nombre | Base juridique                            | Statut du chef                      | Élu / Nommé |
-| -------------------------------------------------------------------- | ------ | ----------------------------------------- | ----------------------------------- | ----------- |
-| Districts autochtones de montagne de municipalités spéciales         | 6      | Loi sur l'organisation locale §83-1~83-12 | Chef de district (autochtone)       | Élu         |
-| Cantons de montagne hors municipalités spéciales                     | 17     | Loi sur l'organisation locale §57         | Chef de canton (autochtone)         | Élu         |
-| Cantons et villes de plaine autochtones hors municipalités spéciales | 7      | Loi sur l'organisation locale §57         | Chef de canton (autochtone)         | Élu         |
-| Districts non autochtones de municipalités spéciales                 | ≈ 170  | Loi sur l'organisation locale §58         | Chef de district (sans restriction) | Nommé       |
+Le nouvel article intègre également l'argent supplémentaire que la municipalité reçoit par la suite. Si la taxe de répartition générale effectivement versée par le centre à la municipalité dépasse le montant initialement notifié, la municipalité doit, l'année suivante ou ultérieurement, _augmenter discrétionnairement_ (酌增) les subventions aux six districts proportionnellement à l'augmentation[^26].
 
-Ce tableau révèle deux choses :
+En mai, Kao Chin Su-mei a également déposé une motion d'amendement, également basée sur les dépenses. Selon ses dires en séance, la rédaction de ces deux points — dépenses et répartition — reprenait la proposition du ministère des Finances. Quant à la marche à suivre en cas de répartition plus élevée, Juan Ching-hua a estimé qu'écrire « augmenter » équivalait à une obligation stricte et a proposé « _augmenter discrétionnairement_ » (酌增), afin de préserver la marge d'appréciation globale de la municipalité. La motion voulait aussi confier le détail des subventions à l'autorité financière centrale, mais le ministère des Finances a soutenu que cela relevait de l'autonomie locale et qu'il fallait maintenir la négociation entre la municipalité et les districts[^21]. La version finalement adoptée, présentée conjointement par les groupes KMT et PPT, n'a suscité aucune objection en deuxième lecture[^24].
 
-**Premièrement**, les chefs de tous les cantons autochtones d'origine (qu'ils aient été promus ou non) sont élus — l'équivalence structurelle a été préservée.
+En juin, Kao Chin Su-mei a relancé : si le gouvernement de la ville de Kaohsiung ne comble toujours pas le manque, quel recours le centre a-t-il ? Juan Ching-hua a répondu : « Parce que c'est une question d'autonomie locale, tout simplement. »[^20] Conformément à l'avis du ministère des Finances, le texte de la troisième lecture maintient que les items, procédures et modes de subvention « sont fixés par négociation entre la municipalité et les districts autochtones de montagne ». L'article 83-3 n'a pas été modifié pour sa part ; les impôts et la dette publique restent exclus de la liste[^18][^26].
 
-**Deuxièmement**, **l'acte technique de « promotion » aurait dû briser cette équivalence**. Sans la réforme législative de 2014, le chef du canton de Fuxing serait devenu un chef de district nommé, et le droit à l'autonomie des peuples autochtones au sein de la municipalité spéciale aurait été privé. L'existence de la réforme signifie que, au niveau législatif taïwanais, **un consensus a été atteint sur le fait que « la promotion ne doit pas sacrifier l'autonomie des peuples autochtones »**.
+L'article désigne comme référence pour l'augmentation discrétionnaire le taux d'excédent de la taxe de répartition. Le montant réel d'augmentation par district, comme celui des affaires transférées à déduire, n'est pas chiffré dans le texte : tout dépend du calcul de la municipalité et de l'issue de la négociation.
 
-Ce consensus n'est pas apparu de nulle part. Il est enraciné dans l'article 10 de l'amendement constitutionnel de la République de Chine adopté en 1991 : « **L'État reconnaît la culture multiculturelle et maintient et développe activement la langue et la culture des peuples autochtones** » ; « **L'État garantit, conformément à la volonté des peuples, le statut et la participation politique des peuples autochtones** »[^16].
+```tw-versus
+Le point de départ de la subvention passe de la fiscalité aux dépenses, les détails restant négociés par la municipalité
+Texte 2014 | Texte 2025
+Moyenne des recettes fiscales des 3 ans pré-réorganisation | Moyenne des dépenses du budget général des 3 ans pré-réorganisation, déduction des subventions supplémentaires et frais des affaires transférées
+Pas de disposition sur le surplus de répartition | Si l'allocation effective dépasse le montant notifié, la municipalité doit augmenter discrétionnairement la subvention proportionnellement
+Maintien du niveau de ressources de répartition pré-réorganisation | Maintien du même niveau
+Fixé par négociation municipalité/districts autochtones de montagne | Toujours fixé par négociation municipalité/districts autochtones de montagne
+Source : Loi sur le système local, art. 83-7, versions promulguées le 29 janvier 2014 et le 3 décembre 2025
+```
 
-De l'engagement au niveau constitutionnel, au cadre de la Loi fondamentale sur les peuples autochtones (2005), à la traduction concrète de l'article 83-1 de la Loi sur l'organisation locale, il s'agit d'un parcours institutionnel de 23 ans.
+![Vue depuis le mont Weiliao sur la vallée et les agglomérations du district de Maolin, ville de Kaohsiung, février 2024](/article-images/politics/maolin-from-weiliao-2024.webp)
+_Vue depuis le mont Weiliao sur le district de Maolin, ville de Kaohsiung, février 2024. Photo : Tiouraren (Y.-C. Tsai), CC BY-SA 4.0._
 
----
+## Six chefs de district entrent en fonction le 25 décembre avec la nouvelle formule de calcul
 
-## De 1999 à 2014 : chronologie historique des effets secondaires de la promotion
+Lors des [élections « neuf-en-un » du 28 novembre 2026](/fr/politics/2026-local-elections-taiwan), six districts ont élu leurs chefs de district pour le quatrième mandat depuis la réforme, tous se présentant comme indépendants[^16][^28][^29][^30][^31][^32]. Fuxing, Maolin et Namasia n'avaient chacun qu'un seul candidat. À Taoyuan, Chen Te-fu a devancé le deuxième de 2 voix ; un recomptage ordonné par le tribunal de district de Ciaotou a confirmé ce résultat[^33].
 
-Pour comprendre les districts autochtones de montagne de municipalités spéciales, il faut les replacer dans la chronologie de l'histoire de l'organisation locale taïwanaise[^17] :
+| District (municipalité dont il relève) | Population novembre 2026 | Proportion d'autochtones | Chef de district élu | Voix obtenues              |
+| -------------------------------------- | ------------------------ | ------------------------ | -------------------- | -------------------------- |
+| Wulai (Nouveau Taipei)                 | 6 133                    | 49,4 %                   | Shih Chun-hsiung     | 1 986[^28]                 |
+| Fuxing (Taoyuan)                       | 13 287                   | 73,1 %                   | Su Tso-hsi           | 6 571 (seul candidat)[^29] |
+| Heping (Taichung)                      | 10 382                   | 42,0 %                   | Chen Wen-shu         | 2 931[^16]                 |
+| Maolin (Kaohsiung)                     | 1 893                    | 95,4 %                   | Lo Wei-chih          | 1 272 (seul candidat)[^30] |
+| Taoyuan (Kaohsiung)                    | 4 155                    | 92,9 %                   | Chen Te-fu           | 737[^31]                   |
+| Namasia (Kaohsiung)                    | 3 087                    | 87,1 %                   | Kung Hsien-chieh     | 1 778 (seul candidat)[^32] |
 
-**Janvier 1999** : Adoption de la Loi sur l'organisation locale. À cette époque, Taïwan ne comptait que deux municipalités spéciales (Taipei et Kaohsiung), les autres étant des comtés. La structure d'autonomie des cantons de montagne autochtones était inscrite à l'article 57 (chef de canton élu, devant être autochtone) — une structure claire.
+_Population et proportion d'autochtones : département des affaires civiles du ministère de l'Intérieur, novembre 2026[^13]._
 
-**25 décembre 2010** : Première vague de promotion au rang de cinq municipalités spéciales. Le comté de Taipei est devenu Nouveau Taipei, les comtés et villes de Taichung ont fusionné pour devenir Taichung, les comtés et villes de Tainan ont fusionné pour devenir Tainan, les comtés et villes de Kaohsiung ont fusionné pour devenir Kaohsiung, s'ajoutant aux municipalités spéciales existantes de Taipei et Kaohsiung, portant le total à cinq[^18].
+La population totale des six districts reste inférieure à 39 000 habitants, avec de fortes disparités : Fuxing compte plus de 13 000 habitants, Maolin à peine 1 900. Les facteurs de calcul de l'article 83-7 ne mentionnent pas explicitement la population et la superficie[^26] ; chaque municipalité décidera, lors de l'élaboration de sa formule et des négociations, si elle les intègre et comment.
 
-Cette promotion a suscité pour la première fois la controverse de la « **transformation de cantons de montagne autochtones en districts nommés** ». Le canton de Wulai (Tayal) de Nouveau Taipei, le canton de Heping (Tayal / mixité Hakka et Minnan) de Taichung, le canton de Namasia (Bunun / Tsou), le canton de Taoyuan (Bunun) et le canton de Maolin (Rukai / Bunun) de Kaohsiung — soit cinq cantons de montagne ont été convertis en districts par la promotion, et les chefs de canton ont perdu leur statut d'élu[^19].
+Le même jour, les six districts ont élu cinquante représentants de district : onze chacun pour Fuxing et Heping, sept pour chacun des quatre autres[^34]. Conformément aux dispositions applicables, les conseils de district ont le pouvoir de voter le budget du district[^35]. Parmi eux, cinq conseils avaient été dissous lors de la réforme de 2010.
 
-Des organisations de peuples autochtones et des législateurs avaient alors proposé des amendements, mais en raison de contraintes de temps, de la complexité du projet de loi et de priorités politiques, **la réforme n'avait pas pu être achevée avant l'entrée en vigueur de la promotion en 2010**. De fin 2010 à fin 2014, ces cinq districts ont en réalité connu une période de transition de près de quatre ans avec des chefs de district nommés.
+Les six élus prennent leurs fonctions le 25 décembre pour un mandat de quatre ans. Selon la législation en vigueur, ce sera le premier mandat complet durant lequel la nouvelle formule s'appliquera dès le premier jour. Les budgets municipaux indiqueront les subventions allouées à chaque district ; la part provenant de la nouvelle formule dépendra des résultats de calcul publiés par chaque municipalité.
 
-**14 janvier 2014** : L'Assemblée législative a adopté en troisième lecture l'amendement à la Loi sur l'organisation locale, ajoutant les articles 83-1 à 83-12 et créant le système des « districts autochtones de montagne de municipalités spéciales »[^5].
+En janvier 2025, la formule n'avait pas encore été modifiée. Lo Wei-chih, chef de district de Maolin, confiait à la Télévision des peuples autochtones les difficultés pour obtenir des fonds auprès de l'échelon supérieur : « Parfois, pour avoir de l'argent, il faut subir l'humeur de l'autre ; c'est un dilemme politique qui nous oblige à baisser la tête. »[^23]
 
-**25 décembre 2014** : Taoyuan a été élevée au rang de municipalité spéciale, et le district de Fuxing de Taoyuan est simultanément devenu un district autochtone de montagne de municipalité spéciale en vertu de la nouvelle loi. Le même jour, le district de Wulai de Nouveau Taipei, le district de Heping de Taichung et les trois districts de Kaohsiung (Namasia, Taoyuan, Maolin) ont également officiellement retrouvé leur statut d'élection démocratique.
+Lo Wei-chih a été réélu en 2026, choisi par les habitants de Maolin. En 2012, Lai Wen-te affirmait que le chef de district, étant nommé par le maire, penchait naturellement du côté de la municipalité. Cette disposition de nomination par le maire ne s'applique plus à ces six districts[^36]. Pour obtenir la subvention de l'année suivante, le bureau de district doit toujours négocier avec le gouvernement de Kaohsiung.
 
-**29 novembre 2014** : À la veille de l'entrée en vigueur de la promotion, les six districts autochtones de montagne de municipalités spéciales ont tenu leur première élection de chefs de district et de représentants conformément à la nouvelle loi[^20]. C'était la **première élection** pour le statut de « district autochtone de montagne de municipalité spéciale ».
+**Pour aller plus loin** :
 
-**2018, 2022, 2026** : Deuxième, troisième et quatrième élections.
+- [Qu'est-ce que les élections « neuf-en-un » ?](/fr/politics/nine-in-one-elections-explained) — Les chefs de district de montagne autochtones et les représentants de district font partie des neuf types de mandats locaux élus le même jour.
+- [Le système des conseillers](/fr/politics/city-councilor-system-taiwan) — Prérogatives, nombre de sièges et contrôle du gouvernement municipal par les conseillers des municipalités et des comtés/villes.
+- [La rectification du nom des peuples autochtones](/fr/politics/indigenous-name-rectification) — De « compatriotes des montagnes » à « peuples autochtones » inscrit dans la Constitution, le parcours de la revendication du nom et des droits collectifs.
 
-De 1999 à 2014, cette chronologie montre une chose — **la loi peut être brisée par la promotion, mais aussi réparée par une réforme**. La réforme de 2014 n'était pas une conception préalable, mais une correction a posteriori ; elle n'a pas été promue spontanément par le gouvernement central, mais est le fruit d'années de plaidoyer par les organisations de peuples autochtones et les législateurs autochtones[^21].
+## Références
 
----
+## Sources des images
 
-## Wulai : le premier district autochtone de montagne promu
+- [Ancien bâtiment administratif du bureau du township de Fuxing](https://commons.wikimedia.org/wiki/File:Fusing_Township_Administration_Building_20080601.jpg) : Mnb (Chinese Wikipedia), 1er juin 2008, CC BY-SA 3.0
+- [Village de Taoyuan](https://commons.wikimedia.org/wiki/File:2023_Ngani,_Taoyuan_District,_Kaohsiung,_Taiwan_D.jpg) : Taiwankengo, 8 décembre 2023, CC BY 4.0
+- [Lishan, district de Heping](https://commons.wikimedia.org/wiki/File:台中市和平區梨山-01.jpg) : De-Shao Liu (Terry850324), 13 juillet 2018, CC BY-SA 4.0
+- [Vue sur Maolin depuis le mont Weiliao](https://commons.wikimedia.org/wiki/File:Maolin_viewed_from_Mount_Weiliao_February_2024.jpg) : Tiouraren (Y.-C. Tsai), 28 février 2024, CC BY-SA 4.0
 
-Pour concrétiser le concept juridique abstrait de « district autochtone de montagne de municipalité spéciale », on peut observer le cas de Wulai.
+[^1]: [Étude d'évaluation de l'impact de la mise en place de « zones d'autonomie autochtones » sur Kaohsiung](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Étude commanditée par le Conseil de la recherche et de l'évaluation de la ville de Kaohsiung, octobre 2012 ; annexe : entretien avec Lai Wen-de, pages imprimées 197 à 199, interviewé le 2 juillet 2012.
 
-Wulai est situé à l'extrémité sud de Nouveau Taipei, adjacent au district de Fuxing de Taoyuan et au canton de Datong du comté de Yilan, entièrement situé sur les contreforts de la chaîne de montagnes Xueshan[^22]. L'altitude varie de 150 mètres dans la vallée de la rivière Nanshi à plus de 1 500 mètres dans le système de montagnes Lala, soit un dénivelé de plus de 1 300 mètres. Le territoire abrite les communautés Quchishe, Fuxianshe, Xianxianshe, Zhongzhishe, Wulaishe, qui font partie des six grandes communautés Tayal.
+[^2]: [Centre d'information environnementale : les groupes autochtones s'opposent à l'intégration de cinq townships de montagne dans la municipalité spéciale](https://e-info.org.tw/node/61931) — Reportage du 15 décembre 2010 sur les revendications devant le Yuan législatif la veille, énumérant les cinq townships de montagne et les déclarations de Xue Zhi-yong.
 
-Wulai a été converti du canton de Wulai au district de Wulai le 25 décembre 2010, et le chef de district est passé à la nomination conformément à la Loi sur l'organisation locale. De 2010 à 2014, le chef du district de Wulai a été nommé par le maire de Nouveau Taipei. Bien que les chefs de district nommés aient néanmoins possédé le statut Tayal (ce qui était un choix politique de la municipalité de Nouveau Taipei à l'époque), **le pouvoir structurel de « l'élection » avait été retiré**.
+[^3]: [Communiqué de presse du ministère de l'Intérieur : troisième lecture du projet d'amendement partiel de la loi sur le système local](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585) — Publié le 14 janvier 2014, expliquant la situation des cinq townships de montagne après la réorganisation de 2010 et le contenu des nouveaux chapitres.
 
-Le 25 décembre 2014, Wulai a retrouvé le statut de « district autochtone de montagne de municipalité spéciale », et le chef de district et les représentants sont redevenus élus[^23]. La première élection de chef de district a eu lieu le 29 novembre 2014.
+[^4]: [Article 58 de la loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58) — Base de données nationale des lois ; le chef de district est nommé par le maire, les conditions pour recruter les chefs de township en poste en tant que personnel de confiance, ainsi que les restrictions d'identité pour les autochtones de montagne.
 
-Le conseil des représentants du district de Wulai compte 7 représentants, avec au moins 1 siège réservé aux femmes conformément à l'article 33 de la Loi sur l'organisation locale[^24]. La compétition politique lors des élections successives a présenté une caractéristique marquée — **une proportion élevée de candidats sans étiquette partisane**, similaire à l'écosystème des élections de chefs de village mais encore plus prononcée. L'influence des factions au sein des tribus (différentes communautés, différentes églises, différentes lignées de chefs) dépasse de loin celle des partis politiques modernes.
+[^5]: [Article 58-1 de la loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=58-1) — Base de données nationale des lois ; les représentants des townships avant la réorganisation sont nommés membres du comité consultatif de district, et il est stipulé qu'il s'agit de postes non rémunérés.
 
-En août 2015, Wulai a été gravement touché par le typhon Soudelor, la rivière Nanshi a débordé et détruit la plupart des routes d'accès et de la zone commerciale, et le bureau de district a été le centre de commandement de première ligne pour la reconstruction post-catastrophe[^25]. Cette catastrophe a mis en évidence le rôle du chef de district et des représentants dans la gestion moderne des crises — ils ne s'occupent pas seulement des affaires tribales traditionnelles, mais doivent aussi coordonner la réponse aux catastrophes, la reprise touristique, la mobilisation budgétaire et la coordination interethnique.
+[^6]: [Étude d'évaluation de l'impact de la mise en place de « zones d'autonomie autochtones » sur Kaohsiung : entretien avec Yu De-fang](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Annexe de la même étude commanditée, page imprimée 209, interviewée le 10 juillet 2012, discutant de la réparation des routes et des représentants élus.
 
-Le cas de Wulai montre qu'un chef de district autochtone de montagne de municipalité spéciale doit être simultanément **représentant de la tribu, chef de l'administration locale et coordinateur interethnique**. trois rôles superposés dans une seule fonction.
+[^7]: [Étude d'évaluation de l'impact de la mise en place de « zones d'autonomie autochtones » sur Kaohsiung : entretien avec Gao Yu](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Annexe de la même étude commanditée, page imprimée 191, interviewé le 3 juillet 2012, discutant de la politique des entrepreneurs et des documents officiels électroniques.
 
----
+[^8]: [Étude d'évaluation de l'impact de la mise en place de « zones d'autonomie autochtones » sur Kaohsiung : entretien avec Chen Yu-mei](https://research.kcg.gov.tw/upload/RelFile/Research/929/634913386307170490.pdf) — Annexe de la même étude commanditée, page imprimée 205, interviewée le 15 juillet 2012, discutant de la satisfaction administrative et du pouvoir du chef de district.
 
-## Namasia : la communauté Bunun renaissant après la catastrophe du 8 août
+[^9]: [Article 83-2 de la loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Base de données nationale des lois ; les districts autochtones de montagne sont des entités d'autonomie locale, dotés d'un conseil de représentants de district et d'un bureau de district, les dispositions pour les townships et villes s'appliquent mutatis mutandis.
 
-Si Wulai représente la question juridique de la promotion, Namasia représente le double défi de la promotion combinée à une catastrophe.
+[^10]: [Article 83-4 de la loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-4) — Base de données nationale des lois ; la date de réorganisation est fixée au jour d'expiration du mandat du maire de la municipalité spéciale en fonction, et le délai pour les premières élections est prévu.
 
-Namasia est situé dans les montagnes du nord-est de Kaohsiung, composé de trois villages (li) : Maya, Takanua et Nansalu, avec une population principalement Bunun et Tsou[^26]. Anciennement canton de Sanmin (en hommage aux « Trois Principes du Peuple » du père de la nation Sun Yat-sen), il a été renommé canton de Namasia en 2008, d'après le nom Bunun de la rivière Nanzixian locale, « Namasia » (Namasia) — le nom d'un jeune homme qui, selon la légende Bunun, s'est sacrifié pour sauver son peuple[^27].
+[^11]: [Ministère de la Santé et du Bien-être : liste des townships autochtones de montagne et de plaine](https://www.mohw.gov.tw/dl-43099-1e66c710-951e-492c-afed-55b00d4ce67b.html) — Annexe des directives de subvention, énumérant un par un les trente townships autochtones de montagne et les vingt-cinq townships, villes et districts autochtones de plaine ; les six districts autochtones de montagne des municipalités spéciales figurent dans la liste de montagne.
 
-Le 8 août 2009, le typhon Morakot a frappé le sud de Taïwan, le village de Xiaolin (appartenant au canton de Jiaxian, pas à Namasia, mais géographiquement voisin) a été presque entièrement anéanti ; Namasia elle-même a subi des coulées de débris à grande échelle, le village de Nansalu étant presque entièrement détruit[^28]. Cette catastrophe a transformé la structure démographique, la répartition des habitations et les moyens de subsistance de Namasia.
+[^12]: [Article 57 de la loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=57) — Base de données nationale des lois ; les maires de townships et villes sont élus par les résidents, mandat de quatre ans, réélection possible pour un mandat supplémentaire ; le maire d'un township de montagne doit être un autochtone de montagne.
 
-Le 25 décembre 2010, le canton de Namasia a été élevé au rang de district de Namasia de Kaohsiung par la fusion des comtés et villes de Kaohsiung. La communauté, qui se remettait à peine de la catastrophe, a subi une nouvelle transformation administrative majeure — le chef de canton est devenu chef de district nommé, le système budgétaire a été restructuré, et les procédures administratives ont suivi celles de la municipalité de Kaohsiung.
+[^13]: [Données ouvertes du Département des affaires civiles du ministère de l'Intérieur : nombre de ménages par village/li, population par âge unique](https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP013/11511) — Population de chaque village/li et population autochtone en novembre 2026 ; les chiffres des six districts sont calculés en additionnant les données des villages/li.
 
-Le 29 novembre 2014, Namasia a tenu sa première élection de chef de district autochtone de montagne de municipalité spéciale[^29]. La signification de cette élection pour les résidents de Namasia dépassait largement la technique administrative — **le pouvoir de décision sur la reconstruction post-catastrophe est revenu entre les mains de la tribu elle-même**.
+[^14]: [Liberty Times : un représentant des plaines de la district de Heping s'inscrit pour se présenter au poste de chef de district](https://news.ltn.com.tw/news/politics/breakingnews/5561486) — Reportage du 3 septembre 2026, incluant les arguments de Wu Tian-you et la directive du ministère de l'Intérieur citée par la commission électorale de la ville de Taichung.
 
-Le conseil des représentants du district de Namasia compte 7 représentants, couvrant les groupes ethniques Bunun et Tsou. La coordination interethnique est une réalité quotidienne de la gouvernance du district — par exemple, la langue des conseils de tribu, la délimitation des territoires traditionnels, le choix linguistique des politiques éducatives (Bunun, Tsou, mandarin trilingue) nécessitent tous une coordination interethnique entre le chef de district et les représentants[^30].
+[^15]: [Rapport d'examen de la commission de l'Intérieur du Yuan législatif : projet d'amendement de la loi sur le système local](https://v2.ly.govapi.tw/bills/1030107070300100/doc_html) — Rapport d'examen de janvier 2014, contenant l'explication de la proposition de l'Exécutif, les motions des commissaires et le déroulement de l'examen.
 
-Le cas de Namasia montre que la tension de gouvernance des districts autochtones de montagne de municipalités spéciales ne se limite pas à « la coordination avec la municipalité spéciale », mais constitue une coordination globale « **interethnique, intergénérationnelle et post-traumatique** ».
+[^16]: [Commission électorale centrale : résultats de l'élection du chef de district de Heping, ville de Taichung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/66000002900000000.html) — Nombre de voix et taux de vote des cinq candidats, Chen Wen-shu a obtenu 2 931 voix, taux de vote 46,68 %.
 
----
+[^17]: [Loi fondamentale des peuples autochtones, article 4](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0130003&flno=4) — Base de données nationale des lois et règlements ; le gouvernement doit, conformément aux souhaits des peuples autochtones, garantir un statut égal et un développement autonome, et mettre en œuvre l'autonomie des peuples autochtones.
 
-## Tensions structurelles
+[^18]: [Loi sur le système local, article 83-3](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-3) — Base de données nationale des lois et règlements ; les affaires autonomes des districts autochtones de montagne, sous la rubrique finances : gestion des recettes et dépenses financières et gestion et disposition des biens.
 
-Après douze ans de mise en œuvre, le système des districts autochtones de montagne de municipalités spéciales a accumulé plusieurs tensions structurelles non entièrement résolues[^31] :
+[^19]: [Loi sur le système local, article 20](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=20) — Base de données nationale des lois et règlements ; les affaires autonomes des cantons et villes, sous la rubrique finances : impôts et dette publique listés séparément.
 
-**Le conflit entre la vie urbaine et la vie tribale** : le chef de district doit concilier « la logique administrative moderne de la municipalité spéciale » et « la logique des coutumes traditionnelles des conseils de tribu ». Le bureau de district utilise PowerPoint et Excel pour présenter les budgets ; les conseils de tribu se déroulent en langue autochtone, avec des procédures rituelles, et les modes de décision varient selon les coutumes ethniques. Un chef de district doit maîtriser ces deux systèmes linguistiques simultanément.
+[^20]: [Journal du Yuan législatif : compte rendu de la réunion conjointe du 2 juin 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145601_00003/txt) — Enregistrements des interventions de Wu Li-hua, Kao Chin Su-mei et du vice-ministre des Finances Ruan Qing-hua sur l'article 83-7.
 
-**La répartition des compétences entre la Commission des affaires autochtones et la municipalité spéciale** : certaines affaires autochtones relèvent de la compétence de la Commission centrale des affaires autochtones (délimitation des territoires traditionnels, subventions culturelles, promotion linguistique), d'autres de la municipalité spéciale (infrastructures, services sociaux, éducation), et d'autres du bureau de district lui-même (conseils de tribu, coutumes traditionnelles). Les frontières de compétence sont souvent floues — une même affaire peut relever de trois organismes ayant chacun voix au chapitre mais aucun n'ayant le pouvoir de décision finale[^32].
+[^21]: [Journal du Yuan législatif : compte rendu de la réunion conjointe du 19 mai 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1145001_00009/txt) — Kao Chin Su-mei, Wu Szu-yao, Cheng Tien-tsai, Ruan Qing-hua, Liu Shih-fang discutent du périmètre des données de subvention et de la rédaction des articles.
 
-**L'écart entre la promulgation et l'application effective des règlements autonomes** : les six districts ont élaboré de nombreux projets de règlements autonomes, mais peu ont effectivement force de loi et sont applicables. Les raisons incluent : les conflits de compétence avec la Loi sur la conservation de la faune sauvage, la Loi sur les forêts et la Loi sur les parcs nationaux, le manque de personnel d'exécution, l'insuffisance du budget, et la hiérarchie inférieure des règlements autonomes par rapport à la législation centrale en cas de conflit[^14].
+[^22]: [Loi sur le système local, version modifiée de janvier 2014](https://v2.ly.govapi.tw/law_contents?版本編號=04818:2014-01-14-修正) — Version historique des données juridiques du Yuan législatif, on peut y lire les facteurs de subvention de l'article 83-7 avant modification.
 
-**L'exode démographique et la rupture du retour** : les six districts font face à une émigration commune des jeunes. La population du district de Maolin est passée d'environ 2 000 habitants au moment de la promotion à environ 1 800 en 2024 ; Namasia compte environ 3 000 habitants ; Taoyuan environ 4 300[^10]. L'exode des jeunes signifie que le bassin de candidats aux postes de chef de district et de représentants se réduit d'année en année, et que la transmission intergénérationnelle des conseils de tribu est également menacée.
+[^23]: [Télévision des peuples autochtones : trois chefs de district autochtones de montagne parlent des ressources financières](https://news.ipcf.org.tw/153322) — Reportage du 14 janvier 2025, incluant les déclarations de Luo Wei-zhi, Kong Xian-jie, Du Si-wei.
 
-**La signification réelle des sièges réservés aux femmes** : conformément à l'article 33 de la Loi sur l'organisation locale, un siège de représentant sur quatre au moins doit être occupé par une femme[^12]. Pour un district de 7 représentants, il devrait y avoir au moins 1 femme, et pour 11 représentants, au moins 2 à 3. En pratique, les sièges réservés aux femmes atteignent souvent le minimum légal, et il reste du chemin à parcourir pour passer à une « représentation substantielle ».
+[^24]: [Journal du Yuan législatif : compte rendu de la séance plénière du 21 novembre 2025](https://v2.ly.govapi.tw/gazette_agenda_doc/1149701_00004/txt) — Intervention étendue de Kao Chin Su-mei, ainsi que les articles et procédures de la deuxième et troisième lectures de l'article 83-7.
 
-Ces tensions ne disparaissent pas parce que la conception institutionnelle est parfaite — elles sont le produit structurel de la superposition de trois couches : « effets secondaires de la promotion + autonomie autochtone + administration moderne ».
+[^25]: [Communiqué de presse du ministère de l'Intérieur : modification de la Loi sur le système local](https://www.moi.gov.tw/News_Content.aspx?n=4&s=333628) — Explication de la modification de 2025, incluant les ajustements de la subvention de calcul des ressources financières des districts autochtones de montagne.
 
----
+[^26]: [Loi sur le système local, article 83-7](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-7) — Base de données nationale des lois et règlements ; article en vigueur publié le 3 décembre 2025, énumérant quatre catégories de facteurs de calcul et les dispositions de négociation.
 
-## Points d'observation pour 2026
+[^27]: [Proposition de 18 personnes de la première classe du comté de Lu : projet de modification partielle de la Loi sur le système local](https://v2.ly.govapi.tw/bills/202110080350000/doc_html) — Documents relatifs au projet de loi du Yuan législatif, la colonne d'explication de l'article 83-7 mentionne le problème du calcul de la moyenne uniquement sur la base des revenus fiscaux.
 
-À six mois du vote unifié du 28 novembre 2026, plusieurs indicateurs méritent attention concernant les élections des districts autochtones de montagne de municipalités spéciales :
+[^28]: [Commission électorale centrale : résultats de l'élection du chef de district de Wulai, ville de New Taipei, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/65000002900000000.html) — Nombre de voix et taux de vote de chaque candidat, Shi Jun-xiong a obtenu 1 986 voix, taux de vote 55,77 %.
 
-**Réélection des 6 chefs de district** : conformément à l'article 83-4 de la Loi sur l'organisation locale, un chef de district peut être réélu une fois. De nombreux chefs de district en exercice sont à un moment critique déterminant s'ils peuvent se représenter. Les stratégies électorales, les affiliations partisanes et les profils générationnels des 6 chefs de district de Wulai, Fuxing, Heping, Namasia, Taoyuan et Maolin, combinés, refléteront l'état global de la politique autochtone de base.
+[^29]: [Commission électorale centrale : résultats de l'élection du chef de district de Fuxing, ville de Taoyuan, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/68000001300000000.html) — Élection sans opposition, unique candidat Su Tso-hsi a obtenu 6 571 voix, la colonne du parti recommandé est sans étiquette.
 
-**Réélection d'environ 50 représentants de district** : le nombre s'est maintenu autour de 49 à 50 lors des mandats successifs. La proportion de femmes, la couleur politique, la proportion de candidats sans étiquette et la répartition générationnelle sont des indicateurs concrets d'observation.
+[^30]: [Commission électorale centrale : résultats de l'élection du chef de district de Maolin, ville de Kaohsiung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003600000000.html) — Élection sans opposition, unique candidat Luo Wei-zhi a obtenu 1 272 voix, la colonne du parti recommandé est sans étiquette.
 
-**La compétition politique dans chaque district** : les tendances observées lors des mandats successifs — domination des candidats sans étiquette, le Parti démocrate-progressiste (DPP) ayant une certaine base sur les questions autochtones, le Kuomintang (KMT) conservant des bases traditionnelles dans certains groupes ethniques (comme les populations de montagne autochtones), et les partis émergents (Nouvelle Force, Parti populaire) ayant une présence sporadique auprès des jeunes électeurs autochtones[^33]. Le scrutin de 2026 brisera-t-il ou prolongera-t-il cette tendance ?
+[^31]: [Commission électorale centrale : résultats de l'élection du chef de district de Taoyuan, ville de Kaohsiung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003700000000.html) — Chen Defu obtient 737 voix, Zhang Zhicheng obtient 735 voix, les deux candidats sont séparés de 2 voix.
 
-**La proportion de femmes** : les sièges réservés aux femmes constituent un minimum légal. La question de savoir si ce seuil peut être dépassé en pratique (en particulier au niveau des chefs de district, où la proportion de femmes parmi les 6 chefs en exercice reste faible) mérite d'être suivie.
+[^32]: [Commission électorale centrale : résultats de l'élection du chef de district de Namasia, ville de Kaohsiung, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/TD/64000003800000000.html) — Élection sans opposition, le candidat unique Kong Xianjie obtient 1 778 voix, la colonne du parti recommandé est « sans étiquette ».
 
-**Le retour des jeunes autochtones investissant dans les élections** : une tendance observée ces dernières années — des jeunes autochtones ayant fait des études supérieures en ville et acquis une expérience dans les mouvements sociaux ou les ONG reviennent progressivement dans leur communauté pour se présenter aux élections de chef de district ou de représentants[^34]. Ces candidats, généralement âgés de 30 à 40 ans, ont un style électoral différent de la génération traditionnelle de 50 à 60 ans (utilisation des médias sociaux, accent sur la revitalisation des savoirs traditionnels, liens interethniques, collaboration avec les groupes environnementaux). Le scrutin de 2026 verra-t-il davantage de victoires de ces jeunes de retour ?
+[^33]: [Agence centrale de nouvelles : résultats de la vérification des votes pour le chef de district de Taoyuan, Kaohsiung](https://www.cna.com.tw/news/aloc/202612070260.aspx) — Rapporté le 7 décembre 2026, le tribunal de district de Qiaotou a achevé le recomptage, Chen Defu l'emporte toujours par 2 voix d'écart.
 
-**La relation entre les conseils de tribu et le vote électoral** : dans de nombreux districts, les conseils de tribu discutent des consensus sur les candidats avant les élections, et ce mécanisme informel a une influence réelle sur les résultats électoraux tout en étant extérieur au droit. Les discussions académiques et au sein des tribus sur « **le consensus du conseil de tribu vs. l'autonomie du vote individu** » connaîtront-elles de nouvelles avancées en 2026 ?
+[^34]: [Commission électorale centrale : résultats du dépouillement pour le district électoral n°1 des représentants de district de Fuxing, 2026](https://vote.cec.gov.tw/2026-local/zh-TW/T6/68000011300000000.html) — Les représentants de district sont publiés par page selon les districts électoraux, six districts totalisant 16 districts électoraux, cette page concerne le 1er district électoral de Fuxing, 5 sièges pourvus, la somme de toutes les pages s'élève à 50 sièges.
 
-Ces points d'observation ne feront pas la une des journaux. Les élections des districts autochtones de montagne de municipalités spéciales ne totalisent que quelques dizaines de milliers de voix, s'étendent sur quatre municipalités spéciales et couvrent cinq systèmes de peuples autochtones (Tayal, Bunun, Tsou, Rukai, plus la multiethnicité de Heping). Leurs signaux sont subtils, mais ils constituent des points de mesure cruciaux pour la trajectoire à long terme de l'autonomie des peuples autochtones à Taïwan.
+[^35]: [Texte intégral de la Loi sur le système local](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Base de données nationale des lois et règlements ; l'article 33 fixe le plafond des sièges de représentants calculé selon la population, l'article 37 prévoit que les assemblées des représentants des citoyens des townships et villes votent le budget, les districts indigènes de montagne s'y appliquent par analogie.
 
----
-
-## Conclusion : l'effet secondaire de la promotion, la réponse législative
-
-L'existence du poste de chef de district autochtone de montagne de municipalité spéciale est essentiellement **une correction législative de l'« effet secondaire de la promotion »**.
-
-Lors de la première vague de promotion au rang de cinq municipalités spéciales en 2010, cinq cantons autochtones sont devenus des districts nommés, et leur autonomie a été techniquement privée. À la veille de la promotion de la sixième municipalité spéciale, Taoyuan, en 2014, l'Assemblée législative a adopté en urgence un amendement ajoutant les articles 83-1 à 83-12, ramenant cette structure d'autonomie à l'élection démocratique. De la négligence de 2010 à la correction de 2014, quatre années d'opérations politiques, de plaidoyer par les organisations de peuples autochtones et de négociations entre législateurs se sont écoulées.
-
-Après la réforme, les chefs de district et les représentants des six districts sont redevenus élus — Wulai (Tayal), Fuxing (Tayal), Heping (Tayal / mixité Hakka et Minnan), Namasia (Bunun / Tsou), Taoyuan (Bunun), Maolin (Rukai / Bunun). 50 postes, environ 50 000 électeurs, 4 municipalités spéciales, 5 systèmes de peuples autochtones — c'est le bloc le moins discuté mais structurellement le plus crucial des élections taïwanaises.
-
-Sa signification ne réside pas dans l'échelle, mais dans le principe — **le fait que « la promotion ne doit pas sacrifier l'autonomie des peuples autochtones » a été inscrit concrètement dans la loi au niveau législatif**.
-
-L'article 10 de l'amendement constitutionnel de la République de Chine stipule que « l'État reconnaît la culture multiculturelle et maintient et développe activement la langue et la culture des peuples autochtones » et « garantit le statut et la participation politique des peuples autochtones »[^16]. Pour que l'engagement constitutionnel se traduise au niveau de l'organisation locale, il ne suffit pas de déclarations — il faut des articles concrets comme les articles 83-1 à 83-12.
-
-Le 28 novembre 2026, les chefs de district et les 50 représentants des six districts seront à nouveau soumis au jugement des électeurs de leurs tribus. La plupart des Taïwanais ne prêteront pas attention à cette élection — elle ne figure pas dans le médiatique, ne fait pas l'objet de grands rassemblements ni de débats dans les émissions politiques.
-
-Mais cette élection est la pratique concrète de l'autonomie des peuples autochtones à Taïwan, de « la promotion ne devant pas équivaler à la privation », et le nerf le plus périphérique de l'engagement constitutionnel en faveur du multiculturalisme.
-
-Le système fonctionne depuis douze ans. 2026 marque le début du prochain cycle de quatre ans.
-
----
-
-## Pour aller plus loin
-
-- [Hub politique](/politics) — Centre de connaissances sur les élections politiques de Taiwan.md
-- [Élections unifiées de 2026](/politics/2026 九合一選舉) — Système complet et calendrier
-- [Que sont les élections unifiées](/fr/politics/nine-in-one-elections-explained) — Décomposition des neuf types de postes des « élections unifiées »
-- [Système des chefs de village](/fr/politics/village-chief-system) — 7 748 chefs élus, l'unité politique la plus locale
-- [Système des conseillers municipaux et départementaux](/fr/politics/city-councilor-system-taiwan) — Pouvoirs statutaires et fonctionnement réel des conseillers municipaux et départementaux
-- [Système de la Commission électorale centrale](/fr/politics/central-election-commission) — Conception institutionnelle de l'administration électorale
-- [Démocratisation](/fr/history/taiwan-democratization-history) — Le parcours de Taïwan de l'autoritarisme à la démocratie
-
----
-
-## Notes de bas de page
-
-[^1]: [Site des journaux officiels du Yuan exécutif — Annonce de l'élévation du comté de Taoyuan au rang de municipalité spéciale](https://gazette.nat.gov.tw/) — Le 25 décembre 2014, le comté de Taoyuan a été élevé au rang de municipalité spéciale de Taoyuan, portant le nombre de municipalités spéciales à six.
-
-[^2]: [Base de données juridique nationale — Article 58 de la Loi sur l'organisation locale](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Les bureaux de district des municipalités spéciales et des villes sont des organes déconcentrés du gouvernement municipal, dotés d'un chef de district nommé par le maire conformément à la loi.
-
-[^3]: [Commission des affaires autochtones — Présentation des districts administratifs autochtones](https://www.cip.gov.tw/) — Répartition et composition ethnique des 30 cantons, villes et districts de peuples autochtones à travers Taïwan.
-
-[^4]: [Assemblée législative — Rapports d'examen de la commission des affaires intérieures de la 6e session de la 8e législature](https://www.ly.gov.tw/) — Processus d'examen de l'amendement à la Loi sur l'organisation locale en 2013-2014 et comptes rendus des pétitions des organisations de peuples autochtones.
-
-[^5]: [Base de données juridique nationale — Articles 83-1 à 83-12 de la Loi sur l'organisation locale](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Statut juridique des districts autochtones de montagne de municipalités spéciales, élection des chefs de district, conseils des représentants, pouvoir de réglementation autonome, etc.
-
-[^6]: [Ministère de l'Intérieur — Liste des districts autochtones de montagne de municipalités spéciales](https://www.moi.gov.tw/) — Données administratives des 6 districts autochtones de montagne de municipalités spéciales à travers Taïwan.
-
-[^7]: [Bureau du district de Wulai de Nouveau Taipei — Présentation du district](https://www.wulai.ntpc.gov.tw/) — Données de base sur le district de Wulai : superficie de 321,13 km², population, localisation géographique, etc.
-
-[^8]: [Bureau du district de Heping de Taichung — Présentation du district](https://www.heping.taichung.gov.tw/) — Le district de Heping couvre 1 037 km², ce qui en fait le plus grand district de Taichung.
-
-[^9]: [Municipalité de Kaohsiung — Divisions administratives](https://www.kcg.gov.tw/) — Données sur la superficie des 38 districts de Kaohsiung, incluant les trois districts autochtones de montagne de municipalités spéciales.
-
-[^10]: [Direction des affaires civiles du Ministère de l'Intérieur — Rapport statistique mensuel sur la population des cantons, villes et districts](https://www.ris.gov.tw/) — Données statistiques sur la population de chaque district autochtone de montagne de municipalité spéciale fin 2024.
-
-[^11]: [Commission électorale centrale — Données sur les élections des fonctionnaires locaux de 2022](https://www.cec.gov.tw/) — Résultats de la troisième élection des chefs de district et représentants des districts autochtones de montagne de municipalités spéciales.
-
-[^12]: [Base de données juridique nationale — Article 33 de la Loi sur l'organisation locale](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Dispositions relatives aux sièges réservés aux femmes parmi les représentants à tous les niveaux.
-
-[^13]: [Cour des comptes — Rapports d'audit sur les budgets des collectivités locales](https://www.audit.gov.tw/) — Cas et structure de l'audit budgétaire des bureaux de district autochtones de montagne de municipalités spéciales.
-
-[^14]: [Commission des affaires autochtones — Rapport de recherche sur les règlements autonomes des peuples autochtones](https://www.cip.gov.tw/) — Analyse de l'état d'élaboration et des écarts de mise en œuvre des règlements autonomes des 6 districts autochtones de montagne de municipalités spéciales.
-
-[^15]: [Commission des affaires autochtones — Liste des cantons, villes et districts de peuples autochtones](https://www.cip.gov.tw/) — Statistiques globales sur les 30 cantons, villes et districts de peuples autochtones (incluant 6 districts autochtones de montagne de municipalités spéciales, 17 cantons de montagne hors municipalités spéciales, 7 cantons et villes de plaine autochtones).
-
-[^16]: [Base de données juridique nationale — Article 10 de l'amendement constitutionnel de la République de Chine](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002) — Dispositions fondamentales sur le multiculturalisme, la langue et la culture des peuples autochtones, et la participation politique des peuples autochtones.
-
-[^17]: [Ministère de l'Intérieur — Historique de la Loi sur l'organisation locale](https://www.moi.gov.tw/) — Chronologie historique : législation de 1999, promotion au rang de cinq municipalités spéciales en 2010, promotion de Taoyuan et amendement de l'article 83-1 en 2014.
-
-[^18]: [Ministère de l'Intérieur — Données sur la promotion au rang de cinq municipalités spéciales](https://www.moi.gov.tw/) — Contenu de la restructuration administrative de la promotion au rang de cinq municipalités spéciales le 25 décembre 2010.
-
-[^19]: [Association pour le développement culturel des peuples autochtones de la République de Chine — Évaluation de l'impact de la politique de promotion sur les cantons de peuples autochtones](https://www.tipd.org.tw/) — Analyse de l'impact social de la transformation de cinq cantons de montagne autochtones en districts nommés lors de la promotion de 2010.
-
-[^20]: [Commission électorale centrale — Données sur les élections des fonctionnaires locaux de 2014](https://www.cec.gov.tw/) — Résultats de la première élection des chefs de district et représentants des districts autochtones de montagne de municipalités spéciales (29 novembre 2014).
-
-[^21]: [Assemblée législative — Comptes rendus des interventions des législateurs autochtones](https://www.ly.gov.tw/) — Comptes rendus des propositions et interventions de législateurs autochtones tels que Kao Chin Su-mei, Liao Kuo-tung et Kong Wen-ji concernant l'amendement à la Loi sur l'organisation locale en 2013-2014.
-
-[^22]: [Wikipédia — District de Wulai](https://zh.wikipedia.org/wiki/%E7%83%8F%E4%BE%86%E5%8D%80) — Données complètes sur le district de Wulai : géographie, histoire, population, composition ethnique, etc.
-
-[^23]: [Bureau du district de Wulai de Nouveau Taipei — Liste des chefs de district successifs](https://www.wulai.ntpc.gov.tw/) — Données sur la succession des chefs de district de Wulai, de la promotion au rétablissement de l'élection démocratique.
-
-[^24]: [Bureau des affaires civiles de la municipalité de Nouveau Taipei — Données sur les conseils des représentants de district](https://www.cab.ntpc.gov.tw/) — Configuration des sièges et sièges réservés aux femmes du conseil des représentants du district de Wulai.
-
-[^25]: [Bureau central de météorologie — Rapports sur le typhon Soudelor](https://www.cwa.gov.tw/) — Registres météorologiques et de catastrophe du typhon Soudelor ayant gravement touché Wulai en 2015.
-
-[^26]: [Bureau du district de Namasia de Kaohsiung — Présentation du district](https://namasia.kcg.gov.tw/) — Données de base sur le district de Namasia : histoire, groupes ethniques (Bunun, Tsou), localisation géographique, etc.
-
-[^27]: [Commission des affaires autochtones — Annonce du changement de nom du canton de Sanmin en canton de Namasia](https://www.cip.gov.tw/) — Histoire du changement de nom du canton de Namasia en 2008 et contexte de la légende Bunun.
-
-[^28]: [Comité de promotion de la reconstruction post-catastrophe du typhon Morakot du Yuan exécutif — Rapports sur la reconstruction post-catastrophe de Namasia](https://www.morakot.ndc.gov.tw/) — Situation des dommages subis par Namasia lors de la catastrophe du 8 août 2009 et plans de reconstruction.
-
-[^29]: [Bureau des affaires civiles de la municipalité de Kaohsiung — Données sur les districts autochtones de montagne de municipalités spéciales](https://cabu.kcg.gov.tw/) — Données administratives et électorales sur les trois districts autochtones de montagne de municipalités spéciales de Kaohsiung (Namasia, Taoyuan, Maolin).
-
-[^30]: [Bureau du district de Namasia — Règlement de fonctionnement des conseils de tribu](https://namasia.kcg.gov.tw/) — Mécanisme de fonctionnement des conseils de tribu interethniques Bunun et Tsou de Namasia.
-
-[^31]: [Revue trimestrielle de recherche sur les peuples autochtones de Taïwan — Évaluation de dix ans de fonctionnement des districts autochtones de montagne de municipalités spéciales](https://www.airitilibrary.com/) — Évaluation académique du fonctionnement institutionnel des six districts autochtones de montagne de municipalités spéciales de 2014 à 2024.
-
-[^32]: [Commission des affaires autochtones — Étude sur la répartition des compétences entre la Loi fondamentale sur les peuples autochtones et la Loi sur l'organisation locale](https://www.cip.gov.tw/) — Discussion sur les frontières de compétence entre les trois niveaux : gouvernement central, municipalité spéciale et bureau de district.
-
-[^33]: [Commission électorale centrale — Statistiques sur les élections des fonctionnaires locaux successives](https://www.cec.gov.tw/) — Compétition politique et répartition des voix lors des élections successives des districts autochtones de montagne de municipalités spéciales.
-
-[^34]: [Front de la jeunesse autochtone — Enquête sur la participation politique locale des jeunes de retour](https://www.facebook.com/IndigenousYouthFront/) — Rapport d'observation sur le retour progressif des jeunes autochtones investissant dans les élections de chefs de district et de représentants ces dernières années.
-
----
-
-_Dernière mise à jour : 2026-05-27 — L'un des articles de la série sur les élections unifiées de 2026_
+[^36]: [Article 83-8 de la Loi sur le système local](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-8) — Base de données nationale des lois et règlements ; les dispositions des articles 58 et 58-1 ne s'appliquent pas dans les districts indigènes de montagne.

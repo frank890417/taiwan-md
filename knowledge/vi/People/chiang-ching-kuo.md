@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-04T15:21:54.994419+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:08:48.754821+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Tưởng Kinh Quốc (Chiang Ching-kuo) trở thành Tổng thống vào năm 1978 và tuyên bố bãi bỏ thiết quân luật kéo dài 38 năm tại Đài Loan vào ngày 15 tháng 7 năm 1987. Hai sự kiện này khiến ông vừa là người chèo lái thể chế độc tài, vừa là nhà quyết sách cho sự mở cửa chính trị. Bài viết này không xem quá trình dân chủ hóa như một đặc ân của cá nhân, mà đặt những cải cách của ông, bạo lực nhà nước, cùng các phong trào xã hội tiếp diễn sau Sự kiện Mỹ Lệ Đảo (Formosa Incident) vào cùng một chuỗi quan hệ nhân quả.
@@ -41,15 +41,15 @@ _Ảnh: A-đạo (阿道)／Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Ghi chú của người biên soạn**
 > Việc bãi bỏ thiết quân luật đáng để ghi nhớ không phải vì một kẻ mạnh đột nhiên trở nên lương thiện, mà bởi vì ngay cả một kẻ mạnh cũng buộc phải đối mặt với một xã hội đã trưởng thành.
 
-## Người tiếp bộc trong khủng hoảng
+## Một người kế vị trong khủng hoảng
 
-Tưởng Kinh Quốc nhận chức chủ tịch Trung Quốc Quốc Dân Đảng vào năm 1975 và kiêm Viện trưởng Viện Hành pháp, rồi trở thành tổng thống năm 1978. Nghiên cứu của Ngô Nãi Đức từ Viện Trung Ương đặt dân chủ hóa những năm 1980 trở lại bối cảnh Sự kiện Đảo Đẹp, các phong trào đông đảo và những người tham gia phong trào đối lập, nhắc nhở độc giả không nên quy lỗi quá mức dân chủ hóa cho riêng Tưởng Kinh Quốc.[^6]
+Tưởng Kinh Quốc nhậm chức Thủ tướng Viện Hành chính năm 1972, kế nhiệm Chủ tịch Trung Quốc Quốc Dân Đảng năm 1975, và trở thành Tổng thống năm 1978. [^10] Nghiên cứu của Ngô Nại Đức từ Viện Hàn lâm Trung ương đặt quá trình dân chủ hóa thập niên 1980 trở lại bối cảnh của Sự kiện Đảo Đẹp và những người tham gia phong trào quần chúng, phong trào đối lập, nhắc nhở độc giả đừng quy công dân chủ hóa quá mức cho một mình Tưởng Kinh Quốc. [^6]
 
-Bối cảnh này rất quan trọng, vì nó thay đổi trọng lượng của từ «cải cách». Với một người cầm quyền vẫn muốn duy trì chính quyền, bản địa hóa, bầu cử, xây dựng xã hội và mở cửa chính trị không nhất thiết phải bằng từ bỏ quyền lực; chúng cũng có thể là những cách để chính quyền sống sót. Phân tích của Retrospect Journal về bước ngoặt này chỉ ra rằng, cuối những năm 1970, Đài Loan mất được công nhân chính thức của Mỹ, tình hình ngoại giao xấu đi, Tưởng Kinh Quốc không còn đối mặt với vấn đề cai trị đơn thuần nội địa, mà là câu hỏi liệu chính quyền có thể tiếp tục tồn tại giữa các biến đổi Chiến tranh Lạnh.[^8]
+Bối cảnh này rất quan trọng, vì nó thay đổi trọng lượng của từ "cải cách". Đối với một người cầm quyền vẫn muốn duy trì chính quyền, bản địa hóa, bầu cử, xây dựng xã hội và khai phóng chính trị không hẳn đồng nghĩa với việc từ bỏ quyền lực; chúng cũng có thể là những phương pháp để chính quyền tồn tại. Retrospect Journal trong phân tích về bước ngoặt này chỉ ra rằng, cuối thập niên 1970 Đài Loan mất đi sự công nhận chính thức của Mỹ, hoàn cảnh ngoại giao xấu đi, vấn đề Tưởng Kinh Quốc đối mặt không còn đơn thuần là trị lý đảo nội, mà là vấn đề chính quyền có thể tiếp tục tồn tại trong biến cục Chiến tranh Lạnh hay không. [^8]
 
-Trang cá nhân chính thức Phủ Tổng thống lại sử dụng ngôn ngữ tích cực hơn để tổng kết nhiệm kỳ của ông: ông thúc đẩy xây dựng địa phương, đào tạo những nhân tài Đài Loan, thu hẹp khoảng cách thành thị-nông thôn, và chính trị thì thúc đẩy cải tổ Quốc hội và dân chủ hóa; năm 1987 bãi bỏ thiết quân luật, sau đó cho phép thành lập các tờ báo và đảng phái mới, vào tháng 11 năm 1987 cũng mở cửa cho cư dân Đài Loan đi thăm Trung Quốc đại lục.[^1] Điểm kế chương này cung cấp khung xương của các cải cách, nhưng khung xương không phải là toàn bộ cơ thể.
+Trang giới thiệu nhân vật chính thức của Phủ Tổng thống lại dùng ngôn ngữ tương đối tích cực để tổng kết nhiệm kỳ của ông: ông thúc đẩy xây dựng địa phương, đào tạo tinh anh Đài Loan, thu hẹp khoảng cách thành thị - nông thôn, và trên mặt chính trị thúc đẩy cải tổ Quốc hội và dân chủ hóa; năm 1987 bãi bỏ thiết quân luật, sau đó cho phép thành lập báo chí mới và đảng phái mới, tháng 11 năm 1987 cũng mở cửa cho cư dân Đài Loan赴 Trung Quốc đại lục thăm thân. [^1] Bản述 thuật chính thức này cung cấp khung xương của cải cách, nhưng khung xương không phải là toàn bộ cơ thể.
 
-Vì trước đó, không gian chính trị Đài Loan vẫn được tạo thành bởi thiết quân luật, cấm đảng, cấm báo, hạn chế quyền tự do tập họp công cộng và hệ thống tình báo. Những tổ chức này không phải là một hôm nào đó bỗng dưng rơi từ trên trời xuống, cũng không sẽ hoàn toàn biến mất chỉ vì một lệnh bãi bỏ thiết quân luật.
+Bởi vì trước đó, không gian chính trị Đài Loan vẫn được cấu thành bởi thiết quân luật, cấm đảng, cấm báo, hạn chế tập hội và hệ thống tình báo. Những chế độ đó không phải một ngày nào đó bỗng nhiên rơi từ trời xuống, cũng sẽ không biến mất hoàn toàn chỉ vì một lệnh bãi bỏ thiết quân luật.
 
 ## Trước khi bãi bỏ thiết quân luật, xã hội đã bắt đầu nói
 
@@ -140,20 +140,22 @@ Tường thuật chính thức của Phủ Tổng thống sẽ đặt Tưởng K
 
 ## Tài liệu tham khảo
 
-[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Trang cá nhân chính thức Phủ Tổng thống, ghi lại nhiệm kỳ của Tưởng Kinh Quốc, bãi bỏ thiết quân luật, mở cửa cấm báo và cấm đảng cũng như thăm Trung Quốc đại lục.
+[^1]: [Tưởng Kinh Quốc (nhiệm kỳ thứ 6 - 7) — Các Tổng thống kể từ 1947](https://english.president.gov.tw/Page/85) — Trang thông tin chính thức của Phủ Tổng thống, ghi chép nhiệm kỳ của Tưởng Kinh Quốc, bãi bỏ luật quân sự, mở báo cấm và đảng cấm, cũng như cho phép thăm hỏi thân nhân tại Trung Quốc đại lục.
 
-[^2]: [蔣經國與臺灣政治發展的歷史再評價](https://www.npf.org.tw/2/3855) — Phân tích của Huế Hóa Nguyên về sự khác biệt giữa bãi bỏ thiết quân luật, tự do hóa và dân chủ hóa, cũng như trách nhiệm của Tưởng Kinh Quốc đối với cai trị độc tài và vi phạm nhân quyền.
+[^2]: [Tưởng Kinh Quốc và sự phát triển chính trị của Đài Loan: Một sự đánh giá lại lịch sử](https://www.npf.org.tw/2/3855) — Tiết Hoa Viên phân tích sự khác biệt giữa giải nghiêm, tự do hóa và dân chủ hóa, cũng như trách nhiệm của Tưởng Kinh Quốc đối với chế độ độc tài và vi phạm nhân quyền.
 
-[^3]: [經國先生與臺灣民主化](http://www.cck.org.tw/life/life_taiwan.html) — Trang web Kỷ niệm 100 năm sinh Tưởng Kinh Quốc lưu giữ sự dịch sang tiếng Trung của «Thời đại đang thay đổi, môi trường đang thay đổi, xu thế cũng đang thay đổi» và tường thuật bãi bỏ thiết quân luật.
+[^3]: [Ông Kinh Quốc và sự dân chủ hóa của Đài Loan](http://www.cck.org.tw/life/life_taiwan.html) — Trang web kỷ niệm 100 năm sinh nhật của Tưởng Kinh Quốc lưu giữ bản chuyển ngữ tiếng Trung và sự kiện giải nghiêm với câu nói 'Thời đại thay đổi, môi trường thay đổi, xu thế cũng thay đổi'.
 
-[^4]: [江南案 — 國家人權記憶庫：事件](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Thư viện Lịch sử Nhân quyền Quốc gia sắp xếp vụ án Giang Nam 1984, sự liên quan của Cục An ninh quân sự, xử lý của Tưởng Kinh Quốc và áp lực điều tra của Mỹ.
+[^4]: [Vụ Giang Nam — Kho lưu trữ ký ức nhân quyền quốc gia: Sự kiện](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Kho lưu trữ ký ức nhân quyền quốc gia biên soạn dòng thời gian sự kiện vụ Giang Nam năm 1984, sự liên quan của Cục Tình báo, cách xử lý của Tưởng Kinh Quốc và áp lực điều tra từ Mỹ.
 
-[^5]: [總統接受美國「華盛頓郵報」專訪並以「台灣領導人推動公投以『台灣』名義加入聯合國」為題刊出](https://www.president.gov.tw/NEWS/11435) — Tài liệu hồi tưởng năm 2007 được Phủ Tổng thống lưu giữ, sắp xếp mối quan hệ giữa Sự kiện Đảo Đẹp, thành lập Đảng Dân chủ Tiến bộ và kế hoạch bãi bỏ thiết quân luật mà Tưởng Kinh Quốc tiết lộ cho Graham năm 1986.
+[^5]: [Tổng thống chấp nhận phỏng vấn độc quyền của 'Washington Post' và bài viết được đăng tải với tiêu đề 'Lãnh đạo Đài Loan thúc đẩy trưng cầu dân ý để gia nhập Liên Hợp Quốc dưới danh nghĩa Taiwan'](https://www.president.gov.tw/NEWS/11435) — Tài liệu hồi ký năm 2007 do Phủ Tổng thống lưu giữ, tổng hợp sự kiện Mỹ Lệ Đảo, sự thành lập Đảng Dân tiến và mối liên quan giữa việc Tưởng Kinh Quốc năm 1986 tiết lộ kế hoạch giải nghiêm cho Graham.
 
-[^6]: [人的精神理念在歷史變革中的作用——美麗島事件和台灣民主化](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Nghiên cứu của Ngô Nãi Đức từ Viện Trung Ương về Sự kiện Đảo Đẹp, người dân và phong trào đối lập trong dân chủ hóa Đài Loan, cũng như xem xét lại những giải thích quy lỗi quá mức dân chủ hóa cho riêng Tưởng Kinh Quốc.
+[^6]: [Vai trò của tư tưởng tinh thần con người trong biến đổi lịch sử — Sự kiện Mỹ Lệ Đảo và sự dân chủ hóa tại Đài Loan](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Nghiên cứu của Ngô Nãi Đức từ Viện Nghiên cứu Trung ương về sự kiện Mỹ Lệ Đảo, vai trò của quần chúng và phong trào đối lập trong sự dân chủ hóa của Đài Loan, đồng thời xem xét lại giải thích cho rằng dân chủ hóa được quy công quá mức cho Tưởng Kinh Quốc.
 
-[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Viện Lowy xem xét lại bãi bỏ thiết quân luật, Luật An ninh Quốc gia sau đó, cải cách hiến pháp, kỷ niệm công cộng và sự tiếp tục của phong trào dân chủ.
+[^7]: [Kết thúc luật quân sự: Một kỷ niệm quan trọng đối với Đài Loan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Viện Lowy xem xét lại Luật An ninh quốc gia sau khi giải nghiêm, cải cách hiến chính, ký ức công cộng và sự tiếp nối của phong trào dân chủ.
 
-[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan's authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Tạp chí lịch sử Đại học Edinburgh bình luận, phân tích cuộc khủng hoảng ngoại giao Chiến tranh Lạnh và các sóng dân chủ hóa quốc tế như những động lực có thể có của cải cách Tưởng Kinh Quốc.
+[^8]: [Nhà dân chủ chuyên chế: Tại sao Tưởng Kinh Quốc tháo dỡ chế độ độc tài của Đài Loan?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Tạp chí lịch sử Đại học Edinburgh bình luận, phân tích các động cơ có thể của cải cách bởi Tưởng Kinh Quốc từ góc độ khủng hoảng ngoại giao Chiến tranh Lạnh và làn sóng dân chủ hóa quốc tế.
 
-[^9]: [開箱老照片》蔣經國總統宣布解嚴](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Tạp chí Trung Ương sắp xếp các ngày Viện Lập pháp quyết định 7 tháng 7 năm 1987, sắc lệnh tổng thống 14 tháng 7 và bãi bỏ thiết quân luật có hiệu lực 15 tháng 7 cùng các cải cách tiếp theo.
+[^9]: [Mở hộp ảnh cũ: Tổng thống Tưởng Kinh Quốc tuyên bố giải nghiêm](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Thông tấn xã Trung ương biên soạn ngày 7 tháng 7 năm 1987 Nghị viện thông qua nghị quyết, ngày 14 tháng 7 lệnh Tổng thống và ngày 15 tháng 7 giải nghiêm có hiệu lực, cũng như các cải cách tiếp theo.
+
+[^10]: [Các Thủ tướng Hành chính viện qua các nhiệm kỳ: Tưởng Kinh Quốc](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Bảng lý lịch chính thức của Hành chính viện: Nhiệm kỳ 1972-1978 làm Thủ tướng Hành chính viện, 1975-1988 làm Chủ tịch Quốc dân đảng Trung Quốc, 1978-1988 làm Tổng thống.

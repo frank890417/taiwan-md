@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-09-01T20:25:00+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:05+08:00'
 ---
 
 > Ngày 13 tháng 1 năm 2017, _Detention_, một trò chơi kinh dị lấy bối cảnh thời kỳ Khủng bố Trắng ở Đài Loan những năm 1960, ra mắt trên Steam. Hai năm sau, phần tiếp theo _Devotion_ bị loại khỏi thị trường Trung Quốc hoàn toàn vì một lá bùa có dòng chữ “Tập Cận Bình Gấu Pooh” và đến nay vẫn không thể mua trên Steam. Năm năm nữa trôi qua, cũng chính đội ngũ ấy bán được 800.000 bản _Nine Sols_ và giành giải game độc lập của Sony năm 2025. Mười năm của Red Candle Games tạo nên một trong những đường cong kịch tính nhất lịch sử game độc lập Đài Loan: kể chuyện bằng lịch sử của chính mình, bị thị trường lớn nhất quay lưng, rồi dùng tác phẩm tiếp theo để chứng minh họ vẫn còn ở đây.
@@ -61,7 +61,7 @@ Một trò chơi → một bộ phim điện ảnh → một loạt phim truyề
 
 Ngày 19 tháng 2 năm 2019, Red Candle phát hành tác phẩm thứ hai, _Devotion_. Đây là trò chơi kinh dị giải đố góc nhìn thứ nhất, lấy bối cảnh một căn hộ Đài Loan trong thập niên 1980 và kể về bi kịch gia đình do người cha chìm đắm trong tín ngưỡng dân gian.
 
-Ngay ngày đầu ra mắt, lượng người xem đồng thời trên Twitch vượt 100.000. Chỉ trong vài ngày, trò chơi bán hơn một triệu bản.[^6]
+Ngay ngày đầu ra mắt, lượng người xem đồng thời trên Twitch vượt 100.000.[^twitch-launch] SteamSpy ước tính trò chơi bán được hơn một triệu bản, nhưng ngày 25/2/2019, Red Candle Games cho biết con số ước tính này cao hơn nhiều so với doanh số thực tế.[^6]
 
 Rồi có người phát hiện một lá bùa trong khung cảnh trò chơi.
 
@@ -98,7 +98,7 @@ Với _Nine Sols_, Red Candle chứng minh một điều: ngay cả khi mất th
 
 Đường cong mười năm của Red Candle cô đọng mọi cơ hội và rủi ro mà game độc lập Đài Loan phải đối mặt.
 
-_Detention_ chứng minh lịch sử Đài Loan có thể trở thành đề tài trò chơi và được cả thế giới đón nhận. _Devotion_ cho thấy một lá bùa có thể khiến trò chơi bán triệu bản biến mất khỏi các cửa hàng toàn cầu. _Nine Sols_ chứng minh một đội ngũ bị cấm cửa vẫn có thể đứng dậy bằng tác phẩm tiếp theo.
+_Detention_ chứng minh lịch sử Đài Loan có thể trở thành đề tài trò chơi và được cả thế giới đón nhận. _Devotion_ bị gỡ khỏi Steam sau tranh cãi về lá bùa giấy. _Nine Sols_ chứng minh một đội ngũ bị cấm cửa vẫn có thể đứng dậy bằng tác phẩm tiếp theo.
 
 Đến năm 2026, Red Candle vẫn duy trì đội ngũ tinh gọn, không niêm yết cổ phiếu, không bị mua lại, cũng không chuyển hướng sang game di động. Họ vẫn là studio khởi đầu từ sáu con người ấy, chỉ khác là tác phẩm nay đã được giải Kim Mã công nhận và được Sony trao giải.
 
@@ -127,7 +127,9 @@ _Devotion_ vẫn chưa trở lại Steam. Nhưng Red Candle vẫn còn ở đây
 
 [^5]: [La Vie: từ Detention đến Devotion, Red Candle kể chuyện mang hương vị Đài Loan bằng game](https://www.wowlavie.com/article/ae1702163) — thông tin về việc Thư viện Harvard-Yenching đưa tác phẩm vào bộ sưu tập có trong bài gốc
 
-[^6]: [Cool3c: doanh số Devotion trên Steam nhanh chóng tiến tới một triệu bản](https://www.cool3c.com/article/141256) — 100.000 người xem đồng thời trên Twitch trong ngày đầu, doanh số vượt một triệu
+[^6]: [4Gamers: Red Candle Games phản hồi về ước tính doanh số Devotion](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy ước tính trò chơi bán được hơn một triệu bản, nhưng ngày 25/2/2019, Red Candle Games cho biết con số ước tính này cao hơn nhiều so với doanh số thực tế.
+
+[^twitch-launch]: [4Gamers: Devotion vượt 100.000 người xem trên Twitch trong đêm ra mắt](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Dẫn số người xem cao nhất trong đêm ra mắt theo Twitch Tracker.
 
 [^7]: [Cool3c: Red Candle chủ động gỡ Devotion khỏi Steam, nhìn lại các biến cố](https://www.cool3c.com/article/141357) — nội dung lá bùa và diễn biến gỡ game
 

@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # Văn hóa xe máy ở Đài Loan
@@ -41,7 +41,7 @@ Không phải vì người Đài Loan đặc biệt thích xe máy. Bởi vì t�
 
 ## Không phải là lựa chọn, mà là duy nhất
 
-Đài Bắc có hệ thống tàu điện ngầm (MRT), và vào năm 2025, mạng lưới đường sẜn dài hơn 131 km. Nhưng ngoài thủ đô thì sao? Đài Trung mới chỉ có tuyến đầu tiên đến năm 2021. Đài Nước và Xinzhu cho tới nay vẫn chưa có giao thông công cộng theo tia lông. Hai tuyến đường sắt đô thị của Kinh Long chỉ có khối lượng vận chuyển trung bình dưới 200.000 lượt/ngày, phần khách cuối cùng vẫn phải dùng xe máy.
+Đài Bắc có hệ thống tàu điện ngầm (MRT), và vào năm 2025, mạng lưới đường sẜn dài hơn 131 km. Nhưng ngoài thủ đô thì sao? Đài Trung mới chỉ có tuyến đầu tiên đến năm 2021. Đài Nam và Tân Trúc hiện chưa có tuyến MRT nào hoạt động. Hai tuyến đường sắt đô thị của Kinh Long chỉ có khối lượng vận chuyển trung bình dưới 200.000 lượt/ngày, phần khách cuối cùng vẫn phải dùng xe máy.
 
 Đó là nguyên nhân thực sự khiến mật độ xe máy ở Đài Loan tăng cao: không phải do sở thích văn hóa, mà do thiếu hạ tầng. Mỗi nghìn dân số thị trấn Đài Bắc chỉ có khoảng 400 chiếc xe máy, con số thấp nhất toàn quốc. Đến các tỉnh như Phúc Long, Hồn Giang, Giai Nghĩa, tỷ lệ này vượt quá 800 chiếc/người, vì một tuyến xe buýt địa phương có thể phải chờ 40 phút, trong khi xe máy chỉ mất 5 phút là đến trung tâm.
 
@@ -72,7 +72,7 @@ Mỗi ngày vào lúc 7h30 đến 9h, đoạn đường đứng cầu ở Đài 
 
 Khung cảnh này tóm tắt mọi thứ về văn hóa xe máy ở Đài Loan: mật độ cao, hiệu quả, trật tự trong hỗn loạn. Các anh em đi xe luôn mặc áo mưa (người Đài Loan không bao giờ ngừng đi xe vì mưa), một tay cầm cố vấn, một tay giữ bữa sáng (không nên nhưng thực sự có). Người ngồi sau mang theo phở đậu và bánh mì trứng vừa mua tại tiệm sáng.
 
-Nhưng phía dưới thác nước vữa mãnh liệt là một con số không hề ấn tượng: khoảng 3.000 người tại Đài Loan thiệt mạng trong tai nạn giao thông mỗi năm, trong đó hầu hết là người đi xe hai bánh. Năm 2022, CNN viết rằng đường bộ Đài Loan là "một trong những khu vực đã được phát triển kém nhất châu Á chối với người đi bộ". Lời chỉ trích này thấm đẽm đến xã hội Đài Loan, đồng thời thúc đẩy một loạt sửa đổi luật bắt đầu từ năm 2023, bao gồm mở rộng quyền chân đường, tăng mức phạt hành vi vi phạm. Vào tháng 12/2025, Quốc hội sửa đổi lại Luật Xử phạt hành vi vi phạm giao thông đường bộ, mức phạt người đi xe cầm điện thoại tăng từ 1.000 ngàn đồng lên 1.200 ngàn đồng (Focus Taiwan, ngày 23/12/2025).
+Nhưng phía dưới thác nước vữa mãnh liệt là một con số không hề ấn tượng: khoảng 3.000 người tại Đài Loan thiệt mạng trong tai nạn giao thông mỗi năm, trong đó hầu hết là người đi xe hai bánh. Năm 2022, CNN viết rằng đường bộ Đài Loan là "một trong những khu vực đã được phát triển kém nhất châu Á chối với người đi bộ". Lời chỉ trích này thấm đẽm đến xã hội Đài Loan, đồng thời thúc đẩy một loạt sửa đổi luật bắt đầu từ năm 2023, bao gồm mở rộng quyền chân đường, tăng mức phạt hành vi vi phạm. Ngày 23/12/2025, Viện Lập pháp thông qua ở lần đọc thứ ba bản sửa đổi Luật Xử phạt hành vi vi phạm giao thông đường bộ. Bản sửa đổi nâng mức phạt đối với hành vi cầm điện thoại để sử dụng khi đang điều khiển xe máy trên đường từ 1.000 lên 1.200 Đài tệ (TWD).
 
 Vấn đề an toàn không phải là dấu chấm chấm của văn hóa xe máy, mà là xung đột cốt lõi: một xã hội phụ thuộc xe máy mạnh mẽ phải đối mặt với giá trị của sự phụ thuộc đó.
 

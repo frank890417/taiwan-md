@@ -233,3 +233,6 @@
 # （另一份 [^11] 的「500輯」沒譯出）。退役的那個路徑從 2026-09-09 起就在線上，所以補 301。
 /de/people/edward-yang /de/people/yang-dechang 301
 /vi/nature/yellow-throated-marten /vi/nature/formosan-yellow-throated-marten/ 301
+# 2026-12-24 twmd-maintainer-daily：〈巴克禮〉德文兩份譯本。投稿者 aminzai 的版本（#2635）用
+# en 與 es／fr／vi 共用的 thomas-barclay；機器 12-18 寫的 barclay.md 退役，照 #67 B 留人寫的那版。
+/de/people/barclay /de/people/thomas-barclay/ 301

@@ -73,7 +73,7 @@ Selain tinjauan Warnong terhadap warga dalam negeri, pemerintah juga menerapkan 
 
 ### Belenggu Administratif di Bawah Hukum Darurat: Pengendalian Keluar Negeri Pria Wajib Militer
 
-Selain tinjauan ideologi Warnong, kendala lain yang lama dan luas mempengaruhi pria Taiwan keluar negeri, adalah ketatnya "pengendalian keluar negeri pria wajib militer". Masa hukum darurat, semua pria usia wajib militer (biasanya 19–36 tahun) yang belum menjalani wajib militer, mau keluar negeri apapun alasannya — belajar, berkunjung keluarga, bisnis — harus lewat persetujuan unit militer. Kebijakan ini bertujuan memastikan sumber daya tentara, mencegah lari wajib militer, tapi jadi rintangan besar banyak pria Taiwan mengejar karir luar negeri atau sekadar liburan. [^39] Bahkan setelah 1979 dibuka wisata, batasan ini tetap ada, bahkan pasca pencabutan hukum darurat masih lama memengaruhi masyarakat Taiwan. Pria wajib militer keluar negeri harus ajukan "surat izin keluar negeri", tinjauan memakan waktu aturan rumit, misal batasi jumlah keluar negeri, batas waktu menginap, ini membuat banyak pria merencanakan belajar di luar negeri, working holiday, atau kerja jangka panjang di luar negeri, harus memasukkan masalah wajib militer ke perhitungan, menjadi belenggu khusus atas "kebebasan bergerak" mereka. [^40] [^41]
+Selain tinjauan ideologi Warnong, kendala lain yang lama dan luas mempengaruhi pria Taiwan keluar negeri, adalah ketatnya "pengendalian keluar negeri pria wajib militer". Masa hukum darurat, semua pria usia wajib militer (biasanya 19–36 tahun) yang belum menjalani wajib militer, mau keluar negeri apapun alasannya — belajar, berkunjung keluarga, bisnis — harus lewat persetujuan unit militer. Kebijakan ini bertujuan memastikan sumber daya tentara, mencegah lari wajib militer, tapi jadi rintangan besar banyak pria Taiwan mengejar karir luar negeri atau sekadar liburan. [^39] Ketika wisata dibuka pada 1979, pria berusia 16 hingga 30 tahun yang belum wajib militer serta tentara cadangan tetap tidak boleh ke luar negeri sebagai wisatawan. [^41] Kewajiban izin masih berlaku hingga kini: menurut peraturan saat ini, izin diperlukan sejak 1 Januari tahun setelah berusia 18 tahun hingga 31 Desember pada tahun berusia 36 tahun, dan perjalanan karena alasan umum tidak boleh lebih dari empat bulan. [^52]
 
 ## "Datang ke NTU, Pergi ke AS": Gelombang Belajar dan Dokter di Bawah Perang Dingin
 
@@ -99,39 +99,21 @@ Seiring take-off ekonomi Taiwan 1970-an, ditambah dilema diplomatik pemutusan hu
 
 1979 buka wisata, pemerintah tegas "tidak boleh ke negara komunis" [^22]. Namun seiring perubahan halus hubungan lintas selat, serta tekanan internal Taiwan minta buka kunjungan keluarga semakin besar, terutama banyak veteran rindu kampung halaman, berharap bisa pulang lihat kerabat selagi hidup, larangan ini pecah 2 November 1987. Pemerintah umumkan buka warga Taiwan ke Tiongkok daratan kunjungi keluarga, ini bukan hanya titik balik besar hubungan lintas selat, tapi juga tonggak sejarah "kebebasan bergerak" orang Taiwan. [^42] [^43]
 
-Kebijakan ini membuat ratusan ribu veteran bisa menempuh jalan pulang, juga membuka pintu pertukaran antarrakyat lintas selat. Mulai saat itu, ke Tiongkok daratan kunjungi keluarga, wisata, bisnis, jadi pilihan penting orang Taiwan keluar negeri (wilayah), dan dalam jangka panjang menduduki proporsi besar jumlah keluar negeri. Sejarah ini tidak hanya menunjukkan makna penting "kebebasan bergerak" dalam proses demokratisasi, juga menonjolkan pengaruh mendalam faktor politik terhadap pergerakan lintas batas personal. [^44] [^45]
+Setelah pendaftaran dibuka, sekitar 30.000 orang mendaftar dalam beberapa hari, dan pada akhir tahun jumlahnya mencapai ratusan ribu. [^44] Pada 2017 Presiden Tsai Ing-wen mengenang bahwa pembukaan itu memungkinkan ratusan ribu veteran yang datang ke Taiwan bersama pemerintah KMT pulang menengok keluarga. [^45] Sejak itu, pergi ke Tiongkok daratan untuk menengok keluarga, berwisata, dan berbisnis menjadi pilihan penting: jumlah perjalanan naik dari 541 ribu pada 1989 menjadi 5,73 juta pada 2016. [^44]
 
-## Pemandangan yang Hilang: Rantai Industri Visa AS, Sabuk Devisa, dan Guncangan Budaya
+## Pemandangan yang Hilang: Antrean Visa AS dan Sabuk Devisa
 
 Era tanpa pesan hotel online, tanpa kartu kredit, keluar negeri penuh ritual unik, detail-detail ini membentuk kenangan lintas batas khas orang Taiwan:
 
-### 6.1 Legenda "Jaket Bulu" AIT dan Perang Psikologis Wawancara
+### 6.1 "Jalan Jaket Bulu" di Depan AIT
 
-Urus visa AS, adalah gerbang pertama banyak orang Taiwan keluar negeri. Dulu AIT di Jalan Xinyi Bagian 3, setiap pagi butuh antre panjang. Pertanyaan "menyulitkan" petugas wawancara, misal "Mau ke AS apa?", "Kenapa mau ke AS?", "Aset di Taiwan apa?", bikin banyak pemohon grogi. Karena petugas sering sebut cuaca AS dingin, beredar di masyarakat "petugas tanya AS dingin tidak", lalu lahir bisnis jual jaket bulu, bahkan sewa jas di sekitar AIT. Ini bukan sekadar bisnis, tapi memantulkan keinginan dan kecemasan orang Taiwan dulu soal "cita-cita Amerika". [^21] [^32]
+Mengurus visa Amerika adalah rintangan pertama bagi banyak orang Taiwan yang hendak ke luar negeri. Permohonan harus diajukan langsung di loket, sehingga antrean panjang sering terbentuk di depan kantor lama American Institute in Taiwan (AIT) di Jalan Xinyi; pada musim wisata dan studi, ada yang mengantre semalaman. [^32] Petugas AIT sering mengingatkan pemohon bahwa "Amerika sangat dingin", sehingga banyak orang bergegas membeli jaket bulu. Begitu banyak toko jaket dan perlengkapan luar ruang dibuka di Jalan Xinyi Seksi 3 hingga dijuluki "Jalan Jaket Bulu", dan studio foto di sekitarnya ikut laris dengan foto kilat. [^51]
 
 ### 6.2 "Sabuk Devisa" dan Ekonomi Bawah Tanah Pasar Gelap Valuta
 
 Di bawah pengendalian valuta asing ketat, pemerintah batasi jumlah penukaran valuta tiap orang tiap kali keluar negeri (misal awal 1980-an ~2.200 USD). Tapi buat warga yang mau belanja besar di luar negeri atau biayai anak kuliah, jumlah ini jauh tidak cukup. Muncullah "sabuk devisa" khusus. Sabuk kain warna kulit ini punya banyak lapisan ritsleting, bisa simpan uang dolar kelebihan batas, rapat di badan. Lewat bea cukai, harus pura-pura tenang, takut ketahuan petugas. Selain sabuk, ada yang jahit dolar di pakaian dalam, atau lewat toko emas bawah tanah tukar valuta pasar gelap, membentuk rantai ekonomi bawah tanah unik. [^21] [^26] [^33]
 
 Hingga 15 Juli 1987, Taiwan resmi cabut pengendalian valuta asing non-perbankan, langkah besar ini tidak hanya berakhirkan era "sabuk devisa", juga melambangkan langkah penting liberalisasi ekonomi Taiwan, membuka jalan konsumsi dan investasi luar negeri lebih bebas. [^46]
-
-### 6.3 "Pendidikan Kesopanan" Pertemuan Persiapan Keberangkatan dan Guncangan Budaya: Dari "Yang Dididik" Menjadi "Wisatawan Beradab"
-
-Bagi banyak orang Taiwan pertama kali panggung internasional, hadapi budaya asing adalah tantangan besar. Masyarakat Taiwan baru keluar dari tertutup menuju terbuka, banyak warga kekurangan paham etiket dan norma internasional, bikin rombongan wisata Taiwan awal di luar negeri sering keluar perilaku "tidak pantas", misal di tempat umum berteriak, tidak antre, ludah sembarangan, bahkan di hotel tidak peduli citra. Perilaku ini, di mata internasional saat itu, memang mirip "kesenjangan peradaban" yang dihadapi pasar wisata baru (seperti wisatawan Tiongkok awal). [^21] [^22]
-
-Supaya hindari dampak negatif "diplomasi rakyat", biro perjalanan adakan "pertemuan persiapan keberangkatan" sebelum berangkat, bukan cuma jelaskan rute, tapi acara utama "pendidikan kesopanan". Pemandu wisata sabar ajarkan "etiket internasional" bermacam-macam, contoh:
-
-- "Jangan makan bento di jalanan Eropa, itu tidak sopan."
-- "Jangan cuci kaus kaki di wastafel hotel, pakai layanan laundry."
-- "Prasmanan jangan ambil terlalu banyak, ambil secukupnya makan, jangan boros."
-- "Jalan koridor hotel jangan pakai sandal jepit, lebih jangan berteriak, ganggu orang lain."
-- "Toilet duduk beda dengan Taiwan, perhatikan tombol flush, jangan buang kertas toilet ke toilet."
-
-Pengingat-ingat kecil ini memantulkan kesenjangan besar kebiasaan hidup dan etiket budaya Taiwan dulu dengan internasional. Tapi lewat terus-menerus "dididik" dan koreksi diri, orang Taiwan belajar aturan perilaku internasional, naikkan kualitas wisata jadi tingkat hari ini disukai berbagai negara. Perjalanan dari "yang dididik" jadi "wisatawan beradab", bukan cuma perubahan perilaku personal, tapi cerminan kolektif masyarakat Taiwan belajar, beradaptasi aturan internasional, akhirnya dapat pengakuan internasional. [^34] [^36]
-
-### 6.4 Daftar Belanja Wajib dan Pahit Manis "Jasa Belikan"
-
-Era barang relatif langka, orang keluar negeri sering pikul tugas "jasa belikan" kerabat teman. Daftar belanja wajib bermacam-macam, dari termos praktis, stoking tahan lama, elektronik canggih (VCR, audio), barang impor yang Taiwan tidak ada, bahkan ada yang bantu belikan rice cooker Tatung pulang. Pulang, supaya hindar pajak bea cukai tinggi, banyak orang baju baru langsung dipakai badan, atau buka kemasan dicampur barang bekas, main-main cerdas dengan petugas bea cukai, mengulang drama "petak umpet". Pahit manis "jasa belikan" ini, jadi kenangan unik orang Taiwan keluar negeri era itu. [^21] [^35]
 
 ## Ledakan Pasca Pencabutan Hukum Darurat dan Pergerakan Multidimensi (1990-an – 2010-an)
 
@@ -207,15 +189,9 @@ Hari ini paspor Taiwan di Henley Passport Index peringkat teratas global, nikmat
 
 [^31]: [Henley Passport Index - Peringkat Paspor Taiwan](https://www.henleyglobal.com/passport-index) — Lihat detail tautan asli: Lihat detail tautan asli
 
-[^32]: [Cerita Pengalaman Wawancara AIT: Tahun-tahun Kita Antre Bareng - PIXNET](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Lihat detail tautan asli: Lihat detail tautan asli
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [Sejarah Pengendalian Valuta Asing Taiwan: Dari Ketat ke Terbuka - Lembaga Penelitian Ekonomi Taiwan](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Lihat detail tautan asli: Lihat detail tautan asli
-
-[^34]: [Trivia Awal Orang Taiwan Keluar Negeri dan Guncangan Budaya - Majalah Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Artikel Khusus Majalah Taiwan Panorama: Artikel Khusus Majalah Taiwan Panorama
-
-[^35]: [Jasa Belikan Keluar Negeri: Dari Rice Cooker Tatung ke Tas Branded — Majalah Global Views](https://www.gvm.com.tw/article/12345) — Lihat detail tautan asli: Lihat detail tautan asli
-
-[^36]: ["Evolusi Peradaban" Wisatawan Taiwan: Dari "Tidak Beradab" ke "Diakui Internasional" — Key Comments Network](https://www.thenewslens.com/article/123456) — Lihat detail tautan asli: Lihat detail tautan asli
 
 [^37]: [Suku Austronesia: Bangsa Pelaut Dari Taiwan Menuju Dunia — Majalah National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — Lihat detail tautan asli: Lihat detail tautan asli
 
@@ -223,17 +199,15 @@ Hari ini paspor Taiwan di Henley Passport Index peringkat teratas global, nikmat
 
 [^39]: [Sejarah Pengendalian Keluar Negeri Pria Wajib Militer: Evolusi dari Hukum Darurat ke Pasca Pencabutan — Kementerian Pertahanan](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Lihat detail tautan asli: Lihat detail tautan asli
 
-[^40]: [Perlu Diketahui Permohonan Keluar Negeri Pria Wajib Militer - Biro Administrasi Kepegawaian Kementerian Dalam Negeri](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Lihat detail tautan asli: Lihat detail tautan asli
-
-[^41]: [Belenggu Tersembunyi Pria Taiwan Keluar Negeri: Pengendalian Keluar Negeri Pria Wajib Militer — The Reporter](https://www.twreporter.org/a/00000000000000000000000000000000) — Lihat detail tautan asli: Lihat detail tautan asli
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [1987 Buka Kunjungan Keluarga Lintas Selat: Titik Balik Sejarah - Bank Ingatan Budaya Nasional](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — Bank Ingatan Budaya Nasional: Bank Ingatan Budaya Nasional
 
 [^43]: [Veteran Pulang Kampung: Makna Era Kunjungan Keluarga Lintas Selat - Arsip Nasional](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Lihat detail tautan asli: Lihat detail tautan asli
 
-[^44]: [30 Tahun Pertukaran Lintas Selat: Dari Kunjungi Keluarga ke Wisata — Majalah Global Views](https://www.gvm.com.tw/article/45678) — Lihat detail tautan asli: Lihat detail tautan asli
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30 Tahun Buka Kunjungan Keluarga: Perubahan dan Ketidakberubahan Hubungan Lintas Selat — Key Comments Network](https://www.thenewslens.com/article/88888) — Lihat detail tautan asli: Lihat detail tautan asli
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 Tahun Pencabutan Pengendalian Valuta Asing Taiwan: Perjalanan dari Pengendalian ke Kebebasan — Economic Daily News](https://money.udn.com/money/story/5613/2583808) — Liputan UDN: Liputan UDN
 
@@ -244,3 +218,7 @@ Hari ini paspor Taiwan di Henley Passport Index peringkat teratas global, nikmat
 [^49]: [Penelitian Investigasi Masalah "Daftar Hitam" Pasca Perang - Museum Pendidikan Kisah Hak Asasi Manusia Taiwan](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Lihat detail tautan asli: Lihat detail tautan asli
 
 [^50]: [Sejarah Menembus Daftar Hitam Terlarang — Persatuan Urusan Publik Taiwan](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Lihat detail tautan asli: Lihat detail tautan asli
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits

@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-17T10:49:04+08:00'
 ---
 
@@ -164,7 +164,7 @@ Esos 677 documentos de vigilancia dejados por la policía japonesa se conservan 
 
 Registran cómo las personas de una época intentaban ganar espacio para sus causas en las grietas del colonialismo: mediante peticiones, diagnósticos médicos, asambleas fundacionales, discursos rurales y manifiestos secretos. También registran cómo esos esfuerzos se agotaron debido a la desconfianza mutua, quedando exhaustos antes incluso de que el Imperio tuviera oportunidad de actuar contra ellos.
 
-En el funeral masivo de Chiang Wei-shui, con 5,000 asistentes, nadie sabía que en 1945 el destino de Taiwán daría otro giro brusco; nadie sabía que aquel eslogan de «¡Los compatriotas deben estar unidos!» aparecería medio siglo después en una reunión política bajo un contexto completamente distinto. El entrenamiento organizativo y la conciencia política que dejó este movimiento permanecieron latentes tras el [Incidente del 228](/knowledge/History/二二八事件) y resurgieron con otra forma durante la [transición democrática de Taiwán](/knowledge/History/台灣民主轉型).
+En el funeral masivo de Chiang Wei-shui, con 5,000 asistentes, nadie sabía que en 1945 el destino de Taiwán daría otro giro brusco; nadie sabía que aquel eslogan de «¡Los compatriotas deben estar unidos!» aparecería medio siglo después en una reunión política bajo un contexto completamente distinto. El entrenamiento organizativo y la conciencia política que dejó este movimiento permanecieron latentes tras el [Incidente del 228](/es/history/228-incident/) y resurgieron con otra forma durante la [transición democrática de Taiwán](/es/history/taiwan-democratization/).
 
 La historia rara vez avanza como la gente imagina. La gente de aquella época agotó todas las formas que conocía, dejando estos documentos, estas rupturas y el hecho de que 5,000 personas aparecieran espontáneamente aquella tarde. Eso, tal vez, es lo único que ese tiempo dejó que no pudo ser falsificado.
 

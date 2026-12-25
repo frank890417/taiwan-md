@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-04T14:56:57.252486+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:10:42.256323+00:00'
 ---
 
 > **30-Second Overview:** Chiang Ching-kuo became president in 1978 and announced the lifting of Taiwan's 38-year martial law on July 15, 1987. These two acts made him simultaneously the helmsman of the authoritarian system and the decision-maker of political opening. This article does not frame democratization as a single person's gift, but places his reforms, state violence, and the society that continued to act after the Formosa Incident on the same causal chain.
@@ -41,15 +41,15 @@ _Image: Ado / Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Curator's Note**
 > The lifting of martial law is worth remembering not because a strongman suddenly became benevolent, but because even a strongman had no choice but to face a society that had already grown up.
 
-## A Successor in Crisis
+## A Successor in the Midst of Crisis
 
-Chiang Ching-kuo succeeded to the chairmanship of the Kuomintang (KMT) and served as Premier of the Executive Yuan in 1975, becoming President in 1978. Research by Wu Nai-te of the Academia Sinica places the democratization of the 1980s back into the context of the Formosa Incident and the masses of opposition movement participants, reminding readers not to over-attribute democratization to Chiang Ching-kuo alone. [^6]
+Chiang Ching-kuo assumed the role of President of the Executive Yuan in 1972, took over as Chairman of the Kuomintang (KMT) in 1975, and became President in 1978. [^10] Research by Wu Nai-te of Academia Sinica places the democratization of the 1980s back into the context of the Formosa Incident and the participation of the masses and opposition movements, reminding readers not to attribute democratization solely to Chiang Ching-kuo. [^6]
 
-This background is crucial because it changes the weight of the word "reform." For a ruler still seeking to maintain power, localization, elections, social construction, and political opening do not necessarily equal abandoning power; they can also be methods to keep the regime alive. Retrospect Journal’s analysis of this turning point points out that by the late 1970s, Taiwan had lost formal U.S. recognition and its diplomatic situation had worsened. Chiang Ching-kuo was facing not merely domestic governance, but the question of whether the regime could continue to exist amid Cold War shifts. [^8]
+This background is crucial because it changes the weight of the word "reform." For a ruler who still wishes to maintain power, localization, elections, social development, and political openness do not necessarily equate to an abandonment of authority; they can also be methods to ensure the regime's survival. An analysis by _Retrospect Journal_ regarding this turning point points out that in the late 1970s, Taiwan lost its formal recognition from the United States and its diplomatic situation deteriorated. Chiang Ching-kuo was no longer facing mere domestic governance, but rather the question of whether the regime could continue to exist amidst the shifting landscape of the Cold War. [^8]
 
-The Presidential Office’s official biography page organizes his term in more positive language: he promoted local construction, cultivated Taiwanese elites, narrowed the urban-rural gap, and advanced parliamentary restructuring and democratization politically; he lifted martial law in 1987, then allowed the establishment of new newspapers and political parties, and in November 1987 also opened travel for Taiwanese residents to the mainland. [^1] This official narrative provides the skeleton of reform, but a skeleton is not the whole body.
+The official biographical page of the Presidential Office uses more positive language to summarize his term: he promoted local development, cultivated Taiwanese elites, narrowed the urban-rural gap, and pushed for parliamentary restructuring and democratization; following the lifting of martial law in 1987, new newspapers and political parties were permitted, and in November 1987, Taiwan residents were also allowed to visit relatives in mainland China. [^1] This official narrative provides the skeleton of reform, but a skeleton is not the entire body.
 
-Because before that, Taiwan’s political space was still constituted by martial law, bans on political parties and newspapers, restrictions on assembly, and the intelligence system. These institutions did not fall from the sky on a certain day, nor did they all vanish with a single decree lifting martial law.
+Because before that, Taiwan's political space was still constituted by martial law, the ban on new political parties, press censorship, restrictions on assembly, and the intelligence apparatus. These systems did not suddenly fall from the sky one day, nor would they all vanish simply because of a single decree lifting martial law.
 
 ## Before the Lifting of Martial Law, Society Was Already Speaking
 
@@ -140,20 +140,22 @@ This is Chiang Ching-kuo’s most difficult and most useful legacy to Taiwan: A 
 
 ## References
 
-[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Presidential Office official biography page, recording Chiang Ching-kuo’s term, lifting of martial law, opening of newspaper and party bans, and travel to the mainland for relatives.
+[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Official biographical page from the Office of the President, recording Chiang Ching-kuo's terms in office, the lifting of martial law, the liberalization of press and party restrictions, and his visits to mainland China to visit relatives.
 
-[^2]: [Re-evaluating the History of Chiang Ching-kuo and Taiwan’s Political Development](https://www.npf.org.tw/2/3855) — Xue Huayuan’s analysis of the differences between lifting martial law, liberalization, and democratization, and Chiang Ching-kuo’s responsibility for authoritarian rule and human rights infringement.
+[^2]: [A Historical Re-evaluation of Chiang Ching-kuo and Taiwan's Political Development](https://www.npf.org.tw/2/3855) — Hsueh Hua-yuan analyzes the distinctions between lifting martial law, liberalization, and democratization, as well as Chiang Ching-kuo's responsibility regarding authoritarian rule and human rights violations.
 
-[^3]: [Mr. Chiang Ching-kuo and Taiwan’s Democratization](http://www.cck.org.tw/life/life_taiwan.html) — The Chiang Ching-kuo Centennial Memorial Website preserves the Chinese paraphrase of "The times are changing, the environment is changing, and the trend is also changing" and the narrative of lifting martial law.
+[^3]: [Mr. Ching-kuo and Taiwan's Democratization](http://www.cck.org.tw/life/life_taiwan.html) — The centennial memorial website for Chiang Ching-kuo preserves the Chinese paraphrase "Times are changing, environments are changing, and trends are also changing" and the narrative surrounding the lifting of martial law.
 
-[^4]: [The Chiang Nan Case — National Human Rights Memory Bank: Event](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — The National Human Rights Memory Bank organizes the timeline of the 1984 Chiang Nan case, the Bureau of Investigation’s involvement, Chiang Ching-kuo’s handling, and U.S. investigation pressure.
+[^4]: [The Jiangnan Case — National Human Rights Memory Bank: Events](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — The National Human Rights Memory Bank organizes a timeline of the 1984 Jiangnan case, the involvement of the Intelligence Bureau, Chiang Ching-kuo's handling of the matter, and pressure from U.S. investigations.
 
-[^5]: [President Accepts U.S. "Washington Post" Interview and Publishes Article Titled "Taiwan Leader Pushes Referendum to Join UN under 'Taiwan' Name"](https://www.president.gov.tw/NEWS/11435) — Presidential Office’s 2007 memoir materials, organizing the relationship between the Formosa Incident, the founding of the DPP, and Chiang Ching-kuo’s revelation of the martial law lifting plan to Graham in 1986.
+[^5]: [President accepts interview with 'The Washington Post' published under the headline 'Taiwan leader pushes referendum to join UN in name of "Taiwan"'](https://www.president.gov.tw/NEWS/11435) — 2007 memoir data preserved by the Office of the President, organizing the connections between the Kaohsiung Incident (Formosa Incident), the founding of the Democratic Progressive Party, and Chiang Ching-kuo's disclosure of plans to lift martial law to Graham in 1986.
 
-[^6]: [The Role of Human Spiritual Ideals in Historical Transformation — The Formosa Incident and Taiwan’s Democratization](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Academia Sinica’s Wu Nai-te research on the Formosa Incident, the masses, and the role of opposition movements in Taiwan’s democratization, and critique of explanations that over-attribute democratization to Chiang Ching-kuo.
+[^6]: [The Role of Human Spiritual Ideals in Historical Change—The Formosa Incident and Taiwan's Democratization](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Academia Sinica's Wu Nai-teh researches the role of the Formosa Incident, the masses, and opposition movements in Taiwan's democratization, while examining interpretations that over-attribute democratization to Chiang Ching-kuo.
 
-[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Lowy Institute review of the continuation of the National Security Law, constitutional reform, public memory, and democratic movements after the lifting of martial law.
+[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — Lowy Institute reviews the continuation of the National Security Act, constitutional reforms, public memory, and democratic movements following the lifting of martial law.
 
-[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Edinburgh University Press historical journal review, analyzing possible motives for Chiang Ching-kuo’s reform from the perspective of Cold War diplomatic crises and international democratization waves.
+[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — A review in an Edinburgh University history journal analyzing possible motivations for Chiang Ching-kuo's reforms through the lens of Cold War diplomatic crises and international democratization waves.
 
-[^9]: [Unboxing Old Photos: President Chiang Ching-kuo Announces Lifting of Martial Law](https://www.cna.com.tw/news/ahel/202307135003.aspx) — CNA’s organization of the dates and subsequent reforms of the Legislative Yuan’s resolution on July 7, 1987, the presidential decree on July 14, and the effective date of martial law lifting on July 15.
+[^9]: [Unboxing Old Photos: President Chiang Ching-kuo Announces the Lifting of Martial Law](https://www.cna.com.tw/news/ahel/202307135003.aspx) — Central News Agency organizes the dates regarding the Legislative Yuan resolution on July 7, 1987, the Presidential Order on July 14, and the effective date of the lifting of martial law on July 15, along with subsequent reforms.
+
+[^10]: [Presidents of the Executive Yuan: Chiang Ching-kuo](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Official career profile from the Executive Yuan: served as President of the Executive Yuan from 1972 to 1978, Chairman of the Kuomintang from 1975 to 1988, and President from 1978 to 1988.

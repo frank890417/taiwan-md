@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T14:19:36.189254+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T18:19:02.974849+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Gà giòn muối là món ăn vặt chiên đại diện nhất cho người thường Đài Loan. Năm 1975, Trần Đình Trí tại Tây Môn Đinh, Đài Bắc bày ra quầy đầu tiên, dùng nước ướp đặc biệt chiên miếng gà, rắc tiêu muối và húng quế, ngay lập tức thành tiếng[^1]. Năm mươi năm sau, quầy gà giòn muối trải khắp mọi góc ngách, chợ đêm và khu dân cư trên toàn Đài Loan, CNN hai lần chọn món này vào danh sách «Món ăn không thể thiếu của Đài Loan»[^2], nhưng điểm độc đáo nhất của nó không phải là hương vị — mà là cách tồn tại như một loại «cơ sở hạ tầng ban đêm»: không cần cửa hàng, không cần biển hiệu, chỉ cần một xe đẩy, một nồi dầu, một nắm húng quế là có thể làm ăn.
@@ -43,15 +43,15 @@ Bắc Bộ多 dùng «Gà giòn muối», Nam Bộ và Trung Bộ nhiều nơi g
 
 Nhưng cuộc tranh luận kéo dài vì cả hai chữ đều có lý: «Muối» chỉ cách nêm nếm (tiêu muối), «Mặn» chỉ hương vị. Mức độ nghiêm túc của người Đài Loan đối với chuyện này, chừng nào người Ý tranh luận thành phố nào làm pizza chuẩn nhất.
 
-## Bữa tự chọn trong một nồi dầu
+## Buffet trong một chảo dầu
 
-Điều thực sự độc đáo của gà giòn muối không chỉ là gà.
+Điều thực sự làm nên sự độc đáo của gà giòn muối không chỉ nằm ở thịt gà.
 
-Đến trước một quán gà giòn muối, bạn thấy một dãy nguyên liệu đầy ắp: miếng gà, da gà, thịt cá chiên (甜不辣), bông cải xanh, đậu que, nấm hương, bánh huyết gạo (米血糕), bánh mì cuộn bạc (銀絲卷), đậu phụ ngàn lớp (百頁豆腐), xương sườn non (三角骨), mực ống⋯⋯ Bạn dùng kìm chọn xong cho vào rổ, trao cho chủ quán, tất cả cùng xuống chảo chiên. Trước khi vớt ra, rải một nắm húng quế (九層塔) để nổ hương, để ráo dầu, rắc muối tiêu, trộn tỏi băm, đựng vào túi giấy[^6].
+Khi đứng trước một quầy gà giòn muối, thứ bạn nhìn thấy là cả một dãy nguyên liệu: gà miếng, da gà, chả cá Odeng (tenkasu), súp lơ xanh, đậu cô ve, nấm đùi gà, bánh gạo huyết (mi xue gao), cuộn sợi tơ, đậu phụ trăm lá, xương tam giác, mực... Bạn chọn những thứ mình muốn ăn rồi đưa cho chủ quán, tất cả sẽ được cho vào chảo chiên cùng lúc. Trước khi vớt ra, một nắm húng quế Đài Loan (jiucengta) được thả vào để dậy mùi thơm, sau đó vớt ra để ráo dầu, rắc muối tiêu, trộn thêm tỏi băm rồi mới cho vào túi giấy[^6].
 
-> **📝 Góc nhìn biên tập:** Chế độ 「bạn chọn tôi chiên」 này gần như không tìm thấy cái thứ hai trong các món ăn đường phố trên toàn thế giới. Nó không phải là quán gà rán (bạn chỉ có thể gọi món trên thực đơn), cũng không phải là tự chọn (bạn tự lấy là ăn). Nó là một cửa hàng đồ chiên tùy chỉnh tức thì——mỗi túi mà mỗi người nhận được, tổ hợp đều khác nhau.
+> **📝 Góc nhìn biên tập:** Cách ăn "bạn chọn tôi chiên" này nằm ở giữa một cửa hàng gà rán và một tiệm buffet: cửa hàng gà rán gọi món theo thực đơn, buffet là gắp xong rồi ăn ngay, còn quầy gà giòn muối là phải chọn xong mới cho vào chảo. Mỗi túi mà mỗi người nhận được đều có sự kết hợp nguyên liệu hoàn toàn khác nhau.
 
-Húng quế là linh hồn. Húng quế của Đài Loan hương vị nồng nàn hơn húng quế Ý (罗勒), khoảnh khắc rơi vào dầu nóng, mùi thảo mộc lẫn chút cay nhẹ bùng nổ cùng lúc, đây là chìa khóa phân biệt gà giòn muối với tất cả các loại gà rán trên thế giới. Thời điểm cho vào cũng rất cẩn trọng: quá sớm mùi hương bay hơi, quá muộn không thẩm thấu, tay nghề cao đều sau khi vớt ra ngay lập tức rải lên, dùng nhiệt dư để bức hương ra. Gà giòn muối không có húng quế, giống như hamburger không có hành tây, về mặt kỹ thuật được, nhưng về mặt tinh thần không trọn vẹn.
+Húng quế Đài Loan chính là linh hồn. Hương thơm của húng quế Đài Loan đậm đà hơn hẳn húng tây (basil) của Ý; khoảnh khắc thả vào dầu nóng, hương thảo mộc hòa quyện cùng vị cay nhẹ bùng nổ, đây chính là chìa khóa giúp gà giòn muối khác biệt với tất cả các loại gà rán khác trên thế giới. Thời điểm cho húng quế vào cũng rất tinh tế: cho quá sớm thì mất mùi, cho quá muộn thì không thấm được hương; những người sành sỏi thường sẽ rắc ngay sau khi vớt gà ra khỏi chảo, dùng nhiệt độ còn sót lại để ép hương thơm tỏa ra mạnh mẽ nhất. Một phần gà giòn muối thiếu đi húng quế Đài Loan cũng giống như một chiếc bánh hamburger thiếu hành tây vậy: về mặt kỹ thuật thì vẫn ổn, nhưng về mặt tinh thần thì không trọn vẹn.
 
 ## Gà giòn muối vs Tangyaki Nhật: Hai triết lý của một miếng gà chiên
 

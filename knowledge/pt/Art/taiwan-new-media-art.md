@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T17:11:17.343507+00:00'
 
 # Arte Nova-Mídia de Taiwan
 
-> **Resumo em 30 segundos:** Em 1984, Yuan Guangming pega a primeira câmera de vídeo; em 2017, Hsin-Chien Huang conquista o primeiro prêmio global de melhor experiência em VR em Veneza; em 2024, Yuan Guangming representa Taiwan novamente na Bienal de Veneza. Quatro décadas, 16 artistas, uma estética única de "dar alma às máquinas", marcando sua presença em VR, arte generativa, instalações mecânicas e bioarte. O motor não é o capital, é o gene cultural.
+> **Resumo em 30 segundos:** Em 1984, Yuan Guangming começa a criar com vídeo[^17]; em 2017, Hsin-Chien Huang conquista o primeiro prêmio global de melhor experiência em VR em Veneza; em 2024, Yuan Guangming representa Taiwan novamente na Bienal de Veneza. Quatro décadas, 16 artistas, uma estética única de "dar alma às máquinas", marcando sua presença em VR, arte generativa, instalações mecânicas e bioarte. O motor não é o capital, é o gene cultural.
 
 ## Do Vídeo ao Metaverso: Quatro Décadas de Revolução da Arte Digital
 
@@ -39,7 +39,7 @@ Em setembro de 2017, na cerimônia de premiação da primeira unidade de competi
 
 Sete anos depois, em 2024, o Pavilhão de Taiwan na Bienal de Veneza troca de nome: Yuan Guangming. Este artista que começou a filmar vídeos em 1984, responde com _Everyday War_ (Guerra Cotidiana) à ansiedade coletiva da sociedade taiwanesa frente às tensões geopolíticas[^2]. Das sirenes dos exercícios de defesa antiaérea às imagens de ocupação do Movimento do Lírio das Sol, Yuan Guangming condensa quarenta anos de carreira criativa em uma única pergunta: o que é paz? O que é liberdade?
 
-Dois cenários em Veneza, abrangendo quatro décadas, delineiam a linha completa da arte nova-mídia de Taiwan — começando com uma câmera de vídeo emprestada, caminhando até a fronteira do metaverso.
+Dois cenários em Veneza, abrangendo quatro décadas, delineiam a linha completa da arte nova-mídia de Taiwan — começando com uma câmera de vídeo que um estudante comprou economizando o aluguel[^15], caminhando até a fronteira do metaverso.
 
 ## Era Pioneira (1980-2000)
 
@@ -47,7 +47,7 @@ Dois cenários em Veneza, abrangendo quatro décadas, delineiam a linha completa
 
 Em 1987, Taiwan levanta a Lei Marcial, o ar social agita-se violentamente. Nesse período, um grupo de jovens artistas pega as câmeras de vídeo/recording recém-disponibilizadas, apontando a lente para si mesmos, para as ruas, para a memória reprimida desta ilha por décadas.
 
-**Yuan Guangming** (nascido em 1965, Taipé) é o fundador reconhecido da arte de vídeo em Taiwan. Em 1984, começou a experimentar a criação de vídeo; em 1993, recebeu a bolsa de estudos DAAD para ir à Europa; em 1997, obteve o mestrado em Arte de Mídia na Universidade de Karlsruhe. Durante o período na Europa, mergulhou nas correntes de vanguarda da arte de vídeo europeia. Ao retornar a Taiwan, explorou a vigilância, a memória e o distanciamento urbano através de instalações de imagem. Obras representativas como _City Disqualified_ (2002), _Displaced_ (2010) e _Daily Drill_ (2018) focam na inquietação subterrânea que se move silenciosamente no fundo da vida cotidiana. O Museu de Arte de Taipei (TMOC) assumiu a curadoria do Pavilhão de Taiwan na Bienal de Veneza desde 1995; a aparição de Yuan Guangming em 2024 é a marca mais recente desta rota internacional de trinta anos[^3].
+**Yuan Guangming** (nascido em 1965, Taipé) é o fundador reconhecido da arte de vídeo em Taiwan. Em 1984, começou a experimentar a criação de vídeo; em 1993, recebeu a bolsa de estudos DAAD para ir à Europa; em 1997, obteve o mestrado em Arte de Mídia na Universidade de Karlsruhe. Durante o período na Europa, mergulhou nas correntes de vanguarda da arte de vídeo europeia. Ao retornar a Taiwan, explorou a vigilância, a memória e o distanciamento urbano através de instalações de imagem. Obras representativas como _City Disqualified_ (2002), _Displaced_ (1987)[^16] e _Daily Drill_ (2018) focam na inquietação subterrânea que se move silenciosamente no fundo da vida cotidiana. O Museu de Arte de Taipei (TMOC) assumiu a curadoria do Pavilhão de Taiwan na Bienal de Veneza desde 1995; a aparição de Yuan Guangming em 2024 é a marca mais recente desta rota internacional de trinta anos[^3].
 
 **Chen Jie-ren** (nascido em 1965, Taoyuan) interveio no espaço público através de arte de performance underground no final da Lei Marcial, mudando para a criação de vídeo na década de 1990. _Hunpo Baoluan_ (1996-1999) usou pós-produção digital para inserir seu próprio corpo nas fotos de arquivo da execução por desmembramento da dinastia Qing, tornando-se uma crítica afiada à violência colonial e à política corporal. _Factory_ (2003) e _Path Map_ (2006-2008) apontaram a lente para os trabalhadores abandonados sob a onda da globalização, construindo estúdios de filmagem temporários em fábricas abandonadas, fazendo as trabalhadoras desempregadas reencenarem suas posturas de trabalho anteriores. As obras de Chen Jie-ren circulam há muito tempo em bienais internacionais e museus, sendo um dos nomes com maior visibilidade na academia de arte contemporânea internacional.
 
@@ -139,7 +139,7 @@ Em 2023, a controvérsia de direitos autorais suscitada pela escritora Wu Tan-ru
 
 Diante da rápida expansão da indústria de arte digital da China continental impulsionada por capital, e da infraestrutura de metaverso na qual o governo da Coreia do Sul investe pesadamente, a estratégia de Taiwan é clara: não competir em escala, competir em profundidade. A questão nunca foi se Taiwan consegue ou não fazer, mas se este ecossistema consegue sustentar continuamente os artistas na realização de experimentos mais árduos.
 
-Quando o nome de Yang Yu-hsien apareceu na lista de jurados do Festival Ars Electronica de Linz em 2025, ninguém se surpreendeu particularmente; artistas de Taiwan estão lá todos os anos. Esta "naturalidade" é o resultado de quarenta anos de acumulação: daquela câmera de vídeo emprestada por Yuan Guangming, aos dedos voando no vazio de Huang Hsin-chien, às 697 pétalas mecânicas respirando da LuxuryLogico. Taiwan nunca foi o mais rico em recursos, mas no campo da arte de novos media, conseguiu algo raro: dar alma às máquinas.
+Quando o nome de Yang Yu-hsien apareceu na lista de jurados do Festival Ars Electronica de Linz em 2025, ninguém se surpreendeu particularmente; artistas de Taiwan estão lá todos os anos. Esta "naturalidade" é o resultado de quarenta anos de acumulação: da primeira câmera de vídeo que Yuan Guangming comprou economizando o aluguel[^15], aos dedos voando no vazio de Huang Hsin-chien, às 697 pétalas mecânicas respirando da LuxuryLogico. Taiwan nunca foi o mais rico em recursos, mas no campo da arte de novos media, conseguiu algo raro: dar alma às máquinas.
 
 ---
 
@@ -189,3 +189,8 @@ Quando o nome de Yang Yu-hsien apareceu na lista de jurados do Festival Ars Elec
 [^13]: [Base de Dados de Arte Contemporânea de Taiwan (TCAA) — Wang Fu-rui](https://tcaaarchive.org/Artist/Detail/1235) — A página de artista do TCAA registra que Wang Fu-rui fundou o selo de música experimental Noise em 1993, e o processo de entrada no "Local Experimental" (Etat) em 2000. Veja também [Entrevista ART PRESS (2020)](https://theartpressasia.com/2020/12/02/about-experimental-sound-theres-no-playlist-interview-with-sound-artist-wang-fujui/) e [Página de Professores do Departamento de Nova Mídia da Universidade Nacional de Artes](https://nma.tnua.edu.tw/faculty/fulltime/ukGokGMjud).
 
 [^14]: [Site Oficial do Festival do Som Perdido (lsf-taiwan.blogspot.com)](http://lsf-taiwan.blogspot.com/) — O Festival do Som Perdido foi iniciado por Yao Zhong-han em julho de 2007, co-organizado com colegas do Departamento de Nova Mídia da Universidade Nacional de Artes (Wang Zhong-kun, Ye Ting-hao, Niu Jun-qiang); Wang Fu-rui, na qualidade de mentor, testemunhou o nascimento desta comunidade intergeracional.
+
+[^15]: [Entrevista com Yuan Goang-Ming, revista Modern Art do Museu de Belas Artes de Taipé](https://map.tfam.museum/content/MA0198_11) — Ele conta que, no segundo ano da universidade, economizou o dinheiro do aluguel, somou o que ganhou numa banca e comprou sua primeira câmera de vídeo
+
+[^16]: [Museu Nacional de Belas Artes de Taiwan: desafios da conservação da arte baseada no tempo](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Artigo de 2020 que data de 1987 a obra _Displaced_ (離位) de Yuan Goang-Ming
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

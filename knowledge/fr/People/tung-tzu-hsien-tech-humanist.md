@@ -1,6 +1,6 @@
 ---
 title: "Tung-Jen (Tony) Tung : De l'Institut technique de Taipei à la création de Pegatron, le partenaire majeur d'Apple"
-description: "Entrepreneur du secteur électronique taïwanais, diplômé en électronique de l'Institut technique de Taipei et non de l'Université nationale de Taïwan. Après avoir rejoint ASUS en 1988, il a orchestré la séparation entre les activités de marque et de fabrication le jour de l'An 2008 pour fonder Pegatron Corporation, devenue le fabricant pour des marques telles qu'Apple, Sony et Nintendo. En 2019, il a pris des parts dans Eslite Bookstore, estimant qu'« une société a besoin de librairies comme elle a besoin d'hôpitaux ». Il est également l'un des entrepreneurs les plus vocaux du secteur technologique sur les politiques énergétiques, plaidant de longue date pour la « coexistence du nucléaire et du renouvelable »."
+description: "Entrepreneur du secteur électronique taïwanais, diplômé en électronique de l'Institut technique de Taipei et non de l'Université nationale de Taïwan. Après avoir cofondé ASUS en 1989, il a orchestré la séparation entre les activités de marque et de fabrication le jour de l'An 2008 pour fonder Pegatron Corporation, devenue le fabricant pour des marques telles qu'Apple et Sony. En 2019, il a pris des parts dans Eslite Bookstore, estimant qu'« une société a besoin de librairies comme elle a besoin d'hôpitaux ». Il est également l'un des entrepreneurs les plus vocaux du secteur technologique sur les politiques énergétiques, plaidant de longue date pour la « coexistence du nucléaire et du renouvelable »."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:11:52.883640+00:00'
 
 # Tung Tzu-hsien : parti du Taipei Tech, Pegatron devient le plus grand partenaire sous-traitant d'Apple
 
-> **En 30 secondes :** Tung Tzu-hsien est né le 25 juin 1960[^1]. Diplômé du département d'électronique du Taipei Tech (aujourd'hui l'Université nationale de technologie de Taipei), il obtient ensuite un master en ingénierie informatique et télécommunications de la même université — et non un diplôme de la faculté d'électrotechnique de l'NTU[^2]. Il rejoint ASUS en 1988, puis dirige la scission marque/sous-traitance le 1er janvier 2008 et fonde Pegatron, devenant sous-traitant d'Apple, Sony et Nintendo[^1]. En 2019, il investit dans la librairie Eslite. En 2025, il continue de défendre publiquement une politique énergétique de « coexistence nucléaire et renouvelable »[^3].
+> **En 30 secondes :** Tung Tzu-hsien est né le 25 juin 1960[^1]. Diplômé du département d'électronique du Taipei Tech (aujourd'hui l'Université nationale de technologie de Taipei), il obtient ensuite un master en ingénierie informatique et télécommunications de la même université — et non un diplôme de la faculté d'électrotechnique de l'NTU[^2]. Il cofonde ASUS en 1989, puis dirige la scission marque/sous-traitance le 1er janvier 2008 et fonde Pegatron, devenant sous-traitant d'Apple et Sony[^1][^7]. En 2019, il investit dans la librairie Eslite. En 2025, il continue de défendre publiquement une politique énergétique de « coexistence nucléaire et renouvelable »[^3].
 
 ## Un technicien formé au Taipei Tech
 
@@ -36,9 +36,9 @@ Tung Tzu-hsien naît le 25 juin 1960[^1]. Son parcours n'est pas celui d'un dipl
 
 La différence entre le département d'électronique du Taipei Tech (aujourd'hui l'Université nationale de technologie de Taipei) et la faculté d'électrotechnique de l'NTU à cette époque ne résidait pas dans la profondeur de la formation technique, mais dans le réseau de ressources et l'effet de marque. Le parcours ultérieur de Tung Tzu-hsien — d'ingénieur à fondateur d'entreprise, puis à défenseur de politiques publiques — montre que son diplôme du Taipei Tech était un point de départ, non une limite. La combinaison de compétences techniques et de vision managériale ne dépend pas du nom de l'établissement fréquenté.
 
-## 1988 : entrée chez ASUS, ingénieur cartes mères
+## 1989 : cofondateur d'ASUS, ingénieur cartes mères
 
-Après avoir rejoint ASUS, Tung Tzu-hsien participe à la conception et au développement des premières cartes mères de l'entreprise. ASUS s'est fait connaître à l'international dans les années 1990 grâce à ses cartes mères, et c'est dans cet environnement de croissance rapide qu'il accumule une expérience complète, de l'ingénierie au management.
+Après avoir cofondé ASUS en 1989 avec trois collègues d'Acer[^6], Tung Tzu-hsien participe à la conception et au développement des premières cartes mères de l'entreprise. ASUS s'est fait connaître à l'international dans les années 1990 grâce à ses cartes mères, et c'est dans cet environnement de croissance rapide qu'il accumule une expérience complète, de l'ingénierie au management.
 
 L'activité cartes mères d'ASUS dans les années 1990 est l'un des premiers exemples de la transition de l'industrie électronique taïwanaise de la sous-traitance vers l'autonomie de marque. Tung Tzu-hsien occupe un poste central pendant cette période de transition, pendant vingt ans, témoignant et participant à la phase décisive où l'industrie électronique taïwanaise passe de la « fabrication sur commande » à la « conception dirigée ». Cette accumulation est la raison fondamentale pour laquelle, lorsqu'il dirige plus tard la scission de Pegatron, il est en mesure de juger avec précision que la séparation de la « marque » et de la « sous-traitance » est nécessaire au développement de chacune.
 
@@ -48,13 +48,13 @@ Le 1er janvier 2008, Tung Tzu-hsien dirige la scission des activités de marque 
 
 Le conflit entre marque et sous-traitance est un problème structurel de longue date dans l'industrie électronique taïwanaise : les entreprises de marque doivent répondre aux consommateurs (design, marketing, service après-vente), les sous-traitants doivent répondre aux clients (qualité de fabrication, délais, coûts), et les indicateurs de performance et logiques culturelles des deux sont fondamentalement différents. La scission menée par Tung Tzu-hsien en 2008 est une coupure nette de ce conflit.
 
-Sous sa direction, Pegatron devient l'un des principaux sous-traitants électroniques mondiaux, avec pour clients Apple, Sony, Nintendo et d'autres marques renommées, couvrant des produits allant des ordinateurs portables aux smartphones, consoles de jeux et appareils portables.
+Sous sa direction, Pegatron devient l'un des principaux sous-traitants électroniques mondiaux, avec pour clients Apple, Sony et d'autres marques renommées[^7], couvrant des produits allant des ordinateurs portables aux smartphones et aux consoles de jeux.
 
-La relation de sous-traitance entre Pegatron et Apple est l'une des relations bilatérales les plus importantes de la chaîne d'approvisionnement mondiale de l'électronique grand public. Pegatron assemble certains iPhone et MacBook, offrant une capacité d'assemblage majeure en dehors de Foxconn. Cette relation confère à Taïwan une position irremplaçable dans la stratégie d'approvisionnement d'Apple : même dans le contexte d'une diversification active des risques par Apple, les sous-traitants taïwanais restent un maillon central.
+La relation de sous-traitance entre Pegatron et Apple est l'une des relations bilatérales les plus importantes de la chaîne d'approvisionnement mondiale de l'électronique grand public. Pegatron assemble certains iPhone, offrant une capacité d'assemblage majeure en dehors de Foxconn. Cette relation confère à Taïwan une position irremplaçable dans la stratégie d'approvisionnement d'Apple : même dans le contexte d'une diversification active des risques par Apple, les sous-traitants taïwanais restent un maillon central.
 
 ## Investissement dans Eslite : « La librairie est une infrastructure urbaine »
 
-La librairie Eslite a longtemps été un repère culturel majeur à Taïwan, mais fait face à des pressions de transformation de son modèle économique autour de 2019[^4]. Tung Tzu-hsien entre au capital pour lui apporter un soutien (la part exacte de l'investissement reste à confirmer). Il a déclaré publiquement : « Une société a besoin de librairies comme elle a besoin d'hôpitaux. » Cette citation a été largement reprise et reflète son engagement concret envers les entreprises culturelles.
+La librairie Eslite a longtemps été un repère culturel majeur à Taïwan, mais fait face à des pressions de transformation de son modèle économique autour de 2019[^4]. Tung Tzu-hsien entre au capital pour lui apporter un soutien. Il a déclaré publiquement : « Une société a besoin de librairies comme elle a besoin d'hôpitaux. » Cette citation a été largement reprise et reflète son engagement concret envers les entreprises culturelles.
 
 Pour un entrepreneur de l'électronique sous-traitante, cette décision d'investissement ne correspond pas à une logique typique d'allocation du capital : une librairie n'est pas un actif à haut rendement. Le choix de Tung Tzu-hsien d'entrer au capital d'Eslite relève davantage d'un jugement personnel sur les infrastructures culturelles urbaines : il estime que la valeur de certaines choses ne peut se mesurer uniquement en termes de retour financier, et qu'Eslite est l'une de ces choses qu'il est prêt à maintenir par le capital.
 
@@ -84,7 +84,7 @@ Du département d'électronique du Taipei Tech à la présidence de Pegatron, de
 
 Ses trois axes d'engagement (sous-traitance, investissement culturel, position énergétique) semblent dispersés en surface, mais partagent une logique commune : il possède un cadre de jugement cohérent sur « ce qui permet à un système de survivre à long terme ». Marque et sous-traitance doivent être séparées pour que chacune reste saine ; les librairies ont besoin d'un soutien extérieur pour exister sur le marché ; le réseau électrique a besoin d'une énergie de base pour assurer une alimentation stable. Ces trois jugements sont de niveau systémique, et non des réactions à des événements isolés.
 
-Le portefeuille de clients de Pegatron — Apple, Sony, Nintendo et d'autres — lui permet de ne pas dépendre des cycles de conjoncture d'un seul client de marque. Cette stratégie de diversification de la clientèle est la clé de la capacité d'un sous-traitant à maintenir une rentabilité relativement stable face au fort pouvoir de négociation des clients de marque. Le fait que Tung Tzu-hsien ait choisi d'intégrer cette diversification dans la structure même de l'activité de Pegatron montre que sa logique de sous-traitance était dès le départ une « sous-traitance de gestion des risques », et pas simplement une « sous-traitance de prise de commandes ».
+Pegatron ne s'est pourtant pas affranchi de sa dépendance envers un grand client. Au quatrième trimestre 2025, 62 % de son chiffre d'affaires provenait des produits de communication, principalement de l'assemblage d'iPhone pour Apple.[^8]
 
 **Pour aller plus loin :** [Tung Tzu-hsien — Wikipédia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Site officiel de Pegatron](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ Le portefeuille de clients de Pegatron — Apple, Sony, Nintendo et d'autres —
 [^4]: [Librairie Eslite : présentation des membres du conseil d'administration](https://www.eslite.com/about/board-members) — Informations officielles du conseil d'administration d'Eslite, incluant le contexte de l'entrée au capital de Tung Tzu-hsien.
 
 [^5]: [Site officiel de Pegatron : profil de l'entreprise](https://www.pegatroncorp.com/about) — Données officielles de Pegatron, incluant le périmètre de l'activité de sous-traitance et les principaux clients.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

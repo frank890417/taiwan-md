@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # La culture du scooter à Taïwan
@@ -41,7 +41,7 @@ Non pas parce que les Taïwanais sont particulièrement fous de deux-roues. Mais
 
 ## Pas un choix, une nécessité
 
-Taipei dispose d'un métro dont le réseau dépassait 131 kilomètres en 2025. Mais qu'en est-il du reste de l'île ? Taichung n'a inauguré sa première ligne de métro qu'en 2021. Tainan et Hsinchu ne disposent toujours pas de transport ferroviaire urbain. Le métro de Kaohsiung, avec ses deux lignes, transporte moins de 200 000 passagers par jour — et pour parcourir le dernier kilomètre entre une station et la destination finale, le scooter reste indispensable.
+Taipei dispose d'un métro dont le réseau dépassait 131 kilomètres en 2025. Mais qu'en est-il du reste de l'île ? Taichung n'a inauguré sa première ligne de métro qu'en 2021. À Tainan et à Hsinchu, aucune ligne de métro n’est encore en service. Le métro de Kaohsiung, avec ses deux lignes, transporte moins de 200 000 passagers par jour — et pour parcourir le dernier kilomètre entre une station et la destination finale, le scooter reste indispensable.
 
 Voilà la véritable explication de la densité des deux-roues à Taïwan : non pas une préférence culturelle, mais un déficit d'infrastructures. À Taipei, on compte environ 400 scooters pour 1 000 habitants — c'est le chiffre le plus bas de tout le pays. Dans les régions de Pingtung, Yunlin ou Chiayi, ce ratio grimpe à plus de 800 pour 1 000 — parce qu'un bus n'y passe parfois qu'une fois toutes les 40 minutes, tandis qu'un scooter permet d'atteindre le centre-ville en 5 minutes.
 

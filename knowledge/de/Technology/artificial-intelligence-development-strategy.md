@@ -25,10 +25,10 @@ imageCredit: 'BQUB25-UPoch (own work, AlphaFold + PyMOL)'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Estructura_tridimensional_de_la_prote%C3%AFna_CBLN1_per_AlphaFold_amb_codificaci%C3%B3_rainbow.png'
 translatedFrom: 'Technology/台灣人工智慧發展與未來策略.md'
-sourceCommitSha: 'b22767fc05'
-sourceContentHash: 'sha256:712349c439e19c5e'
-sourceBodyHash: 'sha256:c9bd2279625f6cd9'
-translatedAt: '2026-12-12T11:55:09.404684+00:00'
+sourceCommitSha: 'ad004df091'
+sourceContentHash: 'sha256:7fd5cd0f429011a8'
+sourceBodyHash: 'sha256:281cd71fd1a0becd'
+translatedAt: '2026-12-24T22:06:04.315843+00:00'
 ---
 
 # Taiwans KI-Entwicklung und zukünftige Strategien: Das Hardware-Ticket ist gelöst, wo findet die nächste Schlacht statt?
@@ -224,28 +224,28 @@ Der wahre Einsatz für die KI Taiwans liegt in vertikalen Anwendungen statt in B
 
 Taiwan nimmt im Jahr 2026 eine einzigartige Position ein: In der Hardware-Lieferkette für KI war es noch nie so unverzichtbar wie heute, doch im Software-Ökosystem der KI bleibt es weiterhin am Rande.
 
-Das ist nicht zwangsläufig etwas Schlechtes. Historisch gesehen bestand Taiwans Erfolgsmodell stets darin, „nicht die Marke zu sein, sondern die Marke hinter der Marke“. Das 1987 von Morris Chang entwickelte reine Auftragsfertigungsmodell (Foundry-Modell) machte TSMC zu einem der zehn Unternehmen mit der höchsten Marktkapitalisierung weltweit. Heute wiederholt sich dieselbe Logik in der KI-Serverindustrie: Foxconn entwickelt keine KI-Modelle, aber die KI-Modelle der ganzen Welt laufen auf Servern, die von Foxconn montiert wurden.
+Das ist nicht zwangsläufig etwas Schlechtes. Historisch gesehen bestand Taiwans Erfolgsmodell stets darin, „nicht die Marke zu sein, sondern die Marke hinter der Marke“. Das reine Auftragsfertigungsmodell (Foundry), das Morris Chang 1987 bei der Gründung von TSMC verfolgte, machte TSMC zu einem der zehn Unternehmen mit der weltweit höchsten Marktkapitalisierung. Heute wiederholt sich dieselbe Logik in der KI-Server-Industrie: Foxconn entwickelt keine KI-Modelle, aber die KI-Modelle der ganzen Welt laufen auf Servern, die von Foxconn montiert wurden.
 
-Doch die Spielregeln im Zeitalter der KI könnten anders sein. Wenn sich das Wertzentrum von der Hardware hin zu Software und Daten verschiebt, wird der Gewinnspielraum für reine Auftragsfertiger schrumpfen. Die beiden Nobelpreisträger des Jahres 2024 stammen alle aus der Software-Ebene. Hopfield schrieb mathematische Modelle, Hinton entwickelte Trainingsalgorithmen und Hassabis fand biologische Lösungsansätze. All diese Arbeiten laufen auf Hardware, die in Taiwan hergestellt wurde, aber die Preise werden nicht für die Hardware verliehen.
+Doch die Spielregeln im KI-Zeitalter könnten anders sein. Wenn sich das Wertzentrum von der Hardware hin zu Software und Daten verschiebt, wird der Gewinnspielraum für reine Auftragsfertiger schrumpfen. Die beiden Nobelpreisträger des Jahres 2024 kamen alle aus der Softwareebene. Hopfield schrieb mathematische Modelle, Hinton schrieb Trainingsalgorithmen und Hassabis entwickelte biologische Lösungsansätze. All diese Arbeiten laufen auf Hardware, die in Taiwan hergestellt wird, aber die Preise werden nicht für die Hardware verliehen.
 
-Taiwan muss auf dem Fundament seiner Hardware-Hegemonie die Fähigkeit zu Software und Daten entwickeln: Die Hardware bleibt das Chassis, auf dem neue Wertschichten aufgebaut werden. TAIDE ist ein Versuch, CyCraft ein Versuch und die Taiwan AI Labs sind ein Versuch. Ihr gemeinsamer Nenner ist: Sie streben nicht danach, die „weltweit größte KI“ zu bauen, sondern die „KI, die Taiwan am besten versteht“.
+Taiwan muss auf dem Fundament seiner Hardware-Hegemonie die Fähigkeit zu Software und Daten entwickeln: Die Hardware bleibt das Fahrgestell, auf dem neue Wertschichten aufgebaut werden. TAIDE ist ein Versuch, CyCraft ist ein Versuch, Taiwan AI Labs ist ein Versuch. Ihr gemeinsamer Nenner ist: Sie streben nicht danach, die „weltweit größte KI“ zu bauen, sondern die „KI, die Taiwan am besten versteht“.
 
-Als Hopfield vor 42 Jahren in Princeton jene 12 Seiten schrieb, ahnte niemand, dass dies die mathematische Grundlage für das heutige Gedächtnismodell der Menschheit werden würde. Als Anfinsen vor 50 Jahren in seiner Nobelpreisrede die Hypothese zur Proteinfaltung aufstellte, konnte niemand voraussehen, dass es bis zu jenem Nachmittag im Jahr 2020 dauern würde, bis eine Gruppe von Menschen in London sie entschlüsselte. Die Zeitskala der Grundlagenforschung ist länger als jeder Computex-Zyklus.
+Als Hopfield vor 42 Jahren diese 12 Seiten in Princeton schrieb, ahnte niemand, dass dies die mathematische Grundlage für das heutige menschliche Gedächtnismodell werden würde. Als Anfinsen vor 50 Jahren in seiner Nobelpreisrede die Hypothese der Proteinfaltung aufstellte, konnte niemand voraussehen, dass es bis zu jenem Nachmittag im Jahr 2020 dauern würde, bis eine Gruppe von Menschen in London sie entschlüsselt. Die Zeitskala der Grundlagenforschung ist länger als jeder Computex-Zyklus.
 
-Das Essen auf dem Ningxia-Nachtmarkt repräsentiert die Position, die Taiwan in diesen 42 Jahren erarbeitet hat. Wo die nächste Schlacht geschlagen wird, liegt nicht vor einem Austernome-Stand, sondern darin, ob Taiwan den Mut aufbringt, einem Studenten, der gerade in einem Wohnheim der NTU programmiert, in zwanzig oder dreißig Jahren einen Nobelpreis zu ermöglichen, der dieser Insel gehört.
+Das Essen auf dem Ningxia-Nachtmarkt repräsentiert die Position, die Taiwan in diesen 42 Jahren erarbeitet hat. Wo die nächste Schlacht geschlagen wird, liegt nicht vor einem Austernpfannkuchen-Stand, sondern darin, ob Taiwan den Mut aufbringt, dafür zu sorgen, dass ein Student, der gerade in einem Wohnheim der NTU programmiert, in zwanzig oder dreißig Jahren einen Nobelpreis für diese Insel gewinnt.
 
 ---
 
 **Weiterführende Literatur**:
 
-- [Aufstieg eines KI-Inselstaates: Der politische Rahmen für Künstliche Intelligenz in Taiwan](/de/technology/ai-development-in-taiwan) — Überblick über den politischen Rahmen: Zweiphasen-Aktionsplan für KI, fünf strategische Bereiche und das KI-Basisgesetz, das Ende 2025 zur dritten Lesung kommt.
+- [Der Aufstieg einer KI-Insel: Der politische Rahmen für Künstliche Intelligenz in Taiwan](/de/technology/ai-development-in-taiwan) — Überblick über den politischen Rahmen: Zweiphasen-Aktionsplan für KI, fünf strategische Bereiche und das KI-Basisgesetz, das Ende 2025 zur dritten Lesung kommt.
 - [Die KI-Industrie](/de/technology/artificial-intelligence-industry) — Die Unternehmensseite: Wie Branchen wie Medizin, Fertigung und Finanzen KI in der Praxis einsetzen.
-- [Taiwan AI Labs](/de/technology/taiwan-ai-labs) — Der vollständige Weg von Yi-Chin Du von PTT zu den AI Labs sowie das firmeneigene traditionelles chinesisches Sprachmodell FedGPT.
-- [TAIDE: 7 Milliarden Parameter gegen 175 Milliarden – Warum Taiwan trotzdem eigene Sprachmodelle entwickeln muss](/technology/TAIDE) — Die Vollversion des TAIDE-Abschnitts dieses Artikels: Wie das Projekt gestartet wurde, die Modellversionen und die Hürden durch Rechenleistung und Daten.
-- [Taiwan AI School](/de/technology/taiwan-ai-academy) — Das unvollendete Telefonat und die durch private Spenden in Höhe von NT$180 Millionen unter Chen Sheng-wei gegründete „KI-Militärakademie“: Eine Geschichte der Talentförderung mit über 10.000 Alumni in acht Jahren.
-- [KI im taiwanesischen Alltag](/de/technology/taiwan-ai-in-daily-life) — Ein Bericht über den Einzug generativer KI in das tägliche Leben Taiwans, von der Bestellung im Convenience Store bis hin zur Batch-Prüfung durch die Gesundheitsversicherung.
-- [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Der weltweit führende Auftragsfertiger für Wafer und das Herzstück der KI-Chip-Produktion – von Morris Changs reinem Auftragsfertigungsmodell bis zur Geschichte des Advanced Packaging.
-- [Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Das gesamte taiwanesische Halbleiter-Ökosystem, von IC-Design bis hin zu Test und Verpackung (OSAT).
+- [Taiwan AI Labs](/de/technology/taiwan-ai-labs) — Der vollständige Weg von Yi-Chin Du von PTT zu den AI Labs sowie das firmeneigene großsprachige Modell in traditionellem Chinesisch, FedGPT.
+- [TAIDE: 7 Milliarden Parameter gegen 175 Milliarden – Warum Taiwan trotzdem eigene Sprachmodelle entwickelt](/de/technology/taide) — Die Vollversion des TAIDE-Abschnitts dieses Artikels: Wie das Projekt gestartet wurde, die Modellversionen und die Hürden durch Rechenleistung und Daten.
+- [Taiwan AI School](/de/technology/taiwan-ai-academy) — Das unvollendete Telefonat und die durch 180 Millionen NT$ an privatem Kapital gegründete KI-Militärakademie: Eine Geschichte der Talentförderung mit über zehntausend Alumni in acht Jahren.
+- [KI im Alltag Taiwans](/de/technology/taiwan-ai-in-daily-life) — Eine Dokumentation des Einzugs generativer KI in den taiwanesischen Alltag, von der Bestellung im Convenience Store bis hin zur Batch-Prüfung durch die Gesundheitsversicherung.
+- [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Der weltweit führende Auftragsfertiger für Wafer und das Herzstück der KI-Chip-Produktion – von Morris Changs reinem Foundry-Modell bis zur Geschichte des Advanced Packaging.
+- [Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Das gesamte taiwanesische Halbleiter-Ökosystem, vom IC-Design bis zum Testen und Verpacken (OSAT).
 - [Entwicklung der Cybersicherheitsbranche in Taiwan](/de/technology/taiwan-cybersecurity-industry-development) — Wie geopolitischer Druck eine KI-Cybersicherheitsindustrie auf asiatisch-pazifischem Niveau hervorgebracht hat.
 
 ---

@@ -1,11 +1,11 @@
 ---
 title: 'SPORE-IG-PIPELINE'
-description: 'IG 圖文孢子產線 — 4 階段 PICK → CURATE → DRAFT → RENDER（+ SHIP / HARVEST archived future）。物種紀律 + 母片系統 + 字數 floor/ceiling + 單一識別色。v0.8：Stage 4 加「人眼層」自檢 gate（機械全綠≠過人眼）+ code 語法高亮 + 圖表 honesty（waffle 三 tint 分離 / line ref 虛線基準 / heatmap 二次對比）+ cover 副標 em。v0.7：cover date + section code/截圖。v0.6：graph.md 7 圖表母片全落地。v0.9：頁數回 10 標準（IG 電腦版擋 >10）。'
+description: 'IG 圖文孢子產線 — 4 階段 PICK → CURATE → DRAFT → RENDER→ SHIP（HARVEST 未建）。物種紀律 + 母片系統 + 字數 floor/ceiling + 單一識別色。v0.8：Stage 4 加「人眼層」自檢 gate（機械全綠≠過人眼）+ code 語法高亮 + 圖表 honesty（waffle 三 tint 分離 / line ref 虛線基準 / heatmap 二次對比）+ cover 副標 em。v0.7：cover date + section code/截圖。v0.6：graph.md 7 圖表母片全落地。v0.9：頁數回 10 標準（IG 電腦版擋 >10）。'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v0.9'
-last_updated: 2026-06-07
-last_session: '2026-06-07-124521-carousel-charts'
+current_version: 'v1.1'
+last_updated: 2026-12-23
+last_session: '2026-12-23 spore-image-design'
 sister_docs:
   - 'SPORE-PIPELINE.md'
   - 'SPORE-WRITING.md'
@@ -21,13 +21,13 @@ related:
 audience: 'AI session 接續 + 哲宇 review'
 ---
 
-# SPORE-IG-PIPELINE.md — IG 圖文孢子產線（方法論 canonical）v0.1
+# SPORE-IG-PIPELINE.md — IG 圖文孢子產線（方法論 canonical）v1.0
 
 > **第一性原理**：這份文件是 AI 可執行的。任何 AI session 讀完本檔，應該能獨立把一篇 knowledge/ 長文，策展成一組可滑動、值得讀者**停下來看完並按收藏**的 IG carousel — 像 SPORE 但載體不同、策展深度更厚。
 >
 > 設計理由：文字 SPORE 跑在 Threads/X，拼觸及與單一弧線；IG 圖文跑的是**收藏 / 分享 / 跨群轉傳**。同樣的素材，要重新策展、不是搬運。SPORE 的「150-300 字單一故事」放不下文章的多層次敘事；IG carousel 一次 10 頁，剛好是「**把長文濃縮成 10 個 micro-scene**」的尺寸。
 >
-> 本檔=方法論 + 母片 spec；不是程式碼。生成器、發佈 SOP、回填屬未來分檔。
+> 本檔=方法論 + 母片 spec + 發佈步驟；不是程式碼。回填還沒建。
 
 ---
 
@@ -71,7 +71,7 @@ audience: 'AI session 接續 + 哲宇 review'
 │              ↳ Hard gate: 8 條視覺自檢（§Stage 4 checklist）            │
 │                                                                          │
 │   ──── 未來分檔（archived future）───────────────                       │
-│   _ SHIP ──→ 發佈（手動 app / Graph API），多語 caption_                │
+│   _ SHIP ──→ 發佈（Chrome 網頁版，見 §Stage 5）                         │
 │   _ HARVEST ──→ saves/shares 回填 → 改版迭代_                           │
 │                                                                          │
 │   ✅ Carousel ready                                                      │
@@ -304,8 +304,9 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
    - [ ] cover hero 圖正確顯示，暗化遮罩到位
    - [ ] 標題 / 副標 / body 沒被裁切、沒撞 brandrow/footer
    - [ ] 每張 keyword / accent 高亮對地方 / page number / progress bar 對齊
-   - [ ] watermark / 來源頁齊全 / 字體渲染完整（Noto Serif TC 900 真載入）
-   - [ ] 換行在語意斷點（無「車，」這種孤字；cover 主標 ≤ 8 CJK/行免 auto-wrap）
+   - [ ] 工具印的倍率（`×1.12`）沒有低於 1：低於 1 代表這頁字太多，砍字或拆頁；結束碼 1 代表有頁面溢出或圖檔找不到，不能發
+   - [ ] 來源頁齊全 / 字體渲染完整（Noto Serif TC 900 真載入）
+   - [ ] 換行在語意斷點（無「車，」這種孤字；cover 主標用 `\n` 自己斷行，每行 ≤ 9 字最大；字級會照最長那行自動撐滿）
    - [ ] 整 deck 視覺一致（主色 / 字體系統）
 
    **B. 🧠 人眼層（v0.8 新增 — 機械層全綠「也要」過這層）**：
@@ -325,9 +326,38 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 ---
 
-### Stage 5+ — SHIP / HARVEST（archived future）
+### Stage 5 — SHIP（Chrome 網頁版，2026-12-23 國安基金 #185 實作）
 
-> 本檔不展開。設計詳見 [carousel-pipeline-design-2026-06-03.md §7](../../reports/carousel-pipeline-design-2026-06-03.md)。MVP 走手動 IG app last-mile；Phase 3 才上 Meta Graph API + babel 多語 caption + saves/shares 回填。
+發佈需要哲宇點頭；他說「都發出去」就照 Threads → X → IG 的順序一路發完，不逐步再問。
+
+**圖說照前幾篇文章型輪播的寫法**（颱風 6/3、中華台北 6/4）：
+
+1. 第一行「你知道嗎？＋一個表情」獨立成行。
+2. 從 Threads 定稿改寫成 5–6 個短段，每段之間空一行。一樣要過 [SPORE-WRITING §以終為始](SPORE-WRITING.md) 兩題。
+3. 可以用一個大家答得出來的問題收尾，問題接回共鳴點（例：「你第一次聽到『國安糖漿』是什麼時候？」）。
+4. `完整故事 👉 ` 加英文網址，用 `python3 scripts/tools/spore-url.py <中文檔名> --check` 產生。IG 圖說的網址不能點，讀者只能複製，所以不放 UTM、一定用英文網址。
+5. 用到 CC 授權照片要列作者、授權和「經裁切」。
+6. 最後放 5–6 個主題標籤。
+7. **末頁圖上印的網址也是英文網址**：生成器會從 `config/article-aliases.json` 自動換（v1.1）。它印出「還沒有英文網址」時，先跑 `spore-url.py` 再重產。
+
+文章型輪播不加共同作者，也不標註個人帳號；品牌公告才加（12/4 識別手冊那則是與哲宇個人帳號共同發佈）。
+
+**步驟**：
+
+1. **轉 JPG**：10 張 PNG 用 sharp 轉成 JPG（2160×2700），檔名補零成 `ig-01.jpg`…`ig-10.jpg`，合計小於 10 MB。`file_upload` 一次總量上限就是 10 MB，PNG 會超過。
+2. **選對瀏覽器**：先 `list_connected_browsers`，挑這台電腦上、已登入 @taiwandotmd 的那一個。進 `instagram.com/taiwandotmd/`，看到「編輯個人檔案」才算是用這個帳號。
+3. 側欄「建立新內容 → 貼文」。用 `find` 找對話框裡**新出現**的 file input（頁面上原本就有兩個是換大頭貼用的，不要選錯），`file_upload` 一次給 10 個路徑。不要點「從電腦選擇」，會開原生檔案視窗。
+4. **裁切改 4:5**：左下角按鈕 → 4:5。預設是 1:1，會切掉頂端標誌和底部文字。選一次，10 張都套用。右下角按鈕打開縮圖列，核對順序。
+5. 下一步 → 濾鏡維持「原始」→ 下一步。
+6. 圖說用剪貼簿貼上（見 [SOCIAL-POSTING](../pipelines/SOCIAL-POSTING-PIPELINE.md)），再用 JS 讀 `[contenteditable=true]` 的 `innerText`，跟檔案逐字比對，段落空行也要在。
+7. **「分享到」的 Threads 和 Facebook 開關保持關閉**。Threads 已經另外發過，開了會重複；Facebook 那個是哲宇個人帳號。
+8. 按「分享」，等到出現「已分享你的貼文」（10 張約 20 秒），中間顯示「分享中」**不要重按**。
+9. **驗證**：回個人頁拿最新貼文網址，確認圖說、段落、點點有 10 個、比例沒被切。
+10. 登記 `spore-db.py add-spore --platform instagram`，藍圖補發佈紀錄，關掉自己開的分頁。
+
+### Stage 6 — HARVEST（未建）
+
+目前沒有自動回填。前幾篇的讚數可以當參考：文章型 13–17，與個人帳號共同發佈的識別手冊 238（2026-12-23 讀）。Meta API 路線的進度在 `scripts/tools/instagram-api/README.md`。
 
 ---
 
@@ -335,7 +365,9 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 > **核心觀念**：母片不是版型清單，是**內容模具**。每種 type 規定「裝什麼欄位、字數多少、配圖怎麼擺」。寫的時候像填表格，不像自由排版。
 >
-> 共通規範：尺寸 **1080×1350（4:5）** / 主底色 `#1a3c34` 漸層 / **單一 accent `#00d4aa`**（v0.4：拿掉分類色 accent2，所有 kicker/idx/em/qmark/source bullet 都用同一個識別色） / 字體 Noto Serif TC（標題 900）+ Noto Sans TC（內文）/ 每張右下 wordmark + 進度條 + page indicator。
+> 共通規範：尺寸 **1080×1350（4:5）** / 主底色 `#1a3c34` 漸層 / **單一 accent `#00d4aa`**（v0.4：拿掉分類色 accent2，所有 kicker/idx/em/qmark/source bullet 都用同一個識別色） / 字體 Noto Serif TC（標題 900）+ Noto Sans TC（內文）/ 每張左上花磚標誌與標準字一次、右上頁碼、頂端進度條，沒有頁尾（v1.1）。
+>
+> **字級由工具算（v1.1）**：標題照最長那行撐滿寬度（到上限為止），所以**每行越短、字越大**；內文照剩下的高度放大。換行只在詞界，JSON 的 `\n` 一定照做。圖片可加 `focus: "50,30"`（封面用最外層的 `heroFocus`）指定裁切位置。
 
 ### 3.1 cover（封面）
 
@@ -345,10 +377,10 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 | 欄位      | 型                    | 限制                             | 說明                                                                           |
 | --------- | --------------------- | -------------------------------- | ------------------------------------------------------------------------------ |
-| kicker    | string                | ≤ 6 字                           | 分類 tag，用 categoryConfig 分類色實底圓角標籤                                 |
+| kicker    | string                | ≤ 6 字                           | 分類 tag，識別色實底、深綠字的圓角標籤                                         |
 | title     | string (\n 允許)      | 主標 hard ≤ 18 字（允許 1 換行） | 巨大粗體 Noto Serif TC 900；hook 一定要在這                                    |
 | subtitle  | string                | ≤ 22 字                          | 副標 Noto Serif TC 400，dim 色                                                 |
-| hero      | bool + heroImage path | 1 張，建議 ≥ 1600px 寬           | 滿版暗化遮罩（0.45→0.95 漸層）；無 hero → 純主色實底                           |
+| hero      | bool + heroImage path | 1 張，建議 ≥ 1600px 寬           | 照片滿版在上，往下淡進主底色，標題壓在底色上；無 hero → 純主色實底             |
 | date      | string (optional)     | ≤ 24 字                          | 副標下方日期 / 期間錨點（**週報必填**「2026.05.31 – 06.07」）accent 色（v0.7） |
 | swipe_cue | bool                  | default true                     | 右下「滑看完整故事 →」accent 色                                                |
 
@@ -356,7 +388,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 - 用文章 frontmatter `image:`（已 cache）
 - aspect 不限，CSS background-size:cover 處理；但**人臉/主體要在中軸**（aspect 護欄）
-- 暗化遮罩**必須**（純亮圖文字看不清）
+- 照片主體要在上半部：下半會淡進底色，主體在下面就用 `heroFocus` 調
 
 **禁止**：
 
@@ -401,7 +433,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 | label       | string            | hard ≤ 40 字（解釋這個數字代表什麼）                                 |
 | source_note | string (optional) | ≤ 16 字小字角落，引自 footnote                                       |
 
-**配圖規則**：純文字主導；數字本身 = 視覺。極大號（8.5rem+）襯線特粗 + accent 色。
+**配圖規則**：純文字主導；數字本身 = 視覺。自動撐滿一行的襯線特粗 + accent 色，單位在下一行。
 
 **禁止**：
 
@@ -419,7 +451,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 | 欄位    | 型                        | 限制                                                                                             |
 | ------- | ------------------------- | ------------------------------------------------------------------------------------------------ |
-| idx     | string (optional)         | 「01」「02」… 序號 accent 色襯線數字                                                             |
+| idx     | string (optional)         | v1.1 起不印：跟右上頁碼是兩套數字，讀者會混淆                                                    |
 | kw      | string (\n + `<em>` 允許) | hard ≤ 24 字；keyword 高亮用 `<em>` 包，渲染為 accent 色                                         |
 | body    | string                    | floor 80 / ceiling 130 字（見 §五）；連貫 prose（非條列）                                        |
 | caption | string (optional)         | 圖說 ≤ 30 字（如有配圖 / 截圖）                                                                  |
@@ -446,24 +478,23 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 **欄位**：
 
-| 欄位        | 型                | 限制                                          |
-| ----------- | ----------------- | --------------------------------------------- |
-| image       | path              | **必填**，圖佔 slide 上 60-65%                |
-| caption     | string            | hard ≤ 50 字，圖說 + 來源                     |
-| pull        | string (optional) | ≤ 20 字小標題，置於圖上方（accent 色 kicker） |
-| body        | string (optional) | ≤ 60 字，圖下方補充                           |
-| source_note | string            | ≤ 16 字（攝影者 / 機構）                      |
+| 欄位        | 型                | 限制                                                   |
+| ----------- | ----------------- | ------------------------------------------------------ |
+| image       | path              | **必填**；橫圖滿版在上，直圖（人像）整張在左、圖說在右 |
+| caption     | string            | hard ≤ 50 字，圖說 + 來源                              |
+| pull        | string (optional) | ≤ 20 字，圖下方的大標題；一行 ≤ 11 字最好              |
+| body        | string (optional) | ≤ 60 字，圖下方補充                                    |
+| source_note | string            | ≤ 16 字（攝影者 / 機構）                               |
 
 **配圖規則**：
 
 - aspect 4:3 / 16:9 / 1:1 都可（CSS object-fit:cover 處理）
-- **暗角或邊框**保證圖跟主底色有清楚邊界
+- 照片滿版到左右邊，不加暗角、邊框（v1.1）
 - caption 必含 attribution（沿用 article-images 已 cache 的圖 + 已有 caption）
 
 **禁止**：
 
 - 圖無 caption（違反 traceability）
-- 圖佔比 < 50%（變成圖塞角落的 section slide）
 - 熱連結外站圖（沿用 SPORE 配圖規則：必 cache 本地）
 
 ---
@@ -504,7 +535,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 | cta     | string (\n 允許)  | hard ≤ 60 字；推薦三行：收藏 / 分享 / 追蹤                |
 | about   | string (optional) | ≤ 28 字「Taiwan.md 是什麼」一句話（首次接觸讀者用）       |
 
-**配圖規則**：無配圖；**換深色底**（`#03080a`）區隔結尾感。
+**配圖規則**：花磚牆固定在上（v1.1）；**換深色底**（`#03080a`）區隔結尾感。順序是：請讀者做的事 → 網址 → 一句話介紹 → 來源（小字）。
 
 **禁止**：
 
@@ -832,6 +863,9 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 | bullets 連用 2 張以上               | 節奏單調、像簡報                                                                                          | 中間插 section 或 stat 轉節奏                                                                                                                   |
 | stat 一張裝 2-3 個數字              | 視覺爆掉、focus 分散                                                                                      | 拆兩張 stat，每張一個數字主角                                                                                                                   |
 | cover 用文章原標題                  | 多數文章標題不是 IG hook                                                                                  | 從文章裡找「最反直覺一句」當主標                                                                                                                |
+| 長條圖超過 5 條，最後一條掉出畫面   | 第 6 張有六條長條，底部被切                                                                               | 生成器在 6 條以上會自動收緊間距（`cb-dense`）；仍要逐張用眼睛看                                                                                 |
+| 照片跟那一頁講的事沒關係            | 有圖但讀者看不出為什麼是這張                                                                              | 照片要能回答「這頁在講哪裡、哪個機關、哪個時刻」，不搭就換，沒有合適的就不放                                                                    |
+| 標題縮短後事實歪掉                  | 「停手後 618 天才全部賣完」縮成「又抱了 618 天」；「糖漿開了十三天，520 戶被斷頭」一度寫成進場當天斷頭    | 每張標題回文章逐句對，並請沒參與的人拿原始文章冷審                                                                                              |
 
 ---
 
@@ -847,7 +881,7 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 | 寫作 craft   | SPORE-WRITING 18 條 + 起手式 5 種  | 本檔母片 spec + §一讀者觀點原則                             |
 | Fact gate    | SPORE-VERIFY 7 類 / §11 / 紀實煽情 | **直接沿用**                                                |
 | 配圖         | make-spore.sh 1 張 OG              | 每張 slide 各自配圖（figure / cover hero）                  |
-| 發佈 SOP     | SOCIAL-POSTING X/Threads           | future — 手動 app or Graph API                              |
+| 發佈 SOP     | SOCIAL-POSTING X/Threads           | 本檔 §Stage 5（Chrome 網頁版）                              |
 | 回填         | SPORE-HARVEST cron                 | future — IG insights API                                    |
 
 ---
@@ -855,7 +889,7 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 ## 九、未來分檔（roadmap）
 
 - [ ] **SPORE-IG-VERIFY.md** — slide-specific gate（字數鎖檢查、母片必填欄位、視覺自檢 8 條儀器化）
-- [ ] **SPORE-IG-SHIP.md** — IG 發佈 SOP（手動 app SOP + Graph API archived future）
+- [x] IG 發佈 SOP：已寫在本檔 §Stage 5（2026-12-23），不另外分檔；Graph API 仍未接
 - [ ] **SPORE-IG-HARVEST.md** — saves / shares / reach 回填 + 改版迭代
 - [ ] **生成器**（`scripts/tools/generate-carousel-slides.mjs` 已存在 v0.1，下一步 extend 全 6 種母片支援）
 - [ ] **CAROUSEL-LOG.md** — 已發 IG carousel 紀錄表（仿 SPORE-LOG）
@@ -878,6 +912,8 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 | **v0.7**   | 哲宇出圖 review callout（6 條視覺）                                                         | `chart-waffle` 明度階調色板（類別清楚 + 不刺眼）；`chart-line` 每點數值標籤 + x/y 軸線（解決「缺圖說跟線條」）；`chart-heatmap` alpha .92→.55（大面積 accent 不刺眼）；cover 加 `date`（週報首頁日期區間）；section 加 `code`（code-block 節錄）+ 落實 `image`/`caption`（secmedia top-align）；Playwright 截 Sweden.md 首頁進週報；chart-bars portrait ≤6                                                                                                                    |
 | **v0.8**   | 哲宇「code 要 syntax highlight + 每頁深度分析 + 記回 pipeline」+ 2 critic agent 逐張 review | **Stage 4 加「人眼層」自檢 gate**（機械全綠≠過人眼，連 REFLEXES #31；建議 spawn critic agent 外部冷檢查）；code-block 語法高亮（terminal 配色 tokenizer）；圖表 honesty 修：`chart-waffle` 三 tint 明度+彩度雙軸分離且全部亮於主底（critic 抓到 dark 類沉進背景）/ `chart-line` 加 `ref:true` 虛線基準（不畫成實測兩點）/ `chart-heatmap` 二次曲線拉大值差 / `chart-bars` 不混維度（基準移 ref 線）；cover 副標 `<em>` accent 強調 reversal 詞；`bcaveat` punchline 升 accent |
 | **v0.9**   | 哲宇「先限制 10 張為標準，電腦版會擋」                                                      | **頁數政策 10-20 回退 → 10 張標準**（IG 電腦版上傳擋 >10，10 是安全上限；手機 app 雖到 20 但不可靠）。ship-deck 一律 10；要展全母片的 dev showcase（型錄 15 張）當內部基準不上 IG。週報 carousel 從 19 砍回最強 10 張 + 配 ~1000 字 caption（報告精華版）                                                                                                                                                                                                                     |
+| **v1.0**   | 哲宇「ig參考之前的我其他篇的做法發完，然後把經驗跟流程都補齊」                              | §Stage 5 SHIP 落地（圖說寫法、4:5、上傳與驗證步驟）；陷阱表加三條（長條過多爆版、照片不搭、縮短後事實歪掉）；兩條目標準則連到 SPORE-WRITING                                                                                                                                                                                                                                                                                                                                   |
+| **v1.1**   | 哲宇「用視覺看過，用設計師的眼光深度優化」                                                  | 母片重整：花磚標誌、去頁尾、標題依寬度撐滿、內文依高度放大、斷詞換行、figure 照片滿版與直式人像版、引言頁用封面照當淡底、長條圖只亮標題講到的那條、末頁先講行動再列來源、中文網址自動換英文；溢出或缺圖時結束碼 1。報告：reports/spore-image-design-2026-12-23.md                                                                                                                                                                                                             |
 
 ### 已驗證
 
@@ -890,7 +926,6 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 ### archived future
 
 - SPORE-IG-VERIFY 分檔（字數 + 物種紀律 + 視覺自檢 8 條 instrument 化）
-- SPORE-IG-SHIP 分檔（IG 發佈 SOP / Graph API）
 - SPORE-IG-HARVEST 分檔（saves/shares 回填）
 - 生成器 v0.7+（CSS scale variable / chart-waffle 調色板更高對比 / VERIFY plugin 把字數鎖 + 視覺自檢 8 條儀器化）
 - AI 自動產 outline（給定 slug + archetype → outline 草稿）

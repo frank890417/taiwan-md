@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T02:25:41.166092+00:00'
 
 # Hsu Wen-lung: Tainan 1928, Chimei Industrial 1959 ke Pendiri Museum dengan Koleksi Biola Terbanyak di Dunia
 
-> **Ringkasan 30 Detik:** Hsu Wen-lung lahir 25 Februari 1928 di Tainan, meninggal 18 November 2023, berusia 95 tahun. [^1] Oktober 1959 mendirikan Chimei Industrial dengan modal 2 juta, awalnya memproduksi bahan baku plastik. [^2] Mulai 1990 mengumpulkan biola kuno secara sistematis, अंततः mengakumulasi 1.362 unit, jumlah terbanyak koleksi perorangan di dunia. [^3] 1 Januari 2015, Museum Chimei resmi dibuka di Taman Metropolitan Tainan. [^4] Museum awalnya mengumumkan gratis masuk untuk publik (kebijakan saat ini P0⚠️ disarankan cek pengumuman resmi terbaru untuk konfirmasi).
+> **Ringkasan 30 Detik:** Hsu Wen-lung lahir 25 Februari 1928 di Tainan, meninggal 18 November 2023, berusia 95 tahun. [^1] Oktober 1959 mendirikan Chimei Industrial dengan modal 2 juta, awalnya memproduksi bahan baku plastik. [^2] Mulai 1990 mengumpulkan biola kuno secara sistematis, अंततः mengakumulasi 1.362 unit, jumlah terbanyak koleksi perorangan di dunia. [^3] 1 Januari 2015, Museum Chimei resmi dibuka di Taman Metropolitan Tainan. [^4] Museum awalnya mengumumkan gratis masuk untuk publik.
 
 ## Masa Kanak-kanak di Tainan hingga Dewasa di Era Pendudukan Jepang
 
@@ -72,7 +72,7 @@ Beliau juga menekankan berbisnis harus "tahu bagi hasil": dengan pelanggan, kary
 
 1 Januari 2015, Museum Chimei resmi dibuka di Taman Metropolitan Tainan. [^4] Arsitektur museum bergaya istana Eropa, luas hingga 3 hektar, koleksi meliputi lukisan Barat (koleksi replika), patung, senjata kuno, dan koleksi biola.
 
-Awalnya mengumumkan gratis masuk untuk publik (kebijakan saat ini P0⚠️ disarankan cek [situs resmi Museum Chimei](https://www.chimeimuseum.org) untuk konfirmasi). Ide Hsu Wen-lung mendirikan museum, adalah agar anak-anak dari mana pun di Taiwan bisa melihat seni Barat kelas atas, bukan tempat hanya orang kaya yang bisa masuk. [^4]
+Awalnya mengumumkan gratis masuk untuk publik. Ide Hsu Wen-lung mendirikan museum, adalah agar anak-anak dari mana pun di Taiwan bisa melihat seni Barat kelas atas, bukan tempat hanya orang kaya yang bisa masuk. [^4]
 
 ## Meninggal Usia 95 Tahun dan Dua Warisan yang Tinggal
 

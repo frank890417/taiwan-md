@@ -21,10 +21,10 @@ lastVerified: 2026-04-08
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Society/為台灣而教TFT.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:d24206673c791f9a'
-sourceBodyHash: 'sha256:2ed9c66e6cdd44d6'
-translatedAt: '2026-09-16T11:57:45+08:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:d6b1f1e0cfa232da'
+sourceBodyHash: 'sha256:1a41300d52188e05'
+translatedAt: '2026-12-22T18:30:03.769789+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Der PISA-Score von Taiwan ist weltweit führend, doch die Lernleistung benachteiligter Schüler hinkt der ihrer Altersgenossen um bis zu sechs Jahre hinterher. Im Jahr 2014 gründete die 24-jährige Absolventin aus Princeton, Liu Anting, mit zwei Tausend Dollar „Teach For Taiwan“ (TFT) und schickte Hochschulabsolventen in abgelegene Grundschulen als Lehrer für zwei Jahre. Nach elf Jahren sind über vierhundert TFT-Lehrer in 85 Schulen in neun Städten tätig und betreuen mehr als siebentausend Kinder. Achtzig Prozent der Alumni bleiben im Bildungsbereich. Doch die Fragen endeten nie: Reichen sechs Wochen Training? Verstehen Stadteliten das Landleben? Ist dies eine systemische Lösung oder eine weitere Form kultureller Invasion?
@@ -37,19 +37,19 @@ Damals war sie 26 Jahre alt und hatte zwei Jahre in einem der ärmsten Schulbezi
 
 Das Wort „Glück“ war bei ihr kein rhetorisches Mittel. Sie meinte: Deine Fähigkeit, hier zu sitzen und zuzuhören, ist selbst ein ungerechtes Ergebnis. Wie beabsichtigst du, mit dieser Ungerechtigkeit umzugehen?
 
-## Die sechsjährige Kluft: Zahlen, die Taiwan in der Bildung nicht ansehen will
+## Sechs Jahre Unterschied: Die Zahlen, die Taiwans Bildung nicht sehen will
 
-Die Bildungsleistung Taiwans ist international führend. Im PISA-Test haben Schüler aus Taiwan lange Zeit konstant unter den Top 10 in Mathematik und Naturwissenschaften gestanden. Aber wenn man das Auge vom Durchschnitt wegbewegt und auf die Kluft zwischen Höchst- und Tiefstleistungen fokussiert – war Taiwan einst weltweit Nummer eins[^2].
+Taiwans Bildungsleistung gehört international zur Spitzengruppe. Im PISA-Test rangierten taiwanesische Schüler in Mathematik von 2006 bis 2025 bei sieben Erhebungen allesamt unter den globalen Top fünf, in Naturwissenschaften 2025 auf Platz 4[^21]. Doch richtet man den Blick weg vom Durchschnitt auf die Kluft zwischen Höchst- und Tiefstwerten — war Taiwan einst Weltspitze[^2].
 
-Die Zahlen sind wie folgt: Kinder aus den schwächsten sozioökonomischen Verhältnissen hinken Kindern aus wohlhabenderen Familien um bis zu sechs Jahre in der Lernleistung hinterher[^3]. Die Wahrscheinlichkeit, dass Schüler aus Taipeh an einer Universität studieren, ist 3,32-mal höher als bei Schülern aus ländlichen Gebieten[^4]. In ganz Taiwan gibt es 814 Grundschulen, die als „abgelegen“ eingestuft sind und fast hunderttausend Schüler beherbergen, was 5,3 % der gesamten Schülerzahl entspricht[^5].
+Die Zahlen lauten so: Kinder aus den sozioökonomisch schwächsten Verhältnissen hinken in ihrer Lernleistung den Kindern aus privilegierten Familien um bis zu sechs Jahre hinterher[^3]. Die Wahrscheinlichkeit, dass Schüler aus Taipeh an einer Universität aufgenommen werden, ist 3,32-mal so hoch wie die von Schülern aus ländlichen Gebieten[^4]. In ganz Taiwan gibt es 814 als „abgelegen“ klassifizierte Grundschulen, die fast 100.000 Schüler aufnehmen — 5,3 % aller Schüler landesweit[^5].
 
-Die durchschnittliche Klassengröße in abgelegenen Schulen beträgt 14,4 Personen, also nur die Hälfte des nationalen Durchschnitts. Das Lehrer-Schüler-Verhältnis ist oberflächlich besser (6:1 gegenüber dem nationalen Durchschnitt von 11,17:1), aber diese Zahl verschleiert das eigentliche Problem: Es geht nicht um zu viele Lehrer, sondern um den Abgang der Schüler. Unter den verbliebenen Lehrern machen Aushilfslehrer 19,8 % (nationaler Durchschnitt 14,1 %) aus[^5].
+Die durchschnittliche Klassengröße an abgelegenen Schulen beträgt 14,4 Kinder, nur halb so viel wie der landesweite Durchschnitt. Das Schüler-Lehrer-Verhältnis wirkt oberflächlich besser (6:1 gegenüber landesweit 11,17:1), doch diese Zahl verschleiert das eigentliche Problem: Nicht dass es zu viele Lehrer gibt, sondern dass Schüler abwandern. Und unter den verbliebenen Lehrern machen Vertretungs- und Aushilfslehrer 19,8 % aus (landesweiter Durchschnitt 14,1 %)[^5].
 
-Durchschnittliche Verweildauer von Lehrkräften in abgelegenen Schulen: 4,5 Jahre[^6].
+Durchschnittliche Verweildauer von Lehrern an abgelegenen Schulen: 4,5 Jahre[^6].
 
-> „Viele abgelegene Schulen haben Lehrerstellen offen, aber es gibt niemanden, der sich bewirbt.“ Das liegt nicht an niedrigen Gehältern; die Lehrergehälter sind landesweit einheitlich. Es liegt daran, dass junge Lehrer nicht in eine Gegend wollen, die keinen Supermarkt hat, bei der das Mobilfunknetz unzuverlässig ist und in der nach Schulschluss nur man als Außenseiter übrig bleibt, um dort ihre besten Jahre zu verbringen.
+> „Viele ländliche Schulen schreiben Lehrerstellen aus, aber niemand bewirbt sich.“ Nicht weil das Gehalt niedrig ist — Lehrergehälter sind landesweit einheitlich. Sondern weil junge Lehrer nicht in einen Ort gehen wollen, wo es keine Convenience Stores gibt, das Handysignal nur sporadisch funktioniert und nach Schulschluss das ganze Dorf nur noch aus einem einzigen Außenstehenden besteht — du —, der dort die besten Jahre seines Lebens verbringt.
 
-Das ist die Frage, die TFT beantworten will: Wie können Kinder aus abgelegenen Gebieten aufsteigen, wenn die besten Lehrer nicht dorthin gehen?
+Genau das ist die Frage, die TFT zu beantworten versucht: Wenn die besten Lehrer nicht aufs Land gehen, wie sollen die Kinder dort je aufsteigen?
 
 ## Die zwei Tausend Dollar der Princeton-Studentin
 
@@ -144,44 +144,46 @@ Die Glühbirnen in den Klassenzimmern der abgelegenen Schulen flackern manchmal.
 - [Freiwilligenkultur und bürgerschaftliches Engagement in Taiwan](/de/society/taiwan-disaster-volunteer-culture) — Die Tradition des Ehrenamts in der Zivilgesellschaft Taiwans ist der Boden, auf dem TFT vierhundert Menschen rekrutieren konnte.
 - [Zhabiao (selbstorganisierte Schulen)](/de/society/za-share) — Eine alternative Bildungsinnovation nach den 318er Studentenprotesten; die organisierte Rekrutierung von TFT und die „Karneval“-Route der Zhabiao sind zwei kuratorische Methoden.
 
-## Referenzen
+## Quellen
 
-[^1]: [Woman's Maze: Liu Anting hält Abschlussrede an der National Taiwan University mit „Was machst du mit Glück?“](https://womany.net/read/article/10943) — Die vollständige Rede bei der Abschlusszeremonie der National Taiwan University im Jahr 2016, einschließlich der Geschichte von Awei und des vollständigen Kontextes der „Glücks“-These.
+[^1]: [Women's Maze: Liu An-tings NCKU-Abschlussrede ‚Was machst du mit deinem Glück?‘](https://womany.net/read/article/10943) — Volltext der NCKU-Abschlussrede 2016 veröffentlicht, einschließlich der Geschichte von A-wei und des vollständigen Kontexts des Themas ‚Glück‘.
 
-[^2]: [United News Agency: PISA-Analyse Taiwans 2022](https://udn.com/news/story/6885/7620793) — Die historische Entwicklung der Kluft zwischen Hoch- und Tiefstleistungen bei den PISA-Inter-Gruppen-Variationen von 42 % (PISA 2012) auf 38 % (PISA 2022).
+[^2]: [United Daily News: Analyse der PISA-2022-Ergebnisse Taiwans](https://udn.com/news/story/6885/7620793) — PISA 2012 schulische Varianz 42 % sank auf 38 % im Jahr 2022, historische Veränderung der Kluft zwischen Hoch- und Niedrigleistungsgruppen.
 
-[^3]: [TFT Offiziell: Die Herausforderungen, die wir sehen](https://www.teach4taiwan.org/challenge/thinkings/) — Systemische Analyse der Bildungsungleichheit in Taiwan durch TFT; Definition des 3A-Rahmens und wichtige Daten über die sechsjährige Rückständigkeit benachteiligter Schüler.
+[^3]: [TFT Official: Die Herausforderungen, die wir sehen](https://www.teach4taiwan.org/challenge/thinkings/) — Systematische Analyse von TFT zur Bildungsungleichheit in Taiwan, Definition des 3A-Rahmens, Schlüsseldaten zum sechsjährigen Rückstand benachteiligter Schüler.
 
-[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Internationale Bewertung des TFT-Modells durch eine finnische Bildungsinnovationsorganisation, einschließlich der Anerkennung des Lehrpraktikums durch das Bildungsministerium im Jahr 2018 und der 3,32-fachen Kluft bei den Zulassungsquoten in Taipeh.
+[^4]: [HundrED: Teach for Taiwan](https://hundred.org/en/innovations/teach-for-taiwan) — Internationale Bewertung des TFT-Modells durch die finnische Bildungsinnovationsorganisation HundrED, einschließlich der 2018 vom Bildungsministerium anerkannten Lehrerausbildungspraktika und der 3,32-fachen Diskrepanz bei der Aufstiegsrate in Taipeh.
 
-[^5]: [Ministerium für Bildung und Kultur: Statistik zu abgelegenen Schulen](https://stats.moe.gov.tw/files/brief/) — Offizielle Regierungsdaten: 814 abgelegene Grundschulen, 99.461 Schüler (5,31 %), Klassengröße 14,4 Personen, Aushilfslehrerquote 19,8 %.
+[^5]: [Bildungsministerium, Statistikamt: Statistiken zu Schulen in abgelegenen Gebieten](https://stats.moe.gov.tw/files/brief/) — Regierungsdaten aus erster Hand: 814 abgelegene Grundschulen, 99.461 Schüler (5,31 %), durchschnittliche Klassengröße 14,4, Anteil von Vertretungslehrern 19,8 %.
 
-[^6]: [Foundation for Benevolence: Bericht über die Probleme der Lehrer in ländlichen Gebieten](https://www.zhi-shan.org/article/12/3440) — Durchschnittliche Verweildauer von Lehrkräften in abgelegenen Schulen beträgt 4,5 Jahre; Anteil der Lehrer unter 30 Jahren beträgt 13,5 % (nationaler Durchschnitt 9,4 %).
+[^6]: [Zhishan Foundation: Bericht über die Notlage von Lehrern in ländlichen Gebieten](https://www.zhi-shan.org/article/12/3440) — Verbleibdauer von Lehrern an abgelegenen Schulen 4,5 Jahre, Anteil der unter 30-Jährigen 13,5 % (landesweit 9,4 %).
 
-[^7]: [Wikipedia: Liu Anting](https://zh.wikipedia.org/zh-tw/劉安婷) — Lebensdaten, Bildungsabschlüsse, Preis für die Dissertation in Princeton, familiärer Hintergrund (Forstwirtschaftlicher Sozialhilfefonds), überprüft durch mehrere Quellen.
+[^7]: [Wikipedia: Liu An-ting](https://zh.wikipedia.org/zh-tw/劉安婷) — Biografische Daten, Ausbildung, Princeton-Dissertationspreis, familiärer Hintergrund (Lin Yisheng Foundation), durch mehrere Quellen kreuzvalidiert.
 
-[^8]: [Social Enterprise Flow: Liu Anting – von Ghana nach Taiwan](https://www.seinsights.asia/article/1848) — Internationale Freiwilligenerfahrungen von Liu Anting während ihrer vier Jahre in Princeton (Ghana, Haiti, US-Gefängnis, Genf, Paris, Kambodscha).
+[^8]: [Social Enterprise Flow: Liu An-ting – Von Ghana nach Taiwan](https://www.seinsights.asia/article/1848) — Internationale Freiwilligenerfahrungen während der vier Jahre in Princeton (Ghana, Haiti, US-Gefängnisse, Genf, Paris, Kambodscha).
 
-[^9]: [TFT Offiziell: Über uns](https://www.teach4taiwan.org/about/) — Gründungsgeschichte, Ursprung des Sozialunternehmen-Camps 2013, die ersten neun Personen in acht Schulen im Jahr 2014, historische Aufzeichnung der juristischen Person.
+[^9]: [TFT Official: Über uns](https://www.teach4taiwan.org/about/) — Gründungsgeschichte, Ursprung des Social-Enterprise-Camps 2013, erste Kohorte 2014 mit neun Personen an acht Schulen, Entwicklung der rechtlichen Registrierung.
 
-[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Das globale Netzwerk des Modells Teach For America, das derzeit über 62 Länder umfasst; TFT ist der taiwanesische Zweig davon.
+[^10]: [Wikipedia: Teach For All](https://en.wikipedia.org/wiki/Teach_For_All) — Globales Netzwerk nach dem Teach-For-America-Modell, umfasst mittlerweile 62+ Länder, TFT ist der taiwanesische Ableger.
 
-[^11]: [Taiwan Guanghua Magazine: Bericht über die ländliche Bildung von TFT](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Eine staatlich veröffentlichte Publikation, die Beispiele aus Grundschulen Zhengming, ThereforEd von Wu Jiahui, Geschichten von Großeltern und Enkeln in Pingtung und den Start mit zwei Tausend Dollar enthält.
+[^11]: [Taiwan Panorama: TFT-Berichterstattung über ländliche Bildung](https://www.taiwan-panorama.com/en-us/Articles/Details?Guid=4460c37f-237f-4895-a213-4df718fd2d96) — Regierungsveröffentlichung, enthält Fallbeispiel der Zhengmin-Grundschule, Wu Chia-hui ThereforEd, Geschichte der englischsprachigen Großeltern in Pingtung, Start mit NT$2.000.
 
-[^12]: [TFT Offiziell: Rekrutierungsinformationen](https://www.teach4taiwan.org/recruitment/) — Zwei Jahre Vollzeiterziehung, Monatslohn von vierzigtausend (lokale Währungseinheit), über 500 Stunden Training, sechswöchiges Intensivtraining.
+[^12]: [TFT Official: Rekrutierungsinformationen](https://www.teach4taiwan.org/recruitment/) — Zweijährige Vollzeitlehrtätigkeit, Monatsgehalt NT$40.000, 500+ Stunden Ausbildung, sechswöchige Intensivausbildung.
 
-[^13]: [China Times: Daten der sechsten TFT-Rekrutierung](https://www.cw.com.tw/article/5096675) — 694 Bewerber, 63 angenommen, 49 eingesetzt; das dreistufige Auswahlverfahren.
+[^13]: [CommonWealth Magazine: TFT-Daten zur sechsten Rekrutierungsrunde](https://www.cw.com.tw/article/5096675) — 694 Bewerbungen, 63 Aufnahmen, 49 tatsächliche Einsätze, dreistufiges Auswahlverfahren.
 
-[^14]: [TFT Offiziell: Einfluss](https://www.teach4taiwan.org/impact/) — Aktuelle kumulierte Daten: über 400 Lehrer, mehr als 7.000 Schüler, 85 Schulen, 9 Städte, über 40 % Abdeckung in Hengchun, über 80 % der Alumni bleiben im Bildungsbereich.
+[^14]: [TFT Official: Wirkung](https://www.teach4taiwan.org/impact/) — Neueste kumulative Daten: 400+ Lehrer, 7.000+ Schüler, 85 Schulen, 9 Landkreise/Städte, Abdeckungsrate in Hengchun 40 %+, 80 %+ Alumni bleiben im Bildungsbereich.
 
-[^15]: [Cheers: Liu Anting reflektiert TEDx](https://www.cheers.com.tw/article/article.action?id=5076408) — Die Reflexion von Liu Anting über die unerwarteten Auswirkungen ihres TED-Vortrags; die Kritik daran, dass die Medien eine Systembewegung als Heldengeschichte framen.
+[^15]: [Cheers: Liu An-tings TEDx-Reflexion](https://www.cheers.com.tw/article/article.action?id=5076408) — Liu An-ting schildert die unbeabsichtigten Auswirkungen ihres TED-Vortrags, Reflexion darüber, wie Medien die systemische Bewegung als Heldengeschichte rahmen.
 
-[^16]: [Cheers: Vertraut mir nicht persönlich](https://www.cheers.com.tw/article/article.action?id=5086065) — Originalzitat von Liu Anting: „Was Einfluss hat, ist nicht meine Person, sondern der Glaube, den ich hege.“
+[^16]: [Cheers: Glaubt nicht mir als Person](https://www.cheers.com.tw/article/article.action?id=5086065) — Liu An-ting im Originalinterview: ‚Nicht ich als Person habe Einfluss, sondern der Glaube, an den ich glaube.‘
 
-[^17]: [NPOst Non-Profit Exchange: Vorschläge für TFT](https://npost.tw/archives/6898) — Die systematischste externe Kritik im Jahr 2014: unzureichendes Training, fehlende Integration von Sozialleistungen, Bedenken hinsichtlich kultureller Invasion, Motivationsfragen und Lücken bei der Rechenschaftspflicht. Enthält sozioökonomische Daten über Schüler in abgelegenen Gebieten.
+[^17]: [NPOst Non-Profit-Austauschstation: Ratschläge für TFT](https://npost.tw/archives/6898) — Systematischste externe Kritik 2014: unzureichende Ausbildung, fehlende Integration von Sozialwesen, Bedenken kultureller Infiltration, Motivinfragestellung, Rechenschaftslücken. Enthält sozioökonomische Daten ländlicher Schüler.
 
-[^18]: [PTT studyteacher Forum: Diskussion über die Qualifikation von TFT-Lehrern](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Die Kritik von Basislehrkräften an der Tätigkeit der TFT-Lehrer als Aushilfslehrer, was eine Spannung zwischen dem regulären Ausbildungssystem und dieser Ersatzroute widerspiegelt.
+[^18]: [PTT studyteacher-Board: Diskussion über TFT-Lehrerqualifikationen](https://www.ptt.cc/bbs/studyteacher/M.1524054875.A.209.html) — Zweifel von Lehrern an der Basis an TFTs Eintritt als Vertretungslehrer, spiegelt Spannung zwischen regulärer Lehrerausbildung und alternativen Wegen wider.
 
-[^19]: [Nationale Gesetzdatenbank: Gesetz über die Entwicklung der Schulen in abgelegenen Gebieten](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Verabschiedet 2017; vollständiger Text mit 24 Artikeln. Erlaubt bis zu ein Drittel vertragliche Lehrer, das Speziallehrersystem und eine Mindestdienstzeit von sechs Jahren.
+[^19]: [Nationale Rechtsdatenbank: Gesetz zur Bildungsentwicklung von Schulen in abgelegenen Gebieten](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — 2017 verabschiedet, 24 Artikel Volltext. Erlaubt 1/3 Vertragslehrer, System speziell angestellter Lehrer, sechsjährige Mindestdienstzeit.
 
-[^20]: [Family Times: Die Hochzeitsgesellschaft der Bildung – Liu Anting und Lu Guanwei](https://www.parenting.com.tw/article/5076324) — Berichterstattung über die Hochzeit im Januar 2018; die Bildungsreformpartnerschaft zwischen TFT und Education Equality.
+[^20]: [Parenting World: Hochzeit von Liu An-ting und Lu Guan-wei in der Bildungswelt](https://www.parenting.com.tw/article/5076324) — Bericht über die Hochzeit im Januar 2018, Partnerschaft von TFT × Junyi im Bildungsreformbereich.
+
+[^21]: [PISA 2025 Pressekonferenz-Präsentation – Taiwan PISA Nationales Forschungszentrum](https://pr.ntnu.edu.tw/archive/file/PISA%2025%E8%A8%98%E8%80%85%E6%9C%83%E7%B0%A1%E5%A0%B1.pdf) — National Taiwan Normal University, September 2026; Seiten 16, 20 listen Taiwans historische Platzierungen auf: Mathematik ab 2006 der Reihe nach 1, 5, 4, 4, 5, 3, 4; Naturwissenschaften 4, 12, 13, 4, 10, 4, 4.

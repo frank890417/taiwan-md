@@ -1,5 +1,6 @@
 ---
 /** §1 歷史：費率階梯圖＋制度時間軸（健保／長照／安寧／人力四條線）。 */
+import { tx, pickLoc } from '../../../i18n/overlay';
 import LineChart from '../../budget/LineChart.astro';
 import { healthCtx } from '../../../utils/health/pageContext';
 import RelatedChips from '../RelatedChips.astro';
@@ -19,7 +20,6 @@ const steps = topic.rates.general.map(([d, v]) => ({
 }));
 const years = Array.from({ length: 2026 - 1995 + 1 }, (_, i) => 1995 + i);
 const rateAt = (y: number) => [...steps].reverse().find((s) => s.y <= y)!.v;
-const L = zh ? 'zh' : 'en';
 ---
 
 <section class="bp-section" id="s1">
@@ -51,7 +51,11 @@ const L = zh ? 'zh' : 'en';
       ]}
       source={zh
         ? '健保署《2023–2024 全民健康保險年報》；健保會 2026 年 1 月議事錄（2026 年維持 5.17%）'
-        : 'NHIA Annual Report 2023–2024; NHI Committee minutes, January 2026 (5.17% maintained for 2026)'}
+        : tx(
+            'NHIA Annual Report 2023–2024; NHI Committee minutes, January 2026 (5.17% maintained for 2026)',
+            lang,
+            '健保署《2023–2024 全民健康保險年報》；健保會 2026 年 1 月議事錄（2026 年維持 5.17%）',
+          )}
     />
     <div class="bp-prose">
       <p set:html={r('s1.p1')} />
@@ -67,9 +71,9 @@ const L = zh ? 'zh' : 'en';
               <div>
                 <div class="bp-tl-title">
                   <span class={`hea-track hea-track-${e.track}`}>
-                    {(timeline.tracks as any)[e.track][L]}
+                    {pickLoc((timeline.tracks as any)[e.track], lang)}
                   </span>
-                  {(e as any)[L]}
+                  {pickLoc(e as any, lang)}
                   <a
                     class="bp-src no-external-icon"
                     aria-label="source"

@@ -30,6 +30,9 @@
   "overrides": {
     "babel-plugin-jsx-dom-expressions": {
       "parse5": "^8.1.1"
+    },
+    "svgo": {
+      "css-select": "^7.0.0"
     }
   }
 }

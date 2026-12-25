@@ -343,3 +343,63 @@ test('負控制：屬性值不受影響（aria-label 不該被塞進真 HTML）'
     'aria-label 的值裡不可以出現真的 <sup>（會提早收掉屬性）',
   );
 });
+
+// ════════════════════════════════════════════════════════════════════════
+// 相連腳註的間隔標記（2026-12-23）：[^3][^11] 不可以讀成「311」
+// ════════════════════════════════════════════════════════════════════════
+const DEFS =
+  '\n\n[^1]: [甲](https://example.com/1) — 說明。\n' +
+  '[^2]: [乙](https://example.com/2) — 說明。\n' +
+  '[^3]: [丙](https://example.com/3) — 說明。\n';
+const adjacentIds = (html) =>
+  [...html.matchAll(/<sup id="([^"]*)" class="fn-adj">/g)].map((m) => m[1]);
+
+test('緊鄰的腳註：第二個起都標 fn-adj，第一個不標', () => {
+  const html = render(`一句話[^1][^2][^3]。${DEFS}`);
+  assert.deepEqual(adjacentIds(html), ['fnref-2', 'fnref-3']);
+});
+
+test('負控制：中間隔著文字的兩個腳註不標', () => {
+  const html = render(`前一句[^1]，後一句[^2]。${DEFS}`);
+  assert.deepEqual(adjacentIds(html), []);
+});
+
+test('資料模組裡緊鄰的腳註也要標，而且仍是真的上標', () => {
+  const html = render(
+    `\`\`\`tw-timeline\n- year: 2020\n  title: 標題\n  desc: 說明[^1][^2]\n\`\`\`${DEFS}`,
+  );
+  assert.deepEqual(escapedTagLeftovers(html), []);
+  assert.deepEqual(adjacentIds(html), ['fnref-2']);
+});
+
+// ════════════════════════════════════════════════════════════════════════
+// 表格外包捲動層與欄寬下限（2026-12-23）
+// ════════════════════════════════════════════════════════════════════════
+const table = (cells) =>
+  `| ${cells.map((_, i) => `欄${i}`).join(' | ')} |\n` +
+  `| ${cells.map(() => '---').join(' | ')} |\n| ${cells.join(' | ')} |\n`;
+const colMins = (html) =>
+  [...html.matchAll(/--col-min:([\d.]+)em/g)].map((m) => Number(m[1]));
+
+test('三欄以下的表只有外包層，不設欄寬下限', () => {
+  const html = render(table(['甲', '乙'.repeat(40), '丙']));
+  assert.match(html, /<div class="tw-table-scroll"><table>/);
+  assert.deepEqual(colMins(html), []);
+});
+
+test('四欄表的下限加內距，在 360px 寬的手機放得下', () => {
+  const html = render(table(Array(4).fill('很長的內容'.repeat(6))));
+  const mins = colMins(html);
+  assert.equal(mins.length, 4);
+  // 360px 手機的正文寬 312px；表格字級 14.4px、手機左右內距各 8px
+  const px = mins.reduce((s, m) => s + m * 14.4 + 16, 0);
+  assert.ok(px <= 312, `四欄表需要 ${px}px`);
+});
+
+test('五欄以上：短欄用內容長度，長欄到上限；腳註不計入長度', () => {
+  const html = render(
+    table(['1', '很長的內容'.repeat(6), '三個字[^1][^2]', '丁', '戊']) + DEFS,
+  );
+  // 標題「欄0」是 1 + 0.6
+  assert.deepEqual(colMins(html), [1.6, 6, 3, 1.6, 1.6]);
+});

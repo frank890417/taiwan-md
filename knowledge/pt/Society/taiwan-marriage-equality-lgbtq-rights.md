@@ -1,275 +1,293 @@
 ---
-title: 'Casamento entre pessoas do mesmo sexo e igualdade de género em Taiwan'
-description: 'De indivíduos assumidos que foram detidos durante o período de lei marcial à primeira lei de casamento entre pessoas do mesmo sexo na Ásia: os 33 anos de petições, testemunhos e litígios de Chi Chia-wei e como ele fez Taiwan redefinir o conceito de matrimónio'
+title: 'Casamento entre pessoas do mesmo sexo e igualdade de gênero em Taiwan: Chi Chia-wei foi rejeitado por trinta anos, até finalmente assinar como testemunha'
+description: "Em 1986, Chi Chia-wei pediu vinte copos de suco em um McDonald's em Taipei para declarar ser homossexual e dizer que lutaria pelo casamento entre pessoas do mesmo sexo. O Legislativo, o Ministério da Justiça, os cartórios e os escritórios de registro civil o rejeitaram sucessivamente. Em 2017, no parecer da Interpretação nº 748, os juízes do Tribunal Constitucional revisitaram esses pedidos e declararam inconstitucional a parte do Código Civil que não garantia o casamento entre duas pessoas do mesmo sexo. No referendo do ano seguinte, 72% dos votos válidos apoiaram a restrição do casamento no Código Civil a um homem e uma mulher, levando o Legislativo a criar uma lei especial. No dia em que o registro foi aberto, ele assinou como testemunha para outras pessoas."
 date: 2026-03-22
 category: 'Society'
 tags:
   [
     'casamento entre pessoas do mesmo sexo',
-    'igualdade de género',
+    'igualdade de gênero',
     'direitos humanos',
-    'judicial',
-    'primeiro na Ásia',
+    'judiciário',
+    'Interpretação nº 748',
     'Chi Chia-wei',
     'LGBTQ+',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md'
 difficulty: 'beginner'
-readingTime: 12
+readingTime: 17
 featured: true
-lastVerified: 2026-10-07
+lastVerified: 2026-12-23
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
+viewpoint_formed: true
+researchReport: 'reports/research/2026-12/台灣同婚與性別平權.md'
 image: '/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp'
 imageCredit: '葉又嘉 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E6%B3%95%E6%A1%88.jpg'
+rationale:
+  why_this_hook: '跟著同一個請求走過每個窗口，看得到制度怎麼互相引用，又怎麼改變。'
+  whats_excluded: '同志運動史、遊行史與校園性別事件留給〈LGBTQ+〉；不寫祁家威的伴侶、健康與愛滋防治募款爭議。'
+  where_it_hedges: '1986 年記者會與羈押經過主要來自祁家威本人的說法。1998 年公證被拒後有沒有提起救濟，釋字第 748 號理由書與他本人的文章說法不同，正文並陳。同性結婚累計對數由官方年表與月報加總，未扣除終止。'
+  whos_pushing_back: '下一代幸福聯盟主張婚姻定義應由人民決定，國民黨團質疑社會沒有共識；2018 年公投第 10 案有 765 萬票同意民法婚姻限定一男一女，占有效票 72.48%。'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Society/台灣同婚與性別平權.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:53dce2454f2bc650'
-sourceBodyHash: 'sha256:a975eff83abc0a3e'
-translatedAt: '2026-11-17T19:57:41.369091+00:00'
+sourceCommitSha: '2f5df04f90'
+sourceContentHash: 'sha256:c3b040a2779136e2'
+sourceBodyHash: 'sha256:665e2608f1502f8e'
+translatedAt: '2026-12-23T16:16:42.646525+00:00'
 ---
 
-# Casamento Igualitário e Igualdade de Gênero em Taiwan
+# Casamento entre pessoas do mesmo sexo e igualdade de gênero em Taiwan: Chi Chia-wei foi rejeitado por trinta anos, até finalmente assinar como testemunha
 
-> **Resumo em 30 segundos:** Em 1986, Chen Jiawei (祁家威) se tornou abertamente gay e peticionou ao Legislativo para legalizar o casamento entre pessoas do mesmo sexo; no mesmo ano, ele foi detido por cerca de cinco meses sob estado de emergência sob a acusação de "lesão". Em 2017, sua ação judicial resultou na Interpretação nº 748; em 17 de maio de 2019, o Legislativo aprovou a lei e, a partir de 24 de maio, Taiwan se tornou o primeiro país da Ásia com casamento igualitário legalizado. Esta é uma história de 33 anos de perseverança: um indivíduo que foi rotulado pela sociedade e mídia como "causador de problemas" acabou por fazer toda a sociedade redefinir o casamento.
+Em 7 de março de 1986, Chi Chia-wei pediu vinte copos de suco em um McDonald's em Taipé. [^1][^2]
 
----
+De acordo com suas memórias posteriores, ele foi primeiro à Central News Agency na Songjiang Road para depositar avisos de entrevista nas caixas de correio de vários veículos de comunicação; quando os repórteres chegaram e os flashes dispararam, o gerente do restaurante ficou muito descontente e pediu que ele não voltasse para realizar tais atividades. [^2] Diante das câmeras, ele declarou ser homossexual e afirmou que pretendia fazer duas coisas a seguir: "prevenir o HIV/AIDS e lutar pelo casamento entre pessoas do mesmo sexo". [^3]
 
-## O Primeiro Dia, Esperando 33 Anos
+Naquela época, Taiwan ainda vivia sob lei marcial. Para saber se dois indivíduos do mesmo sexo poderiam se casar, ele decidiu perguntar órgão por órgão.
 
-24 de maio de 2019, o primeiro dia em que a lei do casamento igualitário entrou em vigor.
+> **Resumo de 30 segundos:** Desde 1986, Chi Chia-wei levou o pedido de "permitir que pessoas do mesmo sexo se casem" ao Legislativo, ao Ministério da Justiça, ao Ministério do Interior, aos cartórios de notas e aos escritórios de registro civil, sem sucesso durante trinta anos. Em 2017, os juízes do Tribunal Constitucional revisitaram esse processo na fundamentação da Interpretação nº 748, declarando inconstitucional a parte do Código Civil que não garantia o casamento entre duas pessoas do mesmo sexo. No referendo do ano seguinte, 72% dos votos válidos concordaram em limitar o casamento no Código Civil a um homem e uma mulher. Em 2019, o Legislativo criou uma lei especial que incluiu o "registro de casamento". Até o final de novembro de 2026, mais de 22.000 casais do mesmo sexo já haviam realizado o registro; a reforma sobre reprodução assistida foi analisada até a metade em uma comissão do Legislativo em julho, ainda sem concluir a primeira revisão.
 
-Às 8h00 e 46 segundos da manhã, o escritório de registro civil de Annan, Tainan, realizou o registro de casamento do primeiro casal gay em todo Taiwan. Ao final desse dia, um total de 526 casais haviam registrado seu matrimônio em todo o país, sendo 341 casais de mulheres e 185 casais de homens. A prefeitura de Taipé realizou uma cerimônia ao ar livre para os noivos, que caminharam sobre um tapete arco-íris multicolorido.
+```tw-timeline
+1986 | Legislativo | Petição: "Não há necessidade de se tornar um projeto de lei"
+1994 | Ministério da Justiça | Interpretação oficial: O casamento no Código Civil "deve ser uma relação de união entre um homem e uma mulher"
+1998, 2000 | Cartório de Notas do Tribunal Distrital de Taipé | Duas solicitações de casamento por via notarial, ambas rejeitadas
+2001 | Juízes Constitucionais | Primeira solicitação de interpretação constitucional, não aceita para processamento
+2013 | Escritório de Registro Civil de Wanhua | Pedido de registro de casamento rejeitado; derrota judicial confirmada no ano seguinte
+2017 | Juízes Constitucionais | Interpretação nº 748: A falta de proteção ao casamento entre duas pessoas do mesmo sexo no Código Civil é inconstitucional
+2019 | Escritório de Registro Civil | Aceitação de registros de casamento entre pessoas do mesmo sexo a partir de 24 de maio
+Fonte: Fundamentação da Interpretação nº 748 do Judiciário, Petição de Interpretação Constitucional de Chi Chia-wei
+```
 
-Chen Jiawei (祁家威), com 60 anos, estava presente na cerimônia, vestindo um terno vermelho vivo e carregando a bandeira do arco-íris para abençoar o casal. Desde sua primeira petição ao Legislativo em 1986, ele dedicou 33 anos à causa.
+## O Legislativo afirmou que esta petição "não tem necessidade de se tornar um projeto de lei"
 
-**Nesses 33 anos, ele foi detido, rotulado como causador de problemas pela sociedade e mídia, e xingado por transeuntes enquanto carregava a bandeira do arco-íris na rua.** Mas, a cada rejeição, ele apresentava um novo pedido. A cada derrota judicial, ele recorria novamente.
+A petição enviada por Chi Chia-wei ao Legislativo tinha um título muito direto: "Solicito legislação urgente para a legalização do casamento entre pessoas do mesmo sexo". [^4]
 
-> **📝 Nota da Curadora**
-> A vitória do casamento igualitário em Taiwan não se deu porque a sociedade de repente se tornou tolerante, mas sim porque alguém recusou-se a ser esquecido pela era.
+O Comitê de Assuntos Jurídicos do Legislativo consultou primeiro outros dois órgãos. O representante do Judiciário afirmou que o casamento "não é apenas uma satisfação de desejo sexual", mas também fornece "novos recursos humanos" para o Estado e a sociedade; quanto à homossexualidade, aquele representante acreditava na época que se tratava apenas de satisfazer desejos sexuais. O representante do Ministério da Justiça afirmou que o casamento entre pessoas do mesmo sexo "vai contra os bons costumes sociais" e é incompatível com a situação nacional e a cultura tradicional, concluindo que "parece não ser apropriado legalizá-lo". Com base nas opiniões de ambos os lados, a resolução de análise do comitê declarou: "Os assuntos desta petição não têm necessidade de se tornar um projeto de lei", o que foi posteriormente aprovado pela reunião plenária da câmara. Em junho de 1986, esta resolução foi impressa como um documento oficial do Legislativo. [^4]
 
----
+De acordo com o relato escrito pelo próprio Chi Chia-wei, ele foi interrogado em 15 de agosto do mesmo ano; primeiro, ficou detido no porão do Quartel-General de Segurança por cerca de meio mês, depois foi transferido para a prisão militar de Xindian e, finalmente, enviado para uma cela individual na Prisão de Taipé. Ele só obteve liberdade mediante fiança em 23 de janeiro do ano seguinte, totalizando 162 dias de detenção. [^1] Ele disse à BBC que as unidades de inteligência consideravam que o fato de ele falar com a mídia estrangeira sobre o HIV e fazer o "coming out" publicamente era uma forma de causar desordem. [^5]
 
-## O "Crime de Lesão" Durante o Estado de Emergência
+Após ser libertado, ele continuou enviando petições.
 
-### 1986: Uma Conferência de Imprensa que Mudou Vidas
+## O Ministério da Justiça escreveu que "deve ser um homem e uma mulher"; o cartório recusou duas vezes
 
-No início de 1986, Taiwan ainda estava sob estado de emergência.
+Na década de 1990, Chi Chia-wei voltou sua atenção para os órgãos administrativos. Ele afirmou ter procurado a Direção de Registro Civil do Ministério do Interior para exigir o direito ao casamento entre pessoas do mesmo sexo, mas foi rejeitado. [^1]
 
-Chen Jiawei (祁家威) realizou uma conferência de imprensa internacional em um McDonald's em Taipé, tornando-se abertamente gay e sendo posteriormente chamado de o primeiro homossexual a se tornar público em Taiwan. Ele convidou mídias internacionais como a Reuters para cobrir o evento e promover a prevenção do HIV/AIDS; ele tinha 27 anos naquela época.
+Em 11 de agosto de 1994, o Ministério da Justiça emitiu um documento oficial com uma resposta clara e definitiva: "O chamado 'casamento' no atual Código Civil do nosso país deve ser a união entre um homem e uma mulher; a união entre pessoas do mesmo sexo não pertence a esta categoria." O mesmo documento reconheceu que, embora o Código Civil "não possua uma disposição expressa direta" sobre o assunto, a definição de um homem e uma mulher derivava das definições de estudiosos e da redação de outros artigos no capítulo de parentesco. [^4]
 
-No mesmo ano, ele peticionou ao Legislativo exigindo que o casamento entre pessoas do mesmo sexo fosse legalizado por lei. Representantes da Suprema Corte e do Ministério da Justiça se manifestaram contra no comitê, e o Comitê Judicial do Legislativo considerou desnecessário transformar a questão em um projeto de lei.
+> 📝 **Nota do Curador**
+> O Código Civil estabelece que o compromisso de casamento é "determinado livremente pelas partes, sendo elas um homem e uma mulher". Em 2017, o Ministro da Justiça afirmou também no Tribunal Constitucional que não há disposição expressa exigindo que o casamento seja entre um homem e uma mulher, sendo tal conclusão deduzida a partir dos artigos anteriores e posteriores. [^6] Posteriormente, o escritório de registro civil do distrito de Wanhua respondeu a Chi Chia-wei citando o ofício do Ministério do Interior, que por sua vez citava o entendimento do Ministério da Justiça. [^7]
 
-**Em agosto daquele ano, ele foi interrogado e detido sob a acusação de "lesão".**
+De acordo com o registro da fundamentação da Interpretação nº 748 do Judiciário, em 1998, Chi Chia-wei solicitou ao Tribunal Distrital de Taipé a oficialização de seu casamento, mas foi recusado e não interpôs um processo judicial na época. Em 2000, ele tentou novamente e foi recusado mais uma vez; desta vez, ele moveu todos os processos possíveis e solicitou que os juízes constitucionais interpretassem a Constituição. O relato escrito pelo próprio Chi Chia-wei apresenta pequenas divergências, pois ele afirma que já havia iniciado recursos administrativos e processos contra o Estado desde a tentativa de 1998. [^1] Em maio de 2001, os juízes constitucionais decidiram não aceitar o pedido, sob o argumento de que ele não havia indicado especificamente em que ponto a lei utilizada pelo tribunal violava a Constituição. [^4]
 
-"As pessoas que me prenderam disseram: 'Sr. Chen, você é muito capaz, então nós precisamos fazê-lo desaparecer no mundo livre, prendê-lo por cinco anos'", recordou Chen Jiawei (祁家威) mais tarde; ele alegou ter sido acusado arbitrariamente de lesão e conseguiu ser solto após cinco meses com base em conhecimento criminológico e jurídico. Outra versão vem de seu relato: o então presidente Chiang Ching-kuo (蔣經國) soube do caso, mas não se importou, e ele foi solto sob fiança em 23 de janeiro do ano seguinte.
+Durante quinze anos, ele recorreu aos três poderes: legislativo, executivo e judiciário. Sua próxima tentativa de registro de casamento ocorreu doze anos depois, em Wanhua.
 
-### Peticões, Autenticações e Registros, Rejeitados Repetidamente
+![Chi Chia-wei vestindo uma camisa arco-íris, segurando uma grande bandeira do arco-íris entre a multidão durante um desfile, com um sorriso no rosto](/article-images/society/chi-chia-wei-pride-2016.webp)
+_29 de outubro de 2016, Chi Chia-wei na Parada do Orgulho LGBTQ+ em Taipé. Ele tem o hábito de agitar a bandeira de lugares altos: quando os passageiros dos ônibus olham para baixo para ver o desfile, ele sente que esse ângulo facilita o desprezo; ao subir em um lugar alto, os passageiros são obrigados a olhar para cima para vê-lo. [^3] Photo: KOKUYO, CC BY-SA 4.0 via Wikimedia Commons._
 
-A petição de 1986 foi a primeira vez que Chen Jiawei (祁家威) formalmente exigiu o casamento entre pessoas do mesmo sexo ao Estado. Posteriormente, ele levou a mesma solicitação a todos os canais possíveis: em novembro de 1998, ele tentou registrar um casamento com seu parceiro no escritório de autenticação judicial de Taipé e foi rejeitado; após a mudança para registro civil em 2008, em 21 de março de 2013, ele registrou o casamento no escritório de registro civil de Wanhua, Taipé, e foi novamente rejeitado.
+## O escritório de registro civil de Wanhua recusou o registro; ele solicitou uma nova interpretação constitucional
 
-A rejeição era esperada. Mas Chen Jiawei (祁家威) não queria sucesso uma única vez; ele queria estabelecer um **precedente legal** — fazer com que essa questão passasse de inexistente para existente. De algo que ninguém discutia, a algo que precisava ser debatido.
+Desde 2008, o casamento em Taiwan passou a adotar o sistema de registro, sendo considerado válido apenas após o registro no escritório de registro civil. [^1] Em 21 de março de 2013, Chi Chia-wei e um homem entraram no escritório de registro civil do distrito de Wanhua, em Taipé, para solicitar o registro de casamento. [^7]
 
-> **💡 Você sabia?**
-> Chen Jiawei (祁家威) disse que no verão de 1975, um professor de inglês ensinou a palavra "homosexual", e ele começou a refletir sobre sua identidade gay. Durante as pesquisas nas férias, ele leu que a homossexualidade já havia sido removida da doença mental pela comunidade psiquiátrica, o que o fez concluir que sua orientação sexual era normal. Ele se lembra do "Congresso Mundial de Psiquiatria" em 1974; historicamente, os psiquiatras americanos removeram a homossexualidade do manual diagnóstico em 1973, e a Organização Mundial da Saúde só o fez em 17 de maio de 1990, dia que mais tarde se tornou o "Dia Internacional Contra a Homofobia".
+No dia seguinte, o escritório enviou uma notificação recusando o pedido, baseando-se em um comunicado do Ministério do Interior, que por sua vez citava um comunicado do Ministério da Justiça, além de referenciar interpretações dos Grandes Juízes Constitucionais e uma decisão de um tribunal de alta instância. [^7] Chi Chia-wei apresentou um recurso administrativo ao Governo de Taipé, que foi indeferido; em seguida, recorreu ao Tribunal Administrativo de Alta Instância de Taipé e perdeu. Em 25 de setembro de 2014, o Tribunal Administrativo Supremo também proferiu uma decisão desfavorável a ele. Os motivos do tribunal incluíam que o casamento no Código Civil é limitado a um homem e uma mulher, e se isso deve ou não ser alterado é uma questão que cabe ao poder legislativo. [^7]
 
----
+Para levar o processo até o Tribunal Administrativo Supremo, era necessário um advogado. Chi Chia-wei, que lutava sozinho há quase trinta anos, recorreu à advogada Hsu Hsiu-wen, da Aliança para a Promoção dos Direitos dos Parceiros em Taiwan. Ela relembra que Chi Chia-wei respeitava totalmente o conhecimento jurídico dos advogados, mas fazia questão de entregar pessoalmente as petições às autoridades judiciais, nunca permitindo que fossem enviadas por correio. "Às vezes, ao olhar para as costas dele enquanto ele pedalava sua bicicleta, eu sentia uma tristeza profunda." [^3]
 
-## A Guerra de Um Indivíduo
+Nos seus primeiros anos, Chi Chia-wei chegou a se vestir de Cleópatra e de Jesus em manifestações de rua para promover a prevenção do HIV/AIDS; em 2014, ele ainda se ajoelhou diante dos advogados em uma coletiva de imprensa para agradecer. Posteriormente, Hsu Hsiu-wen defendeu-o: antigamente ninguém prestava atenção às questões LGBTQ+, então ele só conseguia usar métodos chocantes; "se ele fosse um cidadão obediente, com uma personalidade dócil, talvez tivesse desistido e se retirado há muito tempo". Antes da abertura das audiências no Tribunal Constitucional, ela o aconselhou a não fazer coisas sensacionalistas, como ajoelhar-se, por considerar inadequado. Ele respondeu: "Eu já usei esse recurso, não vou usá-lo novamente". [^3]
 
-### O Olhar Frio e os Xingamentos da Sociedade
+Nessa altura, o número de pessoas fazendo a mesma pergunta já havia aumentado. Chen Ching-hsueh e Kao Chih-wei também iniciaram um processo administrativo em 2012 para o registro de casamento, mas posteriormente o retiraram; segundo uma reportagem do 《Newtalk》, isso ocorreu devido à pressão de diversos setores. [^8] No Legislativo, desde que Hsiao Bi-khim e outros apresentaram o projeto de lei sobre o casamento entre pessoas do mesmo sexo em 2006, legisladores como Yu Mei-nu e Cheng Li-chun também apresentaram propostas sucessivamente, mas nenhuma chegou à terceira leitura. [^4] Em julho de 2015, o Governo de Taipé considerou que as disposições do Código Civil apresentavam dúvidas de inconstitucionalidade e, após passar por várias instâncias no Ministério do Interior e no Executivo, também solicitou uma interpretação constitucional. Um mês depois, em 20 de agosto, Chi Chia-wei enviou o seu requerimento; aquele dia era o Festival Qixi. [^4][^9]
 
-No final dos anos 1980 e início dos anos 1990, os gays em Taiwan ainda eram um grupo altamente estigmatizado. Chen Jiawei (祁家威), ao participar do movimento social publicamente, era frequentemente xingado e ridicularizado por transeuntes.
+Os Grandes Juízes decidiram posteriormente reunir os dois casos para julgamento, e o escritório de registro civil de Wanhua também teve que apresentar a sua opinião. O escritório afirmou que estava agindo de acordo com as interpretações do Ministério da Justiça e que, quanto à questão de se a norma era ou não inconstitucional, "parecia ser mais adequado que os Grandes Juízes a interpretassem". [^4]
 
-Ele atuou como Jesus, pregando a prevenção do HIV com uma cruz nas ruas; carregava 300 preservativos, vestindo-se como uma rainha egípcia para distribuir em estações; foi evitado como praga ao arrecadar fundos para pessoas com AIDS.
+## No Tribunal Constitucional, ele disse que uma lei especial seria como uma bicicleta tandem
 
-**O jornalista veterano taiwanês Yang Suo (楊索) recorda: "Sempre que penso em Chen Jiawei (祁家威), minha mente evoca a cena do final dos anos 80, quando ele carregava uma caixa de doações para as pessoas com AIDS... A maioria das pessoas que passavam o evitava à distância, vendo-o como uma praga; a sociedade e a mídia o viam como um 'causador de problemas'..."**
+Em 24 de março de 2017, Chi Chia-wei estava diante do Tribunal Constitucional. Sua primeira frase foi um agradecimento aos juízes constitucionais e, em seguida, declarou: "Eu esperei por quarenta e um anos, seis meses e vinte e quatro dias". [^6] Contando a partir de 1º de setembro de 1975, dia em que explicou aos seus professores e colegas próximos que gostava do mesmo sexo. [^1]
 
-Mas Chen Jiawei (祁家威) nunca se sentiu solitário. Sua estratégia não era organizar clubes ou reunir multidões, mas sim **desafiar cada etapa do sistema sozinho**.
+Ele primeiro falou sobre sua visão acerca do casamento, antes que seu representante apresentasse o parecer jurídico. Ele afirmou que pessoas homossexuais são as pessoas certas, e o casamento é a coisa certa: "Se as pessoas certas devem fazer as coisas certas, por que não podem?". [^6]
 
-### A Maratona Legal de Trinta Anos
+O Ministro da Justiça, Chiu Tai-san, estava sentado do outro lado. Falando na posição da autoridade responsável pelo Código Civil, ele explicou que, quando o Código Civil foi estabelecido em 1930, não existia o sistema de casamento entre pessoas do mesmo sexo na sociedade; as cláusulas sobre casamento vinham logo após o noivado, e todo o capítulo de Direito de Família baseava-se na união de dois sexos, portanto, a interpretação deveria ser de um homem e uma mulher. [^6] O Ministério da Justiça sustentou que o Código Civil não era inconstitucional e que, se fosse para proteger os parceiros do mesmo sexo, seria apropriado deixar isso para o tratamento legislativo. [^4]
 
-De 1986 a 2019, Chen Jiawei (祁家威) esgotou todos os caminhos legais:
+Em sua última rodada de pronunciamento, Chi Chia-wei mencionou a ideia de criar uma lei especial separada, usando uma analogia:
 
-- **Recurso Administrativo**: Apresentação de petições e recursos aos vários níveis de governo.
-- **Litígio Judicial**: Ações cíveis, ações administrativas, objeções e apelações.
-- **Petição Legislativa**: Propostas repetidas ao Legislativo.
-- **Arma Final**: Em 2015, ele solicitou uma interpretação constitucional à Suprema Corte.
+```tw-quote
+É como se os heterossexuais estivessem andando de motocicleta, onde duas pessoas podem ir muito longe; se for estabelecida uma lei especial, seria como dar aos casais do mesmo sexo uma bicicleta tandem (cooperativa). Para trajetos curtos tudo bem, mas para trajetos longos será muito cansativo, o que é um tratamento injusto, como se fossem cidadãos de segunda classe.
+Chi Chia-wei | Registro do debate oral no Tribunal Constitucional, 24 de março de 2017
+```
 
-Cada derrota era um degrau para a próxima vitória. **Chen Jiawei (祁家威) não estava esperando que a sociedade mudasse; ele estava criando as condições para mudar a sociedade.**
+Dois meses depois, em 24 de maio, os juízes constitucionais publicaram a Interpretação nº 748. O capítulo sobre casamento do Código Civil não permitia que duas pessoas do mesmo sexo "estabelecessem uma relação de união permanente, com intimidade e exclusividade, para fins de vida comum", o que, dentro desse escopo, violava a liberdade de casamento prevista no Artigo 22 e o direito à igualdade previsto no Artigo 7 da Constituição. As autoridades competentes deveriam emendar ou legislar em até dois anos, decidindo a forma por meio do poder legislativo. Se em dois anos isso não fosse concluído, duas pessoas do mesmo sexo poderiam apresentar um documento assinado por dois ou mais testemunhas e realizar o registro diretamente nos órgãos de registro civil com base no capítulo de casamento do Código Civil. [^4]
 
----
+A fundamentação também respondeu a dois argumentos frequentemente mencionados pelos opositores do casamento igualitário. Sobre a procriação, os juízes consideraram que essa preocupação tem seu fundamento, mas o Código Civil nunca exigiu que pessoas em casamentos heterossexuais fossem capazes de ter filhos; a falta de descendentes após o casamento não invalidaria a união, portanto, usar isso para rejeitar parceiros do mesmo sexo não era razoável. Sobre a ordem ética, os juízes afirmaram que as normas de monogamia, proibição de casamento entre parentes próximos, fidelidade e dever de sustento devem ser cumpridas igualmente pelos cônjuges do mesmo sexo, e a ordem original não seria afetada por isso. [^4]
 
-## Interpretação nº 748: O Julgamento Histórico da Constituição
+A fundamentação dedicou um parágrafo inteiro para registrar a trajetória de Chi Chia-wei. A petição de 1986, a carta de 1994, as autenticações de 1998 e 2000, a recusa em 2001, o registro de 2013, a derrota judicial de 2014 — listando cada evento um por um — e concluiu escrevendo que ele lutou pelo direito ao casamento entre pessoas do mesmo sexo perante os poderes legislativo, executivo e judiciário por "mais de 30 anos". Em seguida, acrescentou que isso deveria ter sido tratado pelos órgãos representativos do povo, mas como o "cronograma para resolver via legislação (emenda) era imprevisível" e o assunto envolvia direitos fundamentais dos cidadãos, os juízes constitucionais "esforçaram-se para decidir pelo acolhimento da questão". [^4] Aqueles pedidos que haviam sido rejeitados foram, finalmente, incluídos no mesmo documento.
 
-### 24 de maio de 2017: Um Ponto de Inflexão na História Constitucional Asiática
+Houve também divergências entre os juízes constitucionais. Huang Hung-hsia discordou de parte da interpretação, enquanto Wu Chen-wan discordou do conjunto total; ambos apresentaram seus próprios pareceres de opinião. [^4]
 
-Em 24 de maio de 2017, os juízes constitucionais anunciaram a Interpretação nº 748, declarando inconstitucional o Código Civil por não proteger o casamento entre pessoas do mesmo sexo. Taiwan se tornou **o primeiro país da Ásia cujo direito ao casamento igualitário foi reconhecido como garantido pela justiça máxima**.
+![Na escuridão da noite, Chi Chia-wei, envolto em uma bandeira arco-íris, ergue uma das mãos, cercado por jornalistas com câmeras e pelo público segurando guarda-chuvas](/article-images/society/chi-chia-wei-ruling-night-2017.webp)
+_24 de maio de 2017 à noite, no dia do anúncio do resultado da interpretação constitucional, Chi Chia-wei é cercado por câmeras durante um comício em Taipé. Foto: KOKUYO, CC BY-SA 4.0 via Wikimedia Commons._
 
-> **✦** "As disposições de casamento no Capítulo 2 (Casamento) da Parte IV (Parentesco) do Código Civil não permitem que duas pessoas do mesmo sexo estabeleçam um relacionamento permanente com intimidade e exclusividade para viverem juntas, o que viola o espírito do Artigo 22 da Constituição, que garante a liberdade matrimonial das pessoas, e do Artigo 7, que garante a igualdade das pessoas."
+## Sete milhões e seiscentas e cinquenta mil votos favoráveis para "um homem e uma mulher"
 
-Os juízes deram dois anos ao poder legislativo para reformar as leis. Se isso não fosse feito até 24 de maio de 2019, os casais do mesmo sexo poderiam se registrar civilmente com base no Código Civil.
+No dia seguinte à publicação da interpretação, a Aliança pela Felicidade da Próxima Geração anunciou que lançaria um referendo. A representante dos pais, Tseng Hsien-ying, questionou o fato de os grupos de oposição não terem sido convidados durante o processo de interpretação constitucional; o secretário-geral do New Power Party, Yu Hsin-yi, afirmou que os valores da família não devem ser controlados por uma minoria de elites políticas. [^10] Tseng Hsien-ying tornou-se posteriormente presidente da Aliança e detalhou sua posição: um homem e uma mulher constituem o "sistema mais estável para a sociedade" e o melhor modelo familiar para criar as próximas gerações; como Taiwan é uma democracia, o povo tem o direito de decidir como deve ser o casamento, e a comunidade LGBTQ+ pode ter seus direitos garantidos por meio de uma lei especial. [^11]
 
-### Duas Bases Constitucionais
+Por outro lado, Lü Hsin-chieh, mobilizadora da Grande Plataforma de Igualdade de Direitos de Casamento, alertou os eleitores que a proposta da Aliança restringia o casamento do Código Civil a um homem e uma mulher, deixando os casais do mesmo sexo dependentes de uma lei especial, sem a possibilidade de receberem a mesma proteção do Código Civil que os casais heterossexuais. A Grande Plataforma apelou aos eleitores para que votassem "não" nas três propostas apresentadas pela Aliança: além das duas sobre o casamento, havia uma que defendia que a educação sobre temas LGBTQ+ (conforme definido nos Regulamentos de Execução da Lei de Educação para a Igualdade de Gênero) não deveria ser implementada em escolas primárias e secundárias. Aqueles que apoiavam a alteração do Código Civil também apresentaram seu próprio referendo, liderado por Miao Po-ya, do Partido Social Democrata. Inicialmente, Lü Hsin-chieh temia que o excesso de propostas pudesse confundir os eleitores sobre como votar, mas após a aprovação das assinaturas para o referendo, ela afirmou: "Se passar, enfrentaremos juntos." [^12]
 
-**Liberdade Matrimonial (Artigo 22 da Constituição)**: A decisão autônoma sobre "se casar" e "com quem casar" está ligada ao desenvolvimento saudável da personalidade e à dignidade humana; as pessoas do mesmo sexo também devem ser protegidas.
-**Igualdade (Artigo 7 da Constituição)**: O tratamento discriminatório baseado na orientação sexual deve ser submetido a um "padrão de escrutínio mais rigoroso"; o Código Civil atual não passou nesse teste.
+![Vista aérea da Avenida Ketagalan e arredores do Portão Jingfu lotados de manifestantes vestindo branco](/article-images/society/ketagalan-rally-against-marriage-bill-2016.webp)
+_3 de dezembro de 2016, dois anos antes do referendo, cidadãos que se opunham à reforma das leis de casamento entre pessoas do mesmo sexo já se reuniam na Avenida Ketagalan, em Taipé. Foto: StrongStands, CC BY-SA 4.0 via Wikimedia Commons._
 
-Isto não foi apenas uma vitória legal, mas uma **revolução no conceito de direitos humanos**.
+A apuração dos votos ocorreu em 24 de novembro de 2018. Das dez propostas, três estavam diretamente relacionadas à possibilidade de casais do mesmo sexo se casarem e a qual lei eles seriam protegidos. Para serem aprovadas, era necessário cumprir duas condições simultâneas: o número de votos favoráveis deveria ser superior ao de votos contrários e atingir pelo menos um quarto do total de eleitores aptos, que naquele ano era de aproximadamente 4,94 milhões. [^13]
 
----
+```tw-stack
+Votos válidos nas três propostas do referendo de 2018: Favoráveis e Contrários (%)
+Proposta | Favorável | Contrário
+Proposta nº 10: Casamento no Código Civil limitado a um homem e uma mulher | 72,48 | 27,52
+Proposta nº 12: Proteção da vida em comum permanente por outras formas além do casamento civil | 61,12 | 38,88
+Proposta nº 14: Proteção sob o regime de casamento do Código Civil | 32,74 | 67,26
+Fonte: Comissão Eleitoral Central
+```
 
-## Plebiscito de 2018: A Luta da Sociedade
+A Proposta nº 10 obteve 7.650.808 votos favoráveis e a Proposta nº 12 obteve 6.401.748 votos; ambas foram aprovadas. A Proposta nº 14 recebeu 3.382.286 votos favoráveis e não foi aprovada. [^13]
 
-### O Poder do Retrocesso
+Duas respostas foram apresentadas simultaneamente. Os juízes do Tribunal Constitucional afirmaram que a liberdade de casamento de duas pessoas do mesmo sexo deve receber proteção igualitária, podendo-se escolher a forma. Já a maioria dos votos válidos no referendo defendeu que o casamento previsto no Código Civil deve ser reservado a um homem e uma mulher, enquanto a vida em comum permanente de duas pessoas do mesmo sexo deve ser protegida por formas que não as previstas para o casamento civil. Após a aprovação da Proposta nº 12, o Executivo deveria elaborar uma lei em até três meses, conforme a Lei de Referendo, para ser enviada ao Legislativo. [^14]
 
-Após a Interpretação Constitucional, grupos de oposição lançaram um contra-ataque com o "Plebiscito pelo Lar". Em 24 de novembro de 2018, o plebiscito relacionado ao casamento igualitário se tornou a mobilização cívica mais intensa em Taiwan.
+Em 21 de fevereiro de 2019, o Conselho de Executivo aprovou o rascunho, sem alterar sequer uma palavra do Código Civil. O então presidente do Executivo, Su Tseng-chang, afirmou que cada parte tinha suas próprias insistências e controvérsias quanto ao nome da lei especial, e que o nome proposto pelo Executivo seria "Lei de Execução da Interpretação nº 748 do Judiciário". Ele acrescentou que o Executivo deveria respeitar o resultado do referendo e também cumprir a interpretação dos juízes do Tribunal Constitucional, que possui efeito equivalente à Constituição. [^14]
 
-**O resultado do referendo foi um golpe para o movimento pró-casamento igualitário:**
+## Legislativo inclui "registro de casamento" no Artigo 4º
 
-- "O casamento civil deve ser limitado a um homem e uma mulher": 7,65 milhões de votos favoráveis
-- "Garantir duas pessoas do mesmo sexo por meios diferentes do casamento civil": 6,40 milhões de votos favoráveis
-- "Garantir o estabelecimento de relações matrimoniais para duas pessoas do mesmo sexo através do casamento civil": apenas 3,38 milhões de votos favoráveis
+Em 17 de maio, o Legislativo realizou a votação artigo por artigo. Havia três versões sobre a mesa: além da versão do Executivo, o legislador do Kuomintang (KMT), Lai Shih-pao, apresentou a "Lei de Implementação da Proposta 12 do Referendo" em nome de grupos como a Aliança para a Felicidade da Próxima Geração; a legisladora do Partido Progressista Democrático (DPP), Lin Dai-hua, também propôs uma versão que colocava a interpretação constitucional e o referendo em paralelo. [^15]
 
-### Lágrimas na Noite do Plebiscito
+O coordenador do grupo parlamentar do KMT, Chiang Chi-chen, questionou se o partido governante não estaria tentando forçar todos a apertar o botão de votação, dado que o referendo já gerou uma nova opinião pública e ainda não há um consenso social. [^15] Lai Shih-pao e outros proponentes criticaram a postura, afirmando que não se pode apenas curvar-se à Constituição e ignorar a vontade popular. [^16] Antes da votação, o grupo do DPP fez pequenos ajustes no texto: removeu "liberdade de matrimônio" do Artigo 1º, removeu "casamento entre pessoas do mesmo sexo" do Artigo 2º e incluiu "realizar o registro de casamento junto aos órgãos de registro civil" no Artigo 4º. [^16]
 
-Na noite de 24 de novembro de 2018, muitas comunidades LGBTQ+ e apoiadores choraram no local da contagem dos votos. Alguns descreveram como a dor de "ter seu valor negado pelo plebiscito".
+O coordenador do grupo do DPP, Ker Chien-ming, disse que, quando a legislatura anterior analisou o projeto de lei sobre o casamento entre pessoas do mesmo sexo, ele pediu à comissária Yu Mei para tratar apenas das audiências públicas, o que fez com que ele fosse visto como um opositor ferrenho ao movimento homossexual, mas afirmou: "eu preciso encarar a Constituição". Ele acrescentou que, após a aprovação, também pediria desculpas aos opositores. [^16]
 
-Mas este revés também levou a uma importante reflexão social: **os direitos humanos básicos devem ser decididos pela maioria?** As muitas alegações de medo e notícias falsas durante o processo do referendo fizeram a sociedade começar a valorizar a qualidade da informação para o debate democrático.
+O Artigo 4º foi aprovado com 66 votos a favor e 27 contra. Lin Dai-hua, do DPP, votou contra; Xu Yu-jen, Chiang Wan-an, Ko Chih-en e outros sete membros do KMT votaram a favor. [^16] Entre as pessoas do lado de fora, Chi Chia-wei também estava presente. [^17]
 
-> **⚠️ Ponto Controverso**
-> Juristas geralmente argumentam que os direitos humanos não devem ser limitados pelo voto popular, mas os opositores insistem na legitimidade do processo democrático. Esta tensão continua sendo debatida na sociedade de Taiwan.
+Esta lei não segue inteiramente o Código Civil; os artigos aprovados naquele dia permitem apenas a adoção dos filhos biológicos do parceiro, mas não permitem que o casal adote conjuntamente uma criança sem vínculo sanguíneo. Sobre como proceder em casos de casamento com estrangeiros, o partido New Power Party apresentou uma moção de alteração, que não foi aprovada por 6 votos a favor e 84 contra. [^15][^16] O comentário de Chi Chia-wei sobre o resultado foi: "É bom que haja progresso; quanto mais progresso, melhor". Ele continua defendendo a modificação do Código Civil para incluir todos os tipos de parceiros. [^19] O projeto completo passou pela terceira leitura na tarde daquele dia e entrou em vigor em 24 de maio. [^15][^28]
 
----
+## Governo flexibiliza registros transnacionais; Legislativo permite adoção conjunta
 
-## 17 de maio de 2019: Os Históricos 66 Votos
+De 24 de maio de 2019 até o final de novembro de 2026, as autoridades de registro civil processaram um total de 22.156 casamentos entre pessoas do mesmo sexo. Nos primeiros 11 meses de 2026, foram 2.788 casais, sendo 268 em novembro. [^20] Este é o número total de registros; os casos que foram posteriormente rescindidos não foram subtraídos.
 
-### O Dia Internacional Contra a Homofobia
+```tw-line
+Casais do mesmo sexo que registraram casamento por ano (pares)
+Ano | Feminino | Masculino
+2019 | 2011 | 928
+2020 | 1713 | 674
+2021 | 1321 | 535
+2022 | 1792 | 685
+2023 | 2147 | 1052
+2024 | 2181 | 1024
+2025 | 2262 | 1043
+Fonte: Departamento de Registro Civil do Ministério do Interior, conforme a data de registro; para 2019, a contagem inicia em 24 de maio.
+```
 
-Em 17 de maio de 2019 — o "Dia Internacional Contra a Homofobia" —, o Legislativo aprovou a Lei de Implementação da Interpretação nº 748 da Suprema Corte.
+Nestes sete anos, o número de casais com parceiras femininas registrados anualmente foi mais do que o dobro do número de casais com parceiros masculinos.
 
-**O Artigo 4 crucial (que permite que casais do mesmo sexo registrem seu casamento no órgão civil) foi aprovado com 66 votos a favor e 27 contra.**
+Quando a lei especial entrou em vigor, alguns casais transnacionais ainda não conseguiam realizar o registro. Inicialmente, o Ministério do Interior exigia que ambos os países envolvidos reconhecessem o casamento entre pessoas do mesmo sexo para que o registro fosse permitido; se o parceiro de um taiwanês viesse da Malásia ou do Japão, por exemplo, o processo não podia ser concluído. Qi Jiawei foi pessoalmente cobrar uma solução. Após ter seu pedido de registro com um cidadão malaio negado, ele moveu um processo judicial. Em março de 2021, o tribunal decidiu que permitir que proibições estrangeiras impedissem o casamento entre pessoas do mesmo sexo de taiwaneses violaria a ordem pública de Taiwan e, portanto, não deveria ser aplicada. [^18]
 
-Naquele dia, chovia levemente, e os apoiadores se reuniram ao redor do Legislativo desde a manhã, formando uma multidão que se estendia da Rua Qingdao Dong Lu até Zhongshan Nan Lu e Jinan Lu.
+A Partner Alliance, organização que representa casais em disputas judiciais, afirmou que o Ministério do Interior tratava as decisões favoráveis como casos isolados, recusando-se a mudar seu entendimento oficial. [^18] Somente em 19 de janeiro de 2023, o então Primeiro-Ministro Su Tseng-chang decidiu pela flexibilização. O casal taiwano-malaio Xiaoxin e Zhang Sixiang esperou por seis anos e realizou o registro no último dia daquele mês. [^21]
 
-### Uma Lei Compromissada, mas Histórica
+Em 16 de maio do mesmo ano, o Legislativo alterou o Artigo 20 da lei de implementação, permitindo que cônjuges do mesmo sexo adotem crianças conjuntamente. Antes disso, a redação da norma não permitia que cônjuges do mesmo sexo adotassem juntos crianças sem laços de sangue, forçando algumas famílias a escolher entre casar ou adotar. "Wei-ba" e "Miao-ba" conseguiram a adoção por decisão judicial em 2022, sendo o primeiro caso em Taiwan, mas foi tratado apenas como uma exceção. No dia da alteração da lei, Wei-ba afirmou que aquele era "o verdadeiro dia da igualdade matrimonial". [^22]
 
-Esta lei é um produto de compromisso político — não era nem uma alteração do Código Civil, nem uma lei especial totalmente independente, mas sim uma "Lei de Implementação".
+A flexibilização de 2023 não incluiu casais com nacionalidade da China continental. A partir de 19 de setembro de 2024, casais do mesmo sexo dos dois lados do estreito que se casarem em um terceiro país que reconheça o casamento entre pessoas do mesmo sexo também podem realizar o registro em Taiwan, após passarem por entrevistas e verificação de documentos. [^23] Até outubro de 2025, foram registrados 130 casais no total. [^24]
 
-**Conteúdo da Lei:**
+## Lei de Reprodução Assistida: a revisão em julho chegou ao 13º artigo, sem concluir a primeira análise
 
-- ✅ **Direito ao Casamento**: Casais do mesmo sexo podem estabelecer relações matrimoniais.
-- ✅ **Proteção Patrimonial**: Aplicação do regime de bens conjugais do Código Civil.
-- ✅ **Decisão Médica**: Poder de procuração médica mútua.
-- ✅ **Direitos Sucessórios**: Proteção sucessória completa.
-- ⚠️ **Restrição à Adoção**: Inicialmente, apenas filhos biológicos do parceiro podiam ser adotados.
-- ⚠️ **Restrição Internacional**: Embora não esteja escrito na Lei de Implementação, uma comunicação do Ministério da Relações Exteriores em 2019 estipulou que o país natal do parceiro estrangeiro também precisava reconhecer o casamento igualitário para que ele fosse registrado.
+As regulamentações para ter filhos avançam mais lentamente do que as de casamento e adoção. A atual 《Lei de Reprodução Assistida》 aplica-se apenas a casais, exigindo que a esposa possa engravidar e dar à luz usando o seu próprio útero. Em princípio, um dos cônjuges deve ter sido diagnosticado com infertilidade ou sofrer de uma doença genética grave anunciada, ou quando a procriação natural possa afetar a criança; outros motivos médicos legítimos podem ser submetidos para aprovação da autoridade competente. [^32] Em dezembro de 2025, o Executivo aprovou um rascunho de alteração para incluir parceiras do mesmo sexo e mulheres solteiras, tratando a gestação de substituição (barriga de aluguel) em um processo separado. [^25] Em 16 de julho de 2026, o comitê do Legislativo revisou artigo por artigo até o 13º artigo antes de encerrar a sessão, adiando a continuação para uma data posterior, sem concluir a primeira análise. [^26] Os dados das reuniões do Legislativo foram atualizados até 21 de dezembro, não sendo possível visualizar as próximas reuniões de revisão. [^33]
 
-Apesar das limitações, Taiwan se tornou **o primeiro país da Ásia a garantir legalmente o casamento entre pessoas do mesmo sexo**.
+O ponto de discórdia é a gestação de substituição. O Ministro da Saúde e Bem-Estar, Shih Chung-liang, defendeu que se tratasse primeiro das partes com maior consenso. Naquele dia, o comitê decidiu, por 7 votos a 2, que a gestação de substituição será tratada em um caso separado, desvinculando-a desta reforma legislativa. [^27] A deputada do Partido Popular (TPP), Chen Chao-tzu, opôs-se, afirmando que a reprodução assistida existe justamente para ajudar pessoas com infertilidade e que o rascunho, ao excluir a gestação de substituição, ignora os direitos dessas pessoas. [^26] Ela também criticou anteriormente que a versão do Executivo "abandonou" tanto mulheres com patologias uterinas quanto casais de homens homossexuais. [^25]
 
----
+## Voltando a maio de 2019, ele assinou como testemunha
 
-## Após o Casamento Igualitário: A Evolução Contínua da Igualdade
+O artigo 4º da lei de execução estabelece que o casamento deve ser feito por escrito, com a assinatura de duas ou mais testemunhas, e posteriormente registrado pelas partes junto ao órgão de registro civil. [^28]
 
-### Aperfeiçoamento Gradual da Lei
+Na manhã de 24 de maio, às 8:00:46, o escritório de registro civil do distrito de Annan, em Tainan, concluiu o primeiro registro. [^29] Naquele dia, 526 casais do mesmo sexo registraram-se em todo Taiwan, sendo 185 casais de homens e 341 casais de mulheres. [^30] A advogada Hsu Hsiu-wen, que defendeu Chi Chia-wei em tribunal, também realizou o registro com sua parceira, Chien Chih-chieh, no escritório de registro civil do distrito de Zhongzheng, em Taipé. [^31]
 
-**19 de janeiro de 2023**: O Ministério das Relações Exteriores emitiu uma nova comunicação, permitindo que cidadãos de Taiwan e parceiros do mesmo sexo estrangeiros (incluindo Hong Kong e Macau, mas excluindo a China continental) se casem em Taiwan, independentemente do reconhecimento do casamento igualitário no país deles.
+Chi Chia-wei apareceu no distrito de Xinyi vestindo um terno vermelho. A plataforma "Marriage Equality Grand Platform" levou vinte novos casais para o registro; ele e a cantora A-mei assinaram como testemunhas no campo destinado às assinaturas do certificado de casamento para os recém-casados. [^31]
 
-**16 de maio de 2023**: O Legislativo aprovou uma emenda permitindo que parceiros do mesmo sexo adotem conjuntamente filhos sem laços biológicos.
+Ele próprio não realizou o registro, afirmando na época que esperaria até que a lei garantisse plenamente a igualdade de direitos matrimoniais para se casar: "Esperei por tanto tempo, não tenho pressa". [^19]
 
-### Dados de Registro de Casamento
+Contando a partir daquele McDonald's, passaram-se trinta e três anos. Naquela manhã, os novos casais do distrito de Xinyi concluíram o registro de casamento, e o nome de Chi Chia-wei constava no campo de testemunhas do certificado.
 
-Desde a abertura em 24 de maio de 2019:
+## Leitura complementar
 
-- **Total de Registros**: Estima-se cerca de 18.000 casais até o final de 2025 (9.659 casais no final de 2022, ultrapassando dez mil em 2023).
-- **Proporção por Gênero**: 13.427 casais de mulheres e 4.889 casais de homens; as mulheres representam cerca de 2,7 vezes os homens.
-- **Registros Anuais**: Cerca de 1.900 a 2.500 casais por ano de 2020 a 2022, e em torno de 3.200 casais por ano de 2023 a 2025.
+- [LGBTQ+](/pt/society/lgbtq-in-taiwan/) — A história completa do movimento LGBTQ+, dos campi às paradas
+- [Direitos Humanos e Igualdade de Gênero](/pt/society/human-rights-and-gender-equality/) — Além do casamento entre pessoas do mesmo sexo, como a legislação de gênero em Taiwan evoluiu passo a passo
+- [Sistema de Referendo de Taiwan](/pt/politics/taiwan-referendum-system/) — De onde veio a regra de votar em dez propostas de uma só vez em 2018
+- [Período da Lei Marcial](/pt/history/martial-law-era/) — A era em que ocorreu aquela coletiva de imprensa em 1986
 
-> **📊 Fonte dos Dados**
-> Estatísticas do Registro Civil do Ministério das Relações Exteriores; compilado da tabela estatística "Casamento Igualitário em Taiwan" na Wikipédia, de 24 de maio de 2019 a 31 de dezembro de 2025.
+## Fontes das imagens
 
----
-
-## Grande Desfile LGBTQ+ de Taipé: A Capital Arco-Íris Asiática
-
-### De 1.000 para 100.000 Pessoas
-
-**Em 2003**: O Grande Desfile LGBTQ+ de Taipé foi fundado, com quase mil participantes.
-**Em 2014**: Os organizadores estimaram cerca de 65.000 pessoas.
-**Nos Anos Recentes**: Os organizadores estimam mais de 120.000 a 180.000 pessoas (120 mil em 2022, 176 mil em 2023 e 180 mil em 2024).
-
-Todo sábado do mês de outubro, o centro de Taipé é ocupado pela bandeira arco-íris. Os participantes incluem comunidades LGBTQ+, apoiadores heterossexuais, delegações empresariais, embaixadas estrangeiras e turistas internacionais, formando o maior carnaval da igualdade de gênero na Ásia.
-
-### Desfiles Locais Florescendo por Toda a Parte
-
-Além de Taipé, Kaohsiung (a partir de 2010), Taichung, Tainan e Hualien também realizaram desfiles LGBTQ+. O desenvolvimento dos desfiles locais mostra que a questão do gênero se expandiu de um tópico metropolitano para todo o país.
-
-**O Grande Desfile LGBTQ+ de Taipé atrai muitos grupos LGBTQ+ do Sudeste Asiático e Leste Asiático, fazendo com que Taiwan seja vista como uma "Capital Amiga da LGBTQ+ na Ásia".**
-
----
-
-## Significado Internacional: O Farol da Ásia
-
-### Efeito Modelo
-
-**23 de janeiro de 2025**: A lei do casamento igualitário da Tailândia entra em vigor, tornando-a o primeiro país do Sudeste Asiático a reconhecer o casamento entre pessoas do mesmo sexo.
-
-Os movimentos LGBTQ+ na **Japão, Coreia, Vietnã e Filipinas** aprenderam estratégias e coragem com o caso de Taiwan. Taiwan provou que: **a sociedade asiática pode construir um sistema progressista de direitos humanos enquanto mantém suas tradições culturais.**
-
-### Demonstração de Soft Power
-
-A legislação do casamento igualitário fortaleceu a imagem internacional de Taiwan como um "Farol dos Direitos Humanos Asiáticos". Em meio a desafios diplomáticos, a igualdade de gênero se tornou uma área importante para Taiwan demonstrar seus valores.
-
----
-
-## A Revolução Inacabada
-
-### Questões Pendentes
-
-**Direitos Transgênero**: De acordo com as comunicações do Ministério das Relações Exteriores, a mudança de gênero no documento de identidade ainda requer diagnóstico psiquiátrico e cirurgia de remoção de órgãos sexuais; até julho de 2026, já houve 12 pessoas transgênero que obtiveram uma decisão judicial favorável ("mudança sem cirurgia"), e o sistema em si ainda não foi alterado.
-
-**Lei Antidiscriminação**: Taiwan carece de legislação antidiscriminação abrangente; a proteção contra discriminação no local de trabalho e na educação é insuficiente.
-
-**LGBTQ+ em Áreas Rurais**: Os grupos LGBTQ+ fora das áreas metropolitanas ainda enfrentam desafios em termos de recursos e aceitação.
-
-**Cuidados com Idosos LGBTQ+**: O sistema de cuidados de longo prazo amigável à comunidade LGBTQ+ precisa ser construído.
-
-### Diálogo Social Contínuo
-
-Após a legislação do casamento igualitário, o debate social sobre questões de gênero em Taiwan se tornou mais maduro. **A progressão foi de "se podem casar" para "como viver juntos", da igualdade legal para a inclusão social.**
-
-**Educação em Igualdade de Gênero, diversidade e inclusão no local de trabalho, ambiente médico amigável** — estes são os próximos campos de batalha da igualdade de gênero em Taiwan.
-
----
-
-## Por Que Isso é Importante?
-
-O significado da legislação do casamento igualitário em Taiwan vai muito além do próprio casamento:
-
-**Um Teste para a Qualidade Democrática**: Como uma sociedade trata seus grupos minoritários é um indicador importante de sua maturidade democrática.
-
-**Redefinição dos Valores Asiáticos**: Taiwan provou que o respeito à tradição e a proteção dos direitos humanos podem coexistir.
-
-**Vitória do Espírito Jurídico**: Da petição individual à interpretação constitucional, demonstra o poder do sistema legal em proteger os vulneráveis.
-
-**Símbolo de Progresso Social**: De "crime" durante o estado de emergência ao "direito" na era democrática, reflete o avanço civilizatório de toda a sociedade.
-
----
-
-Da primeira petição de Chen Jiawei (祁家威) durante o estado de emergência em 1986 ao voto histórico no Legislativo em 2019; da guerra solitária de um indivíduo aos desfiles arco-íris de dezenas de milhares de pessoas — Taiwan percorreu 33 anos.
-
-Esta história nos ensina: **a mudança não acontece da noite para o dia, mas enquanto alguém estiver disposto a se levantar e enquanto o sistema jurídico funcionar, a igualdade e a dignidade chegarão.**
-
-A experiência de Taiwan também declara ao mundo: neste mundo cheio de divisões, o amor é aquilo que menos precisa ser classificado.
+- Imagem principal: [Projeto de lei sobre o casamento entre pessoas do mesmo sexo em Taiwan](https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E6%B3%95%E6%A1%88.jpg), Yeh Yu-chia, CC BY-SA 4.0, 17 de maio de 2019
+- Chi Chia-wei em um desfile: [Taiwan Pride 2016](https://commons.wikimedia.org/wiki/File:Taiwan_Pride_2016_P1190837_02.jpg), KOKUYO, CC BY-SA 4.0
+- Na noite da interpretação constitucional: [2017 Light Up Taiwan activity](https://commons.wikimedia.org/wiki/File:2017_Light_Up_Taiwan_activity_P1260153.jpg), KOKUYO, CC BY-SA 4.0
+- Comício na Ketagalan Boulevard: [Aliança para a Felicidade da Próxima Geração convoca multidão para protestar contra o casamento entre pessoas do mesmo sexo na Ketagalan Boulevard](https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E4%B8%80%E4%BB%A3%E5%B9%B8%E7%A6%8F%E8%81%AF%E7%9B%9F%E8%99%9F%E5%8F%AC%E7%BE%A4%E7%9C%BE%E4%B8%8A%E5%87%B1%E9%81%93%E6%8A%97%E8%AD%B0%E5%90%8C%E5%A9%9A.jpg), StrongStands, CC BY-SA 4.0
 
 ## Referências
 
-- [BBC Chinês: 30 Anos do Movimento LGBTQ+ em Taiwan: Testemunhando a Aprovação da Lei Especial de Casamento Igualitário](https://www.bbc.com/zhongwen/trad/chinese-news-48368470)
-- [Suprema Corte: Interpretação nº 748](https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310929)
-- [CNA: Lei Especial de Casamento Igualitário é Aprovada pelo Legislativo, Sendo o Primeiro da Ásia](https://www.cna.com.tw/news/firstnews/201905175004.aspx)
-- [Legislativo: Lei de Implementação da Interpretação nº 748 da Suprema Corte](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=33324&pid=183416)
-- [Amnesty International: Taiwan se torna o primeiro país na Ásia a legalizar o casamento entre pessoas do mesmo sexo](https://www.amnesty.org/en/latest/press-release/2019/05/taiwan-same-sex-marriage-law/)
+[^1]: [Womanly: Artigo especial de Chi Chia-wei 〈Meus 40 anos no movimento LGBTQ+, ainda não é hora de desistir〉](https://womany.net/read/article/12038) — O autor relata o processo desde a escrita em 1º de setembro de 1975, a coletiva de imprensa em 7 de março de 1986, a interrogação em 15 de agosto até a fiança no dia 23 de janeiro do ano seguinte, além da busca pela Direção de Assuntos de Registro Civil do Ministério do Interior em 1992 e a mudança para o sistema de registro de casamento em 2008. Sobre os detalhes da detenção, apenas a versão do autor é apresentada.
+
+[^2]: [The Reporter: De uma pessoa para 250 mil, a longa maratona de Chi Chia-wei no movimento LGBTQ+](https://www.twreporter.org/a/lgbt-rights-activist-qi-jia-wei) — Relato oral de Chi Chia-wei sobre o envio de avisos de entrevista, os vinte copos de suco e a reação dos proprietários de lojas.
+
+[^3]: [Mirror Media: A revolução de uma pessoa - Chi Chia-wei](https://www.mirrormedia.mg/story/20170529pol001) — As duas coisas que ele pretendia fazer na coletiva de imprensa, o motivo de agitar bandeiras em lugares altos, e Xu Xiu-wen falando sobre cooperação e entrega de documentos.
+
+[^4]: [Interpretação nº 748 do Judiciário](https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310929) — Texto completo da interpretação e do parecer fundamentado; o parágrafo 8 do parecer lista os pedidos sucessivos de Chi Chia-wei e as respectivas recusas, enquanto o parágrafo 10 explica os motivos para a aceitação; inclui também opiniões de órgãos relacionados, rascunhos de anos anteriores e votos divergentes.
+
+[^5]: [BBC Chinesa: Entrevista exclusiva com Chi Chia-wei](https://www.bbc.com/zhongwen/trad/chinese-news-48368470) — Publicado em 24 de maio de 2019, inclui Chi Chia-wei falando sobre os motivos de sua prisão.
+
+[^6]: [Transcrição do Debate Oral do Tribunal Constitucional (24 de março de 2017)](https://cons.judicial.gov.tw/download/download.aspx?id=389814) — As duas declarações de Chi Chia-wei e as explicações do Ministro da Justiça, Chiu Tai-san.
+
+[^7]: [Petição de Interpretação Constitucional de Chi Chia-wei](https://cons.judicial.gov.tw/download/download.aspx?id=389779) — Datas, números de processo e fundamentos do pedido de registro em 2013, a resposta oficial do registro civil, o recurso administrativo e as duas instâncias de litígio administrativo.
+
+[^8]: [Newtalk: Chi Chia-wei pressiona pela reforma da lei do casamento entre pessoas do mesmo sexo](https://newtalk.tw/news/view/2017-03-24/83422) — Ação judicial administrativa movida por Chen Jing-xue e Gao Zhi-wei em 2012, que foi posteriormente retirada.
+
+[^9]: [Taiwan Guanghua Magazine: A bandeira da igualdade tremula - O pioneiro do movimento LGBTQ+, Chi Chia-wei](https://www.taiwan-panorama.com/Articles/Details?Guid=2329144f-e3c9-4fce-b27a-c90cbbd46aff&CatId=7) — Entrega da petição no Festival Qixi, em 20 de agosto de 2015.
+
+[^10]: [Newtalk: Aliança para a Felicidade da Próxima Geração anuncia início de referendo](https://newtalk.tw/news/view/2017-05-25/87592) — Coletiva de imprensa de 25 de maio de 2017, com as declarações de Zeng Xian-ying e You Xin-yi.
+
+[^11]: [NOWnews: Proposta de referendo para limitar o casamento no Código Civil a um homem e uma mulher](https://www.nownews.com/news/3063585) — Argumentação de Zeng Xian-ying, presidente da Aliança para a Felicidade da Próxima Geração.
+
+[^12]: [Feng Media: Confronto de referendos entre contra e a favor do casamento igualitário no final do ano](https://www.storm.mg/article/486873) — A estratégia de Lü Xin-jie e sua visão sobre o referendo de igualdade de direitos; Miao Bo-ya convocando o referendo de igualdade.
+
+[^13]: [Comissão Eleitoral Central: Resultados das Propostas 7 a 16 do Referendo Nacional de 2018](https://web.cec.gov.tw/referendum/article/27003) — Texto principal de cada proposta, contagem de votos a favor e contra, e número de eleitores com direito ao voto.
+
+[^14]: [Executivo: Gabinete aprova rascunho da lei de implementação](https://www.ey.gov.tw/Page/9277F759E41CCD91/5edd0f9a-0d45-4069-a94c-6a5485ef9915) — Su Tseng-chang falando sobre o referendo, a interpretação constitucional e o nome do projeto de lei em 21 de fevereiro de 2019.
+
+[^15]: [CNA: Lei especial para o casamento entre pessoas do mesmo sexo aprovada em terceira leitura](https://www.cna.com.tw/news/firstnews/201905175004.aspx) — As três versões, o pronunciamento de Jiang Qi-chen, a votação de cada artigo e as cláusulas sobre adoção.
+
+[^16]: [Komap: Revisão artigo por artigo da lei de casamento entre pessoas do mesmo sexo em Taiwan](https://www.thenewslens.com/article/119293) — Artigo 4º: 66 contra 27, lista de legisladores que votaram, discursos dos opositores e ajustes textuais.
+
+[^17]: [Mirror Media: Aprovação do Artigo 4 por votação artigo por artigo](https://www.mirrormedia.mg/story/20190517edi014) — Qi Jiawei apoiando fora do Legislativo.
+
+[^18]: [PTS News: Casamento entre pessoas do mesmo sexo transnacional é um problema do outro país?](https://news.pts.org.tw/article/569878) — Artigo assinado por Jian Zhijie e Xu Xiuwen da Partner Alliance, as restrições na interpretação oficial do Ministério do Interior e os fundamentos da decisão de março de 2021 sobre o caso de registro de Qi Jiawei com um cidadão malaio.
+
+[^19]: [Newtalk (Tradução da New York Times pela CNA): O primeiro dia de Qi Jiawei falando sobre o casamento entre pessoas do mesmo sexo](https://newtalk.tw/news/view/2019-05-25/251244) — Comentários sobre a lei especial, defesa da alteração do Código Civil e que ainda não planeja se casar.
+
+[^20]: [Ministério do Interior: Análise dos dados estatísticos de registro civil de novembro de 2026](https://www.moi.gov.tw/News_Content.aspx?n=9&s=343690) — 268 casais em novembro de 2026; de 2019 a 2025, extraído da [cronologia da Direção de Registro Civil republicada pelo Conselho de Igualdade de Gênero do Executivo](https://gec.ey.gov.tw/Page/C94CF37B935BEC9/9cd73b79-e88f-4afb-a643-543cc4385589), totalizando 19.368 casais, somados aos relatórios mensais de janeiro a novembro de 2026 que totalizam 2.788 casais ([janeiro](https://www.moi.gov.tw/News_Content.aspx?n=9&s=336804), [fevereiro](https://www.moi.gov.tw/News_Content.aspx?n=9&s=337167), [março](https://www.moi.gov.tw/News_Content.aspx?n=9&s=337689), [abril](https://www.moi.gov.tw/News_Content.aspx?n=9&s=338251), [maio](https://www.moi.gov.tw/News_Content.aspx?n=9&s=338803), [junho](https://www.moi.gov.tw/News_Content.aspx?n=9&s=339517), [julho](https://www.moi.gov.tw/News_Content.aspx?n=9&s=340017), [agosto](https://www.moi.gov.tw/News_Content.aspx?n=9&s=340734), [setembro](https://www.moi.gov.tw/News_Content.aspx?n=9&s=342353), [outubro](https://www.moi.gov.tw/News_Content.aspx?n=9&s=342970)).
+
+[^21]: [PTS News: O casal homossexual taiwano-malaio Xiaoxin e Zhang Sixiang](https://news.pts.org.tw/article/622717) — Decidido pelo Executivo em 19 de janeiro de 2023, registro realizado em 31 de janeiro.
+
+[^22]: [PTS News: Projeto de lei de emenda à Lei Especial do Casamento entre Pessoas do Mesmo Sexo aprovado em terceira leitura](https://news.pts.org.tw/article/637135) — Emenda sobre adoção conjunta, o argumento de 'pai de proteção' e o dilema anterior.
+
+[^23]: [Direção de Registro Civil do Ministério do Interior: Casais do mesmo sexo das duas margens do Estreito que se casarem em um terceiro país podem realizar o registro de casamento em Taiwan](https://www.ris.gov.tw/info-liferay/app/channel/pressReleaseDetail/25108922?p=2) — Comunicado de imprensa de 19 de setembro de 2024.
+
+[^24]: [CNA: Total de 130 casais de pessoas do mesmo sexo das duas margens do Estreito](https://www.cna.com.tw/news/aipl/202512130188.aspx) — Explicação do Ministério do Interior em 13 de dezembro de 2025, sendo 45 casais masculinos e 85 casais femininos.
+
+[^25]: [Initium Media: Projeto de lei sobre reprodução assistida em Taiwan enviado ao Legislativo para revisão](https://theinitium.com/20251211-whatsnew-taiwan-lgbtq-assisted-reproduction-act/) — Público-alvo da versão do Executivo de 11 de dezembro de 2025.
+
+[^26]: [CNA: Versão revisada da Lei de Reprodução Assistida pretende incluir mulheres lésbicas e mulheres solteiras](https://www.cna.com.tw/news/aipl/202607160244.aspx) — Processo de revisão em 16 de julho de 2026, objeção de Chen Zhao-zi e encerramento da sessão após o Artigo 13.
+
+[^27]: [UDN: Reunião de revisão da 'Lei de Reprodução Assistida' termina subitamente](https://udn.com/news/story/6656/9631888) — Declarações de Shi Chong-liang e legisladores do TPP, contagem de votos para a desvinculação da gestação por substituição.
+
+[^28]: [Base de Dados Jurídicos Nacional: Lei de Execução da Interpretação nº 748 do Judiciário](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000008) — Dispositivos atuais, onde o Artigo 4 estabelece os requisitos para registro e o Artigo 20 trata da adoção.
+
+[^29]: [Comunicado de imprensa em inglês da Direção de Registro Civil do Ministério do Interior](https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/1566260237074?p=4) — Data e local do primeiro registro realizado no primeiro dia.
+
+[^30]: [Conselho de Igualdade de Gênero do Executivo: Estatísticas de casamentos entre pessoas do mesmo sexo](https://gec.ey.gov.tw/Page/C94CF37B935BEC9/9cd73b79-e88f-4afb-a643-543cc4385589) — Dados na página sobre o 'número de casamentos de casais homossexuais por condado e cidade em 24 de maio de 2019'.
+
+[^31]: [Mirror Media: O casamento entre pessoas do mesmo sexo começa com festas ao ar livre no distrito de Xinyi](https://www.mirrormedia.mg/story/20190524inv003) — No primeiro dia, nos distritos de Zhongzheng e Xinyi, Qi Jiawei e A-Mei assinaram como testemunhas.
+
+[^32]: [Base de Dados de Regulamentações Nacionais: Lei de Reprodução Assistida](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070024) — Disposições vigentes (alteradas em 3 de janeiro de 2018), condições de aplicação dos artigos 2 e 11.
+
+[^33]: [Legislatura: O Executivo solicita a análise da "Proposta de Alteração da Lei de Reprodução Assistida"](https://ppg.ly.gov.tw/ppg/bills/201110179440000/details) — O status da proposta é encaminhado para revisão (dados coletados em 30 de dezembro de 2025). Para sessões de reuniões, consulte a [API de Dados de Reunião da Legislatura](https://ly.govapi.tw/v2/meets?%E5%B1%86=11&q=%22%E4%BA%BA%E5%B7%A5%E7%94%9F%E6%AE%96%E6%B3%95%22); os dados estão atualizados até 21 de dezembro de 2026, sendo a sessão mais recente do dia 16 de julho.

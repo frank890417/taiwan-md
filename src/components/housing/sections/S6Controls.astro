@@ -7,6 +7,7 @@
  * 另有三張數字卡：不動產貸款占總放款的現值、近期高點、歷史高點。
  * 波次與放寬次數由 credit-controls.json 的 wave 欄位判定：wave 為「第 1 到 7 度」是收緊，其餘 round=2 的規定是放寬。
  */
+import { pickLoc } from '../../../i18n/overlay';
 import TrendLine from '../charts/TrendLine.astro';
 import DotRows from '../charts/DotRows.astro';
 import { housingHome } from '../../../i18n/housing-home';
@@ -35,7 +36,6 @@ const { lang } = Astro.props;
 const T = housingHome(lang);
 const S = T.s6;
 const zh = lang === 'zh-TW';
-const L = zh ? 'zh' : 'en';
 
 // ── 管制事件 ────────────────────────────────────────────
 const ctl = getTable('credit-controls', 'selective-credit-controls-timeline');
@@ -88,7 +88,7 @@ const ltv = getTable('lending', 'restricted-loan-average-ltv');
 const second = ltv.rows.find((r: any) => /第 2 戶/.test(r.key));
 const dotRows = ltv.rows.map((r: any) => ({
   id: r.key,
-  label: r.name[L] ?? r.name.en ?? r.name.zh,
+  label: pickLoc(r.name, lang),
   values: [r.preControlPct, r.aug2024Pct, r.feb2026Pct],
   cap: r.capPct ?? null,
   highlight: r === second,

@@ -1,173 +1,175 @@
 ---
-title: 'Como ler o mapa de Taiwan: da batata-doce ao satélite em quatrocentos anos'
-description: 'Em 1554, um cartógrafo português desenhou numa folha de oito pergaminhos uma ilha nebulosa chamada «I. Fremosa». Ele nunca pisou naquela ilha. Quatrocentos e setenta anos depois, o que o Google Maps mostra de Taiwan depende do país em que você está — isto não é um problema técnico, é político.'
-date: '2026-04-07'
-author: 'Taiwan.md'
+title: 'Como ler os mapas de Taiwan: quatro séculos da batata-doce aos satélites'
+description: 'Em 1554, um cartógrafo português desenhou uma ilha vaga chamada "I. Fremosa" em oito pergaminhos. Ele nunca pisou na ilha. 470 anos depois, o que o Google Maps mostra de Taiwan depende de onde você está — isso não é uma questão técnica, é política.'
+date: 2026-04-07
 category: 'Geography'
-subcategory: '地理概論'
 tags:
-  - Geografia
-  - Mapas
-  - Taiwan
-  - Cinco grandes formas de relevo
-  - Batata-doce
-  - Mapas históricos
-  - Kangxi
-  - Povos indígenas
-  - Kinmen
-  - Matsu
-  - Território
-  - Mapas digitais
-readingTime: '10'
-lastVerified: '2026-04-07'
-lastHumanReview: 'true'
+  [
+    'Geografia',
+    'Mapas',
+    'Taiwan',
+    'Cinco Grandes Formações Geográficas',
+    'Batata-doce',
+    'Mapas Históricos',
+    'Kangxi',
+    'Povos Indígenas',
+    'Kinmen',
+    'Matsu',
+    'Território',
+    'Mapas Digitais',
+  ]
+subcategory: '地理概論'
+author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-04-07
+lastHumanReview: true
+readingTime: 10
 translatedFrom: 'Geography/台灣地圖怎麼讀.md'
-sourceCommitSha: '4b6d28c54'
-sourceContentHash: 'sha256:098044cbe17d84d6'
-sourceBodyHash: 'sha256:0dee5d4db7ae7893'
-translatedAt: '2026-07-25T01:31:54+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:783331623e08145d'
+sourceBodyHash: 'sha256:c02d04b140031bb1'
+translatedAt: '2026-12-24T03:44:50+08:00'
 ---
 
-> **Visão geral em 30 segundos:** O mapa de Taiwan não é apenas geografia; é a evidência de quatrocentos anos de diferentes olhares sobre «como se vê esta ilha». Em 1554, os portugueses desenharam a nebulosa «I. Fremosa»; em 1714, Kangxi enviou jesuítas para mapear, mas o resultado cobriu apenas a metade ocidental — o lado oriental era território indígena, fora do alcance do imperador, logo não se desenhava; na era japonesa, a triangulação produziu o mapa topográfico mais preciso de toda a ilha; hoje, o Taiwan que você vê no Google Maps muda conforme o país onde você está — isso não é tecnologia, é política. O mapa nunca apenas apresenta o relevo; ele apresenta o poder.
+> **Resumo em 30 segundos:** Os mapas de Taiwan não são apenas geografia; são evidências de como diferentes pessoas "viram esta ilha" ao longo de quatrocentos anos. Em 1554, os portugueses desenharam uma vaga "I. Fremosa"; em 1714, o imperador Kangxi enviou jesuítas para mapear a ilha, mas o resultado mostrou apenas a metade oeste — o leste pertencia aos povos indígenas e o imperador não tinha controle sobre lá, por isso não foi desenhado; durante o período de ocupação japonesa, utilizou-se a triangulação para criar mapas topográficos precisos de toda a ilha; hoje, o Taiwan que você vê no Google Maps na China é diferente do que vê em Taipé. Mapas nunca servem apenas para apresentar o relevo; eles apresentam o poder.
 
-Em 1554, Lopo Homem, cartógrafo-mor do rei de Portugal, desenhou numa carta-mundo composta por oito peles de pergaminho uma ilha situada ao largo da costa sudeste da China, assinalada como «I. Fremosa»[^1]. Ele nunca lá estivera. As frotas que faziam a rota do Japão avistaram-na de longe, do mar. A forma da ilha não lembrava uma batata-doce nem uma baleia; parecia antes uma existência incerta.
+Em 1554, o cartógrafo oficial do rei de Portugal, Lopo Homem, desenhou em um mapa-múndi composto por oito pergaminhos uma ilha localizada no Mar da China Oriental, marcada como "I. Fremosa"[^1]. Ele nunca esteve lá. A viu de longe, do mar, enquanto as frotas viajavam para o Japão. O formato da ilha não parecia uma batata-doce nem uma baleia; parecia mais uma existência incerta.
 
-O historiador taiwanês Cao Yong-he (曹永和) viria a confirmar, mais tarde, que esta é a primeira vez que Taiwan surge em qualquer mapa-mundo[^1]. Naquele ano, os povos indígenas da ilha não sabiam que tinham sido inscritos nos pergaminhos dos europeus.
+O historiador taiwanês Tsao Yung-ho (曹永和) verificou posteriormente que esta foi a primeira vez que Taiwan apareceu em qualquer mapa-múndi[^1]. Naquele ano, os povos indígenas da ilha não sabiam que haviam sido desenhados nos pergaminhos dos europeus.
 
-Um mapa é um modo de olhar. Quem desenha, para quem desenha e o que se _deixa de_ desenhar explicam mais do que o próprio traço.
+Um mapa é uma forma de observar. Ver quem desenha, para quem desenha e o que deixa de desenhar explica muito mais do que o que foi efetivamente desenhado.
 
-## Uma ilha, dois nomes, quinhentos anos de forma
+## Uma ilha, dois nomes, quinhentos anos de formato
 
-Com que se parece Taiwan? Pergunte a um taiwanês; a maioria dirá «batata-doce»[^2].
+Com o que Taiwan se parece? Muitos taiwaneses diriam "batata-doce"[^2].
 
-A metáfora da batata-doce (em taiwanês _han-tsî_) não é apenas morfológica. Os primeiros imigrantes que cruzaram o «Fosso Negro» (海峽黑水溝) para ganhar a vida em Taiwan descobriram que a batata-doce era a cultura que melhor sobrevivia: cresce em solo pobre, pede pouca água, desenvolve-se debaixo da terra sem medo dos tufões. Os taiwaneses auto-denominam-se «filhos da batata-doce» (番薯仔), o que encerra a ideia: somos tão resistentes quanto ela[^2].
+A metáfora da batata-doce (em taiwanês _han-tsî_) vai além do formato. Quando os primeiros imigrantes cruzaram o "Canal Negro" (_Heishuigou_) para buscar a vida em Taiwan, a batata-doce era a cultura mais fácil de sobreviver: cresce em solos pobres, não precisa de muita água e, por crescer debaixo da terra, não teme os tufões. Os taiwaneses chamam a si mesmos de "batatinhas" (_fanshu-zai_), o que carrega o significado implícito de: somos resilientes como a batata-doce[^2].
 
-Mas essa auto-identificação é tardia. A historiadora Hsu Hsueh-chi (許雪姬) aponta que «filhos da batata-doce» como designação colectiva só aparece na época colonial japonesa — taiwaneses que trabalhavam noutros territórios japoneses usavam o termo para se distinguir dos locais[^2].
+Mas a autoidentificação com a batata-doce surgiu tardiamente. A historiadora Hsu Hsueh-chi (許雪姬) aponta que o termo "batatinhas" como autodenominação coletiva surgiu apenas durante o período de ocupação japonesa — taiwaneses que trabalhavam em outras regiões sob domínio japonês usavam esse termo para se distinguir dos habitantes locais[^2].
 
-A forma mais antiga é a baleia. Os literatos antigos chamavam a Taiwan «Ilha Kun» (鯤島). _Kun_ é o peixe gigante do _Zhuangzi_, «cujos milhares de li de extensão ninguém sabe»[^3]. Em 2005, o Museu da Literatura de Taiwan escreveu num anúncio: «Uma grande baleia jaz deitada no oceano da Ásia Oriental.» O artista indígena Chen Kang-yi (陳剛誼) desenhou uma bandeira em que Taiwan é uma baleia a saltar do mar[^3].
+Um formato ainda mais antigo é o da baleia. Intelectuais antigos chamavam Taiwan de "Ilha Kun" (_Kundo_). _Kun_ é o peixe gigante mencionado no _Zhuangzi_, cujo tamanho é "desconhecido por milhares de quilômetros"[^3]. Em 2005, um texto publicitário do Museu da Literatura de Taiwan escreveu: "Uma grande baleia repousa sobre o oceano do Leste Asiático". O artista indígena Chen Kang-yi (陳剛誼) desenhou uma bandeira onde Taiwan é uma baleia saltando do mar[^3].
 
-A batata-doce é metáfora de sobrevivência. A baleia é metáfora de subjetividade. O mesmo contorno; quem olha diferente, vê sentido diferente.
+A batata-doce é a metáfora da sobrevivência. A baleia é a metáfora da subjetividade. O mesmo contorno, dependendo de quem olha, assume significados diferentes.
 
-Em números, a ilha principal de Taiwan mede 394 km de norte a sul, 144 km na largura máxima, 35 808 km² de área[^4] — sensivelmente o tamanho dos Países Baixos, mas dois terços são montanha.
+Em números, a ilha principal de Taiwan tem 394 km de norte a sul, 144 km de largura máxima e uma área de 35.808 km²; dois terços do lado leste são majoritariamente montanhosos[^4].
 
-## O meio mapa de Kangxi
+## O mapa parcial de Kangxi
 
-Na primavera de 1714, três jesuítas franceses partiram de Xiamen (廈門) com a missão de levantar Taiwan para o imperador Kangxi[^5]. Levavam instrumentos astronómicos e a técnica de triangulação — era a primeira vez que a China usava um sistema de coordenadas geodésicas para cartografar o território inteiro, no projecto _Huangyu Quanlan Tu_ (皇輿全覽圖)[^5].
+Na primavera de 1714, três jesuítas franceses partiram de Xiamen em um navio, com a missão de mapear Taiwan para o imperador Kangxi[^5]. Eles levaram instrumentos de observação astronômica e técnicas de triangulação — este foi o primeiro projeto "Huangyu Quanlan Tu" (Mapa Completo do Império) na história da China a usar um sistema de coordenadas de latitude e longitude para mapear o país[^5].
 
-Começaram por Penghu (澎湖), seguiram para a prefeitura de Taiwan (hoje Tainan). Percorreram a planície ocidental, as colinas, os sopés. E pararam.
+Eles mediram primeiro Penghu e depois foram para Taiwan-fu (atual Tainan). Percorreram as planícies ocidentais, colinas e sopés de montanhas. Então, eles pararam.
 
-O mapa final de Taiwan continha apenas a **metade ocidental**[^5]. O lado oriental ficou em branco.
+O mapa de Taiwan entregue ao final mostrava apenas a **metade oeste**[^5]. O leste era um vazio branco.
 
-Não era incapacidade técnica. O jesuíta Ferdinand Verbiest (馮秉正) sabia perfeitamente que a soberania Qing só alcançava a planície ocidental; o leste era domínio dos povos indígenas, fora do controlo imperial, logo não havia necessidade de o cartografar[^5].
+Não porque eles não conseguissem desenhar. Mas porque o jesuíta Feng Bing-zheng (馮秉正) sabia claramente que: o poder de governança do Império Qing estendia-se apenas até as planícies ocidentais; o leste era o território dos povos indígenas, um lugar onde o imperador não tinha controle e, portanto, não precisava ser desenhado[^5].
 
-> Este é um mapa do poder, não da geografia. O vazio não é «desconhecido»; é «não meu».
+> Este é um mapa de poder, não um mapa geográfico. O vazio não é "desconhecido", é "não é meu".
 
-Esse meio mapa ecoa uma política anterior: a demarcação Han-Fan (漢番分界) da dinastia Qing, que usava aterros (_tuniu_, 土牛) e valas para marcar a linha no terreno, e uma linha vermelha no mapa — a «linha vermelha dos aterros» (土牛紅線)[^6]. A oeste da linha vermelha, os han podiam cultivar; a leste, as terras altas dos indígenas. Com o tempo, a linha foi empurrada montanha adentro; linhas antigas e novas sobrepunham-se no mapa, criando um registo visual da expansão imperial[^6].
+Este mapa parcial ecoava um sistema anterior: a dinastia Qing implementou uma política de separação entre Han e povos indígenas em Taiwan, marcando fronteiras no solo com montes de terra (_tuniu_) e valas, que nos mapas eram indicados por linhas vermelhas — a "Linha Vermelha do Monte de Terra" (_tuniu hongxian_)[^6]. A oeste da linha vermelha estavam as planícies que os Han podiam cultivar; a leste, as montanhas dos povos indígenas. Posteriormente, as fronteiras foram empurrando-se continuamente para dentro das montanhas, e as novas e velhas linhas vermelhas sobrepunham-se nos mapas, formando um registro visual da expansão imperial[^6].
 
-Vestígios dessa linha vermelha ainda se encontram ao longo da actual Provincial Highway 3 (台三線)[^7].
+Vestígios dessa linha vermelha ainda podem ser encontrados ao longo da Rodovia Provincial 3 de Taiwan[^7].
 
-## A triangulação dos japoneses
+## A triangulação japonesa
 
-Após receber Taiwan em 1895, uma das primeiras medidas do Japão foi mapear[^8].
+Após a ocupação japonesa em 1895, uma das primeiras coisas feitas foi o levantamento topográfico[^8].
 
-Até 1903, o Departamento de Levantamento do Exército Japonês já tinha concluído 147 folhas nas escalas 1:50 000 e 1:20 000, cobrindo toda a faixa costeira[^8]. Em 1909, a rede de triangulação cobria a ilha inteira. Mais tarde introduziram a fotogrametria aérea — técnicas testadas com sucesso em Taiwan e depois generalizadas como padrão internacional de cartografia[^8].
+Até 1903, o departamento de cartografia do Exército Japonês já havia completado 147 mapas nas escalas 1:50.000 e 1:20.000, cobrindo toda a zona costeira da ilha[^8]. Em 1909, uma rede completa de triangulação cobria todo o território de Taiwan. Posteriormente, introduziram a fotografia aérea e a fotogrametria — tecnologias que, após serem testadas com sucesso em Taiwan, tornaram-se padrões internacionais de cartografia[^8].
 
-Estudiosos avaliam: «O levantamento cartográfico do período colonial japonês foi a força motriz decisiva para o desenvolvimento da cartografia moderna e dos mapas temáticos em Taiwan.»[^8]
+Acadêmicos avaliam: "O mapeamento durante o período colonial japonês foi o motor crucial para o desenvolvimento da cartografia moderna e dos mapas temáticos em Taiwan."[^8]
 
-O mapa japonês de Taiwan contrasta nitidamente com o meio mapa de Kangxi. Não porque respeitassem mais o leste — pelo contrário, o Japão usou a militarizada «linha de postos avançados» (隘勇線) para avançar sistematicamente nas áreas montanhosas, incorporando os territórios indígenas ao mapa imperial[^9]. Mas, desta vez, **desenharam tudo**. O pressuposto do domínio é medir; o pressuposto de medir é ver.
+Os mapas de Taiwan desenhados pelos japoneses contrastam fortemente com o mapa parcial de Kangxi. Não porque eles respeitassem mais o leste — pelo contrário, os japoneses avançaram sistematicamente pelas áreas montanhosas usando uma "Linha de Defesa" (_Aiyongxian_) militarizada, incorporando o território dos povos indígenas ao mapa do império[^9]. Mas desta vez, eles **desenharam tudo**. O pré-requisito do domínio é a medição; o pré-requisito da medição é o ato de ver.
 
-## Cinco grandes formas de relevo: cinco mundos numa ilha
+## Cinco grandes formações geográficas: cinco mundos em uma ilha
 
-A educação geográfica de Taiwan divide a ilha principal em cinco grandes formas de relevo[^10]:
+A educação geográfica de Taiwan divide a ilha principal em cinco grandes formações[^10]:
 
-**Montanhas** — cerca de 31 % da área. Cinco cordilheiras paralelas correm no sentido norte-sul — de oeste para leste: Cordilheira de Alishan (阿里山山脈), Cordilheira de Yushan (玉山山脈), Cordilheira Central (中央山脈), Cordilheira de Xueshan (雪山山脈), Cordilheira Costeira (海岸山脈). Yushan (玉山), com 3 952 m, é o pico mais alto do nordeste da Ásia. Mais de duzentos cumes acima de 3 000 m comprimem-se nesta ilha de menos de quarenta mil km²[^10].
+**Montanhas** ocupam cerca de 31% da ilha. Cinco cadeias montanhosas correm paralelamente de norte a sul — de oeste para leste: Cordilheira de Alishan, Cordilheira de Yushan, Cordilheira Central, Cordilheira de Xueshan e Cordilheira Costeira. O Monte Yushan, com 3.952 metros, é o pico mais alto do Leste Asiático. Mais de duzentas montanhas com mais de 3.000 metros estão espremidas nesta ilha de menos de 40.000 km²[^10].
 
-**Colinas** — cerca de 24 %, espalhadas entre montanhas e planícies. As colinas de Miaoli (苗栗丘陵) e Zhunan (竹南丘陵) são exemplos típicos.
+**Colinas** ocupam cerca de 24%, espalhadas entre as montanhas e as planícies. As colinas de Miaoli e Zhunan são exemplos típicos.
 
-**Planalto** — cerca de 10 % — topos planos, orlas inclinadas. Planalto de Linkou (林口台地), Planalto de Taoyuan (桃園台地), Planalto de Dadu (大肚台地); cada planalto tem a sua história de abertura.
+**Platôs (Terras Elevadas)** ocupam cerca de 10% — terrenos com o topo plano e encostas ao redor. Os platôs de Linkou, Taoyuan e Dadu possuem cada um sua própria história de desenvolvimento.
 
-**Planícies** — cerca de 24 %, concentradas a oeste. A Planície de Chianan (嘉南平原), com 4 500 km², é a maior; segue-se a Planície de Pingtung (屏東平原); a Planície de Yilan (宜蘭平原) fica isolada, cercada de montanhas. 90 % da população de Taiwan vive nas planícies e bacias ocidentais[^10].
+**Planícies** ocupam cerca de 24%, concentradas no oeste. A Planície de Jianan, com 4.500 km², é a maior; seguida pela Planície de Pingtung; a Planície de Yilan é cercada por montanhas, formando um mundo independente. 90% da população de Taiwan vive nas planícies e bacias do oeste[^10].
 
-**Bacias** — cerca de 11 %. A Bacia de Taichung (台中盆地), 380 km², é a maior; a Bacia de Taipei (台北盆地), 200 km², a mais conhecida; o grupo de bacias de Puli (埔里盆地群) fica rodeado de montanhas.
+**Bacias** ocupam cerca de 11%. A Bacia de Taichung (380 km²) é a maior; a Bacia de Taipé (200 km²) é a mais famosa; o grupo de bacias de Puli é cercado por montanhas.
 
-Dois terços são montanha, um terço abriga nove décimos das pessoas. Essa proporção, por si só, explica muito de Taiwan: por que a densidade populacional a leste é tão baixa, por que o tráfego a oeste é tão intenso, por que a maioria dos povos indígenas vive nas montanhas.
+Dois terços são montanhas, mas um terço abriga 90% da população[^4]. Essa proporção explica muito sobre Taiwan: por que a densidade populacional no leste é tão baixa, por que o trânsito no oeste é tão congestionado e por que a maioria dos povos indígenas vive nas montanhas.
 
-## A linha que não existe
+## Linhas inexistentes
 
-A mais importante linha no mapa de Taiwan, segundo a versão oficial, **não existe**.
+A linha cartográfica mais importante de Taiwan tem uma explicação oficial: ela não existe.
 
-Em 1955, o general da Força Aérea dos EUA Benjamin O. Davis Jr. traçou uma «linha média» no meio do Estreito de Taiwan, como fronteira prática para aeronaves dos dois lados[^11]. Em 2019, o Ministério da Defesa Nacional de Taiwan publicou as coordenadas dessa linha: norte em 27° N, 122° E; sul em 23° N, 118° E[^11]. Mas o Ministério dos Negócios Estrangeiros da China sustenta que a linha média do estreito nunca existiu.
+Em 1955, o general da Força Aérea dos EUA, Benjamin O. Davis Jr., desenhou uma "Linha Central" no meio do estreito de Taiwan como uma fronteira prática para aeronaves militares dos dois lados[^11]. O Ministério da Defesa de Taiwan publicou as coordenadas desta linha em 2019: começando ao norte em 27°N, 122°E e indo até o sul em 23°N, 118°E[^11]. No entanto, a posição do Ministério das Relações Exteriores da China é que a Linha Central do estreito nunca existiu.
 
-Outra linha invisível é a Zona de Identificação de Defesa Aérea (ADIZ). A ADIZ de Taiwan foi traçada pelos EUA em 1954, e a sua extensão chega a cobrir o espaço aéreo de Fujian, Zhejiang e Jiangxi, na China continental[^12]. Em 2013, a China declarou a sua própria ADIZ, sobrepondo-se à de Taiwan. ADIZ não é espaço aéreo soberano, não há tratado internacional que a defina, nenhuma organização internacional a reconhece — mas todos os dias há aviões a descolar por causa dela[^12].
+Outra linha invisível é a Zona de Identificação de Defesa Aérea (ADIZ). A ADIZ de Taiwan foi traçada pelos militares dos EUA em 1954, e seu alcance estende-se até o espaço aéreo de Fujian, Zhejiang e Jiangxi, na China continental[^12]. Em 2013, a China anunciou sua própria ADIZ, que se sobrepõe à de Taiwan. A ADIZ não é espaço aéreo soberano; não há tratados internacionais que a definam ou organizações internacionais que a reconheçam — mas aviões decolam por causa dela todos os dias[^12].
 
-> Uma linha nunca assinada e uma zona nunca definida compõem a rotina mais real deste mar.
+> Uma linha que nunca foi assinada e uma zona que nunca foi definida constituem o cotidiano mais real desta região marítima.
 
-Todo o Estreito de Taiwan assenta na plataforma continental asiática, com profundidade quase nunca superior a 150 m[^13] — visto do relevo submarino, a água entre Taiwan e a China continental é apenas uma fina camada. Kinmen (金門) dista 1,8 km da ilha continental de Dadan (大嶝), mas 210 km de Taiwan[^14]. Matsu (馬祖) fica a 9 km da costa chinesa e a 211 km de Taiwan[^15]. No mapa, estas duas «ilhas afastadas de Taiwan» estão mais perto da China do que de Taiwan.
+Todo o estreito de Taiwan assenta-se sobre a plataforma continental asiática, com profundidades que raramente excedem 150 metros[^13] — do ponto de vista da topografia submarina, a água entre Taiwan e a China continental é apenas uma fina camada. Kinmen está a apenas 1,8 km da ilha chinesa de Dacheng (Dàdēng)[^14], mas a 210 km da ilha principal de Taiwan. Matsu está a 9 km da costa da China e a 211 km da ilha principal de Taiwan[^15]. No mapa, essas duas "ilhas periféricas de Taiwan" estão mais próximas da China do que de Taiwan.
 
-## Onde você está decide a cara do mapa
+## Onde você está determina como o mapa se parece
 
-Em 2005, o Google Maps entrou no ar. Taiwan aparecia com cor distinta da China, e internautas chineses lançaram boicote[^16].
+Em 2005, o Google Maps foi lançado. Taiwan era marcada no mapa com uma cor independente da China, o que gerou boicotes por parte de internautas chineses[^16].
 
-Hoje a solução do Google Maps é: consoante o país do utilizador, exibe versões diferentes. A fronteira que se vê em Taiwan não é a mesma que se vê na China. Zonas disputadas são marcadas a tracejado cinzento — mas o que conta como «zona disputada» é em si disputado[^16].
+Hoje, a solução do Google Maps é: exibir versões diferentes dependendo do país do usuário. As fronteiras vistas em Taiwan são diferentes das vistas na China. Fronteiras em áreas de disputa são marcadas com linhas pontilhadas cinzas — mas o que constitui uma "área de disputa" é, por si só, objeto de disputa[^16].
 
-«A cartografia digital é uma forma de _soft power_. As plataformas de mapas normalizam visualmente as reivindicações territoriais, fazendo-as parecer evidentes. Uma fronteira traçada no mapa com traço firme e cor viva transforma-se, na mente do observador, de «reivindicação em disputa» em «facto consumado».»[^16]
+"O mapeamento digital é um _soft power_. As plataformas de mapas normalizam reivindicações territoriais visualmente, fazendo com que pareçam óbvias. Uma fronteira desenhada de forma sólida e vibrante em um mapa transforma, na mente do observador, uma 'reivindicação em disputa' em um 'fato estabelecido'."[^16]
 
-O Centro de Levantamento Cartográfico Nacional (國土測繪中心), subordinado ao Ministério do Interior, iniciou em 2007 a construção do «Mapa Electrónico Universal de Taiwan» (台灣通用電子地圖), concluindo em 2011 a cobertura total de Taiwan, Penghu, Kinmen e Matsu[^17]. É a infraestrutura cartográfica própria de Taiwan — uma afirmação silenciosa de soberania.
+O Centro de Mapeamento Nacional de Taiwan (vinculado ao Ministério do Interior) começou a construir o "Mapa Eletrônico Geral de Taiwan" em 2007, completando a cobertura total de Taiwan, Penghu, Kinmen e Matsu em 2011[^17]. Esta é a própria infraestrutura cartográfica de Taiwan — uma afirmação silenciosa de soberania.
 
-## O modo de Cao Yong-he olhar mapas
+## A forma como Tsao Yung-ho vê os mapas
 
-O historiador Cao Yong-he (曹永和), que dedicou a vida aos mapas antigos de Taiwan, propôs em 1990 o conceito de «História da Ilha de Taiwan» (台灣島史): tomar a própria ilha como sujeito e observar como diferentes culturas nela interagiram em cada época[^18].
+O historiador Tsao Yung-ho, que dedicou a vida ao estudo dos mapas antigos de Taiwan, propôs em 1990 o conceito de "História da Ilha de Taiwan": usar a própria ilha como sujeito para observar como várias culturas interagiram nela em diferentes períodos[^18].
 
-Dominava oito línguas — inglês, japonês, francês, alemão, espanhol, português, latim e neerlandês antigo[^18] — porque para ler as anotações nos mapas é preciso saber a língua de quem os desenhou.
+Ele domina oito línguas: inglês, japonês, francês, alemão, espanhol, português, latim e holandês antigo[^18] — porque para entender as anotações naqueles mapas, você precisa saber o que quem os desenhou estava dizendo.
 
-Outro investigador, Wang Chia-hsiang (王家祥), levou vinte anos a escrever _Taiwan nos Mapas Antigos do Mundo_ (《世界古地圖中的台灣》), rastreando em bibliotecas e museus globais a evolução da imagem de Taiwan na cartografia histórica[^19]. O seu enquadramento é: o mapa não regista apenas a forma de Taiwan; regista **como o mundo viu Taiwan**.
+Outro pesquisador, Wang Chia-hsiang (王家祥), passou vinte anos escrevendo _Taiwan nos Mapas Antigos do Mundo_, rastreando a evolução da imagem de Taiwan em mapas de diversas eras através de grandes bibliotecas e museus globais[^19]. Sua premissa é: o mapa não apenas registra como Taiwan se parece, ele registra **como o mundo vê Taiwan**.
 
-Do pergaminho de Lopo Homem em 1554 ao Google Maps no seu telemóvel em 2026, cada mapa de Taiwan é a projecção de um ângulo de visão. Batata-doce e baleia veem a mesma ilha, mas quem olha não é o mesmo. O vazio a leste da linha vermelha e o tracejado da zona de identificação aérea dizem a mesma coisa: no mapa, desenhar ou não desenhar nunca foi por não se conseguir desenhar.
+Desde o mapa de pergaminho de Lopo Homem em 1554 até o Google Maps no seu celular em 2026, cada mapa de Taiwan é uma projeção de um ponto de vista. A batata-doce e a baleia veem a mesma ilha, mas quem olha é diferente. O vazio ao leste da linha vermelha e as linhas pontilhadas da ADIZ dizem a mesma coisa: o fato de algo ser desenhado ou não em um mapa nunca é por incapacidade de desenhá-lo.
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [As cinco grandes formas de relevo e a estrutura geográfica de Taiwan](/pt/geography/taiwan-five-major-landforms-and-geographic-structure) — génese geológica e distribuição detalhada das cinco formas de relevo
-- [Tectónica de placas e actividade sísmica em Taiwan](/pt/geography/tectonic-plates-and-seismic-activity) — por que Taiwan tem tantas montanhas: a colisão entre a Placa do Mar das Filipinas e a Placa Eurasiática
-- [Período Holandês-Espanhol-Koxinga](/pt/history/dutch-spanish-and-koxinga-era) — 1624-1683, a era em que europeus produziram os primeiros mapas detalhados de Taiwan
-- [Ilhas e cultura marítima](/pt/geography/offshore-islands-and-maritime-culture) — Kinmen, Matsu, Penghu: nos mapas, as «ilhas de Taiwan» mais distantes de Taiwan e mais próximas da China
+- [As cinco grandes formações geográficas e a estrutura geográfica de Taiwan](/pt/geography/taiwan-five-major-landforms-and-geographic-structure) — Origens geológicas e distribuição detalhada das cinco formações.
+- [Movimentos tectônicos e atividade sísmica em Taiwan](/pt/geography/tectonic-plates-and-seismic-activity) — Por que Taiwan tem tantas montanhas: a colisão entre a Placa do Mar das Filipinas e a Placa Euroasiática.
+- [Período Holandês e de Zheng Chenggong](/pt/history/dutch-spanish-and-koxinga-era) — 1624-1683, a era em que os europeus começaram a desenhar mapas detalhados de Taiwan.
+- [Ilhas periféricas e cultura marítima](/pt/geography/offshore-islands-and-maritime-culture) — Kinmen, Matsu, Penghu: o "Taiwan" que no mapa está mais longe de Taiwan e mais perto da China.
 
 ## Referências
 
-[^1]: [Portuguese discovery and naming of the Formosa Island — Academia.edu](https://www.academia.edu/71362550/Portuguese_discovery_and_naming_of_the_Formosa_Island_1510_1624_A_history_based_on_maps_rutters_and_other_documents) — Artigo académico que atesta o mapa de Lopo Homem de 1554 como a primeira ocorrência de Taiwan num mapa-mundo, confirmado por Cao Yong-he.
+[^1]: [Portuguese discovery and naming of the Formosa Island — Academia.edu](https://www.academia.edu/71362550/Portuguese_discovery_and_naming_of_the_Formosa_Island_1510_1624_A_history_based_on_maps_rutters_and_other_documents) — Artigo acadêmico que comprova que o mapa de Lopo Homem de 1554 é a primeira aparição de Taiwan em um mapa-múndi, conforme confirmado por Tsao Yung-ho.
 
-[^2]: [Batata-doce (filhos da) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%95%AA%E8%96%AF%E4%BB%94) — Origem histórica da auto-designação «filhos da batata-doce» pelos taiwaneses; investigação de Hsu Hsueh-chi sobre o surgimento na época colonial japonesa.
+[^2]: [Fanshu-zai (Batatinhas) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%95%AA%E8%96%AF%E4%BB%94) — Origens históricas do termo "fanshu-zai" usado pelos taiwaneses; pesquisa de Hsu Hsueh-chi sobre a origem no período japonês.
 
-[^3]: [Nascidos em Taiwan, quantas histórias de Taiwan e baleias já ouvimos? — StoryStudio](https://storystudio.tw/article/gushi/whale-story-and-tw) — Do antigo nome «Ilha Kun» à baleia da bandeira independentista, obra de Chen Kang-yi.
+[^3]: [Nós, nascidos em Taiwan, quantos contos de baleias e Taiwan já ouvimos? — StoryStudio](https://storystudio.tw/article/gushi/whale-story-and-tw) — Da imagem antiga de "Ilha Kun" à imagem da baleia como símbolo de independência, obra de Chen Kang-yi.
 
-[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Dados geográficos básicos de Taiwan: área 35 808 km², extensão N-S 394 km, E-O 144 km.
+[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Dados geográficos básicos: área da ilha principal 35.808 km², norte-sul 394 km, leste-oeste 144 km; dois terços do leste são montanhosos, 90% da população vive nas planícies ocidentais.
 
-[^5]: [Mapa Panorâmico Imperial de Kangxi — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E7%86%99%E7%9A%87%E8%BC%BF%E5%85%A8%E8%A6%BD%E5%9C%96) — 1708-1718, jesuítas encarregues do levantamento nacional; Taiwan só teve a metade ocidental cartografada, com o seu significado político.
+[^5]: [Mapa de Kangxi (Huangyu Quanlan Tu) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E7%86%99%E7%9A%87%E8%BC%BF%E5%85%A8%E8%A6%BD%E5%9C%96) — O processo histórico e o significado político dos jesuítas encarregados de mapear o país entre 1708-1718, resultando em um mapa que mostrava apenas a metade oeste de Taiwan.
 
-[^6]: [Mapa da fronteira Han-Fan de Taiwan — Acervo do Instituto de História e Filologia, Academia Sinica](https://museum.sinica.edu.tw/collection/19/item/75/) — Originais dos mapas de demarcação Qing, significado cartográfico da linha vermelha dos aterros.
+[^6]: [Mapa de Fronteira Han-Indígena da Dinastia Qing — Acervo do Instituto de História e Filologia da Academia Sinica](https://museum.sinica.edu.tw/collection/19/item/75/) — Original do mapa de fronteira da dinastia Qing, o significado cartográfico da "Linha Vermelha do Monte de Terra".
 
-[^7]: [Na Provincial Highway 3 há mesmo três «linhas» — Mata Taiwan](https://www.matataiwan.com/2016/05/25/the-3rd-taiwan-provincial-road/) — Vestígios da linha vermelha dos aterros ao longo da actual Provincial Highway 3, posição e contexto.
+[^7]: [Existem realmente três "linhas" na Rodovia Provincial 3 — Mata Taiwan](https://www.matataiwan.com/2016/05/25/the-3rd-taiwan-provincial-road/) — A localização e o contexto dos vestígios da Linha Vermelha do Monte de Terra ao longo da moderna Rodovia Provincial 3.
 
-[^8]: [Mapping Taiwan under Japanese Rule — Academia.edu](https://www.academia.edu/33234924/Mapping_Taiwan_under_Japanese_Rule) — História cartográfica do período colonial: 147 folhas em 1903, rede de triangulação completa em 1909, pioneirismo da fotogrametria aérea.
+[^8]: [Mapping Taiwan under Japanese Rule — Academia.edu](https://www.academia.edu/33234924/Mapping_Taiwan_under_Japanese_Rule) — História do mapeamento durante a ocupação japonesa: 147 mapas em 1903, conclusão da triangulação em 1909 e pioneirismo na fotografia aérea.
 
-[^9]: [Linha de postos avançados — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9A%98%E5%8B%87%E7%B7%9A) — O governo colonial japonês usou a linha de postos avançados militarizada para incorporar sistematicamente os territórios indígenas de montanha.
+[^9]: [Linha de Defesa (Aiyongxian) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9A%98%E5%8B%87%E7%B7%9A) — O governo colonial japonês avançou sistematicamente sobre os territórios montanhosos dos povos indígenas usando o sistema militarizado de _Aiyongxian_.
 
-[^10]: [As cinco grandes formas de relevo de Taiwan — TMRC, Departamento de Educação de Taipei](https://tmrc.tiec.tp.edu.tw/HTML/RSR200811191906220FM/topographytaiwan/tai01.htm) — Classificação das cinco formas de relevo e proporções de área, recurso educativo.
+[^10]: [As cinco grandes formações geográficas de Taiwan — TMRC Departamento de Educação de Taipé](https://tmrc.tiec.tp.edu.tw/HTML/RSR200811191906220FM/topographytaiwan/tai01.htm) — Recurso educacional sobre a classificação e proporção de área das cinco formações geográficas de Taiwan.
 
-[^11]: [Taiwan Strait — Wikipedia (EN)](https://en.wikipedia.org/wiki/Taiwan_Strait) — Origem da linha média em 1955, publicação das coordenadas em 2019, negação chinesa da sua existência.
+[^11]: [Taiwan Strait — Wikipedia (EN)](https://en.wikipedia.org/wiki/Taiwan_Strait) — A origem da Linha Central do Estreito de Taiwan em 1955, a publicação das coordenadas em 2019 e a negação de sua existência pela China.
 
-[^12]: [Air Defense Identification Zone (Taiwan) — Wikipedia (EN)](https://en.wikipedia.org/wiki/Air_Defense_Identification_Zone_(Taiwan) — ADIZ de Taiwan traçada pelos EUA em 1954, extensão até ao espaço aéreo continental, ausência de base no direito internacional.
+[^12]: [Air Defense Identification Zone (Taiwan) — Wikipedia (EN)](https://en.wikipedia.org/wiki/Air_Defense_Identification_Zone_(Taiwan) — A ADIZ de Taiwan foi estabelecida pelos militares dos EUA em 1954, estendendo-se sobre o espaço aéreo da China continental, sem base no direito internacional.
 
-[^13]: [Marine Regions — Overlapping claim Taiwan](https://www.marineregions.org/eezdetails.php?mrgid=8321) — Profundidade da plataforma continental do Estreito de Taiwan e sobreposição de reivindicações de ZEE.
+[^13]: [Marine Regions — Overlapping claim Taiwan](https://www.marineregions.org/eezdetails.php?mrgid=8321) — Profundidade da plataforma continental do estreito de Taiwan e disputas de sobreposição de zonas econômicas.
 
-[^14]: [Kinmen, cada vez mais longe de Taiwan, cada vez mais perto de Xiamen — The Initium](https://theinitium.com/article/20151203-taiwan-kinmen01) — Ironia geográfica: Kinmen a 1,8 km de Dadan (China) e 210 km de Taiwan.
+[^14]: [Kinmen está cada vez mais longe de Taiwan e mais perto de Xiamen — The Initium](https://theinitium.com/article/20151203-taiwan-kinmen01) — A curiosidade geográfica de Kinmen estar a 1,8 km da ilha chinesa de Dacheng e a 210 km da ilha principal de Taiwan.
 
-[^15]: [Ilhas Matsu — Wikipedia](https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%A5%96%E5%88%97%E5%B3%B6) — Matsu a 9 km da costa chinesa, 211 km de Taiwan.
+[^15]: [Arquipélago de Matsu — Wikipedia](https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%A5%96%E5%88%97%E5%B3%B6) — Matsu está a 9 km da costa da China e a 211 km da ilha principal de Taiwan.
 
-[^16]: [When the Map Lies — GNLUCPIL](https://www.gnlucpil.com/post/when-the-map-lies-how-digital-cartography-shapes-territorial-claims) — Cartografia digital como _soft power_: como as plataformas de mapas normalizam visualmente as reivindicações territoriais.
+[^16]: [When the Map Lies — GNLUCPIL](https://www.gnlucpil.com/post/when-the-map-lies-how-digital-cartography-shapes-territorial-claims) — Mapeamento digital como _soft power_: como as plataformas de mapas visualizam e normalizam reivindicações territoriais.
 
-[^17]: [Centro de Levantamento Cartográfico Nacional, Ministério do Interior — História](https://www.nlsc.gov.tw/en/cp.aspx?n=2101) — Início em 2007 do Mapa Electrónico Universal de Taiwan, cobertura total em 2011, infraestrutura cartográfica nacional.
+[^17]: [Centro de Mapeamento Nacional do Ministério do Interior — Histórico](https://www.nlsc.gov.tw/en/cp.aspx?n=2101) — Infraestrutura cartográfica nacional: construção do Mapa Eletrônico Geral de Taiwan em 2007 e cobertura total em 2011.
 
-[^18]: [Cao Yong-he — Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9B%B9%E6%B0%B8%E5%92%8C) — Autodidacta, académico da Academia Sinica, poliglota de oito línguas, propôs o conceito de «História da Ilha de Taiwan» em 1990.
+[^18]: [Tsao Yung-ho — Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9B%B9%E6%B0%B8%E5%92%8C) — Acadêmico da Academia Sinica autodidata, poliglota em oito línguas, propôs o conceito de "História da Ilha de Taiwan" em 1990.
 
-[^19]: [Stepping onto the World Stage — Taiwan Panorama (EN)](https://www.taiwan-panorama.com/en/Articles/Details?Guid=72902122-4b8a-42d6-a8cd-ed66bdb3a601&CatId=7&postname=Stepping+onto+the+World+Stage-Taiwan+on+Old+Maps) — Wang Chia-hsiang, vinte anos a rastrear Taiwan nos mapas antigos do mundo: «o mapa regista como o mundo viu Taiwan».
+[^19]: [Stepping onto the World Stage — Taiwan Panorama (EN)](https://www.taiwan-panorama.com/en/Articles/Details?Guid=72902122-4b8a-42d6-a8cd-ed66bdb3a601&CatId=7&postname=Stepping+onto+the+World+Stage-Taiwan+on+Old+Maps) — Wang Chia-hsiang rastreou por vinte anos a imagem de Taiwan nos mapas antigos do mundo, "o mapa registra como o mundo vê Taiwan".

@@ -57,7 +57,7 @@ _Orang Kampung Halaman_ (《原鄉人》) adalah cerpen yang diciptakan Chung Li
 
 "Kampung Halaman" sebagai konsep spiritual, dalam penulisan Chung Li-ho memiliki dialektika unik: delapan tahun di "Tiongkok" tapi tidak merasa punya kepemilikan, pulang ke Meinong baru sadar, kampung halaman yang sesungguhnya adalah ikatan emosional terhadap tanah dan bahasa, bukan lokasi geografis. Temuan terbalik inilah yang membuat konsep "kampung halaman"-nya memiliki kedalaman filsafat yang unik dalam sastra Taiwan.
 
-Chung Li-ho menyunting naskah di ranjang sakit, ada ucapan terkenal "Aku ingin menulis habis hidupku, baru mati" (ucapan ini menunggu konfirmasi apakah ada catatan sumber primer).[^3]
+
 
 <!-- TODO: Tianjixing — Konfirmasi sumber asli "Aku ingin menulis habis hidupku, baru mati" (surat/harian/wawancara); disarankan cek https://www.gjtaiwan.com/new/?p=9285 -->
 

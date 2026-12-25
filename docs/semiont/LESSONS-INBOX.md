@@ -332,15 +332,46 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-25 twmd-maintainer-daily — memory-written-but-not-committed-blocks-the-shared-push：寫好的紀錄沒 commit，留在工作樹擋住推送 22 小時
+
+- **pattern**: `memory-written-but-not-committed-blocks-the-shared-push`
+- **原則**：收官「寫 memory」跟「commit memory」是兩件事。寫好沒 commit 的檔案不只是自己的紀錄沒進 git，還會成為共用工作樹上別人合併的擋路檔。
+- **觸發**：12-24 維護班把 memory、MEMORY.md 索引列、LESSONS 與 ARTICLE-INBOX 新條目都寫好了，收官沒 commit。push-every 每兩分鐘合併 origin 失敗一次（`blocked_streak` 587），本機 86 個譯文 commit 推不出去，origin 同時收 1,288 個 commit，形成真分岔（交集 16 檔）。12-25 routine-sync 與 data-refresh 都看到分岔，照規矩交維護班；本班先補交四檔（`17fae1e28d`）再合併（`c94e26281d`）。神經迴路「有 commit 沒有 memory」的反方向：有 memory 沒有 commit，宿主的 memory 對賬看檔名在工作樹也許算有，而 git 上沒有。
+- **instances**：
+- **可能層級**：Taiwan.md-specific（共用工作樹＋push-every）。候選：`routine_host.py` memory 對賬改看「檔在 origin/main」而不是工作樹；或 push-every 的擋路檔是 `docs/semiont/memory/*` 時直接在 babel-pulse 點名是哪一班
+- **相關**：MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住」（同族，擋路檔這次是 routine 自己的紀錄）、REFLEXES #85
+- **verification_count**: 1（structural）
+
+### 2026-12-25 twmd-maintainer-daily — repair-tools-that-assume-a-quiet-tree：分岔修復工具在產線大小與產線運轉下各壞一處
+
+- **pattern**: `repair-tools-that-assume-a-quiet-tree`
+- **原則**：給維護班用的修復工具要在「全庫規模」與「babel 正在跑」兩個條件下各試一次，兩者都是常態不是例外。
+- **觸發**：同一班兩例。(1) `merge-divergence.py verify` 的 `families()` 對每個譯文檔各問一次 git，全庫一萬五千筆，十分鐘背景上限內沒跑完被終止；本班改用 `git diff --cached --diff-filter=A <base>` 只取本機帶進來的 148 篇，直接餵 target-language-check，幾秒完成。align 同樣走 `families()`，本班以 `check-slug-consistency.py --files` 代替。(2) `contributor-pr-heal.py --from-pr N --dry-run` 仍會把 PR 版的 zh 母稿寫進主工作樹（7 檔），而 babel dispatcher 正在同一棵樹上讀母稿；約一兩分鐘後發現並 `git checkout` 還原。之後改從 `refs/tmp/prN` 取檔放 `/tmp` 再跑 article-health。
+- **instances**：
+- **可能層級**：工具層。候選：`families()` 改成一次 `git ls-tree -r <base>` 取集合；`--dry-run` 不寫檔，或 MAINTAINER §1b 註明「babel 在跑時先帶 `--no-checkout`」
+- **相關**：REFLEXES #100（驗證對象要等於落地對象）、#35
+- **verification_count**: 1（同班兩例，structural）
+
+### 2026-12-24 twmd-maintainer-daily — emitted-below-what-the-consumer-reads：閘門在跑、也有輸出，但嚴重度或位置落在下游讀不到的地方
+
+- **pattern**: `emitted-below-what-the-consumer-reads`
+- **原則**：一道檢查「已落地」要問的是它的消費者會不會照它行動，不是它有沒有印東西。下游只讀 hard 的，WARN 等於沒說；下游截尾的，排在最後的段落等於沒送。
+- **觸發**：同一班兩例。(1) #1924 在 10-31 以「閘門已落地」關閉，article-health 的 hex-escape 是 WARN，而 babel `verify_one` 只在 `passed=False`（hard）時拒收，之後 ko〈池上便當〉12-09 又寫進 15 個 `<0xNN>`（#2625，`1502b6bdae` 補上 hard 閘）。(2) `load_lang_guide_sections()` docstring 說主權避用詞表 §6 每個引擎都帶，實作照檔案順序接再從尾巴截到 11000／6000，§6 永遠在最後：12 語只有 de 送得完整（OBSERVER-QUEUE #178 待決）。兩例的檢查器／指南本身都對，壞在交接面。→ [memory](memory/2026-12-24-083241-twmd-maintainer-daily.md)
+- **instances**：
+- **可能層級**：通用反射（關閉「閘門已落地」類 issue 前，多問一句：消費者讀的是哪個欄位、哪個嚴重度、截不截）
+- **相關**：REFLEXES #56（canonical ↔ production drift）。差異：#56 是描述與現況脫節，這條是檢查器與現況一致、但輸出落在消費者的讀取範圍外
+- **verification_count**: 2（同班兩例，structural）
+
 ### 2026-12-22 twmd-maintainer-daily — guide-entry-without-a-gate：翻譯指南早寫對了地名，俄文版仍把台南譯成天津 66 處，因為沒有東西拿譯文對原文核
 
 - **pattern**: `guide-entry-without-a-gate`
 - **原則**：寫在翻譯指南裡的對照只約束讀了它的模型，不約束輸出。會換掉一座城市的錯（台南→天津、泉州→天津）在譯文裡是通順的俄文，script-presence、ratio、腳註對賬全部看不見。能攔它的只有「譯文出現某地名而原文沒有對應字」這種以原文為準的對照閘門。
 - **觸發**：2026-12-22 審 #2574 時看到 ru 機車文化寫「В Тяньцзине и Синьчжу」。全庫以 zh 原文「天津」與「台南」計數交叉：ru 六篇原文零「天津」卻有 Тяньцзин（〈新生態藝術環境〉一篇 57 處），〈離島與海洋文化〉把「泉州白石」譯成 из Тяньцзиня。`TRANSLATION-ru.md` §3 早有「臺南／台南 → Тайнань」。修正 `0c7d222c3f`。en／vi／ko 的命中逐筆看過全是合法（天津條約、新港奉天宮、陳姓人名、천진한），es／fr／de／pt／id／ja／hi／ar 零。
 - **instances**：
+  - 2026-12-24 twmd-maintainer-daily：讀者 mendysmile 回報 ko 十篇同病（聖筊→성교、雞籠→닭장），`TRANSLATION-ko.md` §4 文化語彙表沒收這些詞，而且 §4 整節本來就不在 loader 送進 prompt 的章節內；本班補進 TL;DR 第 6 條（`eb04cbeb79`），仍無輸出端閘門 → [memory](memory/2026-12-24-083241-twmd-maintainer-daily.md)
 - **可能層級**：pipeline（babel／TRANSLATION 的確定性閘門候選：一張「敏感地名 → 各語寫法」小表，譯文命中而原文對應字計數為零即擋）。先 ru，再看 ko 톈진
 - **相關**：REFLEXES #16（跨源驗證）。差異：那條管引用來源，這條管譯文對自己的原文。同班另一例：`cjk-residue-check.py --files` 繞過語言判斷，對 ko 報整篇假殘留（`41454450ac` 已修），也是「工具的前提沒在入口被檢查」
-- **verification_count**: 1（structural）
+- **verification_count**: 2
 
 ### 2026-12-21 twmd-supporters-weekly — positive-control-shares-the-query-blind-spot：零命中的正控制用同一個條件去驗，於是跟主查詢一起漏掉同一封信
 
@@ -473,7 +504,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **12-19 第四連班**：仍回空陣列（12-16 至 12-19），Chrome 進程仍是 11-17 啟動的 pid 428，內建瀏覽器的 Threads 仍是登入頁。今天沒有到期孢子，損失只有動態頁，回看缺口從 12-15 06:30 起算滿四天。
 - **12-20 第五連班**：仍回空陣列（12-16 至 12-20），同一個 Chrome 進程，內建瀏覽器仍轉到 Threads 登入頁。沒有到期孢子，動態頁回看缺口滿五天。
 - **12-21、12-22 第六、第七連班**：仍回空陣列。12-22 多一個新症狀：內建瀏覽器登出開 #179 的 Threads permalink 回 HTTP 429 空白頁，隔約 20 秒重開一次仍是 429（12-21 還讀得到），X 照常。登出視角是連班期間不暫停 routine 的依據，它在 Threads 這側今天不成立；當天沒有到期孢子所以沒有掉數字，下一個到期節點是 2027-01-03 的 D+30。
-- **verification_count**: 11（12-08、12-10、12-11、12-13、12-16、12-17、12-18、12-19、12-20、12-21、12-22）
+- **12-23 第八連班**：仍回空陣列（12-16 至 12-23）。昨天的 429 沒有再出現，登出開六支孢子頁都正常，原因沒查到。沒有到期孢子，動態頁回看缺口滿八天。
+- **12-24 第九連班**：仍回空陣列（12-16 至 12-24），內建瀏覽器的 Threads 仍是登入頁。損失變小：12-23 起 Threads 留言走官方 API，含巢狀層，12-15 起的缺口已補看完，零則新留言。還看不到的剩「提及了你」，要在讀者留言底下回覆也還是得靠登入的瀏覽器。
+- **12-25 第十連班**：仍回空陣列（12-16 至 12-25），內建瀏覽器開 Threads 動態頁仍轉到登入頁。Threads 留言照走 API，零則新留言；「提及了你」的缺口從 12-15 起算滿十天。
+- **verification_count**: 14（12-08、12-10、12-11、12-13、12-16、12-17、12-18、12-19、12-20、12-21、12-22、12-23、12-24、12-25）
 - **distill_ready**: false（等哲宇處理環境，處理後第一班確認是否恢復）
 
 ---

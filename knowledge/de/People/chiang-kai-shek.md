@@ -93,7 +93,7 @@ Nach dem 228-Vorkommnis endete der Terror nicht.
 
 In den ersten fünf Jahren der 1950er Jahre wurden in Taiwan 4.000 bis 5.000 Menschen hingerichtet, und über 8.000 weitere wurden zu zehn oder lebenslangen Haftstrafen verurteilt. Die Opfer waren zwischen 17 und 84 Jahre alt; die Bewohner dieser Provinz machten etwa 60 % aus, während die von außerhalb Taiwans stammenden (外省人) etwa 40 % ausmachten – der Anteil der Opfer von außerhalb war höher, da sie nur 15 % der Gesamtbevölkerung ausmachten. (Datenquelle: Wikipedia-Artikel zur Zeit des Weißen Terrors in Taiwan, Zitat des „Fonds zur Entschädigung für unrechtmäßige Aufstände und Spionage während der Kriegsrechtsherrschaft“) [^2]
 
-Studien des Forums „Denke an Taiwan“ weisen darauf hin, dass Chiang Kai-shek bei den politischen Gerichtsverfahren die Rolle des „ultimativen Richters“ spielte [^15] – die Geheimdienste brachten die Fälle vor, und letztendlich entschied er über Leben und Tod. Er erstarrte die Verfassung mit den „Temporären Bestimmungen für Zeiten der Mobilisierung und Aufruhr“ von 1948 und baute ein System des Terrors auf, das unter dem Namen „Anti-Kommunismus“ existierte, mithilfe des Kriegsrechts, des „Gesetzes zur Bestrafung von Aufständen“ und des „Gesetzes zur Bekämpfung der Spionage während Zeiten der Unruhen“.
+– die Geheimdienste brachten die Fälle vor, und letztendlich entschied er über Leben und Tod. Er erstarrte die Verfassung mit den „Temporären Bestimmungen für Zeiten der Mobilisierung und Aufruhr“ von 1948 und baute ein System des Terrors auf, das unter dem Namen „Anti-Kommunismus“ existierte, mithilfe des Kriegsrechts, des „Gesetzes zur Bestrafung von Aufständen“ und des „Gesetzes zur Bekämpfung der Spionage während Zeiten der Unruhen“.
 
 Die letzten beiden politisch Häftlinge aus den 1950er Jahren, Lin Shu-yang und Lee Jin-mu, wurden erst im Jahr 1984 nach über 34 Jahren Haft entlassen. [^11]
 
@@ -264,4 +264,3 @@ Seine Statuen werden entfernt. Aber die Wege, die er hinterlassen hat, die Schul
 
 [^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Quelle ausstehend (Originallink des Forums „Denke an Taiwan“)

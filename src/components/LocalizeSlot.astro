@@ -1,0 +1,30 @@
+---
+/**
+ * LocalizeSlot.astro — 把包在裡面的內容逐塊換成頁面語言。
+ *
+ * 給只寫了一種語言的模板：外面套一層就有十三語，不用逐句改模板。
+ * 規則（數字、行內標籤、哪些不翻）見 src/i18n/localize-html.ts。
+ *
+ *   <Layout title={tz('讀者的聲音', lang)}>
+ *     <LocalizeSlot lang={lang}> …中文內容… </LocalizeSlot>
+ *   </Layout>
+ */
+import { localizeHtml, type SourceLang } from '../i18n/localize-html';
+
+interface Props {
+  lang: string;
+  /** 模板裡寫的是哪一種語言。 */
+  from?: SourceLang;
+  /** from="en" 時：頁面混著已經翻好的字，只換寫死的英文（收集規則見 overlay.ts txBlock）。 */
+  mixed?: boolean;
+}
+const { lang, from = 'zh', mixed = false } = Astro.props;
+const html = localizeHtml(
+  await Astro.slots.render('default'),
+  lang,
+  from,
+  mixed,
+);
+---
+
+<Fragment set:html={html} />

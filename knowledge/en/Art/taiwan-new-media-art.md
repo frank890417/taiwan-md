@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T08:11:48.272674+00:00'
 
 # Taiwan New Media Art
 
-> **30-second overview:** In 1984, Yuan Goang-Ming picked up his first video camera. In 2017, Hsin-Chien Huang won the world's inaugural VR Best Experience Award at the Venice Film Festival. In 2024, Yuan Goang-Ming returned to represent Taiwan at the Venice Biennale again. Forty years: sixteen artists, one distinctive aesthetic of "giving machines a soul" — across VR, generative art, mechanical installation, and bio-art battlegrounds — Taiwan carved its name. The driving force is not capital. It's cultural DNA.
+> **30-second overview:** In 1984, Yuan Goang-Ming began making video art[^17]. In 2017, Hsin-Chien Huang won the world's inaugural VR Best Experience Award at the Venice Film Festival. In 2024, Yuan Goang-Ming returned to represent Taiwan at the Venice Biennale again. Forty years: sixteen artists, one distinctive aesthetic of "giving machines a soul" — across VR, generative art, mechanical installation, and bio-art battlegrounds — Taiwan carved its name. The driving force is not capital. It's cultural DNA.
 
 ## From Video Camera to the Metaverse: Forty Years of Digital Art Revolution
 
@@ -39,7 +39,7 @@ In September 2017, the Venice Film Festival held its inaugural VR competition. T
 
 Seven years later, in 2024, the Venice Biennale's Taiwan Pavilion carried a different name: Yuan Goang-Ming. This artist, who had been making video work since 1984, responded to the collective anxiety of Taiwanese society under geopolitical tension with _Everyday War_. [^2] From air-raid siren drills to the occupation footage of the Sunflower Movement (太陽花運動, 2014), Yuan compressed forty years of creative practice into a single question: What is peace? What is freedom?
 
-Two Venice scenes, spanning forty years, trace the complete arc of Taiwan new media art — from a borrowed video camera to the edge of the metaverse.
+Two Venice scenes, spanning forty years, trace the complete arc of Taiwan new media art — from a video camera a student bought with saved rent money[^15] to the edge of the metaverse.
 
 ## The Pioneer Era (1980–2000)
 
@@ -47,7 +47,7 @@ Two Venice scenes, spanning forty years, trace the complete arc of Taiwan new me
 
 In 1987, Taiwan lifted martial law (戒嚴, which had been in effect since 1949), and the social atmosphere churned dramatically. During this period, a group of young artists picked up consumer camcorders and turned their lenses on themselves, the streets, and the suppressed memories of this island — memories held down for decades.
 
-**Yuan Goang-Ming** (袁廣鳴, born 1965, Taipei) is widely recognized as the founding figure of Taiwanese video art. He began experimenting with video work in 1984, received a DAAD German Academic Exchange Fellowship in 1993, and earned a Master's in Media Art from the Hochschule für Gestaltung Karlsruhe in 1997. Immersed in the European video art vanguard during his time abroad, he returned to Taiwan and used video installation to probe surveillance, memory, and urban alienation. His signature works — _Disappearance of the City_ (2002), _Dis-placed_ (2010), and _Everyday Exercise_ (2018) — all focus on the faintly unsettling undercurrent running beneath everyday life. Taipei Fine Arts Museum has helmed the Taiwan Pavilion at the Venice Biennale since 1995; Yuan's 2024 appearance is the latest milestone in thirty years of international programming. [^3]
+**Yuan Goang-Ming** (袁廣鳴, born 1965, Taipei) is widely recognized as the founding figure of Taiwanese video art. He began experimenting with video work in 1984, received a DAAD German Academic Exchange Fellowship in 1993, and earned a Master's in Media Art from the Hochschule für Gestaltung Karlsruhe in 1997. Immersed in the European video art vanguard during his time abroad, he returned to Taiwan and used video installation to probe surveillance, memory, and urban alienation. His signature works — _Disappearance of the City_ (2002), _Dis-placed_ (1987)[^16], and _Everyday Exercise_ (2018) — all focus on the faintly unsettling undercurrent running beneath everyday life. Taipei Fine Arts Museum has helmed the Taiwan Pavilion at the Venice Biennale since 1995; Yuan's 2024 appearance is the latest milestone in thirty years of international programming. [^3]
 
 **Chen Chieh-jen** (陳界仁, born 1960, Taoyuan) intervened in public space with underground performance art in the late martial law years, then pivoted to video work in the 1990s. _Soul and Solace_ (1996–1999) used digital compositing to graft his own body onto archival photographs of Qing-dynasty lingchi (slow-slicing) executions, creating a piercing critique of colonial violence and body politics. _Factory_ (2003) and _Route_ (2006–2008) turned the camera on workers discarded by the currents of globalization — setting up temporary studios in abandoned factories, having unemployed women workers re-enact their former labor postures. Chen's work has traveled internationally through major biennales and museums; he is among the most visible Taiwanese contemporary artists in international academic circles.
 
@@ -139,7 +139,7 @@ In 2023, a copyright controversy triggered by author Wu Tan-ju using Midjourney 
 
 Facing the rapid expansion of the digital art industry in mainland China driven by capital, and the South Korean government's massive investments in metaverse infrastructure, Taiwan's strategy is clear: do not compete on scale, compete on depth. The issue has never been whether Taiwan is capable, but whether this ecosystem can continuously support artists in conducting more difficult experiments.
 
-When Yang Yu-hsien's name appeared on the jury list for the 2025 Ars Electronica Festival, no one was particularly surprised; Taiwanese artists are there every year. This sense of "matter-of-factness" is the result of forty years of accumulation: from the video camera borrowed by Yuan Goang-Ming, to Hsin-Chien Huang's fingers flying through virtual space, to the breathing of Holo-Graphic Machine's 697 mechanical petals. Taiwan has never been the most resource-rich, but in the field of new media art, it has achieved something rare: giving machines a soul.
+When Yang Yu-hsien's name appeared on the jury list for the 2025 Ars Electronica Festival, no one was particularly surprised; Taiwanese artists are there every year. This sense of "matter-of-factness" is the result of forty years of accumulation: from the first video camera Yuan Goang-Ming bought with his saved rent money[^15], to Hsin-Chien Huang's fingers flying through virtual space, to the breathing of Holo-Graphic Machine's 697 mechanical petals. Taiwan has never been the most resource-rich, but in the field of new media art, it has achieved something rare: giving machines a soul.
 
 ---
 
@@ -189,3 +189,8 @@ When Yang Yu-hsien's name appeared on the jury list for the 2025 Ars Electronica
 [^13]: [Taiwan Contemporary Art Database (TCAA) — Wang Fujui](https://tcaaarchive.org/Artist/Detail/1235) — TCAA artist page recording Wang Fujui's 1993 founding of the Noise experimental music label and his 2000 joining of Etat (在地實驗). See also [ART PRESS interview (2020)](https://theartpressasia.com/2020/12/02/about-experimental-sound-theres-no-playlist-interview-with-sound-artist-wang-fujui/) and [TNUA NMA Faculty Page](https://nma.tnua.edu.tw/faculty/fulltime/ukGokGMjud).
 
 [^14]: [Lost and Found Festival Official Website (lsf-taiwan.blogspot.com)](http://lsf-taiwan.blogspot.com/) — The Lost and Found Festival (失聲祭) was initiated in July 2007 by Yao Chung-han and co-organized with TNUA New Media Arts peers Wang Chung-kun, Yeh Ting-hao, and Niu Chun-chiang; Wang Fujui as a teacher-figure witnessed the birth of this cross-generational community.
+
+[^15]: [Interview with Yuan Goang-Ming, Modern Art, Taipei Fine Arts Museum](https://map.tfam.museum/content/MA0198_11) — He recalls saving his rent money in his second year of university, adding earnings from a street stall, and buying his first video camera
+
+[^16]: [National Taiwan Museum of Fine Arts: Challenges in Conserving Time-Based Art](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — 2020 article that dates Yuan Goang-Ming's _Dis-placed_ (離位) to 1987
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

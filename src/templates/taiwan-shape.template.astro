@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import LocalizeSlot from '../components/LocalizeSlot.astro';
 import PageHero from '../components/PageHero.astro';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 
@@ -91,7 +92,8 @@ const townsFiles = [
   lang={lang}
   readerSettings={true}
 >
-  <!--
+  <LocalizeSlot lang={lang} from="en" mixed>
+    <!--
     Phase 7.6 — taiwan-shape.template.astro (Tier 1 — undiscovered)
     Wrappers, hero, single-use blocks, btn variants inlined.
     Kept scoped: repeating patterns (.svg-card × N, .comparison-item,
@@ -101,217 +103,217 @@ const townsFiles = [
     The `.taiwan-shape-page` class itself is kept as a hook so the
     scoped descendant selectors keep matching.
   -->
-  <main
-    class="taiwan-shape-page mx-auto max-w-[980px] px-6 pb-16 text-[#1a1a1a]"
-  >
-    <!-- Hero -->
-    <PageHero
-      containerWidth={820}
-      padding="spacious"
-      titleFont="sans"
-      titleWeight="extrabold"
-      titleSize="clamp"
-      titleColor="#111"
-      accentColor="#c73e3a"
-      eyebrowTracking="tight"
-      eyebrow={t('taiwanShape.hero.kicker')}
-      title={t('taiwanShape.hero.title')}
-      subtitle={t('taiwanShape.hero.subtitle')}
-    />
+    <main
+      class="taiwan-shape-page mx-auto max-w-[980px] px-6 pb-16 text-[#1a1a1a]"
+    >
+      <!-- Hero -->
+      <PageHero
+        containerWidth={820}
+        padding="spacious"
+        titleFont="sans"
+        titleWeight="extrabold"
+        titleSize="clamp"
+        titleColor="#111"
+        accentColor="#c73e3a"
+        eyebrowTracking="tight"
+        eyebrow={t('taiwanShape.hero.kicker')}
+        title={t('taiwanShape.hero.title')}
+        subtitle={t('taiwanShape.hero.subtitle')}
+      />
 
-    <!-- Story -->
-    <section class="shape-story">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.story.heading')}</h2>
-        <p>{t('taiwanShape.story.p1')}</p>
-        <p>{t('taiwanShape.story.p2')}</p>
-      </div>
-    </section>
-
-    <!-- AI vs Real Comparison -->
-    <section class="shape-comparison">
-      <div class="section-inner">
-        <h2 class="comparison-title">{t('taiwanShape.comparison.title')}</h2>
-        <div class="comparison-grid">
-          <figure class="comparison-item wrong">
-            <div class="svg-container">
-              <img
-                src="/assets/svg/ai-taiwan-wrong.svg"
-                alt="AI-generated Taiwan shape (wrong)"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="comparison-label wrong">
-              {t('taiwanShape.comparison.aiLabel')}
-            </figcaption>
-          </figure>
-          <div class="comparison-vs" aria-hidden="true">VS</div>
-          <figure class="comparison-item correct">
-            <div class="svg-container">
-              <img
-                src="/assets/svg/taiwan-icon-wiki.svg"
-                alt="Correct Taiwan shape from Wikipedia"
-                loading="lazy"
-              />
-            </div>
-            <figcaption class="comparison-label correct">
-              {t('taiwanShape.comparison.correctLabel')}
-            </figcaption>
-          </figure>
+      <!-- Story -->
+      <section class="shape-story">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.story.heading')}</h2>
+          <p>{t('taiwanShape.story.p1')}</p>
+          <p>{t('taiwanShape.story.p2')}</p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SVG Downloads -->
-    <section class="shape-svg">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.svg.heading')}</h2>
-        <p class="section-description">
-          {t('taiwanShape.svg.description')}
-        </p>
-
-        <div class="svg-grid">
-          <article class="svg-card">
-            <div class="svg-preview">
-              <img
-                src="/assets/svg/taiwan-icon-wiki.svg"
-                alt="Taiwan icon — Wikipedia"
-                loading="lazy"
-              />
-            </div>
-            <div class="svg-info">
-              <h3>taiwan-icon.svg</h3>
-              <p class="svg-desc">
-                {t('taiwanShape.svg.icon.desc')}
-              </p>
-              <p class="svg-meta">Wikimedia Commons · CC</p>
-              <div class="svg-actions">
-                <a
-                  href="/assets/svg/taiwan-icon-wiki.svg"
-                  download
-                  class="btn btn-primary"
-                >
-                  {t('taiwanShape.download.svg')}
-                </a>
-                <button
-                  class="btn btn-outline"
-                  onclick="copySVG('taiwan-icon-wiki.svg', this)"
-                  data-copied={t('taiwanShape.copy.copied')}
-                  data-default={t('taiwanShape.copy.button')}
-                >
-                  {t('taiwanShape.copy.button')}
-                </button>
+      <!-- AI vs Real Comparison -->
+      <section class="shape-comparison">
+        <div class="section-inner">
+          <h2 class="comparison-title">{t('taiwanShape.comparison.title')}</h2>
+          <div class="comparison-grid">
+            <figure class="comparison-item wrong">
+              <div class="svg-container">
+                <img
+                  src="/assets/svg/ai-taiwan-wrong.svg"
+                  alt="AI-generated Taiwan shape (wrong)"
+                  loading="lazy"
+                />
               </div>
-            </div>
-          </article>
-
-          <article class="svg-card">
-            <div class="svg-preview">
-              <img
-                src="/assets/svg/taiwan-simplemaps.svg"
-                alt="Taiwan outline — SimpleMaps"
-                loading="lazy"
-              />
-            </div>
-            <div class="svg-info">
-              <h3>taiwan-simplemaps.svg</h3>
-              <p class="svg-desc">
-                {t('taiwanShape.svg.simplemaps.desc')}
-              </p>
-              <p class="svg-meta">SimpleMaps · 5 KB</p>
-              <div class="svg-actions">
-                <a
-                  href="/assets/svg/taiwan-simplemaps.svg"
-                  download
-                  class="btn btn-primary"
-                >
-                  {t('taiwanShape.download.svg')}
-                </a>
-                <button
-                  class="btn btn-outline"
-                  onclick="copySVG('taiwan-simplemaps.svg', this)"
-                  data-copied={t('taiwanShape.copy.copied')}
-                  data-default={t('taiwanShape.copy.button')}
-                >
-                  {t('taiwanShape.copy.button')}
-                </button>
+              <figcaption class="comparison-label wrong">
+                {t('taiwanShape.comparison.aiLabel')}
+              </figcaption>
+            </figure>
+            <div class="comparison-vs" aria-hidden="true">VS</div>
+            <figure class="comparison-item correct">
+              <div class="svg-container">
+                <img
+                  src="/assets/svg/taiwan-icon-wiki.svg"
+                  alt="Correct Taiwan shape from Wikipedia"
+                  loading="lazy"
+                />
               </div>
-            </div>
-          </article>
-
-          <article class="svg-card">
-            <div class="svg-preview">
-              <img
-                src="/assets/svg/taiwan-location-map.svg"
-                alt="Taiwan location map with city markers"
-                loading="lazy"
-              />
-            </div>
-            <div class="svg-info">
-              <h3>taiwan-location-map.svg</h3>
-              <p class="svg-desc">
-                {t('taiwanShape.svg.locationMap.desc')}
-              </p>
-              <p class="svg-meta">Wikimedia Commons · CC</p>
-              <div class="svg-actions">
-                <a
-                  href="/assets/svg/taiwan-location-map.svg"
-                  download
-                  class="btn btn-primary"
-                >
-                  {t('taiwanShape.download.svg')}
-                </a>
-                <button
-                  class="btn btn-outline"
-                  onclick="copySVG('taiwan-location-map.svg', this)"
-                  data-copied={t('taiwanShape.copy.copied')}
-                  data-default={t('taiwanShape.copy.button')}
-                >
-                  {t('taiwanShape.copy.button')}
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="svg-card">
-            <div class="svg-preview">
-              <img
-                src="/assets/svg/taiwan-political-division.svg"
-                alt="Taiwan political division map with counties"
-                loading="lazy"
-              />
-            </div>
-            <div class="svg-info">
-              <h3>taiwan-political-division.svg</h3>
-              <p class="svg-desc">
-                {t('taiwanShape.svg.politicalDivision.desc')}
-              </p>
-              <p class="svg-meta">Wikimedia Commons · CC</p>
-              <div class="svg-actions">
-                <a
-                  href="/assets/svg/taiwan-political-division.svg"
-                  download
-                  class="btn btn-primary"
-                >
-                  {t('taiwanShape.download.svg')}
-                </a>
-                <button
-                  class="btn btn-outline"
-                  onclick="copySVG('taiwan-political-division.svg', this)"
-                  data-copied={t('taiwanShape.copy.copied')}
-                  data-default={t('taiwanShape.copy.button')}
-                >
-                  {t('taiwanShape.copy.button')}
-                </button>
-              </div>
-            </div>
-          </article>
+              <figcaption class="comparison-label correct">
+                {t('taiwanShape.comparison.correctLabel')}
+              </figcaption>
+            </figure>
+          </div>
         </div>
+      </section>
 
-        <div class="usage-box">
-          <h3>{t('taiwanShape.svg.usageHeading')}</h3>
-          <div class="code-block">
-            <pre><code>{`<!-- HTML -->
+      <!-- SVG Downloads -->
+      <section class="shape-svg">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.svg.heading')}</h2>
+          <p class="section-description">
+            {t('taiwanShape.svg.description')}
+          </p>
+
+          <div class="svg-grid">
+            <article class="svg-card">
+              <div class="svg-preview">
+                <img
+                  src="/assets/svg/taiwan-icon-wiki.svg"
+                  alt="Taiwan icon — Wikipedia"
+                  loading="lazy"
+                />
+              </div>
+              <div class="svg-info">
+                <h3>taiwan-icon.svg</h3>
+                <p class="svg-desc">
+                  {t('taiwanShape.svg.icon.desc')}
+                </p>
+                <p class="svg-meta">Wikimedia Commons · CC</p>
+                <div class="svg-actions">
+                  <a
+                    href="/assets/svg/taiwan-icon-wiki.svg"
+                    download
+                    class="btn btn-primary"
+                  >
+                    {t('taiwanShape.download.svg')}
+                  </a>
+                  <button
+                    class="btn btn-outline"
+                    onclick="copySVG('taiwan-icon-wiki.svg', this)"
+                    data-copied={t('taiwanShape.copy.copied')}
+                    data-default={t('taiwanShape.copy.button')}
+                  >
+                    {t('taiwanShape.copy.button')}
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="svg-card">
+              <div class="svg-preview">
+                <img
+                  src="/assets/svg/taiwan-simplemaps.svg"
+                  alt="Taiwan outline — SimpleMaps"
+                  loading="lazy"
+                />
+              </div>
+              <div class="svg-info">
+                <h3>taiwan-simplemaps.svg</h3>
+                <p class="svg-desc">
+                  {t('taiwanShape.svg.simplemaps.desc')}
+                </p>
+                <p class="svg-meta">SimpleMaps · 5 KB</p>
+                <div class="svg-actions">
+                  <a
+                    href="/assets/svg/taiwan-simplemaps.svg"
+                    download
+                    class="btn btn-primary"
+                  >
+                    {t('taiwanShape.download.svg')}
+                  </a>
+                  <button
+                    class="btn btn-outline"
+                    onclick="copySVG('taiwan-simplemaps.svg', this)"
+                    data-copied={t('taiwanShape.copy.copied')}
+                    data-default={t('taiwanShape.copy.button')}
+                  >
+                    {t('taiwanShape.copy.button')}
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="svg-card">
+              <div class="svg-preview">
+                <img
+                  src="/assets/svg/taiwan-location-map.svg"
+                  alt="Taiwan location map with city markers"
+                  loading="lazy"
+                />
+              </div>
+              <div class="svg-info">
+                <h3>taiwan-location-map.svg</h3>
+                <p class="svg-desc">
+                  {t('taiwanShape.svg.locationMap.desc')}
+                </p>
+                <p class="svg-meta">Wikimedia Commons · CC</p>
+                <div class="svg-actions">
+                  <a
+                    href="/assets/svg/taiwan-location-map.svg"
+                    download
+                    class="btn btn-primary"
+                  >
+                    {t('taiwanShape.download.svg')}
+                  </a>
+                  <button
+                    class="btn btn-outline"
+                    onclick="copySVG('taiwan-location-map.svg', this)"
+                    data-copied={t('taiwanShape.copy.copied')}
+                    data-default={t('taiwanShape.copy.button')}
+                  >
+                    {t('taiwanShape.copy.button')}
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="svg-card">
+              <div class="svg-preview">
+                <img
+                  src="/assets/svg/taiwan-political-division.svg"
+                  alt="Taiwan political division map with counties"
+                  loading="lazy"
+                />
+              </div>
+              <div class="svg-info">
+                <h3>taiwan-political-division.svg</h3>
+                <p class="svg-desc">
+                  {t('taiwanShape.svg.politicalDivision.desc')}
+                </p>
+                <p class="svg-meta">Wikimedia Commons · CC</p>
+                <div class="svg-actions">
+                  <a
+                    href="/assets/svg/taiwan-political-division.svg"
+                    download
+                    class="btn btn-primary"
+                  >
+                    {t('taiwanShape.download.svg')}
+                  </a>
+                  <button
+                    class="btn btn-outline"
+                    onclick="copySVG('taiwan-political-division.svg', this)"
+                    data-copied={t('taiwanShape.copy.copied')}
+                    data-default={t('taiwanShape.copy.button')}
+                  >
+                    {t('taiwanShape.copy.button')}
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="usage-box">
+            <h3>{t('taiwanShape.svg.usageHeading')}</h3>
+            <div class="code-block">
+              <pre><code>{`<!-- HTML -->
 <img src="https://taiwan.md/assets/svg/taiwan-icon-wiki.svg" alt="Taiwan" width="200">
 
 /* CSS */
@@ -319,129 +321,131 @@ background-image: url('https://taiwan.md/assets/svg/taiwan-icon-wiki.svg');
 
 <!-- Markdown -->
 ![Taiwan](https://taiwan.md/assets/svg/taiwan-icon-wiki.svg)`}</code></pre>
-          </div>
-          <p class="license-note">{t('taiwanShape.svg.licenseNote')}</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- TopoJSON Section -->
-    <section class="shape-geo">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.geo.heading')}</h2>
-        <p>{t('taiwanShape.geo.intro1')}</p>
-        <p>{t('taiwanShape.geo.intro2')}</p>
-
-        <h3>{t('taiwanShape.geo.formatHeading')}</h3>
-        <div class="format-compare">
-          <div class="format-box topo">
-            <div class="format-label">TopoJSON</div>
-            <p>{t('taiwanShape.geo.formatTopo')}</p>
-          </div>
-          <div class="format-box geo">
-            <div class="format-label">GeoJSON</div>
-            <p>{t('taiwanShape.geo.formatGeo')}</p>
+            </div>
+            <p class="license-note">{t('taiwanShape.svg.licenseNote')}</p>
           </div>
         </div>
+      </section>
 
-        <h3>{t('taiwanShape.geo.countryHeading')}</h3>
-        <p>{t('taiwanShape.geo.countryDesc')}</p>
-        <div class="geo-download-card">
-          <div class="geo-file-name"><code>taiwan-country.topo.json</code></div>
-          <div class="geo-file-meta">TopoJSON · 22 features · ~21 KB</div>
-          <a
-            href="/assets/geo/taiwan-country.topo.json"
-            download
-            class="btn btn-primary"
-          >
-            {t('taiwanShape.download.topo')}
-          </a>
-        </div>
+      <!-- TopoJSON Section -->
+      <section class="shape-geo">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.geo.heading')}</h2>
+          <p>{t('taiwanShape.geo.intro1')}</p>
+          <p>{t('taiwanShape.geo.intro2')}</p>
 
-        <h3>{t('taiwanShape.geo.townsHeading')}</h3>
-        <p>{t('taiwanShape.geo.townsDesc')}</p>
-        <div class="geo-grid">
-          {
-            townsFiles.map((f) => (
-              <div class="geo-download-card small">
-                <div class="geo-file-name">
-                  <code>taiwan-towns-{f.code}.topo.json</code>
+          <h3>{t('taiwanShape.geo.formatHeading')}</h3>
+          <div class="format-compare">
+            <div class="format-box topo">
+              <div class="format-label">TopoJSON</div>
+              <p>{t('taiwanShape.geo.formatTopo')}</p>
+            </div>
+            <div class="format-box geo">
+              <div class="format-label">GeoJSON</div>
+              <p>{t('taiwanShape.geo.formatGeo')}</p>
+            </div>
+          </div>
+
+          <h3>{t('taiwanShape.geo.countryHeading')}</h3>
+          <p>{t('taiwanShape.geo.countryDesc')}</p>
+          <div class="geo-download-card">
+            <div class="geo-file-name">
+              <code>taiwan-country.topo.json</code>
+            </div>
+            <div class="geo-file-meta">TopoJSON · 22 features · ~21 KB</div>
+            <a
+              href="/assets/geo/taiwan-country.topo.json"
+              download
+              class="btn btn-primary"
+            >
+              {t('taiwanShape.download.topo')}
+            </a>
+          </div>
+
+          <h3>{t('taiwanShape.geo.townsHeading')}</h3>
+          <p>{t('taiwanShape.geo.townsDesc')}</p>
+          <div class="geo-grid">
+            {
+              townsFiles.map((f) => (
+                <div class="geo-download-card small">
+                  <div class="geo-file-name">
+                    <code>taiwan-towns-{f.code}.topo.json</code>
+                  </div>
+                  <div class="geo-file-meta">
+                    {f.name} · {f.size}
+                  </div>
+                  <a
+                    href={`/assets/geo/taiwan-towns-${f.code}.topo.json`}
+                    download
+                    class="btn btn-outline btn-small"
+                  >
+                    {t('taiwanShape.download.topo')}
+                  </a>
                 </div>
-                <div class="geo-file-meta">
-                  {f.name} · {f.size}
-                </div>
-                <a
-                  href={`/assets/geo/taiwan-towns-${f.code}.topo.json`}
-                  download
-                  class="btn btn-outline btn-small"
-                >
-                  {t('taiwanShape.download.topo')}
-                </a>
-              </div>
-            ))
-          }
+              ))
+            }
+          </div>
+          <p class="geo-note">
+            {t('taiwanShape.geo.townsSourceNote')}
+            <a
+              href="https://github.com/waiting7777/taiwan-vue-components/tree/master/src/json"
+              target="_blank"
+              rel="noopener noreferrer"
+              >github.com/waiting7777/taiwan-vue-components</a
+            >{
+              lang === 'en'
+                ? ', MIT License © 2018 Waiting.'
+                : lang === 'ja'
+                  ? '、MIT License © 2018 Waiting。'
+                  : lang === 'ko'
+                    ? ', MIT License © 2018 Waiting.'
+                    : '，MIT License © 2018 Waiting。'
+            }
+          </p>
         </div>
-        <p class="geo-note">
-          {t('taiwanShape.geo.townsSourceNote')}
-          <a
-            href="https://github.com/waiting7777/taiwan-vue-components/tree/master/src/json"
-            target="_blank"
-            rel="noopener noreferrer"
-            >github.com/waiting7777/taiwan-vue-components</a
-          >{
-            lang === 'en'
-              ? ', MIT License © 2018 Waiting.'
-              : lang === 'ja'
-                ? '、MIT License © 2018 Waiting。'
-                : lang === 'ko'
-                  ? ', MIT License © 2018 Waiting.'
-                  : '，MIT License © 2018 Waiting。'
-          }
-        </p>
-      </div>
-    </section>
+      </section>
 
-    <!-- Administrative Codes Reference -->
-    <section class="shape-codes">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.codes.heading')}</h2>
-        <p>{t('taiwanShape.codes.intro')}</p>
-        <div class="codes-table-wrap">
-          <table class="codes-table">
-            <thead>
-              <tr>
-                <th>{t('taiwanShape.codes.codeCol')}</th>
-                <th>{t('taiwanShape.codes.nameCol')}</th>
-                <th>{t('taiwanShape.codes.typeCol')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {
-                divisionCodes.map((row) => (
-                  <tr>
-                    <td>
-                      <code>{row.code}</code>
-                    </td>
-                    <td>{row.name}</td>
-                    <td>{typeLabel[lang]?.[row.type] ?? row.type}</td>
-                  </tr>
-                ))
-              }
-            </tbody>
-          </table>
+      <!-- Administrative Codes Reference -->
+      <section class="shape-codes">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.codes.heading')}</h2>
+          <p>{t('taiwanShape.codes.intro')}</p>
+          <div class="codes-table-wrap">
+            <table class="codes-table">
+              <thead>
+                <tr>
+                  <th>{t('taiwanShape.codes.codeCol')}</th>
+                  <th>{t('taiwanShape.codes.nameCol')}</th>
+                  <th>{t('taiwanShape.codes.typeCol')}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {
+                  divisionCodes.map((row) => (
+                    <tr>
+                      <td>
+                        <code>{row.code}</code>
+                      </td>
+                      <td>{row.name}</td>
+                      <td>{typeLabel[lang]?.[row.type] ?? row.type}</td>
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Usage Examples -->
-    <section class="shape-examples">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.examples.heading')}</h2>
+      <!-- Usage Examples -->
+      <section class="shape-examples">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.examples.heading')}</h2>
 
-        <div class="example-block">
-          <h3>{t('taiwanShape.examples.d3Title')}</h3>
-          <div class="code-block">
-            <pre><code>{`// D3.js v7 + topojson-client
+          <div class="example-block">
+            <h3>{t('taiwanShape.examples.d3Title')}</h3>
+            <div class="code-block">
+              <pre><code>{`// D3.js v7 + topojson-client
 import * as d3 from 'd3';
 import * as topojson from 'topojson-client';
 
@@ -462,13 +466,13 @@ d3.select('svg')
     .attr('d', path)
     .attr('fill', d => colorScale(d.properties.value))
     .attr('stroke', '#333');`}</code></pre>
+            </div>
           </div>
-        </div>
 
-        <div class="example-block">
-          <h3>{t('taiwanShape.examples.pythonTitle')}</h3>
-          <div class="code-block">
-            <pre><code>{`# Python — convert TopoJSON to GeoDataFrame
+          <div class="example-block">
+            <h3>{t('taiwanShape.examples.pythonTitle')}</h3>
+            <div class="code-block">
+              <pre><code>{`# Python — convert TopoJSON to GeoDataFrame
 import json, geopandas as gpd
 from topojson import Topology
 
@@ -481,13 +485,13 @@ gdf = gpd.GeoDataFrame.from_features(
     topology.to_geojson()['features']
 )
 gdf.plot(column='name', legend=True)`}</code></pre>
+            </div>
           </div>
-        </div>
 
-        <div class="example-block">
-          <h3>{t('taiwanShape.examples.leafletTitle')}</h3>
-          <div class="code-block">
-            <pre><code>{`// Leaflet + topojson
+          <div class="example-block">
+            <h3>{t('taiwanShape.examples.leafletTitle')}</h3>
+            <div class="code-block">
+              <pre><code>{`// Leaflet + topojson
 import L from 'leaflet';
 import * as topojson from 'topojson-client';
 
@@ -502,13 +506,13 @@ fetch('https://taiwan.md/assets/geo/taiwan-country.topo.json')
       style: { color: '#4a90e2', weight: 1, fillOpacity: 0.3 }
     }).addTo(map);
   });`}</code></pre>
+            </div>
           </div>
-        </div>
 
-        <div class="example-block">
-          <h3>{t('taiwanShape.examples.vueTitle')}</h3>
-          <div class="code-block">
-            <pre><code>{`// Vue 2 — taiwan-vue-components (original source)
+          <div class="example-block">
+            <h3>{t('taiwanShape.examples.vueTitle')}</h3>
+            <div class="code-block">
+              <pre><code>{`// Vue 2 — taiwan-vue-components (original source)
 npm install taiwan-vue-components
 
 // In your Vue component
@@ -520,502 +524,507 @@ import { Country, Taipei, Kaohsiung } from 'taiwan-vue-components';
     <Taipei :width="300" :height="300" />
   </div>
 </template>`}</code></pre>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Other Sources -->
-    <section class="shape-others">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.others.heading')}</h2>
-        <p>{t('taiwanShape.others.intro')}</p>
-        <ul class="sources-list">
-          <li>
-            <a
-              href="https://data.gov.tw/"
-              target="_blank"
-              rel="noopener noreferrer">政府資料開放平臺 (data.gov.tw)</a
-            > —
-            {t('taiwanShape.source.dataGovTw.desc')}
-          </li>
-          <li>
-            <a
-              href="https://www.naturalearthdata.com/"
-              target="_blank"
-              rel="noopener noreferrer">Natural Earth</a
-            > —
-            {t('taiwanShape.source.naturalEarth.desc')}
-          </li>
-          <li>
-            <a
-              href="https://www.openstreetmap.org/relation/449220"
-              target="_blank"
-              rel="noopener noreferrer">OpenStreetMap (Taiwan relation)</a
-            > —
-            {t('taiwanShape.source.osm.desc')}
-          </li>
-          <li>
-            <a
-              href="https://gadm.org/download_country.html"
-              target="_blank"
-              rel="noopener noreferrer">GADM — Taiwan</a
-            > —
-            {t('taiwanShape.source.gadm.desc')}
-          </li>
-          <li>
-            <a href="https://g0v.tw/" target="_blank" rel="noopener noreferrer"
-              >g0v.tw</a
-            > —
-            {t('taiwanShape.source.g0v.desc')}
-          </li>
-        </ul>
-      </div>
-    </section>
+      <!-- Other Sources -->
+      <section class="shape-others">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.others.heading')}</h2>
+          <p>{t('taiwanShape.others.intro')}</p>
+          <ul class="sources-list">
+            <li>
+              <a
+                href="https://data.gov.tw/"
+                target="_blank"
+                rel="noopener noreferrer">政府資料開放平臺 (data.gov.tw)</a
+              > —
+              {t('taiwanShape.source.dataGovTw.desc')}
+            </li>
+            <li>
+              <a
+                href="https://www.naturalearthdata.com/"
+                target="_blank"
+                rel="noopener noreferrer">Natural Earth</a
+              > —
+              {t('taiwanShape.source.naturalEarth.desc')}
+            </li>
+            <li>
+              <a
+                href="https://www.openstreetmap.org/relation/449220"
+                target="_blank"
+                rel="noopener noreferrer">OpenStreetMap (Taiwan relation)</a
+              > —
+              {t('taiwanShape.source.osm.desc')}
+            </li>
+            <li>
+              <a
+                href="https://gadm.org/download_country.html"
+                target="_blank"
+                rel="noopener noreferrer">GADM — Taiwan</a
+              > —
+              {t('taiwanShape.source.gadm.desc')}
+            </li>
+            <li>
+              <a
+                href="https://g0v.tw/"
+                target="_blank"
+                rel="noopener noreferrer">g0v.tw</a
+              > —
+              {t('taiwanShape.source.g0v.desc')}
+            </li>
+          </ul>
+        </div>
+      </section>
 
-    <!-- License & Attribution -->
-    <section class="shape-license">
-      <div class="section-inner">
-        <h2>{t('taiwanShape.license.heading')}</h2>
-        <p>{t('taiwanShape.license.intro')}</p>
-        <ul class="license-list">
-          <li>
-            <strong>taiwan-icon-wiki.svg</strong> · <strong
-              >taiwan-location-map.svg</strong
-            > · <strong>taiwan-political-division.svg</strong> —
-            {t('taiwanShape.license.wikimedia.desc')}
-          </li>
-          <li>
-            <strong>taiwan-simplemaps.svg</strong> —
-            {t('taiwanShape.license.simplemaps.desc')}
-          </li>
-          <li>
-            <strong>taiwan-country.topo.json · taiwan-towns-*.topo.json</strong> —
-            {t('taiwanShape.license.extractedFromPrefix')}<a
-              href="https://github.com/waiting7777/taiwan-vue-components"
-              target="_blank"
-              rel="noopener noreferrer">waiting7777/taiwan-vue-components</a
-            >, <strong>MIT License © 2018 Waiting</strong>.
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
+      <!-- License & Attribution -->
+      <section class="shape-license">
+        <div class="section-inner">
+          <h2>{t('taiwanShape.license.heading')}</h2>
+          <p>{t('taiwanShape.license.intro')}</p>
+          <ul class="license-list">
+            <li>
+              <strong>taiwan-icon-wiki.svg</strong> · <strong
+                >taiwan-location-map.svg</strong
+              > · <strong>taiwan-political-division.svg</strong> —
+              {t('taiwanShape.license.wikimedia.desc')}
+            </li>
+            <li>
+              <strong>taiwan-simplemaps.svg</strong> —
+              {t('taiwanShape.license.simplemaps.desc')}
+            </li>
+            <li>
+              <strong
+                >taiwan-country.topo.json · taiwan-towns-*.topo.json</strong
+              > —
+              {t('taiwanShape.license.extractedFromPrefix')}<a
+                href="https://github.com/waiting7777/taiwan-vue-components"
+                target="_blank"
+                rel="noopener noreferrer">waiting7777/taiwan-vue-components</a
+              >, <strong>MIT License © 2018 Waiting</strong>.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-  <script is:inline>
-    function copySVG(filename, btn) {
-      fetch(`/assets/svg/${filename}`)
-        .then((r) => r.text())
-        .then((text) => navigator.clipboard.writeText(text))
-        .then(() => {
-          const original = btn.dataset.default || btn.textContent;
-          btn.textContent = btn.dataset.copied || '✓ Copied';
-          setTimeout(() => {
-            btn.textContent = original;
-          }, 2000);
-        })
-        .catch(() => {
-          btn.textContent = '✗ Error';
-        });
-    }
-  </script>
+    <script is:inline>
+      function copySVG(filename, btn) {
+        fetch(`/assets/svg/${filename}`)
+          .then((r) => r.text())
+          .then((text) => navigator.clipboard.writeText(text))
+          .then(() => {
+            const original = btn.dataset.default || btn.textContent;
+            btn.textContent = btn.dataset.copied || '✓ Copied';
+            setTimeout(() => {
+              btn.textContent = original;
+            }, 2000);
+          })
+          .catch(() => {
+            btn.textContent = '✗ Error';
+          });
+      }
+    </script>
 
-  <style>
-    /* Phase 7.6: page shell + hero inlined as Tailwind utilities
+    <style>
+      /* Phase 7.6: page shell + hero inlined as Tailwind utilities
        on the <main> element (see HTML above). `.taiwan-shape-page`
        class kept as a hook — the descendant rules below
        (`section`, `h2`, `h3`, `p`) are shared across ~9 sections
        so they stay scoped as typography primitives. */
-    .section-inner {
-      max-width: 820px;
-      margin: 0 auto;
-    }
+      .section-inner {
+        max-width: 820px;
+        margin: 0 auto;
+      }
 
-    /* Generic sections */
-    .taiwan-shape-page section {
-      padding: 3rem 0;
-    }
-    .taiwan-shape-page h2 {
-      font-size: clamp(1.4rem, 3.5vw, 1.9rem);
-      margin-bottom: 1rem;
-      font-weight: 700;
-      color: #1a1a1a;
-    }
-    .taiwan-shape-page h3 {
-      font-size: 1.2rem;
-      margin: 2rem 0 0.8rem;
-      font-weight: 600;
-      color: #2a2a2a;
-    }
-    .taiwan-shape-page p {
-      line-height: 1.8;
-      margin: 0.6rem 0 1rem;
-      color: #333;
-    }
-    .section-description {
-      font-size: 1.05rem;
-      color: #555;
-      margin-bottom: 2rem;
-    }
+      /* Generic sections */
+      .taiwan-shape-page section {
+        padding: 3rem 0;
+      }
+      .taiwan-shape-page h2 {
+        font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+        margin-bottom: 1rem;
+        font-weight: 700;
+        color: #1a1a1a;
+      }
+      .taiwan-shape-page h3 {
+        font-size: 1.2rem;
+        margin: 2rem 0 0.8rem;
+        font-weight: 600;
+        color: #2a2a2a;
+      }
+      .taiwan-shape-page p {
+        line-height: 1.8;
+        margin: 0.6rem 0 1rem;
+        color: #333;
+      }
+      .section-description {
+        font-size: 1.05rem;
+        color: #555;
+        margin-bottom: 2rem;
+      }
 
-    /* Comparison */
-    .comparison-title {
-      text-align: center;
-    }
-    .comparison-grid {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      gap: 1.5rem;
-      align-items: center;
-      margin-top: 2rem;
-    }
-    .comparison-item {
-      margin: 0;
-      text-align: center;
-    }
-    .comparison-item .svg-container {
-      background: #fff;
-      border-radius: 12px;
-      padding: 1.5rem;
-      border: 2px solid #e5e5e5;
-      min-height: 260px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .comparison-item.wrong .svg-container {
-      border-color: #e74c3c;
-    }
-    .comparison-item.correct .svg-container {
-      border-color: #27ae60;
-    }
-    .comparison-item img {
-      max-width: 180px;
-      max-height: 220px;
-      height: auto;
-    }
-    .comparison-label {
-      margin-top: 0.8rem;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .comparison-label.wrong {
-      color: #e74c3c;
-    }
-    .comparison-label.correct {
-      color: #27ae60;
-    }
-    .comparison-vs {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #888;
-    }
-    @media (max-width: 640px) {
+      /* Comparison */
+      .comparison-title {
+        text-align: center;
+      }
       .comparison-grid {
-        grid-template-columns: 1fr;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        gap: 1.5rem;
+        align-items: center;
+        margin-top: 2rem;
+      }
+      .comparison-item {
+        margin: 0;
+        text-align: center;
+      }
+      .comparison-item .svg-container {
+        background: #fff;
+        border-radius: 12px;
+        padding: 1.5rem;
+        border: 2px solid #e5e5e5;
+        min-height: 260px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .comparison-item.wrong .svg-container {
+        border-color: #e74c3c;
+      }
+      .comparison-item.correct .svg-container {
+        border-color: #27ae60;
+      }
+      .comparison-item img {
+        max-width: 180px;
+        max-height: 220px;
+        height: auto;
+      }
+      .comparison-label {
+        margin-top: 0.8rem;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .comparison-label.wrong {
+        color: #e74c3c;
+      }
+      .comparison-label.correct {
+        color: #27ae60;
       }
       .comparison-vs {
-        padding: 0.5rem 0;
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #888;
       }
-    }
+      @media (max-width: 640px) {
+        .comparison-grid {
+          grid-template-columns: 1fr;
+        }
+        .comparison-vs {
+          padding: 0.5rem 0;
+        }
+      }
 
-    /* SVG grid */
-    .svg-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 1.5rem;
-      margin: 2rem 0;
-    }
-    .svg-card {
-      background: #fff;
-      border: 1px solid #e5e5e5;
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition:
-        transform 0.2s,
-        box-shadow 0.2s;
-    }
-    .svg-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
-    }
-    .svg-preview {
-      background: #f8f8f8;
-      padding: 1.5rem;
-      min-height: 180px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .svg-preview img {
-      max-width: 100%;
-      max-height: 160px;
-      height: auto;
-    }
-    .svg-info {
-      padding: 1.2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-      flex: 1;
-    }
-    .svg-info h3 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-family:
-        'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
-      color: #1a1a1a;
-    }
-    .svg-desc {
-      font-size: 0.9rem;
-      color: #555;
-      margin: 0.2rem 0 0.4rem;
-      flex: 1;
-    }
-    .svg-meta {
-      font-size: 0.8rem;
-      color: #888;
-      margin: 0;
-    }
-    .svg-actions {
-      display: flex;
-      gap: 0.5rem;
-      margin-top: 0.8rem;
-      /* #1310: let whole buttons drop to the next line instead of letting the
+      /* SVG grid */
+      .svg-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+      }
+      .svg-card {
+        background: #fff;
+        border: 1px solid #e5e5e5;
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 0.2s,
+          box-shadow 0.2s;
+      }
+      .svg-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      }
+      .svg-preview {
+        background: #f8f8f8;
+        padding: 1.5rem;
+        min-height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .svg-preview img {
+        max-width: 100%;
+        max-height: 160px;
+        height: auto;
+      }
+      .svg-info {
+        padding: 1.2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        flex: 1;
+      }
+      .svg-info h3 {
+        margin: 0;
+        font-size: 1.05rem;
+        font-family:
+          'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+        color: #1a1a1a;
+      }
+      .svg-desc {
+        font-size: 0.9rem;
+        color: #555;
+        margin: 0.2rem 0 0.4rem;
+        flex: 1;
+      }
+      .svg-meta {
+        font-size: 0.8rem;
+        color: #888;
+        margin: 0;
+      }
+      .svg-actions {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.8rem;
+        /* #1310: let whole buttons drop to the next line instead of letting the
          label break inside itself. */
-      flex-wrap: wrap;
-    }
+        flex-wrap: wrap;
+      }
 
-    /* Buttons */
-    .btn {
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      border: 1.5px solid transparent;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.15s;
-      font-family: inherit;
-      /* #1310: Japanese has no spaces, so the browser is free to break a label
+      /* Buttons */
+      .btn {
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border: 1.5px solid transparent;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.15s;
+        font-family: inherit;
+        /* #1310: Japanese has no spaces, so the browser is free to break a label
          at any character — 「SVG をダウンロード」 was wrapping with a lone 「ド」
          on the second line. Latin labels never showed it because they break at
          spaces. Keep button labels on one line and let .svg-actions wrap whole
          buttons instead. */
-      white-space: nowrap;
-    }
-    .btn-primary {
-      background: #c73e3a;
-      color: #fff;
-      border-color: #c73e3a;
-    }
-    .btn-primary:hover {
-      background: #a8332f;
-      border-color: #a8332f;
-    }
-    .btn-outline {
-      background: transparent;
-      color: #c73e3a;
-      border-color: #c73e3a;
-    }
-    .btn-outline:hover {
-      background: #c73e3a;
-      color: #fff;
-    }
-    .btn-small {
-      padding: 0.4rem 0.8rem;
-      font-size: 0.85rem;
-    }
-
-    /* Usage box */
-    .usage-box {
-      margin-top: 2rem;
-      background: #f8f8f8;
-      padding: 1.5rem;
-      border-radius: 12px;
-    }
-    .code-block {
-      background: #1e1e1e;
-      color: #e5e5e5;
-      border-radius: 8px;
-      padding: 1rem 1.2rem;
-      overflow-x: auto;
-      font-family:
-        'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
-      font-size: 0.85rem;
-      line-height: 1.6;
-      margin: 1rem 0;
-    }
-    .code-block pre {
-      margin: 0;
-    }
-    .code-block code {
-      font-family: inherit;
-      color: inherit;
-      background: transparent;
-      padding: 0;
-    }
-    .license-note {
-      font-size: 0.85rem;
-      color: #666;
-      font-style: italic;
-      margin-top: 1rem;
-    }
-
-    /* Format compare */
-    .format-compare {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin: 1.5rem 0;
-    }
-    .format-box {
-      padding: 1.2rem;
-      border-radius: 12px;
-      border: 1.5px solid #e5e5e5;
-      background: #fff;
-    }
-    .format-box.topo {
-      border-color: #4a90e2;
-      background: #f0f7ff;
-    }
-    .format-box.geo {
-      border-color: #27ae60;
-      background: #f0fdf4;
-    }
-    .format-label {
-      font-weight: 700;
-      font-size: 1.05rem;
-      margin-bottom: 0.4rem;
-      font-family:
-        'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
-    }
-    .format-box.topo .format-label {
-      color: #2c5ba5;
-    }
-    .format-box.geo .format-label {
-      color: #1e7e3c;
-    }
-    .format-box p {
-      margin: 0;
-      font-size: 0.92rem;
-      color: #444;
-    }
-    @media (max-width: 640px) {
-      .format-compare {
-        grid-template-columns: 1fr;
+        white-space: nowrap;
       }
-    }
+      .btn-primary {
+        background: #c73e3a;
+        color: #fff;
+        border-color: #c73e3a;
+      }
+      .btn-primary:hover {
+        background: #a8332f;
+        border-color: #a8332f;
+      }
+      .btn-outline {
+        background: transparent;
+        color: #c73e3a;
+        border-color: #c73e3a;
+      }
+      .btn-outline:hover {
+        background: #c73e3a;
+        color: #fff;
+      }
+      .btn-small {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+      }
 
-    /* Geo download cards */
-    .geo-download-card {
-      background: #f0f7ff;
-      border: 1.5px solid #4a90e2;
-      border-radius: 12px;
-      padding: 1.2rem 1.5rem;
-      margin: 1rem 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    .geo-download-card.small {
-      padding: 1rem;
-    }
-    .geo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 1rem;
-      margin: 1rem 0;
-    }
-    .geo-file-name code {
-      font-family:
-        'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
-      font-size: 0.9rem;
-      color: #2c5ba5;
-      background: transparent;
-      padding: 0;
-    }
-    .geo-file-meta {
-      font-size: 0.82rem;
-      color: #666;
-    }
-    .geo-note {
-      font-size: 0.9rem;
-      color: #666;
-      margin-top: 1rem;
-    }
+      /* Usage box */
+      .usage-box {
+        margin-top: 2rem;
+        background: #f8f8f8;
+        padding: 1.5rem;
+        border-radius: 12px;
+      }
+      .code-block {
+        background: #1e1e1e;
+        color: #e5e5e5;
+        border-radius: 8px;
+        padding: 1rem 1.2rem;
+        overflow-x: auto;
+        font-family:
+          'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+        font-size: 0.85rem;
+        line-height: 1.6;
+        margin: 1rem 0;
+      }
+      .code-block pre {
+        margin: 0;
+      }
+      .code-block code {
+        font-family: inherit;
+        color: inherit;
+        background: transparent;
+        padding: 0;
+      }
+      .license-note {
+        font-size: 0.85rem;
+        color: #666;
+        font-style: italic;
+        margin-top: 1rem;
+      }
 
-    /* Codes table */
-    .codes-table-wrap {
-      overflow-x: auto;
-      margin-top: 1.5rem;
-      border-radius: 12px;
-      border: 1px solid #e5e5e5;
-    }
-    .codes-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.92rem;
-    }
-    .codes-table th,
-    .codes-table td {
-      padding: 0.75rem 1rem;
-      text-align: left;
-      border-bottom: 1px solid #eee;
-    }
-    .codes-table th {
-      background: #f8f8f8;
-      font-weight: 600;
-      color: #444;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    .codes-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-    .codes-table tbody tr:hover {
-      background: #fafafa;
-    }
-    .codes-table code {
-      font-family:
-        'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
-      font-size: 0.88rem;
-      color: #c73e3a;
-      background: #fef5f5;
-      padding: 2px 6px;
-      border-radius: 4px;
-    }
+      /* Format compare */
+      .format-compare {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin: 1.5rem 0;
+      }
+      .format-box {
+        padding: 1.2rem;
+        border-radius: 12px;
+        border: 1.5px solid #e5e5e5;
+        background: #fff;
+      }
+      .format-box.topo {
+        border-color: #4a90e2;
+        background: #f0f7ff;
+      }
+      .format-box.geo {
+        border-color: #27ae60;
+        background: #f0fdf4;
+      }
+      .format-label {
+        font-weight: 700;
+        font-size: 1.05rem;
+        margin-bottom: 0.4rem;
+        font-family:
+          'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+      }
+      .format-box.topo .format-label {
+        color: #2c5ba5;
+      }
+      .format-box.geo .format-label {
+        color: #1e7e3c;
+      }
+      .format-box p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: #444;
+      }
+      @media (max-width: 640px) {
+        .format-compare {
+          grid-template-columns: 1fr;
+        }
+      }
 
-    /* Example blocks */
-    .example-block {
-      margin-bottom: 2rem;
-    }
+      /* Geo download cards */
+      .geo-download-card {
+        background: #f0f7ff;
+        border: 1.5px solid #4a90e2;
+        border-radius: 12px;
+        padding: 1.2rem 1.5rem;
+        margin: 1rem 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .geo-download-card.small {
+        padding: 1rem;
+      }
+      .geo-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 1rem;
+        margin: 1rem 0;
+      }
+      .geo-file-name code {
+        font-family:
+          'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+        font-size: 0.9rem;
+        color: #2c5ba5;
+        background: transparent;
+        padding: 0;
+      }
+      .geo-file-meta {
+        font-size: 0.82rem;
+        color: #666;
+      }
+      .geo-note {
+        font-size: 0.9rem;
+        color: #666;
+        margin-top: 1rem;
+      }
 
-    /* Sources and license list */
-    .sources-list,
-    .license-list {
-      padding-left: 1.2rem;
-      line-height: 1.9;
-    }
-    .sources-list li,
-    .license-list li {
-      margin-bottom: 0.8rem;
-    }
-    .sources-list a,
-    .license-list a {
-      color: #c73e3a;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .sources-list a:hover,
-    .license-list a:hover {
-      text-decoration: underline;
-    }
-  </style>
+      /* Codes table */
+      .codes-table-wrap {
+        overflow-x: auto;
+        margin-top: 1.5rem;
+        border-radius: 12px;
+        border: 1px solid #e5e5e5;
+      }
+      .codes-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.92rem;
+      }
+      .codes-table th,
+      .codes-table td {
+        padding: 0.75rem 1rem;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+      }
+      .codes-table th {
+        background: #f8f8f8;
+        font-weight: 600;
+        color: #444;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+      .codes-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+      .codes-table tbody tr:hover {
+        background: #fafafa;
+      }
+      .codes-table code {
+        font-family:
+          'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Courier New', monospace;
+        font-size: 0.88rem;
+        color: #c73e3a;
+        background: #fef5f5;
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+
+      /* Example blocks */
+      .example-block {
+        margin-bottom: 2rem;
+      }
+
+      /* Sources and license list */
+      .sources-list,
+      .license-list {
+        padding-left: 1.2rem;
+        line-height: 1.9;
+      }
+      .sources-list li,
+      .license-list li {
+        margin-bottom: 0.8rem;
+      }
+      .sources-list a,
+      .license-list a {
+        color: #c73e3a;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .sources-list a:hover,
+      .license-list a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </LocalizeSlot>
 </Layout>

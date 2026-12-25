@@ -4,6 +4,7 @@
  * 規則：頁面上的數字一律從 src/data/housing/*.json 讀出，這裡只負責「找序列、取最新值、
  * 換期別字串、把 source 轉成可顯示的來源列」。文案在 src/i18n/housing-home.ts。
  */
+import { tx, fmtDateFor, pickLoc } from '../../i18n/overlay.ts';
 import affordability from '../../data/housing/affordability.json';
 import creditControls from '../../data/housing/credit-controls.json';
 import fixtures from '../../data/housing/calc-fixtures.json';
@@ -147,17 +148,35 @@ export function fmtPeriod(t: string, lang: string): string {
   const zh = lang === 'zh-TW';
   let m: RegExpMatchArray | null;
   if ((m = t.match(/^(\d{4})Q([1-4])$/)))
-    return zh ? `${m[1]} 年第 ${m[2]} 季` : `Q${m[2]} ${m[1]}`;
+    return zh
+      ? `${m[1]} 年第 ${m[2]} 季`
+      : tx('Q{q} {y}', lang, '{y} 年第 {q} 季')
+          .replace('{q}', m[2])
+          .replace('{y}', m[1]);
   if ((m = t.match(/^(\d{4})H([12])$/)))
     return zh
       ? `${m[1]} 年${m[2] === '1' ? '上' : '下'}半年`
-      : `H${m[2]} ${m[1]}`;
+      : lang === 'en'
+        ? `H${m[2]} ${m[1]}`
+        : m[2] === '1'
+          ? tx('First half of {y}', lang, '{y} 年上半年').replace('{y}', m[1])
+          : tx('Second half of {y}', lang, '{y} 年下半年').replace('{y}', m[1]);
   if ((m = t.match(/^(\d{4})-(\d{2})-(\d{2})$/)))
     return zh
       ? `${m[1]} 年 ${+m[2]} 月 ${+m[3]} 日`
-      : `${+m[3]} ${MONTHS_EN[+m[2] - 1]} ${m[1]}`;
+      : lang === 'en'
+        ? `${+m[3]} ${MONTHS_EN[+m[2] - 1]} ${m[1]}`
+        : fmtDateFor(t, lang, {
+            year: 'numeric',
+            month: 'short',
+            day: 'numeric',
+          });
   if ((m = t.match(/^(\d{4})-(\d{2})$/)))
-    return zh ? `${m[1]} 年 ${+m[2]} 月` : `${MONTHS_EN[+m[2] - 1]} ${m[1]}`;
+    return zh
+      ? `${m[1]} 年 ${+m[2]} 月`
+      : lang === 'en'
+        ? `${MONTHS_EN[+m[2] - 1]} ${m[1]}`
+        : fmtDateFor(t, lang, { year: 'numeric', month: 'short' });
   if ((m = t.match(/^(\d{4})$/))) return zh ? `${m[1]} 年` : m[1];
   return t;
 }
@@ -184,15 +203,26 @@ export function trimNum(n: number, d = 3): string {
   return s.includes('.') ? s.replace(/0+$/, '').replace(/\.$/, '') : s;
 }
 
+/** NT$ 大額：單位字（million／billion／trillion）走譯文疊層。 */
+const money = (
+  n: string,
+  unit: 'million' | 'billion' | 'trillion',
+  lang: string,
+): string => tx('NT$' + `{n} ${unit}`, lang).replace('{n}', n);
+
 /** 億元（輸入單位：億元）→ zh「9,439 億」「2.9 兆」；en「NT$94.4B」「NT$2.9T」。 */
 export function fmtYi(v: number, lang: string, digits = 1): string {
   const zh = lang === 'zh-TW';
   const a = Math.abs(v);
   if (a >= 10000) {
     const t = v / 10000;
-    return zh ? `${trimNum(t, 2)} 兆元` : `NT$${trimNum(t, 2)} trillion`;
+    return zh
+      ? `${trimNum(t, 2)} 兆元`
+      : money(trimNum(t, 2), 'trillion', lang);
   }
-  return zh ? `${grp(v)} 億元` : `NT$${trimNum(v / 10, digits)} billion`;
+  return zh
+    ? `${grp(v)} 億元`
+    : money(trimNum(v / 10, digits), 'billion', lang);
 }
 
 /** 元 → zh「1,000 萬元」「966 萬元」；en「NT$10 million」「NT$9.66 million」。 */
@@ -202,7 +232,7 @@ export function fmtWanYuan(v: number, lang: string): string {
     const w = v / 1e4;
     return `${Number.isInteger(w) ? grp(w) : trimNum(w, 2)} 萬元`;
   }
-  return `NT$${trimNum(v / 1e6, 2)} million`;
+  return money(trimNum(v / 1e6, 2), 'million', lang);
 }
 
 /** 元 → 「14,792 元」「NT$14,792」。 */
@@ -214,7 +244,7 @@ export function fmtYuan(v: number, lang: string): string {
 export function fmtWanUnit(v: number, lang: string): string {
   return lang === 'zh-TW'
     ? `${trimNum(v, 2)} 萬元`
-    : `NT$${trimNum(v / 100, 3)} million`;
+    : money(trimNum(v / 100, 3), 'million', lang);
 }
 
 // ── 來源列 ───────────────────────────────────────────────────────────
@@ -289,7 +319,7 @@ export function countyName(zhName: string, lang: string): string {
   const r = getTable('vacancy', 'low-use-by-county-2025H2').rows.find(
     (x: any) => x.key === zhName,
   );
-  return r?.name?.en ?? zhName;
+  return pickLoc({ ...r?.name, zh: zhName }, lang);
 }
 
 /** 季資料的滑過提示 x：2026.25 → 2026Q2。 */

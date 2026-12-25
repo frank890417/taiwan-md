@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-06-12T00:53:42+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 > 2017년 1월 13일, 타이완 1960년대 백색 공포를 배경으로 한 공포 게임 《환교》가 Steam에 출시되었다. 2년 뒤, 후속작 《환원》이 “시진핑 곰돌이 휘니” 문구가 포함된 부적으로 인해 중국에서 전면 금지돼 현재까지 Steam에서 구매할 수 없다. 또 5년 뒤, 같은 팀이 《구일》을 출시해 80만 부를 판매하고 2025년 Sony 인디 게임 대상을 수상했다. 레드 캔들 게임의 10년은 타이완 인디 게임 역사상 가장 극적인 곡선이다: 자체 역사를 소재로 이야기를 만들고, 가장 큰 시장에 금지당한 뒤, 다음 작품으로 자신이 여전히 존재함을 증명한다.
@@ -59,7 +59,7 @@ translatedAt: '2026-06-12T00:53:42+08:00'
 
 2019년 2월 19일, 레드 캔들은 두 번째 작품 《환원》(Devotion)을 출시했다. 1인칭 공포 퍼즐 게임으로, 배경은 1980년대 타이완 아파트이며, 한 아버지가 민속 신앙에 집착해 가정 비극을 초래하는 이야기를 다룬다.
 
-출시 첫날, Twitch 동시 시청자 수가 10만 명을 돌파했으며, 판매량은 며칠 만에 백만 부를 돌파했다.[^6]
+출시 첫날 Twitch 동시 시청자 수가 10만 명을 돌파했다.[^twitch-launch] SteamSpy는 판매량이 100만 장을 넘는 것으로 추정했으나, 레드 캔들 게임즈는 2019년 2월 25일 이 추정치가 크게 부풀려졌다고 밝혔다.[^6]
 
 그 후 게임 내 장면에서 한 부적이 발견되었다.
 
@@ -96,7 +96,7 @@ translatedAt: '2026-06-12T00:53:42+08:00'
 
 레드 캔들 게임 10년의 곡선은 타이완 인디 게임이 마주할 모든 가능성과 위험을 압축한다.
 
-《환교》는 타이완 역사가 게임 소재가 될 수 있음을, 그리고 전 세계가 구매한다는 것을 증명했다. 《환원》은 한 장의 부적이 백만 부 규모의 게임을 지구상에서 사라지게 할 수 있음을 보여준다. 《구일》은 금지된 팀이 다음 작품으로 다시 일어설 수 있음을 입증한다.
+《환교》는 타이완 역사가 게임 소재가 될 수 있음을, 그리고 전 세계가 구매한다는 것을 증명했다. 《환원》은 종이 부적을 둘러싼 논란 이후 Steam에서 판매가 중단됐다. 《구일》은 금지된 팀이 다음 작품으로 다시 일어설 수 있음을 입증한다.
 
 2026년 현재 레드 캔들은 규모는 여전히 소규모이며, 상장도, 인수도, 모바일 게임 전환도 없었다. 여전히 그 여섯 사람이 시작한 스튜디오이며, 작품은 이미 금마상과 Sony 상을 수상했다.
 
@@ -125,7 +125,9 @@ translatedAt: '2026-06-12T00:53:42+08:00'
 
 [^5]: [La Vie：환교에서 환원까지, 레드 캔들이 타이완 맛 이야기를 게임으로](https://www.wowlavie.com/article/ae1702163) — 하버드 연경 도서관 소장: 원문 링크 내 상세 내용
 
-[^6]: [Cool3c：환원 Steam 판매 급증 백만 부 돌파](https://www.cool3c.com/article/141256) — 첫날 Twitch 10만 동시 시청, 판매 백만 부 돌파
+[^6]: [4Gamers: 레드 캔들 게임즈가 환원 판매량 추정에 반박](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy는 판매량이 100만 장을 넘는 것으로 추정했으나, 레드 캔들 게임즈는 2019년 2월 25일 이 추정치가 크게 부풀려졌다고 밝혔다.
+
+[^twitch-launch]: [4Gamers: 환원 출시 첫날 밤 Twitch 동시 시청자 10만 명 돌파](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Twitch Tracker의 출시 첫날 밤 동시 시청자 최고치를 인용한다.
 
 [^7]: [Cool3c：레드 캔들, 환원 Steam에서 자진 하위, 파동 정리](https://www.cool3c.com/article/141357) — 부적 내용, 하위 시점
 

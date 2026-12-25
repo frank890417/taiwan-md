@@ -1,12 +1,12 @@
 ---
-title: 'Kabel Bawah Laut: Perisai Silikon Terlihat di Atas, Jalur Hidup Tak Terlihat di Bawah'
-description: 'Februari 2023, dua kabel bawah laut menghubungkan Lienchiang (Matsu) putus dalam enam hari, menghantam kabupaten ke dalam kegelapan internet sekitar 50 hari; 99% lalu lintas internet internasional Taiwan bergantung pada 14 kabel laut dalam yang terkonsentrasi di empat stasiun pendaratan — ruang bersih TSMC adalah wajah heroik perisai silikon di atas, kabel laut adalah narasi insinyur tak terfoto di bawah yang mampu memutus 23 juta orang dari dunia tanpa menembakkan satu peluru pun.'
+title: 'Kabel Bawah Laut: Terlihat di Puncak Perisai Silikon, Namun Tak Kasat Mata sebagai Nadi Kehidupan'
+description: 'Pada Februari 2023, dua kabel bawah laut di Matsu terputus dalam waktu enam hari, menyebabkan Kabupaten Lienchiang mengalami kegelapan internet selama sekitar 50 hari. Ketua Partai Progresif Demokratik (DPP) Cabang Kabupaten Lienchiang, Li Wen, menggambarkan situasi tersebut dengan mengatakan bahwa "satu pesan teks di Line membutuhkan waktu 15 hingga 20 menit untuk terkirim". Sebanyak 99% lalu lintas internet luar negeri Taiwan bergantung pada kabel bawah laut. Sebelumnya, kabel internasional terkonsentrasi di titik pendaratan Danshui, Bali, Toucheng, dan Fangshan, namun dalam beberapa tahun terakhir ditambahkan Dawu di Taitung. Jika ruang bersih TSMC adalah sorotan pahlawan di puncak Perisai Silikon, maka kabel bawah laut adalah narasi teknisi yang tidak pernah difoto—mereka mampu memutus hubungan 23 juta orang dari dunia tanpa perlu melepaskan satu tembakan pun.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
     'kabel bawah laut',
-    'perisai silikon',
+    'Perisai Silikon',
     'keamanan nasional',
     'Chunghwa Telecom',
     'Matsu',
@@ -32,276 +32,274 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/海底電纜.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:a528d560e37c40b9'
-sourceBodyHash: 'sha256:1790c4ef1b7a9b20'
-translatedAt: '2026-11-18T10:17:36.221004+00:00'
+sourceCommitSha: 'd37ecb07e6'
+sourceContentHash: 'sha256:121953198bcb8a9e'
+sourceBodyHash: 'sha256:3d42c74e703bf4e0'
+translatedAt: '2026-12-23T18:46:28.150698+00:00'
 ---
 
-> **Ringkasan 30 Detik:** 2 dan 8 Februari 2023, dua kabel bawah laut menghubungkan Lienchiang (Matsu) dengan pulau utama Taiwan putus berturut-turut dalam enam hari[^1]. Chunghwa Telecom memerlukan **sekitar 50 hari** untuk memperbaiki salah satunya, sedangkan kabel Taiwan-Matsu No. 2 total **memakan waktu 4 bulan 23 hari** untuk selesai diperbaiki——Wakil Menteri Pengembangan Digital Chueh Ho-ming menyatakan "**melebihi rata-rata waktu perbaikan kabel laut internasional**", karena "**terganggu oleh kapal pengawasan laut Tiongkok**"[^2]. **99%** lalu lintas internet internasional Taiwan bergantung pada kabel laut, **14 kabel laut internasional** yang masih aktif[^3] semuanya terkonsentrasi di **empat stasiun pendaratan** di pulau utama: Danshui, Bali, Toucheng, Fangshan[^4]. 2024 Chunghwa Telecom diam-diam mengaktifkan stasiun pendaratan kelima di Dawu, Taitung, yang hanya dikenal warga lokal melalui nomor alamatnya "**Gedung 506**"——orang dalam mengungkapkan ini adalah "**jaringan keamanan kontak luar untuk saat terjadi perang di Selat Taiwan**"[^5]. Ruang bersih TSMC adalah wajah heroik perisai silikon di atas, 14 kabel ini di kedalaman 1.300 meter di bawah laut adalah jalur hidup tak terlihat di bawah: mereka mampu memutus 23 juta orang dari dunia tanpa menembakkan satu peluru pun.
+> **Ringkasan 30 Detik:** Pada tanggal 2 dan 8 Februari 2023, dua kabel bawah laut yang menghubungkan Kabupaten Lienchiang (Matsu) dengan pulau utama Taiwan terputus secara berturut-turut dalam waktu enam hari[^1]. Chunghwa Telecom menghabiskan **sekitar 50 hari** untuk memperbaiki salah satunya, sementara kabel bawah laut Taiwan-Matsu No. 2 membutuhkan total waktu **4 bulan 23 hari** hingga perbaikan selesai—wakil menteri Kementerian Digital Affairs saat itu, Que He-ming (Herming Chiueh), mengatakan bahwa hal ini "**melebihi rata-rata waktu perbaikan kabel laut internasional**" karena adanya "**gangguan dari kapal patroli laut Tiongkok**"[^2]. Sebanyak **99%** trafik internet luar negeri Taiwan bergantung pada kabel bawah laut, dan daftar Kementerian Digital Affairs saat ini mencantumkan **16 jalur kabel laut internasional**[^4]. Sebelumnya, kabel-kabel ini mendarat secara terpusat di empat lokasi di pulau utama, yaitu **Tamsui, Bali, Toucheng, dan Fangshan**[^14]. Pada Juni 2024, ruang mesin untuk stasiun pendaratan kelima Chunghwa Telecom selesai dibangun secara tertutup di Dawu, Taitung; penduduk setempat menyebutnya sebagai nomor "**506**" berdasarkan alamatnya. Mengutip sumber yang mengetahui masalah ini, United Daily News melaporkan bahwa lokasi ini dipilih agar tersedia jaringan cadangan untuk komunikasi luar negeri jika terjadi konflik lintas selat[^5][^50]. Jika ruang bersih TSMC adalah sorotan utama dari "Perisai Silikon", maka belasan kabel di dasar laut ini adalah urat nadi yang tidak terlihat di bawah sana: memutusnya dapat mencabut 23 juta orang dari dunia tanpa perlu melepaskan satu tembakan pun.
 
-## "Gedung 506" Tanpa Tanda Arah
+## Gedung "506" di Dawu, Taitung
 
-Kecamatan Dawu, Taitung. Menempuh Jalan Provinsi 9 ke selatan, lewat Stasiun Dawu dan sebuah pelabuhan nelayan, di tepi jalan berdiri sebuah gedung beton biasa saja. Tidak ada papan nama, tidak ada logo perusahaan, tidak ada tanda sambutan tamu. Warga lokal menyebutnya "506"——itu nomor alamatnya[^5].
+Di Kota Dawu, Kabupaten Taitung, terdapat sebuah gedung ruang server dengan tampilan biasa, terdiri dari 1 lantai bawah tanah dan 5 lantai di atas tanah, di mana setiap lantainya memiliki 3 ruang yang tidak saling terhubung. Penduduk desa tidak mengetahui kegunaannya, sehingga mereka menyebutnya sebagai Gedung "506" berdasarkan alamatnya[^50].
 
-Ini adalah **stasiun pendaratan kabel laut internasional kelima Taiwan** yang diselesaikan Chunghwa Telecom pada Juni 2024 dengan profil rendah. Yang disambungkan adalah kabel TPU (Taiwan-Philippines-US), panjang total 13.470 kilometer, kapasitas 260 Tbps, dijadwalkan beroperasi Oktober 2025, menghubungkan Taiwan ke Filipina lalu ke pantai barat AS[^6].
+Ini adalah stasiun pendaratan kabel laut internasional ke-**5 di Taiwan** yang diselesaikan secara rendah hati oleh Chunghwa Telecom pada Juni 2024. Stasiun ini terhubung dengan kabel laut TPU (Taiwan-Philippines-US) dengan panjang total 13.470 km dan kapasitas desain maksimal hingga 260 Tbps, yang menghubungkan Taiwan, Filipina, dan Amerika Serikat[^6]. Kementerian Digital Affairs telah memasukkannya ke dalam daftar kabel laut internasional yang ada saat ini[^4].
 
-Namun pada hari peresmian, Chunghwa Telecom **tidak mengundang pejabat daerah maupun pejabat pusat**. United Daily News kemudian mengutip ucapan orang dalam: ini adalah "**jaringan keamanan kontak luar untuk saat terjadi perang di Selat Taiwan**"——14 kabel laut internasional Taiwan lainnya semua terkonsentrasi di tiga titik di pantai barat, utara, dan selatan yang menghadap Tiongkok, **Dawu Taitung adalah stasiun pendaratan pertama di pantai timur yang menghadap Samudra Pasifik**, tingkat keamanan tersembunyi saat perang lebih tinggi dari lokasi manapun saat ini[^5].
+Upacara penyelesaiannya sangat sederhana, **tidak mengundang kepala kota, bupati, maupun pejabat kementerian pusat**[^5]. Chunghwa Telecom menyatakan bahwa ini adalah infrastruktur kritis sensitif yang dipimpin oleh unit keamanan nasional, dan perusahaan hanya bertanggung jawab atas pelaksanaan proyek. United Daily News mengutip sumber yang mengetahui masalah ini: pemilihan lokasi di Dawu dilakukan berdasarkan saran pihak Amerika Serikat dan evaluasi unit keamanan nasional, dengan tujuan agar tersedia jaringan cadangan untuk komunikasi luar negeri jika terjadi konflik lintas selat[^50]. Kegunaan ini hanya disampaikan oleh sumber anonim dan belum dikonfirmasi secara resmi.
 
 > **📝 Catatan Kurator**
-> Wakil Menteri Pengembangan Digital Chueh Ho-ming saat diwawancarai Rest of World berkata: "**if you have a cable that isn't on the map, in general it will be cut more often**" (jika Anda memiliki kabel yang tidak ada di peta, umumnya kabel itu akan dipotong lebih jarang)[^7]. Gedung 506 Dawu Taitung adalah kabel laut internasional Taiwan pertama yang secara geografis "tersembunyi", ucapan itu berubah dari saran teknis menjadi pembangunan nyata. Hal itu memberitahu kita satu hal: dalam situasi Selat Taiwan 2025, **"tidak terlihat" sendiri telah menjadi parameter desain infrastruktur**.
+> Apakah lokasi kabel laut harus dipublikasikan merupakan sebuah dilema. Selama lebih dari seratus tahun, jalur kabel laut selalu dicantumkan dalam peta yang dipublikasikan agar kapal-kapal dapat menghindarinya. Saat diwawancarai oleh Rest of World, Que He-ming mengatakan bahwa jika data yang sama digunakan secara terbalik, hal itu justru akan menjadi kelemahan. Namun, "**if you have a cable that isn't on the map, in general it will be cut more often**" (jika Anda memiliki kabel yang tidak ada di peta, umumnya kabel tersebut akan lebih sering diputus), dan kejadian tersebut akan dianggap sebagai kecelakaan murni karena kapal tidak dapat menghindarinya[^7]. Stasiun di Dawu ini pun tidak bisa disembunyikan: meskipun Chunghwa Telecom enggan berbicara banyak, Pemerintah Kabupaten Taitung telah mengadakan pameran publik dan dengar pendapat selama 30 hari pada tahun 2023, dan peta kabel laut global yang dipublikasikan juga menandai pendaratan TPU di Dawu[^5].
 
-## Kaca Sepanjang Rambut, Menopang 23 Juta Orang
+## Serat Kaca Setipis Rambut, Menopang Konektivitas Luar Negeri 23 Juta Orang
 
-Pesan dari Taipei ke San Francisco lewat jalur mana?
+Lewat jalur mana pesan dari Taipei ke San Francisco dikirimkan?
 
-Bukan satelit. **95% lalu lintas internet internasional global** ditransmisikan via kabel bawah laut[^8]. **99% transmisi data internasional Taiwan** sepenuhnya bergantung pada kabel laut, ini kesimpulan ganda dari laporan Komisi Tinjauan Ekonomi dan Keamanan AS-Tiongkok November 2025 dan laporan Global Taiwan Institute Juni 2025[^9].
+Bukan melalui satelit. **95% lalu lintas internet global** bergantung pada transmisi kabel bawah laut[^8]. **99% transmisi data luar negeri Taiwan** sepenuhnya mengandalkan kabel laut, menurut laporan US-China Economic and Security Review Commission pada November 2025[^9].
 
-Kata "kabel laut" terdengar seperti pipa tebal, tapi kenyataannya **serat optik hanya sebesar rambut**. Badan utama kabel optik lintas Pasifik hanyalah beberapa gumpalan serat kaca yang dibungkus lapisan isolasi, pipa tembaga, lapisan tahan air, kawat baja. Mereka dikuburkan di dasar laut 1,5 hingga 2 meter, melintasi lekah laut Pasifik puluhan ribu kilometer, titik terdalam mencapai 8.000 meter[^10].
+Istilah "kabel laut" mungkin terdengar seperti pipa besar, namun kenyataannya **serat optiknya hanya setipis rambut**. Inti dari sebuah kabel optik lintas Pasifik terdiri dari beberapa berkas serat kaca yang dibungkus dalam lapisan isolasi, pipa tembaga, lapisan kedap air, dan kabel baja. Di Selat Taiwan dengan kedalaman rata-rata hanya sekitar 60 meter, kabel tersebut ditanam di bawah dasar laut sedalam 1,5 hingga 2 meter, namun tetap rentan terkena jangkar kapal atau jaring pukat[^10].
 
-**14 kabel laut internasional** Taiwan yang masih aktif: APG, NCP, FASTER, TPE, EAC-C2C, APCN-2, SJC, SJC2, Apricot, PLCN, China-US, FNAL/RNAL, seri Trans-Pacific, TPU yang baru beroperasi: ditambah SeaMeWe-3 yang pensiun 2 Desember 2024[^11].
+**16 jalur kabel laut internasional** yang didaftarkan oleh Kementerian Digital adalah: C2C, EAC1, EAC2, FNAL, RNAL, CSCN (kabel laut Jinmen-Xiamen), APCN-2, APG, NCP, PLCN, TPE, SJC2, TSE-1, FASTER, APRICOT, dan TPU[^4].
 
-| Metode Komunikasi        | Tingkat Kapasitas    | Contoh Matsu                                            |
-| ------------------------ | -------------------- | ------------------------------------------------------- |
-| Kabel bawah laut         | Tbps (terabit/detik) | Taiwan-Matsu No.2 560 Gbps + Taiwan-Matsu No.3 550 Gbps |
-| Cadangan gelombang mikro | Gbps (gigabit/detik) | Matsu asal 2,2 Gbps → diperluas 12,6 Gbps               |
-| Satelit orbit rendah     | Mbps (megabit/detik) | OneWeb unduh 90-100 Mbps                                |
+Angka dalam berbagai laporan berbeda karena jumlah kabel laut terus bertambah atau berkurang, serta perbedaan algoritma penghitungan. Laporan Biro Keamanan Nasional pada Januari 2025 mencatat adanya 14 jalur internasional dan 10 jalur domestik[^21]. SeaMeWe-3 telah pensiun pada 2 Desember 2024[^11], sementara TPU yang mendarat di Dawu baru ditambahkan ke dalam daftar kemudian. Lokasi pendaratan yang dicantumkan oleh CNA pada Januari 2025 mencakup empat lokasi di pulau utama, serta Dawu dan Jinmen[^12].
 
-**Perbedaan tiga tingkat besar**[^12]. Central News Agency meringkas: "**Bandwidth kabel laut satuan transmisi TB, komunikasi gelombang mikro satuan GB, satelit satuan MB**".
+Mengutip pernyataan eksekutif Chunghwa Telecom kepada CNA: lebar pita (_bandwidth_) kabel laut dihitung dalam satuan TB, gelombang mikro (_microwave_) dalam GB, sedangkan satelit adalah jalur alternatif kecil yang digunakan untuk memastikan komunikasi tidak terputus sepenuhnya[^12].
 
-Kepala Badan Ketahanan Bangunan Pengembangan Digital Cheng Ming-tsung menggunakan perumpamaan lebih langsung: "**Kabel laut berkabel seperti jalan tol, satelit nirkabel seperti jalan desa, anggap saja Jalan Tol Utara 1 dan Utara 2 hancur total, mengandalkan Jalan Pantai Barat dan jalan desa juga sulit menggantikan.**"[^13]
+Zheng Ming-tsung, Direktur Divisi Pembangunan Resiliensi Kementerian Digital, menggunakan perumpamaan yang lebih lugas: "**Kabel laut adalah seperti jalan tol, sedangkan satelit nirkabel adalah jalan setapak di pedesaan. Jika saat ini jalan tol utama benar-benar hancur, sangat sulit untuk menggantikannya hanya dengan mengandalkan jalan pesisir barat atau jalan setapak pedesaan.**"[^13]
 
-## LINE Warga Matsu Butuh 15 Menit
+## Pesan LINE Warga Matsu Memakan Waktu 15 Menit
 
-2 Februari 2023, kabel Taiwan-Matsu No.2 diduga diputuskan oleh kapal nelayan berkebangsaan Tiongkok[^14].
+Pada 2 Februari 2023, kabel bawah laut Taiwan-Matsu No. 2 diduga tersangkut dan putus oleh kapal nelayan asal Tiongkok[^14].
 
-8 Februari 2023, kabel Taiwan-Matsu No.3 diduga diputuskan oleh kapal kargo berkebangsaan Tiongkok yang menghempaskan jangkar. **Dalam enam hari, kedua kabel laut utama Matsu ke luar pulau putus**.
+Pada 8 Februari 2023, kabel bawah laut Taiwan-Matsu No. 3 diduga terputus akibat jangkar kapal kargo asal Tiongkok. **Dalam waktu enam hari, kedua kabel bawah laut utama yang menghubungkan Matsu ke dunia luar telah putus**.
 
-Matsu 5 tahun terakhir kumulatif **sekurang-kurangnya 27 kali putus kabel**[^15]: ini sudah bukan hal baru, melainkan norma komunikasi lokal. Tapi **kedua kabel putus bersamaan** adalah skenario yang belum pernah ditangani NCC maupun Chunghwa Telecom. Kapasitas cadangan gelombang mikro Matsu saat itu hanya **2,2 Gbps**, kebutuhan puncak Matsu sekitar **8 Gbps**, jauh tidak mencukupi[^16].
+Dalam lima tahun sebelumnya, kabel bawah laut di sekitar Matsu telah mengalami kerusakan **setidaknya 20 kali**[^15], dan pada Mei 2022 juga pernah terputus total sekali[^1]. Kapasitas cadangan microwave Matsu saat itu hanya **2,2 Gbps**, sementara permintaan puncak di Matsu sekitar **8 Gbps**, sehingga sangat tidak mencukupi[^14].
 
-Ketua DPP Cabang Lienchiang Lee Wen menerima wawancara PTS menggambarkan: "**Hanya pesan teks di Line, butuh 15 sampai 20 menit baru terkirim.**"[^17] Kalimat itu adalah fakta fisik, bukan retorika. Selama 50 hari jaringan Matsu diturunkan ke komunikasi dasar, wisatawan musim blue tears hadapi sistem pembayaran putus-nyambung, rumah sakit konsultasi jarak jauh terputus, siswa tak bisa ikut kelas online, kartu e-Kesehatan lansia tak terbaca.
+Ketua Komite Partai Progresif Demokratik (DPP) Kabupaten Lienchiang, Li Wen, dalam wawancara dengan PTS menggambarkan: "**Hanya untuk mengirim satu pesan teks di LINE saja, membutuhkan waktu 15 hingga 20 menit agar bisa terkirim.**"[^17] Kalimat tersebut adalah fakta fisik, bukan sekadar retorika. Selama 50 hari itu, layanan perbankan daring dihentikan, pembayaran elektronik tidak berfungsi sehingga hanya bisa menggunakan uang tunai, dan situs pemesanan hotel pun tidak dapat diakses[^17]. Rumah sakit di Nangan juga tidak dapat terhubung ke jaringan medis Taiwan selama dua bulan[^7].
 
-Chunghwa Telecom darurat mengangkut antena gelombang mikro dari stasiun cadangan Nantou dan Pingtung, memperluas kapasitas Matsu ke 3,8 Gbps (naik 76%). 6 Maret membuka internet kabel tetap. **31 Maret, kabel Taiwan-Matsu No.3 pertama selesai diperbaiki**[^18], total **sekitar 50 hari**[^19].
+Chunghwa Telecom memperluas peralatan microwave mulai bulan Maret, meningkatkan bandwidth Matsu menjadi 3,8 Gbps. **Pada 31 Maret, perbaikan kabel bawah laut Taiwan-Matsu No. 3 yang pertama telah selesai**[^18], memakan waktu **sekitar 50 hari**[^19].
 
-Tapi cerita tidak berakhir di sini.
+Namun cerita tidak berakhir di situ.
 
-Chueh Ho-ming kemudian memberitahu The Reporter: "**Kabel Taiwan-Matsu No.2 justru memakan waktu 4 bulan 23 hari untuk diperbaiki, melebihi rata-rata waktu perbaikan kabel laut internasional, salah satu alasannya adalah 'terganggu oleh kapal pengawasan laut Tiongkok'.**"[^2]
+Que He-ming kemudian memberi tahu 《The Reporter》: "**Kabel bawah laut Taiwan-Matsu No. 2 bahkan membutuhkan waktu 4 bulan 23 hari untuk diperbaiki, melebihi rata-rata waktu perbaikan kabel internasional; salah satu alasannya adalah 'adanya gangguan dari kapal patroli laut Tiongkok'.**"[^2]
 
-> **⚠️ Dari 50 Hari ke 4 Bulan 23 Hari**
-> Media umumnya ingat angka "**Matsu putus internet 50 hari**". Itu waktu "perbaiki kabel pertama", cukup mengejutkan tapi tidak lengkap. **4 bulan 23 hari** barulah waktu "kedua kabel selesai diperbaiki"——hampir dua jadwal perbaikan kabel dijumlahkan, dari putus 8 Februari 2023 hingga akhir Juni baru kembali ke bandwidth normal. Perbaikan kabel bukan "kirim kapal ikat simpul", tapi harus sonar lokasi dulu, operasi dasar laut, tarik kedua ujung kabel dari ratusan meter dasar laut, sambung serat optik baru, isolasi panas lebur, kubur kembali——dan saat kapal perbaikan beroperasi di laut kejadian, **masih menghadapi kapal pengawasan laut Tiongkok "mengganggu"**.
+> **⚠️ Dari 50 Hari Menjadi 4 Bulan 23 Hari**
+> Media umum mengingat angka "**Matsu terputus internet selama 50 hari**". Itu adalah waktu untuk "memperbaiki kabel pertama", yang cukup mengejutkan namun tidak lengkap. **4 bulan 23 hari** adalah waktu nyata hingga "kedua kabel selesai diperbaiki"—kabel Taiwan-Matsu No. 2 putus pada 2 Februari dan baru selesai diperbaiki pada akhir Juni. Perbaikan kabel bawah laut bukanlah sekadar "mengirim kapal untuk menyambung tali", melainkan harus melakukan pemosisian sonar, operasi dasar laut, mengangkat kedua ujung kabel dari dasar laut sedalam ratusan meter, menyambungkannya dengan serat optik baru, melakukan penyambungan termal isolasi, lalu memasangnya kembali—dan saat kapal kabel beroperasi di wilayah kecelakaan, **mereka juga akan menghadapi "gangguan" dari kapal patroli laut Tiongkok**.
 
-## Kebangsaan Togo, Saham Hong Kong, ABK Fujian, Dasar Laut Taiwan
+## Kewarganegaraan Togo, Pemilik Kapal Hong Kong, Awak Kapal Tiongkok, dan Dasar Laut Taiwan
 
-Dua tahun setelah putus kabel Matsu, 2025 jadi tahun meledaknya insiden kabel laut Taiwan. **Bulan satu saja 6 kasus, Badan Keamanan Nasional statistik 3 tahun terakhir rata-rata 7 sampai 8 kasus putus kabel buatan manusia per tahun**[^20]. Laporan Komisi AS-Tiongkok November 2025 bahkan mencatat **2019 sampai 2023 Taiwan sekurang-kurangnya 27 kali kabel laut dirusak**[^21].
+Dua tahun setelah putusnya kabel di Matsu, insiden kembali terjadi secara beruntun pada Januari 2025: kabel laut internasional TPE diduga terseret hingga putus oleh kapal kargo, sementara kabel Taiwan-Matsu No. 3 dan Taiwan-Matsu No. 2 juga mengalami kerusakan berturut-turut; kedua kabel terakhir dianalisis mengalami kegagalan akibat penuaan inti kabel[^1]. **Menurut statistik Biro Keamanan Nasional, rata-rata kabel laut di sekitar Taiwan putus 7 hingga 8 kali setiap tahun dalam 3 tahun terakhir**, dan penyebabnya tidak semuanya karena faktor manusia[^20]. Laporan Komite AS-Tiongkok pada November 2025 menyatakan bahwa **antara tahun 2019 hingga 2023, setidaknya terdapat 27 kasus kerusakan kabel laut di Taiwan**[^9].
 
-"Kapal tidak jelas" ini punya ciri struktur yang sama.
+Dua kapal kargo yang terlibat pada awal tahun 2025 memiliki latar belakang yang sangat mirip.
 
-**Shunxing 39**, kapal kargo berkebangsaan Kamerun, **perusahaan Hong Kong** pemilik, **7 ABK berkebangsaan Tiongkok**. Oktober 2024 masuk keluar perairan Taiwan 3 bulan, AIS berkali-kali dimatikan. 3 Januari 2025 memutus segmen kabel internasional TPE di laut timur laut. Badan Pengawasan Laut Taiwan hendak naik kapal, gagal karena cuaca buruk. Kapal itu pergi, **tidak masuk proses hukum**[^22].
+**Shunxing 39**, kapal kargo berbendera Kamerun, dengan **pemilik perusahaan yang terdaftar di Hong Kong**, dan **ketujuh awak kapalnya adalah warga negara Tiongkok**. Pada 3 Januari 2025, kabel laut internasional TPE di perairan lepas pantai timur laut Yeliu mengalami kerusakan, dan kapal ini dicurigai sebagai penyebabnya. Coast Guard mencegat kapal tersebut di perairan lepas pantai Keelung untuk mengumpulkan bukti, namun karena kondisi laut yang buruk mereka tidak dapat naik ke atas kapal untuk melakukan pemeriksaan, dan karena bukan merupakan pelaku yang tertangkap tangan (_in flagrante delicto_), kapal tersebut akhirnya dibiarkan pergi, lalu meminta bantuan Busan, Korea Selatan untuk pengambilan bukti[^22]. Kasus ini diselidiki oleh Kejaksaan Distrik Keelung. Saat _The Reporter_ memberitakan pada Februari 2025, belum ada bukti yang cukup kuat untuk membuktikannya[^1].
 
-**Hong Tai 58**, kapal kargo berkebangsaan Togo, ABK berkebangsaan Tiongkok, DPP sebut "kapal hitam Tiongkok". 22 sampai 25 Februari 2025 menghempaskan jangkar dan berputar-putar di larangan menghempaskan jangkar di sekitar kabel Taiwan-Penghu No.3, **25 Februari pukul 03.00 memutus**. Badan Pengawasan Laut hari itu naik kapal dan mengawal ke Pelabuhan Anping. 11 April 2025 mengajukan gugatan kapten Tiongkok Wang Yu-liang. **12 Juni 2025 pengadilan tingkat satu vonis 3 tahun, ganti rugi Chunghwa Telecom NT$18,22 juta**: ini "**preseden yurisdiksi 'perairan dalam baru (new internal waters)' pertama**"[^23].
+**Hong Tai 58**, kapal kargo berbendera Togo dengan latar belakang modal Tiongkok, di mana kapten dan ketujuh awak kapalnya adalah warga negara Tiongkok. Antara malam tanggal 22 Februari hingga dini hari tanggal 25 Februari 2025, kapal ini tertahan di dekat kabel laut Taiwan-Penghu No. 3; setelah menurunkan jangkar, kapal tersebut terseret, dan **pada dini hari tanggal 25 Februari, jangkar tersebut menyangkut dan memutuskan kabel laut**. Coast Guard kemudian menahan kapal tersebut dan membawanya kembali ke Pelabuhan Anping. Pada 11 April, Kejaksaan Distrik Tainan mendakwa kapten Wang Yu-liang, yang pada persidangan tingkat pertama di bulan Juni dijatuhi hukuman 3 tahun penjara, dan pada bulan Agustus bandingnya ditolak. Dalam ranah perdata, Pengadilan Distrik Tainan kemudian menghukumnya untuk membayar ganti rugi kepada Chunghwa Telecom sebesar **lebih dari NT$18,22 juta**[^23]. Ini merupakan **kasus pertama di Taiwan di mana seseorang dijatuhi hukuman pidana akibat merusak kabel bawah laut**[^1].
 
-**Togo, Kamerun, Hong Kong, Tiongkok, Fujian, Taiwan**——enam nama tempat ini tumpang tindih di setiap kapal mencurigakan dengan cara yang kelihatannya kebetulan. Kebangsaan hukum kapal pakai Togo atau Kamerun (karena itu "**bendera kenyamanan (flag of convenience)**", daftar murah, pengawasan longgar), dana sebenarnya perusahaan Hong Kong, kapten berkebangsaan Tiongkok, ABK dari Fujian, area operasi Taiwan. **Secara hukum Anda tidak bisa menangkap Republik Rakyat Tiongkok, karena itu kapal Togo**.
+Kedua kapal tersebut mengibarkan bendera negara ketiga, sebuah praktik yang disebut sebagai "**bendera kemudahan**" (_flag of convenience_): pemilik kapal mendaftarkan kapal mereka di negara lain sehingga pihak luar sulit untuk mengetahui siapa pemilik sebenarnya. Jaksa yang menangani kasus Hong Tai 58 menyatakan bahwa data di Taiwan tidak dapat melacak siapa pemegang saham di baliknya. Ia telah melakukan forensik ponsel terhadap kapten dan awak kapal, namun tidak menemukan percakapan yang melibatkan masalah keamanan nasional atau politik[^1].
 
-Chueh Ho-ming kemudian dalam wawancara Rest of World menggunakan kalimat Inggris yang khusus: "**I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week.**"[^7] Terjemahan tidak keluar lapisan retorika aslinya, tapi sindiran kata "accidentally" diucapkan tiga kali berturut-turut, lebih langsung dari laporan keamanan nasional manapun memberitahu Anda **bagaimana pejabat Taiwan memandang "kecelakaan" ini**.
+Mengenai dua insiden putusnya kabel di Matsu pada Februari 2023, Que He-ming mengatakan kepada _Rest of World_ sebuah kalimat bahasa Inggris yang sangat unik: "**I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week.**"[^7] Ia mengucapkan kata "kecelakaan" sebanyak tiga kali, dan wartawan menuliskan bahwa semua orang yang hadir dapat merasakan penekanan pada tanda kutip tersebut.
 
-> **💡 Tahukah Anda**
-> Laporan Badan Keamanan Nasional membagi destruksi buatan manusia jadi empat pola: (1) **Penambangan pasir masif menyebabkan kabel laut terbuka rusak**, (2) **Kapal nelayan tarik jaring tangkap ikan memutus kabel laut**, (3) **Kapal kargo besar hempas jangkar tarik rusak kabel laut**, (4) **Kapal bendera kenyamanan Tiongkok aktivitas penyamaran**[^24]. Taiwan 2025 umumkan "daftar hitam" total **52 kapal bendera kenyamanan Tiongkok**, di antaranya 15 ancaman tinggi, 4 sedang, 10 tingkat tertentu[^25]. Tapi "daftar hitam" adalah **klasifikasi administratif Taiwan**, bukan putusan pidana——inilah arti fisik "zona abu-abu": Anda lihat, tapi tidak bisa buktikan.
+> **💡 Tahukah Anda?**
+> Laporan Biro Keamanan Nasional membagi kerusakan akibat manusia ke dalam empat kategori: (1) **pengerukan pasir dalam jumlah besar yang menyebabkan kabel laut terpapar dan rusak**, (2) **jaring pukat kapal ikan yang menyangkut dan memutuskan kabel laut**, (3) **jangkar kapal kargo besar yang tersangkut dan merusak kabel laut**, serta (4) **aktivitas penyamaran oleh kapal bendera kemudahan Tiongkok**[^24]. Menurut laporan media pada Januari 2025, terdapat **52 kapal bendera kemudahan Tiongkok** dalam "daftar hitam" yang diawasi Taiwan, di mana 15 kapal dianggap ancaman tinggi, 4 ancaman sedang, dan 10 ancaman tingkat tertentu[^25]. Namun, "daftar hitam" ini merupakan **klasifikasi administratif Taiwan**, bukan penetapan hukum pidana—inilah makna fisik dari "zona abu-abu": Anda dapat melihatnya, tetapi tidak dapat membuktikannya.
 
-## Tiongkok Ingin Keliling Taiwan, Ternyata Tak Bisa
+## Tiongkok Ingin Menghindari Taiwan, Namun Ternyata Tidak Bisa
 
-21 April 2017. Google dan Facebook bersama perusahaan **Pacific Light Data Communication (PLDC)** mengajukan ke FCC AS pembuatan kabel lintas Pasifik bernama **PLCN (Pacific Light Cable Network)**. Rute desain: **AS - Hong Kong - Taiwan - Filipina**[^26].
+21 April 2017. Google, Facebook, dan sebuah perusahaan bernama **Pacific Light Data Communication (PLDC)** mengajukan permohonan kepada FCC Amerika Serikat untuk menggelar kabel bawah laut lintas Pasifik yang disebut **PLCN (Pacific Light Cable Network)**. Rute yang dirancang adalah: **Amerika Serikat - Hong Kong - Taiwan - Filipina**[^26].
 
-Induk PLDC adalah Dr. Peng Telecom Tiongkok.
+PLDC adalah perusahaan yang terdaftar di Hong Kong, yang pada akhir tahun 2017 diakuisisi oleh Dr. Peng Telecom dari Tiongkok[^26].
 
-Saat itu Trump belum naik. Kabel Hong Kong-Tiongkok bagi AS masih proyek rutin.
+Pada Juni 2020, **Team Telecom Amerika Serikat** (sebuah lembaga evaluasi lintas departemen) menyarankan FCC untuk **menolak sebagian PLCN**: menolak koneksi langsung AS-Hong Kong, menolak keterlibatan pemegang saham Tiongkok—namun tetap mempertahankan segmen AS-Taiwan / AS-Filipina[^27]. Google dan Facebook kemudian menarik permohonan asli mereka dan mengajukan kembali (tanpa segmen Hong Kong, tanpa pemegang saham Tiongkok). **Pada Januari 2022, FCC menyetujui pengoperasian komersial segmen AS-Taiwan / AS-Filipina untuk PLCN**.
 
-Juni 2020, **Team Telecom AS** (badan penilai lintas departemen) menyarankan FCC **sebagian tolak PLCN**: tolak sambung langsung AS-Hong Kong, tolak pemegang saham Tiongkok——simpan segmen AS-Taiwan / AS-Filipina[^27]. Google dan Facebook tarik permohonan asal, ajukan ulang (tanpa segmen Hong Kong, tanpa pemegang saham Tiongkok). **Januari 2022, FCC setujui segmen PLCN AS-Taiwan / AS-Filipina operasional komersial**.
+Sejak saat itu, "**menghindari Hong Kong**" menjadi prinsip politik baru dalam pembangunan kabel bawah laut Pasifik. Jalur HKA lainnya yang awalnya direncanakan terhubung ke Hong Kong, juga menarik permohonan pendaratan di Amerika Serikat pada Maret 2021[^28].
 
-Mulai saat itulah, "**menghindar Hong Kong**" jadi prinsip politik baru pembangunan kabel Pasifik. Rencana Tiongkok masuk kabel lintas Pasifik lewat Dr. Peng terputus, kabel Hong Kong-Tiongkok lanjutan HKA, HK-G, Bay-to-Bay Express dll berturut-turut ditolak atau diubah rute[^28].
+Chien Chih-cheng, Ketua Dewan Komisaris Chunghwa Telecom, merangkum perubahan arah ini kepada CNA: "**Kabel bawah laut yang dipimpin oleh pihak AS sebisa mungkin tidak mendarat di Hong Kong, sehingga semakin banyak kabel bawah laut yang mendarat di Taiwan.**" [^29] Ia juga menambahkan bahwa pembangunan di masa depan akan menghindari segmen yang sensitif secara politik atau sulit mendapatkan izin, dan perangkat kerasnya pun akan mengarah pada rantai pasokan yang bebas dari pengaruh Tiongkok[^29].
 
-Ketua Dewan Pengarah Chunghwa Telecom Chien Chih-cheng merangkum pergeseran ini ke Central News Agency: "**Kabel yang dipimpin AS berusaha tidak mendarat di Hong Kong, kabel yang mendarat di Taiwan jadi lebih banyak.**"[^29] "**Pembangunan kabel internasional masa depan, akan menghindar area sensitif politik, sulit dapat izin, rantai pasokan peralatan menghilangkan merah.**"
+Ini merupakan keuntungan paradoks bagi Taiwan. **Rencana kabel bawah laut para Hyperscaler (Google, Meta, Microsoft, Amazon) secara berturut-turut memilih untuk mendarat di Taiwan**:
 
-Ini bagi Taiwan keuntungan paradoks. **Hyperscaler (Google, Meta, Microsoft, Amazon) yang rencananya mungkin keliling Taiwan, sekarang justru pilih Taiwan jadi hub Asia-Pasifik**:
+- Google: FASTER, PLCN, TPU[^51]
+- Meta: Apricot, serta **Candle** yang diumumkan pada Oktober 2025 (diperkirakan mulai beroperasi pada 2028, Meta menyebutnya sebagai kapasitas terbesar di Asia-Pasifik)[^30]
+- Microsoft + AWS: Bekerja sama dengan operator seperti Chunghwa Telecom untuk membangun **AUG East** (diperkirakan selesai pada 2029)[^31]
+- Chunghwa Telecom juga berinvestasi dalam **E2A**, dengan penandatanganan kontrak pada Maret 2025[^31]
 
-- Google: FASTER (2016) + PLCN (2022) + TPU (2025) + investasi bersama Apricot + Topaz (2024)
-- Meta: Apricot + Bifrost + Echo + pengumuman Oktober 2025 baru sambung Taiwan **Candle** (operasional 2028, kapasitas terbesar Asia-Pasifik)[^30]
-- Microsoft + AWS: investasi bersama Chunghwa Telecom **AUG East** (NT$2,9 miliar, selesai 2029)[^31]
-- Chunghwa Telecom investasi sendiri NT$4,6 miliar **E2A** (operasional paruh kedua 2028)
+Kepadatan kabel bawah laut ini membuat Taiwan menjadi hub kabel bawah laut dalam jangka pendek. Namun, ada sisi lain dari fakta yang sama: **ketika Anda menjadi titik yang tidak bisa dihindari, Anda pun menjadi target**.
 
-Kepadatan kabel ini jangka pendek bikin Taiwan jadi hub kabel laut. Tapi sisi lain fakta yang sama: **Saat Anda jadi titik tak terhindarkan, Anda jadi sasaran**.
+## Jalan Tol Meledak, Jalur Barat dan Jalan Industri Tidak Bisa Menyelamatkan
 
-## Jalan Tol Meledak, Jalan Pantai & Jalan Desa Tak Bisa Selamatkan
+Setelah insiden putusnya kabel di Matsu, Kementerian Urusan Digital mempercepat pembangunan sistem cadangan.
 
-Pasca insiden putus kabel Matsu, Pengembangan Digital percepat bangun sistem cadangan.
+**Cadangan microwave** diperluas dari 2,2 Gbps menjadi 3,8 Gbps, dan akan diperluas lagi menjadi 12,6 Gbps pada tahun 2025[^16]. Untuk **cadangan satelit orbit rendah (LEO)**, yang dipilih adalah **OneWeb** (Eutelsat), bukan Starlink. Pada Oktober 2024, Chunghwa Telecom memperkirakan cakupan 24 jam di seluruh Taiwan dapat tercapai pada akhir bulan, dan lebih dari 700 stasiun terminal milik Kementerian Urusan Digital juga diharapkan selesai dibangun sebelum akhir tahun[^32].
 
-**Cadangan gelombang mikro** dari 2,2 Gbps diperluas ke 3,8 Gbps, 2025 diperluas lagi ke 12,6 Gbps[^16]. **Cadangan satelit orbit rendah** pilih **OneWeb** (Eutelsat), bukan Starlink——akhir Juni 2024 sinyal OneWeb menutupi pulau utama Taiwan plus Kinmen-Matsu-Penghu, akhir 2024 selesai 700 terminal pengguna + 70 backhaul stasiun dasar[^32].
+Memilih OneWeb daripada Starlink adalah pilihan politik. Insiden Elon Musk yang membatasi layanan Starlink di Ukraina membuat Taiwan waspada: **"Keandalan politik" dari cadangan satelit sama pentingnya dengan kapasitas teknis**. Namun, kapasitas OneWeb jauh di bawah Starlink—inilah harga yang harus dibayar untuk "mendiversifikasi kepercayaan".
 
-Pilih OneWeb bukan Starlink adalah pilihan politik. Kasus Musk batasi layanan Starlink di Ukraina bikin Taiwan waspada: **"Keandalan politik" cadangan satelit setara penting dengan kapasitas teknis**. Tapi kapasitas OneWeb jauh di bawah Starlink——ini harga "membagi kepercayaan".
+Chunghwa Telecom juga menjadi agen untuk satelit orbit menengah (MEO) **SES**, dan pada Agustus 2024 mengumumkan bahwa layanan akan diprioritaskan untuk unit pemerintah, sementara layanan komersial paling cepat diluncurkan pada kuartal pertama tahun 2025[^33].
 
-Satelit orbit menengah (**SES**) kuartal pertama 2025 diimpor Chunghwa Telecom untuk layanan komersial, jadi lapisan ketiga cadangan di luar gelombang mikro + satelit orbit rendah[^33].
+Namun, kesenjangan kapasitas antara kabel laut dan sistem cadangan tetap tidak berubah. Jika metafora "jalan tol" dari Cheng Ming-tsung diungkapkan dengan cara lain: **Jika seluruh kabel laut internasional terputus, Taiwan tidak akan menjadi "pulau sunyi", tetapi frekuensinya akan turun menjadi "komunikasi dasar"**—pesan teks LINE mungkin masih bisa berjalan, tetapi Netflix, pekerjaan berbasis cloud, pemanggilan model AI, dan penyelesaian keuangan lintas negara semuanya akan lumpuh.
 
-Tapi fakta fisik perbedaan tiga tingkat tidak berubah. Perumpamaan Cheng Ming-tsung diubah jadi: **14 kabel laut internasional semua putus, Taiwan tidak jadi "pulau sunyi tanpa suara", tapi diturunkan ke "komunikasi dasar"**——teks Line bisa lewat, tapi Netflix, kerja cloud, panggil model AI, penyelesaian keuangan lintas negara semua berhenti.
+Feng Kai-ming, profesor dari Departemen Teknik Elektro Universitas Tsing Hua, pernah mengatakan hal yang dingin kepada PTS: "**Karena jika tentara Komunis Tiongkok ingin menyerang Taiwan, mereka hanya perlu menyerang kabel bawah laut kita, maka dengan sangat mudah mereka dapat membuat Taiwan terisolasi dari dunia.**" [^34] Profesor Kehormatan Institut Studi Asia Timur di Universitas Politik, Ting Shu-fan, menambahkan pada tahun 2023: "**Hanya dengan menggunakan senjata serangan presisi untuk menyerang 4 stasiun pendaratan kabel laut internasional, seluruh sistem jaringan dapat dihancurkan sekaligus.**" [^35]
 
-Profesor Teknik Elektro Universitas Tsinghua Feng Kai-ming pernah bilang dingin ke PTS: "**Karena jika Angkatan Darat Rakyat Tiongkok mau serang Taiwan, cukup serang kabel bawah laut kita, sangat mudah bikin Taiwan terisolasi dari dunia.**"[^34] Profesor Emeritus Institut Asia Timur Universitas Politik Ding Shu-fan nambah: "**Cukup pakai senjata presisi, serang 4 stasiun pendaratan kabel laut internasional, bisa sekaligus hancurkan seluruh sistem jaringan.**"[^35]
+> **📊 Data** Laporan Komite AS-Tiongkok (USCC) pada November 2025 memperkirakan: **Jika Tiongkok memutus seluruh kabel laut Taiwan, kerugian ekonomi harian Taiwan adalah sebesar US$55,6 juta (sekitar NT$1,73 miliar)**[^36]. Angka ini bersifat konservatif karena hanya menghitung kerugian langsung dari gangguan layanan internet, tanpa menghitung efek berantai seperti penghentian ekspor semikonduktor, pembekuan transaksi keuangan lintas batas, serta terputusnya koneksi antara kantor pusat perusahaan multinasional dengan cabang mereka di Taiwan.
 
-> **📊 Data** Laporan Komisi Tinjauan Ekonomi dan Keamanan AS-Tiongkok November 2025 estimasi: **Jika Tiongkok putus total kabel laut Taiwan, kerugian ekonomi harian Taiwan 55,6 juta dolar AS (sekitar NT$1,73 miliar)**[^36]. Angka ini konservatif, karena hanya hitung kerugian langsung layanan internet putus, belum hitung efek rantai ekspor semi konduktor berhenti, transaksi keuangan lintas batas beku, kantor pusat perusahaan multinasional dan cabang Taiwan putus koneksi.
+## Sekali Perbaikan Menelan Puluhan Juta, Satu Hari Melaut Biayanya NT$800.000
 
-## Satu Kapal 22 Hari, Satu Kapal Sewa Harian 800 Ribu
+Berapa lama waktu yang dibutuhkan untuk memperbaiki satu kabel bawah laut yang putus?
 
-Perbaiki kabel putus butuh berapa lama?
+**Insiden Kabel Laut Internasional TPE Januari 2025**: Kapal Ocean Link milik KDDI Jepang tiba di Taiwan pada 13 Januari dan perbaikan selesai pada 20 Januari, memakan waktu **7 hari**[^37].
 
-**Kasus kabel internasional TPE Januari 2025**: Ocean Link milik KDDI Jepang tiba Taiwan 13 Januari, selesai perbaiki 20 Januari, **7 hari**[^37].
+**Kabel Laut Taiwan-Matsu No. 2 tahun 2023**: **4 bulan 23 hari**.
 
-**Kabel Taiwan-Matsu No.2 2023**: **4 bulan 23 hari**.
+Apa perbedaannya? Prioritas kabel laut internasional lebih tinggi daripada kabel laut domestik (karena struktur pemegang saham dan armada yang sama), ditambah lagi saat perbaikan Taiwan-Matsu No. 2 pada tahun 2023, terjadi "gangguan" dari kapal patroli laut Tiongkok.
 
-Bedanya di mana? Prioritas kabel internasional lebih tinggi dari kabel domestik (karena struktur pemegang saham dan armada seragam), ditambah 2023 perbaikan Taiwan-Matsu No.2 masih kena kapal pengawasan laut Tiongkok "ganggu".
+Industri kapal kabel laut global hanya memiliki sekitar **60 kapal kabel laut**, di mana **sekitar 50 kapal memiliki kemampuan perbaikan, dan 22 kapal khusus untuk perbaikan**[^38]. **Taiwan sendiri tidak memiliki kapal perbaikan kabel laut**, namun tergabung dalam dua zona perbaikan: **Yokohama (YOKOHAMA)** dan **Asia Tenggara-Samudra Hindia (SEAIOCMA)**, dengan total **6 kapal kabel laut yang dapat datang ke Taiwan untuk melakukan perbaikan**[^39]. Kapal-kapal ini milik negara-negara seperti Jepang, Korea Selatan, dan Singapura.
 
-Industri kapal kabel global hanya sekitar **60 kapal kabel**, **sekitar 50 punya kemampuan perbaiki, 22 khusus perbaiki**[^38]. **Taiwan sendiri tidak punya kapal perbaiki kabel**, masuk dua zona armada perbaiki: **Yokohama (YOKOHAMA)** dan **Asia Tenggara Samudra Hindia (SEAIOCMA)**, total **6 kapal kabel bisa ke Taiwan perbaiki**[^39]. Kebangsaan pemilik kapal: Jepang, Korea Selatan, Singapura, Tiongkok (Hua Hai Long), Taiwan tidak punya.
+**Biaya satu kali perbaikan berkisar antara NT$10 juta hingga NT$20 juta, sementara biaya operasional kapal kabel laut saat melaut adalah sekitar NT$800.000 per hari**[^40]. Jika kondisi cuaca buruk, biaya tetap dihitung.
 
-**Biaya perbaiki sekali 10 sampai 20 juta NT$, sewa kapal kabel per hari sekitar NT$800 ribu**[^40].
+Mengapa Chunghwa Telecom tidak membangun armada kapal perbaikan sendiri? Jawaban Jian Zhicheng sangat lugas: "**Membangun tim kapal perbaikan sendiri kemungkinan besar tidak memenuhi efisiensi ekonomi.**"[^41] Que He-ming menambahkan alasan struktural lainnya: "**Saat ini, cadangan microwave dan satelit sepenuhnya dibiayai oleh pemerintah. Sementara itu, kabel laut pada dasarnya adalah bisnis yang menghasilkan keuntungan; jika pemerintah harus ikut mendanainya, hal itu mungkin akan bertentangan dengan tujuan privatisasi Chunghwa Telecom di masa lalu.**"[^42]
 
-Chunghwa Telecom kenapa tidak bangun sendiri armada perbaiki? Jawaban Chien Chih-cheng jujur: "**Bangun sendiri tim armada perbaiki, khawatir tidak sesuai efisiensi ekonomi.**"[^41] Chueh Ho-ming nambah alasan struktural lain: "**Sekarang cadangan gelombang mikro dan cadangan satelit, semuanya 100% belanja pemerintah. Kabel laut kan asalnya untung, kalau pemerintah lagi keluarin dana, mungkin bertentangan dengan privatisasi Chunghwa Telecom saat itu.**"[^42]
+Profesor Jian Lian-gui dari Departemen Teknik Kelautan dan Perairan di National Taiwan Ocean University memberikan pandangan yang sedikit lebih terbuka: "**Mungkin setelah mengumpulkan pengalaman, langkah selanjutnya adalah mulai bertanggung jawab atas perbaikan sendiri dari area pesisir.**" "**Kemungkinan tidak akan lebih dari 3 perusahaan.**" (merujuk pada vendor yang memiliki kemampuan perbaikan)[^43]
 
-Profesor Teknik Kelautan Universitas Samudra Taiwan Chien Lien-kuei pandangannya sisakan ruang: "**Mungkin akumulasi pengalaman, langkah berikutnya, mungkin bisa dari dekat pantai mulai, tanggung sendiri perbaiki.**" "**Mungkin tidak keluar 3 perusahaan.**" (merujuk perusahaan dengan kemampuan perbaiki)[^43]
+## Sisi Lain dari Perisai Silikon, atau—Titik Lemah
 
-## Separuh Lain Perisai Silikon, Atau——Titik Lemah
+Berbicara mengenai kedaulatan digital Taiwan, metafora yang paling sering digunakan oleh media asing adalah **silicon shield (perisai silikon)**: serangan Tiongkok terhadap Taiwan akan melumpuhkan TSMC dan menyebabkan runtuhnya rantai pasokan global, sehingga Amerika Serikat akan melakukan intervensi.
 
-Bicara kedaulatan digital Taiwan, media asing paling suka perumpamaan **silicon shield perisai silikon**: Tiongkok serang Taiwan bikin TSMC lumpuh, rantai pasokan global hancur, jadi AS intervensi.
+Namun, logika kabel bawah laut tidaklah setara.
 
-Tapi logika kabel laut tidak setara.
+**Perisai silikon memicu intervensi AS, tetapi zona abu-abu kabel bawah laut tidak**. Sebuah kapal kargo berbendera Togo yang berlabuh di area terlarang di Taiwan dan memutus kabel bawah laut Taiwan-Penghu No. 3 tidak dianggap sebagai "serangan bersenjata" menurut hukum internasional; hal ini tidak akan mengaktifkan klausul pertahanan bersama dalam _Taiwan Relations Act_, dan tidak akan mengerahkan Armada Ketujuh ke laut. Akumulasi dari peristiwa semacam ini dapat secara perlahan melemahkan komunikasi luar negeri Taiwan **tanpa dianggap sebagai tindakan perang**.
 
-**Perisai silikon pemicu intervensi AS, zona abu-abu kabel laut tidak pemicu**. Sebuah kapal kargo berkebangsaan Togo di larangan jangkar Taiwan menghempaskan jangkar memutus satu kabel Taiwan-Penghu No.3, ini dalam hukum internasional **bukan "serangan bersenjata"**, tidak memicu klausul pertahanan _Taiwan Relations Act_, tidak bikin Armada Ke-7 keluar laut. Kapal bendera kenyamanan Tiongkok tiap tahun hancurkan 7 sampai 8 kabel laut Taiwan efek kumulatifnya, bisa perlahan-lahan membunuh komunikasi luar Taiwan **tanpa dikategorikan sebagai tindakan perang**.
+Elisabeth Braw, kolumnis di _Foreign Policy_, menganalisis kepada PTS seperti ini: 「**Insiden terputusnya jaringan di Matsu kemungkinan besar merupakan latihan Tiongkok dalam memblokade komunikasi luar negeri Taiwan, untuk menguji bagaimana pemerintah Taiwan bereaksi; ini adalah bentuk gangguan, sekaligus strategi zona abu-abu yang standar.**」 「**Tiongkok tentu saja dapat berdalih bahwa itu hanyalah kapal ikan atau kapal dagang, dan tidak ada kapal perang atau serangan militer terhadap Taiwan.**」[^44]
 
-Penulis kolom _Foreign Policy_ Inggris Elisabeth Braw ke PTS menganalisis: "**Insiden putus internet Matsu cukup besar kemungkinan adalah Tiongkok latihan blokir komunikasi luar Taiwan, uji reaksi pemerintah Taiwan, ini gangguan, juga strategi zona abu-abu standar**" "**Tentu Tiongkok bisa bilang itu cuma kapal nelayan dan kapal dagang, tidak ada kapal perang atau kekuatan bersenjata serang Taiwan.**"[^44]
+Jurnalis Samanth Subramanian, penulis buku 《The Web Beneath the Waves》, merangkumnya dengan kalimat bahasa Inggris yang lebih dingin: 「**Were a foreign power to snap those fifteen international cables, Taiwan—the West's buffer against China, and the semiconductor factory to the planet—would be unmoored from the world it needs and the world that needs it.**」[^45] (Jika suatu kekuatan asing memutus ke-15 kabel internasional tersebut, Taiwan—penyangga Barat terhadap Tiongkok, sekaligus pabrik semikonduktor bagi planet ini—akan terlepas dari dunia yang ia butuhkan, maupun dunia yang membutuhkannya.)
 
-Jurnalis Samanth Subramanian penulis _The Web Beneath the Waves_ merangkum dengan kalimat Inggris lebih dingin: "**Were a foreign power to snap those fifteen international cables, Taiwan—the West's buffer against China, and the semiconductor factory to the planet—would be unmoored from the world it needs and the world that needs it.**"[^45] (Jika suatu kekuatan asing memutus 15 kabel internasional ini, Taiwan, benteng pengaman Barat menghadap Tiongkok, dan pabrik semi konduktor planet ini, akan terlepas dari dunia yang ia butuhkan dan dunia yang membutuhkannya.)
+Metafora perisai silikon memang berlaku, tetapi hanya setengahnya. **Kabel bawah laut lebih menyerupai titik lemah, bukan perisai**.
 
-Perumpamaan perisai silikon benar, tapi cuma separuh. **Kabel laut lebih mirip titik lemah, bukan perisai**.
+## Tujuh Undang-Undang Kabel Laut, Kasus Hukum Pertama Hongtai 58, dan Satu Kabel yang Memakan Waktu 4 Bulan 23 Hari
 
-## Tujuh Undang-Undang Kabel, Preseden Yurisdiksi Hong Tai 58, dan 4 Bulan 23 Hari
+Namun, Taiwan telah melakukan beberapa hal dalam 24 bulan ini.
 
-Tapi Taiwan 24 bulan ini melakukan beberapa hal.
+**28 April 2025**, Kejaksaan Distrik Pingtung mendirikan "Platform Tanggap Darurat Wilayah Pertahanan Bersama Keamanan Kabel Laut" pertama di tingkat nasional[^46]. **18 September 2025**, Eksekutif mengusulkan draf amandemen "Tujuh Undang-Undang Kabel Laut"[^52]. Legislatif menyetujuinya dalam dua tahap pembacaan ketiga: pada **9 Desember** terlebih dahulu meloloskan Undang-Undang Listrik, Undang-Undang Industri Gas Alam, dan Undang-Undang Air Bersih[^52]; kemudian pada **16 Desember** meloloskan Undang-Undang Manajemen Telekomunikasi, Undang-Undang Meteorologi, Undang-Undang Pelabuhan Komersial, dan Undang-Undang Kapal[^47]:
 
-**28 April 2025**, Kejaksaan Negeri Pingtung bentuk platform tanggap darurat wilayah pertama nasional "**Keamanan Kabel Laut Pertahanan Gabungan Wilayah**"[^46]. **8 September 2025** Yuan Administratif setujui rancangan revisi "**Tujuh Undang-Undang Kabel**". **16 Desember 2025 Yuan Legislatif bacaan ketiga lolos**[^47]:
+- Perusakan sengaja terhadap kabel listrik bawah laut, pipa gas alam, dan pipa air bersih, akan diperlakukan sama dengan perusakan kabel laut komunikasi: **hukuman penjara maksimal 7 tahun, ditambah denda hingga NT$10 juta**.
+- Pelanggaran karena kelalaian juga dikenakan denda, dengan hukuman maksimal 6 bulan penjara atau denda NT$2 juta.
+- Kapal yang digunakan untuk melakukan kejahatan akan **disita**, tidak peduli milik siapa kapal tersebut.
+- Jika pemilik kapal tidak menjaga sistem identifikasi otomatis (AIS) agar tetap beroperasi normal, atau mengirimkan informasi identifikasi palsu, pemilik kapal dapat dikenakan denda maksimal NT$10 juta.
 
-- Sengaja hancurkan kabel laut: **maksimal 7 tahun penjara + denda 10 juta NT$**
-- Kelalaian juga dihukum
-- Kapal melanggar bisa **dirampas langsung**
-- Melanggar identifikasi kapal maksimal denda 10 juta
+Kapten Wang Yu-liang dari kapal Hongtai 58, dalam putusan banding tetap dijatuhi hukuman 3 tahun penjara[^48].
 
-Kasus Hong Tai 58 kapten Tiongkok Wang Yu-liang Juni 2025 vonis 3 tahun, ganti rugi NT$18,22 juta, banding tingkat dua tetap 3 tahun, ini "**preseden yurisdiksi 'perairan dalam baru' pertama**"——Taiwan pertama kali di batas "zona abu-abu vs hukum" ini menangkap catatan vonis jelas[^48].
+Pada 20 Januari 2026, Control Yuan mengesahkan laporan investigasi Ye Yi-chin dan Lai Ting-ming, yang memberikan apresiasi terhadap Tujuh Undang-Undang Kabel Laut, namun juga menunjukkan bahwa praktik saat ini masih terlalu berat pada penanganan setelah kabel putus, sementara sistem peringatan dini sebelum kabel putus belum terinstitusionalisasi[^49]. Taiwan-Matsu 4 telah dimasukkan ke dalam daftar kabel laut domestik Kementerian Digital Affairs[^4], dan cadangan microwave di Matsu juga telah diperluas hingga 12,6 Gbps[^16].
 
-Badan Pengawasan 2025 lulus laporan penyidikan (Ye Yi-jin, Lai Ding-ming penyidik) mengapresiasi Tujuh Undang-Undang Kabel tapi minta perbaikan[^49]. Chunghwa Telecom 2025 tambah kabel Taiwan-Penghu-Kinmen dan Taiwan-Matsu No.4 (200 Gbps, selesai Juni 2026). Cadangan gelombang mikro diperluas ke 12,6 Gbps, terminal pengguna OneWeb terpasang.
+Namun, pembangunan ini tidak dapat mengubah satu fakta fisik: **di seluruh dunia hanya ada 60 kapal kabel laut, dan Taiwan hanya dapat mengerahkan 6 di antaranya; memperbaiki satu kabel yang putus bisa memakan waktu 7 hari jika cepat, atau menyeret hingga 4 bulan 23 hari jika lambat**. Nadi komunikasi luar negeri bagi 23 juta penduduk Taiwan bergantung pada belasan kabel laut yang berisi serat optik setipis rambut tersebut.
 
-Tapi pembangunan ini tidak mengubah satu fakta fisik: **Global hanya 60 kapal kabel, Taiwan hanya bisa mengatur 6 di antaranya, perbaiki satu kabel putus rata-rata butuh 7 sampai 30 hari, cuaca buruk atau ada orang "ganggu" bisa tarik jadi 4 bulan 23 hari**. Komunikasi luar 23 juta warga Taiwan, tergantung di 14 kabel itu yang dikubur 1,5 meter di dasar laut, serat optik kaca sebesar rambut.
+> **✦** 「jika Anda memiliki kabel yang tidak ada di peta, secara umum kabel tersebut akan lebih sering terputus.」——Que He-ming[^7]
 
-> **✦** "if you have a cable that isn't on the map, in general it will be cut more often."——Chueh Ho-ming[^7]
-
-Inilah kenapa Gedung 506 tidak pasang papan nama.
+Dengan memetakannya, mereka yang berniat melakukan sabotase juga dapat melihatnya. Jika tidak dipetakan, kapal tidak dapat menghindarinya, dan sebaliknya kabel justru akan lebih sering terputus. Que He-ming mengatakan, inilah dilemanya[^7].
 
 ## Bacaan Lanjutan
 
-- [The Reporter: Sepuluh Tahun Menyelamatkan Jurnalistik Investigasi dari Proyek Bisnis Jadi Barang Publik](/id/society/the-reporter-investigative-journalism) — Sama seperti artikel ini memperhatikan kasus lain kepercayaan masyarakat sipil Taiwan dan infrastruktur pasca 2015
-- [Seni Media Baru Taiwan](/id/art/taiwan-new-media-art) — Infrastruktur budaya digital yang dijunjung sama oleh internet di bawah kabel laut
-- [Gerakan Sosial dan Partisipasi Warga](/id/society/social-movements-and-civic-participation) — Konteks lebih besar terkait tekanan masyarakat sipil legislasi Tujuh Undang-Undang Kabel, platform tanggap darurat lokal
-- [justfont dan Perkembangan Font Taiwan](/id/technology/justfont-and-taiwan-typography) — Sumbu lain yang sama menampilkan dimensi "infrastruktur budaya"
+- [The Reporter: Sepuluh Tahun Menyelamatkan Jurnalisme Investigasi dari Komoditas Menjadi Barang Publik](/id/society/the-reporter-investigative-journalism) — Kasus lain yang sama seperti artikel ini, berfokus pada masyarakat sipil dan kredibilitas infrastruktur di Taiwan setelah tahun 2015.
+- [Seni Media Baru Taiwan](/id/art/taiwan-new-media-art) — Infrastruktur budaya digital yang juga ditopang oleh internet di bawah kabel laut.
+- [Gerakan Sosial dan Partisipasi Sipil](/id/society/social-movements-and-civic-participation) — Konteks yang lebih luas terkait tekanan masyarakat sipil, seperti legislasi tujuh metode kabel laut dan platform respons darurat lokal.
+- [justfont dan Perkembangan Tipografi Taiwan](/id/technology/justfont-and-taiwan-typography) — Menunjukkan dimensi lain dari "infrastruktur budaya".
 
 ## Referensi
 
-[^1]: [The Reporter — Krisis Putus Kabel Bawah Laut di Bawah Ancaman Nyawa Digital Taiwan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter lacak insiden putus kabel ganda Matsu 2023, jadwal perbaiki, ledakan insiden 2025 lanjutan laporan mendalam lengkap.
+[^1]: [The Reporter — Taiwan Mempertahankan Jalur Kehidupan Digital di Tengah Krisis Putusnya Kabel Bawah Laut](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Laporan mendalam dari The Reporter yang menelusuri peristiwa putusnya dua kabel laut di Matsu pada tahun 2023, jadwal perbaikan, serta perkembangan peristiwa selanjutnya pada tahun 2025.
 
-[^2]: [The Reporter — Chueh Ho-ming Bicara Jadwal Perbaiki Taiwan-Matsu No.2](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Wakil Menteri Pengembangan Digital Chueh Ho-ming wawancara kalimat asli "memakan waktu 4 bulan 23 hari" "terganggu oleh kapal pengawasan laut Tiongkok" sumber.
+[^2]: [The Reporter — Que He-ming Membahas Jadwal Perbaikan Kabel Taiwan-Matsu No. 2](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Sumber kutipan asli Wakil Menteri Digital Development, Que He-ming, yang menyatakan "memakan waktu 4 bulan 23 hari" dan "terganggu oleh kapal patroli laut Tiongkok".
 
-[^3]: [Global Taiwan Institute Laporan 2025-06](https://globaltaiwan.org/2025/06/taiwans-digital-vulnerabilities/) — Data resmi think tank Taiwan 99% transmisi data internasional bergantung kabel laut.
+[^4]: [Ministry of Digital Affairs — Status Terbaru Kabel Bawah Laut](https://moda.gov.tw/major-policies/subseacable/1747) — Daftar resmi yang mencantumkan nama 16 kabel bawah laut internasional dan 11 kabel domestik beserta wilayah koneksinya (diakses pada 23-12-2026).
 
-[^4]: [Pengembangan Digital — Halaman Bisnis Kabel](https://moda.gov.tw/major-policies/subseacable/1747) — Halaman resmi kabel moda, statistik resmi 14-15 kabel komunikasi internasional Taiwan + 10 kabel komunikasi domestik (SeaMeWe-3 pensiun 2024-12-02 setelahnya 14 kabel aktif).
+[^5]: [United Daily News — Jalur Kehidupan Digital Penghubung 3 Negara "Sistem Kabel Laut TPU", Infrastruktur Sensitif Mendarat di Dawu, Taitung](https://web.archive.org/web/20250408014031/https://udn.com/news/story/7328/8617243) — Laporan tanggal 19-03-2025 (halaman asli telah diturunkan, tersedia di arsip Internet Archive), mencatat bahwa upacara penyelesaian tidak mengundang pejabat lokal maupun pusat, pameran publik dan dengar pendapat selama total 30 hari pada tahun 2023, serta peta kabel laut publik yang telah menandai titik pendaratan di Dawu.
 
-[^5]: [Rest of World — Laporan Mendalam Gedung 506](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Laporan julukan lokal stasiun pendaratan TPU Dawu Taitung "Gedung 506" dan peresmian profil rendah, orang dalam ungkapkan sebagai "jaringan keamanan kontak luar saat perang Selat Taiwan".
+[^6]: [Submarine Networks — Halaman Kabel Laut TPU](https://www.submarinenetworks.com/en/systems/trans-pacific/tpu) — Kabel Taiwan-Philippines-US dengan panjang total 13.470 km / 260 Tbps; stasiun pendaratan Dawu dibangun dan dimiliki oleh Chunghwa Telecom; halaman menyatakan rencana pengoperasian pada tahun 2026.
 
-[^6]: [Submarine Networks — Halaman Kabel TPU](https://www.submarinenetworks.com/en/systems/trans-pacific/tpu) — Catatan kabel Taiwan-Philippines-US panjang total 13.470 km / 260 Tbps / selesai 2025-05 / operasional 2025-10.
+[^7]: [Rest of World — Web Beneath Waves Taiwan](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Sumber kutipan asli bahasa Inggris dari Que He-ming: "I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week" (membahas putusnya kabel di Matsu pada Februari 2023) dan "if you have a cable that isn't on the map, in general it will be cut more often"; kalimat terakhir melanjutkan bahwa hal-hal tersebut akan menjadi kecelakaan yang sebenarnya karena kapal tidak dapat menghindarinya.
 
-[^7]: [Rest of World — Web Beneath Waves Taiwan](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Chueh Ho-ming wawancara kalimat Inggris asli "I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week" dan "if you have a cable that isn't on the map, in general it will be cut more often" sumber.
+[^8]: [Laporan Global Taiwan Institute Juni 2025](https://globaltaiwan.org/2025/06/taiwans-digital-vulnerabilities/) — Analisis lembaga pemikir (think tank) yang menyatakan bahwa kabel bawah laut menanggung lebih dari 95% lalu lintas internet global.
 
-[^8]: [TeleGeography Peta Kabel Bawah Laut](https://www.submarinecablemap.com/country/taiwan) — Halaman Taiwan peta kabel global TeleGeography, berisi data konsensus industri 95% lalu lintas internet internasional global bergantung kabel laut.
+[^9]: [Liberty Times — Laporan Tahunan US-China Commission 2025](https://def.ltn.com.tw/article/breakingnews/5250686) — Laporan tanggal 19-11-2025, mencakup statistik bahwa lebih dari 99% lalu lintas internet Taiwan bergantung pada kabel bawah laut, dan setidaknya terdapat 27 kasus kerusakan kabel antara tahun 2019 hingga 2023.
 
-[^9]: [Komisi Tinjauan Ekonomi dan Keamanan AS-Tiongkok Laporan 2025-11](https://def.ltn.com.tw/article/breakingnews/5250686) — Laporan tahunan USCC segmen kabel laut Taiwan, berisi 99% transmisi data internasional Taiwan dan estimasi kerugian harian.
+[^10]: [PTS — Struktur Material Kabel Bawah Laut](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Program khusus PTS tahun 2023 yang menjelaskan bahwa serat optik kira-kira setebal sehelai rambut, kedalaman rata-rata Selat Taiwan sekitar 60 meter, serta kedalaman penanaman kabel.
 
-[^10]: [Submarine Networks — Struktur Kabel](https://www.submarinenetworks.com/) — Halaman teknis kabel Submarine Networks, berisi diameter serat optik, kedalaman kubur dasar laut, spesifik fisik lekah Pasifik terdalam.
+[^11]: [Submarine Networks — Pensiunnya SMW3](https://www.submarinenetworks.com/en/systems/asia-australia/smw3/smw3-retire) — Pengumuman pensiun kabel laut SeaMeWe-3 pada 02-12-2024 setelah bertugas selama 25 tahun.
 
-[^11]: [Submarine Networks — SMW3 Pensiun](https://www.submarinenetworks.com/en/systems/asia-australia/smw3/smw3-retire) — Pengumuman pensiun kabel SeaMeWe-3 2024-12-02, berkhidmat 25 tahun.
+[^12]: [CNA 10-01-2025 — Taiwan Menjadi Hub Kabel Bawah Laut](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Mengutip eksekutif Chunghwa Telecom yang membandingkan bandwidth kabel bawah laut, gelombang mikro (microwave), dan satelit, serta mencantumkan lokasi pendaratan kabel internasional.
 
-[^12]: [Central News Agency 2025-01-10 — Chien Chih-cheng Bicara Tingkat Kabel](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Central News Agency kutip perumpamaan resmi "bandwidth kabel laut satuan TB, gelombang mikro satuan GB, satelit satuan MB" perbedaan tiga tingkat.
+[^13]: [Watchout — Wawancara Mendalam Cheng Ming-tsung](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Konteks kutipan asli Direktur Divisi Pembangunan Resiliensi Ministry of Digital Affairs, Cheng Ming-tsung, mengenai "jalan tol / jalan pedesaan".
 
-[^13]: [Watchout — Wawancara Mendalam Cheng Ming-tsung](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Kepala Badan Ketahanan Bangunan Pengembangan Digital Cheng Ming-tsung "jalan tol / jalan desa" kutipan asli konteks.
+[^14]: [PTS News — Program Khusus Kabel Bawah Laut](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Program digital PTS Juli 2023, mendokumentasikan 14 kabel internasional dan empat lokasi pendaratan, kronologi putusnya dua kabel di Matsu pada 02-02-2023 + 08-02-2023, serta wawancara dengan Li Wen, Feng Kai-ming, dan Elisabeth Braw.
 
-[^14]: [PTS News — Khusus Kabel Bawah Laut](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — PTS 2025 proyek digital lengkap catat urutan waktu Matsu 2023-02-02 + 2023-02-08 putus ganda dan wawancara Lee Wen, Feng Kai-ming, Elisabeth Braw.
+[^15]: [Rest of World — Kutipan Buku](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Jurnalis Samanth Subramanian menulis bahwa dalam lima tahun sebelum 2023, kabel laut di sekitar wilayah Matsu setidaknya mengalami kerusakan sebanyak 20 kali.
 
-[^15]: [Watchout — Statistik Putus Kabel Matsu](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Watchout kutip statistik Chen Ting-hao warga Matsu baru, catatan Matsu 5 tahun terakhir sekurang-kurangnya 27 kali putus kabel.
+[^16]: [The Reporter — Perluasan Cadangan Microwave Matsu](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Catatan perluasan kapasitas cadangan microwave Matsu dari 2,2 Gbps menjadi 12,6 Gbps.
 
-[^16]: [The Reporter — Perluasan Cadangan Gelombang Mikro Matsu](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Catatan perluasan cadangan gelombang mikro Matsu dari 2,2 Gbps → 3,8 Gbps (2023-03 perluas 76%) → 12,6 Gbps (2025).
+[^17]: [PTS — Wawancara Li Wen](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Sumber kutipan asli dari Ketua Komite Partai Progresif Demokratik (DPP) Kabupaten dan Kota Lienchiang, Li Wen, yang menyatakan "Hanya untuk mengirim satu pesan teks di Line saja, membutuhkan waktu 15 hingga 20 menit agar dapat terkirim".
 
-[^17]: [PTS — Wawancara Lee Wen](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Ketua DPP Cabang Lienchiang Lee Wen wawancara kalimat asli "Hanya pesan teks di Line, butuh 15 sampai 20 menit baru terkirim" sumber.
+[^18]: [PTS — Perbaikan Taiwan-Matsu 3](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Liputan khusus PTS tahun 2023, yang menyatakan bahwa perbaikan kabel laut Taiwan-Matsu 3 dilakukan pada 31 Maret dan jaringan internet di Matsu kembali normal.
 
-[^18]: [Chunghwa Telecom Pengumuman Perbaiki 2025-03-02](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0302-0930) — Pengumuman resmi perbaiki kabel Chunghwa Telecom, berisi catatan jadwal perbaiki insiden Matsu 2023.
+[^19]: [The Reporter — Masa Kegelapan Internet Selama 50 Hari](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Sumber asli dari diksi The Reporter yang menyatakan "Matsu terperosok ke dalam masa kegelapan internet selama sekitar 50 hari".
 
-[^19]: [The Reporter — 50 Hari Kegelapan Jaringan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter frasa "Matsu tenggelam sekitar 50 hari kegelapan jaringan" teks asli sumber.
+[^20]: [CNA 2025-01-14 — Laporan Keamanan Nasional](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Laporan tertulis dari Biro Keamanan Nasional menunjukkan bahwa dalam 3 tahun terakhir, rata-rata terjadi pemutusan kabel laut di sekitar Taiwan sebanyak 7 hingga 8 kali per tahun.
 
-[^20]: [Central News Agency 2025-01-14 — Laporan Ancaman Zona Abu-abu Badan Keamanan Nasional](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Badan Keamanan Nasional statistik 3 tahun terakhir perairan sekitar Taiwan rata-rata 7-8 kali putus kabel buatan manusia per tahun, 2025 bulan satu 6 kasus catatan resmi.
+[^21]: [Laporan Khusus Biro Keamanan Nasional (Legislatif)](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025011024/50000211120227084002.pdf) — Laporan tertulis yang dikirim ke Legislatif pada Januari 2025, yang menyatakan bahwa Taiwan memiliki 14 kabel laut internasional dan 10 kabel laut domestik.
 
-[^21]: [Berita Resmi Yuan Legislatif 2025-01-10 Laporan Badan Keamanan Nasional](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025011024/50000211120227084002.pdf) — PDF laporan interpelasi Badan Keamanan Nasional Yuan Legislatif, berisi catatan 2019-2023 Taiwan sekurang-kurangnya 27 kali kabel laut dirusak.
+[^22]: [Mirror News — Proses Pengumpulan Bukti Shunxing 39](https://www.mnews.tw/story/20250106nm024) — Berita tanggal 06-01-2025, mencatat kondisi laut yang buruk sehingga tidak dapat melakukan pemeriksaan kapal, pemilik kapal adalah perusahaan terdaftar di Hong Kong, serta permintaan bantuan dari Busan untuk pengambilan bukti.
 
-[^22]: [CNN — Laporan Shunxing 39](https://www.cnn.com/2025/02/25/asia/taiwan-detains-ship-undersea-cable-intl-hnk) — CNN 2025 laporan lengkap Shunxing 39, berisi kebangsaan Kamerun / perusahaan Hong Kong / ABK Tiongkok / catatan anomali AIS.
+[^23]: [ETtoday News — Keputusan Hukuman Kapten dan Ganti Rugi Perdata](https://news.nextapple.com/local/20260328/6B7EBF50F8ED2313F0591B31B869DB29) — Berita tanggal 28-03-2026, mencatat durasi kapal kargo Hongtai tertahan, vonis hukuman 3 tahun yang telah tetap pada pengadilan tingkat pertama dan kedua, serta putusan ganti rugi perdata dari Pengadilan Distrik Tainan sebesar lebih dari NT$18,22 juta.
 
-[^23]: [Focus Taiwan — Vonis Hong Tai 58](https://focustaiwan.tw/society/202506120025) — Focus Taiwan laporan 2025-06-12 pengadilan tingkat satu vonis kapten Tiongkok Wang Yu-liang 3 tahun, ganti rugi Chunghwa Telecom NT$18,22 juta "preseden yurisdiksi perairan dalam baru pertama".
+[^24]: [Biro Keamanan Nasional — 4 Jenis Pola Sabotase Manusia](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Laporan Biro Keamanan Nasional merangkum 4 jenis pola sabotase manusia: pengerukan pasir / pukat harimau kapal ikan / jangkar kapal kargo / penyamaran kapal logistik (tramper).
 
-[^24]: [Badan Keamanan Nasional — 4 Pola Rusak Buatan Manusia](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Laporan Badan Keamanan Nasional rangkum tambang pasir / kapal nelayan tarik jaring / kapal kargo hempas jangkar / kapal bendera kenyamanan Tiongkok penyamaran 4 pola rusak buatan manusia.
+[^25]: [FTV News — Daftar Hitam 52 Kapal Logistik](https://tw.news.yahoo.com/52%E8%89%98%E4%B8%AD%E5%9C%8B%E6%AC%8A%E5%AE%9C%E8%BC%AA-%E5%82%B3%E9%81%AD%E5%8F%B0%E7%81%A3%E5%88%97%E5%85%A5-%E9%BB%91%E5%90%8D%E5%96%AE-%E9%98%B2%E7%AF%84%E5%BD%B1%E5%AD%90%E8%89%A6%E9%9A%8A-101603409.html) — Berita tanggal 28-01-2025, mencantumkan 15 kapal dengan ancaman tinggi, 4 kapal dengan ancaman sedang, 10 kapal dengan tingkat ancaman tertentu, dan sisanya tidak dijelaskan.
 
-[^25]: [Liberty Times — Daftar Hitam 52 Kapal Bendera Kenyamanan](https://def.ltn.com.tw/article/breakingnews/5250686) — Media asing ungkap Taiwan masukkan 52 kapal bendera kenyamanan Tiongkok daftar hitam (15 ancaman tinggi / 4 sedang / 10 tingkat tertentu) catatan.
+[^26]: [Submarine Networks — PLCN](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Catatan lengkap Pacific Light Cable Network, mencakup kronologi pengajuan pada 21-04-2017, penolakan segmen Tiongkok-Hong Kong oleh Team Telecom AS pada Juni 2020, dan persetujuan segmen AS-Taiwan-Filipina oleh FCC pada Januari 2022.
 
-[^26]: [Submarine Networks — PLCN](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Catatan lengkap Pacific Light Cable Network, berisi ajukan 2017-04-21, Team Telecom AS 2020-06 tolak segmen Hong Kong-Tiongkok, 2022-01 FCC setujui segmen AS-Taiwan-Filipina urutan waktu.
+[^27]: [Submarine Networks — Perubahan Arah PLCN Team Telecom](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Artikel utama Submarine Networks PLCN, mencakup kronologi penolakan segmen Tiongkok-Hong Kong oleh Team Telecom AS pada Juni 2020, persetujuan segmen AS-Taiwan-Filipina oleh FCC pada Januari 2022, serta dampak kebijakan selanjutnya.
 
-[^27]: [Submarine Networks — PLCN Team Telecom Perubahan Arah](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Submarine Networks entri utama PLCN, berisi Team Telecom AS 2020-06 tolak segmen Hong Kong-Tiongkok, 2022-01 FCC setujui segmen AS-Taiwan-Filipina urutan waktu dan dampak kebijakan lanjutan.
+[^28]: [Submarine Networks — HKA](https://www.submarinenetworks.com/en/systems/trans-pacific/hka) — Halaman kabel laut HKA, mencatat penarikan permohonan lisensi pendaratan oleh aliansi kepada FCC AS pada Maret 2021.
 
-[^28]: [Submarine Networks — Kabel Hong Kong-Tiongkok Ditolak](https://www.submarinenetworks.com/) — Submarine Networks catat HKA, HK-G, Bay-to-Bay Express dll kabel Hong Kong-Tiongkok ditolak atau diubah rute dampak lanjutan.
+[^29]: [CNA 2025-01-10 — Wawancara Eksklusif Chien Chih-cheng](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Sumber kutipan asli dari Ketua Chunghwa Telecom, Chien Chih-cheng, yang menyatakan "Kabel laut yang dipimpin oleh pihak AS sebisa mungkin tidak mendarat di Hong Kong, sehingga kabel laut yang mendarat di Taiwan menjadi lebih banyak".
 
-[^29]: [Central News Agency 2025-01-10 — Wawancara Khusus Chien Chih-cheng](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Ketua Dewan Pengarah Chunghwa Telecom Chien Chih-cheng kalimat asli "Kabel yang dipimpin AS berusaha tidak mendarat di Hong Kong, kabel yang mendarat di Taiwan jadi lebih banyak" sumber.
+[^30]: [Meta Engineering — Pengumuman Kabel Laut Candle](https://engineering.fb.com/2025/10/05/connectivity/introducing-the-candle-subsea-cable-updates-to-our-asia-pacific-connectivity-projects/) — Pengumuman Meta pada 05-10-2025 mengenai kabel laut baru "Candle" yang menghubungkan Taiwan, akan diaktifkan pada tahun 2028, dan memiliki kapasitas terbesar di Asia Pasifik.
 
-[^30]: [Meta Engineering — Pengumuman Kabel Candle](https://engineering.fb.com/2025/10/05/connectivity/introducing-the-candle-subsea-cable-updates-to-our-asia-pacific-connectivity-projects/) — Meta 2025-10-05 pengumuman kabel baru "Candle" sambung Taiwan, operasional 2028, kapasitas terbesar Asia-Pasifik.
+[^31]: [Chunghwa Telecom — Pengumuman Investasi AUG East](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0717-1400) — Pengumuman tanggal 17-07-2025, menyatakan bahwa AUG East dibangun bersama oleh Chunghwa Telecom, Singtel, AWS, Microsoft, dan operator lainnya, dengan target penyelesaian pada tahun 2029; teks tersebut juga menyebutkan penandatanganan kontrak E2A pada Maret 2025.
 
-[^31]: [Chunghwa Telecom — Pengumuman Investasi AUG East](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0717-1400) — Chunghwa Telecom + Microsoft + AWS investasi bersama kabel AUG East investasi NT$2,9 miliar selesai 2029 pengumuman.
+[^32]: [Liberty Times — Chunghwa Telecom Satelit LEO](https://news.ltn.com.tw/news/life/paper/1671751) — Laporan tanggal 14-10-2024, Jian Zhicheng membahas jadwal cakupan OneWeb di seluruh Taiwan dan lebih dari 700 stasiun terminal milik Kementerian Digital.
 
-[^32]: [Pengembangan Digital — Progres OneWeb](https://moda.gov.tw/major-policies/subseacable/1747) — Pengembangan Digital OneWeb satelit orbit rendah 2024-06 sinyal menutupi Taiwan / 2024 akhir selesai 700 terminal pengguna + 70 backhaul stasiun dasar catatan.
+[^33]: [iThome — Chunghwa Telecom Memperkenalkan Satelit MEO SES](https://www.ithome.com.tw/news/164610) — Laporan tanggal 22-08-2024, mengenai kontrak agen eksklusif, penggunaan prioritas untuk pemerintah, dan jadwal komersialisasi.
 
-[^33]: [Chunghwa Telecom — SES Satelit Orbit Menengah Komersial](https://www.cht.com.tw/) — Chunghwa Telecom 2025-Q1 impor SES satelit orbit menengah layanan komersial jadi lapisan ketiga cadangan.
+[^34]: [PTS — Wawancara Feng Kai-ming](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Sumber kutipan asli Profesor Departemen Teknik Elektro Universitas Tsing Hua, Feng Kai-ming, dalam wawancara: "Jika tentara Komunis menyerang Taiwan, mereka hanya perlu menyerang kabel bawah laut kita, dan dengan sangat mudah dapat membuat Taiwan terisolasi dari dunia".
 
-[^34]: [PTS — Wawancara Feng Kai-ming](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Profesor Teknik Elektro Universitas Tsinghua Feng Kai-ming wawancara kalimat asli "Jika Angkatan Darat Rakyat Tiongkok mau serang Taiwan, cukup serang kabel bawah laut kita, sangat mudah bikin Taiwan terisolasi dari dunia" sumber.
+[^35]: [PTS — Wawancara Ting Shu-fan](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Sumber kutipan asli Profesor Kehormatan Departemen Studi Asia Timur Universitas Politik, Ting Shu-fan, dalam wawancara: "Hanya dengan menggunakan senjata serangan presisi untuk menyerang 4 stasiun pendaratan kabel laut internasional, seluruh sistem jaringan dapat dihancurkan sekaligus".
 
-[^35]: [PTS — Wawancara Ding Shu-fan](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Profesor Emeritus Institut Asia Timur Universitas Politik Ding Shu-fan wawancara kalimat asli "Cukup pakai senjata presisi, serang 4 stasiun pendaratan kabel laut internasional, bisa sekaligus hancurkan seluruh sistem jaringan" sumber.
+[^36]: [Liberty Times 2025-11 — Laporan Komite AS-Tiongkok](https://def.ltn.com.tw/article/breakingnews/5250686) — Laporan Komite Peninjauan Ekonomi dan Keamanan AS-Tiongkok tanggal 18-11-2025, estimasi kerugian harian jika seluruh kabel laut Taiwan terputus adalah sebesar US$55,6 juta (sekitar NT$1,73 miliar).
 
-[^36]: [Liberty Times 2025-11 — Laporan Komisi AS-Tiongkok](https://def.ltn.com.tw/article/breakingnews/5250686) — Laporan Komisi Tinjauan Ekonomi dan Keamanan AS-Tiongkok 2025-11-18, estimasi Taiwan putus total kabel laut kerugian harian 55,6 juta dolar AS (sekitar NT$1,73 miliar).
+[^37]: [The Reporter — Jadwal Perbaikan KDDI Ocean Link](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Catatan 7 hari mengenai insiden kabel laut internasional TPE tahun 2025-01: Kapal KDDI Ocean Link tiba di Taiwan pada 13/1 → perbaikan selesai pada 20/1.
 
-[^37]: [The Reporter — Jadwal Perbaiki KDDI Ocean Link](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Insiden kabel internasional TPE 2025-01 KDDI Ocean Link tiba 1/13 → selesai 1/20 perbaiki 7 hari catatan.
+[^38]: [The Reporter — 60 Kapal Kabel Laut di Seluruh Dunia](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter mengutip data International Cable Protection Committee (ICPC) September 2024, terdapat 60 kapal kabel laut di seluruh dunia / 50 kapal memiliki kemampuan perbaikan / 22 kapal khusus untuk perbaikan.
 
-[^38]: [The Reporter — Global 60 Kapal Kabel](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter kutip data ICPC 2024-09, global 60 kapal kabel / 50 punya kemampuan perbaiki / 22 khusus perbaiki.
+[^39]: [The Reporter — Wilayah Kapal Perbaikan Taiwan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Taiwan bergabung dengan dua wilayah kapal perbaikan yaitu Yokohama + Samudra Hindia Asia Tenggara (SEAIOCMA), dengan catatan bahwa 6 kapal kabel laut dapat datang ke Taiwan untuk melakukan perbaikan.
 
-[^39]: [The Reporter — Zona Armada Perbaiki Taiwan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Taiwan masuk Yokohama (YOKOHAMA) + Asia Tenggara Samudra Hindia (SEAIOCMA) dua zona armada perbaiki, 6 kapal kabel bisa ke Taiwan perbaiki catatan.
+[^40]: [Digital Age — Mengapa Biaya Perbaikan Kabel Laut Sangat Mahal](https://www.bnext.com.tw/article/60585/taiwan-submarine-cable) — Chen Jin-zhou dari Chunghwa Telecom menjelaskan bahwa biaya kapal kabel laut mulai dihitung sejak meninggalkan pelabuhan, dengan biaya sekitar NT$800.000 per hari; angka sebesar NT$10 juta hingga NT$20 juta untuk satu kali pengerjaan dapat dilihat dalam laporan yang sama dari 《The Reporter》 (lihat referensi pertama).
 
-[^40]: [The Reporter — Biaya Perbaiki](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter kutip data industri, biaya perbaiki sekali 10-20 juta NT$ / sewa kapal kabel per hari NT$800 ribu.
+[^41]: [The Reporter — Jian Zhicheng Membahas Pembangunan Kapal Perbaikan Mandiri](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Sumber kutipan asli Ketua Chunghwa Telecom, Jian Zhicheng: "Membangun tim kapal perbaikan sendiri kemungkinan besar tidak sesuai dengan manfaat ekonomi".
 
-[^41]: [The Reporter — Chien Chih-cheng Bicara Bangun Sendiri Armada Perbaiki](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Ketua Dewan Pengarah Chunghwa Telecom Chien Chih-cheng kalimat asli "Bangun sendiri tim armada perbaiki, khawatir tidak sesuai efisiensi ekonomi" sumber.
+[^42]: [The Reporter — Que He-ming Membahas Ketegangan Privatisasi](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Que He-ming membahas tentang kabel laut yang pada dasarnya menguntungkan, serta ketegangan kebijakan antara pendanaan pemerintah dan privatisasi Chunghwa Telecom yang bertolak belakang.
 
-[^42]: [The Reporter — Chueh Ho-ming Bicara Ketegangan Privatisasi](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Chueh Ho-ming bicara kabel laut asalnya untung, kalau pemerintah lagi keluarin dana mungkin bertentangan dengan privatisasi Chunghwa Telecom saat itu ketegangan kebijakan.
+[^43]: [The Reporter — Wawancara Jian Lian-gui](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Observasi Profesor Departemen Teknik Kelautan Universitas Kelautan Taiwan, Jian Lian-gui, mengenai penyediaan ruang untuk kemampuan perbaikan mandiri.
 
-[^43]: [The Reporter — Wawancara Chien Lien-kuei](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Profesor Teknik Kelautan Universitas Samudra Taiwan Chien Lien-kuei observasi sisakan ruang kemampuan perbaiki sendiri.
+[^44]: [PTS — Wawancara Elisabeth Braw](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Sumber kutipan asli analisis kolom 《Foreign Policy》 oleh penulis Elisabeth Braw mengenai "strategi zona abu-abu" terkait terputusnya jaringan di Matsu.
 
-[^44]: [PTS — Wawancara Elisabeth Braw](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Penulis kolom _Foreign Policy_ Inggris Elisabeth Braw analisis putus internet Matsu "strategi zona abu-abu" kalimat asli sumber.
+[^45]: [Rest of World — Kutipan Buku Web Beneath Waves](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Sumber kutipan asli dari buku Samanth Subramanian, 《The Web Beneath the Waves》.
 
-[^45]: [Rest of World — Kutipan Web Beneath Waves](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Samanth Subramanian _The Web Beneath the Waves_ kutipan buku kalimat asli sumber.
+[^46]: [Komisi Kelautan — Pengumuman Platform Pertahanan Bersama Pingtung](https://www.oac.gov.tw/ch/home.jsp?id=63&parentpath=0,6&mcustomize=news_view.jsp&dataserno=202504280001) — Pengumuman pembentukan "Platform Tanggap Darurat Wilayah Pertahanan Bersama Keamanan Kabel Laut" pertama di tingkat nasional oleh Kejaksaan Distrik Pingtung pada 28-04-2025.
 
-[^46]: [Komisi Kelautan — Pengumuman Platform Pertahanan Gabungan Pingtung](https://www.oac.gov.tw/ch/home.jsp?id=63&parentpath=0,6&mcustomize=news_view.jsp&dataserno=202504280001) — Kejaksaan Negeri Pingtung 2025-04-28 bentuk platform tanggap darurat pertama nasional "Keamanan Kabel Laut Pertahanan Gabungan Wilayah" pengumuman.
+[^47]: [Liberty Times — Ketujuh Undang-Undang Kabel Laut Lulus Pembacaan Ketiga](https://news.ltn.com.tw/news/politics/paper/1736190) — Laporan tanggal 17-12-2025 mengenai isi empat amandemen Undang-Undang Manajemen Telekomunikasi, Undang-Undang Meteorologi, Undang-Undang Pelabuhan Niaga, dan Undang-Undang Kapal yang lulus pembacaan ketiga pada hari sebelumnya.
 
-[^47]: [Yuan Legislatif — Tujuh Undang-Undang Kabel Bacaan Ketiga](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Yuan Legislatif 2025-12-16 bacaan ketiga lolos rancangan revisi "Tujuh Undang-Undang Kabel", sengaja hancurkan maksimal 7 tahun penjara + 10 juta NT$ denda.
+[^48]: [China Times — Hongtai 58 Putusan Banding](https://www.chinatimes.com/realtimenews/20250829003656-260402) — Laporan tanggal 29-08-2025 bahwa Pengadilan Tinggi Tainan menolak banding jaksa, dan kapten Wang Yu-liang tetap dijatuhi hukuman 3 tahun penjara.
 
-[^48]: [Focus Taiwan — Banding Hong Tai 58](https://focustaiwan.tw/society/202506120025) — Focus Taiwan kasus Hong Tai 58 kapten Tiongkok Wang Yu-liang tingkat satu + tingkat dua vonis catatan, "preseden yurisdiksi perairan dalam baru pertama".
+[^49]: [Economic Daily (CNA) — Komisioner Membahas Laporan Investigasi Kabel Laut](https://money.udn.com/money/story/7307/9283970) — Laporan tanggal 23-01-2026 bahwa Komite Urusan Dalam Negeri dan Etnis Kontrol Yudisial menyetujui laporan investigasi dari Ye Yi-jin dan Lai Ding-ming pada tanggal 20.
 
-[^49]: [Badan Pengawasan — Laporan Penyidikan Kabel](https://www.cy.gov.tw/EN/News_Content.aspx?n=252&s=31751) — Badan Pengawasan lulus Ye Yi-jin, Lai Ding-ming penyidik mengapresiasi Tujuh Undang-Undang Kabel tapi minta perbaikan pengumuman resmi.
+[^50]: [United Daily News — Ruang Server Dawu Selesai Dibangun, Chunghwa Telecom: Pembangunan yang Responsif](https://web.archive.org/web/20240904204206/https://udn.com/news/story/7328/8019318) — Laporan tanggal 09-06-2024 (halaman asli telah dihapus, diarsipkan di Internet Archive), mencatat asal-usul sebutan "506", pernyataan Chunghwa Telecom, serta penjelasan dari sumber internal mengenai tujuan pemilihan lokasi.
+
+[^51]: [Submarine Networks — Taiwan](https://www.submarinenetworks.com/en/stations/asia/taiwan) — Ikhtisar stasiun pendaratan kabel laut Taiwan, yang mencantumkan tiga jalur kabel laut yang dibangun oleh Google untuk menghubungkan Taiwan dan Amerika Serikat.
+
+[^52]: [CNA — Sebagian Pasal dari Tujuh Undang-Undang Kabel Laut Lulus Pembacaan Ketiga](https://www.cna.com.tw/news/aipl/202512090048.aspx) — Laporan tanggal 09-12-2025 mengenai tiga amandemen yang diajukan oleh Eksekutif pada 18 September dan lulus pembacaan ketiga pada hari yang sama, serta ketentuan hukuman pidana dan penyitaan.

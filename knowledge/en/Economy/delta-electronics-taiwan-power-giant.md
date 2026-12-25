@@ -96,7 +96,7 @@ Delta's most astonishing figure is not revenue, but its contribution to global e
 
 **The key is that Delta turned sustainability from a slogan into a business model.**
 
-In March 2021, Delta announced it had joined RE100, committing to 100% renewable energy at global sites by 2030—the first high-tech manufacturer in Taiwan to make this pledge[^14] (TSMC joined in 2020 as Taiwan's 5th company[^15]). Internal carbon pricing started earlier: 2014 introduced a non-charging "shadow price"; from 2021, an actual internal carbon fee of US$300 per metric ton was levied on business units; the year after implementation carbon emissions fell 13.5%, and by 2023 a further 39%[^16].
+In March 2021, Delta announced it had joined RE100, committing to 100% renewable energy at global sites by 2030—the first high-tech manufacturer in Taiwan to make this pledge[^14] (TSMC joined in 2020 as Taiwan's 5th company[^15]). Internal carbon pricing started earlier: 2014 introduced a non-charging "shadow price"; from 2021, an actual internal carbon fee of US$300 per metric ton was levied on business units; in 2022, the first full year, direct and indirect emissions were 13.5% below the 2021 level, and in 2023 they were 39% below the 2021 level[^16][^21].
 
 > **📊 Data Source**
 > According to CSR@CommonWealth, the collected carbon fees also help Delta invest in renewable energy.
@@ -191,7 +191,7 @@ In a world needing higher efficiency, greener solutions, and greater intelligenc
 
 [^15]: [TSMC Joins RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC officially joined RE100 July 27, 2020; Taiwan's 5th participating company
 
-[^16]: [Delta Electronics Sustainability VP Chang Chih-hung: Internal Carbon Pricing Accelerates RE100 - CSR@CommonWealth](https://csr.cw.com.tw/article/44044) — 2014 introduced shadow price; 2021 began actual levy of US$300/ton; emissions fell 13.5% year after implementation, further 39% by 2023; one subsidiary applied for over US$20M for carbon reduction, next year emissions fell 38%
+[^16]: [Delta Electronics Sustainability VP Chang Chih-hung: Internal Carbon Pricing Accelerates RE100 - CSR@CommonWealth](https://csr.cw.com.tw/article/44044) — 2014 introduced shadow price; 2021 began actual levy of US$300/ton; one subsidiary applied for over US$20M for carbon reduction, next year emissions fell 38%
 
 [^17]: [TI Partners with Delta - TechNews](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation estimates every 1% efficiency improvement saves ~1 megawatt per data center
 
@@ -200,6 +200,8 @@ In a world needing higher efficiency, greener solutions, and greater intelligenc
 [^19]: [Kaohsiung World Games Main Stadium - CNA](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Designed by Toyo Ito; roof covered with 8,844 solar panels; then world's largest single-building solar photovoltaic system
 
 [^20]: [Cheng Ping Succession - Business Weekly](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — 2012 shareholders' meeting Cheng retired; Hai Ying-chun chairman, Cheng Ping CEO; Cheng Ping went to U.S. for management degree at 27, then started at China factories as shift supervisor
+
+[^21]: [Delta Electronics Internal Carbon Pricing Report](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Direct and indirect emissions (market-based) down 13.5% in 2022 and 39.0% in 2023, both compared with 2021
 
 ### Extended References
 

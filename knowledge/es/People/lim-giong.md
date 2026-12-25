@@ -67,7 +67,7 @@ Esta película sobre la generación del cambio de milenio, las discotecas y las 
 A partir de entonces, casi todas las películas de [Hou Hsiao-hsien](/es/people/hou-hsiao-hsien/) llevan el nombre de Lim Giong. En 2015, 《The Assassin》 (刺客聶隱娘) ganó el premio al Mejor Director en Cannes, y la banda sonora de Lim Giong también fue reconocida con el "Premio a la Banda Sonora" (fuera de la competición principal), lo que supuso una validación internacional para la música electrónica taiwanesa en Cannes. [^12]
 
 > **💡 ¿Sabías que...?**
-> La primera vez que Lim Giong actuó fue también con Hou Hsiao-hsien. En 1993, en 《Young Man Dead!》 (少年吔，安啦！), interpretó a un marginado del crimen organizado taiwanés. Esa actuación hizo que Hou lo recordara; y gracias a ello, él confirmó que prefería estar detrás de la cámara.
+> La primera aparición de Lim Giong en el cine también estuvo ligada a Hou Hsiao-hsien. En diciembre de 1991, él y Lo Ta-yu, que nunca habían actuado en una película, hicieron un cameo como cantantes en _Dust of Angels_ (少年吔，安啦！), con un solo día de rodaje.[^19] La dirigió Hsu Hsiao-ming, la produjo Hou Hsiao-hsien y se terminó en 1992.[^20]
 
 ## De Taipéi a Shanxi: Los quince años de Jia Zhangke en China
 
@@ -147,3 +147,7 @@ Ese tren ya dejó el andén de la Estación de Taipéi hace mucho tiempo. El jov
 [^17]: [Feng Media — Tras más de 10 años en los bastidores, Lim Giong: No volveré a cantar](https://www.storm.mg/lifestyle/325203) — Entrevista de 2017. Declaración clara de Lim Giong sobre por qué no volverá a cantar, incluyendo su actitud hacia las bandas sonoras comerciales y su visión del trabajo.
 
 [^18]: [Creador de música cinematográfica Lim Giong — Página de ganadores de la 20.ª edición del Premio Nacional de las Artes](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Ganador del 20.º Premio Nacional de las Artes en 2018; comentario oficial: "Posee un estilo distintivo en la música para el cine asiático contemporáneo y participa activamente en la creación artística interdisciplinaria".
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

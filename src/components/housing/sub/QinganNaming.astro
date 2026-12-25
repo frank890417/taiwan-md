@@ -3,6 +3,7 @@
  * QinganNaming：5.1 名稱釐清。naming 三代的官方名稱、俗稱、起迄日；明寫新青安＝青安 2.0 已期滿，現行是青安 3.0。
  * 資料檔的名稱是中文，英文版用 EN_DATA.naming。
  */
+import { tx } from '../../../i18n/overlay';
 import SrcLine from '../sections/SrcLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { fill } from '../../../utils/housing/format';
@@ -26,8 +27,12 @@ const draw: string | null =
   )?.[1] ?? null;
 const cards = nm.map((n) => ({
   id: n.id,
-  name: isZh(lang) ? n.official : EN_DATA.naming[n.id].name,
-  nick: isZh(lang) ? n.nickname : EN_DATA.naming[n.id].nick,
+  name: isZh(lang)
+    ? n.official
+    : tx(EN_DATA.naming[n.id].name, lang, n.official),
+  nick: isZh(lang)
+    ? n.nickname
+    : tx(EN_DATA.naming[n.id].nick, lang, n.nickname),
   range: fill(S.range, { from: d(n.from), to: d(n.to) }),
   badge: n.id === 'v3' ? S.now : n.id === 'v2' ? S.ended : S.past,
   apply:

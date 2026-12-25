@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-08-01T23:08:39+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:31:36.760878+00:00'
 ---
 
 # Artesanato tradicional e bens culturais imateriais de Taiwan: o reconhecimento institucional chegou, mas os aprendizes se foram
@@ -216,31 +216,30 @@ O reverso da frase: quem não inova hoje, amanhã não existe mais.
 
 ---
 
-## Avô e neto juntos a rebocar cal
+## Avô e neto juntos a aplicar cal branca
 
-Em 2022, ano em que Su Ching-liang foi reconhecido aos 87 anos, seu neto Su Chien-ming acabara de obter a qualificação de artesão tradicional do Ministério da Cultura. Naquele ano, avô e neto assumiram juntos a restauração do topo da torre do Museu de História de Kaohsiung. Aos 86 anos, Su Ching-liang ia ao canteiro orientar; o jovem Su Chien-ming rebocava cal, repunha telhas.[^1]
+Em dezembro de 2022, ano em que Su Ching-liang foi reconhecido aos 87 anos, o seu neto Su Chien-ming acabara de obter a qualificação de Artesão Tradicional do Ministério da Cultura. Nesse ano, avô e neto assumiram juntos a obra de restauro do topo da torre do Museu de História de Kaohsiung. Aos 86 anos, Su Ching-liang ia ao canteiro orientar, enquanto o jovem Su Chien-ming aplicava cal branca e repunha telhas.[^1]
 
-A centenária Wang Ching-shuang (nascida em 1922, viva em 2025) cria 5 a 6 horas por dia. Seus filhos Wang Hsien-min e Wang Hsien-chih deram continuidade; o neto Wang Chun-wei é a terceira geração. Uma família de três gerações é das poucas que não deixaram a cadeia discipular romper. Wang Hsien-min relata a fala do pai:
+O centenário Wang Ching-shuang (nascido em 1922, ainda vivo em 2025) cria 5 a 6 horas por dia. Os seus filhos Wang Hsien-min e Wang Hsien-chih deram continuidade, e o neto Wang Chun-wei é a terceira geração. A família de três gerações é uma das poucas que não deixaram o sistema de aprendizagem se romper. Wang Hsien-min relata as palavras do pai:
 
-> «Para fazer boa laca, tem de viver mais tempo.»[^29]
+> «Para fazer boa arte da laca, é preciso viver mais tempo.»[^29]
 
-A versão taiwanesa de «para fazer boa laca, tem de viver mais tempo» é «para o sistema funcionar, tem de andar depressa». Taiwan só inscreveu a preservação de técnicas na Lei do Patrimônio em 2005, 50 anos depois do Japão; só desmembrou os bens imateriais em 5 categorias em 2016, 13 anos depois da Convenção da UNESCO de 2003. A lei existe, mas gente viva que ainda saiba fazer, ainda possa ensinar, é finita. Su Ching-liang reconhecido e morto seis meses depois; Huang Tu-shan reconhecido e morto 10 anos depois; ambos são da geração 1925-35. E a geração 1945-65? Nos anos 1970, quando a aprendizagem ruiu, eles estavam em idade de aprender; a maioria mudou de profissão.
+A versão taiwanesa da frase «Para fazer boa arte da laca, é preciso viver mais tempo» é «Para fazer bem o sistema, é preciso fazer depressa». Taiwan só incluiu a preservação de técnicas na Lei de Preservação do Patrimônio Cultural em 2005, 50 anos depois do Japão; só em 2016 dividiu o patrimônio cultural imaterial em 5 grandes categorias, 13 anos após a Convenção da UNESCO de 2003. A lei existe, mas as pessoas vivas que ainda sabem fazer e ainda podem ensinar são finitas. Su Ching-liang faleceu meio ano após ser reconhecido, Huang Tu-shan faleceu 10 anos após o reconhecimento; ambos pertenciam à geração de 1925-35. E a geração de 1945-65? Quando o sistema de aprendizagem colapsou nos anos 1970, eles estavam prestes a aprender, e a maioria mudou de profissão.
 
-Os aglomerados continuam lá. A argila continua lá. A cânfora continua a crescer. O bambu continua a brotar. Mas a aprendizagem precisa de duas pessoas frente a frente, o mestre corrigindo o erro com as mãos. Quando o neto de Su Ching-liang espalha aquela camada de cal no topo da torre, por baixo dela está uma das poucas cadeias do artesanato tradicional de Taiwan que ainda não se rompeu.
+Os povoados ainda estão lá. A terra ainda está lá. A canforeira ainda cresce. Os bambuzais ainda brotam. Mas a aprendizagem precisa de duas pessoas frente a frente, o mestre corrigindo os erros mão a mão. Quando o neto de Su Ching-liang aplicou aquela camada de cal branca no topo da torre, por baixo dessa cal branca estava uma das poucas correntes da arte tradicional de Taiwan que ainda não se rompeu.
 
-A lista fica mais longa, quem pode ensinar fica mais raro. Da próxima vez que entrar numa loja de criativação cultural e vir o nome de algum Tesouro Nacional Vivo atrás de cada peça, lembre-se: atrás desse nome, pode haver alguém — ou pode não haver mais ninguém.
+Quanto mais longa a lista, menos gente capaz de ensinar. Da próxima vez que você entrar numa loja de criação cultural e vir por trás de cada produto o nome de algum Tesouro Nacional Vivo, atrás desse nome pode haver ainda alguém, ou pode já não haver ninguém.
 
 ---
 
 **Leitura complementar**:
 
-- [Tingimento índigo](/pt/culture/taiwan-indigo-dyeing) — Do grande produto de exportação da era Qing à quase extinção em 1940, o renascimento autônomo em Sanxia, Miaoli, Taiping, Jingliao: história artesanal completa
-- [Tecido floral de Taiwan](/pt/culture/taiwan-floral-fabric) — A jornada de identidade do tecido floral hakka, de produto de fábrica da era colonial a símbolo cultural nativo
-- [Guarda-chuva de papel](/pt/culture/taiwan-paper-umbrella) — A trajetória de transformação do guarda-chuva de papel de Meinong, de utilitário contra chuva e sol a obra de arte
+- [Tingimento com índigo](/pt/culture/taiwan-indigo-dyeing) — O tingimento com índigo, de grande produto de exportação na era Qing a quase extinção em 1940, até a história artesanal completa do seu renascimento em Sanxia, Miaoli, Taiping e Jingliao
+- [Tecido floral de Taiwan](/pt/culture/taiwan-floral-fabric) — A jornada de identidade do tecido floral vermelho hakka, de produto de fábrica na era colonial japonesa a símbolo cultural local
+- [Guarda-chuva de papel](/pt/culture/taiwan-paper-umbrella) — A trajetória de transformação do guarda-chuva de papel de Meinong, de objeto utilitário para proteger da chuva a obra de arte
 - [Chapéu cônico](/pt/culture/bamboo-hat-craft) — A tecelagem de junco e o objeto representativo do artesanato rural de Taiwan
-- [Festas e celebrações tradicionais](/pt/culture/traditional-festivals-and-celebrations) — O artesanato como suporte material das festas (papelaria do festival das abelhas de Yanshui, palanquins da procissão de Mazu)
-
----
+- [Festas e celebrações tradicionais](/pt/culture/traditional-festivals-and-celebrations) — O artesanato é o suporte material das festas (papelaria dos foguetes de abelha de Yanshui, palanquim sagrado da procissão de Mazu)
+- [Ladrilho floral de Taiwan](/pt/culture/taiwan-flower-tiles) — Os azulejos esmaltados coloridos que na era colonial japonesa substituíram parcialmente o recorte e colagem e a escultura, bem como as pinturas em azulejo feitas à mão por mestres de recorte e colagem
 
 ## Fontes das imagens
 

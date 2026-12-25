@@ -9,34 +9,34 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
-readingTime: 8
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp'
 imageCredit: '台灣新生報 / Wikimedia Commons'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E9%95%B7%E6%9D%8E%E7%99%BB%E8%BC%9D%E5%B7%A1%E8%A6%96%E6%B0%B4%E6%BA%90%E5%BF%AB%E9%80%9F%E9%81%93%E8%B7%AF%E5%B7%A5%E7%A8%8B_01.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:26+08:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:20:03.726521+00:00'
 ---
 
 > **30초 요약:** 일제강점기에 태어나 일본어로 성장한 농업 경제학 박사로서, 최종적으로 중화권 최초의 민주주의 지도자가 된 인물이다. 그는 12년에 걸쳐 타이완을 권위주의 체제에서 민주 정치로 평화롭게 전환했으나, 그 대가로 대만 해협 미사일 위기를 촉발하고 '흑금(黑金) 교부'라 불리기도 했다.
 
-## 이와사토 마사오에서 리덩후이까지
+## 리덩후이에서 이와사토 마사오로, 다시 리덩후이로
 
-1995년 6월 9일 오후, 미국 코넬 대학교 오린 강연장. 한 72세 남성이 영어로 "백성의 뜻이 곧 나의 마음이다"라는 제목의 강연을 하고 있었다. 청중석은 미국의 정·학계 인사들로 가득 찼고, CNN이 이를 생중계하며 전 세계가 주목했다.
+1995년 6월 9일 오후, 미국 코넬 대학교 오린 강당. 한 72세의 남성이 영어로 「민지소욕 상재아심(民之所欲, 常在我心)」이라는 주제의 강연을 하고 있었다. 객석은 미국의 정·학계 인사들로 가득 찼고, CNN이 이를 생중계하며 전 세계가 지켜보고 있었다.
 
-하지만 이 남성의 모국어가 사실 일본어였다는 사실을 아는 이는 드물다. 그는 1923년 일제강점기 타이완의 농가에서 **이와사토 마사오(岩里政男)**라는 이름으로 태어났다. 어려서부터 일본어를 사용하고 일본식 교육을 받았으며, 교토 제국대학 장학금까지 받을 정도였다. 그 시대 타이완인으로서 이는 거의 불가능에 가까운 일이었다.
+하지만 이 남성이 일본어를 사용하며 일본식 교육을 받고 자랐다는 사실을 아는 사람은 거의 없었다. 그는 일제강점기인 1923년 타이베이주 산즈(三芝)에서 리덩후이라는 이름으로 태어났으며, 아버지는 경찰이었다. 타이베이 고등학교에 합격하기 전해, 식민 정부가 성명 개명 운동을 추진하자 그는 이름을 **이와사토 마사오**(岩里政男)로 바꾸었다. [^iwasato] 이후 그는 교토 제국 대학교의 장학금을 받기도 했는데, 그 시대 타이완인에게 이는 거의 불가능에 가까운 일이었다.
 
-> **💡 알고 계셨나요?**
-> 리덩후이는 타이완에서 극소수인 일본 제국대학 장학금을 받은 본성인(本省籍) 학생이다. 그가 농업 경제학을 선택한 이유는 농민의 노동과 수확이 비례하지 않는 사회적 불공정을 목격했기 때문이다.
+> **💡 알고 있나요?**
+> 리덩후이는 타이완에서 극소수인 일본 제국 대학 장학금을 받은 본성계 학생이다. 그가 농업 경제학을 선택한 이유는 농민의 노동량에 비해 수확량이 비례하지 않는 사회적 불공정을 목격했기 때문이다.
 
-그러나 전쟁은 모든 것을 바꾸었다. 1945년 일본이 패망하고 타이완이 '광복'하면서, 이와사토 마사오는 교토 제국대학을 떠나 중국어를 사용하는 타이완으로 돌아와야 했다. 이때부터 그는 리덩후이가 되었다.
+그러나 전쟁이 모든 것을 바꾸어 놓았다. 교토 제국 대학교에서의 학업은 징집으로 인해 중단되었고, 그는 가오슝의 고사포 부대를 거쳐 일본 지바에서 예비 부사관 훈련을 받았다. 1945년 일본이 패망한 이듬해, 그는 중국어가 통용되는 타이완으로 돌아와 타이완 대학교 농업 경제학과에 편입했다. [^iwasato] 그는 다시 리덩후이가 되었다.
 
-이러한 정체성의 괴리는 평생 그를 따라다녔다.
+이러한 정체성의 분열은 평생 그를 따라다녔다.
 
 ## 학자의 정치적 야망
 
@@ -165,13 +165,15 @@ translatedAt: '2026-12-08T16:50:26+08:00'
 
 이것이야말로 그의 가장 중요한 정치적 유산일지도 모른다. 불완전하지만 진실하며, 논란이 있지만 지속되고, 인간적인 결함으로 가득하지만 민주주의의 희망을 담고 있는 유산 말이다.
 
-## 참고 자료
+## 참고 문헌
 
-[^term]: [중앙선거관리위원회 - 역대 총통 부총통 선거 요약](https://web.cec.gov.tw/central/article/19170) — 1997년 제4차 개헌을 통해 총통 임기를 6년에서 4년으로 단축하였으며, 이는 제9대 총통부터 적용되었다. 수정 사항 지적에 감사드립니다 (@kidmoon0087, Issue #331).
-
-- [리덩후 별세: '정적인 혁명'을 이끈 '민주 선생'인가, '국권을 상실시킨' 친일파인가](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [1995년 리덩후이 총통 코넬 대학교 방문 - 위키백과](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [리덩후이 별세: '평온한 혁명'을 이끈 '민주 선생'이자 '권력을 잃고 나라를 욕되게 한' 친일파](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [1995년 리덩후이 대통령의 코넬 대학교 방문 - 위키백과](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
 - [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [정적인 혁명 - 위키백과](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [타이완 흑금 정치 - 위키백과](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [일본에서의 유년 시절과 농업 경제학 - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [평온한 혁명 - 위키백과](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [대만 흑금 정치 - 위키백과](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+
+[^iwasato]: [중앙통신사: 리덩후이의 성장 과정, 백 년의 시대적 갈등과 얽히다](https://www.cna.com.tw/news/aipl/202007300332.aspx) — 출생지와 가정환경, 성명 개명 운동 당시의 이름인 이와사토 마사오(岩里政男), 전시 입대 경력, 1946년 대만 귀국 후 대만대학교 편입.
+
+[^term]: [중앙선거관리위원회 - 역대 대통령·부통령 선거 요약](https://web.cec.gov.tw/central/article/19170) — 1997년 제4차 개헌을 통해 대통령 임기를 6년에서 4년으로 단축하였으며, 이는 제9대 대통령부터 적용됨. 수정 사항을 지적해 준 @kidmoon0087에게 감사드립니다 (Issue #331).

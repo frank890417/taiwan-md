@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-17T03:08:01.666809+00:00'
 ---
 
@@ -164,7 +164,7 @@ Ces 677 dossiers de surveillance laissés par la police japonaise sont aujourd'h
 
 Ils documentent comment les hommes et les femmes d'une époque tentèrent, dans l'interstice colonial, de conquérir un espace pour leurs propres affaires — par des pétitions, des diagnostics médicaux, des congrès de fondation, des conférences dans les campagnes, des déclarations en chambre secrète. Ils documentent aussi comment ces efforts s'épuisèrent dans la méfiance réciproque, avant même que l'Empire ait eu besoin d'intervenir.
 
-Lors des funérailles populaires de Chiang Wei-shui, devant ces 5 000 personnes, nul ne savait que le destin de Taïwan connaîtrait un autre virage brutal en 1945 ; nul ne savait que le slogan « Compatriotes, unissez-vous ! » qu'il avait lancé réapparaîtrait un demi-siècle plus tard lors de rassemblements politiques dans un contexte entièrement différent. La formation organisationnelle et la conscience politique issues de ce mouvement continuèrent de couler souterrainement après l'[Incident du 28 février](/knowledge/History/二二八事件), pour refaire surface sous une autre forme lors de la [transition démocratique taïwanaise](/knowledge/History/台灣民主轉型).
+Lors des funérailles populaires de Chiang Wei-shui, devant ces 5 000 personnes, nul ne savait que le destin de Taïwan connaîtrait un autre virage brutal en 1945 ; nul ne savait que le slogan « Compatriotes, unissez-vous ! » qu'il avait lancé réapparaîtrait un demi-siècle plus tard lors de rassemblements politiques dans un contexte entièrement différent. La formation organisationnelle et la conscience politique issues de ce mouvement continuèrent de couler souterrainement après l'[Incident du 28 février](/fr/history/228-incident/), pour refaire surface sous une autre forme lors de la [transition démocratique taïwanaise](/fr/history/taiwan-democratization/).
 
 L'histoire avance rarement comme les hommes l'imaginent. Les gens de cette époque épuisèrent toutes les méthodes qu'ils connaissaient, laissant derrière eux ces documents, ces fractures, et le fait que 5 000 personnes se présentèrent spontanément cet après-midi-là. C'est peut-être la chose la plus authentique que cette époque ait léguée — celle qu'on ne peut pas falsifier.
 

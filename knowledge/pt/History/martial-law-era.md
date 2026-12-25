@@ -1,9 +1,9 @@
 ---
-title: 'Período de Lei Marcial'
-description: 'Em 19 de maio de 1949, Chen Cheng promulgou a Lei Marcial da Província de Taiwan. 38 anos depois, em 15 de julho de 1987, Chiang Ching-kuo anunciou o fim da lei marcial. A região de Kinmen e Matsu só teve a lei marcial suspensa em 1992. O que aquelas pessoas viveram durante esses cinco anos?'
+title: 'O Período de Lei Marcial'
+description: 'Em 19 de maio de 1949, Chen Cheng promulgou a lei marcial na província de Taiwan. 38 anos depois, em 15 de julho de 1987, Chiang Ching-kuo anunciou o fim da lei marcial. As regiões de Kinmen e Matsu só tiveram a lei suspensa em 1992. O que eles viveram nesses anos?'
 date: 2026-03-17
 category: 'History'
-tags: ['Lei marcial', 'Autoritarismo', 'Terror branco', 'Justiça de transição']
+tags: ['Lei Marcial', 'Autoritarismo', 'Terror Branco', 'Justiça de Transição']
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: true
@@ -14,142 +14,159 @@ imageCredit: '臺灣省政府、臺灣省警備總司令部 / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Martial_law_order_taiwan_may_1949.jpg'
 translatedFrom: 'History/戒嚴時期.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:e8a5eefcc576a838'
-sourceBodyHash: 'sha256:028c0bee94ad5d00'
-translatedAt: '2026-08-06T07:38:34+08:00'
+sourceCommitSha: '016ffd73c2'
+sourceContentHash: 'sha256:5fbd1dae43d49954'
+sourceBodyHash: 'sha256:6043c6d5cd42cf5d'
+translatedAt: '2026-12-22T22:45:38+08:00'
 ---
 
-# Período de Lei Marcial
+# O Período de Lei Marcial
 
-> **Visão geral em 30 segundos:** Em 19 de maio de 1949, o presidente do Governo Provincial de Taiwan e comandante-chefe do Comando de Guarnição Chen Cheng promulgou a "Lei Marcial da Província de Taiwan", entrando em vigor à meia-noite de 20 de maio. Essa decisão fez Taiwan entrar em um estado de lei marcial que durou 38 anos e 56 dias, até 15 de julho de 1987, quando Chiang Ching-kuo anunciou o fim da lei marcial. A região de Kinmen e Matsu só teve a lei marcial suspensa em 1992, cinco anos depois da ilha principal de Taiwan.
+> **Resumo em 30 segundos:** Em 19 de maio de 1949, o Presidente do Governo da Província de Taiwan e Comandante-em-Chefe da Defesa, Chen Cheng (陳誠), promulgou a "Lei Marcial da Província de Taiwan", que entrou em vigor à meia-noite de 20 de maio. Esta decisão colocou Taiwan em um estado de lei marcial que durou 38 anos e 56 dias, até que Chiang Ching-kuo (蔣經國) anunciou o fim da lei marcial em 15 de julho de 1987. As regiões de Kinmen e Matsu só tiveram a lei suspensa em 1992, cinco anos depois da ilha principal de Taiwan.
 
-> **📝 Nota do curador**
-> O período de lei marcial nunca está longe para muitas famílias — as histórias de 140 mil famílias de vítimas estão vivas, e até hoje não foram completamente contadas.
+> **📝 Nota do Curador**
+> O período da lei marcial nunca se afastou de muitas famílias — as histórias de 140.000 famílias de vítimas permanecem vivas e ainda não foram totalmente contadas.
 
-## Os onze anos de prisão de Lei Chen
+## Os dez anos de prisão de Lei Zhen
 
-Em 4 de setembro de 1960, o Comando de Guarnição prendeu Lei Chen[^1] sob as acusações de "acobertar espiões comunistas" e "saber de atividades comunistas e não denunciar". Esse acadêmico político, que originalmente estava organizando o "Partido Democrático da China" para competir com o KMT, passou dali em diante 11 anos na prisão, sendo libertado apenas em 1970. Esses 11 anos transcorreram sob lei marcial em Taiwan.
+Em 4 de setembro de 1960, o Comando de Defesa prendeu Lei Zhen (雷震) sob as acusações de "encobrir espiões comunistas" e "conhecer espiões e não denunciá-los"[^1]. Este acadêmico político, que estava organizando o "Partido Democrático da China" para competir com o Kuomintang, passou 10 anos na prisão, sendo libertado apenas em 1970 após o cumprimento de sua sentença[^12]. Durante esses 10 anos, Taiwan permaneceu sob lei marcial.
 
-> **✦** "Um BBS puramente textual de 30 anos atrás ainda influencia a política de Taiwan hoje." O período de lei marcial é chave para entender o desenvolvimento político moderno de Taiwan, mas poucos perguntam: por que a lei marcial pôde durar 38 anos?
+> **✦** O período da lei marcial é a chave para entender o desenvolvimento político moderno de Taiwan, mas poucos perguntam: por que a lei marcial pôde durar 38 anos?
 
-## 38 anos de lei marcial
+## Os 38 anos de Lei Marcial
 
-Em 1949, a guerra civil chinesa entrava na fase final. O KMT sofreu derrotas sucessivas nas três grandes campanhas de Liaoshen, Huaihai e Pingjin, com perdas catastróficas em suas tropas de elite[^2]. Diante do agravamento da situação militar no continente, Chiang Kai-shek começou a considerar a estratégia de "proteger Taiwan".
+Em 1949, a Guerra Civil Chinesa estava chegando ao fim. O Kuomintang sofreu sucessivas derrotas nas três grandes batalhas — Liaoshen, Huaihai e Pingjin —, resultando em perdas massivas de suas tropas de elite[^2]. Diante do agravamento da situação na China continental, Chiang Kai-shek (蔣介石) começou a considerar a estratégia de "preservar Taiwan".
 
-Em 19 de maio, o presidente do Governo Provincial de Taiwan e comandante-chefe do Comando de Guarnição Chen Cheng promulgou a _Lei Marcial da Província de Taiwan_. À meia-noite de 20 de maio, a lei marcial entrou oficialmente em vigor.
+Em 19 de maio, o Presidente do Governo da Província de Taiwan e Comandante-em-Chefe da Defesa, Chen Cheng, promulgou a 《Lei Marcial da Província de Taiwan》. À meia-noite de 20 de maio, a lei marcial entrou oficialmente em vigor.
 
-Essa decisão fez Taiwan entrar em um dos períodos de lei marcial mais longos da história mundial. 38 anos e 56 dias, até 15 de julho de 1987, quando Chiang Ching-kuo anunciou o fim da lei marcial.
+Esta decisão colocou Taiwan em um dos períodos de lei marcial mais longos da história mundial. Foram 38 anos e 56 dias, até que Chiang Ching-kuo anunciou o fim da lei marcial em 15 de julho de 1987.
 
-**Base legal da lei marcial:** A _Lei de Lei Marcial_ estipula que "durante o período de lei marcial, o comandante supremo da região sob lei marcial assume a administração dos assuntos administrativos e judiciais"[^3]. O Comando de Guarnição de Taiwan tornou-se a instituição central de execução da lei marcial, detendo amplos poderes administrativos e judiciais.
+**Base jurídica da lei marcial:** A 《Lei Marcial》 estipulava que "durante o período de declaração de lei marcial, o comandante supremo da área sob lei marcial controlará os assuntos administrativos e judiciais"[^3]. O Comando de Defesa de Taiwan tornou-se a instituição central para a execução prática da lei marcial, detendo amplos poderes administrativos e judiciais.
 
-> **📝 Nota do curador**
-> Durante a lei marcial, o governo promulgou mais de 30 decretos de controle diversos, restringindo severamente os direitos de liberdade conferidos pela Constituição aos cidadãos. Liberdade de reunião, liberdade de associação, liberdade de expressão, liberdade de circulação, liberdade pessoal. Quase todos os direitos humanos básicos foram suprimidos.
+> **📝 Nota do Curador**
+> Durante a lei marcial, o governo promulgou mais de 30 decretos de controle, restringindo severamente os direitos e liberdades concedidos pelo povo na Constituição. Liberdade de reunião, liberdade de associação, liberdade de expressão, liberdade de movimento e liberdade pessoal. Quase todos os direitos humanos fundamentais foram revogados.
 
 ## A escala do Terror Branco
 
-O período de lei marcial acompanhou-se de severa perseguição política, conhecida como "Terror Branco". O governo, em nome do anticomunismo, realizou prisões, julgamentos, encarceramentos e execuções em larga escala contra dissidentes políticos.
+O período de lei marcial foi acompanhado por uma severa perseguição política, conhecida como "Terror Branco". Sob o pretexto de combater o comunismo, o governo realizava prisões, julgamentos, detenções ou execuções em massa de dissidentes políticos.
 
-Segundo dados oficiais do Ministério da Justiça, durante os 38 anos de lei marcial, órgãos militares julgaram 29.407 processos criminais envolvendo não militares[^4]. Estatísticas da sociedade civil indicam que casos políticos envolveram cerca de 140 mil pessoas, com estimativa de cerca de 4.500 execuções — este é o limite superior estimado para "execuções relacionadas a casos políticos".
+De acordo com dados oficiais do Ministério da Justiça, durante os 38 anos de lei marcial, órgãos militares julgaram um total de 29.407 casos criminais envolvendo pessoas que não eram militares na ativa[^4]. O ex-legislador Hsieh Tsung-min (謝聰敏) estimou que cerca de 140.000 pessoas estiveram envolvidas em casos políticos, e o número de execuções é estimado em cerca de 4.500 pessoas[^10]. Ambos os números são estimativas e não resultados verificados caso a caso.
 
-A Associação para a Verdade e a Reconciliação de Taiwan adota o critério de "confirmação de sentenças de morte por tribunais militares" e contabilizou, até 2013, 1.061 condenados à morte no período de lei marcial[^5]. Os dois números coexistem: 4.500 é estimativa, 1.061 é confirmado; a diferença reflete a incompletude dos arquivos do período autoritário.
+A Associação para a Promoção da Verdade e Reconciliação Civil de Taiwan utiliza uma contagem baseada na "confirmação de sentenças de morte sob lei militar"; até 2013, confirmou um total de 1.061 condenados à morte durante o período de lei marcial[^5]. Os dois números coexistem: 4.500 é uma estimativa, enquanto 1.061 é o número verificado; essa discrepância reflete a incompletude dos arquivos do período autoritário.
 
-> **📊 Fontes de dados**
-> O Ministério da Justiça contabiliza 29.407 casos de julgamento militar durante a lei marcial; estatísticas civis indicam cerca de 140 mil vítimas, com 1.061 a 4.500 execuções.
+> **📊 Fonte de Dados**
+> O Ministério da Justiça registrou 29.407 casos de julgamentos militares durante a lei marcial; Hsieh Tsung-min estimou que cerca de 140.000 pessoas foram envolvidas, com o número de execuções variando entre os 1.061 confirmados e os 4.500 estimados.
 
-### Casos políticos emblemáticos
+### Casos políticos famosos
 
-O caso Lei Chen, o caso Formosa, o caso Lin I-hsiung, o caso Chen Wen-chen, o caso Chiang Nan. Esses cinco casos tornaram-se símbolos do período de lei marcial. Lei Chen passou 11 anos na prisão, Lin I-hsiung foi encarcerado por 8 anos, Liu I-liang foi assassinado em São Francisco. Por trás de cada caso há inúmeras famílias destroçadas.
+O Incidente Lei Zhen, o Incidente Formosa (Meilidao), o Massacre da Residência Lin, o Caso Chen Wen-cheng e o Caso Jiangnan. Estes cinco casos tornaram-se símbolos do período de lei marcial. Lei Zhen passou 10 anos na prisão; Lin Yi-hsiung (林義雄) foi condenado a 12 anos de prisão, sendo libertado sob condicional em agosto de 1984, menos de cinco anos após o Incidente Formosa[^11]; Liu Yi-liang foi assassinado em San Francisco. Por trás de cada caso, houve inúmeras famílias destruídas.
 
-> **⚠️ Ponto de vista controverso**
-> Sobre os números concretos do Terror Branco, diferentes fontes apresentam divergências. Estatísticas oficiais falam em cerca de 140 mil pessoas envolvidas, mas organizações da sociedade civil estimam que possa chegar a 200 mil.
+> **⚠️ Pontos de Controvérsia**
+> Sobre os números específicos do Terror Branco, existem variações entre as fontes. O número de cerca de 140.000 pessoas é atribuído à estatística de Hsieh Tsung-min, mas alguns citam relatórios enviados pelo Ministério da Justiça ao Legislativo, afirmando ser a estimativa oficial mais conservadora; outros, baseando-se no número de casos revelados pelo Judiciário e calculando uma média de 3 pessoas por caso, acreditam que o número de vítimas políticas julgadas militarmente ultrapassa 200.000 pessoas[^10].
 
-## Sistema de responsabilidade coletiva e fiança
+## O Sistema de Garantia por Responsabilidade Coletiva
 
-A partir de julho de 1949, Taiwan implementou integralmente o sistema de responsabilidade coletiva e fiança[^6]. Funcionários públicos só podiam ser contratados com fiadores; o sistema expandiu-se gradualmente a todas as instituições sociais, tornando-se um mecanismo de triagem política que cobria a grande maioria da população. Esse sistema fazia de qualquer pessoa um potencial delator. Se o seu fiador "tivesse problemas", você também seria implicado.
+A partir de julho de 1949, Taiwan implementou um sistema abrangente de garantia por responsabilidade coletiva (連坐保證制度)[^6]. Funcionários do governo precisavam de um fiador para serem contratados; o sistema expandiu-se gradualmente para diversas instituições sociais, tornando-se um sistema de vigilância política que cobria a grande maioria da população. Este sistema fazia com que qualquer pessoa pudesse se tornar uma informante. Se o seu fiador tivesse "problemas", você também seria afetado.
 
-> **📝 Nota do curador**
-> Do caso Lei Chen ao caso Chiang Nan, por trás de cada caso há inúmeras famílias destroçadas. O poder destrutivo da perseguição política reside tanto nas prisões e execuções quanto em fazer a sociedade inteira viver em medo contínuo.
+> **📝 Nota do Curador**
+> Do Incidente Lei Zhen ao Caso Jiangnan, por trás de cada caso há inúmeras famílias destruídas. O poder destrutivo da perseguição política reside tanto nas prisões e execuções quanto em manter toda a sociedade vivendo continuamente sob o medo.
 
-## O processo de fim da lei marcial
+## O processo de suspensão da lei marcial
 
-Em 14 de julho de 1987, o presidente Chiang Ching-kuo emitiu decreto presidencial anunciando que, a partir da meia-noite de 15 de julho, a lei marcial na região de Taiwan seria suspensa[^7]. Simultaneamente, revogou-se 30 decretos relacionados ao período de lei marcial, concedeu-se redução de pena ou liberdade a 237 civis julgados por tribunais militares durante a lei marcial, e levantaram-se a proibição de partidos e a censura de imprensa.
+Em 14 de julho de 1987, o presidente Chiang Ching-kuo promulgou um decreto presidencial declarando a suspensão da lei marcial na região de Taiwan a partir da meia-noite de 15 de julho[^7]. Simultaneamente, foram revogados os 30 decretos relacionados ao período de lei marcial, e 237 cidadãos julgados por tribunais militares durante esse período receberam redução de pena ou foram libertados, permitindo-se também o fim da proibição de partidos políticos e de jornais.
 
-A decisão de suspender a lei marcial não foi repentina. Fatores internos e externos confluíram. A mudança no cenário da Guerra Fria, a pressão dos movimentos democráticos, o fortalecimento da classe média trazido pelo desenvolvimento econômico, a decisão de reforma política da liderança.
+A decisão de suspender a lei marcial não foi súbita; foi o resultado da convergência de fatores internos e externos: a mudança no cenário da Guerra Fria, a pressão dos movimentos democráticos, o crescimento da classe média impulsionado pelo desenvolvimento econômico e as decisões de reforma política dos líderes.
 
 O significado da suspensão da lei marcial vai além do literal: foi o ponto de virada de Taiwan do autoritarismo para a democracia.
 
-> **✦** "A suspensão da lei marcial é uma porta; a verdadeira democracia só começa a caminhar a partir desse momento."
+> **✦** "A suspensão da lei marcial é uma porta; a verdadeira democracia só começa a caminhar no momento em que ela se abre."
 
 ## Os cinco anos de Kinmen e Matsu
 
-Após a suspensão da lei marcial, a ilha principal de Taiwan entrou em nova era. Mas a região de Kinmen e Matsu só teve a lei marcial suspensa em 7 de novembro de 1992[^8]. O que viveram as pessoas de Kinmen e Matsu durante esses cinco anos?
+Após a revogação da lei marcial, a ilha principal de Taiwan entrou em uma nova era. No entanto, as regiões de Kinmen e Matsu só tiveram a lei suspensa em 7 de novembro de 1992[^8]. O que as pessoas nessas regiões viveram durante esses cinco anos?
 
-Duração da lei marcial: ilha principal de Taiwan 38 anos e 56 dias; região de Kinmen e Matsu, 43 anos.
+Duração da lei marcial: Na ilha principal de Taiwan, 38 anos e 56 dias; nas regiões de Kinmen e Matsu, chegou a 43 anos.
 
-Últimos presos políticos: em dezembro de 1984, Lin Shu-yang e Li Chin-mu saíram da prisão, após 34 anos e 7 meses de encarceramento.
+Últimos presos políticos: Em dezembro de 1984, Lin Shu-yang (林書揚) e Li Jin-mu (李金木) foram libertados após passarem 34 anos e 7 meses na prisão.
 
-> **📝 Nota do curador**
-> Kinmen e Matsu tiveram a lei marcial suspensa cinco anos depois da ilha principal. Nesses cinco anos, o que viveram as pessoas de Kinmen e Matsu? Elas sabiam que a ilha principal já tinha suspendido a lei marcial?
+> **📝 Nota do Curador**
+> A suspensão da lei marcial em Kinmen e Matsu ocorreu cinco anos depois da ilha principal. O que as pessoas nessas regiões viveram durante esses cinco anos? Será que elas sabiam que a ilha principal de Taiwan já havia suspendido a lei marcial?
 
-## Legado da lei marcial
+## O legado da lei marcial
 
-O legado político do período de lei marcial ainda influencia Taiwan hoje. Mentalidade autoritária, polarização, complexas questões de identidade. Tudo isso é herança do período de lei marcial.
+O legado político deixado pelo período da lei marcial ainda influencia Taiwan até hoje: o pensamento autoritário, a polarização extrema e questões complexas de identidade. Tudo isso é herança desse período.
 
-A engenharia da justiça de transição levou trinta anos, da investigação à legislação. Em dezembro de 2017, o Yuan Legislativo aprovou a _Lei de Promoção da Justiça de Transição_; em maio de 2018, o Yuan Executivo criou o "Comitê de Promoção da Justiça de Transição"; em maio de 2022, após a dissolução do órgão de missão, as atribuições foram transferidas para o Museu Nacional de Direitos Humanos, o Ministério da Justiça e o Conselho de Desenvolvimento Nacional para continuidade[^9]. Os parques de Jingmei e Green Island do Museu Nacional de Direitos Humanos abriram sucessivamente ao público; as disputas legais sobre indenização às vítimas e preservação de sítios de injustiça permaneciam sem solução completa até 2026.
+O processo de justiça de transição, desde as investigações até a legislação, levou trinta anos. Em dezembro de 2017, o Legislativo aprovou a 《Lei de Promoção da Justiça de Transição》; em maio de 2018, o Executivo estabeleceu o "Comitê de Promoção da Justiça de Transição"; após a dissolução deste órgão temporário em maio de 2022, as funções foram transferidas para o Museu Nacional dos Direitos Humanos, o Ministério da Justiça e o Conselho de Desenvolvimento Nacional[^9]. As áreas de Jingmei e Green Island do Museu Nacional dos Direitos Humanos foram abertas sucessivamente ao público. Controvérsias legais sobre indenizações a vítimas e preservação de locais de injustiça ainda não foram totalmente encerradas em 2026.
 
-A lei marcial deixou à Taiwan democrática três instintos cotidianos: valorização dos direitos humanos básicos, insistência na administração segundo a lei, participação ativa da sociedade civil.
+A lei marcial deixou para a Taiwan democrática três instintos cotidianos: a valorização dos direitos humanos fundamentais, a insistência na administração conforme a lei e uma participação ativa da sociedade civil.
 
-> **📝 Nota do curador**
-> O período de lei marcial é um capítulo sombrio da história de Taiwan, mas também catalisador do despertar da consciência democrática. Lembrar essa história é para garantir que tragédias semelhantes não se repitam.
+> **📝 Nota do Curador**
+> O período da lei marcial foi um capítulo sombrio na história de Taiwan, mas também foi o catalisador para o despertar da consciência democrática. Lembrar desta história é garantir que tragédias semelhantes não se repitam.
 
 ## Conclusão
 
-À meia-noite de 15 de julho de 1987, a lei marcial foi oficialmente suspensa. Naquela noite, nas ruas de Taiwan não houve fogos de artifício, nem celebrações, apenas inúmeras famílias assistindo silenciosamente ao noticiário diante da televisão. Uma era terminava.
+À meia-noite de 15 de julho de 1987, a lei marcial foi oficialmente suspensa. Naquela noite, não houve fogos de artifício ou celebrações nas ruas de Taiwan; apenas inúmeras famílias assistindo silenciosamente às notícias pela televisão. Uma era havia terminado.
 
-Mas as pessoas de Kinmen e Matsu ainda não sabiam. Elas teriam de esperar mais cinco anos.
+Mas as pessoas em Kinmen e Matsu ainda não sabiam. Elas teriam que esperar mais cinco anos.
 
-Se em 2050 alguém quiser saber no que os taiwaneses de 1987 se importavam, talvez leia exatamente estes arquivos Markdown.
+Se em 2050 alguém quiser saber o que os taiwaneses de 1987 valorizavam, talvez o que leiam sejam estes arquivos Markdown.
 
 ---
 
 ## Referências
 
-[^1]: [Lei Chen - Wikipédia](https://zh.wikipedia.org/zh-hant/%E9%9B%B7%E9%9C%87) — Lei Chen, durante o processo de organização do "Partido Democrático da China" em 1960, foi preso em 4 de setembro pelo Comando de Guarnição sob as acusações de "acobertar espiões comunistas" e "saber de atividades comunistas e não denunciar", passando 11 anos na prisão.
+[^1]: [Lei Zhen - Wikipédia](https://zh.wikipedia.org/zh-hant/%E9%9B%B7%E9%9C%87) — Durante o processo de organização do "Partido Democrático da China" em 1960, Lei Zhen foi preso pelo Comando de Defesa em 4 de setembro sob as acusações de "encobrir espiões comunistas" e "conhecer espiões e não denunciá-los".
 
-[^2]: [Lei Marcial da Província de Taiwan - Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4) — Lei marcial promulgada em 19 de maio de 1949, entrando em vigor à meia-noite de 20 de maio.
+[^2]: [Lei Marcial da Província de Taiwan - Wikipédia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4) — A lei marcial promulgada em 19 de maio de 1949, que entrou em vigor à meia-noite de 20 de maio.
 
-[^3]: [Base de Dados Jurídica Nacional: Lei de Lei Marcial](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0070002) — Texto completo da _Lei de Lei Marcial_ na Base de Dados Jurídica Nacional do Ministério da Justiça, estipulando que durante o período de lei marcial o comandante supremo da região assume a administração dos assuntos administrativos e judiciais.
+[^3]: [Base de Dados Legislativa Nacional: Lei Marcial](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=F0070002) — Texto completo da 《Lei Marcial》 no banco de dados do Ministério da Justiça, estipulando que o comandante supremo da área sob lei marcial controlará os assuntos administrativos e judiciais durante o período.
 
-[^4]: [Era do Terror Branco em Taiwan - Ministério da Justiça](https://www.moj.gov.tw/) — Ministério da Justiça contabiliza 29.407 casos de julgamento militar durante a lei marcial.
+[^4]: [A Era do Terror Branco em Taiwan - Ministério da Justiça](https://www.moj.gov.tw/) — O Ministério da Justiça registrou um total de 29.407 casos de julgamentos militares durante os 38 anos de lei marcial.
 
-[^5]: [Associação para a Verdade e a Reconciliação de Taiwan](https://www.taiwantrc.org/) — Contabiliza 1.061 condenados à morte no período de lei marcial (até 2013).
+[^5]: [Associação para a Promoção da Verdade e Reconciliação Civil de Taiwan](https://www.taiwantrc.org/) — Estatística de 1.061 condenados à morte durante o período de lei marcial (até 2013).
 
-[^6]: [Plataforma Digital de Fontes Históricas Civis 1937-1949: Nos registros domiciliares há histórias familiares que você não conhece — Governança policial e sistema de responsabilidade coletiva](https://www.19371949.org.tw/archives/1750) — Artigo especial registra o sistema de responsabilidade coletiva e fiança implementado em Taiwan a partir de julho de 1949, e seu papel na governança domiciliar e triagem política.
+[^6]: [Plataforma Digital de Fontes Históricas Civis 1937-1949: Histórias Familiares Desconhecidas nos Registros de Residência — Governança Policial e o Sistema de Responsabilidade Coletiva](https://www.19371949.org.tw/archives/1750) — Artigo detalhando o sistema de garantia por responsabilidade coletiva implementado em Taiwan a partir de julho de 1949, e seu papel na governança de registros de residência e vigilância política.
 
-[^7]: [Fim da lei marcial - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%A7%A3%E5%9A%B4) — Em 14 de julho de 1987, decreto presidencial anuncia a suspensão da lei marcial na região de Taiwan.
+[^7]: [Lei Marcial - Wikipédia](https://zh.wikipedia.org/zh-hant/%E8%A7%A3%E5%9A%B4) — Decreto presidencial de 14 de julho de 1987 anunciando a suspensão da lei marcial na região de Taiwan.
 
-[^8]: [Wikipédia: Administração de zonas de batalha](https://zh.wikipedia.org/zh-tw/%E6%88%B0%E5%9C%B0%E6%94%BF%E5%8B%99) — Verbete completo "Administração de zonas de batalha" na Wikipédia em chinês, registra que Kinmen a partir de 1956, Matsu a partir de 16/7/1956 implementaram administração de zona de batalha, até 7 de novembro de 1992, quando terminaram simultaneamente a administração de zona de batalha e suspenderam a lei marcial.
+[^8]: [Wikipédia: Administração de Campo de Batalha](https://zh.wikipedia.org/zh-tw/%E6%88%B0%E5%9C%B0%E6%94%BF%E5%8B%99) — Artigo completo sobre a "Administração de Campo de Batalha", registrando que Kinmen implementou esse regime a partir de 1956, e Matsu a partir de 16 de julho de 1956/7, até o fim simultâneo em 7 de novembro de 1992.
 
-[^9]: [Wikipédia: Comitê de Promoção da Justiça de Transição](https://zh.wikipedia.org/zh-tw/%E4%BF%83%E9%80%B2%E8%BD%89%E5%9E%8B%E6%AD%A3%E7%BE%A9%E5%A7%94%E5%93%A1%E6%9C%83) — Verbete completo "Comitê de Promoção da Justiça de Transição" na Wikipédia em chinês, registra dezembro de 2017 aprovação da _Lei de Promoção da Justiça de Transição_, 31 de maio de 2018 criação do órgão de missão pelo Yuan Executivo, 30 de maio de 2022 dissolução e transferência de atribuições para Museu de Direitos Humanos/Ministério da Justiça/Conselho de Desenvolvimento Nacional.
+[^9]: [Wikipédia: Comitê de Promoção da Justiça de Transição](https://zh.wikipedia.org/zh-tw/%E4%BF%83%E9%80%B2%E8%BD%89%E5%9E%8B%E6%AD%A3%E7%BE%A9%E5%A7%94%E5%93%A1%E6%9C%83) — Entrada completa sobre o comitê, registrando a aprovação da lei em dezembro de 2017, a criação do órgão em maio de 2018, sua dissolução em maio de 2022 e a transferência de funções.
 
-**Leitura complementar**:
+[^10]: [Wikipédia: Período de Lei Marcial em Taiwan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%88%92%E5%9A%B4%E6%99%82%E6%9C%9F) — A seção "Estatísticas de pessoas envolvidas em casos políticos" apresenta diferentes números: os 140.000 de Hsieh Tsung-min, os 4.500 baseados em Wang Sheng, e o número superior a 200.000 baseado nos casos do Judiciário.
 
-- [Sala de fumantes de Taipei: nas cidades sem fumo, aquela caixa de vidro que respira](/pt/society/taipei-smoking-room) — A época em que a Long Life detinha 70% do mercado e o Monopólio Estatal de Tabaco e Álcool monopolizava tabaco e álcool foi exatamente o ponto de partida desta longa marcha antitabaco
+[^11]: [The Reporter: Entrevista com Tian Qiu-jin sobre o Massacre da Residência Lin](https://www.twreporter.org/a/interview-tien-chiu-chin-on-1980-lin-family-murders) — Informa que Lin Yi-hsiung foi condenado a 12 anos e libertado sob condicional em 15 de agosto de 1984.
 
-- [Transição democrática de Taiwan](/pt/history/taiwan-democratization) — Panorama completo dos quarenta anos de transição da lei marcial ao sistema democrático mais livre da Ásia
-- [Terror Branco em Taiwan](/pt/history/taiwan-white-terror) — O verdadeiro custo dos 38 anos de lei marcial: casos políticos, vítimas e o "sistema de responsabilidade coletiva e fiança"
-- [Caso Formosa](/pt/history/kaohsiung-incident-formosa-incident) — Importante ponto de virada no final do período de lei marcial, em 1979
-- [Democratização](/pt/history/taiwan-democratization-history) — Trajetória de Taiwan rumo à democracia após o fim da lei marcial
-- [Caso 228](/pt/history/228-incident) — Virada histórica de 1947, na véspera da lei marcial
-- [Justiça de transição em Taiwan](/pt/history/taiwan-transitional-justice) — Investigação da verdade e responsabilização dos perpetradores após o fim da lei marcial
-- [Ilha da Arte Internacional de Matsu](/pt/art/matsu-biennial) — O governo do Condado de Lienchiang transformou os túneis e postos deixados pela administração de zona de batalha em caso concreto de plano curatorial de dez anos; a questão difícil da sala de chá "quem tem o direito de falar por quem" é problema comum do legado da lei marcial
-- [Museu Nacional de Direitos Humanos](/pt/history/national-human-rights-museum) — Museu nacional construído para memorializar as vítimas do período de lei marcial, inaugurado em 2018, orçamento de 2025 chegou a ser congelado
-- [Teresa Teng](/pt/people/teresa-teng) — Filha de família militar _waishengren_ que cresceu no período de lei marcial, vida inteira na linha de frente da Guerra Fria: de apresentações para tropas em Kinmen a 1989 em Happy Valley usando placa "oposição ao governo militar"
-- [Centro Nacional de Artes Cênicas](/pt/culture/national-theater-and-concert-hall) — Concluído em 1987, no mesmo ano do fim da lei marcial, nascido com vocabulário arquitetônico autoritário, testemunha em miniatura da democratização dos espaços culturais em Taiwan após o fim da lei marcial
-- [Yin Haiguang](/pt/people/yin-haiguang-liberalism-philosopher) — Mais representativo acadêmico liberal do período de lei marcial, 1960 colocado em prisão domiciliar após caso Lei Chen, 1966 _Perspectivas da Cultura Chinesa_ proibido
-- [Autoestradas](/pt/lifestyle/national-highway-system) — Por que o preço das desapropriações na era autoritária "nem nomes deixava", a resposta está aqui: ao verificar as lendas de cinquenta anos das autoestradas nacionais de Taiwan, repetidamente se esbarra exatamente no vácuo institucional da era da lei marcial sem audiências públicas, sem contencioso administrativo
+[^12]: [Centro de Estudos Lei Zhen e Museu Memorial Lei Zhen da Universidade Nacional de Política: Cronologia de Lei Zhen](https://leichencenter.nccu.edu.tw/pages1.php) — Cronologia da vida de Lei Zhen, indicando sua sentença de dez anos em 1960 e a libertação após o cumprimento da pena em 1970.
+
+**Leituras Complementares**:
+
+- [Salas de Fumo em Taipé: Em uma cidade sem fumo, aquela caixa de vidro que respira](/pt/society/taipei-smoking-room) — A era em que o mercado de tabaco era dominado por empresas estatais foi o ponto de partida desta longa marcha contra o fumo.
+
+- [Transição Democrática de Taiwan](/pt/history/taiwan-democratization) — O panorama completo da transição de quarenta anos, da lei marcial ao sistema democrático mais livre da Ásia.
+
+- [Terror Branco em Taiwan](/pt/history/taiwan-white-terror) — O verdadeiro custo dos 38 anos de lei marcial: casos políticos, vítimas e o sistema de "responsabilidade coletiva".
+
+- [Incidente Formosa (Meilidao)](/pt/history/kaohsiung-incident-formosa-incident) — Um ponto de virada crucial no final do período de lei marcial em 1979.
+
+- [Democratização](/pt/history/taiwan-democratization-history) — O processo de Taiwan rumo à democracia após a suspensão da lei marcial.
+
+- [Incidente 228](/pt/history/228-incident) — A virada histórica de 1947, na véspera da lei marcial.
+
+- [Justiça de Transição em Taiwan](/pt/history/taiwan-transitional-justice) — Investigações da verdade e responsabilização de perpetradores após a suspensão da lei marcial.
+
+- [Ilha de Arte Internacional de Matsu](/pt/art/matsu-biennial) — Um exemplo concreto de como o governo de Lienchiang transformou túneis e postos da administração de campo de batalha em um projeto de curadoria de dez anos.
+
+- [Museu Nacional dos Direitos Humanos](/pt/history/national-human-rights-museum) — Museu construído pelo próprio Estado para comemorar as vítimas do período de lei marcial; inaugurado em 2018.
+
+- [Teresa Teng (Deng Lijun)](/pt/people/teresa-teng) — Filha de militares que cresceu durante a lei marcial, vivendo na linha de frente da Guerra Fria: de apresentações para tropas em Kinmen à sua transformação em 1989.
+
+- [National Theater and Concert Hall](/pt/culture/national-theater-and-concert-hall) — Concluído em 1987, no mesmo ano da suspensão da lei marcial; um microcosmo da democratização dos espaços culturais após o autoritarismo.
+
+- [Yin Hai-kuang (殷海光)](/pt/people/yin-haiguang-liberalism-philosopher) — O acadêmico liberal mais representativo do período de lei marcial, que sofreu prisão domiciliar após o caso Lei Zhen em 1960.
+
+- [Autoestradas](/pt/lifestyle/national-highway-system) — Por que o custo das desapropriações na era autoritária era tão alto que "nem o nome permanecia"? A resposta está aqui: ao investigar os 50 anos das rodovias de Taiwan, encontram-se os vazios institucionais da era da lei marcial, sem audiências ou litígios administrativos.
 
 ---
 
-_O período de lei marcial é um capítulo sombrio da história de Taiwan, mas também catalisador do despertar da consciência democrática. Lembrar essa história é para garantir que tragédias semelhantes não se repitam._
+_O período da lei marcial foi um capítulo sombrio na história de Taiwan, mas também foi o catalisador para o despertar da consciência democrática. Lembrar desta história é garantir que tragédias semelhantes não se repitam._

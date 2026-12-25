@@ -3,6 +3,7 @@
  * S4History — 第 4 節：五波房價大漲的資料狀態＋精簡時間軸（只放 timeline.json 中 featured 的節點）。
  * 圖：HousingTimeline（compact）。各波漲幅沒有官方資料的，照實寫「這項目前沒有官方資料」，不估。
  */
+import { pickLoc } from '../../../i18n/overlay';
 import HousingTimeline from '../charts/HousingTimeline.astro';
 import { housingHome } from '../../../i18n/housing-home';
 import { fill } from '../../../utils/housing/format';
@@ -16,7 +17,6 @@ const { lang } = Astro.props;
 const T = housingHome(lang);
 const S = T.s4;
 const zh = lang === 'zh-TW';
-const L = zh ? 'zh' : 'en';
 const tl: any = DATA.timeline;
 const events: any[] = tl.events;
 const featured = events.filter((e) => e.featured);
@@ -53,7 +53,7 @@ const historyHref = localizePath('/housing/history/', lang);
             class={`hs-wave ${c.rise.value === null ? 'is-none' : 'is-multi'}`}
           >
             <span class="hs-wave-n">{i + 1}</span>
-            <span class="hs-wave-l">{c.label[L]}</span>
+            <span class="hs-wave-l">{pickLoc(c.label, lang)}</span>
             <span class="hs-wave-s">
               {c.rise.value === null ? S.waveNone : S.waveMulti}
             </span>

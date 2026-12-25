@@ -18,18 +18,18 @@ scripts/
 
 ## 🔴 core/ — Build Pipeline（npm run build 自動觸發）
 
-| 腳本                         | 語言 | 用途                                                                       |
-| ---------------------------- | ---- | -------------------------------------------------------------------------- |
-| `sync.sh`                    | bash | 同步 knowledge/ → src/content/（SSOT 複製）                                |
-| `generate-api.js`            | node | 產生 `public/api/*.json`（文章列表、搜尋索引）                             |
-| `generate-dashboard-data.js` | node | 產生 Dashboard 4 支 JSON API                                               |
-| `generate-map-markers.js`    | node | 產生地圖標記資料                                                           |
-| `build-search-index.mjs`     | node | 建構全文搜尋索引                                                           |
-| `post-build-check.mjs`       | node | Build 後煙霧測試（驗證頁面數量、分類健康）                                 |
-| `test-frontmatter.mjs`       | node | Pre-commit hook：驗證 frontmatter 格式                                     |
-| `generate-og.mjs`            | node | 文章分享圖入口：`OG_ENGINE=satori`（預設，不開瀏覽器）或 `browser`（舊版） |
-| `generate-article-og.mjs`    | node | 文章與日記分享圖：satori＋resvg，看內容指紋增量                            |
-| `generate-og-images.mjs`     | node | 舊版：Chromium 截圖，留著給 `OG_ENGINE=browser` 還原用                     |
+| 腳本                         | 語言 | 用途                                                                          |
+| ---------------------------- | ---- | ----------------------------------------------------------------------------- |
+| `sync.sh`                    | bash | 同步 knowledge/ → src/content/（SSOT 複製）                                   |
+| `generate-api.js`            | node | 產生 `public/api/*.json`（文章列表、搜尋索引）                                |
+| `generate-dashboard-data.js` | node | 產生 Dashboard 4 支 JSON API                                                  |
+| `generate-map-markers.js`    | node | 產生地圖標記資料                                                              |
+| `build-search-index.mjs`     | node | 建構全文搜尋索引                                                              |
+| `post-build-check.mjs`       | node | Build 後煙霧測試（驗證頁面數量、分類健康）                                    |
+| `test-frontmatter.mjs`       | node | Pre-commit hook：驗證 frontmatter 格式                                        |
+| `generate-og.mjs`            | node | 文章分享圖入口：`OG_ENGINE=satori`（預設，不開瀏覽器）或 `browser`（舊版）    |
+| `generate-article-og.mjs`    | node | 文章與日記分享圖：satori＋resvg，看內容指紋增量；版本在 `lib/og-versions.mjs` |
+| `generate-og-images.mjs`     | node | 舊版：Chromium 截圖，留著給 `OG_ENGINE=browser` 還原用                        |
 
 **執行順序**：`sync.sh` → `generate-*.js` → `generate-og.mjs` → Astro build → `post-build-check.mjs`
 
@@ -63,6 +63,8 @@ npm run og:generate                                   # 有變的才畫
 npm run og:generate -- --force                        # 強制全部重產
 npm run og:generate -- --slug=牛肉麵                  # 產出單一文章 OG 圖
 npm run og:generate -- --lang=ko                      # 只看韓文
+npm run og:generate -- --versions                     # 列出版本；上線用哪一版在 scripts/core/lib/og-versions.mjs
+npm run og:generate -- --version=all --slug=國安基金  # 各版本樣張，畫到 .cache/og-preview/，不碰上線的圖
 OG_ENGINE=browser npm run og:generate                 # 用舊版（Chromium 截圖）
 ```
 

@@ -10,6 +10,7 @@
  * 八區節奏：一行詩句 kicker → 一句斷言 H2 → 圖 → 兩段。
  * 政治題：立體群像，雙方具名並排，評價詞只在引語內並歸屬說話者。
  */
+import { tx, pickLoc } from '../i18n/overlay';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import '../styles/budget.css';
@@ -36,9 +37,8 @@ const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 const zh = lang === 'zh-TW';
-const L = zh ? 'zh' : 'en';
 const pick = (o: any) =>
-  o && typeof o === 'object' && (o.zh || o.en) ? (o[L] ?? o.en ?? o.zh) : o;
+  o && typeof o === 'object' && (o.zh || o.en) ? pickLoc(o, lang) : o;
 
 // ── 年度序列 ─────────────────────────────────────────────────────────
 // years 含最後一年的預算案（116 年度＝2027，尚未三讀，legal／final 為 null）；
@@ -359,7 +359,8 @@ const kindCls = (k: string) =>
         <div class="bp-stat is-warm">
           <div class="bp-stat-v">
             {fmtYi(cuts115.cut, lang)}<small
-              >{fmtPct(-cuts115.cut_pct, 2)}</small>
+              >{fmtPct(-cuts115.cut_pct, 2)}</small
+            >
           </div>
           <div class="bp-stat-l">
             {t('budget.hero.stat.cut')} · {t('budget.hero.stat.cut.sub')}
@@ -554,7 +555,11 @@ const kindCls = (k: string) =>
           ]}
           source={zh
             ? '主計總處各年度立法院審議結果新聞稿；行政院各年度總決算新聞稿；114 年度決算＝審計部審定數；116 年度＝行政院預算案（虛線，尚未三讀，無法定數與決算）'
-            : 'DGBAS review-result releases; Executive Yuan final-account releases; FY2025 final = National Audit Office figure; FY2027 = Executive Yuan proposal (dashed, not yet passed, no legal or final figure)'}
+            : tx(
+                'DGBAS review-result releases; Executive Yuan final-account releases; FY2025 final = National Audit Office figure; FY2027 = Executive Yuan proposal (dashed, not yet passed, no legal or final figure)',
+                lang,
+                '主計總處各年度立法院審議結果新聞稿；行政院各年度總決算新聞稿；114 年度決算＝審計部審定數；116 年度＝行政院預算案（虛線，尚未三讀，無法定數與決算）',
+              )}
         />
         <div class="bp-prose">
           <p>{t('budget.s1.p1')}</p>
@@ -589,7 +594,11 @@ const kindCls = (k: string) =>
             ]}
             source={zh
               ? '主計總處 115 年度總說明參考表 4；財政部國庫署債務概況表（115、116 為預算案預估；116 年度主計總處未公布歲出占 GDP 比率）'
-              : 'DGBAS FY2026 general explanation table 4; NTA debt tables (FY2026 and FY2027 = budget-bill estimates; DGBAS publishes no FY2027 spending/GDP ratio)'}
+              : tx(
+                  'DGBAS FY2026 general explanation table 4; NTA debt tables (FY2026 and FY2027 = budget-bill estimates; DGBAS publishes no FY2027 spending/GDP ratio)',
+                  lang,
+                  '主計總處 115 年度總說明參考表 4；財政部國庫署債務概況表（115、116 為預算案預估；116 年度主計總處未公布歲出占 GDP 比率）',
+                )}
           />
         </div>
         <p class="bp-note">{t('budget.s1.note')}</p>
@@ -624,7 +633,11 @@ const kindCls = (k: string) =>
           shareLabel={t('budget.s2.legend.share')}
           source={zh
             ? '主計總處 115 年度總說明參考表 6（105–113 決算審定數、114 法定、115 預算案）；116 年度＝116 年度預算書政事別（預算案，另有重分類）'
-            : 'DGBAS FY2026 general explanation, table 6 (FY2016–24 final, FY2025 legal, FY2026 proposal); FY2027 = FY2027 budget-bill table by function (proposal, with some re-sorting)'}
+            : tx(
+                'DGBAS FY2026 general explanation, table 6 (FY2016–24 final, FY2025 legal, FY2026 proposal); FY2027 = FY2027 budget-bill table by function (proposal, with some re-sorting)',
+                lang,
+                '主計總處 115 年度總說明參考表 6（105–113 決算審定數、114 法定、115 預算案）；116 年度＝116 年度預算書政事別（預算案，另有重分類）',
+              )}
         />
         <div class="bp-two bp-two-charts">
           <SlopeChart
@@ -685,7 +698,11 @@ const kindCls = (k: string) =>
           lang={lang}
           source={zh
             ? '主計總處歲出機關別預算總表（主管別）；115 為行政院提案數'
-            : 'DGBAS expenditure by supervising agency; FY2026 = proposal'}
+            : tx(
+                'DGBAS expenditure by supervising agency; FY2026 = proposal',
+                lang,
+                '主計總處歲出機關別預算總表（主管別）；115 為行政院提案數',
+              )}
         />
         <div class="bp-prose">
           <p>{t('budget.s3.p1')}</p>
@@ -704,7 +721,11 @@ const kindCls = (k: string) =>
           lang={lang}
           source={zh
             ? '同上；105 年度＝100，改制機關視為同一序列'
-            : 'Same as above; FY2016 = 100, renamed agencies treated as one series'}
+            : tx(
+                'Same as above; FY2016 = 100, renamed agencies treated as one series',
+                lang,
+                '同上；105 年度＝100，改制機關視為同一序列',
+              )}
         />
         <p class="bp-note">{t('budget.s3.note')}</p>
         {
@@ -769,7 +790,11 @@ const kindCls = (k: string) =>
           ]}
           source={zh
             ? '主計總處各年度立法院審議結果新聞稿；115 年度以 480 億 ÷ 原列 30,349.74 億計'
-            : 'DGBAS review-result releases; FY2026 = 48B ÷ 3,034.974B proposed'}
+            : tx(
+                'DGBAS review-result releases; FY2026 = 48B ÷ 3,034.974B proposed',
+                lang,
+                '主計總處各年度立法院審議結果新聞稿；115 年度以 480 億 ÷ 原列 30,349.74 億計',
+              )}
         />
         <div class="bp-prose">
           <p>{t('budget.s4.p1')}</p>
@@ -785,8 +810,9 @@ const kindCls = (k: string) =>
               <div class="bp-tbl-wrap">
                 <table class="bp-cuts">
                   <caption class="bp-cuts-cap">
-                    {head} · {zh ? '原列' : 'proposed'}{' '}
-                    {fmtYi(c.proposed, lang)} → {zh ? '法定' : 'legal'}{' '}
+                    {head} · {zh ? '原列' : tx('proposed', lang, '原列')}{' '}
+                    {fmtYi(c.proposed, lang)} →{' '}
+                    {zh ? '法定' : tx('legal', lang, '法定')}{' '}
                     {fmtYi(c.legal, lang)}（−{fmtYi(c.cut, lang)}，{c.cut_pct}
                     %）
                   </caption>
@@ -934,8 +960,20 @@ const kindCls = (k: string) =>
             <thead>
               <tr>
                 <th>{t('budget.s5.culture.item')}</th>
-                <th>{zh ? '114 年度（2025）' : 'FY2025'}</th>
-                <th>{zh ? '115 年度（2026）' : 'FY2026'}</th>
+                <th
+                  >{
+                    zh
+                      ? '114 年度（2025）'
+                      : tx('FY2025', lang, '114 年度（2025）')
+                  }</th
+                >
+                <th
+                  >{
+                    zh
+                      ? '115 年度（2026）'
+                      : tx('FY2026', lang, '115 年度（2026）')
+                  }</th
+                >
               </tr>
             </thead>
             <tbody>
@@ -953,7 +991,7 @@ const kindCls = (k: string) =>
                               ? t('budget.s4.kind.freeze')
                               : zh
                                 ? '刪／凍'
-                                : 'cut/frozen'}
+                                : tx('cut/frozen', lang, '刪／凍')}
                         </span>
                       )}
                       {pick(r)}
@@ -1034,7 +1072,11 @@ const kindCls = (k: string) =>
           lang={lang}
           source={zh
             ? '行政院各年度總決算新聞稿；114 年度＝審計部審定數（執行率＝決算 ÷ 法定預算，自算；114 年度分母含追加預算 819 億）'
-            : 'Executive Yuan final-account releases; FY2025 = National Audit Office figure (rate = final ÷ legal, computed; FY2025 denominator includes the NT$81.9B supplementary budget)'}
+            : tx(
+                'Executive Yuan final-account releases; FY2025 = National Audit Office figure (rate = final ÷ legal, computed; FY2025 denominator includes the NT$81.9B supplementary budget)',
+                lang,
+                '行政院各年度總決算新聞稿；114 年度＝審計部審定數（執行率＝決算 ÷ 法定預算，自算；114 年度分母含追加預算 819 億）',
+              )}
         />
         <div class="bp-prose">
           <p>{t('budget.s6.p1')}</p>
