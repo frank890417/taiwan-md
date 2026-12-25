@@ -1,0 +1,4 @@
+# babel-locks.tsv — 不過期的章節鎖：人工改對的譯文章節，中文那一章沒改就原樣保留。
+# 用 `python3 scripts/tools/lang-sync/chapter_locks.py add …` 加列，雜湊由工具算，不要手填；解鎖就刪掉那一列。
+# 格式：<lang>\t<zh_path>\t<中文章節標題>\t<中文章雜湊>\t<譯文章雜湊>\t<出處>
+fr	Art/金馬獎.md	台上的兩段話，和隔年空出來的座位	7b38860ceb04dad1	894605337ebb8c6c	issue #2159、#2160：涂們說的是「中國台灣」，法文 Taïwan chinois
