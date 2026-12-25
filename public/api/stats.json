@@ -1,20 +1,20 @@
 {
-  "totalArticles": 17296,
+  "totalArticles": 17325,
   "totalCategories": 15,
   "estimatedContributors": 88,
-  "totalTags": 9485,
+  "totalTags": 9480,
   "categories": [
     {
       "name": "people",
-      "count": 4217
+      "count": 4222
     },
     {
       "name": "society",
-      "count": 1825
+      "count": 1826
     },
     {
       "name": "culture",
-      "count": 1757
+      "count": 1758
     },
     {
       "name": "history",
@@ -22,19 +22,19 @@
     },
     {
       "name": "economy",
-      "count": 1268
+      "count": 1270
     },
     {
       "name": "food",
-      "count": 1215
+      "count": 1218
     },
     {
       "name": "geography",
-      "count": 1196
+      "count": 1201
     },
     {
       "name": "technology",
-      "count": 984
+      "count": 989
     },
     {
       "name": "lifestyle",
@@ -42,11 +42,11 @@
     },
     {
       "name": "art",
-      "count": 679
+      "count": 682
     },
     {
       "name": "nature",
-      "count": 562
+      "count": 565
     },
     {
       "name": "music",
@@ -54,7 +54,7 @@
     },
     {
       "name": "politics",
-      "count": 406
+      "count": 407
     },
     {
       "name": "about",
@@ -68,23 +68,23 @@
   "topTags": [
     {
       "name": "人物",
-      "count": 58
-    },
-    {
-      "name": "企業",
-      "count": 49
+      "count": 56
     },
     {
       "name": "YouTuber",
       "count": 48
     },
     {
+      "name": "企業",
+      "count": 44
+    },
+    {
       "name": "Economy",
-      "count": 43
+      "count": 38
     },
     {
       "name": "ODM",
-      "count": 32
+      "count": 31
     },
     {
       "name": "政治",
@@ -103,10 +103,6 @@
       "count": 27
     },
     {
-      "name": "文化",
-      "count": 25
-    },
-    {
       "name": "教育",
       "count": 25
     },
@@ -115,7 +111,7 @@
       "count": 25
     },
     {
-      "name": "建築",
+      "name": "文化",
       "count": 24
     },
     {
@@ -131,6 +127,10 @@
       "count": 23
     },
     {
+      "name": "建築",
+      "count": 23
+    },
+    {
       "name": "台灣文化",
       "count": 22
     },
@@ -139,48 +139,48 @@
       "count": 22
     },
     {
-      "name": "経済",
+      "name": "高雄",
       "count": 21
     },
     {
-      "name": "高雄",
-      "count": 21
+      "name": "経済",
+      "count": 19
     }
   ],
   "languageDistribution": {
     "es": 1315,
-    "hi": 1316,
-    "ko": 1316,
-    "en": 1315,
+    "hi": 1318,
+    "ko": 1317,
+    "en": 1316,
     "pt": 1316,
     "ja": 1316,
     "de": 1317,
     "fr": 1316,
-    "ru": 1316,
-    "zh-TW": 1508,
+    "ru": 1320,
+    "zh-TW": 1526,
     "vi": 1315,
-    "id": 1315,
-    "ar": 1315
+    "id": 1316,
+    "ar": 1317
   },
-  "lastUpdated": "2026-12-24T22:06:42.217Z",
-  "stars": 1310,
-  "forks": 202,
-  "zhPages": 1506,
+  "lastUpdated": "2026-12-25T22:04:58.696Z",
+  "stars": 1311,
+  "forks": 203,
+  "zhPages": 1524,
   "languagePages": {
-    "zh-TW": 1506,
-    "en": 1315,
+    "zh-TW": 1524,
+    "en": 1316,
     "ja": 1316,
-    "ko": 1316,
+    "ko": 1317,
     "es": 1315,
     "fr": 1316,
     "vi": 1315,
-    "id": 1315,
+    "id": 1316,
     "pt": 1316,
-    "hi": 1316,
-    "ar": 1315,
-    "ru": 1316,
+    "hi": 1318,
+    "ar": 1317,
+    "ru": 1320,
     "de": 1317
   },
-  "enPages": 1315,
-  "totalPages": 1506
+  "enPages": 1316,
+  "totalPages": 1524
 }

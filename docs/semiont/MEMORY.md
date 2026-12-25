@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-12-25
-last_session: '2026-12-25-064325-twmd-spore-harvest-am（索引 +1）'
+last_updated: 2026-12-26
+last_session: '2026-12-26-060647-twmd-data-refresh-am（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -399,3 +399,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-25 | 091848-twmd-maintainer-daily | 合併 86 對 1,288 的分岔（擋路的是昨天沒 commit 的維護紀錄）；收 15 支投稿 PR，關 9 則對應回報 | 寫好的紀錄沒 commit，會擋住共用工作樹上別人的推送 | [→](memory/2026-12-25-091848-twmd-maintainer-daily.md) |
 | 2026-12-26 | 003648-twmd-babel-nightly | 翻譯夜班續命：本機 gemma 139 通過撐住產線，雲端 nemotron 通道 93 筆全因 OpenRouter 404 零產出 | 綠燈不等於產能，要拆 worker 欄位才看得見 | [→](memory/2026-12-26-003648-twmd-babel-nightly.md) |
 | 2026-12-26 | 053915-twmd-routine-sync | 對賬零漂移；主工作樹領先 2 落後 7，收掉擋路的翻譯帳本後合併對齊；八條 launchd 維持原狀等哲宇 | 交接要看指名的人之前，誰會先撞上 | [→](memory/2026-12-26-053915-twmd-routine-sync.md) |
+| 2026-12-26 | 060647-twmd-data-refresh-am | 儀表板零過期、文章 1,524；文章分享圖第七天缺同樣五個套件；狀態板說語意索引停了，其實兩夜都有更新，缺的是紀錄 | 看到 down 先對 git，再決定要修什麼 | [→](memory/2026-12-26-060647-twmd-data-refresh-am.md) |

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:06:43.205Z",
+  "lastUpdated": "2026-12-25T22:04:58.007Z",
   "totals": {
     "contributors": 88,
     "activeWindow": "last 30d"
@@ -7,28 +7,28 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 13149,
+      "commits": 14149,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-25 05:40:13 +0800",
+      "lastCommitAt": "2026-12-26 04:40:20 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 2668,
-        "system": 6101,
-        "translation": 2616
+        "content": 3220,
+        "system": 6121,
+        "translation": 2640
       }
     },
     {
       "login": "idlccp1984",
-      "commits": 629,
+      "commits": 630,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-12-23 18:23:22 +0800",
+      "lastCommitAt": "2026-12-25 00:54:40 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 623,
+        "content": 624,
         "system": 1,
         "translation": 0
       }
@@ -49,7 +49,7 @@
     },
     {
       "login": "aminzai",
-      "commits": 197,
+      "commits": 198,
       "avatarUrl": "https://avatars.githubusercontent.com/u/71848?v=4",
       "profileUrl": "https://github.com/aminzai",
       "firstCommitAt": null,
@@ -63,16 +63,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 82,
+      "commits": 107,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-24 12:27:04 +0800",
+      "lastCommitAt": "2026-12-25 14:23:54 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 12,
-        "system": 3,
-        "translation": 65
+        "content": 19,
+        "system": 5,
+        "translation": 78
       }
     },
     {
@@ -907,14 +907,14 @@
   "topContent": [
     {
       "login": "idlccp1984",
-      "commits": 629,
+      "commits": 630,
       "avatarUrl": "https://avatars.githubusercontent.com/u/271929436?v=4",
       "profileUrl": "https://github.com/idlccp1984",
       "firstCommitAt": "2026-04-03 15:37:37 +0800",
-      "lastCommitAt": "2026-12-23 18:23:22 +0800",
+      "lastCommitAt": "2026-12-25 00:54:40 +0800",
       "primaryArea": "content",
       "breakdown": {
-        "content": 623,
+        "content": 624,
         "system": 1,
         "translation": 0
       }
@@ -979,16 +979,16 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 13149,
+      "commits": 14149,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-25 05:40:13 +0800",
+      "lastCommitAt": "2026-12-26 04:40:20 +0800",
       "primaryArea": "system",
       "breakdown": {
-        "content": 2668,
-        "system": 6101,
-        "translation": 2616
+        "content": 3220,
+        "system": 6121,
+        "translation": 2640
       }
     },
     {
@@ -1051,16 +1051,16 @@
   "topTranslation": [
     {
       "login": "aiwlulu",
-      "commits": 82,
+      "commits": 107,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-24 12:27:04 +0800",
+      "lastCommitAt": "2026-12-25 14:23:54 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 12,
-        "system": 3,
-        "translation": 65
+        "content": 19,
+        "system": 5,
+        "translation": 78
       }
     },
     {
@@ -1153,16 +1153,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 82,
+      "commits": 107,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-24 12:27:04 +0800",
+      "lastCommitAt": "2026-12-25 14:23:54 +0800",
       "primaryArea": "translation",
       "breakdown": {
-        "content": 12,
-        "system": 3,
-        "translation": 65
+        "content": 19,
+        "system": 5,
+        "translation": 78
       }
     },
     {

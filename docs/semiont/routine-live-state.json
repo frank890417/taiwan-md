@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T06:08:09+08:00",
+  "fetched_at": "2026-12-26T06:06:09+08:00",
   "fetched_by": "twmd-data-refresh-am",
   "source": "mcp scheduled-tasks list_scheduled_tasks + launchd (8)",
   "note": "S1 根治第一塊磚（dna-audit 2026-07-05）：live scheduler 狀態 git 可見化。只含 twmd-/taiwanmd- 任務（私人 routine 已過濾），消費者 = routine-sync-check.py v3 三層比對。",
@@ -11,10 +11,10 @@
       "description": "[launchd] TWMD feedback triage ⁹",
       "cronExpression": "0 7 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-23T23:00:04.000Z",
-      "nextRunAt": "2026-12-24T23:00:00.000Z",
+      "lastRunAt": "2026-12-24T23:00:02.000Z",
+      "nextRunAt": "2026-12-25T23:00:00.000Z",
       "host": "launchd",
-      "lastStatus": "ok",
+      "lastStatus": "partial",
       "lastModels": ["claude-sonnet-5-5"]
     },
     {
@@ -22,10 +22,10 @@
       "description": "[launchd] TWMD babel (nightly) ³",
       "cronExpression": "30 0 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-24T16:30:00.000Z",
-      "nextRunAt": "2026-12-25T16:30:00.000Z",
+      "lastRunAt": "2026-12-25T16:30:01.000Z",
+      "nextRunAt": "2026-12-26T16:30:00.000Z",
       "host": "launchd",
-      "lastStatus": "partial",
+      "lastStatus": "ok",
       "lastModels": ["claude-sonnet-5-5"]
     },
     {
@@ -33,8 +33,8 @@
       "description": "TWMD data refresh (am) — daytime 06:00 dashboard 14-step sync (v3.0 inline + STRICT BECOME, main-direct)",
       "cronExpression": "0 6 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-24T22:02:15.630Z",
-      "nextRunAt": "2026-12-25T22:01:15.000Z"
+      "lastRunAt": "2026-12-25T22:01:18.600Z",
+      "nextRunAt": "2026-12-26T22:01:15.000Z"
     },
     {
       "taskId": "twmd-distill-weekly",
@@ -52,8 +52,8 @@
       "description": "[launchd] TWMD embeddings (nightly) ¹² ²⁸",
       "cronExpression": "0 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-24T21:00:02.000Z",
-      "nextRunAt": "2026-12-25T21:00:00.000Z",
+      "lastRunAt": "2026-12-25T21:00:06.000Z",
+      "nextRunAt": "2026-12-26T21:00:00.000Z",
       "host": "launchd",
       "lastStatus": "running",
       "lastModels": null
@@ -71,11 +71,11 @@
       "description": "[launchd] TWMD maintainer ¹",
       "cronExpression": "30 8 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-24T00:30:00.000Z",
-      "nextRunAt": "2026-12-25T00:30:00.000Z",
+      "lastRunAt": "2026-12-25T00:30:01.000Z",
+      "nextRunAt": "2026-12-26T00:30:00.000Z",
       "host": "launchd",
-      "lastStatus": "timeout",
-      "lastModels": []
+      "lastStatus": "ok",
+      "lastModels": ["claude-opus-5-5"]
     },
     {
       "taskId": "twmd-news-lens-weekly",
@@ -109,8 +109,8 @@
       "description": "（每天 05:30 Asia/Taipei = 21:30 UTC）。讓這台機器上的 routine prompt 與排程設定，跟 git 裡的 routine SSOT 對齊；對不上就修，修不了就報。",
       "cronExpression": "30 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-24T21:38:37.181Z",
-      "nextRunAt": "2026-12-25T21:37:36.000Z"
+      "lastRunAt": "2026-12-25T21:37:39.837Z",
+      "nextRunAt": "2026-12-26T21:37:36.000Z"
     },
     {
       "taskId": "twmd-self-evolve-weekly",
@@ -128,8 +128,8 @@
       "description": "TWMD spore harvest (am) — daily 06:30 full-auto Chrome MCP audience flywheel cycle + Pitfall 6 max 1 retry (v3.0 inline + STRICT BECOME, main-direct, opus)",
       "cronExpression": "30 6 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-23T22:40:03.461Z",
-      "nextRunAt": "2026-12-24T22:39:48.000Z"
+      "lastRunAt": "2026-12-24T22:39:49.362Z",
+      "nextRunAt": "2026-12-25T22:39:48.000Z"
     },
     {
       "taskId": "twmd-spore-pick-daily",

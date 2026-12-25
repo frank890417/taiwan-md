@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "generator": "scripts/tools/article-census.py",
-  "head": "04df1e32a",
+  "head": "e732f227f",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1506,
+  "n": 1524,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-27",
-      "end": "2026-12-25",
+      "start": "2026-11-28",
+      "end": "2026-12-26",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,135 +38,135 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 25, "C": 797, "D": 201 },
-  "curation_counts": { "none": 144, "incubating": 1359, "verified": 3 },
-  "curation_reason_counts": { "none": 624, "unverified": 623, "thin": 112 },
-  "cover_counts": { "local": 709, "none": 797 },
-  "c_subtypes": { "C3": 679, "C2": 101, "C1": 17 },
+  "tier_counts": { "A": 12, "B": 34, "C": 723, "D": 160 },
+  "curation_counts": { "none": 162, "incubating": 1359, "verified": 3 },
+  "curation_reason_counts": { "none": 628, "unverified": 634, "thin": 97 },
+  "cover_counts": { "local": 801, "none": 723 },
+  "c_subtypes": { "C3": 605, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1497,
+      "n": 1515,
       "cjk": {
-        "p5": 1322,
-        "p10": 1588,
-        "p25": 2288,
-        "p33": 2727,
-        "p50": 3832,
-        "p75": 4843,
-        "p90": 5727,
-        "n": 1497,
-        "mean": 3796.8
+        "p5": 1354,
+        "p10": 1625,
+        "p25": 2461,
+        "p33": 2943,
+        "p50": 4144,
+        "p75": 4887,
+        "p90": 5724,
+        "n": 1515,
+        "mean": 3896.5
       },
       "fn_defs": {
         "p5": 0,
         "p10": 3,
         "p25": 9,
-        "p33": 10,
-        "p50": 13,
-        "p75": 21,
-        "p90": 40,
-        "n": 1497,
-        "mean": 17.8
+        "p33": 11,
+        "p50": 14,
+        "p75": 24,
+        "p90": 47,
+        "n": 1515,
+        "mean": 20.2
       }
     },
     "walked_rewrite": {
-      "n": 471,
+      "n": 524,
       "cjk": {
-        "p5": 1729,
-        "p10": 2220,
-        "p25": 3620,
-        "p33": 4487,
-        "p50": 4816,
-        "p75": 5800,
-        "p90": 7301,
-        "n": 471,
-        "mean": 4867.1
+        "p5": 1913,
+        "p10": 2533,
+        "p25": 4386,
+        "p33": 4608,
+        "p50": 4851,
+        "p75": 5563,
+        "p90": 7147,
+        "n": 524,
+        "mean": 4961.2
       },
       "fn_defs": {
-        "p5": 6,
-        "p10": 9,
-        "p25": 14,
-        "p33": 17,
-        "p50": 27,
-        "p75": 42,
-        "p90": 57,
-        "n": 471,
-        "mean": 30.8
+        "p5": 8,
+        "p10": 10,
+        "p25": 17,
+        "p33": 22,
+        "p50": 33,
+        "p75": 48,
+        "p90": 64,
+        "n": 524,
+        "mean": 35.5
       }
     },
     "no_evidence": {
-      "n": 824,
+      "n": 799,
       "cjk": {
-        "p5": 1270,
-        "p10": 1480,
-        "p25": 2047,
-        "p33": 2490,
-        "p50": 3425,
-        "p75": 4573,
-        "p90": 5098,
-        "n": 824,
-        "mean": 3410.1
+        "p5": 1276,
+        "p10": 1484,
+        "p25": 2100,
+        "p33": 2574,
+        "p50": 3491,
+        "p75": 4590,
+        "p90": 5104,
+        "n": 799,
+        "mean": 3429.1
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 4,
-        "p25": 8,
+        "p10": 5,
+        "p25": 9,
         "p33": 10,
         "p50": 12,
         "p75": 16,
-        "p90": 20,
-        "n": 824,
-        "mean": 12.5
+        "p90": 21,
+        "n": 799,
+        "mean": 12.8
       }
     },
     "incubating": {
       "n": 1359,
       "cjk": {
-        "p5": 1298,
-        "p10": 1572,
-        "p25": 2250,
-        "p33": 2729,
-        "p50": 3885,
-        "p75": 4851,
-        "p90": 5725,
+        "p5": 1331,
+        "p10": 1590,
+        "p25": 2434,
+        "p33": 2972,
+        "p50": 4214,
+        "p75": 4891,
+        "p90": 5724,
         "n": 1359,
-        "mean": 3807.3
+        "mean": 3906.5
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 2,
-        "p25": 9,
-        "p33": 10,
+        "p10": 3,
+        "p25": 10,
+        "p33": 11,
         "p50": 14,
-        "p75": 21,
-        "p90": 40,
+        "p75": 24,
+        "p90": 45,
         "n": 1359,
-        "mean": 17.9
+        "mean": 20.0
       }
     },
     "recent_45d": {
-      "n": 338,
+      "n": 352,
       "cjk": {
-        "p5": 1497,
-        "p10": 1982,
-        "p25": 3852,
-        "p33": 4249,
-        "p50": 4551,
-        "p75": 4918,
-        "p90": 5396,
-        "n": 338,
-        "mean": 4206.8
+        "p5": 1694,
+        "p10": 2052,
+        "p25": 4048,
+        "p33": 4312,
+        "p50": 4590,
+        "p75": 4926,
+        "p90": 5444,
+        "n": 352,
+        "mean": 4287.7
       },
       "fn_defs": {
-        "p5": 4,
-        "p10": 9,
-        "p25": 12,
+        "p5": 7,
+        "p10": 10,
+        "p25": 13,
         "p33": 14,
         "p50": 15,
-        "p75": 17,
-        "p90": 22,
-        "n": 338,
-        "mean": 16.2
+        "p75": 18,
+        "p90": 32,
+        "n": 352,
+        "mean": 18.6
       }
     }
   },
@@ -182,6 +182,17 @@
         "cover": "none",
         "cjk": 2627,
         "fn": 4
+      },
+      {
+        "path": "knowledge/Economy/萊爾富.md",
+        "title": "萊爾富：從光泉紅到聯邦綠，台灣「超商老三」的靈魂突圍",
+        "category": "Economy",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1900 < 2000",
+        "cover": "local",
+        "cjk": 1900,
+        "fn": 15
       },
       {
         "path": "knowledge/Food/台灣滷肉飯.md",
@@ -206,6 +217,39 @@
         "fn": 0
       },
       {
+        "path": "knowledge/Food/竹筒飯.md",
+        "title": "竹筒飯：在火堆中與燃點博弈的獵人便當",
+        "category": "Food",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1706 < 2000",
+        "cover": "local",
+        "cjk": 1706,
+        "fn": 12
+      },
+      {
+        "path": "knowledge/Food/黑松.md",
+        "title": "黑松汽水與沙士：從被嘲笑的「三流貨」到擊退可樂霸主",
+        "category": "Food",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1575 < 2000",
+        "cover": "local",
+        "cjk": 1575,
+        "fn": 15
+      },
+      {
+        "path": "knowledge/Geography/台灣行政區劃.md",
+        "title": "台灣行政區劃：從「地方會議」到「五都」的權力拼圖",
+        "category": "Geography",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1582 < 2000",
+        "cover": "local",
+        "cjk": 1582,
+        "fn": 14
+      },
+      {
         "path": "knowledge/History/史前時代與原住民.md",
         "title": "史前時代與原住民：長濱2-3萬年到南島語族擴散起點",
         "category": "History",
@@ -226,6 +270,39 @@
         "cover": "none",
         "cjk": 1245,
         "fn": 8
+      },
+      {
+        "path": "knowledge/People/蔡阿嘎.md",
+        "title": "蔡阿嘎：從網紅始祖到社工志業，那個用 18 年流量翻轉命運的男人",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1649 < 2000",
+        "cover": "local",
+        "cjk": 1649,
+        "fn": 13
+      },
+      {
+        "path": "knowledge/People/黃氏兄弟.md",
+        "title": "黃氏兄弟：在清新的標籤背後，那場被強制攤開的真實與溫柔",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1863 < 2000",
+        "cover": "local",
+        "cjk": 1863,
+        "fn": 14
+      },
+      {
+        "path": "knowledge/People/龍應台.md",
+        "title": "龍應台：大寮1952，《野火集》到台灣首任文化部長的公共知識分子",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "A1 零查證證據：字數 1981 < 2000",
+        "cover": "none",
+        "cjk": 1981,
+        "fn": 7
       }
     ],
     "B": [
@@ -250,6 +327,17 @@
         "cover": "local",
         "cjk": 7833,
         "fn": 49
+      },
+      {
+        "path": "knowledge/Culture/中秋.md",
+        "title": "中秋：從田頭謝土地公，到沒有人下令的滿街烤肉",
+        "category": "Culture",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-08-07 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 79、字數 4919",
+        "cover": "local",
+        "cjk": 4919,
+        "fn": 79
       },
       {
         "path": "knowledge/Culture/卑南.md",
@@ -283,6 +371,17 @@
         "cover": "local",
         "cjk": 4625,
         "fn": 16
+      },
+      {
+        "path": "knowledge/Economy/台灣企業：聯華電子.md",
+        "title": "聯華電子：比台積電早六年多出生，後來決定不再追最先進的晶片",
+        "category": "Economy",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 49、字數 4608",
+        "cover": "local",
+        "cjk": 4608,
+        "fn": 49
       },
       {
         "path": "knowledge/Geography/西門町.md",
@@ -329,6 +428,28 @@
         "fn": 11
       },
       {
+        "path": "knowledge/Lifestyle/台灣郵政.md",
+        "title": "台灣郵政：信少了三成，郵差還在跑山路",
+        "category": "Lifestyle",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-08-21 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 48、字數 5128",
+        "cover": "local",
+        "cjk": 5128,
+        "fn": 48
+      },
+      {
+        "path": "knowledge/Music/交工樂隊.md",
+        "title": "交工樂隊：替王爺慶生被噓下台之後，他們把嗩吶請進搖滾樂",
+        "category": "Music",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 67、字數 4780",
+        "cover": "local",
+        "cjk": 4780,
+        "fn": 67
+      },
+      {
         "path": "knowledge/Nature/台灣黑熊.md",
         "title": "台灣黑熊",
         "category": "Nature",
@@ -338,6 +459,28 @@
         "cover": "local",
         "cjk": 5413,
         "fn": 11
+      },
+      {
+        "path": "knowledge/People/伍佰.md",
+        "title": "伍佰：歌給全場一起唱，台語字自己一個一個查",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 94、字數 4741",
+        "cover": "local",
+        "cjk": 4741,
+        "fn": 94
+      },
+      {
+        "path": "knowledge/People/侯孝賢.md",
+        "title": "侯孝賢：每一部都說會賣錢，拍的時候卻背對觀眾",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 91、字數 5172",
+        "cover": "local",
+        "cjk": 5172,
+        "fn": 91
       },
       {
         "path": "knowledge/People/吳濁流.md",
@@ -373,15 +516,26 @@
         "fn": 38
       },
       {
+        "path": "knowledge/People/張惠妹.md",
+        "title": "張惠妹：媽媽合唱了〈姊妹〉，二十八年後一家人到大巨蛋過年祭",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "標記於 2026-11-04 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 57、字數 4809",
+        "cover": "local",
+        "cjk": 4809,
+        "fn": 57
+      },
+      {
         "path": "knowledge/People/末永仁.md",
         "title": "末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作",
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-19；腳註 16、字數 4886",
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-19；腳註 19、字數 5008",
         "cover": "local",
-        "cjk": 4886,
-        "fn": 16
+        "cjk": 5008,
+        "fn": 19
       },
       {
         "path": "knowledge/People/林洋港.md",
@@ -400,9 +554,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-14 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 52、字數 4929",
+        "reason": "標記於 2026-08-14 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 52、字數 4920",
         "cover": "local",
-        "cjk": 4929,
+        "cjk": 4920,
         "fn": 52
       },
       {
@@ -494,6 +648,17 @@
         "fn": 33
       },
       {
+        "path": "knowledge/Society/台灣政治環境與選舉制度.md",
+        "title": "台灣政治環境與選舉制度：同一天選出的總統與國會，卡住了卻沒有走到重選",
+        "category": "Society",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 56、字數 5542",
+        "cover": "local",
+        "cjk": 5542,
+        "fn": 56
+      },
+      {
         "path": "knowledge/Technology/海底電纜.md",
         "title": "海底電纜：矽盾頂上看得到，命脈底下看不見",
         "category": "Technology",
@@ -503,63 +668,30 @@
         "cover": "none",
         "cjk": 4487,
         "fn": 51
+      },
+      {
+        "path": "knowledge/Technology/赤燭遊戲.md",
+        "title": "赤燭遊戲：一張忘了換掉的符咒之後，他們把道家做成賣出 80 萬套的《九日》",
+        "category": "Technology",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 47、字數 5061",
+        "cover": "local",
+        "cjk": 5061,
+        "fn": 47
       }
     ],
     "D": [
       {
-        "path": "knowledge/People/蕭上農.md",
-        "title": "蕭上農：從遊戲 PM 到 INSIDE 創辦人，台灣網路圈的里長伯",
+        "path": "knowledge/People/林義雄.md",
+        "title": "林義雄：從台灣省議員到反核四的道德象徵",
         "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1788、零媒體、段落 28 段／中位 33 字",
-        "cover": "none",
-        "cjk": 1788,
-        "fn": 9
-      },
-      {
-        "path": "knowledge/People/陳樹菊.md",
-        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
-        "cover": "none",
-        "cjk": 1504,
-        "fn": 13
-      },
-      {
-        "path": "knowledge/Nature/特有種.md",
-        "title": "特有種",
-        "category": "Nature",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2240、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 2240,
-        "fn": 5
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：和碩聯合.md",
-        "title": "和碩聯合科技：替蘋果組 iPhone、替任天堂組 Switch 的代工廠",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 5、零媒體、段落 50 段／中位 42 字",
-        "cover": "none",
-        "cjk": 2999,
-        "fn": 5
-      },
-      {
-        "path": "knowledge/Culture/菜市場名.md",
-        "title": "菜市場名",
-        "category": "Culture",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1261、零媒體、段落 17 段／中位 52 字",
+        "reason": "3 軸弱：字數 1797、腳註 7、零媒體",
         "cover": "none",
-        "cjk": 1261,
-        "fn": 8
+        "cjk": 1797,
+        "fn": 7
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -595,28 +727,6 @@
         "fn": 0
       },
       {
-        "path": "knowledge/Art/台灣水彩畫的百年流變.md",
-        "title": "台灣水彩畫的百年流變：從石川欽一郎到簡忠威的百年積累",
-        "category": "Art",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1964、腳註 6、零媒體",
-        "cover": "none",
-        "cjk": 1964,
-        "fn": 6
-      },
-      {
-        "path": "knowledge/Art/台灣現代詩.md",
-        "title": "台灣現代詩",
-        "category": "Art",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1964、腳註 0、零媒體",
-        "cover": "none",
-        "cjk": 1964,
-        "fn": 0
-      },
-      {
         "path": "knowledge/Art/林經堯.md",
         "title": "林經堯：從太極雲手到演算法，他用「存在卻看不見的」作答",
         "category": "Art",
@@ -639,37 +749,15 @@
         "fn": 4
       },
       {
-        "path": "knowledge/Culture/中秋.md",
-        "title": "煙火、醬油與滿月：台灣中秋烤肉民俗的演變與集體記憶",
-        "category": "Culture",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1972、腳註 4、零媒體",
-        "cover": "none",
-        "cjk": 1972,
-        "fn": 4
-      },
-      {
         "path": "knowledge/Culture/傳統節慶與慶典.md",
         "title": "當瘟疫消散，煙火成了傳統：台灣節慶文化的意外進化",
         "category": "Culture",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 4、零媒體、段落 28 段／中位 48 字",
+        "reason": "3 軸弱：腳註 5、零媒體、段落 28 段／中位 50 字",
         "cover": "none",
-        "cjk": 2714,
-        "fn": 4
-      },
-      {
-        "path": "knowledge/Culture/台灣乖乖文化.md",
-        "title": "台灣乖乖文化：綠色零食如何成為科技業守護神",
-        "category": "Culture",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1554、腳註 4、零媒體",
-        "cover": "none",
-        "cjk": 1554,
-        "fn": 4
+        "cjk": 2807,
+        "fn": 5
       },
       {
         "path": "knowledge/Culture/台灣婚喪喜慶與人生禮俗.md",
@@ -721,21 +809,10 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 1572、腳註 0、零媒體",
+        "reason": "3 軸弱：字數 1581、腳註 0、零媒體",
         "cover": "none",
-        "cjk": 1572,
+        "cjk": 1581,
         "fn": 0
-      },
-      {
-        "path": "knowledge/Culture/噗浪Plurk.md",
-        "title": "噗浪 Plurk",
-        "category": "Culture",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1276、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 1276,
-        "fn": 7
       },
       {
         "path": "knowledge/Culture/媽祖與大道公的傳說.md",
@@ -746,17 +823,6 @@
         "reason": "3 軸弱：字數 1622、腳註 0、零媒體",
         "cover": "none",
         "cjk": 1622,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/Culture/巧固球.md",
-        "title": "巧固球：台灣隱形的43年世界冠軍",
-        "category": "Culture",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1247、腳註 0、零媒體",
-        "cover": "none",
-        "cjk": 1247,
         "fn": 0
       },
       {
@@ -859,17 +925,6 @@
         "fn": 3
       },
       {
-        "path": "knowledge/Economy/台灣中小企業與隱形冠軍.md",
-        "title": "台灣中小企業與隱形冠軍：171萬家平凡無奇企業撐起的經濟奇蹟",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2088、零媒體、段落 25 段／中位 21 字",
-        "cover": "none",
-        "cjk": 2088,
-        "fn": 9
-      },
-      {
         "path": "knowledge/Economy/台灣企業：中鋼.md",
         "title": "中鋼：鐵頭部長與十大建設的鋼鐵脊樑",
         "category": "Economy",
@@ -892,28 +947,6 @@
         "fn": 7
       },
       {
-        "path": "knowledge/Economy/台灣企業：廣達電腦.md",
-        "title": "台灣企業：廣達電腦",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "4 軸弱：字數 2093、腳註 5、零媒體、段落 43 段／中位 38 字",
-        "cover": "none",
-        "cjk": 2093,
-        "fn": 5
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：日月光半導體.md",
-        "title": "台灣企業：日月光半導體",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "4 軸弱：字數 2071、腳註 5、零媒體、段落 34 段／中位 44 字",
-        "cover": "none",
-        "cjk": 2071,
-        "fn": 5
-      },
-      {
         "path": "knowledge/Economy/台灣企業：玉山金控.md",
         "title": "台灣企業：玉山金控 — 黃永仁的專業經理人銀行",
         "category": "Economy",
@@ -923,17 +956,6 @@
         "cover": "none",
         "cjk": 2248,
         "fn": 7
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：瑞昱半導體.md",
-        "title": "台灣企業：瑞昱半導體",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1940、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1940,
-        "fn": 5
       },
       {
         "path": "knowledge/Economy/台灣企業：研華科技.md",
@@ -947,59 +969,15 @@
         "fn": 5
       },
       {
-        "path": "knowledge/Economy/台灣企業：緯創資通.md",
-        "title": "緯創資通 (Wistron) - 全球代工的變革先鋒",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 5、零媒體、段落 45 段／中位 42 字",
-        "cover": "none",
-        "cjk": 3053,
-        "fn": 5
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：聯發科技.md",
-        "title": "台灣企業：聯發科技",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2367、腳註 0、零媒體",
-        "cover": "none",
-        "cjk": 2367,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：聯華電子.md",
-        "title": "聯華電子 (UMC) - 台灣晶圓代工的開拓者",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2099、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 2099,
-        "fn": 5
-      },
-      {
         "path": "knowledge/Economy/台灣企業：華碩.md",
         "title": "華碩電腦：從台北一間公寓起家，做到主機板世界第一的台灣品牌",
         "category": "Economy",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 5、零媒體、段落 41 段／中位 49 字",
+        "reason": "3 軸弱：腳註 7、零媒體、段落 41 段／中位 49 字",
         "cover": "none",
-        "cjk": 2668,
-        "fn": 5
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：長春石化.md",
-        "title": "台灣企業：長春石化",
-        "category": "Economy",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2447、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 2447,
-        "fn": 5
+        "cjk": 2673,
+        "fn": 7
       },
       {
         "path": "knowledge/Economy/台灣企業：長榮海運.md",
@@ -1153,17 +1131,6 @@
         "reason": "3 軸弱：字數 2448、腳註 0、零媒體",
         "cover": "none",
         "cjk": 2448,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/Geography/台灣都市發展與城鄉差距.md",
-        "title": "台灣都市發展與城鄉差距",
-        "category": "Geography",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 0、零媒體、段落 59 段／中位 31 字",
-        "cover": "none",
-        "cjk": 3306,
         "fn": 0
       },
       {
@@ -1354,28 +1321,6 @@
         "fn": 6
       },
       {
-        "path": "knowledge/Lifestyle/台灣回收與資源循環文化.md",
-        "title": "追垃圾車的島：台灣從垃圾危機到回收奇蹟",
-        "category": "Lifestyle",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2020、腳註 0、零媒體",
-        "cover": "none",
-        "cjk": 2020,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/Lifestyle/台灣騎樓文化與街景.md",
-        "title": "台灣騎樓文化與街景",
-        "category": "Lifestyle",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2150、腳註 2、零媒體",
-        "cover": "none",
-        "cjk": 2150,
-        "fn": 2
-      },
-      {
         "path": "knowledge/Lifestyle/平均住院天數.md",
         "title": "平均住院天數：7.3 天，與地區醫院那 8.33 天",
         "category": "Lifestyle",
@@ -1442,17 +1387,6 @@
         "fn": 1
       },
       {
-        "path": "knowledge/Music/濁水溪公社.md",
-        "title": "濁水溪公社：台語、龐克、農友，以及一座遲來三十年的獎座",
-        "category": "Music",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1832、零媒體、段落 33 段／中位 44 字",
-        "cover": "none",
-        "cjk": 1832,
-        "fn": 8
-      },
-      {
         "path": "knowledge/Nature/台灣國家公園.md",
         "title": "島嶼的山海之巔：台灣國家公園的生態與地景",
         "category": "Nature",
@@ -1480,9 +1414,9 @@
         "category": "Nature",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：腳註 5、零媒體、段落 49 段／中位 46 字",
+        "reason": "3 軸弱：腳註 5、零媒體、段落 48 段／中位 46 字",
         "cover": "none",
-        "cjk": 2953,
+        "cjk": 2936,
         "fn": 5
       },
       {
@@ -1517,50 +1451,6 @@
         "cover": "none",
         "cjk": 1788,
         "fn": 0
-      },
-      {
-        "path": "knowledge/People/Hello-Nico.md",
-        "title": "Hello Nico：八年沉默後，「想念舞台了」",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1028、零媒體、段落 20 段／中位 22 字",
-        "cover": "none",
-        "cjk": 1028,
-        "fn": 9
-      },
-      {
-        "path": "knowledge/People/Ray.md",
-        "title": "Ray：在美國直播圈說出「我來自台灣」的台灣少年",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "5 軸弱：字數 957、腳註 0、正文章節 2、零媒體、段落 7 段／中位 106 字",
-        "cover": "none",
-        "cjk": 957,
-        "fn": 0
-      },
-      {
-        "path": "knowledge/People/VH.md",
-        "title": "VH（Vast & Hazy）：「出口系樂團」的十五年方向校準",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "4 軸弱：字數 1729、腳註 7、零媒體、段落 29 段／中位 48 字",
-        "cover": "none",
-        "cjk": 1729,
-        "fn": 7
-      },
-      {
-        "path": "knowledge/People/伍佰.md",
-        "title": "伍佰：六腳鄉蒜頭村出發，台語搖滾三十年不折扣",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1613、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1613,
-        "fn": 5
       },
       {
         "path": "knowledge/People/何飛鵬.md",
@@ -1640,28 +1530,6 @@
         "fn": 2
       },
       {
-        "path": "knowledge/People/席慕蓉.md",
-        "title": "席慕蓉",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1687、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 1687,
-        "fn": 7
-      },
-      {
-        "path": "knowledge/People/張惠妹.md",
-        "title": "張惠妹：卑南族歌手，1996《姊妹》到2024大巨蛋五場",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1594、腳註 6、零媒體",
-        "cover": "none",
-        "cjk": 1594,
-        "fn": 6
-      },
-      {
         "path": "knowledge/People/張明正.md",
         "title": "張明正：輔仁大學數學系出身，把防毒軟體賣給全世界",
         "category": "People",
@@ -1711,9 +1579,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1659、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1630、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1659,
+        "cjk": 1630,
         "fn": 5
       },
       {
@@ -1722,9 +1590,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1985、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1963、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1985,
+        "cjk": 1963,
         "fn": 5
       },
       {
@@ -1882,17 +1750,6 @@
         "fn": 15
       },
       {
-        "path": "knowledge/People/林百里.md",
-        "title": "林百里：上海1949，廣達電腦創辦人與抗癌二十年的筆電代工之王",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1324、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1324,
-        "fn": 5
-      },
-      {
         "path": "knowledge/People/林義傑.md",
         "title": "林義傑",
         "category": "People",
@@ -1902,28 +1759,6 @@
         "cover": "none",
         "cjk": 1923,
         "fn": 0
-      },
-      {
-        "path": "knowledge/People/林義雄.md",
-        "title": "林義雄：從台灣省議員到反核四的道德象徵",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1797、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 1797,
-        "fn": 7
-      },
-      {
-        "path": "knowledge/People/林青霞.md",
-        "title": "林青霞",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2420、腳註 5、段落 40 段／中位 52 字",
-        "cover": "none",
-        "cjk": 2420,
-        "fn": 5
       },
       {
         "path": "knowledge/People/楊右任.md",
@@ -1981,17 +1816,6 @@
         "fn": 7
       },
       {
-        "path": "knowledge/People/童子賢.md",
-        "title": "童子賢：台北工專出發，和碩成為蘋果最大代工夥伴",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2354、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 2354,
-        "fn": 5
-      },
-      {
         "path": "knowledge/People/翁啟惠.md",
         "title": "翁啟惠",
         "category": "People",
@@ -2001,17 +1825,6 @@
         "cover": "none",
         "cjk": 2620,
         "fn": 0
-      },
-      {
-        "path": "knowledge/People/范曉萱.md",
-        "title": "范曉萱：從〈健康歌〉的小魔女到 100% 樂團主唱，拒絕被一個年代定義的三十年",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1915、零媒體、段落 28 段／中位 37 字",
-        "cover": "none",
-        "cjk": 1915,
-        "fn": 30
       },
       {
         "path": "knowledge/People/葉丙成.md",
@@ -2074,9 +1887,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1897、腳註 7、零媒體",
+        "reason": "3 軸弱：字數 1864、腳註 7、零媒體",
         "cover": "none",
-        "cjk": 1897,
+        "cjk": 1864,
         "fn": 7
       },
       {
@@ -2096,9 +1909,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1994、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1964、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1994,
+        "cjk": 1964,
         "fn": 5
       },
       {
@@ -2107,9 +1920,9 @@
         "category": "People",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 2119、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 2095、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 2119,
+        "cjk": 2095,
         "fn": 5
       },
       {
@@ -2133,17 +1946,6 @@
         "cover": "none",
         "cjk": 719,
         "fn": 1
-      },
-      {
-        "path": "knowledge/People/郭台銘.md",
-        "title": "郭台銘：板橋1950，鴻海塑膠1974到代工帝國創辦人",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2252、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 2252,
-        "fn": 7
       },
       {
         "path": "knowledge/People/郭婞淳.md",
@@ -2217,9 +2019,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1796、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1766、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1796,
+        "cjk": 1766,
         "fn": 5
       },
       {
@@ -2243,17 +2045,6 @@
         "cover": "none",
         "cjk": 1674,
         "fn": 0
-      },
-      {
-        "path": "knowledge/People/陳士駿.md",
-        "title": "陳士駿",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1938、零媒體、段落 34 段／中位 43 字",
-        "cover": "none",
-        "cjk": 1938,
-        "fn": 13
       },
       {
         "path": "knowledge/People/陳建仁.md",
@@ -2289,37 +2080,15 @@
         "fn": 5
       },
       {
-        "path": "knowledge/People/魏哲家.md",
-        "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1322、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 1322,
-        "fn": 5
-      },
-      {
         "path": "knowledge/People/魏德聖.md",
         "title": "魏德聖：永康1969，《海角七號》破億票房到威尼斯主競賽的台灣史詩導演",
         "category": "People",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 2047、腳註 6、零媒體",
+        "reason": "3 軸弱：字數 1975、腳註 6、零媒體",
         "cover": "none",
-        "cjk": 2047,
+        "cjk": 1975,
         "fn": 6
-      },
-      {
-        "path": "knowledge/People/魚條.md",
-        "title": "魚條：名字像路邊小吃，聲音是要打人的後硬核",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "4 軸弱：字數 1253、正文章節 1、零媒體、段落 22 段／中位 25 字",
-        "cover": "none",
-        "cjk": 1253,
-        "fn": 8
       },
       {
         "path": "knowledge/People/黃國珍.md",
@@ -2338,9 +2107,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1951、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1917、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1951,
+        "cjk": 1917,
         "fn": 5
       },
       {
@@ -2382,9 +2151,9 @@
         "category": "People",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 2042、腳註 7、零媒體",
+        "reason": "3 軸弱：字數 1981、腳註 7、零媒體",
         "cover": "none",
-        "cjk": 2042,
+        "cjk": 1981,
         "fn": 7
       },
       {
@@ -2509,17 +2278,6 @@
         "fn": 3
       },
       {
-        "path": "knowledge/Society/台灣政治環境與選舉制度.md",
-        "title": "台灣政治環境與選舉制度",
-        "category": "Society",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2288、腳註 6、零媒體",
-        "cover": "none",
-        "cjk": 2288,
-        "fn": 6
-      },
-      {
         "path": "knowledge/Society/名間焚化爐.md",
         "title": "名間焚化爐之戰：當三十萬噸「垃圾債」撞向百億茶鄉生存線",
         "category": "Society",
@@ -2619,17 +2377,6 @@
         "fn": 4
       },
       {
-        "path": "knowledge/Technology/AI人工智慧產業.md",
-        "title": "AI人工智慧產業",
-        "category": "Technology",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "4 軸弱：字數 2398、腳註 7、零媒體、段落 44 段／中位 46 字",
-        "cover": "none",
-        "cjk": 2398,
-        "fn": 7
-      },
-      {
         "path": "knowledge/Technology/台灣Game-Jam社群.md",
         "title": "台灣 Game Jam 社群",
         "category": "Technology",
@@ -2646,9 +2393,9 @@
         "category": "Technology",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 1112、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1089、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1112,
+        "cjk": 1089,
         "fn": 5
       },
       {
@@ -2657,9 +2404,9 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 1216、腳註 3、零媒體、段落 20 段／中位 46 字",
+        "reason": "4 軸弱：字數 1249、腳註 3、零媒體、段落 20 段／中位 46 字",
         "cover": "none",
-        "cjk": 1216,
+        "cjk": 1249,
         "fn": 3
       },
       {
@@ -2672,17 +2419,6 @@
         "cover": "none",
         "cjk": 2129,
         "fn": 0
-      },
-      {
-        "path": "knowledge/Technology/台灣軟體產業發展.md",
-        "title": "台灣軟體產業發展",
-        "category": "Technology",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 6、零媒體、段落 42 段／中位 20 字",
-        "cover": "none",
-        "cjk": 2717,
-        "fn": 6
       },
       {
         "path": "knowledge/Technology/台灣開源精神.md",
@@ -2705,21 +2441,11 @@
         "cover": "none",
         "cjk": 1610,
         "fn": 14
-      },
-      {
-        "path": "knowledge/Technology/赤燭遊戲.md",
-        "title": "赤燭遊戲：一張符咒擋不住的台灣故事",
-        "category": "Technology",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1612、零媒體、段落 23 段／中位 43 字",
-        "cover": "none",
-        "cjk": 1612,
-        "fn": 13
       }
     ]
   },
   "tier_C_paths": [
+    "knowledge/Culture/人間雜誌.md",
     "knowledge/Culture/台灣原住民語言復振運動.md",
     "knowledge/Culture/國語運動.md",
     "knowledge/Geography/彰化縣.md",
@@ -2732,12 +2458,12 @@
     "knowledge/People/何欣純.md",
     "knowledge/People/余清芳.md",
     "knowledge/People/張峻.md",
+    "knowledge/People/李仙得.md",
     "knowledge/People/李宗盛.md",
-    "knowledge/People/林青霞.md",
     "knowledge/Politics/歡樂無法黨.md",
+    "knowledge/Society/為台灣而教TFT.md",
     "knowledge/Society/電網韌性.md",
     "knowledge/Technology/超級電腦.md",
-    "knowledge/People/吳季剛.md",
     "knowledge/History/台北車站.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
@@ -2794,7 +2520,6 @@
     "knowledge/Lifestyle/中華民國台灣護照.md",
     "knowledge/Lifestyle/八仙海岸.md",
     "knowledge/Lifestyle/台灣進屋脫鞋.md",
-    "knowledge/Lifestyle/吉祥物.md",
     "knowledge/Lifestyle/小綠人.md",
     "knowledge/Lifestyle/郵局.md",
     "knowledge/Lifestyle/電線桿與變電箱.md",
@@ -2806,8 +2531,8 @@
     "knowledge/People/八炯.md",
     "knowledge/People/六指淵.md",
     "knowledge/People/千千進食中.md",
+    "knowledge/People/吳季剛.md",
     "knowledge/People/啾啾鞋.md",
-    "knowledge/People/囧星人.md",
     "knowledge/People/施琅.md",
     "knowledge/People/林心如.md",
     "knowledge/People/林獻堂.md",
@@ -2839,15 +2564,8 @@
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/許美華.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
-    "knowledge/People/蕭上農.md",
-    "knowledge/People/陳樹菊.md",
-    "knowledge/Nature/特有種.md",
-    "knowledge/Economy/台灣企業：和碩聯合.md",
-    "knowledge/Lifestyle/夜生活與KTV文化.md",
-    "knowledge/Culture/菜市場名.md",
+    "knowledge/People/林義雄.md",
     "knowledge/About/台灣官方網站資源.md",
-    "knowledge/About/台灣官方網站資源重寫.md",
     "knowledge/About/文章如何誕生.md",
     "knowledge/About/看見台灣引言集.md",
     "knowledge/About/緣起故事.md",
@@ -2859,9 +2577,7 @@
     "knowledge/Art/台灣劇場與表演藝術.md",
     "knowledge/Art/台灣原住民當代藝術.md",
     "knowledge/Art/台灣攝影.md",
-    "knowledge/Art/台灣水彩畫的百年流變.md",
     "knowledge/Art/台灣漫畫.md",
-    "knowledge/Art/台灣現代詩.md",
     "knowledge/Art/台灣策展人與藝術文化建構.md",
     "knowledge/Art/布袋戲口白與產業.md",
     "knowledge/Art/戰後台灣文學.md",
@@ -2873,7 +2589,6 @@
     "knowledge/Art/王新仁.md",
     "knowledge/Art/王連晟.md",
     "knowledge/Art/當代台灣文學.md",
-    "knowledge/Art/當代藝術.md",
     "knowledge/Art/看不見的台灣.md",
     "knowledge/Art/紀柏豪.md",
     "knowledge/Art/紙風車劇團.md",
@@ -2887,10 +2602,7 @@
     "knowledge/Culture/Yoyotv.md",
     "knowledge/Culture/openchan.md",
     "knowledge/Culture/中元節.md",
-    "knowledge/Culture/中秋.md",
-    "knowledge/Culture/中華職棒.md",
     "knowledge/Culture/九天玄女信仰.md",
-    "knowledge/Culture/人間雜誌.md",
     "knowledge/Culture/伊斯蘭教在台灣.md",
     "knowledge/Culture/傳統節慶與慶典.md",
     "knowledge/Culture/全民習慣音.md",
@@ -2898,9 +2610,7 @@
     "knowledge/Culture/八點檔.md",
     "knowledge/Culture/冬至.md",
     "knowledge/Culture/台灣YouTuber產業與文化.md",
-    "knowledge/Culture/台灣乖乖文化.md",
     "knowledge/Culture/台灣人小時候的英文名字.md",
-    "knowledge/Culture/台灣原住民族姓名.md",
     "knowledge/Culture/台灣吧.md",
     "knowledge/Culture/台灣外來語與語言接觸.md",
     "knowledge/Culture/台灣婚喪喜慶與人生禮俗.md",
@@ -2917,7 +2627,6 @@
     "knowledge/Culture/台灣製香文化與香腳原鄉.md",
     "knowledge/Culture/台灣諧音禁忌文化.md",
     "knowledge/Culture/台灣郵票.md",
-    "knowledge/Culture/噗浪Plurk.md",
     "knowledge/Culture/噶瑪蘭族.md",
     "knowledge/Culture/國立故宮博物院.md",
     "knowledge/Culture/基督教在台灣.md",
@@ -2925,7 +2634,6 @@
     "knowledge/Culture/媽祖與大道公的傳說.md",
     "knowledge/Culture/客家文化與語言.md",
     "knowledge/Culture/屏東黑鮪魚季.md",
-    "knowledge/Culture/巧固球.md",
     "knowledge/Culture/巴哈姆特.md",
     "knowledge/Culture/布袋戲.md",
     "knowledge/Culture/廟宇建築與對場作.md",
@@ -2971,7 +2679,6 @@
     "knowledge/Economy/八方雲集.md",
     "knowledge/Economy/勇鷹高教機.md",
     "knowledge/Economy/博客來.md",
-    "knowledge/Economy/台灣中小企業與隱形冠軍.md",
     "knowledge/Economy/台灣企業：中華電信.md",
     "knowledge/Economy/台灣企業：中鋼.md",
     "knowledge/Economy/台灣企業：仁寶電腦.md",
@@ -2984,23 +2691,15 @@
     "knowledge/Economy/台灣企業：宏達電.md",
     "knowledge/Economy/台灣企業：富邦金控.md",
     "knowledge/Economy/台灣企業：巨大機械.md",
-    "knowledge/Economy/台灣企業：廣達電腦.md",
-    "knowledge/Economy/台灣企業：日月光半導體.md",
     "knowledge/Economy/台灣企業：玉山金控.md",
-    "knowledge/Economy/台灣企業：瑞昱半導體.md",
     "knowledge/Economy/台灣企業：研華科技.md",
-    "knowledge/Economy/台灣企業：緯創資通.md",
     "knowledge/Economy/台灣企業：義美食品.md",
-    "knowledge/Economy/台灣企業：聯發科技.md",
-    "knowledge/Economy/台灣企業：聯華電子.md",
     "knowledge/Economy/台灣企業：華碩.md",
     "knowledge/Economy/台灣企業：遠東集團.md",
-    "knowledge/Economy/台灣企業：長春石化.md",
     "knowledge/Economy/台灣企業：長榮海運.md",
     "knowledge/Economy/台灣加密貨幣與虛擬資產.md",
     "knowledge/Economy/台灣動態設計產業.md",
     "knowledge/Economy/台灣動畫代工.md",
-    "knowledge/Economy/台灣國際貿易政策.md",
     "knowledge/Economy/台灣外貿與全球供應鏈.md",
     "knowledge/Economy/台灣循環經濟與資源再利用.md",
     "knowledge/Economy/台灣病.md",
@@ -3040,18 +2739,15 @@
     "knowledge/Food/台灣滷味.md",
     "knowledge/Food/台灣火鍋.md",
     "knowledge/Food/台灣番茄.md",
-    "knowledge/Food/台灣糕餅文化.md",
     "knowledge/Food/台灣醬料與調味.md",
     "knowledge/Food/吉古拉.md",
     "knowledge/Food/名間埔中茶.md",
-    "knowledge/Food/嘉義火雞肉飯.md",
     "knowledge/Food/嘉義白醋涼麵.md",
     "knowledge/Food/國際品牌在地化.md",
     "knowledge/Food/地瓜葉.md",
     "knowledge/Food/埔里紹興酒.md",
     "knowledge/Food/基隆乾麵早餐.md",
     "knowledge/Food/大麵羹.md",
-    "knowledge/Food/太陽餅.md",
     "knowledge/Food/宜蘭一串心.md",
     "knowledge/Food/屏東飯湯.md",
     "knowledge/Food/彈珠汽水.md",
@@ -3080,24 +2776,19 @@
     "knowledge/Food/阿婆鐵蛋.md",
     "knowledge/Food/飛魚.md",
     "knowledge/Food/高雄鍋燒意麵.md",
-    "knowledge/Food/鳳梨酥.md",
     "knowledge/Food/麻芛湯.md",
-    "knowledge/Food/黑松.md",
     "knowledge/Food/鼎泰豐.md",
     "knowledge/Food/龍岡米干.md",
     "knowledge/Geography/中和新蘆線.md",
     "knowledge/Geography/北捷環狀線.md",
     "knowledge/Geography/台北101.md",
     "knowledge/Geography/台灣地圖怎麼讀.md",
-    "knowledge/Geography/台灣島嶼地理特色與形成.md",
     "knowledge/Geography/台灣板塊運動與地震活動.md",
     "knowledge/Geography/台灣水庫與水資源管理.md",
     "knowledge/Geography/台灣河川系統與水文特色.md",
     "knowledge/Geography/台灣海岸地形與海洋地景.md",
     "knowledge/Geography/台灣溫泉地景.md",
     "knowledge/Geography/台灣生態多樣性熱點.md",
-    "knowledge/Geography/台灣農業地景與產業分布.md",
-    "knowledge/Geography/台灣都市發展與城鄉差距.md",
     "knowledge/Geography/地形與地質.md",
     "knowledge/Geography/大里杙老街.md",
     "knowledge/Geography/安坑輕軌.md",
@@ -3126,7 +2817,6 @@
     "knowledge/History/八仙塵爆.md",
     "knowledge/History/動保.md",
     "knowledge/History/台灣古蹟保存運動史.md",
-    "knowledge/History/台灣土地改革.md",
     "knowledge/History/台灣廣播史.md",
     "knowledge/History/台灣森林開發史.md",
     "knowledge/History/台灣糖業鐵路.md",
@@ -3154,16 +2844,12 @@
     "knowledge/History/體制內的獨立宣言.md",
     "knowledge/History/黑蝙蝠中隊.md",
     "knowledge/Lifestyle/LINE.md",
-    "knowledge/Lifestyle/保齡球.md",
     "knowledge/Lifestyle/偏鄉醫療.md",
     "knowledge/Lifestyle/全民健保.md",
     "knowledge/Lifestyle/分級醫療.md",
     "knowledge/Lifestyle/台北橋機車瀑布.md",
     "knowledge/Lifestyle/台灣YouBike文化與城市微交通革命.md",
     "knowledge/Lifestyle/台灣公園與日常休閒.md",
-    "knowledge/Lifestyle/台灣回收與資源循環文化.md",
-    "knowledge/Lifestyle/台灣機車文化.md",
-    "knowledge/Lifestyle/台灣騎樓文化與街景.md",
     "knowledge/Lifestyle/台灣髮型介紹.md",
     "knowledge/Lifestyle/台灣麻將與明星三缺一.md",
     "knowledge/Lifestyle/合作社.md",
@@ -3196,7 +2882,6 @@
     "knowledge/Music/合唱團.md",
     "knowledge/Music/告五人.md",
     "knowledge/Music/拍謝少年.md",
-    "knowledge/Music/濁水溪公社.md",
     "knowledge/Music/茄子蛋.md",
     "knowledge/Music/農村武裝青年.md",
     "knowledge/Music/那卡西.md",
@@ -3212,9 +2897,7 @@
     "knowledge/Nature/台灣海洋生態.md",
     "knowledge/Nature/台灣海洋生態與珊瑚礁保育.md",
     "knowledge/Nature/台灣溫泉與地熱.md",
-    "knowledge/Nature/台灣獼猴.md",
     "knowledge/Nature/台灣石虎保育.md",
-    "knowledge/Nature/台灣高山生態系與冰河孑遺.md",
     "knowledge/Nature/台灣鳥類窗殺議題.md",
     "knowledge/Nature/國家公園.md",
     "knowledge/Nature/梅雨.md",
@@ -3226,11 +2909,7 @@
     "knowledge/Nature/蘭嶼生態系.md",
     "knowledge/Nature/諸羅樹蛙.md",
     "knowledge/Nature/黑面琵鷺.md",
-    "knowledge/People/Hello-Nico.md",
-    "knowledge/People/Ray.md",
-    "knowledge/People/VH.md",
     "knowledge/People/三宅清子.md",
-    "knowledge/People/伍佰.md",
     "knowledge/People/何飛鵬.md",
     "knowledge/People/傅兆玄.md",
     "knowledge/People/傅崐萁.md",
@@ -3250,12 +2929,10 @@
     "knowledge/People/孫燕姿.md",
     "knowledge/People/安芝儇.md",
     "knowledge/People/尼克星.md",
-    "knowledge/People/席慕蓉.md",
     "knowledge/People/廖國翔.md",
     "knowledge/People/廖瓊枝.md",
     "knowledge/People/廖鴻基.md",
     "knowledge/People/張志祺.md",
-    "knowledge/People/張惠妹.md",
     "knowledge/People/張明正.md",
     "knowledge/People/張艾嘉.md",
     "knowledge/People/徐佳瑩.md",
@@ -3269,7 +2946,6 @@
     "knowledge/People/朱經武.md",
     "knowledge/People/朴旻曙.md",
     "knowledge/People/朴星垠.md",
-    "knowledge/People/李仙得.md",
     "knowledge/People/李國修.md",
     "knowledge/People/李多慧.md",
     "knowledge/People/李昂.md",
@@ -3288,7 +2964,6 @@
     "knowledge/People/林書豪.md",
     "knowledge/People/林百里.md",
     "knowledge/People/林義傑.md",
-    "knowledge/People/林義雄.md",
     "knowledge/People/楊丞琳.md",
     "knowledge/People/楊勇緯.md",
     "knowledge/People/楊右任.md",
@@ -3308,17 +2983,13 @@
     "knowledge/People/盧廣仲.md",
     "knowledge/People/盧彥勳.md",
     "knowledge/People/盧秀燕.md",
-    "knowledge/People/童子賢.md",
     "knowledge/People/翁啟惠.md",
-    "knowledge/People/范曉萱.md",
     "knowledge/People/莊智淵.md",
     "knowledge/People/莊朱玉女.md",
     "knowledge/People/葉丙成.md",
     "knowledge/People/蔡依林.md",
-    "knowledge/People/蔡健雅.md",
     "knowledge/People/蔡衍明.md",
     "knowledge/People/蔡阿信.md",
-    "knowledge/People/蔡阿嘎.md",
     "knowledge/People/蔣為文.md",
     "knowledge/People/蕭敬騰.md",
     "knowledge/People/蕭煌奇.md",
@@ -3335,17 +3006,13 @@
     "knowledge/People/邊荷律.md",
     "knowledge/People/邱繼弘.md",
     "knowledge/People/邵友濂.md",
-    "knowledge/People/郭台銘.md",
     "knowledge/People/郭婞淳.md",
     "knowledge/People/郭廷亮.md",
     "knowledge/People/郭正光.md",
     "knowledge/People/郭泓志.md",
     "knowledge/People/郭金發.md",
-    "knowledge/People/鄧麗君.md",
     "knowledge/People/鄭兆村.md",
-    "knowledge/People/鄭宜農.md",
     "knowledge/People/鄭文琦.md",
-    "knowledge/People/鄭麗文.md",
     "knowledge/People/酷的夢.md",
     "knowledge/People/金針菇.md",
     "knowledge/People/鈕承澤.md",
@@ -3355,18 +3022,13 @@
     "knowledge/People/阿翰.md",
     "knowledge/People/陳俊良.md",
     "knowledge/People/陳偉殷.md",
-    "knowledge/People/陳士駿.md",
     "knowledge/People/陳建仁.md",
-    "knowledge/People/陳昇.md",
     "knowledge/People/陳玉勳.md",
     "knowledge/People/陽岱鋼.md",
-    "knowledge/People/韓國瑜.md",
     "knowledge/People/顏水龍.md",
     "knowledge/People/顏睿軍.md",
     "knowledge/People/高俊明.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/魏德聖.md",
-    "knowledge/People/魚條.md",
     "knowledge/People/麟洋配.md",
     "knowledge/People/黃光雄.md",
     "knowledge/People/黃國珍.md",
@@ -3412,7 +3074,6 @@
     "knowledge/Society/台北鼠患.md",
     "knowledge/Society/台灣人在中國.md",
     "knowledge/Society/台灣偏鄉教育.md",
-    "knowledge/Society/台灣全齡共融旅遊與生活文化.md",
     "knowledge/Society/台灣公共衛生與防疫體系.md",
     "knowledge/Society/台灣原住民族土地正義與傳統領域.md",
     "knowledge/Society/台灣原住民族教育與語言復振的交界.md",
@@ -3425,7 +3086,6 @@
     "knowledge/Society/台灣志工文化與公益參與.md",
     "knowledge/Society/台灣拔河.md",
     "knowledge/Society/台灣捐血.md",
-    "knowledge/Society/台灣政治環境與選舉制度.md",
     "knowledge/Society/台灣教師的管教困境.md",
     "knowledge/Society/台灣斜槓世代.md",
     "knowledge/Society/台灣有哪些動物園.md",
@@ -3445,7 +3105,6 @@
     "knowledge/Society/台灣青年的生涯迷航.md",
     "knowledge/Society/名間焚化爐.md",
     "knowledge/Society/哈哈台.md",
-    "knowledge/Society/國中會考.md",
     "knowledge/Society/地震.md",
     "knowledge/Society/學測.md",
     "knowledge/Society/學習貧窮.md",
@@ -3459,7 +3118,6 @@
     "knowledge/Society/檳榔.md",
     "knowledge/Society/沃草.md",
     "knowledge/Society/法輪功在台灣.md",
-    "knowledge/Society/為台灣而教TFT.md",
     "knowledge/Society/環保與永續發展.md",
     "knowledge/Society/生成式AI與台灣的資訊戰.md",
     "knowledge/Society/疊杯.md",
@@ -3467,7 +3125,6 @@
     "knowledge/Society/統戰團.md",
     "knowledge/Society/自助餐阿姨的謎之目測精算能力.md",
     "knowledge/Society/臺灣大百科全書.md",
-    "knowledge/Society/認知作戰.md",
     "knowledge/Society/身心障礙者.md",
     "knowledge/Society/都市更新爭議.md",
     "knowledge/Society/鐵皮屋.md",
@@ -3476,14 +3133,11 @@
     "knowledge/Society/颱風假.md",
     "knowledge/Society/馬英九迷因.md",
     "knowledge/Technology/AIPC供應鏈.md",
-    "knowledge/Technology/AI人工智慧產業.md",
     "knowledge/Technology/AI隱私與個資.md",
     "knowledge/Technology/Facebook.md",
     "knowledge/Technology/IG.md",
-    "knowledge/Technology/PTT批踢踢.md",
     "knowledge/Technology/SEMICON國際半導體展.md",
     "knowledge/Technology/TAIDE.md",
-    "knowledge/Technology/Threads在台灣.md",
     "knowledge/Technology/ai-generated-video.md",
     "knowledge/Technology/iPAS與AI人才認證.md",
     "knowledge/Technology/健保資料.md",
@@ -3498,13 +3152,11 @@
     "knowledge/Technology/台灣機器人產業.md",
     "knowledge/Technology/台灣玩家的瘋狂時刻.md",
     "knowledge/Technology/台灣自行車產業.md",
-    "knowledge/Technology/台灣軟體產業發展.md",
     "knowledge/Technology/台灣開源精神.md",
     "knowledge/Technology/台語AI.md",
     "knowledge/Technology/國家文化記憶庫.md",
     "knowledge/Technology/均一教育平台.md",
     "knowledge/Technology/少子化的科技解方.md",
-    "knowledge/Technology/數位身分證與數位政府.md",
     "knowledge/Technology/活俠傳.md",
     "knowledge/Technology/海底電纜.md",
     "knowledge/Technology/海溝遊戲.md",
@@ -3512,7 +3164,6 @@
     "knowledge/Technology/第二大腦在台灣.md",
     "knowledge/Technology/維基百科.md",
     "knowledge/Technology/蕃薯藤.md",
-    "knowledge/Technology/赤燭遊戲.md",
     "knowledge/Technology/造山者之後.md",
     "knowledge/Technology/開源社群與g0v.md",
     "knowledge/Technology/電子商務與數位支付生態系.md",
@@ -3540,10 +3191,10 @@
       "f": 0
     },
     "knowledge/About/台灣官方網站資源重寫.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -3750,10 +3401,10 @@
       "f": 0
     },
     "knowledge/Art/台灣水彩畫的百年流變.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -3770,10 +3421,10 @@
       "f": 0
     },
     "knowledge/Art/台灣現代詩.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -3960,10 +3611,10 @@
       "f": 0
     },
     "knowledge/Art/當代藝術.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -4129,6 +3780,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Art/雲門舞集.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Art/首映創意.md": {
       "c": "none",
       "cr": false,
@@ -4220,20 +3881,20 @@
       "f": 0
     },
     "knowledge/Culture/中秋.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
     },
     "knowledge/Culture/中華職棒.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 2,
       "d": 2,
@@ -4262,8 +3923,8 @@
     "knowledge/Culture/人間雜誌.md": {
       "c": "none",
       "cr": false,
-      "i": 0,
-      "il": 0,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -4362,8 +4023,8 @@
     "knowledge/Culture/原住民神話.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -4400,10 +4061,10 @@
       "f": 0
     },
     "knowledge/Culture/台灣乖乖文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -4450,10 +4111,10 @@
       "f": 0
     },
     "knowledge/Culture/台灣原住民族姓名.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -4679,6 +4340,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/台灣的尾牙.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Culture/台灣綜藝.md": {
       "c": "local",
       "cr": true,
@@ -4820,8 +4491,8 @@
       "f": 0
     },
     "knowledge/Culture/噗浪Plurk.md": {
-      "c": "none",
-      "cr": false,
+      "c": "local",
+      "cr": true,
       "i": 0,
       "il": 0,
       "ir": 0,
@@ -4960,10 +4631,10 @@
       "f": 0
     },
     "knowledge/Culture/巧固球.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -5360,10 +5031,10 @@
       "f": 0
     },
     "knowledge/Culture/菜市場名.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -5860,10 +5531,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣中小企業與隱形冠軍.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -5950,10 +5621,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：和碩聯合.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6030,20 +5701,20 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：廣達電腦.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
     },
     "knowledge/Economy/台灣企業：日月光半導體.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6060,10 +5731,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：瑞昱半導體.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6090,10 +5761,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：緯創資通.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6110,20 +5781,20 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：聯發科技.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
     },
     "knowledge/Economy/台灣企業：聯華電子.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6150,8 +5821,8 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：長春石化.md": {
-      "c": "none",
-      "cr": false,
+      "c": "local",
+      "cr": true,
       "i": 0,
       "il": 0,
       "ir": 0,
@@ -6230,10 +5901,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣國際貿易政策.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6892,8 +6563,8 @@
     "knowledge/Food/台灣早餐文化.md": {
       "c": "local",
       "cr": true,
-      "i": 7,
-      "il": 7,
+      "i": 10,
+      "il": 10,
       "ir": 0,
       "m": 3,
       "d": 2,
@@ -7000,10 +6671,10 @@
       "f": 0
     },
     "knowledge/Food/台灣糕餅文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7062,8 +6733,8 @@
     "knowledge/Food/台灣鹽酥雞.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7110,10 +6781,10 @@
       "f": 0
     },
     "knowledge/Food/嘉義火雞肉飯.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7220,10 +6891,10 @@
       "f": 0
     },
     "knowledge/Food/太陽餅.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7432,8 +7103,8 @@
     "knowledge/Food/牛肉湯.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7464,6 +7135,16 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Food/甜不辣.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7568,6 +7249,16 @@
       "m": 4,
       "d": 4,
       "f": 0
+    },
+    "knowledge/Food/薑母鴨與冬令進補.md": {
+      "c": "local",
+      "cr": true,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 2
     },
     "knowledge/Food/蘋果西打.md": {
       "c": "local",
@@ -7689,6 +7380,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Food/鐵窗牌美食.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Food/阿婆鐵蛋.md": {
       "c": "none",
       "cr": false,
@@ -7722,8 +7423,8 @@
     "knowledge/Food/飯糰.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 4,
       "d": 4,
@@ -7780,10 +7481,10 @@
       "f": 0
     },
     "knowledge/Food/鳳梨酥.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7810,10 +7511,10 @@
       "f": 0
     },
     "knowledge/Food/黑松.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8030,10 +7731,10 @@
       "f": 0
     },
     "knowledge/Geography/台灣島嶼地理特色與形成.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8110,20 +7811,20 @@
       "f": 0
     },
     "knowledge/Geography/台灣農業地景與產業分布.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
     },
     "knowledge/Geography/台灣都市發展與城鄉差距.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8142,8 +7843,8 @@
     "knowledge/Geography/嘉義市.md": {
       "c": "local",
       "cr": true,
-      "i": 8,
-      "il": 8,
+      "i": 7,
+      "il": 7,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8199,6 +7900,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/墾丁.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/士林.md": {
       "c": "local",
       "cr": true,
@@ -8234,6 +7945,16 @@
       "cr": true,
       "i": 6,
       "il": 6,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/太魯閣國家公園.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8579,6 +8300,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Geography/綠島.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Geography/縱貫鐵路.md": {
       "c": "none",
       "cr": false,
@@ -8635,6 +8366,16 @@
       "i": 2,
       "il": 0,
       "ir": 2,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/蘭嶼.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -8704,6 +8445,16 @@
       "cr": true,
       "i": 6,
       "il": 6,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Geography/阿里山.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -9192,8 +8943,8 @@
     "knowledge/History/台海危機與兩岸關係發展.md": {
       "c": "local",
       "cr": true,
-      "i": 0,
-      "il": 0,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -9230,10 +8981,10 @@
       "f": 0
     },
     "knowledge/History/台灣土地改革.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10620,10 +10371,10 @@
       "f": 0
     },
     "knowledge/Lifestyle/保齡球.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10730,10 +10481,10 @@
       "f": 0
     },
     "knowledge/Lifestyle/台灣回收與資源循環文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10780,10 +10531,10 @@
       "f": 0
     },
     "knowledge/Lifestyle/台灣機車文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10832,11 +10583,11 @@
     "knowledge/Lifestyle/台灣郵政.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 0,
-      "ir": 2,
-      "m": 0,
-      "d": 0,
+      "i": 5,
+      "il": 5,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Lifestyle/台灣醫療與全民健保.md": {
@@ -10850,10 +10601,10 @@
       "f": 1
     },
     "knowledge/Lifestyle/台灣騎樓文化與街景.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10862,8 +10613,8 @@
     "knowledge/Lifestyle/台灣高鐵.md": {
       "c": "local",
       "cr": true,
-      "i": 4,
-      "il": 4,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -10910,11 +10661,11 @@
       "f": 0
     },
     "knowledge/Lifestyle/吉祥物.md": {
-      "c": "none",
-      "cr": false,
-      "i": 6,
-      "il": 0,
-      "ir": 6,
+      "c": "local",
+      "cr": true,
+      "i": 7,
+      "il": 7,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -10940,10 +10691,10 @@
       "f": 0
     },
     "knowledge/Lifestyle/夜生活與KTV文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -11212,8 +10963,8 @@
     "knowledge/Music/交工樂隊.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 2,
+      "i": 5,
+      "il": 5,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -11490,10 +11241,10 @@
       "f": 0
     },
     "knowledge/Music/濁水溪公社.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -11750,10 +11501,10 @@
       "f": 0
     },
     "knowledge/Nature/台灣獼猴.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -11820,10 +11571,10 @@
       "f": 0
     },
     "knowledge/Nature/台灣高山生態系與冰河孑遺.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -11920,10 +11671,10 @@
       "f": 0
     },
     "knowledge/Nature/特有種.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -12100,14 +11851,14 @@
       "f": 0
     },
     "knowledge/People/Hello-Nico.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
-      "f": 0
+      "f": 2
     },
     "knowledge/People/Howhow.md": {
       "c": "local",
@@ -12130,20 +11881,20 @@
       "f": 0
     },
     "knowledge/People/Ray.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
     },
     "knowledge/People/VH.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -12190,10 +11941,10 @@
       "f": 0
     },
     "knowledge/People/伍佰.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -12229,6 +11980,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/余光中.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/People/余清芳.md": {
       "c": "none",
       "cr": false,
@@ -12242,8 +12003,8 @@
     "knowledge/People/侯孝賢.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -12640,14 +12401,14 @@
       "f": 0
     },
     "knowledge/People/囧星人.md": {
-      "c": "none",
-      "cr": false,
-      "i": 1,
-      "il": 0,
-      "ir": 1,
-      "m": 0,
-      "d": 0,
-      "f": 0
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 2
     },
     "knowledge/People/壞特.md": {
       "c": "local",
@@ -12810,10 +12571,10 @@
       "f": 0
     },
     "knowledge/People/席慕蓉.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -12899,6 +12660,16 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/People/張又升.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/People/張峻.md": {
       "c": "none",
       "cr": false,
@@ -12940,10 +12711,10 @@
       "f": 1
     },
     "knowledge/People/張惠妹.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 6,
+      "il": 6,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13162,8 +12933,8 @@
     "knowledge/People/明華園.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 2,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13269,6 +13040,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/朱銘.md": {
+      "c": "local",
+      "cr": true,
+      "i": 6,
+      "il": 6,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/People/朴旻曙.md": {
       "c": "none",
       "cr": false,
@@ -13292,8 +13073,8 @@
     "knowledge/People/李仙得.md": {
       "c": "none",
       "cr": false,
-      "i": 0,
-      "il": 0,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13732,18 +13513,18 @@
     "knowledge/People/林郁婷.md": {
       "c": "local",
       "cr": true,
-      "i": 4,
-      "il": 4,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 2,
       "d": 1,
       "f": 0
     },
     "knowledge/People/林青霞.md": {
-      "c": "none",
-      "cr": false,
-      "i": 1,
-      "il": 1,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13782,8 +13563,8 @@
     "knowledge/People/桂綸鎂.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -13849,6 +13630,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/楊牧.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/People/楊維哲.md": {
       "c": "local",
       "cr": true,
@@ -13864,6 +13655,16 @@
       "cr": true,
       "i": 2,
       "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/People/楊英風.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14220,10 +14021,10 @@
       "f": 0
     },
     "knowledge/People/童子賢.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14350,10 +14151,10 @@
       "f": 0
     },
     "knowledge/People/范曉萱.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14450,10 +14251,10 @@
       "f": 0
     },
     "knowledge/People/蔡健雅.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14540,8 +14341,8 @@
       "f": 0
     },
     "knowledge/People/蔡阿嘎.md": {
-      "c": "none",
-      "cr": false,
+      "c": "local",
+      "cr": true,
       "i": 0,
       "il": 0,
       "ir": 0,
@@ -14610,10 +14411,10 @@
       "f": 2
     },
     "knowledge/People/蕭上農.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14812,8 +14613,8 @@
     "knowledge/People/豬哥亮.md": {
       "c": "local",
       "cr": true,
-      "i": 1,
-      "il": 1,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -14980,10 +14781,10 @@
       "f": 0
     },
     "knowledge/People/郭台銘.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15070,10 +14871,10 @@
       "f": 0
     },
     "knowledge/People/鄧麗君.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15100,10 +14901,10 @@
       "f": 0
     },
     "knowledge/People/鄭宜農.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15160,10 +14961,10 @@
       "f": 0
     },
     "knowledge/People/鄭麗文.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15350,10 +15151,10 @@
       "f": 0
     },
     "knowledge/People/陳士駿.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15450,10 +15251,10 @@
       "f": 0
     },
     "knowledge/People/陳昇.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15470,10 +15271,10 @@
       "f": 0
     },
     "knowledge/People/陳樹菊.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15600,10 +15401,10 @@
       "f": 0
     },
     "knowledge/People/韓國瑜.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15700,10 +15501,10 @@
       "f": 0
     },
     "knowledge/People/魏哲家.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -15730,10 +15531,10 @@
       "f": 0
     },
     "knowledge/People/魚條.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -16291,9 +16092,9 @@
     },
     "knowledge/Society/2014台北捷運隨機殺人事件.md": {
       "c": "local",
-      "cr": false,
-      "i": 2,
-      "il": 2,
+      "cr": true,
+      "i": 6,
+      "il": 6,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -16530,10 +16331,10 @@
       "f": 0
     },
     "knowledge/Society/台灣全齡共融旅遊與生活文化.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -16710,10 +16511,10 @@
       "f": 0
     },
     "knowledge/Society/台灣政治環境與選舉制度.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 6,
+      "il": 6,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -16990,10 +16791,10 @@
       "f": 0
     },
     "knowledge/Society/台灣邦交國與國際外交.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17080,10 +16881,10 @@
       "f": 0
     },
     "knowledge/Society/國中會考.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17101,12 +16902,12 @@
     },
     "knowledge/Society/國定假日.md": {
       "c": "local",
-      "cr": false,
-      "i": 5,
-      "il": 5,
+      "cr": true,
+      "i": 7,
+      "il": 7,
       "ir": 0,
-      "m": 5,
-      "d": 4,
+      "m": 1,
+      "d": 1,
       "f": 0
     },
     "knowledge/Society/國立臺灣歷史博物館.md": {
@@ -17212,8 +17013,8 @@
     "knowledge/Society/居住正義.md": {
       "c": "local",
       "cr": false,
-      "i": 1,
-      "il": 1,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17432,8 +17233,8 @@
     "knowledge/Society/為台灣而教TFT.md": {
       "c": "none",
       "cr": false,
-      "i": 0,
-      "il": 0,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17509,11 +17310,21 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/科技監控與電子腳鐐.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Society/移工.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 2,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17590,10 +17401,10 @@
       "f": 4
     },
     "knowledge/Society/認知作戰.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17750,10 +17561,10 @@
       "f": 0
     },
     "knowledge/Technology/AI人工智慧產業.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17794,6 +17605,16 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Technology/BlueUASClearedList台灣廠商.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17840,10 +17661,10 @@
       "f": 1
     },
     "knowledge/Technology/PTT批踢踢.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -17880,13 +17701,13 @@
       "f": 0
     },
     "knowledge/Technology/Threads在台灣.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
-      "m": 4,
-      "d": 2,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Technology/ai-generated-video.md": {
@@ -18069,6 +17890,16 @@
       "d": 0,
       "f": 1
     },
+    "knowledge/Technology/台灣各大技術Conference.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Technology/台灣太空產業發展.md": {
       "c": "none",
       "cr": false,
@@ -18210,10 +18041,10 @@
       "f": 0
     },
     "knowledge/Technology/台灣軟體產業發展.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -18370,10 +18201,10 @@
       "f": 0
     },
     "knowledge/Technology/數位身分證與數位政府.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -18480,10 +18311,10 @@
       "f": 0
     },
     "knowledge/Technology/赤燭遊戲.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
