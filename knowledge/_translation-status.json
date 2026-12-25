@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T01:32:15+08:00",
-    "zhCommitHead": "770a4bdcee",
+    "lastUpdated": "2026-12-26T01:33:03+08:00",
+    "zhCommitHead": "1f175bd986",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1526,
-        "fresh": 1027,
-        "stale": 265,
+        "fresh": 1028,
+        "stale": 264,
         "metadata_stale": 28,
         "missing": 206,
         "orphan": 0
@@ -23784,8 +23784,8 @@
           "sourceContentHash": "sha256:e7c2347e5ae3dc52",
           "sourceBodyHash": "sha256:b9be1fa74d444c88",
           "translatedAt": "2026-12-25T15:43:15.248120+00:00",
-          "translationLastCommit": "18d359e3",
-          "translationLastModified": "2026-12-09T10:07:27+08:00",
+          "translationLastCommit": "1f175bd9",
+          "translationLastModified": "2026-12-26T01:32:15+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 50688,
@@ -56060,19 +56060,19 @@
         "ru": {
           "path": "ru/Art/century-of-taiwanese-watercolor-painting.md",
           "translatedFrom": "Art/台灣水彩畫的百年流變.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:0b51fe43b7a1bf00",
-          "sourceBodyHash": "sha256:de90bfe09eb0461c",
-          "translatedAt": "2026-11-04T18:05:20.141125+00:00",
+          "sourceCommitSha": "9c172c2d94",
+          "sourceContentHash": "sha256:0c3cc2da89e9ff37",
+          "sourceBodyHash": "sha256:fbee196c93fff505",
+          "translatedAt": "2026-12-25T17:22:12.975420+00:00",
           "translationLastCommit": "e7fe0c6a",
           "translationLastModified": "2026-11-05T02:53:47+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 24797,
+          "footnoteDefs": 64,
+          "bytes": 87583,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (64→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Art/century-of-taiwanese-watercolor-painting.md",
