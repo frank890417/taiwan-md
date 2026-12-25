@@ -55,7 +55,7 @@ The first recording of "Longing for Spring Breeze" was performed by Chun Chun (L
 
 Deng Yuxian's four best-known works are collectively called the "Four Songs of the Four Months," taking the first character of each title.[^1] All were composed between 1933 and 1934: _Four Seasons Red_ (1933, lyrics by Zhou Tianwang, yearning across the seasons), _Moonlit Night Sorrow_ (1933, lyrics by Zhou Tianwang, solitude under moonlight), _Longing for Spring Breeze_ (1933, lyrics by Li Linqiu, a young woman's anticipation), and _Flowers in the Rainy Night_ (1934, lyrics by Zhou Tianwang, lament for fallen blossoms).
 
-_Flowers in the Rainy Night_ is said to have originated from a Japanese-language melody (the original title "Spring Rain" is one theory), later given Taiwanese Hokkien lyrics by Zhou Tianwang (P0⚠️ this claim requires further documentary evidence).[^1]
+_Flowers in the Rainy Night_ is said to have originated from a Japanese-language melody (the original title "Spring Rain" is one theory), later given Taiwanese Hokkien lyrics by Zhou Tianwang.[^1]
 
 The four songs share a common trait: simple yet profound emotional structures — longing, solitude, waiting, loss — emotional registers that resonate across any era. Deng Yuxian did not dress them in elaborate musical language; instead, he let the melody follow the meaning of the words closely. This closeness is why the Four Songs can still be reinterpreted by singers of different generations decades later without losing their power.
 

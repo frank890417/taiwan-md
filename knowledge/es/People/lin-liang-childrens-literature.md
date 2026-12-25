@@ -186,7 +186,7 @@ Escribió hasta su última semana. Escribió hasta el punto de permitir que su *
 
 📝 **Nota del curador:** La razón del galardón otorgado por el Consejo Nacional para las Artes y la Cultura en la 16.ª edición del Premio Nacional de Artes y Literatura en 2012 fue muy precisa[^37]: «Creación continua durante 60 años, con obras que poseen logros excepcionales y acumulativos; contribución pionera y original a la literatura infantil. El lenguaje de sus obras es libre y vivaz, tejiendo textos con una estética única de sencillez, moldeando un estilo artístico armonioso y cálido». Estas palabras parecen escritas para Lin Liang, pero también para todo el periodo en que la literatura infantil en la Taiwán de la posguerra pasó de la nada a la existencia.
 
-🧬 _Este artículo EVOLVE de la versión inicial de idlccp del 2026-03-27, reescrita tras incluir la investigación completa de la Etapa 1 (22 WebSearch + 11 WebFetch, [informe de investigación](../../reports/research/2026-04/林良.md)). La escena a orillas del río Jiulong, las citas verbatim sobre el arte del lenguaje sencillo, la escena de la hija transcribiendo y su última obra 〈El pequeño cuervo pasa el invierno〉 han sido añadidas gracias a esta investigación._
+
 
 **Lecturas adicionales**:
 

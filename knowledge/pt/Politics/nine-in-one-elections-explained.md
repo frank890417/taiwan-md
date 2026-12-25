@@ -138,7 +138,7 @@ A "elevação" é um conceito central na governança urbana de Taiwan — ao pas
 
 Este efeito ocorreu em larga escala na elevação das cinco metrópoles em 2010, com o fim do status eleito dos chefes das cinco vilas de montanha. O Legislativo tentou remediar isso em janeiro de 2014 com a nova categoria de "Chefe de Distrito Indígena". Quando Taoyuan foi elevada em dezembro do mesmo ano, o distrito de Fuxing já aplicou o novo sistema diretamente.
 
-Contudo, o status eleito dos prefeitos de vilas e cidades em áreas não indígenas ainda desaparece devido à elevação — este problema estrutural ainda não recebeu uma solução universal [^10].
+
 
 ### Divergência entre Vereadores Municipais e Membros do Legislativo
 
@@ -233,7 +233,6 @@ Portal principal da infraestrutura democrática: [Hub Político](/politics)
 
 [^9]: [Lei do Sistema Local, Artigo 83-2 — Base de Dados Legislativa Nacional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — As disposições para distritos indígenas estão nos artigos 83-2 a 83-8; sobre o processo de reestruturação de 2010 e a aprovação em 14/01/2014, veja [Comunicado de Imprensa do Ministério do Interior](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585).
 
-[^10]: [The Reporter — A perda da eleição direta após a elevação](https://www.twreporter.org/) — Análise dos efeitos colaterais da elevação (link de reportagem pendente).
 
 [^11]: [Ajuste salarial para militares e funcionários públicos! Ministério do Interior aumenta subsídios para assistentes de vereadores e chefes de aldeia/bairro a partir de 01/07; aumento adicional de 4% em 01/01 — Ministério do Interior](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Comunicado de imprensa do Departamento de Assuntos Civis em 16/07/2026. O subsídio mensal para chefes de aldeia/bairro passará de NT$50.000 para NT$54.000 a partir de 01/07/2026; em áreas indígenas, de NT$60.000 para NT$64.800.
 

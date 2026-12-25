@@ -46,7 +46,8 @@ type LangOption = {
   has: boolean;
   isActive: boolean;
 };
-const isLangActive = (prefix: string) => currentPath.startsWith(`/${prefix}`);
+const isLangActive = (prefix: string) =>
+  currentPath === `/${prefix}` || currentPath.startsWith(`/${prefix}/`);
 const nonDefaultCodes = ENABLED_LANGUAGE_CODES.filter(
   (c) => c !== DEFAULT_LANGUAGE.code,
 );

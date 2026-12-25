@@ -77,9 +77,9 @@ Năm 1994, Chu Thiên Văn xuất bản tiểu thuyết dài 《Hoang Nhân Thư
 
 ## Gần đây: Hầu Hiếu Hiền mắc chứng Alzheimer và 《Nguyện Vị Yang》
 
-Hầu Hiếu Hiền xác nhận mắc chứng Alzheimer (P0⚠️ thời gian xác nhận chờ kiểm tra chính xác) [^5], không còn sáng tác phim mới. [^5] Xung quanh công việc bảo tồn ký ức sau đó, kế hoạch liên quan đến phim tài liệu ghi chép Hầu Hiếu Hiền 《Nguyện Vị Yang》 được推進.
+Hầu Hiếu Hiền xác nhận mắc chứng Alzheimer [^5], không còn sáng tác phim mới. [^5] Xung quanh công việc bảo tồn ký ức sau đó, kế hoạch liên quan đến phim tài liệu ghi chép Hầu Hiếu Hiền 《Nguyện Vị Yang》 được推進.
 
-Chu Thiên Văn cũng có tác phẩm đạo diễn đầu tiên 《Tìm Thần Sông》 (P0⚠️ chi tiết chờ xác nhận). [^5]
+Chu Thiên Văn cũng có tác phẩm đạo diễn đầu tiên 《Tìm Thần Sông》. [^5]
 
 Sau khi bệnh của Hầu Hiếu Hiền được chẩn đoán, Chu Thiên Văn tận lực ghi chép và bảo tồn mối quan hệ đối tác sáng tác kéo dài bốn mươi năm này. Cô từng chia sẻ trong phỏng vấn, sự hợp tác với Hầu Hiếu Hiền từ chưa bao giờ là một bên "phục vụ" bên kia, mà là hai hệ thống ngôn ngữ cộng hưởng trong cùng một tác phẩm.
 

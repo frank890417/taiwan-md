@@ -90,7 +90,7 @@ Tras el 28 de febrero, el terror no cesó.
 
 En los primeros cinco años de la década de 1950, entre 4 000 y 5 000 personas fueron ejecutadas en Taiwán, y más de 8 000 recibieron sentencias de diez años a cadena perpetua. Las víctimas tenían entre 17 y 84 años; aproximadamente el 60 % eran locales y el 40 % procedentes del continente, aunque la proporción de víctimas continentales era mayor porque representaban solo el 15 % de la población total. (Fuente: artículo de Wikipedia sobre el periodo de terror blanco de Taiwán, citando la “Fundación de compensación por juicios indebidos de rebelión y espionaje durante la era de la ley marcial”)[^2]
 
-Un estudio del foro “Think Taiwan” señala que Chiang Kai-shek actuó como “juez supremo” en los juicios políticos[^15]; los servicios de inteligencia presentaban los casos y él decidía la vida o muerte. Con la “Disposición temporal de movilización y supresión” de 1948 congeló la Constitución y, mediante la ley marcial, la “Ley de castigo de la rebelión” y la “Ordenanza de supresión de espías”, construyó un aparato de terror bajo la bandera del anticomunismo.
+los servicios de inteligencia presentaban los casos y él decidía la vida o muerte. Con la “Disposición temporal de movilización y supresión” de 1948 congeló la Constitución y, mediante la ley marcial, la “Ley de castigo de la rebelión” y la “Ordenanza de supresión de espías”, construyó un aparato de terror bajo la bandera del anticomunismo.
 
 Los últimos presos políticos de cadena perpetua de los años 50, Lin Shu‑yang y Li Jin‑mu, fueron liberados solo en 1984 después de cumplir 34 años y 6 meses de cárcel.[^11]
 
@@ -259,4 +259,3 @@ Sus estatuas están siendo retiradas. Pero los caminos, las escuelas y las herid
 
 [^14]: [How Taiwan's Authoritarian Past Shapes Its Security Politics Today](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Fuente pendiente (foro “Think Taiwan”)

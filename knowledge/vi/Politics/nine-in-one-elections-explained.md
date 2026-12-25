@@ -138,7 +138,7 @@ Cấu trúc Chín trong Một nhìn có vẻ tự nhiên, nhưng thực tế ẩ
 
 Tác dụng phụ này đã xảy ra trên quy mô lớn lần đầu tiên khi Ngũ đô nâng cấp năm 2010, khiến địa vị bầu dân cử của các Trưởng hương tại năm hương miền núi (Ô Lai, Hòa Bình, Na Mã Hạ, Đào Nguyên, Mậu Lâm) bị mất đi. Vào tháng 1 năm 2014, Quốc hội đã thông qua bản sửa đổi 《Luật Hệ thống Địa phương》 để thiết lập chức "Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương" nhằm khắc phục. Cùng năm đó, khi Đào Viên nâng cấp vào tháng 12, hương Phục Hưng đã áp dụng ngay chế độ mới mà không trải qua giai đoạn Trưởng khu vực do bổ nhiệm.
 
-Tuy nhiên, địa vị dân cử của các Thị trưởng/Trưởng thị trấn tại vùng đồng bằng cho đến nay vẫn bị mất đi do quá trình nâng cấp — vấn đề cấu trúc này vẫn chưa được khắc phục một cách phổ biến [^10].
+
 
 ### Sự khác biệt chế độ giữa Nghị sĩ đô thị trực thuộc trung ương và Ủy viên Lập pháp
 
@@ -233,7 +233,6 @@ Cổng thông tin tổng hợp về hạ tầng dân chủ: [Chính trị Hub](/
 
 [^9]: [Điều 83-2 Luật Hệ thống Địa phương — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Quy định về khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương nằm từ Điều 83-2 đến 83-8; quá trình cải chế năm hương miền núi năm 2010 và việc thông qua lần ba vào ngày 14 tháng 1 năm 2014, xem [Thông cáo báo chí của Bộ Nội vụ](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585).
 
-[^10]: [The Reporter — Sự mất mát dân cử sau khi nâng cấp](https://www.twreporter.org/) — Phân tích tác dụng phụ của việc nâng cấp (Liên kết báo cáo cụ thể đang được bổ sung).
 
 [^11]: [Điều chỉnh lương cho quân đội, công chức và giáo viên! Bộ Nội vụ tăng trợ cấp cho trợ lý nghị sĩ và Trưởng thôn/lý có hiệu lực từ 1/7, sẽ tăng thêm 4% vào ngày đầu năm tới — Bộ Nội vụ](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Thông cáo báo chí của Cục Dân chính, Bộ Nội vụ ngày 16 tháng 7 năm 2026. Trợ cấp công việc cho Trưởng thôn/lý từ ngày 1 tháng 7 năm 2026 sẽ tăng từ 50,000 Đài tệ lên 54,000 Đài tệ; tại các khu vực bản địa, mức 60,000 Đài tệ sẽ tăng lên 64,800 Đài tệ.
 

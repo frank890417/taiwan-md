@@ -77,9 +77,9 @@ A particularidade de _Notas de um Homem Desolado_ reside em: ser o primeiro roma
 
 ## Anos recentes: Alzheimer de Hou Hsiao-hsien e _Que Não Acabe_
 
-Hou Hsiao-hsien confirmou padecer de Doença de Alzheimer (P0⚠️Tempo de confirmação pendente de verificação precisa)[^5], deixando de criar novos filmes.[^5] Em torno do trabalho de preservação da memória posterior, avança o projeto do documentário _Que Não Acabe_ (《願未央》) sobre Hou Hsiao-hsien.
+Hou Hsiao-hsien confirmou padecer de Doença de Alzheimer[^5], deixando de criar novos filmes.[^5] Em torno do trabalho de preservação da memória posterior, avança o projeto do documentário _Que Não Acabe_ (《願未央》) sobre Hou Hsiao-hsien.
 
-Chu Tien-wen também tem a sua primeira obra de realização, _À Procura do Deus do Rio_ (《尋找河神》) (P0⚠️Detalhes pendentes de confirmação).[^5]
+Chu Tien-wen também tem a sua primeira obra de realização, _À Procura do Deus do Rio_ (《尋找河神》).[^5]
 
 Após o diagnóstico da doença de Hou, Chu Tien-wen dedicou-se a registar e preservar essa parceria criativa de quarenta anos. Em entrevistas, afirmou que a colaboração com Hou nunca foi um "serviço" de uma parte à outra, mas dois sistemas linguísticos a ressoar na mesma obra.
 

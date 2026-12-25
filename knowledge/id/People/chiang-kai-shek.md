@@ -93,7 +93,7 @@ Setelah Peristiwa 228, teror tidak berakhir.
 
 Dalam lima tahun pertama tahun 1950-an, 4.000 hingga 5.000 orang dieksekusi di Taiwan, dan lebih dari 8.000 orang dihukum sepuluh tahun hingga seumur hidup. Korban berusia antara 17 hingga 84 tahun; penduduk asli sekitar 60%, sementara pendatang (外省人) sekitar 40%—proporsi korban pendatang lebih tinggi karena mereka hanya mencakup 15% dari populasi saat itu. (Sumber data: Entri Wikipedia Periode Teror Putih Taiwan, mengutip statistik "Dana Kompensasi Kasus Pemberontakan Tidak Pantas dan Mata-mata Masa Darurat Militer")[^2]
 
-Penelitian Forum "Berpikir tentang Taiwan" menunjukkan bahwa Chiang Kai-shek memainkan peran sebagai "hakim tertinggi" dalam pengadilan politik.[^15] Badan intelijen mengajukan kasus, tetapi pada akhirnya ia yang menentukan hidup atau mati. Ia membekukan konstitusi dengan "Pasal Sementara Periode Mobilisasi dan Pemberontakan" tahun 1948, lalu membangun struktur pemerintahan teror yang dinamai "anti-komunis" menggunakan "Undang-Undang Darurat," "Statuta Penindasan Pemberontakan," dan "Statuta Pengawasan Mata-mata Masa Pemberontakan."
+Badan intelijen mengajukan kasus, tetapi pada akhirnya ia yang menentukan hidup atau mati. Ia membekukan konstitusi dengan "Pasal Sementara Periode Mobilisasi dan Pemberontakan" tahun 1948, lalu membangun struktur pemerintahan teror yang dinamai "anti-komunis" menggunakan "Undang-Undang Darurat," "Statuta Penindasan Pemberontakan," dan "Statuta Pengawasan Mata-mata Masa Pemberontakan."
 
 Dua tahanan politik seumur hidup dari tahun 1950-an, Lin Shu-yang dan Li Jin-mu, yang menjalani hukuman lebih dari 34 tahun 6 bulan, baru dibebaskan pada tahun 1984.[^11]
 
@@ -264,4 +264,3 @@ Patungnya sedang dipindahkan. Tetapi jalan yang ia tinggalkan, sekolah yang ia t
 
 [^14]: [Bagaimana Masa Lalu Otoriter Taiwan Membentuk Politik Keamanannya Hari Ini](https://thediplomat.com/2024/11/how-taiwans-authoritarian-past-shapes-its-security-politics-today/) — (The Diplomat, 2024)
 
-[^15]: Sumber ditunda (Tautan asli Forum "Berpikir tentang Taiwan")

@@ -28,7 +28,7 @@ translatedAt: '2026-12-12T05:01:07+08:00'
 
 # Taiwan AI Labs
 
-> **Aperçu en 30 secondes :** Fondé en mars 2017 par le « père de PTT », Tu Yi-chin (杜奕瑾), Taiwan AI Labs est le premier institut de recherche en IA à vocation non lucrative en Asie. [^1] Parcours de Tu Yi-chin : en 1995, alors étudiant en deuxième année d'université, il crée PTT sur un ordinateur 486 dans sa résidence universitaire ; il rejoint Microsoft en 2006, puis intègre le département d'intelligence artificielle de Microsoft en 2012 (voir les nuances de titres de poste P0⚠️). [^2] Modèle linguistique : développement avec son partenaire stratégique Yating Intelligence du modèle d'entreprise **FedGPT**, entraîné sur plus de 60 milliards de tokens de corpus en chinois traditionnel. [^3] Domaines clés : santé intelligente, défense contre la guerre cognitive et application de distanciation sociale COVID-19 (via Bluetooth décentralisé). [^4]
+> **Aperçu en 30 secondes :** Fondé en mars 2017 par le « père de PTT », Tu Yi-chin (杜奕瑾), Taiwan AI Labs est le premier institut de recherche en IA à vocation non lucrative en Asie. [^1] Parcours de Tu Yi-chin : en 1995, alors étudiant en deuxième année d'université, il crée PTT sur un ordinateur 486 dans sa résidence universitaire ; il rejoint Microsoft en 2006, puis intègre le département d'intelligence artificielle de Microsoft en 2012. [^2] Modèle linguistique : développement avec son partenaire stratégique Yating Intelligence du modèle d'entreprise **FedGPT**, entraîné sur plus de 60 milliards de tokens de corpus en chinois traditionnel. [^3] Domaines clés : santé intelligente, défense contre la guerre cognitive et application de distanciation sociale COVID-19 (via Bluetooth décentralisé). [^4]
 
 ---
 
@@ -36,7 +36,7 @@ translatedAt: '2026-12-12T05:01:07+08:00'
 
 Taiwan AI Labs a été fondé par Tu Yi-chin en mars 2017. [^1] À cette époque, le développement mondial de l'IA était largement dominé par les géants technologiques multinationaux. Constatant les avantages uniques de Taïwan — notamment dans le matériel semi-conducteur, les talents logiciels et la base de données du système de santé universel — Tu Yi-chin a décidé de revenir au pays pour fonder cet institut.
 
-Titre professionnel de Tu Yi-chin : les communiqués de presse de TSMC et certains médias le décrivent comme « ancien directeur de recherche IA pour l'Asie-Pacifique chez Microsoft », tandis que Wikipédia mentionne simplement le « département d'intelligence artificielle de Microsoft ». En raison de ces divergences concernant son titre exact (P0⚠️), il est recommandé de se référer au profil LinkedIn officiel ou aux annonces du site web de Taiwan AI Labs. [^2]
+Titre professionnel de Tu Yi-chin : les communiqués de presse de TSMC et certains médias le décrivent comme « ancien directeur de recherche IA pour l'Asie-Pacifique chez Microsoft », tandis que Wikipédia mentionne simplement le « département d'intelligence artificielle de Microsoft ». En raison de ces divergences concernant son titre exact, il est recommandé de se référer au profil LinkedIn officiel ou aux annonces du site web de Taiwan AI Labs. [^2]
 
 Philosophie centrale : « Tech for Good » (la technologie pour le bien) et l'esprit _open source_. L'objectif n'est pas uniquement le profit commercial, mais la résolution des problèmes sociétaux, en partageant les résultats de la recherche avec les secteurs industriel, public et académique via l'open source ou des collaborations.
 
@@ -88,7 +88,7 @@ Pendant la pandémie à partir de 2020, Taiwan AI Labs a collaboré avec le gouv
 
 [^1]: [Taiwan AI Labs : À propos de nous](https://ailabs.tw/zh/關於我們/) — Confirme la fondation par Tu Yi-chin en mars 2017 et son statut de premier institut de recherche IA non lucratif en Asie.
 
-[^2]: [Wikipédia : Tu Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirme la création de PTT sur un ordinateur 486 en résidence universitaire en 1995 ; entrée chez Microsoft en 2006 ; intégration du département IA de Microsoft en 2012 (divergences sur le titre exact de « Directeur de recherche Asie-Pacifique » P0⚠️).
+[^2]: [Wikipédia : Tu Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Confirme la création de PTT sur un ordinateur 486 en résidence universitaire en 1995 ; entrée chez Microsoft en 2006 ; intégration du département IA de Microsoft en 2012.
 
 [^3]: [Taiwan AI Labs : À propos de nous](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Le site officiel mentionne les étapes clés : FedGPT entraîné sur plus de 60 milliards de tokens de chinois traditionnel, développé avec Yating Intelligence, et la présentation par Tu Yi-chin des modèles TAIDE et TAME lors de l'AI Expo aux États-Unis.
 

@@ -138,7 +138,7 @@ Das „Neun-in-Eins“-Gefüge wirkt auf den ersten Blick natürlich, doch dahin
 
 Bei der Aufwertung der fünf Städte 2010 trat dieser Nebeneffekt erstmals grossflächig auf, besonders in den drei Berglandgemeinden des Landkreises Kaohsiung (Namasia / Taoyuan / Maolin), deren gewählte Gemeindevorsteher ihr Mandat verloren. 2014 löste die Aufwertung von Taoyuan dieselbe Kontroverse erneut aus (Gemeinde Fuxing). Der Legislativ-Yuan schuf 2014 durch eine Novelle des „Gesetzes über das lokale Verwaltungssystem“ die neue Position des „Bezirksvorstehers der Bergland-Ureinwohnerbezirke regierungsunmittelbarer Städte“ als Abhilfe.
 
-Doch der gewählte Status von Gemeindevorstehern in den Flachlandgemeinden und -städten geht bis heute durch Aufwertungen verloren – dieses strukturelle Problem wartet weiterhin auf eine allgemein akzeptierte Lösung [^10].
+
 
 ### Institutionelle Divergenz zwischen Stadträten regierungsunmittelbarer Städte und Legislativ-Yuan-Abgeordneten
 
@@ -237,7 +237,6 @@ _v1.0 | 2026-05-27 | Geboren aus der Anweisung von Zheyu „Artikeltypen: alle e
 
 [^9]: [Gesetz über lokale Systeme — Nationale Rechtsdatenbank](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Artikel 83-1 bis 83-12 (Bergige indigene Bezirke regierungsunmittelbarer Städte)
 
-[^10]: [The Reporter — Verlorene Direktwahlen nach der Aufwertung](https://www.twreporter.org/) — Analyse der Nebenwirkungen der Aufwertung (konkreter Berichtslink folgt)
 
 [^11]: [Im Einklang mit Gehaltsanpassungen für Militär, Beamte und Lehrer! Innenministerium erhöht Zuschüsse für Abgeordnetenassistenten und Dorf-/Stadtteilvorsteher ab 1. Juli, zum nächsten Neujahr weitere 4 % Erhöhung — Innenministerium](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Pressemitteilung der Abteilung für Zivilangelegenheiten des Innenministeriums vom 16. Juli 2026: Die monatlichen Amtszuschüsse für Dorf- und Stadtteilvorsteher werden ab dem 1. Juli 2026 von NT$50.000 auf NT$54.000 erhöht, in indigenen Gebieten von NT$60.000 auf NT$64.800.
 
