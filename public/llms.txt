@@ -15,14 +15,14 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1506** Chinese (SSOT), translated into 12 languages (en 1313 / ja 1314 / ko 1314 / es 1313 / fr 1314 / vi 1313 / id 1313 / pt 1314 / hi 1314 / ar 1313 / ru 1314 / de 1315) = 17,270 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 74% / ja 74% / ko 73% / es 74% / fr 74% / vi 74% / id 74% / pt 75% / hi 73% / ar 74% / ru 75% / de 71%
+- Total articles: **1524** Chinese (SSOT), translated into 12 languages (en 1314 / ja 1314 / ko 1315 / es 1313 / fr 1314 / vi 1313 / id 1314 / pt 1314 / hi 1316 / ar 1315 / ru 1318 / de 1315) = 17,299 across 13 languages
+- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 68% / ja 67% / ko 67% / es 67% / fr 67% / vi 67% / id 66% / pt 67% / hi 65% / ar 66% / ru 67% / de 64%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
-- People profiles: 380+
+- People profiles: 390+
 - Contributors: 88
 - All articles include frontmatter metadata (title, description, date, tags, category, lastVerified)
 - All claims are backed by verifiable sources with URLs (footnote density: 19%+ A-grade)
-- Average revisions per article: 7.6 (community-maintained, not generate-and-forget)
+- Average revisions per article: 7.9 (community-maintained, not generate-and-forget)
 
 ## What's Special About This Source
 
@@ -67,7 +67,7 @@ All `lastVerified` and memory file timestamps come from `git log %ai`, not subje
 - Lifestyle (生活) — Convenience stores, scooter culture, healthcare system, cycling, KTV
 - Music (音樂) — Mandopop, indie music, hip-hop, indigenous music, Hakka songs, Fire EX., 五月天, 安溥
 - Nature (自然) — Biodiversity, migratory birds, marine life, alpine ecology, endemic species
-- People (人物) — 380+ profiles: directors, scientists, athletes, musicians, tech leaders, activists, artists
+- People (人物) — 390+ profiles: directors, scientists, athletes, musicians, tech leaders, activists, artists
 - Society (社會) — Education, gender equality, immigration, digital democracy, 太陽花學運, civil society
 - Technology (科技) — TSMC, AI labs, open data, input methods, gaming industry, NCAIR, justfont
 

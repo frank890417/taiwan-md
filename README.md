@@ -23,7 +23,7 @@ Taiwan.md is an open-source, curated, AI-friendly knowledge base that helps the 
 
 ## ✨ Features
 
-- 📖 **1506 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 19,578 article-versions
+- 📖 **1524 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 19,812 article-versions
 - 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch — 13 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
 - 📱 **[iOS App](https://apps.apple.com/us/app/taiwan-md/id6829697941)** — every article on your iPhone, readable and searchable offline in 13 languages; free, no account, no tracking (App Store, since 2026-11-07 · [台灣區](https://apps.apple.com/tw/app/taiwan-md/id6829697941))
 - 🤖 **AI-native** — [`llms.txt`](https://taiwan.md/llms.txt), [`robots.txt`](https://taiwan.md/robots.txt), structured Markdown SSOT
@@ -96,28 +96,28 @@ a human — that boundary is the design, not a limitation. The full contract is
 
 | Metric                         | Count |
 | ------------------------------ | ----- |
-| 📄 Total articles (zh-TW SSOT) | 1506  |
-| 🇹🇼 Chinese (zh-TW)             | 1506  |
-| 🇺🇸 English (en)                | 1315  |
+| 📄 Total articles (zh-TW SSOT) | 1524  |
+| 🇹🇼 Chinese (zh-TW)             | 1524  |
+| 🇺🇸 English (en)                | 1316  |
 | 🇯🇵 日本語 (ja)                 | 1316  |
-| 🇰🇷 한국어 (ko)                 | 1316  |
+| 🇰🇷 한국어 (ko)                 | 1317  |
 | 🇪🇸 Español (es)                | 1315  |
 | 🇫🇷 Français (fr)               | 1316  |
 | 🇻🇳 Tiếng Việt (vi)             | 1315  |
-| 🇮🇩 Bahasa Indonesia (id)       | 1315  |
+| 🇮🇩 Bahasa Indonesia (id)       | 1316  |
 | 🇵🇹 Português (pt)              | 1316  |
-| 🇮🇳 हिन्दी (hi)                 | 1316  |
-| 🇸🇦 العربية (ar)                | 1315  |
-| 🇷🇺 Русский (ru)                | 1316  |
+| 🇮🇳 हिन्दी (hi)                 | 1318  |
+| 🇸🇦 العربية (ar)                | 1317  |
+| 🇷🇺 Русский (ru)                | 1320  |
 | 🌐 Deutsch (de)                | 1317  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 88    |
-| ⭐ GitHub Stars                | 1310  |
-| 🍴 Forks                       | 202   |
-| 📅 Articles last 7 days        | 264   |
-| 📅 Articles last 30 days       | 620   |
+| ⭐ GitHub Stars                | 1311  |
+| 🍴 Forks                       | 203   |
+| 📅 Articles last 7 days        | 376   |
+| 📅 Articles last 30 days       | 697   |
 
 <!-- STATS:END -->
 

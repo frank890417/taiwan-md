@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:07:03.796Z",
+  "lastUpdated": "2026-12-25T22:05:19.390Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 264,
-        "articlesLast30Days": 620,
-        "totalArticles": 1506,
+        "articlesLast7Days": 376,
+        "articlesLast30Days": 697,
+        "totalArticles": 1524,
         "selfProducedLast7Days": 5,
         "selfProducedLast30Days": 6,
-        "contributedLast7Days": 259,
-        "newArticlesLast7Days": 59,
-        "newArticlesLast30Days": 308,
-        "contributedNewLast7Days": 54,
-        "updatedNotNewLast7Days": 205,
+        "contributedLast7Days": 371,
+        "newArticlesLast7Days": 72,
+        "newArticlesLast30Days": 326,
+        "contributedNewLast7Days": 67,
+        "updatedNotNewLast7Days": 304,
         "shadowScoreNewOnly": 90
       }
     },
@@ -33,18 +33,18 @@
       "trend": "up",
       "version": "v2-2026-05-16",
       "metrics": {
-        "humanReviewedCount": 190,
-        "totalArticles": 1506,
-        "humanReviewedPercent": 12.6,
+        "humanReviewedCount": 171,
+        "totalArticles": 1524,
+        "humanReviewedPercent": 11.2,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
-          "review_coverage": 13.1,
+          "review_coverage": 11.7,
           "plugin_pass_rate": 70.4,
           "plugin_health": 97.7,
-          "citation_density": 96.3,
+          "citation_density": 96.6,
           "tool_freshness": 60,
           "drift_velocity": 90,
-          "external_rulers": 9.8
+          "external_rulers": 9.6
         }
       }
     },
@@ -123,25 +123,25 @@
       "nameZh": "語言器官",
       "metaphor": "多語言複製",
       "emoji": "🌐",
-      "score": 87,
+      "score": 86,
       "trend": "stable",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1506,
-          "en": 1313,
+          "zh-TW": 1524,
+          "en": 1314,
           "ja": 1314,
-          "ko": 1314,
+          "ko": 1315,
           "es": 1313,
           "fr": 1314,
           "vi": 1313,
-          "id": 1313,
+          "id": 1314,
           "pt": 1314,
-          "hi": 1314,
-          "ar": 1313,
-          "ru": 1314,
+          "hi": 1316,
+          "ar": 1315,
+          "ru": 1318,
           "de": 1315
         },
-        "translationPct": 87,
+        "translationPct": 86,
         "langHealthDetails": {
           "en": {
             "ui": {
@@ -230,10 +230,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1313,
-              "pct": 87
+              "count": 1314,
+              "pct": 86
             },
-            "score": 92
+            "score": 91
           },
           "ja": {
             "ui": {
@@ -323,7 +323,7 @@
             },
             "articles": {
               "count": 1314,
-              "pct": 87
+              "pct": 86
             },
             "score": 77
           },
@@ -414,10 +414,10 @@
               "pct": 92
             },
             "articles": {
-              "count": 1314,
-              "pct": 87
+              "count": 1315,
+              "pct": 86
             },
-            "score": 91
+            "score": 90
           },
           "es": {
             "ui": {
@@ -507,9 +507,9 @@
             },
             "articles": {
               "count": 1313,
-              "pct": 87
+              "pct": 86
             },
-            "score": 91
+            "score": 90
           },
           "fr": {
             "ui": {
@@ -599,9 +599,9 @@
             },
             "articles": {
               "count": 1314,
-              "pct": 87
+              "pct": 86
             },
-            "score": 80
+            "score": 79
           },
           "vi": {
             "ui": {
@@ -691,7 +691,7 @@
             },
             "articles": {
               "count": 1313,
-              "pct": 87
+              "pct": 86
             },
             "score": 92
           },
@@ -782,8 +782,8 @@
               "pct": 100
             },
             "articles": {
-              "count": 1313,
-              "pct": 87
+              "count": 1314,
+              "pct": 86
             },
             "score": 92
           },
@@ -875,7 +875,7 @@
             },
             "articles": {
               "count": 1314,
-              "pct": 87
+              "pct": 86
             },
             "score": 92
           },
@@ -966,8 +966,8 @@
               "pct": 100
             },
             "articles": {
-              "count": 1314,
-              "pct": 87
+              "count": 1316,
+              "pct": 86
             },
             "score": 92
           },
@@ -1058,8 +1058,8 @@
               "pct": 15
             },
             "articles": {
-              "count": 1313,
-              "pct": 87
+              "count": 1315,
+              "pct": 86
             },
             "score": 75
           },
@@ -1150,10 +1150,10 @@
               "pct": 8
             },
             "articles": {
-              "count": 1314,
-              "pct": 87
+              "count": 1318,
+              "pct": 86
             },
-            "score": 74
+            "score": 73
           },
           "de": {
             "ui": {
@@ -1243,7 +1243,7 @@
             },
             "articles": {
               "count": 1315,
-              "pct": 87
+              "pct": 86
             },
             "score": 94
           }

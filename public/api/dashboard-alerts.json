@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-24T22:08:11.077Z",
+  "lastUpdated": "2026-12-25T22:06:10.452Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 5,
+  "count": 4,
   "alerts": [
     {
       "id": "immune-status",
       "severity": "yellow",
-      "message": "免疫 v3=58：漂移 — 多維度退化中，最大缺口 review_coverage=13.1（少 21.73 分）",
+      "message": "免疫 v3=58：漂移 — 多維度退化中，最大缺口 review_coverage=11.7（少 22.07 分）",
       "source": "dashboard-immune.json",
       "owner": "twmd-self-evolve-weekly",
       "firstSeen": "2026-07-05"
@@ -15,31 +15,23 @@
     {
       "id": "memory-index-rows",
       "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 113 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "message": "MEMORY.md 索引 inline 119 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
       "source": "MEMORY.md",
       "owner": "twmd-distill-weekly",
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "routine-silent-twmd-babel-nightly",
+      "id": "routine-silent-taiwanmd-routine-twmd-feedback-triage",
       "severity": "yellow",
-      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-24T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-26 00:30（台北），還有 18 小時",
+      "message": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-24T23:00 fire 後 23.1h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-26 07:00（台北），不到 1 小時後",
       "source": "routine-live-state.json × git log",
-      "owner": "twmd-babel-nightly",
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "routine-silent-twmd-maintainer-daily",
-      "severity": "yellow",
-      "message": "routine twmd-maintainer-daily 沉默死亡：2026-12-24T00:30 fire 後 21.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-25 08:30（台北），還有 2 小時",
-      "source": "routine-live-state.json × git log",
-      "owner": "twmd-maintainer-daily",
-      "firstSeen": "2026-12-24"
+      "owner": "taiwanmd-routine-twmd-feedback-triage",
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 724 天）、rd-gdp（年資料，期間到 2024-12-31，已 724 天）、ghg-emissions（年資料，期間到 2024-12-31，已 724 天）、museums（年資料，期間到 2024-12-31，已 724 天）、isbn-titles（年資料，期間到 2024-12-31，已 724 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 725 天）、rd-gdp（年資料，期間到 2024-12-31，已 725 天）、ghg-emissions（年資料，期間到 2024-12-31，已 725 天）、museums（年資料，期間到 2024-12-31，已 725 天）、isbn-titles（年資料，期間到 2024-12-31，已 725 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
