@@ -51,10 +51,12 @@ export const PEAKS_LENGTH = 96;
 export const MAX_FILE_BYTES = 25 * 1024 * 1024;
 
 export const UNVERIFIED = 'unverified';
+/** 錄音者同意本站使用，不是開放授權：算合格，但不能標成 CC，也沒有條款連結。 */
+export const PERMISSION = 'site-permission';
 
 /** 允許的授權：公眾領域、姓名標示、姓名標示—相同方式分享、政府資料開放授權。限非商業（NC）與禁止改作（ND）不收。 */
 const LICENSE_FAMILIES = [
-  ['CC0', /^(cc0|cc zero)( 1\.0)?( universal)?$/],
+  ['CC0', /^(cc0|cc zero)([- ]1\.0)?( universal)?$/],
   ['Public Domain', /^(public domain|pd|pdm|public domain mark)( 1\.0)?$/],
   [
     'CC BY-SA',
@@ -70,16 +72,26 @@ const LICENSE_FAMILIES = [
   ],
 ];
 
-/** 授權條款 → 家族名；不在允許清單回 null。unverified 自成一類，不算合格。 */
+/** 授權條款 → 家族名；不在允許清單回 null。unverified 自成一類，不算合格；site-permission 自成一類，算合格。 */
 export function licenseFamily(license) {
   if (typeof license !== 'string') return null;
   const s = license.trim().replace(/\s+/g, ' ').toLowerCase();
-  if (s === UNVERIFIED) return UNVERIFIED;
+  if (s === UNVERIFIED || s === PERMISSION) return s;
   return LICENSE_FAMILIES.find(([, re]) => re.test(s))?.[0] ?? null;
 }
 export const isVerified = (sound) => {
   const f = licenseFamily(sound?.license);
   return f !== null && f !== UNVERIFIED;
+};
+
+/** 顯示用的寫法：`CC-BY-SA-3.0` → `CC BY-SA 3.0`；其他寫法照資料原樣。 */
+export const licenseLabel = (license) => {
+  const m = /^cc[- ]?(by-sa|by|0)[- ](\d\.\d)(?:[- ](.+))?$/i.exec(
+    String(license ?? '').trim(),
+  );
+  if (!m) return String(license ?? '');
+  const kind = m[1] === '0' ? 'CC0' : `CC ${m[1].toUpperCase()}`;
+  return [kind, m[2], m[3]].filter(Boolean).join(' ');
 };
 
 /** 資料裡的 file 可能寫檔名，也可能帶 public/assets/sounds/ 前綴；一律收成檔名（可含子資料夾）。 */
@@ -126,8 +138,9 @@ export function hourOf(recordedTime) {
 export function editState(changes) {
   if (changes === undefined || changes === null) return 'unknown';
   const s = typeof changes === 'string' ? changes : (changes['zh-TW'] ?? '');
+  // 「沿用原檔，本次未轉檔」這類說明也算原檔
   if (
-    /^\s*$|^(無|沒有|未(裁切|剪輯|更動|修改)|原檔|none|unmodified|no changes?)[。.]?$/i.test(
+    /^\s*$|^沿用原檔|^(無|沒有|未(裁切|剪輯|更動|修改)|原檔|none|unmodified|no changes?)[。.]?$/i.test(
       s,
     )
   )

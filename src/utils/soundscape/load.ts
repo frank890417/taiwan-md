@@ -6,7 +6,11 @@
  *   src/data/soundscape/legacy-extra.json 原有 28 個的長度、波形與行政區（位置取行政區中心）
  *   src/data/soundscape/collections.json 主題選輯；檔案還沒有時頁面不顯示那一區
  */
-import { categories, localize, type Localized } from '../../data/soundscape-data';
+import {
+  categories,
+  localize,
+  type Localized,
+} from '../../data/soundscape-data';
 import legacyExtra from '../../data/soundscape/legacy-extra.json';
 import { hasTx } from '../../i18n/overlay';
 import type { Lang } from '../../types';
@@ -117,7 +121,10 @@ const known = new Set(sounds.map((s) => s.id));
 export const collections: Collection[] = (
   Object.values(collectionFiles).flat() as Collection[]
 )
-  .map((c) => ({ ...c, sounds: (c.sounds ?? []).filter((x) => known.has(x.id)) }))
+  .map((c) => ({
+    ...c,
+    sounds: (c.sounds ?? []).filter((x) => known.has(x.id)),
+  }))
   .filter((c) => c.sounds.length > 0);
 
 const HAN = /\p{Script=Han}/u;
@@ -132,7 +139,10 @@ export function text(
 ): { text: string; attrs: { lang?: string; dir?: 'ltr' } } {
   if (!field) return { text: '', attrs: {} };
   if (typeof field === 'string')
-    return { text: lang !== 'zh-TW' && HAN.test(field) ? '' : field, attrs: {} };
+    return {
+      text: lang !== 'zh-TW' && HAN.test(field) ? '' : field,
+      attrs: {},
+    };
   const value = localize(field, lang);
   if (lang === 'zh-TW' || lang === 'en' || field[lang])
     return { text: value ?? '', attrs: {} };

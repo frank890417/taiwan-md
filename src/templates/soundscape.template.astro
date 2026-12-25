@@ -77,12 +77,14 @@ const groups = [...COUNTIES.map(([zh]) => zh), '']
     county,
     label: county ? countyLabel.get(county)! : ui.noPlace,
     list: sounds.filter(
-      (s) =>
-        (s.county && countyLabel.has(s.county) ? s.county : '') === county,
+      (s) => (s.county && countyLabel.has(s.county) ? s.county : '') === county,
     ),
   }))
   .filter((g) => g.list.length > 0);
-const countyMax = Math.max(1, ...groups.map((g) => (g.county ? g.list.length : 0)));
+const countyMax = Math.max(
+  1,
+  ...groups.map((g) => (g.county ? g.list.length : 0)),
+);
 const shade = (county: string) => {
   const n = groups.find((g) => g.county === county)?.list.length ?? 0;
   return n ? Math.max(1, Math.ceil((n / countyMax) * 3)) : 0;
@@ -152,6 +154,18 @@ const steps = [
   readerSettings={true}
 >
   <div class="soundscape-page" data-text={clientText}>
+    <noscript>
+      <style is:inline>
+        .ss-bar,
+        .ss-map .ss-help,
+        .ss-legend,
+        .ss-sound .ss-play,
+        .ss-copy,
+        .ss-wave {
+          display: none !important;
+        }
+      </style>
+    </noscript>
     <PageHero containerWidth="full" padding="compact">
       <Fragment slot="title">{L(head.hero.title)}</Fragment>
       <Fragment slot="subtitle">{L(head.hero.subtitle)}</Fragment>
@@ -196,7 +210,11 @@ const steps = [
     </div>
 
     <div class="ss-main" data-main data-current="map">
-      <section class="ss-panel ss-map" data-panel="map" aria-label={ui.mapLabel}>
+      <section
+        class="ss-panel ss-map"
+        data-panel="map"
+        aria-label={ui.mapLabel}
+      >
         <div class="ss-map-canvas" dir="ltr" data-map>
           <div class="ss-map-zoom" data-map-zoom>
             <svg
@@ -206,7 +224,14 @@ const steps = [
             >
               {
                 mapInsets.map(({ box: [x, y, w, h] }) => (
-                  <rect class="ss-inset" x={x} y={y} width={w} height={h} rx="4" />
+                  <rect
+                    class="ss-inset"
+                    x={x}
+                    y={y}
+                    width={w}
+                    height={h}
+                    rx="4"
+                  />
                 ))
               }
               {
@@ -215,7 +240,9 @@ const steps = [
                     d={s.d}
                     class={`ss-county ss-c${shade(s.county)}`}
                     data-county-shape={shade(s.county) ? s.county : undefined}
-                  />
+                  >
+                    <title>{countyLabel.get(s.county)}</title>
+                  </path>
                 ))
               }
             </svg>
@@ -317,9 +344,15 @@ const steps = [
                             class="ss-play"
                             data-play
                             aria-pressed="false"
-                            aria-label={ui.markerPlay.replace('{title}', t.text)}
+                            aria-label={ui.markerPlay.replace(
+                              '{title}',
+                              t.text,
+                            )}
                           >
-                            <span class="ss-i-play" set:html={iconSvg('play')} />
+                            <span
+                              class="ss-i-play"
+                              set:html={iconSvg('play')}
+                            />
                             <span
                               class="ss-i-pause"
                               set:html={iconSvg('pause')}
@@ -365,7 +398,7 @@ const steps = [
           {
             groups.map((g) => (
               <section class="ss-group">
-                <h3>{g.label}</h3>
+                <h2>{g.label}</h2>
                 <ul>
                   {g.list.map((s) => (
                     <SoundCard
@@ -461,9 +494,12 @@ const steps = [
             <Fragment set:html={iconSvg('chevron')} />
           </button>
         </div>
-        <div class="ss-player-info">
+        <div class="ss-player-info" aria-live="polite">
           <a data-now title={ui.jump}></a>
-          <span data-queue></span>
+          <span class="ss-player-sub">
+            <span data-by></span>
+            <span data-queue></span>
+          </span>
         </div>
         <div class="ss-player-wave" dir="ltr">
           <div class="ss-wave" data-player-wave>

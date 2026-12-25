@@ -109,7 +109,10 @@ function build() {
       points(MAIN),
     ),
   } as Record<FrameId, ReturnType<typeof geoMercator>>;
-  for (const { id, box: [x, y, w, h] } of INSETS) {
+  for (const {
+    id,
+    box: [x, y, w, h],
+  } of INSETS) {
     const single = id === 'diaoyutai';
     proj[id] = geoMercator().fitExtent(
       [
@@ -135,7 +138,9 @@ function build() {
       frame,
       d: geoPath(proj[frame]).digits(1)(mp(near)) ?? '',
     });
-    const biggest = [...near].sort((a, b) => geoArea(mp([b])) - geoArea(mp([a])))[0];
+    const biggest = [...near].sort(
+      (a, b) => geoArea(mp([b])) - geoArea(mp([a])),
+    )[0];
     const [x, y] = proj[frame](geoCentroid(mp([biggest])))!;
     centers.set(county, { x, y });
   }
