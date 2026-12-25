@@ -778,7 +778,7 @@
     "textHash": "1f6c9c4d54a1",
     "notes": "「國小→國中→高中→大學」 adalah sistem singkatan jenjang sekolah Taiwan. Padanannya di Tiongkok 「小學→初中→高中→大學」. Ini kelompok kosakata dasar (「國小」, 「小學」, dan seterusnya) untuk memahami konteks pendidikan Taiwan dan Tiongkok.",
     "origin": "「國小」 adalah singkatan 「國民小學」 (nama resmi di Taiwan); 「小學」 adalah pemakaian tradisional bahasa Tionghoa",
-    "taiwan_path": "Nama resmi di Taiwan adalah 「國民小學」 (國小), yaitu 「小學」 dengan awalan 國民; konstitusi menetapkan istilah untuk sistem pendidikan wajib",
+    "taiwan_path": "Nama resmi di Taiwan adalah 「國民小學」 (國小); konstitusi menetapkan istilah untuk sistem pendidikan wajib",
     "china_path": "Tiongkok memakai 「小學」, nama baku dalam sistem pendidikan wajib Tiongkok",
     "fork_cause": "Setelah perang Taiwan membangun sistem 「國民教育」 (pendidikan nasional), menamai tiap jenjang dengan awalan 「國民」 (warga negara)"
   },
@@ -1296,7 +1296,7 @@
     "glossHash": "a39b6175b867",
     "model": "claude-opus-5-6",
     "textHash": "e3a139ef6876",
-    "notes": "「記憶體 vs 內存」 adalah salah satu penanda paling andal untuk mengenali artikel teknis Taiwan/Tiongkok. Setiap artikel teknis komputer, spesifikasi produk, dan laporan ulasan resmi di Taiwan memakai 「記憶體」, bukan 「內存」. Perhatikan: 「記憶」 (ingatan) di Taiwan juga merupakan istilah psikologi; aksara 「體」 dalam 「記憶體」 jelas merujuk pada komponen perangkat keras, sehingga tidak tertukar dengan istilah psikologi.",
+    "notes": "「記憶體 vs 內存」 adalah salah satu penanda paling andal untuk mengenali artikel teknis Taiwan/Tiongkok. Setiap artikel teknis komputer, spesifikasi produk, dan laporan ulasan resmi di Taiwan memakai 「記憶體」. Perhatikan: 「記憶」 (ingatan) di Taiwan juga merupakan istilah psikologi; aksara 「體」 dalam 「記憶體」 jelas merujuk pada komponen perangkat keras, sehingga tidak tertukar dengan istilah psikologi.",
     "origin": "Terjemahan Mandarin untuk perangkat penyimpan memori komputer menempuh jalan berbeda di Taiwan dan Tiongkok. Taiwan memakai 「記憶體」 (komponen yang dapat menyimpan ingatan), menekankan sifat fungsional, sesuai kebiasaan istilah komputer Taiwan 「以功能命名」 (dinamai menurut fungsi) (軟體/硬體/記憶體). Tiongkok memakai 「內存」 (singkatan dari ruang simpan internal), menekankan sifat posisi (dibandingkan penyimpanan eksternal), istilah baku yang ditetapkan setelah komputer masuk ke Tiongkok pada era PC 1980-an.",
     "taiwan_path": "Komite Promosi Pendidikan Informatika Taiwan (sejak 1980-an) menyusun standar istilah komputer, dan 「記憶體」 masuk ke sistem buku ajar sebagai terjemahan baku memory. Toko komputer besar, peritel (seperti Guanghua Market), dan media di Taiwan semuanya memakai 「記憶體」, terutama sebagai sebutan umum RAM (memori akses acak). Pemakaian seperti 「記憶體不足」 (memori tidak cukup) dan 「擴充記憶體」 (menambah memori) adalah pola kalimat dasar dalam konteks komputer Taiwan.",
     "china_path": "Ketika Tiongkok mendatangkan PC pada 1980-an, Kementerian Industri Informasi menetapkan standar istilah; 「內存」 (内部存储器) menjadi singkatan resmi RAM, dibandingkan dengan 「外存」 (penyimpanan eksternal: pita magnetik, cakram magnetik, dan sebagainya). 「內存條」 berarti modul RAM, dan 「內存不足」 (memori tidak cukup) adalah pesan galat yang umum.",
