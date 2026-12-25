@@ -47,7 +47,7 @@ Si evitar el "cuatro" busca alejar la mala suerte, disputar números auspiciosos
 
 El más codiciado es "8888", porque "ocho" (bā) suena como "prosperar/riqueza" (fā). En 2017, un conductor pagó 889 000 NT$ por la matrícula "AMG-8888", estableciendo un récord en su momento. "5888" (yo prospero-prospero-prospero), "9999" (eterno-eterno) también son muy disputados.
 
-Curiosamente, la cultura homofónica también "cambia de dinastía". En los últimos años "8787" ha ganado popularidad, porque se interpreta como "no quiero" (en minnan "m̄-beh m̄-beh"), convirtiéndose en ciertos contextos en un buen augurio para rechazar la mala suerte.
+Curiosamente, la cultura homofónica también "cambia de dinastía". "87" suena parecido a la palabra taiwanesa para "idiota" (白癡, pe̍h-tshi) y se usa a menudo para burlarse de alguien, pero hay quien prefiere las matrículas "8787".
 
 ## La numerología de los sobres rojos de boda
 
@@ -87,6 +87,7 @@ En esta isla llena de tabúes homofónicos, los números no son solo números, s
 
 - [Tabú del cuatro - Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [¡Aprende más! Las homofonías de matrículas también "cambian de dinastía": 8888 ya es anticuado, 8787 tiene adeptos](https://theme.udn.com/theme/story/6774/2816580)
+- [El teléfono de la oficina del distrito de Songshan, en Taipéi, es "87878787" y la red se ríe](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29-03-2026: "87" suena como "idiota" en taiwanés
 - [¿Cuánto meter en el sobre rojo de boda 2026? Última tabla de precios, tabúes numéricos y redacción de felicitaciones](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [¿Guishan es Linkou? La fusión entre Taoyuan y Nueva Taipéi tiene su historia](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - [El "hospital Chang Gung de Linkou" en realidad está en Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

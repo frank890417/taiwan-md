@@ -41,7 +41,7 @@ Jika menghindari angka "empat" adalah untuk menjauhkan kesialan, maka memperebut
 
 Yang paling populer adalah "8888", karena bunyi "delapan" (bā) mirip dengan "fa" (發), yang berarti menjadi kaya. Pada tahun 2017, seorang pemilik kendaraan memenangkan lelang plat nomor "AMG-8888" seharga NT$889.000, mencetak rekor harga tinggi pada saat itu. Angka lain seperti "5888" (saya kaya kaya kaya) dan "9999" (lama lama lama) juga sangat diminati.
 
-Menariknya, budaya homofon ini juga mengalami "perubahan zaman". Dalam beberapa tahun terakhir, angka "8787" mulai populer karena diinterpretasikan sebagai "tidak mau" (dalam bahasa Hokkien "m-io̍h m-io̍h"), yang dalam konteks tertentu justru menjadi pertanda baik untuk menolak nasib buruk.
+Menariknya, budaya homofon ini juga mengalami "perubahan zaman". "87" terdengar mirip kata "白癡" (pe̍h-tshi, artinya "bodoh") dalam bahasa Taiwan dan sering dipakai untuk mengolok-olok, tetapi ada juga yang menyukai pelat nomor "8787".
 
 ## Ilmu Numerologi pada Jumlah Angpao
 
@@ -81,6 +81,7 @@ Di pulau yang penuh dengan tabu homofon ini, angka bukan sekadar angka, melainka
 
 - [Tabu Angka Empat - Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Tambah Pengetahuan! Homofon Plat Nomor Juga Mengalami "Perubahan Zaman", 8888 Terlalu Kuno, 8787 Ada yang Suka](https://theme.udn.com/theme/story/6774/2816580)
+- [Nomor telepon Kantor Distrik Songshan, Taipei "87878787", warganet tertawa](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29-03-2026: "87" terdengar mirip kata "bodoh" dalam bahasa Taiwan
 - [Berapa Jumlah Angpao Pernikahan Tahun 2026? Ringkasan Terbaru Daftar Harga Angpao, Tabu Angka, dan Cara Menulis Ucapan Selamat](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Guishan Dianggap Linkou? Ada Cerita di Balik Perpaduan Taoyuan dan New Taipei](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - ["Rumah Sakit Chang Gung Linkou" Sebenarnya Berada di Guishan, Taoyuan](https://blog.udn.com/glwang/108403013)

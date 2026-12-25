@@ -34,7 +34,7 @@ export const scrubTermField = (s: string | undefined | null): string => {
   return TERM_PLACEHOLDERS.has(v) ? '' : v;
 };
 
-// 舊詞庫及 12 語譯文共用同一段署名。詞條頁已把換行攤成空白。
+// 舊詞庫及 12 語譯文共用同一段署名。索引會把換行攤成空白。
 // 只扣掉能辨識的署名，不因句中提到授權或英文 invade 就刪掉整段。
 const importCredit =
   /^(?:(?:來源|原始來源|出典|ソース|출처|source|fuente|origen|quelle|nguồn|sumber|fonte|स्रोत|источник|المصدر)\s*[:：]\s*)?caris-events\/invade\s*\(CC0\)(?:$|[\s;；,，.。]+)/iu;
@@ -43,10 +43,14 @@ export function scrubTermNotes(value?: string | null): string {
   const note = (value || '').trim().replace(importCredit, '').trim();
   // 保留原有的純來源欄處理。另有署名附在說明末尾的舊資料。
   if (/^(?:來源|出處|資料來源|圖片來源|credit)\s*[:：]/i.test(note)) return '';
-  // 備註以純文字顯示，詞庫內部的 YAML 檔名不是網站連結。
+  // 詞庫內部的 YAML 檔名不是網站連結。
   return note
     .replace(/\s+原始來源：caris-events\/invade \(CC0\)。?$/u, '')
     .replace(/\[([^\[\]\n]+)\]\([^/()\s]+\.yaml\)/g, '$1');
+}
+
+export function scrubTermNoteBlocks(blocks: string[]): string[] {
+  return blocks.map(scrubTermNotes).filter(Boolean);
 }
 
 /**
@@ -62,6 +66,40 @@ export function termSourceLink(
   const s = (raw || '').trim();
   const m = s.match(/^https?:\/\/[^\s（）]+/i);
   return m ? { href: m[0], label: s } : null;
+}
+
+/**
+ * 來源網址給人看的樣子：網域＋解碼後的路徑（原本印整串 %E5%9B%9E…，手機上佔五六行）。
+ * 解不開的 percent-encoding 照原樣。
+ */
+export function termSourceLabel(href: string): { host: string; path: string } {
+  const m = href.match(/^https?:\/\/(?:www\.)?([^/?#]+)(.*)$/i);
+  if (!m) return { host: href, path: '' };
+  let path = m[2];
+  try {
+    path = decodeURIComponent(path);
+  } catch {
+    /* 照原樣 */
+  }
+  return { host: m[1], path: path === '/' ? '' : path };
+}
+
+/**
+ * 補充欄裡手寫的 Markdown 行內記號（[字](網址)、**粗體**、`程式碼`）→ HTML。
+ * 先跳脫再換記號，資料裡的 < 與 & 不會變成標籤；只認 http(s) 連結。
+ */
+export function termInlineHtml(raw: string): string {
+  return (raw || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+      '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>',
+    )
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
 }
 
 export interface TermEvidenceFields {

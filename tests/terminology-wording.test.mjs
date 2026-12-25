@@ -15,11 +15,14 @@ import {
   TERM_PLACEHOLDERS,
   scrubTermField,
   scrubTermNotes,
+  scrubTermNoteBlocks,
   hasTermEtymology,
   hasTermEvidence,
   termWordingBucket,
   termWording,
+  termSourceLabel,
   termSourceLink,
+  termInlineHtml,
 } from '../src/utils/terminology-wording.ts';
 
 const empty = {
@@ -501,4 +504,48 @@ test('用語備註：署名後直接接中文標點也保留說明', () => {
       '「繃不住」強調強忍之後控制失敗。',
     );
   }
+});
+
+test('termSourceLabel：網域加解碼後的路徑，解不開照原樣', () => {
+  assert.deepEqual(
+    termSourceLabel('https://zh.wiktionary.org/wiki/%E5%B0%8F%E5%BF%83'),
+    { host: 'zh.wiktionary.org', path: '/wiki/小心' },
+  );
+  assert.deepEqual(termSourceLabel('https://www.example.tw/'), {
+    host: 'example.tw',
+    path: '',
+  });
+  assert.equal(termSourceLabel('https://a.tw/%E7%AA').path, '/%E7%AA');
+});
+
+test('termInlineHtml：先跳脫再換行內記號，只認 http(s) 連結', () => {
+  assert.equal(
+    termInlineHtml('見（[issue #1](https://a.tw/1)），**到館**看 `x`'),
+    '見（<a href="https://a.tw/1" target="_blank" rel="noopener noreferrer">issue #1</a>），<strong>到館</strong>看 <code>x</code>',
+  );
+  assert.equal(termInlineHtml('<b>&"'), '&lt;b&gt;&amp;&quot;');
+  assert.equal(
+    termInlineHtml('[x](javascript:alert)'),
+    '[x](javascript:alert)',
+  );
+});
+
+test('notesBlocks：分段後的字跟原本的 notes 一樣，只差空白', async () => {
+  const { loadTerminology } = await import('../src/utils/terminology-load.mjs');
+  const entries = await loadTerminology('data/terminology');
+  const bare = (s) => s.replace(/\s+/g, '');
+  for (const e of entries)
+    assert.equal(bare(e.notesBlocks.join('')), bare(e.notes), e.id);
+  assert.ok(entries.find((e) => e.id === 'speechless').notesBlocks.length > 3);
+});
+
+test('詞條補充：清理分段後仍保留用例、段落及網頁連結', () => {
+  const credit = '來源：caris-events/invade (CC0)';
+  const link = '見[說明](https://example.org)。';
+  assert.deepEqual(scrubTermNoteBlocks([credit]), []);
+  assert.deepEqual(scrubTermNoteBlocks([credit, '例：[挺](挺.yaml)', link]), [
+    '例：挺',
+    link,
+  ]);
+  assert.deepEqual(scrubTermNoteBlocks([credit + '。用例']), ['用例']);
 });

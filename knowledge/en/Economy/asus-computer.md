@@ -1,6 +1,6 @@
 ---
-title: "ASUS: From a Taipei Apartment to the World's No. 1 Motherboard Brand from Taiwan"
-description: 'ASUS is a Taiwanese brand founded in 1989 by four former Acer engineers in an apartment on Minsheng East Road in Taipei, with a capital of only NT$10 million. Starting with motherboards, it achieved over 40% global motherboard market share and ranked No. 1 for 15 consecutive years, while its PC shipments rank fifth worldwide. Unlike many Taiwanese tech firms, ASUS decided early on to operate its own brand rather than pure contract manufacturing, spinning off its OEM business as Pegatron in 2008 to focus solely on brand operations.'
+title: 'ASUS: The Taiwanese Brand That Started in an Apartment and Became World Leader in Motherboards'
+description: 'ASUS is a Taiwanese brand founded in 1989 by four former Acer engineers in a Taipei apartment with only NT$10 million in capital. Starting with motherboards, it now holds over 40% of the global market share—ranking first for 15 consecutive years—and ranks fifth globally in PC shipments. Unlike many Taiwanese tech firms, ASUS decided early on to build its own brand rather than remaining a pure OEM; in 2008, it spun off its manufacturing business into Pegatron to focus entirely on branding.'
 date: 2026-03-20
 category: 'Economy'
 tags: ['Economy', 'Enterprise', 'Computer Hardware', 'Brand', 'Technology']
@@ -17,183 +17,187 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：華碩.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:ccde9abb3915fd43'
-sourceBodyHash: 'sha256:a7817277d4b3bdbe'
-translatedAt: '2026-11-06T00:15:14.229003+00:00'
+sourceCommitSha: '269105f165'
+sourceContentHash: 'sha256:030cee268c1ea15a'
+sourceBodyHash: 'sha256:234ae272e17efb53'
+translatedAt: '2026-12-25T09:03:40+08:00'
 ---
 
 > **30-Second Overview**
 >
-> ASUSTeK Computer (ASUS) is the world’s fifth-largest personal computer supplier. It grew from a motherboard company founded in Taipei by four engineers in 1989 into a technology giant with annual revenue approaching NT$600 billion. Known worldwide for its “Rock Solid” commitment to quality, its products span motherboards, laptops, smartphones, gaming equipment, and more. ASUS is one of the strongest examples of Taiwan’s IT industry shifting from OEM manufacturing to branded products.
+> ASUS is the world's fifth-largest personal computer supplier. Having grown from a motherboard company founded by four engineers in Taipei in 1989, it has become a tech giant with annual revenues approaching NT$600 billion. Renowned globally for its "Rock Solid" quality commitment, its product range covers motherboards, laptops, smartphones, and gaming gear, serving as the premier model of Taiwan's IT industry transitioning from OEM to brand-driven operations.
 
-## Why ASUS Matters
+## Why is ASUS Important?
 
-Imagine you're building a computer — which motherboard brand gives you the most peace of mind? The answer is likely ASUS. This brand from Taiwan has become synonymous with "quality" and "innovation" in the minds of PC gamers, esports athletes, and creators worldwide.
+Imagine you are building a computer: which motherboard brand would give you the most peace of mind? The answer is likely ASUS. This Taiwanese brand has become synonymous with "quality" and "innovation" for PC gamers, esports athletes, and creators worldwide.
 
-But ASUS's story is far more remarkable than that of a mere motherboard manufacturer. It is a pioneer in Taiwan's tech industry's shift from OEM manufacturing to branded products, and one of the few Taiwanese companies able to compete head-to-head with global giants like Apple, Samsung, and Lenovo in the fiercely competitive consumer electronics market.
+But the story of ASUS is far more exciting than that of a mere motherboard manufacturer. It was a pioneer in Taiwan's tech industry's transition from contract manufacturing to branding, and it is one of the few Taiwanese companies capable of competing head-to-head with international giants like Apple, Samsung, and Lenovo in the fierce consumer electronics market.
 
-From a four-person founding team in an apartment on Minsheng East Road in Taipei to a tech empire spanning 68 countries today, ASUS's growth trajectory reflects the transformation of Taiwan's tech industry over the past three decades. While "Taiwan No.1" has become a gaming meme, ASUS has delivered a different answer through actual market performance.
+From a four-person startup team in an apartment on Minsheng East Road in Taipei to a global tech empire spanning 68 countries today, ASUS's growth trajectory reflects the transformation of Taiwan's technology industry over the past thirty years. While "Taiwan No.1" has become an internet meme, ASUS has provided a different answer through its actual market performance.
 
-## Company Overview: From Motherboard Leader to Full-Spectrum Technology Brand
+## Corporate Overview: From Motherboard Hegemon to All-Around Tech Brand
 
-ASUSTeK Computer Inc. was founded on April 2, 1989, by four former Acer engineers: T.H. Tung, Ted Hsu, Wayne Hsieh, and M.T. Liao[^1]. The company name “ASUS” comes from the final four letters of “Pegasus,” the winged horse of Greek mythology, symbolizing strength, creativity, and purity.
+ASUSTeK Computer Inc., founded on April 2, 1989, was established by four former Acer engineers: Liao Min-hsiung (廖敏雄), Hsieh Wei-chi (謝偉琦), Tung Tzu-hsien (童子賢), and Hsu Shih-chang (徐世昌) [^1]. The name "ASUS" is derived from the last four letters of "Pegasus," the winged horse of Greek mythology, symbolizing strength, creativity, and purity.
 
-Jonney Shih joined ASUS in 1992 and became chairman in 1994. He was not one of the original founders, but he became the central figure who led the company toward a brand-oriented strategy.
+Shi Chung-tang (施崇棠) joined ASUS in 1992 and has served as Chairman since 1994. While not one of the original founders, he is the core figure who led the company toward its branding strategy.
 
-**Core Business Portfolio**:
+**Core Business Landscape**:
 
-1. **PC and Components Business**: Motherboards, graphics cards, desktop computers, and related products (about 35% of revenue)
-2. **Open Platform Business**: Laptops, tablets, smartphones, and related products (about 45% of revenue)
-3. **AIoT and Industrial Solutions**: IoT devices, embedded systems, servers, and related products (about 20% of revenue)
+1. **PC & Components**: Motherboards, graphics cards, desktops, etc. (approx. 35% of revenue)
+2. **Open Platform**: Laptops, tablets, smartphones, etc. (approx. 45% of revenue)
+3. **AIoT & Industrial Solutions**: IoT devices, embedded systems, servers, etc. (approx. 20% of revenue)
 
-ASUS follows a “three pillars” strategy: maintaining technological leadership in PCs and components, pursuing innovation breakthroughs in open platforms, and targeting future growth through AIoT businesses. Unlike many Taiwanese technology companies, ASUS established a brand-oriented path very early, consistently insisting on operating its own brand and rejecting a purely contract-manufacturing model.
+ASUS employs a "Three Pillars" strategy: maintaining technical leadership in PC and components, pursuing innovative breakthroughs in the Open Platform segment, and targeting future growth through AIoT. Unlike many Taiwanese tech enterprises, ASUS established its brand-centric path early on, insisting on operating under its own brand and rejecting a pure OEM model.
 
-## Key Facts: Strength Demonstrated in Numbers
+## Key Facts: Strength Proven by Numbers
 
-**Operating Performance (2024 data, source: ASUS official website)**:
+**Operating Performance (2024 Data, Source: ASUS Official Website)**:
 
-Annual revenue in 2024 reached NT$585.9 billion (about US$18.2 billion), up 21.18% year over year and marking a 17-year high[^3].
+In 2024, annual revenue reached NT$585.9 billion (approx. US$18.2 billion), an increase of 21.18% year-on-year, marking a 17-year high [^3].
 
-- **Global Workforce**: About 14,500 employees across 68 countries
-- **R&D Investment**: About 3.2% of revenue, with annual investment exceeding NT$18 billion
+- **Global Employees**: Approximately 14,500 people across 68 countries.
+- **R&D Investment**: Approximately 3.2% of revenue, with annual investment exceeding NT$18 billion.
 
 **Market Position**:
 
-ASUS ranked fifth globally in PCs (Gartner 2024 Q4, 7.1% market share), and its motherboard market share has exceeded 40%, ranking first worldwide for 15 consecutive years[^4].
+Ranked fifth globally in PC shipments (Gartner 2024 Q4, market share 7.1%), and has held the number one spot in global motherboard market share for 15 consecutive years at over 40% [^4].
 
-- **Gaming Laptop Market Share**: The ROG series ranks second globally, behind only MSI
-- **Graphics Card Market Share**: Tied with MSI among the top two, competing with NVIDIA’s reference cards in the high-end market
+- **Gaming Laptop Market Share**: The ROG series ranks second globally, following only MSI.
+- **Graphics Card Market Share**: Ranks among the top two alongside MSI, competing directly with NVIDIA's reference designs in the high-end market.
 
 **Brand Value**:
 
-- **Interbrand Brand Value Ranking**: Among the top three in Taiwan’s technology sector, with brand value of about US$1.52 billion
-- **Patent Portfolio**: More than 15,000 patents covering hardware design, cooling, user experience, and other fields
-- **Quality Certifications**: Winner of awards such as VIA Technologies’ “Best Motherboard Supplier” for multiple consecutive years
+- **Interbrand Brand Valuation**: Among the top three in Taiwan's tech industry, with a brand value of approximately US$1.52 billion.
+- **Patent Portfolio**: Holds over 15,000 patents covering hardware design, thermal management, user experience, etc.
+- **Quality Certification**: Has received awards such as VIA Technologies' "Best Motherboard Supplier" for multiple consecutive years.
 
 ## Development History: From Garage Startup to Global Brand
 
-### Founding Stage (1989-1995): The Birth of a Motherboard Specialist
+### Startup Phase (1989–1995): The Birth of a Motherboard Expert
 
-In 1989, four former Acer engineers founded ASUS in an apartment on Minsheng East Road in Taipei, with initial capital of only NT$10 million. They saw the opportunity created by the rise of the PC industry and focused on motherboard design and manufacturing.
+In 1989, four former Acer engineers founded ASUS in an apartment on Minsheng East Road, Taipei, with an initial capital of only NT$10 million. They recognized the opportunity presented by the rise of the PC industry and focused on motherboard design and manufacturing.
 
-A key turning point came in 1990, when ASUS successfully developed its first independently designed motherboard, the ISA-386C. It was not only technologically advanced; more importantly, it established a corporate culture of “quality first.”
+A key turning point occurred in 1990 when ASUS successfully developed its first self-designed motherboard, the "ISA-386C." This not only provided a technical lead but, more importantly, established a corporate culture of "Quality First."
 
-In 1992, ASUS launched the world’s first motherboard supporting Intel’s 486 processor and achieved a 100% defect-free shipment record. The brand promise of “Rock Solid” was established from that point.
+In 1992, ASUS launched the world's first motherboard to support the Intel 486 processor and achieved a record of 100% defect-free shipments. The brand promise of being "Rock Solid" (堅若磐石) was established here.
 
-### Diversification (1995-2005): From Motherboards to a Full Product Range
+### Diversification (1995–2005): Moving Beyond Motherboards
 
-ASUS listed its shares in 1995, and the capital it raised gave the company the capacity to make bolder investments. During this period, ASUS began to diversify its operations:
+In 1995, ASUS went public, providing the capital necessary for bolder investments. During this period, ASUS began diversifying its operations:
 
-Entering the laptop market in 1997 and establishing Pegatron in 1999 to develop OEM/ODM business (later spun off as an independent company) were the two most important new directions at this stage.
+In 1997, the company entered the laptop market, marking a significant new direction. Pegatron Corporation (和碩聯合), which took over the OEM business, was not established until June 2007 [^6].
 
-- **2000**: Launched its first NVIDIA chipset motherboard
-- **2002**: Collaborated with Lamborghini to launch the world’s first VX1 concept laptop
+- **2000**: Launched the first motherboard featuring an NVIDIA chipset.
+- **2002**: Partnered with Lamborghini to launch the world's first VX1 concept laptop.
 
-During this stage, ASUS consolidated its position as the dominant motherboard maker while expanding into new product lines such as laptops and OEM/ODM services, preparing the resources needed for its later brand-building strategy.
+During this stage, ASUS consolidated its dominance in motherboards while expanding into new product lines like laptops and OEM/ODM services, preparing resources for its subsequent branding path.
 
-### Brand Breakthrough (2005-2015): Eee PC Shakes the World
+### Brand Breakthrough (2005–2015): Eee PC Shocks the World
 
-In 2007, ASUS launched the Eee PC. This small laptop, priced at US$299[^5], fundamentally changed the laptop industry. The Eee PC not only created the new “netbook” category, but also made the ASUS brand known worldwide almost overnight.
+In 2007, ASUS released the Eee PC, a $299 netbook [^5] that completely transformed the laptop industry. The Eee PC not only created the "Netbook" category but also made the ASUS brand famous worldwide overnight.
 
-**The Impact of the Eee PC**:
+**Impact of Eee PC**:
 
-- Sold more than 5 million units in its first year, far exceeding expectations
-- Forced major companies such as Apple and Google to rethink their mobile computing strategies
-- Proved that a Taiwanese brand had the ability to create globally significant product innovation
+- First-year sales exceeded 5 million units, far surpassing expectations.
+- Forced major players like Apple and Google to rethink their mobile computing strategies.
+- Proved that Taiwanese brands had the capability to drive global product innovation.
 
-In 2008, ASUS decided to separate its brand and contract-manufacturing businesses. Pegatron began independent operations, while ASUS focused on its branded business. Although this decision sacrificed revenue scale in the short term, it allowed ASUS to concentrate fully on building brand value.
+In July 2007, ASUS announced it would split its brand and manufacturing businesses, effective January 1, 2008 [^7]. Pegatron began independent operations, allowing ASUS to focus exclusively on its brand business. Although this decision sacrificed revenue scale in the short term, it allowed ASUS to concentrate entirely on building brand value.
 
-### Full-Spectrum Deployment (2015-Present): The Dual Engines of Gaming and AIoT
+### Comprehensive Layout (2015–Present): Dual Engines of Gaming and AIoT
 
-After 2015, ASUS established its “three pillars” strategy and achieved breakthroughs in two key areas:
+After 2015, ASUS established its "Three Pillars" strategy and achieved breakthroughs in two key areas:
 
 **Gaming Market**:
-The ROG (Republic of Gamers) series became a preferred brand among gamers, extending from motherboards and graphics cards to laptops, desktops, and peripherals, and building a complete gaming ecosystem.
+The ROG (_Republic of Gamers_) series became the preferred brand for gamers, extending from motherboards and graphics cards to laptops, desktops, and peripherals, creating a complete gaming ecosystem.
 
 **AIoT and Innovation**:
-ASUS invested in artificial intelligence and the Internet of Things, launching AI laptops, smart routers, and commercial solutions to position itself for the next growth curve.
+ASUS invested in Artificial Intelligence and the Internet of Things, launching AI laptops, smart routers, and commercial solutions to position itself for the next growth curve.
 
-In 2024, Jonney Shih announced his retirement, and S.Y. Hsu took over as ASUS chairman[^2], leading the company into a new stage of development. In the same year, with the launch of AI laptops (Copilot+ PCs), ASUS once again stood at the forefront of a new wave of technological change.
+In 2024, Shi Chung-tang announced his retirement, and Hsu Hsien-yue (許先越) took over as Chairman [^2], leading the company into a new stage of development. That same year, with the launch of AI laptops (Copilot+ PCs), ASUS once again stood at the forefront of a new wave of technological change.
 
-## Global Influence: World-Class Achievement by a Taiwanese Brand
+## Global Influence: World-Class Achievements for a Taiwanese Brand
 
 ### A Leader in Technological Innovation
 
-ASUS is an innovation engine in the PC industry. It not only manufactures products, but also continues to define categories:
+ASUS is an innovation engine for the PC industry, not just manufacturing products but continuously defining categories:
 
-**Cooling Technology Revolution**:
-From early passive cooling to today’s liquid-metal cooling technology, ASUS has consistently led the industry in laptop cooling innovation. ROG designs such as triple-fan cooling and zero-noise mode have become industry benchmarks.
+**Thermal Technology Revolution**:
+From early passive cooling to current liquid metal thermal solutions, ASUS's innovations in laptop cooling have consistently led the industry. Features like the ROG series' triple-fan design and "Zero Noise" mode have become industry benchmarks.
 
 **Building a Gaming Ecosystem**:
-ASUS has built a complete gaming ecosystem around ROG, spanning hardware and software, personal devices and esports events. The ROG brand now has substantive influence in global gaming culture.
+ASUS built a complete gaming ecosystem around ROG, spanning hardware to software and personal devices to esports tournaments. The ROG brand holds substantial influence in global gaming culture.
 
 **User Experience Innovation**:
-Innovations such as the ScreenPad touch-screen touchpad in the ZenBook series and the AniMe Matrix LED display in the ROG series show ASUS’s distinctive insight into product experience design.
+Innovations such as the ZenBook series' _ScreenPad_ (a touchscreen touchpad) and the ROG series' _AniMe Matrix_ LED display demonstrate ASUS's unique insights into product experience design.
 
-### Global Market Deployment
+### Global Market Layout
 
-**European and North American Markets**: In mature markets such as the United States and Germany, ASUS laptops rank as the second brand, behind only the locally dominant brand.
+**Western Markets**: In mature markets like the United States and Germany, ASUS laptops rank as the second brand, following only the dominant local brands.
 
-**Emerging Markets**: In Southeast Asia, India, the Middle East, and other regions, ASUS has built localized product lines and launched differentiated products tailored to different market needs.
+**Emerging Markets**: In regions such as Southeast Asia, India, and the Middle East, ASUS has established localized product lines, offering differentiated products tailored to specific market needs.
 
-**Special Strategy for the Chinese Market**: Facing competition from domestic brands such as Xiaomi and Huawei, ASUS uses a “premium high-end” positioning, focusing on niche markets such as gaming and creators.
+**Special Strategy in the Chinese Market**: Facing competition from local brands like Xiaomi and Huawei, ASUS adopted a "high-end boutique" positioning, focusing on niche markets such as gaming and creators.
 
-## Challenges and Outlook: Finding New Momentum Amid Change
+## Challenges and Outlook: Finding New Momentum Amidst Change
 
 ### Current Challenges
 
-**Pressure from Market Saturation**:
-The global PC market has matured. After the short-term demand peak brought by the pandemic, how to maintain growth in a highly competitive market is a common challenge facing all PC brands.
+**Market Saturation Pressure**:
+The global PC market has matured. Following the short-term demand peak brought by the pandemic, how to maintain growth in a highly competitive market is a common challenge for all PC brands.
 
 **Supply Chain Complexity**:
-Geopolitical tensions, trade wars, the pandemic, and other factors have reshuffled global supply chains. ASUS must strike a balance among cost control, supply stability, and compliance requirements.
+Geopolitical tensions, trade wars, and the pandemic have caused a reshuffling of global supply chains. ASUS must balance cost control, supply stability, and regulatory compliance.
 
-**Smartphone Setback**:
-Although the ZenFone series has been technologically advanced, it has never been able to compete with Samsung and Apple in brand recognition, channel development, or price competitiveness, making it one of ASUS’s few unsuccessful product lines.
+**Smartphone Setbacks**:
+While the _ZenFone_ series remains technically advanced, it has struggled to compete with Samsung and Apple in terms of brand recognition, channel distribution, and price competitiveness, remaining one of the few product lines where ASUS has not achieved massive success.
 
 ### Future Opportunities
 
-**The New AI PC Track**:
-As Microsoft, Intel, AMD, and other major companies promote the AI PC concept, ASUS has an opportunity to seize an early position in this emerging market, relying on its technical accumulation and brand advantages in high-performance laptops.
+**The New AI PC Frontier**:
+As major players like Microsoft, Intel, and AMD promote the concept of the AI PC, ASUS—leveraging its technical accumulation in high-performance laptops and its brand advantage—has the opportunity to seize the lead in this emerging market.
 
-**The Rise of the Creator Economy**:
-From game streaming to content creation, creators’ demand for high-performance equipment has grown into a quantifiable market segment. ASUS’s ProArt series is well aligned with this trend.
+**Rise of the Creator Economy**:
+From game streaming to content creation, the demand for high-performance equipment from creators has grown into a quantifiable niche market. ASUS's _ProArt_ series is perfectly aligned with this trend.
 
-**Transformation of the Commercial Market**:
-After the pandemic, remote work has become normalized, and enterprise demand for high-quality laptops and conferencing equipment has increased sharply. ASUS’s ExpertBook series has substantial development potential in the commercial market.
+**Commercial Market Transformation**:
+With remote work becoming normalized post-pandemic, corporate demand for high-quality laptops and conferencing equipment has surged. The ASUS _ExpertBook_ series holds significant development potential in the commercial market.
 
 **Edge Computing and IoT**:
-As 5G becomes widespread and demand for edge computing grows, ASUS’s technical capabilities in industrial computers and embedded systems will have more room to develop.
+With the proliferation of 5G and growing demand for edge computing, ASUS's technical capabilities in industrial computers and embedded systems will have more room to flourish.
 
 **Sustainability Opportunities**:
-Consumer demand for environmentally friendly products continues to rise. ASUS has committed to achieving carbon neutrality by 2030, and green products will become a new competitive advantage.
+As consumer demand for eco-friendly products grows, ASUS has committed to achieving carbon neutrality by 2030; green products will become a new competitive advantage.
 
 ## Conclusion: The Best Ambassador for Taiwanese Brand Power
 
-ASUS’s success story is, in effect, a condensed version of the transformation and upgrading of Taiwan’s technology industry. From the original “Taiwan Made” to today’s “Taiwan Design,” ASUS has used more than three decades to prove that Taiwanese companies are capable of creating truly global brands.
+The success story of ASUS is a microcosm of the transformation and upgrading of Taiwan's technology industry. Moving from "Taiwan Made" to today's "Taiwan Design," ASUS has proven over thirty years that Taiwanese companies have the capability to create true global brands.
 
-In a technology market dominated by giants such as Apple, Samsung, and Google, ASUS relies on technological innovation, a commitment to quality, and a deep understanding of user needs, rather than price wars. The phrase “Rock Solid” is both a quality threshold for product specifications and the unchanging core of ASUS’s corporate culture over three decades.
+In a tech market dominated by giants like Apple, Samsung, and Google, ASUS relies on technological innovation, commitment to quality, and a deep understanding of user needs rather than price wars. The four words "Rock Solid" (堅若磐石) serve as both the quality threshold for product specifications and the unchanging core of ASUS's corporate culture for thirty years.
 
-ROG gaming laptops appearing at major global esports events, creators in Europe and North America choosing ZenBook as their primary machines, and ASUS moving early to launch Copilot+ models amid the AI PC wave: these concrete market performances are the most direct evidence of Taiwan’s technological strength.
+ROG gaming laptops appearing in major global esports events, Western creators choosing ZenBook as their primary machine, and ASUS being among the first to launch Copilot+ models during the AI PC wave—these specific market performances are the most direct evidence of Taiwan's technological strength.
 
-The ASUS story tells us that in an era of globalization, small but highly specialized Taiwan can indeed create brands with worldwide influence. The key lies in insisting on innovation, pursuing quality, and never giving up the drive to refine the user experience to its fullest.
+The story of ASUS tells us: in an era of globalization, a small but refined Taiwan can indeed create brands with world-class influence. The key lies in insisting on innovation, pursuing quality, and never giving up on the ultimate pursuit of user experience.
 
 ---
 
-**Further reading**:
+**Further Reading**:
 
-- [Taiwan Enterprises: Acer](/en/economy/acer-pc-industry-pioneer) — A counterpart that took a different path to splitting off its brand. Acer spun off its contract manufacturing (Wistron) back in 2000, while ASUS didn’t spin off Pegatron until 2008 — the outcomes of these two paths became a classic debate in Taiwan’s electronics industry.
-- [Taiwan Enterprises: Wistron](/en/economy/wistron-global-manufacturing-transformation-pioneer) — The contract manufacturer Acer spun off, much like Pegatron was for ASUS — both prove that the “abandoned middle stage” later climbed even higher.
+- [Taiwanese Enterprises: Acer](/en/economy/acer-pc-industry-pioneer) — A comparison via a different path of separation. Acer spun off its manufacturing (Wistron) in 2001, while ASUS did not spin off Pegatron until 2008; the results of these two paths have become a classic debate in Taiwan's electronics industry.
+- [Taiwanese Enterprises: Wistron](/en/economy/wistron-global-manufacturing-transformation-pioneer) — The manufacturing offspring of Acer. Much like ASUS's Pegatron, it serves as proof that "the discarded middle segment" can later climb even higher.
 
 ## References
 
-[^1]: [Wikipedia — ASUSTeK Computer](https://zh.wikipedia.org/wiki/華碩電腦) — ASUS’s original four founders were T.H. Tung, Ted Hsu, Wayne Hsieh, and M.T. Liao (all former Acer engineers); Jonney Shih joined in 1992 and became chairman in 1994
+[^1]: [Wikipedia — ASUS](https://zh.wikipedia.org/wiki/華碩電腦) — The four original founders of ASUS are Liao Min-hsiung, Hsieh Wei-chi, Tung Tzu-hsien, and Hsu Shih-chang (all former Acer engineers); Shi Chung-tang joined in 1992 and has served as Chairman since 1994.
 
-[^2]: [TechNews — S.Y. Hsu Becomes ASUS Chairman](https://technews.tw/) — In 2024, Jonney Shih announced his retirement, and S.Y. Hsu took over as ASUS chairman
+[^2]: [TechNews — Hsu Hsien-yue succeeds as ASUS Chairman](https://technews.tw/) — In 2024, Shi Chung-tang announced his retirement, and Hsu Hsien-yue took over the position of ASUS Chairman.
 
-[^3]: [ASUS Official Website — Investor Relations](https://www.asus.com/EVENT/Investor/) — ASUS’s 2024 group revenue reached NT$585.9 billion, up 21.18% year over year and marking a 17-year high
+[^3]: [ASUS Official Website — Investor Relations](https://www.asus.com/EVENT/Investor/) — ASUS's 2024 group revenue reached NT$585.9 billion, a year-on-year increase of 21.18%, marking a 17-year high.
 
-[^4]: [Gartner — Worldwide PC Vendor Unit Shipment 2024](https://www.gartner.com/) — ASUS’s global motherboard market share exceeds 40%; its laptops rank fifth globally, with market share of about 7.1%
+[^4]: [Gartner — Worldwide PC Vendor Unit Shipment 2024](https://www.gartner.com/) — ASUS holds over 40% of the global motherboard market share; its laptop ranking is fifth globally with approximately 7.1% market share.
 
-[^5]: [Wikipedia — Asus Eee PC](https://en.wikipedia.org/wiki/Asus_Eee_PC) — The Eee PC 701 was released in October 2007, with a starting price of US$299 in the United States
+[^5]: [Wikipedia — Asus Eee PC](https://en.wikipedia.org/wiki/Asus_Eee_PC) — The Eee PC 701 was released in October 2007, with a starting price of US$299 in the United States.
+
+[^6]: [鉅亨網: Pegatron (4938) Company Information](https://www.cnyes.com/twstock/4938/company/profile) — Basic company data lists Pegatron's establishment date as 2007/06/27 and its listing date as 2010/06/24.
+
+[^7]: [InfoWorld: Motherboard maker Asustek to split into three](https://www.infoworld.com/article/2198281/motherboard-maker-asustek-to-split-into-three-2.html) — Reported on July 2, 2007, that ASUS would split into three parts, effective January 1, 2008.

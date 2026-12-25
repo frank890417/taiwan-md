@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/鍾理和.md'
-sourceCommitSha: '2556505034'
-sourceContentHash: 'sha256:cddbfe1c856d1966'
-sourceBodyHash: 'sha256:59814996cd0ea2c6'
-translatedAt: '2026-11-27T02:34:53.043407+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:9960c83045d179a0'
+sourceBodyHash: 'sha256:f5ad89cd996d417d'
+translatedAt: '2026-12-25T04:30:22.403066+00:00'
 ---
 
 # Zhong Lihe: Meinong 1915, el cultivador de la pluma caído en un charco de sangre
@@ -51,17 +51,17 @@ En esos ocho años en el noreste de China, Zhong Lihe vivió en la tierra de la 
 
 La significación de "La granja de Lisan" en la historia literaria taiwanesa no radica solo en su temprana fecha, sino en que su escritura rural no adopta la perspectiva de observador del intelectual urbano. No fue a «echar un vistazo al campo» para luego escribir para lectores urbanos; él mismo creció en esa tierra y escribía su propia realidad. Esta perspectiva interna influyó después en la escala de escritura de la literatura nativista taiwanesa.
 
-## "El hombre de la tierra natal": cuento escrito en 1959
+## 《原鄉人》: un relato escrito en 1959
 
-"El hombre de la tierra natal" es un cuento que Zhong Lihe creó tomando como base su propia experiencia de alejamiento y deriva.[^1] Escrito en 1959, es una obra importante de su etapa final. «Tierra natal» en la novela se refiere al refugio espiritual; Meinong como dirección es solo el punto de partida.
+《原鄉人》 es un relato corto que Zhong Lihe creó basándose en su propia experiencia de abandonar su hogar y vivir errante. [^1] Escrito en 1959, es una obra fundamental de la etapa final de su vida. En la novela, el «hogar original» (原鄉) se refiere a un refugio espiritual; la ubicación de Meinong es solo el punto de partida.
 
-La «tierra natal» como concepto espiritual tiene en la escritura de Zhong Lihe una dialéctica única: pasó ocho años en «China» sin sentir pertenencia, y solo al volver a Meinong comprendió que la verdadera tierra natal es el apego emocional a la tierra y a la lengua, no la ubicación geográfica. Este descubrimiento inverso dota a su concepto de «tierra natal» de una profundidad filosófica única en la literatura taiwanesa.
+Como concepto espiritual, el «hogar original» presenta una dialéctica única en la obra de Zhong Lihe: pasó ocho años en China sin sentir pertenencia, y no fue al regresar a Meinong cuando se dio cuenta de que el verdadero hogar original es el vínculo emocional con la tierra y el idioma, no una ubicación geográfica. Este descubrimiento inverso otorga a su concepto de «hogar original» una profundidad filosófica única dentro de la literatura taiwanesa.
 
-Zhong Lihe revisaba manuscritos en su lecho de enfermo; hay un dicho famoso: «Quiero terminar de escribir mi vida, luego morir» (esta frase está pendiente de confirmar si tiene registro documental de primera mano).[^3]
+Zhong Lihe revisando sus manuscritos en su lecho de enfermo. [^3]
 
-Independientemente de la fuente exacta de esa frase, describe con precisión una realidad: en sus últimos años, su cuerpo ya estaba severamente erosionado por la tuberculosis, pero seguía escribiendo, seguía revisando. La escritura era su carrera contra el tiempo; en los últimos años en que la tuberculosis carcomía su vida, aún escribía, aún revisaba. Esta actitud se convirtió después en la razón principal por la que las generaciones posteriores lo respetan.
+Independientemente de la fuente exacta de esta frase, describe con precisión una realidad: durante los últimos años de su vida, aunque su cuerpo ya estaba gravemente afectado por la tuberculosis, seguía escribiendo y corrigiendo. La escritura era su carrera contra el tiempo; en esos últimos años en que la tuberculosis erosionaba su vida, él seguía escribiendo y siguiendo corrigiendo. Esta actitud fue, posteriormente, la razón principal por la que fue tan respetado por las generaciones posteriores.
 
-<!-- TODO: Tianjixing — Confirmar la fuente original de "Quiero terminar de escribir mi vida, luego morir" (cartas/diario/entrevista); se sugiere consultar https://www.gjtaiwan.com/new/?p=9285 -->
+<!-- TODO: 天機星 — Confirmar la fuente original de «Quiero terminar de escribir mi vida antes de morir» (cartas/diario/entrevista); se sugiere consultar https://www.gjtaiwan.com/new/?p=9285 -->
 
 ## Caído sobre el manuscrito a los 44 años
 
@@ -95,12 +95,12 @@ Desde la familia campesina hakka de Meinong, a la deriva en el noreste, a la tie
 
 ## Referencias
 
-[^1]: [Wikipedia: Zhong Lihe](https://zh.wikipedia.org/zh-tw/鍾理和) — Confirma nacido el 15 de diciembre de 1915 en Meinong, Kaohsiung; fallecido el 4 de agosto de 1960 (a los 44 años); viaje al noreste 1938-1946; "La granja de Lisan" (novela), "El hombre de la tierra natal" (cuento, escrito en 1959), "Esposos pobres"; título «el cultivador de la pluma caído en un charco de sangre».
+[^1]: [Wikipedia: Chung Li-ho](https://zh.wikipedia.org/zh-tw/鍾理和) — Confirmación de que nació el 15 de diciembre de 1915 en Meinong, Kaohsiung, y falleció el 4 de agosto de 1960 (a los 44 años); su viaje al noreste de 1938 a 1946; sus obras «Granja de Lishan» (novela), «Gente de la tierra natal» (relato corto, escrito en 1959), «Esposos pobres» y el apodo «El escritor que cayó en un charco de sangre».
 
-[^2]: [China Times: Lai He, padre de la nueva literatura taiwanesa](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirma que el título «padre de la nueva literatura taiwanesa» pertenece a Lai He; Zhong Lihe suele llamarse «padre de la literatura nativista taiwanesa» (título también disputado).
+[^2]: [China Times: Lai He, el padre de la nueva literatura taiwanesa](https://www.chinatimes.com/realtimenews/20200519005648-260405) — Confirmación de que el título de «padre de la nueva literatura taiwanesa» pertenece a Lai He, mientras que Chung Li-ho suele ser llamado el «padre de la literatura regionalista taiwanesa» (título que también es objeto de debate).
 
-[^3]: [Fundación Cultural y Educativa Zhong Lihe](http://www.jhong-li-ho.org.tw) — Biografía, espíritu literario y datos de obras de Zhong Lihe, incluye menciones sobre «Quiero terminar de escribir mi vida, luego morir» (pendiente de confirmar fuente original).
+[^3]: [Fundación Cultural y Educativa Chung Li-ho](http://www.jhong-li-ho.org.tw) — Información sobre la vida, el espíritu literario y las obras de Chung Li-ho.
 
-[^4]: [Museo Nacional de Literatura de Taiwán: Archivo digital de Zhong Lihe](https://www.nmtl.gov.tw/) — Archivo de obras y datos biográficos de Zhong Lihe, incluye años de creación y registros sobre "El hombre de la tierra natal".
+[^4]: [Museo Nacional de la Literatura de Taiwán: Archivo Digital de Chung Li-ho](https://www.nmtl.gov.tw/) — Colección de obras y datos biográficos de Chung Li-ho, incluyendo las fechas de creación y registros relacionados con «Gente de la tierra natal».
 
-[^5]: [Museo Conmemorativo Zhong Lihe de Kaohsiung](https://heritage.khcc.gov.tw/home02.aspx?ID=$7001&IDK=2&AP=$7001_HISTORY-0) — Museo Conmemorativo Zhong Lihe de Meinong, incluye datos detallados de exposición biográfica.
+[^5]: [Museo Conmemorativo Chung Li-ho de la Ciudad de Kaohsiung](https://heritage.khcc.gov.tw/home02.aspx?ID=$7001&IDK=2&AP=$7001_HISTORY-0) — Museo conmemorativo de Chung Li-ho en Meinong, que incluye información detallada sobre su vida en exhibición.

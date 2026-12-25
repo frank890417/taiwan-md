@@ -1,111 +1,114 @@
 ---
-title: "Hi-Life: Do Vermelho Kuang Chuen ao Verde Federal, a Ruptura de Alma do 'Terceiro' das Supermercados de Conveniência de Taiwan"
-description: "Como o Hi-Life, a única rede de supermercados de conveniência de linhagem puramente local entre as quatro grandes de Taiwan, consegue se diferenciar sob o cerco do 7-ELEVEN e da FamilyMart, apostando na 'inovação de refeições anuais' e na 'transformação digital'? Como a grande reorganização do controle operacional em 2023 mudará os genes desta loja centenária de 35 anos?"
+title: 'Hi-Life: Do "Vermelho Guangquan" ao "Verde Federal", a superação da alma do terceiro maior player de conveniência de Taiwan'
+description: 'Como a Hi-Life, a única das quatro grandes redes de conveniência com linhagem puramente local, sobreviveu à pressão de 7-ELEVEN e FamilyMart através da inovação? Como uma grande mudança de controle em 2023 transformará o DNA desta marca de 35 anos?'
 date: 2026-07-21
 category: 'Economy'
 tags:
   [
     'Hi-Life',
-    'supermercados de conveniência',
-    'Grupo Federal',
-    'Kuang Chuen',
+    'loja de conveniência',
+    'Grupo Fubon',
+    'Guangquan',
     'transformação digital',
-    'controle operacional',
-    'finanças de varejo',
+    'direito de gestão',
+    'varejo financeiro',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-07-21
 lastHumanReview: false
+image: '/article-images/economy/hi-life-dihua-store-2020.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Hi-Life_Taipei_Dihua_Store_20200718.jpg'
 readingTime: 12
 relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
-curation: 'incubating'
-curationReason: 'thin'
 translatedFrom: 'Economy/萊爾富.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:16de3ef9123d401b'
-sourceBodyHash: 'sha256:1db4b0d8639cd770'
-translatedAt: '2026-11-04T15:45:00.651518+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:81c928d8c1ff6bef'
+sourceBodyHash: 'sha256:247f506e382071ba'
+translatedAt: '2026-12-25T09:05:16+08:00'
 ---
 
-> **Resumo em 30 segundos:** Fundado em 1989 na Rua Dihua, o Hi-Life é a primeira rede e, até hoje, a única marca puramente local entre as quatro grandes redes de supermercados de conveniência de Taiwan. Não é um produto de licenciamento estrangeiro, mas sim o fruto cultivado pela família Wang, do Kuang Chuen, sob a filosofia de "sentimento local, visão mundial". Embora o número de lojas sempre tenha ocupado a terceira ou quarta posição, o Hi-Life foi o pioneiro na criação das "refeições anuais pré-encomendadas" e da "máquina multifuncional multimídia". Em 2023, o controle operacional passou da família Wang, do Kuang Chuen, para o Grupo Federal; esta antiga marca de "fundo vermelho" está gradualmente adotando uma nova aparência "azul e verde", transformando-se em um posto avançado físico para serviços financeiros e pagamentos digitais. Esta transação não é apenas um fluxo de capital, mas um experimento sobre como o "espírito do varejo local" consegue romper barreiras na nova era.
+> **Resumo em 30 segundos:** Fundada em 1989 na rua Dihua, a Hi-Life (萊爾富) é a primeira e, atualmente, a única marca puramente local entre as quatro grandes redes de conveniência de Taiwan. Não é um produto de licenciamento de capital estrangeiro, mas o fruto plantado pela família Wang, da Guangquan (光泉), sob a filosofia de "amor às raízes e visão de mundo". Embora o número de lojas sempre tenha ocupado a terceira ou quarta posição, a Hi-Life foi pioneira em inovações como a "pré-encomenda de refeições de Ano Novo" e as "máquinas multifuncionais multimídia". Em 2023, o direito de gestão passou da família Wang para o Grupo Fubon; esta marca tradicional de "fundo vermelho" está gradualmente adotando uma nova identidade em "azul, verde e branco", transformando-se em um posto avançado físico para serviços financeiros e pagamentos digitais. Esta transação não é apenas um fluxo de capital, mas um experimento sobre como o "espírito do varejo local" pode se destacar em uma nova era.
 
-Em abril de 1989, em um canto da Rua Dihua, no distrito de Dadaocheng, em Taipé, a Hi-Life International Corporation foi oficialmente fundada [^1]. Naquela época, o mercado de supermercados de conveniência de Taiwan estava passando por uma onda de "ocidentalização", com o 7-ELEVEN introduzindo a gestão americana e a FamilyMart trazendo os padrões japoneses. O nascimento do Hi-Life simbolizava o desejo dos taiwaneses de definir o que significa "conveniência" à sua própria maneira. Não era apenas um canal de distribuição, mas também um espelho, refletindo como as empresas locais de Taiwan buscavam caminhos de sobrevivência e inovação sob o cerco de gigantes internacionais.
+Em abril de 1989, em um canto da rua Dihua, no distrito de Dadaocheng, em Taipé, a Hi-Life International Co., Ltd. foi oficialmente fundada [^1]. Naquela época, o mercado de lojas de conveniência de Taiwan estava sob uma onda de "ocidentalização", com o 7-ELEVEN introduzindo gestão americana e a FamilyMart (全家) trazendo padrões japoneses. O nascimento da Hi-Life simbolizou o desejo dos taiwaneses de definir o que é "conveniência" à sua própria maneira. Ela não é apenas um canal de vendas, mas um espelho que reflete como as empresas locais de Taiwan buscam caminhos de sobrevivência e inovação sob a pressão de gigantes internacionais.
 
-### O MIT na Essência: Um Laboratório sem Dogmas Estrangeiros
+### Um "MIT" no DNA: Um laboratório sem dogmas estrangeiros
 
-A maior diferença entre o Hi-Life e as outras redes de conveniência é que ele era uma folha em branco. Por não ter licenciamento de marca ou dogmas operacionais de empresas americanas ou japonesas, o Hi-Life possuía, na verdade, uma "teimosia do terceiro colocado" [^8] no desenvolvimento de produtos e nos fluxos de serviço. Essa teimosia o tornou um "pioneiro" em muitos serviços de conveniência.
+A maior diferença entre a Hi-Life e outras redes é que ela é uma folha em branco. Por não possuir o licenciamento de marca ou os dogmas de gestão de empresas americanas ou japonesas, a Hi-Life possui, em vez disso, uma certa "teimosia do terceiro colocado" no desenvolvimento de produtos e processos de serviço [^8]. Essa teimosia permitiu que ela se tornasse pioneira em muitos serviços de conveniência.
 
-📝 **Nota da Curadoria:** No mercado de conveniência de Taiwan, o Hi-Life é como um laboratório que não segue as regras convencionais; por não ter bagagem, consegue ser mais criativo. Sua "localidade" não é apenas uma questão de linhagem, mas uma filosofia de gestão.
+📝 **Nota do Curador:** No setor de conveniência de Taiwan, a Hi-Life é como um laboratório que não segue as regras convencionais; por não ter o peso de marcas globais, ela pode exercer mais criatividade. Sua "localidade" não é apenas uma questão de linhagem, mas uma filosofia de gestão.
 
-Muitos serviços de conveniência que hoje consideramos comuns foram, na verdade, "criados" pelo Hi-Life. Por exemplo, em 1997, o Hi-Life criou pela primeira vez a "pré-venda de refeições anuais" (Nian Cai), resolvendo a dor de cabeça das famílias modernas em preparar o jantar de Réveillon; esse serviço foi posteriormente seguido por todas as redes de conveniência de Taiwan, mudando profundamente os costumes de Ano-Novo dos taiwaneses [^2]. Além disso, foi um dos primeiros canais a investir na coleta de garrafas PET recicláveis e nos serviços de troca de recibos de imposto (Unified Invoices). Essas inovações aparentemente pequenas, acumuladas, tornaram-se a base importante da vida de conveniência em Taiwan.
+Muitos serviços que hoje consideramos comuns nas lojas de conveniência foram, na verdade, experimentados pela Hi-Life. Por exemplo, em 1997, a Hi-Life foi pioneira na "pré-encomenda de refeições de Ano Novo", resolvendo o problema das famílias modernas ao preparar o jantar da véspera de Ano Novo; esse serviço levou todas as outras redes de Taiwan a segui-la, mudando permanentemente os costumes do Ano Novo em Taiwan [^2]. Além disso, foi um dos primeiros canais a investir nos serviços de reciclagem de garrafas PET e sorteio de recibos fiscais. Essas inovações aparentemente pequenas acumularam-se para se tornarem pilares essenciais da vida conveniente em Taiwan.
 
-### Pioneiro Digital: A Subestimada Life-ET
+### Pioneira Digital: A subestimada Life-ET
 
-Quando o público fala sobre a digitalização dos supermercados de conveniência, geralmente pensa primeiro no ibon ou no FamiPort. No entanto, o Hi-Life lançou a máquina multifuncional multimídia "Life-ET" em 2004, uma tentativa extremamente visionária para a época [^5]. O Life-ET não apenas oferecia serviços básicos como pagamento de contas e compra de ingressos, mas também se tornou o veículo central para impulsionar a transformação digital do Hi-Life.
+Quando o público fala sobre digitalização em lojas de conveniência, geralmente pensa primeiro no ibon ou no FamiPort. No entanto, a Hi-Life lançou a máquina multifuncional multimídia "Life-ET" já em 2004, uma tentativa extremamente visionária para a época [^5]. A Life-ET não apenas oferece serviços básicos como pagamento de contas e compra de ingressos, mas tornou-se o principal veículo da Hi-Life para impulsionar sua transformação digital.
 
-A obsessão do Hi-Life com o digital não se limitava às máquinas. Em 2017, o Hi-Life lançou o aplicativo "Supermercado de Conveniência na Nuvem", criando o modelo "compra em massa, retirada fracionada" — permitindo que os consumidores comprassem café com desconto em grandes quantidades e o retirassem em diferentes lojas [^5]. Esse design foi posteriormente desenvolvido pela FamilyMart, tornando-se o campo de batalha central da economia de membros dos supermercados de conveniência de Taiwan. Em 2023, o Hi-Life ainda introduziu a tecnologia de etiquetagem de dados da AWS, iniciando o marketing de precisão e a segmentação de membros, tentando encontrar novas forças de crescimento no fluxo de dados [^6].
+A dedicação da Hi-Life ao digital não se limita às máquinas. Em 2017, a rede lançou o aplicativo "Cloud Convenience Store", criando o modelo pioneiro de "compra em lote e retirada individual" — permitindo que os consumidores comprem café com preços promocionais para grandes quantidades e o retirem em diferentes lojas [^5]. Esse design foi posteriormente expandido pela FamilyMart, tornando-se um campo de batalha central para a economia de membros nas lojas de conveniência de Taiwan. Em 2023, a Hi-Life introduziu a tecnologia de etiquetagem de dados da AWS, iniciando o marketing de precisão e a classificação de membros, tentando encontrar novos motores de crescimento no fluxo de dados [^6].
 
-> "A digitalização não é feita pela tecnologia em si, mas para permitir que os consumidores obtenham o serviço mais amplo no espaço mais estreito das lojas." — Esta era a crença central do Hi-Life ao impulsionar a transformação internamente [^5]. Esta frase não é apenas uma estratégia, mas também a forma de sobrevivência do Hi-Life contra os gigantes, dada a limitação de recursos.
+> "A digitalização não é tecnologia pela tecnologia, mas sim para que o consumidor obtenha o serviço mais amplo possível dentro do espaço mais estreito de uma loja." — Esta era a crença central da Hi-Life ao promover sua transformação interna [^5]. Essa frase não é apenas uma estratégia, mas o modo de sobrevivência da Hi-Life contra os gigantes com recursos limitados.
 
-### Grande Reorganização do Controle Operacional em 2023: A Mudança de Alma do "Vermelho Kuang Chuen" para o "Verde Federal"
+### A Grande Mudança de Gestão em 2023: Da "Vermelho Guangquan" ao "Verde Fubon"
 
-A maior virada que chocou o mercado no Hi-Life foi, sem dúvida, a transação de ações em outubro de 2023 [^3]. O Hi-Life, operado pela família Wang, do Kuang Chuen, por 34 anos, vendeu formalmente 70% das ações para o Grupo Federal (que inclui o Banco Federal, o Liberty Times, entre outras entidades) [^4]. Esta transação não foi apenas uma mudança de operadores, mas uma recombinação dos genes da marca. Consumidores atentos notaram que a placa do Hi-Life, originalmente de cor vermelha predominante, está sendo gradualmente substituída por uma nova identidade visual com "azul, verde e branco" [^7]. Isso não serve apenas para remover a marca do Kuang Chuen, mas simboliza que, após a tomada do controle pelo Grupo Federal, a intenção é transformar as mais de 1.600 lojas de conveniência de todo o Taiwan em pontos de contato físicos para os serviços financeiros do Banco Federal [^10].
+A reviravolta mais impactante para o mercado foi a transação de ações em outubro de 2023 [^3]. A Hi-Life, gerida pela família Wang da Guangquan por 34 anos, vendeu formalmente 70% de suas ações ao Grupo Fubon (que inclui entidades como o Fubon Bank e o Liberty Times) [^4]. Esta transação não foi apenas uma mudança de gestores, mas uma reorganização do DNA da marca. Consumidores atentos notarão que a fachada da Hi-Life, originalmente dominada pelo vermelho, está sendo gradualmente substituída por uma nova identidade com as cores "azul, verde e branco" [^7]. Isso não serve apenas para remover a influência da Guangquan, mas simboliza a tentativa do Grupo Fubon de transformar as mais de 1.600 lojas da Hi-Life em pontos de contato físicos para os serviços financeiros do Fubon Bank [^10].
 
-Por trás desta transação, há fatores familiares complexos. Segundo relatos, a família Wang, do Kuang Chuen, sempre teve contradições e disputas na operação do Hi-Life; já em 2003, houve um incidente de desentendimento entre tios e sobrinhos [^9]. Finalmente, para a harmonia familiar, a família Wang optou por sair completamente do controle operacional [^9]. No entanto, o que o público externo mais observava era: por que o Hi-Life, sob prejuízo prolongado, conseguiu atrair o Grupo Federal para assumir a operação por cerca de 400 milhões de dólares de Taiwan (muito abaixo do preço inicial de 550 milhões)? [^3]
+![Exterior da loja Hi-Life Nanhang Yucheng em 2025](/article-images/economy/hi-life-nangang-yucheng-store-2025.webp)
+_Loja Hi-Life Nanhang Yucheng em 30 de junho de 2025, localizada na rua Yucheng, distrito de Nangang, Taipé. Foto: [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hi-Life%5FNangang%5FYucheng%5FStore%5F%2854622113262%29.jpg), CC0_
 
-Os cálculos do presidente do Grupo Federal, Lin Hung-lian, não se limitavam simplesmente aos lucros do negócio varejista em si. Ele via o valor dos canais físicos do Hi-Life, espalhados por todo o Taiwan, como a "melhor estação avançada" para expandir o mapa de varejo financeiro do Banco Federal [^10]. Através das lojas do Hi-Life, o Banco Federal pode promover cartões de crédito, pagamentos móveis e, futuramente, oferecer serviços financeiros mais diversificados. Isso não é apenas uma combinação entre "supermercado de conveniência" e "banco", mas uma integração profunda entre "canais de distribuição" e "fluxo de capital", criando um novo modelo de negócios [^11].
+Por trás desta transação, existem complexos fatores familiares. Segundo relatos, a família Wang da Guangquan enfrentava conflitos e disputas internas prolongadas sobre a gestão da Hi-Life, tendo ocorrido inclusive um incidente de desavença entre tio e sobrinho ainda em 2003 [^9]. Por fim, para manter a harmonia familiar, a família Wang optou por retirar-se totalmente da gestão [^9]. No entanto, o que mais chamou a atenção do público foi: por que, mesmo sob prejuízos de longo prazo, a Hi-Life atraiu o Grupo Fubon para assumir o controle por um preço de quase NT$4 bilhões (muito abaixo do valor pedido de NT$5,5 bilhões) [^3]?
 
-### Desafios e Oportunidades: A Guerra de Sobrevivência do Terceiro Colocado e a "Transformação de Lobo"
+O cálculo de Lin Hung-lien, presidente do Grupo Fubon, não foi baseado apenas no lucro do varejo puro. Ele valoriza a rede física da Hi-Life espalhada por todo o país, que pode servir como o "melhor posto avançado" para o Fubon Bank expandir seu domínio no varejo financeiro [^10]. Através das lojas Hi-Life, o Fubon Bank pode promover cartões de crédito, pagamentos móveis e, futuramente, oferecer serviços financeiros ainda mais diversos. Isso não é apenas a união entre "conveniência" e "banco", mas uma integração profunda entre "canais de venda" e "fluxo financeiro", criando um novo modelo de negócios [^11].
 
-Apesar das inovações constantes, os desafios enfrentados pelo Hi-Life continuam severos. Em termos de número de lojas, o Hi-Life ainda tem uma enorme lacuna em relação aos dois maiores líderes (o 7-ELEVEN tem mais de 6.000 lojas, a FamilyMart tem mais de 4.000), o que leva diretamente a uma fraqueza na capacidade de negociação de compras e à pressão dos custos logísticos. No entanto, a entrada do Grupo Federal trouxe uma nova "confiança" para o Hi-Life [^12].
+### Desafios e Oportunidades: A batalha pela sobrevivência do terceiro colocado e o "Giro Ágil"
 
-Desde que o Grupo Federal assumiu no final de 2023, o Hi-Life demonstrou uma "transformação de lobo" [^12]. Desde ovos de chá por 9 dólares taiwaneses, chás japoneses, até os pirotécnicos de edição limitada, o Hi-Life realizou tentativas ousadas na estratégia de produtos e, através dos recursos do Banco Federal, lançou promoções de desconto no cartão de crédito, elevando efetivamente o valor médio do pedido e a receita [^13]. Isso não é apenas uma inovação de produtos, mas uma reestruturação do modelo operacional, permitindo que o Hi-Life, no competitivo mercado de supermercados de conveniência, gradualmente crie suas próprias características [^14].
+Apesar das inovações constantes, os desafios enfrentados pela Hi-Life permanecem severos. Em número de lojas, a Hi-Life ainda possui uma distância enorme em relação aos dois líderes (7-ELEVEN com mais de 6.000 lojas e FamilyMart com mais de 4.000), o que resulta diretamente em menor poder de negociação com fornecedores e pressão nos custos logísticos. No entanto, a entrada do Grupo Fubon trouxe uma nova "confiança" para a Hi-Life [^12].
 
-### Conclusão: O Despertar Secundário no Threads e a Continuação do Espírito Local
+Desde que o Grupo Fubon assumiu o controle no final de 2023, a Hi-Life demonstrou um "giro ágil" (estratégia agressiva) [^12]. De ovos cozidos com chá por NT$9 e bebidas de chá de estilo japonês até Beyblades de edição limitada, a Hi-Life realizou tentativas ousadas em sua estratégia de produtos e, utilizando os recursos do Fubon Bank, lançou promoções com cartões que elevaram efetivamente o ticket médio e a receita [^13]. Isso não é apenas inovação de produto, mas uma reformulação do modelo operacional, permitindo que a Hi-Life construa sua própria identidade no competitivo mercado de conveniência [^14].
 
-É interessante notar que esta antiga marca de conveniência recentemente se tornou viral inesperadamente na plataforma de redes sociais Threads. Desde chás japoneses por 39 dólares, smoothies frescos até os pirotécnicos de edição limitada, o Hi-Life foi apelidado pelos jovens de "versão taiwanesa do Lawson", acreditando que sua seleção de produtos traz mais surpresas do que as redes líderes [^15]. Essa "surpresa involuntária" talvez seja o sabor taiwanês mais difícil de ser substituído para o Hi-Life sob a vigilância de inimigos poderosos.
+### Conclusão: O despertar no Threads e a continuidade do espírito local
 
-A história do Hi-Life não é apenas a ascensão e queda de uma empresa, mas também um reflexo do espírito do varejo local de Taiwan. Não é a mais forte, mas é a mais parecida com aquele vizinho local que cresceu junto com os taiwaneses e ousava tentar coisas novas. Do "sentimento local" da família Wang, do Kuang Chuen, à "integração de varejo e finanças" do Grupo Federal, o Hi-Life está em constante mudança, mas aquela resiliência local que não teme inimigos poderosos e se adapta flexivelmente, sempre permaneceu inalterada.
+Curiosamente, esta marca tradicional ganhou uma popularidade inesperada recentemente na rede social Threads. De chás japoneses por NT$39 e smoothies feitos na hora até Beyblades de edição limitada, muitos jovens internautas apelidaram a Hi-Life de "a versão taiwanesa da Lawson", acreditando que sua curadoria de produtos oferece mais surpresas do que as líderes do setor [^15]. Esse tipo de "surpresa inesperada" talvez seja justamente o sabor taiwanês da Hi-Life, algo difícil de ser substituído diante de concorrentes tão fortes.
+
+A história da Hi-Life não é apenas sobre o auge e a queda de uma empresa, mas um microcosmo do espírito de varejo local de Taiwan. Ela não é a mais forte, mas é a que mais se assemelha ao vizinho local que cresceu junto com os taiwaneses e tem coragem de experimentar coisas novas. Do "amor às raízes" da família Wang à "integração de varejo financeiro" do Grupo Fubon, a Hi-Life está em constante mudança, mas sua resiliência local — aquela que não teme rivais fortes e sabe se adaptar com flexibilidade — permanece inalterada.
 
 ---
 
-### Referências
+## Leitura Adicional
 
-## Leituras Recomendadas
+- [Cultura das lojas de conveniência em Taiwan](/pt/lifestyle/convenience-store-culture) — Como as lojas de conveniência se tornaram infraestrutura pública em Taiwan
+- [Recibos fiscais](/pt/economy/taiwan-uniform-invoice) — O cotidiano econômico dos recibos fiscais unificados e o pagamento via lojas de conveniência
 
-- [Cultura dos Supermercados de Conveniência de Taiwan](/pt/lifestyle/convenience-store-culture) — Como os supermercados de conveniência se tornaram infraestrutura pública de Taiwan
-- [Recibos de Imposto](/pt/economy/taiwan-uniform-invoice) — A economia cotidiana das Unified Invoices e da coleta em supermercados de conveniência
+## Referências
 
-## Fontes
+[^1]: [Wikipédia: Hi-Life](https://zh.wikipedia.org/zh-hant/%E8%90%8A%E7%88%BE%E5%AF%8C) — Introdução sobre a fundação e o histórico da Hi-Life.
 
-[^1]: [Wikipedia: Hi-Life](https://zh.wikipedia.org/zh-hant/%E8%90%8A%E7%88%BE%E5%AF%8C) — Introduz o tempo de fundação e o contexto do Hi-Life.
+[^8]: [TCFA: E daí ser o terceiro colocado! A Hi-Life, única marca puramente local, tem mais liberdade para criar](https://tcfa.org.tw/announce_detail.asp?id=9204250) — Alta avaliação de uma associação oficial sobre as características de gestão local da Hi-Life.
 
-[^8]: [TCFA: E Então o Terceiro Colocado dos Supermercados de Conveniência! O Hi-Life, o Único Puro MIT, Sem Bagagem, é Mais Criativo](https://tcfa.org.tw/announce_detail.asp?id=9204250) — Avaliação altamente positiva da associação oficial sobre as características de gestão local do Hi-Life.
+[^2]: [Weekly Time Machine: A história da marca Hi-Life](https://weeklyhistory.net/hi-life-brand-story/) — Introdução detalhada sobre a trajetória empreendedora da família Wang e o pioneirismo nas refeições de Ano Novo.
 
-[^2]: [Máquina do Tempo da Weekly: A História da Marca Hi-Life](https://weeklyhistory.net/hi-life-brand-story/) — Introduz de forma acessível o processo de empreendedorismo da família Wang, do Kuang Chuen, e o feito pioneiro das refeições anuais.
+[^5]: [Digital Age: Transformação digital da Hi-Life integra online e offline para facilitar a vida](https://www.bnext.com.tw/article/53324/hilife-innovation-02) — Exploração de como a Life-ET e a "Cloud Convenience Store" integram compras online e offline, citando crenças internas.
 
-[^5]: [Digital Age: A Transformação Digital do Hi-Life Conecta Online e Offline, Tornando a Vida Mais Conveniente](https://www.bnext.com.tw/article/53324/hilife-innovation-02) — Explora como o Life-ET e o Supermercado de Conveniência na Nuvem integram as compras online e offline, citando crenças internas.
+[^6]: [Centro de Big Data do Governo de Taipé: Hi-Life introduz tecnologia AWS para classificação de membros e marketing de precisão](https://dbc.gov.taipei/Knowledge/News/Detail/1) — Revela como a Hi-Life utiliza tecnologia em nuvem para marketing direcionado.
 
-[^6]: [Centro de Big Data de Taipé: O Hi-Life Introduz a Etiquetagem de Dados da AWS para Segmentação de Membros e Inicia o Marketing de Precisão](https://dbc.gov.taipei/Knowledge/News/Detail/1) — Revela como o Hi-Life realiza marketing de precisão e segmentação de membros através da tecnologia na nuvem.
+[^3]: [FoodNext: A Hi-Life preferiu vender com prejuízo do que para a FamilyMart? Revelando os bastidores da transação do Grupo Fubon!](https://www.foodnext.net/news/industry/paper/5593897473) — Análise profunda sobre os detalhes e valores da aquisição da Hi-Life pelo Grupo Fubon em 2023.
 
-[^3]: [FoodNext: O Hi-Life Prefere Vender com Prejuízo do que para a FamilyMart? Revelando os Bastidores da Transação do Grupo Federal com Lin Hung-lian!](https://www.foodnext.net/news/industry/paper/5593897473) — Análise profunda dos bastidores e do valor da transação de aquisição do Hi-Life pelo Grupo Federal em 2023.
+[^4]: [Xin Chuan Media: Mudança de era na Hi-Life; família Wang retira-se da gestão para o Grupo Fubon assumir o controle](https://www.cmmedia.com.tw/home/articles/43287) — Reportagem sobre a saída total da família Wang e a posse do novo presidente, Li Wen-ming.
 
-[^4]: [CMedia: O Hi-Life Muda de Dinastia, a Família Wang, do Kuang Chuen, Sai da Operação, o Grupo Federal Assume a Liderança](https://www.cmmedia.com.tw/home/articles/43287) — Relata a saída total da família Wang do controle operacional e a posse do novo presidente, Li Wen-ming.
+[^7]: [Threads: O dono original da Hi-Life era da Guangquan (por isso era vermelho)](https://www.threads.com/@marktosay/post/DQQP1V9gdy2/) — Observações visuais de usuários de redes sociais sobre a transição da identidade "vermelha" para as cores azul e verde.
 
-[^7]: [Threads: O Chefe do Hi-Life Era Originalmente o Kuang Chuen (Por Isso Era Vermelho)](https://www.threads.com/@marktosay/post/DQQP1V9gdy2/) — Observação visual dos usuários da rede social sobre a mudança de identidade visual do Hi-Life de "vermelho" para "azul e verde".
+[^10]: [Economic Daily: Fubon Bank une forças com Hi-Life para aprofundar estratégia de varejo financeiro, estendendo cashback de 5% até 2026](https://money.udn.com/money/story/5613/9145086) — Reportagem sobre como o Fubon Bank vê a Hi-Life como parte vital de sua expansão financeira.
 
-[^10]: [Economic Daily: O Banco Federal e o Hi-Life Aprofundam a Layout de Varejo Financeiro, o Cashback de 5% por Transação é Prolongado até 2026](https://money.udn.com/money/story/5613/9145086) — Relata como o Banco Federal vê o Hi-Life como um componente importante no layout de varejo financeiro.
+[^9]: [LINE TODAY: Mais uma lágrima da nostalgia! A primeira Hi-Life de Taiwan apaga as luzes em 24/03: o berço da família Wang](https://today.line.me/tw/v3/article/kE6vZNk) — Menciona os conflitos familiares que levaram à saída da família Wang da gestão.
 
-[^9]: [LINE TODAY: Lágrima da Era +1! A Primeira Loja de Conveniência de Taiwan, o Hi-Life, Apaga as Luzes em 24/03: Pode Ser Considerado o "Berço" da Família Wang, do Kuang Chuen](https://today.line.me/tw/v3/article/kE6vZNk) — Menciona os fatores de contradição interna familiar que levaram a família Wang, do Kuang Chuen, a sair do controle operacional.
+[^11]: [TechNews: Família Wang abre mão do império! Superando Shin Kong Mitsukoshi, FamilyMart e PX Mart, por que o Grupo Fubon assumiu a Hi-Life?](https://finance.technews.tw/2023/11/20/hi-life-offer-for-sale/) — Analisa as considerações estratégicas do Grupo Fubon ao adquirir a Hi-Life, enfatizando a intenção de integração financeira.
 
-[^11]: [TechNews: A Família Wang, do Kuang Chuen, Solta o Império! Derrota Shinkong Sogo, FamilyMart e Fullmart, Por Que o Grupo Federal Entra no Hi-Life?](https://finance.technews.tw/2023/11/20/hi-life-offer-for-sale/) — Analisa as considerações estratégicas do Grupo Federal para entrar no Hi-Life, enfatizando sua intenção de integração financeira.
+[^12]: [Manager Monthly: O "giro ágil" após a assunção do Grupo Fubon! Como a Hi-Life passou de um terceiro colocado conservador para um cavalo negro do varejo?](https://www.managertoday.com.tw/columns/view/72187) — Descreve a estratégia de gestão e o movimento agressivo da Hi-Life após a entrada do Grupo Fubon.
 
-[^12]: [Manager Today: A "Transformação de Lobo" Após a Tomada do Controle pelo Grupo Federal! Como o Hi-Life, o Terceiro Colocado Conservador, se Transforma em Cavalo Preto do Varejo?](https://www.managertoday.com.tw/columns/view/72187) — Descreve a estratégia operacional do Hi-Life após a entrada do Grupo Federal e a "transformação de lobo".
+[^13]: [Threads: Desde que o Grupo Fubon assumiu, a Hi-Life realmente melhorou e está criando sua própria identidade](https://www.threads.com/@marktosay/post/DW11YRIAdTl/) — Observações de usuários sobre as mudanças nos produtos e promoções da Hi-Life.
 
-[^13]: [Threads: Após o Hi-Life Mudar para a Operação do Grupo Federal, Realmente Fica Mais Notável, Gradualmente Criando Suas Próprias Características](https://www.threads.com/@marktosay/post/DW11YRIAdTl/) — Observação dos usuários da rede social sobre as mudanças nos produtos e promoções do Hi-Life.
+[^14]: [Vocus: A história do Grupo Fubon assumindo a Hi-Life](https://vocus.cc/article/69f4adfffd89780001ff2dbf) — Breve resumo do contexto e direção estratégica da aquisição pelo Grupo Fubon.
 
-[^14]: [Vocus: A História da Entrada do Grupo Federal no Hi-Life](https://vocus.cc/article/69f4adfffd89780001ff2dbf) — Resume brevemente o contexto e a direção estratégica da entrada do Grupo Federal no Hi-Life.
-
-[^15]: [Storm.MG: Não é 7-11, nem FamilyMart! "1 Supermercado de Conveniência" Opera há Mais de 35 Anos e Fica Viral sem Aviso Prévio, a Rede Cita "3 Razões" para o Hi-Life se Reverter](https://www.storm.mg/lifestyle/11125126) — Relata o fenômeno de viralização do Hi-Life no Threads e as avaliações da rede.
+[^15]: [Feng Media: Não é 7-11 nem FamilyMart! Uma loja de conveniência com mais de 35 anos explode em popularidade sem aviso; internautas apontam "3 razões" para a reviravolta da Hi-Life](https://www.storm.mg/lifestyle/11125126) — Reportagem sobre o fenômeno de popularidade da Hi-Life no Threads e as opiniões dos usuários.

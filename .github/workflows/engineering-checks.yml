@@ -1,10 +1,10 @@
 name: Engineering contracts
 on:
   pull_request:
-    paths: ['docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
   push:
     branches: [main]
-    paths: ['docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
+    paths: ['public/assets/sounds/**', 'assets/sounds/**', 'docs/semiont/harvest/**', 'tsconfig.json', 'astro.config.mjs', 'src/**', 'scripts/**', 'tests/**', 'workers/**', 'supabase/**', 'config/**', 'cli/**', 'package*.json', '.github/workflows/**']
 permissions:
   contents: read
 jobs:
