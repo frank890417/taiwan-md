@@ -73,7 +73,7 @@ Ce film sur la génération charnière du millénaire, les boîtes de nuit et le
 Dès lors, presque tous les films de [Hou Hsiao-hsien](/fr/people/hou-hsiao-hsien/) portent le nom de Lim Giong. 2015, _The Assassin_ remporte la mise en scène à Cannes, la musique de Lim Giong est distinguée par le « Prix de la bande originale » hors compétition officielle — une reconnaissance internationale pour la musique de film électronique taïwanaise.[^12]
 
 > **💡 Le saviez-vous**
-> La première apparition à l'écran de Lim Giong est aussi chez Hou Hsiao-hsien. 1993, _Ah Fei_, il incarne un marginal des triades taïwanaises. Cette prestation marque Hou Hsiao-hsien ; Lim Giong y confirme qu'il préfère l'arrière-caméra.
+> La première apparition de Lim Giong au cinéma est elle aussi liée à Hou Hsiao-hsien. En décembre 1991, lui et Lo Ta-yu, qui n'avaient jamais joué dans un film, font une apparition en chanteurs dans _Dust of Angels_ (少年吔，安啦！), pour une seule journée de tournage.[^19] Le film, réalisé par Hsu Hsiao-ming et produit par Hou Hsiao-hsien, est achevé en 1992.[^20]
 
 ## De Taipei au Shanxi : les quinze ans chinois de Jia Zhangke
 
@@ -153,3 +153,7 @@ Ce train a quitté le quai de la gare de Taipei depuis bien longtemps. Le garço
 [^17]: [Storm Media — Dix ans derrière la caméra, Lim Giong : je ne referai plus de scène](https://www.storm.mg/lifestyle/325203) — Entretien 2017. Lim Giong explicite les raisons de ne plus chanter, son rapport à la musique de commande et sa vision du travail.
 
 [^18]: [Créateur de musique de film Lim Giong — Page lauréat du 20e Prix national des arts de la Fondation nationale pour la culture et les arts](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Lauréat 2018 du 20e Prix national des arts, commentaire officiel : « Style distinctif dans la musique de film asiatique contemporaine, participation active à la création artistique transdisciplinaire. »
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

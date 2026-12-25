@@ -111,7 +111,7 @@ Peor aún fue el desempeño de Han Kuo-yu en las elecciones presidenciales. El d
 - Han Kuo-yu / Chang Shan-cheng: **5.522.119 votos** (38,61%)
 - Sung Chang-hsin / Yu Xiang: 1.050.600 votos (4,26%)
 
-**Han Kuo-yu perdió la elección con una diferencia de 2,65 millones de votos**. Esta brecha fue la tercera más grande en la historia de las elecciones presidenciales directas en Taiwán, solo superada por los 2,21 millones entre Ma Ying-jeou y Frank Hsieh en 2008, y los 3,08 millones entre Tsai Ing-wen y Chu Li-lun en 2016.
+**Han Kuo-yu perdió la elección con una diferencia de 2,65 millones de votos**. Esta brecha fue la tercera más grande en la historia de las elecciones presidenciales directas en Taiwán, solo superada por los 3,54 millones entre Lee Teng-hui y Peng Ming-min en 1996, y los 3,08 millones entre Tsai Ing-wen y Chu Li-lun en 2016.[^10]
 
 El mito de la "Han-liu" de 2018 se convirtió, trece meses después, en el colapso de la ola Han en enero de 2020.
 
@@ -206,3 +206,5 @@ La verdad podría estar en algún punto intermedio. Y el propio Han Kuo-yu es, p
 [^8]: [Caso de destitución de Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Registro de Wikipedia sobre los procedimientos legales, la velocidad de las firmas (de cuatro meses estimados a dos meses reales), la participación del 42% y detalles por distrito.
 
 [^9]: [Han Kuo-yu - Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Wikipedia registra la decisión de Chu Li-lun en noviembre de 2023 de incluir a Han Kuo-yu como primer candidato de lista cerrada para el KMT en 2024, y su proceso de toma de posesión como presidente del Legislativo el 1 de febrero de 2024.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

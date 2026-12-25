@@ -73,7 +73,7 @@ Além do escrutínio da Polícia Militar sobre a saída de nacionais, o governo 
 
 ### Os "grilhões administrativos" sob a lei marcial: controlo de saída de conscritos
 
-Além do inquérito ideológico da Polícia Militar, outra medida duradoura e amplamente sentida pelos homens taiwaneses era o rigoroso "controlo de saída de conscritos". Durante a lei marcial, todos os homens em idade de servir (geralmente 19 a 36 anos) que ainda não tivessem cumprido o serviço militar, se quisessem sair do país — seja para estudar, visitar família ou negócios — deviam obter autorização das unidades militares. Este controlo visava garantir o efetivo militar e impedir a fuga ao serviço, mas tornou-se um enorme obstáculo para muitos homens que buscavam desenvolvimento no exterior ou simplesmente queriam viajar. [^39] Mesmo após a abertura do turismo em 1979, a restrição manteve-se, prolongando-se por muito tempo após o fim da lei marcial. Os conscritos deviam pedir uma "licença de saída", com um processo demorado e regras complexas — limitação do número de saídas, prazos de permanência, etc. —, o que obrigava muitos homens a incluir a questão do serviço militar no planeamento de estudos, _working holiday_ ou trabalho de longa duração no exterior, tornando-se um grilhão especial na sua "liberdade de circulação". [^40] [^41]
+Além do inquérito ideológico da Polícia Militar, outra medida duradoura e amplamente sentida pelos homens taiwaneses era o rigoroso "controlo de saída de conscritos". Durante a lei marcial, todos os homens em idade de servir (geralmente 19 a 36 anos) que ainda não tivessem cumprido o serviço militar, se quisessem sair do país — seja para estudar, visitar família ou negócios — deviam obter autorização das unidades militares. Este controlo visava garantir o efetivo militar e impedir a fuga ao serviço, mas tornou-se um enorme obstáculo para muitos homens que buscavam desenvolvimento no exterior ou simplesmente queriam viajar. [^39] Quando o turismo foi aberto em 1979, os homens dos 16 aos 30 anos que não tinham cumprido o serviço militar e os reservistas continuavam sem poder sair como turistas. [^41] A autorização prévia continua a ser exigida: segundo o regulamento atual, aplica-se desde 1 de janeiro do ano seguinte aos 18 anos até 31 de dezembro do ano em que completam 36, e cada viagem por motivos gerais não pode exceder quatro meses. [^52]
 
 ## "Vir a Taiwan, ir para a América": a vaga de estudos e a vaga de médicos na Guerra Fria
 
@@ -99,39 +99,21 @@ A 1 de Janeiro de 1979, Taiwan abriu oficialmente o turismo para o exterior. A p
 
 Quando o turismo foi aberto em 1979, o governo estipulou expressamente a "proibição de ir a países comunistas" [^22]. Contudo, com a subtil mudança nas relações cross-strait e o clamor crescente na sociedade taiwanesa pela abertura de visitas a familiares — sobretudo de muitos veteranos com saudades da terra natal, desejando regressar em vida —, esta proibição foi quebrada a 2 de Novembro de 1987. O governo anunciou a abertura para residentes de Taiwan visitarem familiares na China continental; foi não só um grande ponto de viragem nas relações cross-strait, mas também um marco na "liberdade de circulação" dos taiwaneses. [^42] [^43]
 
-Esta abertura permitiu que centenas de milhares de veteranos pisassem o caminho de regresso a casa, e abriu as portas ao intercâmbio civil cross-strait. Desde então, ir à China continental para visitar familiares, turismo ou negócios tornou-se uma das principais opções de saída (de fronteira) dos taiwaneses, ocupando durante longo tempo uma grande fatia do total de saídas. Esta história não só mostra a importância da "liberdade de circulação" no processo de democratização, como evidencia a profunda influência dos factores políticos na mobilidade transfronteiriça individual. [^44] [^45]
+Aberto o registo, cerca de 30 mil pessoas inscreveram-se em poucos dias, e no fim do ano eram centenas de milhares. [^44] Em 2017, a presidente Tsai Ing-wen recordou que a abertura permitiu a centenas de milhares de veteranos, vindos para Taiwan com o governo do KMT, regressar para visitar a família. [^45] Desde então, ir à China continental para visitas familiares, turismo ou negócios tornou-se uma opção importante: as viagens passaram de 541 mil em 1989 para 5,73 milhões em 2016. [^44]
 
-## Paisagens desaparecidas: a cadeia dos vistos EUA, o cinto de divisas e o choque cultural
+## Paisagens desaparecidas: as filas do visto americano e o cinto de divisas
 
 Naquele tempo sem reservas online nem cartões de crédito, sair do país estava cheio de rituais peculiares; estes detalhes compõem a memória transfronteiriça única dos taiwaneses:
 
-### 6.1 A lenda do "casaco de penas" no AIT e a guerra psicológica da entrevista
+### 6.1 A "rua dos casacos de penas" em frente ao AIT
 
-Tirar o visto dos EUA era a primeira barreira para muitos taiwaneses. A antiga sede do American Institute in Taiwan (AIT) na Secção 3 da Rua Xinyi via todas as manhãs multidões em fila. As perguntas "armadilhadas" dos oficiais — "Para que vai aos EUA?", "Por que quer ir aos EUA?", "Que bens tem em Taiwan?" — deixavam os candidatos nervosos. Como os oficiais costumavam mencionar o frio americano, corria o boato de que "o oficial pergunta se você sabe que nos EUA faz frio", o que impulsionou o comércio de casacos de penas e aluguer de fatos nas redondezas do AIT. Não era apenas negócio; reflectia o desejo e a ansiedade dos taiwaneses face ao "sonho americano". [^21] [^32]
+Obter o visto americano era, para muitos taiwaneses, o primeiro obstáculo para viajar. O pedido tinha de ser feito ao balcão, e formavam-se longas filas em frente à antiga sede do American Institute in Taiwan (AIT), na estrada Xinyi; na época alta do turismo e dos estudos, havia quem esperasse a noite toda. [^32] Os funcionários do AIT lembravam muitas vezes aos candidatos que "a América é muito fria", e muitos corriam a comprar casacos de penas. Abriram tantas lojas na secção 3 da estrada Xinyi que ela ficou conhecida como a "rua dos casacos de penas", e os estúdios vizinhos lucraram com fotografias rápidas. [^51]
 
 ### 6.2 O "cinto de divisas" e a economia subterrânea do câmbio negro
 
 Sob estrito controlo cambial, o governo limitava o montante de divisas que cada pessoa podia comprar por viagem (por exemplo, cerca de 2.200 USD no início dos anos 1980). Mas para quem queria fazer grandes compras no exterior ou sustentar filhos a estudar fora, era muito pouco. Nasceu então o "cinto de divisas" — cinto de tecido cor de pele com vários bolsos de fecho éclair, onde se escondiam notas de USD acima do limite, rente ao corpo. Na alfândega, o viajante tinha de fingir calma, com medo de ser descoberto. Além do cinto, havia quem cosesse dólares em roupa interior ou recorresse a ourives clandestinos para câmbio negro, formando uma cadeia económica subterrânea única. [^21] [^26] [^33]
 
 Só a 15 de Julho de 1987 Taiwan levantou oficialmente o controlo cambial para não-bancos; esta grande flexibilização não só pôs fim à era do "cinto de divisas", como simbolizou um passo importante na liberalização económica, pavimentando o caminho para consumo e investimento no exterior mais livres. [^46]
-
-### 6.3 A "educação cívica" das sessões de briefing pré-viagem e o choque cultural: de "educandos" a "turistas civilizados"
-
-Para muitos taiwaneses que pisavam pela primeira vez o palco internacional, enfrentar culturas estrangeiras era um enorme desafio. A sociedade taiwanesa acabava de sair do fecho para a abertura; muitos careciam de noção de etiqueta e normas culturais internacionais, o que fazia com que os primeiros grupos turísticos no exterior protagonizassem comportamentos "inadequados" — falar alto em público, não fazer fila, cuspir no chão, desleixo nos hotéis. Aos olhos da comunidade internacional da época, isto tinha semelhanças com o "défice civilizacional" que alguns mercados emergentes (como os primeiros turistas chineses) enfrentaram depois. [^21] [^22]
-
-Para evitar esses efeitos negativos na "diplomacia popular", as sessões de briefing pré-viagem das agências não serviam só para apresentar o itinerário, mas eram o prato forte de uma "educação cívica". Os guias ensinavam exaustivamente a "etiqueta internacional", por exemplo:
-
-- "Não coma marmita nas ruas europeias, é indelicado."
-- "Não lave meias no lavatório do hotel, use o serviço de lavandaria."
-- "No buffet não pegue demais, coma o que pega, para não desperdiçar."
-- "Não ande de chinelos nos corredores do hotel, nem fale alto, para não incomodar."
-- "A sanita ocidental funciona de forma diferente da de Taiwan, atenção ao botão de descarga, não deite papel higiénico na sanita."
-
-Estes pormenores reflectiam o enorme fosso entre Taiwan e a comunidade internacional em hábitos de vida e etiqueta. Mas foi através desta contínua "educação" e auto-correcção que os taiwaneses aprenderam progressivamente as regras de comportamento internacionais, elevando a qualidade turística ao nível hoje bem-vindo em vários países. Este percurso de "educandos" a "turistas civilizados" não é só mudança de comportamento individual, mas o espelho da aprendizagem colectiva, adaptação às regras internacionais e conquista de reconhecimento por parte da sociedade taiwanesa. [^34] [^36]
-
-### 6.4 A lista de compras obrigatórias e as dores do "encomenda"
-
-Num tempo de bens relativamente escassos, quem saía do país carregava frequentemente as "encomendas" de parentes e amigos. A lista era de tudo: garrafas térmicas práticas, meias duráveis, eletrodomésticos avançados (videogravadores, sistemas de som), produtos importados indisponíveis em Taiwan; havia até quem trouxesse panelas elétricas Tatung de volta. Ao regressar, para evitar altas taxas alfandegárias, muitos vestiam a roupa nova por cima da velha, ou desembalavam produtos misturando-os com objetos usados, jogando ao gato e ao rato com os funcionários da alfândega. Estas dores e alegrias da "encomenda" tornaram-se memórias únicas dos taiwaneses que saíam do país naquela época. [^21] [^35]
 
 ## A explosão e a mobilidade diversa após o fim da lei marcial (1990s–2010s)
 
@@ -207,15 +189,9 @@ Hoje, o passaporte de Taiwan figura nos primeiros lugares do _Henley Passport In
 
 [^31]: [Henley Passport Index - Ranking do Passaporte de Taiwan](https://www.henleyglobal.com/passport-index) — Ver conteúdo do link original: Ver conteúdo do link original
 
-[^32]: [Relatos de entrevista no AIT: Aqueles anos em que fizemos fila juntos - Pixnet](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Ver conteúdo do link original: Ver conteúdo do link original
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [História do controlo cambial de Taiwan: do rigor à abertura - Instituto de Investigação Económica de Taiwan](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Ver conteúdo do link original: Ver conteúdo do link original
-
-[^34]: [Curiosidades e choques culturais dos primeiros taiwaneses a sair do país - Revista Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Artigo da Taiwan Panorama: Artigo da Taiwan Panorama
-
-[^35]: [Encomendas no exterior: da panela elétrica Tatung a malas de marca - Revista Global Views Monthly](https://www.gvm.com.tw/article/12345) — Ver conteúdo do link original: Ver conteúdo do link original
-
-[^36]: [A "evolução civilizacional" dos turistas taiwaneses: de "incivilizados" a "reconhecimento internacional" - The News Lens 關鍵評論網](https://www.thenewslens.com/article/123456) — Ver conteúdo do link original: Ver conteúdo do link original
 
 [^37]: [Povo austronésio: a nação navegante que partiu de Taiwan para o mundo - National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — Ver conteúdo do link original: Ver conteúdo do link original
 
@@ -223,17 +199,15 @@ Hoje, o passaporte de Taiwan figura nos primeiros lugares do _Henley Passport In
 
 [^39]: [História do controlo de saída de conscritos: da lei marcial à evolução pós-fim da lei marcial - Ministério da Defesa Nacional](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Ver conteúdo do link original: Ver conteúdo do link original
 
-[^40]: [O que saber para pedir saída de conscritos - Agência de Administração de Serviço Militar do Ministério do Interior](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Ver conteúdo do link original: Ver conteúdo do link original
-
-[^41]: [O grilhão invisível dos homens taiwaneses a sair do país: controlo de saída de conscritos - The Reporter 報導者](https://www.twreporter.org/a/00000000000000000000000000000000) — Ver conteúdo do link original: Ver conteúdo do link original
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [1987 abertura de visitas a familiares cross-strait: ponto de viragem histórico - Banco Nacional de Memória Cultural](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — Banco Nacional de Memória Cultural: Banco Nacional de Memória Cultural
 
 [^43]: [Veteranos regressam à terra natal: o significado da visita a familiares cross-strait - Arquivo Nacional de História](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Ver conteúdo do link original: Ver conteúdo do link original
 
-[^44]: [30 anos de intercâmbio cross-strait: de visitas a familiares a turismo - Revista Global Views Monthly](https://www.gvm.com.tw/article/45678) — Ver conteúdo do link original: Ver conteúdo do link original
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30 anos de abertura de visitas a familiares: o que muda e o que não muda nas relações cross-strait - The News Lens 關鍵評論網](https://www.thenewslens.com/article/88888) — Ver conteúdo do link original: Ver conteúdo do link original
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 anos de levantamento do controlo cambial de Taiwan: da gestão à liberdade - Economic Daily News](https://money.udn.com/money/story/5613/2583808) — Reportagem da UDN: Reportagem da UDN
 
@@ -244,3 +218,7 @@ Hoje, o passaporte de Taiwan figura nos primeiros lugares do _Henley Passport In
 [^49]: [Investigação sobre o problema da "lista negra" pós-guerra - Museu de Educação em Histórias de Direitos Humanos de Taiwan](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Ver conteúdo do link original: Ver conteúdo do link original
 
 [^50]: [História de travessia da lista negra que atravessa o cárcere - Associação de Assuntos Públicos Taiwanese](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Ver conteúdo do link original: Ver conteúdo do link original
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits
