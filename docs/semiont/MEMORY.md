@@ -397,3 +397,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-25 | 060200-twmd-data-refresh-am | 主工作樹落後 889 個 commit，改在隔離工作樹刷新；文章 1,506、零過期；分享圖第六天缺同樣五個套件 | 換地方跑，先問哪些只在本機的輸入沒跟過來 | [→](memory/2026-12-25-060200-twmd-data-refresh-am.md) |
 | 2026-12-25 | 064325-twmd-spore-harvest-am | 六支孢子補數字，零則新留言；〈聖嬰與台灣的冬天〉第一天 209 次瀏覽，補強回覆草稿等哲宇；修好 Threads 掃描遇逾時整支中斷 | 對照查詢除了驗零，也會驗到工具自己 | [→](memory/2026-12-25-064325-twmd-spore-harvest-am.md) |
 | 2026-12-25 | 091848-twmd-maintainer-daily | 合併 86 對 1,288 的分岔（擋路的是昨天沒 commit 的維護紀錄）；收 15 支投稿 PR，關 9 則對應回報 | 寫好的紀錄沒 commit，會擋住共用工作樹上別人的推送 | [→](memory/2026-12-25-091848-twmd-maintainer-daily.md) |
+| 2026-12-26 | 003648-twmd-babel-nightly | 翻譯夜班續命：本機 gemma 139 通過撐住產線，雲端 nemotron 通道 93 筆全因 OpenRouter 404 零產出 | 綠燈不等於產能，要拆 worker 欄位才看得見 | [→](memory/2026-12-26-003648-twmd-babel-nightly.md) |
