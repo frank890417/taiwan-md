@@ -103,4 +103,4 @@ Du lycée Beiyi à la revue San San, de _La Cité des douleurs_ à _Les Carnets 
 
 [^4]: [Reading Times : _Les Carnets d'un homme déserté_](https://www.readingtimes.com.tw/) — Confirme la publication en 1994 et l'obtention du premier prix du roman au China Times Literary Award.
 
-[^5]: [p-articles.com : actualités de Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Contient des informations sur l'état de santé récent de Hou Hsiao-hsien, le projet _Yuan Wei Yang_ et des nouvelles de Chu Tien-wen (détails précis à confirmer).
+[^5]: [p-articles.com : actualités de Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Contient des informations sur l'état de santé récent de Hou Hsiao-hsien, le projet _Yuan Wei Yang_ et des nouvelles de Chu Tien-wen.

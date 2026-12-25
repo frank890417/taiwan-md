@@ -103,4 +103,4 @@ Von der Ersten Oberschule für Mädchen in Taipeh über das „San-San-Journal�
 
 [^4]: [China Times Publishing: Aufzeichnungen der Verzweifelten](https://www.readingtimes.com.tw/) — bestätigt Veröffentlichung 1994 und den ersten Preis für lange Romane des China-Times-Literaturpreises.
 
-[^5]: [p-articles.com: Nachrichten zu Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — enthält Angaben zum Gesundheitszustand von Hou Hsiao-hsien, zu „Der ungelebte Wunsch“ und zu Chu Tien-wen (konkrete Details noch zu bestätigen).
+[^5]: [p-articles.com: Nachrichten zu Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — enthält Angaben zum Gesundheitszustand von Hou Hsiao-hsien, zu „Der ungelebte Wunsch“ und zu Chu Tien-wen.

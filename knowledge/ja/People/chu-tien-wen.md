@@ -95,4 +95,4 @@ translatedAt: '2026-11-26T23:56:18.316330+00:00'
 
 [^4]: [時報出版：《荒人手記》](https://www.readingtimes.com.tw/) — 1994年出版、時報文学賞長編小説部門首賞受賞を確認。
 
-[^5]: [p-articles.com：朱天文近況](https://p-articles.com/heteroglossia/5726.html) — 侯孝賢の近年の健康状況、《願未央》および朱天文関連の情報を含む（詳細は要確認）。
+[^5]: [p-articles.com：朱天文近況](https://p-articles.com/heteroglossia/5726.html) — 侯孝賢の近年の健康状況、《願未央》および朱天文関連の情報を含む。

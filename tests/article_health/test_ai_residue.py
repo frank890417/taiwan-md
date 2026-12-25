@@ -52,6 +52,7 @@ def test_non_markdown_whole_body_code_sample_remains_allowed(tmp_path):
         "升格副作用分析（具體報導連結待補）",
         "⚠️ Stage 0 寫的數字查無來源。",
         "首次執導作品（詳情待確認）。",
+        "海外演出資料（藝術節等待進一步確認）。",
     ],
 )
 def test_internal_work_notes_are_hard_failures(tmp_path, line):

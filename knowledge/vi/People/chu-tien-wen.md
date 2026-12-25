@@ -103,4 +103,4 @@ Từ Bắc Nhất Nữ đến 《Tam Tam Tập Khán》, từ 《Bi Tình Thành
 
 [^4]: [Xuất bản Thời Báo: 《Hoang Nhân Thư Ký》](https://www.readingtimes.com.tw/) — Xác nhận xuất bản năm 1994, giành Giải Nhất tiểu thuyết dài Văn học Thời Báo.
 
-[^5]: [p-articles.com: Cận cảnh Chu Thiên Văn](https://p-articles.com/heteroglossia/5726.html) — Chứa tình hình sức khỏe gần đây của Hầu Hiếu Hiền, 《Nguyện Vị Yang》 và thông tin liên quan Chu Thiên Văn (chờ xác nhận chi tiết cụ thể).
+[^5]: [p-articles.com: Cận cảnh Chu Thiên Văn](https://p-articles.com/heteroglossia/5726.html) — Chứa tình hình sức khỏe gần đây của Hầu Hiếu Hiền, 《Nguyện Vị Yang》 và thông tin liên quan Chu Thiên Văn.

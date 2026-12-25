@@ -41,7 +41,7 @@ El puesto de maestro de primaria le otorgó a Huang Chun-ming un observatorio ú
 
 ## "Un día para ver el mar": la prostituta Bai Mei y la mirada sin juicio
 
-"Un día para ver el mar" se publicó aproximadamente en 1967.[^1] La historia retrata a Bai Mei, una prostituta que se gana la vida en la ciudad para mantener a su hijo en el campo, presentando el mundo interior de una mujer marginal desde la empatía y no desde la condena moral. Se recomienda consultar los registros originales de revistas literarias para confirmar el año exacto de publicación.
+"Un día para ver el mar" se publicó aproximadamente en 1967.[^1] La historia retrata a Bai Mei, una prostituta que se gana la vida en la ciudad para mantener a su hijo en el campo, presentando el mundo interior de una mujer marginal desde la empatía y no desde la condena moral.
 
 Lo singular de "Un día para ver el mar" reside en su tono humanista: Bai Mei es prostituta, pero la perspectiva narrativa de Huang Chun-ming no emite juicio moral alguno, solo una profunda compasión. Esta actitud de "no juzgar, solo observar" constituye el fundamento espiritual más constante de su literatura nativista; en aquella época, dicha actitud era en sí misma una postura literaria.
 
