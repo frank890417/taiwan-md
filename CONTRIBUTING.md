@@ -142,7 +142,7 @@ Taiwan.md 現在有 1,100 多篇文章，同一種投稿情境會一直重複出
 
 ### 7. 封面圖片與授權
 
-文章標題區使用深色背景。未在 frontmatter 設定 `image` 時，頁面不會自動補上分類圖片。設定 `image` 後，封面會顯示在正文開頭。如果正文已引用同一張圖，頁面只保留正文中的圖片。
+文章標題區使用深色背景。未在 frontmatter 設定 `image` 時，頁面不會自動補上分類圖片。設定 `image` 後，封面會顯示在正文開頭。如果開頭已引用同一張圖，頁面只保留正文中的圖片。文章中段才出現的同圖仍會保留封面。
 
 設定封面時，請在 `image` 填入站內路徑（例如 `/article-images/food/example.webp`），並用 `imageAlt` 描述畫面、`imageCredit` 標明作者、`imageLicense` 註明授權、`imageSource` 附上原始來源網址。
 
