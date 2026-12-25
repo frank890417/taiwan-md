@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T05:14:58+08:00",
-    "zhCommitHead": "23fd5b0dc9",
+    "lastUpdated": "2026-12-26T06:06:00+08:00",
+    "zhCommitHead": "e732f227f6",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1017,
-        "stale": 268,
+        "fresh": 1018,
+        "stale": 267,
         "metadata_stale": 32,
         "missing": 209,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1019,
-        "stale": 269,
+        "fresh": 1020,
+        "stale": 268,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -18046,8 +18046,8 @@
           "sourceContentHash": "sha256:7c907cb75fc74e01",
           "sourceBodyHash": "sha256:ba7047524b6070cf",
           "translatedAt": "2026-12-25T19:27:37.334854+00:00",
-          "translationLastCommit": "2f4dbef7",
-          "translationLastModified": "2026-12-02T18:54:30+08:00",
+          "translationLastCommit": "c3231ae2",
+          "translationLastModified": "2026-12-26T05:14:58+08:00",
           "inferred": false,
           "footnoteDefs": 50,
           "bytes": 44130,
@@ -36384,19 +36384,19 @@
         "ko": {
           "path": "ko/Technology/taiwan-gaming-industry.md",
           "translatedFrom": "Technology/台灣遊戲產業與數位娛樂.md",
-          "sourceCommitSha": "b3d91b836c",
-          "sourceContentHash": "sha256:d2d08f4f883aa3cc",
-          "sourceBodyHash": "sha256:6159201bd426eed7",
-          "translatedAt": "2026-12-04T21:10:38.898581+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:a8e6a21132897072",
+          "sourceBodyHash": "sha256:86c0dba6aefbe551",
+          "translatedAt": "2026-12-25T21:15:23.901449+00:00",
           "translationLastCommit": "2abc0d61",
           "translationLastModified": "2026-12-05T05:19:44+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 13998,
+          "footnoteDefs": 44,
+          "bytes": 43791,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/taiwan-gaming-industry.md",
@@ -175327,19 +175327,19 @@
         "pt": {
           "path": "pt/People/cc-wei.md",
           "translatedFrom": "People/魏哲家.md",
-          "sourceCommitSha": "b490ef2cf9",
-          "sourceContentHash": "sha256:3d7fccce1bbb6e47",
-          "sourceBodyHash": "sha256:501cc28a481912c5",
-          "translatedAt": "2026-12-16T11:57:38.638520+00:00",
+          "sourceCommitSha": "1661b8dd86",
+          "sourceContentHash": "sha256:bf8044b337b9df62",
+          "sourceBodyHash": "sha256:7d39d5575561eb86",
+          "translatedAt": "2026-12-25T21:48:00.110955+00:00",
           "translationLastCommit": "bddf2995",
           "translationLastModified": "2026-12-16T21:31:15+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 9541,
+          "footnoteDefs": 47,
+          "bytes": 44572,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (47→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/cc-wei.md",
