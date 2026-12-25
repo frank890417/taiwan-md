@@ -1,6 +1,6 @@
 ---
 title: "Taiwanese People's English Names in Childhood: Mary, Kevin, and the Naming Authority of Cram School Teachers"
-description: 'On the first day of class, the English teacher looked at the roster, naming Zhang San "John" and A-Tao "Mary" — no one raised their hand to say they already had one. In 1983, Ho Chia-jen opened the first branch, followed by the establishment of Giraffe, Giraffe English, and Sesame Street English. Most of the 76 respondents got their first English name from their first English teacher. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.'
+description: 'On the first day of class, the English teacher looked at the roster, naming Zhang San "John" and A-Tao "Mary" — no one raised their hand to say they already had one. In 1983, Hess opened its first branch. Kid Castle, Giraffe English and Sesame Street English followed. Most of the 76 respondents got their first English name from their first English teacher. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.'
 date: 2026-06-17
 category: 'Culture'
 tags:
