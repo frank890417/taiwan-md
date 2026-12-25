@@ -208,7 +208,7 @@ def gate_text(lang: str, src: str, out: str, tokens: list[str]) -> str | None:
     return None
 
 
-def revalidate(lang: str, terms: list[dict], out_dir: str) -> dict:
+def revalidate(lang: str, terms: list[dict], out_dir: str, *, dry_run: bool = False) -> dict:
     """用目前的閘門重驗已存的譯文，不合格的拿掉，下次跑會重翻。"""
     path = Path(out_dir) / f"{lang}.json"
     if not path.exists():
@@ -227,7 +227,8 @@ def revalidate(lang: str, terms: list[dict], out_dir: str) -> dict:
                 for k in TEXT_FIELDS:
                     e.pop(k, None)
                 e.pop("textHash", None); st["text_dropped"] += 1
-    save(path, {k: v for k, v in data.items() if any(kk not in ("model",) for kk in v)})
+    if not dry_run:
+        save(path, {k: v for k, v in data.items() if any(kk not in ("model",) for kk in v)})
     return st
 
 
@@ -317,7 +318,7 @@ def main() -> int:
     ap.add_argument("--only", choices=["all", "gloss", "text"], default="all")
     ap.add_argument("--limit", type=int, default=0, help="max entries per phase (testing)")
     ap.add_argument("--batch", type=int, default=25, help="glosses per request")
-    ap.add_argument("--dry-run", action="store_true", help="translate but do not write files")
+    ap.add_argument("--dry-run", action="store_true", help="preview without writing translations or failure logs (translation still calls the model unless --revalidate is set)")
     ap.add_argument("--revalidate", action="store_true", help="re-run gates on stored translations and drop failures (no model calls)")
     ap.add_argument("--out-dir", default=str(OUT_DIR))
     args = ap.parse_args()
@@ -325,7 +326,7 @@ def main() -> int:
     if args.revalidate:
         terms = load_terms()
         for lang in [l.strip() for l in args.lang.split(",") if l.strip()]:
-            print(f"[{lang}] revalidate {revalidate(lang, terms, args.out_dir)}", flush=True)
+            print(f"[{lang}] revalidate {revalidate(lang, terms, args.out_dir, dry_run=args.dry_run)}", flush=True)
         return 0
 
     url = os.environ.get("OLLAMA_API_URL")
@@ -333,17 +334,19 @@ def main() -> int:
     if not url or not model:
         print("需要 OLLAMA_API_URL／OLLAMA_MODEL：先跑 eval \"$(bash scripts/tools/lang-sync/fleet-endpoint.sh --export)\"", file=sys.stderr)
         return 2
-    Path(args.out_dir).mkdir(parents=True, exist_ok=True)
+    if not args.dry_run:
+        Path(args.out_dir).mkdir(parents=True, exist_ok=True)
     terms = load_terms()
     print(f"terms={len(terms)} rich={sum(1 for t in terms if any(t['text'].values()))} model={model}", flush=True)
-    log = open(Path(args.out_dir) / "_failures.tsv", "a", encoding="utf-8")
-    for lang in [l.strip() for l in args.lang.split(",") if l.strip()]:
-        if lang not in LANG_NAMES:
-            print(f"skip unknown lang {lang}", file=sys.stderr); continue
-        t0 = time.time()
-        st = run_lang(lang, terms, args, url, model, log)
-        log.flush()
-        print(f"[{lang}] {st} {time.time() - t0:.0f}s", flush=True)
+    log_path = os.devnull if args.dry_run else Path(args.out_dir) / "_failures.tsv"
+    with open(log_path, "a", encoding="utf-8") as log:
+        for lang in [l.strip() for l in args.lang.split(",") if l.strip()]:
+            if lang not in LANG_NAMES:
+                print(f"skip unknown lang {lang}", file=sys.stderr); continue
+            t0 = time.time()
+            st = run_lang(lang, terms, args, url, model, log)
+            log.flush()
+            print(f"[{lang}] {st} {time.time() - t0:.0f}s", flush=True)
     return 0
 
 
