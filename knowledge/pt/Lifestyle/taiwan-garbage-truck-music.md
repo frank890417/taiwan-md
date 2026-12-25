@@ -97,7 +97,7 @@ A coleta com hora marcada e os sacos oficiais mudaram os hábitos dos moradores.
 
 - **Redução do lixo** Em 2022, o diretor de proteção ambiental de Taipé disse ao The Guardian que o volume de lixo doméstico na cidade havia caído cerca de dois terços desde a introdução dos sacos oficiais.[^16]
 - **Reciclagem** Segundo o Ministério do Meio Ambiente, a taxa nacional de reciclagem de resíduos gerais em Taiwan foi de 55,23% em 2015. O cálculo divide a quantidade de materiais recicláveis e restos de cozinha recuperados pelo total de resíduos gerais gerados.[^19]
-- **Ruas limpas:** Como não há mais lixeiras nas ruas, evita-se efetivamente o problema de lixo espalhado e odores desagradáveis[^8]。
+- **Ruas limpas:** Com menos lixeiras nas ruas, diminuíram os problemas de descarte irregular e mau cheiro[^8].
 
 No Japão, o dia da coleta depende do tipo de resíduo. Em Taiwan, basta correr ao ouvir a música. Taipé e Nova Taipé cobram por saco para incentivar a separação e reduzir o lixo. Em abril de 2026, a PTS informou que Taoyuan testava o sistema em repartições públicas, escolas e mercados.[^13][^21]
 

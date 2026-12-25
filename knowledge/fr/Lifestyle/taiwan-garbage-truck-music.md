@@ -97,7 +97,7 @@ Les horaires fixes et les sacs officiels ont changé les habitudes des ménages.
 
 - **Réduction des déchets** En 2022, le directeur des services environnementaux de Taipei expliquait au Guardian que la quantité d’ordures ménagères avait diminué d’environ deux tiers dans la ville depuis l’introduction des sacs officiels.[^16]
 - **Recyclage** Selon le ministère de l’Environnement, le taux national de recyclage des déchets ordinaires atteignait 55,23 % à Taïwan en 2015. Il rapporte la masse de matières recyclables et de déchets de cuisine récupérés à la masse totale de déchets ordinaires produits.[^19]
-- **Propreté urbaine** : L'absence de poubelles sur les trottoirs a permis d'éviter efficacement les dépôts sauvages et les problèmes d'odeurs nauséabondes[^8].
+- **Propreté urbaine** : La raréfaction des corbeilles de rue a limité les dépôts sauvages et les mauvaises odeurs[^8].
 
 Au Japon, le calendrier varie selon le type de déchet. À Taïwan, on court dès que la musique commence. Taipei et Nouveau Taipei facturent la collecte au sac pour encourager le tri et la réduction des déchets. En avril 2026, PTS rapportait que Taoyuan testait ce dispositif dans les administrations, les écoles et les marchés.[^13][^21]
 

@@ -97,7 +97,7 @@ Los horarios fijos y las bolsas oficiales cambiaron la forma de desechar la basu
 
 - **Reducción de residuos** Según informó The Guardian en 2022, el director de protección ambiental de Taipéi señaló que la cantidad de basura doméstica de la ciudad había disminuido unos dos tercios desde la introducción de las bolsas oficiales.[^16]
 - **Reciclaje** Según el Ministerio de Medio Ambiente, la tasa nacional de reciclaje de residuos generales de Taiwán fue del 55,23 % en 2015. Se divide la cantidad recuperada de materiales reciclables y restos de cocina entre el total de residuos generales generados.[^19]
-- **Limpieza urbana**: Al no haber papeleras en las aceras, se ha evitado eficazmente el problema de los vertidos ilegales y los malos olores[^8].
+- **Limpieza urbana**: Al reducirse el número de papeleras en la vía pública, disminuyeron los problemas de basura dispersa y malos olores[^8].
 
 En Japón hay que consultar el calendario de cada tipo de residuo. En Taiwán basta con echar a correr al oír la música. Taipéi y Nueva Taipéi cobran por bolsa para fomentar la separación y reducir los residuos. En abril de 2026, PTS informó que Taoyuan estaba probando el sistema en oficinas públicas, escuelas y mercados.[^13][^21]
 

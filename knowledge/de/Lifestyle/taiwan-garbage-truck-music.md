@@ -97,9 +97,9 @@ Feste Abholzeiten und städtische Müllsäcke veränderten die Abfallentsorgung 
 
 - **Müllvermeidung** Der Leiter der Umweltbehörde von Taipeh erklärte 2022 im Guardian, seit Einführung der städtischen Müllsäcke sei die Hausmüllmenge in der Stadt um rund zwei Drittel gesunken.[^16]
 - **Recycling** Laut Umweltministerium betrug die Recyclingquote für allgemeine Abfälle in Taiwan 2015 landesweit 55,23 %. Sie setzt die Menge zurückgewonnener Wertstoffe und Küchenabfälle ins Verhältnis zur gesamten angefallenen Menge allgemeiner Abfälle.[^19]
-- **Saubere Straßen**: Da keine Mülleimer mehr am Straßenrand stehen, wurden illegale Abfallentsorgung und Geruchsbelästigung effektiv vermieden[^8].
+- **Saubere Straßen**: Die Stadt entfernte einen Großteil der öffentlichen Abfalleimer am Straßenrand. Dadurch gab es weniger Probleme mit herumliegendem Müll und unangenehmen Gerüchen[^8].
 
-In Japan gelten je nach Abfallart unterschiedliche Abfuhrtage. In Taiwan läuft man los, sobald die Musik ertönt. Taipeh und Neu-Taipeh erheben die Gebühr über den Sackpreis, um Mülltrennung und Abfallvermeidung zu fördern. Im April 2026 berichtete PTS, dass Taoyuan das System in Behörden, Schulen und auf Märkten erprobte.[^13][^21]
+In Japan muss man den Abfuhrkalender genau lesen. Dort kann zum Beispiel stehen, dass brennbarer Müll mittwochs abgeholt wird, Sperrmüll aber nur am zweiten Donnerstag im Monat. In Taiwan orientieren sich die Bewohner am Klang der Musik. Sobald sie die Melodie in der Gasse hören, laufen sie mit ihren Müllsäcken zur Sammelstelle. Taipeh und Neu-Taipeh erheben die Gebühr über den Sackpreis, um Mülltrennung und Abfallvermeidung zu fördern. Im April 2026 berichtete PTS, dass Taoyuan das System in Behörden, Schulen und auf Märkten erprobte.[^13][^21]
 
 📝 **Anmerkung des Kurators:** Taiwaner sagen oft „Ich muss dem Müllwagen hinterherlaufen“ – ein Kontext, der im Ausland sehr selten ist. In den USA rennen Menschen dem Eiswagen hinterher; in Taiwan rennen wir unserer Bürgerpflicht hinterher. Obwohl das eine Süßigkeiten liefert und das andere Mühe kostet, ist das Gefühl des Sprints überraschend ähnlich.
 
@@ -167,10 +167,10 @@ Wenn ausländische Touristen fragen: „Warum spielen Taiwans Müllwagen Beethov
 
 [^16]: [The Guardian: "Classical trash: how Taiwan's musical bin lorries transformed 'garbage island'"](https://www.theguardian.com/world/2022/dec/26/classical-trash-how-taiwan-musical-truck-transformed-garbage-island) — Reportage des _Guardian_ über den Wandel Taiwans von einer Müll-Insel zum Umweltvorbild durch Musik-Müllwagen.
 
-[^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Die ersten Fahrzeuge und ihre mechanischen Spieluhren.
+[^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Die Musikwissenschaftlerin dokumentiert den Kauf der ersten Fahrzeuge in Japan und ihren Einsatz ab Anfang 1968. Sie zeigt auch den Prospekt des japanischen Herstellers von 1967 mit den Melodien für die mechanischen Spieluhren.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Landesweite Recyclingquote und Berechnungsmethode.
+[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Die Datenbank des taiwanischen Umweltministeriums weist die Recyclingquote für allgemeine Abfälle nach Jahren aus und erläutert, welche Abfallmengen in die Berechnung einfließen.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Sammelstellen und Abbau von Abfalleimern in Taipeh.
 
-[^21]: [PTS · 2026-04](https://news.pts.org.tw/article/805925) — Erprobung der Sackgebühr in Taoyuan im April 2026.
+[^21]: [PTS · 2026-04](https://news.pts.org.tw/article/805925) — Der Bericht vom April 2026 beschreibt die Gebührenregelung in Taipeh und Neu-Taipeh sowie den damaligen Versuch in Behörden, Schulen und auf Märkten in Taoyuan.
