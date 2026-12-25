@@ -87,11 +87,11 @@
       "en": "Taipei Treefrog"
     },
     "description": {
-      "zh-TW": "臺北樹蛙（Zhangixalus taipeianus）二月深夜的低鳴。錄音者註記，背景裡還有翡翠樹蛙。兩種都是保育類，地點只寫到縣市。",
-      "en": "Low calls from the Taipei treefrog (Zhangixalus taipeianus) late on a February night. The recordist notes that emerald treefrogs can be heard behind it. Both are protected, so only the county is given."
+      "zh-TW": "臺北樹蛙（Zhangixalus taipeianus）二月深夜的低鳴。錄音者註記，背景裡還有翡翠樹蛙。兩種都是台灣特有種，也都是保育類，地點只寫到縣市。",
+      "en": "Low calls from the Taipei treefrog (Zhangixalus taipeianus) late on a February night. The recordist notes that emerald treefrogs can be heard behind it. Both are endemic to Taiwan and protected, so only the county is given."
     },
     "category": "nature",
-    "tags": ["蛙", "保育類"],
+    "tags": ["蛙", "特有種", "保育類"],
     "county": "宜蘭縣",
     "place": null,
     "lat": null,
@@ -762,11 +762,11 @@
       "en": "Alpine Cicada"
     },
     "description": {
-      "zh-TW": "四月的新中橫石山一帶，高山姬春蟬（Euterpnosia alpina）又細又高的連續鳴聲。",
-      "en": "The thin, high, continuous song of Euterpnosia alpina in April, near Shishan on the New Central Cross-Island Highway."
+      "zh-TW": "四月的新中橫石山一帶，高山姬春蟬（Euterpnosia alpina）又細又高的連續鳴聲。台灣特有種。",
+      "en": "The thin, high, continuous song of Euterpnosia alpina in April, near Shishan on the New Central Cross-Island Highway. Endemic to Taiwan."
     },
     "category": "nature",
-    "tags": ["蟬"],
+    "tags": ["蟬", "特有種"],
     "county": "南投縣",
     "place": "信義鄉石山服務區",
     "lat": 23.48,
@@ -802,11 +802,11 @@
       "en": "Yangmingshan Evening Cicada"
     },
     "description": {
-      "zh-TW": "陽明山暮蟬（Tanna sozanensis）六月的鳴聲，每一句都從高處起音，再慢慢往下掉。",
-      "en": "Tanna sozanensis on Yangmingshan in June. Each phrase starts high and slowly falls away."
+      "zh-TW": "陽明山暮蟬（Tanna sozanensis）六月的鳴聲，每一句都從高處起音，再慢慢往下掉。台灣特有種。",
+      "en": "Tanna sozanensis on Yangmingshan in June. Each phrase starts high and slowly falls away. Endemic to Taiwan."
     },
     "category": "nature",
-    "tags": ["蟬"],
+    "tags": ["蟬", "特有種"],
     "county": "臺北市",
     "place": "陽明山",
     "lat": 25.1587,
@@ -849,9 +849,9 @@
     "tags": ["蟋蟀"],
     "county": "臺南市",
     "place": "東區巴克禮紀念公園",
-    "lat": 22.9732,
-    "lng": 120.2221,
-    "locationPrecision": "exact",
+    "lat": 22.97,
+    "lng": 120.22,
+    "locationPrecision": "approx",
     "recordedAt": "2026-09-10",
     "recordedTime": "21:27",
     "duration": 5.5,
@@ -1364,9 +1364,9 @@
     "tags": ["爬蟲類"],
     "county": "臺南市",
     "place": "東區",
-    "lat": 22.9707,
-    "lng": 120.2189,
-    "locationPrecision": "exact",
+    "lat": 22.97,
+    "lng": 120.22,
+    "locationPrecision": "approx",
     "recordedAt": "2026-06-05",
     "recordedTime": "23:19",
     "duration": 3.0,
@@ -1912,16 +1912,16 @@
       "en": "Bronzed Drongos Mobbing a Goshawk"
     },
     "description": {
-      "zh-TW": "三隻小卷尾（Dicrurus aeneus）圍攻巢裡的鳳頭蒼鷹，警戒聲又急又密。背景裡還有小彎嘴。",
-      "en": "Three bronzed drongos (Dicrurus aeneus) mob a crested goshawk at its nest, their alarm calls fast and dense. A Taiwan scimitar-babbler is in the background."
+      "zh-TW": "三隻小卷尾（Dicrurus aeneus）圍攻巢裡的鳳頭蒼鷹，警戒聲又急又密。背景裡還有小彎嘴。鳳頭蒼鷹是保育類，地點只寫到縣市。",
+      "en": "Three bronzed drongos (Dicrurus aeneus) mob a crested goshawk at its nest, their alarm calls fast and dense. A Taiwan scimitar-babbler is in the background. The goshawk is protected, so only the county is given."
     },
     "category": "nature",
-    "tags": ["鳥"],
+    "tags": ["鳥", "保育類"],
     "county": "雲林縣",
-    "place": "斗六市",
-    "lat": 23.7002,
-    "lng": 120.614,
-    "locationPrecision": "exact",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
     "recordedAt": "2014-05-14",
     "recordedTime": "08:30",
     "duration": 45.0,
