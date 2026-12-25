@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T16:35:02+08:00",
-    "zhCommitHead": "3b40e63abb",
+    "lastUpdated": "2026-12-25T16:46:27+08:00",
+    "zhCommitHead": "f2b2333ea5",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1513,
-        "fresh": 971,
-        "stale": 288,
+        "fresh": 972,
+        "stale": 287,
         "metadata_stale": 58,
         "missing": 196,
         "orphan": 0
@@ -85323,19 +85323,19 @@
         "de": {
           "path": "de/Society/tainan-underground-railway.md",
           "translatedFrom": "Society/台南鐵路地下化.md",
-          "sourceCommitSha": "f024e87e7",
-          "sourceContentHash": "sha256:93a0d1a7fb599831",
-          "sourceBodyHash": "sha256:058b370cdd88ef4a",
-          "translatedAt": "2026-11-18T00:52:56+08:00",
+          "sourceCommitSha": "49e47021dd",
+          "sourceContentHash": "sha256:02da15efa1484755",
+          "sourceBodyHash": "sha256:883fefef8780b5dd",
+          "translatedAt": "2026-12-25T08:35:29.120626+00:00",
           "translationLastCommit": "3e54fb39",
           "translationLastModified": "2026-11-18T07:25:08+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 14808,
+          "footnoteDefs": 42,
+          "bytes": 59658,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -180495,8 +180495,8 @@
           "sourceContentHash": "sha256:c97b758901cd13c1",
           "sourceBodyHash": "sha256:17af3355f2a28bdc",
           "translatedAt": "2026-12-25T07:34:45.075429+00:00",
-          "translationLastCommit": "5325b634",
-          "translationLastModified": "2026-11-27T12:39:06+08:00",
+          "translationLastCommit": "f2b2333e",
+          "translationLastModified": "2026-12-25T16:35:02+08:00",
           "inferred": false,
           "footnoteDefs": 91,
           "bytes": 54895,
@@ -181591,8 +181591,8 @@
           "sourceContentHash": "sha256:1d3d08efd859399a",
           "sourceBodyHash": "sha256:9cb9b9384fb1e592",
           "translatedAt": "2026-12-25T06:56:32.906109+00:00",
-          "translationLastCommit": "e5279b4e",
-          "translationLastModified": "2026-12-16T18:52:08+08:00",
+          "translationLastCommit": "f2b2333e",
+          "translationLastModified": "2026-12-25T16:35:02+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 7755,
@@ -269297,8 +269297,8 @@
           "sourceContentHash": "sha256:eda76f93558997df",
           "sourceBodyHash": "sha256:9e4e9d503842ea3f",
           "translatedAt": "2026-12-25T08:04:36.657731+00:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "f2b2333e",
+          "translationLastModified": "2026-12-25T16:35:02+08:00",
           "inferred": false,
           "footnoteDefs": 79,
           "bytes": 60329,
