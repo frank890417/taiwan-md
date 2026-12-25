@@ -139,6 +139,7 @@ import status as status_lib  # noqa: E402 — reuse body_hash()/body_hash_pure()
 # OBSERVER-QUEUE #67（2026-10-10 哲宇拍板 B）：open-PR 過濾＋人寫的譯文不覆蓋。
 # 判斷邏輯全在 contributor_guard.py，這裡只在取 target 時問一句。
 from contributor_guard import ContributorGuard, PROPOSALS_TSV as HUMAN_STALE_PROPOSALS  # noqa: E402
+import chapter_locks  # noqa: E402 — 不過期的章節鎖（config/babel-locks.tsv）
 
 # bump-source-sha.py's filename has a hyphen (not import-able as a plain module) —
 # load it via spec so we can call its bump_one() directly instead of duplicating
@@ -1692,6 +1693,36 @@ def structured_fallback_policy(cascade_spec: str, primary_output: str) -> tuple[
     return True, None
 
 
+def keep_locked_chapters(zh_path: str, lang: str, target: Path, before: Optional[bytes],
+                         log: Logger) -> Optional[str]:
+    """把 config/babel-locks.tsv 鎖住的章放回重翻的產出（issue #2160）。清單外的檔案一律不動。
+
+    回 None 代表可以往下驗；回字串代表鎖住的章放不回去，這份產出不能收（呼叫端還原舊譯）。"""
+    if before is None:
+        return None
+    new = target.read_text(encoding="utf-8")
+    text, kept, problem = chapter_locks.apply(
+        zh_path, lang, (KNOWLEDGE / zh_path).read_text(encoding="utf-8"),
+        before.decode("utf-8", "replace"), new, warn=lambda m: log(f"   {m}"))
+    if problem:
+        log(f"❌ {target.name}：{problem}")
+        return f"locked-chapter ({problem})"
+    if text != new:
+        target.write_text(text, encoding="utf-8")
+        log(f"   🔒 {kept} 個鎖住的章放回原譯文（babel-locks.tsv）")
+    return None
+
+
+def report_sovereignty_pairs(target: Path, log: Logger) -> None:
+    """成對檢查只報告：寫進 log 給人讀，不影響收不收這份譯文，工具自己壞了也不擋。"""
+    r = subprocess.run(["python3", "scripts/tools/lang-sync/sovereignty-pair-check.py", str(target)],
+                       cwd=REPO, capture_output=True, text=True)
+    if r.returncode != 0:
+        log(f"   ⚠️ 成對檢查沒量到（exit={r.returncode}，不擋）：{(r.stdout + r.stderr).strip()[-200:]}")
+    elif "🔎" in r.stdout:
+        log(f"   [主權用詞成對檢查，只報告] {r.stdout.strip()[:800]}")
+
+
 def process_task(worker: Worker, lang: str, group_path: Path, zh_path: str,
                   state: RunState, report: JsonlWriter, freezes: JsonlWriter,
                   no_commit: bool, commit_every: int, log: Logger,
@@ -2008,7 +2039,13 @@ def process_task(worker: Worker, lang: str, group_path: Path, zh_path: str,
         elif fr.stdout.strip():
             log(f"   🔧 footnote-format heal: {fr.stdout.strip()[-200:]}")
 
-        ok, fail_reason = verify_one(zh_path, trans_path, log)
+        lock_problem = keep_locked_chapters(zh_path, lang, target, target_before, log)
+        if lock_problem:
+            ok, fail_reason = False, lock_problem
+        else:
+            ok, fail_reason = verify_one(zh_path, trans_path, log)
+        if ok:
+            report_sovereignty_pairs(target, log)
         if not ok:
             # 隔離前存證（2026-07-24）：失敗 blob 直接 unlink/restore 就沒有
             # 屍體可驗，反覆 fail 的 pattern 只能用猜的。留一份在 run dir

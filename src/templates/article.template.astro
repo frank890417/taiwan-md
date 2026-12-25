@@ -379,11 +379,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
          inside the tall wrapper.
     -->
     <div
+      data-article-grid
       class="mx-auto grid max-w-[var(--container-article)] grid-cols-[260px_1fr_250px] [grid-template-areas:'toc_body_sidebar'] gap-12 px-8 pb-20 pt-16 max-xl:grid-cols-[240px_1fr_230px] max-lg:grid-cols-1 max-lg:[grid-template-areas:'body'_'sidebar'] max-lg:gap-8 max-lg:px-6 max-lg:pb-16 max-lg:pt-10 max-[640px]:px-4 max-[640px]:pb-12 max-[640px]:pt-6"
     >
       <!-- Left: Table of Contents (h-full lets the wrapper inherit grid row height,
            giving the inner sticky nav room to scroll within) -->
-      <div class="h-full [grid-area:toc] max-lg:hidden">
+      <div data-article-toc class="h-full [grid-area:toc] max-lg:hidden">
         <TableOfContents content={processedContent} />
       </div>
 
@@ -876,7 +877,10 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
            need wrapper to fill grid row height so the inner sticky aside
            has scroll room.
       -->
-      <div class="h-full [grid-area:sidebar] max-lg:h-auto">
+      <div
+        data-article-sidebar
+        class="h-full [grid-area:sidebar] max-lg:h-auto"
+      >
         <ArticleSidebar
           title={title}
           tags={frontmatter.tags}
@@ -1348,6 +1352,19 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     proseFont,
   }}
 >
+  /* Match max-lg: narrow layouts keep the sidebar below the article. */
+  @media (min-width: 64rem) {
+    :global(html[data-reader-focus]) [data-article-grid] {
+      grid-template-columns: minmax(0, 52rem);
+      grid-template-areas: 'body';
+      justify-content: center;
+    }
+    :global(html[data-reader-focus]) [data-article-toc],
+    :global(html[data-reader-focus]) [data-article-sidebar] {
+      display: none;
+    }
+  }
+
   /* ── Screenshot mode (?shot=1) global overrides moved to <style is:global>
      above the main <style> block — Astro scoped CSS doesn't cross
      component boundaries (ArticleHero section, Layout header/footer).

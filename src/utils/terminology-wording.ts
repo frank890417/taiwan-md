@@ -49,6 +49,40 @@ export function termSourceLink(
   return m ? { href: m[0], label: s } : null;
 }
 
+/**
+ * 來源網址給人看的樣子：網域＋解碼後的路徑（原本印整串 %E5%9B%9E…，手機上佔五六行）。
+ * 解不開的 percent-encoding 照原樣。
+ */
+export function termSourceLabel(href: string): { host: string; path: string } {
+  const m = href.match(/^https?:\/\/(?:www\.)?([^/?#]+)(.*)$/i);
+  if (!m) return { host: href, path: '' };
+  let path = m[2];
+  try {
+    path = decodeURIComponent(path);
+  } catch {
+    /* 照原樣 */
+  }
+  return { host: m[1], path: path === '/' ? '' : path };
+}
+
+/**
+ * 補充欄裡手寫的 Markdown 行內記號（[字](網址)、**粗體**、`程式碼`）→ HTML。
+ * 先跳脫再換記號，資料裡的 < 與 & 不會變成標籤；只認 http(s) 連結。
+ */
+export function termInlineHtml(raw: string): string {
+  return (raw || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+      '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>',
+    )
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+
 export interface TermEvidenceFields {
   origin: string;
   taiwanPath: string;

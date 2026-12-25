@@ -84,4 +84,4 @@ translatedAt: '2026-12-04T21:28:08.636656+00:00'
 - [산샤 조사묘 - 타이완 종교 문화 지도](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=17)
 - [국립 타이완 미술관 타이완 미술 지식 창고](https://twfineartsarchive.ntmofa.gov.tw/TW/Literature/liMakehistory.aspx?QID=04M2)
 - 탕황전, 《산샤·사실주의·리메이수》, 웅사도서(雄獅圖書), 1998년
-- <0xEC><0xA2><0xA1>보허, 〈산샤 조사묘의 석조 예술〉, 《웅사미술(雄獅美術)》 107호, 1980년
+- 좡보허, 〈산샤 조사묘의 석조 예술〉, 《웅사미술(雄獅美術)》 107호, 1980년

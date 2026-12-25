@@ -47,7 +47,7 @@ Nếu việc tránh "Tứ" là để cầu may tránh rủi, thì việc tranh g
 
 Loại được ưa chuộng nhất là "8888", vì chữ "Bát" (八) có âm gần với "Phát" (發 - giàu), đại diện cho sự phát tài. Năm 2017, đã có chủ xe đấu giá biển số "AMG-8888" với giá 889.000 Đài tệ, lập kỷ lục giá cao vào thời điểm đó. "5888" (tôi phát phát phát) và "9999" (lâu lâu lâu) cũng là những món hàng được săn đón.
 
-Điều thú vị là văn hóa đồng âm đôi khi còn có sự "thay triều thay đại". Gần đây, "8787" bắt đầu được ưa chuộng vì nó được giải thích là "không cần" (tiếng Mân Nam: 毋要毋要), trong một số tình huống lại trở thành điềm lành để từ chối vận rủi.
+Điều thú vị là văn hóa đồng âm đôi khi còn có sự "thay triều thay đại". "87" đọc gần giống từ "白癡" (pe̍h-tshi, nghĩa là "đồ ngốc") trong tiếng Đài Loan và thường được dùng để trêu chọc, nhưng vẫn có người thích biển số "8787".
 
 ## Toán học con số của phong bì mừng cưới
 
@@ -87,6 +87,7 @@ Trên hòn đảo đầy rẫy cấm kỵ đồng âm này, con số không ch�
 
 - [Cấm kỵ của Tứ - Wikipedia](https://zh.wikipedia.org/wiki/四的禁忌)
 - [Thông thái! Đồng âm biển số xe cũng có "thay triều thay đại" 8888 quá lỗi thời, 8787 được ai yêu thích](https://theme.udn.com/theme/story/6774/2816580)
+- [Số điện thoại văn phòng quận Tùng Sơn, Đài Bắc là "87878787", cư dân mạng cười ồ](https://news.ltn.com.tw/news/Taipei/breakingnews/5386364) — Liberty Times, 29/03/2026: "87" đọc gần giống "白癡" (đồ ngốc) trong tiếng Đài Loan
 - [Phong bì mừng cưới năm 2026 bao nhiêu? Bảng giá phong bì mới nhất, cấm kỵ số học và tổng hợp cách viết lời chúc](https://www.businessweekly.com.tw/focus/blog/3016539)
 - [Quy Sơn tính là Lâm Khẩu? Tam Áo, Tân Bắc giao thoa có nội tình](https://www.chinatimes.com/realtimenews/20210123001049-260405)
 - [“Bệnh viện Trường Cảnh Lâm Khẩu” thực chất ở Quy Sơn, Đào Viên](https://blog.udn.com/glwang/108403013)

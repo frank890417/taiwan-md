@@ -69,7 +69,7 @@ Le Nouvel Écologique a transporté ces films à Tainan, au sein d'un espace fai
 
 ## Le tournant cinq ans plus tard : « Impressions de Tainan » en 1995
 
-Lors de sa quatrième année d'activité, le Nouvel É<0xA0>Écologique a organisé une exposition intitulée « Impressions de Tainan — Vote pour les espaces clés de Tainan ». [^1] Littéralement une exposition d'art contemporain, c'était en réalité un projet de participation citoyenne : inviter les habitants à voter pour les espaces à préserver, les bâtiments à rénover et les quartiers qui constituaient l'image contemporaine de Tainan.
+Lors de sa quatrième année d'activité, le Nouvel Écologique a organisé une exposition intitulée « Impressions de Tainan — Vote pour les espaces clés de Tainan ». [^1] Littéralement une exposition d'art contemporain, c'était en réalité un projet de participation citoyenne : inviter les habitants à voter pour les espaces à préserver, les bâtiments à rénover et les quartiers qui constituaient l'image contemporaine de Tainan.
 
 Cette exposition préfigurait la future carrière de Du Zhao-xian. Après la fermeture du Nouvel Écologique en 1999, elle est partie étudier à l'Université des arts de San Francisco. À son retour à Taïwan, elle n'a plus géré de « galerie » au sens traditionnel — elle a commencé à transformer toute une rue. [^12]
 
@@ -108,7 +108,7 @@ Cette invention s'est faite par l'expérience, sans théorie préalable. Un bât
 
 En 1997, Du Zhao-xian a déplacé l'espace de Yongfu Road vers le 261, second segment de Minquan Road, [^8] et a quitté ses fonctions de responsable la même année. Le Nouvel Écologique a continué de fonctionner jusqu'en 1999. [^1] Puis, les lumières se sont éteintes.
 
-Les sources divergent sur l'année de fin : _Digital Wasteland_ (Yeh Hsing-ju, 2023) mentionne 1999, la base de données TAGA indique 1992-1997, et _verymulan_ note que Du Zhao-xian est partie pour San Francisco en 1997. La synthèse la plus cohérente est la suivante : **Du Zhao-xian s'est retirée en 1997, entraînant le transfert de l'énergie programmatoriale du lieu, mais l'espace a maintenu une activité réduite jusqu'à sa fermeture définitive en <0xA0>1999**. [^1][^8][^16]
+Les sources divergent sur l'année de fin : _Digital Wasteland_ (Yeh Hsing-ju, 2023) mentionne 1999, la base de données TAGA indique 1992-1997, et _verymulan_ note que Du Zhao-xian est partie pour San Francisco en 1997. La synthèse la plus cohérente est la suivante : **Du Zhao-xian s'est retirée en 1997, entraînant le transfert de l'énergie programmatoriale du lieu, mais l'espace a maintenu une activité réduite jusqu'à sa fermeture définitive en 1999**. [^1][^8][^16]
 
 La fermeture coïncide précisément avec le seuil de l'« institutionnalisation » de l'art contemporané à Taïwan : les subventions permanentes de la Fondation nationale venaient d'être stabilisées, les premiers étudiants de l'Université d'art de Tainan venaient d'être diplômés, et la politique des espaces vacants du Bureau de la culture commençait à peine. En tant qu'« incubateur précédant la structure de subvention », le Nouvel Écologique avait accompli sa mission. Il ne s'est pas transformé en une grande institution, mais s'est retiré à point nommé, laissant la scène aux futures politiques publiques et au système universitaire.
 
@@ -131,7 +131,7 @@ L'auteure Yeh Hsing-ju utilise une approche d'archéologie méthodologique : le 
 
 Cette vague d'archéologie des années 2020 n'est pas de la nostalgie. Elle est liée à deux phénomènes actuels de l'art contemporané taïwanais.
 
-Premièrement, les structures de subvention de la Fondation nationale et du Ministère de la Culture deviennent de plus en plus complètes dans les années 202<0xA0>0, rendant de plus en plus difficile le fonctionnement des espaces autogérés hors système : quand la subvention devient une condition de survie, les espaces alternatifs extérieurs au système deviennent des espèces menacées. En regardant le Nouvel Écologique, on ne regarde pas comment il a survécu, mais **comment il a pu fonctionner pendant sept ans sans structure de subvention**.
+Premièrement, les structures de subvention de la Fondation nationale et du Ministère de la Culture deviennent de plus en plus complètes dans les années 2020, rendant de plus en plus difficile le fonctionnement des espaces autogérés hors système : quand la subvention devient une condition de survie, les espaces alternatifs extérieurs au système deviennent des espèces menacées. En regardant le Nouvel Écologique, on ne regarde pas comment il a survécu, mais **comment il a pu fonctionner pendant sept ans sans structure de subvention**.
 
 Deuxièmement, en raison du tourisme et de la rénovation urbaine, l'art contemporané s'est déplacé vers le sud, faisant de Tainan un nouveau pôle. La rue Haian, la rue Shennong, le parc de l'impression cyanotype, le quartier artistique de la ruelle 321 : la plupart de ces paysages culturels actuels de Tainan remontent à ce vieux bâtiment du 138, second segment de Yongfu Road en 1992. Un espace de sept ans dont les spores ont été dispersées pendant trente ans.
 

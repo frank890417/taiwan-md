@@ -1,11 +1,12 @@
 ---
 /**
- * ReaderSettings.astro — floating reader controls (theme + size + plain text).
+ * ReaderSettings.astro — floating reader controls (theme + size + focus + plain text).
  *
  * Sits next to the existing .floating-md button (Layout.astro). Exposes:
  *   1. Light / Auto / Dark  — sets data-theme on <html>
  *   2. Text size standard / large / xlarge — sets data-text-size on <html>
- *   3. Link to /raw/{path}.md plain-text view
+ *   3. Desktop articles: hide both side columns
+ *   4. Link to /raw/{path}.md plain-text view
  *
  * FOUC-safe init lives in Layout.astro <head> so toggling never flashes.
  * Born: Issue #615 / idlccp1984 reader options request, 2026-05-01 γ-late.
@@ -28,6 +29,7 @@ type Strings = {
   sizeStandard: string;
   sizeLarge: string;
   sizeXLarge: string;
+  focusLabel: string;
   plainTextLabel: string;
   plainTextHint: string;
   close: string;
@@ -46,6 +48,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: '標準',
     sizeLarge: '較大',
     sizeXLarge: '最大',
+    focusLabel: '收起目錄與側欄',
     plainTextLabel: '純文字版',
     plainTextHint: '無 JS / 無樣式 / 無圖片，適合弱網或舊裝置',
     close: '關閉',
@@ -62,6 +65,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Standard',
     sizeLarge: 'Large',
     sizeXLarge: 'X-Large',
+    focusLabel: 'Hide contents and sidebar',
     plainTextLabel: 'Plain text version',
     plainTextHint:
       'No JS, no CSS, no images — for poor networks or old devices',
@@ -79,6 +83,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: '標準',
     sizeLarge: '大',
     sizeXLarge: '特大',
+    focusLabel: '目次とサイドバーを隠す',
     plainTextLabel: 'プレーンテキスト版',
     plainTextHint: 'JS/CSS/画像なし — 低速回線や古い端末向け',
     close: '閉じる',
@@ -95,6 +100,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: '표준',
     sizeLarge: '크게',
     sizeXLarge: '아주 크게',
+    focusLabel: '목차와 사이드바 숨기기',
     plainTextLabel: '플레인 텍스트 버전',
     plainTextHint: 'JS/CSS/이미지 없음 — 저속망·구형 기기용',
     close: '닫기',
@@ -111,6 +117,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Estándar',
     sizeLarge: 'Grande',
     sizeXLarge: 'Muy grande',
+    focusLabel: 'Ocultar índice y barra lateral',
     plainTextLabel: 'Versión texto plano',
     plainTextHint:
       'Sin JS, CSS o imágenes — redes lentas o dispositivos antiguos',
@@ -128,6 +135,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Standard',
     sizeLarge: 'Grande',
     sizeXLarge: 'Très grande',
+    focusLabel: 'Masquer le sommaire et la barre latérale',
     plainTextLabel: 'Version texte brut',
     plainTextHint:
       'Sans JS, CSS ni images — réseaux lents ou anciens appareils',
@@ -148,6 +156,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Chuẩn',
     sizeLarge: 'Lớn',
     sizeXLarge: 'Lớn nhất',
+    focusLabel: 'Ẩn mục lục và thanh bên',
     plainTextLabel: 'Bản thuần văn bản',
     plainTextHint: 'Không JS / CSS / hình ảnh — hợp mạng yếu, máy cũ',
     close: 'Đóng',
@@ -164,6 +173,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Standar',
     sizeLarge: 'Besar',
     sizeXLarge: 'Terbesar',
+    focusLabel: 'Sembunyikan daftar isi dan panel samping',
     plainTextLabel: 'Versi teks polos',
     plainTextHint: 'Tanpa JS / CSS / gambar — cocok untuk jaringan lambat',
     close: 'Tutup',
@@ -180,6 +190,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Padrão',
     sizeLarge: 'Grande',
     sizeXLarge: 'Máximo',
+    focusLabel: 'Ocultar índice e barra lateral',
     plainTextLabel: 'Versão só texto',
     plainTextHint:
       'Sem JS, CSS nem imagens — redes lentas ou aparelhos antigos',
@@ -197,6 +208,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'मानक',
     sizeLarge: 'बड़ा',
     sizeXLarge: 'सबसे बड़ा',
+    focusLabel: 'विषय सूची और साइडबार छिपाएँ',
     plainTextLabel: 'सादा पाठ संस्करण',
     plainTextHint:
       'बिना JS / CSS / चित्र — धीमे नेटवर्क या पुराने उपकरणों के लिए',
@@ -214,6 +226,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'قياسي',
     sizeLarge: 'كبير',
     sizeXLarge: 'الأكبر',
+    focusLabel: 'إخفاء الفهرس والشريط الجانبي',
     plainTextLabel: 'نسخة نصية فقط',
     plainTextHint:
       'بدون JS أو CSS أو صور — مناسبة للشبكات البطيئة والأجهزة القديمة',
@@ -231,6 +244,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Стандартный',
     sizeLarge: 'Крупный',
     sizeXLarge: 'Самый крупный',
+    focusLabel: 'Скрыть оглавление и боковую панель',
     plainTextLabel: 'Текстовая версия',
     plainTextHint:
       'Без JS, CSS и картинок — для медленной сети и старых устройств',
@@ -249,6 +263,7 @@ const STRINGS: Record<string, Strings> = {
     sizeStandard: 'Standard',
     sizeLarge: 'Groß',
     sizeXLarge: 'Sehr groß',
+    focusLabel: 'Inhaltsverzeichnis und Seitenleiste ausblenden',
     plainTextLabel: 'Nur-Text-Version',
     plainTextHint:
       'Ohne JS, CSS und Bilder – für langsame Netze und ältere Geräte',
@@ -344,6 +359,11 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     </div>
   </fieldset>
 
+  <label class="rs-group rs-focus" hidden>
+    <input type="checkbox" data-rs-focus />
+    <span>{t.focusLabel}</span>
+  </label>
+
   <div class="rs-group rs-group--plain">
     <a
       id="reader-settings-raw-link"
@@ -367,6 +387,19 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     var html = document.documentElement;
     var mql =
       window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+
+    var focus = panel.querySelector('[data-rs-focus]');
+    if (focus && document.querySelector('[data-article-grid]')) {
+      focus.parentElement.hidden = false;
+      focus.checked = html.hasAttribute('data-reader-focus');
+      focus.addEventListener('change', function () {
+        html.toggleAttribute('data-reader-focus', focus.checked);
+        try {
+          if (focus.checked) localStorage.setItem('tw-md-reader-focus', '1');
+          else localStorage.removeItem('tw-md-reader-focus');
+        } catch (_) {}
+      });
+    }
 
     function readTheme() {
       var saved = null;
@@ -621,6 +654,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     position: fixed;
     bottom: calc(var(--fab-edge) + var(--fab-step));
     right: var(--fab-edge);
+    max-height: calc(100dvh - 2 * var(--fab-edge) - var(--fab-step));
+    overflow-y: auto;
     width: min(320px, calc(100vw - 2 * var(--fab-edge)));
     background: var(--color-surface);
     color: var(--color-ink);
@@ -660,6 +695,19 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     border: 0;
     padding: 0;
     margin: 0 0 0.8rem;
+  }
+  .rs-focus {
+    display: none;
+  }
+  @media (min-width: 64rem) {
+    .rs-focus:not([hidden]) {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 2rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
   }
   .rs-group--plain {
     margin-top: 0.4rem;

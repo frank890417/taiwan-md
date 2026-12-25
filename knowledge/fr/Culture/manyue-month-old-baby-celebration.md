@@ -22,7 +22,7 @@ translatedAt: '2026-08-04T17:32:12+08:00'
 
 « L'aigle (_chī-xiū_) vole vers la montagne, que le bébé devienne haut fonctionnaire ; l'aigle vole très haut, que le bébé soit lauréat du concours impérial. »
 
-Dans les campagnes taïwanaises des années 1950, le jour du premier mois de l'enfant, les aînés portaient le nouveau-né à l'extérieur, frappant le sol avec un bâton de bambou tout en criant vers le ciel. Ce rituel, appelé _ham-li-yu_ (喊利<0xE9><0xB7><0x82>) ou _ham-chī-xiū_ (喊鴟<0xE9>ul), ressemblait à une fête animée, mais pour les parents de l'époque, il s'agissait plutôt d'une « négociation de survie » avec la nature. À une époque où la médecine était peu développée, survivre au premier mois représentait la première grande épreuve de la vie.
+Dans les campagnes taïwanaises des années 1950, le jour du premier mois de l'enfant, les aînés portaient le nouveau-né à l'extérieur, frappant le sol avec un bâton de bambou tout en criant vers le ciel. Ce rituel, appelé _ham-li-yu_ (喊利鷂) ou _ham-chī-xiū_ (喊鴟鴞), ressemblait à une fête animée, mais pour les parents de l'époque, il s'agissait plutôt d'une « négociation de survie » avec la nature. À une époque où la médecine était peu développée, survivre au premier mois représentait la première grande épreuve de la vie.
 
 📝 Note du commissaire : Chaque rituel du premier mois agit comme une ancienne « assurance-vie », luttant contre les dangers de l'inconnu.
 
@@ -52,7 +52,7 @@ En regardant vers la modernité, le changement le plus frappant des coutumes du 
 
 Traditionlarment, on offrait du « riz à l'huile et un pilon de poulet » (_yóufàn_ et _jītuǐ_) pour une naissance masculine, et des « gâteaux de tortue rouges » (_hóngguīguǒ_) pour une naissance féminine. Le riz à l'huile symbolisait l'abondance, tandis que le pilon de poulet représentait une force vitale robuste [^5]. Cependant, avec la généralisation de la livraison réfrigérée et l'évolution des modes de vie, les choix des parents modernes ne sont plus limités par le genre.
 
-Ces dernières années, de plus en<0xC2>apt, les nouveaux parents privilégient les « coffrets de célébration à température ambiante » ou les « biscuits pour œuvres caritatives » [^6]. Outre la commodité de livraison, cela reflète une valeur moderne : lier la naissance de l'enfant au « bien commun social ». Les madeleines françaises et les gâteaux de type _pound cake_ remplacent progressivement le traditionnel riz à l'huile, devenant les éléments les plus esthétiques sur les réseaux sociaux.
+Ces dernières années, de plus en plus, les nouveaux parents privilégient les « coffrets de célébration à température ambiante » ou les « biscuits pour œuvres caritatives » [^6]. Outre la commodité de livraison, cela reflète une valeur moderne : lier la naissance de l'enfant au « bien commun social ». Les madeleines françaises et les gâteaux de type _pound cake_ remplacent progressivement le traditionnel riz à l'huile, devenant les éléments les plus esthétiques sur les réseaux sociaux.
 
 Le choix des cadeaux est également devenu plus diversifié : en plus du riz et des gâteaux, les couches, les vêtements, les lingettes et les bijoux en or sont devenus des options populaires. Quant aux montants des enveloppes rouges (_hóngbāo_) entre proches, ils varient selon la proximité : environ 600 à 1 200 TWD pour les connaissances, et de 1 200 à 3 600 TWD pour les amis proches ou la famille [^10].
 

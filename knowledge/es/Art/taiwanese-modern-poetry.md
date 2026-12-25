@@ -43,7 +43,7 @@ La **Sociedad Poética Estrella Azul** optó por una vía más moderada. Poetas 
 
 _La nostalgia es un estrecho canal / Yo estoy de este lado / China continental está de aquel lado_
 
-Por su parte, la **Sociedad Poética Génesis** se decantó por el experimento extremo. Luo Fu, Yi Xian (<0xE7><0x98><0x82>弦) y Zhang Mo introdujeron audazmente el surrealismo, creando obras llenas de simbolismo y metáfora. Luo Fu, apodado el «demonio de la poesía», conmocionó al mundo literario con su obra _La muerte en la habitación de piedra_, una pieza de 416 versos que explora la muerte y la existencia.
+Por su parte, la **Sociedad Poética Génesis** se decantó por el experimento extremo. Luo Fu, Yi Xian (瘂弦) y Zhang Mo introdujeron audazmente el surrealismo, creando obras llenas de simbolismo y metáfora. Luo Fu, apodado el «demonio de la poesía», conmocionó al mundo literario con su obra _La muerte en la habitación de piedra_, una pieza de 416 versos que explora la muerte y la existencia.
 
 ## La semilla de la rebelión: el giro hacia lo local en los años 70
 
