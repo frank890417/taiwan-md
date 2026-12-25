@@ -118,6 +118,13 @@ if echo "$staged_files" | grep -q "^docs/semiont/OBSERVER-QUEUE.md$"; then
   "$PY_BIN" scripts/tools/observer-queue-lint.py || true
 fi
 
+# ═══ 音檔不能帶錄音位置（2026-12-25 新增）═══
+# 進了 git 歷史就很難收回，所以在 commit 前擋；CI 的 test:contracts 會再掃一次全部音檔。
+staged_audio=$(echo "$staged_any" | grep -iE '\.(mp3|m4a|aac|wav|aiff?|caf|og[ga]|opus|flac|mka|amr)$' || true)
+if [ -n "$staged_audio" ]; then
+  echo "$staged_audio" | tr '\n' '\0' | xargs -0 node scripts/tools/check-audio-location.mjs || exit 1
+fi
+
 # ═══ translatedFrom 強制檢查（2026-04-14 η 新增）═══
 # 規則：所有非 zh-TW 翻譯檔的 frontmatter 必須有 translatedFrom 欄位
 # 為什麼：file-level SSOT 比中央 _translations.json 更可靠

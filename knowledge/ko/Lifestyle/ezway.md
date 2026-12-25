@@ -216,7 +216,7 @@ EZ WAY를 누가 운영하고 누가 비용을 징수하는지에 대한 문제�
 ## 10월 말, 첫 번째 답변이 제출되어야 한다
 
 ![재정부 관무서 지룽 세관 입구, 입구에 기관 현판이 걸려 있음](/article-images/lifestyle/ezway-keelung-customs-entrance-2026.webp)
-_2026년 3월, 재정부 관무서 지룽 세관 입구. 10월 말 제출될 검토 보고서가 답해야 할 문제는 이 문 뒤의 직능을 누가 책임지고, 누가 비용을 부담할 것인가이다. Photo: 丘<0xE5><0xB4><0x88>, Wikimedia Commons, CC0 (전체 출처는 글 끝 이미지 출처 참조)._
+_2026년 3월, 재정부 관무서 지룽 세관 입구. 10월 말 제출될 검토 보고서가 답해야 할 문제는 이 문 뒤의 직능을 누가 책임지고, 누가 비용을 부담할 것인가이다. Photo: 丘崈, Wikimedia Commons, CC0 (전체 출처는 글 끝 이미지 출처 참조)._
 
 펑잉웨이(彭英偉)는 7월 29일 재정위원회에서[^49] 3개월 이내에 전용 검토 보고서를 제출하여, EZ WAY를 국가 공공 기반 시설로 편입할지 여부와 정부 예산을 편성할지 여부를 평가하겠다고 약속했다[^27]. 8월 3일 기자회견에서도 그는 이를 다시 한번 재확인하며, 이것이 곧 임의로 공영화를 회수하는 것을 의미하지는 않는다고 명확히 밝혔다[^49]. 7월 말부터 계산한 3개월의 기한은 10월 말에 해당한다.
 
@@ -239,8 +239,8 @@ _2026년 3월, 재정부 관무서 지룽 세관 입구. 10월 말 제출될 검
 - [TW 台灣 Taiwan 台北 Taipei 臺灣桃園機場 Taoyuan Airport Terminal One 入境區 Customs counter March 2024](https://commons.wikimedia.org/wiki/File:TW_台灣_Taiwan_台北_Taipei_臺灣桃園機場_Taoyuan_Airport_Terminal_One_入境區_Customs_counter_March_2024_R12S.jpg) — Photo: Meutnake Ah ManHO, 2024-03-10, CC0 1.0 (hero)
 - [Customs in Taipei Songshan Airport](https://commons.wikimedia.org/wiki/File:Customs_in_Taipei_Songshan_Airport.jpg) — Photo: Yuriy Kosygin, 2017-02-13, CC BY-SA 4.0 (inline 1)
 - [海關博物館 磁帶機與磁帶櫃 20170818b](https://commons.wikimedia.org/wiki/File:海關博物館_磁帶機與磁帶櫃_20170818b.jpg) — Photo: 林高志, 2017-08-18, CC BY-SA 4.0 (inline 2)
-- [財政部關務署海關大樓大門 2<0xC2>170818](https://commons.wikimedia.org/wiki/File:財政部關務署海關大樓大門_20170818.jpg) — Photo: 林高志, 2017-08-18, CC BY-SA 4.0 (inline 3)
-- [財政部關務署基隆關入口](https://commons.wikimedia.org/wiki/File:財政部關務署基隆關入口.jpg) — Photo: 丘<0xE5><0xB4><0x88>, 2026-03-22, CC0 (inline 4)
+- [財政部關務署海關大樓大門 20170818](https://commons.wikimedia.org/wiki/File:財政部關務署海關大樓大門_20170818.jpg) — Photo: 林高志, 2017-08-18, CC BY-SA 4.0 (inline 3)
+- [財政部關務署基隆關入口](https://commons.wikimedia.org/wiki/File:財政部關務署基隆關入口.jpg) — Photo: 丘崈, 2026-03-22, CC0 (inline 4)
 
 ## 참고 자료
 

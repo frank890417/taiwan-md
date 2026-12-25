@@ -1,7 +1,12 @@
 ---
-title: 'PTT 批踢踢: 대만에서 가장 완고한 공공 광장'
-description: "기숙사에서 피어난 공공 광장. 두이진(杜奕瑾)은 1995년 남성 8호 기숙사에서 486 컴퓨터 한 대로 PTT를 구축했다. 30년간 학생 자치, 비영리, 광고 미판매 원칙을 유지하며 150만 개 이상의 등록 계정과 2만 개의 게시판을 축적해 왔으며, Reddit의 투표 방식보다 앞서 기명제를 도입했다. 2014년에는 해바라기 학생 운동의 정보 및 동원 중심지 역할을 했다. '향민(鄉民)', '대풍향(帶風向, 여론 몰이)'과 같은 용어는 대만의 일상 언어로 스며들었으며, 기자들에게는 주요 취재원이 되었다. 2018년에는 가짜 계정을 이용한 가짜 뉴스 문제로 신규 계정 심사를 중단하며 젊은 세대로 향하는 문을 닫기도 했다. Threads의 부상 이후, '여론을 살피는(看風向)' 첫 번째 반응은 이미 변화했다."
+title: 'PTT PTT: 대만에서 가장 완고한 공공 광장'
+description: "기숙사에서 피어난 공공 광장. 두이진(杜奕瑾)은 1995년 남성 8호 기숙사에서 486 컴퓨터 한 대로 PTT를 구축했다. 30년간 학생 자치, 비영리, 광고 미판매 원칙을 지키며 150만 개 이상의 등록 계정과 2만 개의 게시판을 축적했으며, Reddit의 투표 방식보다 앞서 기명제를 도입했다. 2014년에는 해바라기 학생 운동의 정보 및 동원 중심지가 되었다. '향민(鄉民)', '대풍향(帶風向, 여론 몰이)'과 같은 용어는 대만의 일상 언어로 스며들었으며, 기자들에게는 주요 취재원이 되었다. 2018년에는 가짜 계정을 이용한 가짜 뉴스 문제로 신규 계정 심사를 중단하며 젊은 세대로 향하는 문을 닫기도 했다. Threads의 부상 이후, '여론을 살피는(看風向)' 첫 번째 반응은 이미 변화했다."
 date: 2026-03-21
+image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp'
+imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: "2014년 해바라기 학생 운동 기간, 텐트 위에 'Ptt.cc 타이중 향민 서비스 센터'라고 손으로 쓴 노란색 표지판이 걸려 있다"
 category: 'Technology'
 tags: ['PTT', 'BBS', '인터넷 문화', '향민', '디지털 민주주의', '소셜 미디어']
 subcategory: '社群與數位文化'
@@ -12,10 +17,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '2456494561'
-sourceContentHash: 'sha256:60611b82daa63ad0'
-sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-12-16T10:36:32.217293+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:b2f73125db26b1fa'
+sourceBodyHash: 'sha256:a6ab79059ee4ef53'
+translatedAt: '2026-12-25T03:16:54.406643+00:00'
 ---
 
 # PTT 批踢踢: 타이완에서 가장 완고한 공공 광장
@@ -36,11 +41,14 @@ translatedAt: '2026-12-16T10:36:32.217293+00:00'
 
 ---
 
-## 推(추), 噓(허), →: 독특한 평가 시스템
+## 推(tui)、噓(xu)、→: 독특한 평가 시스템
 
-PTT에서 가장 식별력이 높은 설계는 '추허문(推噓文)' 시스템이다. 사용자는 게시글에 세 가지 방식으로 반응할 수 있다. '推'(긍정, 빨간색 표시), '噓'(부정, 파란색 표시), '→'(중립, 회색 화살표)가 그것이다. 추와 허는 글 바로 아래에 표시되어 즉각적인 대중의 평가를 형성한다.
+PTT에서 가장 식별력이 높은 설계는 ‘추쉬원(推噓文)’ 시스템이다. 각 사용자는 게시물에 대해 세 가지 방식으로 반응할 수 있다. ‘推(tui, 추천)’(긍정, 흰색으로 표시), ‘噓(xu, 비추천)’(부정, 빨간색으로 표시), ‘→’(중립, 빨간색 화살표)가 그것이다[^9][^10]. 추천과 비추천은 게시물 바로 아래에 표시되어 실시간 대중 평가를 형성한다.
 
-이 시스템은 중국어 BBS 중 가장 이른 시기에 구현된 사례 중 하나로, Reddit의 upvote/downvote보다 먼저 등장했다. Reddit과 다른 점은 PTT의 추·허에는 ID가 남는다는 것이다. 누군가 어떤 글에 '허(噓)'를 했는지 모두가 볼 수 있으며, 잘못된 비난을 할 경우 '반허(反噓)'를 당하기도 한다. 이러한 기명제 덕분에 추·허 자체가 또 다른 토론의 장이 되며, 때로는 댓글이 본문보다 더 흥미롭기도 하다.
+![PTT 검은 배경의 텍스트 화면, 한 줄로 나열된 추천 또는 화살표, 계정명, 댓글 및 시간이 표시됨](/article-images/technology/ptt-push-comments-example-2012.webp)
+_PTT 추천글 화면, 네티즌들이 같은 문형을 이어가며 댓글을 남기고 있다. Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
+
+이 시스템은 중문 BBS(Bulletin Board System)에서 가장 초기에 구현된 사례 중 하나로, Reddit의 upvote/downvote보다 먼저 등장했다. Reddit과 다른 점은 PTT의 추천과 비추천에는 ID가 붙는다는 것이다. 사용자가 무엇을 비추천했는지 모든 사람이 볼 수 있으며, 잘못 비추천했을 경우 ‘반추(反噓, 역비추천)’를 당하기도 한다. 이러한 기명제 덕분에 추천과 비추천 자체가 또 다른 토론의 장이 되며, 때로는 추천 댓글이 본문보다 더 흥미로운 경우도 있다.
 
 ---
 
@@ -102,20 +110,24 @@ PTT가 진정으로 대체 불가능한 이유는 30년간 축적된 토론 데�
 
 ---
 
-## 참고 자료
+## 참고 문헌
 
-[^1]: [批踢踢 — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — PTT 설립 배경, 발전 과정 및 운영 제도에 대한 중문 위키백과 정리
+[^1]: [批踢踢(PTT) — 위키백과](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — 중문 위키백과에 정리된 PTT의 설립 배경, 발전 과정 및 운영 제도
 
-[^2]: [PTT 的成立 — PTT 鄉民百科](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — 향민 백과에 기록된 PTT 창립 기원과 학생 자치 및 비영리 운영 원칙
+[^2]: [PTT의 설립 — PTT 향민 백과](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — 향민 백과에 기록된 PTT 창립 기원과 학생 자치 및 비영리 운영 원칙
 
-[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — PTT 초기 등록 사용자 수와 기술 구조 등 운영 데이터를 담은 영문 위키백과
+[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — 영문 위키백과에 수록된 PTT 초기 등록 사용자 수 및 기술 구조 등 운영 자료
 
-[^4]: [Gossiping 板（八卦板）— PTT 鄉民百科](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — 팔괘판의 설립 경위와 게시판 문화에 대한 향민 백과의 기록
+[^4]: [Gossiping 게시판(八卦板) — PTT 향민 백과](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — 향민 백과에 기록된 Gossiping 게시판의 설립 경위와 게시판 문화 항목
 
-[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — 타이완 광화 잡지 영문판의 PTT 향민 문화 형성 및 영향에 관한 특집 기사
+[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Taiwan Panorama 영문판 특집 기사로 소개된 PTT 향민 문화의 형성 및 영향
 
-[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — 가짜 뉴스 사건으로 인해 PTT가 신규 계정 심사를 중단했다는 타이베이 타임스의 영문 보도
+[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — 가짜 뉴스 사건으로 인해 PTT가 신규 계정 심사를 일시 중단하기로 결정했다는 Taipei Times 영문 보도
 
-[^7]: [PTT 批踢踢實業坊官方網站](https://www.ptt.cc/) — 수만 개의 게시판과 30년 치 게시글 데이터베이스를 보유한 PTT 공식 사이트
+[^7]: [PTT 批踢踢實業坊 공식 웹사이트](https://www.ptt.cc/) — PTT 공식 사이트, 수만 개의 게시판과 30년 치의 게시글 데이터베이스 보유
 
-[^8]: [Taiwan AI Labs](https://ailabs.tw/) — 두이진이 2017년 마이크로소프트를 떠나 타이완으로 돌아온 후 설립한 AI 연구 기관 공식 웹사이트
+[^8]: [Taiwan AI Labs](https://ailabs.tw/) — 두이진(杜奕瑾)이 2017년 마이크로소프트를 떠나 대만으로 돌아온 후 설립한 AI 연구 기관 공식 웹사이트
+
+[^9]: [빨간색이 분명함 — ptt 향민 백과 (Pixnet)](https://pttpedia.pixnet.net/blog/post/13586555) — 추천/비추천 시스템에서 '추천(推)은 흰색, 비추천(噓)은 빨간색'임을 설명
+
+[^10]: [pttbbs 소스 코드 comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — PTT 운영 측이 공개한 소스 코드, '클래식 강조(經典醒目)' 스타일에서 '推'를 밝은 흰색으로, '→'를 밝은 빨간색으로 설정함

@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/許芳宜.md'
-sourceCommitSha: '630afb2b66'
-sourceContentHash: 'sha256:a31b5339a894147e'
-sourceBodyHash: 'sha256:e2e71f85bef4ed48'
-translatedAt: '2026-11-27T02:29:46.978896+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:33ff623fe49e8196'
+sourceBodyHash: 'sha256:59845f20a1234a84'
+translatedAt: '2026-12-25T04:06:07.649301+00:00'
 ---
 
 # Fang-Yi Sheu: Yilan 1971, de principal del Martha Graham Dance Company a bailarina del diseño visual del Festival de Cine Golden Horse 2024
@@ -38,15 +38,15 @@ Tras graduarse, decidió viajar a Nueva York, donde durante los primeros años s
 
 En entrevistas posteriores, Sheu ha mencionado repetidamente ese periodo como un proceso necesario para «descubrir qué era capaz de hacer». Esos años de trabajo y audiciones le permitieron, antes de incorporarse formalmente al Martha Graham Dance Company, adquirir una conciencia lúcida de sus capacidades corporales y de su posición en el mercado.
 
-## Ingreso en la compañía en 1995, principal en 1999
+## Ingreso en 1995, primera bailarina en 1999
 
-En 1995, Fang-Yi Sheu superó la audición y se incorporó al Martha Graham Dance Company.[^1] No fue ascendida a principal ese mismo año: comenzó como miembro de la compañía y no alcanzó el rango de bailarina principal hasta 1999.[^1]
+En 1995, Fang-Yi Sheu superó las audiciones e ingresó en la Martha Graham Dance Company.[^1] No fue ascendida a primera bailarina en 1995; comenzó como miembro de la compañía y no fue hasta 1999 cuando alcanzó el rango de primera bailarina.[^1]
 
-La propia audición del Martha Graham Dance Company constituye un primer filtro: bailarines de todo el mundo compiten por esas plazas. Cuando Sheu la superó, era una de las pocas bailarinas asiáticas que habían accedido a esa institución en la década de 1990. En el mundo de la danza contemporánea neoyorquina, su presencia rompió un prejuicio geográfico tácito: el entrenamiento corporal de alto nivel no ocurre exclusivamente en Occidente.
+Las audiciones de la compañía Graham constituyen, por sí mismas, el primer filtro: bailarines de todo el mundo compiten por este puesto. Cuando Fang-Yi Sheu superó las pruebas, era una de las pocas bailarinas asiáticas de la década de 1990 que lograba entrar en este templo; su presencia en la escena de la danza moderna de Nueva York rompió un prejuicio geográfico implícito: que el entrenamiento de alto nivel en lenguaje corporal solo ocurre en Europa y Estados Unidos.
 
-Durante su etapa en la compañía, interpretó obras clásicas de Graham como _Diversion of Angels_ y _Night Journey_, recibiendo elogios de la crítica de danza de Nueva York. En 2005, el _The New York Times_ la describió como «una de las bailarinas más destacadas» (la formulación exacta de la reseña requiere confirmación adicional).[^1]
+Durante su etapa en la compañía, interpretó obras clásicas de Graham como 《Diversion of Angels》 y 《Night Journey》, recibiendo elogios de la crítica de danza neoyorquina.[^1]
 
-El núcleo de la técnica Graham es la «contracción y extensión» (_contraction and release_), un lenguaje de movimiento centrado en la columna vertebral que expresa tensión emocional a través del desplazamiento del centro de gravedad. Sheu ascendió dentro de este sistema desde miembro de la compañía hasta principal, lo que demuestra que fue capaz de utilizar el vocabulario de Graham para contar su propia historia. El dominio técnico era la condición de entrada; eso es lo que define el estándar de una bailarina principal.
+El núcleo de la técnica Graham es el «contraction and release» (contracción y liberación), un lenguaje de movimiento centrado en la columna vertebral que enfatiza la expresión de la tensión emocional a través del desplazamiento del centro de gravedad corporal. El hecho de que Fang-Yi Sheu ascendiera de miembro de la compañía a primera bailarina dentro de este sistema significa que fue capaz de contar su propia historia utilizando el vocabulario de Graham; si el dominio técnico es la entrada, la capacidad de expresión es lo que define a una primera bailarina.
 
 ## Fundación de LAFA: educación danzaria y experimentación interdisciplinaria en Taiwán
 

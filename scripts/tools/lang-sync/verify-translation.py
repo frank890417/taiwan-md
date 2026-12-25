@@ -725,7 +725,7 @@ def main():
     #
     # 判準取最保守：只報「zh 有值、譯文整個欄位不存在」。譯文多出欄位不報
     # （EN_ONLY 那組本來就該多），值不同也不報（翻譯本來就會不同）。
-    KNOWN_TRANSLATION_ONLY = set(EN_ONLY) | {"translatedAt", "sourceBodyHash"}
+    KNOWN_TRANSLATION_ONLY = set(EN_ONLY) | {"translatedAt", "sourceBodyHash", "translatedBy", "patchedBy"}
     dropped = [
         k for k in zh_fm
         if k not in en_fm

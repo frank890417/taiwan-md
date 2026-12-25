@@ -88,7 +88,7 @@ La chanson la plus célèbre de cet album est [〈Est-ce que le beau pourrait m'
 
 Le contexte de création est crucial : **ARNY l'a écrite en 2017, lors de sa période la plus difficile**. [^2] L'année 2017 fut éprouvante pour KST : les réactions du marché n'étaient pas à la hauteur des attentes, le sentiment d'accomplissement de ses anciens projets s'effaçait et le nouveau groupe n'était pas encore stable. Résultat, cette chanson empreinte de passivité est devenue leur second sommet.
 
-L'album _Gengdie_ comprend deux autres œuvres maje<0xB9>ures : [〈Lala〉](https://www.youtube.com/watch?v=ABbDXVsgRk8), qui utilise un flux de paroles oppressant proche du rap pour décrire le chaos de l'époque ; et [〈Hi There〉](https://www.youtube.com/watch?v=gnL-bVDf7Tc), une progression émotionnelle de 7 minutes, allant d'un monologue doux à des cris intenses, avec cette phrase : « Ce n'est pas la jeunesse qui s'en va. » [^7]
+L'album _Gengdie_ comprend deux autres œuvres majeures : [〈Lala〉](https://www.youtube.com/watch?v=ABbDXVsgRk8), qui utilise un flux de paroles oppressant proche du rap pour décrire le chaos de l'époque ; et [〈Hi There〉](https://www.youtube.com/watch?v=gnL-bVDf7Tc), une progression émotionnelle de 7 minutes, allant d'un monologue doux à des cris intenses, avec cette phrase : « Ce n'est pas la jeunesse qui s'en va. » [^7]
 
 Les critiques ont plus tard établi une comparaison précise entre KST et _No Party for Cao Dong_, qui a émergé la même année :
 

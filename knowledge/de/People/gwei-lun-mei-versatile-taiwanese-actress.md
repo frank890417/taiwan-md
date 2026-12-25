@@ -16,18 +16,20 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-10-22
 lastHumanReview: false
+image: '/article-images/people/gwei-lun-mei-2014.webp'
+imageCredit: 'Gene Wang / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%A1%82%E7%B6%B8%E9%8E%82_(14455922542).jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: '1553701c77'
-sourceContentHash: 'sha256:e251e2c4f0adef8b'
-sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-12-16T09:37:21.004993+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:1d3d08efd859399a'
+sourceBodyHash: 'sha256:9cb9b9384fb1e592'
+translatedAt: '2026-12-25T06:56:32.906109+00:00'
 ---
 
-# Gwei Lun-mei: Eine zurückhaltende und entschlossene Charakterdarstellerin
-
-Gwei Lun-mei ist eines der Gesichter der neuen Generation taiwanesischer Schauspielerinnen, das auf internationalen Filmfestspielen die größte Aufmerksamkeit erfährt. Sie debütierte 2002 mit „Blue Gate Crossing“ und erlangte 2007 durch die Hauptrolle in dem von [Jay Chou](/de/people/jay-chou/) inszenierten Film „Secret“ weite Bekanntheit. Im Jahr 2012 gewann sie für „Girlfriend, Boyfriend“ den Golden Horse Award sowie den Asia Pacific Film Award als beste Hauptdarstellerin. [^1]
+Gwei Lun-mei ist eines der Gesichter der neuen Generation taiwanesischer Schauspielerinnen, das auf internationalen Filmfestivals die meiste Aufmerksamkeit erregt. Sie debütierte im Jahr 2002 mit 《藍色大門》 und wurde 2007 durch ihre Hauptrolle in dem von [Jay Chou](/de/people/jay-chou/) inszenierten Film 《不能說的秘密》 bekannt. Im Jahr 2012 gewann sie für 《女朋友·男朋友》 den Preis als beste Hauptdarstellerin beim 49. Golden Horse Award und beim 55. Asia Pacific Film Festival. [^1]
 
 ## Der Weg mit „Blue Gate Crossing“
 
@@ -41,11 +43,14 @@ Im Jahr 2007 spielte Gwei Lun-mei die Hauptrolle in dem Regiedebüt von Jay Chou
 
 Der Film wurde in Südkorea unter demselben Titel veröffentlicht, erreichte 158.000 Kinobesucher mit einem Einspielergebnis von 33,45 Millionen NT$ und wurde 2015 von südkoreanischen Zuschauern als der am meisten gewünschte Film für eine erneute Kinovorführung gewählt, woraufhin er wieder ausgestrahlt wurde. [^1]
 
-## Erweiterung des Genres und der Kooperationen
+## Erweiterung der Genres und Kooperationen
 
-Im Jahr 2008 wirkte sie in Tsui Harks „The Myth“ (Women Are Not Bad) und Chung Mong-hongs „Parking“ mit; in Ersterem spielte sie die Frontfrau einer Band und Boxerin, in Letzterem die Ehefrau von Chen Mo. Ab 2010 folgten Rollen in Hsiao Ya-chuan's „The 36th Story“, Hsueh Hsiao-lu's „Ocean Heaven“ und Lin Chao-hsien's „Line“. [^1]
+Im Jahr 2008 wirkte sie in Tsui Harks „Milky Way“ sowie in Chung Mong-hongs „Parking“ mit; in Ersterem spielte sie die Rolle einer Bandfrontfrau und Boxerin, in Letzterem die Ehefrau von Chen Mo. Ab 2010 trat sie nacheinander in Hsiao Ya-chuan's „The 36th Story“, Hsueh Hsiao-lu's „Ocean Heaven“ und Lin Chao-hsien's „Line Walker“ auf.[^1]
 
-Ihr Portfolio im Jahr 2011 war noch breiter gefächert und umfasste Chang Chih-liang's „Butterfly on my Shoulder“, die von Tsui Hark und Chang Chih-liang gemeinsam inszenierte Produktion „Dragon Gate”, Lin Shu-yus „Starry Sky“ sowie den Kurzfilm „10+10“. Letzterer wurde von Tai Li-ren inszeniert und diente als Eröffnungsfilm der Golden Horse Awards. [^1]
+![Gwei Lun-mei mit kurzen Haaren, trägt ein orange-rotes Kleid und eine Perlenkette und lächelt auf einem Außenplatz zur Abendstunde](/article-images/people/gwei-lun-mei-2010.webp)
+_Gwei Lun-mei, fotografiert im Juli 2010. Foto: [ame0399 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kwai%5FLun-mei,%5F2010.jpg), CC BY-SA 2.0_
+
+Ihr Filmangebot im Jahr 2011 war noch vielfältiger und umfasste Chang Chih-liang's „Butterfly on my Shoulder“, den von Tsui Hark und Chang Chih-liang gemeinsam inszenierten Film „Flying Dragon Jumping Gate“, Lin Shu-yu's „Starry Sky“ sowie den Kurzfilm „10+10“. Letzterer wurde von Tai Li-jen inszeniert und diente als Eröffnungsfilm der Golden Horse Awards.[^1]
 
 ## Golden Horse Award 2012
 

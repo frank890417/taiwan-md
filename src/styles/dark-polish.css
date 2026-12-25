@@ -1692,38 +1692,7 @@
   color: var(--color-ink);
 }
 
-/* ── TERMINOLOGY DETAIL (.term-detail-page) ──────────────────────── */
-/* main bg-[#f8f8f8] → body bg. PageHero #1a1a2e + CTA #1a1a2e stay. */
-:root[data-theme='dark'] .term-detail-page[class*='bg-[#f8f8f8]'] {
-  background-color: var(--color-bg);
-}
-/* White content cards (mapping / etymology / faq / related / usage). */
-:root[data-theme='dark'] .term-detail-page [class~='bg-white'] {
-  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
-}
-/* Borders (#e5e5e5 / #eee). */
-:root[data-theme='dark'] .term-detail-page [class*='border-[#e5e5e5]'],
-:root[data-theme='dark'] .term-detail-page [class*='border-[#eee]'] {
-  border-color: var(--color-border);
-}
-/* Ink text (#1a1a2e headings/words, #333 lead, #444 body). */
-:root[data-theme='dark'] .term-detail-page [class*='text-[#1a1a2e]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#333]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#444]'] {
-  color: var(--color-ink);
-}
-/* Muted text (#555 / #64748b / #94a3b8 / #cbd5e1). */
-:root[data-theme='dark'] .term-detail-page [class*='text-[#555]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#666]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#64748b]'],
-:root[data-theme='dark'] .term-detail-page [class*='text-[#94a3b8]'] {
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-detail-page [class*='text-[#cbd5e1]'] {
-  color: var(--color-border);
-}
-/* #27ae60 green (台灣用語 label) reads on dark; leave. Usage blockquote
- * left rail stays green. */
+/* 詞條頁（.term-detail-page）2026-12-25 起顏色全讀 tokens.css，深色自動切換，這裡不用補。 */
 
 /* ── TERMINOLOGY CONVERTER (.converter-page) ─────────────────────── */
 /* Outer bg-[#f8f8f8] → body bg. PageHero #1a1a2e stays. */
