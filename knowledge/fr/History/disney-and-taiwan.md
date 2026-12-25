@@ -1,6 +1,6 @@
 ---
 title: 'Disney et Taïwan : du rôle de sous-traitant majeur aux regrets de Yuemei, un voyage fantastique vers la localisation des licences'
-description: "Dans les années 1980, l'entreprise taïwanaise Hong Guang Cartoon gérait près d'un tiers de la production mondiale d'animations, s'attirant le titre de « Disney de l'Orient ». Taïwan a manqué deux fois l'occasion d'accueillir un parc Disney, notamment avec l'échec du projet Yuemei à Taichung dans les années 199<0xC2>0. Découvrez ce lien profond, de la sous-traitance dorée à l'image locale de Stitch sur un scooter."
+description: "Dans les années 1980, l'entreprise taïwanaise Hong Guang Cartoon gérait près d'un tiers de la production mondiale d'animations, s'attirant le titre de « Disney de l'Orient ». Taïwan a manqué deux fois l'occasion d'accueillir un parc Disney, notamment avec l'échec du projet Yuemei à Taichung dans les années 1990. Découvrez ce lien profond, de la sous-traitance dorée à l'image locale de Stitch sur un scooter."
 date: 2026-06-26
 category: 'History'
 tags:
@@ -39,7 +39,7 @@ Le lien entre Taïwan et Disney est bien plus profond et légendaire qu'on ne l'
 
 ## Taïwan fut le « Disney de l'Orient » : les artisans de l'ombre des classiques
 
-Dans les années 1980 et 19<0xC2>0, Taïwan était surnommée le « Disney de l'Orient », et ce n'était pas un vain mot. La société « Hong Guang Cartoon », située dans le district de Xindian à Nouveau Taipei, était alors le plus grand sous-traitant d'animation au monde, prenant en charge près d'un tiers de la production mondiale d'animations [^1]. Durant cette période dorée, les animateurs taïwanais ont insufflé la vie à d'innombrables classiques de Disney grâce à leur maîtrise technique exceptionnelle.
+Dans les années 1980 et 1990, Taïwan était surnommée le « Disney de l'Orient », et ce n'était pas un vain mot. La société « Hong Guang Cartoon », située dans le district de Xindian à Nouveau Taipei, était alors le plus grand sous-traitant d'animation au monde, prenant en charge près d'un tiers de la production mondiale d'animations [^1]. Durant cette période dorée, les animateurs taïwanais ont insufflé la vie à d'innombrables classiques de Disney grâce à leur maîtrise technique exceptionnelle.
 
 ### L'empreinte taïwanaise sur la Renaissance Disney
 

@@ -949,6 +949,39 @@ const mandarinArticleHref = isZh
     });
   }
 
+  // 詞條頁帶進來的條件：?q=字（查別的詞）、?subcat=子分類（分類連結）。
+  // 帶了就套用，並捲到篩選列，不讓讀者停在頁首重找一次。
+  const params = new URLSearchParams(location.search);
+  const presetQuery = (params.get('q') || '').trim();
+  const presetSubcat = [...subcatBtns].find(
+    (b) => b.dataset.subcat === params.get('subcat'),
+  );
+  if (presetQuery || presetSubcat) {
+    if (presetQuery && searchInput) {
+      searchInput.value = presetQuery;
+      currentQuery = presetQuery;
+    }
+    if (presetSubcat) {
+      subcatBtns.forEach((b) =>
+        b.classList.toggle('active', b === presetSubcat),
+      );
+      currentSubcat = presetSubcat.dataset.subcat;
+    }
+    applyFilters();
+    syncFilterToggle();
+    // 頁首列是固定的，讓出它的高度；全站平滑捲動在這裡關掉，進頁就到位
+    if (filterBar) {
+      const headerH =
+        document.getElementById('main-header')?.offsetHeight ||
+        document.querySelector('header')?.offsetHeight ||
+        0;
+      window.scrollTo({
+        top: filterBar.getBoundingClientRect().top + window.scrollY - headerH,
+        behavior: 'instant',
+      });
+    }
+  }
+
   // Expand/collapse cards
   function toggleCard(card) {
     const isOpen = card.getAttribute('aria-expanded') === 'true';

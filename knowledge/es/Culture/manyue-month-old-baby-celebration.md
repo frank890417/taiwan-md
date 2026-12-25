@@ -21,7 +21,7 @@ translatedAt: '2026-08-04T17:32:12+08:00'
 
 «El búho (chih-xiū) vuela hacia la montaña, que el bebé pronto sea funcionario; el búho vuela alto, que el bebé sea el primer graduado».
 
-En la zona rural de Taiwán de la década de 1950, el día del primer mes de vida de un bebé, los mayores salían al exterior cargando al niño, golpeando el suelo con varas de bambú mientras gritaban hacia el cielo. Este ritual, conocido como «hamˇ li iquˇ» (喊利<0xE9><0xB7><0x82>) o «ham chih-xiū» (喊鴟<0xE9><0xB4><0x9E>), puede sonar como una celebración animada, pero para los padres de la época era más bien una «negociación de supervivencia» con la naturaleza. En una era con medicina poco desarrollada, que un niño sobreviviera al primer mes se consideraba el primer gran desafío vital.
+En la zona rural de Taiwán de la década de 1950, el día del primer mes de vida de un bebé, los mayores salían al exterior cargando al niño, golpeando el suelo con varas de bambú mientras gritaban hacia el cielo. Este ritual, conocido como «hamˇ li iquˇ» (喊利鷂) o «ham chih-xiū» (喊鴟鴞), puede sonar como una celebración animada, pero para los padres de la época era más bien una «negociación de supervivencia» con la naturaleza. En una era con medicina poco desarrollada, que un niño sobreviviera al primer mes se consideraba el primer gran desafío vital.
 
 📝 Nota del curador: Cada ritual de las costumbres de luna llena actúa como una antigua «póliza de seguro de vida», enfrentándose a los peligros desconocidos.
 

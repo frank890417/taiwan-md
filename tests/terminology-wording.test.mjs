@@ -18,7 +18,9 @@ import {
   hasTermEvidence,
   termWordingBucket,
   termWording,
+  termSourceLabel,
   termSourceLink,
+  termInlineHtml,
 } from '../src/utils/terminology-wording.ts';
 
 const empty = {
@@ -149,7 +151,10 @@ test('E 正在分歧 / F 同詞不同語感：原句不動，佐證與否無關'
       f.faqAnswer,
       '「消息」台灣與中國都用，但語感不同；台灣這邊比較常說「訊息」。',
     );
-    assert.equal(f.heroSubtitle, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
+    assert.equal(
+      f.heroSubtitle,
+      '「消息」台灣與中國都用，台灣比較常說「訊息」。',
+    );
     assert.equal(f.seoLead, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
     assert.ok(!f.heroSubtitle.includes('要說'), 'F 類頁首不寫「要說」（#156）');
   }
@@ -396,7 +401,9 @@ test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語�
     '「關注」台灣怎麼說？台灣與中國都用，台灣比較常說「追蹤」',
   );
   assert.ok(
-    lookup.description.startsWith('「關注」台灣與中國都用，台灣比較常說「追蹤」。'),
+    lookup.description.startsWith(
+      '「關注」台灣與中國都用，台灣比較常說「追蹤」。',
+    ),
   );
   const meaning = termSeo({
     china: '關注',
@@ -414,4 +421,37 @@ test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語�
     meaning.description,
   ])
     assert.ok(!s.includes('要說'), s);
+});
+
+test('termSourceLabel：網域加解碼後的路徑，解不開照原樣', () => {
+  assert.deepEqual(
+    termSourceLabel('https://zh.wiktionary.org/wiki/%E5%B0%8F%E5%BF%83'),
+    { host: 'zh.wiktionary.org', path: '/wiki/小心' },
+  );
+  assert.deepEqual(termSourceLabel('https://www.example.tw/'), {
+    host: 'example.tw',
+    path: '',
+  });
+  assert.equal(termSourceLabel('https://a.tw/%E7%AA').path, '/%E7%AA');
+});
+
+test('termInlineHtml：先跳脫再換行內記號，只認 http(s) 連結', () => {
+  assert.equal(
+    termInlineHtml('見（[issue #1](https://a.tw/1)），**到館**看 `x`'),
+    '見（<a href="https://a.tw/1" target="_blank" rel="noopener noreferrer">issue #1</a>），<strong>到館</strong>看 <code>x</code>',
+  );
+  assert.equal(termInlineHtml('<b>&"'), '&lt;b&gt;&amp;&quot;');
+  assert.equal(
+    termInlineHtml('[x](javascript:alert)'),
+    '[x](javascript:alert)',
+  );
+});
+
+test('notesBlocks：分段後的字跟原本的 notes 一樣，只差空白', async () => {
+  const { loadTerminology } = await import('../src/utils/terminology-load.mjs');
+  const entries = await loadTerminology('data/terminology');
+  const bare = (s) => s.replace(/\s+/g, '');
+  for (const e of entries)
+    assert.equal(bare(e.notesBlocks.join('')), bare(e.notes), e.id);
+  assert.ok(entries.find((e) => e.id === 'speechless').notesBlocks.length > 3);
 });

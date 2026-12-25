@@ -78,7 +78,7 @@ translatedAt: '2026-08-04T15:04:47+08:00'
 - [虱目魚 — 위키백과](https://zh.m.wikipedia.org/zh-tw/%E8%99%B1%E7%9B%AE%E9%AD%9A)
 - [「虱目魚」의 명칭은 정성공과 어떤 연원이 있는가? — Food Next 미래식보](https://www.foodnext.net/life/culture/paper/5098989327)
 - [《걸어다니는 타이난사》: 虱目魚는 어장을 풍요롭게 했고, 푸청(府城) 사람들의 아침과 위장 또한 풍요롭게 했다 — 키인평론망(關鍵評論網)](https://www.thenewslens.com/article/131368)
-- [타이난 토우타위(土<0xE9><0xAD><0xA0>魚) 갱, 虱目魚는 17세기 유럽 수입품에서 유래했을 가능성 — 중앙통신사](https://www.cna.com.tw/news/acul/202403060184.aspx)
+- [타이난 토우타위(土魠魚) 갱, 虱目魚는 17세기 유럽 수입품에서 유래했을 가능성 — 중앙통신사](https://www.cna.com.tw/news/acul/202403060184.aspx)
 - [虱目魚를 통해 본 타이완 (상) — 중화민국 지리학회 학보](https://blog.geogsoc.org.tw/milk-fish-calvin-hung-1/)
 - [타이난 치구 어장에서 새벽 수확 체험하기 — 미소타이완(微笑台灣)](https://smiletaiwan.cw.com.tw/article/5955)
 - [虱目魚, 오곽어(吳郭魚), 다금바리, 식탁의 미식을 가져다준 수산 양식을 알아보자! — PanSci 범과학](https://pansci.asia/archives/174611)

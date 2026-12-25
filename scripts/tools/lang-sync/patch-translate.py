@@ -24,7 +24,9 @@ token，違反本專案「不用 Claude token 翻譯」原則）。行級 patch 
      判定哪些章節被碰過；frontmatter 是否碰過另外用「翻譯欄位語意是否改變」
      （不是行號重疊）判斷，避免只是 date/image 這類 passthrough 欄位變動也
      觸發一次不必要的 title/description LLM 呼叫
-  4. **硬性章節對齊驗證**：zh 與譯文的 H2 章節數不相等 → exit 2（fallback 全翻）
+  4. 章節數對齊：舊 zh、新 zh、譯文三者的 H2 數相同，照位置一一對應。不同時交
+     `chapter_align.py` 依腳註、網址、圖片與篇幅算出對應（issue #2160），只補缺的章與
+     改到的章；算不出來才 exit 2（fallback 全翻）。見 aligned_patch()
   5. **改動過大就不 patch**：被碰章節字元數 / 全文字元數 > 0.5 → exit 2
   6. 只把被碰章節的 zh 全文送模型翻譯（帶語言 guide TL;DR + 前後章節譯文各
      200 字當語境），未碰章節原封不動保留舊譯文的位元組
@@ -84,6 +86,9 @@ st = import_module("structured-translate")             # backend / Phase F / Pha
 status_mod = import_module("status")                    # body_hash / body_hash_pure canonical (見上方 docstring)
 cjkleak = import_module("cjk-leak-check")
 
+import chapter_align  # noqa: E402 — 章節數不等時的對齊（issue #2160）
+import chapter_locks  # noqa: E402 — 不過期的章節鎖（config/babel-locks.tsv）
+from model_tag import model_tag  # noqa: E402
 import cross_link_localizer as _xlink  # noqa: E402 — 站內連結在地化（防新增，見 zh_chunk 抽取點）
 
 _whole = import_module("translate")  # materialize_resolved_wikilinks（見 _resolve_wikilinks）
@@ -448,7 +453,15 @@ def provenance_lines(zh_path: str, zh_content: str) -> list[str]:
 
 
 PROVENANCE_KEYS = ("translatedFrom:", "sourceCommitSha:", "sourceContentHash:",
-                   "sourceBodyHash:", "translatedAt:")
+                   "sourceBodyHash:", "translatedAt:", "translatedBy:", "patchedBy:")
+
+
+def model_lines(tr_fm: dict, patch_model: str | None) -> list[str]:
+    """補丁後的模型欄位。translatedBy 是翻整篇的模型，補丁不改它；舊譯文沒記就不補，
+    不猜。patchedBy 是最近一次補丁真的叫過的模型，沒叫模型就保留原值。"""
+    patched = patch_model or tr_fm.get("patchedBy")
+    return [f"{k}: {st.yaml_single_quote(str(v))}"
+            for k, v in (("translatedBy", tr_fm.get("translatedBy")), ("patchedBy", patched)) if v]
 
 
 def replace_provenance(fm_block: str, zh_path: str, zh_content: str) -> str:
@@ -636,6 +649,247 @@ def run_verify_trio(zh_path: str, out_path: Path, lang: str) -> tuple[bool, dict
     return ok, {"verify_translation": v, "cjk_leak_check": leak, "article_health": h}
 
 
+def h2_shape(lines: list[str]) -> tuple[int, int]:
+    """(章數, `## ` 數)。章數含第一個 `## ` 之前的開頭。"""
+    return len(split_chapters(lines)), sum(1 for l in lines if l.startswith("## "))
+
+
+def write_and_verify(args, fm_block: str, new_body_lines: list[str], trans_path: Path, zh_h2: int,
+                     metrics: dict, t_total0: float, done: str) -> int:
+    """組檔 → prettier → 機械修復 → 三重驗證 → 寫檔。任一步沒過就還原原檔、回 1。"""
+    assembled = "---\n" + fm_block + "\n---\n" + "\n".join(new_body_lines) + "\n"
+
+    out_path = (Path(args.out) if args.out else trans_path).resolve()
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    # 2026-07-27 緊急修：預設模式是「就地改寫」既有譯文，而下面兩處失敗路徑
+    # 原本 unlink()——**把一篇有效的 stale 譯文直接刪成 missing**，比什麼都不做
+    # 還糟，直接違反「寧可 stale 也不要 missing」（babel-dispatch 的 HEAD-restore
+    # 就是為此存在）。四條產線都走這條路徑，等於每次 patch 失敗都在扣覆蓋率。
+    # 存原文，失敗時完整還原；原本就不存在的（--out 到新路徑）才 unlink。
+    pre_existing = out_path.read_text(encoding="utf-8") if out_path.exists() else None
+
+    def _restore_or_unlink(reason: str) -> None:
+        if pre_existing is not None:
+            out_path.write_text(pre_existing, encoding="utf-8")
+            print(f"   ↩️  已還原 patch 前的譯文（{reason}）——寧可 stale 也不要 missing")
+        else:
+            out_path.unlink(missing_ok=True)
+
+    out_path.write_text(assembled, encoding="utf-8")
+
+    prettier_ok, prettier_msg = st.run_prettier(out_path)
+
+    post_h2 = sum(1 for l in out_path.read_text(encoding="utf-8").splitlines() if l.startswith("## "))
+    if post_h2 != zh_h2:
+        print(f"❌ post-assembly H2 mismatch: got {post_h2} want {zh_h2} — aborting")
+        _restore_or_unlink("H2 數不符")
+        return 1
+
+    # 2026-09-21：三支安全 fixer 接進 patch 路徑。dispatcher 在整篇／structured
+    # 路徑會先跑 link-target／link-url-mangle／footnote-format 的 --fix 再送
+    # verify_one，但 patch 引擎的三重驗證在這裡自己跑、自己拒收，dispatcher 的
+    # heal 永遠輪不到它——run 98122 第一輪 外送專法 五語 patch 全被同一個
+    # `/pt/Economy/` 大寫 category 擋下，每次十分鐘。fixer 只修 casing／decode／
+    # 純缺 description 這類確定性格式，不放寬閘門。
+    for check in ("link-target", "link-url-mangle", "footnote-format"):
+        hr = subprocess.run(
+            ["python3", "scripts/tools/article-health.py", str(out_path),
+             "--profile=pre-commit", f"--check={check}", "--fix", "--quiet"],
+            cwd=REPO, capture_output=True, text=True,
+        )
+        if hr.returncode != 0:
+            print(f"   🔴 {check} heal 失敗 rc={hr.returncode}: {(hr.stdout + hr.stderr).strip()[-200:]}")
+        elif hr.stdout.strip():
+            print(f"   🔧 {check} heal: {hr.stdout.strip()[-160:]}")
+
+    ok, details = run_verify_trio(args.zh_path, out_path, args.lang)
+    metrics["phases"]["validation"] = {"prettier_ok": prettier_ok, "prettier_msg": prettier_msg, **details}
+    if not ok:
+        print(f"❌ verify trio FAILED: {json.dumps(details, ensure_ascii=False)[:1200]}")
+        # 2026-07-27：舊版只印前 1200 字元就把失敗檔 unlink 掉，往往連是哪一項
+        # FAIL 都被截斷看不到（三重驗證的 detail 字串常常比 1200 字元長）——
+        # 診斷時得整個重跑一次才看得到全貌。寫一份完整 debug json 留底，不受
+        # stdout 截斷限制——寫到系統 temp（不是 out_path 旁邊：production 的
+        # out_path 就在 knowledge/<lang>/ 底下，debug 產物絕不該混進這個受
+        # git 追蹤的目錄）。
+        try:
+            tag = f"{out_path.stem}-{int(time.time())}"
+            debug_json = Path(tempfile.gettempdir()) / f"patch-translate-fail-{tag}.json"
+            debug_json.write_text(json.dumps(details, ensure_ascii=False, indent=2), encoding="utf-8")
+            # 連實際（post-prettier）失敗檔內容一起留底——只看 verify-trio 的
+            # verdict 常常猜不出模型實際輸出了什麼（2026-07-27 覆盤親身驗證：
+            # 同一章節不同次 retry 產出完全不同的失敗樣態）。
+            debug_md = Path(tempfile.gettempdir()) / f"patch-translate-fail-{tag}.md"
+            debug_md.write_text(out_path.read_text(encoding="utf-8"), encoding="utf-8")
+            print(f"   🔍 full verify-trio detail: {debug_json} (failing content: {debug_md})")
+        except Exception:  # noqa: BLE001
+            pass
+        _restore_or_unlink("verify trio 未過")
+        return 1
+
+    # passthrough heal：belt-and-suspenders，跟 babel-dispatch 自己的後處理同款
+    # （便宜、幂等，補漏我們自己 frontmatter 組裝可能漏掉的任何欄位）
+    hr = subprocess.run(
+        [sys.executable, str(SCRIPT_DIR / "heal-passthrough-fields.py"), args.zh_path, str(out_path)],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    if hr.stdout.strip():
+        print(f"   🔧 passthrough heal: {hr.stdout.strip()[:150]}")
+
+    metrics["total_elapsed_s"] = round(time.time() - t_total0, 1)
+    metrics["out_path"] = str(out_path)
+    print(f"✅ {done} in {metrics['total_elapsed_s']}s → {out_path}")
+    metrics_out = out_path.with_suffix(".patch-metrics.json")
+    try:
+        metrics_out.write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+    return 0
+
+
+def translate_heading(heading: str, tr_body: str, lang: str, backend, metrics: dict,
+                      tmp_dir: Path) -> tuple[str, list[str]]:
+    """內文沿用、只補一行標題。連一句摘要一起要：各 backend 把 <100 字的輸出當成拒答
+    （見 translate_footnote_chapter），單獨要一行標題會被誤判。摘要丟掉不用。"""
+    lang_name = LANG_NAMES.get(lang, lang)
+    system = (
+        f"Translate ONE section heading from zh-TW to {lang_name} for Taiwan.md. Input is JSON with "
+        "'heading' (zh-TW) and 'body' (that section, ALREADY translated — reuse its terminology and "
+        "spelling of names). Return a JSON object with exactly two string keys: 'heading' (the translated "
+        f"heading, one line, no leading #) and 'summary' (two full sentences in {lang_name} summarising "
+        "the body). JSON only, nothing else.")
+    issues = ["not attempted"]
+    for attempt in range(1, 3):
+        try:
+            data = st.call_json(backend, system, json.dumps({"heading": heading[3:].strip(), "body": tr_body[:3000]},
+                                                            ensure_ascii=False),
+                                max_tokens=2000, timeout=240, max_attempts=2, metrics=metrics,
+                                label=f"heading{attempt}",
+                                accept_data=lambda d: isinstance(d, dict) and isinstance(d.get("heading"), str))
+        except RuntimeError as e:
+            issues = [f"backend/JSON error: {e}"]
+            continue
+        out = data["heading"].strip().lstrip("#").strip()
+        issues = []
+        if not out or "\n" in out:
+            issues.append("heading empty or multi-line")
+        elif hits := st._cjk_leak_hits("## " + out, lang, tmp_dir, source_text=heading):
+            issues.append(f"cjk leak: {hits[0]}")
+        if not issues:
+            return "## " + out, []
+    return "", issues
+
+
+FN_BATCH = 15   # 一次送幾條腳註定義，同 structured-translate Phase N 的上限
+
+
+def aligned_patch(args, zh_content: str, old_zh_content: str, old_zh_body: list[str], tr_fm: dict,
+                  tr_body: list[str], trans_path: Path) -> int:
+    """章節數對不上時的補丁路徑（issue #2160）：對齊章節，只送缺的章、改到的章與改到的腳註。
+
+    這條路徑原本一律整篇重翻。`CHAPTER_SIZE_RATIO_LIMIT` 沿用同一個值，量的是真的會送模型的
+    中文字數（腳註逐條算）；章數相同的那條路徑怎麼量，本函式不碰（OBSERVER-QUEUE #136 待決）。"""
+    zh_fm, _, zh_body = parse_frontmatter_and_body(zh_content)
+    p = chapter_align.plan(old_zh_body, zh_body, tr_body)
+    zh_n, tr_n = h2_shape(zh_body)[1], h2_shape(tr_body)[1]
+    if p is None:
+        print(f"⏩ 章節數不等（zh {zh_n}、譯文 {tr_n}）且對不齊 — fallback to full retranslate")
+        return 2
+    # 鎖住的章一律沿用，就算上面判成對不起來
+    for idx, text in chapter_locks.resolve(args.zh_path, args.lang, zh_body, tr_body).items():
+        item = p.items[idx]
+        if item.action == "translate":
+            item.action, item.why, item.prose = "keep", "🔒 babel-locks.tsv", text
+            p.sent_chars -= len(p.zh_new[idx].prose)
+    counts = Counter(i.action for i in p.items)
+    print(f"📐 {args.zh_path} → {args.lang}: 章節數不等（zh {zh_n}、譯文 {tr_n}；{p.shape}）→ 對齊後"
+          f"沿用 {counts['keep']} 章、補標題 {counts['heading']}、重翻 {counts['translate']} 章；"
+          f"腳註沿用 {len(p.defs_keep)}、重翻 {len(p.defs_send)}；送模型 {p.sent_chars}/{p.total_chars} 字 = {p.ratio:.1%}")
+    for i in p.items:
+        if i.action != "keep" or i.why:
+            print(f"   • [{i.index}] {(p.zh_new[i.index].heading or '(intro)').strip()} — "
+                  f"{ {'keep': '沿用', 'heading': '補標題', 'translate': '重翻'}[i.action]}（{i.why}）")
+    if p.ratio > CHAPTER_SIZE_RATIO_LIMIT:
+        print(f"⏩ 對齊後仍要重翻 {p.ratio:.1%} > {CHAPTER_SIZE_RATIO_LIMIT:.0%} — fallback to full retranslate")
+        return 2
+
+    old_zh_fm, _, _ = parse_frontmatter_and_body(old_zh_content)
+    fm_debt = frontmatter_debt(zh_fm, tr_fm, args.lang)
+    fm_llm = bool(fm_debt) or any(old_zh_fm.get(f) != zh_fm.get(f) for f in FM_COMPARE_FIELDS)
+    print(f"   frontmatter 要重翻：{fm_llm}" + (f"（{'; '.join(fm_debt)}）" if fm_debt else ""))
+    if args.dry_run:
+        print("✅ dry-run — chapter plan above, no translation performed")
+        return 0
+    if not args.backend:
+        print("❌ --backend required (unless --dry-run)", file=sys.stderr)
+        return 2
+    backend = st.build_backend(args.backend)
+    print(f"   backend: {backend.name}")
+    t0 = time.time()
+    tmp_dir = Path(tempfile.mkdtemp(prefix="patch-translate-chunk-"))
+    calls: dict = {}
+    glossary = [d["title"] for d in st.extract_footnote_defs("\n".join(tr_body)) if d.get("title")]
+
+    def localized(text: str) -> str:
+        return _resolve_wikilinks(_xlink.localize_body(text, args.lang)[0], args.lang)[0]
+
+    def give_up(what: str, issues: list[str]) -> int:
+        # 不留半新半舊的檔：同 main() 2026-10-23 那條，局部 stale 蓋成 fresh 就沒人會再看
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        print(f"❌ {what} 沒過：{issues} — 整篇 fallback 全文重翻")
+        return 2
+
+    prose: dict[int, str] = {}
+    for k, item in enumerate(p.items):
+        zh_ch = p.zh_new[k]
+        if item.action == "heading":
+            head, issues = translate_heading(zh_ch.heading, item.prose, args.lang, backend, calls, tmp_dir)
+            if issues:
+                return give_up(f"[{k}] 標題", issues)
+            prose[k] = f"{head}\n\n{item.prose}"
+        elif item.action == "translate" and zh_ch.prose:
+            before = prose.get(k - 1) or (p.items[k - 1].prose if k else None)
+            after = p.items[k + 1].prose if k + 1 < len(p.items) else None
+            out, issues = translate_regular_chapter(localized(zh_ch.prose), args.lang, backend, glossary,
+                                                    before[-200:] if before else None,
+                                                    after[:200] if after else None, calls, tmp_dir)
+            if issues:
+                return give_up(f"[{k}] {zh_ch.heading or '(intro)'}", issues)
+            prose[k] = out
+        elif item.action == "translate":
+            prose[k] = ""
+    zh_defs = {n: d for c in p.zh_new for n, d in c.defs.items()}
+    defs: dict[str, str] = {}
+    for at in range(0, len(p.defs_send), FN_BATCH):
+        batch = p.defs_send[at:at + FN_BATCH]
+        out, issues = translate_footnote_chapter(localized("\n\n".join(zh_defs[n] for n in batch)),
+                                                 args.lang, backend, calls, tmp_dir)
+        got = {m.group(1): l for l in out.split("\n") if (m := chapter_align.FN_DEF_LINE.match(l))}
+        if not issues and set(got) != set(batch):
+            issues = [f"腳註編號對不上：要 {batch}，得到 {sorted(got)}"]
+        if issues:
+            return give_up(f"腳註 {batch[0]}–{batch[-1]}", issues)
+        defs.update(got)
+
+    if fm_llm:
+        fm_block = replace_provenance(
+            st.translate_frontmatter(zh_fm, zh_content, args.zh_path, args.lang, backend, calls),
+            args.zh_path, zh_content)
+    else:
+        fm_block = rebuild_frontmatter_preserve_translation(zh_fm, tr_fm, args.zh_path, zh_content)
+    used = model_tag(backend) if fm_llm or prose or defs else None
+    fm_block = "\n".join([fm_block, *model_lines(tr_fm, used)])
+    if problems := st.validate_frontmatter_block(fm_block, args.lang):
+        print(f"❌ frontmatter validation problems: {problems} — aborting, no write")
+        return 1
+    shutil.rmtree(tmp_dir, ignore_errors=True)
+    metrics = {"zh_path": args.zh_path, "lang": args.lang, "backend": args.backend, "aligned": True,
+               "shape": p.shape, "ratio": round(p.ratio, 4), "calls": calls.get("calls", []), "phases": {}}
+    return write_and_verify(args, fm_block, chapter_align.compose(p, prose, defs), trans_path, zh_n,
+                            metrics, t0, f"aligned patch: {counts['translate']} chapter(s), "
+                                         f"{counts['heading']} heading(s), {len(defs)} footnote(s)")
+
+
 # ════════════════════════ CLI ════════════════════════
 
 def main() -> int:
@@ -713,6 +967,11 @@ def main() -> int:
     if old_zh_content:
         try:
             _, _, old_zh_body_lines = parse_frontmatter_and_body(old_zh_content)
+            shapes = {h2_shape(x) for x in (old_zh_body_lines, tr_body_lines,
+                                            parse_frontmatter_and_body(zh_content)[2])}
+            if len(shapes) > 1:
+                return aligned_patch(args, zh_content, old_zh_content, old_zh_body_lines, tr_fm,
+                                     tr_body_lines, trans_path)
             old_zh_body = "\n".join(old_zh_body_lines)
             tr_body = "\n".join(tr_body_lines)
             from collections import Counter as _Counter
@@ -755,6 +1014,13 @@ def main() -> int:
     if not touched_idx and not fm_line_touched:
         print("⏩ diff hunks didn't map to any chapter or frontmatter — fallback (safety net)")
         return 2
+    # 鎖住的章：中文內文跟鎖定當時一字不差，就不因為 hunk 邊界沾到而重翻。帶腳註定義的章
+    # 不適用——鎖只管內文，定義可能真的改了
+    for idx in chapter_locks.resolve(args.zh_path, args.lang, zh_body_lines, tr_body_lines):
+        ch = zh_chapters[idx]
+        if idx in touched_idx and not any(FN_DEF_RE.match(l) for l in zh_body_lines[ch["start"]:ch["end"]]):
+            touched_idx.discard(idx)
+            print(f"   🔒 [{idx}] 在 babel-locks.tsv，原樣保留")
 
     # 2026-11-04：腳註定義區在 zh 與譯文裡可以住在不同章。〈台灣電影〉zh 把 72 條定義
     # 放在「結語」之後、譯文全放在檔尾「延伸閱讀」之後；zh 只在延伸閱讀加一行，那章
@@ -944,6 +1210,8 @@ def main() -> int:
         fm_block = replace_provenance(fm_block, args.zh_path, zh_content)
     else:
         fm_block = rebuild_frontmatter_preserve_translation(zh_fm, tr_fm, args.zh_path, zh_content)
+    used = model_tag(backend) if touched_idx or fm_fields_changed else None
+    fm_block = "\n".join([fm_block, *model_lines(tr_fm, used)])
     fm_problems = st.validate_frontmatter_block(fm_block, args.lang)
     metrics["phases"]["frontmatter"] = {
         "elapsed_s": round(time.time() - t0, 1), "problems": fm_problems, "llm_used": fm_fields_changed,
@@ -952,94 +1220,8 @@ def main() -> int:
         print(f"❌ frontmatter validation problems: {fm_problems} — aborting, no write")
         return 1
 
-    assembled = "---\n" + fm_block + "\n---\n" + "\n".join(new_body_lines) + "\n"
-
-    out_path = (Path(args.out) if args.out else trans_path).resolve()
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    # 2026-07-27 緊急修：預設模式是「就地改寫」既有譯文，而下面兩處失敗路徑
-    # 原本 unlink()——**把一篇有效的 stale 譯文直接刪成 missing**，比什麼都不做
-    # 還糟，直接違反「寧可 stale 也不要 missing」（babel-dispatch 的 HEAD-restore
-    # 就是為此存在）。四條產線都走這條路徑，等於每次 patch 失敗都在扣覆蓋率。
-    # 存原文，失敗時完整還原；原本就不存在的（--out 到新路徑）才 unlink。
-    pre_existing = out_path.read_text(encoding="utf-8") if out_path.exists() else None
-
-    def _restore_or_unlink(reason: str) -> None:
-        if pre_existing is not None:
-            out_path.write_text(pre_existing, encoding="utf-8")
-            print(f"   ↩️  已還原 patch 前的譯文（{reason}）——寧可 stale 也不要 missing")
-        else:
-            out_path.unlink(missing_ok=True)
-
-    out_path.write_text(assembled, encoding="utf-8")
-
-    prettier_ok, prettier_msg = st.run_prettier(out_path)
-
-    post_h2 = sum(1 for l in out_path.read_text(encoding="utf-8").splitlines() if l.startswith("## "))
-    if post_h2 != zh_h2:
-        print(f"❌ post-assembly H2 mismatch: got {post_h2} want {zh_h2} — aborting")
-        _restore_or_unlink("H2 數不符")
-        return 1
-
-    # 2026-09-21：三支安全 fixer 接進 patch 路徑。dispatcher 在整篇／structured
-    # 路徑會先跑 link-target／link-url-mangle／footnote-format 的 --fix 再送
-    # verify_one，但 patch 引擎的三重驗證在這裡自己跑、自己拒收，dispatcher 的
-    # heal 永遠輪不到它——run 98122 第一輪 外送專法 五語 patch 全被同一個
-    # `/pt/Economy/` 大寫 category 擋下，每次十分鐘。fixer 只修 casing／decode／
-    # 純缺 description 這類確定性格式，不放寬閘門。
-    for check in ("link-target", "link-url-mangle", "footnote-format"):
-        hr = subprocess.run(
-            ["python3", "scripts/tools/article-health.py", str(out_path),
-             "--profile=pre-commit", f"--check={check}", "--fix", "--quiet"],
-            cwd=REPO, capture_output=True, text=True,
-        )
-        if hr.returncode != 0:
-            print(f"   🔴 {check} heal 失敗 rc={hr.returncode}: {(hr.stdout + hr.stderr).strip()[-200:]}")
-        elif hr.stdout.strip():
-            print(f"   🔧 {check} heal: {hr.stdout.strip()[-160:]}")
-
-    ok, details = run_verify_trio(args.zh_path, out_path, args.lang)
-    metrics["phases"]["validation"] = {"prettier_ok": prettier_ok, "prettier_msg": prettier_msg, **details}
-    if not ok:
-        print(f"❌ verify trio FAILED: {json.dumps(details, ensure_ascii=False)[:1200]}")
-        # 2026-07-27：舊版只印前 1200 字元就把失敗檔 unlink 掉，往往連是哪一項
-        # FAIL 都被截斷看不到（三重驗證的 detail 字串常常比 1200 字元長）——
-        # 診斷時得整個重跑一次才看得到全貌。寫一份完整 debug json 留底，不受
-        # stdout 截斷限制——寫到系統 temp（不是 out_path 旁邊：production 的
-        # out_path 就在 knowledge/<lang>/ 底下，debug 產物絕不該混進這個受
-        # git 追蹤的目錄）。
-        try:
-            tag = f"{out_path.stem}-{int(time.time())}"
-            debug_json = Path(tempfile.gettempdir()) / f"patch-translate-fail-{tag}.json"
-            debug_json.write_text(json.dumps(details, ensure_ascii=False, indent=2), encoding="utf-8")
-            # 連實際（post-prettier）失敗檔內容一起留底——只看 verify-trio 的
-            # verdict 常常猜不出模型實際輸出了什麼（2026-07-27 覆盤親身驗證：
-            # 同一章節不同次 retry 產出完全不同的失敗樣態）。
-            debug_md = Path(tempfile.gettempdir()) / f"patch-translate-fail-{tag}.md"
-            debug_md.write_text(out_path.read_text(encoding="utf-8"), encoding="utf-8")
-            print(f"   🔍 full verify-trio detail: {debug_json} (failing content: {debug_md})")
-        except Exception:  # noqa: BLE001
-            pass
-        _restore_or_unlink("verify trio 未過")
-        return 1
-
-    # passthrough heal：belt-and-suspenders，跟 babel-dispatch 自己的後處理同款
-    # （便宜、幂等，補漏我們自己 frontmatter 組裝可能漏掉的任何欄位）
-    hr = subprocess.run(
-        [sys.executable, str(SCRIPT_DIR / "heal-passthrough-fields.py"), args.zh_path, str(out_path)],
-        cwd=REPO, capture_output=True, text=True,
-    )
-    if hr.stdout.strip():
-        print(f"   🔧 passthrough heal: {hr.stdout.strip()[:150]}")
-
-    metrics["total_elapsed_s"] = round(time.time() - t_total0, 1)
-    metrics["out_path"] = str(out_path)
-    print(f"✅ patched {len(touched_idx)} chapter(s) in {metrics['total_elapsed_s']}s → {out_path}")
-    metrics_out = out_path.with_suffix(".patch-metrics.json")
-    try:
-        metrics_out.write_text(json.dumps(metrics, ensure_ascii=False, indent=2), encoding="utf-8")
-    except Exception:  # noqa: BLE001
-        pass
-    return 0
+    return write_and_verify(args, fm_block, new_body_lines, trans_path, zh_h2, metrics, t_total0,
+                            f"patched {len(touched_idx)} chapter(s)")
 
 
 if __name__ == "__main__":
