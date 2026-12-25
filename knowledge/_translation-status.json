@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T06:32:44+08:00",
-    "zhCommitHead": "bc6dea9d06",
+    "lastUpdated": "2026-12-26T06:42:11+08:00",
+    "zhCommitHead": "5db39c95f4",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1001,
-        "stale": 277,
+        "fresh": 1002,
+        "stale": 276,
         "metadata_stale": 38,
         "missing": 210,
         "orphan": 0
@@ -41246,8 +41246,8 @@
           "sourceContentHash": "sha256:ae4e277295861a7b",
           "sourceBodyHash": "sha256:89fd144ceb361557",
           "translatedAt": "2026-12-25T20:48:16.427314+00:00",
-          "translationLastCommit": "5581cbd0",
-          "translationLastModified": "2026-12-14T15:58:34+08:00",
+          "translationLastCommit": "5db39c95",
+          "translationLastModified": "2026-12-26T06:32:44+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 43702,
@@ -108384,19 +108384,19 @@
         "id": {
           "path": "id/Nature/trail-culture-and-civic-stewardship.md",
           "translatedFrom": "Nature/台灣步道文化與公民守護.md",
-          "sourceCommitSha": "c1e7d4e276",
-          "sourceContentHash": "sha256:d52ac46a55e0087a",
-          "sourceBodyHash": "sha256:7ff26ffe138f6405",
-          "translatedAt": "2026-12-05T23:44:50.207255+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:3ec5f8930edd7a18",
+          "sourceBodyHash": "sha256:8a9ab78ac501e6a5",
+          "translatedAt": "2026-12-25T22:33:11.676863+00:00",
           "translationLastCommit": "479bdfce",
           "translationLastModified": "2026-12-06T07:56:55+08:00",
           "inferred": false,
-          "footnoteDefs": 16,
-          "bytes": 22323,
+          "footnoteDefs": 36,
+          "bytes": 46408,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (36→16)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Nature/trail-culture-and-civic-stewardship.md",
