@@ -46,7 +46,7 @@
     "test:map": "node --experimental-strip-types --test tests/article-map.test.mjs",
     "test:terminology-wording": "node --experimental-strip-types --test tests/terminology-wording.test.mjs",
     "test:embed": "node --experimental-strip-types --test tests/embed-shard.test.mjs tests/shared-foundations.test.mjs",
-    "postbuild": "node scripts/core/emit-sitemap-alias.mjs && node scripts/tools/check-url-contract.mjs --strict",
+    "postbuild": "node scripts/ci/compact-dist-json.mjs && node scripts/core/emit-sitemap-alias.mjs && node scripts/tools/check-url-contract.mjs --strict",
     "postbuild:smoke": "node scripts/core/post-build-check.mjs",
     "postbuild:internal-links": "bash scripts/tools/verify-internal-links.sh",
     "preview": "astro preview",
