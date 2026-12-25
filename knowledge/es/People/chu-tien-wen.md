@@ -77,7 +77,7 @@ La particularidad de «Crónicas del hombre salvaje» radica en que es la primer
 
 ## Años recientes: la demencia de Hou Hsiao-hsien y «Deseo sin fin»
 
-Se ha confirmado que Hou Hsiao-hsien padece enfermedad de Alzheimer (fecha de confirmación pendiente de verificación)[^5] y ya no crea nuevas películas.[^5] En torno a la preservación de su memoria, se están impulsando proyectos de documental como «Deseo sin fin».
+Se ha confirmado que Hou Hsiao-hsien padece enfermedad de Alzheimer[^5] y ya no crea nuevas películas.[^5] En torno a la preservación de su memoria, se están impulsando proyectos de documental como «Deseo sin fin».
 
 Chu Tianwen también tiene su primera obra como directora, «En busca del dios del río» (detalles pendientes de confirmación).[^5]
 

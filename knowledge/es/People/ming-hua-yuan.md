@@ -98,4 +98,4 @@ La compañía itinerante no se convirtió en museo; la actualización teatral no
 
 [^4]: [Revista PAR de Artes Escénicas: gira de _Sanxi_ de Ming Hua Yuan 2024](https://par.npac-ntch.org/) — Incluye la cuarta gira de _Sanxi_ en 2024 (Teatro Nacional de Ópera de Taichung, Centro Nacional de Artes Escénicas Weiwuying en Kaohsiung) y reportajes relacionados con el 95.º aniversario.
 
-[^5]: [Ministerio de Cultura: registros de presentaciones internacionales de arte tradicional taiwanés](https://www.moc.gov.tw/) — Datos de presentaciones de Ming Hua Yuan en el exterior (Festival de Aviñón pendiente de confirmación adicional).
+[^5]: [Ministerio de Cultura: registros de presentaciones internacionales de arte tradicional taiwanés](https://www.moc.gov.tw/) — Datos de presentaciones de Ming Hua Yuan en el exterior.

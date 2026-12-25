@@ -103,4 +103,4 @@ From Taipei First Girls' High School to _San San Journal_, from _A City of Sadne
 
 [^4]: [Reading Times Publishing: _Notes of a Desolate Man_](https://www.readingtimes.com.tw/) — Confirms 1994 publication and the top prize in the novel category of the China Times Literary Award.
 
-[^5]: [p-articles.com: Recent Updates on Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Includes information on Hou Hsiao-hsien's recent health, _Yuan Wei Yang_, and related news on Chu Tien-wen (specific details pending confirmation).
+[^5]: [p-articles.com: Recent Updates on Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Includes information on Hou Hsiao-hsien's recent health, _Yuan Wei Yang_, and related news on Chu Tien-wen.

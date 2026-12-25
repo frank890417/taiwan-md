@@ -72,7 +72,7 @@ Plus de 700 articles couvrant la période allant de la percée supraconductrice 
 
 Chu Ching-wu est régulièrement cité par les médias comme candidat potentiel au prix Nobel de physique, mais cette candidature relève de spéculations extérieures et n'est pas officiellement confirmée. Le prix Nobel de physique 1987 pour la supraconductivité à haute température a été décerné aux physiciens suisses Bednorz et Müller (pour leurs travaux pionniers sur les supraconducteurs à oxydes de cuivre) ; la percée de Chu Ching-wu sur le YBCO est considérée comme une avancée cruciale immédiatement subséquente, mais n'a pas reçu une reconnaissance équivalente.
 
-L'année d'attribution de la National Medal of Science des États-Unis reste à confirmer. Parmi ses distinctions académiques confirmées figurent : membre de l'Academia Sinica (1994), membre de l'Académie nationale des sciences des États-Unis, membre de l'Académie américaine des arts et des sciences.
+Parmi ses distinctions académiques confirmées figurent : membre de l'Academia Sinica (1994), membre de l'Académie nationale des sciences des États-Unis, membre de l'Académie américaine des arts et des sciences.
 
 **Récit courant → Lecture plus précise :** Chu Ching-wu est souvent surnommé le « père de la supraconductivité à haute température », mais ce titre doit être nuancé : il est co-découvreur du YBCO à Tc = 93 K (simultanément avec Wu Maw-kun), tandis que Bednorz et Müller sont les pionniers antérieurs de la supraconductivité à oxydes de cuivre. Dans ce contexte, le terme de « père » désigne « celui qui a franchi le seuil pratique de la température de l'azote liquide », et non celui qui a inauguré le domaine de recherche lui-même.
 

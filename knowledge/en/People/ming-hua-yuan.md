@@ -98,4 +98,4 @@ The outdoor troupe did not become a museum; theater upgrades did not dilute trad
 
 [^4]: [PAR Performing Arts Magazine: Ming Hua Yuan _San Xi_ 2024 Tour](https://par.npac-ntch.org/) — Covers the 2024 fourth tour of _San Xi_ (National Taichung Theater, Kaohsiung Weiwuying) and 95th anniversary reporting.
 
-[^5]: [Ministry of Culture: Records of International Performances of Taiwanese Traditional Arts](https://www.moc.gov.tw/) — Ming Hua Yuan overseas performance records (Avignon Festival pending further confirmation).
+[^5]: [Ministry of Culture: Records of International Performances of Taiwanese Traditional Arts](https://www.moc.gov.tw/) — Ming Hua Yuan overseas performance records.

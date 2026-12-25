@@ -54,7 +54,7 @@ La relation de sous-traitance entre Pegatron et Apple est l'une des relations bi
 
 ## Investissement dans Eslite : « La librairie est une infrastructure urbaine »
 
-La librairie Eslite a longtemps été un repère culturel majeur à Taïwan, mais fait face à des pressions de transformation de son modèle économique autour de 2019[^4]. Tung Tzu-hsien entre au capital pour lui apporter un soutien (la part exacte de l'investissement reste à confirmer). Il a déclaré publiquement : « Une société a besoin de librairies comme elle a besoin d'hôpitaux. » Cette citation a été largement reprise et reflète son engagement concret envers les entreprises culturelles.
+La librairie Eslite a longtemps été un repère culturel majeur à Taïwan, mais fait face à des pressions de transformation de son modèle économique autour de 2019[^4]. Tung Tzu-hsien entre au capital pour lui apporter un soutien. Il a déclaré publiquement : « Une société a besoin de librairies comme elle a besoin d'hôpitaux. » Cette citation a été largement reprise et reflète son engagement concret envers les entreprises culturelles.
 
 Pour un entrepreneur de l'électronique sous-traitante, cette décision d'investissement ne correspond pas à une logique typique d'allocation du capital : une librairie n'est pas un actif à haut rendement. Le choix de Tung Tzu-hsien d'entrer au capital d'Eslite relève davantage d'un jugement personnel sur les infrastructures culturelles urbaines : il estime que la valeur de certaines choses ne peut se mesurer uniquement en termes de retour financier, et qu'Eslite est l'une de ces choses qu'il est prêt à maintenir par le capital.
 

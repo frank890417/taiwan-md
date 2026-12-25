@@ -92,7 +92,7 @@ Nacido en 1969 en Yongkang, Tainan; en 2000 usó NT$500,000 para rodar 5 minutos
 
 [^1]: [Wikipedia: Wei Te-sheng](https://zh.wikipedia.org/zh-tw/魏德聖) — Confirma el nacimiento el 16 de agosto de 1969 en el municipio de Yongkang, condado de Tainan (actual distrito de Yongkang, ciudad de Tainan), y la graduación en Ingeniería Eléctrica del Far Eastern Junior College of Technology.
 
-[^2]: [Base de datos del cine taiwanés: "Cape No. 7"](https://taiwancinema.bamid.gov.tw/) — Confirma el estreno de "Cape No. 7" en 2008 y que superó los cien millones en taquilla (aproximadamente 530 millones; se recomienda consultar estadísticas oficiales de taquilla para confirmar).
+[^2]: [Base de datos del cine taiwanés: "Cape No. 7"](https://taiwancinema.bamid.gov.tw/) — Confirma el estreno de "Cape No. 7" en 2008 y que superó los cien millones en taquilla.
 
 [^3]: [Wikipedia: Seediq Bale](https://zh.wikipedia.org/zh-tw/賽德克·巴萊) — Confirma que "Seediq Bale" fue seleccionado en 2011 para la competencia principal del 68.º Festival Internacional de Cine de Venecia, compitiendo por el León de Oro (no Berlín/Busán).
 

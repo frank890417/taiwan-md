@@ -98,4 +98,4 @@ Gánh hát rong không trở thành bảo tàng, và việc nâng cấp nhà há
 
 [^4]: [Tạp chí Nghệ thuật PAR: Lưu diễn 《Tán Kịch》 năm 2024](https://par.npac-ntch.org/) — Bao gồm báo cáo về chuyến lưu diễn lần thứ tư vở 《Tán Kịch》 (Nhà hát Opera Quốc gia Đài Trung, Vệ Vũ Anh Cao Hùng) và kỷ niệm 95 năm thành lập đoàn vào năm 2024.
 
-[^5]: [Bộ Văn hóa: Hồ sơ biểu diễn quốc tế của nghệ thuật truyền thống Đài Loan](https://www.moc.gov.tw/) — Tài liệu về các chuyến lưu diễn nước ngoài của Minh Hoa Viên (Liên hoan Nghệ thuật Avignon đang chờ xác nhận thêm).
+[^5]: [Bộ Văn hóa: Hồ sơ biểu diễn quốc tế của nghệ thuật truyền thống Đài Loan](https://www.moc.gov.tw/) — Tài liệu về các chuyến lưu diễn nước ngoài của Minh Hoa Viên.

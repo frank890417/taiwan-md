@@ -44,7 +44,7 @@ En 1995, Fang-Yi Sheu est reçue à l'audition et intègre la Martha Graham Danc
 
 L'audition de la compagnie Martha Graham constitue en elle-même un premier filtre : des danseurs du monde entier convoitent ces places. Lorsque Fang-Yi Sheu est reçue, elle est l'une des rares danseuses asiatiques à accéder à ce temple de la danse contemporaine dans les années 1990. Dans le milieu new-yorkais, sa présence brise un préjugé géographique tacite : un entraînement corporel de haut niveau ne se produit pas uniquement en Europe et en Amérique.
 
-Au sein de la compagnie, elle interprète des œuvres du répertoire classique de Martha Graham — _Diversion of Angels_, _Night Journey_ — et est saluée par la critique new-yorkaise. En 2005, le _New York Times_ la qualifie de « l'une des danseuses les plus remarquables » (la formulation exacte reste à confirmer).[^1]
+Au sein de la compagnie, elle interprète des œuvres du répertoire classique de Martha Graham — _Diversion of Angels_, _Night Journey_ — et est saluée par la critique new-yorkaise.
 
 La technique Graham repose sur la « contraction et le relâchement » (_contraction and release_), un langage gestuel centré sur la colonne vertébrale, où l'expression émotionnelle passe par le transfert du poids corporel. Le parcours de Fang-Yi Sheu au sein de ce système — de membre de la troupe à danseuse principale — témoigne de sa capacité à utiliser le vocabulaire Graham pour raconter sa propre histoire. La maîtrise technique est le ticket d'entrée ; c'est ce qui définit le rang de danseuse principale.
 

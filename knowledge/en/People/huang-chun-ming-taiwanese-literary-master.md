@@ -41,7 +41,7 @@ The position of elementary school teacher gave Huang Chun-ming a unique observat
 
 ## "Days of Watching the Sea": The Prostitute Bai-mei and a Non-Judgmental Perspective
 
-"Days of Watching the Sea" was published circa 1967 [^1]. It depicts the prostitute Bai-mei, who works in the city to support her son back in the countryside, presenting the inner world of a marginalized woman with sympathy rather than moral criticism. The exact publication year recommends further verification against original literary journal records.
+"Days of Watching the Sea" was published circa 1967 [^1]. It depicts the prostitute Bai-mei, who works in the city to support her son back in the countryside, presenting the inner world of a marginalized woman with sympathy rather than moral criticism.
 
 The distinctiveness of "Days of Watching the Sea" lies in its humanistic tone: Bai-mei is a prostitute, but Huang Chun-ming's narrative perspective offers no moral judgment, only deep sympathy. This "non-judgmental, only observational" attitude is the most consistent spiritual foundation of his nativist literature; in that era, this attitude itself was a literary stance.
 

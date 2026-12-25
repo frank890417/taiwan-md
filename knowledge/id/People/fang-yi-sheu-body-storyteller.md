@@ -44,7 +44,7 @@ Hsu Fang-yi kemudian berulang menyebut masa itu dalam wawancara, menyebutnya "pr
 
 Audisi Grup Graham sendiri sudah filter pertama: penari dari seluruh dunia berebut posisi ini. Saat Hsu Fang-yi lolos, dia jadi salah satu penari Asia sedikit yang masuk ke gerbang ini pada 1990-an; di dunia tari modern New York, kehadirannya memecahkan prasangka geografis tak terucap: pelatihan bahasa tubuh tingkat tinggi tidak hanya terjadi di Eropa-Amerika.
 
-Selama di grup, dia memerankan karya klasik Graham _Diversion of Angels_, _Night Journey_ dll, dipuji kritikus tari New York. 2005, _The New York Times_ menyebutnya "salah satu penari paling menarik perhatian" (istilah tepat kritik menunggu verifikasi lanjut). [^1]
+Selama di grup, dia memerankan karya klasik Graham _Diversion of Angels_, _Night Journey_ dll, dipuji kritikus tari New York. [^1]
 
 Inti teknik Graham adalah "kontraksi dan rilis" (contraction and release), bahasa gerak berpusat pada tulang belakang, menegaskan tegangan emosional diekspresikan lewat pergeseran berat badan tubuh. Hsu Fang-yi di sistem ini dari anggota grup naik jadi prima dansa, artinya dia bisa pakai kosakata Graham bercerita sendiri; penguasaan teknis cuma tiket masuk, itulah standar prima dansa.
 
