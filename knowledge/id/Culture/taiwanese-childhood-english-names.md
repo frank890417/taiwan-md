@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -100,6 +100,7 @@ Adegan ketika guru melihat daftar tersebut didukung oleh empat perusahaan bimbin
 1986 | Kiddie堡 + Giraffe muncul bersamaan | Kiddie堡 di Taipei, Giraffe di Zhongli, masing-masing membuka cabang pertama
 1987 | Sesame Street English masuk pasar | Diimpor dari merek berlisensi AS, meneriakkan "NO CHINESE, ENGLISH PLEASE"
 1999 | Bahasa Inggris wajib SD | Diterapkan oleh Kementerian Pendidikan selama sembilan tahun; nama bahasa Inggris naik status dari ritual bimbingan belajar menjadi catatan sekolah
+Sumber: Riwayat empat lembaga dan kebijakan bahasa Inggris di sekolah[^6][^7][^8][^9]
 ```
 
 Karen Hess memulai kariernya pada tahun 1983, dengan pendiri Karen Hess (dirinya sendiri) dan Joseph Chu[^6]. Pada tahun 1987, grup ini mengembangkan tim penelitian guru asing dan lokal; Kiddie堡 membuka cabang pertamanya pada tahun 1986, dan Giraffe meluncurkan materi ajar anak pertama mereka, _Chevady's World_, pada tahun 1988[^7]. Sesame Street English juga dimulai pada tahun 1986, dengan membuka pusat "Pengajaran Bahasa Inggris Anak Usia Dini" pertama pada tahun 1987, dan program bahasa Inggris mereka tayang di T.V. dan Hwa Shi pada tahun 1989[^8]. Sesame Street English mendirikan kantor pusat Taiwan pada tahun 1987 sebagai merek berlisensi yang diimpor; majalah _The World_ mencatat slogan yang mereka teriakkan pada tahun 2025: "**NO CHINESE, ENGLISH PLEASE**", dan hingga tahun 2025, mereka memiliki 103 cabang dan 500.000 siswa[^9].
@@ -114,6 +115,7 @@ Empat Rantai Les Anak 1983-1987 | Sejarah Penamaan Negara Kontemporer
 Karen Hess 1983 / Kiddie堡 1986 / Giraffe 1986 / Sesame Street 1987 | Pencabutan pembatasan tahun 1987 / Kunjungan keluarga ke Tiongkok dibuka tahun 1987 / Adopsi paspor
 Keempatnya didirikan secara padat dalam tiga tahun | Gerbang keberangkatan negara baru saja terbuka
 Slogan "ENGLISH PLEASE" di lapangan pengajaran | Standar kantor imigrasi untuk nama bahasa Inggris masih diperdebatkan
+Sumber: Kronologi lembaga pendidikan dan kebijakan pemerintah[^6][^9][^21]
 ```
 
 Empat rantai les anak yang meledak dalam tiga tahun ini terjadi bersamaan dengan pencabutan pembatasan pada tahun 1987, kunjungan keluarga ke Tiongkok yang dibuka, dan adopsi paspor. Ketika negara baru saja membuka gerbang keberangkatan, masyarakat sipil sudah mulai menyiapkan nama "untuk digunakan di luar" bagi anak-anak mereka. Tindakan sipil ini berjalan lebih cepat daripada sektor publik; standar resmi tentang bagaimana "nama bahasa Mandarin harus diubah menjadi alfabet Latin" pada kolom paspor masih diperdebatkan selama 15 tahun sebelum mencapai kesepakatan.
@@ -207,9 +209,9 @@ NT$0 tambahan | Kuota ganti nama seumur hidup | Dibatasi satu kali, setelah digu
 Sumber: Peraturan Pelaksanaan Undang-Undang Paspor Pasal 14-1 (Nama Alias Asing) dan penilaian biaya praktis [^22][^28]
 ```
 
-Masyarakat Taiwan pernah mendemonstrasikan urusan ganti nama ini pada tahun 2021. Saat itu, sebuah restoran sushi mengadakan promosi yang memberikan salmon gratis bagi mereka yang mengganti nama menjadi "Salmon" (_鮭魚/Guīyú_). Sebanyak 331 orang pergi ke kantor pendaftaran sipil untuk mengganti nama, sebuah peristiwa yang dikenal dalam sejarah sebagai "Kekacauan Salmon" [^29]. Tanggapan dari Direktur Departemen Pendaftaran Sipil Kementerian Dalam Negeri, Chang Wan-yi, kemudian menjadi kalimat ikonik: "**Begitu kuota ganti nama habis, Anda benar-benar akan terjebak dengan nama 'Salmon' tersebut**" [^30]. Berdasarkan Pasal 9 Undang-Undang Nama, setiap orang dapat mengganti nama sebanyak 3 kali seumur hidup. Penelusuran empat tahun kemudian menunjukkan bahwa dari 331 orang bernama Salmon, **80% telah kembali ke nama asli mereka, sementara 20% masih menjalani hidup dengan nama Salmon**, dan catatan nama yang pernah diubah akan tetap tersimpan selamanya dalam arsip pendaftaran sipil [^29].
+Masyarakat Taiwan pernah mendemonstrasikan urusan ganti nama ini pada tahun 2021. Saat itu, sebuah restoran sushi mengadakan promosi yang memberikan salmon gratis bagi mereka yang mengganti nama menjadi "Salmon" (_鮭魚/Guīyú_). Sebanyak 331 orang pergi ke kantor pendaftaran sipil untuk mengganti nama, sebuah peristiwa yang dikenal dalam sejarah sebagai "Kekacauan Salmon"[^29]. Kementerian Dalam Negeri berseloroh di Facebook bahwa orang yang menghabiskan kuotanya bisa tetap bernama “Salmon”[^30]. Pasal 9 Undang-Undang Nama membatasi perubahan nama pemberian hingga tiga kali jika maknanya kasar atau tidak senonoh, transliterasinya terlalu panjang, atau ada alasan khusus[^39]. Empat tahun kemudian, pemerintah Taichung melaporkan bahwa dari 50 orang yang mengganti nama di kota itu, sekitar 80% mengajukan permohonan kembali ke nama lama. Sekitar 20% masih menyandang nama “Salmon”[^29].
 
-Nama asing pada paspor dan nama Tionghoa pada kartu identitas adalah dua jalur yang independen; yang pertama "dibatasi satu kali", sedangkan yang kedua "dibatasi tiga kali". Namun, apa yang diajarkan oleh kedua jalur ini adalah hal yang sama: di Taiwan, setelah sebuah nama tertulis di dokumen resmi, ia memiliki bobot, dan mengubahnya kembali akan memakan biaya. Oleh karena itu, jalur yang lebih murah—menambahkan alias seharga NT$1.300—sebenarnya merupakan sebuah kompromi sistemik. Sistem ini mengatakan, "Nama 'Kevin' yang diberikan kepada Anda saat masa kanak-kanak tidak perlu diubah; kami akan membiarkannya berdampingan dengan nama ejaan resmi Anda di halaman yang sama."
+Nama asing pada paspor dan nama Tionghoa pada kartu identitas adalah dua jalur yang independen; yang pertama "dibatasi satu kali", sedangkan yang kedua "dibatasi tiga kali untuk alasan di atas". Namun, apa yang diajarkan oleh kedua jalur ini adalah hal yang sama: di Taiwan, setelah sebuah nama tertulis di dokumen resmi, ia memiliki bobot, dan mengubahnya kembali akan memakan biaya. Oleh karena itu, jalur yang lebih murah—menambahkan alias seharga NT$1.300—sebenarnya merupakan sebuah kompromi sistemik. Sistem ini mengatakan, "Nama 'Kevin' yang diberikan kepada Anda saat masa kanak-kanak tidak perlu diubah; kami akan membiarkannya berdampingan dengan nama ejaan resmi Anda di halaman yang sama."
 
 ## Nama Jepang Ayah Kolas: Masyarakat Pribumi Dinamai Tiga Kali
 
@@ -348,9 +350,9 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 
 [^28]: [Bagian Urusan Konsuler Kementerian Luar Negeri: Aturan Nama Samaran Asing Paspor](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — SOP operasional untuk aturan nama samaran asing (Foreign Alias) dalam Pasal 14-1 Peraturan Pelaksanaan Undang-Undang Paspor, termasuk "tidak boleh menambahkan nama samaran asing kedua," "nama asing asli harus dicatat sebagai nama samaran setelah perubahan," dan "biaya aplikasi NT$1.300, 10 hari kerja biasa, 3 hari kerja darurat."
 
-[^29]: [Liberty Times: Pelacakan Empat Tahun Kekacauan Sarden](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Liberty Times melacak status 331 orang yang mengganti nama selama kekacauan sarden pada tahun 2021 empat tahun kemudian, mengungkap bahwa 80% telah kembali ke nama asli mereka, 20% masih menggunakan nama sarden, dan catatan perubahan selalu disimpan dalam arsip kependudukan.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Empat tahun kemudian, pemerintah Taichung melaporkan bahwa dari 50 orang yang mengganti nama di kota itu, sekitar 80% mengajukan permohonan kembali ke nama lama. Sekitar 20% masih menyandang nama “Salmon”.
 
-[^30]: [Wikipedia: Kekacauan Sarden](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Entri kekacauan sarden mencatat kutipan terkenal dari Kepala Biro Kependudukan Kementerian Dalam Negeri, Zhang Wan-yi, "Setelah kuota penggantian nama habis, mereka benar-benar menjadi 'Sarden'," dan sumber hukum Pasal 9 Undang-Undang Nama yang membatasi perubahan hingga tiga kali.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Kementerian Dalam Negeri berseloroh di Facebook bahwa orang yang menghabiskan kuotanya bisa tetap bernama “Salmon”.
 
 [^31]: [Wikipedia: Gerakan Sinikwa (皇民化運動)](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Entri Gerakan Sinikwa mencatat data-data kunci seperti dimulainya perubahan nama keluarga pada 11 Februari 1940, sekitar 1% yang mengubah nama pada akhir tahun 1941, dan total 126.000 orang (2,06% dari populasi saat itu) antara tahun 1940-1943, serta perbedaan sistem Taiwan 'izin' versus Korea 'pendaftaran sukarela tetapi penolakan akan menghilangkan alokasi pangan'.
 
@@ -367,3 +369,5 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 [^37]: [Wikipedia: Nama Orang Hongkonger](https://en.wikipedia.org/wiki/Hongkonger_name) — Survei Bacon-Shone, Bolton, Luke tahun 2015 dari Pusat Penelitian Ilmu Sosial Universitas Hong Kong mencatat '25,8% orang Hongkong memiliki nama depan bahasa Inggris sebagai bagian dari nama hukum mereka; dan 38,3% orang Hongkong menggunakan nama depan bahasa Inggris meskipun itu bukan bagian dari nama hukum mereka', memberikan angka jangkar yang tajam untuk perbandingan dengan Taiwan yaitu 64,1%.
 
 [^38]: [Wikipedia: Kartu Identitas Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Dokumen sistem kartu identitas Hong Kong mencatat akar sejarah sistem kolonial di mana nama bahasa Inggris dapat masuk ke dalam identitas hukum (bahasa Inggris adalah satu-satunya bahasa resmi sebelum 1974), yang membentuk perbandingan struktural dengan Taiwan, 'nama bahasa Inggris selamanya hanya julukan di kelas dan tidak bisa dimasukkan ke kartu identitas'.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Pasal 9 Undang-Undang Nama membatasi perubahan nama pemberian hingga tiga kali jika maknanya kasar atau tidak senonoh, transliterasinya terlalu panjang, atau ada alasan khusus.

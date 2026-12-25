@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -209,9 +209,9 @@ NT$0 extra | Cota de mudança de nome | Limitada a uma vez; após o uso, fica bl
 Fonte: Artigo 14-1 do Regulamento de Implementação da Lei de Passaportes (Apelido Estrangeiro) e avaliação de custos práticos [^22][^28]
 ```
 
-A sociedade taiwanesa deu uma demonstração sobre o assunto de mudar de nome em 2021. Naquele ano, uma promoção de um restaurante de sushi oferecia salmão gratuito para quem mudasse o nome para "Salmão" (_鮭魚_); 331 pessoas foram ao escritório de registro civil para mudar o nome, evento conhecido historicamente como o "Caos do Salmão" [^29]. A resposta de Chang Wan-yi, diretora do Departamento de Registro Civil do Ministério do Interior, tornou-se uma frase célebre: "**Uma vez que a cota de mudança de nome é esgotada, você realmente ficará 'preso ao salmão'**" [^30] (um trocadilho com "realidade difícil"). De acordo com o Artigo 9 da Lei de Nomes, cada pessoa pode mudar de nome três vezes na vida. Em um acompanhamento feito quatro anos depois, entre os 331 "salmões", **80% já haviam voltado ao nome original, enquanto 20% ainda viviam com o nome de salmão**, e o registro dos nomes alterados permanece para sempre nos arquivos do registro civil [^29].
+A sociedade taiwanesa deu uma demonstração sobre o assunto de mudar de nome em 2021. Naquele ano, uma promoção de um restaurante de sushi oferecia salmão gratuito para quem mudasse o nome para "Salmão" (_鮭魚_); 331 pessoas foram ao escritório de registro civil para mudar o nome, evento conhecido historicamente como o "Caos do Salmão"[^29]. O Ministério do Interior brincou no Facebook que quem esgotasse a cota poderia acabar preso ao nome “Salmão”[^30]. O artigo 9 da lei dos nomes limita a três as mudanças de prenome por significado vulgar ou indecente, transliteração longa demais ou motivo especial[^39]. Quatro anos depois, Taichung informou que cerca de 80% das 50 pessoas registradas ali tinham pedido para voltar ao nome anterior. Cerca de 20% ainda tinham “salmão” no nome[^29].
 
-O nome estrangeiro no passaporte e o nome em chinês no cartão de identidade são duas linhas independentes: a primeira é "limitada a uma vez" e a segunda é "limitada a três vezes". Mas ambas ensinam a mesma lição: em Taiwan, depois que um nome é registrado em documentos oficiais, ele ganha peso, e voltar atrás tem um custo. Portanto, esse caminho mais barato — adicionar um apelido por NT$1.300 — é, na verdade, uma concessão do sistema. Ele diz: "aquele 'Kevin' que lhe foi atribuído na infância não precisa ser mudado; nós permitiremos que ele coexista com o seu nome transliterado na mesma página".
+O nome estrangeiro no passaporte e o nome em chinês no cartão de identidade são duas linhas independentes: a primeira é "limitada a uma vez" e a segunda é "limitada a três vezes pelos motivos citados". Mas ambas ensinam a mesma lição: em Taiwan, depois que um nome é registrado em documentos oficiais, ele ganha peso, e voltar atrás tem um custo. Portanto, esse caminho mais barato — adicionar um apelido por NT$1.300 — é, na verdade, uma concessão do sistema. Ele diz: "aquele 'Kevin' que lhe foi atribuído na infância não precisa ser mudado; nós permitiremos que ele coexista com o seu nome transliterado na mesma página".
 
 ## O nome japonês do pai de Kolas: os povos indígenas foram nomeados três vezes
 
@@ -350,9 +350,9 @@ _（Imagens de destaque e de cena serão inseridas na Etapa 4 de integração de
 
 [^28]: [Departamento de Assuntos Consulares do Ministério das Relações Exteriores: Regras para Apelidos Estrangeiros no Passaporte](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — As normas do Artigo 14-1 dos Regulamentos de Execução da Lei de Passaportes sobre apelidos estrangeiros (Foreign Alias), incluindo o SOP prático: "não é permitido adicionar um segundo apelido estrangeiro", "o nome estrangeiro original deve constar como apelido após a alteração" e "taxa de solicitação de NT$1.300, prazo normal de 10 dias úteis ou urgente de 3 dias úteis".
 
-[^29]: [Liberty Times: Acompanhamento de 4 anos sobre o 'Caos dos Salmões'](https://news.ltn.com.tw/news/life/breakingnews/3469721) — O Liberty Times acompanhou o status após quatro anos das 331 pessoas que mudaram de nome durante o "Caos dos Salmões" em 2021, revelando que 80% voltaram ao nome original, 20% ainda carregam o nome de salmão e que os registros de mudança permanecem permanentemente nos arquivos do registro civil.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Quatro anos depois, Taichung informou que cerca de 80% das 50 pessoas registradas ali tinham pedido para voltar ao nome anterior. Cerca de 20% ainda tinham “salmão” no nome.
 
-[^30]: [Wikipédia: Caos dos Salmões](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — O verbete sobre o "Caos dos Salmões" registra a frase marcante de Chang Wan-yi, diretora do Departamento de Registro Civil do Ministério do Interior: "Uma vez que você esgota sua cota de mudança de nome, você realmente se torna um 'salmão' (trocadilho com 'nome real')", além da base legal do Artigo 9 da Lei de Nomes, que limita as mudanças de nome a 3 vezes.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — O Ministério do Interior brincou no Facebook que quem esgotasse a cota poderia acabar preso ao nome “Salmão”.
 
 [^31]: [Wikipédia: Movimento de Kōminka](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — O verbete sobre o Movimento de Kōminka registra dados cruciais, como o início da mudança de nomes de clã em 11/02/1940, a taxa de aproximadamente 1% de mudanças de nome no final de 1941 e um acumulado de 126.000 pessoas entre 1940-1943 (2,06% da população total na época), além das diferenças sistêmicas entre o modelo de "permissão" em Taiwan versus o modelo de "declaração voluntária sob risco de exclusão de rações de alimentos" na Coreia.
 
@@ -369,3 +369,5 @@ _（Imagens de destaque e de cena serão inseridas na Etapa 4 de integração de
 [^37]: [Wikipedia: Nome de Hong Konger](https://en.wikipedia.org/wiki/Hongkonger_name) — Pesquisa do Centro de Estudos Sociais da Universidade de Hong Kong (Bacon-Shone, Bolton, Luke, 2015) que registra que "25,8% dos habitantes de Hong Kong têm nomes próprios ingleses como parte de seus nomes legais; outros 38,3% dos habitantes de Hong Kong usam nomes próprios ingleses mesmo que estes não façam parte de seus nomes legais", fornecendo um ponto de comparação nítido com o número de 64,1% em Taiwan.
 
 [^38]: [Wikipedia: Cartão de identidade de Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Documentação sobre o sistema de identidade de Hong Kong que registra as raízes históricas do sistema colonial onde nomes ingleses podiam constar no cartão de identidade legal (antes de 1974, o inglês era a única língua oficial), criando um contraste institucional com Taiwan, onde "nomes ingleses são sempre apelidos de sala de aula e nunca entram no cartão de identidade".
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — O artigo 9 da lei dos nomes limita a três as mudanças de prenome por significado vulgar ou indecente, transliteração longa demais ou motivo especial.

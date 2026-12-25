@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -209,9 +209,9 @@ NT$0 zusätzlich | Namensänderungs-Kontingent | Nur einmalig zulässig; danach 
 Quelle: Durchführungsverordnung zum Passgesetz, Artikel 14-1 (Ausländischer Alias) und praktische Kostenanalyse[^22][^28]
 ```
 
-Die Gesellschaft in Taiwan hat das Thema Namensänderung im Jahr 2021 einmal eindrucksvoll demonstriert. Damals bot ein Sushi-Restaurant eine Aktion an, bei der Personen, die ihren Namen in „Lachs“ (_Salmon_) änderten, kostenlosen Lachs erhielten. 331 Menschen gingen zum Standesamt, um ihren Namen zu ändern – ein Ereignis, das als „Lachs-Chaos“ (_Salmon Chaos_) in die Geschichte einging[^29]. Die Reaktion von Chang Wan-yi, der Leiterin des Registrierungsamtes des Innenministeriums, wurde später zu einem geflügelten Spruch: „**Sobald das Kontingent für Namensänderungen aufgebraucht ist, wird es mit dem Namen ‚Lachs‘ wirklich ernst**“[^30]. Gemäß Artikel 9 des Namensgesetzes (_姓名條例_) kann jeder Mensch in seinem Leben seinen Namen dreimal ändern. Eine Nachverfolgung vier Jahre später ergab: Von den 331 „Lachsen“ hatten **80 % ihren ursprünglichen Namen bereits wieder angenommen, während 20 % immer noch mit dem Namen Lachs durch das Leben gehen**; die aufgezeichneten Namensänderungen bleiben dauerhaft in den Standesamtsakten erhalten[^29].
+Die Gesellschaft in Taiwan hat das Thema Namensänderung im Jahr 2021 einmal eindrucksvoll demonstriert. Damals bot ein Sushi-Restaurant eine Aktion an, bei der Personen, die ihren Namen in „Lachs“ (_Salmon_) änderten, kostenlosen Lachs erhielten. 331 Menschen gingen zum Standesamt, um ihren Namen zu ändern – ein Ereignis, das als „Lachs-Chaos“ (_Salmon Chaos_) in die Geschichte einging[^29]. Das Innenministerium scherzte auf Facebook, wer alle Änderungen ausgeschöpft habe, bleibe womöglich ein „Lachs“[^30]. Artikel 9 des Namensgesetzes erlaubt höchstens drei Vornamensänderungen wegen einer anstößigen Bedeutung, einer zu langen Umschrift oder besonderer Gründe[^39]. Vier Jahre später meldete Taichung, dass rund 80 % der 50 dort registrierten Personen die Rückkehr zum alten Namen beantragt hatten. Rund 20 % trugen noch „Lachs“ im Namen[^29].
 
-Der ausländische Name im Pass und der chinesische Name auf dem Personalausweis sind zwei unabhängige Pfade: Der eine ist „auf einmal begrenzt“, der andere „auf dreimal begrenzt“. Doch beide lehren dasselbe: In Taiwan haben Namen Gewicht, sobald sie in offizielle Dokumente eingetragen sind; eine Rückkehr zum alten Namen hat ihren Preis. Der günstigere Weg – das Hinzufügen eines Alias für NT$1.300 – ist also eigentlich ein systemischer Kompromiss. Er besagt: „Dieses in deiner Kindheit zugewiesene ‚Kevin‘ muss nicht geändert werden; wir lassen es einfach zusammen mit dem transkribierten Namen auf derselben Seite existieren.“
+Der ausländische Name im Pass und der chinesische Name auf dem Personalausweis sind zwei unabhängige Pfade: Der eine ist „auf einmal begrenzt“, der andere „aus den genannten Gründen auf drei Änderungen begrenzt“. Doch beide lehren dasselbe: In Taiwan haben Namen Gewicht, sobald sie in offizielle Dokumente eingetragen sind; eine Rückkehr zum alten Namen hat ihren Preis. Der günstigere Weg – das Hinzufügen eines Alias für NT$1.300 – ist also eigentlich ein systemischer Kompromiss. Er besagt: „Dieses in deiner Kindheit zugewiesene ‚Kevin‘ muss nicht geändert werden; wir lassen es einfach zusammen mit dem transkribierten Namen auf derselben Seite existieren.“
 
 ## Kolas' västliga namn: Urfolk som namngavs tre gånger
 
@@ -350,9 +350,9 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 
 [^28]: [Büro für Konsularangelegenheiten des Außenministeriums: Bestimmungen zum fremdsprachigen Passalias](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Bestimmungen zum fremdsprachigen Alias (Foreign Alias) nach Artikel 14-1 der Durchführungsverordnung zum Passgesetz, einschließlich „ein zweiter fremdsprachiger Alias darf nicht mehr hinzugefügt werden", „nach der Änderung ist der ursprüngliche fremdsprachige Name als Alias zu führen" sowie der praktischen Vorgaben: Antragsgebühr NT$1.300, regulär 10 Arbeitstage, im Eilverfahren 3 Arbeitstage.
 
-[^29]: [_Liberty Times_: Vierjährige Nachverfolgung zum „Lachs-Chaos"](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Die _Liberty Times_ verfolgt den Zustand der 331 Personen, die sich 2021 beim „Lachs-Chaos" umbenannten, vier Jahre später: 80 % hatten ihren ursprünglichen Namen zurückgeändert, 20 % trugen weiterhin ihren Lachsnamen, und die Namensänderungen bleiben dauerhaft in den Akten des Haushaltsregisters erhalten.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Vier Jahre später meldete Taichung, dass rund 80 % der 50 dort registrierten Personen die Rückkehr zum alten Namen beantragt hatten. Rund 20 % trugen noch „Lachs“ im Namen.
 
-[^30]: [Wikipedia: Lachs-Chaos](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Der Eintrag zum „Lachs-Chaos" hält das geflügelte Wort von Chang Wan-yi, der Leiterin der Abteilung für Haushaltsregistrierung im Innenministerium, fest: „Ist das Namensänderungskontingent erst einmal aufgebraucht, wird man wirklich in jeder Hinsicht zum ‚Lachs'", sowie die gesetzliche Grundlage in Artikel 9 des Namensgesetzes, der Namensänderungen auf drei Mal begrenzt.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Das Innenministerium scherzte auf Facebook, wer alle Änderungen ausgeschöpft habe, bleibe womöglich ein „Lachs“.
 
 [^31]: [Wikipedia: Kōminka-Bewegung](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Der Eintrag zur Kōminka-Bewegung hält zentrale Zahlen zum Sōshi-kaimei fest: Beginn am 11.2.1940, Ende 1941 rund 1 % Namensänderungen, von 1940 bis 1943 kumuliert 126.000 Personen (2,06 % der damaligen Gesamtbevölkerung), sowie den institutionellen Unterschied zwischen Taiwans „Genehmigungssystem" und Koreas „freiwilliger Meldung mit Ausschluss der Verweigerer von Lebensmittelrationen".
 
@@ -369,3 +369,5 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Eine Untersuchung des Sozialwissenschaftlichen Forschungszentrums der Universität Hongkong durch Bacon-Shone, Bolton und Luke (2015) hält fest: „25.8% of Hongkongers have English given names as part of their legal names; a further 38.3% of Hongkongers go by English given names even though those are not part of their legal names"; liefert die scharfe Vergleichszahl von 64,1 % für den Kontrast mit Taiwan.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Dokumentation zum Hongkonger Personalausweissystem; hält die aus der Kolonialgeschichte stammende institutionelle Wurzel fest, dass englische Namen in den gesetzlichen Personalausweis aufgenommen werden können (Englisch war bis 1974 die einzige Amtssprache), und bildet damit den institutionellen Kontrast zu Taiwan, wo „der englische Name für immer nur ein Klassenzimmer-Spitzname bleibt und nicht in den Personalausweis gelangt".
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Artikel 9 des Namensgesetzes erlaubt höchstens drei Vornamensänderungen wegen einer anstößigen Bedeutung, einer zu langen Umschrift oder besonderer Gründe.

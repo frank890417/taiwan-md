@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -209,9 +209,9 @@ NT$0 Extra | Name Change Quota | Limited to one time; once used, it is locked
 Source: Enforcement Rules of the Passport Act, Article 14-1 (Foreign Alias) and practical cost assessment [^22][^28]
 ```
 
-Taiwanese society demonstrated the weight of changing names once in 2021. That year, a sushi restaurant promotion offered free salmon to anyone who changed their name to "Salmon," leading 331 people to visit household registration offices to change their names—an event known in history as the "Salmon Chaos" [^29]. The response from Chang Wan-yi, Director of the Household Registration Administration of the Ministry of the Interior, later became a famous quip: "**Once you use up your name-change quota, you are truly stuck with that 'salmon' (reality/fate)**" [^30]. According to Article 9 of the _Name Act_, each person can change their name three times in their lifetime. A follow-up four years later showed that among those 331 "salmons," **80% had changed back to their original names, while 20% were still living with "salmon" as their name**, and the record of the changed name remains permanently in household registration files [^29].
+Taiwanese society demonstrated the weight of changing names once in 2021. That year, a sushi restaurant promotion offered free salmon to anyone who changed their name to "Salmon," leading 331 people to visit household registration offices to change their names—an event known in history as the "Salmon Chaos"[^29]. The Interior Ministry joked on Facebook that anyone who used up their quota might be stuck with “Salmon”[^30]. Article 9 of the Name Act limits changes of given name to three when the grounds are a vulgar or indecent meaning, an excessively long transliteration or a special reason[^39]. Four years later, Taichung reported that about 80% of the 50 people whose changes it handled had applied to change back. About 20% still had “Salmon” in their names[^29].
 
-A passport's foreign name and a national ID's Chinese name are two independent tracks: the former is "limited to one occurrence," while the latter is "limited to three occurrences." But both tracks teach the same lesson: in Taiwan, once a name is written on official documents, it carries weight, and changing it comes at a price. Therefore, that cheaper path—adding an alias for NT$1,300—is actually a systemic compromise. It says, "That 'Kevin' assigned to you in childhood doesn't need to be changed; we will let it coexist with your transliterated name on the same page."
+A passport's foreign name and a national ID's Chinese name are two independent tracks: the former is "limited to one occurrence," while the latter is "limited to three changes on the grounds listed above." But both tracks teach the same lesson: in Taiwan, once a name is written on official documents, it carries weight, and changing it comes at a price. Therefore, that cheaper path—adding an alias for NT$1,300—is actually a systemic compromise. It says, "That 'Kevin' assigned to you in childhood doesn't need to be changed; we will let it coexist with your transliterated name on the same page."
 
 ## Kolas's Father's Japanese Name: Indigenous People Named Three Times
 
@@ -350,9 +350,9 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^28]: [Bureau of Consular Affairs, MOFA: Passport Foreign-Language Alias Rules](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Article 14-1 rules for foreign-language aliases, including “a second foreign-language alias may not be added again,” “after the change, the original foreign-language name shall be listed as an alias,” and practical SOP details such as the NT$1,300 application fee, standard 10 working days, and rush processing in three working days.
 
-[^29]: [_Liberty Times_: Four-year follow-up on the Salmon Chaos](https://news.ltn.com.tw/news/life/breakingnews/3469721) — _Liberty Times_ follow-up on the 331 people who changed their names during the 2021 Salmon Chaos, revealing that four years later 80% had changed back to their original names, 20% still carried salmon names, and name-change records remain permanently in household registration files.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Four years later, Taichung reported that about 80% of the 50 people whose changes it handled had applied to change back. About 20% still had “Salmon” in their names.
 
-[^30]: [Wikipedia: Salmon Chaos](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Entry recording the famous line from Chang Wan-yi, director of the Ministry of the Interior’s Department of Household Registration, “Once you use up your name-change quota, you really will be true to the name ‘salmon,’” as well as the legal basis in Article 9 of the Name Act limiting name changes to three times.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — The Interior Ministry joked on Facebook that anyone who used up their quota might be stuck with “Salmon”.
 
 [^31]: [Wikipedia: Kōminka Movement](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Entry recording key data on _soshi-kaimei_: its start on 1940/2/11, about 1% of people having changed their names by the end of 1941, and 126,000 name changes from 1940 to 1943 (2.06% of the total population at the time), as well as the institutional difference between Taiwan’s “permit system” and Korea’s “voluntary reporting but exclusion of refusers from food rations.”
 
@@ -369,3 +369,5 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Records the 2015 University of Hong Kong Social Sciences Research Centre survey by Bacon-Shone, Bolton, and Luke: “25.8% of Hongkongers have English given names as part of their legal names; a further 38.3% of Hongkongers go by English given names even though those are not part of their legal names,” providing the sharp comparative anchor figure of 64.1%.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Hong Kong identity card documentation recording the colonial institutional roots that allow English names to enter legal identity cards in Hong Kong (English was the only official language before 1974), forming an institutional contrast with Taiwan, where English names remain classroom nicknames and cannot enter the national ID card.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Article 9 of the Name Act limits changes of given name to three when the grounds are a vulgar or indecent meaning, an excessively long transliteration or a special reason.

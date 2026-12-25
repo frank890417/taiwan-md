@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -209,9 +209,9 @@ NT$0 extra | Cupo de cambio de nombre | Limitado a una vez; se bloquea tras el u
 Fuente: Reglamentos de Aplicación de la Ley de Pasaportes, art. 14-1 (Alias extranjero) y evaluación de costes prácticos[^22][^28]
 ```
 
-La sociedad taiwanesa ya dio una muestra de lo que implica cambiar de nombre en 2021. Ese año, un restaurante de sushi lanzó una promoción para que quienes cambiaran su nombre a «Salmón» (_鮭魚_) comieran salmón gratis; 331 personas acudieron a las oficinas de registro civil para cambiar su nombre, un evento conocido históricamente como la «Rebelión del Salmón»[^29]. La respuesta de Chang Wan-yi, directora de la Administración de Registro Civil del Ministerio del Interior, se convirtió en una frase célebre: «**Una vez agotado el cupo de cambio de nombre, te quedarás con un nombre que es literalmente "salmón" (un juego de palabras con "irreal/absurdo")**»[^30]. Según el artículo 9 de la 《Ley de Nombres》, cada persona puede cambiar su nombre tres veces en la vida. Un seguimiento realizado cuatro años después reveló que, de esos 331 «salmones», el **80% ya había vuelto a su nombre original, mientras que el 20% seguía viviendo con el nombre de salmón**; los registros de los nombres cambiados permanecen para siempre en los archivos del registro civil[^29].
+La sociedad taiwanesa ya dio una muestra de lo que implica cambiar de nombre en 2021. Ese año, un restaurante de sushi lanzó una promoción para que quienes cambiaran su nombre a «Salmón» (_鮭魚_) comieran salmón gratis; 331 personas acudieron a las oficinas de registro civil para cambiar su nombre, un evento conocido históricamente como la «Rebelión del Salmón»[^29]. El Ministerio del Interior bromeó en Facebook con que, agotado el cupo, uno podía quedarse con «Salmón»[^30]. El artículo 9 de la ley de nombres permite hasta tres cambios de nombre de pila por un significado vulgar o indecoroso, una transcripción demasiado larga o un motivo especial[^39]. Cuatro años después, Taichung informó de que cerca del 80 % de las 50 personas registradas allí había solicitado recuperar su nombre anterior. Alrededor del 20 % aún llevaba «salmón» en el nombre[^29].
 
-El nombre extranjero del pasaporte y el nombre en chino del documento de identidad son dos líneas independientes: la primera está «limitada a una vez» y la segunda «limitada a tres veces». Pero ambas enseñan lo mismo: en Taiwán, una vez que un nombre se escribe en un documento oficial, adquiere peso, y cambiarlo tiene un precio. Por eso, esa vía más barata de añadir un alias por NT$1,300 es, en realidad, una especie de compromiso del sistema. Te dice: «Ese Kevin que te asignaron en la infancia no tiene por qué ser cambiado; permitiremos que coexista con tu nombre romanizado en la misma página».
+El nombre extranjero del pasaporte y el nombre en chino del documento de identidad son dos líneas independientes: la primera está «limitada a una vez» y la segunda «limitada a tres veces por los motivos citados». Pero ambas enseñan lo mismo: en Taiwán, una vez que un nombre se escribe en un documento oficial, adquiere peso, y cambiarlo tiene un precio. Por eso, esa vía más barata de añadir un alias por NT$1,300 es, en realidad, una especie de compromiso del sistema. Te dice: «Ese Kevin que te asignaron en la infancia no tiene por qué ser cambiado; permitiremos que coexista con tu nombre romanizado en la misma página».
 
 ## El nombre japonés del padre de Kolas: los pueblos indígenas fueron nombrados tres veces
 
@@ -350,9 +350,9 @@ _(Las imágenes de hero y escenas se incorporarán en la fase 4 de tejido mediá
 
 [^28]: [Oficina de Asuntos Consulares: reglas sobre alias extranjeros en el pasaporte](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Reglas del artículo 14-1 de las Reglas de Aplicación de la Ley de Pasaportes sobre alias extranjero (_Foreign Alias_), incluyendo “no podrá añadirse un segundo alias extranjero”, “después del cambio, el nombre extranjero original deberá figurar como alias”, “tasa de solicitud NT$1.300, trámite normal 10 días hábiles, urgente 3 días hábiles”.
 
-[^29]: [Liberty Times: seguimiento a cuatro años de la rebelión del salmón](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Seguimiento de _Liberty Times_ a los 331 participantes que cambiaron su nombre durante la rebelión del salmón de 2021. Revela que 80% ya volvió a su nombre original, 20% sigue llevando “salmón” en el nombre, y los registros de cambio quedan para siempre en los archivos del registro civil.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Cuatro años después, Taichung informó de que cerca del 80 % de las 50 personas registradas allí había solicitado recuperar su nombre anterior. Alrededor del 20 % aún llevaba «salmón» en el nombre.
 
-[^30]: [Wikipedia: rebelión del salmón](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — La entrada registra la frase de Chang Wan-yi, directora del Departamento de Registro Civil del Ministerio del Interior: “Una vez agotado el cupo de cambio de nombre, de verdad harás honor al nombre ‘salmón’”, así como la base legal del artículo 9 de la Ley de Nombres, que limita los cambios a tres veces.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — El Ministerio del Interior bromeó en Facebook con que, agotado el cupo, uno podía quedarse con «Salmón».
 
 [^31]: [Wikipedia: movimiento de japonización](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — La entrada registra el inicio del _sōshi-kaimei_ el 11 de febrero de 1940, que a fines de 1941 alrededor de 1% había cambiado de nombre, y que entre 1940 y 1943 el acumulado fue de 126.000 personas, 2,06% de la población. También documenta la diferencia institucional entre el “sistema de permiso” de Taiwán y la “declaración voluntaria” de Corea, con exclusión de raciones para quienes se negaban.
 
@@ -369,3 +369,5 @@ _(Las imágenes de hero y escenas se incorporarán en la fase 4 de tejido mediá
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Registra la encuesta de Bacon-Shone, Bolton y Luke de 2015, del Centro de Investigación en Ciencias Sociales de la Universidad de Hong Kong: 25,8% de los hongkoneses tienen nombres ingleses como parte de su nombre legal, y otro 38,3% usa nombres ingleses aunque no sean parte de su nombre legal. Aporta la cifra ancla de 64,1% para el contraste con Taiwán.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Documenta la raíz institucional colonial por la cual los nombres ingleses pueden entrar en la cédula de identidad de Hong Kong (el inglés fue la única lengua oficial antes de 1974), formando un contraste institucional con Taiwán, donde el nombre inglés sigue siendo un apodo de aula y no entra en la cédula.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — El artículo 9 de la ley de nombres permite hasta tres cambios de nombre de pila por un significado vulgar o indecoroso, una transcripción demasiado larga o un motivo especial.

@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -209,9 +209,9 @@ NT$0 thêm | Hạn mức đổi tên cả đời | Chỉ một lần, dùng hế
 Nguồn: Chi tiết thực thi Điều lệ hộ chiếu Điều 14-1 (biệt danh ngoại văn) và đánh giá chi phí thực tế[^22][^28]
 ```
 
-Việc đổi tên, xã hội Đài Loan đã minh họa một lần năm 2021. Khi đó cửa hàng sushi khuyến mãi cho người đổi tên «Cá hồi» ăn miễn phí cá hồi, 331 người đến văn phòng hộ tịch đổi tên, sử gọi là «Loạn cá hồi»[^29]. Trưởng cục Hộ tịch Bộ Nội vụ Trương Hoàn Nghi phản hồi sau đó thành câu nói kinh điển: «**Một khi dùng hết hạn mức đổi tên, thì thực sự 'xứng danh cá hồi' rồi**»[^30]. Theo 《Điều lệ tên》 Điều 9, mỗi người cả đời có thể đổi tên 3 lần. Theo dõi sau 4 năm, trong 331 «cá hồi» có **80% đã đổi về tên gốc, 20% vẫn mang tên cá hồi sống ngày ngày**, hồ sơ tên đã đổi được lưu vĩnh viễn trong lưu trữ hộ tịch[^29].
+Việc đổi tên, xã hội Đài Loan đã minh họa một lần năm 2021. Khi đó cửa hàng sushi khuyến mãi cho người đổi tên «Cá hồi» ăn miễn phí cá hồi, 331 người đến văn phòng hộ tịch đổi tên, sử gọi là «Loạn cá hồi»[^29]. Bộ Nội chính nói vui trên Facebook rằng ai dùng hết lượt đổi tên có thể phải giữ tên “cá hồi”[^30]. Điều 9 Luật Họ tên cho phép đổi tên tối đa ba lần vì nghĩa thô tục hoặc khiếm nhã, phiên âm quá dài hoặc lý do đặc biệt[^39]. Bốn năm sau, chính quyền Đài Trung cho biết trong 50 người đổi tên tại thành phố, khoảng 80% đã xin đổi lại tên cũ và khoảng 20% vẫn mang tên “cá hồi”[^29].
 
-Tên ngoại văn hộ chiếu và tên tiếng Trung chứng minh nhân dân là hai đường line độc lập, trước «chỉ một lần», sau «chỉ ba lần». Nhưng hai đường line dạy điều giống nhau: ở Đài Loan, tên viết lên văn kiện chính thức thì có trọng lượng, quay đầu đổi phải trả giá. Vậy con đường rẻ hơn đó, thêm ký biệt danh NT$1,300, thực ra là một sự thỏa hiệp thể chế. Nó nói: «Kevin được phân công thời thơ ấu không cần đổi tên, chúng tôi để nó cùng tồn tại với tên phiên âm trên cùng một trang».
+Tên ngoại văn hộ chiếu và tên tiếng Trung chứng minh nhân dân là hai đường line độc lập, trước «chỉ một lần», sau «tối đa ba lần với các lý do trên». Nhưng hai đường line dạy điều giống nhau: ở Đài Loan, tên viết lên văn kiện chính thức thì có trọng lượng, quay đầu đổi phải trả giá. Vậy con đường rẻ hơn đó, thêm ký biệt danh NT$1,300, thực ra là một sự thỏa hiệp thể chế. Nó nói: «Kevin được phân công thời thơ ấu không cần đổi tên, chúng tôi để nó cùng tồn tại với tên phiên âm trên cùng một trang».
 
 ## Tên Nhật của cha Kolas: Người bản địa bị đặt tên ba lần
 
@@ -224,6 +224,7 @@ Chủ thể hành động: Đế quốc Nhật | Chủ thể hành động: Chí
 Mức độ bắt buộc: Chế độ cho phép 2.06% đổi | Mức độ bắt buộc: Hạn chế 3 tháng 100% | Mức độ bắt buộc: Tự nguyện, trung tâm tiếng Anh cho trẻ mặc định
 Vị trí tên: Hộ tịch pháp lệnh | Vị trí tên: Hộ tịch pháp lệnh | Vị trí tên: Luôn luôn biệt danh lớp học
 Bãi bỏ: 1945/12/15 thay đổi lại | Bãi bỏ: Từ 1995 trở đi có thể khôi phục tên truyền thống | Chưa bao giờ bãi bỏ
+Nguồn: Tư liệu về chính sách đổi tên thời Nhật và năm 1946[^33][^34]
 ```
 
 Ngày 11 tháng 2 năm 1940 (ngày Lịch Vàng thứ 2600 của Đế quốc), Công xứ Đài Loan phát hành Chỉ thị Công xứ số 19 sửa đổi 〈Quy tắc Đăng ký Hộ〉, khởi động "Tạo tên sắc lệnh". Bài viết điều kiện 〈Phong trào Nhật hoá dân chúng〉trên Wikipedia sắp xếp số liệu: "Cuối năm 1941, trong tổng dân số, số người đổi họ tên khoảng 1%. Từ năm 1940 đến 1943, số người thay đổi họ tên tính được khoảng 126,000 người. Với tổng dân số Đài Loan khoảng 6.13 triệu vào năm 1943, số người thay đổi họ tên chiếm khoảng **2.06%** tổng số dân"[^31]. So sánh với số liệu Triều Tiên cùng thời, Phó chủ biên bộ phận văn hóa của tờ Sản Kinh Tân Văn Nhật Bản Kita Yoshiyoshi sắp xếp là "Triều Tiên, **8 phần** của 'Tạo tên sắc lệnh' Đài Loan, **vài phần của 'Thay tên'**"[^32]. Đài Loan 2%, Triều Tiên 80%, khác biệt không ở ý chí, ở thiết kế thể chế. Đài Loan là "chế độ cho phép + kiểm tra điều kiện" (phải là gia đình dùng tiếng Nhật thường xuyên + khí chất Nhật hoá), Triều Tiên là "tự nguyện nộp đơn nhưng những người từ chối bị loại khỏi phân bổ lương thực, chức vụ công, bị ưu tiên trưng định lao động bắt buộc"[^31].
@@ -242,6 +243,7 @@ Phong trào đặt lại tên từ những năm 1980 khởi động, mỗi vài 
 2001 | Có thể song song romanization La-tinh | Chữ Hán + La-tinh dùng kết hợp
 2003 | Tên truyền thống + họ Hán đều có thể thêm romanization La-tinh | Làn sóng nới lỏng thứ ba
 2024/5/14 | Có thể chỉ ghi tên tộc (thuần La-tinh) | Viện Lập pháp ba lần đọc thông qua sửa đổi 〈Luật Tên〉
+Nguồn: Các lần sửa Luật Họ tên và phong trào lấy lại tên của người bản địa[^1][^2][^35]
 ```
 
 Ngày 14 tháng 5 năm 2024, Viện Lập pháp ba lần đọc thông qua sửa đổi 〈Luật Tên〉, cho phép người bản địa chỉ ghi tên tộc (thuần La-tinh) trên giấy tờ tùy thân, không phải thêm chữ Hán[^35]. Cùng năm, Kolas Yotaka dựa theo luật mới trở thành **người đầu tiên ở Đài Loan có giấy tờ tùy thân hoàn toàn không có chữ Hán**[^1]. Cô khi phỏng vấn China Times năm 2018 đã nói về cái tên của mình: "**Yotaka là tên Nhật của cha**", con chim đêm, きよたか[^2]. Tên tộc Kolas Yotaka của một con gái Amis, mang đậu của cha cô được đăng ký trong hộ tịch thời kỳ Nhật hoá dân chúng. Ba tầng lịch sử đặt tên chồng lên cùng một giấy tờ tùy thân: tên Nhật trị → tên đồng hóa → đặt lại tên.
@@ -348,9 +350,9 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^28]: [Bộ Ngoại giao Sở Lãnh sự: Quy định bí danh ngoài hộ chiếu](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Luật Hộ chiếu điều 14-1 quy định bí danh ngoài (Foreign Alias), bao gồm "Sau thay đổi tên ngoài ban đầu sẽ được liệt kê là bí danh" "không được thêm bí danh ngoài lần thứ hai" "phí xin NT$1,300, thường 10 ngày làm việc, tăng tốc 3 ngày" SOP vận hành thực tế.
 
-[^29]: [Tờ Tự Do: Cuồng nạn Cá hồi 4 năm theo dõi báo cáo](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Tờ Tự Do theo dõi 331 người đổi tên Cuồng nạn Cá hồi tình trạng sau bốn năm, tiết lộ 80% đã đổi lại tên gốc, 20% vẫn mang tên cá hồi, bản ghi tên đổi sẽ luôn được bảo lưu trong tệp đăng ký hộ tịch hậu kỳ.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Bốn năm sau, chính quyền Đài Trung cho biết trong 50 người đổi tên tại thành phố, khoảng 80% đã xin đổi lại tên cũ và khoảng 20% vẫn mang tên “cá hồi”.
 
-[^30]: [Wikipedia: Cuồng nạn Cá hồi](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Tiêu đề Cuồng nạn Cá hồi ghi lại câu nói kinh điển Trưởng phòng Nội vụ Hộ tịch Trương Uyển Tự "một khi dùng hết hạn mức thay đổi tên, sẽ thực sự tên thực chứ không phải cá hồi 'nhân tính'", cũng như Luật Tên điều 9 thay đổi tên giới hạn 3 lần pháp luật gốc.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Bộ Nội chính nói vui trên Facebook rằng ai dùng hết lượt đổi tên có thể phải giữ tên “cá hồi”.
 
 [^31]: [Wikipedia: Phong trào Nhật hoá dân chúng](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Tiêu đề Phong trào Nhật hoá dân chúng ghi lại Tạo tên sắc lệnh ngày 11 tháng 2 năm 1940 bắt đầu, cuối năm 1941 đổi họ tên khoảng 1%, năm 1940-1943 tích luỹ 126,000 người (chiếm dân số thời 2.06%) số liệu chính yếu, cũng như Đài Loan "chế độ cho phép" so với Triều Tiên "tự nguyện nộp đơn nhưng người từ chối bị loại khỏi phân bổ lương thực" khác biệt thể chế.
 
@@ -367,3 +369,5 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 [^37]: [Wikipedia: Tên người Hồng Kông](https://en.wikipedia.org/wiki/Hongkonger_name) — Trung tâm Nghiên cứu Khoa học Xã hội Đại học Hồng Kông Bacon-Shone, Bolton, Luke năm 2015 phóng vấn ghi lại "25.8% người Hồng Kông có tên Anh văn được ghi tên pháp lệnh; thêm 38.3% mặc dù tên pháp lệnh không có tên Anh văn nhưng dùng tiếng Anh hàng ngày", cung cấp số liệu neo Đài Loan đối lập sắc nét 64.1%.
 
 [^38]: [Wikipedia: Giấy tờ tùy thân Hồng Kông](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Giấy tờ tùy thân Hồng Kông tài liệu chế độ ghi lại tên Anh văn Hồng Kông có thể vào giấy tờ tùy thân pháp lệnh gốc gốc lịch sử thực dân (tiếng Anh trước năm 1974 là ngôn ngữ chính thức duy nhất), và Đài Loan "tên Anh văn luôn luôn là biệt danh lớp học, vào không được giấy tờ tùy thân" hình thành đối lập thể chế tầng.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Điều 9 Luật Họ tên cho phép đổi tên tối đa ba lần vì nghĩa thô tục hoặc khiếm nhã, phiên âm quá dài hoặc lý do đặc biệt.

@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -207,9 +207,9 @@ NT$0 supplémentaire | Quota de changement de nom à vie | Limité à une fois, 
 Source : Article 14-1 du Règlement d'application de la Loi sur les passeports (alias en langue étrangère) et évaluation pratique des coûts[^22][^28]
 ```
 
-En 2021, la société taïwanaise a fourni une démonstration grandeur nature du changement de nom. Cette année-là, une promotion d'un restaurant de sushis offrant des sushis gratuits à quiconque changerait son nom pour « Saumon » a conduit 331 personnes au bureau d'état civil, épisode resté dans les annales sous le nom de « chaos du saumon »[^29]. La réponse de la directrice du Département des affaires civiles du ministère de l'Intérieur, Chang Wan-yi, est devenue une phrase culte : « **Une fois le quota de changement de nom épuisé, c'est vraiment le « saumon » qui vous colle à la peau ** »[^30]. Selon l'article 9 de la Loi sur les noms, chaque personne peut changer de nom trois fois dans sa vie. Quatre ans plus tard, sur les 331 « saumons », **80 % avaient déjà repris leur nom d'origine, 20 % continuaient de vivre sous le nom de Saumon**, les noms modifiés restant à jamais consignés dans les archives de l'état civil[^29].
+En 2021, la société taïwanaise a fourni une démonstration grandeur nature du changement de nom. Cette année-là, une promotion d'un restaurant de sushis offrant des sushis gratuits à quiconque changerait son nom pour « Saumon » a conduit 331 personnes au bureau d'état civil, épisode resté dans les annales sous le nom de « chaos du saumon »[^29]. Le ministère de l’Intérieur a plaisanté sur Facebook sur le risque de rester « Saumon » une fois le quota épuisé[^30]. L’article 9 de la loi sur les noms limite à trois les changements de prénom motivés par un sens vulgaire ou indécent, une transcription trop longue ou un motif particulier[^39]. Quatre ans après, Taichung a indiqué que sur les 50 personnes enregistrées dans la ville, environ 80 % avaient demandé à reprendre leur ancien prénom. Environ 20 % portaient encore le mot « saumon »[^29].
 
-Le nom en langue étrangère du passeport et le nom chinois de la carte d'identité sont deux pistes indépendantes : la première « limitée à une fois », la seconde « limitée à trois fois ». Mais toutes deux enseignent la même leçon : à Taïwan, un nom inscrit sur un document officiel acquiert du poids, et le modifier a un coût. C'est pourquoi cette voie moins onéreuse, l'ajout d'un alias pour NT$1,300, constitue en réalité un compromis institutionnel. Elle dit : « Ce Kevin qu'on vous a assigné dans l'enfance n'a pas besoin d'être changé, nous permettons qu'il coexiste sur la même page que le nom en translittération. »
+Le nom en langue étrangère du passeport et le nom chinois de la carte d'identité sont deux pistes indépendantes : la première « limitée à une fois », la seconde « limitée à trois fois pour les motifs cités ». Mais toutes deux enseignent la même leçon : à Taïwan, un nom inscrit sur un document officiel acquiert du poids, et le modifier a un coût. C'est pourquoi cette voie moins onéreuse, l'ajout d'un alias pour NT$1,300, constitue en réalité un compromis institutionnel. Elle dit : « Ce Kevin qu'on vous a assigné dans l'enfance n'a pas besoin d'être changé, nous permettons qu'il coexiste sur la même page que le nom en translittération. »
 
 ## Le nom japonais du père de Kolas : les Autochtones nommés trois fois
 
@@ -348,9 +348,9 @@ _(Images de héros et de scène à intégrer lors de l'étape 4 de tissage médi
 
 [^28]: [Bureau des affaires consulaires du ministère des Affaires étrangères : règles sur les alias en langue étrangère du passeport](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Règles de l'article 14-1 des Règles d'application de la Loi sur les passeports relatives à l'alias en langue étrangère (_Foreign Alias_), avec les dispositions « aucun second alias en langue étrangère ne pourra être ajouté », « après modification, l'ancien nom en langue étrangère doit être inscrit comme alias », et les procédures pratiques : frais de NT$1 300, 10 jours ouvrés en ordinaire, 3 jours en accéléré.
 
-[^29]: [_Liberty Times_ : suivi du chaos du saumon quatre ans plus tard](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Reportage de suivi sur les 331 personnes ayant changé de nom lors du chaos du saumon de 2021 : quatre ans plus tard, 80 % ont repris leur nom d'origine, 20 % vivent encore avec un nom de saumon, et les enregistrements de changement de nom restent à jamais dans les archives de l'état civil.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Quatre ans après, Taichung a indiqué que sur les 50 personnes enregistrées dans la ville, environ 80 % avaient demandé à reprendre leur ancien prénom. Environ 20 % portaient encore le mot « saumon ».
 
-[^30]: [Wikipédia : chaos du saumon](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Entrée documentant la formule de Chang Wan-yi, directrice du département de l'état civil au ministère de l'Intérieur, « Une fois le quota de changements de nom épuisé, on devient vraiment un “saumon” de nom et de fait », ainsi que la base juridique de l'article 9 de la Loi sur les noms, qui limite les changements de nom à trois fois.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Le ministère de l’Intérieur a plaisanté sur Facebook sur le risque de rester « Saumon » une fois le quota épuisé.
 
 [^31]: [Wikipédia : mouvement de japonisation](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Entrée documentant le début de la politique de création de noms de clan et changement de noms le 1940/2/11, environ 1 % de changements de nom à la fin de 1941, 126 000 personnes de 1940 à 1943 (2,06 % de la population totale de l'époque), ainsi que la différence institutionnelle entre le « système d'autorisation » de Taïwan et la « déclaration volontaire mais exclusion des rations alimentaires en cas de refus » en Corée.
 
@@ -367,3 +367,5 @@ _(Images de héros et de scène à intégrer lors de l'étape 4 de tissage médi
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Enquête Bacon-Shone, Bolton, Luke menée en 2015 par le Centre de recherche en sciences sociales de l'université de Hong Kong : « 25.8% of Hongkongers have English given names as part of their legal names; a further 38.3% of Hongkongers go by English given names even though those are not part of their legal names », fournissant le chiffre de comparaison décisif de 64,1 %.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Documentation sur le système de carte d'identité hongkongais, montrant les racines coloniales du statut permettant au nom anglais d'entrer dans la carte d'identité légale (l'anglais étant l'unique langue officielle avant 1974), en contraste institutionnel avec Taïwan où le nom anglais reste toujours un surnom de classe et n'entre pas sur la carte d'identité.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — L’article 9 de la loi sur les noms limite à trois les changements de prénom motivés par un sens vulgaire ou indécent, une transcription trop longue ou un motif particulier.
