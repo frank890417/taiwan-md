@@ -248,7 +248,14 @@
   "ashari": {
     "gloss": "Généreux, franc ou direct",
     "glossHash": "7710e671bacb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「阿莎力」 (franc et généreux) est l’un des glissements de sens les plus intéressants parmi les emprunts japonais de Taïwan : d’un adjectif japonais pour la nourriture (léger) → à un adjectif taïwanais pour le caractère (franc et généreux). Ce glissement reflète une culture qui tient pour une qualité le fait d’être 「不拖泥帶水」 (sans détours). Il est plus fréquent dans le centre et le sud de Taïwan que dans le nord, et compte parmi les mots caractéristiques de la langue parlée de Taïwan.",
+    "origin": "「阿莎力」 vient du japonais 「あっさり」 (assari), qui signifie léger, sans détours, net et décidé. Le taïwanais l’a emprunté par le son sous la forme 「阿莎力」 (a-sha-li), et le sens est passé de « léger, simple » à 「爽快、大方、不計較」 (franc, généreux, pas regardant), surtout pour le caractère de quelqu’un qui agit avec décision et sans bavardage. La Chine n’a pas de mot équivalent ; elle décrit des idées proches par des mots chinois comme 「爽快」 (franc), 「大方」 (généreux) et 「豪氣」 (magnanime).",
+    "taiwan_path": "Pendant la période coloniale japonaise, le mot est entré dans le taïwanais parlé par le japonais quotidien : la prononciation de 「あっさり」 (assari) s’est adaptée en 「阿莎力」. Il est resté en usage après la guerre, surtout pour louer quelqu’un qui règle les choses avec décision sans s’arrêter aux détails : « c’est quelqu’un de très 阿莎力, qui ne chipote jamais ». Il décrit aussi le fait d’inviter avec largesse ou d’agir sans tergiverser.",
+    "china_path": "「あっさり」 n’a pas été emprunté en Chine ; les idées proches s’y expriment par des mots locaux comme 「爽快」 (qui accepte sans hésiter), 「大方」 (pas avare) et 「豪氣」 (large, qui ne compte pas).",
+    "fork_cause": "Cas typique des emprunts japonais dans la langue parlée de Taïwan. 「あっさり」 signifiait à l’origine 「清淡不濃膩」 (léger, pas lourd) ; à Taïwan, le sens a glissé du goût des aliments au caractère et à la manière d’agir.",
+    "exceptions": "À l’écrit soigné, on n’emploie pas 「阿莎力」, mais 「爽快」 (franc), 「大方」 (généreux) ou 「直爽」 (direct). Il est très courant à l’oral et dans les textes légers, surtout dans le sud de Taïwan.",
+    "textHash": "c60e4dd2654d"
   },
   "awesome": {
     "gloss": "Impressionnant ou génial.",
@@ -305,7 +312,13 @@
   "bandaid": {
     "gloss": "adhesive bandage",
     "glossHash": "629de7d952ed",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Un Taïwanais qui demande 「有沒有 OK 繃」 (avez-vous des pansements ?) dans une pharmacie de Chine n’obtiendra qu’un regard perplexe. Et inversement.",
+    "origin": "Taïwan dit 「OK繃」 (pansement, nom de marque) ; la Chine dit 「創口貼」 ou 「創可貼」 (pansement).",
+    "taiwan_path": "Le 「OK繃」 (pansement) de Taïwan vient de l’adaptation locale de la marque Band-Aid ; c’est devenu un nom commun, affiché ainsi dans les pharmacies et les supérettes.",
+    "china_path": "La Chine dit 「創口貼」 (pansement, forme officielle) ou 「創可貼」 (nom commercial de Band-Aid en Chine) ; 「OK繃」 n’y est presque jamais employé.",
+    "fork_cause": "Deux chemins face à un nom de marque : Taïwan a gardé la marque venue par le japonais, OK 繃, la Chine a choisi un nom descriptif, 「創口貼」 (timbre pour plaie).",
+    "textHash": "ec39e554f73d"
   },
   "bandwidth": {
     "gloss": "Bande passante (Taïwan : 「頻寬」)",
@@ -463,7 +476,14 @@
   "buluo-ke": {
     "gloss": "blogueur",
     "glossHash": "6bdabc1f0ec6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「部落客」 (blogueur) face à 「博主」 (blogueur) est l’un des cas les plus typiques du vocabulaire internet propre à Taïwan : lire 「博主」 dans un article est un signe presque certain d’origine chinoise. Attention : 「網紅」 (internet celebrity, célébrité du web) est désormais très employé à Taïwan et a pris en partie la place de 「部落客」.",
+    "origin": "La traduction de 「blogger」 s’est faite séparément à Taïwan et en Chine au milieu des années 2000. Taïwan a réuni 「部落」 (tribu, communauté ; tribe/community) et 「客」 (visiteur, personne), en soulignant l’idée du blog comme communauté en ligne ; 「部落客」 veut dire « celui qui écrit dans la tribu du web (le blog) ». La Chine a réuni 「博」 (abréviation de 博客, 「博客」 étant la transcription de blog) et 「主」 (maître), en soulignant le statut de maître de l’espace.",
+    "taiwan_path": "En 2003-2005, l’essor de Wretch (無名小站) a provoqué à Taïwan une croissance explosive de la culture du blog. 「部落格」 (blog) s’est généralisé comme traduction courante, d’où est sorti naturellement 「部落客」 (blogueur) pour celui qui écrit. Vers 2005, le ministère de l’Éducation a confirmé 「部落格/部落客」 comme traductions de référence. Avec l’essor des réseaux sociaux, 「部落格」 recule, mais 「部落客」 reste employé pour un type de 「內容創作者」 (créateur de contenu).",
+    "china_path": "La Chine a d’abord traduit blog par 「博客」 (transcription du son) et appelé 「博主」 (blogueur) celui qui l’écrit. Ensuite 「博客」 a reculé, et 「博主」 s’est étendu aux créateurs de contenu de toutes les plateformes (Weibo, WeChat, etc.), avec un sens plus large que le 「部落客」 de Taïwan.",
+    "fork_cause": "À l’arrivée de la culture du blog, Taïwan et la Chine ont traduit presque en même temps, mais par des chemins tout à fait différents : Taïwan a choisi le sens (tribu, communauté), la Chine le son (博客). La divergence reste nette aujourd’hui.",
+    "exceptions": "「YouTuber」, 「Podcaster」 et 「網紅」 (célébrité du web) sont aussi très employés à Taïwan ; 「部落客」 désigne aujourd’hui précisément celui qui crée surtout sur un blog de textes longs, à la différence des 「網紅」 des réseaux sociaux.",
+    "textHash": "6ac6a9f0c926"
   },
   "byte": {
     "gloss": "byte",
@@ -509,7 +529,13 @@
   "channel-pathway": {
     "gloss": "Canal ou voie",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, 「溝通渠道」 (canal de communication) donne souvent l’impression d’un usage de Chine. 2026-12-13, la tournée de repérage du vocabulaire venu de Chine (issue #2315) a ajouté des preuves et corrigé deux affirmations. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「渠道」 (canal, voie) du signe 「陸」 (Chine), la définit comme 「比喻門路；途徑」 (au figuré, voie ou moyen d’accès) et donne pour Taïwan 『管道』 ; l’entrée 「管道」 (canal, voie) porte 「臺」 (Taïwan), avec pour la Chine 『渠道』. Dans le tableau comparatif des mots courants de Taïwan et de Chine du 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan), le mot de Taïwan est 「管道」, celui de Chine 「渠道」. L’ancienne phrase 「渠道在台灣僅指實體水渠」 (à Taïwan, 渠道 ne désigne que des canaux d’eau réels) contredisait la base terminologique de l’Académie nationale de recherche en éducation, qui donne en gestion 「channel｜通路；渠道」 et en mathématiques 「canal｜渠道；管道」 ; elle a été réécrite. Les fiches de cette base ne portent pas d’année ; elles prouvent seulement que les termes validés à Taïwan comprennent cette traduction. L’ancienne phrase « certains médias de Taïwan commencent aussi à employer 渠道 au sens abstrait » a été supprimée : aucun texte citable de médias de Taïwan n’a été trouvé, et rien ne permet de prouver 「開始出現」 (que cela commence à apparaître). Le communiqué du gouvernement de Hong Kong du 2023-01-18 emploie 「渠道」 au sens abstrait (« des canaux tels que réseaux sociaux, vidéos courtes, spots, entretiens avec des experts et actions de promotion ») ; le 「渠道」 abstrait n’est donc pas propre à la Chine, il est aussi courant à Hong Kong et Macao et relève de cette origine. Une recherche de 「渠道」 dans la base des lois de Taïwan donne 29 résultats ; les 20 premiers sont des normes d’installations d’égouts, la loi sur la pollution de l’eau, le règlement d’application de la loi sur l’eau et d’autres textes, tous au sens concret d’hydraulique et de drainage (les 9 derniers n’ont pas été ouverts un par un). Note sur les preuves : pour le fork_type A (héritage japonais), aucun appui dans une source japonaise n’a été trouvé ; 渠道 est un mot du chinois ancien. Rien n’est changé pour l’instant, dans l’attente d’une révision.",
+    "origin": "Taïwan dit 「管道」 (canal) : canal de communication, canal de vente ; la Chine dit 「渠道」 (canal) : canal de communication, canal de vente.",
+    "taiwan_path": "Dans la langue courante de Taïwan, 「管道」 désigne une voie abstraite, comme dans 「透過管道聯繫」 (prendre contact par un canal) ou 「行銷管道」 (canal de marketing). 「渠道」 y désigne le plus souvent un canal d’eau réel ; le sens abstrait se rencontre parfois dans les termes savants et les textes économiques : la base terminologique de l’Académie nationale de recherche en éducation de Taïwan donne en gestion 「channel｜通路；渠道」.",
+    "china_path": "En Chine, 「渠道」 s’emploie largement au sens abstrait : 「銷售渠道」 (canal de vente), 「信息渠道」 (canal d’information) et 「溝通渠道」 (canal de communication) sont tous courants.",
+    "fork_cause": "Taïwan et la Chine n’emploient pas au même degré le sens abstrait de 「渠道」. L’entrée 「渠道」 du 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) présente le sens abstrait comme une extension propre à la Chine, pour la voie par laquelle un travail avance ou une information arrive ; la Chine l’emploie beaucoup, tandis qu’au quotidien Taïwan dit plutôt 管道 ou 通路.",
+    "textHash": "fe2eff54fd09"
   },
   "chu-fang-jian": {
     "gloss": "Une ordonnance médicale",
@@ -525,7 +551,13 @@
   "chu-kong": {
     "gloss": "Écran tactile",
     "glossHash": "d23ac1a9a0e8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L’industrie taïwanaise des dalles tactiles a été un maillon important de la chaîne mondiale ; des entreprises comme TPK (宸鴻光電) ont fourni le verre tactile de l’iPhone, rôle clé de la technologie taïwanaise à l’époque des téléphones intelligents.",
+    "origin": "Taïwan décrit la technologie touchscreen par 「觸控」 (commande par le toucher), la Chine emploie surtout 「觸摸屏」 (écran tactile) ; 「觸控 vs 觸摸」 (commander ou toucher) est une différence typique du vocabulaire technique entre Taïwan et la Chine.",
+    "taiwan_path": "Portée par des fabricants comme TPK (宸鴻光電), la technologie tactile de Taïwan a été la première source mondiale de dalles tactiles ; 「觸控螢幕」 (écran tactile) et 「觸控板」 (pavé tactile) sont des mots courants.",
+    "china_path": "En Chine, 「觸摸屏」 (écran tactile) est le terme dominant ; des termes comme 「電容屏」 (écran capacitif) et 「多點觸控」 (tactile multipoint) ressemblent à ceux de Taïwan, avec d’autres caractères.",
+    "fork_cause": "Le 「觸控」 de Taïwan insiste sur la fonction de commande et d’interaction, le 「觸摸屏」 de Chine sur les propriétés physiques de l’écran.",
+    "textHash": "a432aa547630"
   },
   "chui-feng-ji": {
     "gloss": "sèche-cheveux",
@@ -674,7 +706,13 @@
   "ding-cun": {
     "gloss": "dépôt à terme",
     "glossHash": "60dd055eee94",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dans un contexte de taux bas, le 「定存」 (dépôt à terme) passe à Taïwan pour le symbole d’une gestion prudente ; l’idée que 「放定存不如買股票」 (mieux vaut acheter des actions que de laisser son argent en dépôt) résume l’évolution de la culture financière du pays.",
+    "origin": "「定存」 est l’abréviation de 「定期存款」 (dépôt à terme) ; à Taïwan on dit toujours 「定存」 au quotidien, la Chine dit d’ordinaire 「定期存款」, et 「定存」 y existe aussi mais moins qu’à Taïwan.",
+    "taiwan_path": "À Taïwan, 「定存」 (dépôt à terme) est synonyme de placement prudent ; 「錢放定存」 (mettre son argent en dépôt) est la forme d’épargne dominante, surtout chez les aînés, et en période de taux bas la rémunération de ces dépôts est suivie de près par la presse économique.",
+    "china_path": "En Chine, le 「定期存款」 (dépôt à terme) est lui aussi une forme d’épargne répandue ; de nouveaux produits comme 「理財通」 (LiCaiTong) et les 「寶寶類產品」 (fonds monétaires en ligne) ont en partie pris la place des dépôts traditionnels.",
+    "fork_cause": "Taïwan a fixé l’abréviation 「定存」, la Chine a gardé la forme complète 「定期存款」.",
+    "textHash": "c88717903bfa"
   },
   "ditiezhan": {
     "gloss": "Station de métro",
@@ -803,7 +841,14 @@
   "folder": {
     "gloss": "dossier informatique",
     "glossHash": "fe36034bab6f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Sur le bureau, 「新增資料夾」 (nouveau dossier, Taïwan) face à 「新建文件夾」 (nouveau dossier, Chine). Les versions en chinois traditionnel de macOS et de Windows emploient 「資料夾」 (dossier), ce qui a fixé l’usage de Taïwan.",
+    "origin": "Contenant qui sert à organiser les fichiers dans un système d’exploitation.",
+    "taiwan_path": "Taïwan emploie 「資料夾」 (dossier) : 「資料」 (données) insiste sur le contenu enregistré (data), 「夾」 (pince, chemise) donne l’image concrète du classeur.",
+    "china_path": "La Chine emploie 「文件夾」 (dossier) : 「文件」 (document) désigne plus largement toutes sortes d’écrits, et 「夾」 donne la même image concrète.",
+    "fork_cause": "À Taïwan, 「資料」 correspond à data/files ; en Chine, 「文件」 à document/file : les préférences diffèrent.",
+    "exceptions": "Aucune.",
+    "textHash": "14017b060b66"
   },
   "foodie": {
     "gloss": "amateur de nourriture",
@@ -819,7 +864,14 @@
   "friend_circle": {
     "gloss": "Cercle social / Moments WeChat",
     "glossHash": "0401cc7fdebf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le deuxième message de l’auteur d’origine (OP) insiste : « Le mot 『朋友圈』 (cercle d’amis) est sorti de WeChat ; à Taïwan, ce qu’on dit, c’est 『社交圈』 et 『交際圈』 (cercle social). » La version chinoise de Facebook emploie 「動態」 (publications) et non 「朋友圈」, trace nette du choix de vocabulaire de chaque plateforme.",
+    "origin": "En Chine, 「朋友圈」 désignait à l’origine la fonction de publications de WeChat (Moments), avant de prendre le sens général de cercle social.",
+    "taiwan_path": "À Taïwan, on dit traditionnellement 「社交圈」, 「交際圈」 (cercle social) ou 「人脈圈」 (réseau de relations).",
+    "china_path": "WeChat a lancé en 2012 la fonction 「朋友圈」 (Moments), qui a peu à peu remplacé les expressions chinoises 「圈子」 (cercle) et 「人脈」 (relations).",
+    "fork_cause": "Diffusion du vocabulaire de la plateforme WeChat.",
+    "exceptions": "Pour décrire la fonction de WeChat elle-même, on peut garder 「朋友圈」 (nom propre).",
+    "textHash": "58f97616db0d"
   },
   "fu-jian": {
     "gloss": "rééducation / kinésithérapie",
@@ -858,7 +910,13 @@
   "gong-che-zhan": {
     "gloss": "Arrêt de bus",
     "glossHash": "3fbf8881b55d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les abribus de Taïwan affichent les horaires en temps réel ; 「等公車」 (attendre le bus) est une scène ordinaire des trajets quotidiens, et la transparence des informations du réseau de Taipei est compétitive parmi les grandes villes d’Asie.",
+    "origin": "Taïwan appelle l’autobus public 「公車」 (abréviation de 公共汽車) et l’arrêt 「公車站」 (arrêt de bus) ; la Chine dit 「公交車」 (bus) et 「公交站」 (arrêt de bus).",
+    "taiwan_path": "Le 「公車站」 (arrêt de bus) est un équipement de base des transports en commun de Taïwan ; relié ces dernières années aux stations YouBike, il est devenu un nœud multimodal, et son panneau affiche les horaires en temps réel.",
+    "china_path": "En Chine, le 「公交站」 (arrêt de bus) est la base des transports publics urbains ; les réseaux locaux, dans leur taille comme dans leur nom, reposent tous sur 「公交」 (transport public).",
+    "fork_cause": "La différence 「公車 vs 公交車」 (bus, à Taïwan et en Chine) se prolonge dans le nom des arrêts.",
+    "textHash": "96e094d7343e"
   },
   "gong-ting-hui": {
     "gloss": "Audience publique.",
@@ -967,7 +1025,13 @@
   "guo-dao": {
     "gloss": "Autoroute nationale",
     "glossHash": "afe4626b8730",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le réseau des 國道 de Taïwan est la grande artère entre le nord et le sud ; 「春節國道塞車」 (les bouchons du Nouvel An lunaire sur l’autoroute) est un rendez-vous annuel, et le mot 「國道」 (autoroute nationale) y équivaut désormais tout à fait à 「高速公路」 (autoroute).",
+    "origin": "À Taïwan, 「國道」 désigne précisément les autoroutes nationales (n° 1 à 8, etc.) ; en Chine, 「國道」 désigne les grandes routes nationales, pas forcément rapides : la différence est de fond.",
+    "taiwan_path": "Les autoroutes nationales de Taïwan sont gérées par la Direction des autoroutes ; la 「國道1號（中山高）」 (autoroute nationale 1, Sun Yat-sen) est l’axe nord-sud le plus important, et 「走國道」 (prendre l’autoroute) est une expression quotidienne des longs trajets.",
+    "china_path": "En Chine, 「國道」 désigne les grandes routes d’envergure nationale (comme la G104), y compris des tronçons non rapides ; seul 「高速公路」 désigne les autoroutes, à la différence de Taïwan.",
+    "fork_cause": "Même mot, portée différente : à Taïwan, 「國道」 = autoroute ; en Chine, 「國道」 = grande route nationale, pas forcément rapide.",
+    "textHash": "0e01a763d94f"
   },
   "hard_disk": {
     "gloss": "hard disk",
@@ -1005,7 +1069,13 @@
   "hong-bao": {
     "gloss": "enveloppe rouge",
     "glossHash": "e68a1ccdd646",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, le 「紅包行情」 (montant d’usage de l’enveloppe rouge) est une question de savoir-vivre importante ; l’inquiétude de savoir 「包多少才夠」 (combien mettre pour que cela suffise) résume la culture des mariages et montre le soin accordé aux relations humaines.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent), mais le contexte culturel du 「紅包」 (enveloppe rouge) à Taïwan se distingue nettement de l’usage numérique du 「微信紅包」 (enveloppe rouge WeChat) en Chine.",
+    "taiwan_path": "À Taïwan, le 「紅包」 (enveloppe rouge) est le cadeau traditionnel des mariages, des anniversaires et du Nouvel An ; 「包多少紅包」 (combien mettre dans l’enveloppe) est un calcul de politesse important, et le 「行情」 (montant convenable) est une notion de monnaie sociale propre à Taïwan.",
+    "china_path": "En Chine, outre le 「紅包」 (enveloppe rouge) matériel, le 「微信紅包」 (enveloppe rouge WeChat, lancé en 2014) a déclenché une révolution numérique, et 「搶紅包」 (attraper des enveloppes rouges) au Nouvel An lunaire est un phénomène culturel important ; Taïwan n’a pas de culture numérique de cette ampleur.",
+    "fork_cause": "Même mot, numérisation différente : la culture de l’enveloppe rouge WeChat est un phénomène que Taïwan n’a pas.",
+    "textHash": "987019d6c4f9"
   },
   "hong-lu-deng": {
     "gloss": "feu tricolore",
@@ -1056,12 +1126,24 @@
   "hui-lu": {
     "gloss": "taux de change",
     "glossHash": "c3a5968d330b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le taux de change du nouveau dollar taïwanais est un indicateur important de la compétitivité à l’exportation et des entrées de capitaux étrangers ; l’effet de 「台幣升值」 (l’appréciation du dollar taïwanais) sur les exportateurs est un sujet permanent de la presse économique.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent : 匯/汇) ; désigne le rapport d’échange entre monnaies.",
+    "taiwan_path": "À Taïwan, 「匯率」 (taux de change) concerne le cours du dollar taïwanais (TWD) face aux principales monnaies ; la banque centrale qui 「靜悄悄干預匯市」 (intervient discrètement sur le marché des changes) est un trait de la politique du pays, et l’économie tournée vers l’exportation fait du taux de change un indicateur financier majeur.",
+    "china_path": "En Chine, 「汇率」 (taux de change) concerne le cours du renminbi face au dollar américain et à d’autres monnaies ; la politique de change du renminbi est un outil macroéconomique important, différent du taux flottant de Taïwan.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; les politiques de change et le degré de contrôle diffèrent aussi entre Taïwan et la Chine.",
+    "textHash": "0be3e2bd7e5b"
   },
   "huo-che-zhan": {
     "gloss": "Gare ferroviaire",
     "glossHash": "b4c98b0a943f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les gares de Taïwan ne sont pas seulement des nœuds de transport, ce sont aussi des repères culturels ; le parvis de la gare principale de Taipei est un espace public de rassemblement important, où se retrouvent les jours de congé des gens de toutes origines.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent : 車/车), mais les gares de la compagnie ferroviaire TRA ont une place particulière dans la culture de Taïwan.",
+    "taiwan_path": "À Taïwan, les 「火車站」 (gares) sont gérées par la TRA (Chemins de fer de Taïwan) ; la gare principale de Taipei est le nœud de transport le plus important du pays, celles des comtés et des villes sont aussi des centres de la vie locale, et 「在火車站等」 (on se retrouve à la gare) est le rendez-vous classique.",
+    "china_path": "En Chine, la 「火车站」 (gare) est un nœud de transport urbain ; ces dernières années, les gares de trains à grande vitesse ont en partie pris la place des gares traditionnelles.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; à Taïwan, la valeur culturelle des gares de la TRA est étroitement liée à l’histoire ferroviaire de la période coloniale japonaise.",
+    "textHash": "72cac7c2bcc6"
   },
   "immediately": {
     "gloss": "immédiatement",
@@ -1144,7 +1226,13 @@
   "ji-zhen": {
     "gloss": "urgences",
     "glossHash": "14e406b23abb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L’engorgement des urgences est un problème de longue date du système de santé de Taïwan ; 「掛急診等很久」 (attendre très longtemps aux urgences) est une expérience partagée par tous, qui montre aussi le recours excessif aux urgences sous l’assurance maladie nationale.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent) ; 「急診」 (urgences) désigne les soins d’urgence.",
+    "taiwan_path": "Les urgences de Taïwan fonctionnent en principe 24 heures sur 24 et l’assurance maladie nationale en couvre les frais, mais leur engorgement reste un défi durable pour le système de santé.",
+    "china_path": "Les urgences en Chine fonctionnent de façon comparable ; les grands hôpitaux de premier rang connaissent le même engorgement, et l’assurance maladie prend en charge une partie des frais.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; les systèmes de santé étant différents, l’expérience des patients l’est aussi.",
+    "textHash": "aa6e135e5afe"
   },
   "jia-wa-wa-ji": {
     "gloss": "machine à pince",
@@ -1182,7 +1270,14 @@
   "jiche": {
     "gloss": "motorcycle or scooter",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taïwan compte plus de 14 millions de scooters et motos immatriculés, l’un des taux par millier d’habitants les plus élevés du monde. Le mot 「機車」 (scooter, moto) reflète le lien profond entre la société taïwanaise et ce véhicule, et compte parmi les héritages japonais les plus typiques du vocabulaire des transports. L’adjectif 「機車」 (exemple : 「他這個人很機車」, « ce type est pénible ») est une extension de sens propre à Taïwan, venue de la gêne que les scooters causent aux piétons ; elle est très employée par les jeunes.",
+    "origin": "À Taïwan, 「機車」 (scooter, moto) a deux origines superposées. La première est l’abréviation de 「機械車輛」 (véhicule mécanique) à la période coloniale japonaise : le japonais 「機動車」 (きどうしゃ) a évolué en 「機車」 dans la langue parlée de Taïwan, par opposition au japonais 「自動車」 (automobile). La seconde est le substrat taïwanais : 「機車」 (ki-tshia) y désigne encore aujourd’hui la motocyclette, avec une prononciation marquée par l’emprunt japonais. 「摩托車」 (moto), lui, transcrit l’anglais 「motor」 ; c’est la traduction standard adoptée en Chine après 1949.",
+    "taiwan_path": "Taïwan avait déjà des véhicules à moteur pendant la période coloniale japonaise (1895-1945), et le taïwanais parlé disait 「機車」. Après 1945, le mandarin a repris et fixé 「機車」. Taïwan est l’une des régions où la densité de scooters est la plus forte au monde, et les dérivés abondent : 「騎機車」 (rouler en scooter), 「機車族」 (les gens qui roulent en scooter), 「機車行」 (garage de scooters). Dans la langue parlée actuelle, 「機車」 est aussi un adjectif signifiant 「麻煩、難搞、不講理」 (pénible, difficile, déraisonnable), évolution de sens propre à Taïwan que la Chine ne connaît pas.",
+    "china_path": "Après 1949, la Chine a adopté les normes techniques soviétiques et 「摩托車」 (moto) est devenu la traduction officielle (le russe мотоциклет passe lui aussi par la transcription de motor). Depuis la diffusion des vélos électriques dans les années 2000, 「電動車」 (véhicule électrique) forme une nouvelle catégorie ; la Chine distingue strictement la moto (à moteur thermique) du deux-roues électrique (à batterie).",
+    "fork_cause": "Un substrat d’emprunts japonais, puis des normes linguistiques développées séparément à Taïwan et en Chine après la séparation politique, ont donné des vocabulaires tout à fait différents. Le 「機車」 de Taïwan garde l’héritage japonais ; le 「摩托車」 de Chine transcrit directement l’anglais.",
+    "exceptions": "Les textes de loi de Taïwan emploient parfois 「機器腳踏車」 (motocyclette, forme complète) ; à l’oral, on dit toujours 「機車」. Le sens adjectival de 「機車」 (pénible) n’existe qu’à l’oral à Taïwan et ne s’emploie pas dans un texte soigné.",
+    "textHash": "525d887efc27"
   },
   "jieyun": {
     "gloss": "metro / rapid transit system",
@@ -1233,7 +1328,13 @@
   "kua-nian": {
     "gloss": "passage au Nouvel An",
     "glossHash": "23ba451eb078",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le feu d’artifice du Nouvel An de Taipei 101 est la fête annuelle de Taïwan la plus visible à l’étranger ; il attire chaque année des centaines de milliers de personnes, est retransmis en direct dans le monde entier et compte parmi les symboles visuels majeurs des villes taïwanaises.",
+    "origin": "「跨年」 (passage à la nouvelle année) désigne les activités du passage d’une année à l’autre, en particulier la nuit du 31 décembre au 1er janvier ; c’est une fête moderne développée à Taïwan depuis les années 1990, dont le feu d’artifice de Taipei 101 est le plus célèbre.",
+    "taiwan_path": "À Taïwan, 「跨年」 (la nuit du Nouvel An) est devenue une grande fête moderne ; le feu d’artifice de Taipei 101 en est l’événement le plus connu à l’étranger, les 「跨年演唱會」 (concerts du Nouvel An) sont le grand rendez-vous annuel du spectacle, et 「去哪裡跨年」 (où passer le Nouvel An ?) est la question la plus discutée en fin d’année.",
+    "china_path": "Le mot 「跨年」 s’est aussi répandu en Chine ces dernières années, mais les fêtes varient selon les lieux ; 「元旦倒計時」 (compte à rebours du Nouvel An) et 「跨年晚會」 (gala du Nouvel An) sont des expressions courantes, et l’ampleur et la richesse des fêtes urbaines diffèrent de Taïwan.",
+    "fork_cause": "La culture du 「跨年」 à Taïwan est une invention locale de fête urbaine moderne ; le feu d’artifice de Taipei 101 en a fait un événement international retransmis dans le monde entier.",
+    "textHash": "166214d69831"
   },
   "lan-ya": {
     "gloss": "Bluetooth",
@@ -1319,7 +1420,14 @@
   "loading": {
     "gloss": "chargement",
     "glossHash": "92c816f71f7b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Sur une page web, 「載入中」 (chargement en cours, Taïwan) face à 「加載中」 (chargement en cours, Chine). Pour une image, 「載入失敗」 (échec du chargement, Taïwan) face à 「加載失敗」 (échec du chargement, Chine).",
+    "origin": "Action de lire des données ou un programme depuis un support de stockage vers la mémoire pour l’exécuter.",
+    "taiwan_path": "Taïwan emploie 「載入」 (charger) ; 「載」 a le sens de porter et de charger, et 「載入記憶體」 (charger en mémoire) est très clair.",
+    "china_path": "La Chine emploie 「加載」 (charger), au sens composé de 「添加＋載入」 (ajouter + charger) ; le mot vient du terme industriel 「加載」 (appliquer une charge).",
+    "fork_cause": "Choix différents lors de la traduction : Taïwan penche pour une description statique (載入), la Chine pour une action dynamique (加載).",
+    "exceptions": "Le 「loading 畫面」 (écran de chargement) des jeux se dit à Taïwan comme en Chine 「讀取中」 (lecture en cours) ou 「載入中」 (chargement en cours).",
+    "textHash": "5d62b0e6ccf5"
   },
   "login": {
     "gloss": "Connexion",
@@ -1336,7 +1444,14 @@
   "loop": {
     "gloss": "Loop",
     "glossHash": "0fffae628859",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "for 迴圈 et while 迴圈 (boucle for et boucle while) sont les termes courants de l’enseignement de la programmation à Taïwan ; la Chine dit for 循環 et while 循環.",
+    "origin": "Structure de contrôle qui s’exécute de façon répétée en programmation.",
+    "taiwan_path": "Taïwan emploie 「迴圈」 (boucle) ; 「迴」 a le sens de tourner et de revenir, et décrit de façon intuitive le trajet circulaire de l’exécution.",
+    "china_path": "La Chine emploie 「循環」 (cycle), plus général ; mais dans la langue courante 「循環」 désigne aussi toutes sortes de phénomènes cycliques, et le contexte est donc plus flou.",
+    "fork_cause": "Les manuels de programmation de Taïwan ont surtout été traduits de livres d’informatique anglais et japonais, et 「迴圈」 est plus précis ; la Chine a gardé le mot courant 「循環」.",
+    "exceptions": "Certains supports Python de Taïwan, sous l’influence de la Chine, emploient parfois 「循環」.",
+    "textHash": "be15cbad4f80"
   },
   "ma-la-guo": {
     "gloss": "fondue mala",
@@ -1374,7 +1489,13 @@
   "men-zhen": {
     "gloss": "Consultation externe",
     "glossHash": "5283ba03d773",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L’engorgement des consultations dans les grands hôpitaux de Taïwan est un problème de longue date ; le déséquilibre des soins par niveaux, « les grands hôpitaux font tout et les cabinets de quartier n’ont rien à faire », est un sujet important de la politique de santé.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent) ; 「門診」 (consultation externe) désigne les soins sans hospitalisation dans un hôpital ou un cabinet.",
+    "taiwan_path": "Taïwan dispose d’un système complet de consultations externes ; l’assurance maladie nationale en couvre la plus grande partie du coût. 「看門診」 (aller en consultation) est la façon la plus courante de voir un médecin, et l’engorgement des grands hôpitaux est la norme.",
+    "china_path": "Le système chinois est comparable ; dans les hôpitaux de premier rang, l’engorgement est grave, les créneaux sont rares et le phénomène de 「搶號」 (se battre pour un numéro de passage) est répandu.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; l’assurance maladie nationale de Taïwan rend la consultation externe plus accessible.",
+    "textHash": "f3b582f49871"
   },
   "metal-shed": {
     "gloss": "Abri en tôle",
@@ -1542,7 +1663,13 @@
   "pei-shen-tuan": {
     "gloss": "Jury ou jury citoyen",
     "glossHash": "3b4256937011",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La mise en place à Taïwan des 「國民法官」 (juges citoyens) est une avancée majeure de la réforme judiciaire ; elle a ouvert un large débat sur la culture civique, l’efficacité de la justice et l’équité de chaque affaire. C’est une divergence institutionnelle encore en cours.",
+    "origin": "Le 「陪審團」 (jury) a longtemps été débattu à Taïwan, qui a mis à l’essai en 2023 le système des 「國民法官」 (juges citoyens) : l’une des divergences juridiques actuelles les plus importantes entre Taïwan et la Chine. La Chine n’a pas de jury, mais un système de 「人民陪審員」 (assesseurs populaires).",
+    "taiwan_path": "Taïwan applique depuis 2023 le système des 「國民法官」 (juges citoyens, inspiré en partie du jury), qui fait participer de simples citoyens au jugement des crimes graves ; c’est une étape majeure de la réforme judiciaire, et le débat entre 「陪審團」 (jury) et 「國民法官」 se poursuit.",
+    "china_path": "La Chine n’a pas de jury à l’occidentale ; le système des 「人民陪審員」 (assesseurs populaires) fait participer de simples citoyens à certaines affaires, mais la décision reste aux juges professionnels.",
+    "fork_cause": "L’introduction des juges citoyens à Taïwan est une divergence judiciaire en cours : Taïwan s’oriente vers une participation partielle des citoyens aux procès.",
+    "textHash": "7275265c3726"
   },
   "performance_kpi": {
     "gloss": "performance ou indicateur de performance",
@@ -1664,7 +1791,14 @@
   "print": {
     "gloss": "Imprimer",
     "glossHash": "2159e12fdd4f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les versions taïwanaises de Windows et de macOS emploient 「列印」 (imprimer) ; les versions en chinois simplifié, 「打印」 (imprimer). C’est l’une des différences les plus visibles entre Taïwan et la Chine dans l’interface des systèmes d’exploitation.",
+    "origin": "「列印」 (imprimer) combine le japonais 「印刷（いんさつ）」 (impression) et l’idée de sortie d’une liste ; 「打印」 (imprimer) est une traduction mixte, par le son et le sens, de l’anglais print.",
+    "taiwan_path": "À Taïwan, 「列印」 (imprimer) est le mot courant pour sortir un document sur l’imprimante ; on le trouve dans l’interface de Windows adaptée à Taïwan.",
+    "china_path": "En Chine, 「打印」 (imprimer) est la norme : 打印機 (imprimante, printer), 打印店 (boutique de reprographie, copy shop).",
+    "fork_cause": "Stratégies différentes de localisation des logiciels ; Taïwan s’est appuyé sur les mots japonais.",
+    "exceptions": "Dans la langue courante de Taïwan, on dit parfois 『印一下』 (imprime-moi ça) plutôt que 『列印』 (imprimer).",
+    "textHash": "2733fa340890"
   },
   "probably": {
     "gloss": "Probably or approximately (probably)",
@@ -1785,12 +1919,25 @@
   "ren-gong-zhi-hui": {
     "gloss": "intelligence artificielle (IA)",
     "glossHash": "11193ac79073",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「人工智慧 vs 人工智能」 (intelligence artificielle, à Taïwan et en Chine) est le cas le plus représentatif des différences de vocabulaire technique, et un indice rapide pour reconnaître l’origine d’un article ; la différence s’étend à tous les mots construits sur 「智慧/智能」 (intelligence).",
+    "origin": "Taïwan désigne l’IA par 「人工智慧」 (sagesse artificielle), la Chine par 「人工智能」 (intelligence artificielle) ; 「智慧 vs 智能」 est l’une des différences les plus typiques entre les termes techniques de Taïwan et de Chine.",
+    "taiwan_path": "La politique taïwanaise de 「人工智慧」 (intelligence artificielle) a pour bannière 「AI Taiwan」 ; TSMC, Delta Electronics et d’autres entreprises investissent massivement dans le matériel d’IA, et 「台灣AI」 (l’IA de Taïwan) est devenu un signe important de la compétitivité technologique du pays.",
+    "china_path": "En Chine, la politique de 「人工智能」 (intelligence artificielle) s’organise autour du plan de développement de l’IA de nouvelle génération de 2017 ; Baidu, Alibaba, Tencent et d’autres investissent massivement dans la recherche, et 「AI強國」 (puissance de l’IA) est un objectif stratégique national.",
+    "fork_cause": "「智慧 vs 智能」 (intelligence) est la différence la plus typique entre les termes techniques de Taïwan et de Chine ; elle se prolonge dans 「智慧城市 vs 智能城市」 (ville intelligente), 「智慧手機 vs 智能手機」 (téléphone intelligent) et toute une série de mots.",
+    "textHash": "6d1f64b3f0b0"
   },
   "ren-she": {
     "gloss": "persona / character setting",
     "glossHash": "683cf04b6b37",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「人設」 (personnage public) est un cas typique du type E (divergence en cours) : un mot venu de Chine s’infiltre à Taïwan, mais de façon inégale. Il est répandu chez les jeunes et sur les réseaux ; les médias établis et la langue écrite restent prudents. Position de Taiwan.md : pour décrire le phénomène, on peut employer 「人設」 avec une explication ; dans les articles d’analyse, 「形象」 (image) est conseillé pour garder une langue écrite homogène.",
+    "origin": "「人設」 est l’abréviation de 「人物設定」 (fiche de personnage) et vient du vocabulaire du monde ACG (animation, jeux, romans légers), où il désigne la définition complète d’un personnage (caractère, apparence, passé). Vers 2015, les communautés en ligne chinoises l’ont fait passer du monde ACG au monde du spectacle, pour décrire l’image que les artistes et les personnalités construisent et entretiennent à dessein. 「人設崩塌」 (public persona collapse, effondrement de l’image publique) a été très fréquent dans le spectacle chinois entre 2016 et 2020 : la contradiction entre la conduite réelle d’un artiste et son image éclate au grand jour.",
+    "taiwan_path": "Le milieu ACG de Taïwan (animation, cosplay, romans légers) emploie 「人設」 depuis les années 2010, dans le même contexte que celui de Chine. Entre 2018 et 2020, quand beaucoup de jeunes de Taïwan se sont mis à suivre des contenus de divertissement chinois (Weibo, Bilibili), 「人設」 est apparu dans la presse du spectacle taïwanaise. Situation actuelle : le mot est courant chez les jeunes et sur les réseaux ; les médias traditionnels (中時, United Daily News, Liberty Times) préfèrent 「形象」 (image) ou 「人物設定」 (fiche de personnage). À Taïwan, 「人設」 reste moins fréquent que 「形象」 et en phase d’infiltration.",
+    "china_path": "Vers 2015, le mot a débordé du monde ACG vers celui du spectacle, puis s’est répandu de façon explosive en 2016-2017. Dans la presse du spectacle et sur les réseaux de Chine, 「人設」 domine totalement ; 「維持人設」 (entretenir son image), 「人設崩塌」 (effondrement de l’image) et 「打造人設」 (se construire une image) sont des associations figées. Le dictionnaire Xinhua (édition 2022) l’a enregistré comme mot nouveau.",
+    "fork_cause": "Effet de débordement de la culture internet chinoise. Les jeunes de Taïwan suivent des contenus de divertissement chinois et en rapportent naturellement le mot 「人設」. Mais l’usage n’est pas symétrique : les textes soignés préfèrent toujours le mot local habituel, 「形象」 (image).",
+    "exceptions": "Dans les articles de Taiwan.md : - textes légers sur le divertissement et la culture populaire → 「人設」 est possible (il est assez répandu) ; - analyses et critiques → préférer 「形象」 (image), 「人物設定」 (fiche de personnage) ou 「公眾形象」 (image publique) ; - description du contexte ACG → 「人設」 est le mot le plus précis, à conserver.",
+    "textHash": "0ec30e92b3e0"
   },
   "repost": {
     "gloss": "Repost or share",
@@ -1818,7 +1965,13 @@
   "rich-bumpkin": {
     "gloss": "Nouveau riche",
     "glossHash": "9ba92232cb26",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les Taïwanais connaissent 「土豪」 (nouveau riche tapageur) mais ne l’emploient pas eux-mêmes. Le taïwanais 「田僑仔」 (riche de ses terres) est même plus précis : un nouveau riche qui possède beaucoup de terrains.",
+    "origin": "En Chine, 「土豪」 désigne les riches qui étalent leur argent (autrefois péjoratif, aujourd’hui plaisant) ; Taïwan dit 「暴發戶」 (nouveau riche) ou, en taïwanais, 「田僑仔」 (riche de ses terres).",
+    "taiwan_path": "Taïwan dit 「暴發戶」 (nouveau riche, péjoratif) et, en taïwanais, 「田僑仔」 (propriétaire terrien qui étale sa richesse, plus neutre et plaisant) ; 「土豪」 s’emploie peu.",
+    "china_path": "En Chine, 「土豪」 est devenu à la mode après 2013 : 「土豪金」 (or de nouveau riche, la couleur dorée de l’iPhone), 「土豪我們做朋友吧」 (richard, soyons amis).",
+    "fork_cause": "L’internet chinois a redéfini un mot ancien (à l’origine, le potentat local) ; Taïwan a gardé l’usage traditionnel de 「暴發戶」.",
+    "textHash": "1ae99aef50c9"
   },
   "routine-trick": {
     "gloss": "moyen, ruse ou habitude",
@@ -1846,7 +1999,14 @@
   "sashimi": {
     "gloss": "Sashimi",
     "glossHash": "5431408f52d8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les menus des restaurants japonais de Taïwan écrivent presque toujours 「刺身」 (sashimi), tandis qu’au supermarché on voit souvent 「生魚片」 (tranches de poisson cru). Cela reflète la nuance entre la restauration soignée et la langue de tous les jours.",
+    "origin": "Du japonais 「刺身（さしみ）」 (sashimi) : poisson frais cru, coupé en fines tranches et mangé tel quel.",
+    "taiwan_path": "Taïwan emploie directement le mot japonais 「刺身」 (sashimi), signe de la profonde influence de la cuisine japonaise.",
+    "china_path": "La Chine dit plutôt 「生魚片」 (tranches de poisson cru, nom descriptif) ; ces dernières années, avec la diffusion de la cuisine japonaise, on y emploie aussi 「刺身」.",
+    "fork_cause": "Héritage japonais : on mangeait déjà du poisson cru à Taïwan pendant la période coloniale japonaise, et 「刺身」 est naturellement devenu le mot courant.",
+    "exceptions": "Les menus de Taïwan écrivent tantôt 「生魚片」, tantôt 「刺身」 ; les deux s’emploient indifféremment.",
+    "textHash": "f35c6534b2a5"
   },
   "saudi_arabia": {
     "gloss": "Arabie saoudite",
@@ -1897,7 +2057,14 @@
   "social-community": {
     "gloss": "Communauté ou réseaux sociaux",
     "glossHash": "09824de49217",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Réseaux sociaux : 社群媒體 (Taïwan) face à 社交媒體 (Chine). Communauté open source : 開源社群 (Taïwan) face à 開源社區 (Chine). Taïwan distingue strictement 「社區（地域）」 (communauté de quartier, territoire) et 「社群（興趣群體）」 (communauté d’intérêts).",
+    "origin": "Personnes réunies autour d’un intérêt commun ou sur une même plateforme.",
+    "taiwan_path": "Taïwan emploie 「社群」 (communauté) ; 「群」 (groupe) insiste sur le rassemblement de personnes, et 「社群媒體」 (réseaux sociaux) et 「社群軟體」 (applications sociales) sont les termes courants.",
+    "china_path": "La Chine emploie 「社區」 (communauté) ; 「區」 (zone) insiste sur le territoire ou le périmètre, comme dans 「開源社區」 (communauté open source) et 「微信社區」 (communauté WeChat).",
+    "fork_cause": "À l’essor des réseaux sociaux, Taïwan a choisi 「群」 (groupe), qui met en avant les liens entre personnes, et la Chine 「區」 (zone), qui met en avant l’espace.",
+    "exceptions": "À Taïwan, 「社區」 est la communauté où l’on habite (residential community), 「社群」 un groupe en ligne ou d’intérêts.",
+    "textHash": "6cb4e28e47e6"
   },
   "software": {
     "gloss": "logiciel",
@@ -1971,7 +2138,14 @@
   "stack": {
     "gloss": "pile",
     "glossHash": "6dbf125f67ce",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La call stack s’appelle 「呼叫堆疊」 (pile d’appels) à Taïwan et 「調用棧」 (pile d’appels) en Chine. Le nom chinois de Stack Overflow diffère lui aussi entre Taïwan et la Chine.",
+    "origin": "Structure de données où le dernier entré est le premier sorti (LIFO), ou pile d’appels (呼叫堆疊) pendant l’exécution d’un programme.",
+    "taiwan_path": "Taïwan emploie 「堆疊」 (empiler), qui décrit de façon intuitive des données superposées couche après couche.",
+    "china_path": "La Chine garde 「棧」 (pile), tiré de l’ancien 「棧道」 (passerelle sur supports) et étendu à une zone précise de la mémoire du programme.",
+    "fork_cause": "Taïwan a choisi la description intuitive ; la Chine a conservé l’emploi traditionnel du caractère ancien 「棧」.",
+    "exceptions": "À propos de la mémoire, on emploie parfois à Taïwan 「棧記憶體」 (mémoire de pile) face à 「堆積記憶體」 (mémoire de tas).",
+    "textHash": "3c98b42dc3ca"
   },
   "su-jiao-dai": {
     "gloss": "sac en plastique",
@@ -2034,7 +2208,13 @@
   "tanzania": {
     "gloss": "Tanzanie",
     "glossHash": "748c2a1e5870",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Exemple typique des différences de transcription des noms de pays africains entre Taïwan et la Chine. Le ministère des Affaires étrangères de Taïwan dispose d’un tableau complet de transcriptions pour les pays d’Afrique, qui diffère souvent de celui de la Chine.",
+    "origin": "Transcription de Tanzania. 「尚」 (shàng) et 「桑」 (sāng) sont deux choix de caractères pour la syllabe zan.",
+    "taiwan_path": "Taïwan emploie 「坦尚尼亞」 (Tanzanie), transcription officielle du ministère des Affaires étrangères.",
+    "china_path": "La Chine emploie 「坦桑尼亞」 (Tanzanie), transcription normalisée du ministère des Affaires étrangères de la République populaire ; 「桑」 est plus proche du son zan.",
+    "fork_cause": "Après l’indépendance de la Tanzanie en 1961, Taïwan et la Chine ont fixé chacun leurs règles de transcription, avec des caractères différents.",
+    "textHash": "4dd63a22b69c"
   },
   "taxi": {
     "gloss": "Taxi",
@@ -2075,12 +2255,25 @@
   "three-views": {
     "gloss": "Concepts ou valeurs",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, on comprend 「三觀崩塌」 (mes trois conceptions s’écroulent), mais on ne le dirait pas soi-même ; on dirait 「毀掉我的世界觀」 (ça détruit ma vision du monde) ou 「觀念崩壞」 (mes idées s’effondrent). 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) donne deux acceptions de 「三觀」 : la première, les contemplations de la vacuité, de l’illusoire et du milieu dans l’école bouddhique Tiantai ; la seconde, « nom collectif de 世界觀 (vision du monde), 價值觀 (valeurs) et 人生觀 (vision de la vie) », marquée 「陸」 (Chine), avec l’exemple 「此人三觀不正」 (cette personne a des valeurs douteuses). Le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) n’enregistre que le sens bouddhique. Le 2026-12-13, la tournée de repérage du vocabulaire venu de Chine (issue #2297) a relayé un message de Threads demandant 「三觀是支語吧」 (三觀 vient de Chine, non ?) (956 « j’aime » et 98 000 vues au moment de la lecture) ; son auteur racontait que, la première fois qu’il l’avait vu, dix ans plus tôt, il avait cru à un terme bouddhique, ce qui correspond exactement à la différence entre les deux dictionnaires : celui de Taïwan n’a que le sens bouddhique.",
+    "origin": "En Chine, 「三觀」 (les trois conceptions) réunit la vision du monde, la vision de la vie et les valeurs ; Taïwan n’emploie pas cette expression.",
+    "taiwan_path": "Taïwan dit 「觀念」 (idées), 「價值觀」 (valeurs) ou 「想法」 (façon de penser), sans regrouper les trois en 「三觀」. 「三觀不正」 (avoir des valeurs douteuses) paraîtrait étrange à Taïwan.",
+    "china_path": "En Chine, 「三觀」 est une expression quotidienne très fréquente : 「毀三觀」 (qui détruit les valeurs), 「三觀不合」 (valeurs incompatibles), 「三觀正」 (valeurs droites) ; elle remplace presque partout 「觀念」 (idées).",
+    "fork_cause": "Notion issue de l’éducation politique chinoise (philosophie marxiste), passée dans la langue de tous les jours.",
+    "textHash": "187a53d3a9e2"
   },
   "toilet_paper": {
     "gloss": "Papier toilette",
     "glossHash": "f41b35454e10",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, 「衛生紙」 (papier hygiénique) couvre le papier toilette et les mouchoirs en papier. En Chine, 「紙巾」 (serviette en papier) désigne plutôt les mouchoirs, et le papier toilette porte un autre nom. À vérifier quand on fait ses courses.",
+    "origin": "「衛生紙」 (papier hygiénique) insiste sur la fonction d’hygiène ; 「紙巾」 (serviette en papier) insiste sur la matière et la forme, du papier en forme de serviette.",
+    "taiwan_path": "Le terme 「衛生紙」 (papier hygiénique) a été introduit pendant la période coloniale japonaise ; après la guerre, il est devenu le nom général du papier toilette et inclut aussi les mouchoirs en papier.",
+    "china_path": "Emploie 「紙巾」 comme nom général des mouchoirs en papier ; le papier toilette s’appelle à part 「廁紙」 (papier de toilettes) ou 「草紙」 (familier).",
+    "fork_cause": "Héritage japonais (衛生 = hygiene, hygiène) et divergence des normes linguistiques.",
+    "exceptions": "À Taïwan, 「面紙」 (mouchoirs en papier) désigne précisément les mouchoirs en boîte distributrice, de type Kleenex.",
+    "textHash": "7754aeb0df39"
   },
   "tomato": {
     "gloss": "Tomate",
@@ -2153,12 +2346,24 @@
   "tutorial": {
     "gloss": "Tutoriel ou guide d'apprentissage.",
     "glossHash": "b2bb7ea91be8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Pour un Taïwanais, 「視頻教程」 (tutoriel vidéo) fait très chinois, car il cumule deux mots de Chine : 視頻 (vidéo) et 教程 (tutoriel). À Taïwan on dirait 「教學影片」 (vidéo pédagogique).",
+    "origin": "Taïwan dit 「教學」 (tutoriel, vidéo ou article) ; la Chine dit 「教程」 (tutoriel).",
+    "taiwan_path": "Taïwan dit 「教學影片」 (tutoriel vidéo), 「Python 教學」 (tutoriel Python), 「線上教學」 (enseignement en ligne) ; 「教程」 n’y est presque pas employé.",
+    "china_path": "La Chine dit 「教程」 (tutoriel), 「視頻教程」 (tutoriel vidéo), 「入門教程」 (tutoriel pour débutants) : c’est le nom courant des ressources d’apprentissage.",
+    "fork_cause": "Taïwan et la Chine préfèrent des traductions différentes de tutorial : Taïwan emploie 「教學」 (enseigner), de nature verbale, la Chine 「教程」 (cours), de nature nominale.",
+    "textHash": "ac621f3bad39"
   },
   "ultrasound": {
     "gloss": "échographie",
     "glossHash": "13eb578ebc63",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le B de 「B超」 (échographie en mode B) signifie Brightness mode (mode brillance), le mode d’imagerie par ultrasons le plus courant. À Taïwan, en entendant 「B超」, il faut en général un instant pour comprendre qu’il s’agit d’une échographie.",
+    "origin": "Taïwan dit 「超音波（檢查）」 (échographie) ; la Chine dit 「B超」 (abréviation d’ultrasons de type B). B超 est un mot quotidien du système de santé chinois, presque inusité à Taïwan.",
+    "taiwan_path": "Le système de santé de Taïwan emploie partout 「超音波」 (ultrasons, échographie) : 「腹部超音波」 (échographie abdominale), 「產科超音波」 (obstétricale), 「心臟超音波」 (échocardiographie) ; le public dit de même.",
+    "china_path": "La Chine abrège en 「B超」 (B-mode ultrasonography) ; les hôpitaux affichent souvent 「B超室」 (salle d’échographie) : c’est un terme médical très courant.",
+    "fork_cause": "Les systèmes de santé de Taïwan et de Chine ont créé chacun leur forme courte : Taïwan a pris le terme de physique 「超音波」 (ultrasons), la Chine l’abréviation du type technique, 「B超」.",
+    "textHash": "1826ebe8a926"
   },
   "usb_drive": {
     "gloss": "Clé USB",
@@ -2241,12 +2446,26 @@
   "wanglu": {
     "gloss": "internet ou réseau",
     "glossHash": "0b72bededd9e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「網路」 (réseau, internet) est l’un des mots propres à Taïwan les plus stables : très uniforme, du cours d’informatique à l’école primaire jusqu’à la presse technologique. Les jeunes consomment beaucoup de contenus chinois, mais l’emploi de 「網路」 reste assez stable. Attention : 「網絡」 (réseau) apparaît rarement seul à Taïwan ; on le voit surtout dans des contextes techniques précis (comme 「廣播網絡」, réseau de radiodiffusion) ou dans des citations d’articles de Chine.",
+    "origin": "「網路」 (réseau) est la traduction retenue par le ministère de l’Éducation de Taïwan dans les années 1990 pour l’enseignement de l’informatique ; elle vient de 「網絡」 et s’accorde aux habitudes du mandarin de Taïwan (路, chemin, est plus courant que 絡 pour parler de liaison). 「互聯網」 (Interconnected Network, internet) est la traduction officielle portée par le ministère de l’Industrie de l’information de Chine après le raccordement du pays à l’internet international en 1994 ; elle met en avant l’interconnexion technique.",
+    "taiwan_path": "Dans les années 1990, quand le ministère de l’Éducation a intégré l’informatique aux programmes, la traduction a été unifiée en 「網路」 (réseau). Les manuels officiels, les salles d’informatique et la culture BBS ont tous pris 「網路」 pour norme. Les communautés en ligne de Taïwan (PTT, etc.) ont poursuivi cet usage.",
+    "china_path": "En 1994, la Chine s’est officiellement raccordée au réseau international et a choisi 「互聯網」 (internet) comme traduction standard. Depuis les années 2010, 「網絡」 (réseau, pour toute structure en maillage) et 「互聯網」 coexistent : le second désigne précisément l’internet public, le premier couvre des emplois plus larges, comme les réseaux internes d’entreprise et les réseaux de télécommunication.",
+    "fork_cause": "Taïwan et la Chine ont bâti leurs infrastructures de réseau presque en même temps, mais leurs propres institutions linguistiques ont fixé la traduction : Taïwan a suivi la voie de 「路」 (chemin, liaison), la Chine celle de 「聯」 (relier, interconnexion).",
+    "exceptions": "Dans les documents techniques, 「網路拓撲」 (topologie de réseau) et 「網路架構」 (architecture de réseau) sont la norme ; mais en apprentissage profond, les échanges fréquents avec le monde universitaire chinois font coexister dans les universités de Taïwan 「神經網路」 et 「神經網絡」 (réseau de neurones). Il est conseillé d’unifier en 「神經網路」.",
+    "textHash": "c92f2fc3224d"
   },
   "wassi": {
     "gloss": "gaz (combustible)",
     "glossHash": "8b4ee844569b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「瓦斯」 (gaz) est l’un des emprunts japonais les mieux conservés de Taïwan et montre un emprunt en plusieurs couches : japonais, néerlandais, anglais. À Taïwan, lire 「煤氣」 (gaz) indique presque à coup sûr un texte venu de Chine. Attention : à Taïwan, 「瓦斯」 couvre à la fois le gaz naturel et le gaz liquéfié en bouteille (LPG), alors que la Chine distingue clairement 「天然氣」 (gaz naturel) et 「液化氣」 (gaz liquéfié).",
+    "origin": "「瓦斯」 (gaz) est l’écriture en caractères chinois du japonais 「ガス」 (gasu), qui vient lui-même du néerlandais 「gas」 (arrivé au Japon avec les études hollandaises). Taïwan a adopté le mot pendant la période coloniale japonaise et a continué de l’employer après 1945 ; c’est devenu un emprunt japonais en caractères propre à Taïwan. La Chine emploie 「煤氣」 (gaz de houille, à l’origine) ou 「天然氣」 (gaz extrait du sol), mots chinois créés sur place, sans passer par le japonais.",
+    "taiwan_path": "Pendant la période coloniale japonaise, les villes de Taïwan se sont équipées de conduites de gaz, que les autorités et la population appelaient 「ガス」 (gasu). Après la guerre, le mot s’est fixé en caractères sous la forme 「瓦斯」 et s’est étendu à tous les combustibles gazeux, comme le gaz naturel et le gaz en bouteille (LPG). 「瓦斯行」 (marchand de gaz), 「瓦斯爐」 (cuisinière à gaz) et 「瓦斯桶」 (bouteille de gaz) font partie du vocabulaire de base, en ville comme à la campagne.",
+    "china_path": "Les villes chinoises ont d’abord employé 「煤氣」 (gaz de houille) ; avec la diffusion du gaz naturel après les années 1980, 「天然氣」 (gaz naturel) est entré en usage. 「瓦斯」 n’est presque pas employé en Chine, sauf dans d’anciennes traductions ou certains documents techniques ; au quotidien, on dit toujours 「煤氣」 ou 「天然氣」.",
+    "fork_cause": "Le système d’emprunts japonais apporté par la domination coloniale a formé à Taïwan un substrat lexical particulier. 「瓦斯」 en est l’un des exemples les plus typiques : il garde toute la chaîne d’emprunt japonais → néerlandais → anglais.",
+    "exceptions": "Les documents techniques ou universitaires emploient parfois des termes spécialisés comme 「液化石油氣（LPG）」 (gaz de pétrole liquéfié) et 「天然氣（NG）」 (gaz naturel), mais dans la vie courante et les médias, 「瓦斯」 est la norme.",
+    "textHash": "24049dc8d02e"
   },
   "wax-apple": {
     "gloss": "Fruit de la passion (wax apple)",
@@ -2274,12 +2493,25 @@
   "window-gui": {
     "gloss": "fenêtre (interface graphique)",
     "glossHash": "8d6d980876ec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「視窗作業系統」 (système d’exploitation à fenêtres) est le nom courant de Windows à Taïwan. Fenêtre surgissante : 彈出視窗 (Taïwan) face à 彈窗 ou 彈出窗口 (Chine). Fenêtre en plein écran : 全螢幕視窗 (Taïwan) face à 全屏窗口 (Chine).",
+    "origin": "Zone rectangulaire que l’on peut manipuler indépendamment dans un système d’exploitation graphique.",
+    "taiwan_path": "Taïwan emploie 「視窗」 (fenêtre) ; 「視」 a le sens de voir et d’afficher, et décrit de façon imagée une fenêtre visible. La version en chinois traditionnel de Windows OS emploie ce mot.",
+    "china_path": "La Chine emploie 「窗口」 (fenêtre), plus proche du 「窗口」 (guichet) de la langue courante, comme celui d’une banque, et de sens plus large.",
+    "fork_cause": "La localisation de Windows a retenu 「視窗」 à Taïwan et 「窗口」 en Chine ; les deux se défendent, mais chacun est devenu la norme chez soi.",
+    "exceptions": "Le nom officiel de Microsoft Windows à Taïwan est justement 「視窗作業系統」 (système d’exploitation à fenêtres).",
+    "textHash": "7463c421ac3a"
   },
   "wu-xian-wang-lu": {
     "gloss": "réseau sans fil ou Wi-Fi",
     "glossHash": "6d6dda0beedb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La couverture en Wi-Fi gratuit des lieux publics de Taïwan est parmi les meilleures d’Asie ; 「找WiFi」 (chercher du wifi) est une pratique importante du tourisme et reflète la maturité de l’infrastructure numérique.",
+    "origin": "À Taïwan, 「無線網路」 (réseau sans fil) désigne en général le Wi-Fi et les réseaux de communication sans fil ; en Chine, 「无线网络」 (en caractères simplifiés) a le même sens. Les deux coexistent avec l’anglais 「Wi-Fi」.",
+    "taiwan_path": "Le 「無線網路」 (réseau sans fil) est très répandu à Taïwan : 「有沒有WiFi」 (y a-t-il du wifi ?) est la première question en arrivant quelque part, le gouvernement a développé le réseau gratuit 「iTaiwan」 dans les lieux publics, et 「無線網路」 est l’infrastructure de la vie numérique.",
+    "china_path": "En Chine, le 「无线网络」 (réseau sans fil) est tout aussi répandu, mais le cadre réglementaire diffère (pare-feu, besoin de VPN), si bien que l’expérience n’est pas la même qu’à Taïwan.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; le réseau sans fil est très répandu à Taïwan et en Chine, mais le cadre réglementaire diffère.",
+    "textHash": "66ee9f2e068a"
   },
   "xi-yi-ji": {
     "gloss": "Machine à laver",
@@ -2328,7 +2560,13 @@
   "xue-fen": {
     "gloss": "crédit académique",
     "glossHash": "ea4cacc56830",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, 「學分」 (crédit universitaire) a donné un emploi humoristique : 「這門課我修夠了」 (ce cours, j’en ai assez suivi) se dit d’une chose ou d’une personne que l’on connaît déjà par cœur. C’est un exemple typique de la culture étudiante qui passe dans la langue courante.",
+    "origin": "Mot du fonds chinois commun, identique à Taïwan et en Chine (seuls les caractères traditionnels ou simplifiés diffèrent) ; 「學分」 (crédit) désigne l’unité académique obtenue en suivant un cours.",
+    "taiwan_path": "Les universités de Taïwan ont un système de crédits complet ; 「修學分」 (suivre des crédits), 「補學分」 (rattraper des crédits) et 「被當掉的學分」 (crédits recalés) font partie du vocabulaire quotidien des étudiants, et 「學分」 a aussi donné une expression à la mode (「這個人我修夠了」, « cette personne, j’en ai fait le tour »).",
+    "china_path": "En Chine, le 「学分」 (crédit) est lui aussi l’unité centrale de l’enseignement universitaire ; le système du 「績點」 (moyenne générale, GPA) coexiste avec celui des crédits.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; le système de crédits est général dans l’enseignement supérieur de Taïwan et de Chine.",
+    "textHash": "e45bf921f7e7"
   },
   "ya-sui-qian": {
     "gloss": "argent du Nouvel An pour les enfants",
@@ -2355,7 +2593,14 @@
   "yansuan-fa": {
     "gloss": "Algorithme",
     "glossHash": "8b66a26c878b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「演算法 vs 算法」 (algorithme, à Taïwan et en Chine) est l’indice le plus direct pour distinguer l’origine taïwanaise ou chinoise d’un article sur l’IA ou l’informatique. Les médias technologiques de Taïwan (TechOrange 科技報橘, 數位時代, etc.) emploient tous 「演算法」. 「推薦演算法」 (algorithme de recommandation) et 「機器學習演算法」 (algorithme d’apprentissage automatique) sont les termes courants des discussions sur l’IA à Taïwan.",
+    "origin": "Les traductions chinoises d’algorithm (algorithme) reposent, à Taïwan comme en Chine, sur 「算」 (calculer), mais Taïwan ajoute 「演」 (dérouler, déduire) pour souligner le processus et forme 「演算法」 (méthode de calcul par déroulement), tandis que la Chine dit simplement 「算法」 (méthode de calcul), en deux caractères. Les deux traduisent le sens ; la différence est d’insister ou non sur l’aspect dynamique du 「演算過程」 (déroulement du calcul).",
+    "taiwan_path": "L’enseignement de l’informatique à Taïwan a fixé ses normes terminologiques à partir des années 1980, et 「演算法」 (algorithme) figure parmi les termes standard des cours universitaires. Dans les universités (Université nationale de Taïwan, Chiao Tung, Cheng Kung, etc.), cours, manuels et documents techniques emploient 「演算法」. Les médias et articles sur l’IA et l’apprentissage automatique suivent la même norme.",
+    "china_path": "L’enseignement de l’informatique en Chine emploie 「算法」 (algorithme), plus concis. Avec la vogue de l’apprentissage profond et de la recherche en IA (à partir des années 2010), 「算法」 est devenu extrêmement fréquent sur l’internet chinois (「推薦算法」 algorithme de recommandation, 「算法黑箱」 boîte noire algorithmique, 「算法歧視」 discrimination algorithmique, etc.).",
+    "fork_cause": "Taïwan tend à conserver entièrement l’idée de processus (le 「演」 de 演算), la Chine à faire concis (算法), ce qui reflète des styles différents dans la fixation des termes à Taïwan et en Chine.",
+    "exceptions": "En lisant à Taïwan des articles de recherche en IA ou des ouvrages chinois d’auteurs de Chine, on peut rencontrer 「算法」, mais les articles de Taiwan.md écrivent toujours 「演算法」.",
+    "textHash": "7e90ef17ae69"
   },
   "yao-kong-qi": {
     "gloss": "télécommande",
@@ -2393,17 +2638,36 @@
   "yi-yuan": {
     "gloss": "conseiller ou membre du conseil",
     "glossHash": "3685ec795bb7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les conseillers locaux de Taïwan sont un lien important entre les citoyens et les autorités ; les 「議員服務處」 (permanences des conseillers) sont présentes dans tous les quartiers, et 「陳情議員」 (adresser une requête à un conseiller) est une voie courante pour régler les problèmes locaux.",
+    "origin": "À Taïwan, 「議員」 (conseiller) désigne l’élu d’un conseil de comté ou de ville ; en Chine, les membres des organes législatifs locaux s’appellent 「人大代表」 (délégué de l’Assemblée populaire). Les systèmes politiques sont différents.",
+    "taiwan_path": "Les conseillers de comté et de ville de Taïwan sont élus au suffrage direct ; 「地方議員服務選民」 (les conseillers locaux sont au service des électeurs) est la base de la démocratie locale, et 「議員質詢」 (interpellation par les conseillers) comme 「議員關說」 (interventions de conseillers pour influencer un dossier) sont des expressions fréquentes de la culture politique.",
+    "china_path": "En Chine, les 「人大代表」 (délégués de l’Assemblée populaire) des comtés et des villes sont issus d’élections indirectes ; leur rôle politique diffère fondamentalement de celui des conseillers de Taïwan, élus directement.",
+    "fork_cause": "Les élus locaux au suffrage direct de la démocratie taïwanaise sont fondamentalement différents du système chinois des délégués de l’Assemblée populaire.",
+    "textHash": "5a6a7ef961b8"
   },
   "yingmu": {
     "gloss": "Un écran ou moniteur",
     "glossHash": "9ff314c6d33c",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「螢幕 vs 屏幕」 (écran, à Taïwan et en Chine) est un indice très fiable pour distinguer un article technique de Taïwan d’un article de Chine. Tous les grands médias technologiques de Taïwan (電腦玩物, T客邦, 數位時代, etc.) emploient 「螢幕」. Les textes officiels en chinois d’Apple à Taïwan emploient aussi 「螢幕」, ce qui renforce la norme taïwanaise.",
+    "origin": "Les traductions de l’écran d’ordinateur ou de télévision divergent nettement entre Taïwan et la Chine. Le 「螢幕」 de Taïwan prend 「螢」 (la lueur de la luciole) comme image de l’affichage lumineux et y ajoute 「幕」 (rideau, toile) pour la surface d’affichage. L’image est vive, et 「幕」 avait déjà une base à Taïwan avec 「銀幕」 (écran de cinéma). Le 「屏幕」 de Chine prend 「屏」 (paravent, cloison) pour décrire un objet plat en forme de panneau et y ajoute 「幕」, en insistant davantage sur la forme matérielle que sur la lumière.",
+    "taiwan_path": "Avec la diffusion des ordinateurs dans les années 1980, les manuels et les documents techniques de Taïwan ont fixé 「螢幕」 (écran) comme traduction courante. Le mot s’est ensuite étendu aux téléphones, aux tablettes et à tous les appareils d’affichage. Des dérivés comme 「解鎖螢幕」 (déverrouiller l’écran), 「螢幕截圖」 (capture d’écran) et 「螢幕保護程式」 (économiseur d’écran) partent tous de 「螢幕」.",
+    "china_path": "En Chine, 「屏幕」 (écran) s’emploie pour la télévision, l’ordinateur, le téléphone et tous les appareils d’affichage, et 「屏」 peut même former un mot seul (「大屏」 grand écran, 「主屏」 écran principal, 「副屏」 écran secondaire). Depuis la diffusion des téléphones intelligents dans les années 2010, 「屏幕」 est extrêmement fréquent sur l’internet chinois.",
+    "fork_cause": "Taïwan a pris 「螢」 (fluorescence, lueur), image poétique de la fonction d’affichage ; la Chine a pris 「屏」 (paravent, panneau), qui insiste sur la forme matérielle. Cela reflète des orientations esthétiques différentes dans la fixation des termes informatiques à Taïwan et en Chine.",
+    "exceptions": "「銀幕」 désigne précisément le grand écran de cinéma, contexte où l’on n’emploie pas 「螢幕」. L’interface en chinois des produits Apple à Taïwan emploie 「螢幕」, conformément à la norme taïwanaise.",
+    "textHash": "46688a11e73f"
   },
   "you-er-yuan": {
     "gloss": "jardin d'enfants",
     "glossHash": "901c8bee5ee7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La politique de la petite enfance à Taïwan pousse ces dernières années au développement d’établissements publics ; 「搶公幼名額」 (se battre pour une place dans le public) est une angoisse partagée des jeunes parents et montre l’importance accordée à l’égalité des ressources éducatives dans un contexte de faible natalité.",
+    "origin": "À Taïwan, 「幼兒園」 (école maternelle) est le terme unifié depuis la loi de 2012 sur l’éducation et l’accueil des jeunes enfants, qui a réuni l’ancien 「幼稚園」 (jardin d’enfants, éducation préscolaire) et le 「托兒所」 (crèche, garde) ; la Chine écrit 「幼儿园」 (en caractères simplifiés).",
+    "taiwan_path": "Les écoles maternelles de Taïwan accueillent les enfants de 2 à 6 ans ; le gouvernement développe les établissements publics, et 「就讀公幼還是私幼」 (public ou privé ?) est une décision importante pour les familles.",
+    "china_path": "En Chine, la 「幼儿园」 (école maternelle) accueille les enfants de 3 à 6 ans ; la compétition pour le 「幼升小」 (passage de la maternelle au primaire) est très vive dans les grandes villes.",
+    "fork_cause": "Depuis l’unification légale de 2012, Taïwan emploie partout 「幼兒園」 à la place de l’ancien 「幼稚園」.",
+    "textHash": "955ef8a1ac1f"
   },
   "you-tiao": {
     "gloss": "Bâtonnet de pâte frite",
@@ -2468,7 +2732,13 @@
   "zhen-tou": {
     "gloss": "Performance de procession cérémonielle taïwanaise",
     "glossHash": "17f1c7f90bc6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La culture du 陣頭 a trouvé une nouvelle vie dans la culture populaire actuelle ; le 「電音三太子」 (Troisième Prince électro) est devenu un symbole culturel du tourisme taïwanais et s’est produit sur des scènes internationales : un exemple représentatif de la modernisation de la culture traditionnelle.",
+    "origin": "「陣頭」 (zhentou) désigne les troupes qui se produisent dans les processions de la religion populaire de Taïwan ; il recouvre les Huit Généraux (八家將), la formation martiale Song Jiang (宋江陣), les danses du dragon et du lion, le Troisième Prince électro et d’autres formes. C’est une culture populaire nommée directement par un mot taïwanais.",
+    "taiwan_path": "Le zhentou est indispensable aux processions religieuses de Taïwan, et chaque type représente l’escorte d’une divinité et un sens culturel particuliers. Ces dernières années, le 「電音陣頭」 (zhentou électro) a marié la culture traditionnelle à la culture populaire moderne et suscité de larges débats.",
+    "china_path": "Le sud du Fujian et le Guangdong ont des spectacles populaires semblables, mais le mot 「陣頭」 est propre à Taïwan ; en Chine, les activités comparables s’appellent 「舞獅」 (danse du lion) ou 「遊神」 (procession de dieux), sans le terme général 「陣頭」.",
+    "fork_cause": "Mot du substrat taïwanais et notion centrale de la religion populaire de Taïwan, sans équivalent direct dans l’usage de Chine.",
+    "textHash": "f42425c8875d"
   },
   "zhen-zhu-nai-cha": {
     "gloss": "thé au lait aux perles (bubble tea)",
@@ -2599,7 +2869,13 @@
   "上下文視窗": {
     "gloss": "fenêtre de contexte",
     "glossHash": "933dd67ab4fd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Longueur de contenu qu’un modèle de langage peut lire en une fois, généralement comptée en tokens (token).",
+    "taiwan_path": "La documentation de Claude en chinois traditionnel écrit 「上下文視窗」 (fenêtre de contexte) ; celle de Google Cloud en chinois traditionnel écrit 「脈絡窗口」, et la même page contient aussi 「脈絡視窗」 (les deux : fenêtre de contexte). La base terminologique de l’Académie nationale de recherche en éducation de Taïwan n’enregistre pas encore ce mot.",
+    "china_path": "La documentation de Claude en chinois simplifié et les rapports de l’Académie chinoise des technologies de l’information et de la communication écrivent 「上下文窗口」 (fenêtre de contexte).",
+    "fork_cause": "En informatique, window se traduit 「視窗」 (fenêtre) à Taïwan et 「窗口」 (fenêtre) en Chine.",
+    "exceptions": "À Taïwan, la traduction n’est pas encore fixée ; la documentation de Google Cloud en chinois traditionnel écrit surtout 「脈絡窗口」 (fenêtre de contexte).",
+    "textHash": "28404a9548a6"
   },
   "上崗": {
     "gloss": "Commencer le travail",
@@ -2752,7 +3028,10 @@
   "中古屋": {
     "gloss": "maison d'occasion",
     "glossHash": "64d0298e9ad2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) note qu’à Taïwan on dit aussi 「二手屋」 (logement de seconde main) ; par ailleurs, 「中古屋」 (logement ancien) y a un emploi précis, 「完工領照超過三年的房屋」 (logement achevé et titulaire d’un permis depuis plus de trois ans). Comme 「二手房屋」 (logement de seconde main) et 「二手房東」 (locataire qui sous-loue) contiennent la chaîne 二手房, le convertisseur du site ne le remplace pas automatiquement.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) le définit comme un logement ayant déjà connu au moins une revente ; la Chine dit 「二手房」 ou 「二手樓」 (logement de seconde main), Taïwan 「二手屋」 ou 「中古屋」 (logement ancien). L’entrée taïwanaise donne en plus un sens précis de 「中古屋」 : logement achevé dont le permis d’occupation a été obtenu il y a plus de trois ans. Les articles immobiliers de Taïwan traitent ensemble les logements sur plan et les logements anciens.",
+    "textHash": "d5e3ae6beead"
   },
   "中國台灣": {
     "model": "gemma4:12b",
@@ -2866,7 +3145,11 @@
   "乘務員": {
     "gloss": "personnel de bord ou de service",
     "glossHash": "3c35c95c6e4e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Pour l’avion seul, voir l’entrée 〈空服員〉 (qui donne pour la Chine : 飛機乘務員) ; celle-ci porte sur le terme général lui-même. L’appellation employée dans le train à grande vitesse n’a été vue cette fois que dans un résumé de recherche, sans page source identifiable : elle n’est pas retenue. Note sur les preuves : aucune source n’a été trouvée sur l’existence d’un mot japonais de même forme ; une origine japonaise n’est pas exclue.",
+    "origin": "Le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) l’indique directement : « En Chine, désigne le personnel au service des passagers dans les trains, bateaux, avions, trolleybus et autobus. » En Chine, c’est un terme général commun à tous les transports ; Taïwan n’a pas ce terme et nomme selon le moyen de transport : 空服員 (personnel de cabine) dans l’avion, et 「車勤服務員」 (agent de service à bord) dans l’avis de recrutement des chemins de fer TRA, où 「乘務員」 (personnel de bord) n’apparaît nulle part.",
+    "fork_cause": "L’un couvre tous les transports par un seul terme, l’autre nomme selon le véhicule et l’exploitant : les mots ne se correspondent donc pas un à un.",
+    "textHash": "f293ca37cbf3"
   },
   "乙太網": {
     "gloss": "Ethernet",
@@ -3127,7 +3410,10 @@
   "仲介": {
     "gloss": "Agent immobilier ou intermédiaire.",
     "glossHash": "e78b0f195b51",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). L’exemple de 「中介」 dans le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) est « le marché immobilier étant très actif, la demande de 中介人員 augmente aussi » ; le dictionnaire de Taïwan emploie lui-même 「中介人員」 (personnel d’intermédiation) pour les agents immobiliers. 「中介」 peut donc désigner un agent immobilier à Taïwan, mais les textes de loi et l’usage disent 「仲介」. C’est pourquoi auto_convert est réglé sur false. Note sur les preuves : le texte de la loi chinoise sur la gestion immobilière urbaine, qui parlerait de 「房地產中介服務機構」 (agences de services immobiliers), n’a pas été ouvert cette fois et n’est pas cité ; le nom 「地產代理」 (agent immobilier) de Hong Kong et Macao n’est pas vérifié et n’est pas cité non plus ; rien ne permet de dater la divergence, l’évolution historique n’est donc pas classée. Le glossaire a aussi l’entrée 「中介軟體」, qui est middleware, avec un autre sens.",
+    "origin": "Métier qui consiste à mettre en relation acheteur et vendeur, à servir d’intermédiaire et à percevoir une commission. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「仲介」 (agent, courtage) du signe 「臺」 (Taïwan) et donne pour la Chine 『中介』 ; l’acception d’agence immobilière de 「中介」 (intermédiaire) porte 「陸」 (Chine), avec pour Taïwan 『仲介』. Les lois de Taïwan écrivent aussi 仲介 : l’article 4 du 《不動產經紀業管理條例》 (Règlement sur les agences immobilières) définit l’agence comme « la société ou le commerce qui, selon le présent règlement, exerce l’activité de 仲介 ou de vente pour le compte d’autrui », et 「仲介業務」 (activité de courtage) comme l’entremise ou la représentation dans la vente, l’échange et la location d’immeubles. À Taïwan, 「中介」 a aussi un sens général, « personne ou chose qui, placée entre deux ou plusieurs, peut servir de lien », et des mots comme 「中介軟體」 (middleware) y sont d’usage normal.",
+    "textHash": "329d6e17cb32"
   },
   "任務欄": {
     "gloss": "Taskbar (taskbar)",
@@ -3583,7 +3869,11 @@
   "優酪乳": {
     "gloss": "yaourt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, la tournée de repérage du vocabulaire venu de Chine (issue #2315) a ajouté des preuves et corrigé deux points. Il s’agit de produits laitiers fermentés (yogurt). Les autorités de Taïwan distinguent deux types : le guide de questions sur l’étiquetage alimentaire de l’Administration des aliments et des médicaments, Q39, indique que nommer 『○○優格』 (yaourt) un lait fermenté 『凝態』 (pris) ou 『○○優酪乳』 (yaourt à boire) un lait fermenté épais « ne pose pas de problème de légalité » ; autrement dit, pris correspond à 優格 et épais à 優酪乳. L’ancienne phrase 「優格是希臘式較濃」 (優格 est de style grec, plus épais) ne concordait pas avec ce classement et a été retirée. Les dictionnaires et le classement officiel divergent : le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) note à 「優格」 que l’on dit aussi 『酸凝酪』, et 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) indique à 「優格」 l’équivalent de Chine 『酸奶酪』 ; les dictionnaires traitent 優格 et 優酪乳 comme des synonymes, alors que l’étiquetage de Taïwan les sépare. Le 酸奶 de Chine couvre à la fois le 優酪乳 et le 優格 de Taïwan, et ne peut correspondre un à un à 「優格」. La norme nationale chinoise GB 19302-2010 emploie les noms officiels 「發酵乳」 (lait fermenté) et 「酸乳」 (lait acide), et non 「酸奶」 (yaourt). Note sur les preuves : pour l’ancienne phrase 「源自日語ヨーグルト」 (vient du japonais ヨーグルト), aucune source accessible n’a été trouvée ; l’entrée 「優酪乳」 de 《重編國語辭典修訂本》 indique seulement un emprunt à yogurt, sans passer par le japonais. La phrase a été supprimée ; le fork_type A reste inchangé en attendant une source.",
+    "taiwan_path": "Taïwan appelle le lait fermenté 「優酪乳」 (yaourt à boire).",
+    "china_path": "La Chine appelle le lait fermenté 「酸奶」 (yaourt), littéralement lait au goût acide.",
+    "textHash": "4a2cf58ee81d"
   },
   "優養化": {
     "gloss": "eutrophisation",
@@ -3785,7 +4075,10 @@
   "全壘打": {
     "gloss": "coup de circuit",
     "glossHash": "f45402a6da12",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le baseball japonais écrit 「本塁打」 (coup de circuit), même forme que le 「本壘打」 (coup de circuit) de Chine ; aucun document n’a encore été trouvé sur le lien entre les deux, le point reste à vérifier. 「紅不讓」 est une ancienne transcription taïwanaise de home run.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「本壘打」 (coup de circuit) comme usage de Chine ; il le définit comme la frappe, au baseball ou au softball, qui franchit la ligne du coup de circuit et permet de faire le tour de toutes les bases pour marquer, et précise qu’à Taïwan on dit 「紅不讓」 et 「全壘打」 (coup de circuit). L’entrée taïwanaise ajoute que 「紅不讓」 est aussi un usage de Taïwan. La presse sur la ligue professionnelle de Taïwan écrit toujours 「全壘打」.",
+    "textHash": "4f465bf6fe04"
   },
   "全家桶": {
     "gloss": "Suite logicielle ou forfait groupé.",
@@ -3838,7 +4131,10 @@
   "公事包": {
     "gloss": "mallette de travail",
     "glossHash": "868e143374f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À l’oral, on dit souvent aussi 「公文包」 (porte-documents) à Taïwan, mais à l’écrit soigné 「公事包」 (porte-documents) domine. Comme les deux sont en usage, le convertisseur du site ne les remplace pas automatiquement.",
+    "origin": "Sac à main pour documents, papeterie et objets semblables. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「公文包」 (porte-documents) comme usage de Chine et donne 「公事包」 (porte-documents) pour Taïwan ; la définition est la même, la différence est entre 「公文」 (documents officiels) et 「公事」 (affaires de travail). La rubrique bilingue du Liberty Times traduit nuclear briefcase par 「核子公事包」 (mallette nucléaire) et précise que briefcase se dit 「公事包」.",
+    "textHash": "a3e751509247"
   },
   "公交": {
     "gloss": "Bus (transport en commun).",
@@ -4029,7 +4325,10 @@
   "利多": {
     "gloss": "facteur haussier",
     "glossHash": "911afc64e3bc",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Pour l’inverse de 「利多」 (facteur haussier), Taïwan dit 「利空」 (facteur baissier) ; la Chine, outre 「利空」, dit 「利淡」 (facteur baissier). 「便利好用」 (pratique et facile à utiliser) contient la chaîne 利好 : le convertisseur du site ne le remplace pas automatiquement. Il reste à vérifier si le mot est entré dans le mandarin de Chine depuis Hong Kong et Macao.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「利好」 (facteur haussier) comme usage de Chine ; il le définit comme un terme boursier désignant les causes favorables à la hausse des cours et, par extension, une situation favorable au marché, et précise qu’à Taïwan on dit 「利多」, opposé à 「利空」. L’entrée de Chine oppose 「利好」 à 「利淡」, celle de Taïwan 「利多」 à 「利空」. La presse financière de Taïwan dit toujours 「利多」 à propos des thèmes boursiers.",
+    "textHash": "a8d39035c59d"
   },
   "利比裡亞": {
     "gloss": "Liberia",
@@ -4261,7 +4560,13 @@
   "包袱": {
     "gloss": "baluchon de tissu, fardeau au sens figuré ou gag comique",
     "glossHash": "86ea0a1f0f53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Mot mal jugé, désormais corrigé : en 2026-12, un message affirmait que « 『包袱』 (baluchon) est un mot de Chine, à Taïwan on dit 『行李』 (bagages) », et sa capture a recueilli plus de deux mille mentions « j’aime » sur Facebook (troisième tournée de repérage du vocabulaire venu de Chine, issue #2579). Vérification faite, l’affirmation ne tient pas. Le dictionnaire du ministère de l’Éducation de Taïwan enregistre les trois acceptions, et le communiqué du ministère de l’Environnement du 2026-12-13 s’intitule justement 「告別歷史包袱」 (en finir avec le poids de l’histoire). Le message a raison sur la préférence quotidienne : pour partir en voyage, on dit bien 「行李」 à Taïwan. Être peu employé au quotidien et être 「不是台灣的詞」 (un mot qui n’est pas de Taïwan) sont deux choses différentes.",
+    "origin": "Bagages enveloppés dans un tissu pour être transportés facilement ; on en trouve des exemples dans 《紅樓夢》 (Le Rêve dans le pavillon rouge) et 《老殘遊記》 (Les Pérégrinations de Lao Can). Par la suite, le mot a désigné un fardeau, et aussi l’effet comique dans le dialogue humoristique xiangsheng. Le 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan) enregistre les trois acceptions, avec les exemples 「收拾包袱起程吧」 (fais ton baluchon et en route) et 「傳統包袱、人情包袱」 (le poids de la tradition, le poids des obligations).",
+    "taiwan_path": "Pour ce que l’on emporte en voyage, Taïwan dit d’ordinaire 「行李」 (bagages). 「包袱」 s’emploie surtout au sens de fardeau, comme le poids de l’histoire ou des obligations ; 「收拾包袱」 (faire son baluchon) se comprend aussi.",
+    "china_path": "Les trois acceptions y existent également. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) note seulement que la Chine appelle aussi 「包袱皮兒」 le tissu qui sert à envelopper.",
+    "fork_cause": "Pas de divergence. La seule différence est que Taïwan emploie moins ce mot pour les bagages au quotidien.",
+    "textHash": "ae218af56d55"
   },
   "包郵": {
     "gloss": "frais de port inclus",
@@ -4447,7 +4752,10 @@
   "反聖嬰": {
     "gloss": "phénomène La Niña",
     "glossHash": "df6832481590",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La presse de Taïwan met souvent côte à côte 「反聖嬰」 (La Niña, littéralement « anti-El Niño ») et la transcription 「拉尼娜」 (La Niña). La transcription n’est pas une faute, mais dans le récit courant Taïwan préfère 「反聖嬰」. L’auteur de la chronique du United Daily News citée est un météorologue indépendant, et la phrase rapporte les propos de l’agence météorologique centrale.",
+    "origin": "Phénomène océanique et atmosphérique où la température de surface du Pacifique oriental baisse par rapport à la moyenne. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) explique que 「拉尼娜」 transcrit l’espagnol La Niña, nom donné par opposition à 「厄爾尼諾」 (El Niño), et le classe comme usage de Chine. Taïwan traduit par le sens : l’inverse de 「聖嬰」 (El Niño, littéralement « enfant saint ») s’y appelle 「反聖嬰」.",
+    "textHash": "1a243783851c"
   },
   "反鏈結": {
     "gloss": "anti-lien",
@@ -5062,7 +5370,10 @@
   "國中教育會考": {
     "gloss": "Examen d'entrée au lycée.",
     "glossHash": "9c5a2d049802",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315), de faible priorité. Cette entrée compare seulement deux systèmes : les organisateurs et la conception des examens diffèrent, ce ne sont pas deux noms pour la même chose. Note sur les preuves : la comparaison complète (qui organise l’examen, si les textes imposent un sujet unique) n’a pas été vérifiée point par point cette fois ; seuls l’organisateur et les titres des pages officielles sont cités ci-dessus. Aucun média de Taïwan employant 「中考」 (examen d’entrée au lycée) pour la fin du collège taïwanais n’a été trouvé ; 「中考」 n’est pas un nom de dispositif à Taïwan, mais cela signifie seulement qu’il est absent des pages officielles : on ne peut pas écrire 「台灣沒人說」 (personne ne le dit à Taïwan).",
+    "origin": "Ce sont deux examens différents. À Taïwan, le 「國中教育會考」 (examen général de fin de collège) est géré par un comité créé par le ministère de l’Éducation ; son règlement précise qu’il est créé « pour planifier, coordonner et exécuter les travaux du 國中教育會考 », et le site officiel s’intitule 「國中教育會考」. En Chine, 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque 「中考」 (examen d’entrée au lycée) du signe 「陸」 (Chine) et le définit comme « examen commun d’admission des diplômés du collège dans les lycées généraux ou les écoles professionnelles » ; le secrétariat général du ministère chinois de l’Éducation a publié le 2022-04-06 l’avis 《關於做好2022年中考命題工作的通知》 (sur l’élaboration des sujets du 中考 2022), et la même page parle de 「初中學業水平考試命題工作」 (élaboration des sujets de l’examen de niveau du collège) ; l’organisation revient aux provinces, par exemple 《做好2025年全省初中學業水平考試工作》 (sur l’examen provincial de niveau du collège en 2025).",
+    "textHash": "72a4d7bbdaed"
   },
   "國企": {
     "gloss": "entreprise d'État",
@@ -5228,7 +5539,10 @@
   "基因體": {
     "gloss": "génome",
     "glossHash": "092eff0337d2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le monde universitaire de Taïwan et les Instituts nationaux de recherche en santé emploient 「基因體」 (génome), par exemple dans 「台灣全基因體定序聯盟」 (alliance taïwanaise pour le séquençage du génome entier). 「基因組合」 (combinaison de gènes) est un autre mot, qui contient 基因組 : le convertisseur du site ne le remplace pas automatiquement.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「基因組」 (génome) comme usage de Chine ; il le définit comme le matériel génétique d’un organisme ou d’un virus, comprenant tous les gènes et les séquences d’acide nucléique non codantes, et précise qu’à Taïwan on dit 「基因體」 (génome). Les deux traduisent genome par le sens ; seul le suffixe change : 「組」 (ensemble) ou 「體」 (corps). L’alliance dont les Instituts nationaux de recherche en santé de Taïwan ont annoncé la création s’appelle justement 「台灣全基因體定序聯盟」.",
+    "textHash": "fc413316836e"
   },
   "基本類型": {
     "gloss": "type de base",
@@ -5377,7 +5691,10 @@
   "外送": {
     "gloss": "livraison à domicile",
     "glossHash": "0f1a726550e7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Autrefois, la restauration de Taïwan employait aussi 「外賣」 au sens de 「外帶」 (à emporter, par opposition au repas sur place), sens différent de l’usage chinois 「外賣＝外送」 (外賣 = livraison) : c’est un mot ambigu à trois branches.",
+    "origin": "La culture des plateformes de livraison à Taïwan (foodpanda, Uber Eats) a fixé 「外送」 (livraison de repas) et 「外送員」 (livreur) ; l’univers de Meituan et d’Ele.me en Chine emploie 「外賣」 (livraison de repas) et 「外賣小哥」 (jeune livreur). Les deux mots se sont fixés chacun de son côté avec l’essor de l’économie de plateforme dans les années 2010 : ce sont des mots parallèles nés d’un nouveau mode de vie. Les médias de Taïwan qui parlent de la livraison en Chine reprennent souvent 「外賣」 tel quel, d’où un certain mélange.",
+    "textHash": "69a00883494a"
   },
   "多代理系統": {
     "gloss": "système multi-agents",
@@ -5528,7 +5845,10 @@
   "天花板": {
     "gloss": "le summum ou le plafond",
     "glossHash": "3b1289946585",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Mot à l’origine disputée : la métaphore elle-même existe à Taïwan et en Chine, mais son emploi comme formule à la mode est venu de Chine. C’est un cas vivant où les sources de vérification aboutissent à des conclusions contradictoires.",
+    "origin": "Désigne le plus haut niveau d’un domaine (「演技天花板」, « le plafond du jeu d’acteur ») ; vient de la métaphore 「觸及天花板＝到頂」 (toucher le plafond = atteindre le sommet). L’origine est disputée : une liste de mots de Chine sur Dcard le recense, mais d’autres vérifications signalent que l’émission taïwanaise de 2022 《原子少年》 (Atom Boyz) employait déjà 「天花板」 (plafond) pour des groupes de premier plan, et la métaphore économique du 「玻璃天花板」 (plafond de verre) circulait bien plus tôt à Taïwan et en Chine. Ce qui est sûr, c’est que l’emploi massif de la formule 「XX天花板」 (le plafond de XX) a été lancé par l’internet chinois.",
+    "textHash": "fd065a2ea103"
   },
   "太妃糖": {
     "gloss": "caramels au beurre",
@@ -5540,7 +5860,10 @@
   "太空梭": {
     "gloss": "navette spatiale",
     "glossHash": "54ea675a0ef5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La Chine forme le nom avec 「航天」 (navigation spatiale) et 「飛機」 (avion) ; Taïwan avec 「太空」 (espace) et 「梭」 (navette).",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「航天飛機」 (navette spatiale) comme usage de Chine ; il le définit comme un engin semblable à un avion, propulsé par fusée et capable de faire plusieurs allers-retours entre la Terre et l’orbite, et précise qu’à Taïwan on dit 「太空梭」 (navette spatiale). La Chine forme le nom avec 「航天」 (navigation spatiale) et 「飛機」 (avion), Taïwan avec 「太空」 (espace) et 「梭」 (navette) ; pour le dictionnaire, les deux désignent la même chose. En parlant d’Endeavour, navette américaine retirée du service, la presse de Taïwan écrit directement 太空梭.",
+    "textHash": "1f6d004bc3d2"
   },
   "太陽眼鏡": {
     "gloss": "lunettes de soleil",
@@ -6596,7 +6919,10 @@
   "廁所": {
     "gloss": "Toilettes ou sanitaires.",
     "glossHash": "88f193f1f816",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). Dans le texte complet des règles techniques de la construction de Taïwan, partie conception, 「廁所」 (toilettes) apparaît 24 fois, 「浴廁」 (salle d’eau avec toilettes) 2 fois et 「衛生間」 (cabinet de toilette) 0 fois (consultation, le 2026-12-13, de la version modifiée le 4 décembre de l’an 115 de la République, soit 2026). Note sur les preuves : rien ne prouve que Taïwan n’emploie jamais 「衛生間」 ; on peut seulement dire qu’on ne l’a pas trouvé, et non 「台灣不用」 (Taïwan ne l’emploie pas). On n’a pas vérifié non plus si les documents anciens de Taïwan (de la période coloniale japonaise à l’après-guerre) ont employé 「衛生間」. Le 「便所」 (cabinets) de la langue parlée de Taïwan vient du japonais (べんじょ), comme l’indique l’entrée 「便所」 du 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) ; cette forme n’est pas retenue dans la colonne de Taïwan. 「衛浴」 (sanitaires et salle de bains) existe à Taïwan et en Chine et inclut la douche ou le bain ; ce n’est pas l’équivalent taïwanais de 「衛生間」.",
+    "origin": "Pièce où l’on fait ses besoins. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「衛生間」 (cabinet de toilette) du signe 「陸」 (Chine), la définit comme « pièce équipée d’installations sanitaires où l’on fait ses besoins » et donne pour Taïwan 『廁所』 (toilettes), 『便所』 (cabinets) et 『洗手間』 (lavabos). Dans le même dictionnaire, les entrées 「廁所」 et 「洗手間」 précisent toutes deux qu’en Chine on dit aussi 『衛生間』. Dans le tableau comparatif des mots courants de Taïwan et de Chine du 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan), la colonne de Taïwan donne 「廁所」 et 「洗手間」, celle de Chine quatre formes, 「便所／廁所／洗手間／衛生間」 : la Chine dit donc aussi 廁所 et 洗手間, et 衛生間 est la forme dominante qu’elle a en plus. Les textes de loi de Taïwan écrivent aussi 廁所 : l’article 47 de ces règles techniques dispose que « tout bâtiment comportant des pièces habitables et d’une surface de plancher de trente mètres carrés ou plus doit être pourvu de 廁所 ».",
+    "textHash": "f802b25f41fc"
   },
   "廣告區": {
     "gloss": "Zone publicitaire",
@@ -6621,7 +6947,10 @@
   "延長線": {
     "gloss": "Multiprise ou rallonge électrique.",
     "glossHash": "90cafe869060",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). L’entrée a pour titre 「延長線」 (rallonge) et non 「插排」 (multiprise), car les dictionnaires et les textes officiels chinois emploient surtout 「接線板／插線板」 (multiprise). Note sur les preuves : pour 「插排」 à Taïwan, on n’a trouvé qu’un empilement de mots-clés sur une page d’enchères (titre d’un vendeur de Yahoo Enchères), aucun emploi fiable ; une recherche de produits nommés 「插排」 dans les grandes boutiques de Taïwan n’a rien donné, ce qui est un résultat négatif et n’autorise pas à écrire 「台灣不用」 (Taïwan ne l’emploie pas). 「拖板」 et 「拖蘇」 sont d’autres noms donnés par Wikipédia ; leur origine et leur région n’ont pas été vérifiées, ils ne sont pas cités. Rien ne permet de dater la divergence de ces mots ; ils ne sont pas classés.",
+    "origin": "Câble qui allonge la distance jusqu’à la prise et porte plusieurs prises. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「延長線」 (rallonge) du signe 「臺」 (Taïwan), la définit comme « câble qui allonge la distance entre le courant et la fiche ; son extrémité porte d’ordinaire plusieurs prises » et donne pour la Chine 『接線板』, 『線板』, 『插排』 et 『排插』 (multiprise). L’entrée 「接線板」 porte 「陸」 (Chine), avec pour Taïwan 『延長線』. Dans le tableau comparatif des mots courants de Taïwan et de Chine du 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan), le mot de Taïwan est 「延長線」, celui de Chine 「接線板」. L’usage officiel chinois n’est pas fixe : un article du site de CCTV du 2025-08-29 emploie 「插線板」 en titre, avec 「插线板」 29 fois dans le texte et 「插排」 0 fois ; un avis du service de surveillance du marché de Shanghai du 2025-09-01 emploie 「插排」 en titre, et la même page contient 「插线板」 17 fois et 「插排」 19 fois : les deux coexistent. Taïwan emploie 「延長線」 : la télévision publique PTS, 2022-03-02, « à Tainan, 85 incendies des 3 dernières années sont dus à des rallonges » ; la Central News Agency, 2024-10-22, « une rallonge 『插好插滿』 (dont toutes les prises sont occupées) risque de devenir une 『不定時炸彈』 (bombe à retardement) ».",
+    "textHash": "b432277e3936"
   },
   "建教合作": {
     "gloss": "Coopération entre écoles et entreprises",
@@ -6631,7 +6960,10 @@
   "建案": {
     "gloss": "Projet de construction immobilière.",
     "glossHash": "096928d923f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). Note sur les preuves : 「樓盤」 (programme immobilier) est aussi courant dans l’immobilier de Hong Kong ; une origine de Hong Kong et Macao est possible, mais aucune source de Hong Kong n’a été ouverte cette fois et le point reste noté comme non vérifié. Quant aux médias de Taïwan employant 「樓盤」, une recherche sur les sites des principaux médias n’a donné presque que 「建案」 (programme immobilier) et 「推案」 (lancement de programme), et aucun 「樓盤」. C’est le résultat négatif d’une seule recherche ; on ne peut pas écrire 「台灣不用樓盤」 (Taïwan n’emploie pas 樓盤). Taïwan a aussi 「尾盤」 (derniers lots qu’un promoteur écoule), différent de forme et de sens, qui n’est pas inclus. Rien ne permet de dater la divergence de ces mots ; ils ne sont pas classés.",
+    "origin": "Programme immobilier en construction ou en vente. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「樓盤」 du signe 「陸」 (Chine) et la définit comme « bien immobilier en construction, en vente ou en location ; un 樓盤 peut être un logement, un immeuble, etc. » ; le même dictionnaire marque l’entrée 「建案」 du signe 「臺」 (Taïwan) et la définit comme 「建築方案」 (projet de construction), avec l’exemple « le marché du logement est morose, les programmes chutent ».",
+    "textHash": "4f5c474a0b7e"
   },
   "建構函式": {
     "gloss": "Fonction de construction",
@@ -7104,7 +7436,13 @@
   "應激": {
     "gloss": "réaction au stress chez les humains ou animaux",
     "glossHash": "0036300f1fe1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Signalé en 2026-12 par la deuxième tournée de repérage du vocabulaire venu de Chine (issue #2375). Preuves : un article de 2019 en chinois traditionnel de PennyAcademy, site d’enseignement sur le comportement animal, écrit directement 「Stress（緊迫，在大陸稱為應激）」 (Stress : 緊迫, appelé 應激 en Chine) ; les articles de vétérinaires de Taïwan sur les consultations félines et les discussions de 2021 du forum des chats de PTT disent tous 「緊迫」 (stress animal). Note sur les preuves : 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) enregistre 「應激」 (stress) sans marque régionale ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) n’a pas cette entrée. On ne sait pas encore quand 「應激」 est arrivé à Taïwan.",
+    "origin": "Traduction savante chinoise de l’anglais stress, employée en médecine, en psychologie et dans les soins aux animaux, par exemple 「貓咪應激了」 (le chat est stressé) ou 「創傷後應激障礙」 (trouble de stress post-traumatique). À Taïwan, la traduction dépend du sujet : pour les animaux, 「緊迫」 et 「緊迫反應」 (réaction de stress) ; pour les personnes, 「壓力」 (stress, pression) et 「壓力反應」 (réaction au stress) ; le PTSD se dit 「創傷後壓力症候群」 (syndrome de stress post-traumatique).",
+    "taiwan_path": "Les vétérinaires et les propriétaires d’animaux de Taïwan disent 「緊迫」 (stress animal). 「應激」 est arrivé ces dernières années avec les vidéos d’animaux et les réseaux ; en 2026, des articles relayaient déjà l’avertissement des vétérinaires : en ligne, le mot sert à tout, de la légère nervosité au choc grave, et ne dit rien de la gravité en consultation.",
+    "china_path": "Traduction savante → mot courant des soins aux animaux (「猫咪应激了怎么办」, « que faire si le chat est stressé »).",
+    "fork_cause": "Un même mot étranger, traduit séparément à Taïwan et en Chine.",
+    "textHash": "6fa6ea0de264"
   },
   "應用": {
     "gloss": "Application (應用程式)",
@@ -7149,7 +7487,10 @@
   "我對象": {
     "gloss": "Mon partenaire (Taïwan : 「男朋友 / 女朋友 / 另一半」)",
     "glossHash": "b6a81727c335",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Note sur les preuves : mot en partie propre à Taïwan. Le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) donne pour 「對象」 l’acception 「戀愛的另一半」 (la personne avec qui l’on est en couple), et les médias de Taïwan écrivent aussi 「尋找對象」 (chercher l’âme sœur) (TVBS 2026). L’entrée 「脫單」 (ne plus être célibataire) de ce glossaire donne aussi 「交到對象」 (avoir trouvé quelqu’un) parmi les façons de dire de Taïwan. L’entrée présente ne retient donc que l’emploi 「拿對象當稱呼」 (se servir de 對象 pour désigner son partenaire), et non le mot entier. À Taïwan, on désigne d’ordinaire son partenaire par 男朋友 (petit ami), 女朋友 (petite amie) ou 另一半 (ma moitié) : c’est une observation de Che-Yu du 2026-12-04. En 2026-12, un fil de Threads vu cent vingt mille fois a apporté des paroles d’internautes (troisième tournée de repérage du vocabulaire venu de Chine, issue #2579) : l’un dit 「我們台灣一直都講『另一半』」 (à Taïwan on a toujours dit « ma moitié ») et un autre « on dit au moins mon petit ami ou ma petite amie » ; un autre raconte que sa grand-mère demande en taïwanais 「你是有沒有找到對象」 (as-tu trouvé quelqu’un ou non ?), et que c’est 「我談了一個對象」 (je sors avec quelqu’un) qui est l’usage de Chine ; d’autres rangent 「處對象」 (fréquenter quelqu’un) du côté de la Chine et 「還沒有對象」 (n’avoir encore personne) du côté de Taïwan. Dans le même fil, des internautes de Taïwan trouvent 「對象」 commode, car il évite de révéler le genre du partenaire. Ce sont des avis d’internautes, pas une statistique de corpus ; on n’a toujours aucun chiffre sur l’écart de proportion. Pour la formule 「我對象」 (mon partenaire) elle-même, aucun texte d’origine n’a été trouvé cette fois ; la mention régionale 「主要用於中國大陸」 (surtout employé en Chine) est celle du Wiktionnaire à l’entrée 「處對象」. Aucun texte de première main ne documente l’usage parlé du nord ou du nord-est de la Chine, on ne l’écrit donc pas. Le cantonais a aussi 「你有對象未啊？」 (as-tu déjà quelqu’un ?) : ce n’est pas propre à la Chine.",
+    "origin": "Employer 「對象」 (personne visée, partenaire) pour désigner directement la personne avec qui l’on sort, par exemple 「我對象」 (mon ou ma partenaire) ; 「處對象」, c’est fréquenter quelqu’un. Le Wiktionnaire classe 「處對象」 comme familier, surtout employé en Chine. L’acception de 「對象」 figure aussi dans le dictionnaire du ministère de l’Éducation de Taïwan (la personne avec qui l’on est en couple), et l’on dit aussi à Taïwan 「尋找對象」 (chercher l’âme sœur) et 「交到對象」 (avoir trouvé quelqu’un) ; la différence est que, pour parler de son propre partenaire, on dit le plus souvent à Taïwan 男朋友, 女朋友 ou 另一半.",
+    "textHash": "62d351eed91b"
   },
   "我的文件": {
     "gloss": "Mes documents (我的文件)",
@@ -7185,7 +7526,13 @@
   "手搓": {
     "gloss": "fait soi-même à la main de A à Z",
     "glossHash": "6b016f6f5d3b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Mot en observation : signalé en 2026-12 par la troisième tournée de repérage du vocabulaire venu de Chine (issue #2579). Note sur les preuves : à Taïwan, on voit surtout pour l’instant des gens qui signalent ce mot ou s’en plaignent ; aucun texte où un Taïwanais emploie le sens à la mode comme un mot ordinaire n’a encore été trouvé, d’où la formule 「剛開始被注意到」 (commence à être remarqué). Dictionnaires : le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) n’a pas l’entrée 「手搓」 (fait à la main) ; il a 「手作」 (artisanal), mais au sens d’artisan et de métier, et non au sens actuel de 「手作市集」 (marché de créateurs).",
+    "origin": "Au sens propre, frotter ou rouler sans cesse entre les mains, comme pour façonner des boulettes de riz gluant. Le sens à la mode sur l’internet chinois est « ne pas prendre de modèle tout fait ni générer par IA en un clic, mais tout faire soi-même depuis le début », par exemple une affiche ou un texte publicitaire 手搓. La revue 《咬文嚼字》 (Yaowen Jiaozi) a placé 「手搓」 au deuxième rang des dix expressions de l’année publiées le 1er décembre 2026, et Xiaohongshu l’a aussi choisi comme mot-clé de l’année 2026.",
+    "taiwan_path": "Le sens propre a toujours existé à Taïwan. Le sens à la mode a commencé à être remarqué sur Threads fin 2026 : quelqu’un a demandé si c’était un usage de Chine de dire « à l’ère de l’IA, on voit encore des enseignes faites purement 『手搓』 (à la main) », en ajoutant avoir d’abord pensé à la gelée aiyu pétrie à la main. Pour la même chose, Taïwan dit le plus souvent 手作 (artisanal), fait à la main ou fait soi-même.",
+    "china_path": "Geste manuel dans la préparation des aliments → vidéos courtes de fabrication à la main → 「自己動手做」 (le faire soi-même), par opposition à la génération par IA.",
+    "fork_cause": "Le sens propre est commun ; le sens à la mode est né sur l’internet chinois.",
+    "textHash": "1eaa1d9c1088"
   },
   "手柄": {
     "gloss": "Manette de jeu (手把)",
@@ -7230,7 +7577,10 @@
   "打call": {
     "gloss": "encourager ou soutenir",
     "glossHash": "69d69cbf888f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Mot d’origine japonaise entré après que l’usage en Chine en a élargi le sens. 「應援」 (encourager) à Taïwan et 「打call」 (encourager, soutenir) en Chine sont deux emprunts distincts à une même culture japonaise.",
+    "origin": "Vient du 「コール」 (call : le public scande des slogans au rythme de la musique) de la culture japonaise des idoles. Vers 2017, l’internet chinois a élargi 「打call」 au sens d’« encourager ou soutenir quelqu’un », loin du contexte d’origine des concerts. Les fans de Taïwan gardent 「應援」 (encourager, lui aussi emprunté au japonais), plus proche de l’usage d’origine qu’un simple 「加油」 (allez !).",
+    "textHash": "2297340b475b"
   },
   "打工人": {
     "gloss": "travailleur salarié (souvent employé par les entreprises)",
@@ -7356,7 +7706,10 @@
   "投影機": {
     "gloss": "projecteur",
     "glossHash": "63fd486ee639",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) note qu’à Taïwan on dit aussi 「投影器」 (projecteur).",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「投影儀」 (projecteur) comme usage de Chine ; il le définit comme l’instrument qui, avec une lumière forte et des lentilles, projette une image ou la forme d’un objet sur une surface, et précise qu’à Taïwan on dit 「投影機」 ou 「投影器」 (projecteur). À l’inverse, l’entrée taïwanaise 「投影機」 indique qu’en Chine on dit aussi 「投影儀」. La différence tient au suffixe : la Chine emploie 「儀」 (instrument), Taïwan 「機」 (machine). Un article sur le remplacement des projecteurs dans les écoles du comté de Hsinchu écrit 「投影機」 d’un bout à l’autre.",
+    "textHash": "2a9929d963cb"
   },
   "投訴電話": {
     "gloss": "numéro de plainte",
@@ -7617,12 +7970,22 @@
   "推論": {
     "gloss": "inférence de modèle IA (traitement de nouvelles entrées)",
     "glossHash": "141a34c8a937",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Critère : pour la phase de calcul d’un modèle déjà en service, on dit 「推論」 (inférence) ; pour un processus de pensée, 「推理」 (raisonnement).",
+    "origin": "Phase où un modèle déjà entraîné traite de nouvelles entrées et produit des résultats ; en anglais, inference.",
+    "taiwan_path": "Dans la base terminologique de l’Académie nationale de recherche en éducation de Taïwan, l’économie traduit inference par 「推論」 (inférence) ; les mathématiques et l’éducation donnent à la fois 「推論」 et 「推理」 (raisonnement). La page produits de NVIDIA à Taïwan écrit 「AI 推論」 (inférence IA).",
+    "china_path": "Le rapport 2026 de l’Académie chinoise des technologies de l’information et de la communication appelle cette phase 「大模型推理」 (inférence de grands modèles), et le site de NVIDIA en Chine écrit 「AI 推理」 (inférence IA).",
+    "fork_cause": "Les deux côtés ont choisi des traductions différentes pour inference ; Taïwan doit en outre traduire reasoning, pour lequel il écrit surtout 「推理」 (raisonnement), ce qui permet de distinguer les deux.",
+    "exceptions": "Pour reasoning (réfléchir pas à pas, résoudre un problème), Taïwan écrit aussi 「推理」 ; le roman policier (推理小說) et le raisonnement logique (邏輯推理) sont des usages normaux, d’où l’absence de conversion automatique.",
+    "textHash": "8766fea9c056"
   },
   "掩埋場": {
     "gloss": "décharge publique",
     "glossHash": "ab3bcafdf999",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) donne 「填埋區」 (zone d’enfouissement) et 「堆填場」 (décharge) comme synonymes employés en Chine ; les textes de l’agence de l’environnement de Taïwan écrivent 「衛生掩埋場」 (centre d’enfouissement sanitaire) et 「垃圾掩埋場」 (décharge d’ordures).",
+    "origin": "Lieu où l’on regroupe les ordures et les déchets. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「填埋場」 (centre d’enfouissement) comme usage de Chine, avec les variantes 「填埋區」 et 「堆填場」, et donne 「掩埋場」 (centre d’enfouissement) pour Taïwan. La définition est la même ; seul le verbe change : la Chine emploie 「填」 (combler), Taïwan 「掩」 (recouvrir). Un communiqué de l’agence de l’environnement parle de la reconversion de 「158場已封閉之掩埋場」 (158 décharges fermées) en parcs et terrains de sport.",
+    "textHash": "ad3557c85029"
   },
   "措施": {
     "gloss": "Mesure",
@@ -7747,7 +8110,13 @@
   "擺件": {
     "gloss": "objet de décoration",
     "glossHash": "6b57dc031068",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Signalé en 2026-12 par la deuxième tournée de repérage du vocabulaire venu de Chine (issue #2375), à partir d’une note de Threads qui proposait 「擺件→擺設、擺飾、裝飾品」 (擺件 → objets de décoration). Note sur les preuves : ni l’origine ni le premier emploi de 「擺件」 (bibelot) n’ont encore été trouvés, on ne peut donc pas dire que le mot a été créé en Chine. Des marques de Taïwan l’emploient aussi ; l’entrée constate la coexistence de deux formes.",
+    "origin": "Objet posé pour décorer. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) enregistre 「擺件」 avec l’exemple 「水晶擺件」 (bibelot en cristal), sans marque régionale. Le 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan) enregistre 「擺飾」 (objet décoratif), défini comme « objet de décoration (裝飾品) servant à aménager un lieu ».",
+    "taiwan_path": "Taïwan dit d’ordinaire 「擺飾」 (objet décoratif) et 「裝飾品」 (décoration). Dans les boutiques en ligne, on voit aujourd’hui les deux ; une marque de Taïwan intitule sa catégorie 「擺飾偶｜擺件｜磁鐵」 (figurines | bibelots | aimants).",
+    "china_path": "Nom de catégorie fixe du commerce en ligne chinois, par exemple 「桌面擺件」 (bibelots de bureau) chez JD.com.",
+    "fork_cause": "Deux noms pour le même type d’objet ; les boutiques de Taïwan commencent aussi à employer 「擺件」.",
+    "textHash": "9e267862e20c"
   },
   "攝影機": {
     "gloss": "Caméra ou caméra de prise de vue.",
@@ -7784,7 +8153,13 @@
   "支援向量機": {
     "gloss": "machine à vecteurs de support (SVM)",
     "glossHash": "013f1fcfbe20",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Méthode de classification de l’apprentissage automatique ; support vector désigne les points de données qui déterminent la position de la frontière de décision.",
+    "taiwan_path": "Dans la base terminologique de l’Académie nationale de recherche en éducation de Taïwan, les disciplines divergent : l’électronique donne 「支援向量機」 (machine à vecteurs de support), l’informatique 「支援向量機；支持向量機」 côte à côte, la statistique et le génie mécanique 「支持向量機」, et le génie électrique 「支撐向量機」 (tous : machine à vecteurs de support).",
+    "china_path": "La documentation en chinois simplifié de la communauté chinoise de scikit-learn écrit 「支持向量機」 (machine à vecteurs de support).",
+    "fork_cause": "En informatique à Taïwan, support se traduit le plus souvent 「支援」 (assistance), mais la statistique garde pour ce mot 「支持」 (soutien).",
+    "exceptions": "Dans les textes de statistique et de génie mécanique de Taïwan, 「支持向量機」 est un usage correct ; il n’est donc pas converti automatiquement.",
+    "textHash": "a6e7a46558cb"
   },
   "放飛自我": {
     "gloss": "Agir librement sans aucune contrainte.",
@@ -7835,7 +8210,13 @@
   "數位分身": {
     "gloss": "jumeau numérique",
     "glossHash": "098501975f15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Créer d’un équipement, d’un bâtiment ou d’une ville réels un modèle numérique mis à jour de façon synchronisée.",
+    "taiwan_path": "Dans la base terminologique de l’Académie nationale de recherche en éducation de Taïwan, le génie civil donne côte à côte 「數位分身；數位孿生」 (double numérique ; jumeau numérique), l’informatique 「數位孿生」 (jumeau numérique) et les arts visuels 「數位雙生」 (jumeau numérique).",
+    "china_path": "En Chine, les grandes lignes du plan 「十四五」 (14e plan quinquennal) de 2021 écrivent 「數字孿生城市」 (ville à jumeau numérique).",
+    "fork_cause": "Digital se traduit 「數位」 à Taïwan et 「數字」 en Chine ; pour twin, Taïwan a trois formes : 「分身」 (double), 「孿生」 (jumeau) et 「雙生」 (jumeau).",
+    "exceptions": "On écrit souvent aussi 「數位孿生」 (jumeau numérique) à Taïwan ; c’est la traduction du site de NVIDIA à Taïwan. 「數位分身」 (double numérique) désigne par ailleurs souvent un avatar humain créé par IA ; pour parler de digital twin, mieux vaut ajouter l’anglais.",
+    "textHash": "246693442479"
   },
   "數位化": {
     "gloss": "numérisation",
@@ -8005,7 +8386,13 @@
   "文化": {
     "gloss": "culture, éducation ou raffinement d'une personne",
     "glossHash": "09f83fda7159",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le lecteur c99388060 a proposé cette entrée le 2026-12-14 (issue #2465) : à Taïwan, 「文化」 (culture) est un nom neutre, tandis qu’en Chine on dit souvent 「沒有文化」 (sans culture) de quelqu’un de grossier ou de peu instruit. Résultat : cet emploi est très attesté en Chine, mais on le trouve aussi à Taïwan ; l’entrée dit donc 「常用程度不同」 (fréquence différente) et non 「台灣沒有」 (inexistant à Taïwan). La rédaction suit celle de 〈素質〉 et forme un groupe avec 〈文明〉.",
+    "origin": "Désigne l’ensemble des créations humaines, ou les idées et habitudes d’un domaine, comme la culture culinaire ou la culture bureaucratique. Ce sens est commun à Taïwan et à la Chine. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) enregistre aussi l’acception 「運用文字及知識的能力」 (capacité d’employer l’écriture et les connaissances), avec l’exemple 「有文化的人」 (personne cultivée), sans marque régionale.",
+    "taiwan_path": "À Taïwan, c’est surtout un nom neutre. De quelqu’un qui manque d’instruction ou d’éducation, on dit plutôt 沒讀書 (sans études), 沒水準 (sans niveau) ou 沒教養 (mal élevé). Certains disent aussi 「沒文化」 (sans culture) à Taïwan : on lit sur PTT des commentaires comme 「不讀書沒文化」 (sans études, pas de culture).",
+    "china_path": "「有文化」 (avoir de la culture) et 「沒文化」 (ne pas en avoir) sont des jugements courants sur l’instruction et les connaissances de quelqu’un. 「沒文化真可怕」 (c’est terrible de ne pas avoir de culture) est une formule à la mode sur l’internet chinois, et une chanson l’a prise pour titre : elle parle des regrets après l’abandon des études.",
+    "fork_cause": "Un même mot, que la Chine emploie davantage pour parler du niveau d’instruction d’une personne.",
+    "textHash": "22265070eb83"
   },
   "文字方塊": {
     "gloss": "Zone de texte",
@@ -8034,7 +8421,13 @@
   "文明": {
     "gloss": "civilisation ou comportement poli et civilisé",
     "glossHash": "ad47b50fe0c4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le lecteur c99388060 a proposé cette entrée le 2026-12-14 (issue #2465) : à Taïwan, 「文明」 (civilisation) est un nom neutre, tandis qu’en Chine il sert souvent à louer quelqu’un de poli et respectueux des règles. La vérification confirme l’observation du lecteur sur la Chine. Du côté de Taïwan, il faut nuancer : 「文明人」 (personne civilisée) et 「舉止文明」 (aux manières civilisées) s’y comprennent et s’y emploient aussi ; la différence tient à la fréquence et à l’existence d’une norme officielle derrière le mot. La rédaction suit celle de 〈素質〉.",
+    "origin": "Désigne les réalisations et l’état atteints par la société humaine, comme la civilisation technique ou les civilisations anciennes. Ce sens est commun à Taïwan et à la Chine. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) enregistre aussi l’acception 「言行舉止有教養」 (aux paroles et aux manières bien élevées), avec l’exemple 「舉止文明」 (aux manières civilisées), sans marque régionale.",
+    "taiwan_path": "À Taïwan, c’est surtout un nom, pour parler d’une époque, d’une région ou d’une société. Du comportement de quelqu’un, on dit plutôt qu’il est poli (有禮貌), qu’il a le sens civique (有公德心) ou de la tenue (有水準) ; dans le cas contraire, qu’il manque de tenue (沒水準) ou de sens civique (沒公德心).",
+    "china_path": "En Chine, 「文明」 (civilisé) est une norme de conduite promue officiellement. Le 《文明行為促進條例》 (Règlement de promotion des comportements civilisés) adopté au Guangxi en 2019 a un chapitre entier intitulé 「不文明行為治理」 (lutte contre les incivilités) ; les règles pour les citoyens mentionnent faire la queue, ne pas cracher par terre et ne pas parler fort, ainsi que 「文明如廁」 (utiliser les toilettes de façon civilisée).",
+    "fork_cause": "Un même mot, auquel la Chine a ajouté un emploi promu par les autorités et servant à juger les personnes.",
+    "textHash": "7a3dca77c313"
   },
   "文書處理": {
     "gloss": "Traitement de texte",
@@ -8758,7 +9151,10 @@
   "毛胚屋": {
     "gloss": "Appartement non fini (brut).",
     "glossHash": "528c58d76bf8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). 「毛坯」 (ébauche) est en soi un terme industriel commun à Taïwan et à la Chine : le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) le définit comme « produit semi-fini ayant déjà sa forme initiale et devant encore être usiné », et 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) l’enregistre aussi, sans marque régionale ; dans la construction mécanique, il désigne surtout des pièces moulées ou forgées. La divergence se limite donc à l’emploi 「用來指房子」 (pour désigner un logement) et à la graphie 「胚／坯」. Note sur les preuves : l’entrée 「毛胚屋」 (logement brut) n’a été trouvée cette fois ni dans 《兩岸常用詞典》 ni dans 《重編國語辭典修訂本》 ; l’usage de Taïwan n’est pour l’instant attesté que dans les médias, l’exemple le plus ancien datant de 2022 (rien n’a été cherché avant). Aucun emploi de la graphie 「毛坯屋」 n’a été trouvé à Taïwan. Le nom employé à Hong Kong et Macao (peut-être 「清水房」) n’est pas vérifié et n’est pas cité.",
+    "origin": "Logement construit mais pas encore aménagé. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「毛坯房」 (logement brut) du signe 「陸」 (Chine), la définit comme « logement achevé qui n’a pas encore été aménagé » et ajoute la lecture de Chine, máopīfáng. Taïwan dit 「毛胚屋」 (logement brut) : Yahoo Immobilier, 2022-02-22, « en arrivant sur place, ils ont découvert que c’était un 毛胚屋, avec seulement l’électricité, les conduites d’eau et l’évacuation des toilettes » ; la page de mots-clés de Storm Media affiche aussi le titre 「毛胚屋也搶手？」 (les logements bruts aussi sont recherchés ?) (date la plus récente de la page : 2026-01-04).",
+    "textHash": "8eb4e1c07189"
   },
   "民政局": {
     "gloss": "Bureau de l'enregistrement civil",
@@ -8814,7 +9210,11 @@
   "沒事": {
     "gloss": "Pas de problème",
     "glossHash": "a650557ab3fb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Mot en partie mal jugé : traiter 「沒事」 tout entier comme un mot de Chine ne tient pas ; en réponse à des excuses, le dictionnaire ne lui donne aucune marque régionale. Dans le fil de discussion, un internaute répond 「看情況」 (ça dépend), intuition qui rejoint la structure du dictionnaire, mais personne n’y évoque la différence entre remerciements et excuses. Note sur les preuves : la marque régionale est un jugement du dictionnaire et ne signifie pas que personne ne le dit à Taïwan ; aucune donnée de fréquence n’a été recueillie cette fois.",
+    "origin": "「沒事」 (ce n’est rien) appartient au chinois vernaculaire ancien ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) l’enregistre avec la définition 「無事」 (rien à signaler) et des citations de 《京本通俗小說》 et de 《水滸傳》 (Au bord de l’eau). En janvier 2026, quelqu’un a demandé sur Threads si 「沒事」 venait de Chine ; après un article du 中時, le débat a gagné PTT. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) donne cinq acceptions : 「沒有關係」 (ce n’est pas grave) n’a pas de marque régionale ; seule l’acception « dit à quelqu’un qui remercie, pour signifier que ce n’est rien, qu’il n’a pas à être si poli » porte la marque 「陸」 (Chine). La divergence ne concerne donc que 「沒事」 en réponse à un remerciement.",
+    "fork_cause": "Un mot ancien a acquis en Chine un emploi de plus, répondre à un remerciement ; les dictionnaires de Taïwan ne le donnent pas comme une acception générale.",
+    "textHash": "9c2a517cb78b"
   },
   "沒可能": {
     "gloss": "Impossible",
@@ -8929,7 +9329,14 @@
   "流量": {
     "gloss": "Trafic, vues ou popularité",
     "glossHash": "7df2399a5205",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "C’est une divergence par occupation du sens : le mot existait déjà à Taïwan et on y a glissé une nouvelle acception. Les équivalents réunis par @thiankiu.to, qui commente les usages de la langue sur Threads, dans deux messages de 2026-06 (plus de 1 200 « j’aime » au total) servent d’exemples tels quels : « ses vidéos ont autant de vues parce qu’il paie pour des clics », « il n’a pas acheté cette action, il publie seulement pour suivre la mode et gonfler sa popularité (人氣) », 「這篇文章有十萬的瀏覽人次」 (cet article a cent mille visites). Le terme 「聲量」 (volume de conversation), déjà employé dans le marketing à Taïwan, est en fait le mot local le plus proche de l’usage chinois de 「流量」 appliqué aux personnes.",
+    "origin": "Au sens propre, 「流量」 (débit) est la quantité qui traverse une section par unité de temps ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) ne donne que ce sens physique. L’internet chinois l’a étendu à « combien d’attention une personne ou un contenu peut attirer ». Depuis 2014, de nombreux jeunes artistes au nombre d’abonnés gigantesque sont apparus dans le spectacle chinois, et l’expression 「流量明星」 (vedette à trafic) s’est fixée : un artiste très populaire dont les œuvres ne sont pas forcément à la hauteur. Toute une série en est sortie : 蹭流量 (profiter de la notoriété d’autrui), 流量密碼 (la recette pour attirer du trafic) et 流量為王 (le trafic est roi).",
+    "taiwan_path": "Aux débuts d’internet, on disait à Taïwan 「衝人氣」 (faire monter la popularité), 「炒人氣」 (gonfler la popularité) et 「點閱率」 (taux de clics) ; le marketing emploie 「觸及」 (portée) et 「聲量」 (volume de conversation ; l’analyse de 聲量 est un terme établi du secteur taïwanais de l’analyse d’opinion en ligne). En informatique, 「網路流量」 (trafic réseau) garde le sens technique de bande passante et de volume transmis.",
+    "china_path": "D’indicateur de données à l’époque du commerce en ligne et de Weibo, le mot est devenu un attribut des personnes (artiste ou jeune premier « à trafic »), puis un jugement de valeur (avoir du trafic ou non).",
+    "fork_cause": "L’économie de plateforme chinoise a fait de 「注意力可以計價」 (l’attention a un prix) un vocabulaire quotidien ; Taïwan a gardé le sens technique sans développer d’emploi équivalent appliqué aux personnes.",
+    "exceptions": "Les emplois techniques et de télécommunication comme 「網路流量」 (trafic réseau), 「流量計費」 (facturation au volume de données) et 「吃到飽流量」 (données illimitées) sont courants à Taïwan et sans rapport avec cette entrée.",
+    "textHash": "21ac3230c2b0"
   },
   "浮水印": {
     "gloss": "Filigrane",
@@ -9945,7 +10352,10 @@
   "社會保險": {
     "gloss": "Assurance sociale (retraite, santé, etc.).",
     "glossHash": "5a067e7b734d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). 「勞保」 ne peut servir d’équivalent taïwanais de 「社保」 (assurance sociale) : selon 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine), 「勞保」 abrège à Taïwan 「勞工保險」 (assurance des travailleurs), et en Chine 「勞動保險」 (assurance du travail) ou 「勞動保護」 (protection du travail) ; les deux ne désignent pas la même chose. Le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) a l’entrée 「社會保險」 (assurance sociale : élément du système moderne de sécurité sociale, assurance obligatoire mise en œuvre par l’État), mais pas 「社保」. Note sur les preuves : aucun média de Taïwan appelant 「社保」 le système taïwanais n’a été trouvé cette fois, ni aucune preuve que Taïwan ne l’emploie jamais ; on ne peut donc pas écrire 「台灣不用社保」 (Taïwan n’emploie pas 社保). La loi sur l’assurance emploi de Taïwan (allocation chômage) n’a pas été ouverte ; le volet chômage n’est donc pas comparé point par point.",
+    "origin": "「社保」 (assurance sociale) est l’abréviation chinoise de 「社會保險」 (assurance sociale). 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「社保」 du signe 「陸」 (Chine), avec les acceptions 「社會保險的簡稱」 (abréviation d’assurance sociale) et 「社會保障的簡稱」 (abréviation de protection sociale). Les systèmes eux-mêmes diffèrent. À Taïwan, l’assurance sociale réunit plusieurs assurances relevant de lois distinctes : l’article 1 du 《勞工保險條例》 (Loi sur l’assurance des travailleurs) dit « pour garantir la vie des travailleurs et promouvoir la sécurité sociale, la présente loi est établie » ; l’article 1 de la 《全民健康保險法》 (Loi sur l’assurance maladie nationale), 「本保險為強制性之社會保險」 (cette assurance est une assurance sociale obligatoire) ; l’article 1 de la 《國民年金法》 (Loi sur la pension nationale), « pour assurer la sécurité économique de base, en cas de vieillesse, de maternité ou de handicap, des citoyens qui ne reçoivent pas de protection suffisante des assurances sociales concernées ». La Chine a une seule 《社會保險法》 (Loi sur l’assurance sociale), dont l’article deux dit que « l’État établit un système d’assurance sociale comprenant l’assurance vieillesse de base, l’assurance maladie de base, l’assurance accidents du travail, l’assurance chômage et l’assurance maternité », soit les fameuses 「五險」 (cinq assurances). L’entrée compare donc des systèmes ; il ne s’agit pas de remplacer 「社保」 par 「勞保」.",
+    "textHash": "c3d5752b53b0"
   },
   "社死": {
     "gloss": "Mort sociale (humiliation publique)",
@@ -10175,7 +10585,10 @@
   "窩心": {
     "gloss": "Touchant (Taïwan : 「窩心」 ; Chine : 「窩心」)",
     "glossHash": "448bb5742ba9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Mot mal jugé, désormais corrigé : on le prend souvent pour un néologisme de l’internet chinois, ou l’on se trompe sur le sens de l’évolution. Il s’agit en fait d’une divergence ancienne et stable entre le sud et le nord, et c’est l’acception taïwanaise 「暖心」 (qui réchauffe le cœur) qui se diffuse vers l’extérieur. L’entrée conserve la trace de cette vérification.",
+    "origin": "Dans le sud (Taïwan, Jiangnan, Hong Kong), 「窩心」 est positif : touchant, attentionné ; dans le mandarin du nord, il est négatif : humilié, abattu. L’usage taïwanais 「窩心＝暖心」 (窩心 = qui réchauffe le cœur) prolonge l’usage propre au sud et ne vient pas de Chine ; au contraire, cette acception taïwanaise est revenue ces dernières années sur l’internet chinois avec les échanges entre Taïwan et la Chine, à l’inverse de l’hypothèse habituelle 「中國傳入台灣」 (venu de Chine à Taïwan).",
+    "textHash": "c29e69e2db2c"
   },
   "立交橋": {
     "gloss": "échangeur routier",
@@ -10379,7 +10792,10 @@
   "紅血球": {
     "gloss": "globule rouge",
     "glossHash": "67f8ca7f4c78",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "On lit hóngxiěqiú à Taïwan et hóngxuèqiú en Chine ; les textes d’éducation sanitaire de Taïwan écrivent aussi 「紅血球細胞」 (cellule de globule rouge).",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「紅細胞」 (érythrocyte, « cellule rouge ») comme usage de Chine ; il le définit comme la cellule sanguine sans noyau, en disque biconcave, qui contient l’hémoglobine et transporte l’oxygène, et précise qu’à Taïwan on dit 「紅血球」 (globule rouge). L’entrée taïwanaise se lit hóngxiěqiú, et le dictionnaire note la lecture hóngxuèqiú pour la Chine. La Chine emploie le terme général 「細胞」 (cellule) ; Taïwan garde 「血球」 (globule) pour les cellules du sang. La page d’éducation nutritionnelle du ministère de la Santé et du Bien-être de Taïwan écrit 「紅血球細胞」 : on y ajoute donc aussi parfois le mot cellule.",
+    "textHash": "f9def0a98f4b"
   },
   "紋理": {
     "gloss": "texture ou motif",
@@ -10737,7 +11153,13 @@
   "繃不住": {
     "gloss": "ne pas pouvoir se retenir",
     "glossHash": "3c866c7f9e53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le 2026-11-14 ont été ajoutées la nuance et la généalogie, le 2026-11-19 la gamme d’émotions et la différence avec 「破防」 (être touché au vif) : 破防 indique plutôt que l’on a touché un point sensible, alors que 「繃不住」 (ne plus se retenir) insiste sur la perte de contrôle après un effort pour se contenir. Même famille que 「難繃」 et 「繃住」 (voir cette entrée).",
+    "origin": "État où le 「繃住」 (garder tendus les muscles du visage ou ses émotions, comme si l’on bloquait sa respiration en mode HOLD) cède : on ne tient plus, et l’on se met à rire, à pleurer, ou la colère contenue éclate.",
+    "taiwan_path": "Taïwan dit de lui-même 「忍不住」 (ne pas pouvoir se retenir) ou 「憋不住」 (ne plus se contenir) ; 「繃不住」 se comprend à la lecture et est entré ces dernières années dans la langue des jeunes avec les directs et le streaming de jeux chinois.",
+    "china_path": "Mot très fréquent sur l’internet chinois ; depuis 2021, 「蚌埠住了」 (jeu de sons) s’est largement diffusé, et 「繃」 s’emploie seul (難繃, 繃了). Le sens dépasse le rire : Moegirlpedia note qu’il signifie au départ 「忍不住（笑／哭／激動）」 (ne pas pouvoir retenir rire, larmes ou émotion), et ceux qui passent de la colère contenue à l’effondrement disent souvent 「我繃不住了」 (je n’en peux plus).",
+    "fork_cause": "Le jeu de sons de la culture chinoise des vidéos courtes et des directs a fait de 「繃不住」 une expression générale.",
+    "textHash": "6527abce12e0"
   },
   "繃住": {
     "gloss": "garder son calme ou résister",
@@ -10833,7 +11255,11 @@
   "老年友好型": {
     "gloss": "adapté aux personnes âgées",
     "glossHash": "5c45887dcf39",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La divergence existe déjà, mais aucun emploi spontané de 「友好型」 n’a été trouvé cette fois sur les sites de Taïwan : le mot n’est pas encore arrivé, et l’entrée sert de point de départ à une série dans le temps. Pour les paires 「環境友好型／環境友善」 (respectueux de l’environnement) et 「用戶友好型／使用者友善」 (convivial), aucun texte de Taïwan n’a été trouvé ; elles ne sont pas encore inscrites.",
+    "origin": "Deux traductions de l’anglais age-friendly et X-friendly. La Chine emploie 「友好型」 (de type amical) : la revue 《咬文嚼字》 a placé 「××友好型」 au troisième rang des dix mots de l’année 2026, avec pour exemple 「老年友好型社區」 (quartier adapté aux personnes âgées). Les autorités de Taïwan emploient 「友善」 (bienveillant) : en 2012, le ministère de la Santé et du Bien-être parlait de « lignes directrices pour que les villes promeuvent la 高齡友善 (accueil des aînés) », et l’Administration de la promotion de la santé organise chaque année le concours 「健康城市暨高齡友善城市」 (villes-santé et villes amies des aînés), dont le texte ne contient pas 「友好」.",
+    "fork_cause": "Pour une même formation de mots anglaise, les documents publics des deux côtés ont retenu des équivalents chinois différents.",
+    "textHash": "9779962b8c60"
   },
   "老花眼": {
     "gloss": "presbytie",
@@ -10859,7 +11285,10 @@
   "考研究所": {
     "gloss": "Concours pour l'entrée en master.",
     "glossHash": "e3825e75dbca",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, mot candidat de la tournée de repérage du vocabulaire venu de Chine (issue #2315). Le glossaire a déjà l’entrée 「研究所」 (école de troisième cycle) (研究所.yaml), dont le champ china_path mentionne 「考研」, mais dont le champ display compare les noms de l’établissement sans traiter l’emploi verbal de 「考研」 (passer le concours de master). Cette entrée ajoute la comparaison avec 「考研究所」 (passer le concours de master) ; les deux sont liées. Note sur les preuves : certains disent aussi 「考研」 à Taïwan, mais on ne l’a entendu cette fois que dans des cours privés et sur les réseaux, sans texte de première main ; on n’écrit donc pas 「台灣不說考研」 (Taïwan ne dit pas 考研). Aucun texte de Taïwan employant 「考研」 sans guillemets comme mot du pays n’a été trouvé. Aucun texte officiel chinois avec 「考研」 n’a été ouvert cette fois.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「考研」 (passer le concours de master) du signe 「陸」 (Chine) et la définit comme 「參加研究生招生考試」 (se présenter au concours d’admission de troisième cycle), avec l’exemple « il s’est présenté deux années de suite au 考研 et a malheureusement échoué chaque fois ». À propos de l’entrée en master à Taïwan, le United Daily News du 2025-02-13 employait 「碩班」 (master), 「甄試」 (admission sur dossier et entretien) et 「筆試」 (épreuve écrite) ; le 「考研究所」 de la colonne de Taïwan est une expression choisie pour la comparaison, dont aucun texte de première main n’a encore été trouvé (voir la note des points en suspens plus bas). En Chine, 「考研」 est le concours national unifié d’admission en master ; à Taïwan, chaque université organise son admission. Quand les médias de Taïwan parlent de la Chine, ils mettent 「考研」 entre guillemets comme terme propre à la Chine, par exemple la Central News Agency le 2020-12-26 : « cette fièvre du 『考研』 ».",
+    "textHash": "9233ea1b3d6a"
   },
   "聖克里斯多福及尼維斯": {
     "gloss": "Saint-Christophe-et-Niévèche",
@@ -10874,7 +11303,10 @@
   "聖嬰": {
     "gloss": "El Niño",
     "glossHash": "365f552f4e15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "En chinois, 「聖嬰」 (enfant saint) a aussi le sens chrétien de 「聖嬰耶穌」 (Enfant Jésus) ; le nom météorologique vient justement du sens premier de l’espagnol El Niño.",
+    "origin": "Ce réchauffement anormal des eaux équatoriales du Pacifique central et oriental tire son nom de l’espagnol El Niño, à l’origine « l’enfant saint ». 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「厄爾尼諾」 (El Niño, transcription) comme usage de Chine ; à Taïwan on dit 「聖嬰」 (enfant saint) ou 「聖嬰現象」 (phénomène El Niño). La Chine transcrit le son, Taïwan traduit le sens ; la définition rappelle aussi que les pêcheurs péruviens avaient remarqué que le phénomène survenait souvent autour de Noël, d’où son nom. Les médias de Taïwan qui citent l’agence météorologique écrivent directement 「聖嬰現象」.",
+    "textHash": "3da0a186a66a"
   },
   "聖文森乖格瑞那丁": {
     "gloss": "Saint-Vincent-et-les-Grenadines",
@@ -10970,7 +11402,14 @@
   "肯定": {
     "gloss": "certain / absolument",
     "glossHash": "0039683f5067",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Note sur des vérifications divergentes : le mot est attesté dans les dictionnaires de Taïwan ; le débat porte sur la nuance et la fréquence. @thiankiu.to, qui commente les usages de la langue sur Threads, a pris ce mot comme exemple de méthode le 2026-07-17 : « Taïwan a 『肯定』, la Chine aussi, mais employer 『肯定』 au sens de \"certainement\" est un usage de Chine », avec les phrases « 他一定還在睡覺 (usage de Taïwan) / 他肯定還在睡覺 (usage de Chine) » (il dort sûrement encore). L’entrée enregistre cette paire de phrases sans trancher la question 「算不算支語」 (est-ce un mot de Chine ou non ?) ; c’est ce dont le lecteur a le plus besoin en arrivant ici : savoir où tombe la nuance de chaque formule et choisir lui-même.",
+    "origin": "Comme adverbe, 「肯定」 signifie 「必定、毫無疑問」 (certainement, sans aucun doute). Les dictionnaires de Taïwan ont toujours eu cette acception : l’entrée 「肯定」 du 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) donne 「必定、毫無疑問」, avec l’exemple « avec ces éclairs et ce tonnerre, il va sûrement tomber une grosse averse ». La divergence n’est pas dans l’existence du mot, mais dans le fait de le dire naturellement ou non au quotidien.",
+    "taiwan_path": "Pour dire 「必定」 (certainement), la langue parlée de Taïwan emploie par défaut 「一定」 (sûrement), 「絕對」 (absolument) ou 「鐵定」 (à coup sûr) ; 「肯定」 apparaît plutôt comme verbe au sens de 「給予正面評價」 (juger positivement), comme dans 「肯定某人的貢獻」 (reconnaître l’apport de quelqu’un) ou 「備受肯定」 (très apprécié).",
+    "china_path": "Le chinois parlé de Chine fait de 「肯定」 un adverbe de certitude très fréquent ; 「肯定會」 (ça arrivera sûrement) et 「肯定沒有」 (sûrement pas) se disent tous les jours.",
+    "fork_cause": "Différence de préférence entre les acceptions d’un même mot : le sens adverbial est fréquent dans la langue parlée de Chine, peu fréquent dans celle de Taïwan.",
+    "exceptions": "Les emplois d’appréciation ou de grammaire comme 「他的努力值得肯定」 (ses efforts méritent d’être reconnus) ou 「肯定句」 (phrase affirmative) sont courants à Taïwan et sans rapport avec cette entrée.",
+    "textHash": "98fef61a034b"
   },
   "育幼院": {
     "gloss": "crèche / jardin d'enfants",
@@ -10995,7 +11434,10 @@
   "胺基酸": {
     "gloss": "acide aminé",
     "glossHash": "b17ae4417de2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "La différence vient des caractères de la nomenclature chimique : Taïwan emploie 「胺」 (prononcé ān) pour le groupe amine, qui contient de l’azote ; la Chine emploie 「氨」 (prononcé àn).",
+    "origin": "Composé organique dont la molécule contient à la fois un groupe amine et un groupe carboxyle, et qui forme les protéines. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「氨基酸」 (acide aminé) comme usage de Chine et donne 「胺基酸」 (acide aminé) pour Taïwan ; les deux définitions sont identiques, la différence porte sur le caractère et la lecture du groupe azoté 「-NH2」 : la Chine emploie 「氨」, Taïwan 「胺」 ; le dictionnaire indique la lecture ān à Taïwan et àn en Chine. Un article d’information de l’hôpital de l’Université nationale de Taïwan écrit que « plus de 20 acides aminés composent les protéines du corps humain ».",
+    "textHash": "19fe37e9ed50"
   },
   "脫單": {
     "gloss": "trouver un partenaire / quitter le célibat",
@@ -11018,7 +11460,10 @@
   "腦力激盪": {
     "gloss": "brainstorming",
     "glossHash": "d0521bd1a540",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan) enregistre 「腦力激盪」 (remue-méninges) avec l’exemple « résoudre un problème par un remue-méninges apporte souvent des avis plus neufs et plus créatifs ».",
+    "origin": "Manière de réfléchir où un groupe, par la discussion, fait jaillir un grand nombre d’idées et de solutions. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「頭腦風暴」 (tempête de cerveaux) comme usage de Chine et précise qu’à Taïwan on dit 「腦力激盪」 (remue-méninges). Le dictionnaire de mandarin du ministère de l’Éducation de Taïwan enregistre 「腦力激盪」 avec l’exemple « résoudre un problème par un remue-méninges apporte souvent des avis plus neufs et plus créatifs ».",
+    "textHash": "a98d5936245e"
   },
   "腦子": {
     "gloss": "cerveau / tête",
@@ -11088,7 +11533,13 @@
   "自洽": {
     "gloss": "cohérent et logiquement constant",
     "glossHash": "0a3823f39a46",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Signalé en 2026-12 par la deuxième tournée de repérage du vocabulaire venu de Chine (issue #2375). Note sur les preuves : ce mot est disputé. Dans le fil de PTT, certains disent qu’il vient de Chine, d’autres que non, d’autres encore que Taïwan n’a pas d’équivalent exact. Aucune preuve directe ne permet pour l’instant de dire si le sens courant est venu de Chine.",
+    "origin": "Traduction de self-consistent en physique et en mathématiques : un ensemble d’affirmations sans contradiction interne. Le mot est ensuite sorti du monde savant pour dire que les idées ou les raisons de quelqu’un sont 「前後說得通」 (cohérentes de bout en bout). Ni le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) ni 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) n’ont cette entrée.",
+    "taiwan_path": "On dit couramment 「說得通」 (ça se tient), 「前後一致」 (cohérent) ou 「自圓其說」 (qui se justifie de façon cohérente). En août 2025, quelqu’un écrivait sur PTT que « ce mot n’existait pas du tout avant et apparaît souvent depuis peu » ; certains ont répondu qu’il venait de Chine, d’autres que non, d’autres encore qu’on disait plutôt 「一致性」 (cohérence).",
+    "china_path": "Terme savant → 「邏輯自洽」 (cohérence logique) dans les critiques et les propos courants.",
+    "fork_cause": "Le sens technique est commun ; le sens courant n’est devenu fréquent que ces dernières années.",
+    "textHash": "31a57d0237c6"
   },
   "自然搜尋流量": {
     "gloss": "trafic de recherche naturelle",
@@ -11113,7 +11564,13 @@
   "舉報": {
     "gloss": "dénoncer ou signaler",
     "glossHash": "123101b86a79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Exemples ajoutés le 2026-12-22 à la suite de la troisième tournée de repérage du vocabulaire venu de Chine (issue #2579). Sur Threads, quelqu’un a écrit « à Taïwan, on dit 『檢舉』 (dénoncer) » ; des commentaires signalent que les sites de vérification des faits et les sous-titres de films emploient aussi 「舉報」 (dénoncer), et quelqu’un ajoute que Hong Kong dit également 舉報. Sur le forum politique de PTT, le 2026-12-15, on commentait une vidéo de rue où un passant disait « je viens de 舉報 quelqu’un comme toi ». Lien avec les entrées 〈體現〉 et 〈具體〉 : elles portent sur une liste qui déclarait en bloc mots de Chine 「體現、具體、關注、舉報」 (incarner, concret, suivre, dénoncer), et seuls 「體現」 (incarner) et 「具體」 (concret) ont été réhabilités. 「舉報」 n’en fait pas partie : sur ce mot, Taïwan et la Chine divergent bel et bien.",
+    "origin": "Signaler à l’autorité compétente un fait illégal ou répréhensible. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) enregistre 「舉報」 avec la définition 「向有關部門檢舉報告」 (dénoncer et signaler au service compétent), sans marque régionale ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) n’a pas cette entrée, mais 「檢舉」 (dénoncer), avec l’exemple « dénoncer les espions communistes est la responsabilité de tous ».",
+    "taiwan_path": "À Taïwan, la forme officielle et quotidienne est 「檢舉」 (dénoncer), par exemple l’achat de votes ou la fraude fiscale. Le droit connaît aussi 「告發」 (dénonciation pénale par un tiers). Ces dernières années, 「舉報」 apparaît aussi dans des images d’actualité, des sous-titres et des conversations de rue à Taïwan, et il se trouve souvent quelqu’un pour corriger.",
+    "china_path": "Mot standard des textes officiels et des interfaces de plateformes en Chine : le règlement du Guangxi écrit 「舉報、投訴不文明行為」 (dénoncer les incivilités et s’en plaindre), et le bouton de signalement des pages de NetEase porte 「舉報」.",
+    "fork_cause": "Deux façons de nommer la même action ; le terme institutionnel de Taïwan est 「檢舉」.",
+    "textHash": "eaf48c813c86"
   },
   "舔狗": {
     "gloss": "homme dévoué (souvent péjoratif)",
@@ -11322,7 +11779,10 @@
   "薩克斯風": {
     "gloss": "saxophone",
     "glossHash": "603d4c967860",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "On dit aussi à Taïwan 「薩克斯」 ou 「薩克管」 (saxophone).",
+    "origin": "Le saxophone est un instrument à vent de la famille des bois, inventé par le Belge Adolphe Sax ; en anglais, saxophone. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「薩克斯管」 (saxophone) comme usage de Chine ; à Taïwan on dit 「薩克斯風」 (saxophone), abrégé parfois en 「薩克斯」 ou 「薩克管」. Les deux transcrivent le nom Sax et diffèrent par le dernier caractère : la Chine emploie 「管」 (tuyau), Taïwan 「風」 (vent). La plateforme des arts de la scène du National Theater and Concert Hall de Taïwan écrit 「薩克斯風」 dans tout un article sur le quatuor.",
+    "textHash": "714b48bc67f2"
   },
   "薯條": {
     "gloss": "Frites",
@@ -11925,7 +12385,14 @@
   "訊息": {
     "gloss": "Message",
     "glossHash": "7a77e79bab0a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Mot mal jugé, désormais corrigé (issue #1733, signalé par le lecteur J L) : l’entrée portait le fork_type B 「1949 分流」 (séparation de 1949), et la page affirmait donc du mot 「消息」 (nouvelle, message) tout entier que 「是中國大陸的常見說法」 (c’est une façon de dire courante en Chine). Le lecteur a cité le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) pour montrer que 「消息」 au sens de 「音信、訊息」 (nouvelles, message) est ancien (avec un exemple du chapitre trois de 《文明小史》, roman de la fin des Qing) et n’est pas un usage de Chine. Vérification faite, c’est exact. Le dictionnaire du ministère (MoE) a bien l’entrée 「消息」 (ID 106393) et plus de dix dérivés. L’entrée est passée en F 「同詞不同語感」 (même mot, nuance différente), et usage.exceptions précise le domaine concerné, pour que la page n’exagère plus à propos du mot entier. C’est le même genre de cas que 「串流」, 「踩雷」 et 「痛點」, où le sens de l’emprunt avait été inversé ; la différence est que, cette fois, ce sont nos propres données qui s’étaient trompées.",
+    "origin": "「消息」 (nouvelle, message) est un mot du fonds chinois commun à Taïwan et à la Chine ; il n’est pas venu de Chine après 1949. La divergence n’est pas dans le mot, mais dans son étendue : pour « le message reçu dans une messagerie instantanée », Taïwan dit d’ordinaire 「訊息」 (message), la Chine 「消息」.",
+    "taiwan_path": "「消息」 est du mandarin standard, courant à Taïwan : outre l’entrée 「消息」, le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) enregistre 「好消息」 (bonne nouvelle), 「小道消息」 (rumeur), 「走漏消息」 (laisser filtrer une nouvelle), 「杳無消息」 (sans nouvelles), 「內幕消息」 (information confidentielle), 「馬路消息」 (bruit de couloir), 「探消息」 (se renseigner), 「透消息」 (faire savoir), 「春消息」 (signe du printemps), 「與時消息」 (varier avec le temps), 「消息兒」 et d’autres ; on les emploie tous les jours, dans la conversation comme dans la presse. Par ailleurs, Taïwan a fait de 「訊息」 (message) la forme principale de la communication électronique (envoyer un message, message lu, message système).",
+    "china_path": "En messagerie instantanée et pour les notifications, la Chine emploie aussi 「消息」 (message WeChat, message non lu) et n’a pas fait de 「訊息」 le mot principal dans ce contexte.",
+    "fork_cause": "Divergence de domaine, et non remplacement d’un mot : Taïwan et la Chine emploient toutes deux 「消息」 ; la différence est que Taïwan passe à 「訊息」 dans la communication électronique.",
+    "exceptions": "「消息」 est du mandarin standard à Taïwan et non un usage de Chine ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) enregistre cette entrée et plus de dix mots formés avec elle (好消息, 小道消息, 走漏消息, 杳無消息...). Ce n’est que pour un message isolé dans une messagerie (「我傳一則消息給你」, « je t’envoie un message ») que Taïwan le dit moins et préfère 「訊息」. Inutile de corriger 「消息」 quand on le rencontre.",
+    "textHash": "d10415f657ee"
   },
   "訊息佇列": {
     "gloss": "File de messages",
@@ -12169,7 +12636,10 @@
   "谷子": {
     "gloss": "produits dérivés",
     "glossHash": "aab9c1bf76de",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Parcours typique d’un mot d’origine japonaise retravaillé en Chine puis réimporté (comme 佛系, 打call ou 課金→氪金). Les amateurs de Taïwan employaient 「周邊」 (produits dérivés) ; ce mot continue de s’infiltrer par les communautés de fans d’animation.",
+    "origin": "Transcription de l’anglais « goods », arrivée par le japonais 「グッズ」 (guzzu, produits dérivés d’anime et de manga) ; c’est un dérivé de la culture ACG japonaise et non une création chinoise. Ces dernières années, les communautés chinoises de fans ont popularisé 「谷子」 (produits dérivés), 「吃谷」 (en acheter) et 「谷店」 (boutique qui en vend), diffusés par Xiaohongshu et Bilibili ; dans le milieu ACG de Taïwan, des internautes se plaignent déjà qu’on l’ait 「換成聽不懂的支語」 (remplacé par un mot de Chine incompréhensible).",
+    "textHash": "a95ec016ed5b"
   },
   "谷底": {
     "gloss": "fond du gouffre",
@@ -12678,7 +13148,10 @@
   "躺平": {
     "gloss": "adopter une attitude passive ou de résignation",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, la tournée de repérage du vocabulaire venu de Chine (issue #2315) a ajouté une note sur les preuves. Note sur les preuves : 「擺爛」 (laisser pourrir la situation) s’emploie aujourd’hui à Taïwan comme en Chine ; 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) l’enregistre avec la définition « voir qu’une affaire est sans remède, s’en laver les mains et la laisser empirer », sans marque régionale. Il s’agit de se désintéresser, ce qui diffère de 「躺平」 (s’allonger : renoncer à la compétition et réduire ses désirs) ; 「擺爛」 n’est donc pas l’équivalent taïwanais de 「躺平」, seulement un mot proche. La colonne de Taïwan reste telle quelle pour l’instant. On ne sait pas qui a employé 「擺爛」 en premier : l’emploi daté le plus ancien trouvé à Taïwan est l’article de The News Lens du 2017-07-28 〈你可以因為不喜歡，就開始擺爛嗎？〉 (Peut-on tout laisser aller parce qu’on n’aime pas ?) ; le Wiktionnaire y voit une adaptation, en mandarin de Taïwan, du taïwanais 「白爛」, ce qui est une déduction du dictionnaire ; sur Language Log, un commentaire de 2022 affirme que le mandarin de Taïwan l’emploie depuis des années, mais un commentaire ne vaut pas preuve.",
+    "origin": "Expression à la mode en Chine en 2021 : renoncer à la compétition et ne plus s’efforcer de répondre aux attentes de la société. C’est le contraire de 「內卷」 (compétition épuisante). À Taïwan lui correspondent 「擺爛」 (laisser pourrir) ou 「我就爛」 (je suis nul, et alors ?). Le mot reflète la résistance passive de la jeune génération chinoise à la culture du travail 996.",
+    "textHash": "3e61cb651aed"
   },
   "車掌": {
     "gloss": "conducteur de train",
@@ -12816,7 +13289,10 @@
   "辦公大樓": {
     "gloss": "immeuble de bureaux",
     "glossHash": "b8d615dc3baa",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「寫字樓」 (immeuble de bureaux) est aussi courant en cantonais de Hong Kong ; il est peut-être entré dans le mandarin de Chine depuis Hong Kong et Macao, mais aucun document n’a encore été trouvé et le point reste à vérifier.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「寫字樓」 (immeuble de bureaux) comme usage de Chine ; il le définit comme le bâtiment où administrations et entreprises traitent leurs affaires, et précise qu’à Taïwan on dit 「辦公大樓」 (immeuble de bureaux). Les textes officiels et courants de Taïwan nomment ainsi ces bâtiments ; le site du Yuan exécutif, présentant les bâtiments de l’ancien gouvernement provincial à Zhongxing New Village, écrit qu’ils sont devenus 「行政院辦公大樓」 (immeuble de bureaux du Yuan exécutif). Il s’agit du même type de bâtiment : l’un le nomme par l’action de 「寫字」 (écrire), l’autre associe 「辦公」 (travail de bureau) et 「大樓」 (grand immeuble).",
+    "textHash": "9a16fcf2f721"
   },
   "辨識": {
     "gloss": "Identify or recognize",
@@ -13088,7 +13564,14 @@
   "遞迴神經網路": {
     "gloss": "réseau de neurones récurrents",
     "glossHash": "ce4aa68ba140",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le recursive neural network est une autre architecture, que certains traduisent aussi par 「遞迴神經網路」 ; à l’écrit, mieux vaut ajouter l’anglais.",
+    "origin": "Réseau de neurones qui transmet l’état de l’étape précédente à la suivante ; il sert à traiter des données ordonnées, comme le texte ou la parole.",
+    "taiwan_path": "Dans la base terminologique de l’Académie nationale de recherche en éducation de Taïwan, le génie électrique donne 「遞迴神經網路」, la topographie et la cartographie 「循環神經網路」, la navigation les deux, et l’informatique 「循環類神經網路」 (tous : réseau de neurones récurrent).",
+    "china_path": "Le manuel en chinois simplifié 《動手學深度學習》 (Dive into Deep Learning) écrit 「循環神經網絡」 (réseau de neurones récurrent).",
+    "fork_cause": "Recurrent a deux traductions, 「遞迴」 (récursif) et 「循環」 (cyclique) ; pour network, Taïwan écrit 「網路」 et la Chine 「網絡」 (réseau).",
+    "exceptions": "À Taïwan, 「循環神經網路」 est aussi un usage correct ; la différence vraiment stable est 「網路／網絡」 (réseau).",
+    "textHash": "9b309f7aeea1"
   },
   "遠端": {
     "gloss": "à distance",
@@ -13606,12 +14089,18 @@
   "阿斯匹靈": {
     "gloss": "aspirine",
     "glossHash": "426476a20e64",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "On voit aussi à Taïwan la graphie 「阿司匹靈」 (aspirine) ; 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) donne les deux comme usages de Taïwan.",
+    "origin": "Même médicament courant, transcrit de l’anglais aspirin ; Taïwan et la Chine ont choisi des caractères différents. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「阿司匹林」 (aspirine) comme usage de Chine, le définit comme un médicament courant aux effets antalgiques, anti-inflammatoires et antipyrétiques, et précise qu’à Taïwan on dit 「阿斯匹靈」 ou 「阿司匹靈」 (aspirine). Un texte d’information du service de neurologie de l’hôpital de l’Université nationale de Taïwan écrit que « dans notre pays, l’aspirine s’emploie le plus souvent à la dose de 100 milligrammes par jour ».",
+    "textHash": "4415df5b089d"
   },
   "阿茲海默症": {
     "gloss": "maladie d'Alzheimer",
     "glossHash": "5c59f008e01e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「阿茲海默症」 (maladie d’Alzheimer) est une maladie ; 「失智症」 (démence) est une catégorie plus large. Il ne faut pas les prendre pour des synonymes.",
+    "origin": "Maladie nommée d’après le médecin Alzheimer, transcrit séparément à Taïwan et en Chine. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「阿爾茨海默病」 (maladie d’Alzheimer) comme usage de Chine et la définit comme une dégénérescence du tissu cérébral due à l’âge ; à Taïwan on dit 「阿茲海默症」 (maladie d’Alzheimer), avec des variantes comme 「阿滋海默症」 et 「阿茨海默症」. Outre les caractères de la transcription, la finale diffère : la Chine dit 「病」 (maladie), Taïwan 「症」 (affection). Une manifestation officielle de Taïwan s’appelle d’ailleurs 「阿茲海默症論壇」 (forum sur la maladie d’Alzheimer).",
+    "textHash": "030e4b56a568"
   },
   "附加元件": {
     "gloss": "Composant additionnel",
@@ -13661,7 +14150,13 @@
   "陰陽怪氣": {
     "gloss": "Paroles sarcastiques ou moqueuses",
     "glossHash": "b5e6e574b18e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Ton ou attitude calmes en apparence, mais chargés d’ironie et de moquerie. 「陰陽怪氣」 (ton sarcastique et détourné) est un mot ancien commun à Taïwan et à la Chine ; la divergence porte sur la catégorie grammaticale : l’adjectif est un héritage commun, le verbe un développement récent de l’internet chinois.",
+    "taiwan_path": "L’emploi adjectival (「這個人陰陽怪氣的」, « cette personne est bizarre et retorse ») figure dans le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan), avec la définition « de caractère étrange, difficile à cerner » ; c’est du mandarin standard.",
+    "china_path": "L’internet chinois a fait de 「陰陽怪氣」 un verbe : 「別陰陽怪氣我」 (arrête tes sarcasmes avec moi), 「他又在陰陽怪氣」 (le voilà encore avec ses piques), au sens de railler à mots couverts, d’où l’abréviation 「yygq」.",
+    "fork_cause": "Divergence de catégorie grammaticale : l’adjectif est un usage établi, commun à Taïwan et à la Chine ; l’emploi direct comme verbe (「陰陽怪氣某人」, railler quelqu’un) est un usage nouveau des communautés en ligne chinoises.",
+    "exceptions": "Seul l’emploi verbal (「別陰陽怪氣我」) relève de la langue de l’internet chinois ; l’adjectif (「這個人陰陽怪氣的」) est du mandarin standard enregistré dans le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) (définition : « de caractère étrange, difficile à cerner ») et n’est pas signalé.",
+    "textHash": "8e113feba0fe"
   },
   "階層式分群": {
     "gloss": "Regroupement hiérarchique",
@@ -13778,7 +14273,13 @@
   "難繃": {
     "gloss": "Ne plus pouvoir rester sérieux",
     "glossHash": "19efb5c9a360",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L’entrée d’origine (invade, CC0) le rapprochait de 「難受」 (se sentir mal), par erreur de traduction : 「難繃」 (dur de garder son sérieux) est une variante de 「繃不住」 (ne plus se retenir), donc ne pas réussir à retenir son rire, et non se sentir mal. Corrigé le 2026-11-14 d’après une étude de corpus.",
+    "origin": "Dérivé contraire de 「繃住」 (tenir bon) : forme courte de 「難以繃住（面部肌肉／情緒）」 (difficile de garder tendus les muscles du visage ou ses émotions). On voulait garder contenance, mais quelque chose de très drôle, d’absurde ou d’extravagant fait éclater de rire, et l’on ne peut plus rester sérieux.",
+    "taiwan_path": "Taïwan dit 「忍不住（笑）」 (ne pas pouvoir se retenir de rire), 「笑到不行」 (être mort de rire) ou 「憋不住」 (ne plus se contenir) ; 「難繃」 est arrivé avec les directs et les vidéos courtes de Chine, et les jeunes du milieu du streaming de jeux le comprennent.",
+    "china_path": "Expression à la mode sur l’internet chinois ; on rencontre souvent 「難繃住了」 et 「難繃爆了」 (impossible de se retenir), surtout dans les directs de jeux, les commentaires de vidéos courtes et sur les réseaux.",
+    "fork_cause": "La culture chinoise du direct et de la vidéo courte a fait de 「繃」 (tenir l’expression du visage) un mot autonome, d’où toute une famille : 難繃, 繃不住 et 蚌埠住了 (jeu de sons).",
+    "textHash": "41f1f7661c15"
   },
   "雪梨歌劇院": {
     "gloss": "Opéra de Sydney",
@@ -13935,7 +14436,9 @@
   "電鍋": {
     "gloss": "Cuiseur à riz électrique.",
     "glossHash": "2c978b4e3679",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, la tournée de repérage du vocabulaire venu de Chine (issue #2315) a ajouté des preuves. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque l’entrée 「電飯煲」 (cuiseur à riz électrique) du signe 「陸」 (Chine), la définit comme « ustensile cylindrique qui cuit à l’électricité et garde au chaud » et note que l’on dit aussi 『電飯鍋』 et qu’à Taïwan c’est 『電鍋』 (marmite électrique) ; l’entrée 「電鍋」 porte 「臺」 (Taïwan), avec les équivalents de Chine 『電飯鍋』 et 『電飯煲』. Dans le tableau comparatif des mots courants de Taïwan et de Chine du 《國語辭典簡編本》 (Dictionnaire abrégé du mandarin, ministère de l’Éducation de Taïwan), le mot de Taïwan est 「電鍋」 et celui de Chine 「電鍋／電飯煲」 : la colonne de Chine contient donc aussi 電鍋. 「煲」 est un mot cantonais : le n° 448 (2019.01) de la revue du Conseil des consommateurs de Hong Kong, 《選擇》 (Choice), emploie aussi 「電飯煲」 en titre ; 「電飯煲」 relève donc d’une origine de Hong Kong et Macao et ne peut être classé d’office comme mot de Chine. À Taïwan, 電鍋 (le modèle traditionnel où l’on verse de l’eau dans la cuve extérieure ; la page de Tatung montre cuve extérieure et cuve intérieure) et 電子鍋 (cuiseur électronique, 「較新式的電鍋」, « 電鍋 plus moderne », selon le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) ; les magasins de Taïwan en font deux catégories) sont deux choses différentes. Le 電飯煲 de Chine se rapproche, par ses fonctions, du 電子鍋 à microprocesseur, mais les deux dictionnaires le font correspondre directement à 電鍋. Note sur les preuves : le fork_type B n’est étayé par aucune date (ni texte de Taïwan avec 「電鍋」 dans les années 1960, ni texte de Hong Kong avec 「電飯煲」 n’ont été trouvés) ; le classement reste inchangé pour l’instant. Le nom japonais n’a pas été recherché.",
+    "textHash": "9a29c5ba99c6"
   },
   "震央": {
     "gloss": "épicentre",
@@ -14252,7 +14755,13 @@
   "颯": {
     "gloss": "élégant, stylé et assuré",
     "glossHash": "030c8505eb5d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Signalé en 2026-12 par la deuxième tournée de repérage du vocabulaire venu de Chine (issue #2375). Note sur les preuves : l’emploi de ce caractère seul trouvé à Taïwan vient d’un article de 2020 présentant une série chinoise (「這種有點颯颯的女主」, « une héroïne au petit côté 颯 ») ; aucun emploi proprement taïwanais sans lien avec l’audiovisuel chinois n’a encore été trouvé. L’année de première apparition n’est pas établie non plus.",
+    "origin": "「颯」 décrivait à l’origine le bruit du vent ; le 《重編國語辭典修訂本》 (Dictionnaire révisé du mandarin, ministère de l’Éducation de Taïwan) donne trois sens (bruit du vent, vent violent qui soulève, déclin), mais pas 「帥氣」 (qui a de l’allure). Les médias de divertissement et l’internet chinois ont réduit 「英姿颯爽」 (de fière allure) à un seul caractère pour complimenter quelqu’un de vif et d’élégant ; un compte rendu d’émission de 2020 écrivait par exemple 「又A又飒气场全开」 (imposant, stylé, une présence à plein régime).",
+    "taiwan_path": "Taïwan dit 帥 et 帥氣 (beau, qui a de l’allure) ou 瀟灑 (plein d’aisance) ; à l’écrit, 「英姿颯爽」 (de fière allure). Le caractère 「颯」 seul apparaît surtout dans des articles sur l’audiovisuel chinois. En décembre 2026, un internaute de Taïwan s’est plaint sur Threads : « on ne peut pas dire normalement 『帥』 ou 『瀟灑』 ? », et quelqu’un a répondu 「單個颯真的很怪」 (颯 tout seul, c’est vraiment bizarre).",
+    "china_path": "英姿颯爽 → le caractère seul 「颯」 → 「又美又颯」 (belle et pleine d’allure) comme compliment figé.",
+    "fork_cause": "Un même mot classique, que la Chine a réduit à un seul caractère employé comme adjectif.",
+    "textHash": "042b2a93563a"
   },
   "飛航模式": {
     "gloss": "Mode avion",
