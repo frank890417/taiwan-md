@@ -31,7 +31,7 @@ translatedAt: '2026-12-18T18:39:25.720320+00:00'
 
 # Taiwan New Media Art
 
-> **30-Sekunden-Überblick:** 1984 nahm Kuan-Ming Yuan die erste Video-Kamera in die Hand, 2017 gewann Hsin-Chien Huang in Venedig den ersten weltweiten VR-Erlebnispreis, und 2024 trat Kuan-Ming Yuan erneut als Vertreter Taiwans bei der Venediger Biennale auf. Vierzig Jahre lang schrieb Taiwan mit 16 Künstlern und einer einzigartigen Ästhetik namens „Die Maschine eine Seele geben“ Geschichte in den Bereichen VR, generative Kunst, mechanische Installationen und biologische Kunst. Der Antreiber ist nicht Kapital, sondern kulturelle Gene.
+> **30-Sekunden-Überblick:** 1984 begann Kuan-Ming Yuan, mit Video zu arbeiten[^17], 2017 gewann Hsin-Chien Huang in Venedig den ersten weltweiten VR-Erlebnispreis, und 2024 trat Kuan-Ming Yuan erneut als Vertreter Taiwans bei der Venediger Biennale auf. Vierzig Jahre lang schrieb Taiwan mit 16 Künstlern und einer einzigartigen Ästhetik namens „Die Maschine eine Seele geben“ Geschichte in den Bereichen VR, generative Kunst, mechanische Installationen und biologische Kunst. Der Antreiber ist nicht Kapital, sondern kulturelle Gene.
 
 ## Vom Videorekorder zum Metaverse: Vierzig Jahre digitale Kunstrevolution
 
@@ -193,3 +193,4 @@ Wenn der Name Yang Yu-hsien auf der Jury-Liste des Ars Electronica Festivals 202
 [^15]: [Interview mit Yuan Goang-Ming, Zeitschrift „Modern Art“ des Taipei Fine Arts Museum](https://map.tfam.museum/content/MA0198_11) — Er erzählt, dass er im zweiten Studienjahr das Mietgeld sparte, mit einem Verkaufsstand dazuverdiente und davon seine erste Videokamera kaufte
 
 [^16]: [National Taiwan Museum of Fine Arts: Herausforderungen bei der Erhaltung zeitbasierter Kunst](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Aufsatz von 2020, der Yuan Goang-Mings Werk _Off Duty_ (離位) auf 1987 datiert
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

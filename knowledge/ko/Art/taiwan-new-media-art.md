@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T16:46:27.636085+00:00'
 
 # 타이완 뉴미디어 아트
 
-> **30초 개요:** 1984년 위안광밍이 최초의 비디오 카메라를 들었고, 2017년 황심젠이 베니스에서 세계 최초 VR 체험상을 수상했으며, 2024년 위안광밍이 다시 타이완을 대표하여 베니스 비엔날레에 올랐다. 40년간 타이완은 16명의 예술가와 고유한 "기계에 영혼을 불어넣는" 미학으로 VR, 제너러티브 아트, 메커니컬 설치, 바이오 아트 각 전장에서 자신의 이름을 새겼다. 원동력은 자본이 아니라 문화적 유전자였다.
+> **30초 개요:** 1984년 위안광밍이 비디오 작업을 시작했고[^17], 2017년 황심젠이 베니스에서 세계 최초 VR 체험상을 수상했으며, 2024년 위안광밍이 다시 타이완을 대표하여 베니스 비엔날레에 올랐다. 40년간 타이완은 16명의 예술가와 고유한 "기계에 영혼을 불어넣는" 미학으로 VR, 제너러티브 아트, 메커니컬 설치, 바이오 아트 각 전장에서 자신의 이름을 새겼다. 원동력은 자본이 아니라 문화적 유전자였다.
 
 ## 비디오 카메라에서 메타버스까지: 40년의 디지털 아트 혁명
 
@@ -193,3 +193,4 @@ translatedAt: '2026-12-16T16:46:27.636085+00:00'
 [^15]: [타이베이 시립미술관 《현대미술》 위안광밍 인터뷰](https://map.tfam.museum/content/MA0198_11) — 대학 2학년 때 방세를 아끼고 노점으로 번 돈을 보태 첫 비디오카메라를 샀다고 직접 회고한다
 
 [^16]: [국립타이완미술관: 시간 기반 예술의 소장과 보존 과제](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — 2020년 글로, 위안광밍의 《이위(離位)》 제작 연도를 1987년으로 기록한다
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).
