@@ -127,8 +127,9 @@
 }
 .ss-county {
   fill: var(--id-paper-3);
-  stroke: var(--color-bg);
-  stroke-width: 1;
+  /* 用看得見的線描邊：底色描邊會把連江、金門、澎湖的小島整個吃掉 */
+  stroke: color-mix(in srgb, var(--color-ink-soft) 55%, var(--id-paper-3));
+  stroke-width: 0.8;
   vector-effect: non-scaling-stroke;
 }
 .ss-county.ss-c1 {
