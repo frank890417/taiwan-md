@@ -65,7 +65,7 @@ O álbum se chamava 《Respiro》 (呼吸). Lançado em dezembro de 1999, focado
 
 ### 2006: Índia, e depois Taipé
 
-Em 2005, ela ganhou seu primeiro Golden Melody Award: Melhor Cantora Mandopop da 17ª edição do Golden Melody Awards, com o trabalho 《Espécie Dupla》 (雙棲動物)[^5]. Para qualquer cantora, o primeiro Golden Melody Award é um ponto alto na carreira. Mas para Tanya Chua, aquele ano foi mais confuso.
+Em 2006, ela ganhou seu primeiro Golden Melody Award: Melhor Cantora Mandopop da 17ª edição do Golden Melody Awards, com o trabalho 《Espécie Dupla》 (雙棲動物)[^5]. Para qualquer cantora, o primeiro Golden Melody Award é um ponto alto na carreira. Mas para Tanya Chua, aquele ano foi mais confuso.
 
 Seu contrato ainda estava com a Warner Music e a agência Music & Movement (Singapura). A pressão comercial estava aumentando; a gravadora queria que ela seguisse uma linha de baladas mainstream, fazendo mais clipes e aceitando mais patrocínios. Ela começou a questionar se aquele era o caminho que ela queria.
 
@@ -73,7 +73,7 @@ No final de 2005, ela foi à Índia. Estudou ioga e autodescoberta. E então tom
 
 Em outubro de 2006, ela rescindiu seu contrato com a Warner e a Music & Movement. Mudou-se para Taipé sozinha. Fundou o "Estúdio Musical Tianya". Assinou os direitos de distribuição de seus álbuns nacionais com a Yasin Music (亞神音樂): uma empresa muito menor, mas que lhe dava liberdade criativa.
 
-Este foi o verdadeiro ponto de virada em sua carreira. Não foi seu debut em 1999, nem seu primeiro Golden Melody Award em 2005, mas a decisão de "terminar o contrato com a grande gravadora, mudar-se para Taipé e fundar um estúdio" em 2006.
+Este foi o verdadeiro ponto de virada em sua carreira. Não foi seu debut em 1999, nem seu primeiro Golden Melody Award em junho de 2006, mas a decisão de "terminar o contrato com a grande gravadora, mudar-se para Taipé e fundar um estúdio" em outubro de 2006.
 
 A partir daquele ano, os Golden Melody Awards que ela ganhou foram como singer-songwriter, não apenas como cantora. A partir daquele ano, ela teve um "lar" de fato em Taiwan — não legalmente, mas criativamente.
 

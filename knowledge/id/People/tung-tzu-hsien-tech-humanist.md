@@ -1,6 +1,6 @@
 ---
 title: 'Tong Zixian: Dari Institut Teknologi Taipei, Pegatron Menjadi Mitra Manufaktur Terbesar Apple'
-description: 'Pengusaha industri elektronik Taiwan, lulus jurusan Elektronika di Institut Teknologi Taipei, bukan lulusan Teknik Elektro Universitas Taiwan. Bergabung dengan ASUS Computer pada 1988, memimpin pemisahan brand dan manufaktur kontrak pada 1 Januari 2008, mendirikan Pegatron Corporation, menjadi pabrik manufaktur kontrak untuk brand seperti Apple, Sony, Nintendo. Pada 2019 membeli saham Eslite Bookstore, berpendapat "suatu masyarakat butuh toko buku, layaknya butuh rumah sakit"; ia juga salah satu pengusaha di industri teknologi yang paling terbuka menyikapi kebijakan energi, lama mengadvokasi "keseimbangan nuklir dan hijau".'
+description: 'Pengusaha industri elektronik Taiwan, lulus jurusan Elektronika di Institut Teknologi Taipei, bukan lulusan Teknik Elektro Universitas Taiwan. Ikut mendirikan ASUS Computer pada 1989, memimpin pemisahan brand dan manufaktur kontrak pada 1 Januari 2008, mendirikan Pegatron Corporation, menjadi pabrik manufaktur kontrak untuk brand seperti Apple dan Sony. Pada 2019 membeli saham Eslite Bookstore, berpendapat "suatu masyarakat butuh toko buku, layaknya butuh rumah sakit"; ia juga salah satu pengusaha di industri teknologi yang paling terbuka menyikapi kebijakan energi, lama mengadvokasi "keseimbangan nuklir dan hijau".'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:12:58.440793+00:00'
 
 # Tung Tzu-hsien (童子賢): Dari Institut Teknologi Taipei, Pegatron Menjadi Mitrakode Apple Terbesar
 
-> **Ringkasan 30 Detik:** Tung Tzu-hsien (童子賢) lahir 25 Juni 1960[^1]. Lulus Jurusan Elektronika Institut Teknologi Taipei (kini Universitas Teknologi Nasional Taipei), kemudian meraih gelar Magister di Program Pascasarjana Teknik Komputer & Komunikasi Universitas Teknologi Nasional Taipei, pendidikannya **bukan** Teknik Elektro Universitas Taiwan[^2]. 1988 bergabung Asus Computer, 1 Januari 2008 memimpin pemisahan bisnis merek dan ODM, mendirikan Pegatron Corporation, menjadi pabrik ODM untuk merek Apple, Sony, Nintendo[^1]. 2019 berinvestasi Eslite Bookstore. 2025 masih publik mengemukakan kebijakan energi "nuklir-hijau berdampingan"[^3].
+> **Ringkasan 30 Detik:** Tung Tzu-hsien (童子賢) lahir 25 Juni 1960[^1]. Lulus Jurusan Elektronika Institut Teknologi Taipei (kini Universitas Teknologi Nasional Taipei), kemudian meraih gelar Magister di Program Pascasarjana Teknik Komputer & Komunikasi Universitas Teknologi Nasional Taipei, pendidikannya **bukan** Teknik Elektro Universitas Taiwan[^2]. 1989 ikut mendirikan Asus Computer, 1 Januari 2008 memimpin pemisahan bisnis merek dan ODM, mendirikan Pegatron Corporation, menjadi pabrik ODM untuk merek Apple dan Sony[^1]. 2019 berinvestasi Eslite Bookstore. 2025 masih publik mengemukakan kebijakan energi "nuklir-hijau berdampingan"[^3].
 
 ## Lulusan Institut Teknologi Taipei di Bidang Teknologi
 
@@ -36,9 +36,9 @@ translatedAt: '2026-11-27T02:12:58.440793+00:00'
 
 Perbedaan Jurusan Elektronika Institut Teknologi Taipei (kini Universitas Teknologi Nasional Taipei) dengan Teknik Elektro Universitas Taiwan pada era itu, **bukan** pada kedalaman pelatihan teknis, melainkan pada jaringan sumber daya dan efek merek. Jalur karir Tung Tzu-hsien (童子賢) kemudian (dari insinyur ke pendirian perusahaan ke advokasi kebijakan publik) membuktikan pendidikannya di institut teknologi adalah titik awal, bukan titik akhir. Gabungan kemampuan teknis dan wawasan manajemen, tidak ditentukan oleh nama kampus.
 
-## 1988 Bergabung Asus, Insinyur Papan Induk
+## 1989 Ikut Mendirikan Asus, Insinyur Papan Induk
 
-Tung Tzu-hsien (童子賢) bergabung Asus Computer, berpartisipasi desain papan induk dan pengembangan produk awal perusahaan. Asus era 1990-an melejitkan nama internasional lewat papan induk, ia di lingkungan pertumbuhan cepat itu mengakumulasi pengalaman lengkap dari teknik ke manajemen.
+Tung Tzu-hsien (童子賢) mendirikan Asus Computer pada 1989 bersama tiga rekan dari Acer[^6], lalu berpartisipasi desain papan induk dan pengembangan produk awal perusahaan. Asus era 1990-an melejitkan nama internasional lewat papan induk, ia di lingkungan pertumbuhan cepat itu mengakumulasi pengalaman lengkap dari teknik ke manajemen.
 
 Bisnis papan induk Asus era 1990-an adalah salah satu kasus awal industri elektronik Taiwan bertransformasi dari OEM ke merek mandiri. Tung Tzu-hsien (童子賢) di posisi inti masa transformasi ini bekerja dua puluh tahun, menyaksikan dan berpartisipasi pada fase krusial industri elektronik Taiwan dari "manufaktur pesanan" ke "desain pemimpin". Akumulasi ini, adalah alasan fundamental ia kemudian memimpin pemisahan Pegatron mampu menilai tepat bahwa "merek" dan "ODM" dipisah agar masing-masing berkembang.
 
@@ -48,9 +48,9 @@ Bisnis papan induk Asus era 1990-an adalah salah satu kasus awal industri elektr
 
 Konflik merek dan ODM adalah masalah struktural jangka panjang industri elektronik Taiwan: pabrik merek bertanggung jawab ke konsumen (desain, pemasaran, purna jual), pabrik ODM bertanggung jawab ke klien (kualitas manufaktur, tenggat, biaya), KPI dan logika budaya keduanya **berbeda secara fundamental**. Pemisahan 2008 Tung Tzu-hsien (童子賢), adalah pemotongan bersih terhadap konflik ini.
 
-Di bawah kepemimpinannya, Pegatron menjadi pabrik ODM elektronik global penting, klien utamanya meliputi Apple, Sony, Nintendo dll merek ternama, produk mencakup laptop, smartphone, konsol game, perangkat wearable dll.
+Di bawah kepemimpinannya, Pegatron menjadi pabrik ODM elektronik global penting, klien utamanya meliputi Apple, Sony dll merek ternama[^7], produk mencakup laptop, smartphone, konsol game, perangkat wearable dll.
 
-Hubungan ODM Pegatron-Apple adalah salah satu hubungan bilateral terpenting di rantai pasok elektronik konsumen global. Pegatron merakit sebagian iPhone dan MacBook, di luar Foxconn menyediakan kapasitas merakit besar kedua. Hubungan ini membuat Taiwan di strategi rantai pasok Apple memiliki posisi tak tergantikan: bahkan di latar belakang Apple aktif menyebarkan risiko, pabrik ODM Taiwan tetap inti krusial.
+Hubungan ODM Pegatron-Apple adalah salah satu hubungan bilateral terpenting di rantai pasok elektronik konsumen global. Pegatron merakit sebagian iPhone, di luar Foxconn menyediakan kapasitas merakit besar kedua. Hubungan ini membuat Taiwan di strategi rantai pasok Apple memiliki posisi tak tergantikan: bahkan di latar belakang Apple aktif menyebarkan risiko, pabrik ODM Taiwan tetap inti krusial.
 
 ## Investasi Eslite: "Toko Buku Adalah Infrastruktur Dasar Kota"
 
@@ -84,7 +84,7 @@ Dari Jurusan Elektronika Institut Teknologi Taipei ke Ketua Dewan Direksi Pegatr
 
 Tiga arahnya (bisnis ODM, investasi budaya, advokasi energi) kelihatannya tersebar, tapi punya kerangka penilaian konsisten: ia terhadap "sistem bagaimana bisa bertahan jangka panjang" punya kerangka penilaian koheren. Merek ODM dipisah masing-masing sehat; toko buku butuh dukungan luar biar eksis di pasar; jaringan listrik butuh daya dasar biar pasokan stabil. Tiga penilaian ini level sistem, bukan reaksi peristiwa individual.
 
-Portofolio ODM Pegatron di klien Apple, Sony, Nintendo dll, membuat ia **tidak** bergantung fluktuasi konjungtur satu klien merek. Strategi multi-klien ini, adalah kunci pabrik ODM di bawah kekuatan tawar kuat klien merek bisa mempertahankan kemampuan laba relatif stabil; Tung Tzu-hsien (童子賢) pilih desain multi-klien tersebar ke struktur bisnis Pegatron, membuktikan logika ODM-nya dari awal adalah "ODM manajemen risiko", bukan hanya "ODM terima pesanan".
+Namun, Pegatron belum lepas dari ketergantungan pada klien besar. Pada kuartal keempat 2025, 62% pendapatannya berasal dari produk komunikasi, terutama perakitan iPhone untuk Apple.[^8]
 
 **Bacaan Lanjutan**: [Tung Tzu-hsien — Wikipedia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Situs Resmi Pegatron Corporation](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ Portofolio ODM Pegatron di klien Apple, Sony, Nintendo dll, membuat ia **tidak**
 [^4]: [Eslite Bookstore: Perkenalan Anggota Dewan Direksi](https://www.eslite.com/about/board-members) — Info dewan direksi resmi Eslite, berisi latar masuk saham Tung Tzu-hsien.
 
 [^5]: [Situs Resmi Pegatron Corporation: Profil Perusahaan](https://www.pegatroncorp.com/about) — Data resmi Pegatron, berisi cakupan bisnis ODM & klien utama.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

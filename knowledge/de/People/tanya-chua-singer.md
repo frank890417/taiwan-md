@@ -62,7 +62,7 @@ Dieses Album hieß „Huo Xi“ (Atem). Es wurde im Dezember 1999 veröffentlich
 
 ### 2006: Indien, dann Taipeh
 
-Im Jahr 2005 gewann sie ihren ersten Golden Melody Award: den Preis für die beste Mandarin-Sängerin bei der 17. Ausgabe mit dem Werk „Shuangqi Dongwu“ (Amphibie/Zweischichtiger)[^5]. Für jeden Künstler ist der erste Goldene Melodie Award ein Höhepunkt in der Karriere. Aber für Tanya Chua war sie damals eher verwirrt.
+Im Jahr 2006 gewann sie ihren ersten Golden Melody Award: den Preis für die beste Mandarin-Sängerin bei der 17. Ausgabe mit dem Werk „Shuangqi Dongwu“ (Amphibie/Zweischichtiger)[^5]. Für jeden Künstler ist der erste Goldene Melodie Award ein Höhepunkt in der Karriere. Aber für Tanya Chua war sie damals eher verwirrt.
 
 Ihr Vertrag lief noch bei Warner Music und der Agentur Music & Movement (Singapur). Der kommerzielle Druck nahm zu; das Plattenlabel wollte, dass sie sich auf den Mainstream-Pop-Balladen-Weg konzentrierte, mehr Musikvideos drehte und mehr Werbung machte. Sie begann zu zweifeln, ob dies der Weg sei, den sie wollte.
 
@@ -70,7 +70,7 @@ Ende 2005 reiste sie nach Indien. Sie studierte Yoga und suchte nach Selbstfindu
 
 Im Oktober 2006 kündigte sie ihren Vertrag mit Warner und Music & Movement. Sie zog allein nach Taipeh. Sie gründete das „Tianya Music Studio“. Die Veröffentlichungsrechte für ihre Mandarin-Alben gab sie an Yasin Music, ein viel kleineres Unternehmen, das ihr kreative Freiheit gewährte.
 
-Dies war der wahre Wendepunkt in ihrer Karriere. Nicht ihr Debüt im Jahr 1999, nicht ihr erster Golden Melody Award im Jahr 2005, sondern die Entscheidung im Jahr 2006: „den großen Plattenvertrag zu beenden, nach Taipeh zu ziehen und ein Studio zu gründen.“
+Dies war der wahre Wendepunkt in ihrer Karriere. Nicht ihr Debüt im Jahr 1999, nicht ihr erster Golden Melody Award im Juni 2006, sondern die Entscheidung im Oktober 2006: „den großen Plattenvertrag zu beenden, nach Taipeh zu ziehen und ein Studio zu gründen.“
 
 Von diesem Jahr an gewann sie ihre Golden Melody Awards als Singer-Songwriterin, nicht nur als Sängerin. Von diesem Jahr an hatte sie in Taiwan ein de facto Zuhause – nicht rechtlich, sondern kreativ.
 

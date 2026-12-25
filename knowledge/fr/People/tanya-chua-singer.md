@@ -64,7 +64,7 @@ Cet album s'appelait _Huxi_ (Respiration). Il est sorti en décembre 1999, princ
 
 ### 2006 à Inde, puis Taipei
 
-En 2005, elle a remporté son premier Golden Melody Award : le prix de meilleure chanteuse nationale du 17e édition pour son œuvre _Shuangqi Dongwu_ (Animal à double vie)[^5]. Pour n'importe quel chanteur, un premier Golden Melody Award est un sommet de carrière. Mais pour Tsai Jian-ya, elle était en réalité plus confuse cette année-là.
+En 2006, elle a remporté son premier Golden Melody Award : le prix de meilleure chanteuse nationale du 17e édition pour son œuvre _Shuangqi Dongwu_ (Animal à double vie)[^5]. Pour n'importe quel chanteur, un premier Golden Melody Award est un sommet de carrière. Mais pour Tsai Jian-ya, elle était en réalité plus confuse cette année-là.
 
 Son contrat était encore lié à Warner Music et à l'agence Music & Movement (Singapour). La pression commerciale augmentait ; la maison de disques voulait qu'elle se tourne vers les ballades grand public, avec plus de clips vidéo et plus de publicités. Elle commençait à douter si c'était le chemin qu'elle souhaitait.
 
@@ -72,7 +72,7 @@ Fin 2005, elle est allée en Inde. Elle a étudié le yoga et s'est auto-explor�
 
 En octobre 2006, elle a rompu son contrat avec Warner et Music & Movement. Elle s'est installée seule à Taipei. Elle a fondé "Tianya Music Studio". Elle a confié les droits de distribution de ses albums nationaux à Yashen Music : une entreprise beaucoup plus petite, mais qui lui offrait la liberté créative.
 
-C'était son véritable point de bascule professionnel. Ce n'était ni son début en 1999, ni son premier Golden Melody Award en 2005, mais cette décision de « rompre le contrat avec une grande maison de disques, de s'installer à Taipei et de fonder un studio » en 2006.
+C'était son véritable point de bascule professionnel. Ce n'était ni son début en 1999, ni son premier Golden Melody Award en juin 2006, mais cette décision de « rompre le contrat avec une grande maison de disques, de s'installer à Taipei et de fonder un studio » en 2006.
 
 À partir de cette année-là, tous les Golden Melody Awards qu'elle a reçus ont été en tant que _singer-songwriter_, et non seulement comme chanteuse. À partir de cette année-là, elle a eu un "chez-soi" effectif à Taïwan — pas légalement, mais créativement.
 

@@ -65,7 +65,7 @@ Album đó mang tên _Hơi thở_. Phát hành tháng 12 năm 1999, chủ yếu 
 
 ### 2006 Ấn Độ, rồi Đài Bắc
 
-Năm 2005, cô giành giải đầu tiên tại Quả Cầu Vàng: Giải Nữ ca sĩ tiếng Trung xuất sắc nhất lần thứ 17, tác phẩm _Dual Life_.[^5] Đối với bất kỳ ca sĩ nào, giải đầu tiên tại Quả Cầu Vàng đều là dấu mốc quan trọng trong sự nghiệp. Nhưng đối với Thái Kiện Nghệ, năm đó cô cảm thấy thực sự bối rối.
+Năm 2006, cô giành giải đầu tiên tại Quả Cầu Vàng: Giải Nữ ca sĩ tiếng Trung xuất sắc nhất lần thứ 17, tác phẩm _Dual Life_.[^5] Đối với bất kỳ ca sĩ nào, giải đầu tiên tại Quả Cầu Vàng đều là dấu mốc quan trọng trong sự nghiệp. Nhưng đối với Thái Kiện Nghệ, năm đó cô cảm thấy thực sự bối rối.
 
 Hợp đồng của cô vẫn đang gắn với Warner Music và công ty quản lý Music & Movement (Singapore). Áp lực thương mại ngày càng lớn, công ty đòi cô hướng tới phía trướng ca khúc tình cảm chính thống, nhiều hơn MV, nhiều hơn hợp đồng quảng bá. Cô bắt đầu hoài nghi liệu con đường này có phải là con đường cô muốn không.
 
@@ -73,7 +73,7 @@ Cuối năm 2005, cô đi Ấn Độ. Học yoga, khám phá bản thân. Rồi 
 
 Tháng 10 năm 2006, cô chấm dứng hợp đồng với Warner và Music & Movement. Một mình, cô chuyển đến Đài Bắc. Thành lập "Thiên Nhiên Âm nhạc". Chuyển quyền phát hành album tiếng Trung cho Thần Trần âm nhạc: một công ty nhỏ hơn nhiều nhưng cho phép cô tự do sáng tạo.
 
-Đây chính là thời điểm quay đổi thực sự của sự nghiệp cô. Không phải là năm 1999 khi cô ra mắt, cũng không phải là năm 2005 khi cô giành giải đầu tiên, mà là năm 2006, khi cô quyết định chấm dứng hợp đồng công ty lớn, chuyển đến Đài Bắc, thành lập công ty.
+Đây chính là thời điểm quay đổi thực sự của sự nghiệp cô. Không phải là năm 1999 khi cô ra mắt, cũng không phải là tháng 6 năm 2006 khi cô giành giải đầu tiên, mà là tháng 10 năm 2006, khi cô quyết định chấm dứng hợp đồng công ty lớn, chuyển đến Đài Bắc, thành lập công ty.
 
 Từ năm đó, tất cả giải Quả Cầu Vàng mà cô giành đều là dưới danh nghĩa singer-songwriter, không phải chỉ là ca sĩ. Từ năm đó, cô có một nơi thực sự ở Đài Loan — không phải về pháp lý, mà về sáng tạo.
 

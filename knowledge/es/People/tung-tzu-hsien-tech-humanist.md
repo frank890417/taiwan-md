@@ -1,6 +1,6 @@
 ---
 title: 'Tung-Jen (T.J.) Kuo: De la Escuela Técnica de Taipéi a convertir a Pegatron en el mayor socio de fabricación de Apple'
-description: 'Empresario del sector electrónico taiwanés, graduado en Ingeniería Electrónica de la Escuela Técnica de Taipéi, no de la Universidad Nacional de Taiwán. Se unió a ASUS en 1988 y, el día de Año Nuevo de 2008, lideró la separación entre las divisiones de marca y fabricación para fundar Pegatron Corporation, convirtiéndola en fabricante para marcas como Apple, Sony y Nintendo. En 2019 adquirió acciones de Eslite Bookstore, bajo la premisa de que «una sociedad necesita librerías tanto como necesita hospitales»; también es uno de los empresarios con posturas más públicas sobre la política energética, defendiendo a largo plazo la «coexistencia de energía nuclear y renovable».'
+description: 'Empresario del sector electrónico taiwanés, graduado en Ingeniería Electrónica de la Escuela Técnica de Taipéi, no de la Universidad Nacional de Taiwán. Cofundó ASUS en 1989 y, el día de Año Nuevo de 2008, lideró la separación entre las divisiones de marca y fabricación para fundar Pegatron Corporation, convirtiéndola en fabricante para marcas como Apple y Sony. En 2019 adquirió acciones de Eslite Bookstore, bajo la premisa de que «una sociedad necesita librerías tanto como necesita hospitales»; también es uno de los empresarios con posturas más públicas sobre la política energética, defendiendo a largo plazo la «coexistencia de energía nuclear y renovable».'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:01:57.496450+00:00'
 
 # Tung Tzu-hsien: de la Taipei Tech a Pegatron, el mayor socio de manufactura de Apple
 
-> **Resumen en 30 segundos:** Tung Tzu-hsien nació el 25 de junio de 1960[^1]. Se graduó en electrónica en la Taipei Tech (hoy Universidad Nacional de Tecnología de Taipei) y posteriormente obtuvo una maestría en ingeniería de computación y comunicaciones en la misma universidad; su formación no proviene de Ingeniería Eléctrica de la NTU[^2]. Se unió a ASUS Computer en 1988 y el 1 de enero de 2008 lideró la escisión entre marca y manufactura bajo contrato, fundando Pegatron, que se convirtió en fabricante bajo contrato de marcas como Apple, Sony y Nintendo[^1]. En 2019 invirtió en la librería Eslite. En 2025 seguía expresando públicamente su postura energética de "coexistencia nuclear-verde"[^3].
+> **Resumen en 30 segundos:** Tung Tzu-hsien nació el 25 de junio de 1960[^1]. Se graduó en electrónica en la Taipei Tech (hoy Universidad Nacional de Tecnología de Taipei) y posteriormente obtuvo una maestría en ingeniería de computación y comunicaciones en la misma universidad; su formación no proviene de Ingeniería Eléctrica de la NTU[^2]. Cofundó ASUS Computer en 1989 y el 1 de enero de 2008 lideró la escisión entre marca y manufactura bajo contrato, fundando Pegatron, que se convirtió en fabricante bajo contrato de marcas como Apple y Sony[^1]. En 2019 invirtió en la librería Eslite. En 2025 seguía expresando públicamente su postura energética de "coexistencia nuclear-verde"[^3].
 
 ## Un tecnólogo formado en la Taipei Tech
 
@@ -36,9 +36,9 @@ Tung Tzu-hsien nació el 25 de junio de 1960[^1]. Su formación académica no es
 
 La diferencia entre la carrera de electrónica de la Taipei Tech (hoy Universidad Nacional de Tecnología de Taipei) e Ingeniería Eléctrica de la NTU en aquella época no radicaba en la profundidad de la formación técnica, sino en la red de recursos y el efecto de marca. La trayectoria posterior de Tung Tzu-hsien —de ingeniero a fundador de empresa a promotor de políticas públicas— demuestra que su formación en la Taipei Tech fue un punto de partida, no un punto final. La combinación de capacidad técnica y visión de gestión no depende del nombre de la institución donde se estudió.
 
-## 1988: ingresa a ASUS como ingeniero de placas base
+## 1989: cofunda ASUS como ingeniero de placas base
 
-Tras unirse a ASUS Computer, Tung Tzu-hsien participó en el diseño y desarrollo de productos de placas base en los inicios de la empresa. ASUS se hizo un nombre internacional en la década de 1990 gracias a sus placas base, y él acumuló en ese entorno de rápido crecimiento una experiencia completa que abarcaba desde la ingeniería hasta la gestión.
+Tras cofundar ASUS Computer en 1989 con tres compañeros de Acer[^6], Tung Tzu-hsien participó en el diseño y desarrollo de productos de placas base en los inicios de la empresa. ASUS se hizo un nombre internacional en la década de 1990 gracias a sus placas base, y él acumuló en ese entorno de rápido crecimiento una experiencia completa que abarcaba desde la ingeniería hasta la gestión.
 
 El negocio de placas base de ASUS en la década de 1990 fue uno de los primeros casos de transición de la industria electrónica taiwanesa desde la manufactura bajo contrato hacia la autonomía de marca. Tung Tzu-hsien trabajó durante veinte años en una posición central durante ese período de transición, presenciando y participando en la fase clave en la que la industria electrónica taiwanesa pasó de la "manufactura por encargo" al "diseño como eje". Esta acumulación es la razón fundamental por la que, cuando lideró la escisión de Pegatron, pudo juzgar con precisión que separar "marca" de "manufactura bajo contrato" era la única forma de que ambas se desarrollaran.
 
@@ -48,9 +48,9 @@ El 1 de enero de 2008, Tung Tzu-hsien lideró la separación de los negocios de 
 
 El conflicto entre marca y manufactura bajo contrato ha sido un problema estructural de larga data en la industria electrónica taiwanesa: las empresas de marca deben responder ante los consumidores (diseño, marketing, servicio posventa), mientras que los fabricantes bajo contrato deben responder ante sus clientes (calidad de manufactura, plazos de entrega, costos); los indicadores de desempeño y la lógica cultural de ambos son fundamentalmente distintos. La escisión liderada por Tung Tzu-hsien en 2008 fue un corte limpio de este conflicto.
 
-Bajo su dirección, Pegatron se convirtió en uno de los fabricantes bajo contrato más importantes del mundo, con clientes principales que incluyen a Apple, Sony, Nintendo y otras marcas reconocidas, y productos que abarcan computadoras portátiles, teléfonos inteligentes, consolas de videojuegos, dispositivos vestibles y más.
+Bajo su dirección, Pegatron se convirtió en uno de los fabricantes bajo contrato más importantes del mundo, con clientes principales que incluyen a Apple, Sony y otras marcas reconocidas[^7], y productos que abarcan computadoras portátiles, teléfonos inteligentes, consolas de videojuegos, dispositivos vestibles y más.
 
-La relación de manufactura bajo contrato entre Pegatron y Apple es una de las relaciones bilaterales más importantes en la cadena de suministro de electrónica de consumo global. Pegatron se encarga del ensamblaje de una parte de los iPhone y MacBook, proporcionando una capacidad de ensamblaje a gran escala alternativa a Foxconn. Esta relación otorga a Taiwán una posición insustituible en la estrategia de cadena de suministro de Apple: incluso en el contexto de los esfuerzos activos de Apple por diversificar riesgos, los fabricantes taiwaneses bajo contrato siguen siendo un eslabón central.
+La relación de manufactura bajo contrato entre Pegatron y Apple es una de las relaciones bilaterales más importantes en la cadena de suministro de electrónica de consumo global. Pegatron se encarga del ensamblaje de una parte de los iPhone, proporcionando una capacidad de ensamblaje a gran escala alternativa a Foxconn. Esta relación otorga a Taiwán una posición insustituible en la estrategia de cadena de suministro de Apple: incluso en el contexto de los esfuerzos activos de Apple por diversificar riesgos, los fabricantes taiwaneses bajo contrato siguen siendo un eslabón central.
 
 ## Inversión en Eslite: "Las librerías son infraestructura urbana"
 
@@ -84,7 +84,7 @@ Desde la carrera de electrónica en la Taipei Tech hasta la presidencia de Pegat
 
 Sus tres direcciones (negocio de manufactura bajo contrato, inversión cultural, postura energética) parecen dispersas en la superficie, pero comparten una lógica común: tiene un marco de juicio consistente sobre "cómo un sistema puede sobrevivir a largo plazo". Marca y manufactura bajo contrato deben separarse para que ambas sean saludables; las librerías necesitan apoyo externo para existir en el mercado; la red eléctrica necesita carga base para suministrar de forma estable. Los tres juicios son de nivel sistémico, no reacciones a eventos individuales.
 
-La cartera de clientes de Pegatron —Apple, Sony, Nintendo y otros— le permite no depender de los ciclos económicos de un solo cliente de marca. Esta estrategia de clientes diversificados es clave para que un fabricante bajo contrato pueda mantener una rentabilidad relativamente estable frente al fuerte poder de negociación de los clientes de marca; que Tung Tzu-hsien haya elegido incorporar esta diversificación en la estructura de negocio de Pegatron desde el principio demuestra que su lógica de manufactura bajo contrato fue desde el inicio "manufactura bajo contrato como gestión de riesgos", no simplemente "manufactura bajo contrato por encargo".
+Sin embargo, Pegatron no se ha librado de la dependencia de un gran cliente. En el cuarto trimestre de 2025, el 62 % de sus ingresos provino de productos de comunicaciones, principalmente del ensamblaje de iPhone para Apple.[^8]
 
 **Lectura adicional:** [Tung Tzu-hsien — Wikipedia](https://zh.wikipedia.org/wiki/童子賢) ｜ [Sitio web oficial de Pegatron](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ La cartera de clientes de Pegatron —Apple, Sony, Nintendo y otros— le permit
 [^4]: [Librería Eslite: presentación de miembros del consejo de administración](https://www.eslite.com/about/board-members) — Información oficial del consejo de administración de Eslite, incluyendo el contexto de la inversión de Tung Tzu-hsien.
 
 [^5]: [Sitio web oficial de Pegatron: perfil de la empresa](https://www.pegatroncorp.com/about) — Datos oficiales de Pegatron, incluyendo alcance del negocio de manufactura bajo contrato y principales clientes.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

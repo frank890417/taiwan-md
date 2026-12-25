@@ -1,6 +1,6 @@
 ---
 title: 'Đồng Tử Hiền: Xuất thân từ Trường Công nghiệp Kỹ thuật Đài Bắc, đưa Pegatron trở thành đối tác gia công lớn nhất của Apple'
-description: 'Doanh nhân ngành điện tử Đài Loan, tốt nghiệp khoa Điện tử trường Công nghiệp Kỹ thuật Đài Bắc thay vì khoa Điện kỹ thuật Đại học Quốc gia Đài Loan. Năm 1988, ông gia nhập ASUS; vào ngày đầu năm 2008, ông đã chủ đạo việc tách rời mảng thương hiệu và mảng gia công để thành lập Pegatron Corporation, trở thành nhà máy gia công cho các thương hiệu như Apple, Sony và Nintendo. Năm 2019, ông đầu tư vào Eslite Bookstore với quan điểm rằng "một xã hội cần có hiệu sách cũng giống như cần có bệnh viện"; ông cũng là một trong những doanh nhân bày tỏ quan điểm công khai nhất về chính sách năng lượng trong ngành công nghệ, với lập trường ủng hộ lâu dài cho việc "cùng tồn tại giữa hạt nhân và năng lượng xanh".'
+description: 'Doanh nhân ngành điện tử Đài Loan, tốt nghiệp khoa Điện tử trường Công nghiệp Kỹ thuật Đài Bắc thay vì khoa Điện kỹ thuật Đại học Quốc gia Đài Loan. Năm 1989, ông đồng sáng lập ASUS; vào ngày đầu năm 2008, ông đã chủ đạo việc tách rời mảng thương hiệu và mảng gia công để thành lập Pegatron Corporation, trở thành nhà máy gia công cho các thương hiệu như Apple và Sony. Năm 2019, ông đầu tư vào Eslite Bookstore với quan điểm rằng "một xã hội cần có hiệu sách cũng giống như cần có bệnh viện"; ông cũng là một trong những doanh nhân bày tỏ quan điểm công khai nhất về chính sách năng lượng trong ngành công nghệ, với lập trường ủng hộ lâu dài cho việc "cùng tồn tại giữa hạt nhân và năng lượng xanh".'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -26,7 +26,7 @@ translatedAt: '2026-11-27T02:28:19.248598+00:00'
 
 # Đồng Tử Hiền: Xuất phát từ Cao Đẳng Kỹ thuật Đài Bắc, Pegatron thành nhà cung cấp lắp ráp lớn nhất của Apple
 
-> **Cái nhìn toàn cảnh 30 giây:** Đồng Tử Hiền sinh ngày 25 tháng 6 năm 1960[^1]. Tốt nghiệp Cao Đẳng Kỹ thuật Đài Bắc (nay là Đại học Khoa học và Công nghệ Quốc lập Đài Bắc) chuyên ngành Điện tử, sau đó có bằng Thạc sĩ Kỹ thuật Máy tính và Viễn thông của Đại học Khoa học và Công nghệ Đài Bắc, học vấn không phải Điện tử viễn thông từ ĐH Quốc gia Đài Loan[^2]. Năm 1988 gia nhập ASUS, ngày 1 tháng 1 năm 2008 dẫn đầu tách thương hiệu khỏi kinh doanh lắp ráp, thành lập Pegatron, trở thành nhà cung cấp lắp ráp cho Apple, Sony, Nintendo và nhiều thương hiệu khác[^1]. Năm 2019 đầu tư vào Eslite Bookstore. Năm 2025 vẫn công khai đưa ra chủ trương "lõi xanh cùng tồn tại" về chính sách năng lượng[^3].
+> **Cái nhìn toàn cảnh 30 giây:** Đồng Tử Hiền sinh ngày 25 tháng 6 năm 1960[^1]. Tốt nghiệp Cao Đẳng Kỹ thuật Đài Bắc (nay là Đại học Khoa học và Công nghệ Quốc lập Đài Bắc) chuyên ngành Điện tử, sau đó có bằng Thạc sĩ Kỹ thuật Máy tính và Viễn thông của Đại học Khoa học và Công nghệ Đài Bắc, học vấn không phải Điện tử viễn thông từ ĐH Quốc gia Đài Loan[^2]. Năm 1989 đồng sáng lập ASUS, ngày 1 tháng 1 năm 2008 dẫn đầu tách thương hiệu khỏi kinh doanh lắp ráp, thành lập Pegatron, trở thành nhà cung cấp lắp ráp cho Apple, Sony và nhiều thương hiệu khác[^1]. Năm 2019 đầu tư vào Eslite Bookstore. Năm 2025 vẫn công khai đưa ra chủ trương "lõi xanh cùng tồn tại" về chính sách năng lượng[^3].
 
 ## Người công nghệ xuất phát từ Cao Đẳng Kỹ thuật Đài Bắc
 
@@ -36,9 +36,9 @@ Ngày 25 tháng 6 năm 1960, Đồng Tử Hiền được sinh ra[^1]. Học v�
 
 Sự khác biệt giữa Cao Đẳng Kỹ thuật Đài Bắc (nay là Đại học Khoa học và Công nghệ Đài Bắc) chuyên ngành Điện tử và Điện tử viễn thông từ ĐH Quốc gia Đài Loan trong những năm đó không nằm ở độ sâu của đào tạo kỹ thuật, mà nằm ở mạng lưới tài nguyên và hiệu ứng thương hiệu. Con đường phát triển sau này của Đồng Tử Hiền (từ kỹ sư đến người sáng lập công ty đến người ủng hộ chính sách công cộng) chỉ ra rằng bằng cấp từ trường cao đẳng là điểm bắt đầu, không phải điểm kết thúc. Sự kết hợp giữa khả năng kỹ thuật và tầm nhìn quản lý không phụ thuộc vào tên của trường học.
 
-## Năm 1988 gia nhập ASUS, làm kỹ sư thiết kế bo mạch chính
+## Năm 1989 đồng sáng lập ASUS, làm kỹ sư thiết kế bo mạch chính
 
-Sau khi gia nhập ASUS, Đồng Tử Hiền tham gia thiết kế bo mạch chính ở giai đoạn đầu của công ty và phát triển sản phẩm. ASUS đã lừng danh trong những năm 1990 nhờ kinh doanh bo mạch chính, anh đã tích lũy kinh nghiệm hoàn toàn từ kỹ thuật đến quản lý trong môi trường tăng trưởng nhanh chóng đó.
+Sau khi cùng ba đồng nghiệp ở Acer sáng lập ASUS năm 1989[^6], Đồng Tử Hiền tham gia thiết kế bo mạch chính ở giai đoạn đầu của công ty và phát triển sản phẩm. ASUS đã lừng danh trong những năm 1990 nhờ kinh doanh bo mạch chính, anh đã tích lũy kinh nghiệm hoàn toàn từ kỹ thuật đến quản lý trong môi trường tăng trưởng nhanh chóng đó.
 
 Kinh doanh bo mạch chính của ASUS trong những năm 1990 là một trong những trường hợp sớm của ngành công nghệ điện tử Đài Loan chuyển đổi từ lắp ráp hợp đồng sang tự chủ về thương hiệu. Đồng Tử Hiền làm việc ở vị trí cốt lõi trong thời kỳ chuyển đổi này trong hai mươi năm, chứng kiến và tham gia vào giai đoạn chính yếu của ngành công nghệ điện tử Đài Loan từ "sản xuất theo đơn đặt hàng" sang "thiết kế dẫn đầu". Sự tích lũy này là lý do cơ bản cho phép anh có thể phán đoán chính xác khi dẫn đầu tách Pegatron — rằng "thương hiệu" và "lắp ráp" phải tách rời để có thể phát triển riêng biệt.
 
@@ -48,9 +48,9 @@ Ngày 1 tháng 1 năm 2008, Đồng Tử Hiền dẫn đầu tách thương hi�
 
 Xung đột giữa thương hiệu và lắp ráp là một vấn đề cấu trúc lâu dài trong ngành công nghệ điện tử Đài Loan: nhà sản xuất thương hiệu phải chịu trách nhiệm trước người tiêu dùng (thiết kế, tiếp thị, hỗ trợ sau bán hàng), nhà cung cấp lắp ráp phải chịu trách nhiệm trước khách hàng (chất lượng sản xuất, thời gian giao hàng, chi phí), chỉ tiêu hiệu suất chính (KPI) và logic văn hóa của hai bên hoàn toàn khác nhau. Việc tách năm 2008 của Đồng Tử Hiền là một lần cắt dứt sạch sẽ cho xung đột này.
 
-Dưới sự dẫn đầu của anh, Pegatron trở thành một nhà sản xuất lắp ráp điện tử toàn cầu quan trọng, với khách hàng chính bao gồm Apple, Sony, Nintendo và các thương hiệu nổi tiếng khác, sản phẩm bao gồm máy tính xách tay, điện thoại thông minh, máy chơi game, thiết bị đeo.
+Dưới sự dẫn đầu của anh, Pegatron trở thành một nhà sản xuất lắp ráp điện tử toàn cầu quan trọng, với khách hàng chính bao gồm Apple, Sony và các thương hiệu nổi tiếng khác[^7], sản phẩm bao gồm máy tính xách tay, điện thoại thông minh, máy chơi game, thiết bị đeo.
 
-Mối quan hệ lắp ráp giữa Pegatron và Apple là một trong những mối quan hệ song phương quan trọng nhất trong chuỗi cung ứng điện tử tiêu dùng toàn cầu. Pegatron chịu trách nhiệm lắp ráp một phần iPhone và MacBook, cung cấp một khả năng lắp ráp lớn khác ngoài Foxconn. Mối quan hệ này cho phép Đài Loan chiếm vị trí không thể thay thế trong chiến lược chuỗi cung ứng của Apple: ngay cả khi Apple đang tích cực phân tán rủi ro, nhà cung cấp lắp ráp Đài Loan vẫn là một khâu chính.
+Mối quan hệ lắp ráp giữa Pegatron và Apple là một trong những mối quan hệ song phương quan trọng nhất trong chuỗi cung ứng điện tử tiêu dùng toàn cầu. Pegatron chịu trách nhiệm lắp ráp một phần iPhone, cung cấp một khả năng lắp ráp lớn khác ngoài Foxconn. Mối quan hệ này cho phép Đài Loan chiếm vị trí không thể thay thế trong chiến lược chuỗi cung ứng của Apple: ngay cả khi Apple đang tích cực phân tán rủi ro, nhà cung cấp lắp ráp Đài Loan vẫn là một khâu chính.
 
 ## Đầu tư vào Eslite: "Cửa hàng sách là hạ tầng cơ bản của thành phố"
 
@@ -84,7 +84,7 @@ Từ Cao Đẳng Kỹ thuật Đài Bắc chuyên ngành Điện tử đến Ch�
 
 Ba hướng của anh (kinh doanh lắp ráp, đầu tư văn hóa, chủ trương năng lượng) nhìn bề ngoài có vẻ phân tán, nhưng có một logic chung: anh có một khung phán đoán nhất quán về "cách nào thì hệ thống có thể tồn tại lâu dài". Thương hiệu kinh doanh lắp ráp tách rời mới có thể mỗi cái khỏe mạnh; cửa hàng sách cần hỗ trợ bên ngoài mới có thể tồn tại trên thị trường; lưới điện cần điện cơ bản mới có thể cung cấp ổn định. Ba phán đoán này đều ở cấp độ hệ thống, không phải phản ứng của các sự kiện riêng lẻ.
 
-Danh mục lắp ráp của Pegatron với các khách hàng Apple, Sony, Nintendo cho phép nó không phụ thuộc vào biến động kinh tế của khách hàng thương hiệu duy nhất. Chiến lược khách hàng đa dạng này là chìa khóa cho nhà cung cấp lắp ráp có thể duy trì khả năng sinh lợi tương đối ổn định dưới sức mạnh đàm phán mạnh mẽ của khách hàng thương hiệu; việc Đồng Tử Hiền chọn thiết kế chiến lược khách hàng đa dạng này vào cấu trúc kinh doanh của Pegatron ngay từ đầu chỉ ra rằng logic lắp ráp của anh từ đầu là "lắp ráp quản lý rủi ro", chứ không chỉ "lắp ráp theo đơn đặt hàng".
+Tuy nhiên, Pegatron chưa thoát khỏi sự phụ thuộc vào khách hàng lớn. Trong quý 4 năm 2025, 62% doanh thu của hãng đến từ sản phẩm truyền thông, chủ yếu là lắp ráp iPhone cho Apple.[^8]
 
 **Đọc thêm**: [Đồng Tử Hiền — Wikipedia](https://zh.wikipedia.org/wiki/童子賢) | [Trang chính thức Pegatron](https://www.pegatroncorp.com/)
 
@@ -99,3 +99,9 @@ Danh mục lắp ráp của Pegatron với các khách hàng Apple, Sony, Ninten
 [^4]: [Eslite Bookstore: Giới thiệu các thành viên Hội đồng Quản trị](https://www.eslite.com/about/board-members) — Thông tin Hội đồng Quản trị chính thức của Eslite, bao gồm bối cảnh đầu tư của Đồng Tử Hiền.
 
 [^5]: [Trang chính thức Pegatron: Giới thiệu công ty](https://www.pegatroncorp.com/about) — Tài liệu chính thức của Pegatron, bao gồm phạm vi kinh doanh lắp ráp và khách hàng chính.
+
+[^6]: [遠見雜誌：告別宏碁，發展利基－華碩電腦](https://www.gvm.com.tw/article/4284) — Global Views Monthly, June 1996: four Acer engineers, including Tung, left in 1989 to found ASUS
+
+[^7]: [數位時代：和碩上市後首場法說會](https://www.bnext.com.tw/article/15847/BN-ARTICLE-15847) — Business Next, August 2010: Pegatron orders for the CDMA iPhone, Sony PS3 and notebooks
+
+[^8]: [今周刊：和碩 AI 伺服器大躍進](https://www.businesstoday.com.tw/article/category/183015/post/202603310083/) — Business Today, March 2026: 62% of Q4 2025 revenue came from communications, mainly iPhone assembly

@@ -1,6 +1,6 @@
 ---
 title: 'Lin Bo-li: Shanghai 1949, Pendiri Quanta Computer dan Raja Perakitan Laptop Selama Dua Puluh Tahun Melawan Kanker'
-description: 'Lahir di Shanghai pada tahun 1949 dan menempuh pendidikan serta tumbuh besar di Taiwan, ia adalah raja perakitan laptop. Pada tahun 1988, ia bersama Liang Ci-zhen dan lainnya mendirikan Quanta Computer, bertransformasi dari produsen papan induk menjadi ODM laptop, dan sempat menjadi produsen laptop terbesar di dunia berkat kemampuan desain integrasinya; setelah didiagnosis menderita adenokarsinoma paru-paru pada tahun 2005, ia terus memimpin perusahaan selama lebih dari 20 tahun sambil melawan penyakitnya, menciptakan rekor publik tentang kekuatan tekad. Pada tahun 2025, pendapatan Quanta menembus NT$2 triliun, masuk dalam daftar Fortune 500, dan menjadi mitra server AI penting bagi NVIDIA; ia tetap menjabat sebagai ketua pada tahun 2026, sementara isu suksesi terus menjadi perhatian publik.'
+description: 'Lahir di Shanghai pada tahun 1949 dan menempuh pendidikan serta tumbuh besar di Taiwan, ia adalah raja perakitan laptop. Pada tahun 1988, ia bersama Liang Ci-zhen dan lainnya mendirikan Quanta Computer, sejak awal membuat komputer portabel, dan sempat menjadi produsen laptop terbesar di dunia berkat kemampuan desain integrasinya; setelah didiagnosis menderita adenokarsinoma paru-paru pada tahun 2005, ia terus memimpin perusahaan selama lebih dari 20 tahun sambil melawan penyakitnya, menciptakan rekor publik tentang kekuatan tekad. Pada tahun 2025, pendapatan Quanta menembus NT$2 triliun, masuk dalam daftar Fortune 500, dan menjadi mitra server AI penting bagi NVIDIA; ia tetap menjabat sebagai ketua pada tahun 2026, sementara isu suksesi terus menjadi perhatian publik.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,15 +28,15 @@ translatedAt: '2026-11-25T03:31:19.309246+00:00'
 
 # Lin Pai-li: Lahir di Shanghai 1949, Pendiri Quanta Computer dan Raja ODM Laptop yang Bertarung Melawan Kanker Selama 20 Tahun
 
-> **Ringkasan 30 detik:** Lin Pai-li lahir pada 24 April 1949 di Shanghai, ikut keluarga ke Taiwan. [^1] Pada 1988, bersama Liang Tzu-chen dan lainnya mendirikan Quanta Computer, awalnya fokus pada motherboard dan komputer industri, lalu sepenuhnya beralih ke ODM laptop. [^2] Quanta sempat menjadi pabrik ODM laptop terbesar di dunia. Pada 2005, Lin Pai-li didiagnosis adenokarsinoma paru, sejak itu terbuka berbagi pengalaman melawan kanker, hingga 2026 telah lebih dari 20 tahun. [^3] Pada 2025 pendapatan konsolidasi Quanta tembus 2 triliun dolar Taiwan baru, menjadi mitra server AI penting NVIDIA, tercatat di Fortune 500. [^4] Pada 2026 Lin Pai-li masih menjabat ketua dewan direksi Quanta. [^5]
+> **Ringkasan 30 detik:** Lin Pai-li lahir pada 24 April 1949 di Shanghai, ikut keluarga ke Taiwan. [^1] Pada 1988, bersama Liang Tzu-chen dan lainnya mendirikan Quanta Computer, sejak awal fokus pada komputer portabel, lalu menjadi ODM laptop besar. [^2] Quanta sempat menjadi pabrik ODM laptop terbesar di dunia. Pada 2005, Lin Pai-li didiagnosis adenokarsinoma paru, sejak itu terbuka berbagi pengalaman melawan kanker, hingga 2026 telah lebih dari 20 tahun. [^3] Pada 2025 pendapatan konsolidasi Quanta tembus 2 triliun dolar Taiwan baru, menjadi mitra server AI penting NVIDIA, tercatat di Fortune 500. [^4] Pada 2026 Lin Pai-li masih menjabat ketua dewan direksi Quanta. [^5]
 
 ## Lahir di Shanghai, Menuntut dan Berbesar di Taiwan
 
 Lin Pai-li lahir pada 24 April 1949 di Shanghai, ikut orang tuanya ke Taiwan dan menetap, setelah menyelesaikan pendidikannya di Taiwan, masuk industri elektronik, menumpulkan pengalaman manajemen manufaktur. [^1]
 
-## Mendirikan Quanta Computer: Dari Motherboard ke Alih Arah ODM Laptop
+## Mendirikan Quanta Computer: Komputer Portabel Sejak Awal
 
-Pada 1988, Lin Pai-li berusia 39 tahun bersama Liang Tzu-chen dan lainnya mendirikan Quanta Computer, awalnya bergerak di manufaktur motherboard dan komputer industri. [^2] Pada 1990-an, Lin Pai-li meramal gelombang permintaan laptop, memutuskan untuk sepenuhnya masuk ke ODM (Original Design Manufacturing) laptop, alih arah strategis ini menjadi kunci kebangkitan Quanta.
+Pada 1988, Lin Pai-li yang berusia 39 tahun mendirikan Quanta Computer bersama Liang Tzu-chen. [^6] Menurut laporan majalah Global Views tahun 1999, sejak pendirian ia sudah memutuskan bahwa perusahaan akan membuat komputer portabel. [^2] ODM (Original Design Manufacturing) laptop kemudian menjadi kunci kebangkitan Quanta.
 
 Berbekal kemampuan rekayasa dan kontrol biaya, Quanta berturut-turut memperoleh pesanan ODM dari perusahaan besar internasional. Pada puncaknya, Quanta menjadi salah satu produsen laptop terbesar di dunia, pangsa pasarnya lama menduduki peringkat teratas di industri.
 
@@ -58,7 +58,7 @@ Menghadapi pertumbuhan pasar PC yang melambat, Quanta sejak 2010-an mulai menata
 
 Sistem manufaktur presisi yang dibangun di era laptop, menemukan skenario aplikasi baru di era server AI. Transformasi Quanta adalah migrasi kemampuan: memindahkan sistem manufaktur presisi yang diasah di era laptop, ke lini produk server AI dengan harga satuan lebih tinggi.
 
-Margin kotor server AI jauh lebih tinggi dari laptop, bagi Quanta ini adalah peningkatan struktural. Kemampuan manufaktur presisi yang sama, di bidang hardware AI dapat dikonversi ke nilai tambah per unit yang lebih tinggi, ini juga menjelaskan penilaian ulang harga saham Quanta di gelombang AI: pasar melihat bukan hanya peningkatan pesanan, melainkan perbaikan struktur margin kotor.
+Server AI memperbesar pendapatan Quanta, tetapi margin kotornya tidak ikut naik. Pada kuartal ketiga 2026 margin kotor tercatat 4,75%, lebih rendah dari kuartal sebelumnya, karena biaya bahan laptop naik, pengiriman laptop menurun, dan porsi rak server AI berharga tinggi bertambah. Menurut perusahaan, rak itu mengencerkan margin secara akuntansi, sementara laba riil terus tumbuh. [^7]
 
 ## Isu Pewarisan
 
@@ -68,7 +68,7 @@ Dalam konteks pewarisan industri teknologi Taiwan, pendiri yang lama memegang ke
 
 > 🎙️ **Catatan Kurator**: Lin Pai-li adalah tokoh representatif industri OEM Taiwan berevolusi dari "manufaktur biaya rendah" ke "integrasi desain". Keunggulan Quanta berasal dari integrasi rekayasa: menerima tantangan desain klien, memasukkan insinyur Quanta ke dalam penyelesaian spesifikasi sebelum tahap manufaktur. Model ini dari laptop direplikasi ke server AI, adalah migrasi kemampuan, bukan perubahan model bisnis.
 
-Dari pabrik motherboard 1988, ke pabrik server AI Fortune 500 2025, Lin Pai-li menggunakan 37 tahun, membuat Quanta di setiap gelombang industri menemukan posisinya, sambil menduduki posisi ketua dewan direksi 20 tahun dengan diagnosis adenokarsinoma paru.
+Dari pabrik komputer portabel 1988, ke pabrik server AI Fortune 500 2025, Lin Pai-li menggunakan 37 tahun, membuat Quanta di setiap gelombang industri menemukan posisinya, sambil menduduki posisi ketua dewan direksi 20 tahun dengan diagnosis adenokarsinoma paru.
 
 **Bacaan Lanjutan**: [Lin Pai-li — Wikipedia](https://zh.wikipedia.org/wiki/林百里) ｜ [Situs Resmi Quanta Computer](https://www.quantatw.com/)
 
@@ -76,10 +76,14 @@ Dari pabrik motherboard 1988, ke pabrik server AI Fortune 500 2025, Lin Pai-li m
 
 [^1]: [Wikipedia: Lin Pai-li](https://zh.wikipedia.org/wiki/林百里) — Konfirmasi lahir 24 April 1949 di Shanghai, pendidikan dan pengalaman awal.
 
-[^2]: [Grup Quanta Computer: Profil Pendiri](https://www.quantatw.com/tw/about/founder) — Konfirmasi 1988 Lin Pai-li bersama Liang Tzu-chen mendirikan Quanta Computer, memulai dari motherboard dan komputer industri, transformasi ODM laptop.
+[^2]: [遠見：林百里以十一年時間掙得筆記型電腦業代工冠軍](https://www.gvm.com.tw/article/6051) — Global Views Monthly, December 1999: Quanta was set up to make portable computers
 
 [^3]: [Harvard Business Review Taiwan: Transformasi AI Lin Pai-li](https://www.hbrtaiwan.com/article/23222/quanta-computer) — Berisi diagnosis adenokarsinoma paru Lin Pai-li (2005), pembicaraan publik melawan kanker lebih dari 20 tahun.
 
 [^4]: [Digital Era: Laporan Keuangan Quanta 2025](https://www.bnext.com.tw/) — Konfirmasi 2025 pendapatan konsolidasi Quanta tembus 2 triliun dolar Taiwan baru, mitra server AI penting NVIDIA, masuk Fortune 500.
 
 [^5]: [ETtoday Finance: Isu Pewarisan Quanta](https://finance.ettoday.net/news/2981088) — Liputan terkait kontroversi pewarisan putra Lin Pai-li; 2026 Lin Pai-li masih menjabat ketua dewan direksi Quanta (Sumber: udn.com).
+
+[^6]: [中央社：廣達林百里成台灣首富](https://www.cna.com.tw/news/afe/202307130338.aspx) — CNA, July 2023: Quanta co-founded with Liang Tzu-chen in 1988
+
+[^7]: [工商時報：廣達 2026 年第三季財報](https://www.ctee.com.tw/news/20261111701740-430503) — Commercial Times, November 2026: 4.75% gross margin and the reasons for the decline

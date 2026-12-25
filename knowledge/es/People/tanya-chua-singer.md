@@ -63,7 +63,7 @@ Ese álbum se llamó _Huxi_ (en chino, 呼吸, que literalmente significa "respi
 
 ### 2006, India, y luego Taipéi
 
-En 2005 ganó su primer Premio Golden Melody: Mejor Cantante Femenina en Idioma Chino del 17.º Premios, por la obra _Shuangqi Dongwu_ (雙棲動物) ("Animales Dobles")[^5]. Para cualquier cantante, el primer Premio Golden Melody es un punto álgido profesional. Pero para Tanya Chua, ella estaba más confundida ese año.
+En 2006 ganó su primer Premio Golden Melody: Mejor Cantante Femenina en Idioma Chino del 17.º Premios, por la obra _Shuangqi Dongwu_ (雙棲動物) ("Animales Dobles")[^5]. Para cualquier cantante, el primer Premio Golden Melody es un punto álgido profesional. Pero para Tanya Chua, ella estaba más confundida ese año.
 
 Su contrato todavía estaba con Warner Music y la agencia Music & Movement (Singapur). La presión comercial se hacía cada vez mayor; la discográfica quería que siguiera una línea de baladas mainstream, haciendo más videos musicales y aceptando más patrocinios. Ella comenzó a dudar si este era el camino que quería.
 
@@ -71,7 +71,7 @@ A finales de 2005, viajó a India. Estudió yoga y se exploró a sí misma. Lueg
 
 En octubre de 2006, terminó su contrato con Warner y Music & Movement. Se mudó sola a Taipéi. Fundó "Tianya Music Studio". Encargó los derechos de distribución de sus álbumes en idioma chino a Yashen Music: una compañía mucho más pequeña, pero que le daba libertad creativa.
 
-Este fue el verdadero punto de inflexión de su carrera. No fue su debut en 1999 ni su primer Premio Golden Melody en 2005, sino la decisión de "terminar el contrato con una gran discográfica, mudarse a Taipéi y fundar un estudio" en 2006.
+Este fue el verdadero punto de inflexión de su carrera. No fue su debut en 1999 ni su primer Premio Golden Melody en junio de 2006, sino la decisión de "terminar el contrato con una gran discográfica, mudarse a Taipéi y fundar un estudio" en octubre de 2006.
 
 A partir de ese año, los Premios Golden Melody que ganó fueron como cantautora, no solo como cantante. A partir de ese año, tuvo un "hogar" real en Taiwán; no legal, sino creativo.
 

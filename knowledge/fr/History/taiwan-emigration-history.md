@@ -73,7 +73,7 @@ En plus du contrôle des voyages exercé par le _Jingzong_ sur les résidents, l
 
 ### Les « carcans administratifs » sous la loi martiale : contrôle de sortie des conscrits
 
-Outre la censure idéologique du _Jingzong_, un autre facteur a durablement et largement affecté les déplacements des hommes taïwanais : le strict « contrôle de sortie des conscrits ». Sous la loi martiale, tout homme en âge de servir (généralement entre 19 et 36 ans) n'ayant pas encore accompli son service militaire devait obtenir l'autorisation des unités militaires pour partir à l'étranger, que ce soit pour les études, une visite familiale ou les affaires. Ce contrôle visait à garantir la réserve militaire nationale et à empêcher l'évasion des conscrits, mais il est devenu un obstacle majeur pour de nombreux Taïwanais souhaitant se développer à l'étranger ou simplement voyager. [^39] Même après l'ouverture du tourisme en 1979, cette restriction a persisté et a continué d'influencer la société taïwanaise longtemps après la levée de la loi martiale. Les conscrits devaient demander un « permis de sortie du territoire », un processus long et régi par des règles complexes, telles que la limitation du nombre de voyages ou de la durée du séjour. Cela obligeait de nombreux hommes à intégrer la question du service militaire dans leurs projets d'études, de _working holiday_ (voyage-vacances) ou de travail de longue durée à l'étranger, faisant de cette obligation un carcan particulier sur leur « liberté de mouvement ». [^40] [^41]
+Outre la censure idéologique du _Jingzong_, un autre facteur a durablement et largement affecté les déplacements des hommes taïwanais : le strict « contrôle de sortie des conscrits ». Sous la loi martiale, tout homme en âge de servir (généralement entre 19 et 36 ans) n'ayant pas encore accompli son service militaire devait obtenir l'autorisation des unités militaires pour partir à l'étranger, que ce soit pour les études, une visite familiale ou les affaires. Ce contrôle visait à garantir la réserve militaire nationale et à empêcher l'évasion des conscrits, mais il est devenu un obstacle majeur pour de nombreux Taïwanais souhaitant se développer à l'étranger ou simplement voyager. [^39] À l'ouverture du tourisme en 1979, les hommes de 16 à 30 ans n'ayant pas fait leur service militaire et les réservistes ne pouvaient toujours pas partir en touristes. [^41] L'autorisation préalable reste exigée aujourd'hui : selon le règlement en vigueur, elle concerne les hommes en âge de servir, du 1er janvier suivant leurs 18 ans au 31 décembre de l'année de leurs 36 ans, et un séjour pour motif général ne peut dépasser quatre mois. [^52]
 
 ## « Aller à l'Université nationale de Taïwan pour partir aux États-Unis » : la vague d'études et la vague des médecins sous la guerre froide
 
@@ -99,39 +99,21 @@ Le 1er janvier 1979, Taïwan a officiellement autorisé les voyages touristiques
 
 Lors de l'ouverture du tourisme en 1979, le gouvernement stipulait explicitement qu'il était « interdit de se rendre dans des pays communistes » [^22]. Cependant, face aux changements subtils des relations inter-détroit et à la montée croissante des revendications au sein de la société taïwanaise pour l'ouverture des visites familiales — notamment en raison de la nostalgie profonde de nombreux anciens combattants souhaitant revoir leurs proches de leur vivant — cette interdiction a été levée le 2 novembre 1987. Le gouvernement a annoncé l'autorisation pour les résidents de Taïwan de se rendre en Chine continentale pour des visites familiales, ce qui a non seulement marqué un tournant majeur dans les relations entre les deux rives, mais a également constitué un jalon crucial dans le processus de « liberté de mouvement » des Taïwanais. [^42] [^43]
 
-L'ouverture de cette politique a permis à des centaines de milliers d'anciens combattants de reprendre le chemin de leur terre natale et a ouvert les portes des échanges civils entre les deux rives du détroit. Dès lors, les voyages en Chine continentale pour des visites familiales, le tourisme ou les affaires sont devenus l'une des options majeures de déplacement à l'étranger pour les Taïwanais, représentant pendant une longue période une part importante du nombre total de départs à l'étranger. Cette période historique illustre non seulement l'importance de la « liberté de mouvement » dans le processus de démocratisation, mais souligne également l'influence profonde des facteurs politiques sur la mobilité transfrontalière des individus. [^44] [^45]
+Dès l'ouverture des inscriptions, environ 30 000 personnes s'enregistrèrent en quelques jours, et plusieurs centaines de milliers à la fin de l'année. [^44] En 2017, la présidente Tsai Ing-wen rappela que cette ouverture avait permis à des centaines de milliers d'anciens soldats venus à Taïwan avec le gouvernement du KMT de retourner voir leur famille. [^45] Depuis, les voyages en Chine continentale pour raisons familiales, touristiques ou professionnelles sont devenus une option importante : leur nombre est passé de 541 000 en 1989 à 5,73 millions en 2016. [^44]
 
-## Paysages disparus : la chaîne de valeur des visas américains, les « ceintures de devises » et le choc culturel
+## Paysages disparus : les files d'attente pour le visa américain et les « ceintures de devises »
 
 À l'époque où l'on ne pouvait pas réserver d'hôtel sur Internet et où les cartes de crédit n'existaient pas, voyager à l'étranger était empreint d'un sentiment de rituel singulier. Ces détails ont forgé une mémoire transfrontalière unique pour les Taïwanais :
 
-### 6.1 La légende de la « doudoune » de l'AIT et la guerre psychologique de l'entretien
+### 6.1 La « rue des doudounes » devant l'AIT
 
-Obtenir un visa américain constituait la première étape du voyage pour de nombreux Taïwanais. À l'époque, devant l'ancien siège de l'Association Américaine à Taïwan (AIT), situé sur le troisième segment de la route Xinyi, des foules se pressaient dès l'aube pour faire la queue. Les questions « déstabilisantes » de l'officier consulaire — telles que « Que comptez-vous faire aux États-Unis ? », « Pourquoi voulez-vous y aller ? » ou « Quels sont vos biens à Taïwan ? » — plongeaient de nombreux demandeurs dans un état de nervosité extrême. Comme les officiers mentionnaient souvent le froid américain, une rumeur circula selon laquelle « l'officier vous demanderait si vous avez froid aux États-Unis », ce qui stimula le commerce de doudounes et même de location de costumes aux abords de l'AIT. Plus qu'un simple acte commercial, cela reflétait l'aspiration et l'anxiété des Taïwanais face au « rêve américain ». [^21] [^32]
+Obtenir un visa américain était pour beaucoup de Taïwanais le premier obstacle au voyage. La demande se faisait au guichet, et de longues files se formaient devant l'ancien siège de l'American Institute in Taiwan (AIT), rue Xinyi ; en haute saison touristique et universitaire, certains attendaient toute la nuit. [^32] Les agents de l'AIT rappelaient souvent aux demandeurs qu'« il fait très froid en Amérique », et beaucoup couraient acheter une doudoune. Les magasins se multiplièrent dans la section 3 de la rue Xinyi, surnommée la « rue des doudounes », et les studios voisins profitèrent de la demande de photos d'identité rapides. [^51]
 
 ### 6.2 La « ceinture de devises » et l'économie souterraine du change au marché noir
 
 Sous un contrôle strict des changes, le gouvernement imposait un plafond sur la quantité de devises que chaque personne pouvait convertir pour un voyage (par exemple, environ NT$ 700 000 [soit environ 2 200 USD] au début des années 1980). Cependant, pour ceux qui souhaitaient faire des achats importants à l'étranger ou financer les études de leurs enfants, cette somme était largement insuffisante. C'est ainsi qu'apparut la « ceinture de devises » (_waìhuì yāodài_) spécialement conçue. Cette ceinture en tissu de couleur chair cachait plusieurs compartiments zippés permettant de dissimuler des billets de dollars américains excédentaires, plaqués contre le corps. Lors du passage à la douane, les voyageurs devaient feindre un calme absolu, craignant d'être démasqués par les agents. Outre les ceintures, certains cousaient des dollars dans leurs sous-vêtements ou passaient par des bijouteries clandestines pour effectuer des changes au marché noir, créant ainsi une chaîne économique souterraine unique. [^21] [^26] [^33]
 
 Ce n'est que le 15 juillet 1987 que Taïwan a officiellement levé le contrôle des changes pour les entités non bancaires. Cet assouplissement politique majeur a non seulement mis fin à l'ère de la « ceinture de devises », mais a également symbolisé une étape cruciale vers la libéralisation économique de Taïwan, ouvrant la voie à une consommation et des investissements à l'étranger plus libres pour les citoyens. [^46]
-
-### 6.3 L'« éducation civique » des réunions d'information et le choc culturel : de « l'apprenant » au « voyageur civilisé »
-
-Pour de nombreux Taïwanais découvrant la scène internationale pour la première fois, faire face à une culture étrangère représentait un défi immense. La société taïwanaise sortait tout juste d'une période de fermeture pour s'ouvrir au monde ; beaucoup manquaient de connaissances sur l'étiquette et les normes culturelles internationales. Cela entraînait, dans les premiers groupes de touristes taïwanais, des comportements parfois « inappropriés » à l'étranger : parler fort dans les lieux publics, ne pas faire la queue, cracher par terre ou même négliger son apparence dans les hôtels. Ces comportements ressemblaient, aux yeux de la communauté internationale de l'époque, au « décalage civilisationnel » auquel ont été confrontés certains nouveaux marchés touristiques (comme les premiers touristes chinois). [^21] [^22]
-
-Afin d'éviter ces effets négatifs sur la « diplomatie citoyenne », les agences de voyages organisaient des réunions d'information avant le départ. Celles-ci n'étaient pas seulement une présentation de l'itinéraire, mais constituaient le point culminant d'une véritable « éducation civique ». Les guides enseignaient avec insistance diverses règles d'étiquette internationale, par exemple :
-
-- « Ne mangez pas votre bento dans la rue en Europe, c'est impoli. »
-- « Ne lavez pas vos chaussettes dans le lavabo de l'hôtel, utilisez le service de blanchisserie. »
-- « Ne prenez pas trop de nourriture au buffet ; prenez ce que vous mangez pour éviter le gaspillage. »
-- « Ne portez pas de pantoufles dans les couloirs de l'hôtel et ne faites pas de bruit pour ne pas déranger les autres. »
-- « Le fonctionnement des toilettes occidentales diffère de celui de Taïwan ; faites attention à la chasse d'eau et ne jetez pas de papier toilette dans la cuvette. »
-
-Ces conseils, bien que triviaux en apparence, reflétaient l'écart immense entre les habitudes de vie taïwanaises et les normes internationales de l'époque. Pourtant, c'est grâce à cet apprentissage continu et à cette auto-correction que les Taïwanais ont progressivement intégré les codes de conduite internationaux, élevant la qualité de leur tourisme au niveau de reconnaissance mondiale qu'ils jouissent aujourd'hui. Ce passage du statut d'« apprenant » à celui de « voyageur civilisé » n'est pas seulement un changement de comportement individuel, mais le microcosme de l'apprentissage collectif de la société taïwanaise pour s'adapter aux règles internationales et obtenir finalement une reconnaissance mondiale. [^34] [^36]
-
-### 6.4 La liste des achats indispensables et les tribulations des « acheteurs sur commande »
-
-À une époque où les ressources étaient relativement limitées, les voyageurs portaient souvent la lourde responsabilité d'effectuer des achats pour leurs proches (« _dàigòu_ »). Les listes de courses étaient variées : des gourdes isothermes pratiques, des bas résistants, des appareils électriques de pointe (tels que des magnétoscopes ou des systèmes Hi-Fi), jusqu'à des produits importés introuvables à Taïwan. Certains allaient même jusqu'à rapporter des cuiseurs à riz Tatung pour leurs proches. Au retour, pour échapper aux droits de douane élevés, beaucoup de gens portaient directement leurs nouveaux vêtements sur eux ou déballaient les articles pour les mélanger à leurs effets personnels usagés, jouant ainsi au chat et à la souris avec les douaniers. Ces tribulations et ces moments de complicité liés aux achats sur commande sont devenus des souvenirs uniques de l'expérience de voyage des Taïwanais de cette époque. [^21] [^35]
 
 ## Explosion et mobilité diversifiée après la levée de la loi martiale (années 1990 - 2010)
 
@@ -207,15 +189,9 @@ Aujourd'hui, le passeport taïwanais figure parmi les meilleurs classements mond
 
 [^31]: [Henley Passport Index - Classement du passeport taïwanais](https://www.henleyglobal.com/passport-index) — Voir le contenu du lien original : Voir le contenu du lien original
 
-[^32]: [Expériences d'entretien à l'AIT : Les années où nous faisions la queue ensemble - Pixnet](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Voir le contenu du lien original : Voir le contenu du lien original
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [Histoire du contrôle des changes à Taïwan : de la rigueur à l'ouverture - Institut de recherche économique de Taïwan](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Voir le contenu du lien original : Voir le contenu du lien original
-
-[^34]: [Anecdotes et chocs culturels lors des premiers voyages à l'étranger des Taïwanais - Magazine Taiwan Guanghua](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Article spécial du magazine Taiwan Guanghua : Article spécial du magazine Taiwan Guanghua
-
-[^35]: [Achats personnels à l'étranger : de la cuiseur à riz Tatung aux sacs de luxe - Magazine Vision](https://www.gvm.com.tw/article/12345) — Voir le contenu du lien original : Voir le contenu du lien original
-
-[^36]: [L'« évolution civilisationnelle » des touristes taïwanais : de l'incivilité à la reconnaissance internationale - The News Lens](https://www.thenewslens.com/article/123456) — Voir le contenu du lien original : Voir le contenu du lien original
 
 [^37]: [Austronésiens : un peuple de navigateurs partant de Taïwan vers le monde - National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — Voir le contenu du lien original : Voir le contenu du lien original
 
@@ -223,17 +199,15 @@ Aujourd'hui, le passeport taïwanais figure parmi les meilleurs classements mond
 
 [^39]: [Histoire du contrôle de sortie des conscrits : de la loi martiale à l'évolution après la levée de celle-ci - Ministère de la Défense Nationale](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Voir le contenu du lien original : Voir le contenu du lien original
 
-[^40]: [Directives pour la demande de sortie du territoire des conscrits - Administration du service militaire du Ministère de l'Intérieur](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Voir le contenu du lien original : Voir le contenu du lien original
-
-[^41]: [Les chaînes invisibles des hommes taïwanais voyageant à l'étranger : le contrôle de sortie des conscrits - The Reporter](https://www.twreporter.org/a/00000000000000000000000000000000) — Voir le contenu du lien original : Voir le contenu du lien original
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [L'ouverture des visites familiales entre les deux rives en 1987 : un tournant historique - Bibliothèque de la mémoire culturelle nationale](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — Bibliothèque de la mémoire culturelle nationale : Bibliothèque de la mémoire culturelle nationale
 
 [^43]: [Le retour des anciens combattants : la signification de l'époque des visites familiales entre les deux rives - Archives nationales d'histoire](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Voir le contenu du lien original : Voir le contenu du lien original
 
-[^44]: [30 ans d'échanges entre les deux rives : des visites familiales au tourisme - Magazine Vision](https://www.gvm.com.tw/article/45678) — Voir le contenu du lien original : Voir le contenu du lien original
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30e anniversaire de l'ouverture des visites familiales : changements et permanences dans les relations entre les deux rives - The News Lens](https://www.thenewslens.com/article/88888) — Voir le contenu du lien original : Voir le contenu du lien original
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 ans de levée du contrôle des changes à Taïwan : le passage du contrôle à la liberté - Economic Daily News](https://money.udn.com/money/story/5613/2583808) — Rapportage d'udn.com
 
@@ -244,3 +218,7 @@ Aujourd'hui, le passeport taïwanais figure parmi les meilleurs classements mond
 [^49]: [Étude de recherche sur la question de la « liste noire » d'après-guerre - Musée de l'éducation aux histoires des droits de l'homme à Taïwan](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Voir le contenu du lien original : Voir le contenu du lien original
 
 [^50]: [L'histoire de franchir les obstacles de la liste noire à travers l'emprisonnement - Taiwan Public Affairs Council](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Voir le contenu du lien original : Voir le contenu du lien original
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits

@@ -69,7 +69,7 @@ Für diesen Film über die Generation an der Jahrtausendwende, Nachtclubs und di
 Danach steht fast an jedem Film von [Hou Hsiao-hsien](/de/people/hou-hsiao-hsien/) der Name Lim Giong. Als „Der Killer“ (刺客聶隱娘) 2015 in Cannes den Preis für die beste Regie gewann, wurde auch Lim Giongs Filmmusik außerhalb des Wettbewerbs mit dem „Preis für Filmsoundtracks“ ausgezeichnet – eine internationale Bestätigung der taiwanesischen Elektronik-Filmmusik durch das Festival von Cannes.[^12]
 
 > **💡 Wusstest du?**
-> Lim Giongs erster schauspielerischer Auftritt war ebenfalls bei Hou Hsiao-hsien. 1993 in „Adel verpflichtet“ (少年吔，安啦！, „The Boys from Fengkuei“-Schwesterwerk) spielte er einen Randgänger des taiwanesischen Untergrunds. Dieser Auftritt machte Hou auf ihn aufmerksam; zugleich bestätigte ihm die Erfahrung, dass er lieber hinter der Kamera steht.
+> Auch Lim Giongs erster Filmauftritt hatte mit Hou Hsiao-hsien zu tun. Im Dezember 1991 spielten er und Lo Ta-yu, beide ohne jede Filmerfahrung, in „Dust of Angels“ (少年吔，安啦！) als Gäste Sänger; es war nur ein Drehtag.[^19] Regie führte Hsu Hsiao-ming, produziert wurde der Film von Hou Hsiao-hsien, fertiggestellt 1992.[^20]
 
 ## Von Taipeh nach Shanxi: Jia Zhangkes fünfzehn Jahre in China
 
@@ -149,3 +149,7 @@ Der Zug ist längst vom Bahnsteig des Bahnhofs Taipeh abgefahren. Der Junge mit 
 [^17]: [Storm Media – Zehn Jahre hinter den Kulissen; Lim Giong: Ich werde nicht mehr singen](https://www.storm.mg/lifestyle/325203) — Interview 2017. Lim Giong erklärt klar, warum er nicht mehr singt, einschließlich seiner Haltung zu kommerzieller Filmmusik und seiner Arbeitsauffassung.
 
 [^18]: [Filmmusik-Schaffender Lim Giong – Seite des 20. Nationalen Kunstpreises der National Culture and Arts Foundation](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Gewinner des 20. Nationalen Kunstpreises 2018; offizielle Bewertung: „in der zeitgenössischen asiatischen Filmmusik unverwechselbar, engagiert sich zugleich aktiv in transdisziplinärer künstlerischer Arbeit“.
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

@@ -63,7 +63,7 @@ That album was titled _Breath_. Released in December 1999, it targeted the Taiwa
 
 ### India in 2006, Then Taipei
 
-In 2005, she won her first Golden Melody Award: Best Mandarin Female Singer at the 17th ceremony for _Two Species_[^5]. For any singer, the first Golden Melody Award is a career high point. But for Tanya Chua, she was actually more confused that year.
+In 2006, she won her first Golden Melody Award: Best Mandarin Female Singer at the 17th ceremony for _Two Species_[^5]. For any singer, the first Golden Melody Award is a career high point. But for Tanya Chua, she was actually more confused that year.
 
 Her contract was still with Warner Music and the agency Music & Movement (Singapore). The commercial pressure was increasing; the record company wanted her to move toward mainstream love songs, requiring more music videos and endorsements. She began to question if this path was what she wanted.
 
@@ -71,7 +71,7 @@ At the end of 2005, she traveled to India. She studied yoga and engaged in self-
 
 In October 2006, she terminated her contract with Warner and Music & Movement. She moved to Taipei alone. She established "Tianya Music Studio." She signed the distribution rights of her Mandarin albums to Yashen Music: a much smaller company, but one that gave her creative freedom.
 
-This was the real turning point in her career. Not her debut in 1999, not her first Golden Melody Award in 2005, but the decision in 2006—to "end the major record company contract, move to Taipei, and establish a studio."
+This was the real turning point in her career. Not her debut in 1999, not her first Golden Melody Award in June 2006, but the decision that October—to "end the major record company contract, move to Taipei, and establish a studio."
 
 From that year onward, the Golden Melody Awards she won were as a singer-songwriter, not just as a pure singer. From that year, she had a de facto "home" in Taiwan—not legally, but creatively.
 

@@ -67,7 +67,7 @@ Bộ phim về thế hệ ở ngã ba năm 2000, bar đêm và Đài Bắc mây 
 Sau đó, phim của [Hầu Hiếu Hiền](/vi/people/hou-hsiao-hsien/) hầu như tất cả có tên Lim Giong. Năm 2015 〈Nữ sát thủ Nhiếp Ẩn Nương〉giành Giải Đạo diễn xuất sắc tại Cannes, nhạc của Lim Giong cũng được công nhận ở phần thi ngoài chính "Giải Âm nhạc Phim Cannes" — đó là sự công nhận một lần của Cannes với nhạc phim điện tử Đài Loan.[^12]
 
 > **💡 Bạn có biết không**
-> Lần đầu tiên Lim Giong đóng phim cũng là Hầu Hiếu Hiền. Năm 1993 〈Cậu bé ơi, chuyện tốt đẹp!〉, ông đóng một người bên lề của xã hội đen Đài Loan. Lần xuất hiện đó để Hầu Hiếu Hiền ghi nhớ ông; ông cũng vì vậy chắc chắn rằng mình muốn ở phía sau máy quay hơn.
+> Lần đầu tiên Lim Giong xuất hiện trên phim cũng gắn với Hầu Hiếu Hiền. Tháng 12 năm 1991, ông và La Đại Hữu, hai người chưa từng đóng phim, làm khách mời trong vai ca sĩ ở _Dust of Angels_ (少年吔，安啦！), chỉ quay một ngày.[^19] Phim do Từ Tiểu Minh đạo diễn, Hầu Hiếu Hiền giám chế, hoàn thành năm 1992.[^20]
 
 ## Từ Đài Bắc đến Sơn Tây: Mười lăm năm Trung Quốc của Jia Zhangke
 
@@ -147,3 +147,7 @@ Phong trào bài hát Đài Loan mới đánh dấu điểm bắt đầu của �
 [^17]: [Phong truyền — Mười mấy năm quay lưng, Lim Giong: Sẽ không bao giờ có lý do để ra hát nữa](https://www.storm.mg/lifestyle/325203) — Phỏng vấn năm 2017. Lim Giong tuyên bố rõ ràng không bao giờ ra hát nữa, chứa thái độ với nhạc phim thương mại và quan điểm làm việc.
 
 [^18]: [Người sáng tạo Âm nhạc Phim Lim Giong — Trang Giải thưởng Giải Quốc gia Nghệ thuật lần thứ 20 của Quỹ Văn hóa Nghệ thuật Quốc gia](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Người chiến thắng Giải Quốc gia Nghệ thuật lần thứ 20 năm 2018, nhận xét chính thức: "Trong nhạc phim châu Á đương đại có phong cách riêng, và tích cực tham gia sáng tạo nghệ thuật xuyên lĩnh vực."
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992
