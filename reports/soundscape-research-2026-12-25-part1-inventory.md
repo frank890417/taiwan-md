@@ -1,6 +1,6 @@
 # 聲景調查第一部分：站內盤點（2026-12-25）
 
-> **這份還不是完整的調查報告。** 外部平台調查、供給量估計、選輯題目和完整的改版規劃都還沒做，因為對外查詢的權限被擋下。以下只寫從 repo 裡直接量到的事，沒有任何外部平台的描述。完整報告的檔名保留給 `reports/soundscape-research-2026-12-25.md`。
+> 這是站內盤點的逐檔細節。外部平台調查、供給量與改版規劃在[完整報告](soundscape-research-2026-12-25.md)；兩份寫法不同時，以完整報告為準。
 
 ## 一、結論
 
@@ -13,34 +13,34 @@
 
 ## 二、現有錄音
 
-| 分類                         | 錄音 | 徵集項目 | 說明                                |
-| ---------------------------- | ---: | -------: | ----------------------------------- |
-| 都市日常（`urban`）          |    9 |        5 | 7 段在台中                          |
-| 捷運聲景（`mrt-soundscape`） |   15 |        0 | 大禾音樂 2018-03 錄製，每段約 8 秒  |
-| 廟會宗教（`sacred`）         |    0 |        5 |                                     |
-| 原住民（`indigenous`）       |    0 |        4 |                                     |
-| 自然（`nature`）             |    4 |        5 | 3 段在新北石門，1 段在台中          |
-| 正在消失（`vanishing`）      |    0 |        4 |                                     |
-| 合計                         |   28 |       23 | `public/assets/sounds/` 共約 19 MB  |
+| 分類                         | 錄音 | 徵集項目 | 說明                               |
+| ---------------------------- | ---: | -------: | ---------------------------------- |
+| 都市日常（`urban`）          |    9 |        5 | 7 段在台中                         |
+| 捷運聲景（`mrt-soundscape`） |   15 |        0 | 大禾音樂 2018-03 錄製，每段約 8 秒 |
+| 廟會宗教（`sacred`）         |    0 |        5 |                                    |
+| 原住民（`indigenous`）       |    0 |        4 |                                    |
+| 自然（`nature`）             |    4 |        5 | 3 段在新北石門，1 段在台中         |
+| 正在消失（`vanishing`）      |    0 |        4 |                                    |
+| 合計                         |   28 |       23 | `public/assets/sounds/` 共約 19 MB |
 
 各檔長度與響度（ffprobe 量長度，ffmpeg `ebur128` 量整段響度）：
 
-| 檔案                                                       | 秒數  | LUFS         |
-| ---------------------------------------------------------- | ----: | -----------: |
-| `erpingding-trail-birds-insects.mp3`                       |  49.7 |        −39.4 |
-| `fugui-cape-birds-insects.mp3`                             |  65.3 |        −44.4 |
-| `fugui-cape-ocean-waves.mp3`                               |  78.6 |        −36.2 |
-| `mrt-soundscape-*.mp3`（15 檔）                            | 各 8.1 | −43.4～−20.4 |
-| `new-taipei-banqiao-garbage-truck-melody-fur-elise.mp3`    |  24.2 |        −18.6 |
-| `taichung-dadu-711-buying-drink.mp3`                       |  70.8 |        −26.2 |
-| `taichung-dali-bin-lorry-melody-fur-elise.mp3`             |  27.3 |        −19.6 |
-| `taichung-dali-street-and-automobile.mp3`                  |  31.0 |        −29.9 |
-| `taichung-green-museumbrary-crickets.mp3`                  |  19.2 |        −14.3 |
-| `taichung-north-familymart-buying-drink.mp3`               | 100.3 |        −27.5 |
-| `taichung-south-taichung-south-hoshinchun-truck.mp3`       |  45.8 |        −19.4 |
-| `taichung-taiping-politician-greeting.mp3`                 |  35.6 |        −17.9 |
-| `taichung-west-changyiantong-truck.mp3`                    |  41.6 |        −19.8 |
-| `taipei-nangang-garbage-truck-melody-maidens-prayer.mp3`   |  30.1 |        −30.8 |
+| 檔案                                                     |   秒數 |         LUFS |
+| -------------------------------------------------------- | -----: | -----------: |
+| `erpingding-trail-birds-insects.mp3`                     |   49.7 |        −39.4 |
+| `fugui-cape-birds-insects.mp3`                           |   65.3 |        −44.4 |
+| `fugui-cape-ocean-waves.mp3`                             |   78.6 |        −36.2 |
+| `mrt-soundscape-*.mp3`（15 檔）                          | 各 8.1 | −43.4～−20.4 |
+| `new-taipei-banqiao-garbage-truck-melody-fur-elise.mp3`  |   24.2 |        −18.6 |
+| `taichung-dadu-711-buying-drink.mp3`                     |   70.8 |        −26.2 |
+| `taichung-dali-bin-lorry-melody-fur-elise.mp3`           |   27.3 |        −19.6 |
+| `taichung-dali-street-and-automobile.mp3`                |   31.0 |        −29.9 |
+| `taichung-green-museumbrary-crickets.mp3`                |   19.2 |        −14.3 |
+| `taichung-north-familymart-buying-drink.mp3`             |  100.3 |        −27.5 |
+| `taichung-south-taichung-south-hoshinchun-truck.mp3`     |   45.8 |        −19.4 |
+| `taichung-taiping-politician-greeting.mp3`               |   35.6 |        −17.9 |
+| `taichung-west-changyiantong-truck.mp3`                  |   41.6 |        −19.8 |
+| `taipei-nangang-garbage-truck-melody-maidens-prayer.mp3` |   30.1 |        −30.8 |
 
 頁面請貢獻者錄 30 秒到 2 分鐘，現有 28 段裡有 18 段不到 30 秒。改版的列表和選輯要能容納 8 秒的短片段。
 
@@ -66,22 +66,22 @@
 
 ## 五、不靠外部調查就能定的規格
 
-以下是初稿。瀏覽方式、播放器樣式和選輯要等平台調查完再定。
+以下是盤點當時的初稿，定案的欄位與播放器規格在完整報告第六節。
 
 **資料欄位**，加在 `Sound` 上：
 
-| 欄位                 | 內容                                                         | 必填             |
-| -------------------- | ------------------------------------------------------------ | ---------------- |
-| `id`                 | 固定代號，用於單段連結，例如 `/soundscape/#s=⟨id⟩`           | 是               |
-| `lat`、`lng`         | 座標，敏感物種或私人地點只給概略位置                         | 是               |
-| `locationPrecision`  | `exact`、`area`、`county`                                    | 是               |
-| `county`             | 縣市，寫法與 `taiwan-country.topo.json` 一致                 | 是               |
-| `recordedAt`         | 錄音日期，知道多少寫多少                                     | 是               |
-| `timeOfDay`          | 錄音時刻，不知道就留空，不從內容猜                           | 否               |
-| `durationSec`、`lufs` | 由腳本量出，不手填                                          | 是               |
-| `license`、`licenseUrl` | 授權代碼與條款連結，查不到寫 `unknown`                    | 是               |
-| `sourceUrl`          | 原始頁面                                                     | 外部來源必填     |
-| `changes`            | 剪輯、轉檔、調音量等改動                                     | 有改動時必填     |
+| 欄位                    | 內容                                               | 必填         |
+| ----------------------- | -------------------------------------------------- | ------------ |
+| `id`                    | 固定代號，用於單段連結，例如 `/soundscape/#s=⟨id⟩` | 是           |
+| `lat`、`lng`            | 座標，敏感物種或私人地點只給概略位置               | 是           |
+| `locationPrecision`     | `exact`、`area`、`county`                          | 是           |
+| `county`                | 縣市，寫法與 `taiwan-country.topo.json` 一致       | 是           |
+| `recordedAt`            | 錄音日期，知道多少寫多少                           | 是           |
+| `timeOfDay`             | 錄音時刻，不知道就留空，不從內容猜                 | 否           |
+| `durationSec`、`lufs`   | 由腳本量出，不手填                                 | 是           |
+| `license`、`licenseUrl` | 授權代碼與條款連結，查不到寫 `unknown`             | 是           |
+| `sourceUrl`             | 原始頁面                                           | 外部來源必填 |
+| `changes`               | 剪輯、轉檔、調音量等改動                           | 有改動時必填 |
 
 **地圖**：沿用 `src/components/elections/CountyMap.astro` 的做法，建置時把 `public/assets/geo/taiwan-country.topo.json` 轉成 SVG。它已處理金門、連江的插圖框和鍵盤聚焦，也不必在瀏覽器端載入地圖函式庫。`map.template.astro` 會從 CDN 載入 D3，聲景頁用不到互動縮放前不必載入。
 
@@ -93,14 +93,7 @@
 
 **檢查程式**：缺授權、缺座標、檔案不存在、`id` 重複，都要讓檢查失敗。15 段捷運錄音授權查清楚前標 `unknown`，不算進合格數。
 
-## 六、還沒做的
-
-- 國內外平台至少 15 個（國內至少 5 個），逐一打開查看並附連結與日期
-- 每個平台採用什麼、不採用什麼、原因
-- 各開放來源的供給量，分清楚查到的和估的
-- 瀏覽方式定案、播放器與波形、六個以上的選輯題目、手機配置、鍵盤操作、授權標示
-
-## 七、怎麼重量一次
+## 六、怎麼重量一次
 
 ```bash
 ffprobe -v error -show_entries format=duration,bit_rate -of csv=p=0 ⟨檔案⟩
