@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.126553+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.810071+00:00'
 ---
 
 # مدينة هسينتشو: من "جو تشيان" المحاطة بالخيزران عام 1733، إلى مهد شركة TSMC عام 1980
@@ -221,7 +221,7 @@ _معبد هسينتشو دو تشنغ هوانغ. Photo: Wikimedia Commons cont
 
 ## مصادر الصور
 
-استخدم هذا المقال 3 صور مرخصة بموجب CC BY-SA من Wikimedia Commons، وتم تخزين الصورة الرئيسية (Hero) في `public/article-images/geography/` لتجنب الضغط على خوادم المصدر:
+فيما يلي مصادر الصور الثلاث من ويكيميديا كومنز وبيانات حقوق كل صورة.
 
 - **الصورة الرئيسية (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — بوابة يينغ شي (البوابة الشرقية)، البرج الذي بُني عند اكتمال السور الحجري عام 1829، وهي البوابة الوحيدة المتبقية بعد الإصلاحات الحضرية في العهد الياباني.
 - **مشهد §1980 مثلث المدينة العلمية**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — مصنع رقائق TSMC في هسينتشو، الذي ربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.

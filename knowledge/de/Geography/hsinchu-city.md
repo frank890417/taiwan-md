@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.133208+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.813964+00:00'
 ---
 
 # Hsinchu: Die Bambusstadt von 1733, die Wiege von TSMC aus dem Jahr 1980
@@ -221,7 +221,7 @@ Wenn Sie das nächste Mal nach Hsinchu kommen, schauen Sie nicht nur in den Park
 
 ## Bildquellen
 
-Dieser Text verwendet 3 Bilder mit CC BY-SA Lizenz von Wikimedia Commons. Das Hero-Bild wird in `public/article-images/geography/` gecacht, um Hotlinking zu vermeiden:
+Quellen und Rechte der drei Bilder aus Wikimedia Commons sind einzeln aufgeführt.
 
 - **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
 - **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.

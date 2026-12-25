@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.135317+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.815856+00:00'
 ---
 
 # 신시 시: 1733년 대나무로 성을 쌓은 죽첩, 1980년 TSMC를 낳은 요람
@@ -221,7 +221,7 @@ _신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://co
 
 ## 이미지 출처
 
-본문은 Wikimedia Commons의 CC BY-SA 라이선스 이미지를 3개 사용하였으며, 히어로 이미지 캐시는 `public/article-images/geography/`에 저장하여 원본 서버와의 직접적인 연결을 방지하였다.
+위키미디어 공용에서 가져온 사진 3장의 출처와 저작권 정보는 다음과 같다.
 
 - **히어로 (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — 영희문(東門城), 1829년 벽돌 성벽 완공 시 건설된 성루로, 1902년 일제강점기 도시 개정 후 유일하게 남아있는 성문이다.
 - **Scene §1980 과학단지 삼각 지대**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC 신시 실리콘 팹으로, 이 단지를 글로벌 반도체 공급망에 연결시킨다.

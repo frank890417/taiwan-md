@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.139466+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.818813+00:00'
 ---
 
 # Hsinchu : de la cité de bambou de 1733 au berceau de TSMC en 1980
@@ -201,7 +201,7 @@ La prochaine fois que vous visiterez Hsinchu, ne regardez pas seulement les usin
 
 ## Sources des images
 
-Cet article utilise 3 images sous licence CC BY-SA de Wikimedia Commons :
+Les sources et les droits des trois images de Wikimedia Commons sont indiqués ci-dessous.
 
 - **Hero** : [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — La porte Yingxi, seule porte conservée après la réforme urbaine de 1902.
 - **Scène TSMC** : [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Usine de wafers de TSMC.

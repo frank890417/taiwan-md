@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.129894+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.811941+00:00'
 ---
 
 # ह्सिन्चू शहर：1733 में बांस लगाकर बने झूकियान शहर से, 1980 में TSMC के पालने तक
@@ -221,7 +221,7 @@ _शिनचू डू चेंग हुआंग मियाओ। Photo: W
 
 ## चित्र स्रोत
 
-इस लेख में 3 विकिमीडिया कॉमन्स CC BY-SA लाइसेंस वाली तस्वीरें उपयोग की गई हैं, और सर्वर को हॉटलिंक करने से बचने के लिए हीरो छवि `public/article-images/geography/` में कैश की गई है:
+विकिमीडिया कॉमन्स से ली गई तीनों तस्वीरों के स्रोत और अधिकारों का विवरण नीचे दिया गया है।
 
 - **हीरो (फ्रंटमैटर + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — यिंगसीमेन (पूर्वी द्वार किला), 1829 में ईंट और पत्थर से बने किले के पूरा होने पर बनाया गया किला, जो 1902 में जापानी शासन के दौरान शहरी सुधार के बाद एकमात्र बचा हुआ द्वार है।
 - **दृश्य §1980 विज्ञान शहर त्रिभुज**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — ताइवान सेमीकंडक्टर मैन्युफैक्चरिंग का शिनचू वेफर फ़ैक्टरी, जिसने इस परिसर को वैश्विक सेमीकंडक्टर आपूर्ति श्रृंखला से जोड़ दिया है।

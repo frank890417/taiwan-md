@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.119207+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.804932+00:00'
 ---
 
 # 新竹市：1733年に竹を植えて築いた竹塹、1980年に台積電を生んだ揺籃
@@ -221,7 +221,7 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 ## 画像出典
 
-本記事ではWikimedia CommonsのCC BY-SAライセンス画像を3枚使用しており、hero画像は出典サーバーへのホットリンクを避けるため`public/article-images/geography/`にキャッシュしている。
+Wikimedia Commons の画像3点について、出典と権利表記を個別に記載します。
 
 - **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、Public domain）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
 - **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（CC BY-SA）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。

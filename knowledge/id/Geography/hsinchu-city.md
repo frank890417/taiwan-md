@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.137018+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.817079+00:00'
 ---
 
 # Kota Hsinchu: Zhūqiàn yang Menanam Bambu untuk Membangun Kota pada 1733, dan Tempat Lahirnya TSMC pada 1980
@@ -221,7 +221,7 @@ Lain kali Anda ke Hsinchu, jangan hanya melihat pabrik chip di dalam taman sains
 
 ## Sumber Gambar
 
-Artikel ini menggunakan 3 gambar berlisensi Wikimedia Commons CC BY-SA, gambar utama disimpan di `public/article-images/geography/` untuk menghindari beban pada server sumber:
+Sumber dan status hak cipta ketiga gambar dari Wikimedia Commons tercantum di bawah ini.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
 - **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.

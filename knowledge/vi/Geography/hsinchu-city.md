@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.116095+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.802623+00:00'
 ---
 
 # Thành Tân Trúc: Từ thành bằng tre năm 1733 đến cái nôi của TSMC năm 1980
@@ -221,7 +221,7 @@ Lần tới khi đến Tân Trúc, đừng chỉ nhìn vào các nhà máy bán 
 
 ## Nguồn hình ảnh
 
-Bài viết này sử dụng 3 hình ảnh được cấp phép CC BY-SA từ Wikimedia Commons, và hình ảnh chính đã được lưu vào `public/article-images/geography/` để tránh các liên kết nóng đến máy chủ nguồn:
+Dưới đây là nguồn và thông tin bản quyền của từng ảnh trong số ba ảnh lấy từ Wikimedia Commons.
 
 - **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
 - **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.

@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.141928+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.820159+00:00'
 ---
 
 # Hsinchu: de la ciudad amurallada con bambú en 1733 a la cuna de TSMC en 1980
@@ -221,7 +221,7 @@ La próxima vez que visites Hsinchu, no te limites a ver las fábricas de chips 
 
 ## Fuentes de imágenes
 
-Este artículo utiliza 3 imágenes con licencia CC BY-SA de Wikimedia Commons. Las imágenes principales se almacenan en `public/article-images/geography/` para evitar el hotlinking:
+A continuación se indican la fuente y los derechos de cada una de las tres imágenes de Wikimedia Commons.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
 - **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.

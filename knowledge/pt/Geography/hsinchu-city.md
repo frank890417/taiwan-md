@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.124230+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.808122+00:00'
 ---
 
 # Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980
@@ -221,7 +221,7 @@ Na próxima ida a Hsinchu, não fique só no parque olhando fábricas de chips. 
 
 ## Fontes das imagens
 
-Este artigo usa 3 imagens do Wikimedia Commons licenciadas CC BY-SA, imagem hero em cache em `public/article-images/geography/` para evitar hotlink:
+As fontes e os direitos das três imagens do Wikimedia Commons estão indicados abaixo.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
 - **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.

@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.144648+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.821723+00:00'
 ---
 
 # Hsinchu City: The Bamboo Fortress Planted in 1733, the Cradle That Grew TSMC in 1980
@@ -221,7 +221,7 @@ Next time you visit Hsinchu, don't just look at the chip fabs inside the park. T
 
 ## Image Credits
 
-This article uses 3 Wikimedia Commons CC BY-SA-licensed images:
+The three images from Wikimedia Commons have the following sources and rights statements.
 
 - **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
 - **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.

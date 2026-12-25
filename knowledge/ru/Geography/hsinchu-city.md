@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: '687677f31'
-sourceContentHash: 'sha256:daffdfe668e5e571'
-sourceBodyHash: 'sha256:22c14927c5281157'
-translatedAt: '2026-12-25T08:28:10.120873+00:00'
+sourceCommitSha: 'cdd890751'
+sourceContentHash: 'sha256:e4f12e18e0b133c2'
+sourceBodyHash: 'sha256:a7438a55de38f355'
+translatedAt: '2026-12-25T08:29:51.806220+00:00'
 ---
 
 # Хсиньчжу: от бамбуковой крепости Чучьань 1733 года до колыбели ТСМК 1980 года
@@ -221,7 +221,7 @@ _Храм ду чэньхуан Синьчжу. Photo: Wikimedia Commons contrib
 
 ## Источники изображений
 
-В данной статье использованы 3 изображения с лицензией CC BY-SA от Wikimedia Commons, чтобы избежать прямой привязки к серверам:
+Ниже указаны источники и сведения о правах на каждое из трёх изображений из Викисклада.
 
 - **Главное изображение (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Ворота Синьчжу (Восточные ворота), городская стена, построенная при завершении строительства кирпичной стены в 1829 году; единственный сохранившийся городской вход после реконструкции города в японский период в 1902 году.
 - **Сцена §1980 Научный треугольник Синьчжу**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Фабрика TSMC в Синьчжу, которая интегрировала этот парк в глобальную цепочку поставок полупроводников.
