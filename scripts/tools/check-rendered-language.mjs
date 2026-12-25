@@ -59,6 +59,7 @@ const ROUTES = [
   'dashboard',
   'data',
   'explore',
+  'gallery',
   'graph',
   'halls',
   'halls/1',

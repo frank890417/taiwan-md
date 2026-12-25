@@ -60,6 +60,7 @@ const DEFAULT_ROUTES = [
   '/taiwan-shape/',
   '/timeline/',
   '/soundscape/',
+  '/gallery/',
   '/search/',
   '/dashboard/',
   '/graph/',
