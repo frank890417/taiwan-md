@@ -224,7 +224,14 @@
   "arcade-walkway": {
     "gloss": "Überdachter Gang",
     "glossHash": "d97653f583e3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「亭仔腳」 ist der Name des Laubengangs auf Taiwanisch (亭仔 = kleiner Pavillon, 腳 = darunter). Nach taiwanischem Recht darf er nicht zugestellt werden, doch verbotswidrig dort geparkte Motorroller sind ein typisches Stadtbild in Taiwan.",
+    "origin": "Überdachter Durchgang, der durch das Zurücksetzen des Erdgeschosses entsteht; Fußgänger gehen darunter geschützt vor Wind und Regen.",
+    "taiwan_path": "Taiwan bewahrte das Wort 「騎樓」 (Laubengang), das aus dem Kantonesischen stammt; im regenreichen Klima sind Laubengänge eine wichtige städtische Einrichtung, und das Gesetz schreibt vor, dass sie der Öffentlichkeit als Durchgang dienen.",
+    "china_path": "China sagt 「廊道」 (Korridor) oder 「騎樓」 (Laubengang; in Guangdong und an der Südostküste); in nördlichen Städten ist dieser Gebäudetyp selten.",
+    "fork_cause": "In der japanischen Kolonialzeit förderte das Generalgouvernement in Taiwan den Bau von Laubengängen nachdrücklich; sie wurden zum Wahrzeichen taiwanischer Städte.",
+    "exceptions": "In manchen Gegenden Taiwans sagt man mündlich 「亭仔腳」 (Taiwanisch), vor allem die ältere Generation.",
+    "textHash": "7e66c2994335"
   },
   "array": {
     "gloss": "Array oder Datenstruktur",
@@ -241,7 +248,14 @@
   "ashari": {
     "gloss": "Großzügig, direkt oder unkompliziert",
     "glossHash": "7710e671bacb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「阿莎力」 (geradeheraus und großzügig) ist einer der spannendsten Bedeutungswandel unter Taiwans japanischen Lehnwörtern: von einem japanischen Adjektiv für Essen (leicht) → zu einem taiwanischen Adjektiv für den Charakter (geradeheraus, großzügig). Der Wandel spiegelt eine Kultur, die es als gute Eigenschaft ansieht, 「不拖泥帶水」 (ohne Umschweife) zu sein. In Mittel- und Südtaiwan ist das Wort häufiger als im Norden; es gehört zu den Kennwörtern der taiwanischen Umgangssprache.",
+    "origin": "「阿莎力」 stammt vom japanischen 「あっさり」 (assari): leicht, ohne Umschweife, klar und entschlossen. Ins Taiwanische kam es dem Laut nach als 「阿莎力」 (a-sha-li), und das Sprachgefühl weitete sich von „leicht, unkompliziert“ zu 「爽快、大方、不計較」 (geradeheraus, großzügig, nicht kleinlich), vor allem für Menschen, die entschlossen und ohne viele Worte handeln. China hat kein entsprechendes Wort; Ähnliches beschreibt man dort mit chinesischen Wörtern wie 「爽快」 (geradeheraus), 「大方」 (großzügig) und 「豪氣」 (spendabel).",
+    "taiwan_path": "In der japanischen Kolonialzeit gelangte es über die japanische Alltagssprache ins gesprochene Taiwanisch; die Aussprache von 「あっさり」 (assari) wurde zu 「阿莎力」 angepasst. Nach dem Krieg blieb es in Gebrauch, vor allem als Lob für Menschen, die Dinge entschlossen erledigen und sich nicht an Kleinigkeiten aufhalten: „Er ist sehr 阿莎力 und feilscht nie um Kleinigkeiten.“ Es beschreibt auch, wenn jemand großzügig einlädt oder ohne Umstände handelt.",
+    "china_path": "「あっさり」 wurde in China nicht entlehnt; Ähnliches drücken heimische Wörter aus wie 「爽快」 (sagt ohne Zögern zu), 「大方」 (nicht geizig) und 「豪氣」 (freigebig, rechnet nicht nach).",
+    "fork_cause": "Ein typischer Fall der japanischen Lehnwörter in Taiwans Umgangssprache. 「あっさり」 bedeutete ursprünglich 「清淡不濃膩」 (leicht, nicht schwer); in Taiwan wanderte die Bedeutung vom Geschmack des Essens zu Charakter und Handlungsweise.",
+    "exceptions": "In formellen Texten benutzt man nicht 「阿莎力」, sondern 「爽快」 (geradeheraus), 「大方」 (großzügig) oder 「直爽」 (offenherzig). In Gesprächen und lockeren Texten ist es weit verbreitet, besonders in Südtaiwan.",
+    "textHash": "c60e4dd2654d"
   },
   "awesome": {
     "gloss": "Beeindruckend oder großartig",
@@ -298,7 +312,13 @@
   "bandaid": {
     "gloss": "Pflaster",
     "glossHash": "629de7d952ed",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Wer als Taiwaner in einer chinesischen Apotheke fragt 「有沒有 OK 繃」 (Haben Sie Pflaster?), erntet nur ratlose Blicke. Umgekehrt genauso.",
+    "origin": "Taiwan sagt 「OK繃」 (Pflaster, ein Markenname), China 「創口貼」 oder 「創可貼」 (Pflaster).",
+    "taiwan_path": "Taiwans 「OK繃」 (Pflaster) ist die heimisch gewordene Form der Marke Band-Aid und längst ein Gattungsname; Apotheken und Convenience-Stores schreiben es so an.",
+    "china_path": "China sagt 「創口貼」 (Pflaster, amtlich) oder 「創可貼」 (Handelsname von Band-Aid in China); 「OK繃」 benutzt dort fast niemand.",
+    "fork_cause": "Verschiedene Wege bei einem Markennamen: Taiwan behielt die über Japan gekommene Marke OK 繃, China wählte den beschreibenden Namen 「創口貼」 (Wundaufkleber).",
+    "textHash": "ec39e554f73d"
   },
   "bandwidth": {
     "gloss": "Bandbreite",
@@ -342,7 +362,13 @@
   "bi-ye-dian-li": {
     "gloss": "Abschlussfeier",
     "glossHash": "848ffc66cd79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Bei Abschlussfeiern taiwanischer Universitäten ist die 「撥穗禮」 (Umlegen der Quaste am Absolventenhut) ein wichtiges Ritual für Eltern und Kinder und zeigt, welchen Wert Taiwans Bildungswesen auf Feierlichkeit legt; in den letzten Jahren haben die Hochschulen auch eigene Abschlusstraditionen entwickelt.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich); bezeichnet die offizielle Feier zum Abschluss der Ausbildung.",
+    "taiwan_path": "Die Abschlussfeier ist in Taiwan ein großes jährliches Fest der Schule, erkennbar an Talar und Hut; Oberschulen und Universitäten feiern jeweils auf ihre Art, und 「撥穗」 (die Quaste umlegen) ist die symbolische Geste des Hochschulabschlusses.",
+    "china_path": "Auch China veranstaltet Abschlussfeiern in ähnlicher Form; die 「撥穗禮」 (Umlegen der Quaste) ist auch an chinesischen Universitäten üblich.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; der Ablauf der Feier ist sehr ähnlich.",
+    "textHash": "d4789cd0332c"
   },
   "bicycle": {
     "gloss": "Fahrrad",
@@ -450,7 +476,14 @@
   "buluo-ke": {
     "gloss": "Blogger",
     "glossHash": "6bdabc1f0ec6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「部落客」 (Blogger) und 「博主」 (Blogger) sind eines der typischsten Beispiele für Taiwans eigene Internetsprache: Steht in einem Artikel 「博主」, ist das ein fast sicheres Zeichen für eine chinesische Quelle. Achtung: 「網紅」 (internet celebrity, Internetberühmtheit) ist in Taiwan inzwischen weit verbreitet und hat 「部落客」 teilweise verdrängt.",
+    "origin": "「blogger」 wurde Mitte der 2000er-Jahre in Taiwan und China jeweils eigenständig übersetzt. Taiwan verband 「部落」 (Stamm, Gemeinschaft; tribe/community) mit 「客」 (Gast, Person) und betonte das Blog als Netzgemeinschaft; 「部落客」 bedeutet „jemand, der im Netzstamm (im Blog) schreibt“. China verband 「博」 (kurz für 博客; 「博客」 ist die Lautübertragung von blog) mit 「主」 (Herr, Besitzer) und betonte die Rolle als Herr über den Blog.",
+    "taiwan_path": "2003-2005 kam in Taiwan Wretch (無名小站) auf und löste ein explosionsartiges Wachstum der Blogkultur aus. 「部落格」 (Blog) verbreitete sich als taiwanische Standardübersetzung, und daraus entstand von selbst 「部落客」 (Blogger) für die Schreibenden. Um 2005 bestätigte das Bildungsministerium 「部落格/部落客」 als Standardübersetzungen. Mit den sozialen Medien ging 「部落格」 zurück, doch 「部落客」 lebt als eine Art von 「內容創作者」 (Content-Creator) weiter.",
+    "china_path": "China übersetzte blog zunächst mit 「博客」 (Lautübertragung) und nannte die Schreibenden 「博主」 (Blogger). Später wurde 「博客」 seltener, und 「博主」 dehnte sich auf Content-Creator aller Plattformen aus (Weibo, WeChat usw.); seine Bedeutung ist weiter als die von Taiwans 「部落客」.",
+    "fork_cause": "Als die Blogkultur ankam, übersetzten Taiwan und China fast gleichzeitig, aber auf völlig verschiedenen Wegen: Taiwan wählte den Sinn (Stamm, Gemeinschaft), China den Laut (博客). Der Unterschied ist bis heute deutlich.",
+    "exceptions": "Auch 「YouTuber」, 「Podcaster」 und 「網紅」 (Internetberühmtheit) sind in Taiwan weit verbreitet; 「部落客」 meint heute speziell jemanden, der vor allem in einem Blog mit langen Texten veröffentlicht, im Unterschied zum 「網紅」 der sozialen Medien.",
+    "textHash": "6ac6a9f0c926"
   },
   "byte": {
     "gloss": "Byte",
@@ -479,7 +512,14 @@
   "cache": {
     "gloss": "Cache",
     "glossHash": "70ed2137a63d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der CPU cache heißt in Taiwan 「快取記憶體」 (Cache-Speicher), in China 「高速緩存」 (Hochgeschwindigkeits-Cache). Unter den IT-Begriffen von Taiwan und China ist das einer der deutlichsten Fälle, in denen die Blickwinkel auseinandergehen.",
+    "origin": "Mechanismus, der vorläufige Daten speichert, um wiederholte Zugriffe zu beschleunigen.",
+    "taiwan_path": "Taiwan nimmt 「快取」 (Cache): 「快」 (schnell) betont die Zugriffsgeschwindigkeit, 「取」 (holen) den Lesevorgang; auch der Klang erinnert an das englische cache.",
+    "china_path": "China nimmt 「緩存」 (Cache): 「緩」 (verzögern, puffern) betont das Zwischenspeichern, das Geschwindigkeitsunterschiede abfedert.",
+    "fork_cause": "Verschiedene Übersetzungsansätze: Taiwan geht von 「快速讀取」 (schnelles Lesen) aus, China von 「緩衝儲存」 (pufferndes Speichern).",
+    "exceptions": "Im Browser heißt es 「清除快取」 (Cache leeren, Taiwan) und 「清除緩存」 (Cache leeren, China).",
+    "textHash": "bea7b8cc4ba2"
   },
   "chad": {
     "gloss": "Landesname für Tschad",
@@ -489,7 +529,13 @@
   "channel-pathway": {
     "gloss": "Kanal oder Pfad",
     "glossHash": "bd1b6fb2d38f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「溝通渠道」 (Kommunikationskanal) klingt für Taiwaner oft nach China. 2026-12-13, die Suchrunde nach Wörtern aus China (issue #2315) ergänzte Belege und korrigierte zwei Aussagen. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「渠道」 (Kanal, Weg) mit 「陸」 (China), definiert ihn als 「比喻門路；途徑」 (bildlich: Zugang, Weg) und nennt für Taiwan 『管道』; der Eintrag 「管道」 (Kanal, Weg) trägt 「臺」 (Taiwan), für China steht 『渠道』. In der Vergleichstabelle gebräuchlicher Wörter in Taiwan und China des 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) steht für Taiwan 「管道」, für China 「渠道」. Der frühere Satz 「渠道在台灣僅指實體水渠」 (in Taiwan meint 渠道 nur echte Wassergräben) widersprach der Terminologiedatenbank der Nationalen Akademie für Bildungsforschung, die im Management 「channel｜通路；渠道」 und in der Mathematik 「canal｜渠道；管道」 führt, und wurde umgeschrieben. Die einzelnen Datensätze tragen keine Jahreszahl; sie belegen nur, dass Taiwans geprüfte Fachbegriffe diese Übersetzung enthalten. Der frühere Satz „auch in manchen taiwanischen Medien kommt der abstrakte Gebrauch von 渠道 auf“ wurde gestrichen: Ein zitierbarer taiwanischer Medientext fand sich nicht, und 「開始出現」 (kommt allmählich auf) lässt sich nicht beweisen. Eine Pressemitteilung der Hongkonger Regierung vom 2023-01-18 benutzt 「渠道」 abstrakt („Kanäle wie soziale Medien, Kurzvideos, Werbespots, Experteninterviews und Werbeaktionen“); das abstrakte 「渠道」 gibt es also nicht nur in China, es ist auch in Hongkong und Macau alltäglich und zählt zu den Wörtern aus Hongkong und Macau. Eine Volltextsuche nach 「渠道」 in Taiwans Gesetzesdatenbank ergab 29 Treffer; die ersten 20 sind Normen für Kanalisationsanlagen, das Gesetz gegen Wasserverschmutzung, die Durchführungsverordnung zum Wassergesetz und Ähnliches, alle im gegenständlichen Sinn von Wasserbau und Entwässerung (die letzten 9 wurden nicht einzeln geöffnet). Anmerkung zur Beleglage: Für fork_type A (japanisches Erbe) fand sich keinerlei Grundlage in einer japanischen Quelle; 渠道 ist ein Wort des Altchinesischen. Vorerst bleibt es unverändert, bis es erneut geprüft wird.",
+    "origin": "Taiwan sagt 「管道」 (Kanal): Kommunikationskanal, Vertriebskanal; China sagt 「渠道」 (Kanal): Kommunikationskanal, Vertriebskanal.",
+    "taiwan_path": "In Taiwans Alltag meint 「管道」 einen abstrakten Weg, etwa 「透過管道聯繫」 (über einen Kanal Kontakt aufnehmen) oder 「行銷管道」 (Marketingkanal). 「渠道」 bezeichnet in Taiwan meist einen echten Wassergraben; die abstrakte Bedeutung kommt gelegentlich in Fachbegriffen und Wirtschaftstexten vor, so führt die Terminologiedatenbank der Nationalen Akademie für Bildungsforschung im Management 「channel｜通路；渠道」.",
+    "china_path": "In China wird 「渠道」 breit im abstrakten Sinn benutzt: 「銷售渠道」 (Vertriebskanal), 「信息渠道」 (Informationskanal) und 「溝通渠道」 (Kommunikationskanal) sind alle Standard.",
+    "fork_cause": "Taiwan und China benutzen die abstrakte Bedeutung von 「渠道」 in verschiedenem Maß. Der Eintrag 「渠道」 im 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) beschreibt sie als in China übliche Übertragung auf den Weg, auf dem eine Arbeit vorankommt oder eine Nachricht eintrifft; China benutzt sie viel, in Taiwans Alltag sagt man meist 管道 oder 通路.",
+    "textHash": "fe2eff54fd09"
   },
   "chu-fang-jian": {
     "gloss": "Medizinisches Rezept; Taiwan: 處方箋, China: 处方笺",
@@ -695,7 +741,13 @@
   "dou-jiang": {
     "gloss": "Sojamilch",
     "glossHash": "46f121947226",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Die Kultur der 「永和豆漿」 (Yonghe-Sojamilch-Läden) reicht über ganz Taiwan; Sojamilchläden mit 24-Stunden-Betrieb gehören fest zum nächtlichen Essen, und 「鹹豆漿」 (salzige Sojamilch) ist eine nur in Taiwan übliche Frühstücksart.",
+    "origin": "Altes chinesisches Erbwort; Taiwan und China sagen beide 「豆漿」 (Sojamilch; nur Lang- oder Kurzzeichen unterscheiden sich), in Taiwans Frühstückskultur hat sie aber einen besonderen Platz.",
+    "taiwan_path": "Die 「豆漿店」 (Sojamilchläden) sind der Kern der taiwanischen Frühstückskultur; 「鹹豆漿」 (mit Essig gestockte Sojamilch) ist eine Besonderheit des taiwanischen Frühstücks, und 「豆漿油條」 (Sojamilch mit frittierter Teigstange) die klassische Kombination.",
+    "china_path": "Auch in China trinkt man Sojamilch zum Frühstück; 「豆奶」 (Sojadrink) meint dort manchmal industriell abgepackte Sojamilch, im Unterschied zur frisch gemahlenen.",
+    "fork_cause": "Dasselbe Wort in verschiedenen Esskulturen; typisch für Taiwan sind die Frühstücksläden mit Sojamilch.",
+    "textHash": "1ca706044bac"
   },
   "down-to-earth": {
     "gloss": "bodenständig oder nah am Volk",
@@ -789,7 +841,14 @@
   "folder": {
     "gloss": "Ein Ordner.",
     "glossHash": "fe36034bab6f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Auf dem Desktop heißt es 「新增資料夾」 (neuer Ordner, Taiwan) und 「新建文件夾」 (neuer Ordner, China). macOS und Windows verwenden in der Langzeichen-Version 「資料夾」 (Ordner), was den taiwanischen Gebrauch gefestigt hat.",
+    "origin": "Behälter, mit dem ein Betriebssystem Dateien ordnet.",
+    "taiwan_path": "Taiwan nimmt 「資料夾」 (Ordner): 「資料」 (Daten) betont den gespeicherten Inhalt (data), 「夾」 (Mappe, Klemme) gibt das gegenständliche Bild der Aktenmappe.",
+    "china_path": "China nimmt 「文件夾」 (Ordner): 「文件」 (Dokument) meint weiter gefasst alle Arten von Schriftstücken, 「夾」 gibt dasselbe gegenständliche Bild.",
+    "fork_cause": "Taiwans 「資料」 entspricht data/files, Chinas 「文件」 document/file: verschiedene Vorlieben bei der Wortwahl.",
+    "exceptions": "Keine.",
+    "textHash": "14017b060b66"
   },
   "foodie": {
     "gloss": "Feinschmecker",
@@ -805,7 +864,14 @@
   "friend_circle": {
     "gloss": "Sozialer Kreis oder WeChat Moments",
     "glossHash": "0401cc7fdebf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der zweite Beitrag des ursprünglichen Verfassers (OP) betont: „Das Wort 『朋友圈』 (Freundeskreis) kommt von WeChat; in Taiwan sagen wir doch 『社交圈』 und 『交際圈』 (Bekanntenkreis).“ Die chinesische Version von Facebook verwendet 「動態」 (Beiträge) und nicht 「朋友圈」, ein deutliches Zeichen dafür, wie Plattformen ihre Wörter wählen.",
+    "origin": "In China bezeichnete 「朋友圈」 ursprünglich die Beitragsfunktion von WeChat (Moments) und nahm dann die allgemeine Bedeutung Bekanntenkreis an.",
+    "taiwan_path": "Taiwan sagt traditionell 「社交圈」, 「交際圈」 (Bekanntenkreis) oder 「人脈圈」 (Netz von Kontakten).",
+    "china_path": "WeChat führte 2012 die Funktion 「朋友圈」 (Moments) ein, die nach und nach die älteren chinesischen Ausdrücke 「圈子」 (Kreis) und 「人脈」 (Kontakte) verdrängte.",
+    "fork_cause": "Verbreitung von Wörtern der Plattform WeChat.",
+    "exceptions": "Geht es um die WeChat-Funktion selbst, kann 「朋友圈」 (Eigenname) stehen bleiben.",
+    "textHash": "58f97616db0d"
   },
   "fu-jian": {
     "gloss": "Rehabilitation oder Physiotherapie",
@@ -844,7 +910,13 @@
   "gong-che-zhan": {
     "gloss": "Bushaltestelle",
     "glossHash": "3fbf8881b55d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Bushaltestellen zeigen die Ankunftszeiten in Echtzeit an; 「等公車」 (auf den Bus warten) ist eine alltägliche Szene des Pendelns, und die Informationen des Busnetzes von Taipeh sind im Vergleich asiatischer Großstädte sehr transparent.",
+    "origin": "Taiwan nennt den öffentlichen Bus 「公車」 (kurz für 公共汽車) und die Haltestelle 「公車站」 (Bushaltestelle); China sagt 「公交車」 (Bus) und 「公交站」 (Bushaltestelle).",
+    "taiwan_path": "Die 「公車站」 (Bushaltestelle) ist in Taiwan die Grundeinrichtung des städtischen Nahverkehrs; seit einigen Jahren mit YouBike-Stationen verbunden, ist sie ein Knoten für mehrere Verkehrsmittel, und die Haltestellentafel zeigt Echtzeitangaben.",
+    "china_path": "Chinas 「公交站」 (Bushaltestelle) ist die Grundlage des öffentlichen Stadtverkehrs; die örtlichen Netze sind in Umfang und Namen durchweg auf 「公交」 (öffentlicher Verkehr) ausgerichtet.",
+    "fork_cause": "Der Unterschied 「公車 vs 公交車」 (Bus in Taiwan und in China) setzt sich im Namen der Haltestelle fort.",
+    "textHash": "96e094d7343e"
   },
   "gong-ting-hui": {
     "gloss": "Öffentliche Anhörung",
@@ -953,7 +1025,13 @@
   "guo-dao": {
     "gloss": "Nationalstraße in Taiwan.",
     "glossHash": "afe4626b8730",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Netz der 國道 ist die Hauptschlagader zwischen Nord und Süd; 「春節國道塞車」 (Autobahnstau zum Mondneujahr) gehört zu jedem Jahr, und 「國道」 (Nationalautobahn) ist in Taiwan inzwischen völlig gleichbedeutend mit 「高速公路」 (Autobahn).",
+    "origin": "In Taiwan meint 「國道」 ausdrücklich die staatlichen Autobahnen (Nr. 1 bis 8 usw.); in China meint 「國道」 die nationalen Fernstraßen, die keine Schnellstraßen sein müssen: ein grundlegender Unterschied.",
+    "taiwan_path": "Taiwans Nationalautobahnen verwaltet das Autobahnamt; die 「國道1號（中山高）」 (Nationalautobahn 1, Sun Yat-sen) ist die wichtigste Nord-Süd-Verbindung, und 「走國道」 (die Autobahn nehmen) ist bei langen Fahrten ein alltäglicher Ausdruck.",
+    "china_path": "In China bezeichnet 「國道」 landesweite Fernstraßen (wie die G104), auch mit Abschnitten ohne Autobahnstandard; erst 「高速公路」 meint die Autobahn, anders als in Taiwan.",
+    "fork_cause": "Dasselbe Wort mit verschiedener Reichweite: in Taiwan 「國道」 = Autobahn, in China 「國道」 = Fernstraße, nicht unbedingt Schnellstraße.",
+    "textHash": "0e01a763d94f"
   },
   "hard_disk": {
     "gloss": "Festplatte (in Taiwan: 硬碟; in China: 硬盤).",
@@ -991,7 +1069,13 @@
   "hong-bao": {
     "gloss": "Rotes Umschlag-Geschenk",
     "glossHash": "e68a1ccdd646",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der 「紅包行情」 (übliche Betrag im roten Umschlag) ist in Taiwan eine wichtige Frage der Umgangsformen; die Sorge 「包多少才夠」 (wie viel ist genug?) spiegelt die taiwanische Hochzeitskultur und zeigt, wie viel Wert man auf die Pflege von Beziehungen legt.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich); der kulturelle Rahmen des 「紅包」 (roter Umschlag mit Geld) in Taiwan unterscheidet sich aber deutlich von der digitalen Nutzung des 「微信紅包」 (roter Umschlag bei WeChat) in China.",
+    "taiwan_path": "Der 「紅包」 (rote Umschlag) ist in Taiwan das traditionelle Geschenk zu Hochzeit, Geburtstag und Neujahr; 「包多少紅包」 (wie viel in den Umschlag?) ist eine wichtige Rechnung der Höflichkeit, und das 「行情」 (der angemessene Betrag) ist eine für Taiwan typische Vorstellung sozialer Währung.",
+    "china_path": "In China löste neben dem herkömmlichen 「紅包」 (roter Umschlag) der 「微信紅包」 (roter Umschlag bei WeChat, eingeführt 2014) eine digitale Revolution aus, und 「搶紅包」 (rote Umschläge ergattern) zum Frühlingsfest ist ein wichtiges digitales Kulturphänomen; Taiwan hat nichts Digitales in dieser Größenordnung.",
+    "fork_cause": "Dasselbe Wort, verschieden stark digitalisiert: Die Kultur der roten WeChat-Umschläge gibt es in Taiwan nicht.",
+    "textHash": "987019d6c4f9"
   },
   "hong-lu-deng": {
     "gloss": "Ampel oder Verkehrssignal",
@@ -1042,12 +1126,24 @@
   "hui-lu": {
     "gloss": "Währungsumrechnung oder Wechselkurs.",
     "glossHash": "c3a5968d330b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der Wechselkurs des Neuen Taiwan-Dollars ist ein wichtiger Anzeiger für Exportkraft und ausländische Kapitalzuflüsse; wie die 「台幣升值」 (Aufwertung des Taiwan-Dollars) die Exporteure trifft, ist ein Dauerthema der Wirtschaftspresse.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich: 匯/汇); bezeichnet das Umtauschverhältnis zwischen Währungen.",
+    "taiwan_path": "「匯率」 (Wechselkurs) meint in Taiwan den Preis des Taiwan-Dollars (TWD) gegenüber den wichtigen Währungen; dass die Zentralbank 「靜悄悄干預匯市」 (still in den Devisenmarkt eingreift), ist ein Merkmal der taiwanischen Devisenpolitik, und die Exportwirtschaft macht den Wechselkurs zu einem zentralen Wirtschaftswert.",
+    "china_path": "Chinas 「汇率」 (Wechselkurs) betrifft den Preis des Renminbi gegenüber dem US-Dollar und anderen Währungen; die Wechselkurspolitik des Renminbi ist ein wichtiges gesamtwirtschaftliches Instrument und unterscheidet sich von Taiwans frei schwankendem Kurs.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; auch Wechselkurspolitik und Grad der Kontrolle unterscheiden sich in Taiwan und China.",
+    "textHash": "0be3e2bd7e5b"
   },
   "huo-che-zhan": {
     "gloss": "Bahnhof",
     "glossHash": "b4c98b0a943f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Bahnhöfe sind mehr als Verkehrsknoten, sie sind kulturelle Wahrzeichen der Stadt; der Platz am Hauptbahnhof Taipeh ist ein wichtiger öffentlicher Versammlungsort, an dem sich an freien Tagen Menschen aller Gruppen treffen.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich: 車/车); die Bahnhöfe der Bahngesellschaft TRA haben in Taiwans Kultur aber einen besonderen Rang.",
+    "taiwan_path": "In Taiwan werden die 「火車站」 (Bahnhöfe) von der TRA (Taiwans Eisenbahn) betrieben; der Hauptbahnhof Taipeh ist der wichtigste Verkehrsknoten des Landes, die Bahnhöfe der Landkreise und Städte sind auch Mittelpunkte des örtlichen Lebens, und 「在火車站等」 (am Bahnhof warten) ist der klassische Treffpunkt.",
+    "china_path": "Chinas 「火车站」 (Bahnhof) ist ein städtischer Verkehrsknoten; in den letzten Jahren haben die Bahnhöfe der Hochgeschwindigkeitszüge die traditionellen teilweise abgelöst.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; der kulturelle Rang der TRA-Bahnhöfe ist eng mit der Eisenbahngeschichte der japanischen Kolonialzeit verbunden.",
+    "textHash": "72cac7c2bcc6"
   },
   "immediately": {
     "gloss": "sofort",
@@ -1130,7 +1226,13 @@
   "ji-zhen": {
     "gloss": "Emergency room",
     "glossHash": "14e406b23abb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Überfüllte Notaufnahmen sind ein altes Problem in Taiwans Gesundheitswesen; 「掛急診等很久」 (in der Notaufnahme ewig warten) kennt hier jeder, und es zeigt auch die übermäßige Nutzung der Notaufnahmen unter der Nationalen Krankenversicherung.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich); 「急診」 (Notaufnahme) bezeichnet die dringende medizinische Behandlung.",
+    "taiwan_path": "Taiwans Notaufnahmen sind in der Regel rund um die Uhr, 24 Stunden, geöffnet, die Nationale Krankenversicherung trägt die Kosten, doch die Überfüllung bleibt eine dauerhafte Herausforderung.",
+    "china_path": "Chinas Notaufnahmen funktionieren ähnlich; in den großen Krankenhäusern der höchsten Stufe gibt es dieselbe Überfüllung, einen Teil der Kosten trägt die Krankenversicherung.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; weil die Gesundheitssysteme verschieden sind, erleben Patienten sie auch unterschiedlich.",
+    "textHash": "aa6e135e5afe"
   },
   "jia-wa-wa-ji": {
     "gloss": "Claw machine",
@@ -1168,12 +1270,26 @@
   "jiche": {
     "gloss": "Motorrad oder Roller",
     "glossHash": "07b1c36975b1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan sind über 14 Millionen Motorroller und Motorräder zugelassen; bei der Zahl je tausend Einwohner liegt das Land weltweit vorn. Das Wort 「機車」 (Motorroller, Motorrad) spiegelt die tiefe Alltagsverbindung der taiwanischen Gesellschaft mit diesem Fahrzeug und gehört zu den typischsten japanischen Hinterlassenschaften im Verkehrswortschatz. Das Adjektiv 「機車」 (Beispiel: 「他這個人很機車」, „der Typ nervt“) ist eine nur in Taiwan übliche Bedeutungserweiterung; sie geht auf die Belästigung der Fußgänger durch Motorroller zurück und ist bei Jüngeren weit verbreitet.",
+    "origin": "「機車」 (Motorroller, Motorrad) hat in Taiwan zwei Herkunftsschichten. Die erste ist die Verkürzung von 「機械車輛」 (mechanisches Fahrzeug) in der japanischen Kolonialzeit: Das japanische 「機動車」 (きどうしゃ) wurde in Taiwans Umgangssprache zu 「機車」, im Gegensatz zum japanischen 「自動車」 (Automobil). Die zweite ist die taiwanische Sprachschicht: 「機車」 (ki-tshia) bezeichnet dort bis heute das Motorrad, und die Aussprache trägt Merkmale der japanischen Entlehnung. 「摩托車」 (Motorrad) dagegen gibt das englische 「motor」 lautlich wieder und ist die Standardübersetzung, die China nach 1949 einführte.",
+    "taiwan_path": "Schon in der japanischen Kolonialzeit (1895-1945) gab es in Taiwan Motorfahrzeuge, auf Taiwanisch 「機車」 genannt. Nach 1945 übernahm und festigte das Mandarin 「機車」. Taiwan gehört zu den Regionen mit der weltweit höchsten Rollerdichte, und es gibt viele Ableitungen wie 「騎機車」 (Roller fahren), 「機車族」 (Rollerfahrer) und 「機車行」 (Rollerwerkstatt). Heute ist 「機車」 umgangssprachlich auch ein Adjektiv für 「麻煩、難搞、不講理」 (lästig, schwierig, unvernünftig), eine eigene taiwanische Bedeutungsentwicklung, die China nicht kennt.",
+    "china_path": "Nach 1949 übernahm China sowjetische technische Normen, und 「摩托車」 (Motorrad) wurde die amtliche Übersetzung (auch das russische мотоциклет beruht auf der Lautübertragung von motor). Seit der Verbreitung von Elektrofahrrädern in den 2000er-Jahren bildet 「電動車」 (Elektrofahrzeug) eine neue Klasse; China trennt streng zwischen Motorrad (mit Verbrennungsmotor) und Elektrozweirad (mit Batterie).",
+    "fork_cause": "Eine Schicht japanischer Lehnwörter und dazu Sprachnormen, die Taiwan und China nach der politischen Trennung jeweils selbst entwickelten, führten zu völlig verschiedenen Wortsystemen. Taiwans 「機車」 bewahrt das japanische Erbe, Chinas 「摩托車」 überträgt direkt den englischen Laut.",
+    "exceptions": "Taiwans Gesetzestexte benutzen manchmal 「機器腳踏車」 (Kraftrad, volle Form), mündlich heißt es immer 「機車」. Die adjektivische Bedeutung von 「機車」 (nervig, schwierig) gibt es nur in Taiwans Umgangssprache; in formellen Texten steht sie nicht.",
+    "textHash": "525d887efc27"
   },
   "jieyun": {
     "gloss": "U-Bahn oder Schnellbahnsystem.",
     "glossHash": "84e30b2e9037",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "捷運 gehört zu den bekanntesten eigenen Wörtern Taiwans; die Metrogesellschaften von Taipeh (TRTC) und Kaohsiung (KRTCO) führen 「捷運」 (Metro) im amtlichen Namen. 「地鐵」 (U-Bahn) erscheint in taiwanischen Medien fast nur, wenn es um ausländische Städte etwa in China, Hongkong oder Japan geht.",
+    "origin": "「捷運」 (Metro) ist der heimische Name, den Taiwans Behörden für das Schnellbahnsystem von Taipeh schufen, im Sinn von 「快捷運輸」 (schneller Transport); vollständig heißt es 「大眾捷運系統」 (Mass Rapid Transit, MRT). 「地鐵」 (U-Bahn) ist die Kurzform von 「地下鐵路」 (unterirdische Eisenbahn) und in China die allgemeine Bezeichnung; sie erscheint zuerst in einem Shanghaier Planungsdokument von 1956 und wurde später landesweiter Standard.",
+    "taiwan_path": "1977 begann Taipeh mit der Planung eines Massenverkehrssystems; amtlich hieß es 「大眾捷運系統」 (Mass Rapid Transit), englisch kurz MRT. 1996 ging die Muzha-Linie in Betrieb, und der Name 「捷運」 wurde offiziell eingeführt. Alle später gebauten Bahnsysteme anderer Städte (Metro Taichung, Metro Kaohsiung usw.) übernahmen 「捷運」. Das Wort ist in Taiwan völlig gefestigt und meint alle städtischen Schienensysteme, ob ebenerdig, unterirdisch oder auf Stelzen.",
+    "china_path": "Chinas erste U-Bahn nahm 1969 in Peking den Betrieb auf; amtlich hieß sie 「地下鐵道」 (unterirdische Eisenbahn), im Alltag kurz 「地鐵」 (U-Bahn). Seit den 2000er-Jahren bauten die Großstädte ihre U-Bahnen rasch aus, und 「地鐵」 wurde zum absolut vorherrschenden Wort. Manche Städte benutzen amtlich auch 「軌道交通」 (Schienenverkehr) als weiteren Oberbegriff.",
+    "fork_cause": "Bei der Planung entschied sich Taiwan für den eigenen Namen 「捷運」 statt für 「地鐵」, zum einen, weil das System von Taipeh lange Hochbahnabschnitte hat (also nicht durchweg unterirdisch fährt), zum anderen zeigt es die Neigung der taiwanischen Sprachpolitik zu eigenen Wortbildungen.",
+    "exceptions": "Sprechen Taiwaner über Bahnen in ausländischen Städten, sagen sie manchmal 「地鐵」 (etwa 「東京地鐵」, die U-Bahn von Tokio, oder 「倫敦地鐵」, die von London); für die Systeme in Taiwan heißt es immer 「捷運」. 「輕軌」 (Stadtbahn) meint in Taiwan ein leichteres Bahnsystem (wie in Kaohsiung) und wird von 「捷運」 unterschieden.",
+    "textHash": "c17bdde6273f"
   },
   "jiyi-ti": {
     "gloss": "Arbeitsspeicher (RAM)",
@@ -1190,7 +1306,13 @@
   "ke-yun": {
     "gloss": "Fernbus",
     "glossHash": "30982970fbbe",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Fernbusgesellschaften sind die historische Grundlage des Verkehrs zwischen den Städten; 「國光號」 (Kuo-Kuang-Bus) und 「統聯」 (Ubus) stehen für Reiseerinnerungen mehrerer Generationen und sind wichtige Symbole der taiwanischen Straßenkultur.",
+    "origin": "In Taiwan bezeichnet 「客運」 (Fernbus) allgemein Unternehmen der Personenbeförderung, vor allem Fernbusgesellschaften (wie Ubus, Kuo-Kuang und Aloha); in China sind 「長途客運」 (Fernbusverkehr) oder 「大巴」 (Reisebus) üblicher.",
+    "taiwan_path": "Taiwans Fernbusgesellschaften (Ubus, Kuo-Kuang, Aloha und andere) tragen den Verkehr zwischen den Städten; 「搭客運回家」 (mit dem Fernbus nach Hause fahren) ist eine gemeinsame Erinnerung der Studierenden, die zwischen Nord und Süd pendeln, und die 「客運站」 (Fernbusstation) ist der Ausgangspunkt langer Reisen.",
+    "china_path": "In China ist der 「長途客運」 (Fernbusverkehr) ein wichtiges Verkehrsmittel zwischen den Provinzen, hat aber seit der Verbreitung der Hochgeschwindigkeitszüge an Bedeutung verloren; im Alltag sagt man 「大巴」 (Reisebus).",
+    "fork_cause": "Taiwans 「客運」 meint den Fernbusverkehr; China sagt eher 「長途客運」 oder 「大巴」.",
+    "textHash": "203d540203af"
   },
   "kiwi": {
     "gloss": "Kiwi oder Kiwi-Frucht",
@@ -1298,7 +1420,14 @@
   "loading": {
     "gloss": "Laden: Taiwan 「載入」, China 「加載」",
     "glossHash": "92c816f71f7b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Auf Webseiten steht 「載入中」 (wird geladen, Taiwan) oder 「加載中」 (wird geladen, China). Bei Bildern 「載入失敗」 (Laden fehlgeschlagen, Taiwan) oder 「加載失敗」 (Laden fehlgeschlagen, China).",
+    "origin": "Vorgang, Daten oder ein Programm von einem Speichermedium in den Arbeitsspeicher zu lesen und auszuführen.",
+    "taiwan_path": "Taiwan nimmt 「載入」 (laden); 「載」 bedeutet tragen und beladen, und 「載入記憶體」 (in den Speicher laden) ist klar verständlich.",
+    "china_path": "China nimmt 「加載」 (laden) mit der zusammengesetzten Bedeutung 「添加＋載入」 (hinzufügen + laden); das Wort kommt vom technischen 「加載」 (Last aufbringen).",
+    "fork_cause": "Unterschiedliche Wortwahl beim Übersetzen: Taiwan neigt zur statischen Beschreibung (載入), China zur dynamischen Handlung (加載).",
+    "exceptions": "Der 「loading 畫面」 (Ladebildschirm) in Spielen heißt in Taiwan wie in China 「讀取中」 (wird gelesen) oder 「載入中」 (wird geladen).",
+    "textHash": "5d62b0e6ccf5"
   },
   "login": {
     "gloss": "Anmelden",
@@ -1315,7 +1444,14 @@
   "loop": {
     "gloss": "Schleife",
     "glossHash": "0fffae628859",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "for 迴圈 und while 迴圈 (for-Schleife, while-Schleife) sind im taiwanischen Programmierunterricht die Standardbegriffe; China sagt for 循環 und while 循環.",
+    "origin": "Kontrollstruktur beim Programmieren, die wiederholt ausgeführt wird.",
+    "taiwan_path": "Taiwan nimmt 「迴圈」 (Schleife); 「迴」 bedeutet kreisen und zurückkehren und beschreibt anschaulich den Kreislauf der Ausführung.",
+    "china_path": "China nimmt das allgemeinere 「循環」 (Kreislauf); im Alltag bezeichnet 「循環」 aber auch alle möglichen zyklischen Vorgänge, der Zusammenhang ist daher weniger klar.",
+    "fork_cause": "Taiwans Lehrbücher wurden meist aus englischen und japanischen Computerbüchern übersetzt, und 「迴圈」 ist genauer; China blieb beim Alltagswort 「循環」.",
+    "exceptions": "Manche Python-Lehrmaterialien in Taiwan verwenden unter chinesischem Einfluss gelegentlich 「循環」.",
+    "textHash": "be15cbad4f80"
   },
   "ma-la-guo": {
     "gloss": "Mala-Hot-Pot",
@@ -1631,7 +1767,14 @@
   "potato": {
     "gloss": "Kartoffel",
     "glossHash": "85c45d23b589",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「土豆」 bedeutet in Taiwan 「花生（peanut）」 (Erdnuss) und nicht Kartoffel! Das ist das typischste Beispiel für Verwechslungen im Alltag zwischen Taiwan und China: in Taiwan 「土豆=花生」 (土豆 = Erdnuss), in China 「土豆=馬鈴薯」 (土豆 = Kartoffel).",
+    "origin": "Knolle eines Nachtschattengewächses, ursprünglich aus den Anden in Südamerika.",
+    "taiwan_path": "Taiwan nimmt 「馬鈴薯」 (Kartoffel), so genannt, weil die Knollen wie aufgereihte Pferdeglöckchen aussehen; der Name steht schon in Schriften der Qing-Zeit.",
+    "china_path": "China sagt 「土豆」 (Kartoffel): 「土」 (Erde) betont, dass sie in der Erde wächst, 「豆」 (Bohne) beschreibt die Form; im Norden allgemein üblich.",
+    "fork_cause": "Taiwan und China führten jeweils verschiedene Benennungen fort, die bei der Einführung in der Qing-Zeit entstanden.",
+    "exceptions": "Mündlich sagt man in Taiwan manchmal 「洋芋」 (Kartoffel), vor allem bei Kartoffelchips (洋芋片 = potato chips).",
+    "textHash": "c65450730857"
   },
   "president": {
     "gloss": "Präsident",
@@ -1648,7 +1791,14 @@
   "print": {
     "gloss": "Drucken",
     "glossHash": "2159e12fdd4f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Die taiwanischen Langzeichen-Versionen von Windows und macOS verwenden 「列印」 (drucken), die Kurzzeichen-Versionen 「打印」 (drucken). Das ist einer der auffälligsten Unterschiede zwischen Taiwan und China auf der Oberfläche von Betriebssystemen.",
+    "origin": "「列印」 (drucken) verbindet das japanische 「印刷（いんさつ）」 (Druck) mit der Vorstellung der Listenausgabe; 「打印」 (drucken) ist eine Mischübersetzung nach Laut und Sinn des englischen print.",
+    "taiwan_path": "In Taiwan ist 「列印」 (drucken) das Standardwort für die Ausgabe über den Drucker; es steht auch in der taiwanischen Windows-Oberfläche.",
+    "china_path": "In China ist 「打印」 (drucken) Standard: 打印機 (Drucker, printer), 打印店 (Kopierladen, copy shop).",
+    "fork_cause": "Verschiedene Strategien bei der Lokalisierung von Software; Taiwan orientierte sich an japanischen Wörtern.",
+    "exceptions": "Im Alltag sagt man in Taiwan manchmal auch 『印一下』 (druck das mal) statt 『列印』 (drucken).",
+    "textHash": "2733fa340890"
   },
   "probably": {
     "gloss": "wahrscheinlich oder etwa",
@@ -1780,7 +1930,14 @@
   "ren-she": {
     "gloss": "öffentliches Image oder Charakterdesign",
     "glossHash": "683cf04b6b37",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「人設」 (öffentliche Rolle, Persona) ist ein typischer Fall von Typ E (gerade im Auseinandergehen): Ein Wort aus China sickert in Taiwan ein, aber ungleichmäßig. Bei Jüngeren und in sozialen Medien ist es verbreitet, etablierte Medien und Schriftsprache bleiben zurückhaltend. Haltung von Taiwan.md: Zur Beschreibung des Phänomens ist 「人設」 mit Erklärung möglich; in analytischen Artikeln empfiehlt sich 「形象」 (Image), damit die Schriftsprache einheitlich bleibt.",
+    "origin": "「人設」 ist die Kurzform von 「人物設定」 (Figurenentwurf) und stammt aus der ACG-Szene (Anime, Spiele, Light Novels), wo es den vollständigen Entwurf einer Figur meint (Charakter, Aussehen, Hintergrund). Um 2015 trug die chinesische Netzgemeinschaft das Wort aus der ACG-Szene in die Unterhaltungsbranche, um das öffentliche Bild zu beschreiben, das Künstler und Prominente bewusst aufbauen und pflegen. 「人設崩塌」 (public persona collapse, Zusammenbruch des öffentlichen Bildes) war zwischen 2016 und 2020 in der chinesischen Unterhaltungsbranche sehr häufig: Der Widerspruch zwischen dem wirklichen Verhalten eines Künstlers und seinem Image kommt ans Licht.",
+    "taiwan_path": "Taiwans ACG-Szene (Anime, Cosplay, Light Novels) benutzt 「人設」 seit den 2010er-Jahren im selben Sinn wie die chinesische. Zwischen 2018 und 2020, als viele junge Taiwaner chinesische Unterhaltungsinhalte sahen (Weibo, Bilibili), tauchte 「人設」 auch in taiwanischen Unterhaltungsnachrichten auf. Heutiger Stand: Bei Jüngeren und in sozialen Medien ist es allgemein üblich; traditionelle Medien (China Times, United Daily News, Liberty Times) neigen weiter zu 「形象」 (Image) oder 「人物設定」 (Figurenentwurf). In Taiwan ist 「人設」 noch seltener als 「形象」 und befindet sich in der Phase des Einsickerns.",
+    "china_path": "Um 2015 schwappte es aus der ACG-Szene in die Unterhaltungsbranche und verbreitete sich 2016-2017 explosionsartig. In Chinas Unterhaltungspresse und sozialen Medien ist 「人設」 absolut vorherrschend; 「維持人設」 (das Image pflegen), 「人設崩塌」 (das Image bricht zusammen) und 「打造人設」 (sich ein Image aufbauen) sind feste Verbindungen. Das Xinhua-Wörterbuch (Ausgabe 2022) nahm es als neues Wort auf.",
+    "fork_cause": "Überschwappen der chinesischen Internetkultur. Junge Taiwaner sehen chinesische Unterhaltung und bringen 「人設」 ganz natürlich mit. Der Gebrauch ist aber nicht deckungsgleich: Formelle Texte bevorzugen weiter das heimische 「形象」 (Image).",
+    "exceptions": "In Artikeln von Taiwan.md: - lockere Texte über Unterhaltung und Popkultur → 「人設」 ist möglich (verbreitet genug); - formelle Analyse oder Kritik → empfohlen sind 「形象」 (Image), 「人物設定」 (Figurenentwurf) oder 「公眾形象」 (öffentliches Bild); - Beschreibung der ACG-Szene → 「人設」 ist das genaueste Wort und sollte bleiben.",
+    "textHash": "0ec30e92b3e0"
   },
   "repost": {
     "gloss": "Weiterposten oder teilen",
@@ -1842,7 +1999,14 @@
   "sashimi": {
     "gloss": "Sashimi",
     "glossHash": "5431408f52d8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Auf den Speisekarten japanischer Restaurants in Taiwan steht fast immer 「刺身」 (Sashimi), im Supermarkt dagegen oft 「生魚片」 (rohe Fischscheiben). Darin zeigt sich der feine Unterschied zwischen gehobener Gastronomie und Alltagssprache.",
+    "origin": "Vom japanischen 「刺身（さしみ）」 (Sashimi): frischer roher Fisch, dünn geschnitten und so gegessen.",
+    "taiwan_path": "Taiwan verwendet direkt das japanische 「刺身」 (Sashimi), ein Zeichen des tiefen Einflusses der japanischen Küche.",
+    "china_path": "China sagt eher 「生魚片」 (rohe Fischscheiben, beschreibender Name); seit japanisches Essen dort verbreitet ist, auch 「刺身」.",
+    "fork_cause": "Japanisches Erbe: Rohen Fisch aß man in Taiwan schon in der japanischen Kolonialzeit, und 「刺身」 wurde von selbst zum Standardwort.",
+    "exceptions": "Auf taiwanischen Speisekarten steht mal 「生魚片」, mal 「刺身」, beides durcheinander.",
+    "textHash": "f35c6534b2a5"
   },
   "saudi_arabia": {
     "gloss": "Saudi-Arabien.",
@@ -1893,7 +2057,14 @@
   "social-community": {
     "gloss": "Online-Community",
     "glossHash": "09824de49217",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Soziale Medien: 社群媒體 (Taiwan) und 社交媒體 (China). Open-Source-Gemeinschaft: 開源社群 (Taiwan) und 開源社區 (China). Taiwan unterscheidet streng zwischen 「社區（地域）」 (Wohnviertel, räumlich) und 「社群（興趣群體）」 (Interessengemeinschaft).",
+    "origin": "Menschen, die sich um ein gemeinsames Interesse oder auf einer Plattform zusammenfinden.",
+    "taiwan_path": "Taiwan nimmt 「社群」 (Gemeinschaft); 「群」 (Gruppe) betont das Zusammenkommen von Menschen, und 「社群媒體」 (soziale Medien) sowie 「社群軟體」 (soziale Apps) sind Standardbegriffe.",
+    "china_path": "China nimmt 「社區」 (Gemeinschaft); 「區」 (Gebiet) betont Raum und Umfang, etwa in 「開源社區」 (Open-Source-Gemeinschaft) und 「微信社區」 (WeChat-Gemeinschaft).",
+    "fork_cause": "Als soziale Medien aufkamen, wählte Taiwan mit 「群」 (Gruppe) das zwischenmenschliche Netz, China mit 「區」 (Gebiet) den Raum.",
+    "exceptions": "In Taiwan ist 「社區」 die Wohngemeinschaft eines Viertels (residential community), 「社群」 eine Gruppe im Netz oder mit gemeinsamen Interessen.",
+    "textHash": "6cb4e28e47e6"
   },
   "software": {
     "gloss": "Software: Taiwan 「軟體」, China 「軟件」",
@@ -1967,7 +2138,14 @@
   "stack": {
     "gloss": "Stack",
     "glossHash": "6dbf125f67ce",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der call stack heißt in Taiwan 「呼叫堆疊」 (Aufrufstapel), in China 「調用棧」 (Aufrufstapel). Auch die chinesische Übersetzung von Stack Overflow ist in Taiwan und China verschieden.",
+    "origin": "Datenstruktur nach dem Prinzip „zuletzt hinein, zuerst heraus“ (LIFO) oder der Aufrufstapel (呼叫堆疊) während der Ausführung eines Programms.",
+    "taiwan_path": "Taiwan nimmt 「堆疊」 (aufstapeln), das anschaulich beschreibt, wie sich Daten Schicht um Schicht türmen.",
+    "china_path": "China bleibt bei 「棧」 (Stapel), vom alten 「棧道」 (auf Stützen gebauter Steg), übertragen auf einen bestimmten Speicherbereich des Programms.",
+    "fork_cause": "Taiwan ging den Weg der anschaulichen Beschreibung, China bewahrte den traditionellen Gebrauch des alten Zeichens 「棧」.",
+    "exceptions": "Beim Thema Speicher sagt man in Taiwan gelegentlich 「棧記憶體」 (Stack-Speicher) neben 「堆積記憶體」 (Heap-Speicher).",
+    "textHash": "3c98b42dc3ca"
   },
   "su-jiao-dai": {
     "gloss": "Plastiktüte",
@@ -2077,12 +2255,25 @@
   "three-views": {
     "gloss": "Wertevorstellungen oder Weltanschauung",
     "glossHash": "7db0bc71e4a3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan versteht man 「三觀崩塌」 (meine drei Anschauungen brechen zusammen), würde es selbst aber nicht so sagen, sondern 「毀掉我的世界觀」 (das zerstört mein Weltbild) oder 「觀念崩壞」 (meine Vorstellungen brechen zusammen). 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt zwei Bedeutungen von 「三觀」: erstens die Betrachtung der Leere, des Scheins und der Mitte in der buddhistischen Tiantai-Schule, zweitens „Sammelbegriff für 世界觀 (Weltbild), 價值觀 (Werte) und 人生觀 (Lebensanschauung)“, markiert mit 「陸」 (China), mit dem Beispiel 「此人三觀不正」 (dieser Mensch hat fragwürdige Werte). Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) kennt nur die buddhistische Bedeutung. Am 2026-12-13 griff die Suchrunde nach Wörtern aus China (issue #2297) einen Threads-Beitrag auf, der fragte 「三觀是支語吧」 (三觀 ist doch ein Wort aus China, oder?) (beim Lesen 956 Likes und 98.000 Aufrufe); der Verfasser schrieb, er habe es vor zehn Jahren beim ersten Mal für einen buddhistischen Begriff gehalten, und genau das ist der Unterschied zwischen den beiden Wörterbüchern: Das taiwanische hat nur die buddhistische Bedeutung.",
+    "origin": "In China fasst 「三觀」 (die drei Anschauungen) Weltbild, Lebensanschauung und Werte zusammen; Taiwan verwendet diesen Ausdruck nicht.",
+    "taiwan_path": "Taiwan sagt 「觀念」 (Vorstellungen), 「價值觀」 (Werte) oder 「想法」 (Denkweise) und bündelt die drei nicht zu 「三觀」. 「三觀不正」 (fragwürdige Werte haben) klänge in Taiwan seltsam.",
+    "china_path": "In China ist 「三觀」 ein äußerst häufiger Alltagsausdruck: 「毀三觀」 (das zerstört das Weltbild), 「三觀不合」 (die Werte passen nicht zusammen), 「三觀正」 (anständige Werte haben); es ersetzt fast überall 「觀念」 (Vorstellungen).",
+    "fork_cause": "Ein Begriff aus dem chinesischen System der politischen Erziehung (marxistische Philosophie), der in die Alltagssprache eingesickert ist.",
+    "textHash": "187a53d3a9e2"
   },
   "toilet_paper": {
     "gloss": "Toilettenpapier",
     "glossHash": "f41b35454e10",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan umfasst 「衛生紙」 (Toilettenpapier) sowohl Toilettenpapier als auch Papiertaschentücher. In China meint 「紙巾」 (Papiertuch) eher Taschentücher, Toilettenpapier heißt anders. Beim Einkaufen im Supermarkt lieber nachsehen.",
+    "origin": "「衛生紙」 (Hygienepapier) betont die hygienische Funktion, 「紙巾」 (Papiertuch) das Material und die Form, Papier in Tuchform.",
+    "taiwan_path": "Der Begriff 「衛生紙」 (Hygienepapier) kam in der japanischen Kolonialzeit auf; nach dem Krieg wurde er zum allgemeinen Namen für Toilettenpapier und schließt auch Papiertaschentücher ein.",
+    "china_path": "Nimmt 「紙巾」 als allgemeinen Namen für Papiertaschentücher; Toilettenpapier heißt eigens 「廁紙」 (Klopapier) oder 「草紙」 (umgangssprachlich).",
+    "fork_cause": "Japanisches Erbe (衛生 = hygiene, Hygiene) und auseinandergehende Sprachnormen.",
+    "exceptions": "「面紙」 (Kosmetiktücher) meint in Taiwan speziell Tücher aus der Spenderbox, also die Sorte Kleenex.",
+    "textHash": "7754aeb0df39"
   },
   "tomato": {
     "gloss": "Tomate",
@@ -2155,12 +2346,24 @@
   "tutorial": {
     "gloss": "Anleitung oder Tutorial",
     "glossHash": "b2bb7ea91be8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「視頻教程」 (Video-Tutorial) klingt für Taiwaner sehr chinesisch, weil gleich zwei Wörter aus China darin stecken: 視頻 (Video) und 教程 (Tutorial). In Taiwan würde man 「教學影片」 (Lehrvideo) sagen.",
+    "origin": "Taiwan sagt 「教學」 (Tutorial, als Video oder Artikel), China 「教程」 (Tutorial).",
+    "taiwan_path": "Taiwan sagt 「教學影片」 (Lehrvideo), 「Python 教學」 (Python-Tutorial) und 「線上教學」 (Online-Unterricht); 「教程」 kommt kaum vor.",
+    "china_path": "China sagt 「教程」 (Tutorial), 「視頻教程」 (Video-Tutorial) und 「入門教程」 (Einsteiger-Tutorial); so heißen Lernmaterialien dort normalerweise.",
+    "fork_cause": "Taiwan und China bevorzugen verschiedene Übersetzungen von tutorial: Taiwan das verbale 「教學」 (unterrichten), China das nominale 「教程」 (Kurs).",
+    "textHash": "ac621f3bad39"
   },
   "ultrasound": {
     "gloss": "Ultraschall",
     "glossHash": "13eb578ebc63",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Das B in 「B超」 (B-Bild-Ultraschall) steht für Brightness mode (Helligkeitsmodus), das häufigste Bildverfahren beim Ultraschall. Wer in Taiwan 「B超」 hört, braucht meist einen Moment, bis klar ist, dass Ultraschall gemeint ist.",
+    "origin": "Taiwan sagt 「超音波（檢查）」 (Ultraschalluntersuchung), China 「B超」 (kurz für Ultraschall vom Typ B). B超 ist im chinesischen Gesundheitswesen ein Alltagswort und wird in Taiwan kaum benutzt.",
+    "taiwan_path": "Taiwans Gesundheitswesen verwendet einheitlich 「超音波」 (Ultraschall), etwa 「腹部超音波」 (Bauchultraschall), 「產科超音波」 (Ultraschall in der Geburtshilfe) und 「心臟超音波」 (Herzultraschall); auch die Bevölkerung sagt es so.",
+    "china_path": "China kürzt zu 「B超」 (B-mode ultrasonography); in Krankenhäusern steht oft 「B超室」 (Ultraschallraum) an der Tür, ein sehr alltäglicher medizinischer Ausdruck.",
+    "fork_cause": "Die Gesundheitssysteme in Taiwan und China entwickelten eigene Kurzformen: Taiwan nahm den physikalischen Begriff 「超音波」 (Ultraschall), China die Abkürzung des technischen Typs, 「B超」.",
+    "textHash": "1826ebe8a926"
   },
   "usb_drive": {
     "gloss": "USB-Stick",
@@ -2243,12 +2446,26 @@
   "wanglu": {
     "gloss": "Internet oder Netzwerk",
     "glossHash": "0b72bededd9e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「網路」 (Netz, Internet) gehört zu den beständigsten eigenen Wörtern Taiwans, sehr einheitlich vom Computerunterricht der Grundschule bis zur Technikpresse. Junge Leute sehen zwar viele chinesische Inhalte, doch der Gebrauch von 「網路」 bleibt recht stabil. Achtung: 「網絡」 (Netz) steht in Taiwan selten allein; man findet es meist in bestimmten technischen Zusammenhängen (etwa 「廣播網絡」, Rundfunknetz) oder in Zitaten chinesischer Berichte.",
+    "origin": "「網路」 (Netz) ist die Standardübersetzung, die Taiwans Bildungsministerium in den 1990er-Jahren für den Informatikunterricht einführte; sie geht auf 「網絡」 zurück und entspricht den Gewohnheiten des Mandarin in Taiwan (路, Weg, ist für Verbindungen geläufiger als 絡). 「互聯網」 (Interconnected Network, Internet) ist die amtliche Übersetzung, die Chinas Ministerium für Informationsindustrie nach dem Anschluss an das internationale Internet 1994 durchsetzte; sie betont die technische Vernetzung.",
+    "taiwan_path": "Als das Bildungsministerium in den 1990er-Jahren Informatik in den Lehrplan aufnahm, vereinheitlichte es die Übersetzung zu 「網路」 (Netz). Staatliche Schulbücher, Computerräume und die BBS-Kultur richteten sich alle nach 「網路」. Taiwans Netzgemeinschaften (PTT und andere) führten das fort.",
+    "china_path": "1994 schloss sich China offiziell an das internationale Netz an und wählte amtlich 「互聯網」 (Internet) als Standardübersetzung. Seit den 2010er-Jahren bestehen 「網絡」 (Netz, für alle netzartigen Strukturen) und 「互聯網」 nebeneinander: Letzteres meint das öffentliche Internet, Ersteres deckt weitere Verwendungen ab, etwa Firmennetze und Telekommunikationsnetze.",
+    "fork_cause": "Taiwan und China bauten ihre Netzinfrastruktur fast zur selben Zeit auf, doch die Übersetzung legten jeweils eigene Sprachbehörden fest: Taiwan ging den Weg über 「路」 (Weg, Verbindung), China über 「聯」 (verbinden, Vernetzung).",
+    "exceptions": "In technischen Dokumenten sind 「網路拓撲」 (Netztopologie) und 「網路架構」 (Netzarchitektur) Standard; beim Deep Learning aber stehen wegen des regen Austauschs mit der chinesischen Forschung in Taiwans Wissenschaft 「神經網路」 und 「神經網絡」 (neuronales Netz) nebeneinander. Empfohlen wird einheitlich 「神經網路」.",
+    "textHash": "c92f2fc3224d"
   },
   "wassi": {
     "gloss": "Gas (瓦斯)",
     "glossHash": "8b4ee844569b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「瓦斯」 (Gas) ist eines der am besten bewahrten japanischen Lehnwörter Taiwans und zeigt einen mehrschichtigen Entlehnungsweg über Japanisch, Niederländisch und Englisch. Wer in Taiwan 「煤氣」 (Gas) liest, hat fast sicher einen Text aus China vor sich. Achtung: 「瓦斯」 umfasst in Taiwan sowohl Erdgas als auch Flüssiggas in Flaschen (LPG), während China 「天然氣」 (Erdgas) und 「液化氣」 (Flüssiggas) klar trennt.",
+    "origin": "「瓦斯」 (Gas) ist die Schreibung des japanischen 「ガス」 (gasu) in chinesischen Zeichen, das selbst vom niederländischen 「gas」 kommt (über die Hollandstudien nach Japan gelangt). Taiwan übernahm das Wort in der japanischen Kolonialzeit und benutzte es nach 1945 weiter; so wurde es zu einem für Taiwan eigentümlichen japanischen Lehnwort in Schriftzeichen. China benutzt 「煤氣」 (früher aus Kohle erzeugtes Gas) oder 「天然氣」 (natürlich gefördertes Gas), selbst gebildete chinesische Wörter ohne japanischen Umweg.",
+    "taiwan_path": "In der japanischen Kolonialzeit bekamen Taiwans Städte Gasleitungen; Behörden und Bevölkerung sagten 「ガス」 (gasu). Nach dem Krieg festigte sich die Schreibung 「瓦斯」 und dehnte sich auf alle gasförmigen Brennstoffe aus, etwa Erdgas und Flaschengas (LPG). 「瓦斯行」 (Gashändler), 「瓦斯爐」 (Gasherd) und 「瓦斯桶」 (Gasflasche) gehören zum Grundwortschatz, in der Stadt wie auf dem Land.",
+    "china_path": "Chinas Städte benutzten zunächst 「煤氣」 (Kohlegas); als sich nach den 1980er-Jahren Erdgas verbreitete, kam 「天然氣」 (Erdgas) auf. 「瓦斯」 wird in China kaum benutzt, höchstens in frühen Übersetzungen oder bestimmten technischen Dokumenten; im Alltag heißt es durchweg 「煤氣」 oder 「天然氣」.",
+    "fork_cause": "Das System japanischer Lehnwörter aus der Kolonialherrschaft bildete in Taiwan eine eigene Wortschicht. 「瓦斯」 ist eines der typischsten Beispiele: Es bewahrt die vollständige Entlehnungskette Japanisch → Niederländisch → Englisch.",
+    "exceptions": "Technische und wissenschaftliche Dokumente benutzen manchmal Fachbegriffe wie 「液化石油氣（LPG）」 (Flüssiggas) und 「天然氣（NG）」 (Erdgas); im Alltag und in den Medien ist 「瓦斯」 Standard.",
+    "textHash": "24049dc8d02e"
   },
   "wax-apple": {
     "gloss": "Wachsapfel",
@@ -2276,12 +2493,25 @@
   "window-gui": {
     "gloss": "Fenster",
     "glossHash": "8d6d980876ec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「視窗作業系統」 (Fenster-Betriebssystem) ist in Taiwan der gängige Name für Windows. Pop-up-Fenster: 彈出視窗 (Taiwan) und 彈窗 oder 彈出窗口 (China). Vollbildfenster: 全螢幕視窗 (Taiwan) und 全屏窗口 (China).",
+    "origin": "Rechteckiger Anzeigebereich in einem grafischen Betriebssystem, der sich eigenständig bedienen lässt.",
+    "taiwan_path": "Taiwan nimmt 「視窗」 (Fenster); 「視」 bedeutet sehen und anzeigen und beschreibt bildhaft ein sichtbares Fenster. Die Langzeichen-Version von Windows OS verwendet dieses Wort.",
+    "china_path": "China nimmt 「窗口」 (Fenster), näher am alltäglichen 「窗口」 (Schalter), etwa in der Bank, und weiter gefasst.",
+    "fork_cause": "Die taiwanische Windows-Version nahm 「視窗」, die chinesische 「窗口」; beides ist sinnvoll, doch jedes ist inzwischen die Norm am jeweiligen Ort.",
+    "exceptions": "Der offizielle Name von Microsoft Windows in Taiwan lautet eben 「視窗作業系統」 (Fenster-Betriebssystem).",
+    "textHash": "7463c421ac3a"
   },
   "wu-xian-wang-lu": {
     "gloss": "Drahtloses Netzwerk oder WLAN.",
     "glossHash": "6d6dda0beedb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Bei kostenlosem Wi-Fi an öffentlichen Orten gehört Taiwan zur asiatischen Spitze; 「找WiFi」 (WLAN suchen) ist ein wichtiger Teil des Reisens in Taiwan und zeigt, wie ausgereift die digitale Infrastruktur ist.",
+    "origin": "In Taiwan bezeichnet 「無線網路」 (drahtloses Netz) allgemein Wi-Fi und Funknetze; in China bedeutet 「无线网络」 (in Kurzzeichen) dasselbe. Beide stehen neben dem englischen 「Wi-Fi」.",
+    "taiwan_path": "「無線網路」 (drahtloses Netz) ist in Taiwan sehr verbreitet: 「有沒有WiFi」 (Gibt es WLAN?) ist an jedem neuen Ort die erste Frage, die Regierung hat mit 「iTaiwan」 ein kostenloses Netz an öffentlichen Orten aufgebaut, und 「無線網路」 ist die Grundlage des digitalen Lebens.",
+    "china_path": "Chinas 「无线网络」 (drahtloses Netz) ist ebenso verbreitet, doch die politischen Rahmenbedingungen sind andere (Firewall, Bedarf an VPN), sodass sich die Nutzung von der in Taiwan unterscheidet.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; drahtlose Netze sind in Taiwan und China weit verbreitet, die politischen Rahmenbedingungen aber verschieden.",
+    "textHash": "66ee9f2e068a"
   },
   "xi-yi-ji": {
     "gloss": "Waschmaschine.",
@@ -2330,12 +2560,24 @@
   "xue-fen": {
     "gloss": "Akademische Leistungspunkte",
     "glossHash": "ea4cacc56830",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Aus 「學分」 (Leistungspunkt) ist in Taiwan ein scherzhafter Gebrauch entstanden: 「這門課我修夠了」 (von diesem Kurs habe ich genug) sagt man über eine Sache oder Person, die man längst durchschaut hat. Ein typisches Beispiel dafür, wie Campuskultur in die Alltagssprache einsickert.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich); 「學分」 (Leistungspunkt) ist die Einheit, die man für einen besuchten Kurs erhält.",
+    "taiwan_path": "Taiwans Universitäten haben ein ausgereiftes Punktesystem; 「修學分」 (Punkte erwerben), 「補學分」 (Punkte nachholen) und 「被當掉的學分」 (durchgefallene Punkte) sind Alltagswörter der Studierenden, und aus 「學分」 wurde auch ein Modespruch (「這個人我修夠了」, „mit diesem Menschen bin ich durch“).",
+    "china_path": "Chinas 「学分」 (Leistungspunkt) ist ebenfalls die zentrale Einheit des Hochschulstudiums; das System der 「績點」 (Notendurchschnitt, GPA) läuft neben dem Punktesystem.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; das Punktesystem ist an Hochschulen in Taiwan und China allgemein üblich.",
+    "textHash": "e45bf921f7e7"
   },
   "ya-sui-qian": {
     "gloss": "Neujahrsgeld für Kinder",
     "glossHash": "957f8cf9c2ef",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Wie viel 「壓歲錢」 (Neujahrsgeld für Kinder) man gibt, gehört in Taiwan fest zu den Familiengesprächen am Mondneujahr; 「收到多少壓歲錢」 (wie viel hast du bekommen?) ist nach den Ferien Schulhofthema und zeigt die soziale Seite der Kultur der roten Umschläge.",
+    "origin": "Altes chinesisches Erbwort, in Taiwan und China gleich (nur Lang- oder Kurzzeichen unterscheiden sich); bezeichnet den roten Umschlag, den Ältere den Jüngeren zum Mondneujahr geben.",
+    "taiwan_path": "「壓歲錢」 (Neujahrsgeld) ist in Taiwan eine der wichtigsten Traditionen des Mondneujahrs; der Betrag im Umschlag gilt als Maß für die Nähe in der Familie, und 「領壓歲錢」 (Neujahrsgeld bekommen) ist der Neujahrsbrauch, auf den sich Kinder am meisten freuen.",
+    "china_path": "Auch in China ist 「压岁钱」 (Neujahrsgeld) ein wichtiger Brauch zum Frühlingsfest; der Betrag hängt von Region und Familie ab, und seit einigen Jahren dient auch der rote Umschlag von WeChat als digitale Form.",
+    "fork_cause": "Unterschied zwischen Lang- und Kurzzeichen; die Bräuche sind ähnlich, doch Taiwan hat keine digitale Neujahrsgeldkultur vergleichbarer Größe.",
+    "textHash": "e1b521a07b1e"
   },
   "yan-jiu-suo": {
     "gloss": "Graduiertenschule (in Taiwan: 研究所; in China: 研究生院).",
@@ -2419,7 +2661,13 @@
   "you-er-yuan": {
     "gloss": "Kindergarten",
     "glossHash": "901c8bee5ee7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Kindergartenpolitik fördert seit einigen Jahren öffentliche Einrichtungen; 「搶公幼名額」 (um einen Platz im öffentlichen Kindergarten kämpfen) ist eine gemeinsame Sorge junger Eltern und zeigt, wie wichtig gerechte Bildungschancen bei niedriger Geburtenrate genommen werden.",
+    "origin": "In Taiwan ist 「幼兒園」 (Kindergarten) seit dem Gesetz über frühkindliche Bildung und Betreuung von 2012 die einheitliche Bezeichnung, die das frühere 「幼稚園」 (Kindergarten, Vorschulbildung) und das 「托兒所」 (Krippe, Betreuung) zusammenführte; China schreibt 「幼儿园」 (in Kurzzeichen).",
+    "taiwan_path": "Taiwans Kindergärten bieten Vorschulbildung für Kinder von 2 bis 6 Jahren; die Regierung baut öffentliche Einrichtungen aus, und 「就讀公幼還是私幼」 (öffentlich oder privat?) ist für Eltern eine wichtige Entscheidung.",
+    "china_path": "Chinas 「幼儿园」 (Kindergarten) ist die Vorschuleinrichtung für Kinder von 3 bis 6 Jahren; der Wettbewerb beim 「幼升小」 (Übergang vom Kindergarten in die Grundschule) ist in Großstädten sehr hart.",
+    "fork_cause": "Seit der gesetzlichen Zusammenlegung 2012 verwendet Taiwan einheitlich 「幼兒園」 anstelle des alten 「幼稚園」.",
+    "textHash": "955ef8a1ac1f"
   },
   "you-tiao": {
     "gloss": "Frittierter Teigstriff.",
@@ -2484,7 +2732,13 @@
   "zhen-tou": {
     "gloss": "Traditionelle taiwanische Prozessionsaufführung",
     "glossHash": "17f1c7f90bc6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Die Kultur des 陣頭 hat in der heutigen Popkultur neues Leben gewonnen; der 「電音三太子」 (Dritte Prinz mit Technomusik) wurde zum Kultursymbol des taiwanischen Tourismus und trat auf internationalen Bühnen auf, ein Paradebeispiel für die Modernisierung traditioneller Kultur.",
+    "origin": "「陣頭」 (zhentou) bezeichnet die Truppen, die bei Prozessionen der taiwanischen Volksreligion auftreten; dazu gehören die Acht Generäle (八家將), die Song-Jiang-Kampftruppe (宋江陣), Drachen- und Löwentänze, der Techno-Prinz und weitere Formen. Es ist Volkskultur, die direkt mit einem taiwanischen Wort benannt ist.",
+    "taiwan_path": "Zhentou-Truppen sind bei Taiwans religiösen Prozessionen unverzichtbar; jede Art steht für das Geleit einer Gottheit und eine eigene kulturelle Bedeutung. In den letzten Jahren verband 「電音陣頭」 (Zhentou mit elektronischer Musik) die Tradition mit moderner Popkultur und löste breite Diskussionen aus.",
+    "china_path": "Im Süden von Fujian und in Guangdong gibt es ähnliche volkstümliche Darbietungen, das Wort 「陣頭」 ist aber eine taiwanische Besonderheit; in China heißen vergleichbare Veranstaltungen 「舞獅」 (Löwentanz) oder 「遊神」 (Götterumzug), einen Oberbegriff 「陣頭」 gibt es nicht.",
+    "fork_cause": "Ein Wort aus der taiwanischen Sprachschicht und ein Kernbegriff der Volksreligion Taiwans, ohne direkte Entsprechung in China.",
+    "textHash": "f42425c8875d"
   },
   "zhen-zhu-nai-cha": {
     "notes": "珍珠奶茶 ist der erfolgreichste Export der taiwanesischen Esskultur. Nachdem sie in Taiwan entstanden ist, verbreitete sie sich weltweit, und die Industrie der 「台灣手搖飲」(handgemachte Getränke aus Taiwan) ist zu einer wichtigen Kraft auf dem globalen Getränkemarkt geworden.",
@@ -2615,7 +2869,13 @@
   "上下文視窗": {
     "gloss": "Kontextfenster",
     "glossHash": "933dd67ab4fd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Menge an Inhalt, die ein Sprachmodell auf einmal lesen kann, meist in token gemessen.",
+    "taiwan_path": "Claudes Dokumentation in Langzeichen schreibt 「上下文視窗」 (Kontextfenster), die von Google Cloud in Langzeichen 「脈絡窗口」, auf derselben Seite auch 「脈絡視窗」 (beide: Kontextfenster). Die Terminologiedatenbank der Nationalen Akademie für Bildungsforschung Taiwans führt das Wort noch nicht.",
+    "china_path": "Claudes Dokumentation in Kurzzeichen und die Berichte der Chinesischen Akademie für Informations- und Kommunikationstechnologie schreiben 「上下文窗口」 (Kontextfenster).",
+    "fork_cause": "In der Informatik heißt window in Taiwan 「視窗」 (Fenster), in China 「窗口」 (Fenster).",
+    "exceptions": "In Taiwan steht die Übersetzung noch nicht fest; die Dokumentation von Google Cloud in Langzeichen schreibt meist 「脈絡窗口」 (Kontextfenster).",
+    "textHash": "28404a9548a6"
   },
   "上崗": {
     "gloss": "Beginn der Schichtarbeit",
@@ -2767,7 +3027,10 @@
   "中古屋": {
     "gloss": "Wohnung oder Haus aus zweiter Hand",
     "glossHash": "64d0298e9ad2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) vermerkt für Taiwan auch 「二手屋」 (Haus aus zweiter Hand); 「中古屋」 (gebrauchtes Haus) hat in Taiwan zudem eine Fachbedeutung, 「完工領照超過三年的房屋」 (fertiggestelltes Haus, dessen Genehmigung über drei Jahre alt ist). 「二手房屋」 (Haus aus zweiter Hand) und 「二手房東」 (Untervermieter) enthalten die Zeichenfolge 二手房; deshalb ersetzt der Konverter der Website es nicht automatisch.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) definiert es als Haus, das mindestens einmal weiterverkauft wurde; China sagt 「二手房」 oder 「二手樓」 (Haus aus zweiter Hand), Taiwan 「二手屋」 oder 「中古屋」 (gebrauchtes Haus). Der taiwanische Eintrag nennt für 「中古屋」 zusätzlich die Fachbedeutung: fertiggestelltes Haus, dessen Nutzungsgenehmigung über drei Jahre alt ist. Taiwanische Artikel zum Wohnungsmarkt behandeln Neubauten im Vorverkauf und gebrauchte Häuser nebeneinander.",
+    "textHash": "d5e3ae6beead"
   },
   "中國台灣": {
     "gloss": "Taiwan (Taiwan) vs. China Taiwan (China)",
@@ -3145,7 +3408,10 @@
   "仲介": {
     "gloss": "Immobilienmakler oder Vermittler",
     "glossHash": "e78b0f195b51",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). Das Beispiel zu 「中介」 im 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) lautet: „Weil der Immobilienmarkt lebhaft ist, steigt auch der Bedarf an 中介人員“; das taiwanische Wörterbuch benutzt also selbst 「中介人員」 (Vermittlungspersonal) für Makler. 「中介」 kann in Taiwan demnach durchaus Makler bezeichnen, nur schreiben Gesetze und üblicher Gebrauch 「仲介」. Deshalb steht auto_convert auf false. Anmerkung zur Beleglage: Der Text des chinesischen Gesetzes zur Verwaltung städtischer Immobilien, das von 「房地產中介服務機構」 (Einrichtungen für Immobilienvermittlung) sprechen soll, wurde in dieser Runde nicht geöffnet und wird nicht zitiert; der Name 「地產代理」 (Immobilienmakler) in Hongkong und Macau ist ungeprüft und wird ebenfalls nicht zitiert; wann sich der Gebrauch trennte, ist nicht belegt, die geschichtliche Entwicklung bleibt daher uneingeordnet. Das Glossar hat außerdem den Eintrag 「中介軟體」, das ist middleware und bedeutet etwas anderes.",
+    "origin": "Gewerbe, das Käufer und Verkäufer zusammenbringt, zwischen ihnen vermittelt und dafür Provision nimmt. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「仲介」 (Makler, Vermittlung) mit 「臺」 (Taiwan) und nennt für China 『中介』; die Bedeutung Immobilienvermittlung von 「中介」 (Vermittler) trägt 「陸」 (China), für Taiwan steht 『仲介』. Auch Taiwans Gesetze schreiben 仲介: Artikel 4 des 《不動產經紀業管理條例》 (Gesetz über das Immobilienmaklergewerbe) definiert das Gewerbe als „Gesellschaft oder Geschäft, das nach diesem Gesetz 仲介 oder den Verkauf im Auftrag betreibt“, und 「仲介業務」 (Maklergeschäft) als Vermittlung oder Vertretung bei Kauf, Tausch und Vermietung von Immobilien. In Taiwan hat 「中介」 zusätzlich eine allgemeine Bedeutung, „Person oder Sache, die zwischen zweien oder mehreren steht und eine Verbindung herstellen kann“; Wörter wie 「中介軟體」 (Middleware) sind dort daher ganz normal.",
+    "textHash": "329d6e17cb32"
   },
   "任務欄": {
     "gloss": "Taskleiste",
@@ -3601,7 +3867,11 @@
   "優酪乳": {
     "gloss": "Joghurt",
     "glossHash": "3a149f2e779a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, die Suchrunde nach Wörtern aus China (issue #2315) ergänzte Belege und korrigierte zwei Stellen. Es geht um fermentierte Milchprodukte (yogurt). Die Behörden Taiwans unterscheiden zwei Arten: Der Fragenkatalog der Lebensmittel- und Arzneimittelbehörde zur Lebensmittelkennzeichnung schreibt unter Q39, fermentierte Milch in 『凝態』 (stichfester Form) als 『○○優格』 (Joghurt) oder dickflüssige als 『○○優酪乳』 (Trinkjoghurt) zu bezeichnen sei „rechtlich unbedenklich“; stichfest entspricht also 優格, dickflüssig 優酪乳. Der frühere Satz 「優格是希臘式較濃」 (優格 ist griechisch und dicker) passte nicht zu dieser amtlichen Einteilung und wurde entfernt. Wörterbücher und amtliche Einteilung weichen voneinander ab: Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) merkt bei 「優格」 an, man sage auch 『酸凝酪』, und 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) nennt bei 「優格」 für China 『酸奶酪』; die Wörterbücher behandeln 優格 und 優酪乳 als gleichbedeutend, Taiwans Lebensmittelkennzeichnung trennt sie. Chinas 酸奶 umfasst sowohl 優酪乳 als auch 優格 in Taiwan und lässt sich nicht eins zu eins auf 「優格」 abbilden. Die chinesische Norm GB 19302-2010 benutzt die amtlichen Namen 「發酵乳」 (fermentierte Milch) und 「酸乳」 (Sauermilch), nicht 「酸奶」 (Joghurt). Anmerkung zur Beleglage: Für den früheren Satz 「源自日語ヨーグルト」 (aus dem Japanischen ヨーグルト) wurde keine zugängliche Quelle gefunden; der Eintrag 「優酪乳」 in 《重編國語辭典修訂本》 nennt nur das Lehnwort yogurt, ohne Vermittlung über das Japanische. Der Satz wurde gestrichen; fork_type A bleibt vorerst, bis eine Quelle vorliegt.",
+    "taiwan_path": "Taiwan nennt fermentierte Milch 「優酪乳」 (Trinkjoghurt).",
+    "china_path": "China nennt fermentierte Milch 「酸奶」 (Joghurt), wörtlich sauer schmeckende Milch.",
+    "textHash": "4a2cf58ee81d"
   },
   "優養化": {
     "gloss": "Eutrophierung von Gewässern",
@@ -3736,7 +4006,10 @@
   "內捲": {
     "gloss": "Übermäßiger Wettbewerb",
     "glossHash": "b8cd6d5cf6cd",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In der Search Console gab es in den letzten 28 Tagen 34 Einblendungen; Leser suchen schon danach, auf der Website fehlte aber ein passender Eintrag, deshalb steht das Wort in dieser Runde auf der Liste der vorrangigen Wörter mit hoher Sicherheit.",
+    "origin": "Der Fachbegriff „involution“ meinte ursprünglich den sinkenden Grenzertrag der Arbeit in Agrargesellschaften; 1985 führte ihn 黃宗智 in die chinesischsprachige Forschung ein. Ab 2018 deutete das chinesische Internet ihn um: In einem Nullsummenspiel muss man unter Gleichrangigen immer mehr Mühe aufwenden, ohne entsprechend belohnt zu werden (Schüler, die nachts Aufgaben pauken, Angestellte, die sich in Überstunden aufreiben). 2020 machten Memes wie 「內卷之王」 (König des Verdrängungswettbewerbs) das Wort zum Schlagwort des Jahres. Leser in Taiwan begegnen ihm seit einigen Jahren häufig bei Themen wie Arbeit und Bildung, eine fertige Entsprechung in einem Wort gibt es aber nicht: 「過度競爭」 (übermäßiger Wettbewerb), 「窮忙」 (viel arbeiten und arm bleiben) und 「內耗」 (Selbstzermürbung) decken jeweils nur einen Teil ab; auf einen einzigen taiwanischen Ausdruck hat es sich noch nicht verengt.",
+    "textHash": "2db3e61c196e"
   },
   "內插": {
     "gloss": "Interpolation",
@@ -3800,7 +4073,10 @@
   "全壘打": {
     "gloss": "Home Run beim Baseball",
     "glossHash": "f45402a6da12",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Im japanischen Baseball schreibt man 「本塁打」 (Homerun), dieselbe Form wie Chinas 「本壘打」 (Homerun); zum Zusammenhang der beiden wurde noch kein Beleg gefunden, das bleibt zu prüfen. 「紅不讓」 ist eine frühe taiwanische Lautübertragung von home run.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「本壘打」 (Homerun) als Wort aus China; definiert wird es als Schlag im Base- oder Softball, der über die Homerun-Linie geht und mit dem man alle Bases umlaufen und punkten kann, und in Taiwan heiße es 「紅不讓」 und 「全壘打」 (Homerun). Der taiwanische Eintrag ergänzt, dass auch 「紅不讓」 taiwanischer Gebrauch ist. Berichte über Taiwans Profiliga schreiben stets 「全壘打」.",
+    "textHash": "4f465bf6fe04"
   },
   "全家桶": {
     "gloss": "Paketangebot oder Kombination aus mehreren Produkten",
@@ -3853,7 +4129,10 @@
   "公事包": {
     "gloss": "Aktentasche",
     "glossHash": "868e143374f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan sagt man mündlich auch oft 「公文包」 (Aktentasche), in der formellen Schriftsprache überwiegt aber 「公事包」 (Aktentasche). Weil beides vorkommt, ersetzt der Konverter der Website sie nicht automatisch.",
+    "origin": "Handtasche für Dokumente, Schreibzeug und Ähnliches. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「公文包」 (Aktentasche) als Wort aus China und nennt für Taiwan 「公事包」 (Aktentasche); die Definition ist gleich, der Unterschied liegt zwischen 「公文」 (amtliche Schriftstücke) und 「公事」 (dienstliche Angelegenheiten). Die zweisprachige Nachrichtenrubrik der Liberty Times übersetzt nuclear briefcase mit 「核子公事包」 (Atomkoffer) und merkt an, dass briefcase 「公事包」 heißt.",
+    "textHash": "a3e751509247"
   },
   "公交": {
     "gloss": "Busverkehr",
@@ -4044,7 +4323,10 @@
   "利多": {
     "gloss": "Positive Marktentwicklung",
     "glossHash": "911afc64e3bc",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Als Gegenteil von 「利多」 (kurstreibender Faktor) sagt Taiwan 「利空」 (kursdrückender Faktor); China sagt neben 「利空」 auch 「利淡」 (kursdrückender Faktor). 「便利好用」 (praktisch und einfach zu benutzen) enthält die Zeichenfolge 利好; deshalb ersetzt der Konverter der Website es nicht automatisch. Ob das Wort aus Hongkong und Macau ins chinesische Mandarin kam, bleibt zu prüfen.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「利好」 (kurstreibender Faktor) als Wort aus China; definiert wird es als Börsenbegriff für günstige Ursachen, die Aktienkurse steigen lassen, und allgemein für eine marktfreundliche Lage, und in Taiwan heiße es 「利多」, das Gegenteil von 「利空」. Der chinesische Eintrag stellt 「利好」 gegen 「利淡」, der taiwanische 「利多」 gegen 「利空」. Taiwans Wirtschaftspresse schreibt bei Börsenthemen stets 「利多」.",
+    "textHash": "a8d39035c59d"
   },
   "利比裡亞": {
     "gloss": "Liberia",
@@ -4276,7 +4558,13 @@
   "包袱": {
     "gloss": "Stoffbündel, eine übertragene Last oder eine komische Pointe",
     "glossHash": "86ea0a1f0f53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Zu Unrecht eingestuftes, inzwischen korrigiertes Wort: 2026-12 behauptete ein Beitrag: „『包袱』 (Bündel) ist ein Wort aus China, in Taiwan sagen wir 『行李』 (Gepäck)“; der Screenshot bekam auf Facebook über zweitausend Likes (dritte Suchrunde nach Wörtern aus China, issue #2579). Die Prüfung ergab: Die Behauptung stimmt nicht. Das Wörterbuch des taiwanischen Bildungsministeriums führt alle drei Bedeutungen, und die Pressemitteilung des Umweltministeriums vom 2026-12-13 trägt den Titel 「告別歷史包袱」 (Abschied von historischen Altlasten). Richtig ist an dem Beitrag die Vorliebe im Alltag: Wer verreist, sagt in Taiwan tatsächlich 「行李」. Selten im Alltag und 「不是台灣的詞」 (kein taiwanisches Wort) sind zwei verschiedene Dinge.",
+    "origin": "In ein Tuch gewickeltes, leicht tragbares Gepäck; Belege stehen in 《紅樓夢》 (Der Traum der Roten Kammer) und 《老殘遊記》 (Die Reisen des Lao Can). Später übertragen auf eine Last oder Bürde, auch auf die Pointe im komischen Dialog Xiangsheng. Das 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt alle drei Bedeutungen, mit den Beispielen 「收拾包袱起程吧」 (pack dein Bündel und los) und 「傳統包袱、人情包袱」 (Last der Tradition, Last der Gefälligkeiten).",
+    "taiwan_path": "Was man auf Reisen mitnimmt, heißt in Taiwan gewöhnlich 「行李」 (Gepäck). 「包袱」 steht meist für eine Last, etwa die Last der Geschichte oder der Gefälligkeiten; 「收拾包袱」 (sein Bündel packen) versteht man auch.",
+    "china_path": "Alle drei Bedeutungen gibt es ebenso. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) merkt nur an, dass das Tuch zum Einwickeln in China auch 「包袱皮兒」 heißt.",
+    "fork_cause": "Kein Auseinandergehen. Der einzige Unterschied: Für alltägliches Gepäck benutzt Taiwan dieses Wort seltener.",
+    "textHash": "ae218af56d55"
   },
   "包郵": {
     "gloss": "Inklusive Versandkosten.",
@@ -4462,7 +4750,10 @@
   "反聖嬰": {
     "gloss": "La Niña Wetterphänomen",
     "glossHash": "df6832481590",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwanische Nachrichten stellen oft 「反聖嬰」 (La Niña, wörtlich „Anti-El-Niño“) und die Lautübertragung 「拉尼娜」 (La Niña) nebeneinander. Die Lautübertragung ist nicht falsch, doch im Fließtext bevorzugt Taiwan 「反聖嬰」. Der Autor der zitierten Kolumne der United Daily News ist ein unabhängiger Meteorologe; der Satz gibt Aussagen der zentralen Wetterbehörde wieder.",
+    "origin": "Ozeanisch-atmosphärisches Phänomen, bei dem die Oberflächentemperatur im östlichen Pazifik unter den Durchschnitt sinkt. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) erklärt, dass 「拉尼娜」 das spanische La Niña lautlich wiedergibt, benannt im Gegensatz zu 「厄爾尼諾」 (El Niño), und führt es als Wort aus China. Taiwan übersetzt dagegen den Sinn: Das Gegenstück zu 「聖嬰」 (El Niño, wörtlich „heiliges Kind“) heißt hier 「反聖嬰」.",
+    "textHash": "1a243783851c"
   },
   "反鏈結": {
     "gloss": "Entfernen von Verlinkungen",
@@ -5077,7 +5368,10 @@
   "國中教育會考": {
     "gloss": "Zentrale Prüfung für den Übergang zur Oberstufe",
     "glossHash": "9c5a2d049802",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315), niedrige Priorität. Dieser Eintrag vergleicht nur zwei Systeme: Träger und Aufbau der Prüfungen sind verschieden, es sind nicht zwei Namen für dieselbe Sache. Anmerkung zur Beleglage: Ein vollständiger Vergleich (wer die Prüfung abnimmt, ob Vorschriften einheitliche Aufgaben verlangen) wurde in dieser Runde nicht Punkt für Punkt geprüft; oben sind nur Träger und Titel der amtlichen Seiten zitiert. Taiwanische Medien, die 「中考」 (Prüfung zum Übergang in die Oberstufe) für Taiwans Mittelschulabschluss benutzen, wurden nicht gefunden; 「中考」 ist in Taiwan kein Name eines Systems, das heißt aber nur, dass es auf amtlichen Seiten nicht vorkam, und erlaubt nicht 「台灣沒人說」 (in Taiwan sagt das niemand).",
+    "origin": "Es sind zwei verschiedene Prüfungssysteme. Taiwans 「國中教育會考」 (Allgemeine Abschlussprüfung der Mittelschule) führt ein vom Bildungsministerium eingesetzter Ausschuss durch; dessen Satzung sagt, er werde eingesetzt, „um Planung, Abstimmung und Durchführung der 國中教育會考 zu besorgen“, und die amtliche Website heißt 「國中教育會考」. Chinas 「中考」 (Prüfung zum Übergang in die Oberstufe) markiert 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) mit 「陸」 (China) und definiert es als „gemeinsame Aufnahmeprüfung für Mittelschulabsolventen an allgemeinen Oberschulen oder Fachschulen“; das Generalbüro des chinesischen Bildungsministeriums veröffentlichte am 2022-04-06 die Mitteilung 《關於做好2022年中考命題工作的通知》 (zur Aufgabenstellung der 中考 2022), und dieselbe Seite spricht von 「初中學業水平考試命題工作」 (Aufgabenstellung der Leistungsprüfung der Mittelschule); durchgeführt wird sie von den Provinzen, etwa 《做好2025年全省初中學業水平考試工作》 (zur provinzweiten Leistungsprüfung der Mittelschule 2025).",
+    "textHash": "72a4d7bbdaed"
   },
   "國企": {
     "gloss": "Ein Staatsunternehmen (in Taiwan: 國營事業, in China: 國企).",
@@ -5243,7 +5537,10 @@
   "基因體": {
     "gloss": "Genom",
     "glossHash": "092eff0337d2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Taiwans Wissenschaft und die Nationalen Gesundheitsforschungsinstitute verwenden 「基因體」 (Genom), etwa in 「台灣全基因體定序聯盟」 (Taiwans Allianz für die Sequenzierung ganzer Genome). 「基因組合」 (Genkombination) ist ein anderes Wort, das 基因組 enthält; deshalb ersetzt der Konverter der Website es nicht automatisch.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「基因組」 (Genom) als Wort aus China; definiert wird es als Erbmaterial eines Lebewesens oder Virus, einschließlich aller Gene und der nicht codierenden Nukleinsäuresequenzen, und in Taiwan heiße es 「基因體」 (Genom). Beide übersetzen genome dem Sinn nach; der Unterschied ist die Endung 「組」 (Gruppe) oder 「體」 (Körper). Die Allianz, deren Gründung Taiwans Nationale Gesundheitsforschungsinstitute bekannt gaben, heißt eben 「台灣全基因體定序聯盟」.",
+    "textHash": "fc413316836e"
   },
   "基本類型": {
     "gloss": "Basistyp",
@@ -5391,7 +5688,10 @@
   "外送": {
     "gloss": "Lieferdienst",
     "glossHash": "0f1a726550e7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Früher sagte Taiwans Gastronomie auch 「外賣」 im Sinn von 「外帶」 (zum Mitnehmen, im Gegensatz zum Essen vor Ort), anders als Chinas 「外賣＝外送」 (外賣 = Lieferung): ein Wort mit dreifacher Verwechslungsgefahr.",
+    "origin": "Taiwans Lieferplattformen (foodpanda, Uber Eats) haben 「外送」 (Essenslieferung) und 「外送員」 (Lieferfahrer) als Standard etabliert; das Umfeld von Meituan und Ele.me in China sagt 「外賣」 (Essenslieferung) und 「外賣小哥」 (Lieferjunge). Beide Wörter festigten sich nach dem Aufstieg der Plattformwirtschaft in den 2010er-Jahren unabhängig voneinander, parallele Wörter aus einem neuen Lebensstil. Taiwanische Medien übernehmen in Berichten über Chinas Lieferbranche oft direkt 「外賣」, was zu Vermischung führt.",
+    "textHash": "69a00883494a"
   },
   "多代理系統": {
     "gloss": "Multi-Agent-System",
@@ -5542,7 +5842,10 @@
   "天花板": {
     "gloss": "The ceiling or highest standard",
     "glossHash": "3b1289946585",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Ein Wort mit umstrittener Herkunft: Die Metapher selbst gibt es in Taiwan und China, der Trend zur festen Formel kam aus China. Ein lebendiges Beispiel dafür, dass verschiedene Prüfwege zu widersprüchlichen Ergebnissen führen.",
+    "origin": "Bezeichnet das höchste Niveau eines Gebiets (「演技天花板」, „die Zimmerdecke der Schauspielkunst“), nach der Metapher 「觸及天花板＝到頂」 (die Decke berühren = ganz oben sein). Die Herkunft ist umstritten: Eine Liste mit Wörtern aus China auf Dcard führt es auf, andere Prüfungen verweisen aber darauf, dass die taiwanische Castingshow 《原子少年》 (Atom Boyz) von 2022 schon 「天花板」 (Decke) für Spitzengruppen benutzte, und die Wirtschaftsmetapher von der 「玻璃天花板」 (gläserne Decke) war in Taiwan und China noch viel früher geläufig. Sicher ist, dass der massenhafte Gebrauch der Formel 「XX天花板」 (die Decke von XX) vom chinesischen Internet ausging.",
+    "textHash": "fd065a2ea103"
   },
   "太妃糖": {
     "gloss": "Butter-toffee candy",
@@ -5554,7 +5857,10 @@
   "太空梭": {
     "gloss": "Weltraumshuttle",
     "glossHash": "54ea675a0ef5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "China bildet den Namen aus 「航天」 (Raumfahrt) und 「飛機」 (Flugzeug), Taiwan aus 「太空」 (Weltraum) und 「梭」 (Weberschiffchen, Shuttle).",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「航天飛機」 (Raumfähre) als Wort aus China; definiert wird es als flugzeugähnliches Fluggerät mit Raketenantrieb, das mehrfach zwischen Erde und Umlaufbahn pendeln kann, und in Taiwan heiße es 「太空梭」 (Raumfähre). China bildet den Namen aus 「航天」 (Raumfahrt) und 「飛機」 (Flugzeug), Taiwan aus 「太空」 (Weltraum) und 「梭」 (Shuttle); laut Wörterbuch bezeichnen beide dasselbe. Taiwanische Nachrichten über die ausgemusterte US-Raumfähre Endeavour schreiben direkt 太空梭.",
+    "textHash": "1f6d004bc3d2"
   },
   "太陽眼鏡": {
     "gloss": "Sonnenbrille",
@@ -6610,7 +6916,10 @@
   "廁所": {
     "gloss": "Toilette oder Waschraum",
     "glossHash": "88f193f1f816",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). Im vollständigen Text der taiwanischen Bautechnikvorschriften, Teil Gebäudeplanung, steht 「廁所」 (Toilette) 24-mal, 「浴廁」 (Bad mit Toilette) 2-mal und 「衛生間」 (Sanitärraum) 0-mal (Abruf am 2026-12-13, Fassung vom 4. Dezember des Jahres 115 der Republik, also 2026). Anmerkung zur Beleglage: Dass Taiwan 「衛生間」 überhaupt nicht benutzt, ist nicht belegt; man kann nur schreiben, dass nichts gefunden wurde, nicht 「台灣不用」 (Taiwan benutzt es nicht). Ob ältere taiwanische Schriften (japanische Kolonialzeit bis Nachkriegszeit) 「衛生間」 benutzten, wurde ebenfalls nicht geprüft. Das umgangssprachliche 「便所」 (Klo) in Taiwan kommt aus dem Japanischen (べんじょ), wie der Eintrag 「便所」 im 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) vermerkt; es wird hier nicht in die Taiwan-Spalte aufgenommen. 「衛浴」 (Sanitär und Bad) gibt es in Taiwan und China, es schließt das Baden ein und ist keine taiwanische Entsprechung von 「衛生間」.",
+    "origin": "Raum, in dem man seine Notdurft verrichtet. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「衛生間」 (Sanitärraum) mit 「陸」 (China), definiert ihn als „Raum mit sanitären Anlagen, in dem man seine Notdurft verrichtet“ und nennt für Taiwan 『廁所』 (Toilette), 『便所』 (Klo) und 『洗手間』 (Waschraum). In demselben Wörterbuch merken die Einträge 「廁所」 und 「洗手間」 beide an, dass man in China auch 『衛生間』 sagt. In der Vergleichstabelle gebräuchlicher Wörter in Taiwan und China des 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) stehen für Taiwan 「廁所」 und 「洗手間」, für China vier Formen, 「便所／廁所／洗手間／衛生間」; China sagt also auch 廁所 und 洗手間, und 衛生間 ist die zusätzliche, dort vorherrschende Form. Auch Taiwans Vorschriften schreiben 廁所: Artikel 47 jener Bautechnikvorschriften bestimmt, dass „jedes Gebäude mit Wohnräumen und einer Geschossfläche von dreißig Quadratmetern oder mehr mit 廁所 auszustatten ist“.",
+    "textHash": "f802b25f41fc"
   },
   "廣告區": {
     "gloss": "Werbefläche",
@@ -6635,7 +6944,10 @@
   "延長線": {
     "gloss": "Verlängerungskabel oder Mehrfachsteckdose",
     "glossHash": "90cafe869060",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). Als Stichwort dient 「延長線」 (Verlängerungskabel) und nicht 「插排」 (Steckdosenleiste), weil Wörterbücher und amtliche chinesische Texte vor allem 「接線板／插線板」 (Steckdosenleiste) benutzen. Anmerkung zur Beleglage: Für 「插排」 in Taiwan fand sich nur eine Anhäufung von Suchwörtern auf einer Auktionsseite (Titel eines Verkäufers bei Yahoo-Auktionen), kein verlässlicher Beleg; eine Suche nach Produkten namens 「插排」 bei den großen taiwanischen Händlern blieb ergebnislos, das ist ein negatives Ergebnis und darf nicht als 「台灣不用」 (Taiwan benutzt es nicht) geschrieben werden. 「拖板」 und 「拖蘇」 sind weitere Namen aus der Wikipedia; Herkunft und Region wurden nicht geprüft, sie werden nicht zitiert. Wann diese Wörter auseinandergingen, ist nicht belegt, sie werden deshalb nicht eingeordnet.",
+    "origin": "Kabel, das den Abstand zur Stromquelle verlängert und mehrere Steckdosen trägt. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「延長線」 (Verlängerungskabel) mit 「臺」 (Taiwan), definiert ihn als „Kabel, das den Abstand zwischen Stromquelle und Stecker verlängert; am Steckdosenende befinden sich meist mehrere Steckdosen“ und nennt für China 『接線板』, 『線板』, 『插排』 und 『排插』 (Steckdosenleiste). Der Eintrag 「接線板」 trägt 「陸」 (China), für Taiwan steht 『延長線』. In der Vergleichstabelle gebräuchlicher Wörter in Taiwan und China des 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) steht für Taiwan 「延長線」, für China 「接線板」. Der amtliche chinesische Gebrauch ist nicht einheitlich: Ein Bericht auf der Website von CCTV vom 2025-08-29 hat 「插線板」 im Titel, im Text 29-mal 「插线板」 und 0-mal 「插排」; ein Hinweis der Shanghaier Marktaufsicht vom 2025-09-01 hat 「插排」 im Titel, auf derselben Seite stehen 17-mal 「插线板」 und 19-mal 「插排」, beide nebeneinander. Taiwan benutzt 「延長線」: das öffentliche Fernsehen PTS, 2022-03-02, „in Tainan gehen 85 Brände der letzten 3 Jahre auf Verlängerungskabel zurück“; die Central News Agency, 2024-10-22, „ein Verlängerungskabel, bei dem 『插好插滿』 (alle Steckplätze belegt sind), kann zur 『不定時炸彈』 (tickenden Zeitbombe) werden“.",
+    "textHash": "b432277e3936"
   },
   "建教合作": {
     "gloss": "Kooperation zwischen Bildung und Industrie",
@@ -6645,7 +6957,10 @@
   "建案": {
     "gloss": "Bauprojekt oder Immobilienprojekt",
     "glossHash": "096928d923f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). Anmerkung zur Beleglage: 「樓盤」 (Wohnungsbauprojekt) ist auch in Hongkongs Immobilienbranche geläufig, eine Herkunft aus Hongkong und Macau ist möglich; in dieser Runde wurde aber keine Hongkonger Quelle geöffnet, es bleibt daher als ungeprüft vermerkt. Eine Suche auf den Seiten der großen taiwanischen Medien ergab fast nur 「建案」 (Bauprojekt) und 「推案」 (neu angebotenes Projekt), aber kein 「樓盤」. Das ist das negative Ergebnis einer einzelnen Suche und darf nicht als 「台灣不用樓盤」 (Taiwan benutzt 樓盤 nicht) geschrieben werden. Taiwan kennt außerdem 「尾盤」 (letzte Wohnungen, die der Bauträger abverkauft), in Form und Bedeutung verschieden, daher nicht aufgenommen. Wann diese Wörter auseinandergingen, ist nicht belegt, sie werden deshalb nicht eingeordnet.",
+    "origin": "Immobilienprojekt, das gebaut oder verkauft wird. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「樓盤」 mit 「陸」 (China) und definiert ihn als „Immobilie, die gerade gebaut, verkauft oder vermietet wird; ein 樓盤 kann eine Wohnung, ein Hochhaus usw. sein“; dasselbe Wörterbuch markiert den Eintrag 「建案」 mit 「臺」 (Taiwan) und definiert ihn als 「建築方案」 (Bauvorhaben), mit dem Beispiel „der Wohnungsmarkt ist flau, die Bauprojekte brechen ein“.",
+    "textHash": "4f5c474a0b7e"
   },
   "建構函式": {
     "gloss": "Konstruktorfunktion",
@@ -7118,7 +7433,13 @@
   "應激": {
     "gloss": "Stress oder Stressreaktion bei Menschen oder Tieren",
     "glossHash": "0036300f1fe1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12 in der zweiten Suchrunde nach Wörtern aus China gemeldet (issue #2375). Belege: Ein Artikel von 2019 in Langzeichen auf PennyAcademy, einer Lernseite zu Tierverhalten, schreibt direkt 「Stress（緊迫，在大陸稱為應激）」 (Stress: 緊迫, in China 應激 genannt); Artikel taiwanischer Tierärzte über Katzen in der Praxis und Diskussionen von 2021 im Katzenforum von PTT sagen alle 「緊迫」 (Stress bei Tieren). Anmerkung zur Beleglage: 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「應激」 (Stress) ohne regionale Markierung, das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) hat keinen solchen Eintrag. Wann 「應激」 nach Taiwan kam, ist noch nicht geklärt.",
+    "origin": "Chinesische Fachübersetzung des englischen stress, verwendet in Medizin, Psychologie und Tierpflege, etwa 「貓咪應激了」 (die Katze ist gestresst) oder 「創傷後應激障礙」 (posttraumatische Belastungsstörung). In Taiwan hängt die Übersetzung davon ab, um wen es geht: bei Tieren 「緊迫」 und 「緊迫反應」 (Stressreaktion), bei Menschen 「壓力」 (Stress, Druck) und 「壓力反應」 (Stressreaktion); PTSD heißt 「創傷後壓力症候群」 (posttraumatisches Belastungssyndrom).",
+    "taiwan_path": "Tierärzte und Tierhalter in Taiwan sagen 「緊迫」 (Stress bei Tieren). 「應激」 kam in den letzten Jahren mit Tiervideos und sozialen Medien; 2026 gab es schon Artikel mit dem Hinweis von Tierärzten, das Wort werde im Netz für alles benutzt, von leichter Nervosität bis zum schweren Schock, sodass man in der Praxis den Schweregrad nicht heraushöre.",
+    "china_path": "Fachübersetzung → Alltagswort der Tierpflege (「猫咪应激了怎么办」, „was tun, wenn die Katze gestresst ist“).",
+    "fork_cause": "Dasselbe Fremdwort, in Taiwan und China jeweils eigenständig übersetzt.",
+    "textHash": "6fa6ea0de264"
   },
   "應用": {
     "gloss": "Anwendung oder App",
@@ -7202,7 +7523,13 @@
   "手搓": {
     "gloss": "von Grund auf selbst von Hand gemacht",
     "glossHash": "6b016f6f5d3b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Wort unter Beobachtung: 2026-12 in der dritten Suchrunde nach Wörtern aus China gemeldet (issue #2579). Anmerkung zur Beleglage: In Taiwan sieht man bisher vor allem Leute, die auf das Wort hinweisen oder sich darüber beschweren; ein Text, in dem jemand aus Taiwan die Modebedeutung als Alltagswort benutzt, wurde noch nicht gefunden, daher die Formulierung 「剛開始被注意到」 (fällt gerade erst auf). Wörterbücher: Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) hat keinen Eintrag 「手搓」 (von Hand gemacht); 「手作」 (handgefertigt) steht darin, aber im Sinn von Handwerker und Kunstfertigkeit, nicht im heutigen Sinn von 「手作市集」 (Markt für Handgemachtes).",
+    "origin": "Die Grundbedeutung ist, etwas immer wieder mit den Händen zu reiben oder zu rollen, etwa Klebreisbällchen. Die Modebedeutung im chinesischen Internet lautet „keine fertige Vorlage nehmen, nichts per Klick von KI erzeugen lassen, sondern alles von Grund auf selbst machen“, zum Beispiel ein Plakat oder einen Werbetext 手搓. Die Zeitschrift 《咬文嚼字》 (Yaowen Jiaozi) setzte 「手搓」 unter den am 1. Dezember 2026 veröffentlichten zehn Modewörtern des Jahres auf Platz zwei, und Xiaohongshu wählte es zum Schlüsselwort des Jahres 2026.",
+    "taiwan_path": "Die Grundbedeutung gab es in Taiwan immer. Die Modebedeutung fällt auf Threads seit Ende 2026 auf: Jemand fragte, ob „in Zeiten der KI sieht man noch Schilder, die rein 『手搓』 (von Hand) gemacht sind“ chinesischer Gebrauch sei, und dachte selbst zuerst an von Hand geriebenes Aiyu-Gelee. Für dieselbe Sache sagt Taiwan meist 手作 (handgefertigt), von Hand gemacht oder selbst gemacht.",
+    "china_path": "Handgriff bei der Lebensmittelherstellung → Kurzvideos über Handarbeit → 「自己動手做」 (selbst gemacht), im Gegensatz zu KI-Erzeugtem.",
+    "fork_cause": "Die Grundbedeutung ist gemeinsam; die Modebedeutung ist im chinesischen Internet neu entstanden.",
+    "textHash": "1eaa1d9c1088"
   },
   "手柄": {
     "gloss": "Gamepad oder Steuergriff",
@@ -7248,7 +7575,10 @@
   "打call": {
     "gloss": "Anfeuern oder Unterstützung zeigen.",
     "glossHash": "69d69cbf888f",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Ein Wort japanischer Herkunft, das hereinkam, nachdem der Gebrauch in China seine Bedeutung ausgeweitet hatte. 「應援」 (anfeuern) in Taiwan und 「打call」 (anfeuern, unterstützen) in China sind zwei getrennte Entlehnungen aus derselben japanischen Kultur.",
+    "origin": "Stammt vom 「コール」 (call: das Publikum ruft Parolen im Takt der Musik) der japanischen Idol-Kultur. Um 2017 weitete das chinesische Internet 「打call」 auf „jemanden anfeuern, unterstützen“ aus, losgelöst vom ursprünglichen Konzertrahmen. Fans in Taiwan bleiben bei 「應援」 (anfeuern, ebenfalls aus dem Japanischen), das dem ursprünglichen Gebrauch näher steht als ein bloßes 「加油」 (los, auf geht’s!).",
+    "textHash": "2297340b475b"
   },
   "打工人": {
     "gloss": "Angestellte oder Büroarbeiter.",
@@ -7373,7 +7703,10 @@
   "投影機": {
     "gloss": "Projektor",
     "glossHash": "63fd486ee639",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) vermerkt, dass man in Taiwan auch 「投影器」 (Projektor) sagt.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「投影儀」 (Projektor) als Wort aus China; definiert wird es als Gerät, das mit starkem Licht und Linsen ein Bild oder die Form eines Gegenstands auf eine Fläche wirft, und in Taiwan heiße es 「投影機」 oder 「投影器」 (Projektor). Umgekehrt vermerkt der taiwanische Eintrag 「投影機」, dass man in China auch 「投影儀」 sagt. Der Unterschied liegt in der Endung: China nimmt 「儀」 (Instrument), Taiwan 「機」 (Maschine). Ein Bericht über den Austausch der Projektoren an den Schulen im Landkreis Hsinchu schreibt durchgehend 「投影機」.",
+    "textHash": "2a9929d963cb"
   },
   "投訴電話": {
     "gloss": "Beschwerdehotline.",
@@ -7634,12 +7967,22 @@
   "推論": {
     "gloss": "KI-Modell-Inferenz (Verarbeitung neuer Eingaben nach dem Training)",
     "glossHash": "141a34c8a937",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Faustregel: Geht es um die Rechenphase eines Modells im Betrieb, heißt es 「推論」 (Inferenz); geht es um einen Denkvorgang, 「推理」 (Schlussfolgern).",
+    "origin": "Phase, in der ein fertig trainiertes Modell neue Eingaben verarbeitet und Ergebnisse liefert; auf Englisch inference.",
+    "taiwan_path": "In der Terminologiedatenbank der Nationalen Akademie für Bildungsforschung Taiwans übersetzt die Wirtschaftswissenschaft inference mit 「推論」 (Inferenz); Mathematik und Pädagogik führen 「推論」 und 「推理」 (Schlussfolgern) beide. Die Produktseite von NVIDIA in Taiwan schreibt 「AI 推論」 (KI-Inferenz).",
+    "china_path": "Der Bericht der Chinesischen Akademie für Informations- und Kommunikationstechnologie von 2026 nennt diese Phase 「大模型推理」 (Inferenz großer Modelle), und die chinesische Website von NVIDIA schreibt 「AI 推理」 (KI-Inferenz).",
+    "fork_cause": "Beide Seiten wählten verschiedene Übersetzungen für inference; Taiwan muss zusätzlich reasoning übersetzen und schreibt dafür meist 「推理」 (Schlussfolgern), so lassen sich beide Wörter auseinanderhalten.",
+    "exceptions": "Für reasoning (schrittweises Denken, Aufgaben lösen) schreibt auch Taiwan 「推理」; Kriminalroman (推理小說) und logisches Schließen (邏輯推理) sind normaler Gebrauch, deshalb wird nicht automatisch umgewandelt.",
+    "textHash": "8766fea9c056"
   },
   "掩埋場": {
     "gloss": "Deponie",
     "glossHash": "ab3bcafdf999",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) nennt 「填埋區」 (Deponiegelände) und 「堆填場」 (Deponie) als gleichbedeutende Wörter in China; Texte der taiwanischen Umweltbehörde schreiben 「衛生掩埋場」 (geordnete Deponie) und 「垃圾掩埋場」 (Mülldeponie).",
+    "origin": "Ort, an dem Müll und Abfälle gesammelt abgelagert werden. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「填埋場」 (Deponie) als Wort aus China, auch 「填埋區」 und 「堆填場」; in Taiwan heißt es 「掩埋場」 (Deponie). Die Definition ist gleich, nur das Verb unterscheidet sich: China nimmt 「填」 (auffüllen), Taiwan 「掩」 (zudecken). Eine Mitteilung der Umweltbehörde schreibt, dass 「158場已封閉之掩埋場」 (158 bereits geschlossene Deponien) zu Parks und Sportplätzen umgestaltet wurden.",
+    "textHash": "ad3557c85029"
   },
   "措施": {
     "gloss": "Maßnahme",
@@ -7764,7 +8107,13 @@
   "擺件": {
     "gloss": "Dekorationsgegenstand",
     "glossHash": "6b57dc031068",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12 in der zweiten Suchrunde nach Wörtern aus China gemeldet (issue #2375), ausgehend von einer Threads-Notiz mit 「擺件→擺設、擺飾、裝飾品」 (擺件 → Dekorationsgegenstände). Anmerkung zur Beleglage: Herkunft und frühester Gebrauch von 「擺件」 (Dekofigur) sind noch nicht gefunden, man kann also nicht sagen, das Wort sei in China neu geschaffen worden. Auch taiwanische Marken verwenden es; der Eintrag hält fest, dass zwei Bezeichnungen nebeneinander bestehen.",
+    "origin": "Gegenstand, der zur Zierde aufgestellt wird. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「擺件」 mit dem Beispiel 「水晶擺件」 (Dekofigur aus Kristall), ohne regionale Markierung. Das 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt 「擺飾」 (Zierstück), definiert als „Dekorationsgegenstand (裝飾品) zum Einrichten und Schmücken“.",
+    "taiwan_path": "Taiwan sagt üblicherweise 「擺飾」 (Zierstück) und 「裝飾品」 (Dekoration). In Onlineshops sieht man heute beides; eine taiwanische Marke nennt ihre Produktgruppe 「擺飾偶｜擺件｜磁鐵」 (Zierfiguren | Dekofiguren | Magnete).",
+    "china_path": "Fester Kategoriename im chinesischen Onlinehandel, etwa 「桌面擺件」 (Dekofiguren für den Schreibtisch) bei JD.com.",
+    "fork_cause": "Zwei Namen für dieselbe Art von Gegenstand; auch taiwanische Shops beginnen, 「擺件」 zu verwenden.",
+    "textHash": "9e267862e20c"
   },
   "攝影機": {
     "gloss": "Kamera",
@@ -7801,7 +8150,13 @@
   "支援向量機": {
     "gloss": "Support Vector Machine (SVM)",
     "glossHash": "013f1fcfbe20",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Klassifikationsverfahren des maschinellen Lernens; support vector meint die Datenpunkte, die die Lage der Entscheidungsgrenze bestimmen.",
+    "taiwan_path": "In der Terminologiedatenbank der Nationalen Akademie für Bildungsforschung Taiwans sind sich die Fächer nicht einig: Die Elektronik führt 「支援向量機」 (Support-Vektor-Maschine), die Informatik 「支援向量機；支持向量機」 nebeneinander, Statistik und Maschinenbau 「支持向量機」, die Elektrotechnik 「支撐向量機」 (alle: Support-Vektor-Maschine).",
+    "china_path": "Die Dokumentation der chinesischen scikit-learn-Gemeinschaft in Kurzzeichen schreibt 「支持向量機」 (Support-Vektor-Maschine).",
+    "fork_cause": "In der taiwanischen Informatik heißt support meist 「支援」 (Unterstützung), doch die Statistik bleibt bei diesem Begriff bei 「支持」 (Stützen).",
+    "exceptions": "In taiwanischen Texten zu Statistik und Maschinenbau ist 「支持向量機」 korrekter Fachgebrauch; es wird deshalb nicht automatisch umgewandelt.",
+    "textHash": "a6e7a46558cb"
   },
   "放飛自我": {
     "gloss": "Sich frei ausleben oder ungehemmt sein",
@@ -7851,7 +8206,13 @@
   "數位分身": {
     "gloss": "Digitaler Zwilling",
     "glossHash": "098501975f15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Ein digitales Modell realer Anlagen, Gebäude oder Städte, das synchron aktualisiert wird.",
+    "taiwan_path": "In der Terminologiedatenbank der Nationalen Akademie für Bildungsforschung Taiwans führt das Bauingenieurwesen 「數位分身；數位孿生」 (digitales Double; digitaler Zwilling) nebeneinander, die Informatik 「數位孿生」 (digitaler Zwilling), die bildende Kunst 「數位雙生」 (digitaler Zwilling).",
+    "china_path": "In China schreibt der Rahmenplan 「十四五」 (14. Fünfjahresplan) von 2021 「數字孿生城市」 (Stadt mit digitalem Zwilling).",
+    "fork_cause": "Digital heißt in Taiwan 「數位」, in China 「數字」; für twin gibt es in Taiwan drei Formen: 「分身」 (Double), 「孿生」 (Zwilling) und 「雙生」 (Zwilling).",
+    "exceptions": "Auch in Taiwan schreibt man oft 「數位孿生」 (digitaler Zwilling), so etwa die taiwanische Website von NVIDIA. 「數位分身」 (digitales Double) meint außerdem häufig einen KI-Avatar; geht es um den digital twin, gibt man am besten das Englische mit an.",
+    "textHash": "246693442479"
   },
   "數位化": {
     "gloss": "Digitalisierung.",
@@ -7901,7 +8262,13 @@
   "數位游民": {
     "gloss": "Digitale Nomaden.",
     "glossHash": "e66195a09ea3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Ein Fall verschobener Häufigkeit: Beide Übersetzungen sind im Grunde gleichbedeutend, doch der amtliche und verbreitete Gebrauch in Taiwan neigt klar zu 「數位遊牧」 (digitales Nomadentum). Das kann Lesern als ein Anhaltspunkt dienen, woher ein Text stammt; im strengen Sinn 「誤用」 (falscher Gebrauch) ist es nicht.",
+    "origin": "Beides sind chinesische Übersetzungen des englischen 「Digital Nomad」: ein Leben, bei dem man sein Geld im Netz verdient und an keinen festen Arbeitsort gebunden ist. Amtliche Stellen und einschlägige Plattformen in Taiwan nehmen 「數位遊牧」, etwa die vom Nationalen Entwicklungsrat eingerichtete Plattform 「遊牧台灣（Nomad Taiwan）」 (Nomadenleben in Taiwan); in China und Teilen der chinesischsprachigen Welt ist 「數位游民」 oder 「數字游民」 (digitaler Nomade) üblich.",
+    "taiwan_path": "Medien, Tourismus und staatliche Werbung in Taiwan verwenden einheitlich 「數位遊牧」 (digitales Nomadentum) und 「數位遊牧者」 (digitaler Nomade).",
+    "china_path": "Chinesische Netzgemeinschaften und Medien schreiben meist 「數字游民」 (digitaler Nomade); in Hongkong, Macau und Teilen der chinesischsprachigen Kreise Südostasiens ist auch 「數位游民」 verbreitet.",
+    "fork_cause": "Für dasselbe englische Wort haben sich in verschiedenen chinesischsprachigen Regionen eigene Vorlieben gefestigt; es handelt sich um parallele Übersetzungen, keine einseitige Übernahme.",
+    "textHash": "858b654ba867"
   },
   "數位無線電視": {
     "gloss": "Digitales terrestrisches Fernsehen.",
@@ -8015,7 +8382,13 @@
   "文化": {
     "gloss": "Kultur, auch Bildung oder Kultiviertheit einer Person",
     "glossHash": "09f83fda7159",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Leser c99388060 schlug den Eintrag am 2026-12-14 vor (issue #2465): In Taiwan ist 「文化」 (Kultur) ein neutrales Substantiv, in China sagt man oft 「沒有文化」 (keine Kultur haben) über jemanden, der grob oder ungebildet ist. Ergebnis der Prüfung: Dieser Gebrauch ist in China vielfach belegt, findet sich aber auch in Taiwan; der Eintrag spricht daher von 「常用程度不同」 (verschieden häufig) und nicht von 「台灣沒有」 (gibt es in Taiwan nicht). Der Aufbau folgt 〈素質〉 und gehört zur selben Gruppe wie 〈文明〉.",
+    "origin": "Bezeichnet die Gesamtheit dessen, was Menschen geschaffen haben, oder Vorstellungen und Gewohnheiten eines Bereichs, etwa Esskultur oder Beamtenkultur. Diese Bedeutung gibt es in Taiwan und China. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt zusätzlich 「運用文字及知識的能力」 (Fähigkeit, Schrift und Wissen anzuwenden) mit dem Beispiel 「有文化的人」 (ein gebildeter Mensch), ohne regionale Markierung.",
+    "taiwan_path": "In Taiwan meist ein neutrales Substantiv. Fehlt jemandem Bildung oder Erziehung, sagt man eher 沒讀書 (ungebildet), 沒水準 (niveaulos) oder 沒教養 (schlecht erzogen). Auch 「沒文化」 (keine Kultur) sagen manche in Taiwan; auf PTT finden sich Kommentare wie 「不讀書沒文化」 (wer nicht liest, hat keine Kultur).",
+    "china_path": "「有文化」 (Kultur haben) und 「沒文化」 (keine haben) sind gängige Urteile über Bildungsgrad und Horizont eines Menschen. 「沒文化真可怕」 (wie schrecklich, keine Kultur zu haben) ist im chinesischen Internet ein Modespruch und auch ein Liedtitel; das Lied handelt von der Reue nach dem Schulabbruch.",
+    "fork_cause": "Dasselbe Wort, das China häufiger benutzt, um über den Bildungsgrad eines Menschen zu sprechen.",
+    "textHash": "22265070eb83"
   },
   "文字方塊": {
     "gloss": "Textfeld",
@@ -8044,7 +8417,13 @@
   "文明": {
     "gloss": "Zivilisation; auch höfliches und zivilisiertes Verhalten",
     "glossHash": "ad47b50fe0c4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Leser c99388060 schlug den Eintrag am 2026-12-14 vor (issue #2465): In Taiwan ist 「文明」 (Zivilisation) ein neutrales Substantiv, in China lobt man damit oft Menschen, die Regeln achten und höflich sind. Die Prüfung stützt die Beobachtung zum chinesischen Gebrauch. Für Taiwan ist etwas Spielraum zu lassen: 「文明人」 (zivilisierter Mensch) und 「舉止文明」 (mit zivilisiertem Benehmen) versteht man auch hier, manche benutzen es; der Unterschied liegt in der Häufigkeit und darin, ob eine amtliche Norm dahintersteht. Der Aufbau folgt 〈素質〉.",
+    "origin": "Bezeichnet Errungenschaften und Zustand, die menschliche Gesellschaften entwickelt haben, etwa die technische Zivilisation oder alte Hochkulturen. Diese Bedeutung gibt es in Taiwan und China. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt zusätzlich 「言行舉止有教養」 (in Wort und Benehmen gut erzogen) mit dem Beispiel 「舉止文明」 (mit zivilisiertem Benehmen), ohne regionale Markierung.",
+    "taiwan_path": "In Taiwan meist ein Substantiv für Zeitalter, Regionen oder Gesellschaften. Über das Verhalten eines Menschen sagt man eher, er sei höflich (有禮貌), habe Gemeinsinn (有公德心) oder Niveau (有水準); andernfalls fehlt ihm Niveau (沒水準) oder Gemeinsinn (沒公德心).",
+    "china_path": "In China ist 「文明」 (zivilisiert) eine amtlich geförderte Verhaltensnorm. Das 2019 in Guangxi verabschiedete 《文明行為促進條例》 (Verordnung zur Förderung zivilisierten Verhaltens) hat ein ganzes Kapitel namens 「不文明行為治理」 (Bekämpfung unzivilisierten Verhaltens); die Regeln für Bürger nennen Anstehen, nicht auf den Boden spucken und nicht lärmen, dazu 「文明如廁」 (zivilisierte Toilettenbenutzung).",
+    "fork_cause": "Dasselbe Wort, das in China einen zusätzlichen, von der Regierung geförderten Gebrauch bekam, mit dem man Einzelne bewerten kann.",
+    "textHash": "7a3dca77c313"
   },
   "文書處理": {
     "gloss": "Textverarbeitung",
@@ -8769,7 +9148,10 @@
   "毛胚屋": {
     "gloss": "Unfertige Wohnung ohne Innenausbau",
     "glossHash": "528c58d76bf8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). 「毛坯」 (Rohling) ist an sich ein Industriewort, das in Taiwan und China gleichermaßen gilt: Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) definiert es als „Halbfertigprodukt, das schon die Grundform hat, aber noch bearbeitet werden muss“, auch 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt es, ohne regionale Markierung; im Maschinenbau meint es meist Guss- oder Schmiedeteile. Der Unterschied liegt also nur im Gebrauch 「用來指房子」 (für Wohnungen) und in der Schreibung 「胚／坯」. Anmerkung zur Beleglage: In dieser Runde fand sich der Eintrag 「毛胚屋」 (Wohnung im Rohzustand) weder in 《兩岸常用詞典》 noch in 《重編國語辭典修訂本》; der taiwanische Gebrauch ist bisher nur aus Medien belegt, der früheste Beleg reicht nur bis 2022 zurück, älteres wurde nicht gesucht. Die Schreibung 「毛坯屋」 wurde in Taiwan nicht gefunden. Die Bezeichnung in Hongkong und Macau (vielleicht 「清水房」) ist ungeprüft und wird nicht zitiert.",
+    "origin": "Fertig gebaute, aber noch nicht ausgebaute Wohnung. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「毛坯房」 (Wohnung im Rohzustand) mit 「陸」 (China), definiert ihn als „nach Fertigstellung noch nicht ausgebaute Wohnung“ und ergänzt die chinesische Lesung máopīfáng. Taiwan sagt 「毛胚屋」 (Wohnung im Rohzustand): Yahoo Immobilien, 2022-02-22, „erst vor Ort merkten sie, dass es eine 毛胚屋 war, mit nichts als Stromleitungen, Wasserrohren und Abwasserrohren“; auch die Schlagwortseite von Storm Media zeigt den Titel 「毛胚屋也搶手？」 (sind auch Wohnungen im Rohzustand begehrt?) (jüngstes Datum der Seite: 2026-01-04).",
+    "textHash": "8eb4e1c07189"
   },
   "民政局": {
     "gloss": "Standesamt",
@@ -8944,7 +9326,14 @@
   "流量": {
     "gloss": "Aufrufe, Reichweite oder Popularität.",
     "glossHash": "7df2399a5205",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Hier wurde eine Bedeutung besetzt: Das Wort gab es in Taiwan schon, ihm wurde ein neuer Sinn untergeschoben. Die Alternativen, die @thiankiu.to, auf Threads mit Sprachgebrauch befasst, in zwei Beiträgen von 2026-06 (zusammen über 1.200 Likes) zusammenstellte, taugen direkt als Beispiele: „Seine Videos haben nur deshalb so viele Aufrufe, weil er für Klicks bezahlt“, „er hat diese Aktie gar nicht gekauft, er postet nur mit, um seine Beliebtheit (人氣) hochzutreiben“, 「這篇文章有十萬的瀏覽人次」 (dieser Artikel hat hunderttausend Besuche). Das in Taiwans Marketing schon übliche 「聲量」 (Gesprächsvolumen) ist eigentlich das heimische Wort, das dem auf Personen bezogenen chinesischen Gebrauch von 「流量」 am nächsten kommt.",
+    "origin": "Die Grundbedeutung von 「流量」 (Durchfluss) ist die Menge, die pro Zeiteinheit einen Querschnitt passiert; das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt nur diese physikalische Bedeutung. Das chinesische Internet dehnte sie aus auf „wie viel Aufmerksamkeit eine Person oder ein Inhalt bringen kann“. Ab 2014 traten in Chinas Unterhaltungsbranche viele junge Künstler mit riesigen Fanzahlen auf, und 「流量明星」 (Traffic-Star) wurde zum festen Begriff: sehr beliebt, aber mit Werken, die nicht unbedingt mithalten. Daraus entstand eine ganze Gruppe: 蹭流量 (sich an fremde Bekanntheit hängen), 流量密碼 (das Rezept für Aufmerksamkeit) und 流量為王 (Traffic ist König).",
+    "taiwan_path": "In den frühen Internetjahren sagte Taiwan 「衝人氣」 (Beliebtheit steigern), 「炒人氣」 (Beliebtheit hochtreiben) und 「點閱率」 (Klickrate); das Marketing benutzt 「觸及」 (Reichweite) und 「聲量」 (Gesprächsvolumen; die Analyse von 聲量 ist ein fester Begriff der taiwanischen Branche für Meinungsanalyse im Netz). In der Informatik behält 「網路流量」 (Netzwerkverkehr) den technischen Sinn von Bandbreite und Übertragungsmenge.",
+    "china_path": "Von einer Messzahl aus der Zeit des Onlinehandels und Weibos wurde das Wort zur Eigenschaft von Personen (Traffic-Künstler, junger Traffic-Star) und dann zum Werturteil (Traffic haben oder nicht).",
+    "fork_cause": "Chinas Plattformwirtschaft machte 「注意力可以計價」 (Aufmerksamkeit hat einen Preis) zur Alltagssprache; Taiwan blieb bei der technischen Bedeutung und entwickelte keinen entsprechenden Gebrauch für Personen.",
+    "exceptions": "Technische und Telekommunikationsbegriffe wie 「網路流量」 (Netzwerkverkehr), 「流量計費」 (Abrechnung nach Datenvolumen) und 「吃到飽流量」 (Daten-Flatrate) sind in Taiwan Standard und haben mit diesem Eintrag nichts zu tun.",
+    "textHash": "21ac3230c2b0"
   },
   "浮水印": {
     "gloss": "Wasserzeichen.",
@@ -9959,7 +10348,10 @@
   "社會保險": {
     "gloss": "Sozialversicherung (Arbeits-, Kranken- und Nationalversicherung)",
     "glossHash": "5a067e7b734d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). 「勞保」 taugt nicht als taiwanische Entsprechung von 「社保」 (Sozialversicherung): Laut 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) ist 「勞保」 in Taiwan kurz für 「勞工保險」 (Arbeiterversicherung), in China für 「勞動保險」 (Arbeitsversicherung) oder 「勞動保護」 (Arbeitsschutz); gemeint ist also Verschiedenes. Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) hat den Eintrag 「社會保險」 (Sozialversicherung: Teil des modernen Systems sozialer Sicherheit, eine vom Staat durchgeführte Pflichtversicherung), aber nicht 「社保」. Anmerkung zur Beleglage: Taiwanische Medien, die das taiwanische System 「社保」 nennen, wurden in dieser Runde nicht gefunden, ebenso wenig ein Beleg, dass Taiwan es nie benutzt; man kann daher nicht 「台灣不用社保」 (Taiwan benutzt 社保 nicht) schreiben. Das Gesetz zu Taiwans Beschäftigungsversicherung (Arbeitslosengeld) wurde nicht geöffnet, der Punkt Arbeitslosigkeit wird deshalb nicht einzeln verglichen.",
+    "origin": "「社保」 (Sozialversicherung) ist die chinesische Kurzform von 「社會保險」 (Sozialversicherung). 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「社保」 mit 「陸」 (China), mit den Bedeutungen 「社會保險的簡稱」 (kurz für Sozialversicherung) und 「社會保障的簡稱」 (kurz für soziale Absicherung). Die Systeme selbst sind verschieden. Taiwans Sozialversicherung besteht aus mehreren Versicherungen mit je eigenem Gesetz: Artikel 1 des 《勞工保險條例》 (Arbeiterversicherungsgesetz) lautet „zur Sicherung des Lebens der Arbeiter und zur Förderung der sozialen Sicherheit wird dieses Gesetz erlassen“, Artikel 1 des 《全民健康保險法》 (Gesetz über die Nationale Krankenversicherung) 「本保險為強制性之社會保險」 (diese Versicherung ist eine Pflicht-Sozialversicherung), und Artikel 1 des 《國民年金法》 (Gesetz über die Nationale Rente) „um Bürgern, die durch die einschlägigen Sozialversicherungen nicht ausreichend geschützt sind, bei Alter, Geburt und Behinderung die grundlegende wirtschaftliche Sicherheit zu gewährleisten“. China hat ein einziges 《社會保險法》 (Sozialversicherungsgesetz), dessen Artikel zwei sagt: „Der Staat errichtet ein Sozialversicherungssystem mit Grundrenten-, Grundkranken-, Arbeitsunfall-, Arbeitslosen- und Mutterschaftsversicherung“, die bekannten 「五險」 (fünf Versicherungen). Der Eintrag vergleicht also Systeme; es geht nicht darum, 「社保」 durch 「勞保」 zu ersetzen.",
+    "textHash": "c3d5752b53b0"
   },
   "社死": {
     "gloss": "Sozialer Tod",
@@ -10189,7 +10581,10 @@
   "窩心": {
     "gloss": "herzerwärmend (in Taiwan); bedrückend (in China)",
     "glossHash": "448bb5742ba9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "⚠️ Zu Unrecht eingestuftes, inzwischen korrigiertes Wort: Oft hält man es für eine Neuschöpfung des chinesischen Internets oder verwechselt die Richtung des Bedeutungswandels. Tatsächlich ist es ein alter, stabiler Unterschied zwischen Süden und Norden, und die taiwanische Bedeutung 「暖心」 (herzerwärmend) ist diejenige, die sich nach außen verbreitet. Der Eintrag bewahrt das Ergebnis dieser Prüfung.",
+    "origin": "Im Süden (Taiwan, Jiangnan, Hongkong) ist 「窩心」 positiv: herzerwärmend, aufmerksam; im nördlichen Mandarin ist es negativ: gekränkt, bedrückt. Taiwans 「窩心＝暖心」 (窩心 = herzerwärmend) setzt den Gebrauch des Südens fort und kam nicht aus China; vielmehr ist diese taiwanische Bedeutung in den letzten Jahren durch den Austausch zwischen Taiwan und China ins chinesische Internet zurückgewandert, entgegen der üblichen Annahme 「中國傳入台灣」 (aus China nach Taiwan gekommen).",
+    "textHash": "c29e69e2db2c"
   },
   "立交橋": {
     "gloss": "Autobahnkreuz",
@@ -10393,7 +10788,10 @@
   "紅血球": {
     "gloss": "Rote Blutkörperchen",
     "glossHash": "67f8ca7f4c78",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan liest man hóngxiěqiú, in China hóngxuèqiú; taiwanische Gesundheitstexte schreiben auch 「紅血球細胞」 (rote Blutkörperchen-Zelle).",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「紅細胞」 (Erythrozyt, „rote Zelle“) als Wort aus China; definiert wird es als kernlose, beidseitig eingedellte Blutzelle, die Hämoglobin enthält und Sauerstoff transportiert, und in Taiwan heiße es 「紅血球」 (rotes Blutkörperchen). Der taiwanische Eintrag wird hóngxiěqiú gelesen, das Wörterbuch vermerkt für China hóngxuèqiú. China nimmt den Oberbegriff 「細胞」 (Zelle), Taiwan bleibt bei 「血球」 (Blutkörperchen) für die Zellen im Blut. Die Seite zur Ernährungsaufklärung des taiwanischen Gesundheitsministeriums schreibt 「紅血球細胞」; auch in Taiwan wird also manchmal das Wort Zelle angehängt.",
+    "textHash": "f9def0a98f4b"
   },
   "紋理": {
     "gloss": "Textur, Muster oder Materialoberfläche",
@@ -10751,7 +11149,13 @@
   "繃不住": {
     "gloss": "nicht beherrschen",
     "glossHash": "3c866c7f9e53",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Am 2026-11-14 kamen Sprachgefühl und Wortfamilie hinzu, am 2026-11-19 die Bandbreite der Gefühle und der Unterschied zu 「破防」 (wunder Punkt getroffen): 破防 meint eher, dass etwas einen empfindlich trifft, 「繃不住」 (sich nicht mehr halten können) betont den Kontrollverlust nach mühsamem Zurückhalten. Gleiche Familie wie 「難繃」 und 「繃住」 (siehe dort).",
+    "origin": "Zustand, in dem das 「繃住」 (Gesichtsmuskeln oder Gefühle angespannt halten, wie tief eingeatmet auf HOLD) versagt: Man kann die Spannung nicht mehr halten und lacht los, weint los, oder die aufgestaute Wut bricht aus.",
+    "taiwan_path": "In Taiwan heimisch sind 「忍不住」 (nicht an sich halten können) und 「憋不住」 (es nicht zurückhalten können); 「繃不住」 ist vom Wortlaut her verständlich und kam in den letzten Jahren mit chinesischen Livestreams und Spielvideos in die Umgangssprache junger Leute.",
+    "china_path": "Sehr häufiges Wort im chinesischen Internet; seit 2021 ist 「蚌埠住了」 (Lautspiel) weit verbreitet, dazu kam 「繃」 als Einzelwort (難繃, 繃了). Es geht um mehr als Lachen: Moegirlpedia gibt als Grundbedeutung 「忍不住（笑／哭／激動）」 (Lachen, Weinen oder Erregung nicht zurückhalten können) an, und auch wer nach langem Ärger zusammenbricht, sagt oft 「我繃不住了」 (ich kann nicht mehr).",
+    "fork_cause": "Das Lautspiel der chinesischen Kurzvideo- und Livestreamkultur machte 「繃不住」 zu einem allgemein gebrauchten Wort.",
+    "textHash": "6527abce12e0"
   },
   "繃住": {
     "gloss": "beherrscht / geduldig bleiben",
@@ -10877,7 +11281,10 @@
   "考研究所": {
     "gloss": "Prüfung für die Zulassung zum Masterstudium",
     "glossHash": "e3825e75dbca",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, Kandidat aus der Suchrunde nach Wörtern aus China (issue #2315). Das Glossar hat bereits den Eintrag 「研究所」 (Graduiertenschule) (研究所.yaml); dessen Feld china_path erwähnt 「考研」, das Feld display vergleicht aber die Namen der Einrichtung und nicht den verbalen Gebrauch von 「考研」 (die Master-Aufnahmeprüfung ablegen). Dieser Eintrag ergänzt den Vergleich mit 「考研究所」 (die Master-Aufnahmeprüfung ablegen); beide gehören zusammen. Anmerkung zur Beleglage: Auch in Taiwan sagen manche 「考研」, in dieser Runde war es aber nur in Nachhilfeschulen und sozialen Medien zu hören, ohne Text aus erster Hand; deshalb steht hier nicht 「台灣不說考研」 (Taiwan sagt nicht 考研). Ein taiwanischer Text, der 「考研」 ohne Anführungszeichen als eigenes Wort benutzt, wurde nicht gefunden. Amtliche chinesische Texte mit 「考研」 wurden in dieser Runde nicht geöffnet.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「考研」 (die Master-Aufnahmeprüfung ablegen) mit 「陸」 (China) und definiert ihn als 「參加研究生招生考試」 (an der Aufnahmeprüfung für Graduierte teilnehmen), mit dem Beispiel „er machte zwei Jahre hintereinander 考研 und fiel leider jedes Mal durch“. Zum Masterzugang in Taiwan schrieb die United Daily News am 2025-02-13 「碩班」 (Masterprogramm), 「甄試」 (Auswahlverfahren) und 「筆試」 (schriftliche Prüfung); 「考研究所」 in der Taiwan-Spalte ist ein zum Vergleich gesetzter Ausdruck, für den noch kein Text aus erster Hand gefunden wurde (siehe die Liste offener Punkte unten). In China ist 「考研」 die landesweit einheitliche Aufnahmeprüfung zum Master, in Taiwan regelt jede Hochschule den Zugang selbst. Berichten taiwanische Medien über China, setzen sie 「考研」 als chinesischen Eigenbegriff in Anführungszeichen, etwa die Central News Agency am 2020-12-26: „dieses 『考研』-Fieber“.",
+    "textHash": "9233ea1b3d6a"
   },
   "聖克里斯多福及尼維斯": {
     "gloss": "St. Kitts und Nevis",
@@ -10892,7 +11299,10 @@
   "聖嬰": {
     "gloss": "El Niño",
     "glossHash": "365f552f4e15",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「聖嬰」 (heiliges Kind) hat im Chinesischen auch die christliche Bedeutung 「聖嬰耶穌」 (Jesuskind); der meteorologische Name geht genau auf die Grundbedeutung des spanischen El Niño zurück.",
+    "origin": "Diese ungewöhnliche Erwärmung des Äquatorwassers im mittleren und östlichen Pazifik ist nach dem spanischen El Niño benannt, ursprünglich „das heilige Kind“. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「厄爾尼諾」 (El Niño, Lautübertragung) als Wort aus China; in Taiwan sagt man 「聖嬰」 (heiliges Kind) oder 「聖嬰現象」 (El-Niño-Phänomen). China überträgt den Laut, Taiwan den Sinn; die Definition erwähnt auch, dass peruanische Fischer das Phänomen oft um Weihnachten bemerkten, daher der Name. Taiwanische Medien, die die Wetterbehörde zitieren, schreiben direkt 「聖嬰現象」.",
+    "textHash": "3da0a186a66a"
   },
   "聖文森乖格瑞那丁": {
     "gloss": "St. Vincent und die Grenadinen",
@@ -11020,7 +11430,10 @@
   "胺基酸": {
     "gloss": "Aminosäure",
     "glossHash": "b17ae4417de2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der Unterschied kommt aus der chemischen Namensgebung: Taiwan schreibt für die stickstoffhaltige Aminogruppe 「胺」 (gelesen ān), China 「氨」 (gelesen àn).",
+    "origin": "Organische Verbindung, deren Molekül sowohl eine Amino- als auch eine Carboxygruppe enthält und aus der Proteine bestehen. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「氨基酸」 (Aminosäure) als Wort aus China und nennt für Taiwan 「胺基酸」 (Aminosäure); beide Definitionen sind wortgleich, der Unterschied liegt in Zeichen und Aussprache der stickstoffhaltigen Gruppe 「-NH2」: China schreibt 「氨」, Taiwan 「胺」, laut Wörterbuch in Taiwan ān und in China àn gelesen. Ein Informationstext des National Taiwan University Hospital schreibt: „Es gibt über 20 Aminosäuren, aus denen die Proteine des menschlichen Körpers bestehen.“",
+    "textHash": "19fe37e9ed50"
   },
   "脫單": {
     "gloss": "Einen Partner finden / nicht mehr Single",
@@ -11043,7 +11456,10 @@
   "腦力激盪": {
     "gloss": "Brainstorming",
     "glossHash": "d0521bd1a540",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Das 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt 「腦力激盪」 (Brainstorming) mit dem Beispiel „Probleme per Brainstorming zu lösen bringt oft mehr neue und kreative Meinungen“.",
+    "origin": "Denkweise, bei der eine Gruppe im Gespräch eine Fülle von Ideen und Lösungen hervorbringt. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「頭腦風暴」 (Gehirnsturm) als Wort aus China und vermerkt, dass es in Taiwan 「腦力激盪」 (Brainstorming) heißt. Das Mandarin-Wörterbuch des taiwanischen Bildungsministeriums verzeichnet 「腦力激盪」 mit dem Beispiel „Probleme per Brainstorming zu lösen bringt oft mehr neue und kreative Meinungen“.",
+    "textHash": "a98d5936245e"
   },
   "腦子": {
     "gloss": "Kopf (der Kopf funktioniert gut)",
@@ -11113,7 +11529,13 @@
   "自洽": {
     "gloss": "Logisch konsistent oder widerspruchsfrei.",
     "glossHash": "0a3823f39a46",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12 in der zweiten Suchrunde nach Wörtern aus China gemeldet (issue #2375). Anmerkung zur Beleglage: Das Wort ist umstritten. In jenem PTT-Thread halten es manche für ein Wort aus China, andere nicht, und wieder andere meinen, Taiwan habe keine genaue Entsprechung. Ob die Alltagsbedeutung aus China kam, ist bisher nicht direkt belegt.",
+    "origin": "Übersetzung von self-consistent in Physik und Mathematik: Eine Menge von Aussagen enthält keinen inneren Widerspruch. Später verließ das Wort die Wissenschaft und beschreibt nun, dass Gedanken oder Gründe einer Person 「前後說得通」 (durchgehend schlüssig) sind. Weder das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) noch 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt diesen Eintrag.",
+    "taiwan_path": "Im Alltag sagt man 「說得通」 (das ergibt Sinn), 「前後一致」 (stimmig) oder 「自圓其說」 (in sich schlüssig begründet). Im August 2025 schrieb jemand auf PTT: „Früher gab es dieses Wort überhaupt nicht, in letzter Zeit taucht es ständig auf“; manche antworteten, es komme aus China, andere widersprachen, und wieder andere meinten, früher habe man eher 「一致性」 (Konsistenz) gesagt.",
+    "china_path": "Fachbegriff → 「邏輯自洽」 (logische Stimmigkeit) in Rezensionen und alltäglichen Erörterungen.",
+    "fork_cause": "Die Fachbedeutung ist gemeinsam; die Alltagsbedeutung wurde erst in den letzten Jahren häufig.",
+    "textHash": "31a57d0237c6"
   },
   "自然搜尋流量": {
     "gloss": "Organischer Suchverkehr (Taiwan: 自然搜尋流量)",
@@ -11138,7 +11560,13 @@
   "舉報": {
     "gloss": "Anzeige oder Meldung (Taiwan: 檢舉 / 告發)",
     "glossHash": "123101b86a79",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Am 2026-12-22 im Zuge der dritten Suchrunde nach Wörtern aus China (issue #2579) um Beispiele ergänzt. Auf Threads schrieb jemand: „In Taiwan sagen wir 『檢舉』 (melden, anzeigen)“; in Kommentaren hieß es, auch Faktencheck-Seiten und Filmuntertitel benutzten 「舉報」 (melden, anzeigen), und jemand ergänzte, in Hongkong sage man ebenfalls 舉報. Im Politikforum von PTT ging es am 2026-12-15 um ein Straßenvideo, in dem ein Passant sagt: „Gerade eben habe ich jemanden wie dich 舉報.“ Zum Verhältnis zu den Einträgen 〈體現〉 und 〈具體〉: Diese behandeln eine Liste, die 「體現、具體、關注、舉報」 (verkörpern, konkret, verfolgen, melden) insgesamt zu Wörtern aus China erklärte; rehabilitiert wurden nur 「體現」 (verkörpern) und 「具體」 (konkret). 「舉報」 gehört nicht dazu: Bei diesem Wort unterscheiden sich Taiwan und China tatsächlich.",
+    "origin": "Der zuständigen Behörde einen rechtswidrigen oder ungehörigen Vorgang mitteilen. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「舉報」 mit der Definition 「向有關部門檢舉報告」 (der zuständigen Stelle anzeigen und melden), ohne regionale Markierung; das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) hat diesen Eintrag nicht, wohl aber 「檢舉」 (melden, anzeigen), mit dem Beispiel „kommunistische Spione zu melden ist jedermanns Pflicht“.",
+    "taiwan_path": "Amtlich wie alltäglich sagt Taiwan 「檢舉」 (melden, anzeigen), etwa bei Stimmenkauf oder Steuerhinterziehung. Rechtlich gibt es außerdem 「告發」 (Strafanzeige durch Dritte). In den letzten Jahren taucht 「舉報」 auch in taiwanischen Nachrichtenbildern, Untertiteln und Straßengesprächen auf, und oft meldet sich jemand, um es zu berichtigen.",
+    "china_path": "Standardwort in chinesischen Vorschriften und auf Plattformen: Die Verordnung von Guangxi schreibt 「舉報、投訴不文明行為」 (unzivilisiertes Verhalten melden und beanstanden), und der Meldeknopf auf den Seiten von NetEase trägt 「舉報」.",
+    "fork_cause": "Zwei Bezeichnungen für dieselbe Handlung; der amtliche Begriff in Taiwan ist 「檢舉」.",
+    "textHash": "eaf48c813c86"
   },
   "舔狗": {
     "gloss": "Unterwürfiger Verehrer (Taiwan: 工具人（近似）/ 舔狗)",
@@ -11348,7 +11776,10 @@
   "薩克斯風": {
     "gloss": "Saxophon",
     "glossHash": "603d4c967860",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan sagt man auch 「薩克斯」 oder 「薩克管」 (Saxofon).",
+    "origin": "Das Saxofon ist ein Holzblasinstrument, erfunden vom Belgier Adolphe Sax; auf Englisch saxophone. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「薩克斯管」 (Saxofon) als Wort aus China; in Taiwan heißt es 「薩克斯風」 (Saxofon), kurz auch 「薩克斯」 oder 「薩克管」. Beide geben den Namen Sax lautlich wieder und unterscheiden sich im letzten Zeichen: China nimmt 「管」 (Rohr), Taiwan 「風」 (Wind). Die Plattform für darstellende Künste des taiwanischen National Theater and Concert Hall schreibt in einem Beitrag über Quartette durchgehend 「薩克斯風」.",
+    "textHash": "714b48bc67f2"
   },
   "薯條": {
     "gloss": "Kartoffelsticks (薯條).",
@@ -11951,7 +12382,14 @@
   "訊息": {
     "gloss": "Nachricht",
     "glossHash": "7a77e79bab0a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Zu Unrecht eingestuftes, inzwischen korrigiertes Wort (issue #1733, gemeldet von Leser J L): Der Eintrag trug fork_type B 「1949 分流」 (Trennung 1949), und die Seite behauptete daher vom ganzen Wort 「消息」 (Nachricht), es 「是中國大陸的常見說法」 (sei eine in China übliche Ausdrucksweise). Der Leser wies mit dem 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) nach, dass 「消息」 im Sinn von 「音信、訊息」 (Kunde, Mitteilung) alt ist (mit einem Beispiel aus Kapitel drei von 《文明小史》, einem Roman der späten Qing-Zeit) und kein chinesischer Sondergebrauch. Die Prüfung gab ihm recht. Das Wörterbuch des Ministeriums (MoE) hat den Eintrag 「消息」 (ID 106393) und mehr als zehn Ableitungen. Der Eintrag wurde zu F 「同詞不同語感」 (gleiches Wort, anderes Sprachgefühl) geändert, und usage.exceptions nennt nun den Geltungsbereich, damit die Seite nicht länger über das ganze Wort zu viel behauptet. Es gehört zur selben Gruppe wie 「串流」, 「踩雷」 und 「痛點」, bei denen die Richtung vertauscht war; nur hatten diesmal unsere eigenen Daten die Richtung falsch angegeben.",
+    "origin": "「消息」 (Nachricht) ist ein altes chinesisches Erbwort, das Taiwan und China teilen; es kam nicht erst nach 1949 aus China. Der Unterschied liegt nicht im Wort, sondern in seinem Umfang: Für „die einzelne Nachricht im Messenger“ sagt Taiwan üblicherweise 「訊息」 (Mitteilung), China 「消息」.",
+    "taiwan_path": "「消息」 ist in Taiwan geläufiges Standardmandarin: Das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt neben 「消息」 auch 「好消息」 (gute Nachricht), 「小道消息」 (Gerücht), 「走漏消息」 (eine Nachricht durchsickern lassen), 「杳無消息」 (keine Nachricht), 「內幕消息」 (Insiderinformation), 「馬路消息」 (Straßengerücht), 「探消息」 (sich umhören), 「透消息」 (etwas durchblicken lassen), 「春消息」 (Frühlingsbote), 「與時消息」 (sich mit der Zeit wandeln), 「消息兒」 und weitere; im Alltag und in den Nachrichten sind sie täglich zu hören. Daneben hat Taiwan 「訊息」 (Mitteilung) zum Hauptwort der elektronischen Kommunikation gemacht (Nachricht senden, gelesene Nachricht, Systemnachricht).",
+    "china_path": "China benutzt auch bei Messengern und Benachrichtigungen 「消息」 (WeChat-Nachricht, ungelesene Nachricht) und hat 「訊息」 nicht zum Hauptwort dieses Bereichs gemacht.",
+    "fork_cause": "Unterschied im Geltungsbereich, kein Austausch von Wörtern: Taiwan und China benutzen beide 「消息」; der Unterschied ist, dass Taiwan in der elektronischen Kommunikation zu 「訊息」 wechselt.",
+    "exceptions": "「消息」 ist in Taiwan Standardmandarin und kein Wort aus China; das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) führt diesen Eintrag und mehr als zehn Zusammensetzungen (好消息, 小道消息, 走漏消息, 杳無消息...). Nur für die einzelne Nachricht im Messenger (「我傳一則消息給你」, „ich schicke dir eine Nachricht“) sagt Taiwan es seltener und bevorzugt 「訊息」. Wer 「消息」 liest, muss es nicht ändern.",
+    "textHash": "d10415f657ee"
   },
   "訊息佇列": {
     "gloss": "Nachrichtenwarteschlange",
@@ -12195,7 +12633,10 @@
   "谷子": {
     "gloss": "Merchandising-Produkte",
     "glossHash": "aab9c1bf76de",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Typischer Weg eines Wortes japanischer Herkunft, das in China umgeformt und dann wieder eingeführt wird (wie 佛系, 打call oder 課金→氪金). Taiwans Fans sagten ursprünglich 「周邊」 (Merchandise); dieses Wort sickert über die Anime- und Manga-Szene weiter ein.",
+    "origin": "Lautübertragung des englischen „goods“ über das japanische 「グッズ」 (guzzu, Fanartikel zu Anime und Manga); es stammt aus der japanischen ACG-Kultur und ist keine chinesische Schöpfung. In den letzten Jahren machten Chinas Fan- und Anime-Kreise 「谷子」 (Fanartikel), 「吃谷」 (Fanartikel kaufen) und 「谷店」 (Laden für Fanartikel) populär, verbreitet über Xiaohongshu und Bilibili; in Taiwans ACG-Szene beschweren sich schon Nutzer, man habe es 「換成聽不懂的支語」 (durch ein unverständliches Wort aus China ersetzt).",
+    "textHash": "a95ec016ed5b"
   },
   "谷底": {
     "gloss": "Tiefpunkt",
@@ -12703,7 +13144,10 @@
   "躺平": {
     "gloss": "Passivität: Taiwan 「擺爛 / 我就爛」, China 「躺平」",
     "glossHash": "b439b2bd3ee0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, die Suchrunde nach Wörtern aus China (issue #2315) ergänzte eine Anmerkung zur Beleglage. Anmerkung zur Beleglage: 「擺爛」 (alles verkommen lassen) wird heute in Taiwan und China gebraucht; 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt es mit der Definition „sehen, dass eine Sache nicht mehr zu retten ist, sich nicht weiter kümmern und sie schlimmer werden lassen“, ohne regionale Markierung. Gemeint ist, sich nicht mehr zu kümmern, anders als bei 「躺平」 (flach liegen: den Wettbewerb aufgeben, Wünsche herunterschrauben); 「擺爛」 ist also keine taiwanische Entsprechung von 「躺平」, nur ein naher Verwandter. Die Taiwan-Spalte bleibt vorerst unverändert. Wer 「擺爛」 zuerst benutzte, ist offen: Der älteste datierte Beleg in Taiwan ist der Artikel von The News Lens vom 2017-07-28 〈你可以因為不喜歡，就開始擺爛嗎？〉 (Darf man alles schleifen lassen, nur weil man es nicht mag?); Wiktionary erklärt es als Anpassung des taiwanischen 「白爛」 im Mandarin Taiwans, eine Schlussfolgerung des Wörterbuchs; im Language Log behauptete 2022 ein Kommentar, das Mandarin Taiwans benutze es schon seit Jahren, doch ein Kommentar gilt nicht als Beleg.",
+    "origin": "Modewort in China im Jahr 2021: den Wettbewerb aufgeben und sich nicht länger bemühen, gesellschaftliche Erwartungen zu erfüllen. Es ist das Gegenteil von 「內卷」 (aufreibender Verdrängungswettbewerb). In Taiwan entsprechen ihm 「擺爛」 (alles schleifen lassen) oder 「我就爛」 (ich bin halt eine Niete). Das Wort spiegelt den passiven Widerstand junger Menschen in China gegen die 996-Arbeitskultur.",
+    "textHash": "3e61cb651aed"
   },
   "車掌": {
     "gloss": "Zugbegleiter: Taiwan 「車掌」, China 「列車員」",
@@ -12841,7 +13285,10 @@
   "辦公大樓": {
     "gloss": "Bürogebäude",
     "glossHash": "b8d615dc3baa",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「寫字樓」 (Bürogebäude) ist auch im Hongkonger Kantonesisch geläufig; möglicherweise kam es aus Hongkong und Macau ins chinesische Mandarin, dazu wurde aber noch kein Beleg gefunden, das bleibt zu prüfen.",
+    "origin": "《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「寫字樓」 (Bürogebäude) als Wort aus China; definiert wird es als Gebäude, in dem Behörden und Unternehmen Verwaltungsarbeit erledigen, und in Taiwan heiße es 「辦公大樓」 (Bürogebäude). Amtliche und allgemeine Texte in Taiwan nennen solche Gebäude so; die Website des Exekutiv-Yuans schreibt über die Bauten der früheren Provinzregierung in Zhongxing New Village, sie seien zum 「行政院辦公大樓」 (Bürogebäude des Exekutiv-Yuans) geworden. Gemeint ist derselbe Gebäudetyp: Die einen benennen ihn nach der Tätigkeit 「寫字」 (schreiben), die anderen verbinden 「辦公」 (Büroarbeit) mit 「大樓」 (Hochhaus).",
+    "textHash": "9a16fcf2f721"
   },
   "辨識": {
     "gloss": "Identifizieren",
@@ -13113,7 +13560,14 @@
   "遞迴神經網路": {
     "gloss": "Rekurrentes neuronales Netz.",
     "glossHash": "ce4aa68ba140",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Das recursive neural network ist eine andere Architektur, die manche ebenfalls mit 「遞迴神經網路」 übersetzen; beim Schreiben gibt man am besten das Englische mit an.",
+    "origin": "Neuronales Netz, das den Zustand des vorigen Schritts in den nächsten mitnimmt; es verarbeitet Daten mit einer Reihenfolge, etwa Text und Sprache.",
+    "taiwan_path": "In der Terminologiedatenbank der Nationalen Akademie für Bildungsforschung Taiwans führt die Elektrotechnik 「遞迴神經網路」, Vermessung und Kartografie 「循環神經網路」, die Nautik beide nebeneinander und die Informatik 「循環類神經網路」 (alle: rekurrentes neuronales Netz).",
+    "china_path": "Das Lehrbuch in Kurzzeichen 《動手學深度學習》 (Dive into Deep Learning) schreibt 「循環神經網絡」 (rekurrentes neuronales Netz).",
+    "fork_cause": "Für recurrent gibt es zwei Übersetzungen, 「遞迴」 (rekursiv) und 「循環」 (zyklisch); für network schreibt Taiwan 「網路」, China 「網絡」 (Netz).",
+    "exceptions": "Auch 「循環神經網路」 ist in Taiwan korrekter Fachgebrauch; wirklich beständig ist nur der Unterschied 「網路／網絡」 (Netz).",
+    "textHash": "9b309f7aeea1"
   },
   "遠端": {
     "gloss": "Remote",
@@ -13631,12 +14085,18 @@
   "阿斯匹靈": {
     "gloss": "Aspirin",
     "glossHash": "426476a20e64",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "In Taiwan sieht man auch die Schreibung 「阿司匹靈」 (Aspirin); 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt beide als taiwanischen Gebrauch.",
+    "origin": "Dasselbe gängige Medikament, lautlich nach dem englischen aspirin; Taiwan und China wählten verschiedene Zeichen. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「阿司匹林」 (Aspirin) als Wort aus China, definiert es als gängiges Medikament, das Schmerzen lindert, Entzündungen hemmt und Fieber senkt, und vermerkt, dass es in Taiwan 「阿斯匹靈」 oder 「阿司匹靈」 (Aspirin) heißt. Ein Informationstext der Neurologie des National Taiwan University Hospital schreibt, Aspirin werde „bei uns meist in einer Dosis von 100 Milligramm täglich“ angewandt.",
+    "textHash": "4415df5b089d"
   },
   "阿茲海默症": {
     "gloss": "Alzheimer-Krankheit",
     "glossHash": "5c59f008e01e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「阿茲海默症」 (Alzheimer) ist eine Krankheit, 「失智症」 (Demenz) eine größere Kategorie; die beiden sind keine austauschbaren Synonyme.",
+    "origin": "Die nach dem Arzt Alzheimer benannte Krankheit, in Taiwan und China jeweils eigenständig lautlich übertragen. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) führt 「阿爾茨海默病」 (Alzheimer-Krankheit) als Wort aus China und definiert sie als altersbedingten Abbau des Hirngewebes; in Taiwan heißt sie 「阿茲海默症」 (Alzheimer), daneben gibt es Schreibungen wie 「阿滋海默症」 und 「阿茨海默症」. Außer den Lautzeichen unterscheidet sich die Endung: China sagt 「病」 (Krankheit), Taiwan 「症」 (Leiden). Auch eine offizielle Veranstaltung in Taiwan heißt 「阿茲海默症論壇」 (Alzheimer-Forum).",
+    "textHash": "030e4b56a568"
   },
   "附加元件": {
     "gloss": "Zusatzkomponenten",
@@ -13810,7 +14270,13 @@
   "難繃": {
     "gloss": "Nicht mehr ernst bleiben können",
     "glossHash": "19efb5c9a360",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Der ursprüngliche Eintrag (invade, CC0) setzte es mit 「難受」 (sich schlecht fühlen) gleich, ein Übersetzungsfehler: 「難繃」 (kaum ernst bleiben können) ist eine Variante von 「繃不住」 (sich nicht mehr halten können), also ein misslungenes Unterdrücken des Lachens, und hat nichts mit Unwohlsein zu tun. Am 2026-11-14 anhand einer Korpusstudie korrigiert.",
+    "origin": "Gegenbildung zu 「繃住」 (sich beherrschen): Kurzform von 「難以繃住（面部肌肉／情緒）」 (die Gesichtsmuskeln oder Gefühle kaum anspannen können). Man wollte Haltung bewahren, doch etwas äußerst Komisches, Absurdes oder Abwegiges bringt einen zum Lachen, und man kann nicht mehr ernst bleiben.",
+    "taiwan_path": "Taiwan sagt 「忍不住（笑）」 (das Lachen nicht verkneifen können), 「笑到不行」 (sich totlachen) oder 「憋不住」 (es nicht zurückhalten können); 「難繃」 kam mit der chinesischen Livestream- und Kurzvideokultur, junge Leute aus der Game-Streaming-Szene verstehen es.",
+    "china_path": "Modewort im chinesischen Internet; häufig sind 「難繃住了」 und 「難繃爆了」 (nicht mehr zu halten), vor allem in Game-Streams, Kommentaren zu Kurzvideos und sozialen Medien.",
+    "fork_cause": "Die chinesische Livestream- und Kurzvideokultur machte 「繃」 (den Gesichtsausdruck anspannen) zum Einzelwort; daraus entstand die Familie 難繃, 繃不住 und 蚌埠住了 (Lautspiel).",
+    "textHash": "41f1f7661c15"
   },
   "雪梨歌劇院": {
     "gloss": "Sydney Opera House",
@@ -13967,7 +14433,9 @@
   "電鍋": {
     "gloss": "Reiskocher oder elektrischer Kochtopf",
     "glossHash": "2c978b4e3679",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12-13, die Suchrunde nach Wörtern aus China (issue #2315) ergänzte Belege. 《兩岸常用詞典》 (Wörterbuch gebräuchlicher Wörter in Taiwan und China) markiert den Eintrag 「電飯煲」 (Reiskocher) mit 「陸」 (China), definiert ihn als „zylindrisches Kochgerät, das elektrisch gart und warm hält“ und merkt an, dass man auch 『電飯鍋』 sagt und es in Taiwan 『電鍋』 (elektrischer Topf) heißt; der Eintrag 「電鍋」 trägt 「臺」 (Taiwan), für China stehen 『電飯鍋』 und 『電飯煲』. In der Vergleichstabelle gebräuchlicher Wörter in Taiwan und China des 《國語辭典簡編本》 (Kleines Wörterbuch des Mandarin, Bildungsministerium Taiwans) steht für Taiwan 「電鍋」 und für China 「電鍋／電飯煲」; auch die chinesische Spalte enthält also 電鍋. 「煲」 ist ein kantonesisches Wort: Heft 448 (2019.01) der Zeitschrift des Hongkonger Verbraucherrats, 《選擇》 (Choice), benutzt 「電飯煲」 ebenfalls im Titel; 「電飯煲」 zählt daher zu den Wörtern aus Hongkong und Macau und lässt sich nicht einseitig als chinesisch einstufen. In Taiwan sind 電鍋 (das traditionelle Gerät, bei dem Wasser in den Außentopf kommt; die Seite von Tatung zeigt Außen- und Innentopf) und 電子鍋 (elektronischer Reiskocher, laut 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) 「較新式的電鍋」, „ein neuerer 電鍋“; Händler in Taiwan führen zwei Kategorien) zwei verschiedene Dinge. Chinas 電飯煲 kommt in der Funktion dem mikrocomputergesteuerten 電子鍋 nahe, doch beide Wörterbücher setzen es direkt mit 電鍋 gleich. Anmerkung zur Beleglage: Für fork_type B fehlt ein zeitlicher Beleg (weder ein taiwanischer Text mit 「電鍋」 aus den 1960er-Jahren noch ein Hongkonger mit 「電飯煲」 wurde gefunden); die Einordnung bleibt vorerst. Der japanische Name wurde nicht geprüft.",
+    "textHash": "9a29c5ba99c6"
   },
   "震央": {
     "gloss": "Epizentrum",
@@ -14284,7 +14752,13 @@
   "颯": {
     "gloss": "cool, selbstbewusst und stilvoll",
     "glossHash": "030c8505eb5d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "2026-12 in der zweiten Suchrunde nach Wörtern aus China gemeldet (issue #2375). Anmerkung zur Beleglage: Der in Taiwan gefundene Beleg für das einzelne Zeichen stammt aus einem Artikel von 2020 über eine chinesische Fernsehserie (「這種有點颯颯的女主」, „so eine Heldin mit einem Hauch von 颯“); ein eigenständig taiwanischer Beleg ohne Bezug zu chinesischen Produktionen wurde noch nicht gefunden. Auch das Jahr des ersten Auftretens ist ungeklärt.",
+    "origin": "「颯」 beschrieb ursprünglich das Geräusch des Windes; das 《重編國語辭典修訂本》 (Revidiertes Wörterbuch des Mandarin, Bildungsministerium Taiwans) nennt drei Bedeutungen (Windgeräusch, heftiger Wind, der etwas mitreißt, Verfall), aber nicht 「帥氣」 (schick, lässig). Chinas Unterhaltungsmedien und Internet verkürzten 「英姿颯爽」 (von stattlicher, schneidiger Erscheinung) auf ein einziges Zeichen, um jemanden als resolut und lässig zu loben; ein Bericht über eine Castingshow schrieb 2020 etwa 「又A又飒气场全开」 (stark, lässig, volle Ausstrahlung).",
+    "taiwan_path": "Taiwan sagt 帥 und 帥氣 (gut aussehend, schick) oder 瀟灑 (lässig-elegant), schriftlich 「英姿颯爽」 (von schneidiger Erscheinung). Das einzelne Zeichen 「颯」 steht meist in Artikeln über chinesische Film- und Fernsehproduktionen. Im Dezember 2026 beschwerte sich jemand aus Taiwan auf Threads: „Kann man nicht ganz normal 『帥』 oder 『瀟灑』 sagen?“, und jemand antwortete 「單個颯真的很怪」 (颯 allein klingt wirklich seltsam).",
+    "china_path": "英姿颯爽 → das einzelne Zeichen 「颯」 → 「又美又颯」 (schön und lässig) als feste Lobformel.",
+    "fork_cause": "Dasselbe klassische Wort, von China auf ein einziges Zeichen verkürzt und als Adjektiv gebraucht.",
+    "textHash": "042b2a93563a"
   },
   "飛航模式": {
     "gloss": "Flugmodus",
