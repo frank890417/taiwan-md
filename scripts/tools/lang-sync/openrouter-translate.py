@@ -260,6 +260,7 @@ CRITICAL frontmatter rules — emit ALL fields from the target scaffold:
 - `tags`: translate each tag value to {LANG_NAMES.get(lang, lang)} (keep YAML list shape)
 - `category`, `subcategory`, `date`, `author`, `readingTime`, `lastVerified`, `lastHumanReview`, `featured`, `image`, `imageCredit`, `researchReport`: keep zh value VERBATIM (do not translate or alter)
 - `rationale` (if present): keep the nested YAML mapping exactly as in zh (indented sub-keys); do NOT flatten it into a quoted string
+- `shortTitle` (if present in zh): OMIT it, never copy the Chinese value
 - Sync placeholder fields (translatedFrom / sourceCommitSha / sourceContentHash / translatedAt): VERBATIM from placeholder
 - ALL YAML string values quoted; descriptions with apostrophes use DOUBLE QUOTES
 - Frontmatter ends with `\\n---\\n` newline before closing `---`

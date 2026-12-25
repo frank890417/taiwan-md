@@ -47,6 +47,10 @@ TRANSLATION_ONLY = {
     "sourceBodyHash", "translatedAt", "translatedFromInferred",
 }
 
+# 譯文本來就可以沒有的 zh 欄位，補回去反而會讓外語列表冒出中文短標題
+# （同 verify-translation.py 的 ZH_OPTIONAL，有測試比對）
+ZH_OPTIONAL = {"shortTitle"}
+
 
 def split_fm(text: str):
     """回 (frontmatter 原文, body)；非 frontmatter 開頭回 (None, text)。"""
@@ -81,7 +85,8 @@ def heal(zh_path: Path, tr_path: Path, apply: bool) -> list[str]:
 
     missing = [
         k for k in top_level_keys(zh_fm)
-        if k not in top_level_keys(tr_fm) and k not in TRANSLATION_ONLY
+        if k not in top_level_keys(tr_fm)
+        and k not in TRANSLATION_ONLY and k not in ZH_OPTIONAL
     ]
     if not missing:
         return []

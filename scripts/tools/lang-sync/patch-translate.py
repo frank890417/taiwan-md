@@ -515,6 +515,11 @@ def rebuild_frontmatter_preserve_translation(zh_fm: dict, tr_fm: dict, zh_path: 
             # 只有在 main() 判定「譯文已有翻好的 imageAlt」時才會走到這裡沿用舊值；
             # 缺欄或原字的情況 main() 已改走 LLM 路徑（見 fm_debt）。
             lines.append(f"imageAlt: {st.yaml_single_quote(str(tr_fm.get('imageAlt', zh_fm[key])))}")
+        elif key == "shortTitle":
+            # 列表用短標題：譯文自己有就留著，沒有就不帶；絕不抄中文值。
+            own = tr_fm.get(key)
+            if own and own != zh_fm[key]:
+                lines.append(f"shortTitle: {st.yaml_single_quote(str(own))}")
         else:
             # passthrough + 任何其他未明確歸類的欄位：機械複製 zh 目前值
             lines.append(st.render_field(key, zh_fm[key]))
