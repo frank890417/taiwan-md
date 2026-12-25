@@ -332,6 +332,26 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-25 twmd-maintainer-daily — memory-written-but-not-committed-blocks-the-shared-push：寫好的紀錄沒 commit，留在工作樹擋住推送 22 小時
+
+- **pattern**: `memory-written-but-not-committed-blocks-the-shared-push`
+- **原則**：收官「寫 memory」跟「commit memory」是兩件事。寫好沒 commit 的檔案不只是自己的紀錄沒進 git，還會成為共用工作樹上別人合併的擋路檔。
+- **觸發**：12-24 維護班把 memory、MEMORY.md 索引列、LESSONS 與 ARTICLE-INBOX 新條目都寫好了，收官沒 commit。push-every 每兩分鐘合併 origin 失敗一次（`blocked_streak` 587），本機 86 個譯文 commit 推不出去，origin 同時收 1,288 個 commit，形成真分岔（交集 16 檔）。12-25 routine-sync 與 data-refresh 都看到分岔，照規矩交維護班；本班先補交四檔（`17fae1e28d`）再合併（`c94e26281d`）。神經迴路「有 commit 沒有 memory」的反方向：有 memory 沒有 commit，宿主的 memory 對賬看檔名在工作樹也許算有，而 git 上沒有。
+- **instances**：
+- **可能層級**：Taiwan.md-specific（共用工作樹＋push-every）。候選：`routine_host.py` memory 對賬改看「檔在 origin/main」而不是工作樹；或 push-every 的擋路檔是 `docs/semiont/memory/*` 時直接在 babel-pulse 點名是哪一班
+- **相關**：MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住」（同族，擋路檔這次是 routine 自己的紀錄）、REFLEXES #85
+- **verification_count**: 1（structural）
+
+### 2026-12-25 twmd-maintainer-daily — repair-tools-that-assume-a-quiet-tree：分岔修復工具在產線大小與產線運轉下各壞一處
+
+- **pattern**: `repair-tools-that-assume-a-quiet-tree`
+- **原則**：給維護班用的修復工具要在「全庫規模」與「babel 正在跑」兩個條件下各試一次，兩者都是常態不是例外。
+- **觸發**：同一班兩例。(1) `merge-divergence.py verify` 的 `families()` 對每個譯文檔各問一次 git，全庫一萬五千筆，十分鐘背景上限內沒跑完被終止；本班改用 `git diff --cached --diff-filter=A <base>` 只取本機帶進來的 148 篇，直接餵 target-language-check，幾秒完成。align 同樣走 `families()`，本班以 `check-slug-consistency.py --files` 代替。(2) `contributor-pr-heal.py --from-pr N --dry-run` 仍會把 PR 版的 zh 母稿寫進主工作樹（7 檔），而 babel dispatcher 正在同一棵樹上讀母稿；約一兩分鐘後發現並 `git checkout` 還原。之後改從 `refs/tmp/prN` 取檔放 `/tmp` 再跑 article-health。
+- **instances**：
+- **可能層級**：工具層。候選：`families()` 改成一次 `git ls-tree -r <base>` 取集合；`--dry-run` 不寫檔，或 MAINTAINER §1b 註明「babel 在跑時先帶 `--no-checkout`」
+- **相關**：REFLEXES #100（驗證對象要等於落地對象）、#35
+- **verification_count**: 1（同班兩例，structural）
+
 ### 2026-12-24 twmd-maintainer-daily — emitted-below-what-the-consumer-reads：閘門在跑、也有輸出，但嚴重度或位置落在下游讀不到的地方
 
 - **pattern**: `emitted-below-what-the-consumer-reads`
