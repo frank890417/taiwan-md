@@ -477,7 +477,7 @@ test('用語備註：末尾署名、非署名用法及其他來源欄', () => {
 
 test('用語備註：混合說明不留下分隔符，內部詞條引用只顯示詞名', () => {
   const mixed = 'Source : caris-events/invade (CC0) ; Complété en août.';
-  assert.equal(scrubTermNotes(mixed), mixed);
+  assert.equal(scrubTermNotes(mixed), 'Complété en août.');
   assert.equal(
     scrubTermNotes(
       '同族還有 [挺](挺.yaml)。 原始來源：caris-events/invade (CC0)。',
@@ -488,4 +488,17 @@ test('用語備註：混合說明不留下分隔符，內部詞條引用只顯�
     scrubTermNotes('[文章](https://example.org)'),
     '[文章](https://example.org)',
   );
+});
+
+test('用語備註：署名後直接接中文標點也保留說明', () => {
+  for (const sep of ['，', '。', '；']) {
+    assert.equal(
+      scrubTermNotes(
+        '來源：caris-events/invade (CC0)' +
+          sep +
+          '「繃不住」強調強忍之後控制失敗。',
+      ),
+      '「繃不住」強調強忍之後控制失敗。',
+    );
+  }
 });

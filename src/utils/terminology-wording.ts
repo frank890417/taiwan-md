@@ -37,7 +37,7 @@ export const scrubTermField = (s: string | undefined | null): string => {
 // 舊詞庫及 12 語譯文共用同一段署名。詞條頁已把換行攤成空白。
 // 只扣掉能辨識的署名，不因句中提到授權或英文 invade 就刪掉整段。
 const importCredit =
-  /^(?:(?:來源|原始來源|出典|ソース|출처|source|fuente|origen|quelle|nguồn|sumber|fonte|स्रोत|источник|المصدر)\s*[:：]\s*)?caris-events\/invade\s*\(CC0\)(?:[。.]?$|\s+(?=[^\s;；,，.。]))/iu;
+  /^(?:(?:來源|原始來源|出典|ソース|출처|source|fuente|origen|quelle|nguồn|sumber|fonte|स्रोत|источник|المصدر)\s*[:：]\s*)?caris-events\/invade\s*\(CC0\)(?:$|[\s;；,，.。]+)/iu;
 
 export function scrubTermNotes(value?: string | null): string {
   const note = (value || '').trim().replace(importCredit, '').trim();
