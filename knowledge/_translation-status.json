@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T17:13:15+08:00",
-    "zhCommitHead": "d49a1abe7c",
+    "lastUpdated": "2026-12-25T18:17:15+08:00",
+    "zhCommitHead": "b7e3226627",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1513,
-        "fresh": 1019,
-        "stale": 268,
+        "fresh": 1022,
+        "stale": 265,
         "metadata_stale": 29,
         "missing": 197,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1513,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 267,
         "metadata_stale": 26,
-        "missing": 194,
+        "missing": 193,
         "orphan": 0
       },
       "de": {
         "total_zh": 1513,
-        "fresh": 973,
-        "stale": 286,
+        "fresh": 975,
+        "stale": 284,
         "metadata_stale": 58,
         "missing": 196,
         "orphan": 0
@@ -14236,19 +14236,19 @@
         "en": {
           "path": "en/Economy/taiwan-enterprise-ase-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：日月光半導體.md",
-          "sourceCommitSha": "a14b69e3c2",
-          "sourceContentHash": "sha256:c3a4908a0251609d",
-          "sourceBodyHash": "sha256:cbc4ef323a278cf9",
-          "translatedAt": "2026-12-02T14:53:08+08:00",
+          "sourceCommitSha": "042507944b",
+          "sourceContentHash": "sha256:5f4fad7962547f2f",
+          "sourceBodyHash": "sha256:9d646c212d394a22",
+          "translatedAt": "2026-12-25T10:08:14.506531+00:00",
           "translationLastCommit": "11ab20f6",
           "translationLastModified": "2026-12-02T19:50:13+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 12520,
+          "footnoteDefs": 53,
+          "bytes": 44602,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (53→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/taiwan-enterprise-ase-semiconductor.md",
@@ -18404,8 +18404,8 @@
           "sourceContentHash": "sha256:bac8824ddb23f367",
           "sourceBodyHash": "sha256:5e7c82145cd46132",
           "translatedAt": "2026-12-25T08:55:02.025080+00:00",
-          "translationLastCommit": "0aabe508",
-          "translationLastModified": "2026-11-05T01:35:02+08:00",
+          "translationLastCommit": "b7e32266",
+          "translationLastModified": "2026-12-25T17:13:15+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 68901,
@@ -38508,19 +38508,19 @@
         "en": {
           "path": "en/Technology/taiwan-5g-digital-transformation.md",
           "translatedFrom": "Technology/台灣5G網路建設與數位轉型.md",
-          "sourceCommitSha": "02a02dd2a7",
-          "sourceContentHash": "sha256:8ae63a433505bef3",
-          "sourceBodyHash": "sha256:07f01705cabacd50",
-          "translatedAt": "2026-12-16T07:39:56.280071+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:fe528ba938eb4460",
+          "sourceBodyHash": "sha256:fd90d4f212f523bb",
+          "translatedAt": "2026-12-25T09:42:32.498865+00:00",
           "translationLastCommit": "b98d2f27",
           "translationLastModified": "2026-12-16T16:09:38+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 23312,
+          "footnoteDefs": 62,
+          "bytes": 46026,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-5g-digital-transformation.md",
@@ -38682,8 +38682,8 @@
           "sourceContentHash": "sha256:fe528ba938eb4460",
           "sourceBodyHash": "sha256:fd90d4f212f523bb",
           "translatedAt": "2026-12-25T07:54:57.702050+00:00",
-          "translationLastCommit": "a68e18e1",
-          "translationLastModified": "2026-12-16T15:59:48+08:00",
+          "translationLastCommit": "b7e32266",
+          "translationLastModified": "2026-12-25T17:13:15+08:00",
           "inferred": false,
           "footnoteDefs": 62,
           "bytes": 80186,
@@ -40006,19 +40006,19 @@
         "en": {
           "path": "en/Technology/digital-id-and-digital-government.md",
           "translatedFrom": "Technology/數位身分證與數位政府.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b266b1831a82667c",
-          "sourceBodyHash": "sha256:557151344a289bcc",
-          "translatedAt": "2026-11-17T18:10:05.818145+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:82fcbda44cd64f08",
+          "sourceBodyHash": "sha256:4021138193bca9f0",
+          "translatedAt": "2026-12-25T09:13:37.638015+00:00",
           "translationLastCommit": "92c0dce3",
           "translationLastModified": "2026-11-18T03:41:18+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 20125,
+          "footnoteDefs": 41,
+          "bytes": 46450,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→13)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/digital-id-and-digital-government.md",
@@ -40180,8 +40180,8 @@
           "sourceContentHash": "sha256:82fcbda44cd64f08",
           "sourceBodyHash": "sha256:4021138193bca9f0",
           "translatedAt": "2026-12-25T07:25:06.949771+00:00",
-          "translationLastCommit": "cda597e6",
-          "translationLastModified": "2026-11-18T02:09:52+08:00",
+          "translationLastCommit": "b7e32266",
+          "translationLastModified": "2026-12-25T17:13:15+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 83514,
@@ -57386,7 +57386,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Art/taiwan-postwar-modernist-architecture.md",
+          "translatedFrom": "Art/台灣戰後現代主義建築群像.md",
+          "sourceCommitSha": "b2d29c5717",
+          "sourceContentHash": "sha256:8b6467f84187fc1e",
+          "sourceBodyHash": "sha256:4fb0418e27f2b0b0",
+          "translatedAt": "2026-12-25T09:50:21.729351+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 71984,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -63025,19 +63039,19 @@
         "de": {
           "path": "de/Lifestyle/taiwan-high-speed-rail.md",
           "translatedFrom": "Lifestyle/台灣高鐵.md",
-          "sourceCommitSha": "4a44b19885",
-          "sourceContentHash": "sha256:4ac40ba7a55e456a",
-          "sourceBodyHash": "sha256:7526ec4c044a5e8d",
-          "translatedAt": "2026-12-16T04:27:21.159971+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:87bfafafa372a342",
+          "sourceBodyHash": "sha256:7ca68984417fe899",
+          "translatedAt": "2026-12-25T09:31:44.030828+00:00",
           "translationLastCommit": "3e62f125",
           "translationLastModified": "2026-12-16T13:12:06+08:00",
           "inferred": false,
-          "footnoteDefs": 16,
-          "bytes": 31126,
+          "footnoteDefs": 64,
+          "bytes": 55766,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (64→16)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -174403,19 +174417,19 @@
         "de": {
           "path": "de/People/ray-youtuber.md",
           "translatedFrom": "People/Ray.md",
-          "sourceCommitSha": "eefa7d218d",
-          "sourceContentHash": "sha256:43af240dcd6499a6",
-          "sourceBodyHash": "sha256:8534564c871aadef",
-          "translatedAt": "2026-12-19T15:38:53+08:00",
+          "sourceCommitSha": "0983f6ca43",
+          "sourceContentHash": "sha256:9bf47c4c219b3b86",
+          "sourceBodyHash": "sha256:d671031d66cbdb87",
+          "translatedAt": "2026-12-25T09:58:35.857242+00:00",
           "translationLastCommit": "b358d5ba",
           "translationLastModified": "2026-12-19T18:58:52+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 7358,
+          "footnoteDefs": 55,
+          "bytes": 48208,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (55→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -272894,8 +272908,8 @@
           "sourceContentHash": "sha256:928375e572b1cdfd",
           "sourceBodyHash": "sha256:5cc1949a57a26162",
           "translatedAt": "2026-12-25T08:23:31.417567+00:00",
-          "translationLastCommit": "1b31110b",
-          "translationLastModified": "2026-12-14T16:41:07+08:00",
+          "translationLastCommit": "b7e32266",
+          "translationLastModified": "2026-12-25T17:13:15+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 78907,
