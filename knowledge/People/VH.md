@@ -2,6 +2,11 @@
 title: 'VH（Vast & Hazy）：從台下只有兩個觀眾，到兩千人的安可大合唱'
 description: '2011 年為了淡江金韶獎組成的學生樂團，畢業後停了兩年，2016 年由咖咖與易祺以雙人重新出發。他們經歷過台下只有兩個觀眾的演出，也在 2022 年賣完兩千人的 Zepp 專場。樂迷稱他們「出口系樂團」，他們自己說從沒期待聽眾在歌裡找到答案，希望有人在歌裡看見黑暗中的光，再靠自己的力量找到答案。2026 年易祺轉往幕後，VH 仍繼續發歌。'
 date: 2026-04-19
+image: '/article-images/people/vh-honhui-plaza-xinzhuang.webp'
+imageAlt: '仰望新莊宏匯廣場的玻璃帷幕外牆，前方是一排行道樹與路口'
+imageCredit: 'Heeheemalu / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Honhui%5FPlaza%5FExterior%5F20250104.jpg'
 category: 'People'
 tags:
   [
@@ -43,6 +48,9 @@ rationale:
 咖咖讀內中，易祺讀中正，高二那年兩人的吉他社一起辦過五校聯展，彼此卻不認識。到了高三，兩人去考同一所藝術大學，在等待區因為都帶著吉他才聊起來，發現對方就是當時辦聯展的夥伴[^5]。
 
 大三那年，他們找了鼓手學弟白虎，三個人報名淡江大學的金韶獎[^5]。《淡江時報》後來回顧歷屆得主，記下他們的科系：易祺讀資傳系，咖咖讀日文系，白虎（張育維）讀數學系。三人在第 23 屆拿下創作組第一、最佳作曲與最佳編曲，當年也發行了單曲〈yet,〉[^6]。
+
+![白色外牆的淡江大學學生活動中心，前方有一棵大樹與木棧平台，右側是連到二樓的步橋](/article-images/people/vh-tamkang-student-activity-center.webp)
+_淡江大學學生活動中心，攝於 2025 年 8 月。Photo: [阿道 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tamkang%5FUniversity%5FStudent%5FActivity%5FCenter%5F20250804.jpg), CC BY-SA 4.0_
 
 關於團名，2018 年留下了兩種說法。7 月《吹音樂》的專訪寫，據說只是易祺覺得這兩個字排在一起形狀很帥[^7]。11 月，他們對中國的演出票務平台「秀動」說得比較認真：那是大學三年級取的名字，當時快畢業了，還沒有未來的方向，「所以找了這個跟當時心境很相似的詞組：廣大而迷濛。」[^4]
 
@@ -94,6 +102,9 @@ rationale:
 ## 一場六十人的小演出，和十九場巡迴
 
 《求救訊號》發行後，Vast & Hazy 在台北 Legacy 辦了兩場千人專場，票賣完了[^13]。
+
+![Legacy Taipei 敞開的入口，斑駁的水泥牆上掛著 Legacy 招牌，門邊有中5A館的綠色標示](/article-images/people/vh-legacy-taipei-entrance.webp)
+_台北華山 1914 文化創意產業園區中 5A 館的 Legacy Taipei 入口，攝於 2013 年 12 月 2 日。Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legacy%5FTaipei%5Fentrance%5Fopen%5F20131202.jpg), CC BY-SA 3.0_
 
 千人場之外，他們也往小的地方去：2018 年 10 月 25 日，政治大學中文寫作中心請他們到四維堂，用不插電的方式唱歌，談專輯怎麼做出來。活動頁給這個晚上的說法是「與現場觀眾一同進行內心挖掘工事」[^14]。那年秋天的延伸巡迴，還排了香港、深圳、上海和北京的場地[^15]。
 
@@ -165,6 +176,9 @@ rationale:
 三首裡的最後一首是〈彆扭〉，接著是 2026 年 1 月 9 日的〈風吹過〉。〈風吹過〉的新聞稿結尾留了一句預告：農曆年後，會向樂迷分享下一階段的重要訊息[^31]。
 
 2 月 11 日，他們在高雄衛武營有一場約 60 分鐘的不插電節目[^34]。
+
+![藍天下的衛武營國家藝術文化中心，白色波浪狀屋頂前是一大片草地，遠處有零星遊客](/article-images/people/vh-weiwuying-exterior.webp)
+_高雄的衛武營國家藝術文化中心，攝於 2026 年 2 月 20 日。Photo: [鐵路Railway / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20260220%5FNational%5FKaohsiung%5FCenter%5Ffor%5FArts%5F03.jpg), CC BY-SA 4.0_
 
 不到兩週後的 2 月 24 日，VH 宣布易祺把重心轉往幕後，負責作品製作、統籌與整體品牌規劃，之後的現場演出不再固定登台。易祺強調，轉換身分並非告別，是為了走得更長遠而做的內部重整[^35]。
 
