@@ -193,7 +193,7 @@ _東京葛飾區東立石的一家 7-Eleven，攝於 2016 年 8 月。這是示�
 
 [^3]: [自由娛樂：（懶人包）Ray到底是誰？](https://ent.ltn.com.tw/news/breakingnews/4716762) — 2024 年 6 月 25 日報導，整理相遇、赴美與兩次來台，並記下 Ray 當時的學校與頻道人數。
 
-[^4]: [The SportsRush：How Old Is Ray?](https://thesportsrush.com/streamer-news-how-old-is-ray-taiwanese-native-accompanying-kai-cenat-taipei-city/) — 2024 年 2 月 28 日的英文人物介紹，寫明他的出生日期，並描述 Kai 首次到台灣時的直播行程。
+[^4]: [The SportsRush：How Old Is Ray?](https://thesportsrush.com/streamer-news-how-old-is-ray-taiwanese-native-accompanying-kai-cenat-taipei-city/) — 2024 年 2 月 28 日的英文人物介紹，寫明他的出生日期，並描述 Kai 那次到台灣時的直播行程。
 
 [^5]: [NOWnews：最強高中生Ray本名公開](https://www.nownews.com/news/6852967) — 2026 年 7 月 3 日報導，網友翻出淡江中學畢業照，內文交代他的中文姓名與就學經歷。
 
@@ -239,7 +239,7 @@ _東京葛飾區東立石的一家 7-Eleven，攝於 2016 年 8 月。這是示�
 
 [^26]: [Newtalk：Ray赴中返美談感想](https://newtalk.tw/news/view/2026-05-02/1032889) — 2026 年 5 月 2 日報導，整理他結束中國行之後在直播裡的發言，包括對中國政府的批評與對台灣的改觀。
 
-[^27]: [自由娛樂：Ray帶美國朋友遊家鄉](https://ent.ltn.com.tw/news/breakingnews/5494906) — 2026 年 7 月 6 日報導，列出三天的行程，並引用他在 Threads 上的貼文。
+[^27]: [自由娛樂：Ray帶美國朋友遊家鄉](https://ent.ltn.com.tw/news/breakingnews/5494906) — 2026 年 7 月 6 日報導，列出一行人在台灣的行程，並引用他在 Threads 上的貼文。
 
 [^28]: [Newtalk：「我們是台灣人」](https://newtalk.tw/news/view/2026-07-06/1045440) — 2026 年 7 月 6 日報導寧夏夜市直播裡的對話，引述 Ray 回應聊天室網友與替 Joey 解圍的話。
 
@@ -271,7 +271,7 @@ _東京葛飾區東立石的一家 7-Eleven，攝於 2016 年 8 月。這是示�
 
 [^42]: [COOL-STYLE：Ray 宣布創立個人服飾品牌](https://www.cool-style.com.tw/wd2/archives/1231431) — 2025 年 9 月 25 日報導，描述他在直播中宣布品牌的經過，並說明名稱的由來。
 
-[^43]: [三立新聞網：「最強高中生」創潮牌秒殺](https://tw.news.yahoo.com/%E6%9C%80%E5%BC%B7%E9%AB%98%E4%B8%AD%E7%94%9F-%E8%B6%85%E7%8B%82-%E5%89%B5%E6%BD%AE%E7%89%8C%E7%A7%92%E6%AE%BA%E5%86%8D%E5%82%B3%E7%B0%BD%E7%B4%84%E6%84%9B%E8%BF%AA%E9%81%94-kai%E5%9A%87%E5%82%BB-%E5%A4%A9%E9%81%B8%E4%B9%8B%E4%BA%BA-085200102.html) — 2025 年 10 月 25 日報導（Yahoo 新聞轉載），記下 RUEI 開賣當天 Kai 的反應與 adidas 簽約消息。
+[^43]: [三立新聞網：「最強高中生」創潮牌秒殺](https://tw.news.yahoo.com/%E6%9C%80%E5%BC%B7%E9%AB%98%E4%B8%AD%E7%94%9F-%E8%B6%85%E7%8B%82-%E5%89%B5%E6%BD%AE%E7%89%8C%E7%A7%92%E6%AE%BA%E5%86%8D%E5%82%B3%E7%B0%BD%E7%B4%84%E6%84%9B%E8%BF%AA%E9%81%94-kai%E5%9A%87%E5%82%BB-%E5%A4%A9%E9%81%B8%E4%B9%8B%E4%BA%BA-085200102.html) — 2025 年 10 月 25 日報導（Yahoo 新聞轉載），記下 Kai 看到 RUEI 商品售罄時的反應與 adidas 簽約消息。
 
 [^44]: [Complex：adidas The Showdown](https://www.complex.com/sneakers/a/victor-deng/adidas-complex-the-showdown-how-to-watch) — 2026 年 2 月的賽事介紹，列出四位組隊的網路名人、各隊穿的球鞋與比賽場地。
 
@@ -287,7 +287,7 @@ _東京葛飾區東立石的一家 7-Eleven，攝於 2016 年 8 月。這是示�
 
 [^50]: [TVBS：最強高中生Ray合體王陽明](https://news.tvbs.com.tw/cars/4048007) — 2026 年 11 月 9 日報導，描述兩人在車聚的對話與現場人潮。
 
-[^51]: [中時新聞網：Ray登台北101頂樓](https://tw.news.yahoo.com/%E6%9C%80%E5%BC%B7%E9%AB%98%E4%B8%AD%E7%94%9Fray%E7%99%BB%E5%8F%B0%E5%8C%97101%E9%A0%82%E6%A8%93-%E8%B3%88%E6%B0%B8%E5%A9%95%E9%A9%9A%E5%96%9C%E5%90%8C%E6%A1%86-%E6%88%91%E4%B9%9F%E6%98%AF%E8%B6%85%E7%B4%9A%E5%B7%A8%E6%98%9F-011703237.html) — 2026 年 11 月 16 日報導（Yahoo 新聞轉載），描述他帶 Kelo 登上台北 101 並全程直播。
+[^51]: [中時新聞網：Ray登台北101頂樓](https://tw.news.yahoo.com/%E6%9C%80%E5%BC%B7%E9%AB%98%E4%B8%AD%E7%94%9Fray%E7%99%BB%E5%8F%B0%E5%8C%97101%E9%A0%82%E6%A8%93-%E8%B3%88%E6%B0%B8%E5%A9%95%E9%A9%9A%E5%96%9C%E5%90%8C%E6%A1%86-%E6%88%91%E4%B9%9F%E6%98%AF%E8%B6%85%E7%B4%9A%E5%B7%A8%E6%98%9F-011703237.html) — 2026 年 11 月 16 日報導（Yahoo 新聞轉載），描述他帶 Kelo 登上台北 101，並同時進行直播。
 
 [^52]: [Yahoo 新聞：Ray突然退團](https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E5%AF%A6%E6%B3%81%E4%B8%BBray%E7%AA%81%E7%84%B6%E9%80%80%E5%9C%98%EF%BC%81%E7%BE%8E%E5%9C%8B%E7%9B%B4%E6%92%AD%E5%9C%88%E7%88%86%E5%85%A7%E9%AC%A8-%E5%89%8D%E6%88%90%E5%93%A1%E7%88%86%E6%96%99%E3%80%81kai-cenat%E5%8F%8D%E6%93%8A%E4%B8%80%E6%AC%A1%E7%9C%8B-045334941.html) — 2026 年 10 月 2 日報導他離開 Clover Boys 的兩則貼文，並說明這個團體與 Kai 的關係。
 
