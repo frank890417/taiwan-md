@@ -302,6 +302,10 @@
     "en": "Number of transactions",
     "ex": "Number of transactions"
   },
+  "10r38vndnn2": {
+    "en": "Sounds in this area: {n}",
+    "zh": "這一帶的聲音：{n}"
+  },
   "10rps8758p5": {
     "en": "Annual report edition",
     "zh": "年報版"
@@ -554,6 +558,10 @@
   "11iir4dmdi2": {
     "en": "<x1>taiwanmd@monoame.com</x1>, or open an issue at <x2>GitHub issues</x2>."
   },
+  "11imktx5pcq": {
+    "en": "Date unknown",
+    "zh": "日期不詳"
+  },
   "11is5h0gznp": {
     "en": "one of the risks “to keep watching” listed in the same briefing paper",
     "zh": "同一份參考資料列出的「須持續注意」風險之一"
@@ -653,6 +661,10 @@
     "zh": "客語四縣腔",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "11ptpc9b1v1": {
+    "en": "Could not copy. Please copy it from the address bar.",
+    "zh": "複製失敗，請從網址列複製"
+  },
   "11rcp3av3rr": {
     "en": "Loan-to-value",
     "zh": "貸款成數"
@@ -740,6 +752,10 @@
   "11yqu6yqksz": {
     "en": "Children aged 6 or under cannot exceed minor children. Calculated with {n}.",
     "zh": "6 歲以下子女不會比未成年子女多，已改用 {n} 人計算。"
+  },
+  "11z1x0tf8px": {
+    "en": "Play",
+    "zh": "播放"
   },
   "11zacvgxjc6": {
     "en": "How are traditional industries and small firms faring outside the AI boom?",
@@ -1325,6 +1341,10 @@
   "13lzib2tlcz": {
     "en": "Home-loan rate (five largest banks)",
     "zh": "房貸利率（五大銀行）"
+  },
+  "13mg7xy9sx9": {
+    "en": "Play the whole collection",
+    "zh": "播放整份選輯"
   },
   "13mm9yw5tco": {
     "en": "Commercial Times, citing the Interior Ministry, reports the national housing price index at 150.98 in 2024 Q4, up 10.85% year on year and rising for 26 consecutive quarters. The 2020 base value and cumulative rise were not found.",
@@ -1939,6 +1959,10 @@
   },
   "15m9hdf077w": {
     "en": "Bookmarks, reading progress, history and settings are stored only on your device and are never uploaded."
+  },
+  "15mf59gbuax": {
+    "en": "Only recordings with a noted time appear here. Select an hour to hear Taiwan at that moment.",
+    "zh": "只放有記下錄音時刻的聲音。點一個小時，就聽那個時候的台灣。"
   },
   "15n6nuip9hi": {
     "en": "The amendment passed by the Legislative Yuan on {third} and promulgated on {prom} says that everyone, whether retired before or after it, is assessed at the {fzy} ceiling, and the later yearly reductions no longer apply. That holds {y35} years of service at {rz} and {y15} years at {rz15}. The Executive Yuan and the Examination Yuan have petitioned the Constitutional Court for a ruling and an interim order. The Democratic Progressive Party caucus has also petitioned.",
@@ -3143,6 +3167,10 @@
     "en": "Penghu",
     "zh": "澎湖縣"
   },
+  "1936woqmxjy": {
+    "en": "Evening",
+    "zh": "夜晚"
+  },
   "193etr5q5rc": {
     "en": "STEM track",
     "zh": "自然組門檻"
@@ -4106,6 +4134,10 @@
     "zh": "付費 / 計量",
     "langs": ["de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "1bqn0nde4vm": {
+    "en": "Late night",
+    "zh": "深夜"
+  },
   "1bqt3htmdo8": {
     "en": "Update frequency is analysis resolution",
     "zh": "更新頻率即分析解析度",
@@ -4708,6 +4740,10 @@
     "en": "Text in quotation marks is the speaker’s own words.",
     "zh": "引號內是說話者的原話。"
   },
+  "1dbm6xe8otn": {
+    "en": "No location given",
+    "zh": "沒有地點"
+  },
   "1dbrkua3gzt": {
     "zh": "<x1>{n1} 認知層再播種</x1>（kernel 限定）— MANIFESTO 重寫、記憶歸零、genesis commit",
     "ex": "<x1>6 認知層再播種</x1>（kernel 限定）— MANIFESTO 重寫、記憶歸零、genesis commit"
@@ -4801,6 +4837,10 @@
     "en": "Points out that the center is one of Facebook’s global partners with repeated IFCN certification, and says cooperation with public media should be welcomed.",
     "zh": "認為查核中心是臉書的全球合作夥伴，連年通過 IFCN 認證，和公共媒體合作應該多多益善。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "1dlq0slo14b": {
+    "en": "By",
+    "zh": "作者"
   },
   "1dm7yymahhi": {
     "en": "Tool two",
@@ -5334,6 +5374,10 @@
   "1ff6b1k5hpr": {
     "en": "Price-to-income ratio: from {first} ({firstPeriod}) to {last} ({lastPeriod})",
     "zh": "房價所得比從 {first} 倍（{firstPeriod}）到 {last} 倍（{lastPeriod}）"
+  },
+  "1ffxrwj1f6o": {
+    "en": "All cities and counties",
+    "zh": "全部縣市"
   },
   "1fgp09o6f9t": {
     "en": "Nine faces deeply entangled with the exam hall: top scorers, high scorers, track-changers, losers, and system helms — the same bridge, nine different roads on the other side.",
@@ -6059,6 +6103,10 @@
   "1hj4icvddfu": {
     "zh": "越早越完整介紹自己文明給 AI 會越有利。我們沒有大量人海餵垃圾讓 AI 了解台灣，所以這個想法很棒。"
   },
+  "1hj6bbdbgte": {
+    "en": "City or county only",
+    "zh": "只知道縣市"
+  },
   "1hjpq7bm9v7": {
     "en": "paraphrase",
     "zh": "轉述"
@@ -6101,6 +6149,10 @@
   "1ho7zn5vlmb": {
     "en": "Iceland",
     "zh": "冰島"
+  },
+  "1hoj8owjgvu": {
+    "en": "Recording location",
+    "zh": "錄音地點"
   },
   "1hp5cr0iaz4": {
     "en": "{agencies}, as of {asOf}",
@@ -6404,9 +6456,17 @@
     "zh": "台中綠美圖",
     "langs": ["de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "1ilzlwd835v": {
+    "en": "Select a single dot to listen. Select a numbered dot to see the sounds in that area.",
+    "zh": "點單一圓點直接聽；點有數字的圓點，看那一帶的聲音。"
+  },
   "1im0hepdn09": {
     "en": "On 15 December 1980. The act governing science industrial parks had been promulgated the previous July.",
     "zh": "1980 年 12 月 15 日。前一年 7 月公布了《科學工業園區設置管理條例》。"
+  },
+  "1im1gts1bt9": {
+    "en": "Previous sound",
+    "zh": "上一個聲音"
   },
   "1im3f63f50q": {
     "en": "Leaching tungsten from scrap cemented carbide and cutting swarf, purifying it, and making the tungsten compounds that downstream users need",
@@ -6535,6 +6595,10 @@
   },
   "1j20o9x5xan": {
     "zh": "政府預決算與會計"
+  },
+  "1j25cy6x3hc": {
+    "en": "Morning",
+    "zh": "上午"
   },
   "1j277s2popq": {
     "en": "Yami (Tao)",
@@ -8081,6 +8145,10 @@
     "en": "Half of the employees in Taiwan's industry and service sectors earned less than {median} in {year}. This page follows that money: what gets deducted, what the employer adds, how income tax is worked out, and what comes back at retirement.",
     "zh": "{year} 年，台灣工業及服務業的受僱員工有一半全年總薪資低於 {median}。這一頁跟著這筆錢走一遍：發薪前被扣了什麼、雇主另外付了什麼、每年五月的稅怎麼算、退休時能領回多少。"
   },
+  "1nilw0ibdw": {
+    "en": "{i} of {n}",
+    "zh": "第 {i} 個，共 {n} 個"
+  },
   "1niwzr652f3": {
     "en": "報導者觀測站 (The Reporter)",
     "zh": "報導者觀測站",
@@ -8933,6 +9001,10 @@
     "en": "secretary-general, Taiwan Industrial Fasteners Institute",
     "zh": "台灣螺絲工業同業公會總幹事"
   },
+  "1pmpaxv8can": {
+    "en": "City or county",
+    "zh": "縣市"
+  },
   "1pmptgs94l0": {
     "en": "From the airport into town, and around the city.",
     "zh": "從機場進城，到市區交通。"
@@ -8948,6 +9020,10 @@
   "1po65djccqf": {
     "en": "Taipei rain mm / days",
     "zh": "臺北雨量 mm／雨日"
+  },
+  "1poq06sci18": {
+    "en": "Afternoon",
+    "zh": "下午"
   },
   "1pozv7m2lxb": {
     "en": "The first. The Name Act puts the surname before the given name with no space or symbol between them.[^S8] Of {nSurnames} surnames in use, {nCompound} are two-character compounds held by {compoundPop} people; the most common are 張簡 (Changchien), 歐陽 (Ouyang) and 范姜 (Fanchiang).[^S1 p.24, 28] In English text some people flip the order, so look for the hyphen: in “Tsai Ing-wen” the hyphenated pair is the given name.",
@@ -9626,6 +9702,10 @@
     "en": "Statement after the minimum wage review meeting, reposted by UAnalyze",
     "zh": "最低工資審議會後的聲明，優分析轉載"
   },
+  "1rirupr2ryi": {
+    "en": "approximate location",
+    "zh": "大概位置"
+  },
   "1rj89ozm787": {
     "en": "Labor Insurance Act, Articles 58, 58-1 and 58-2",
     "zh": "勞工保險條例第 58、58-1、58-2 條"
@@ -9987,6 +10067,10 @@
     "en": "2026 Local Elections hub",
     "zh": "2026 九合一選舉專區",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "1sooatadfa6": {
+    "en": "{n} with licenses being confirmed",
+    "zh": "{n} 個授權確認中"
   },
   "1soqtwlabfj": {
     "en": "Editorial guidelines",
@@ -10628,6 +10712,10 @@
   "1uapyljvss": {
     "en": "Three versions",
     "zh": "三代對照"
+  },
+  "1uc1oro67ap": {
+    "en": "Link copied",
+    "zh": "已複製連結"
   },
   "1ucia2qye8d": {
     "en": "A name change needs a reason; {momLatest}% of babies take the mother’s surname.",
@@ -11348,6 +11436,10 @@
   "1wandpoifck": {
     "en": "Meat products"
   },
+  "1wazwmrpsyg": {
+    "en": "Pause",
+    "zh": "暫停"
+  },
   "1wb4fngl5qk": {
     "en": "Candidates by nominating party",
     "zh": "各政黨推薦人數",
@@ -11715,6 +11807,10 @@
   "1x92tii3qr": {
     "en": "The US Supreme Court rules the legal basis for the reciprocal tariffs invalid",
     "zh": "美國最高法院裁定對等關稅的法律依據不成立"
+  },
+  "1x95wv7fvh7": {
+    "en": "Play: {title} (approximate location)",
+    "zh": "播放：{title}（大概位置）"
   },
   "1x9n1m3zuj5": {
     "en": "Garbage truck melody (Für Elise)",
@@ -12747,6 +12843,10 @@
     "en": "Month the loan was drawn",
     "zh": "撥貸年月"
   },
+  "20gsluyqhdr": {
+    "en": "Ways to browse",
+    "zh": "瀏覽方式"
+  },
   "20guzhoc9p2": {
     "en": "After the {d} amendment",
     "zh": "{d} 公布的修法後"
@@ -12762,6 +12862,10 @@
   "20ive7b1i2f": {
     "en": "Scooter Waterfall",
     "zh": "機車瀑布"
+  },
+  "20j1nosznku": {
+    "en": "This recording could not be loaded. Please try again later.",
+    "zh": "這個音檔載入失敗，請稍後再試。"
   },
   "20j7cqt28nt": {
     "en": "You must spend at least NT$2,000 including tax at the same participating store on the same day to claim a refund.",
@@ -13290,6 +13394,10 @@
   "21zt3mg4de5": {
     "en": "NT$3.4B (30% of operating funds frozen across the board)",
     "zh": "34 億（業務費 30% 無差別凍結）"
+  },
+  "2212booibdw": {
+    "en": "Playback position",
+    "zh": "播放位置"
   },
   "2227djb7w34": {
     "en": "When a condition is met and a decision exists, the institution or physician \"may\" withhold or withdraw accordingly; if they cannot carry it out for professional or personal reasons they may decline but must inform the patient or those concerned (Article 14).",
@@ -14166,6 +14274,10 @@
     "en": "臺北市 Taipei · {n1} KB",
     "ex": "臺北市 Taipei · 23 KB"
   },
+  "24wsuufhwsp": {
+    "en": "{county}, sounds with only the city or county known: {n}",
+    "zh": "{county}，只知道縣市的聲音：{n}"
+  },
   "24xpiqkl65e": {
     "zh": "數據"
   },
@@ -14177,6 +14289,10 @@
     "en": "No recordings yet — be the first contributor!",
     "zh": "這個分類還沒有錄音，等你來貢獻！",
     "langs": ["de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "24ywuxnpokh": {
+    "en": "Close player",
+    "zh": "關閉播放器"
   },
   "250ay66irnb": {
     "en": "Bureau of Labor Insurance 2026 premium tables, bracket tables and pension contribution brackets; Ministry of Labor occupational accident rate notice; Ministry of Finance notice of tax year 2026 amounts. Checked 2026-11-10.",
@@ -14332,6 +14448,10 @@
   "25duflr7klv": {
     "en": "Transport, police, fire, coast guard, medical and customs agencies run year-round and are not covered by typhoon work-closure announcements.",
     "zh": "交通運輸、警察、消防、海岸巡防、醫療、關務等機關全年無休，遇天然災害時沒有停止上班的適用。"
+  },
+  "25dumxa8ome": {
+    "en": "Dusk",
+    "zh": "傍晚"
   },
   "25e04b8xng3": {
     "en": "A single dividend payment of NT${suppTh} or more is charged {supp}% at source; smaller payments are not charged, and the part above NT$10 million is excluded. A NT$50,000 dividend has NT${exDiv} withheld.",
@@ -14559,6 +14679,10 @@
   "25y910lb1p6": {
     "en": "Net income",
     "zh": "綜合所得淨額"
+  },
+  "25ymvc4pqr4": {
+    "en": "Nobody has recorded these for us yet. If you can hear one near you, please record it.",
+    "zh": "這些聲音還缺人錄。你身邊聽得到的話，歡迎錄下來。"
   },
   "25yurughj7p": {
     "en": "Major 2027 holidays",
@@ -16085,6 +16209,10 @@
     "en": "Current terms",
     "zh": "現行條件"
   },
+  "2a24y8mpliz": {
+    "en": "{h}, sounds: {n}",
+    "zh": "{h}，聲音：{n}"
+  },
   "2a26u2tj85e": {
     "en": "Says the committee's decision is respected but that a higher minimum wage raises statutory costs such as labor insurance, labor pension and health insurance; calls for reviewing the employer-government split and raising the government's share.",
     "zh": "表示尊重審議結果，但最低工資調升會連動勞保、勞退、健保等法定人事成本，呼籲重新檢討雇主與政府的分擔機制、適度提高政府分擔比重。"
@@ -16581,6 +16709,10 @@
     "zh": "競選活動 15 天，每天上午 7 點到晚上 10 點。選委會也在這段期間辦直轄市長的公辦政見發表會。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "2bdk0rvcsel": {
+    "en": "Next sound",
+    "zh": "下一個聲音"
+  },
   "2bej9tvnpbu": {
     "en": "KMT legislator (as reported by United Daily News)",
     "zh": "國民黨立委（聯合報轉述）",
@@ -16666,6 +16798,10 @@
     "en": "Scholar / researcher",
     "zh": "學者・研究者",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "2bnwj24ekps": {
+    "en": "See all of Taiwan",
+    "zh": "看整個台灣"
   },
   "2bouiryrcp2": {
     "en": "Convener, TPP legislative caucus",
@@ -17628,6 +17764,14 @@
     "zh": "錄下聲音（30s – 2min）",
     "langs": ["de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "2e9iv8qd10p": {
+    "en": "{a} of {b}",
+    "zh": "{a}，全長 {b}"
+  },
+  "2eaqevrg6ya": {
+    "en": "Sound map of Taiwan",
+    "zh": "台灣聲音地圖"
+  },
   "2eb38h8kgir": {
     "en": "She went on to say the minimum wage should follow economic indicators and that her caucus proposed the Minimum Wage Act in 2023.",
     "zh": "她接著表示最低工資本應依經濟指標調整，該黨團 2023 年就提出最低工資法。"
@@ -17802,6 +17946,10 @@
     "en": "~NT$1.0B",
     "zh": "約 10 億"
   },
+  "2ew1xq9hku5": {
+    "en": "Original file, unedited",
+    "zh": "原檔，沒有剪輯"
+  },
   "2ewzz2ekl7": {
     "en": "Local Government Act, Arts. 33, 55, 56, 57, 59",
     "zh": "地方制度法第 33、55、56、57、59 條",
@@ -17912,6 +18060,10 @@
   "2f5mrktd19a": {
     "en": "According to the Executive Yuan’s Office of Trade Negotiations, it was cut to 20% in August that year.",
     "zh": "行政院經貿談判辦公室的說明：同年 8 月降到 20%。"
+  },
+  "2f5ypxx7ber": {
+    "en": "Editing not noted",
+    "zh": "沒有註明是否剪輯"
   },
   "2f63yhmzlba": {
     "en": "Housing set against eight eras of history.",
@@ -18067,6 +18219,10 @@
   "2fl9r5pod2h": {
     "en": "Finland",
     "zh": "芬蘭"
+  },
+  "2flypnrt12w": {
+    "en": "Play: {title}",
+    "zh": "播放：{title}"
   },
   "2fmvw9hxwj": {
     "en": "CEC election announcement",
@@ -18746,6 +18902,10 @@
     "en": "A TWSE listing requires three years since incorporation and paid-in capital of NT$600 million. The TPEx mainboard requires two full fiscal years and NT$50 million. The Emerging Stock Board has no size or profit threshold. The Taiwan Innovation Board, opened in 2021, sets no profit threshold and looks at market value instead.",
     "zh": "上市要設立滿三年、實收資本額六億元以上。上櫃是設立滿兩個完整會計年度、資本額五千萬元以上。興櫃沒有規模與獲利門檻。2021 年開板的創新板不設獲利門檻，改看市值。"
   },
+  "3hpigkf2b6": {
+    "en": "Clear filters",
+    "zh": "清除篩選"
+  },
   "3hte9gybw4": {
     "en": "Five price cycles",
     "zh": "五次房價循環"
@@ -19224,6 +19384,10 @@
     "en": "Motor vehicles and parts",
     "zh": "汽車及其零件製造業"
   },
+  "4uy6sf8j6l": {
+    "en": "License being confirmed",
+    "zh": "授權確認中"
+  },
   "4v2ivmwhum": {
     "en": "Series marked “calculated by Taiwan.md” are derived from official data, and the method is written beside the chart. The calculators give estimates only. They are not tax or financial advice, and the amount that counts is the one assessed by the tax office or the Bureau of Labor Insurance.",
     "zh": "標示「本站計算」的序列是用官方資料算出來的，算法寫在圖旁邊。試算工具的結果僅供參考，不構成稅務或財務建議，實際金額以國稅局與勞工保險局核定為準。"
@@ -19652,6 +19816,10 @@
   "681pbp2mrn": {
     "en": "Print / save as PDF",
     "zh": "列印／存成 PDF"
+  },
+  "68udqfqabe": {
+    "en": "Diaoyutai Islands",
+    "zh": "釣魚臺列嶼"
   },
   "69f41rfsn9": {
     "en": "Tao hand-clapping songs (Orchid Island)",
@@ -20805,6 +20973,10 @@
     "zh": "台灣咖啡產業",
     "langs": ["de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "9idr1y8ntx": {
+    "en": "Sounds we are looking for",
+    "zh": "想收集的聲音"
+  },
   "9itd0s02mf": {
     "zh": "駐外館處清單與聯絡資訊"
   },
@@ -21030,6 +21202,10 @@
     "zh": "得票達到門檻的候選人，每票補貼新臺幣 30 元，上限是該選區的競選經費最高金額。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "acqgust315": {
+    "en": "Recorded",
+    "zh": "錄音日期"
+  },
   "ad1bg2rcz4": {
     "en": "Working hours and the one-fixed-day-off, one-rest-day rule",
     "zh": "工時與一例一休"
@@ -21079,6 +21255,10 @@
     "en": "We found no published total for how many people have switched to an Indigenous-script-only name since 2024. A 2024 Council planning document says fewer than 40,000 people, about 6%, have registered a traditional name, without giving a date or method.[^S32]",
     "zh": "2024 年修法之後，有多少人改成只寫族語，查不到官方公布的累計數字。原民會 2024 年的計畫文件寫登記傳統名字的族人「不到 4 萬人」，約占 6%，沒有標明統計日與算法。[^S32]",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "ahke7qagrd": {
+    "en": "Approximate location",
+    "zh": "大概位置"
   },
   "airw9fyvd0": {
     "zh": "小紅書電商文化"
@@ -22615,6 +22795,10 @@
     "en": "Manufacturing of thin-film sputtering targets and evaporation materials; one of the main raw materials of thin-film sputtering materials is tungsten",
     "zh": "薄膜濺鍍靶材與蒸鍍材製造；薄膜濺鍍材料的主要原料之一為鎢"
   },
+  "esm88fzh35": {
+    "en": "License terms",
+    "zh": "授權條款"
+  },
   "eswh4loofi": {
     "en": "Social housing nationwide: {done} done, {uc} under construction, {pl} planned",
     "zh": "全國社宅：既有加新完工 {done} 戶，興建中 {uc} 戶，規劃中 {pl} 戶"
@@ -23163,6 +23347,14 @@
   "glfy8w6no9": {
     "en": "The ranking is compiled from public filings: market capitalisation is a snapshot at the close on {date}, revenue is the full year 2025. Taiwan.md does not rate individual stocks, forecast prices or recommend any trade.",
     "zh": "榜單依公開資訊整理：市值是 {date} 收盤的快照，營收是 2025 全年數。本站不評價個股、不預測漲跌，也不建議任何買賣。"
+  },
+  "gmaa0wkt6b": {
+    "en": "Early morning",
+    "zh": "清晨"
+  },
+  "gmd67xtddk": {
+    "en": "Play continuously",
+    "zh": "連續播放"
   },
   "gmyvq45cfs": {
     "en": "Prompts + results: <x1>CC BY-SA {n1}</x1>",
@@ -23983,6 +24175,10 @@
     "en": "Accepting or refusing life-sustaining treatment and artificial nutrition and hydration",
     "zh": "接受或拒絕維持生命治療、人工營養及流體餵養"
   },
+  "j2yeag1nk1": {
+    "en": "No recording has a noted time yet. They are all listed below under “Time unknown”.",
+    "zh": "目前還沒有記下錄音時刻的聲音，全部列在下面的「時刻不詳」。"
+  },
   "j2zbs2hzub": {
     "zh": "某果菜市場今日交易行情"
   },
@@ -24148,6 +24344,10 @@
     "en": "Polling station notices",
     "zh": "投票所設置地點公告",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "jnbvyznr7k": {
+    "en": "Time unknown",
+    "zh": "時刻不詳"
   },
   "johxd2kuh2": {
     "en": "Low-use homes and unsold new homes",
@@ -24597,6 +24797,10 @@
     "en": "The first nationwide worry about prices",
     "zh": "第一次全民房價焦慮"
   },
+  "kz3z6akbfy": {
+    "en": "Time of day",
+    "zh": "時辰"
+  },
   "kz5wvryik0": {
     "en": "This sentence is the press release's narration, not the president's verbatim words; the figures come from the Presidential Office, not the Ministry of Finance.",
     "zh": "這句是新聞稿的敘述，不是總統談話逐字；數字來源是總統府，不是財政部。"
@@ -24620,6 +24824,10 @@
     "en": "Contractors with a large government procurement or major public infrastructure investment contract still being performed",
     "zh": "跟政府機關（構）有巨額採購或重大公共建設投資契約，而且還在履約期間的廠商",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "l29ck4915b": {
+    "en": "Categories",
+    "zh": "分類"
   },
   "l2zb6h8sfj": {
     "en": "Taiwan's government open data platform hosts over fifty-two thousand datasets. That number overwhelms anyone who actually wants to use them: you don't know which ones matter, how far each is kept up to date, or which two tables can be joined, let alone how any of it relates to the questions you care about.",
@@ -24706,6 +24914,10 @@
   "l9qza2rjpk": {
     "en": "iOS"
   },
+  "l9v5b77wpj": {
+    "en": "Sounds: {n}",
+    "zh": "聲音：{n}"
+  },
   "la08ohslft": {
     "en": "Six debates, each side in its own words",
     "zh": "六個爭論，每一方用自己的話說"
@@ -24747,6 +24959,10 @@
   "ldzlvxxd6m": {
     "en": "雲林縣 Yunlin · {n1} KB",
     "ex": "雲林縣 Yunlin · 12 KB"
+  },
+  "le9n4nspl": {
+    "en": "Trimmed or edited",
+    "zh": "經過裁切或剪輯"
   },
   "lee8j91fof": {
     "en": "Public housing and housing justice",
@@ -24859,6 +25075,10 @@
     "en": "Civil servant pension reform and the 2025 amendment to stop the cuts",
     "zh": "公教年改與停止調降修法"
   },
+  "lqpjhiuvbz": {
+    "en": "Read while you listen",
+    "zh": "邊聽邊讀"
+  },
   "lqs1w8tal9": {
     "en": "KMT legislator 王鴻薇 said: “If, 60 or 70 years on, we are still clinging to the Constitution’s rule that you have to be 20 to vote, I think that is absurd.”",
     "zh": "國民黨立委王鴻薇指出，「如果時隔60、70年，我們還抱住這個《憲法》裡面規定的20歲才能夠去選舉，我覺得滑天下之大稽。」",
@@ -24899,6 +25119,10 @@
   "luwud1uvtl": {
     "en": "Care services and transport are monthly. Unused amounts carry over for six months from the month the plan was approved and then expire. Devices are granted once every three years and respite once a year.",
     "zh": "照顧及專業服務與交通接送按月給付，以六個月為一期，沒用完的額度可以保留在核定當月起六個月內使用，期滿歸零。輔具每三年給付一次，喘息服務每年給付一次。"
+  },
+  "lv108qxlh4": {
+    "en": "Go to this sound’s details",
+    "zh": "看這個聲音的說明"
   },
   "lv1yvo91gb": {
     "en": "Designing chips in-house and leaving manufacturing to others; the product sold is the designed chip",
@@ -26089,6 +26313,10 @@
     "zh": "認為公投和全國性選舉脫鉤，阻礙人民行使直接民權，提案恢復同日舉行。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
   },
+  "phpd10ymuo": {
+    "en": "This sound plays in the source website’s own player.",
+    "zh": "這個聲音用來源網站的播放器播放。"
+  },
   "phuh3jsuyr": {
     "en": "Electrical machinery",
     "zh": "電機產品"
@@ -27207,6 +27435,10 @@
     "en": "Homes owned by you, your spouse and minor children",
     "zh": "本人、配偶與未成年子女名下的住宅"
   },
+  "sy4konjkn7": {
+    "en": "Collections",
+    "zh": "選輯"
+  },
   "sybyrpvtw2": {
     "en": "Labor Insurance Act promulgated",
     "zh": "勞工保險條例公布"
@@ -27536,6 +27768,10 @@
     "en": "Q3 or above",
     "zh": "Q3 以上"
   },
+  "u0m6k1ryew": {
+    "en": "All categories",
+    "zh": "全部分類"
+  },
   "u14kj12hbb": {
     "en": "Lai Ching-te",
     "zh": "賴清德"
@@ -27798,6 +28034,10 @@
   "uugxrym2l": {
     "en": "The premium rate changed five times in thirty years and in 2021 returned to the 5.17% of 2010",
     "zh": "健保費率三十年調了五次，2021 年回到 2010 年的 5.17%"
+  },
+  "uum49xjaz8": {
+    "en": "No sounds match this combination yet.",
+    "zh": "這個組合還沒有聲音。"
   },
   "uut3ro7aoy": {
     "en": "CEC registration roster",
@@ -28127,6 +28367,10 @@
     "en": "Pay, tax and retirement",
     "zh": "薪資、稅與退休"
   },
+  "vsm8b190w3": {
+    "en": "Player",
+    "zh": "播放器"
+  },
   "vsp3phl4l5": {
     "en": "Says the key test is whether the content harms the person depicted: without harm it is free speech, but harm to individuals, social order or national security carries legal risk.",
     "zh": "認為判斷的關鍵在內容是否對被變造的人造成損害：沒有損害屬言論自由，侵害個人、社會秩序或國家安全就有法律風險。",
@@ -28318,6 +28562,10 @@
     "en": "UK FCDO travel advice: Taiwan's typhoon season normally runs from May to November.",
     "zh": "英國外交部旅遊建議：臺灣颱風季通常為 5 月至 11 月。"
   },
+  "wcqb5frszl": {
+    "en": "{n} with confirmed licenses",
+    "zh": "{n} 個授權已確認"
+  },
   "wct4o0nhu8": {
     "en": "Where to vote",
     "zh": "去哪裡投",
@@ -28408,6 +28656,10 @@
     "en": "Municipal and county/city councilors, village/borough chiefs, mountain indigenous district chiefs",
     "zh": "直轄市議員、縣市議員、村里長、山地原住民區長",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "wj5agg1jrk": {
+    "en": "{n} wanted",
+    "zh": "{n} 個徵集中"
   },
   "wjar8fg7ax": {
     "zh": "<x1><x2></x2><x3></x3><x4></x4></x1> 可以嵌什麼"
@@ -28642,6 +28894,10 @@
     "en": "You must bring your National ID card. When collecting ballots you sign, stamp a seal or give a fingerprint, so a seal is optional. Cast all ballots in one visit; once you leave the polling station you cannot go back in.",
     "zh": "一定要帶國民身分證。領票時簽名、蓋章或按指印選一種，所以印章可以不帶。同一天的選舉和公投要一次投完，離開投票所就不能再進去。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "x5lfqb4ced": {
+    "en": "Recordings across 24 hours",
+    "zh": "一天二十四小時的錄音"
   },
   "x6m4o1tlwv": {
     "en": "The coverage is real, and it goes beyond mirroring",
@@ -29283,6 +29539,10 @@
     "en": "One surname, up to four official spellings.",
     "zh": "同一個姓，官方對照表最多有四種拼法。",
     "langs": ["ko", "es", "fr", "de", "pt", "id", "vi", "hi", "ar", "ru"]
+  },
+  "ywt56tr7zn": {
+    "en": "Copy link",
+    "zh": "複製連結"
   },
   "yx5s3tbram": {
     "en": "Joining methodology: the keys that line two tables up",

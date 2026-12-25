@@ -1,32 +1,40 @@
 ---
 /**
- * soundscape.template.astro — shared template for /soundscape across
- * every enabled language (src/config/languages.ts is the registry;
- * six variants as of 2026-07: zh-TW / en / ja / ko / fr / es).
+ * soundscape.template.astro — /soundscape 的共用模板（13 語）。
  *
- * Data comes from `src/data/soundscape-data.ts` (single source of
- * truth). This template reads `Astro.props.lang`, localizes each
- * Localized field via `localize()`, and renders the whole page.
+ * 2026-12-25 改版：同一份清單，四種看法——地圖、時辰、選輯、分類——加一個固定在底部的
+ * 播放器。資料由 src/utils/soundscape/load.ts 讀（新格式在 src/data/soundscape/batches/，
+ * 原有 28 個從 soundscape-data.ts 補上）；頁首、想收集清單、投稿區的文案仍在
+ * soundscape-data.ts；新介面的字在 src/i18n/soundscape.ts。
  *
- * Previously, `src/pages/soundscape.astro` and `src/pages/en/soundscape.astro`
- * were hand-maintained separately with different content and layouts.
- * They drifted apart (the zh version had 6 categories + 20 recordings,
- * the en version had 2 flat recordings), which meant every new sound
- * required editing both files — and ja/ko didn't exist at all. This
- * template fixes that by reading from one data file.
+ * 清單在建置時按縣市分好組，沒有 JavaScript 也讀得到；切換看法時由
+ * src/components/soundscape/soundscape-client.ts 重新分組（sound_play 量測也在那裡）。
  */
 
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import SoundCard from '../components/soundscape/SoundCard.astro';
+import '../styles/soundscape.css';
 import {
   categories,
   soundscapeUI,
   localize,
-  secondary,
-  totalSounds,
   totalWishlist,
-  totalCategories,
 } from '../data/soundscape-data';
+import { collections, sounds, text } from '../utils/soundscape/load';
+import { COUNTIES, isVerified } from '../utils/soundscape/core.mjs';
+import { MAP_H, MAP_W, mapInsets, mapShapes } from '../utils/soundscape/map';
+import { soundscapeText } from '../i18n/soundscape';
+import { tx } from '../i18n/overlay';
+import { useTranslations } from '../i18n/utils';
+import { iconSvg } from '../icons/taiwan-icons.mjs';
+import { articleHref } from '../utils/article-url.mjs';
+import {
+  getArticleByZhPath,
+  type ArticleSummary,
+} from '../utils/articles-index';
+import { getCategoryConfigs } from '../utils/categoryConfig';
 import type { Lang } from '../types';
 
 export interface Props {
@@ -35,272 +43,458 @@ export interface Props {
 
 const { lang } = Astro.props;
 const L = (field: Parameters<typeof localize>[0]) => localize(field, lang);
-const S = (field: Parameters<typeof secondary>[0]) => secondary(field, lang);
+const head = soundscapeUI;
+const ui = soundscapeText(lang);
 
-const ui = soundscapeUI;
+// ── 文章：各語言只連自己語言有的那一篇，沒有譯文就不出現 ──
+const wantedPaths = new Set([
+  'Culture/台灣聲景',
+  'Music/台灣聲音地景',
+  ...collections.flatMap((c) => c.articles ?? []),
+  ...sounds.flatMap((s) => s.articles ?? []),
+]);
+const articleOf = new Map<string, ArticleSummary>();
+for (const path of wantedPaths) {
+  const [cat, ...rest] = path.replace(/\.md$/, '').split('/');
+  const hit = await getArticleByZhPath(lang, cat, rest.join('/'));
+  if (hit && hit.lang === lang) articleOf.set(path, hit.article);
+}
+const articlesFor = (paths?: string[]) =>
+  (paths ?? []).flatMap((p) => articleOf.get(p) ?? []);
+const catConfigs = getCategoryConfigs(useTranslations(lang)) as Record<
+  string,
+  { name: string; color: string }
+>;
+const categoryOf = (slug: string) =>
+  catConfigs[slug] ?? { name: slug, color: 'var(--color-accent)' };
 
-/**
- * Deep-article links in soundscape-data use the zh-TW route. Translations
- * of both articles share the unified slug `taiwan-soundscape` (2026-07-17
- * slug unification), so non-zh pages must deep-link into their own
- * language — before this map, /en/soundscape/ sent readers to the Chinese
- * article (GA 30d: en visitors average 92s engagement; they deserve the
- * en article).
- */
-const ARTICLE_SLUGS: Record<string, string> = {
-  '/music/台灣聲音地景': 'music/taiwan-soundscape',
-  '/culture/台灣聲景': 'culture/taiwan-soundscape',
+// ── 縣市 ──
+const countyLabel = new Map(
+  COUNTIES.map(([zh, en]) => [zh, tx(en, lang, zh)] as const),
+);
+const groups = [...COUNTIES.map(([zh]) => zh), '']
+  .map((county) => ({
+    county,
+    label: county ? countyLabel.get(county)! : ui.noPlace,
+    list: sounds.filter(
+      (s) =>
+        (s.county && countyLabel.has(s.county) ? s.county : '') === county,
+    ),
+  }))
+  .filter((g) => g.list.length > 0);
+const countyMax = Math.max(1, ...groups.map((g) => (g.county ? g.list.length : 0)));
+const shade = (county: string) => {
+  const n = groups.find((g) => g.county === county)?.list.length ?? 0;
+  return n ? Math.max(1, Math.ceil((n / countyMax) * 3)) : 0;
 };
-const articlePath = (zhPath: string): string => {
-  if (lang === 'zh-TW') return zhPath;
-  const slug = ARTICLE_SLUGS[zhPath];
-  return slug ? `/${lang}/${slug}` : zhPath;
-};
 
-const statsText = L(ui.sections.statsFormat)
-  .replace('{sounds}', String(totalSounds))
-  .replace('{wanted}', String(totalWishlist))
-  .replace('{cats}', String(totalCategories));
+const verified = sounds.filter(isVerified).length;
+const pending = sounds.length - verified;
+const stats = [
+  verified && ui.statVerified.replace('{n}', String(verified)),
+  pending && ui.statPending.replace('{n}', String(pending)),
+  totalWishlist && ui.statWanted.replace('{n}', String(totalWishlist)),
+].filter(Boolean);
+
+const views = [
+  ['map', ui.viewMap, 'map'],
+  ['hours', ui.viewHours, 'clock'],
+  ...(collections.length ? [['sets', ui.viewSets, 'headphones']] : []),
+  ['cats', ui.viewCats, 'archive'],
+] as [string, string, string][];
+
+const insetLabel = {
+  lienchiang: ui.insetLienchiang,
+  kinmen: ui.insetKinmen,
+  diaoyutai: ui.insetDiaoyutai,
+};
+// 瀏覽器端要用的字（overlay 只在建置時能查，所以在這裡取好）
+const clientText = JSON.stringify({
+  markerPlay: ui.markerPlay,
+  markerPlayApprox: ui.markerPlayApprox,
+  markerCluster: ui.markerCluster,
+  markerCounty: ui.markerCounty,
+  hourItem: ui.hourItem,
+  hourUnknown: ui.hourUnknown,
+  noPlace: ui.noPlace,
+  bands: [
+    ui.bandNight,
+    ui.bandDawn,
+    ui.bandMorning,
+    ui.bandAfternoon,
+    ui.bandDusk,
+    ui.bandEvening,
+  ],
+  showing: ui.showing,
+  play: ui.play,
+  pause: ui.pause,
+  seek: ui.seek,
+  seekValue: ui.seekValue,
+  queueAt: ui.queueAt,
+  loadError: ui.loadError,
+  copyLink: ui.copyLink,
+  copied: ui.copied,
+  copyFailed: ui.copyFailed,
+});
+const soundById = new Map(sounds.map((s) => [s.id, s]));
+const reading = [...articleOf.values()];
+const steps = [
+  head.sections.contributeStep1,
+  head.sections.contributeStep2,
+  head.sections.contributeStep3,
+];
 ---
 
 <Layout
-  title={L(ui.meta.title)}
-  description={L(ui.meta.description)}
+  title={L(head.meta.title)}
+  description={L(head.meta.description)}
   lang={lang}
   readerSettings={true}
 >
-  <div class="soundscape-page mx-auto max-w-[900px] px-6 pb-16 pt-0">
-    <PageHero
-      containerWidth="full"
-      padding="default"
-      titleColor="#1a3c34"
-      accentColor="#065f46"
-    >
-      <Fragment slot="eyebrow">{ui.hero.eyebrow}</Fragment>
-      <Fragment slot="title">{L(ui.hero.title)}</Fragment>
-      <Fragment slot="subtitle">
-        {L(ui.hero.subtitle)}
-        {
-          L(ui.hero.subtitleSecondary) && (
-            <>
-              <br />
-              <span class="text-[0.95rem] italic text-[#64748b]">
-                {L(ui.hero.subtitleSecondary)}
-              </span>
-            </>
-          )
-        }
-      </Fragment>
-      <Fragment slot="meta">{statsText}</Fragment>
-      <Fragment slot="footer">
-        {L(ui.hero.readMoreLabel)}<a
-          href={articlePath('/culture/台灣聲景')}
-          class="border-b border-dashed border-[rgba(59,130,246,0.4)] text-[#3b82f6] no-underline hover:border-solid"
-          >{L(ui.hero.readMoreLink2)}</a
-        >
-        <span class="text-[#64748b]"> · </span>
-        <a
-          href={articlePath('/music/台灣聲音地景')}
-          class="border-b border-dashed border-[rgba(59,130,246,0.4)] text-[#3b82f6] no-underline hover:border-solid"
-          >{L(ui.hero.readMoreLink)}</a
-        >
-      </Fragment>
+  <div class="soundscape-page" data-text={clientText}>
+    <PageHero containerWidth="full" padding="compact">
+      <Fragment slot="title">{L(head.hero.title)}</Fragment>
+      <Fragment slot="subtitle">{L(head.hero.subtitle)}</Fragment>
+      <Fragment slot="meta">{stats.join(' · ')}</Fragment>
     </PageHero>
 
-    {
-      categories.map((cat, catIdx) => (
-        <section
-          class:list={[
-            'mb-6 pb-8',
-            catIdx === categories.length - 1
-              ? ''
-              : 'border-b-2 border-[#e2e8f0]',
-          ]}
-          id={cat.id}
-        >
-          <div class="mb-4">
-            <h2 class="mb-4 flex flex-wrap items-center gap-2 text-[1.5rem]">
-              <span class="text-[1.3rem]">{cat.icon}</span>
-              {L(cat.title)}
-              {S(cat.title) && (
-                <span class="text-[0.85rem] font-normal text-[#64748b]">
-                  {S(cat.title)}
-                </span>
-              )}
-            </h2>
-
-            {cat.sounds.length > 0 && (
-              <div class="mb-6 grid grid-cols-[repeat(auto-fill,minmax(280px,1fr))] gap-3">
-                {cat.sounds.map((sound) => (
-                  <div class="flex flex-col gap-[0.4rem] rounded-[10px] border-2 border-[#cbd5e1] bg-[#f8fafc] px-4 py-[0.9rem] transition-[border-color,box-shadow] duration-200 hover:border-[#3b82f6] hover:shadow-[0_2px_8px_rgba(59,130,246,0.12)]">
-                    <div class="flex items-center gap-2">
-                      <span class="flex-shrink-0 text-[1.4rem]">
-                        {sound.icon}
-                      </span>
-                      <div>
-                        <h3 class="m-0 text-[0.95rem] leading-[1.3]">
-                          {L(sound.location)}{' '}
-                          {S(sound.location) && (
-                            <span class="m-0 text-[0.75rem] font-normal text-[#64748b]">
-                              {S(sound.location)}
-                            </span>
-                          )}
-                        </h3>
-                      </div>
-                    </div>
-                    <p class="m-0 text-[0.85rem] text-[#334155]">
-                      {L(sound.description)}{' '}
-                      {S(sound.description) && (
-                        <span class="m-0 text-[0.75rem] text-[#64748b]">
-                          {S(sound.description)}
-                        </span>
-                      )}
-                    </p>
-                    <div class="flex items-center gap-[0.6rem] text-[0.75rem]">
-                      <a
-                        href={
-                          sound.contributorUrl ||
-                          `https://github.com/${sound.contributor}`
-                        }
-                        target="_blank"
-                        rel="noopener"
-                        class="text-[#3b82f6] no-underline hover:underline"
-                      >
-                        {sound.contributorUrl
-                          ? sound.contributor
-                          : `@${sound.contributor}`}
-                      </a>
-                      <span class="text-[#64748b]">{sound.date}</span>
-                    </div>
-                    <audio
-                      controls
-                      preload="none"
-                      class="h-9 w-full rounded-md"
-                      data-sound-file={sound.file}
-                      data-sound-category={cat.id}
-                    >
-                      <source
-                        src={`/assets/sounds/${sound.file}`}
-                        type="audio/mpeg"
-                      />
-                    </audio>
-                  </div>
-                ))}
-              </div>
-            )}
-
-            {cat.sounds.length === 0 && (
-              <div class="mb-6 rounded-[10px] border-2 border-dashed border-[#94a3b8] bg-[#f8fafc] p-6 text-center">
-                <p class="m-0 text-[#64748b]">{L(ui.sections.emptyState)}</p>
-                {L(ui.sections.emptyStateSecondary) && (
-                  <p class="m-0 !mt-[0.3rem] text-[0.85rem] italic text-[#64748b]">
-                    {L(ui.sections.emptyStateSecondary)}
-                  </p>
-                )}
-              </div>
-            )}
-
-            {cat.wishlist.length > 0 && (
-              <div class="mb-4">
-                <h4 class="mb-[0.8rem] text-base font-semibold text-[#334155]">
-                  {L(ui.sections.wishlistHeading)}
-                </h4>
-                <div class="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-[0.6rem] max-[600px]:grid-cols-1">
-                  {cat.wishlist.map((item) => (
-                    <div class="flex items-start gap-[0.6rem] rounded-lg border border-dashed border-[#94a3b8] bg-transparent px-[0.8rem] py-[0.6rem]">
-                      <span class="flex-shrink-0 text-[1.1rem] opacity-60">
-                        {item.icon}
-                      </span>
-                      <div>
-                        <p class="m-0 text-[0.85rem] font-normal text-[#64748b]">
-                          {L(item.text)}
-                        </p>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            <a
-              href={articlePath(cat.article)}
-              class="mt-2 inline-block text-[0.9rem] text-[#3b82f6] no-underline transition-colors duration-200 hover:text-[#2563eb]"
+    <div class="ss-bar">
+      <div class="ss-views" role="group" aria-label={ui.browse}>
+        {
+          views.map(([id, label, icon], i) => (
+            <button
+              type="button"
+              data-view={id}
+              aria-pressed={i === 0 ? 'true' : 'false'}
             >
-              {L(ui.sections.readArticle)}
-            </a>
+              <Fragment set:html={iconSvg(icon)} />
+              {label}
+            </button>
+          ))
+        }
+      </div>
+      <div class="ss-filters" data-filters>
+        <label>
+          <span class="ss-vh">{ui.category}</span>
+          <select data-filter="cat">
+            <option value="">{ui.allCategories}</option>
+            {categories.map((c) => <option value={c.id}>{L(c.title)}</option>)}
+          </select>
+        </label>
+        <label>
+          <span class="ss-vh">{ui.county}</span>
+          <select data-filter="county">
+            <option value="">{ui.allCounties}</option>
+            {
+              groups
+                .filter((g) => g.county)
+                .map((g) => <option value={g.county}>{g.label}</option>)
+            }
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="ss-main" data-main data-current="map">
+      <section class="ss-panel ss-map" data-panel="map" aria-label={ui.mapLabel}>
+        <div class="ss-map-canvas" dir="ltr" data-map>
+          <div class="ss-map-zoom" data-map-zoom>
+            <svg
+              viewBox={`0 0 ${MAP_W} ${MAP_H}`}
+              aria-hidden="true"
+              focusable="false"
+            >
+              {
+                mapInsets.map(({ box: [x, y, w, h] }) => (
+                  <rect class="ss-inset" x={x} y={y} width={w} height={h} rx="4" />
+                ))
+              }
+              {
+                mapShapes.map((s) => (
+                  <path
+                    d={s.d}
+                    class={`ss-county ss-c${shade(s.county)}`}
+                    data-county-shape={shade(s.county) ? s.county : undefined}
+                  />
+                ))
+              }
+            </svg>
+            {
+              mapInsets.map(({ id, box: [x, y] }) => (
+                <span
+                  class="ss-inset-label"
+                  style={`left:${((x / MAP_W) * 100).toFixed(2)}%;top:${((y / MAP_H) * 100).toFixed(2)}%`}
+                >
+                  {insetLabel[id]}
+                </span>
+              ))
+            }
+          </div>
+          <div
+            class="ss-markers"
+            role="group"
+            aria-label={ui.mapLabel}
+            data-markers
+          >
+          </div>
+          <button type="button" class="ss-zoomout" data-zoomout hidden>
+            {ui.zoomOut}
+          </button>
+        </div>
+        <ul class="ss-legend">
+          <li><span class="ss-dot"></span>{ui.legendExact}</li>
+          <li><span class="ss-dot is-approx"></span>{ui.legendApprox}</li>
+          <li><span class="ss-dot is-county"></span>{ui.legendCounty}</li>
+        </ul>
+        <p class="ss-help">{ui.mapHelp}</p>
+      </section>
+
+      <section
+        class="ss-panel ss-hours"
+        data-panel="hours"
+        aria-label={ui.hoursLabel}
+        hidden
+      >
+        <p class="ss-help">{ui.hoursHelp}</p>
+        <div
+          class="ss-clock"
+          dir="ltr"
+          role="group"
+          aria-label={ui.hoursLabel}
+          data-clock
+        >
+          {
+            Array.from({ length: 24 }, (_, h) => (
+              <button
+                type="button"
+                data-hour-btn={h}
+                aria-pressed="false"
+                class:list={[{ 'is-night': h < 5 || h >= 19 }]}
+              >
+                <span class="ss-hour-bar" />
+                <span class="ss-hour-n" />
+                <span class="ss-hour-label">{String(h).padStart(2, '0')}</span>
+              </button>
+            ))
+          }
+        </div>
+        <p class="ss-help" data-hours-empty hidden>{ui.hoursEmpty}</p>
+      </section>
+
+      {
+        collections.length > 0 && (
+          <section
+            class="ss-panel ss-sets"
+            data-panel="sets"
+            aria-label={ui.viewSets}
+            hidden
+          >
+            {collections.map((c) => {
+              const title = text(c.title, lang);
+              const intro = text(c.intro, lang);
+              return (
+                <article
+                  class="ss-set"
+                  id={`collection-${c.id}`}
+                  data-set={c.id}
+                >
+                  <h2 {...title.attrs}>{title.text}</h2>
+                  <p class="ss-set-intro" {...intro.attrs}>
+                    {intro.text}
+                  </p>
+                  <button type="button" class="ss-set-play" data-play-set>
+                    <Fragment set:html={iconSvg('play')} />
+                    {ui.playSet}
+                  </button>
+                  <ol>
+                    {c.sounds.map((x) => {
+                      const t = text(soundById.get(x.id)!.title, lang);
+                      const note = text(x.note, lang);
+                      return (
+                        <li data-track={x.id}>
+                          <button
+                            type="button"
+                            class="ss-play"
+                            data-play
+                            aria-pressed="false"
+                            aria-label={ui.markerPlay.replace('{title}', t.text)}
+                          >
+                            <span class="ss-i-play" set:html={iconSvg('play')} />
+                            <span
+                              class="ss-i-pause"
+                              set:html={iconSvg('pause')}
+                            />
+                          </button>
+                          <div>
+                            <a href={`#sound-${x.id}`} {...t.attrs}>
+                              {t.text}
+                            </a>
+                            {note.text && <p {...note.attrs}>{note.text}</p>}
+                          </div>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                  {articlesFor(c.articles).map((a) => (
+                    <ArticleCard
+                      href={articleHref(lang, a.category, a.slug)}
+                      title={a.title}
+                      description={a.description}
+                      categoryLabel={categoryOf(a.category).name}
+                      categoryColor={categoryOf(a.category).color}
+                      coverImage={a.image}
+                      density="embed"
+                    />
+                  ))}
+                </article>
+              );
+            })}
+          </section>
+        )
+      }
+
+      <div class="ss-listwrap" data-listwrap>
+        <div class="ss-status">
+          <p role="status" data-status>
+            {ui.showing.replace('{n}', String(sounds.length))}
+          </p>
+          <button type="button" data-reset hidden>{ui.reset}</button>
+        </div>
+        <p class="ss-none" data-none hidden>{ui.none}</p>
+        <div data-groups>
+          {
+            groups.map((g) => (
+              <section class="ss-group">
+                <h3>{g.label}</h3>
+                <ul>
+                  {g.list.map((s) => (
+                    <SoundCard
+                      sound={s}
+                      lang={lang}
+                      ui={ui}
+                      countyLabel={g.county ? g.label : ''}
+                      articles={articlesFor(s.articles)}
+                      categoryOf={categoryOf}
+                    />
+                  ))}
+                </ul>
+              </section>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+
+    {
+      reading.length > 0 && (
+        <section class="ss-section">
+          <h2>{ui.readingTitle}</h2>
+          <div class="ss-reading">
+            {reading.map((a) => (
+              <ArticleCard
+                href={articleHref(lang, a.category, a.slug)}
+                title={a.title}
+                description={a.description}
+                categoryLabel={categoryOf(a.category).name}
+                categoryColor={categoryOf(a.category).color}
+                coverImage={a.image}
+                density="embed"
+                titleTag="h3"
+              />
+            ))}
           </div>
         </section>
-      ))
+      )
     }
 
-    <section>
-      <div class="mb-4 py-8 text-center">
-        <h2 class="mb-4 text-[1.5rem]">{L(ui.sections.contributeTitle)}</h2>
-        <p
-          class="mb-6 leading-[1.8] text-[#475569] [&>a:not(.cta-btn)]:text-[#3b82f6]"
-          set:html={L(ui.sections.contributeBodyHtml)}
-        />
-        <div
-          class="mb-8 flex flex-wrap justify-center gap-6 max-[600px]:flex-col max-[600px]:items-center"
-        >
-          <div class="flex items-center gap-2 text-[0.95rem] text-[#334155]">
-            <span
-              class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[rgba(59,130,246,0.1)] text-[0.85rem] font-semibold text-[#3b82f6]"
-              >1</span
-            >
-            {L(ui.sections.contributeStep1)}
-          </div>
-          <div class="flex items-center gap-2 text-[0.95rem] text-[#334155]">
-            <span
-              class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[rgba(59,130,246,0.1)] text-[0.85rem] font-semibold text-[#3b82f6]"
-              >2</span
-            >
-            {L(ui.sections.contributeStep2)}
-          </div>
-          <div class="flex items-center gap-2 text-[0.95rem] text-[#334155]">
-            <span
-              class="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[rgba(59,130,246,0.1)] text-[0.85rem] font-semibold text-[#3b82f6]"
-              >3</span
-            >
-            {L(ui.sections.contributeStep3)}
-          </div>
+    <section class="ss-section">
+      <h2>{ui.wantedTitle}</h2>
+      <p class="ss-lead">{ui.wantedIntro}</p>
+      <div class="ss-wanted">
+        {
+          categories
+            .filter((c) => c.wishlist.length > 0)
+            .map((c) => (
+              <div>
+                <h3>{L(c.title)}</h3>
+                <ul>
+                  {c.wishlist.map((w) => (
+                    <li>{L(w.text)}</li>
+                  ))}
+                </ul>
+              </div>
+            ))
+        }
+      </div>
+    </section>
+
+    <section class="ss-section ss-contribute">
+      <h2>{L(head.sections.contributeTitle)}</h2>
+      <p class="ss-lead" set:html={L(head.sections.contributeBodyHtml)} />
+      <ol>
+        {steps.map((step) => <li>{L(step)}</li>)}
+      </ol>
+      <a
+        href={lang === 'zh-TW' ? '/contribute/' : `/${lang}/contribute/`}
+        class="ss-cta"
+      >
+        {L(head.sections.contributeCtaLabel)}
+      </a>
+    </section>
+
+    <section class="ss-player" aria-label={ui.player} data-player hidden>
+      <div class="ss-player-in">
+        <div class="ss-player-ctl" dir="ltr">
+          <button type="button" data-prev aria-label={ui.previous}>
+            <Fragment set:html={iconSvg('chevron-left')} />
+          </button>
+          <button
+            type="button"
+            class="ss-play is-main"
+            data-toggle
+            aria-label={ui.play}
+          >
+            <span class="ss-i-play" set:html={iconSvg('play')} />
+            <span class="ss-i-pause" set:html={iconSvg('pause')} />
+          </button>
+          <button type="button" data-next aria-label={ui.next}>
+            <Fragment set:html={iconSvg('chevron')} />
+          </button>
         </div>
-        <a
-          href="/contribute"
-          class="cta-btn inline-block rounded-lg border border-[rgba(59,130,246,0.3)] bg-[rgba(59,130,246,0.08)] px-8 py-3 text-[0.95rem] font-medium text-[#3b82f6] no-underline transition-all duration-200 hover:border-[rgba(59,130,246,0.5)] hover:bg-[rgba(59,130,246,0.15)]"
+        <div class="ss-player-info">
+          <a data-now title={ui.jump}></a>
+          <span data-queue></span>
+        </div>
+        <div class="ss-player-wave" dir="ltr">
+          <div class="ss-wave" data-player-wave>
+            <canvas data-spectrum aria-hidden="true"></canvas>
+          </div>
+          <span class="ss-player-time" data-time></span>
+        </div>
+        <div class="ss-player-embed" data-embed-slot hidden></div>
+        <button
+          type="button"
+          class="ss-cont"
+          data-continuous
+          aria-pressed="false"
         >
-          {L(ui.sections.contributeCtaLabel)}
-        </a>
+          <Fragment set:html={iconSvg('refresh')} />
+          <span>{ui.continuous}</span>
+        </button>
+        <button
+          type="button"
+          class="ss-close"
+          data-close
+          aria-label={ui.closePlayer}
+        >
+          <Fragment set:html={iconSvg('close')} />
+        </button>
+        <p class="ss-player-error" role="alert" data-error></p>
       </div>
     </section>
   </div>
 
   <script>
-    /**
-     * sound_play — the 21 recordings are this page's core interaction, yet
-     * until 2026-07-18 nothing measured whether anyone pressed play (GA 30d:
-     * 376 page_view vs 11 generic clicks, zero audio signal). Fires once per
-     * <audio> per pageview, on first play.
-     *
-     * instrumentation-audit.py scans this file (TRACKER_FILES); any param
-     * change here must be mirrored in register-ga4-custom-dimensions.py.
-     */
-    document
-      .querySelectorAll<HTMLAudioElement>('audio[data-sound-file]')
-      .forEach((el) => {
-        el.addEventListener(
-          'play',
-          () => {
-            const gtag = (window as any).gtag;
-            if (typeof gtag !== 'function') return;
-            gtag('event', 'sound_play', {
-              sound_file: el.dataset.soundFile,
-              sound_category: el.dataset.soundCategory,
-              page_lang: document.documentElement.lang || '',
-            });
-          },
-          { once: true },
-        );
-      });
+    import '../components/soundscape/soundscape-client';
   </script>
 </Layout>
