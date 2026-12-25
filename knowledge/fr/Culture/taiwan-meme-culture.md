@@ -49,11 +49,11 @@ Les racines des mèmes taïwanais remontent au milieu des années 1990 avec PTT 
 
 Contra contrairement aux mèmes occidentaux, souvent issus de « détournements d'images libres » (Image Macro), les mèmes taïwanais affichent une forte **originalité locale** et une **dimension critique sociale** [^4]. Il ne s'agit pas seulement de collages d'images, mais d'une réponse profonde au contexte social de Taïwan. Le tableau suivant résume les caractéristiques et cas classiques selon les phases de développement :
 
-| Phase de développement                           | Plateforme principale | Caractéristiques des mèmes                            | Cas classiques                            |
-| ------------------------------------------------ | --------------------- | ----------------------------------------------------- | ----------------------------------------- |
-| Préhistoire (1995-2005)                          | PTT / BBS             | Jeux de mots, art ASCII                               | 5566 de yi, wu lou qing gei fen           |
-| Émergence audio/vidéo (2006-2012)                | YouTube / K-island    | Captures d'écran, détournement de dialogues           | Jie-ge bu yao, Ni zai da sheng shenme la  |
-| Expansion sociale (2013-2019)                    | Facebook / LINE       | Satire politique, images de parents, actualités       | Fanzhou-ge, Fa da cai, Ke lian na         |
+| Phase de développement                   | Plateforme principale | Caractéristiques des mèmes                            | Cas classiques                            |
+| ---------------------------------------- | --------------------- | ----------------------------------------------------- | ----------------------------------------- |
+| Préhistoire (1995-2005)                  | PTT / BBS             | Jeux de mots, art ASCII                               | 5566 de yi, wu lou qing gei fen           |
+| Émergence audio/vidéo (2006-2012)        | YouTube / K-island    | Captures d'écran, détournement de dialogues           | Jie-ge bu yao, Ni zai da sheng shenme la  |
+| Expansion sociale (2013-2019)            | Facebook / LINE       | Satire politique, images de parents, actualités       | Fanzhou-ge, Fa da cai, Ke lian na         |
 | Évolution des plateformes (2020-présent) | Threads / IG          | Musicalisation, vidéos courtes, résonance quotidienne | Tongshen duan huoguo, Cong cong rong rong |
 
 ### 1. **Un radicalisme modéré : « Moquer sans viser »**
