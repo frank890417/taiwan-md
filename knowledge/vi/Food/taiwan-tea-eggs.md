@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: incubating
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.696916+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.477699+00:00'
 ---
 
 Trứng trà: Một quả trứng nứt, làm sao thành mùi của cửa hàng tiện lợi Đài Loan
 
 > 30 giây tổng quan: Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà, năm 1997 mới thêm cơm nắm và bánh hầm. Công ty mẹ người Mỹ kỳ vọng cửa hàng Đài Loan bán cà phê, bánh mì và hamburger, nhưng cà phê chỉ bán được một năm, trứng trà với vỏ nứt ngâm trong nước dùng sẫm màu lại tồn tại. Nó không phải là phát minh của Đài Loan, nhưng nó trở thành một ví dụ cụ thể về cách Đài Loan nấu nên định dạng cửa hàng tiện lợi nước ngoài thành hàng ngày địa phương. Đọc bài này, bạn sẽ thấy một quả trứng làm sao kết nối khu vực ẩm thực đường phố, chuỗi cung ứng cửa hàng, an toàn thực phẩm, chi phí giá cả và thương hiệu địa phương.
 
-Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Năm 1997, cơm nắm và bánh hầm mới bổ sung vào đội ngũ thực phẩm nấu nóng của nó. Lúc đó, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
+Năm 1987, 7-ELEVEN Đài Loan bắt đầu bán trứng trà. Năm 1997, cơm nắm và bánh hầm mới bổ sung vào thực đơn món nóng. Khi trứng trà mới được bán, công ty mẹ người Mỹ mong muốn Đài Loan bán cà phê, bánh mì và hamburger, kết quả là cà phê chỉ hoạt động được một năm, trứng trà với vỏ nứt, ngâm trong nước dùng sẫm màu lại tồn tại. [^1] [^2]
 
 Hôm nay, khi bước vào cửa hàng tiện lợi Đài Loan, cái đầu tiên bạn nhận ra có thể không phải là hiệu ký, mà là làn khí từ nồi thực phẩm nấu nóng — một hỗn hợp của trà, nước tương và hồi echoed lên nóng bỏng. Trứng trà không phải là thức ăn phát minh của Đài Loan, nó có những cách làm và phiên bản địa phương khác nhau trong vòng ẩm thực của người Hoa. Nhưng Đài Loan đặt nó vào một không gian bán lẻ ban đầu xuất phát từ Mỹ, khiến một quả trứng cần đợi để thấm nước, trở thành hàng ngày có thể lấy đi bất kỳ lúc nào.
 

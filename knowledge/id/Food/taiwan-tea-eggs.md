@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.633785+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.423427+00:00'
 ---
 
 Telur Teh: Telur yang Retak, Bagaimana Ia Menjadi Aroma di Minimarket Taiwan
 
 > Ringkasan 30 Detik: Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh; pada tahun 1997, mereka menambahkan _onigiri_ dan _kandōni_. Perusahaan induk Amerika mengharapkan toko di Taiwan menjual kopi, sandwich, dan hamburger, tetapi kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan justru tetap ada. Ini bukan penemuan khas Taiwan, namun menjadi contoh konkret bagaimana Taiwan mengolah format minimarket asing menjadi rutinitas lokal. Dengan membaca ini, Anda akan melihat bagaimana sebuah telur dapat menghubungkan jajanan pinggir jalan, rantai pasokan toko, keamanan pangan, biaya harga, dan merek lokal.
 
-Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh. Pada tahun 1997, _onigiri_ dan _kandōni_ ditambahkan ke deretan makanan matang mereka. Pada saat itu, perusahaan induk Amerika berharap Taiwan menjual kopi, sandwich, dan hamburger; hasilnya, kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan berwarna gelap justru tetap ada.[^1] [^2]
+Pada tahun 1987, 7-ELEVEN Taiwan mulai menjual telur teh. Pada tahun 1997, _onigiri_ dan _kandōni_ ditambahkan ke deretan makanan matang mereka. Saat telur teh mulai dijual, perusahaan induk Amerika berharap Taiwan menjual kopi, sandwich, dan hamburger; hasilnya, kopi hanya bertahan setahun, sementara telur teh yang retak dan direndam dalam kuah rebusan berwarna gelap justru tetap ada.[^1] [^2]
 
 Hari ini, ketika Anda memasuki minimarket di Taiwan, hal pertama yang mungkin Anda kenali bukanlah papan nama, melainkan uap panas dari panci makanan matang di sampingnya—campuran teh, kecap asin, dan bunga lawang. Telur teh bukanlah makanan ciptaan Taiwan; ia memiliki variasi dan versi lokal dalam lingkaran kuliner orang Tionghoa. Namun, Taiwan menempatkannya ke dalam ruang ritel yang awalnya berasal dari Amerika, mengubah telur yang perlu waktu untuk meresap menjadi sesuatu yang bisa diambil kapan saja sebagai rutinitas sehari-hari.
 

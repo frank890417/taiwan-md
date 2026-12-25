@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.675013+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.454539+00:00'
 ---
 
 Ovo de chá: como um ovo rachado se tornou o cheiro das lojas de conveniência de Taiwan
 
 > **Resumo em 30 segundos:** Em 1987, o 7-ELEVEN de Taiwan começou a vender ovos de chá; em 1997, onigiri e oden entraram na linha de pratos prontos. A matriz americana esperava que as lojas taiwanesas vendessem café, sanduíches e hambúrgueres, mas o café durou apenas um ano, enquanto os ovos de chá, com cascas rachadas mergulhados no caldo, permaneceram. Não é uma invenção taiwanesa, mas tornou-se o exemplo concreto de como Taiwan cozinhou um formato de loja de conveniência estrangeiro até virar rotina local. Ao ler isto, você verá como um ovo conecta comida de rua, cadeia de suprimentos da loja, segurança alimentar, custo de preço acessível e marca local.
 
-Em 1987, o 7-ELEVEN de Taiwan começou a vender ovos de chá. Em 1997, onigiri e oden é que se juntaram à sua equipe de pratos prontos. Na época, a matriz americana queria que Taiwan vendesse café, sanduíches e hambúrgueres; o café aguentou apenas um ano, enquanto os ovos de chá, com cascas rachadas, mergulhados em caldo escuro, ficaram.[^1] [^2]
+Em 1987, o 7-ELEVEN de Taiwan começou a vender ovos de chá. Em 1997, onigiri e oden é que se juntaram à sua equipe de pratos prontos. Quando os ovos de chá começaram a ser vendidos, a matriz americana queria que Taiwan vendesse café, sanduíches e hambúrgueres; o café aguentou apenas um ano, enquanto os ovos de chá, com cascas rachadas, mergulhados em caldo escuro, ficaram.[^1] [^2]
 
 Hoje, ao entrar numa loja de conveniência de Taiwan, o que você reconhece primeiro talvez não seja a placa, mas o vapor quente junto à panela de pratos prontos, onde se misturam chá, molho de soja e anis-estrelado. O ovo de chá não é um alimento inventado em Taiwan; ele existe no mundo alimentar sinófono com diferentes preparos e versões regionais. Mas Taiwan o colocou dentro de um espaço varejista que veio dos Estados Unidos, transformando um ovo que precisa de tempo para absorver o sabor em algo que se pode levar a qualquer momento.
 

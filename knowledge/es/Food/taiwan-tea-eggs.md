@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.597729+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.392537+00:00'
 ---
 
 # Huevo de té: cómo una grieta en el huevo se convirtió en el aroma de las tiendas de conveniencia de Taiwán
 
 > 30 segundos para ver: En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té; en 1997 se añadieron los _onigiri_ (bolas de arroz) y la _oden_. La matriz estadounidense esperaba que las tiendas de Taiwán vendieran café, sándwiches y hamburguesas, pero el café solo duró un año; el huevo de té, con su cáscara agrietada sumergido en el caldo oscuro, fue el que permaneció. No es una invención exclusiva de Taiwán, sino un ejemplo concreto de cómo Taiwán transformó el formato de las tiendas de conveniencia externas en su vida cotidiana. Al leer este artículo, verás cómo un huevo conecta la comida callejera, la cadena de suministro de las tiendas, la seguridad alimentaria, el costo de los precios y las marcas locales.
 
-En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té. En 1997, los _onigiri_ (bolas de arroz) y la _oden_ se sumaron a su equipo de alimentos cocidos. En ese entonces, la matriz estadounidense esperaba que Taiwán vendiera café, sándwiches y hamburguesas; el resultado fue que el café solo resistió un año, mientras que el huevo de té, con la cáscara agrietada y sumergido en un caldo oscuro, fue el que finalmente se mantuvo. [^1] [^2]
+En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té. En 1997, los _onigiri_ (bolas de arroz) y la _oden_ se sumaron a su oferta de platos preparados. Cuando empezaron a venderse los huevos de té, la matriz estadounidense esperaba que Taiwán vendiera café, sándwiches y hamburguesas; el resultado fue que el café solo resistió un año, mientras que el huevo de té, con la cáscara agrietada y sumergido en un caldo oscuro, fue el que finalmente se mantuvo. [^1] [^2]
 
 Hoy, al entrar en una tienda de conveniencia de Taiwán, lo primero que se reconoce puede no ser el letrero, sino el vapor caliente que se mezcla de té, salsa de soja y anís estrellado junto a la olla de alimentos cocidos. El huevo de té no es un alimento inventado en Taiwán; en la esfera gastronómica china tiene diferentes prácticas y versiones locales. Sin embargo, Taiwán lo incorporó en un espacio de venta minorista originalmente proveniente de Estados Unidos, convirtiendo un huevo que requiere tiempo para absorber los sabores en algo cotidiano y disponible para llevar en cualquier momento.
 

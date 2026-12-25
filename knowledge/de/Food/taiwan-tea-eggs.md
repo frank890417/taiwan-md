@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.576318+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.371943+00:00'
 ---
 
 Teebegg: Ein zerbrochenes Ei, das zum Aroma der taiwanesischen Convenience Stores gebacken wurde
 
 > 30-Sekunden-Zusammenfassung: Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Tee-Eiern; erst 1997 wurden Onigiri und Kantōni hinzugefügt. Die amerikanische Muttergesellschaft erwartete, dass die Filialen Kaffee, Sandwiches und Burger verkaufen würden, doch der Kaffee wurde nur ein Jahr lang angeboten, während die zerbrochenen Eier in Kochsud getaucht blieb. Es ist keine taiwanesische Erfindung, aber es ist ein konkretes Beispiel dafür, wie Taiwan das fremde Convenience-Store-Format in den Alltag integriert hat. Wer diesen Artikel liest, sieht, wie ein Ei Straßenessen, Lieferketten, Lebensmittelsicherheit, Preisgestaltung und lokale Marken miteinander verbindet.
 
-Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Tee-Eiern. 1997 wurden Onigiri und Kantōni zu ihrem Sortiment hinzugefügt. Damals wollte die amerikanische Muttergesellschaft, dass Taiwan Kaffee, Sandwiches und Burger verkauft, doch der Kaffee hielt nur ein Jahr durch, während die zerbrochenen Eier in dunklem Kochsud blieben.[^1] [^2]
+Im Jahr 1987 begann die 7-ELEVEN in Taiwan mit dem Verkauf von Tee-Eiern. 1997 wurden Onigiri und Kantōni zu ihrem Sortiment hinzugefügt. Als der Verkauf der Tee-Eier begann, wollte die amerikanische Muttergesellschaft, dass Taiwan Kaffee, Sandwiches und Burger verkauft, doch der Kaffee hielt nur ein Jahr durch, während die zerbrochenen Eier in dunklem Kochsud blieben.[^1] [^2]
 
 Heute ist das Erste, was man beim Betreten eines taiwanesischen Convenience Stores wahrnimmt, möglicherweise nicht das Schild, sondern der Dampf aus dem Warmhaltebehälter neben den Fertigspeisen – eine Mischung aus Tee, Sojasauce und Zimt. Teebegg ist kein in Taiwan erfundenes Lebensmittel; es gibt verschiedene Zubereitungsweisen und lokale Varianten in der chinesischen Esskultur. Doch Taiwan integrierte es in einen ursprünglich amerikanischen Einzelhandelsraum und machte ein Ei, das Zeit zum Einziehen braucht, zu einem alltäglichen, jederzeit verfügbaren Produkt.
 

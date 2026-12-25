@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.586433+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.382209+00:00'
 ---
 
 # Tea Eggs: How a Cracked Egg Became the Scent of Taiwan’s Convenience Stores
 
 > **30-Second Overview:** In 1987, Taiwan’s 7-ELEVEN began selling tea eggs; in 1997, rice balls and oden were added to its hot food lineup. The U.S. parent company expected Taiwanese stores to sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. Not unique to Taiwan, they became a concrete example of how Taiwan cooked foreign convenience store formats into local daily life. Reading this, you will see how a single egg connects street-side snacks, store supply chains, food safety, price costs, and local brands.
 
-In 1987, Taiwan’s 7-ELEVEN began selling tea eggs. In 1997, rice balls and oden joined its hot food lineup. At the time, the U.S. parent company hoped Taiwan would sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. [^1] [^2]
+In 1987, Taiwan’s 7-ELEVEN began selling tea eggs. In 1997, rice balls and oden joined its hot food lineup. When tea eggs first went on sale, the U.S. parent company hoped Taiwan would sell coffee, sandwiches, and hamburgers, but coffee lasted only a year. The tea eggs, cracked and simmering in dark braising liquid, remained. [^1] [^2]
 
 Today, walking into a Taiwanese convenience store, the first thing you might recognize is not the sign, but the steam rising from the hot food pot, mixing tea, soy sauce, and star anise. Tea eggs are not a food invented in Taiwan; they have different practices and local versions across the Chinese-speaking culinary world. However, Taiwan placed them in a retail space originally from the United States, turning an egg that requires waiting for flavors to absorb into something you can grab on the go.
 

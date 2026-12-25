@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'd91c76d18'
-sourceContentHash: 'sha256:e8d2cedce607c67d'
-sourceBodyHash: 'sha256:2df1c1026b682dd3'
-translatedAt: '2026-12-25T05:27:58.609472+00:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.403167+00:00'
 ---
 
 # L'œuf au thé : comment une œuf fissuré est devenu l'odeur des dépanneurs taïwanais
 
 > **En bref (30 secondes) :** En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé, et ce n'est qu’en 1997 que les _onigiri_ (boulettes de riz) et le _oden_ ont rejoint leur offre de plats cuisinés. La société mère américaine espérait que les succursales taïwanaises vendraient du café, des sandwichs et des hamburgers ; le café n'a survécu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a persisté. Il n'est pas une invention taïwanaise, mais il constitue un exemple concret de la façon dont Taïwan a fait bouillir un format de dépanneur étranger pour en faire un quotidien local. En lisant cet article, vous verrez comment un œuf relie les snacks de rue, la chaîne d'approvisionnement des succursales, la sécurité alimentaire, les coûts des prix et les marques locales.
 
-En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé. En 1997, les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont rejoint leur gamme de plats cuisinés. À l'époque, la société mère américaine souhaitait que Taïwan vende du café, des sandwichs et des hamburgers ; le café n'a tenu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a finalement perduré. [^1] [^2]
+En 1987, les 7-ELEVEN de Taïwan ont commencé à vendre des œufs au thé. En 1997, les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont rejoint leur gamme de plats cuisinés. Lors du lancement des œufs au thé, la société mère américaine souhaitait que Taïwan vende du café, des sandwichs et des hamburgers ; le café n'a tenu qu'un an, tandis que l'œuf au thé, avec sa coquille fissurée trempée dans une marinade sombre, a finalement perduré. [^1] [^2]
 
 Aujourd'hui, en pénétrant dans un dépanneur taïwanais, ce que l'on reconnaît peut-être en premier n'est pas l'enseigne, mais la vapeur mêlant thé, sauce soja et étoile de braise qui s'échappe près de la marmite de plats cuisinés. L'œuf au thé n'est pas un aliment inventé à Taïwan ; il existe sous différentes formes et versions locales dans le cercle culinaire sino-phone. Cependant, Taïwan l'a intégré dans un espace de vente au détail originairement venu des États-Unis, transformant un œuf nécessitant un temps d'infusion en un quotidien disponible à tout moment.
 
