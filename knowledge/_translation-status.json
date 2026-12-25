@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T22:02:08+08:00",
-    "zhCommitHead": "24aedfbfb5",
+    "lastUpdated": "2026-12-25T22:25:10+08:00",
+    "zhCommitHead": "6be22be2c3",
     "totalZh": 1523,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1523,
-        "fresh": 1020,
-        "stale": 261,
+        "fresh": 1021,
+        "stale": 260,
         "metadata_stale": 35,
         "missing": 207,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1523,
-        "fresh": 975,
-        "stale": 282,
+        "fresh": 976,
+        "stale": 281,
         "metadata_stale": 60,
         "missing": 206,
         "orphan": 0
@@ -14425,19 +14425,19 @@
         "de": {
           "path": "de/Economy/taiwan-enterprise-ase-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：日月光半導體.md",
-          "sourceCommitSha": "a14b69e3c2",
-          "sourceContentHash": "sha256:c3a4908a0251609d",
-          "sourceBodyHash": "sha256:cbc4ef323a278cf9",
-          "translatedAt": "2026-12-02T14:53:40+08:00",
+          "sourceCommitSha": "042507944b",
+          "sourceContentHash": "sha256:5f4fad7962547f2f",
+          "sourceBodyHash": "sha256:9d646c212d394a22",
+          "translatedAt": "2026-12-25T14:02:31.517368+00:00",
           "translationLastCommit": "370c4b82",
           "translationLastModified": "2026-12-02T19:26:51+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 13658,
+          "footnoteDefs": 53,
+          "bytes": 50882,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (53→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -18084,8 +18084,8 @@
           "sourceContentHash": "sha256:7c907cb75fc74e01",
           "sourceBodyHash": "sha256:ba7047524b6070cf",
           "translatedAt": "2026-12-25T12:22:36.065581+00:00",
-          "translationLastCommit": "296d007d",
-          "translationLastModified": "2026-12-02T19:18:06+08:00",
+          "translationLastCommit": "6be22be2",
+          "translationLastModified": "2026-12-25T22:02:08+08:00",
           "inferred": false,
           "footnoteDefs": 50,
           "bytes": 48060,
@@ -41161,19 +41161,19 @@
         "ja": {
           "path": "ja/Technology/taiwan-audio-industry-development.md",
           "translatedFrom": "Technology/台灣音響產業發展.md",
-          "sourceCommitSha": "301e4e5a4e",
-          "sourceContentHash": "sha256:118ecb4a3e16ef86",
-          "sourceBodyHash": "sha256:f60423948d02378a",
-          "translatedAt": "2026-12-14T09:24:02+08:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:ae4e277295861a7b",
+          "sourceBodyHash": "sha256:89fd144ceb361557",
+          "translatedAt": "2026-12-25T14:13:28.264014+00:00",
           "translationLastCommit": "35fb144d",
           "translationLastModified": "2026-12-14T16:43:30+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 7628,
+          "footnoteDefs": 44,
+          "bytes": 46846,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→7)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/taiwan-audio-industry-development.md",
