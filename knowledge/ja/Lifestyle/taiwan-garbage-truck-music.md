@@ -169,7 +169,7 @@ _関連記事：[夜の闇に響く旋律、黄色いゴミ収集車は台湾の
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — 初期の収集車と機械式オルゴールの仕組み。
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — 全国のリサイクル率と計算方法。
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — 全国のリサイクル率と計算方法。
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — 台北市の収集場所と街頭のごみ箱の撤去。
 

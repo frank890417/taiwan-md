@@ -95,7 +95,7 @@ Residents hand their trash directly to the crew at designated times and places. 
 
 Scheduled pickup and official trash bags changed how households handle waste.[^1]
 
-- **Household waste** In 2022, Taipei’s environmental commissioner told The Guardian that household waste in the city had fallen by roughly two-thirds since the official bag system began.[^16]
+- **Household waste** A 2022 report in The Guardian quoted Taipei’s environmental commissioner as saying that household waste in the city had fallen by roughly two-thirds since the official bag system began.[^16]
 - **Recycling** Taiwan’s Ministry of Environment puts the national recycling rate for general waste at 55.23% in 2015. The ministry divides the weight of recovered recyclables and food scraps by the total weight of general waste generated.[^19]
 - **Street Cleanliness**: Because trash cans are no longer widely placed by the roadside, the issues of littering and foul odors have been effectively avoided[^8].
 
@@ -169,7 +169,7 @@ When foreign tourists ask, "Why do Taiwan's garbage trucks play Beethoven?" the 
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — The first trucks and their mechanical music boxes.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — National recycling figures and calculation method.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — National recycling figures and calculation method.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Collection points and street bins in Taipei.
 

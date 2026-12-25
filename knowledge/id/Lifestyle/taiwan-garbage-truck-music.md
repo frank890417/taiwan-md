@@ -95,7 +95,7 @@ Warga menyerahkan sampah langsung kepada petugas truk pada waktu dan tempat yang
 
 Jadwal pengangkutan dan kantong sampah resmi mengubah kebiasaan warga.[^1]
 
-- **Pengurangan sampah** Pada 2022, kepala dinas lingkungan hidup Taipei mengatakan kepada The Guardian bahwa jumlah sampah rumah tangga di kota itu turun sekitar dua pertiga sejak penerapan kantong resmi.[^16]
+- **Pengurangan sampah** Dalam laporan tahun 2022, The Guardian mengutip pernyataan kepala dinas lingkungan hidup Taipei bahwa jumlah sampah rumah tangga di kota itu turun sekitar dua pertiga sejak penerapan kantong resmi.[^16]
 - **Daur ulang** Menurut Kementerian Lingkungan Hidup, tingkat daur ulang sampah umum di Taiwan secara nasional mencapai 55,23% pada 2015. Angka ini diperoleh dengan membagi jumlah bahan daur ulang dan sisa dapur yang berhasil dikumpulkan kembali dengan total sampah umum yang dihasilkan.[^19]
 - **Kebersihan Jalanan**: Karena tempat sampah tidak lagi tersebar luas di pinggir jalan, masalah pembuangan sampah sembarangan dan bau busuk dapat dihindari secara efektif[^8].
 
@@ -169,7 +169,7 @@ Ketika wisatawan asing bertanya: "Mengapa truk sampah di Taiwan memutar musik Be
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Truk pertama dan kotak musik mekanisnya.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Tingkat daur ulang nasional dan cara menghitungnya.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Tingkat daur ulang nasional dan cara menghitungnya.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Titik pengumpulan dan pengurangan tempat sampah di Taipei.
 

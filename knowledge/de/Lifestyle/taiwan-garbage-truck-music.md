@@ -95,7 +95,7 @@ Die Bewohner übergeben ihren Müll zu festen Zeiten an vereinbarten Orten direk
 
 Feste Abholzeiten und städtische Müllsäcke veränderten die Abfallentsorgung im Alltag.[^1]
 
-- **Müllvermeidung** Der Leiter der Umweltbehörde von Taipeh erklärte 2022 im Guardian, seit Einführung der städtischen Müllsäcke sei die Hausmüllmenge in der Stadt um rund zwei Drittel gesunken.[^16]
+- **Müllvermeidung** Laut einem Bericht des Guardian aus dem Jahr 2022 erklärte der Leiter der Umweltbehörde von Taipeh, seit Einführung der städtischen Müllsäcke sei die Hausmüllmenge in der Stadt um rund zwei Drittel gesunken.[^16]
 - **Recycling** Laut Umweltministerium betrug die Recyclingquote für allgemeine Abfälle in Taiwan 2015 landesweit 55,23 %. Sie setzt die Menge zurückgewonnener Wertstoffe und Küchenabfälle ins Verhältnis zur gesamten angefallenen Menge allgemeiner Abfälle.[^19]
 - **Saubere Straßen**: Die Stadt entfernte einen Großteil der öffentlichen Abfalleimer am Straßenrand. Dadurch gab es weniger Probleme mit herumliegendem Müll und unangenehmen Gerüchen[^8].
 
@@ -169,7 +169,7 @@ Wenn ausländische Touristen fragen: „Warum spielen Taiwans Müllwagen Beethov
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Die Musikwissenschaftlerin dokumentiert den Kauf der ersten Fahrzeuge in Japan und ihren Einsatz ab Anfang 1968. Sie zeigt auch den Prospekt des japanischen Herstellers von 1967 mit den Melodien für die mechanischen Spieluhren.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Die Datenbank des taiwanischen Umweltministeriums weist die Recyclingquote für allgemeine Abfälle nach Jahren aus und erläutert, welche Abfallmengen in die Berechnung einfließen.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Die Datenbank des taiwanischen Umweltministeriums weist die Recyclingquote für allgemeine Abfälle nach Jahren aus und erläutert, welche Abfallmengen in die Berechnung einfließen.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Sammelstellen und Abbau von Abfalleimern in Taipeh.
 

@@ -80,7 +80,7 @@ Nos cinco a dez minutos de espera pela carrinha de lixo, os cantos das ruas em T
 
 ### Coesão comunitária e cuidado mútuo
 
-Para muitos moradores, esse é o único encontro diário com os vizinhos. A senhora Chen, de 60 anos, moradora de Guting, em Taipé, contou ao Guardian que, se alguém demora a aparecer, ela se pergunta se houve algum problema e vai ver como a pessoa está[^16]. Esses encontros casuais ajudam a manter os laços entre vizinhos.
+Para muitos moradores, esse pode ser o único encontro diário com os vizinhos. A senhora Chen, de 60 anos, moradora de Guting, em Taipé, contou ao Guardian que, se alguém demora a aparecer, ela se pergunta se houve algum problema e vai ver como a pessoa está[^16]. Esses encontros casuais ajudam a manter os laços entre vizinhos.
 
 | Dimensão social              | Modelo tradicional (Ocidente)               | Modelo taiwanês (cultura das carrinhas de lixo)               |
 | :--------------------------- | :------------------------------------------ | :------------------------------------------------------------ |
@@ -95,7 +95,7 @@ Os moradores entregam o lixo diretamente à equipe de coleta em locais e horári
 
 A coleta com hora marcada e os sacos oficiais mudaram os hábitos dos moradores.[^1]
 
-- **Redução do lixo** Em 2022, o diretor de proteção ambiental de Taipé disse ao The Guardian que o volume de lixo doméstico na cidade havia caído cerca de dois terços desde a introdução dos sacos oficiais.[^16]
+- **Redução do lixo** Segundo uma reportagem do Guardian publicada em 2022, o diretor de proteção ambiental de Taipé afirmou que o volume de lixo doméstico na cidade havia caído cerca de dois terços desde a introdução dos sacos oficiais.[^16]
 - **Reciclagem** Segundo o Ministério do Meio Ambiente, a taxa nacional de reciclagem de resíduos gerais em Taiwan foi de 55,23% em 2015. O cálculo divide a quantidade de materiais recicláveis e restos de cozinha recuperados pelo total de resíduos gerais gerados.[^19]
 - **Ruas limpas:** Com menos lixeiras nas ruas, diminuíram os problemas de descarte irregular e mau cheiro[^8].
 
@@ -169,7 +169,7 @@ Quando turistas estrangeiros perguntam: “Por que as carrinhas de lixo de Taiwa
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Os primeiros caminhões e suas caixas de música mecânicas.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Taxa nacional de reciclagem e método de cálculo.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Taxa nacional de reciclagem e método de cálculo.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Pontos de coleta e retirada de lixeiras em Taipé.
 

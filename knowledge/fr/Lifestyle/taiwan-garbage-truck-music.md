@@ -95,7 +95,7 @@ Les habitants remettent leurs sacs directement aux éboueurs à heure et lieu fi
 
 Les horaires fixes et les sacs officiels ont changé les habitudes des ménages.[^1]
 
-- **Réduction des déchets** En 2022, le directeur des services environnementaux de Taipei expliquait au Guardian que la quantité d’ordures ménagères avait diminué d’environ deux tiers dans la ville depuis l’introduction des sacs officiels.[^16]
+- **Réduction des déchets** Selon un article du Guardian paru en 2022, le directeur des services environnementaux de Taipei a indiqué que la quantité d’ordures ménagères avait diminué d’environ deux tiers dans la ville depuis l’introduction des sacs officiels.[^16]
 - **Recyclage** Selon le ministère de l’Environnement, le taux national de recyclage des déchets ordinaires atteignait 55,23 % à Taïwan en 2015. Il rapporte la masse de matières recyclables et de déchets de cuisine récupérés à la masse totale de déchets ordinaires produits.[^19]
 - **Propreté urbaine** : La raréfaction des corbeilles de rue a limité les dépôts sauvages et les mauvaises odeurs[^8].
 
@@ -169,7 +169,7 @@ Quand un voyageur étranger demande : « Pourquoi les camions-poubelles de Taïw
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Les premiers camions et leurs boîtes à musique mécaniques.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Taux national de recyclage et méthode de calcul.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Taux national de recyclage et méthode de calcul.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Points de collecte et retrait des corbeilles à Taipei.
 

@@ -169,7 +169,7 @@ _관련 영상: [밤의 어둠 속에서 선율을 울리는 노란색 쓰레기
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — 최초 수거차 도입과 기계식 오르골의 작동 원리.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — 전국 재활용률과 산정 방식.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — 전국 재활용률과 산정 방식.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — 타이베이시의 수거 지점 설치와 거리 쓰레기통 철거.
 

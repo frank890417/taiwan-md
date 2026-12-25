@@ -95,7 +95,7 @@ Người dân giao rác trực tiếp cho nhân viên thu gom vào giờ và t�
 
 Lịch thu gom cố định và túi rác chuyên dụng đã thay đổi thói quen đổ rác của người dân.[^1]
 
-- **Giảm rác** Năm 2022, giám đốc cơ quan bảo vệ môi trường Đài Bắc cho The Guardian biết lượng rác sinh hoạt của các hộ trong thành phố đã giảm khoảng hai phần ba kể từ khi áp dụng túi rác chuyên dụng.[^16]
+- **Giảm rác** Trong bài báo năm 2022, The Guardian dẫn lời giám đốc cơ quan bảo vệ môi trường Đài Bắc cho biết lượng rác sinh hoạt của các hộ trong thành phố đã giảm khoảng hai phần ba kể từ khi áp dụng túi rác chuyên dụng.[^16]
 - **Tái chế** Theo Bộ Môi trường, tỷ lệ tái chế chất thải thông thường trên toàn Đài Loan năm 2015 là 55,23%. Tỷ lệ này bằng tổng lượng vật liệu tái chế và rác nhà bếp thu hồi được chia cho tổng lượng chất thải thông thường phát sinh.[^19]
 - **Đường phố sạch đẹp**: Do không còn đặt rộng rãi các thùng rác bên lề đường, vấn đề vứt rác bừa bãi và mùi hôi thối đã được ngăn chặn hiệu quả[^8].
 
@@ -169,7 +169,7 @@ Khi du khách nước ngoài hỏi: "Tại sao xe rác ở Đài Loan lại phá
 
 [^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Những xe đầu tiên và hộp nhạc cơ học.
 
-[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Tỷ lệ tái chế toàn quốc và cách tính.
+[^19]: [Taiwan · Ministry of Environment](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Tỷ lệ tái chế toàn quốc và cách tính.
 
 [^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Điểm thu gom và việc dỡ bỏ thùng rác ở Đài Bắc.
 
