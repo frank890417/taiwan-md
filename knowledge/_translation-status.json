@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T15:34:11+08:00",
-    "zhCommitHead": "29f556e168",
+    "lastUpdated": "2026-12-25T15:47:17+08:00",
+    "zhCommitHead": "3cae6c8965",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1513,
-        "fresh": 969,
-        "stale": 290,
+        "fresh": 970,
+        "stale": 289,
         "metadata_stale": 58,
         "missing": 196,
         "orphan": 0
@@ -174288,8 +174288,8 @@
           "sourceContentHash": "sha256:9bf47c4c219b3b86",
           "sourceBodyHash": "sha256:d671031d66cbdb87",
           "translatedAt": "2026-12-25T05:46:51.995988+00:00",
-          "translationLastCommit": "1b3a1ddd",
-          "translationLastModified": "2026-12-19T21:20:57+08:00",
+          "translationLastCommit": "3cae6c89",
+          "translationLastModified": "2026-12-25T15:34:12+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 50608,
@@ -180491,19 +180491,19 @@
         "de": {
           "path": "de/People/tony-hsiao-inside-founder.md",
           "translatedFrom": "People/蕭上農.md",
-          "sourceCommitSha": "72ef874049",
-          "sourceContentHash": "sha256:cf3dd21873bec862",
-          "sourceBodyHash": "sha256:ba8d5bb97d38e74d",
-          "translatedAt": "2026-11-27T04:09:30.659250+00:00",
+          "sourceCommitSha": "83a4f75505",
+          "sourceContentHash": "sha256:c97b758901cd13c1",
+          "sourceBodyHash": "sha256:17af3355f2a28bdc",
+          "translatedAt": "2026-12-25T07:34:45.075429+00:00",
           "translationLastCommit": "5325b634",
           "translationLastModified": "2026-11-27T12:39:06+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 14498,
+          "footnoteDefs": 91,
+          "bytes": 54895,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (91→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
