@@ -400,3 +400,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-26 | 003648-twmd-babel-nightly | 翻譯夜班續命：本機 gemma 139 通過撐住產線，雲端 nemotron 通道 93 筆全因 OpenRouter 404 零產出 | 綠燈不等於產能，要拆 worker 欄位才看得見 | [→](memory/2026-12-26-003648-twmd-babel-nightly.md) |
 | 2026-12-26 | 053915-twmd-routine-sync | 對賬零漂移；主工作樹領先 2 落後 7，收掉擋路的翻譯帳本後合併對齊；八條 launchd 維持原狀等哲宇 | 交接要看指名的人之前，誰會先撞上 | [→](memory/2026-12-26-053915-twmd-routine-sync.md) |
 | 2026-12-26 | 060647-twmd-data-refresh-am | 儀表板零過期、文章 1,524；文章分享圖第七天缺同樣五個套件；狀態板說語意索引停了，其實兩夜都有更新，缺的是紀錄 | 看到 down 先對 git，再決定要修什麼 | [→](memory/2026-12-26-060647-twmd-data-refresh-am.md) |
+| 2026-12-26 | 061500-twmd-embeddings-nightly | 語意索引重建 13 語 17,182 向量 0 fail，本機 bge-m3 通過 verify 並 push（9f7d83984d）；輸出 minified 與舊版格式不同 | 內容變動與格式變動要分開看，不然 diff 會把兩件事混成一團 | [→](memory/2026-12-26-061500-twmd-embeddings-nightly.md) |
