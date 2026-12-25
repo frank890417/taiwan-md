@@ -13,7 +13,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：抹香鯨。原站描述：喀噠聲與 coda，有引擎聲。",
-      "en": "Underwater recording off Hualien: Sperm whale.",
+      "en": "Underwater recording off Hualien: Sperm whale. Source notes: clicks and codas, with engine noise.",
       "ja": "花蓮沖の水中録音: マッコウクジラ.",
       "ko": "화롄 앞바다 수중 녹음: 향고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Cachalot.",
@@ -136,7 +136,7 @@
       100,
       62
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -154,7 +154,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：抹香鯨。原站描述：喀噠聲、水花聲。",
-      "en": "Underwater recording off Hualien: Sperm whale.",
+      "en": "Underwater recording off Hualien: Sperm whale. Source notes: clicks and splashing.",
       "ja": "花蓮沖の水中録音: マッコウクジラ.",
       "ko": "화롄 앞바다 수중 녹음: 향고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Cachalot.",
@@ -277,7 +277,7 @@
       5,
       2
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -295,7 +295,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：抹香鯨。原站描述：喀噠聲、水花聲。",
-      "en": "Underwater recording off Hualien: Sperm whale.",
+      "en": "Underwater recording off Hualien: Sperm whale. Source notes: clicks and splashing.",
       "ja": "花蓮沖の水中録音: マッコウクジラ.",
       "ko": "화롄 앞바다 수중 녹음: 향고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Cachalot.",
@@ -418,7 +418,7 @@
       5,
       1
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -436,7 +436,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：偽虎鯨。原站描述：哨叫、水花聲、海鳥。",
-      "en": "Underwater recording off Hualien: False killer whale.",
+      "en": "Underwater recording off Hualien: False killer whale. Source notes: whistles, splashing and seabirds.",
       "ja": "花蓮沖の水中録音: オキゴンドウ.",
       "ko": "화롄 앞바다 수중 녹음: 흑범고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Fausse orque.",
@@ -559,7 +559,7 @@
       32,
       11
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -577,7 +577,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：偽虎鯨。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: False killer whale.",
+      "en": "Underwater recording off Hualien: False killer whale. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: オキゴンドウ.",
       "ko": "화롄 앞바다 수중 녹음: 흑범고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Fausse orque.",
@@ -700,7 +700,7 @@
       13,
       7
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -718,7 +718,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：偽虎鯨與瓶鼻海豚。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: False killer whales and bottlenose dolphins.",
+      "en": "Underwater recording off Hualien: False killer whales and bottlenose dolphins. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: オキゴンドウとハンドウイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 흑범고래와 큰돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Fausses orques et grands dauphins.",
@@ -841,7 +841,7 @@
       6,
       3
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -859,7 +859,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：瓜頭鯨。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: Melon-headed whale.",
+      "en": "Underwater recording off Hualien: Melon-headed whale. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: カズハゴンドウ.",
       "ko": "화롄 앞바다 수중 녹음: 고양이고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Péponocéphale.",
@@ -982,7 +982,7 @@
       9,
       5
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1000,7 +1000,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：飛旋海豚。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: Spinner dolphin.",
+      "en": "Underwater recording off Hualien: Spinner dolphin. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: ハシナガイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 긴부리돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin à long bec.",
@@ -1123,7 +1123,7 @@
       6,
       3
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1141,7 +1141,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：飛旋海豚。原站描述：哨叫與嗶聲、水花聲。",
-      "en": "Underwater recording off Hualien: Spinner dolphin.",
+      "en": "Underwater recording off Hualien: Spinner dolphin. Source notes: whistles and beeps, splashing.",
       "ja": "花蓮沖の水中録音: ハシナガイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 긴부리돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin à long bec.",
@@ -1264,7 +1264,7 @@
       16,
       7
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1282,7 +1282,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：飛旋海豚。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: Spinner dolphin.",
+      "en": "Underwater recording off Hualien: Spinner dolphin. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: ハシナガイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 긴부리돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin à long bec.",
@@ -1405,7 +1405,7 @@
       16,
       9
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1423,7 +1423,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：熱帶斑海豚。原站描述：喀噠聲與哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: Pantropical spotted dolphin.",
+      "en": "Underwater recording off Hualien: Pantropical spotted dolphin. Source notes: clicks and whistles, splashing.",
       "ja": "花蓮沖の水中録音: マダライルカ.",
       "ko": "화롄 앞바다 수중 녹음: 점박이돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin tacheté pantropical.",
@@ -1546,7 +1546,7 @@
       11,
       5
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1564,7 +1564,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：熱帶斑海豚。原站描述：喀噠聲、哨叫、啊啊聲。",
-      "en": "Underwater recording off Hualien: Pantropical spotted dolphin.",
+      "en": "Underwater recording off Hualien: Pantropical spotted dolphin. Source notes: clicks, whistles and \"ah-ah\" sounds.",
       "ja": "花蓮沖の水中録音: マダライルカ.",
       "ko": "화롄 앞바다 수중 녹음: 점박이돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin tacheté pantropical.",
@@ -1687,7 +1687,7 @@
       0,
       0
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1705,7 +1705,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：海豚（原站標 Pattern Dolphin）。原站描述：喀噠聲、哨叫、突發脈衝。",
-      "en": "Underwater recording off Hualien: Dolphin (labelled \"Pattern Dolphin\" by the source).",
+      "en": "Underwater recording off Hualien: Dolphin (labelled \"Pattern Dolphin\" by the source). Source notes: clicks, whistles and burst pulses.",
       "ja": "花蓮沖の水中録音: イルカ（出典の表記は Pattern Dolphin）.",
       "ko": "화롄 앞바다 수중 녹음: 돌고래(원자료 표기: Pattern Dolphin).",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin (indiqué « Pattern Dolphin » par la source).",
@@ -1828,7 +1828,7 @@
       23,
       17
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1846,7 +1846,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：弗氏海豚。原站描述：喀噠聲、哨叫、突發脈衝。",
-      "en": "Underwater recording off Hualien: Fraser's dolphin.",
+      "en": "Underwater recording off Hualien: Fraser's dolphin. Source notes: clicks, whistles and burst pulses.",
       "ja": "花蓮沖の水中録音: サラワクイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 프레이저돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin de Fraser.",
@@ -1969,7 +1969,7 @@
       10,
       5
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1987,7 +1987,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：弗氏海豚。原站描述：哨叫、水花聲。",
-      "en": "Underwater recording off Hualien: Fraser's dolphin.",
+      "en": "Underwater recording off Hualien: Fraser's dolphin. Source notes: whistles and splashing.",
       "ja": "花蓮沖の水中録音: サラワクイルカ.",
       "ko": "화롄 앞바다 수중 녹음: 프레이저돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Dauphin de Fraser.",
@@ -2110,7 +2110,7 @@
       2,
       1
     ],
-    "changes": "全長保留；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "全長保留；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -2128,7 +2128,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：抹香鯨與花紋海豚。原站描述：哨叫與喀噠聲、水花聲。",
-      "en": "Underwater recording off Hualien: Sperm whales and Risso's dolphins.",
+      "en": "Underwater recording off Hualien: Sperm whales and Risso's dolphins. Source notes: whistles and clicks, splashing.",
       "ja": "花蓮沖の水中録音: マッコウクジラとハナゴンドウ.",
       "ko": "화롄 앞바다 수중 녹음: 향고래와 큰코돌고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Cachalots et dauphins de Risso.",
@@ -2269,7 +2269,7 @@
     },
     "description": {
       "zh-TW": "花蓮外海水下錄音：短肢領航鯨。原站描述：喀噠聲、水花聲。",
-      "en": "Underwater recording off Hualien: Short-finned pilot whale.",
+      "en": "Underwater recording off Hualien: Short-finned pilot whale. Source notes: clicks and splashing.",
       "ja": "花蓮沖の水中録音: コビレゴンドウ.",
       "ko": "화롄 앞바다 수중 녹음: 들쇠고래.",
       "fr": "Enregistrement sous-marin au large de Hualien: Globicéphale tropical.",
@@ -2402,19 +2402,19 @@
     "embedUrl": null,
     "title": {
       "zh-TW": "桃園藻礁水下（白玉）",
-      "en": "Underwater at the Taoyuan algal reef (白玉)",
+      "en": "Underwater at the Taoyuan algal reef (Baiyu)",
       "ja": "桃園の藻礁の水中（白玉）",
-      "ko": "타오위안 조초 수중 (白玉)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (白玉)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (白玉)"
+      "ko": "타오위안 조초 수중 (Baiyu)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Baiyu)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Baiyu)"
     },
     "description": {
-      "zh-TW": "桃園藻礁水下（白玉）",
-      "en": "Underwater at the Taoyuan algal reef (白玉)",
+      "zh-TW": "桃園藻礁潮間帶「白玉」測站的水下錄音。",
+      "en": "Underwater recording from the Baiyu station in the intertidal zone of the Taoyuan algal reef.",
       "ja": "桃園の藻礁の水中（白玉）",
-      "ko": "타오위안 조초 수중 (白玉)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (白玉)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (白玉)"
+      "ko": "타오위안 조초 수중 (Baiyu)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Baiyu)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Baiyu)"
     },
     "category": "nature",
     "tags": [
@@ -2427,9 +2427,9 @@
     "lng": 121.089,
     "locationPrecision": "exact",
     "recordedAt": "2018-06-12",
-    "recordedTime": "03:14",
+    "recordedTime": null,
     "author": "Tzu-Hao Lin、Colin K. C. Wen",
-    "license": "CC-BY",
+    "license": "CC-BY-4.0",
     "sourceName": "depositar",
     "sourceUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
     "authorUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
@@ -2533,7 +2533,7 @@
       2,
       3
     ],
-    "changes": "原檔 5 分鐘，截取第 60 到 120 秒；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "原檔 5 分鐘，截取第 60 到 120 秒；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -2543,19 +2543,19 @@
     "embedUrl": null,
     "title": {
       "zh-TW": "桃園藻礁水下（大潭）",
-      "en": "Underwater at the Taoyuan algal reef (大潭)",
+      "en": "Underwater at the Taoyuan algal reef (Datan)",
       "ja": "桃園の藻礁の水中（大潭）",
-      "ko": "타오위안 조초 수중 (大潭)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (大潭)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (大潭)"
+      "ko": "타오위안 조초 수중 (Datan)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Datan)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Datan)"
     },
     "description": {
-      "zh-TW": "桃園藻礁水下（大潭）",
-      "en": "Underwater at the Taoyuan algal reef (大潭)",
+      "zh-TW": "桃園藻礁潮間帶「大潭」測站的水下錄音。",
+      "en": "Underwater recording from the Datan station in the intertidal zone of the Taoyuan algal reef.",
       "ja": "桃園の藻礁の水中（大潭）",
-      "ko": "타오위안 조초 수중 (大潭)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (大潭)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (大潭)"
+      "ko": "타오위안 조초 수중 (Datan)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Datan)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Datan)"
     },
     "category": "nature",
     "tags": [
@@ -2568,9 +2568,9 @@
     "lng": 121.057,
     "locationPrecision": "exact",
     "recordedAt": "2018-06-13",
-    "recordedTime": "03:52",
+    "recordedTime": null,
     "author": "Tzu-Hao Lin、Colin K. C. Wen",
-    "license": "CC-BY",
+    "license": "CC-BY-4.0",
     "sourceName": "depositar",
     "sourceUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
     "authorUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
@@ -2674,7 +2674,7 @@
       2,
       2
     ],
-    "changes": "原檔 5 分鐘，截取第 60 到 120 秒；音量提高 0 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
+    "changes": "原檔 5 分鐘，截取第 60 到 120 秒；音量沒有調整；頭尾淡入淡出；轉成單聲道 MP3 96 kbps（44.1 kHz，原檔中 22 kHz 以上的聲音沒有保留），清除檔內附帶資訊。",
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -2684,19 +2684,19 @@
     "embedUrl": null,
     "title": {
       "zh-TW": "桃園藻礁水下（永興）",
-      "en": "Underwater at the Taoyuan algal reef (永興)",
+      "en": "Underwater at the Taoyuan algal reef (Yongxin)",
       "ja": "桃園の藻礁の水中（永興）",
-      "ko": "타오위안 조초 수중 (永興)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (永興)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (永興)"
+      "ko": "타오위안 조초 수중 (Yongxin)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Yongxin)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Yongxin)"
     },
     "description": {
-      "zh-TW": "桃園藻礁水下（永興）",
-      "en": "Underwater at the Taoyuan algal reef (永興)",
+      "zh-TW": "桃園藻礁潮間帶「永興」測站的水下錄音。",
+      "en": "Underwater recording from the Yongxin station in the intertidal zone of the Taoyuan algal reef.",
       "ja": "桃園の藻礁の水中（永興）",
-      "ko": "타오위안 조초 수중 (永興)",
-      "fr": "Sous l’eau, récif algaire de Taoyuan (永興)",
-      "es": "Bajo el agua, arrecife de algas de Taoyuan (永興)"
+      "ko": "타오위안 조초 수중 (Yongxin)",
+      "fr": "Sous l’eau, récif algaire de Taoyuan (Yongxin)",
+      "es": "Bajo el agua, arrecife de algas de Taoyuan (Yongxin)"
     },
     "category": "nature",
     "tags": [
@@ -2709,9 +2709,9 @@
     "lng": 121.026,
     "locationPrecision": "exact",
     "recordedAt": "2018-05-26",
-    "recordedTime": "02:30",
+    "recordedTime": null,
     "author": "Tzu-Hao Lin、Colin K. C. Wen",
-    "license": "CC-BY",
+    "license": "CC-BY-4.0",
     "sourceName": "depositar",
     "sourceUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
     "authorUrl": "https://data.depositar.io/dataset/algae-reef-soundscape",
@@ -2832,8 +2832,8 @@
       "es": "Bosque de Sheding, Kenting"
     },
     "description": {
-      "zh-TW": "墾丁社頂的森林 (00:00)",
-      "en": "Forest at Sheding, Kenting (00:00)",
+      "zh-TW": "社頂自然公園的森林錄音，原檔從 00:00 開始錄。",
+      "en": "Forest recording at Sheding Nature Park; the original file starts at 00:00.",
       "ja": "墾丁・社頂の森 (00:00)",
       "ko": "컨딩 서딩의 숲 (00:00)",
       "fr": "Forêt de Sheding, Kenting (00:00)",
@@ -2851,7 +2851,7 @@
     "recordedAt": "2017-11-18",
     "recordedTime": "00:00",
     "author": "Yi-Jen Sun、Shih-Ching Yen、Tzu-Hao Lin",
-    "license": "CC-BY",
+    "license": "CC-BY-4.0",
     "sourceName": "depositar",
     "sourceUrl": "https://data.depositar.io/dataset/soundscape-ss",
     "authorUrl": "https://data.depositar.io/dataset/soundscape-ss",
@@ -2972,8 +2972,8 @@
       "es": "Bosque de Sheding, Kenting"
     },
     "description": {
-      "zh-TW": "墾丁社頂的森林 (05:30)",
-      "en": "Forest at Sheding, Kenting (05:30)",
+      "zh-TW": "社頂自然公園的森林錄音，原檔從 05:30 開始錄。",
+      "en": "Forest recording at Sheding Nature Park; the original file starts at 05:30.",
       "ja": "墾丁・社頂の森 (05:30)",
       "ko": "컨딩 서딩의 숲 (05:30)",
       "fr": "Forêt de Sheding, Kenting (05:30)",
@@ -2991,7 +2991,7 @@
     "recordedAt": "2017-11-18",
     "recordedTime": "05:30",
     "author": "Yi-Jen Sun、Shih-Ching Yen、Tzu-Hao Lin",
-    "license": "CC-BY",
+    "license": "CC-BY-4.0",
     "sourceName": "depositar",
     "sourceUrl": "https://data.depositar.io/dataset/soundscape-ss",
     "authorUrl": "https://data.depositar.io/dataset/soundscape-ss",
