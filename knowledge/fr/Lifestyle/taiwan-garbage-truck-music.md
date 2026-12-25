@@ -1,6 +1,6 @@
 ---
 title: "La culture des camions-poubelles à Taïwan : quand les chefs-d'œuvre classiques deviennent l'appel collectif d'une société civile"
-description: "De « Für Elise » de Beethoven à « A Maiden's Prayer » de Bathelée, les mélodies des camions-poubelles à Taïwan ne sont pas de simples signaux, mais une expérience sociale façonnant un taux de recyclage exceptionnel et une cohésion de voisinage unique."
+description: 'Le soir, aux premières notes de la « Lettre à Élise » de Beethoven ou de « La Prière d’une vierge » de Tekla Bądarzewska, les voisins sortent avec leurs déchets triés.'
 date: 2026-08-13
 category: 'Lifestyle'
 tags:
@@ -17,18 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-13
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-garbage-truck-xindong-street.webp'
+imageAlt: 'Camions de collecte des ordures et des matières recyclables rue Xindong à Taipei au crépuscule'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:DEPCT_Waste_Collection_Trucks_Collection_Garbage_in_Xindong_Street,_Taipei_20160829.jpg'
 readingTime: 18
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣垃圾車音樂.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:e82950e8af0a5626'
-sourceBodyHash: 'sha256:d4dad6fc21502d98'
-translatedAt: '2026-12-23T20:50:55+08:00'
+sourceCommitSha: '9b1c78ba36'
+sourceContentHash: 'sha256:2cf0e839f64a79e3'
+sourceBodyHash: 'sha256:ed8c90787b516ef4'
+translatedAt: '2026-12-25T12:09:37+08:00'
 ---
 
-> **Aperçu en 30 secondes :** Chaque soir, au crépuscule ou à la tombée de la nuit, dès que les notes de « Für Elise » de Beethoven ou de « A Maiden's Prayer » de Bathelée résonnent dans les ruelles, des millions de résidents taïwanais saisissent leurs sacs de déchets triés et se précipitent vers le coin de la rue. Cette politique du « zéro déchet au sol », qualifiée de phénomène par des médias internationaux tels que le _New York Times_ et _The Guardian_, transforme la musique classique en un signal de régulation collective pour la société civile. Elle soutient non seulement l'un des taux de recyclage les plus élevés au monde, mais a également tissé, de manière inattendue, une cohésion communautaire et un paysage humain uniques à Taïwan.
+> **Aperçu en 30 secondes :** Le soir, aux premières notes de la « Lettre à Élise » de Beethoven ou de « La Prière d’une vierge » de Tekla Bądarzewska, les voisins sortent avec leurs déchets triés. Taipei a acheté ses premiers camions-poubelles musicaux au Japon en 1967. Ils ont pris la route début 1968. Attendre le camion au coin de la rue est devenu un rendez-vous quotidien entre voisins.[^17]
 
-Si vous êtes un voyageur étranger visitant Taïwan pour la première fois, l'une de vos plus grandes confusions sera probablement de marcher dans les rues animées de Taipei sans trouver presque aucun poubelle publique[^8]. Pourtant, lorsque le soleil se couche et que l'obscurité s'installe, une mélodie de piano cristalline et familière s'élève soudainement des ruelles silencieuses : il s'agit de « Für Elise » (_Für Elise_) de Beethoven ou de « A Maiden's Prayer » (_A Maiden's Prayer_) de Bathelée[^2]. Accompagnés par la mélodie, les résidents qui étaient restés chez eux sortent en masse avec leurs sacs, tel un rendez-vous crépusculaire empreint d'une complicité tacite, se dirigeant rapidement vers ces boîtes métalliques mobiles peintes en jaune pâle[^6].
+Si vous êtes un voyageur étranger visitant Taïwan pour la première fois, l'une de vos plus grandes confusions sera probablement de marcher dans les rues animées de Taipei sans trouver presque aucun poubelle publique[^8]. Pourtant, lorsque le soleil se couche et que l'obscurité s'installe, une mélodie de piano cristalline et familière s'élève soudainement des ruelles silencieuses : il s'agit de « Für Elise » (_Für Elise_) de Beethoven ou de « A Maiden's Prayer » (_A Maiden's Prayer_) de Tekla Bądarzewska[^2]. Accompagnés par la mélodie, les résidents qui étaient restés chez eux sortent en masse avec leurs sacs, tel un rendez-vous crépusculaire empreint d'une complicité tacite, se dirigeant rapidement vers ces boîtes métalliques mobiles peintes en jaune pâle[^6].
 
 _À voir aussi : [Les camions-poubelles jaunes et les citoyens attendant le passage du camion à Taïwan](https://files.manuscdn.com/user_upload_by_module/session_file/310519663254471402/kmTtoWqytdZStPYP.jpg)_
 
@@ -38,9 +43,9 @@ Ce rituel, qui semble quotidien et presque magique, est précisément la politiq
 
 L'utilisation de musique par les camions-poubelles à Taïwan est le produit d'une coïncidence historique. Bien qu'elle soit devenue l'un des marqueurs culturels les plus reconnaissables de Taïwan, ses origines font l'objet de plusieurs versions dramatiques, reflétant les différentes interprétations de cette mémoire collective.
 
-### La théorie de l'ascendance allemande : un hasard mécanisé
+### Les premiers camions musicaux venaient du Japon
 
-La version la plus répandue remonte à la fin des années 1960. En 1968, afin de moderniser la collecte des déchets en passant des charrettes manuelles traditionnelles à une collecte mécanisée, Taïwan a acheté ses premiers camions-poubelles en Allemagne. Selon la légende, ces véhicules étaient équipés d'un système de boîte à musique servant d'avertissement lors des manœuvres de marche arrière[^2]. Pourquoi avoir choisi « A Maiden's Prayer », une pièce pour piano composée par la Polonaise Bathelée en 1856, pourtant populaire en Europe ? Les hypothèses pragmatiques suggèrent que c'était peut-être simplement parce que les droits d'auteur de ces puces musicales étaient peu coûteux à l'époque, et que la mélodie était claire et dotée d'une haute fréquence capable de percer le bruit des rues pour alerter les citoyens[^17].
+La musicologue Nancy Guy a établi qu’en 1967, Taipei avait financé son achat au Japon grâce à un prêt du Fonds de développement sino-américain. Les 21 camions sont entrés en service début 1968. Leur équipement, fourni par une entreprise d’Osaka, amplifiait le son d’une boîte à musique mécanique. Les sept airs du catalogue comprenaient la « Lettre à Élise » et « La Prière d’une vierge ». Les premiers camions jouaient ce dernier morceau. Les archives ne précisent pas si les autorités taïwanaises l’avaient demandé.[^17] Selon une autre version rapportée par Knews, un lot ultérieur serait venu d’Allemagne.[^4]
 
 ### La théorie du piano de la fille : l'inspiration d'un fonctionnaire
 
@@ -49,6 +54,9 @@ Une autre version est plus empreinte de la chaleur humaine typique de Taïwan. O
 ### Différences géographiques des paysages sonores
 
 Il est intéressant de noter une subtile différence géographique dans le choix des musiques entre le nord et le sud de Taïwan. Traditionnellement, le nord (comme Taipei ou New Taipei) utilise principalement « Für Elise », tandis que les régions du centre et du sud diffusent plus souvent « A Maiden's Prayer »[^2]. Ce décalage régional du paysage sonore (_soundscape_) est devenu pour de nombreux étudiants venus d'autres provinces ou travailleurs migrants à Taipei un souvenir sensoriel empreint de nostalgie.
+
+![Camion jaune du service municipal de collecte de Taichung près du jardin botanique en mai 2018](/article-images/lifestyle/taichung-garbage-truck-botanical-garden.webp)
+_Camion jaune du service municipal de collecte de Taichung près du jardin botanique en mai 2018. Photo: [Dquai / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garbage%5Ftruck%5Fnear%5FTaichung%5FBotanical%5FGarden%5F01.jpg), CC BY-SA 4.0_
 
 **La vérité est peut-être enfouie dans les poussières de l'histoire, mais cette caractéristique — « le pragmatisme enveloppé dans un récit romantique » — capture précisément l'essence de la culture taïwanaise.**
 
@@ -83,15 +91,15 @@ Pour beaucoup d'urbains, c'est peut-être le seul moment de la journée où ils 
 
 ## « Zéro déchet au sol » : le miracle du passage de l'île aux déchets au modèle écologique
 
-La politique du « zéro déchet au sol » de Taïwan est considérée par la communauté environnementale internationale comme une « politique de génie ». Son cœur consiste à supprimer toutes les poubelles publiques des rues et à exiger que les résidents remettent eux-mêmes leurs déchets au camion à des heures et des lieux fixes.
+Les habitants remettent leurs sacs directement aux éboueurs à heure et lieu fixes. Taipei a aménagé des points de collecte et retiré la plupart des corbeilles de rue.[^14][^20]
 
-Les résultats sont impressionnants. Selon le ministère de l'Environnement et diverses statistiques, Taïwan est passé avec succès du statut d'« île aux déchets » dans les années 1980 à celui d'élève modèle de l'écologie aujourd'hui[^1] :
+Les horaires fixes et les sacs officiels ont changé les habitudes des ménages.[^1]
 
-- **Réduction des déchets** : Dans les zones urbaines comme Taipei, le volume de déchets ménagers a diminué d'environ deux tiers après la mise en œuvre de la politique[^14].
-- **Taux de recyclage parmi les meilleurs mondiaux** : Le taux de recyclage de Taïwan se maintient stable entre **55 % et 60 %**, rivalisant avec des nations écologiques européennes comme l'Autriche ou l'Allemagne, et dépassant largement les États-Unis (environ 34 %), le Royaume-Uni (environ 39 %) et le Japon (environ 21 %)[^19].
+- **Réduction des déchets** En 2022, le directeur des services environnementaux de Taipei expliquait au Guardian que la quantité d’ordures ménagères avait diminué d’environ deux tiers dans la ville depuis l’introduction des sacs officiels.[^16]
+- **Recyclage** Selon le ministère de l’Environnement, le taux national de recyclage des déchets ordinaires atteignait 55,23 % à Taïwan en 2015. Il rapporte la masse de matières recyclables et de déchets de cuisine récupérés à la masse totale de déchets ordinaires produits.[^19]
 - **Propreté urbaine** : L'absence de poubelles sur les trottoirs a permis d'éviter efficacement les dépôts sauvages et les problèmes d'odeurs nauséabondes[^8].
 
-Contrairement au calendrier de tri extrêmement complexe du Japon (par exemple : déchets combustibles le mercredi, encombrants le deuxième jeudi), le « mode poursuite » de Taïwan est intuitif : on entend la musique, on court. De plus, couplée au système de « taxation des déchets au sac » (principe du pollueur-payeur), l'État utilise habilement les incitations économiques pour encourager la réduction et le tri[^13].
+Au Japon, le calendrier varie selon le type de déchet. À Taïwan, on court dès que la musique commence. Taipei et Nouveau Taipei facturent la collecte au sac pour encourager le tri et la réduction des déchets. En avril 2026, PTS rapportait que Taoyuan testait ce dispositif dans les administrations, les écoles et les marchés.[^13][^21]
 
 📝 **Note du commissaire :** Les Taïwanais disent souvent « je vais courir après le camion-poubelle », une expression très rare ailleurs. Aux États-Unis, on court après le camion de glace ; à Taïwan, nous courons après notre devoir de citoyen. Bien que l'un offre une douceur sucrée et l'autre une contrainte, l'élan de la course est étonnamment similaire.
 
@@ -151,7 +159,7 @@ Quand un voyageur étranger demande : « Pourquoi les camions-poubelles de Taïw
 
 [^12]: [Taïwan a mis des décennies pour échapper au statut d'« île aux déchets », les médias étrangers s'étonnent : le taux de recyclage est extrêmement élevé... Tout cela grâce à ces deux personnes ?](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Article de _今周刊_ (décembre 2022) résumant les versions sur l'origine des musiques.
 
-[^13]: [今周刊 : Taïwan a mis des décennies pour échapper au statut d'« île aux déchets »](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Analyse des moteurs politiques derrière le taux de recyclage de 55 %.
+[^13]: [Business Today · Taiwan (2022)](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Politique de gestion des déchets et recyclage à Taïwan.
 
 [^14]: [Étude sur l'évolution de la politique de traitement des déchets à Taipei](https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvNDUwMDAvNzY2MjQ5My9kNDViODkwZS0xMjg4LTQ3OTQtYTViYy0zMjIwMjk5YjA0Y2MucGRm&n=MTAwMDnoh7rljJfluILlnoPlnL7omZXnkIbmlL%2FnrZbmsr%2FpnankuYvmjqLoqI4ucGRm&icon=.pdf) — Documents officiels de la mairie de Taipei détaillant la trajectoire historique.
 
@@ -159,6 +167,10 @@ Quand un voyageur étranger demande : « Pourquoi les camions-poubelles de Taïw
 
 [^16]: [The Guardian: "Classical trash: how Taiwan's musical bin lorries transformed 'garbage island'"](https://www.theguardian.com/world/2022/dec/26/classical-trash-how-taiwan-musical-truck-transformed-garbage-island) — Reportage spécial sur la transformation écologique de Taïwan via les camions musicaux.
 
-[^17]: [Analyse sonore : Quelles versions de « A Maiden's Prayer » avez-vous entendues dans les camions ?](https://inintomusic.asia/garbage-truck-music/) — Analyse de l'évolution des versions musicales et de la mémoire auditive sociale.
+[^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Les premiers camions et leurs boîtes à musique mécaniques.
 
-[^19]: [Le taux de recyclage de Taïwan, proche de 60 %, est reconnu internationalement](https://csrone.com/news/2831) — Rapport de CSRone sur les performances de Taïwan par rapport à l'Autriche, l'Allemagne, les USA, le Royaume-Uni et le Japon.
+[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Taux national de recyclage et méthode de calcul.
+
+[^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Points de collecte et retrait des corbeilles à Taipei.
+
+[^21]: [PTS · 2026-04](https://news.pts.org.tw/article/805925) — Essai de la tarification au sac à Taoyuan en avril 2026.

@@ -1,6 +1,6 @@
 ---
 title: 'Văn hóa xe rác tại Đài Loan: Khi những bản nhạc kinh điển trở thành tiếng gọi tập thể của xã hội dân sự'
-description: 'Từ bản "Für Elise" của Beethoven đến "A Maiden''s Prayer" của Paderewski, giai điệu từ xe rác trên đường phố Đài Loan không chỉ là tín hiệu thu gom, mà còn là một cuộc thử nghiệm hành vi xã hội kéo dài nửa thế kỷ, tạo nên tỷ lệ tái chế cao hiếm thấy và sự gắn kết cộng đồng độc đáo.'
+description: 'Chiều tối, khi nghe “Für Elise” của Beethoven hoặc “A Maiden’s Prayer” của Tekla Bądarzewska, người dân mang rác đã phân loại ra góc phố.'
 date: 2026-08-13
 category: 'Lifestyle'
 tags:
@@ -17,18 +17,23 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-13
 lastHumanReview: false
+image: '/article-images/lifestyle/taipei-garbage-truck-xindong-street.webp'
+imageAlt: 'Xe rác và xe thu gom phế liệu trên đường Xindong ở Đài Bắc lúc chạng vạng'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:DEPCT_Waste_Collection_Trucks_Collection_Garbage_in_Xindong_Street,_Taipei_20160829.jpg'
 readingTime: 18
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣垃圾車音樂.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:e82950e8af0a5626'
-sourceBodyHash: 'sha256:d4dad6fc21502d98'
-translatedAt: '2026-12-24T22:18:12+08:00'
+sourceCommitSha: '9b1c78ba36'
+sourceContentHash: 'sha256:2cf0e839f64a79e3'
+sourceBodyHash: 'sha256:ed8c90787b516ef4'
+translatedAt: '2026-12-25T12:09:37+08:00'
 ---
 
-> **Tóm tắt trong 30 giây:** Mỗi buổi chiều tà hoặc khi màn đêm buông xuống, chỉ cần giai điệu "Für Elise" của Beethoven hay "A Maiden's Prayer" của Paderewski vang lên trong các ngõ nhỏ, hàng triệu cư dân trên khắp Đài Loan sẽ xách những túi rác đã phân loại kỹ lưỡng, nhanh chóng tiến về phía góc phố. Chính sách "rác không rơi vãi" (garbage not on the ground) — một hiện tượng được các phương tiện truyền thông quốc tế như _The New York Times_ và _The Guardian_ ca ngợi là kỳ quan — đã biến âm nhạc cổ điển thành tín hiệu điều tiết tập thể của xã hội dân sự. Điều này không chỉ duy trì tỷ lệ tái chế hàng đầu thế giới, mà còn vô tình đan xen nên sự gắn kết cộng đồng và phong vị nhân văn độc nhất vô nhị tại Đài Loan.
+> **Tóm tắt trong 30 giây:** Chiều tối, khi nghe “Für Elise” của Beethoven hoặc “A Maiden’s Prayer” của Tekla Bądarzewska, người dân mang rác đã phân loại ra góc phố. Năm 1967, Đài Bắc mua những xe rác phát nhạc đầu tiên từ Nhật Bản. Xe bắt đầu hoạt động vào đầu năm 1968. Chờ xe ở điểm thu gom trở thành dịp hàng xóm gặp nhau mỗi ngày.[^17]
 
-Nếu bạn là một du khách nước ngoài lần đầu đến thăm Đài Loan, một trong những điều gây bối rối nhất có lẽ là việc đi bộ trên những con phố náo nhiệt ở Đài Bắc mà hầu như không tìm thấy thùng rác công cộng[^8]. Tuy nhiên, khi hoàng hôn buông xuống và màn đêm dần buông, trong những con ngõ vốn dĩ yên tĩnh bỗng vang lên giai điệu piano trong trẻo và quen thuộc — đó là bản "Für Elise" (Für Elise) của Beethoven hoặc "A Maiden's Prayer" (A Maiden's Prayer) của Paderewski[^2]. Theo sau giai điệu đó, những cư dân vốn đang đóng cửa ở nhà lần lượt xách theo túi lớn túi nhỏ từ cửa nhà ùa ra, giống như một cuộc hẹn hò bí mật lúc hoàng hôn đầy ăn ý, nhanh chân tiến về phía chiếc thùng sắt di động sơn màu vàng nhạt[^6].
+Nếu bạn là một du khách nước ngoài lần đầu đến thăm Đài Loan, một trong những điều gây bối rối nhất có lẽ là việc đi bộ trên những con phố náo nhiệt ở Đài Bắc mà hầu như không tìm thấy thùng rác công cộng[^8]. Tuy nhiên, khi hoàng hôn buông xuống và màn đêm dần buông, trong những con ngõ vốn dĩ yên tĩnh bỗng vang lên giai điệu piano trong trẻo và quen thuộc — đó là bản "Für Elise" (Für Elise) của Beethoven hoặc "A Maiden's Prayer" (A Maiden's Prayer) của Tekla Bądarzewska[^2]. Theo sau giai điệu đó, những cư dân vốn đang đóng cửa ở nhà lần lượt xách theo túi lớn túi nhỏ từ cửa nhà ùa ra, giống như một cuộc hẹn hò bí mật lúc hoàng hôn đầy ăn ý, nhanh chân tiến về phía chiếc thùng sắt di động sơn màu vàng nhạt[^6].
 
 _Xem thêm: [Hình ảnh xe rác màu vàng thường thấy trên đường phố Đài Loan và người dân đang chờ đổ rác](https://files.manuscdn.com/user_upload_by_module/session_file/310519663254471402/kmTtoWqytdZStPYP.jpg)_
 
@@ -38,9 +43,9 @@ Nghi thức tưởng chừng như đời thường, thậm chí mang chút màu 
 
 Việc xe rác phát nhạc tại Đài Loan thực chất là sản phẩm của một sự trùng hợp lịch sử. Dù ngày nay đã trở thành một trong những biểu tượng văn hóa dễ nhận diện nhất của Đài Loan, nhưng nguồn gốc của nó lại lưu truyền nhiều phiên bản đầy kịch tính, phản ánh những cách giải thích khác nhau của xã hội Đài Loan về ký ức tập thể này.
 
-### Thuyết dòng máu Đức: Sự ngẫu nhiên của cơ giới hóa
+### Những xe rác phát nhạc đầu tiên đến từ Nhật Bản
 
-Cách giải thích phổ biến nhất có thể truy nguyên từ cuối thập niên 1960. Năm 1968, để nâng cấp việc thu gom rác từ xe đẩy tay truyền thống lên hệ thống cơ giới hóa hiện đại, Đài Loan đã mua lô xe rác đầu tiên từ Đức. Tương truyền rằng khi xuất xưởng, những chiếc xe này đã được trang bị sẵn hệ thống hộp nhạc để làm âm thanh cảnh báo khi lùi xe hoặc khi đang vận hành[^2]. Bản tiểu phẩm piano "A Maiden's Prayer" do nhà soạn nhạc người Ba Lan Paderewski sáng tác năm 1856 tuy phổ biến ở châu Âu, nhưng tại sao lại được chọn? Các giả thuyết mang tính thực dụng cho rằng, có thể chỉ đơn giản vì vào thời điểm đó, chi phí bản quyền của các loại chip âm nhạc này khá thấp, đồng thời giai điệu trong trẻo, có tần số cao giúp xuyên thấu tốt, cực kỳ phù hợp để nhắc nhở người dân chú ý giữa phố xá ồn ào[^17].
+Theo nhà nghiên cứu âm nhạc Nancy Guy, năm 1967 Đài Bắc vay vốn từ Quỹ Phát triển Trung–Mỹ để mua xe từ Nhật Bản. Đầu năm 1968, 21 xe bắt đầu hoạt động. Hệ thống âm thanh của một công ty ở Osaka khuếch đại tiếng hộp nhạc cơ học. Trong bảy bản nhạc tiêu chuẩn có “Für Elise” và “A Maiden’s Prayer”. Những xe đầu tiên phát “A Maiden’s Prayer”. Tài liệu hiện có không cho biết giới chức Đài Loan có yêu cầu chọn bản này hay không.[^17] Báo Knews còn dẫn một lời kể rằng một lô xe về sau được nhập từ Đức.[^4]
 
 ### Thuyết con gái luyện đàn: Sự sáng tạo của quan chức
 
@@ -49,6 +54,9 @@ Một phiên bản khác lại mang đậm tính nhân văn đặc trưng của 
 ### Sự khác biệt địa lý về âm nhạc vùng miền
 
 Điều thú vị là giữa miền Bắc và miền Nam Đài Loan có sự khác biệt tinh tế trong việc lựa chọn nhạc xe rác. Theo truyền thống, miền Bắc (như thành phố Đài Bắc, thành phố Tân Bắc...) thường dùng "Für Elise" làm giai điệu chính, trong khi khu vực miền Trung và miền Nam lại thường phát bản "A Maiden's Prayer" hơn[^2]. Sự khác biệt về cảnh quan âm thanh (soundscape) theo vùng miền này thậm chí đã trở thành ký ức cảm giác đầy hoài niệm đối với nhiều sinh viên từ tỉnh khác đến hoặc những người di cư làm việc tại Đài Bắc.
+
+![Xe rác màu vàng của Sở Bảo vệ môi trường thành phố Đài Trung làm việc cạnh Vườn thực vật Đài Trung tháng 5 năm 2018](/article-images/lifestyle/taichung-garbage-truck-botanical-garden.webp)
+_Xe rác màu vàng của Sở Bảo vệ môi trường thành phố Đài Trung làm việc cạnh Vườn thực vật Đài Trung tháng 5 năm 2018. Photo: [Dquai / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Garbage%5Ftruck%5Fnear%5FTaichung%5FBotanical%5FGarden%5F01.jpg), CC BY-SA 4.0_
 
 **Sự thật có lẽ đã ẩn khuất trong bụi mờ lịch sử, nhưng đặc tính "chủ nghĩa thực dụng được bao bọc trong những câu chuyện lãng mạn" này chính là thứ nắm bắt chính xác tinh túy của văn hóa Đài Loan.**
 
@@ -83,15 +91,15 @@ Trong khoảng thời gian ngắn ngủi từ 5 đến 10 phút chờ đợi xe 
 
 ## "Rác không rơi vãi": Kỳ tích từ đảo rác thành hình mẫu bảo vệ môi trường
 
-Chính sách "rác không rơi vãi" của Đài Loan được giới bảo vệ môi trường quốc tế coi là một "chính sách thiên tài". Cốt lõi của chính sách này là: dỡ bỏ tất cả các thùng rác công cộng trên đường phố, yêu cầu cư dân phải tự tay giao rác cho xe rác vào thời gian và địa điểm cố định.
+Người dân giao rác trực tiếp cho nhân viên thu gom vào giờ và tại địa điểm cố định. Đài Bắc lập các điểm thu gom và dỡ bỏ phần lớn thùng rác công cộng ven đường.[^14][^20]
 
-Hiệu quả của chính sách này vô cùng đáng kinh ngạc. Theo dữ liệu thống kê từ Bộ Môi trường thuộc Hành chính Viện và các nguồn liên quan, Đài Loan đã thành công chuyển mình từ một "đảo rác" vào những năm 1980 trở thành một học sinh ưu tú về môi trường như ngày nay[^1]:
+Lịch thu gom cố định và túi rác chuyên dụng đã thay đổi thói quen đổ rác của người dân.[^1]
 
-- **Giảm thiểu lượng rác**: Tại các khu vực đô thị như thành phố Đài Bắc, lượng rác thải sinh hoạt đã giảm đáng kể khoảng 2/3 sau khi thực hiện chính sách[^14].
-- **Tỷ lệ tái chế dẫn đầu thế giới**: Tỷ lệ tái chế tài nguyên của Đài Loan duy trì ổn định ở mức từ **55% đến 60%**, không chỉ sánh ngang với các cường quốc môi trường châu Âu như Áo, Đức, mà còn vượt xa Mỹ (khoảng 34%), Anh (khoảng 39%) và Nhật Bản (khoảng 21%)[^19].
+- **Giảm rác** Năm 2022, giám đốc cơ quan bảo vệ môi trường Đài Bắc cho The Guardian biết lượng rác sinh hoạt của các hộ trong thành phố đã giảm khoảng hai phần ba kể từ khi áp dụng túi rác chuyên dụng.[^16]
+- **Tái chế** Theo Bộ Môi trường, tỷ lệ tái chế chất thải thông thường trên toàn Đài Loan năm 2015 là 55,23%. Tỷ lệ này bằng tổng lượng vật liệu tái chế và rác nhà bếp thu hồi được chia cho tổng lượng chất thải thông thường phát sinh.[^19]
 - **Đường phố sạch đẹp**: Do không còn đặt rộng rãi các thùng rác bên lề đường, vấn đề vứt rác bừa bãi và mùi hôi thối đã được ngăn chặn hiệu quả[^8].
 
-So với lịch phân loại rác cực kỳ phức tạp của Nhật Bản (ví dụ: thứ Tư thu rác có thể đốt, thứ Năm tuần thứ hai thu rác thải lớn), "mô hình đuổi theo xe" của Đài Loan tương đối trực quan: nghe thấy nhạc là chạy thôi. Ngoài ra, kết hợp với chế độ "thu phí rác thải theo túi" (pay-as-you-throw), chính phủ đã khéo léo sử dụng các đòn bẩy kinh tế để hướng dẫn người dân thực hiện giảm thiểu và phân loại rác[^13].
+Ở Nhật Bản, mỗi loại rác có lịch thu gom riêng. Ở Đài Loan, cứ nghe nhạc là chạy ra. Đài Bắc và Tân Bắc thu phí theo túi để khuyến khích phân loại và giảm rác. Tháng 4 năm 2026, đài PTS đưa tin Đào Viên đang thử nghiệm cách thu phí này tại các cơ quan nhà nước, trường học và chợ.[^13][^21]
 
 📝 **Ghi chú của biên tập viên:** Người Đài Loan thường nói "Tôi đi đuổi theo xe rác đây", một ngữ cảnh rất hiếm thấy ở nước ngoài. Ở Mỹ, người ta đuổi theo xe kem; ở Đài Loan, chúng tôi đuổi theo nghĩa vụ công dân. Dù một bên mang lại sự ngọt ngào, một bên là sự vất vả, nhưng tâm thế chạy hết tốc lực đó lại giống nhau đến lạ kỳ.
 
@@ -151,7 +159,7 @@ Khi du khách nước ngoài hỏi: "Tại sao xe rác ở Đài Loan lại phá
 
 [^12]: [Đài Loan mất nhiều thập kỷ để thoát khỏi danh hiệu "đảo rác", truyền thông quốc tế kinh ngạc: Tỷ lệ tái chế cực cao... Bản nhạc thế giới trở thành nhạc xe rác đều nhờ 2 người này?](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Tạp chí Next Magazine tháng 12 năm 2022, tổng hợp các giả thuyết về nguồn gốc nhạc xe rác của Hứa Tử Thu, Đỗ Thông Minh và những người khác.
 
-[^13]: [Next Magazine: Đài Loan mất nhiều thập kỷ để thoát khỏi "đảo rác"](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Phân tích những người thúc đẩy chính sách và sự thực hành của công dân đằng sau tỷ lệ tái chế lên tới 55% của Đài Loan.
+[^13]: [Business Today · Taiwan (2022)](https://www.businesstoday.com.tw/article/category/183027/post/202212280066/) — Chính sách rác thải và tái chế tại Đài Loan.
 
 [^14]: [Thảo luận về sự phát triển của chính sách xử lý rác thải thành phố Đài Bắc](https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvNDUwMDAvNzY2MjQ5My9kNDViODkwZS0xMjg4LTQ3OTQtYTViYy0zMjIwMjk5YjA0Y2MucGRm&n=MTAwMDnoh7rljJfluILlnoPlnL7omZXnkIbmlL%2FnrZbmsr%2FpnankuYvmjqLoqI4ucGRm&icon=.pdf) — Tài liệu chính thức của chính quyền thành phố Đài Bắc ghi chép chi tiết quỹ đạo lịch sử thúc đẩy chính sách rác không rơi vãi.
 
@@ -159,6 +167,10 @@ Khi du khách nước ngoài hỏi: "Tại sao xe rác ở Đài Loan lại phá
 
 [^16]: [The Guardian: "Classical trash: how Taiwan's musical bin lorries transformed 'garbage island'"](https://www.theguardian.com/world/2022/dec/26/classical-trash-how-taiwan-musical-truck-transformed-garbage-island) — Bài báo chuyên đề của The Guardian về cách Đài Loan sử dụng xe rác âm nhạc để thực hiện bước chuyển mình ngoạn mục từ đảo rác thành hình mẫu môi trường.
 
-[^17]: [Âm thanh có chuyện: Bạn đã nghe qua những phiên bản nào của nhạc xe rác 〈A Maiden's Prayer〉?](https://inintomusic.asia/garbage-truck-music/) — Phân tích sâu về sự tiến hóa các phiên bản âm nhạc và ký ức thính giác xã hội của nhạc xe rác Đài Loan.
+[^17]: [Nancy Guy · Taiwan Insight](https://taiwaninsight.org/from-musical-garbage-trucks-to-garbage-consciousness-in-taiwan/) — Những xe đầu tiên và hộp nhạc cơ học.
 
-[^19]: [Tỷ lệ tái chế gần 60% của Đài Loan được quốc tế công nhận](https://csrone.com/news/2831) — Báo cáo của CSRone cho biết tỷ lệ tái chế của Đài Loan đạt 55%~60%, đứng trong nhóm dẫn đầu thế giới cùng với Áo, Đức và vượt xa Mỹ, Anh, Nhật, Hàn.
+[^19]: [Taiwan · Ministry of Environment (2015)](https://smmdb.moenv.gov.tw/CirculationCloud/indicators/recycling/general) — Tỷ lệ tái chế toàn quốc và cách tính.
+
+[^20]: [The New York Times · bdnews24](https://bdnews24.com/world/when-you-hear-beethoven-its-time-to-take-out-the-trash-and-mingle) — Điểm thu gom và việc dỡ bỏ thùng rác ở Đài Bắc.
+
+[^21]: [PTS · 2026-04](https://news.pts.org.tw/article/805925) — Thử nghiệm thu phí theo túi ở Đào Viên tháng 4 năm 2026.
