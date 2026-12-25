@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T21:42:49+08:00",
-    "zhCommitHead": "912a69acf6",
+    "lastUpdated": "2026-12-25T22:02:08+08:00",
+    "zhCommitHead": "24aedfbfb5",
     "totalZh": 1523,
     "activeLanguages": [
       "en",
@@ -52,64 +52,64 @@
       },
       "fr": {
         "total_zh": 1523,
-        "fresh": 1017,
-        "stale": 268,
+        "fresh": 1016,
+        "stale": 269,
         "metadata_stale": 31,
         "missing": 207,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1523,
-        "fresh": 1014,
-        "stale": 276,
+        "fresh": 1013,
+        "stale": 277,
         "metadata_stale": 25,
         "missing": 208,
         "orphan": 0
       },
       "id": {
         "total_zh": 1523,
-        "fresh": 998,
-        "stale": 280,
+        "fresh": 997,
+        "stale": 281,
         "metadata_stale": 38,
         "missing": 207,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1523,
-        "fresh": 1018,
-        "stale": 271,
+        "fresh": 1017,
+        "stale": 272,
         "metadata_stale": 27,
         "missing": 207,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1523,
-        "fresh": 993,
-        "stale": 292,
+        "fresh": 992,
+        "stale": 293,
         "metadata_stale": 33,
         "missing": 205,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1523,
-        "fresh": 1007,
-        "stale": 281,
+        "fresh": 1006,
+        "stale": 282,
         "metadata_stale": 29,
         "missing": 206,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1523,
-        "fresh": 1028,
-        "stale": 264,
+        "fresh": 1027,
+        "stale": 265,
         "metadata_stale": 28,
         "missing": 203,
         "orphan": 0
       },
       "de": {
         "total_zh": 1523,
-        "fresh": 976,
-        "stale": 281,
+        "fresh": 975,
+        "stale": 282,
         "metadata_stale": 60,
         "missing": 206,
         "orphan": 0
@@ -14777,19 +14777,19 @@
         "es": {
           "path": "es/Economy/united-microelectronics-corporation.md",
           "translatedFrom": "Economy/台灣企業：聯華電子.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:14c78e1ccf0bf096",
-          "sourceBodyHash": "sha256:f3ad39fefc5166a6",
-          "translatedAt": "2026-12-16T08:58:10.155686+00:00",
+          "sourceCommitSha": "8867563d08",
+          "sourceContentHash": "sha256:46348e12d803877a",
+          "sourceBodyHash": "sha256:ec2f817482238c1f",
+          "translatedAt": "2026-12-25T13:53:38.740051+00:00",
           "translationLastCommit": "4caa9035",
           "translationLastModified": "2026-12-16T17:53:01+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 14719,
+          "footnoteDefs": 49,
+          "bytes": 47598,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Economy/united-microelectronics-corporation.md",
@@ -16010,21 +16010,19 @@
         "en": {
           "path": "en/Economy/top-50-companies-taiwan.md",
           "translatedFrom": "Economy/台灣前50大企業.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:b21ff410091f29bf",
-          "sourceBodyHash": "sha256:eaa4c51c74a2903f",
-          "translatedAt": "2026-11-18T19:52:46.663101+00:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:4def8bcd64aa70f8",
+          "sourceBodyHash": "sha256:99c33f5484aedc06",
+          "translatedAt": "2026-12-25T13:43:40.045360+00:00",
           "translationLastCommit": "9299fd89",
           "translationLastModified": "2026-11-19T03:58:07+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 41130,
+          "bytes": 41188,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/top-50-companies-taiwan.md",
@@ -16048,21 +16046,19 @@
         "ko": {
           "path": "ko/Economy/top-50-companies-taiwan.md",
           "translatedFrom": "Economy/台灣前50大企業.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:b21ff410091f29bf",
-          "sourceBodyHash": "sha256:eaa4c51c74a2903f",
-          "translatedAt": "2026-11-18T19:53:58.683825+00:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:4def8bcd64aa70f8",
+          "sourceBodyHash": "sha256:99c33f5484aedc06",
+          "translatedAt": "2026-12-25T13:53:14.344563+00:00",
           "translationLastCommit": "0ce3c830",
           "translationLastModified": "2026-11-19T04:26:51+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 40755,
+          "bytes": 40767,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/top-50-companies-taiwan.md",
@@ -16204,8 +16200,8 @@
           "sourceContentHash": "sha256:4def8bcd64aa70f8",
           "sourceBodyHash": "sha256:99c33f5484aedc06",
           "translatedAt": "2026-12-25T13:32:02.503928+00:00",
-          "translationLastCommit": "15650027",
-          "translationLastModified": "2026-11-19T04:17:57+08:00",
+          "translationLastCommit": "44b9b8b3",
+          "translationLastModified": "2026-12-25T21:42:49+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 54392,
@@ -36375,19 +36371,19 @@
         "ja": {
           "path": "ja/Technology/taiwan-gaming-industry.md",
           "translatedFrom": "Technology/台灣遊戲產業與數位娛樂.md",
-          "sourceCommitSha": "b3d91b836c",
-          "sourceContentHash": "sha256:d2d08f4f883aa3cc",
-          "sourceBodyHash": "sha256:6159201bd426eed7",
-          "translatedAt": "2026-12-04T21:19:07.502931+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:a8e6a21132897072",
+          "sourceBodyHash": "sha256:86c0dba6aefbe551",
+          "translatedAt": "2026-12-25T13:44:05.266928+00:00",
           "translationLastCommit": "3cfb5fd1",
           "translationLastModified": "2026-12-05T05:22:07+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 14002,
+          "footnoteDefs": 44,
+          "bytes": 46645,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/taiwan-gaming-industry.md",
@@ -41322,8 +41318,8 @@
           "sourceContentHash": "sha256:ae4e277295861a7b",
           "sourceBodyHash": "sha256:89fd144ceb361557",
           "translatedAt": "2026-12-25T13:02:04.273619+00:00",
-          "translationLastCommit": "1b31110b",
-          "translationLastModified": "2026-12-14T16:41:07+08:00",
+          "translationLastCommit": "44b9b8b3",
+          "translationLastModified": "2026-12-25T21:42:49+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 70500,
@@ -170694,8 +170690,8 @@
           "sourceContentHash": "sha256:3db99fea118172a5",
           "sourceBodyHash": "sha256:ebefc3407e33fb28",
           "translatedAt": "2026-12-25T11:57:51.932077+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "44b9b8b3",
+          "translationLastModified": "2026-12-25T21:42:49+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 63690,
@@ -186377,10 +186373,10 @@
     },
     "People/囧星人.md": {
       "zh": {
-        "lastCommit": "c0d869b9",
-        "lastModified": "2026-08-20T08:59:22+08:00",
-        "contentHash": "sha256:0ad1f7aa5a2a3359",
-        "bodyHash": "sha256:657949e86efaa762"
+        "lastCommit": "6ffb1b8c",
+        "lastModified": "2026-12-25T18:27:44+08:00",
+        "contentHash": "sha256:6afab9a6f56a1d21",
+        "bodyHash": "sha256:af483554ae326e4c"
       },
       "translations": {
         "en": {
@@ -186397,8 +186393,8 @@
           "bytes": 24222,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "ja": {
           "path": "ja/People/jiong-xing-ren.md",
@@ -186414,8 +186410,8 @@
           "bytes": 26435,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "ko": {
           "path": "ko/People/jiong-xing-ren.md",
@@ -186431,8 +186427,8 @@
           "bytes": 26817,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "es": {
           "path": "es/People/jiong-xing-ren.md",
@@ -186448,8 +186444,8 @@
           "bytes": 27819,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "fr": {
           "path": "fr/People/jiong-xing-ren.md",
@@ -186465,8 +186461,8 @@
           "bytes": 27864,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "vi": {
           "path": "vi/People/jiong-xing-ren.md",
@@ -186482,8 +186478,8 @@
           "bytes": 30171,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "id": {
           "path": "id/People/jiong-xing-ren.md",
@@ -186499,8 +186495,8 @@
           "bytes": 25747,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "pt": {
           "path": "pt/People/jiong-xing-ren.md",
@@ -186516,8 +186512,8 @@
           "bytes": 24658,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "hi": {
           "path": "hi/People/jiong-xing-ren.md",
@@ -186533,8 +186529,8 @@
           "bytes": 54521,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "ar": {
           "path": "ar/People/jiong-xing-ren.md",
@@ -186550,8 +186546,8 @@
           "bytes": 32425,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "ru": {
           "path": "ru/People/jiong-xing-ren.md",
@@ -186567,8 +186563,8 @@
           "bytes": 40181,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         },
         "de": {
           "path": "de/People/jiong-xing-ren.md",
@@ -186584,8 +186580,8 @@
           "bytes": 25185,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→10)"
         }
       }
     },
