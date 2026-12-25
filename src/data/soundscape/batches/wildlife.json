@@ -35,7 +35,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/114663153",
-    "changes": "全長保留；音量提高 16.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 16.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 16.3 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/諸羅樹蛙"]
   },
@@ -54,7 +57,10 @@
     "category": "nature",
     "tags": ["蛙", "特有種"],
     "county": "嘉義縣",
-    "place": "阿里山鄉頂湖",
+    "place": {
+      "zh-TW": "阿里山鄉頂湖",
+      "en": "Dinghu, Alishan Township"
+    },
     "lat": 23.49,
     "lng": 120.72,
     "locationPrecision": "approx",
@@ -74,7 +80,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/226402959",
-    "changes": "全長保留；音量降低 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 1.4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/特有種"]
   },
@@ -114,7 +123,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/149462870",
-    "changes": "全長保留；音量提高 22.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 22.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 22.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -154,7 +166,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/188649484",
-    "changes": "全長保留；音量提高 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 14.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -173,7 +188,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "彰化縣",
-    "place": "彰化市卦山里",
+    "place": {
+      "zh-TW": "彰化市卦山里",
+      "en": "Guashan Village, Changhua City"
+    },
     "lat": 24.08,
     "lng": 120.55,
     "locationPrecision": "approx",
@@ -193,7 +211,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/164119679",
-    "changes": "全長保留；音量提高 7.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 7.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 7.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -212,7 +233,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "花蓮縣",
-    "place": "玉里鎮春日里",
+    "place": {
+      "zh-TW": "玉里鎮春日里",
+      "en": "Chunri Village, Yuli Township"
+    },
     "lat": 23.4504,
     "lng": 121.4004,
     "locationPrecision": "exact",
@@ -233,7 +257,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/152128369",
-    "changes": "取原錄音第 0.4–32.3 秒；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0.4–32.3 秒；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0.4–32.3 of the original recording; volume raised 7.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -252,7 +279,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "嘉義市",
-    "place": "東區",
+    "place": {
+      "zh-TW": "東區",
+      "en": "East District"
+    },
     "lat": 23.4718,
     "lng": 120.4873,
     "locationPrecision": "exact",
@@ -272,7 +302,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/155714693",
-    "changes": "全長保留；音量降低 4.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 4.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 4.3 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -291,7 +324,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "南投縣",
-    "place": "草屯鎮中原里",
+    "place": {
+      "zh-TW": "草屯鎮中原里",
+      "en": "Zhongyuan Village, Caotun Township"
+    },
     "lat": 23.9869,
     "lng": 120.7153,
     "locationPrecision": "exact",
@@ -312,7 +348,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/151720806",
-    "changes": "取原錄音第 0.4–16.0 秒；音量提高 18.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0.4–16.0 秒；音量提高 18.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0.4–16.0 of the original recording; volume raised 18.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -331,7 +370,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "南投縣",
-    "place": "集集鎮，生物多樣性研究所",
+    "place": {
+      "zh-TW": "集集鎮，生物多樣性研究所",
+      "en": "Biodiversity Research Institute, Jiji Township"
+    },
     "lat": 23.8282,
     "lng": 120.8014,
     "locationPrecision": "exact",
@@ -351,7 +393,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/12446449",
-    "changes": "取原錄音第 0–41.5 秒；音量提高 6.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–41.5 秒；音量提高 6.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–41.5 of the original recording; volume raised 6.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -370,7 +415,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "花蓮縣",
-    "place": "壽豐鄉，東華大學",
+    "place": {
+      "zh-TW": "壽豐鄉，東華大學",
+      "en": "Dong Hwa University, Shoufeng Township"
+    },
     "lat": 23.9003,
     "lng": 121.5414,
     "locationPrecision": "exact",
@@ -391,7 +439,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/154679716",
-    "changes": "全長保留；音量降低 5.8 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 5.8 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 5.8 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -410,7 +461,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "花蓮縣",
-    "place": "鳳林鎮森榮里",
+    "place": {
+      "zh-TW": "鳳林鎮森榮里",
+      "en": "Senrong Village, Fenglin Township"
+    },
     "lat": 23.7176,
     "lng": 121.3976,
     "locationPrecision": "exact",
@@ -430,7 +484,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/71614594",
-    "changes": "全長保留；音量提高 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 5.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -449,7 +506,10 @@
     "category": "nature",
     "tags": ["蛙"],
     "county": "臺北市",
-    "place": "大安森林公園",
+    "place": {
+      "zh-TW": "大安森林公園",
+      "en": "Daan Forest Park"
+    },
     "lat": 25.031,
     "lng": 121.5351,
     "locationPrecision": "exact",
@@ -470,7 +530,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/151299772",
-    "changes": "全長保留；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 7.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -510,7 +573,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/272417643",
-    "changes": "全長保留；音量提高 18.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 18.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 18.4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -529,7 +595,10 @@
     "category": "nature",
     "tags": ["蛙", "特有種"],
     "county": "南投縣",
-    "place": "鹿谷鄉",
+    "place": {
+      "zh-TW": "鹿谷鄉",
+      "en": "Lugu Township"
+    },
     "lat": 23.726,
     "lng": 120.7942,
     "locationPrecision": "exact",
@@ -549,7 +618,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/257886883",
-    "changes": "全長保留；音量提高 7.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 7.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 7.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -568,7 +640,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "臺中市",
-    "place": "清水區高北番仔寮保安林",
+    "place": {
+      "zh-TW": "清水區高北番仔寮保安林",
+      "en": "Gaobei Fanziliao protection forest, Qingshui District"
+    },
     "lat": 24.3235,
     "lng": 120.5553,
     "locationPrecision": "exact",
@@ -589,7 +664,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/388246285",
-    "changes": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 11.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -608,7 +686,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "臺中市",
-    "place": "霧峰區坑口里",
+    "place": {
+      "zh-TW": "霧峰區坑口里",
+      "en": "Kengkou Village, Wufeng District"
+    },
     "lat": 24.0445,
     "lng": 120.708,
     "locationPrecision": "exact",
@@ -629,7 +710,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/166532764",
-    "changes": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 17.1 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Music/台灣聲音地景"]
   },
@@ -648,7 +732,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "南投縣",
-    "place": "慈恩塔步道",
+    "place": {
+      "zh-TW": "慈恩塔步道",
+      "en": "Ci'en Pagoda trail"
+    },
     "lat": 23.84,
     "lng": 120.92,
     "locationPrecision": "approx",
@@ -669,7 +756,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/377958338",
-    "changes": "取原錄音第 0–19.0 秒；音量降低 3.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–19.0 秒；音量降低 3.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–19.0 of the original recording; volume lowered 3.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -688,7 +778,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "南投縣",
-    "place": "信義鄉，玉山國家公園",
+    "place": {
+      "zh-TW": "信義鄉，玉山國家公園",
+      "en": "Yushan National Park, Xinyi Township"
+    },
     "lat": 23.52,
     "lng": 120.913,
     "locationPrecision": "exact",
@@ -709,7 +802,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/242235718",
-    "changes": "取原錄音第 0–14.5 秒；音量提高 12.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–14.5 秒；音量提高 12.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–14.5 of the original recording; volume raised 12.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -728,7 +824,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "花蓮縣",
-    "place": "壽豐鄉，東華大學",
+    "place": {
+      "zh-TW": "壽豐鄉，東華大學",
+      "en": "Dong Hwa University, Shoufeng Township"
+    },
     "lat": 23.8962,
     "lng": 121.5339,
     "locationPrecision": "exact",
@@ -749,7 +848,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/122437271",
-    "changes": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 17.1 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Music/台灣聲音地景"]
   },
@@ -768,7 +870,10 @@
     "category": "nature",
     "tags": ["蟬", "特有種"],
     "county": "南投縣",
-    "place": "信義鄉石山服務區",
+    "place": {
+      "zh-TW": "信義鄉石山服務區",
+      "en": "Shishan service area, Xinyi Township"
+    },
     "lat": 23.48,
     "lng": 120.87,
     "locationPrecision": "approx",
@@ -789,7 +894,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/350529696",
-    "changes": "取原錄音第 0–8.6 秒；音量降低 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–8.6 秒；音量降低 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–8.6 of the original recording; volume lowered 14.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -808,7 +916,10 @@
     "category": "nature",
     "tags": ["蟬", "特有種"],
     "county": "臺北市",
-    "place": "陽明山",
+    "place": {
+      "zh-TW": "陽明山",
+      "en": "Yangmingshan"
+    },
     "lat": 25.1587,
     "lng": 121.5647,
     "locationPrecision": "exact",
@@ -829,7 +940,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/223136291",
-    "changes": "取原錄音第 5–50.0 秒；濾掉 400 Hz 以下的風聲；音量提高 5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 5–50.0 秒；濾掉 400 Hz 以下的風聲；音量提高 5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 5–50.0 of the original recording; wind noise below 400 Hz filtered out; volume raised 5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -848,7 +962,10 @@
     "category": "nature",
     "tags": ["蟋蟀"],
     "county": "臺南市",
-    "place": "東區巴克禮紀念公園",
+    "place": {
+      "zh-TW": "東區巴克禮紀念公園",
+      "en": "Barclay Memorial Park, East District"
+    },
     "lat": 22.97,
     "lng": 120.22,
     "locationPrecision": "approx",
@@ -869,7 +986,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/399175856",
-    "changes": "全長保留；音量降低 4.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 4.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 4.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -888,7 +1008,10 @@
     "category": "nature",
     "tags": ["蟋蟀"],
     "county": "花蓮縣",
-    "place": "壽豐鄉志學村",
+    "place": {
+      "zh-TW": "壽豐鄉志學村",
+      "en": "Zhixue Village, Shoufeng Township"
+    },
     "lat": 23.9,
     "lng": 121.55,
     "locationPrecision": "approx",
@@ -909,7 +1032,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/62308223",
-    "changes": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 24 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -928,7 +1054,10 @@
     "category": "nature",
     "tags": ["螽斯"],
     "county": "新北市",
-    "place": "烏來區福山",
+    "place": {
+      "zh-TW": "烏來區福山",
+      "en": "Fushan, Wulai District"
+    },
     "lat": 24.76,
     "lng": 121.58,
     "locationPrecision": "approx",
@@ -949,7 +1078,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/180109116",
-    "changes": "全長保留；音量降低 11.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 11.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 11.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -968,7 +1100,10 @@
     "category": "nature",
     "tags": ["蟬"],
     "county": "屏東縣",
-    "place": "滿州鄉",
+    "place": {
+      "zh-TW": "滿州鄉",
+      "en": "Manzhou Township"
+    },
     "lat": 22.0844,
     "lng": 120.8353,
     "locationPrecision": "exact",
@@ -989,7 +1124,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/284979602",
-    "changes": "取原錄音第 1–19.6 秒；濾掉 2000 Hz 以下的低頻雜音；音量提高 11.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 1–19.6 秒；濾掉 2000 Hz 以下的低頻雜音；音量提高 11.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 1–19.6 of the original recording; low-frequency noise below 2000 Hz filtered out; volume raised 11.3 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1008,7 +1146,10 @@
     "category": "nature",
     "tags": ["哺乳類"],
     "county": "臺中市",
-    "place": "東勢區",
+    "place": {
+      "zh-TW": "東勢區",
+      "en": "Dongshi District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1028,7 +1169,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dongshi_Taiwan_Muntjac.oga",
-    "changes": "取原錄音第 10–55.0 秒；音量提高 14.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 10–55.0 秒；音量提高 14.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 10–55.0 of the original recording; volume raised 14.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Music/台灣聲音地景"]
   },
@@ -1047,7 +1191,10 @@
     "category": "nature",
     "tags": ["哺乳類"],
     "county": "新竹縣",
-    "place": "尖石鄉",
+    "place": {
+      "zh-TW": "尖石鄉",
+      "en": "Jianshi Township"
+    },
     "lat": 24.6883,
     "lng": 121.3029,
     "locationPrecision": "exact",
@@ -1067,7 +1214,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/138223970",
-    "changes": "取原錄音第 3.6–29.1 秒；音量提高 20.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 3.6–29.1 秒；音量提高 20.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 3.6–29.1 of the original recording; volume raised 20.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1086,7 +1236,10 @@
     "category": "nature",
     "tags": ["哺乳類", "特有種"],
     "county": "嘉義縣",
-    "place": "玉山國家公園一帶",
+    "place": {
+      "zh-TW": "玉山國家公園一帶",
+      "en": "Around Yushan National Park"
+    },
     "lat": 23.47,
     "lng": 120.94,
     "locationPrecision": "approx",
@@ -1107,7 +1260,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/16130751",
-    "changes": "取原錄音第 3.2–25.5 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 3.2–25.5 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 3.2–25.5 of the original recording; volume raised 24 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/台灣獼猴"]
   },
@@ -1126,7 +1282,10 @@
     "category": "nature",
     "tags": ["哺乳類"],
     "county": "嘉義市",
-    "place": "東區，蘭潭一帶",
+    "place": {
+      "zh-TW": "東區，蘭潭一帶",
+      "en": "Around Lantan, East District"
+    },
     "lat": 23.468,
     "lng": 120.4828,
     "locationPrecision": "exact",
@@ -1147,7 +1306,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/188233515",
-    "changes": "全長保留；音量降低 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 5.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1186,7 +1348,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/45546408",
-    "changes": "取原錄音第 3–26.0 秒；濾掉 3000 Hz 以下的低頻雜音；音量提高 0.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 3–26.0 秒；濾掉 3000 Hz 以下的低頻雜音；音量提高 0.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 3–26.0 of the original recording; low-frequency noise below 3000 Hz filtered out; volume raised 0.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1225,7 +1390,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/83733657",
-    "changes": "全長保留；音量降低 3.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量降低 3.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume lowered 3.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1265,7 +1433,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/42376166",
-    "changes": "取原錄音第 0–8.1 秒；音量提高 9.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–8.1 秒；音量提高 9.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–8.1 of the original recording; volume raised 9.4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/黃喉貂"]
   },
@@ -1305,7 +1476,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/193679309",
-    "changes": "取原錄音第 0–29.5 秒；音量提高 16 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–29.5 秒；音量提高 16 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–29.5 of the original recording; volume raised 16 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1324,7 +1498,10 @@
     "category": "nature",
     "tags": ["哺乳類"],
     "county": "臺南市",
-    "place": "南區，臺南市立體育公園",
+    "place": {
+      "zh-TW": "南區，臺南市立體育公園",
+      "en": "Tainan Municipal Sports Park, South District"
+    },
     "lat": 22.9773,
     "lng": 120.2107,
     "locationPrecision": "exact",
@@ -1344,7 +1521,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/339759564",
-    "changes": "全長保留；音量提高 8.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 8.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 8.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1363,7 +1543,10 @@
     "category": "nature",
     "tags": ["爬蟲類"],
     "county": "臺南市",
-    "place": "東區",
+    "place": {
+      "zh-TW": "東區",
+      "en": "East District"
+    },
     "lat": 22.97,
     "lng": 120.22,
     "locationPrecision": "approx",
@@ -1384,7 +1567,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/368866144",
-    "changes": "全長保留；音量提高 23.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 23.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 23.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1403,7 +1589,10 @@
     "category": "nature",
     "tags": ["鳥", "特有種"],
     "county": "嘉義縣",
-    "place": "梅山鄉瑞里",
+    "place": {
+      "zh-TW": "梅山鄉瑞里",
+      "en": "Ruili, Meishan Township"
+    },
     "lat": 23.5389,
     "lng": 120.665,
     "locationPrecision": "exact",
@@ -1424,9 +1613,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/111045389",
-    "changes": "全長保留；音量提高 17.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 17.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 17.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
-    "articles": []
+    "articles": ["Nature/台灣鳥類窗殺議題"]
   },
   {
     "id": "wildlife-taiwan-blue-magpie",
@@ -1464,7 +1656,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/192453723",
-    "changes": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 24 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/台灣藍鵲"]
   },
@@ -1483,7 +1678,10 @@
     "category": "nature",
     "tags": ["鳥"],
     "county": "雲林縣",
-    "place": "林內鄉湖本村",
+    "place": {
+      "zh-TW": "林內鄉湖本村",
+      "en": "Huben Village, Linnei Township"
+    },
     "lat": 23.7266,
     "lng": 120.6212,
     "locationPrecision": "exact",
@@ -1503,7 +1701,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/113399678",
-    "changes": "全長保留；音量提高 12.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 12.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 12.9 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/臺灣夜鷹"]
   },
@@ -1543,7 +1744,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/24300802",
-    "changes": "全長保留；音量提高 18.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 18.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 18.3 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1582,7 +1786,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/339711933",
-    "changes": "取原錄音第 0–45.0 秒；音量提高 1.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–45.0 秒；音量提高 1.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–45.0 of the original recording; volume raised 1.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1601,7 +1808,10 @@
     "category": "nature",
     "tags": ["鳥"],
     "county": "花蓮縣",
-    "place": "花蓮市",
+    "place": {
+      "zh-TW": "花蓮市",
+      "en": "Hualien City"
+    },
     "lat": 23.98,
     "lng": 121.6,
     "locationPrecision": "approx",
@@ -1622,7 +1832,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/193677967",
-    "changes": "取原錄音第 0–16.2 秒；音量提高 19.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–16.2 秒；音量提高 19.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–16.2 of the original recording; volume raised 19.2 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/黑冠麻鷺"]
   },
@@ -1662,7 +1875,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/151453797",
-    "changes": "取原錄音第 0.4–10.3 秒；音量提高 21.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0.4–10.3 秒；音量提高 21.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0.4–10.3 of the original recording; volume raised 21.5 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1702,7 +1918,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/111159865",
-    "changes": "全長保留；音量提高 16.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 16.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 16.6 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1742,7 +1961,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/236249595",
-    "changes": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 11.7 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1782,9 +2004,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/80508946",
-    "changes": "全長保留；音量提高 14.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "全長保留；音量提高 14.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Full length kept; volume raised 14.1 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
-    "articles": []
+    "articles": ["Nature/特有種"]
   },
   {
     "id": "wildlife-brown-eared-bulbul",
@@ -1801,7 +2026,10 @@
     "category": "nature",
     "tags": ["鳥"],
     "county": "臺東縣",
-    "place": "蘭嶼鄉",
+    "place": {
+      "zh-TW": "蘭嶼鄉",
+      "en": "Lanyu Township"
+    },
     "lat": 22.02,
     "lng": 121.5614,
     "locationPrecision": "exact",
@@ -1821,7 +2049,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/414078974",
-    "changes": "取原錄音第 2–45.0 秒；音量提高 4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 2–45.0 秒；音量提高 4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 2–45.0 of the original recording; volume raised 4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/蘭嶼生態系"]
   },
@@ -1860,7 +2091,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "iNaturalist",
     "sourceUrl": "https://www.inaturalist.org/observations/187868443",
-    "changes": "取原錄音第 1.7–14.8 秒；音量提高 8.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 1.7–14.8 秒；音量提高 8.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 1.7–14.8 of the original recording; volume raised 8.4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/福爾摩沙鳥類學"]
   },
@@ -1879,7 +2113,10 @@
     "category": "nature",
     "tags": ["鳥", "特有種"],
     "county": "新北市",
-    "place": "深坑區",
+    "place": {
+      "zh-TW": "深坑區",
+      "en": "Shenkeng District"
+    },
     "lat": 25.0202,
     "lng": 121.6308,
     "locationPrecision": "exact",
@@ -1899,7 +2136,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "xeno-canto",
     "sourceUrl": "https://xeno-canto.org/995388",
-    "changes": "取原錄音第 1.5–18.5 秒；音量提高 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 1.5–18.5 秒；音量提高 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 1.5–18.5 of the original recording; volume raised 1.4 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1939,7 +2179,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "xeno-canto",
     "sourceUrl": "https://xeno-canto.org/178198",
-    "changes": "取原錄音第 0–45.0 秒；音量降低 1.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 0–45.0 秒；音量降低 1.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 0–45.0 of the original recording; volume lowered 1.2 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1958,7 +2201,10 @@
     "category": "nature",
     "tags": ["鳥"],
     "county": "臺中市",
-    "place": "南區",
+    "place": {
+      "zh-TW": "南區",
+      "en": "South District"
+    },
     "lat": 24.1232,
     "lng": 120.6808,
     "locationPrecision": "exact",
@@ -1979,8 +2225,11 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "xeno-canto",
     "sourceUrl": "https://xeno-canto.org/948614",
-    "changes": "取原錄音第 10–55.0 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "changes": {
+      "zh-TW": "取原錄音第 10–55.0 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+      "en": "Seconds 10–55.0 of the original recording; volume raised 24 dB; fades at both ends; converted to mono MP3 at 96 kbps and embedded metadata removed."
+    },
     "verifiedAt": "2026-12-25",
-    "articles": []
+    "articles": ["Nature/台灣鳥類窗殺議題"]
   }
 ]

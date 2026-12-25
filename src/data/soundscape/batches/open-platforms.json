@@ -14,7 +14,10 @@
     "category": "urban",
     "tags": ["市場", "早晨"],
     "county": "臺東縣",
-    "place": "臺東市中央市場",
+    "place": {
+      "zh-TW": "臺東市中央市場",
+      "en": "Central Market, Taitung City"
+    },
     "lat": 22.75363,
     "lng": 121.14965,
     "locationPrecision": "exact",
@@ -35,7 +38,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_21222_24649",
-    "changes": "從原檔第 174 秒起裁切 40 秒，音量調整 +13.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 174 秒起裁切 40 秒，音量調整 +13.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 174 of the original; volume +13.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -54,7 +60,10 @@
     "category": "urban",
     "tags": ["市場", "叫賣"],
     "county": "臺北市",
-    "place": "萬華區西藏路125巷",
+    "place": {
+      "zh-TW": "萬華區西藏路125巷",
+      "en": "Lane 125, Xizang Road, Wanhua District"
+    },
     "lat": 25.02792,
     "lng": 121.50276,
     "locationPrecision": "exact",
@@ -75,7 +84,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_36212_41540",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 6 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 6 of the original; volume -1.6 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -94,7 +106,10 @@
     "category": "urban",
     "tags": ["市場", "叫賣", "機車"],
     "county": "臺中市",
-    "place": "沙鹿區大同街",
+    "place": {
+      "zh-TW": "沙鹿區大同街",
+      "en": "Datong Street, Shalu District"
+    },
     "lat": 24.23732,
     "lng": 120.55862,
     "locationPrecision": "exact",
@@ -115,7 +130,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_34723_39919",
-    "changes": "從原檔第 60 秒起裁切 40 秒，音量調整 +0.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 60 秒起裁切 40 秒，音量調整 +0.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 60 of the original; volume +0.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -134,7 +152,10 @@
     "category": "urban",
     "tags": ["市場", "黃昏市場"],
     "county": "臺中市",
-    "place": "北區北平路黃昏市場",
+    "place": {
+      "zh-TW": "北區北平路黃昏市場",
+      "en": "Beiping Road evening market, North District"
+    },
     "lat": 24.17147,
     "lng": 120.67888,
     "locationPrecision": "exact",
@@ -155,7 +176,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_38511_44019",
-    "changes": "從原檔第 65 秒起裁切 40 秒，音量調整 -2.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 65 秒起裁切 40 秒，音量調整 -2.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 65 of the original; volume -2.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -174,7 +198,10 @@
     "category": "urban",
     "tags": ["市場", "魚販"],
     "county": "彰化縣",
-    "place": "伸港鄉新興路",
+    "place": {
+      "zh-TW": "伸港鄉新興路",
+      "en": "Xinxing Road, Shengang Township"
+    },
     "lat": 24.14506,
     "lng": 120.4867,
     "locationPrecision": "exact",
@@ -195,7 +222,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35061_40300",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 +6.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 6 秒起裁切 40 秒，音量調整 +6.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 6 of the original; volume +6.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -214,7 +244,10 @@
     "category": "urban",
     "tags": ["夜市"],
     "county": "臺北市",
-    "place": "萬華區華西街夜市",
+    "place": {
+      "zh-TW": "萬華區華西街夜市",
+      "en": "Huaxi Street Night Market, Wanhua District"
+    },
     "lat": 25.03899,
     "lng": 121.49846,
     "locationPrecision": "exact",
@@ -235,7 +268,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_15996_18568",
-    "changes": "從原檔第 27 秒起裁切 40 秒，音量調整 -2.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 27 秒起裁切 40 秒，音量調整 -2.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 27 of the original; volume -2.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Food/夜市文化"]
   },
@@ -254,7 +290,10 @@
     "category": "urban",
     "tags": ["市場", "過年", "叫賣"],
     "county": "嘉義縣",
-    "place": "大林鎮中山路",
+    "place": {
+      "zh-TW": "大林鎮中山路",
+      "en": "Zhongshan Road, Dalin Township"
+    },
     "lat": 23.60288,
     "lng": 120.45507,
     "locationPrecision": "exact",
@@ -275,7 +314,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_39199_44780",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 +6.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 6 秒起裁切 40 秒，音量調整 +6.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 6 of the original; volume +6.6 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -294,7 +336,10 @@
     "category": "urban",
     "tags": ["魚市", "清晨"],
     "county": "澎湖縣",
-    "place": "馬公市澎湖魚市場",
+    "place": {
+      "zh-TW": "馬公市澎湖魚市場",
+      "en": "Penghu Fish Market, Magong City"
+    },
     "lat": 23.56589,
     "lng": 119.5763,
     "locationPrecision": "exact",
@@ -315,7 +360,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25484_29528",
-    "changes": "從原檔第 178 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 178 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 178 of the original; volume -1.6 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/澎湖縣", "Food/台灣海鮮文化"]
   },
@@ -334,7 +382,10 @@
     "category": "urban",
     "tags": ["魚市", "漁港"],
     "county": "臺南市",
-    "place": "將軍區將軍漁港",
+    "place": {
+      "zh-TW": "將軍區將軍漁港",
+      "en": "Jiangjun Fishing Harbour, Jiangjun District"
+    },
     "lat": 23.21162,
     "lng": 120.088,
     "locationPrecision": "exact",
@@ -355,7 +406,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_40134_45839",
-    "changes": "從原檔第 161 秒起裁切 40 秒，音量調整 +7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 161 秒起裁切 40 秒，音量調整 +7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 161 of the original; volume +7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Food/台灣海鮮文化"]
   },
@@ -374,7 +428,10 @@
     "category": "urban",
     "tags": ["魚市", "漁港"],
     "county": "基隆市",
-    "place": "和平島",
+    "place": {
+      "zh-TW": "和平島",
+      "en": "Heping Island"
+    },
     "lat": 25.15481,
     "lng": 121.76908,
     "locationPrecision": "exact",
@@ -395,7 +452,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_17407_20260",
-    "changes": "從原檔第 66 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 66 秒起裁切 40 秒，音量調整 -1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 66 of the original; volume -1.6 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/基隆市", "Food/台灣海鮮文化"]
   },
@@ -414,7 +474,10 @@
     "category": "urban",
     "tags": ["市場", "叫賣"],
     "county": "新竹縣",
-    "place": "湖口鄉民生街",
+    "place": {
+      "zh-TW": "湖口鄉民生街",
+      "en": "Minsheng Street, Hukou Township"
+    },
     "lat": 24.90253,
     "lng": 121.04703,
     "locationPrecision": "exact",
@@ -435,7 +498,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35006_40238",
-    "changes": "從原檔第 106 秒起裁切 40 秒，音量調整 -1.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 106 秒起裁切 40 秒，音量調整 -1.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 106 of the original; volume -1.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -454,7 +520,10 @@
     "category": "vanishing",
     "tags": ["跳蚤市場", "拍賣"],
     "county": "臺北市",
-    "place": "萬華區康定路",
+    "place": {
+      "zh-TW": "萬華區康定路",
+      "en": "Kangding Road, Wanhua District"
+    },
     "lat": 25.03646,
     "lng": 121.50131,
     "locationPrecision": "exact",
@@ -475,7 +544,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_16000_18572",
-    "changes": "從原檔第 13 秒起裁切 40 秒，音量調整 -4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 13 秒起裁切 40 秒，音量調整 -4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 13 of the original; volume -4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -494,7 +566,10 @@
     "category": "vanishing",
     "tags": ["老街", "雨"],
     "county": "高雄市",
-    "place": "鹽埕區大公集中商場",
+    "place": {
+      "zh-TW": "鹽埕區大公集中商場",
+      "en": "Dagong Arcade, Yancheng District"
+    },
     "lat": 22.62683,
     "lng": 120.28302,
     "locationPrecision": "exact",
@@ -515,7 +590,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_40157_45864",
-    "changes": "從原檔第 103 秒起裁切 40 秒，音量調整 +8.9 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 103 秒起裁切 40 秒，音量調整 +8.9 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 103 of the original; volume +8.9 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -534,7 +612,10 @@
     "category": "urban",
     "tags": ["渡輪", "港口"],
     "county": "高雄市",
-    "place": "鼓山－旗津渡輪",
+    "place": {
+      "zh-TW": "鼓山－旗津渡輪",
+      "en": "Gushan–Cijin ferry"
+    },
     "lat": 22.61829,
     "lng": 120.27068,
     "locationPrecision": "approx",
@@ -555,7 +636,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_5346_6797",
-    "changes": "從原檔第 175 秒起裁切 40 秒，音量調整 +3.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 175 秒起裁切 40 秒，音量調整 +3.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 175 of the original; volume +3.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/高雄市"]
   },
@@ -574,7 +658,10 @@
     "category": "urban",
     "tags": ["市場"],
     "county": "臺北市",
-    "place": "大安區和平東路一段一帶",
+    "place": {
+      "zh-TW": "大安區和平東路一段一帶",
+      "en": "Around Section 1, Heping East Road, Daan District"
+    },
     "lat": 25.02676,
     "lng": 121.52341,
     "locationPrecision": "approx",
@@ -595,7 +682,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_2308_3269",
-    "changes": "從原檔第 77 秒起裁切 40 秒，音量調整 +3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 77 秒起裁切 40 秒，音量調整 +3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 77 of the original; volume +3 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -614,7 +704,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "廣播"],
     "county": "臺北市",
-    "place": "淡水線忠義站－關渡站",
+    "place": {
+      "zh-TW": "淡水線忠義站－關渡站",
+      "en": "Tamsui Line, Zhongyi to Guandu"
+    },
     "lat": 25.12545,
     "lng": 121.46705,
     "locationPrecision": "approx",
@@ -635,7 +728,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_2260_3218",
-    "changes": "從原檔第 159 秒起裁切 40 秒，音量調整 +4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 159 秒起裁切 40 秒，音量調整 +4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 159 of the original; volume +4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -654,7 +750,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "列車"],
     "county": "高雄市",
-    "place": "高雄捷運紅線巨蛋站－高雄車站",
+    "place": {
+      "zh-TW": "高雄捷運紅線巨蛋站－高雄車站",
+      "en": "Kaohsiung Metro Red Line, Kaohsiung Arena to Kaohsiung Main Station"
+    },
     "lat": 22.6396,
     "lng": 120.30287,
     "locationPrecision": "approx",
@@ -675,7 +774,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_5345_6796",
-    "changes": "從原檔第 243 秒起裁切 40 秒，音量調整 -0.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 243 秒起裁切 40 秒，音量調整 -0.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 243 of the original; volume -0.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -694,7 +796,10 @@
     "category": "vanishing",
     "tags": ["渡輪", "廣播"],
     "county": null,
-    "place": "澎湖往高雄的台華輪上",
+    "place": {
+      "zh-TW": "澎湖往高雄的台華輪上",
+      "en": "Aboard the Tai Hwa ferry, Penghu to Kaohsiung"
+    },
     "lat": 23.38512,
     "lng": 119.62051,
     "locationPrecision": "approx",
@@ -715,7 +820,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_2283_3242",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 +1.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 6 秒起裁切 40 秒，音量調整 +1.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 6 of the original; volume +1.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/澎湖縣", "Geography/離島與海洋文化"]
   },
@@ -734,7 +842,10 @@
     "category": "urban",
     "tags": ["平交道", "火車"],
     "county": "宜蘭縣",
-    "place": "礁溪鄉德陽路",
+    "place": {
+      "zh-TW": "礁溪鄉德陽路",
+      "en": "Deyang Road, Jiaoxi Township"
+    },
     "lat": 24.8253,
     "lng": 121.77429,
     "locationPrecision": "exact",
@@ -755,7 +866,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_24130_28105",
-    "changes": "從原檔第 34 秒起裁切 40 秒，音量調整 +7.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 34 秒起裁切 40 秒，音量調整 +7.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 34 of the original; volume +7.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣鐵道史"]
   },
@@ -774,7 +888,10 @@
     "category": "urban",
     "tags": ["火車"],
     "county": "苗栗縣",
-    "place": "苗栗市中山路",
+    "place": {
+      "zh-TW": "苗栗市中山路",
+      "en": "Zhongshan Road, Miaoli City"
+    },
     "lat": 24.56316,
     "lng": 120.82274,
     "locationPrecision": "exact",
@@ -794,7 +911,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35679_40953",
-    "changes": "從原檔第 84 秒起裁切 40 秒，音量調整 -7.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 84 秒起裁切 40 秒，音量調整 -7.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 84 of the original; volume -7.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/縱貫鐵路"]
   },
@@ -813,7 +933,10 @@
     "category": "urban",
     "tags": ["火車", "廣播"],
     "county": "嘉義市",
-    "place": "台鐵嘉北站－嘉義站",
+    "place": {
+      "zh-TW": "台鐵嘉北站－嘉義站",
+      "en": "Taiwan Railway, Jiabei to Chiayi"
+    },
     "lat": 23.49036,
     "lng": 120.44995,
     "locationPrecision": "approx",
@@ -834,7 +957,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_17322_37128",
-    "changes": "從原檔第 217 秒起裁切 40 秒，音量調整 +2.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 217 秒起裁切 40 秒，音量調整 +2.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 217 of the original; volume +2.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣鐵道史"]
   },
@@ -853,7 +979,10 @@
     "category": "urban",
     "tags": ["高鐵", "廣播"],
     "county": "臺北市",
-    "place": "高鐵台北站",
+    "place": {
+      "zh-TW": "高鐵台北站",
+      "en": "Taipei High Speed Rail Station"
+    },
     "lat": 25.04768,
     "lng": 121.51704,
     "locationPrecision": "approx",
@@ -874,7 +1003,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_17262_20101",
-    "changes": "從原檔第 75 秒起裁切 31 秒（避開後面的提示旋律），音量調整 +2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊；剪短時由站上 MP3 再轉檔一次",
+    "changes": {
+      "zh-TW": "從原檔第 75 秒起裁切 31 秒（避開後面的提示旋律），音量調整 +2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊；剪短時由站上 MP3 再轉檔一次",
+      "en": "31 seconds cut from second 75 of the original (avoiding the chime that follows); volume +2 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed; re-encoded once more from the site MP3 when shortened"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣高鐵"]
   },
@@ -893,7 +1025,10 @@
     "category": "urban",
     "tags": ["市場"],
     "county": "臺南市",
-    "place": "中西區水仙宮市場",
+    "place": {
+      "zh-TW": "中西區水仙宮市場",
+      "en": "Shuixian Temple Market, West Central District"
+    },
     "lat": 22.99695,
     "lng": 120.19775,
     "locationPrecision": "exact",
@@ -914,7 +1049,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35091_40330",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 -2.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 6 秒起裁切 40 秒，音量調整 -2.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 6 of the original; volume -2.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/台南市", "Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -933,7 +1071,10 @@
     "category": "urban",
     "tags": ["火車", "車站"],
     "county": "新北市",
-    "place": "平溪區十分車站",
+    "place": {
+      "zh-TW": "平溪區十分車站",
+      "en": "Shifen Station, Pingxi District"
+    },
     "lat": 25.04114,
     "lng": 121.7755,
     "locationPrecision": "exact",
@@ -954,7 +1095,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_15656_18212",
-    "changes": "從原檔第 4 秒起裁切 40 秒，音量調整 -8.2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 4 秒起裁切 40 秒，音量調整 -8.2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 4 of the original; volume -8.2 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣鐵道史"]
   },
@@ -973,7 +1117,10 @@
     "category": "urban",
     "tags": ["客運", "候車"],
     "county": "南投縣",
-    "place": "埔里轉運站",
+    "place": {
+      "zh-TW": "埔里轉運站",
+      "en": "Puli bus station"
+    },
     "lat": 23.96366,
     "lng": 120.9693,
     "locationPrecision": "exact",
@@ -994,7 +1141,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_34045_39147",
-    "changes": "從原檔第 140 秒起裁切 40 秒，音量調整 +3.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 140 秒起裁切 40 秒，音量調整 +3.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 140 of the original; volume +3.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣的公車系統"]
   },
@@ -1013,7 +1163,10 @@
     "category": "vanishing",
     "tags": ["糖鐵", "甘蔗", "火車"],
     "county": "雲林縣",
-    "place": "虎尾鎮復興路",
+    "place": {
+      "zh-TW": "虎尾鎮復興路",
+      "en": "Fuxing Road, Huwei Township"
+    },
     "lat": 23.70865,
     "lng": 120.42926,
     "locationPrecision": "exact",
@@ -1034,7 +1187,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35373_40632",
-    "changes": "從原檔第 28 秒起裁切 40 秒，音量調整 -0.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 28 秒起裁切 40 秒，音量調整 -0.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 28 of the original; volume -0.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣糖業鐵路"]
   },
@@ -1053,7 +1209,10 @@
     "category": "vanishing",
     "tags": ["造船", "工藝"],
     "county": "宜蘭縣",
-    "place": "蘇澳鎮造船路",
+    "place": {
+      "zh-TW": "蘇澳鎮造船路",
+      "en": "Zaochuan Road, Su'ao Township"
+    },
     "lat": 24.58092,
     "lng": 121.87251,
     "locationPrecision": "exact",
@@ -1074,7 +1233,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_24239_28146",
-    "changes": "從原檔第 196 秒起裁切 40 秒，音量調整 +7.8 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 196 秒起裁切 40 秒，音量調整 +7.8 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 196 of the original; volume +7.8 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/宜蘭縣"]
   },
@@ -1093,7 +1255,10 @@
     "category": "urban",
     "tags": ["市場", "早晨"],
     "county": "花蓮縣",
-    "place": "花蓮市中華市場",
+    "place": {
+      "zh-TW": "花蓮市中華市場",
+      "en": "Zhonghua Market, Hualien City"
+    },
     "lat": 23.97508,
     "lng": 121.60321,
     "locationPrecision": "exact",
@@ -1113,7 +1278,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_24802_28780",
-    "changes": "從原檔第 50 秒起裁切 40 秒，音量調整 -0.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 50 秒起裁切 40 秒，音量調整 -0.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 50 of the original; volume -0.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -1132,7 +1300,10 @@
     "category": "urban",
     "tags": ["市場", "早晨"],
     "county": "臺北市",
-    "place": "北投區吉利街一帶",
+    "place": {
+      "zh-TW": "北投區吉利街一帶",
+      "en": "Around Jili Street, Beitou District"
+    },
     "lat": 25.1167,
     "lng": 121.50886,
     "locationPrecision": "approx",
@@ -1153,7 +1324,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_2380_3346",
-    "changes": "從原檔第 100 秒起裁切 40 秒，音量調整 +1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 100 秒起裁切 40 秒，音量調整 +1.6 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 100 of the original; volume +1.6 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -1172,7 +1346,10 @@
     "category": "sacred",
     "tags": ["廟埕", "風"],
     "county": "金門縣",
-    "place": "金寧鄉威濟廟",
+    "place": {
+      "zh-TW": "金寧鄉威濟廟",
+      "en": "Weiji Temple, Jinning Township"
+    },
     "lat": 24.45236,
     "lng": 118.35244,
     "locationPrecision": "exact",
@@ -1193,7 +1370,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_26636_30737",
-    "changes": "從原檔第 109 秒起裁切 40 秒，音量調整 +14 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 109 秒起裁切 40 秒，音量調整 +14 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 109 of the original; volume +14 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/金門縣"]
   },
@@ -1212,7 +1392,10 @@
     "category": "sacred",
     "tags": ["漁港", "煙火", "海浪"],
     "county": "苗栗縣",
-    "place": "通霄鎮白沙屯漁港",
+    "place": {
+      "zh-TW": "通霄鎮白沙屯漁港",
+      "en": "Baishatun Fishing Harbour, Tongxiao Township"
+    },
     "lat": 24.57073,
     "lng": 120.70616,
     "locationPrecision": "exact",
@@ -1232,7 +1415,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_35532_40803",
-    "changes": "從原檔第 220 秒起裁切 40 秒，音量調整 -1.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 220 秒起裁切 40 秒，音量調整 -1.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 220 of the original; volume -1.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Culture/台灣廟會與陣頭文化"]
   },
@@ -1251,7 +1437,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "廣播", "機場"],
     "county": "桃園市",
-    "place": "桃園機場捷運機場旅館站－第二航廈站",
+    "place": {
+      "zh-TW": "桃園機場捷運機場旅館站－第二航廈站",
+      "en": "Taoyuan Airport MRT, Airport Hotel to Terminal 2"
+    },
     "lat": 25.07246,
     "lng": 121.22592,
     "locationPrecision": "approx",
@@ -1272,7 +1461,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_39310_44927",
-    "changes": "從原檔第 24 秒起裁切 40 秒，音量調整 +5.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 24 秒起裁切 40 秒，音量調整 +5.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 24 of the original; volume +5.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -1291,7 +1483,10 @@
     "category": "urban",
     "tags": ["港口", "候船"],
     "county": "連江縣",
-    "place": "北竿鄉白沙港遊客中心",
+    "place": {
+      "zh-TW": "北竿鄉白沙港遊客中心",
+      "en": "Baisha Harbour Visitor Center, Beigan Township"
+    },
     "lat": 26.20568,
     "lng": 119.96893,
     "locationPrecision": "exact",
@@ -1312,7 +1507,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25454_29498",
-    "changes": "從原檔第 73 秒起裁切 40 秒，音量調整 +9.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 73 秒起裁切 40 秒，音量調整 +9.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 73 of the original; volume +9.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/連江縣"]
   },
@@ -1331,7 +1529,10 @@
     "category": "vanishing",
     "tags": ["碼頭", "候船"],
     "county": "金門縣",
-    "place": "烈嶼鄉九宮碼頭",
+    "place": {
+      "zh-TW": "烈嶼鄉九宮碼頭",
+      "en": "Jiugong Pier, Lieyu Township"
+    },
     "lat": 24.42551,
     "lng": 118.26328,
     "locationPrecision": "exact",
@@ -1352,7 +1553,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_26034_30114",
-    "changes": "從原檔第 8 秒起裁切 40 秒，音量調整 +14.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 8 秒起裁切 40 秒，音量調整 +14.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 8 of the original; volume +14.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/金門縣"]
   },
@@ -1371,7 +1575,10 @@
     "category": "urban",
     "tags": ["港口", "船笛"],
     "county": "屏東縣",
-    "place": "琉球鄉港口旁",
+    "place": {
+      "zh-TW": "琉球鄉港口旁",
+      "en": "Beside the harbour, Liuqiu Township"
+    },
     "lat": 22.35335,
     "lng": 120.38252,
     "locationPrecision": "exact",
@@ -1392,7 +1599,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25811_29876",
-    "changes": "從原檔第 230 秒起裁切 40 秒，音量調整 +7.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 230 秒起裁切 40 秒，音量調整 +7.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 230 of the original; volume +7.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/屏東縣", "Geography/離島與海洋文化"]
   },
@@ -1411,7 +1621,10 @@
     "category": "urban",
     "tags": ["渡輪", "廣播"],
     "county": "屏東縣",
-    "place": "東港鎮東港渡船碼頭",
+    "place": {
+      "zh-TW": "東港鎮東港渡船碼頭",
+      "en": "Donggang Ferry Terminal, Donggang Township"
+    },
     "lat": 22.46901,
     "lng": 120.44474,
     "locationPrecision": "approx",
@@ -1432,7 +1645,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25887_29955",
-    "changes": "從原檔第 280 秒起裁切 40 秒，音量調整 -0.3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 280 秒起裁切 40 秒，音量調整 -0.3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 280 of the original; volume -0.3 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/屏東縣"]
   },
@@ -1451,7 +1667,10 @@
     "category": "urban",
     "tags": ["機場", "飛機"],
     "county": "連江縣",
-    "place": "北竿鄉塘岐村",
+    "place": {
+      "zh-TW": "北竿鄉塘岐村",
+      "en": "Tangqi Village, Beigan Township"
+    },
     "lat": 26.22407,
     "lng": 119.99917,
     "locationPrecision": "exact",
@@ -1472,7 +1691,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_26393_30483",
-    "changes": "從原檔第 31 秒起裁切 40 秒，音量調整 +9.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 31 秒起裁切 40 秒，音量調整 +9.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 31 of the original; volume +9.4 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/連江縣"]
   },
@@ -1491,7 +1713,10 @@
     "category": "urban",
     "tags": ["漁港", "漁船"],
     "county": "基隆市",
-    "place": "碧砂漁港",
+    "place": {
+      "zh-TW": "碧砂漁港",
+      "en": "Bisha Fishing Harbour"
+    },
     "lat": 25.14586,
     "lng": 121.78752,
     "locationPrecision": "exact",
@@ -1512,7 +1737,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_17391_20240",
-    "changes": "從原檔第 90 秒起裁切 40 秒，音量調整 -2.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 90 秒起裁切 40 秒，音量調整 -2.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 90 of the original; volume -2.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/基隆市"]
   },
@@ -1531,7 +1759,10 @@
     "category": "vanishing",
     "tags": ["眷村", "飛機"],
     "county": "新竹市",
-    "place": "北區空軍廿二村",
+    "place": {
+      "zh-TW": "北區空軍廿二村",
+      "en": "Air Force 22nd Village, North District"
+    },
     "lat": 24.80652,
     "lng": 120.94387,
     "locationPrecision": "exact",
@@ -1551,7 +1782,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_37939_43411",
-    "changes": "從原檔第 60 秒起裁切 40 秒，音量調整 -8.3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 60 秒起裁切 40 秒，音量調整 -8.3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 60 of the original; volume -8.3 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣眷村歷史"]
   },
@@ -1570,7 +1804,10 @@
     "category": "vanishing",
     "tags": ["鐵道", "工廠", "鳥"],
     "county": "臺北市",
-    "place": "信義區臺北機廠",
+    "place": {
+      "zh-TW": "信義區臺北機廠",
+      "en": "Taipei Railway Workshop, Xinyi District"
+    },
     "lat": 25.04546,
     "lng": 121.56279,
     "locationPrecision": "exact",
@@ -1591,7 +1828,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25002_29000",
-    "changes": "從原檔第 14 秒起裁切 40 秒，音量調整 +20 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 14 秒起裁切 40 秒，音量調整 +20 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 14 of the original; volume +20 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/國家鐵道博物館"]
   },
@@ -1610,7 +1850,10 @@
     "category": "vanishing",
     "tags": ["漁港", "製冰", "漁船"],
     "county": "澎湖縣",
-    "place": "馬公市馬公港",
+    "place": {
+      "zh-TW": "馬公市馬公港",
+      "en": "Magong Harbour, Magong City"
+    },
     "lat": 23.56547,
     "lng": 119.57176,
     "locationPrecision": "exact",
@@ -1631,9 +1874,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_26652_30754",
-    "changes": "從原檔第 112 秒起裁切 40 秒，音量調整 -1.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 112 秒起裁切 40 秒，音量調整 -1.1 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 112 of the original; volume -1.1 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
-    "articles": ["Geography/澎湖縣", "History/台灣漁業起源"]
+    "articles": ["Geography/澎湖縣"]
   },
   {
     "id": "kinmen-sorghum-harvester",
@@ -1650,7 +1896,10 @@
     "category": "vanishing",
     "tags": ["高粱", "農業"],
     "county": "金門縣",
-    "place": "金寧鄉",
+    "place": {
+      "zh-TW": "金寧鄉",
+      "en": "Jinning Township"
+    },
     "lat": 24.45056,
     "lng": 118.34216,
     "locationPrecision": "exact",
@@ -1671,7 +1920,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_26635_30736",
-    "changes": "從原檔第 51 秒起裁切 40 秒，音量調整 -0.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 51 秒起裁切 40 秒，音量調整 -0.7 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 51 of the original; volume -0.7 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Food/金門高粱"]
   },
@@ -1690,7 +1942,10 @@
     "category": "indigenous",
     "tags": ["蘭嶼", "部落"],
     "county": "臺東縣",
-    "place": "蘭嶼鄉野銀部落",
+    "place": {
+      "zh-TW": "蘭嶼鄉野銀部落",
+      "en": "Ivalino, Lanyu Township"
+    },
     "lat": 22.03769,
     "lng": 121.56761,
     "locationPrecision": "exact",
@@ -1710,7 +1965,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25856_29924",
-    "changes": "從原檔第 101 秒起裁切 40 秒，音量調整 +5.2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 101 秒起裁切 40 秒，音量調整 +5.2 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 101 of the original; volume +5.2 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/離島與海洋文化"]
   },
@@ -1729,7 +1987,10 @@
     "category": "indigenous",
     "tags": ["蘭嶼", "海浪", "港口"],
     "county": "臺東縣",
-    "place": "蘭嶼鄉 Jizatay",
+    "place": {
+      "zh-TW": "蘭嶼鄉 Jizatay",
+      "en": "Jizatay, Lanyu Township"
+    },
     "lat": 22.02594,
     "lng": 121.54264,
     "locationPrecision": "exact",
@@ -1750,7 +2011,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25911_29979",
-    "changes": "從原檔第 226 秒起裁切 40 秒，音量調整 +8.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 226 秒起裁切 40 秒，音量調整 +8.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 226 of the original; volume +8.5 dB; fades at both ends; converted to stereo MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/離島與海洋文化"]
   },
@@ -1769,7 +2033,10 @@
     "category": "urban",
     "tags": ["火車", "車廂"],
     "county": null,
-    "place": "台鐵 EP727 車廂（頁面未寫路段）",
+    "place": {
+      "zh-TW": "台鐵 EP727 車廂（頁面未寫路段）",
+      "en": "Taiwan Railway car EP727 (section not given)"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "unknown",
@@ -1790,7 +2057,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_railways_EP727_train_cars_sounds.ogg",
-    "changes": "從原檔第 28 秒起裁切 40 秒，音量調整 +7.5 dB，頭尾淡入淡出，轉為 MP3 雙聲道（原檔單聲道） 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 28 秒起裁切 40 秒，音量調整 +7.5 dB，頭尾淡入淡出，轉為 MP3 雙聲道（原檔單聲道） 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 28 of the original; volume +7.5 dB; fades at both ends; converted to two-channel (mono original) MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣鐵道史"]
   },
@@ -1809,7 +2079,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "廣播"],
     "county": "臺北市",
-    "place": "捷運台北車站",
+    "place": {
+      "zh-TW": "捷運台北車站",
+      "en": "Taipei Main Station, MRT"
+    },
     "lat": 25.04778,
     "lng": 121.51722,
     "locationPrecision": "approx",
@@ -1830,7 +2103,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Wikimedia Commons",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E6%8D%B7%E9%81%8B-%E8%BB%8A%E7%AB%99%E8%88%87%E5%88%97%E8%BB%8A%E7%9A%84%E5%BB%A3%E6%92%AD.ogg",
-    "changes": "從原檔第 2 秒起裁切 40 秒，音量調整 +9.3 dB，頭尾淡入淡出，轉為 MP3 雙聲道（原檔單聲道） 128 kbps，移除檔案內嵌資訊",
+    "changes": {
+      "zh-TW": "從原檔第 2 秒起裁切 40 秒，音量調整 +9.3 dB，頭尾淡入淡出，轉為 MP3 雙聲道（原檔單聲道） 128 kbps，移除檔案內嵌資訊",
+      "en": "40 seconds cut from second 2 of the original; volume +9.3 dB; fades at both ends; converted to two-channel (mono original) MP3 at 128 kbps; embedded metadata removed"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -1849,7 +2125,10 @@
     "category": "vanishing",
     "tags": ["叫賣", "巷弄", "台語"],
     "county": "臺北市",
-    "place": "臺北市街巷",
+    "place": {
+      "zh-TW": "臺北市街巷",
+      "en": "Streets of Taipei"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1863,7 +2142,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/65751/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Culture/台灣聲景"]
   },
@@ -1882,7 +2164,10 @@
     "category": "urban",
     "tags": ["警報", "防空演習"],
     "county": "臺北市",
-    "place": "臺北市",
+    "place": {
+      "zh-TW": "臺北市",
+      "en": "Taipei City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1896,7 +2181,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/155218/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Society/防空避難"]
   },
@@ -1915,7 +2203,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "閘門"],
     "county": "臺北市",
-    "place": "捷運忠孝敦化站",
+    "place": {
+      "zh-TW": "捷運忠孝敦化站",
+      "en": "Zhongxiao Dunhua MRT Station"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -1929,7 +2220,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/66105/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -1948,7 +2242,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "列車"],
     "county": "臺北市",
-    "place": "台北捷運",
+    "place": {
+      "zh-TW": "台北捷運",
+      "en": "Taipei Metro"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1962,7 +2259,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/66013/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -1981,7 +2281,10 @@
     "category": "vanishing",
     "tags": ["垃圾車", "過年", "鞭炮"],
     "county": "臺北市",
-    "place": "萬華區大理街",
+    "place": {
+      "zh-TW": "萬華區大理街",
+      "en": "Dali Street, Wanhua District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -1995,7 +2298,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/66600/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣垃圾車音樂"]
   },
@@ -2014,7 +2320,10 @@
     "category": "urban",
     "tags": ["市場"],
     "county": "臺北市",
-    "place": "臺北市",
+    "place": {
+      "zh-TW": "臺北市",
+      "en": "Taipei City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2028,7 +2337,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/xserra/sounds/161903/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -2047,7 +2359,10 @@
     "category": "urban",
     "tags": ["市場"],
     "county": "臺北市",
-    "place": "臺北市",
+    "place": {
+      "zh-TW": "臺北市",
+      "en": "Taipei City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2061,7 +2376,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/xserra/sounds/161902/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣市場文化與傳統市場"]
   },
@@ -2080,7 +2398,10 @@
     "category": "urban",
     "tags": ["垃圾車", "隔離"],
     "county": "彰化縣",
-    "place": "員林市",
+    "place": {
+      "zh-TW": "員林市",
+      "en": "Yuanlin City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2094,7 +2415,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/SonnySoundOfTaiwan/sounds/521296/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣垃圾車音樂"]
   },
@@ -2113,7 +2437,10 @@
     "category": "urban",
     "tags": ["阿里山林鐵", "火車"],
     "county": "嘉義縣",
-    "place": "阿里山林業鐵路沼平車站",
+    "place": {
+      "zh-TW": "阿里山林業鐵路沼平車站",
+      "en": "Zhaoping Station, Alishan Forest Railway"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2127,7 +2454,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/BayTsai/sounds/860233/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/阿里山林業鐵路"]
   },
@@ -2140,13 +2470,16 @@
       "en": "Climbing on the Alishan Forest Railway"
     },
     "description": {
-      "zh-TW": "車廂一路往上爬，鐵軌和車體喀啦喀啦地震。",
-      "en": "Inside a carriage climbing uphill, with the track and bodywork rattling hard."
+      "zh-TW": "車廂一路往上爬，鐵軌和車體喀啦喀啦地震。錄音者的地圖標在南投縣信義鄉。",
+      "en": "Inside a carriage climbing uphill, with the track and bodywork rattling hard. The recordist’s map pin is in Xinyi Township, Nantou."
     },
     "category": "urban",
     "tags": ["阿里山林鐵", "火車"],
-    "county": "嘉義縣",
-    "place": "阿里山林業鐵路車廂",
+    "county": "南投縣",
+    "place": {
+      "zh-TW": "阿里山林業鐵路車廂",
+      "en": "Aboard the Alishan Forest Railway"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2160,7 +2493,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/BayTsai/sounds/860227/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/阿里山林業鐵路"]
   },
@@ -2179,7 +2515,10 @@
     "category": "nature",
     "tags": ["海浪", "日落"],
     "county": "臺東縣",
-    "place": "東河鄉都蘭海邊",
+    "place": {
+      "zh-TW": "東河鄉都蘭海邊",
+      "en": "Dulan beach, Donghe Township"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2193,7 +2532,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/LG/sounds/462764/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/台東縣"]
   },
@@ -2212,7 +2554,10 @@
     "category": "urban",
     "tags": ["戰鬥機", "海邊"],
     "county": "臺東縣",
-    "place": "臺東市海邊",
+    "place": {
+      "zh-TW": "臺東市海邊",
+      "en": "Seaside, Taitung City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2226,7 +2571,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/LG/sounds/462751/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/台東縣"]
   },
@@ -2245,7 +2593,10 @@
     "category": "vanishing",
     "tags": ["舊車站", "鐵道"],
     "county": "臺東縣",
-    "place": "臺東市鐵道藝術村",
+    "place": {
+      "zh-TW": "臺東市鐵道藝術村",
+      "en": "Railway Art Village, Taitung City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2259,7 +2610,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/LG/sounds/462773/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/台東縣"]
   },
@@ -2278,7 +2632,10 @@
     "category": "urban",
     "tags": ["廣播", "山谷"],
     "county": "新北市",
-    "place": "烏來區",
+    "place": {
+      "zh-TW": "烏來區",
+      "en": "Wulai District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2292,9 +2649,12 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/madamdata/sounds/750819/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
-    "articles": ["Culture/台灣聲景"]
+    "articles": []
   },
   {
     "id": "lingjiu-mountain-big-bell",
@@ -2311,7 +2671,10 @@
     "category": "sacred",
     "tags": ["寺廟", "鐘聲"],
     "county": "新北市",
-    "place": "貢寮區靈鷲山",
+    "place": {
+      "zh-TW": "貢寮區靈鷲山",
+      "en": "Lingjiu Mountain, Gongliao District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2325,7 +2688,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/ilmari_freesound/sounds/622798/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Culture/台灣宗教與寺廟文化"]
   },
@@ -2344,7 +2710,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運", "廣播"],
     "county": "高雄市",
-    "place": "高雄捷運車廂",
+    "place": {
+      "zh-TW": "高雄捷運車廂",
+      "en": "Aboard the Kaohsiung Metro"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2358,7 +2727,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/buddhabeats/sounds/171192/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -2367,20 +2739,23 @@
     "file": null,
     "embedUrl": "https://freesound.org/embed/sound/iframe/350659/simple/medium/",
     "title": {
-      "zh-TW": "台北廟裡的鐘",
-      "en": "A bell in a Taipei temple"
+      "zh-TW": "廟裡的鈴聲",
+      "en": "A bell in a temple"
     },
     "description": {
-      "zh-TW": "台北一間廟裡的鐘聲，錄音者沒有寫廟名。2016 年上傳。",
-      "en": "A bell sounding in a Taipei temple the recordist does not name. Uploaded in 2016."
+      "zh-TW": "台灣一間廟裡的鈴聲，錄音者沒有寫廟名，也沒有寫在哪個縣市。2016 年上傳。",
+      "en": "A bell ringing in a temple in Taiwan. The recordist gives neither the temple nor the city. Uploaded in 2016."
     },
     "category": "sacred",
     "tags": ["寺廟", "鐘聲"],
-    "county": "臺北市",
-    "place": "臺北市寺廟",
+    "county": null,
+    "place": {
+      "zh-TW": "台灣（頁面未寫地點）",
+      "en": "Taiwan (place not given on the source page)"
+    },
     "lat": null,
     "lng": null,
-    "locationPrecision": "county",
+    "locationPrecision": "unknown",
     "recordedAt": null,
     "recordedTime": null,
     "duration": 43.14,
@@ -2391,7 +2766,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/mmiron/sounds/350659/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Culture/台灣宗教與寺廟文化"]
   },
@@ -2400,17 +2778,20 @@
     "file": null,
     "embedUrl": "https://freesound.org/embed/sound/iframe/808097/simple/medium/",
     "title": {
-      "zh-TW": "五月的台北雷雨",
-      "en": "May thunderstorm in Taipei"
+      "zh-TW": "五月的雷雨",
+      "en": "May thunderstorm"
     },
     "description": {
-      "zh-TW": "2025 年 5 月的台北，雨聲、雷聲和車聲一起來。",
-      "en": "Rain, thunder and traffic in Taipei in May 2025."
+      "zh-TW": "2025 年 5 月，雨聲、雷聲和車聲一起來。錄音者寫台北，地圖標在新北板橋。",
+      "en": "Rain, thunder and traffic in May 2025. The recordist wrote Taipei; the map pin is in Banqiao, New Taipei."
     },
     "category": "nature",
     "tags": ["雷雨"],
-    "county": "臺北市",
-    "place": "臺北市",
+    "county": "新北市",
+    "place": {
+      "zh-TW": "板橋區",
+      "en": "Banqiao District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2424,7 +2805,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/hookiubm/sounds/808097/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -2443,7 +2827,10 @@
     "category": "nature",
     "tags": ["淡水河", "潮汐"],
     "county": "新北市",
-    "place": "淡水河岸",
+    "place": {
+      "zh-TW": "淡水河岸",
+      "en": "Tamsui riverside"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2457,7 +2844,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/victoryang/sounds/500428/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/台灣河川系統與水文特色"]
   },
@@ -2476,7 +2866,10 @@
     "category": "urban",
     "tags": ["牧場", "乳牛"],
     "county": "花蓮縣",
-    "place": "花蓮縣擠乳牛舍",
+    "place": {
+      "zh-TW": "花蓮縣擠乳牛舍",
+      "en": "Milking barn, Hualien County"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2490,7 +2883,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/jumpbug99/sounds/413762/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/花蓮縣"]
   },
@@ -2509,7 +2905,10 @@
     "category": "urban",
     "tags": ["火車", "月台"],
     "county": null,
-    "place": "台鐵月台（頁面未寫站名）",
+    "place": {
+      "zh-TW": "台鐵月台（頁面未寫站名）",
+      "en": "Taiwan Railway platform (station not given)"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "unknown",
@@ -2523,7 +2922,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/cv_1344/sounds/759746/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["History/台灣鐵道史"]
   },
@@ -2542,7 +2944,10 @@
     "category": "urban",
     "tags": ["車站", "人群"],
     "county": "臺北市",
-    "place": "台北車站",
+    "place": {
+      "zh-TW": "台北車站",
+      "en": "Taipei Main Station"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2556,9 +2961,12 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/cv_1344/sounds/759749/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
-    "articles": ["History/台灣鐵道史"]
+    "articles": ["History/台北車站"]
   },
   {
     "id": "taipei-bus-ride",
@@ -2575,7 +2983,10 @@
     "category": "urban",
     "tags": ["公車"],
     "county": "臺北市",
-    "place": "臺北市公車",
+    "place": {
+      "zh-TW": "臺北市公車",
+      "en": "Taipei city bus"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2589,7 +3000,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/ilmari_freesound/sounds/614878/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣的公車系統"]
   },
@@ -2608,7 +3022,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運"],
     "county": "新北市",
-    "place": "捷運新店站",
+    "place": {
+      "zh-TW": "捷運新店站",
+      "en": "Xindian MRT Station"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "approx",
@@ -2622,7 +3039,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/ilmari_freesound/sounds/615483/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣捷運發展史"]
   },
@@ -2641,7 +3061,10 @@
     "category": "nature",
     "tags": ["水圳"],
     "county": "宜蘭縣",
-    "place": "礁溪鄉水圳旁",
+    "place": {
+      "zh-TW": "礁溪鄉水圳旁",
+      "en": "Beside an irrigation canal, Jiaoxi Township"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2655,7 +3078,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/madamdata/sounds/860187/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/宜蘭縣"]
   },
@@ -2674,7 +3100,10 @@
     "category": "nature",
     "tags": ["颱風", "雨"],
     "county": "臺北市",
-    "place": "信義區公寓後院",
+    "place": {
+      "zh-TW": "信義區公寓後院",
+      "en": "Backyard of an apartment building, Xinyi District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2688,7 +3117,10 @@
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/calebjay/sounds/656518/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Nature/颱風"]
   },
@@ -2707,7 +3139,10 @@
     "category": "urban",
     "tags": ["跨年", "煙火"],
     "county": "臺北市",
-    "place": "臺北市公寓屋頂",
+    "place": {
+      "zh-TW": "臺北市公寓屋頂",
+      "en": "Apartment rooftop, Taipei City"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -2721,8 +3156,11 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "sourceName": "Freesound",
     "sourceUrl": "https://freesound.org/people/GaryBard/sounds/65537/",
-    "changes": "未改動，使用 Freesound 官方嵌入播放器",
+    "changes": {
+      "zh-TW": "未改動，使用 Freesound 官方嵌入播放器",
+      "en": "Unmodified, played through Freesound's official embed player"
+    },
     "verifiedAt": "2026-12-25",
-    "articles": []
+    "articles": ["Geography/台北101"]
   }
 ]
