@@ -19,25 +19,25 @@ ASACTER 台灣東部海域鯨豚聲學特徵數據庫，由花蓮縣福爾摩沙
 
 合計約 480 MB，至少分兩批抓。
 
-| 條目                                                     | 物種                   | 原站描述的聲音          | 航行日期   | 座標（緯、經）    | 長度  | 原檔    | 音檔                                                    |
-| -------------------------------------------------------- | ---------------------- | ----------------------- | ---------- | ----------------- | ----- | ------- | ------------------------------------------------------- |
-| [24154692](https://doi.org/10.6084/m9.figshare.24154692) | 抹香鯨                 | 喀噠聲與 coda，有引擎聲 | 2023-07-09 | 原站沒寫          | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42379578) |
-| [28377656](https://doi.org/10.6084/m9.figshare.28377656) | 抹香鯨                 | 喀噠聲、水花聲          | 2024-05-26 | 23.9986, 121.7812 | 35 秒 | 53.8 MB | [下載](https://ndownloader.figshare.com/files/52224836) |
-| [30277726](https://doi.org/10.6084/m9.figshare.30277726) | 抹香鯨                 | 喀噠聲、水花聲          | 2025-06-08 | 23.9254, 121.7857 | 29 秒 | 44.5 MB | [下載](https://ndownloader.figshare.com/files/58491715) |
-| [28377740](https://doi.org/10.6084/m9.figshare.28377740) | 偽虎鯨                 | 哨叫、水花聲、海鳥      | 2024-02-17 | 23.8496, 121.6652 | 24 秒 | 36.9 MB | [下載](https://ndownloader.figshare.com/files/52225634) |
-| [28378859](https://doi.org/10.6084/m9.figshare.28378859) | 偽虎鯨                 | 喀噠聲與哨叫、水花聲    | 2024-02-28 | 24.177, 121.8221  | 30 秒 | 46.1 MB | [下載](https://ndownloader.figshare.com/files/52230641) |
-| [24153513](https://doi.org/10.6084/m9.figshare.24153513) | 偽虎鯨與瓶鼻海豚       | 喀噠聲與哨叫、水花聲    | 2023-02-19 | 原站沒寫          | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42376995) |
-| [28245656](https://doi.org/10.6084/m9.figshare.28245656) | 瓜頭鯨                 | 喀噠聲與哨叫、水花聲    | 2024-07-17 | 23.7395, 121.7342 | 28 秒 | 43.0 MB | [下載](https://ndownloader.figshare.com/files/51820937) |
-| [28516658](https://doi.org/10.6084/m9.figshare.28516658) | 飛旋海豚               | 喀噠聲與哨叫、水花聲    | 2023-05-14 | 23.9491, 121.6348 | 25 秒 | 38.4 MB | [下載](https://ndownloader.figshare.com/files/52704359) |
-| [28516769](https://doi.org/10.6084/m9.figshare.28516769) | 飛旋海豚               | 哨叫與嗶聲、水花聲      | 2023-08-23 | 23.9938, 121.6466 | 23 秒 | 35.3 MB | [下載](https://ndownloader.figshare.com/files/52704737) |
-| [28516871](https://doi.org/10.6084/m9.figshare.28516871) | 飛旋海豚               | 喀噠聲與哨叫、水花聲    | 2023-09-24 | 23.9065, 121.6458 | 21 秒 | 32.3 MB | [下載](https://ndownloader.figshare.com/files/52705364) |
-| [30336322](https://doi.org/10.6084/m9.figshare.30336322) | 熱帶斑海豚             | 喀噠聲與哨叫、水花聲    | 2025-08-10 | 24.1614, 121.7466 | 19 秒 | 29.2 MB | [下載](https://ndownloader.figshare.com/files/58653037) |
-| [30281056](https://doi.org/10.6084/m9.figshare.30281056) | 熱帶斑海豚             | 喀噠聲、哨叫、啊啊聲    | 2025-06-22 | 24.0727, 121.7417 | 14 秒 | 21.5 MB | [下載](https://ndownloader.figshare.com/files/58497541) |
-| [24154848](https://doi.org/10.6084/m9.figshare.24154848) | 原站寫 Pattern Dolphin | 喀噠聲、哨叫、突發脈衝  | 2022-10-01 | 原站沒寫          | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42379809) |
-| [24156288](https://doi.org/10.6084/m9.figshare.24156288) | 弗氏海豚               | 喀噠聲、哨叫、突發脈衝  | 2023-02-05 | 原站沒寫          | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42384798) |
-| [35086477](https://doi.org/10.6084/m9.figshare.35086477) | 弗氏海豚               | 哨叫、水花聲            | 2026-08-22 | 23.9663, 121.8179 | 27 秒 | 20.7 MB | [下載](https://ndownloader.figshare.com/files/71766727) |
-| [35081854](https://doi.org/10.6084/m9.figshare.35081854) | 抹香鯨與花紋海豚       | 哨叫與喀噠聲、水花聲    | 2026-06-21 | 23.986, 121.7798  | 12 秒 | 18.4 MB | [下載](https://ndownloader.figshare.com/files/71723503) |
-| [35082016](https://doi.org/10.6084/m9.figshare.35082016) | 短肢領航鯨             | 喀噠聲、水花聲          | 2026-06-28 | 23.9968, 121.7662 | 12 秒 | 18.4 MB | [下載](https://ndownloader.figshare.com/files/71723947) |
+| 條目                                                     | 物種                   | 原站描述的聲音          | 航行日期   | 長度  | 原檔    | 音檔                                                    |
+| -------------------------------------------------------- | ---------------------- | ----------------------- | ---------- | ----- | ------- | ------------------------------------------------------- |
+| [24154692](https://doi.org/10.6084/m9.figshare.24154692) | 抹香鯨                 | 喀噠聲與 coda，有引擎聲 | 2023-07-09 | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42379578) |
+| [28377656](https://doi.org/10.6084/m9.figshare.28377656) | 抹香鯨                 | 喀噠聲、水花聲          | 2024-05-26 | 35 秒 | 53.8 MB | [下載](https://ndownloader.figshare.com/files/52224836) |
+| [30277726](https://doi.org/10.6084/m9.figshare.30277726) | 抹香鯨                 | 喀噠聲、水花聲          | 2025-06-08 | 29 秒 | 44.5 MB | [下載](https://ndownloader.figshare.com/files/58491715) |
+| [28377740](https://doi.org/10.6084/m9.figshare.28377740) | 偽虎鯨                 | 哨叫、水花聲、海鳥      | 2024-02-17 | 24 秒 | 36.9 MB | [下載](https://ndownloader.figshare.com/files/52225634) |
+| [28378859](https://doi.org/10.6084/m9.figshare.28378859) | 偽虎鯨                 | 喀噠聲與哨叫、水花聲    | 2024-02-28 | 30 秒 | 46.1 MB | [下載](https://ndownloader.figshare.com/files/52230641) |
+| [24153513](https://doi.org/10.6084/m9.figshare.24153513) | 偽虎鯨與瓶鼻海豚       | 喀噠聲與哨叫、水花聲    | 2023-02-19 | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42376995) |
+| [28245656](https://doi.org/10.6084/m9.figshare.28245656) | 瓜頭鯨                 | 喀噠聲與哨叫、水花聲    | 2024-07-17 | 28 秒 | 43.0 MB | [下載](https://ndownloader.figshare.com/files/51820937) |
+| [28516658](https://doi.org/10.6084/m9.figshare.28516658) | 飛旋海豚               | 喀噠聲與哨叫、水花聲    | 2023-05-14 | 25 秒 | 38.4 MB | [下載](https://ndownloader.figshare.com/files/52704359) |
+| [28516769](https://doi.org/10.6084/m9.figshare.28516769) | 飛旋海豚               | 哨叫與嗶聲、水花聲      | 2023-08-23 | 23 秒 | 35.3 MB | [下載](https://ndownloader.figshare.com/files/52704737) |
+| [28516871](https://doi.org/10.6084/m9.figshare.28516871) | 飛旋海豚               | 喀噠聲與哨叫、水花聲    | 2023-09-24 | 21 秒 | 32.3 MB | [下載](https://ndownloader.figshare.com/files/52705364) |
+| [30336322](https://doi.org/10.6084/m9.figshare.30336322) | 熱帶斑海豚             | 喀噠聲與哨叫、水花聲    | 2025-08-10 | 19 秒 | 29.2 MB | [下載](https://ndownloader.figshare.com/files/58653037) |
+| [30281056](https://doi.org/10.6084/m9.figshare.30281056) | 熱帶斑海豚             | 喀噠聲、哨叫、啊啊聲    | 2025-06-22 | 14 秒 | 21.5 MB | [下載](https://ndownloader.figshare.com/files/58497541) |
+| [24154848](https://doi.org/10.6084/m9.figshare.24154848) | 原站寫 Pattern Dolphin | 喀噠聲、哨叫、突發脈衝  | 2022-10-01 | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42379809) |
+| [24156288](https://doi.org/10.6084/m9.figshare.24156288) | 弗氏海豚               | 喀噠聲、哨叫、突發脈衝  | 2023-02-05 | 27 秒 | 10.4 MB | [下載](https://ndownloader.figshare.com/files/42384798) |
+| [35086477](https://doi.org/10.6084/m9.figshare.35086477) | 弗氏海豚               | 哨叫、水花聲            | 2026-08-22 | 27 秒 | 20.7 MB | [下載](https://ndownloader.figshare.com/files/71766727) |
+| [35081854](https://doi.org/10.6084/m9.figshare.35081854) | 抹香鯨與花紋海豚       | 哨叫與喀噠聲、水花聲    | 2026-06-21 | 12 秒 | 18.4 MB | [下載](https://ndownloader.figshare.com/files/71723503) |
+| [35082016](https://doi.org/10.6084/m9.figshare.35082016) | 短肢領航鯨             | 喀噠聲、水花聲          | 2026-06-28 | 12 秒 | 18.4 MB | [下載](https://ndownloader.figshare.com/files/71723947) |
 
 授權依據是每一筆 DOI 在 DataCite 的登記資料，都寫 `cc-by-4.0`。figshare 的網頁擋掉自動讀取，它的 API 授權欄又是空的，所以**頁面上的授權標示還要有人用瀏覽器看過一次**，才算完成單筆確認。
 
@@ -196,3 +196,12 @@ Commons 上的台灣影片沒有查成，搜尋服務忙線、逐頁走訪逾時
 1. 空間回到 18G 以上後，先抓 ASACTER 的 17 個，每批 300 MB 以內，再抓藻礁與社頂。
 2. 每個都聽過，刷掉聽不清楚的，裁切轉檔後寫進 `public-archives.json`，並用瀏覽器看過 figshare 頁面的授權標示。
 3. 廟會、原住民族與老行業要靠去函或自己錄音才補得起來。
+
+## 2026-12-25 15:50 收檔結果（工程維運接手）
+
+- 收了 22 個：ASACTER 鯨豚 17、桃園藻礁水下 3、社頂森林 2。`src/data/soundscape/batches/public-archives.json`，音檔在 `public/assets/sounds/`（`sea-*`、`reef-*`、`forest-*`，共約 8 MB）。上面「已收進站 0」的統計是收檔前的狀態。
+- 白海豚棲地 7 個沒收（單檔約 115 MB，超過下載上限），所以比 25 個少 3 個。
+- 授權：17 筆逐筆對過 DataCite 登記（都是 cc-by-4.0，作者相符）；depositar 兩個資料集用 API 重讀，都是 CC BY 4.0。figshare 網頁沒有人用瀏覽器看過。depositar 的授權是整個資料集一起給，沒有版號逐檔標示。
+- 鯨豚是保育類：資料與本報告都只寫花蓮縣，不放座標。
+- 藻礁與社頂原檔 5 分鐘，各截第 60 到 120 秒；錄音時間取自檔名。
+- 22 段沒有人聽過。看過聲譜圖，沒看到像說話或音樂的段落。原始 wav 在外接碟 `muse-offload/soundscape-1063/`。
