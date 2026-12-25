@@ -130,13 +130,14 @@ Taiwan.md 現在有 1,100 多篇文章，同一種投稿情境會一直重複出
 
 ### 6. 新條目 frontmatter 必填欄位
 
-| 欄位                                    | 規則                                                                          |
-| --------------------------------------- | ----------------------------------------------------------------------------- |
-| `title` / `description`                 | 見上方第 4 條引用的 EDITORIAL 規格                                            |
-| `category` / `subcategory`              | About 以外的中文文章必填，見 [SUBCATEGORY.md](./docs/taxonomy/SUBCATEGORY.md) |
-| `author` / `difficulty` / `readingTime` | 必填，難度分級供讀者判斷閱讀時間                                              |
-| `featured`                              | 一律填 `false`，由維護者統一管理                                              |
-| `curation`                              | 不用手填，由維護流程在合併後加上                                              |
+| 欄位                                    | 規則                                                                                             |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| `title` / `description`                 | 見上方第 4 條引用的 EDITORIAL 規格                                                               |
+| `category` / `subcategory`              | About 以外的中文文章必填，見 [SUBCATEGORY.md](./docs/taxonomy/SUBCATEGORY.md)                    |
+| `author` / `difficulty` / `readingTime` | 必填，難度分級供讀者判斷閱讀時間                                                                 |
+| `featured`                              | 一律填 `false`，由維護者統一管理                                                                 |
+| `curation`                              | 不用手填，由維護流程在合併後加上                                                                 |
+| `shortTitle`                            | 選填。標題太長時給列表與卡片用的短標題（例：`賴清德`）；沒填就顯示 `title`，文章頁一律用 `title` |
 
 跑 `python3 scripts/tools/article-health.py <你的檔案> --profile=ci-deploy` 會告訴你缺了什麼。
 

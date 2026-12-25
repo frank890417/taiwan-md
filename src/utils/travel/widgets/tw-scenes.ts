@@ -88,7 +88,7 @@ async function resolveRef(
   const prefix = hit.lang === 'zh-TW' ? '' : `/${hit.lang}`;
   return {
     href: `${prefix}/${hit.article.category}/${encodeURIComponent(hit.article.slug)}`,
-    title: shortTitle(hit.article.title),
+    title: hit.article.shortTitle || shortTitle(hit.article.title),
     full: hit.article.title,
   };
 }

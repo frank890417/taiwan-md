@@ -225,6 +225,23 @@ def test_translate_frontmatter_copies_subcategory_verbatim_from_zh():
     assert "title: 'vi:周蕙'" in block
 
 
+def test_translate_frontmatter_drops_zh_short_title():
+    """shortTitle（列表用短標題，選填）不抄中文值、也不送模型：譯文沒有這一欄時
+    列表顯示翻好的 title；抄過去會讓外語列表冒出中文標題（#615）。"""
+    class Backend:
+        name = "stub"
+
+        def translate(self, _system, user, **_kwargs):
+            import json
+            payload = json.loads(user)
+            assert "shortTitle" not in payload
+            return json.dumps({k: f"vi:{v}" for k, v in payload.items()})
+
+    zh_fm = {"title": "x: y", "shortTitle": "周蕙", "description": "d"}
+    block = MODULE.translate_frontmatter(zh_fm, "", "Music/周蕙.md", "vi", Backend(), {})
+    assert "shortTitle" not in block
+
+
 def test_extract_prose_footnote_keeps_whole_text_and_armors_links():
     """散文型腳註（出處前綴＋連結、句中連結、方括號時間碼）2026-09-21 前掉進裸
     URL 分支：title 切成 `報時光：[標題](`、URL 後的 desc 整段丟掉，組回是巢狀壞

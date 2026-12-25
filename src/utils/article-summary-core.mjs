@@ -52,12 +52,33 @@ export function resolveCuration(own, translatedFrom, zhLookup) {
   return { curation, curationReason };
 }
 
+const HAN = /\p{Script=Han}/u;
+/**
+ * frontmatter 的 shortTitle（選填）→ 列表與卡片要用的短標題；不該用就回 undefined，
+ * 呼叫端一律寫 `shortTitle || title`。
+ *   - 空字串、非字串、跟 title 一樣 → 視為沒填。
+ *   - title 沒有漢字、shortTitle 卻有 → 譯文把中文欄位原樣抄過來了，不用
+ *     （否則英文列表會冒出一個中文標題）。
+ * @param {unknown} value
+ * @param {unknown} title
+ * @returns {string|undefined}
+ */
+export function normalizeShortTitle(value, title) {
+  if (typeof value !== 'string') return undefined;
+  const short = value.trim();
+  const full = String(title ?? '').trim();
+  if (!short || short === full) return undefined;
+  if (full && HAN.test(short) && !HAN.test(full)) return undefined;
+  return short;
+}
+
 /** 從原始 Markdown 取出索引會用到的欄位（尚未做 zh 來源的 curation 繼承）。 */
 export function cardFields(raw) {
   const { data: fm } = safeMatter(raw);
   return {
     fm,
     title: fm.title || '',
+    shortTitle: normalizeShortTitle(fm.shortTitle, fm.title),
     description: fm.description || '',
     image: fm.image || '',
     readingTime:

@@ -75,7 +75,7 @@ const shorten = (s: string) => (s.length > 80 ? s.slice(0, 77) + '...' : s);
               {list.map((a) => (
                 <a href={a.href} data-ga-section="hall_pick" class="pick-card">
                   <span class="pick-head">
-                    <span class="pick-title">{a.title}</span>
+                    <span class="pick-title">{a.shortTitle || a.title}</span>
                     <span class="pick-fn">
                       {th('home.hall.pick.sources', { n: a.footnotes })}
                     </span>

@@ -4,6 +4,7 @@ import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { normalizeShortTitle } from '../../src/utils/article-summary-core.mjs';
 import { ALL_LANGUAGE_CODES } from '../../src/config/languages.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -404,6 +405,10 @@ function generateMarkers() {
       const frontmatter = parseFrontmatter(content);
 
       const title = frontmatter.title || path.basename(filePath, '.md');
+      const shortTitle = normalizeShortTitle(
+        frontmatter.shortTitle,
+        frontmatter.title,
+      );
       const description =
         frontmatter.description || frontmatter.desc || '探索台灣的文化與故事';
       const category = getCategoryFromPath(filePath);
@@ -471,6 +476,7 @@ function generateMarkers() {
 
         const marker = {
           title: title,
+          ...(shortTitle ? { shortTitle } : {}),
           lat: Number(jitterLat.toFixed(6)),
           lng: Number(jitterLng.toFixed(6)),
           category: category,

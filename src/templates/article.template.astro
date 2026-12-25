@@ -931,6 +931,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                     density="premium"
                     href={`${langUrlPrefix}/${article.category}/${encodeURIComponent(article.slug)}`}
                     title={article.title}
+                    shortTitle={article.shortTitle}
                     description={article.description}
                     categoryLabel={relCat.name}
                     categoryColor={relCat.color}
@@ -1101,7 +1102,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               var pdate = card.querySelector('.article-card-premdate');
               if (pdate) pdate.textContent = day;
               var title = card.querySelector('.article-card-title');
-              if (title) title.textContent = a.title;
+              if (title) title.textContent = a.shortTitle || a.title;
               var desc = card.querySelector('.article-card-desc');
               if (desc) {
                 if (a.desc) desc.textContent = a.desc;
