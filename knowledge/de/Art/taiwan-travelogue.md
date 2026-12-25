@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan-Reiseaufzeichnung: Ein Buch ‚übersetzt von der Schwester‘, vom Frühling Berg bis zur Bühne in London'
-description: 'Am 6. Juni 2015 starb die junge Yang Ruohui. Yang Ruoci öffnete ihr hinterlassenes Tagebuch und begann, die Buchungen zu prüfen. Es dauerte drei Tage, bis sie die Kreise und Häkchen als Code verstand. Fünf Jahre später veröffentlichte der Spring Mountain Press den Roman ‚Taiwan-Reiseaufzeichnung‘ unter dem Titel ‚Chishan Qianchunzi (Chunshan Qianchunzi) schrieb · Yang Shuangzi übersetzt‘ – in der Übersetzerangabe stand die verstorbene junge Schwester. Bei den New York NBA 2024 und dem London Book Award 2026 übersetzte sie ein Buch, das nicht existiert, mit dem Namen ihrer Schwester.'
+title: 'Taiwan-Reiseaufzeichnung: Ein Buch ‚übersetzt von der Schwester‘, von SpringHill Publishing bis zur Bühne in London'
+description: 'Als Yang Ruohui im Juni 2015 starb, begann ihre ältere Schwester Yang Ruoci, das Haushaltsbuch weiterzuführen. Drei Tage brauchte sie, um die Häkchen und Kreise zu entschlüsseln. Fünf Jahre später veröffentlichte SpringHill Publishing den Roman Taiwan Travelogue, angeblich von Chizuko Aoyama und übersetzt von Yang Shuangzi, dem gemeinsamen Pseudonym der Schwestern. Das Buch gewann 2024 den National Book Award für übersetzte Literatur und 2026 den International Booker Prize.'
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Zeit der japanischen Kolonialherrschaft',
     'Kolonialgeschichte',
     'Yuri',
-    'Spring Mountain Press',
+    'SpringHill Publishing',
   ]
 subcategory: '文學作品'
 author: 'Taiwan.md'
@@ -36,16 +36,16 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T07:45:31.741794+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![楊双子於 2024 年 11 月 20 日紐約美國國家圖書獎頒獎典禮上，身著深色外套站在獎座旁神情平靜](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _20. November 2024, Yang Shuangzi bei der Überreichung des 75. National Book Awards in New York. Foto: Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **30-Sekunden-Überblick:** 《臺灣漫遊錄》 ist ein 2020 von der Spring- und Herbst-Verlag veröffentlichter Roman mit gefälschter Übersetzung: Der Einband trägt „Qingshan Qian Zǐ (Chunghwa)“ als Autorin und „Yang Shuangzi“ als Übersetzerin – doch Qingshan Qian Zǐ existiert nicht, und Yang Shuangzi ist ebenfalls ein Pseudonym, das von zwei Personen getragen wird: der verstorbenen Schwester Yang Ruohui († 2019) und der lebenden Schwester Yang Ruoci. Im November 2024 erhielt das Werk in New York den Übersetzungspreis beim 75. National Book Awards, und im Mai 2026 wurde es in London beim Tate Modern mit dem International Booker Prize ausgezeichnet – ein historischer erster Sieg für taiwanesische Literatur bei beiden renommierten Preisen. Der Preisgeldbetrag von 50.000 Pfund wird zwischen Yang Ruoci und die Übersetzerin Jin Ling geteilt. Noch bedeutender ist jedoch, dass die Autorin unter dem Namen ihrer verstorbenen Schwester eine nicht existierende japanische Originalgeschichte übersetzt hat, wobei die Kolonialgeschichte in die Geschichte zweier Frauen unter der Zahl von 12 Gerichten erzählt wird.
+> **30-Sekunden-Überblick:** Der 2020 bei SpringHill Publishing erschienene Roman 《臺灣漫遊錄》 gibt sich als Übersetzung aus. Auf dem Umschlag steht Chizuko Aoyama als Autorin und Yang Shuangzi als Übersetzerin. Doch Aoyama ist erfunden. Yang Shuangzi ist das gemeinsame Pseudonym von Yang Ruoci und ihrer fünf Jahre vor Erscheinen des Romans verstorbenen jüngeren Schwester Yang Ruohui. Im November 2024 gewann das Buch in New York den National Book Award für übersetzte Literatur, im Mai 2026 in der Londoner Tate Modern den International Booker Prize. Bei beiden Preisen war es der erste Sieg für die taiwanische Literatur. Yang Ruoci und die Übersetzerin Lin King teilten sich das Preisgeld von 50.000 Pfund zu gleichen Teilen. Unter dem Namen ihrer verstorbenen Schwester übersetzte die Autorin einen japanischen Roman, den es nie gab. Anhand von zwölf Gerichten, die zwei Frauen miteinander teilen, erzählt sie die Geschichte der Kolonialzeit.
 
 ## Fünfzig Pfund und ein nicht erwähnter Name
 
@@ -75,15 +75,15 @@ Am 8. Juni 2015 verließen sie das Krankenhaus für Palliativpatienten und kehrt
 
 Insgesamt elf Zehlbücher, von 15 Jahren im Jahr 1999 bis zum Tag vor ihrem Tod.
 
-> 📝 **Kuratorische Notiz**: Viele Preisverleihungen schildern Yang Shuangzi als eine inspirierende Geschichte, in der Trauer in literarischen Erfolg umgewandelt wurde. Doch Yang Ruoci sagte in einem Interview mit Openbook vor der Veröffentlichung ihres Romans „Taiwan Travelogue“ im Jahr 2020 etwas Schwierigeres: „Meine verbleibende Lebenszeit stammt von meiner Schwester.“[^11] Sie lebte jeden Tag seit jener Stunde, als wäre die Zeit geliehen.
+> 📝 **Kuratorische Notiz**: Viele Preisverleihungen schildern Yang Shuangzi als eine inspirierende Geschichte, in der Trauer in literarischen Erfolg umgewandelt wurde. In einem 2020 veröffentlichten Porträt hielt Openbook einen Satz fest, den Yang Ruoci häufig sagte: „Meine verbleibende Lebenszeit habe ich meiner jüngeren Schwester zu verdanken.“[^11] Seit jenem Tag empfand sie jedes weitere Jahr als geliehene Zeit.
 
 ## Eine Frau namens „Qing Shan Qian Chunzi“ existiert nicht, aber sie hat ein Buch geschrieben
 
-《Taiwan Travelogue》 wurde im März 2020 von der Spring and Autumn Press erstmals herausgegeben. Auf dem Buchumschlag war die Autorenbezeichnung folgendermaßen gedruckt:
+《Taiwan Travelogue》 erschien erstmals im März 2020 bei SpringHill Publishing.[^12] Auf dem Buchumschlag war die Autorenbezeichnung folgendermaßen gedruckt:
 
-„**Qing Shan Qian Chunzi · Autor / Yang Shuangzi · Übersetzer**“
+„**Von Chizuko Aoyama · Übersetzt von Yang Shuangzi**“
 
-Auch auf dem Buchrücken stand: „Ein Roman, der ‚übersetzt‘ wurde.“ Kurz vor der Veröffentlichung wurde das Buch von einem Buchhandlungsgeschäft versehentlich in die Kategorie ‚japanische Übersetzungsliteratur‘ eingeordnet. Bis Yang Shuangzi in einem Interview kurz vor der Veröffentlichung öffentlich zugab: Qing Shan Qian Chunzi sei fiktiv, das ganze Buch sei von ihr selbst geschrieben worden[^12].
+Auch auf dem Buchrücken stand: „Ein Roman, der ‚übersetzt‘ wurde.“ Kurz vor der Veröffentlichung wurde das Buch von einem Buchhandlungsgeschäft versehentlich in die Kategorie ‚japanische Übersetzungsliteratur‘ eingeordnet. Laut Openbook erklärte Yang Shuangzi am 30. März 2020 auf Facebook, dass die auf dem Umschlag genannte Autorin erfunden war und sie das ganze Buch selbst geschrieben hatte. SpringHill Publishing bestätigte dies am 10. April in einer Stellungnahme.[^11]
 
 Dieses Buch hat vier gefälschte Schichten. Die äußerste Schicht ist die Autorenbezeichnung auf dem Buchumschlag. Die zweite Schicht ist das Vorwort, in dem die Autorin sich als ‚Xin Nichi Sawako‘ nennt, und Xin Nichi Sawako ist eine fiktive Figur, die in anderen Romans von Yang Shuangzi bereits vorkam. Die dritte Schicht ist der Hauptteil mit 12 Kapiteln, in dem die fiktive japanische Edelfrau aus Nagasaki, Qing Shan Qian Chunzi, in der Ich-Perspektive von 1938 erinnert, als sie eingeladen wurde, in Taiwan zu sprechen, und sich von Taipeh über Taichung bis nach Kaohsiung entlang der Hochgeschwindigkeitsbahn bewegte, begleitet von der taiwanesischen Dolmetscherin Wang Qian Chun. Die vierte Schicht ist das Nachwort, das unter dem Namen ‚Yang Ruo Hui‘ verfasst wurde und den Stil eines Übersetzers hat, der die Herkunft des Autors recherchiert, und fiktive Fußnoten enthält[^13].
 
@@ -112,13 +112,13 @@ Die Zeit des Buches ist auf die Jahre 1938 bis 1939 gesetzt. Die geografische Ro
 
 Das Buch endet mit Abschied. Wang Qianzhu lehnt Qingshan Chunzhis Vorschlag für eine „ewige Freundschaft“ ab und will nicht mit ihr nach Japan reisen. Sie bleibt in Taiwan. Sie verzieht Qingshan Chunzhi nicht, weil Qingshan Chunzhi immer noch eine Kolonialistin ist – selbst wenn sie eine freundliche, literarische Kolonialistin ist, die Taiwan wirklich verstehen will[^20].
 
-> ⚠️ **Kontroverse Meinung**: Die Verwendung der Perspektive einer fiktiven japanischen Schriftstellerin, um taiwanesische Kolonialgeschichte zu schreiben – kann diese Struktur selbst kritisch als „koloniale Gaze“ betrachtet werden? Dies war schon beim Veröffentlichen des Buches ein Thema. Zhuang Ruiyin, die Herausgeberin von Chunshan, fragte direkt in einem Dreiergespräch im Jahr 2020: „Ist dies ein Widerstand gegen Kolonialismus oder bestätigt es, wie sehr wir von dem Reich kontrolliert werden?“[^21] Yang Shuangzi hat ihre Antwort im Nachwort hinterlassen. Sie ließ Qingshan Chunzhi am Ende des Romans von Wang Qianzhu zurückgewiesen werden. Die koloniale Gaze wurde von der kolonisierten Seite abgelehnt. Die Struktur des fiktiven Erzählers selbst inszeniert diesen Rückweisung.
+> ⚠️ **Kontroverse Meinung**: Die Verwendung der Perspektive einer fiktiven japanischen Schriftstellerin, um taiwanesische Kolonialgeschichte zu schreiben – kann diese Struktur selbst kritisch als „koloniale Gaze“ betrachtet werden? Dies war schon beim Veröffentlichen des Buches ein Thema. Zhuang Ruiyin, die Herausgeberin von SpringHill Publishing, fragte direkt in einem Dreiergespräch im Jahr 2020: „Ist dies ein Widerstand gegen Kolonialismus oder bestätigt es, wie sehr wir von dem Reich kontrolliert werden?“[^21] Yang Shuangzi hat ihre Antwort im Nachwort hinterlassen. Sie ließ Qingshan Chunzhi am Ende des Romans von Wang Qianzhu zurückgewiesen werden. Die koloniale Gaze wurde von der kolonisierten Seite abgelehnt. Die Struktur des fiktiven Erzählers selbst inszeniert diesen Rückweisung.
 
-## Vom Redaktionsschreibtisch im Frühling Berg bis ins Präsidentenpalais in Washington
+## Vom Redaktionsschreibtisch bei SpringHill Publishing bis ins Präsidentenpalais in Washington
 
-Als _Taiwan Travelogue_ im März 2020 in der ersten Auflage erschienen war, war der Frühling Berg Verlag erst ein Jahr und drei Monate alt. Gründerin Zhuang Ruiqin hatte nach sieben Jahren als Chefredakteurin bei der Stadt Verlag ihren Job gekündigt und im Dezember 2018 den Frühling Berg gegründet, positioniert als lokal tiefgehend, politisch-gesellschaftlich, historisch forschend und literarisch.[^22]
+Als _Taiwan Travelogue_ im März 2020 in der ersten Auflage erschienen war, war SpringHill Publishing erst ein Jahr und drei Monate alt. Gründerin Zhuang Ruiqin hatte nach sieben Jahren als Chefredakteurin bei der Stadt Verlag ihren Job gekündigt und im Dezember 2018 SpringHill Publishing gegründet, positioniert als lokal tiefgehend, politisch-gesellschaftlich, historisch forschend und literarisch.[^22]
 
-Von August 2019 bis März 2020 wurde das Buch fünfmal auf dem Redaktionsschreibtisch des Frühling Berg überarbeitet.
+Von August 2019 bis März 2020 wurde das Buch fünfmal auf dem Redaktionsschreibtisch von SpringHill Publishing überarbeitet.
 
 Nach der Veröffentlichung erhielt das Buch 2021 den Goldenen Drachen-Preis für Literatur, und der taiwanesische Buchmarkt akkumulierte zunächst etwa 40.000 gedruckte Exemplare. Es war ein kommerzieller Erfolg, aber kein Phänomen – bis zum November 2024, jener US-Preisverleihung.[^23]
 
@@ -126,9 +126,9 @@ Die Übersetzerin Jin Ling (Lin King) wurde im Dezember 1993 in New York City ge
 
 Ihr Übersetzungsprinzip passt dem Ton des gesamten Buches. Sie sagte: „Für mich ist Übersetzung eine Art Heimkehr.“ Und sie sagte: „Im amerikanischen Verlagswesen ist eine präzise Übersetzung unmöglich und unnötig. Sie streben eine ‚nahtlose‘ Übersetzung an.“ Sie strebt das Gegenteilige an – dass der Leser das Gefühl bekommt, die Übersetzung wahrzunehmen. Auf der Booker-Preis-Bühne drückte sie dies mit einem Speisevergleich aus: „Ich wünschte, wir würden beginnen, Übersetzung nicht nur als ‚Breie‘ zu betrachten, sondern als ‚Saftige Fruchtstücke‘, und stolz daraufhinzuweisen, dass sie auf der Verpackung gekennzeichnet ist.“[^25]
 
-Im März 2024 erschien die US-Ausgabe beim Graywolf Press. Am 20. November 2024 gewann sie beim Preisverleih in New York den 75. National Book Award in der Kategorie Übersetzungsliteratur – das erste taiwanesische Werk, das diesen Preis erhielt, und das erste Buch, das vom Chinesischen ins Englische übersetzt wurde und diesen Preis gewann. Innerhalb einer Woche nach der Preisverleihung wurden in Taiwan 15.000 weitere Exemplare und in den USA 9.000 weitere nachgedruckt.[^26]
+Am 12. November 2024 erschien die US-Ausgabe bei Graywolf Press.[^35] Am 20. November 2024 gewann sie beim Preisverleih in New York den 75. National Book Award in der Kategorie Übersetzungsliteratur – das erste taiwanesische Werk, das diesen Preis erhielt, und das erste Buch, das vom Chinesischen ins Englische übersetzt wurde und diesen Preis gewann. Innerhalb einer Woche nach der Preisverleihung wurden in Taiwan 15.000 weitere Exemplare und in den USA 9.000 weitere nachgedruckt.[^26]
 
-Am 19. Dezember 2024 traf Präsident Lai Ching-te Yang Shuangzi und Jin Ling im Präsidentenpalais. Ab demselben Jahr erhielt Jin Ling zudem den 2025 Baifang Schell-Preis für Übersetzungsliteratur und den ALTA First Translation Prize. Die japanische Übersetzung von Miyako Miyake gewann den 10. Japanischen Übersetzungspreis. Yang Shuangzi erhielt 2025 selbst den 44. Wu Sanlien-Preis in der Literaturkategorie.[^27]
+Am 19. Dezember 2024 traf Präsident Lai Ching-te Yang Shuangzi und Jin Ling im Präsidentenpalais. Ab demselben Jahr erhielt Jin Ling zudem den 2025 Baifang Schell-Preis für Übersetzungsliteratur und den ALTA First Translation Prize. Yuko Miuras japanische Übersetzung gewann den 10. Japanischen Übersetzungspreis.[^36] Yang Shuangzi erhielt 2025 selbst den 44. Wu Sanlien-Preis in der Literaturkategorie.[^27]
 
 Im März 2026 erschien die britische Ausgabe beim Verlag And Other Stories. Im April wurde sie für den Booker-Preis nominiert. Am 19. Mai 2026 erhielt sie in London im Tate Modern den Preis. Zhuang Ruiqin beschrieb nach dem Booker-Preis in einem Interview die Auswirkungen so: „Der Preis-Effekt von _Taiwan Travelogue_ ist mittlerweile stärker als der, als der Schriftsteller Han Jiang den Nobel-Preis für Literatur erhielt.“ Innerhalb von drei Tagen nach der Preisverleihung wurde der Druck verdreifacht und 70.000 Exemplare nachgedruckt; zusammen mit den 40.000 der vier Vorjahre erreichte die taiwanesische Gesamtauflage 110.000 Exemplare. Die internationalen Rechte wurden in 24 Ländern verkauft, von denen in sechs Ländern (USA, Großbritannien, Australien, Japan, Südkorea, Finnland) bereits physische Ausgaben erschienen sind.[^28]
 
@@ -154,7 +154,7 @@ Am 19. Juni 2015, gegen Abend, kehrte Yang Ruohui[^34] nach elf Tagen im Kranken
 
 Insgesamt zwölf Notizbücher, die vom 15. Lebensjahr der Schwestern im Jahr 1999 bis zum Tag vor dem Tod der jüngeren Schwester geführt wurden. Jedes einzelne Geldstück wurde aufgezeichnet.
 
-Fünf Jahre später, im Frühjahr 2020, veröffentlichte Chiang Ching-kuo[^34] ein Buch. Der Einband trug den Namen „Qingshan Qianhezi·Autor / Yang Shuangzi·Übersetzer“. Als man zum letzten Kapitel der „Übersetzeranmerkungen“ blätterte, stand dort die Unterschrift „Yang Ruohui“. Eine Person, die bereits fünf Jahre tot war, schrieb in diesem Nachwort im Stil eines Übersetzers und ergänzte die Anmerkungen des angeblichen Autors Chiang Ching-kuo mit fiktiven Fußnoten.
+Fünf Jahre später, im Frühjahr 2020, veröffentlichte SpringHill Publishing ein Buch. Auf dem Umschlag stand „Von Chizuko Aoyama · Übersetzt von Yang Shuangzi“. Das „Nachwort der Übersetzerin“ auf der letzten Seite war mit „Yang Ruohui“ unterzeichnet. Die seit fünf Jahren verstorbene Schwester schildert darin aus der Sicht einer Übersetzerin den Hintergrund der vermeintlichen Originalautorin und fügt fiktive Fußnoten hinzu.
 
 Ein weiteres fünf Jahre und ein halbes Jahre später, im Mai 2026, trat Yang Shuangzi auf der Bühne in London in einem schwarzen Abendkleid auf, begleitet von Goldfeder an ihrer Seite. Unten im Publikum hatten die sechs Booker-Jury-Mitglieder aus 128 eingereichten Büchern sechs finalistische Romane ausgewählt, von denen dann dieses eine chinesischsprachige Roman-Buch gewählt wurde. Yang Shuangzi sprach vier Minuten lang, ohne das Wort „Schwester“ zu erwähnen.
 
@@ -204,9 +204,9 @@ Dieser Artikel verwendet 3 Bilder von Wikimedia Commons mit der CC BY-SA 4.0-Liz
 
 [^10]: [Mirror Weekly: Serie ‚Die Liube der Zwillinge‘](https://www.mirrormedia.mg/story/20170331pol011) — Detailbericht darüber, wie die ältere Schwester am Tag des Todes ihrer Schwester die Buchführung übernahm und drei Tage brauchte, um die von der Schwester allein verstandenen Zeichen wie Häkchen, Kreise und Dreiecke zu entschlüsseln.
 
-[^11]: [Openbook Lesezeichen: Portrait – Kann ein Autor seine eigene Romane schaffen? – Interview mit Yang Shuangzi (2020)](https://www.openbook.org.tw/article/p-63419) — Interview mit Yang Shuangzi vor der Veröffentlichung im Jahr 2020, in dem sie den zentralen Zitat sagt: ‚Mein Restleben gehört meiner Schwester.‘ – ein Zitat, das später immer wieder zitiert wurde.
+[^11]: [Openbook: Interview mit Yang Shuangzi](https://www.openbook.org.tw/article/p-63419) — Das am 10. April 2020 erschienene Porträt dokumentiert den Facebook-Beitrag vom 30. März und die Stellungnahme des Verlags vom 10. April. Yang spricht darin auch über ihre Schwester.
 
-[^12]: [Wikipedia: Taiwan Travelogue](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Erste Auflage im März 2020 beim Verlag Spring Breeze, offiziell unter dem Namen des fiktiven Autors Qingshan Qianchuzi und der Übersetzerin Yang Shuangzi veröffentlicht, mit detaillierten Enthüllungen über die Struktur der gefälschten Übersetzung vor der Veröffentlichung.
+[^12]: [Buchhandlung San Min: Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Bibliografischer Eintrag zur Erstausgabe von SpringHill Publishing.
 
 [^13]: [Wikipedia: Taiwan Travelogue – Nachwort: Gefälschte Täuschungsstruktur](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Enthält eine detaillierte Erklärung der vierstufigen gefälschten Täuschungsstruktur des Buches (fiktiver Autor auf dem Buchumschlag / Prolog von der erfundenen Figur Xin Rizushi / 12 Kapitel im Hauptteil / Nachwort unter dem Namen der Übersetzerin Yang Ruohui).
 
@@ -224,11 +224,11 @@ Dieser Artikel verwendet 3 Bilder von Wikimedia Commons mit der CC BY-SA 4.0-Liz
 
 [^20]: [Openbook: Wie man ‚Taiwan übersetzt‘? Die Geschichte hinter dem US National Book Award – Yang Shuangzi × Jin Ling im Gespräch mit Zhuang Ruilin](https://www.openbook.org.tw/article/p-70181) — Ein Dreiergespräch, in dem Yang Shuangzi erklärt, wie der Romanende entwirft, in dem Wang Qianhao die Einladung von Qian Qianyi ‚Ewige Freunde‘ ablehnt; die ‚nicht auflösbare Kolonialbeziehung‘ ist das zentrale Thema.
 
-[^21]: [Openbook: Dreiergespräch](https://www.openbook.org.tw/article/p-70181) — Der Chefredakteur von Spring Breeze, Zhuang Ruilin, stellt im Gespräch scharfe Fragen zur Struktur der gefälschten Übersetzung: ‚Ist dies ein anti-kolonialer Widerstand oder bestätigt es, dass wir stark von einem Reich kontrolliert werden?‘ Dokumentiert die ethische Debatte während des Redaktionsprozesses.
+[^21]: [Openbook: Dreiergespräch](https://www.openbook.org.tw/article/p-70181) — Der Chefredakteur von SpringHill Publishing, Zhuang Ruilin, stellt im Gespräch scharfe Fragen zur Struktur der gefälschten Übersetzung: ‚Ist dies ein anti-kolonialer Widerstand oder bestätigt es, dass wir stark von einem Reich kontrolliert werden?‘ Dokumentiert die ethische Debatte während des Redaktionsprozesses.
 
-[^22]: [Openbook: Redaktionsinterventionen von Zhuang Ruilin im Dreiergespräch](https://www.openbook.org.tw/article/p-70181) — Hintergrund der Gründung von Spring Breeze Publishing im Dezember 2018 durch Zhuang Ruilin nach ihrem Austritt aus Wei Cheng Publishing; Positionierung als Marke für tiefgehende lokale Literatur.
+[^22]: [Openbook: Redaktionsinterventionen von Zhuang Ruilin im Dreiergespräch](https://www.openbook.org.tw/article/p-70181) — Hintergrund der Gründung von SpringHill Publishing im Dezember 2018 durch Zhuang Ruilin nach ihrem Austritt aus Wei Cheng Publishing; Positionierung als Marke für tiefgehende lokale Literatur.
 
-[^23]: [United Daily News: ‚Taiwan Travelogue‘ gewinnt den Internationalen Book Award – Zhuang Ruilin: Stärker als der Nobelpreis für Kim Dung](https://udn.com/news/story/6885/9521210) — Der Chefredakteur von Spring Breeze, Zhuang Ruilin, stattistisch: Vor dem Book Award wurden etwa 40.000 Exemplare gedruckt, innerhalb von drei Tagen nach dem Award wurden dreimal nachgedruckt, insgesamt 70.000 Exemplare, was zu insgesamt 110.000 Exemplaren führte.
+[^23]: [United Daily News: ‚Taiwan Travelogue‘ gewinnt den Internationalen Book Award – Zhuang Ruilin: Stärker als der Nobelpreis für Kim Dung](https://udn.com/news/story/6885/9521210) — Der Chefredakteur von SpringHill Publishing, Zhuang Ruilin, stattistisch: Vor dem Book Award wurden etwa 40.000 Exemplare gedruckt, innerhalb von drei Tagen nach dem Award wurden dreimal nachgedruckt, insgesamt 70.000 Exemplare, was zu insgesamt 110.000 Exemplaren führte.
 
 [^24]: [Wikipedia: Lin King](https://en.wikipedia.org/wiki/Lin_King) — Vollständige Biografie von Jin Ling: Geboren am 6. Dezember 1993 in New York City, Abschluss 2012 an der American School in Taipeh, Abschluss 2016 in Englischer Literatur und Ostasienstudien an der Princeton University, Master in Literarischer Übersetzung an der Columbia University 2022.
 
@@ -251,3 +251,7 @@ Dieser Artikel verwendet 3 Bilder von Wikimedia Commons mit der CC BY-SA 4.0-Liz
 [^33]: [Reporter: Interview mit Yang Shuangzi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuangzi erklärt die Motivation für das Schreiben über die Beziehungen zwischen Taiwan und China nach dem 318-Sonnenblumenbewegung 2014: ‚Die entscheidende Frage ist: Was ist eigentlich anders zwischen Taiwan und China?‘
 
 [^34]: [Youmian: Das Leben und die Schreibung von Zwillingen fließt in eine Person](https://topic.udn.com/event/2025_0310) — Yang Shuangzi gibt in einem tiefgehenden Interview mit United Daily News Youmian zu, dass ihre Schwester vor dem Erfolg von Taiwan Reiseaufzeichnung nicht mehr da war: ‚Wenn das Ergebnis etwas früher gewesen wäre, hätte meine Schwester es vielleicht gesehen.‘
+
+[^35]: [Graywolf Press: Herbstkatalog 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Nennt den 12. November 2024 als Erscheinungstermin der US-Ausgabe.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue gewinnt den International Booker Prize 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — Die Pressemitteilung nennt Yuko Miura als Übersetzerin und den 10. Japanischen Übersetzungspreis.
