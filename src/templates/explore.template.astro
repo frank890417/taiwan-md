@@ -26,6 +26,7 @@ import { useHomeT } from '../components/home/home-i18n';
 import ArticleCard from '../components/ArticleCard.astro';
 import { useTranslations, getLangFromUrl } from '../i18n/utils';
 import { getLatestArticles } from '../utils/articles-index';
+import { normalizeShortTitle } from '../utils/article-summary-core.mjs';
 import { getCategoryConfigs, categoryList } from '../utils/categoryConfig';
 import {
   ENABLED_LANGUAGE_CODES,
@@ -70,6 +71,7 @@ const enabledLanguages = ENABLED_LANGUAGE_CODES.length;
 // ── Featured picks: A-grade articles cross-category ──
 interface PickArticle {
   title: string;
+  shortTitle?: string;
   href: string;
   footnotes: number;
   readingTime: number;
@@ -124,6 +126,7 @@ for (const [slug, folder, emoji] of categoryFolders) {
         if (fnCount >= threshold) {
           allPicks.push({
             title: data.title || basename(file, '.md'),
+            shortTitle: normalizeShortTitle(data.shortTitle, data.title),
             href: `${langUrlPrefix}/${slug}/${encodeURIComponent(basename(file, '.md'))}`,
             footnotes: fnCount,
             readingTime: data.readingTime || 10,
@@ -183,6 +186,7 @@ if (featuredPicks.length < 8) {
 // empty (e.g. a local build with no GA refresh) → section hides itself. ──
 interface PopularArticle {
   title: string;
+  shortTitle?: string;
   href: string;
   description: string;
   categoryLabel: string;
@@ -242,6 +246,7 @@ try {
     }
     popularArticles.push({
       title: data.title || slug,
+      shortTitle: normalizeShortTitle(data.shortTitle, data.title),
       href: `${langUrlPrefix}/${catSlug}/${encodeURIComponent(slug)}`,
       description: data.description || '',
       categoryLabel: t(`categoryConfig.${catSlug}` as any),
@@ -413,7 +418,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           <span class="xp-key xp-key--date">
                             {exploreLatestDay(a.date)}
                           </span>
-                          <span class="xp-name">{a.title}</span>
+                          <span class="xp-name">{a.shortTitle || a.title}</span>
                           <span class="xp-tag">
                             {exploreCats[a.category]?.name}
                           </span>
@@ -481,6 +486,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 imageSide="left"
                 href={p.href}
                 title={p.title}
+                shortTitle={p.shortTitle}
                 description={p.description}
                 categoryLabel={p.categoryLabel}
                 categoryColor={p.categoryColor}

@@ -1883,7 +1883,7 @@ import { iconizeText } from '../icons/taiwan-icons.mjs';
                data-desc="${article.desc}" data-category="${article.category}">
             <span class="article-card-dot" style="background: ${categoryColors[article.category] || '#16a34a'}"></span>
             <div class="article-card-body">
-              <h4 class="article-card-title">${article.title}</h4>
+              <h4 class="article-card-title">${article.shortTitle || article.title}</h4>
               <p class="article-card-desc">${article.desc.substring(0, 60)}${article.desc.length > 60 ? '...' : ''}</p>
               <span class="article-card-meta">${categoryNames[article.category] || article.category}</span>
             </div>
@@ -2074,7 +2074,7 @@ import { iconizeText } from '../icons/taiwan-icons.mjs';
            data-desc="${article.desc}" data-category="${article.category}">
         <span class="article-card-dot" style="background: ${categoryColors[article.category] || '#16a34a'}"></span>
         <div class="article-card-body">
-          <h4 class="article-card-title">${article.title}</h4>
+          <h4 class="article-card-title">${article.shortTitle || article.title}</h4>
           <p class="article-card-desc">${article.desc.substring(0, 80)}${article.desc.length > 80 ? '...' : ''}</p>
           <span class="article-card-meta">${categoryNames[article.category] || article.category} · ${Math.ceil(article.desc.length / 100)} ${i18n_readingTime}</span>
         </div>

@@ -4195,6 +4195,7 @@ const furtherCards = await Promise.all(
       isArticle: Boolean(hit),
       href: a.href,
       title: hit?.title || a.title,
+      shortTitle: hit?.shortTitle,
       desc: a.desc || hit?.description || '',
       image: hit?.image || undefined,
       // 卡片右下角的字：有閱讀時間就寫時間；沒有就寫分類名，避免元件預設的中文出現在外語頁
@@ -5614,6 +5615,7 @@ const reportHref = `https://github.com/frank890417/taiwan-md/issues/new?template
                     titleTag="h4"
                     href={a.href}
                     title={a.title}
+                    shortTitle={a.shortTitle}
                     description={a.desc}
                     categoryLabel={a.label}
                     categoryColor={a.color}

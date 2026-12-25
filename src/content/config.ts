@@ -5,6 +5,10 @@ import { z } from 'astro/zod';
 // Shared schema for all language collections — they have identical shape.
 const articleSchema = z.object({
   title: z.string(),
+  // 列表頁與卡片用的短標題（#316／#615）。選填：沒填就顯示 title。文章頁的大標、
+  // 網頁標題、搜尋與分享圖一律用 title。讀法統一在 article-summary-core.mjs 的
+  // normalizeShortTitle。
+  shortTitle: z.string().optional(),
   description: z.string().optional(),
   tags: z.array(z.string()).optional(),
   date: z.date().optional(),

@@ -656,6 +656,9 @@ def translate_frontmatter(zh_fm: dict, zh_content: str, zh_path: str, lang: str,
             lines.append(f"subcategory: {yaml_single_quote(str(subcat_final))}")
         elif key == "imageAlt":
             lines.append(f"imageAlt: {yaml_single_quote(str(data.get('imageAlt', zh_fm[key])))}")
+        elif key == "shortTitle":
+            # 列表用短標題：不抄中文值。譯文沒有這個欄位時，列表顯示翻好的 title。
+            continue
         elif key in PASSTHROUGH:
             lines.append(render_field(key, zh_fm[key]))
         else:

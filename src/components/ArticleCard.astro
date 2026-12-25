@@ -50,6 +50,9 @@ export interface Props {
   href?: string;
   /** 主標題（必填）*/
   title: string;
+  /** 短標題（選用，frontmatter shortTitle）。有給就顯示它，完整標題放在 title 屬性；
+   * 沒給就顯示 title，跟原本一樣。 */
+  shortTitle?: string;
   /** 副描述（選用）*/
   description?: string;
   /** 分類標籤（顯示在 meta 區）*/
@@ -104,6 +107,7 @@ export interface Props {
 const {
   href,
   title,
+  shortTitle,
   description,
   categoryLabel,
   categoryColor = '#16a34a',
@@ -163,7 +167,8 @@ const densityClass = `is-${density}`;
 // detailed 變體無圖時的「drop cap」placeholder：標題首字（Unicode code-point-safe,
 // 防 CJK/emoji surrogate pair 被切一半）大字低透明度立在分類色淡底上，取代舊版
 // 灰底 + 巨大 emoji watermark（design audit 2026-07-06 §2.10/§3.1 P0-6）。
-const dropCapChar = title ? [...title.trim()][0] : undefined;
+const shownTitle = shortTitle || title;
+const dropCapChar = shownTitle ? [...shownTitle.trim()][0] : undefined;
 // 左圖右文：detailed 變體把縮圖移到文字左側（其他變體不受影響）；embed 固定左圖。
 const imgSideClass =
   (density === 'detailed' && imageSide === 'left') || density === 'embed'
@@ -302,7 +307,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       )
     }
 
-    <TitleTag class="article-card-title">{title}</TitleTag>
+    <TitleTag class="article-card-title" title={shortTitle ? title : undefined}
+      >{shownTitle}</TitleTag
+    >
 
     {description && <p class="article-card-desc">{description}</p>}
 

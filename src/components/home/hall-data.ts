@@ -9,11 +9,14 @@ import matter from 'gray-matter';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { recordGroup, untracked } from '../../utils/build-deps';
 import { resolve, join, basename } from 'node:path';
+import { normalizeShortTitle } from '../../utils/article-summary-core.mjs';
 import type { HallId } from '../../data/halls';
 import { CONTENT_CATEGORY_FOLDERS } from '../../config/categories.mjs';
 
 export interface PickArticle {
   title: string;
+  /** 短標題（frontmatter shortTitle，選填） */
+  shortTitle?: string;
   href: string;
   /** 分類代碼（geography…） */
   category: string;
@@ -116,6 +119,7 @@ function buildHallPicks(
           const image = typeof data.image === 'string' ? data.image : '';
           picks.push({
             title: data.title || basename(file, '.md'),
+            shortTitle: normalizeShortTitle(data.shortTitle, data.title),
             href: `${langUrlPrefix}/${slug}/${encodeURIComponent(basename(file, '.md'))}`,
             category: slug,
             footnotes: fnCount,
