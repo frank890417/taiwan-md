@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T12:40:25+08:00",
-    "zhCommitHead": "d50f7925dc",
+    "lastUpdated": "2026-12-25T12:40:46+08:00",
+    "zhCommitHead": "36e153ff11",
     "totalZh": 1512,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1512,
-        "fresh": 1029,
-        "stale": 260,
+        "fresh": 1030,
+        "stale": 259,
         "metadata_stale": 27,
         "missing": 196,
         "orphan": 0
@@ -10726,19 +10726,19 @@
         "fr": {
           "path": "fr/Economy/taiwan-smes-and-hidden-champions.md",
           "translatedFrom": "Economy/台灣中小企業與隱形冠軍.md",
-          "sourceCommitSha": "a14b69e3c2",
-          "sourceContentHash": "sha256:07b49e94d8bb00c4",
-          "sourceBodyHash": "sha256:6a5cae772372b549",
-          "translatedAt": "2026-12-02T09:42:26.883538+00:00",
+          "sourceCommitSha": "ad7057ee2d",
+          "sourceContentHash": "sha256:d26ebb063e395cd2",
+          "sourceBodyHash": "sha256:7c73841c26dca321",
+          "translatedAt": "2026-12-25T04:30:43.932758+00:00",
           "translationLastCommit": "296d007d",
           "translationLastModified": "2026-12-02T19:18:06+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 16307,
+          "footnoteDefs": 87,
+          "bytes": 61836,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (87→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Economy/taiwan-smes-and-hidden-champions.md",
