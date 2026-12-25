@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T03:58:34+08:00",
-    "zhCommitHead": "b5eb66f7ae",
+    "lastUpdated": "2026-12-26T04:07:33+08:00",
+    "zhCommitHead": "edd1913b43",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1018,
-        "stale": 271,
+        "fresh": 1019,
+        "stale": 270,
         "metadata_stale": 27,
         "missing": 210,
         "orphan": 0
@@ -18114,8 +18114,8 @@
           "sourceContentHash": "sha256:7c907cb75fc74e01",
           "sourceBodyHash": "sha256:ba7047524b6070cf",
           "translatedAt": "2026-12-25T18:16:14.450049+00:00",
-          "translationLastCommit": "82af2f47",
-          "translationLastModified": "2026-12-02T19:15:57+08:00",
+          "translationLastCommit": "edd1913b",
+          "translationLastModified": "2026-12-26T03:58:35+08:00",
           "inferred": false,
           "footnoteDefs": 50,
           "bytes": 43580,
@@ -18341,19 +18341,19 @@
         "pt": {
           "path": "pt/Economy/taiwanese-companies-realtek-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：瑞昱半導體.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:49009cebe0259785",
-          "sourceBodyHash": "sha256:dec8acb87bfd42a2",
-          "translatedAt": "2026-11-04T16:18:36.865383+00:00",
+          "sourceCommitSha": "52076ef1b4",
+          "sourceContentHash": "sha256:bac8824ddb23f367",
+          "sourceBodyHash": "sha256:5e7c82145cd46132",
+          "translatedAt": "2026-12-25T19:59:00.262515+00:00",
           "translationLastCommit": "80a8857c",
           "translationLastModified": "2026-11-05T00:31:34+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 12027,
+          "footnoteDefs": 48,
+          "bytes": 44308,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (48→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/taiwanese-companies-realtek-semiconductor.md",
@@ -170618,8 +170618,8 @@
           "sourceContentHash": "sha256:3db99fea118172a5",
           "sourceBodyHash": "sha256:ebefc3407e33fb28",
           "translatedAt": "2026-12-25T19:49:48.702669+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "edd1913b",
+          "translationLastModified": "2026-12-26T03:58:35+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 41824,
