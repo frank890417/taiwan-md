@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T04:07:33+08:00",
-    "zhCommitHead": "edd1913b43",
+    "lastUpdated": "2026-12-26T04:38:58+08:00",
+    "zhCommitHead": "62b4bc3752",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1526,
-        "fresh": 1023,
-        "stale": 258,
+        "fresh": 1024,
+        "stale": 257,
         "metadata_stale": 35,
         "missing": 210,
         "orphan": 0
@@ -14357,8 +14357,8 @@
           "sourceContentHash": "sha256:5f4fad7962547f2f",
           "sourceBodyHash": "sha256:9d646c212d394a22",
           "translatedAt": "2026-12-25T18:24:24.268350+00:00",
-          "translationLastCommit": "060b62ea",
-          "translationLastModified": "2026-12-02T19:18:40+08:00",
+          "translationLastCommit": "62b4bc37",
+          "translationLastModified": "2026-12-26T04:07:34+08:00",
           "inferred": false,
           "footnoteDefs": 53,
           "bytes": 49609,
@@ -14739,19 +14739,19 @@
         "ja": {
           "path": "ja/Economy/united-microelectronics-corporation.md",
           "translatedFrom": "Economy/台灣企業：聯華電子.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:14c78e1ccf0bf096",
-          "sourceBodyHash": "sha256:f3ad39fefc5166a6",
-          "translatedAt": "2026-12-16T07:05:18.868615+00:00",
+          "sourceCommitSha": "8867563d08",
+          "sourceContentHash": "sha256:46348e12d803877a",
+          "sourceBodyHash": "sha256:ec2f817482238c1f",
+          "translatedAt": "2026-12-25T20:21:00.343850+00:00",
           "translationLastCommit": "86e31a4b",
           "translationLastModified": "2026-12-16T16:06:04+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 13882,
+          "footnoteDefs": 49,
+          "bytes": 46889,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/united-microelectronics-corporation.md",
@@ -18345,8 +18345,8 @@
           "sourceContentHash": "sha256:bac8824ddb23f367",
           "sourceBodyHash": "sha256:5e7c82145cd46132",
           "translatedAt": "2026-12-25T19:59:00.262515+00:00",
-          "translationLastCommit": "80a8857c",
-          "translationLastModified": "2026-11-05T00:31:34+08:00",
+          "translationLastCommit": "62b4bc37",
+          "translationLastModified": "2026-12-26T04:07:34+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 44308,
