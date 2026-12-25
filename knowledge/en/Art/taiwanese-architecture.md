@@ -63,9 +63,9 @@ The Taichung State Hall, completed in 1934, is the most mature expression of Mor
 
 In 1952, an architect who had just returned to Taiwan from Harvard University built a house for himself on Jianguo South Road in Taipei. The house was small — just two stories — but its spatial language was wholly unlike anything else in Taipei at the time: lines so clean as to be almost severe, the light admitted through wooden lattice windows intended not to impress but to create quiet. The neighbors did not quite understand what it was "saying," but architectural history would later tell us it was Taiwan's first truly modern building.
 
-This architect was Wang Da-hong, born in 1917 in Beijing, his father Wang Chonghui a minister of foreign affairs of the Republic of China. His educational path was a condensed history of 20th-century East-West learning: engineering at Cambridge, architecture at Harvard, studying under Walter Gropius, the Bauhaus founder and master of modern architecture. Armed with this training, he returned to Taiwan and took on a commission at once important and heavily constrained: the National Sun Yat-sen Memorial Hall. The client wanted an imposing traditional palace-style building with a grand roof; society expected solemnity and permanence.
+This architect was Wang Da-hong, born in 1917 in Beijing, his father Wang Chonghui a minister of foreign affairs of the Republic of China. His educational path was a condensed history of 20th-century East-West learning: engineering at Cambridge, architecture at Harvard, studying under Walter Gropius, the Bauhaus founder and master of modern architecture. After returning to Taiwan, he entered the competition to design the National Sun Yat-sen Memorial Hall.
 
-Wang's first proposal had almost no traditional elements and was rejected. The revised proposal added upturned eaves onto a modern structure — but these eaves were not replicas; they were re-abstracted forms. You can see that they are "about" tradition without being copies of it. The National Sun Yat-sen Memorial Hall opened in 1972 and became one of Taipei's most important landmarks.
+Wang's design won the competition. At Chiang Kai-shek's request, he revised the exterior to give it more distinctly Chinese architectural features. The revised design was approved on August 10, 1967. Construction began on March 12, 1968, and the hall was inaugurated on May 16, 1972.[^4] In a later interview, Wang recalled that his aim was to create a modern form of Chinese architecture. The curved eaves on the steel-framed building took several revisions on site.[^5]
 
 > **✦** "My design philosophy is: architecture must reflect contemporary culture. Not imitation of the ancient, not reproduction of the West, but growing from present-day life and land." — Wang Da-hong, interviewed in Taiwan Architecture Magazine (1985)
 
@@ -153,3 +153,7 @@ Taiwan's architectural history is not a straight line; it is more like multiple 
 [^2]: [Taipei 101 Observatory: Wind Damper](https://www.taipei-101.com.tw/en/observatory/feature/damper) — Purpose, weight, suspension cables, and hydraulic dampers.
 
 [^3]: [Central News Agency: Taipei 101 damper movement](https://www.cna.com.tw/news/ahel/201908080069.aspx) — Reports the one-meter movement on either side during Typhoon Soudelor in 2015.
+
+[^4]: [National Dr. Sun Yat-sen Memorial Hall: Founding history](https://www.yatsen.gov.tw/cp.aspx?n=6493) — The hall's account of the design competition, Chiang Kai-shek's request, approval of the revised design, construction, and inauguration.
+
+[^5]: [The News Lens: Cheng Han's interview with Wang Da-hong](https://www.thenewslens.com/article/254094) — Wang's account of his design aims and the repeated changes to the eaves during construction.

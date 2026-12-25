@@ -258,11 +258,9 @@
     "textHash": "c60e4dd2654d"
   },
   "awesome": {
-    "gloss": "Hebat, bagus, atau luar biasa.",
-    "glossHash": "e2dc6ff2b5a5",
-    "model": "gemma4:12b",
-    "notes": "Tiongkok 「贊」= Taiwan 「讚」(berarti pujian/luar biasa). Taiwan menggunakan karakter 「讚」, Tiongkok menyederhanakannya menjadi 「赞」 dan kembali ke karakter tradisional menjadi 「贊」",
-    "textHash": "156fc8ba9723"
+    "gloss": "hebat atau luar biasa",
+    "glossHash": "4a1fd9c58997",
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "ekspresi sangat terkejut atau gemas",
@@ -2618,6 +2616,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "jendela konteks",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "mulai bekerja di lokasi",
     "glossHash": "eb342ba8d9aa",
@@ -4265,6 +4268,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "bungkusan kain, beban kiasan, atau lelucon komedi",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "termasuk biaya pengiriman",
     "glossHash": "1403db030037",
@@ -5426,6 +5434,11 @@
   "大區塊": {
     "gloss": "Blok besar",
     "glossHash": "a9677c4f2e9f",
+    "model": "gemma4:12b"
+  },
+  "大型語言模型": {
+    "gloss": "model bahasa besar (LLM)",
+    "glossHash": "852d197d7a2d",
     "model": "gemma4:12b"
   },
   "大型電腦": {
@@ -7045,6 +7058,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "stres atau respons stres pada manusia atau hewan",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "Aplikasi atau penggunaan",
     "glossHash": "50697616c47f",
@@ -7115,6 +7133,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Merujuk pada kendaraan dengan transmisi manual, berlawanan dengan transmisi otomatis.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "dibuat sendiri dari awal secara manual",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "Gagang kendali atau kontroler",
@@ -7527,6 +7550,11 @@
     "origin": "Pembagian terjemahan untuk 'push notification': Taiwan menerjemahkannya sebagai 「推播通知」（推播）, Tiongkok menerjemahkannya sebagai 「推送」（消息推送）. Lokalisasi antarmuka ponsel di Taiwan (versi Bahasa Mandarin Tradisional Apple, Google) menetapkan 「推播」, sedangkan aplikasi Tiongkok dan antarmuka Bahasa Mandarin Sederhana menggunakan 「推送」. Pengguna di Taiwan yang menggunakan aplikasi Tiongkok (Xiaohongshu, Douyin) akan melihat 「推送」 di halaman pengaturan.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "inferensi model AI (memproses masukan baru)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "tempat pembuangan akhir",
     "glossHash": "ab3bcafdf999",
@@ -7650,6 +7678,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "barang pajangan atau dekorasi",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "kamera video",
     "glossHash": "097da6c26279",
@@ -7681,6 +7714,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Memiliki kemampuan yang cukup untuk menggunakan fungsi tertentu.",
     "textHash": "da29f99fe9d0"
+  },
+  "支援向量機": {
+    "gloss": "support vector machine (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
   },
   "放飛自我": {
     "gloss": "melakukan apa yang diinginkan tanpa batasan",
@@ -7726,6 +7764,11 @@
   "整合裝置電路": {
     "gloss": "sirkuit terpadu",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "kembaran digital",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -7893,6 +7936,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "budaya; juga pendidikan atau kehalusan budi pekerti",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "kotak teks",
     "glossHash": "7aae9a744832",
@@ -7916,6 +7964,11 @@
     "origin": "Mandarin di Madou sekitar Festival Pertengahan Musim Gugur. Pada September 2024 di Threads, seseorang mengatakan \"Di Taiwan tolong katakan 柚子, kami tidak memiliki benda yang disebut 文旦\". Media Fengchuan melaporkan dengan judul \"'Di Taiwan tolong katakan 柚子!' 文旦 dituduh sebagai 支語\", dan petani membalas bahwa \"Mandarin di Madou adalah nama ilmiah\". Pada September 2026, NOWnews mengangkat kembali masalah ini dan mengutip pernyataan dari Badan Pertanian dan Pangan: 文旦 adalah salah satu jenis dari jeruk sitrus, dan 柚子 yang umum disebut biasanya merujuk pada 文旦, namun 文旦 hanyalah salah satu jenis dari 柚子. 《重編國語辭典》 mencantumkan \"文旦\", menjelaskan bahwa itu adalah varietas budidaya dari 柚 yang banyak ditanam di Taiwan; Kamus Istilah Umum Bahasa Taiwan dari Kementerian Pendidikan juga mencantumkan \"文旦 bûn-tàn\".",
     "fork_cause": "Tidak ada perbedaan. Identifikasi menunjukkan adanya kekeliruan antara mencampuradukkan nama varietas dengan istilah umum.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "peradaban; juga perilaku sopan atau beradab",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "pemrosesan kata",
@@ -10942,6 +10995,11 @@
     "glossHash": "45c30cb48f7d",
     "model": "gemma4:12b"
   },
+  "自洽": {
+    "gloss": "konsisten dan masuk akal",
+    "glossHash": "0a3823f39a46",
+    "model": "gemma4:12b"
+  },
   "自然搜尋流量": {
     "gloss": "Lalu lintas pencarian organik",
     "glossHash": "62bdb1d047bd",
@@ -11872,6 +11930,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "pengenalan suara",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "kesalahpahaman atau konsep yang salah",
     "glossHash": "b228dc38bf57",
@@ -11983,6 +12046,13 @@
     "gloss": "varians",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "gloss": "Hebat, bagus, atau luar biasa.",
+    "glossHash": "e2dc6ff2b5a5",
+    "model": "gemma4:12b",
+    "notes": "Tiongkok 「贊」= Taiwan 「讚」(berarti pujian/luar biasa). Taiwan menggunakan karakter 「讚」, Tiongkok menyederhanakannya menjadi 「赞」 dan kembali ke karakter tradisional menjadi 「贊」",
+    "textHash": "156fc8ba9723"
   },
   "谷子": {
     "gloss": "merchandise karakter",
@@ -12191,6 +12261,11 @@
   "資料鏈結": {
     "gloss": "data link",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "kumpulan data",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12588,6 +12663,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "pembelajaran transfer",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12865,6 +12945,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "jaringan saraf berulang",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "jarak jauh",
     "glossHash": "65c9022ead55",
@@ -12948,6 +13033,11 @@
     "notes": "Perluasan dari rumus pembentukan kata 「N＋感」 (tipe yang sama: 鬆弛感, 活人感), termasuk dalam daftar kata populer Xiaohongshu paruh pertama 2026, dan dimasukkan ke dalam pengamatan.",
     "origin": "Salah satu kata populer tahun 2026 di Xiaohongshu Tiongkok, merujuk pada sikap sosial untuk menolak campur tangan orang lain (terutama orang tua di keluarga) yang melampaui batas dalam kehidupan pribadi, sering dibahas bersamaan dengan topik konflik antar generasi dalam keluarga (seperti dipaksa ditanya tentang rencana masa depan saat Tahun Baru). Konsep di Taiwan mendekati 「界線」(batas) dan 「分寸」(batasan/ukuran), namun sebagai frasa tetap, istilah tersebut belum umum digunakan di internet Taiwan.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "komputasi tepi",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "statistik marjinal",
@@ -13996,6 +14086,11 @@
   "風濕科": {
     "gloss": "departemen reumatologi",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "keren dan bergaya",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {
