@@ -1,6 +1,6 @@
 ---
 title: 'Nomes em inglês de taiwaneses na infância: Mary, Kevin e o poder de nomear dos professores de cursos preparatórios'
-description: "No primeiro dia de aula, o professor de inglês olhou para a lista e deu o nome de John para Zhang San e Mary para A-Tao; ninguém levantou a mão para dizer que já tinha um nome. Em 1983, He Chia-jen abriu o primeiro campus, seguido pelo sucesso de instituições como Gil's Castle, Giraffe e Sesame Street English. Estudos indicam que a maioria dos jovens taiwaneses recebeu seu primeiro nome em inglês do seu primeiro professor de inglês, sendo que 70,6% desses nomes pertencem ao top 1000 de nomes tradicionais da SSA dos EUA. Desde as três variantes de romanização nos passaportes e os interrogatórios na alfândega dos aeroportos, até a reforma da Lei de Nomes em 2024 que permite aos povos indígenas listar seus nomes tribais separadamente, o ato de designar um nome nunca foi abolido; apenas a pessoa que concede o nome mudou."
+description: "No primeiro dia de aula, o professor de inglês olhou para a lista e deu o nome de John para Zhang San e Mary para A-Tao; ninguém levantou a mão para dizer que já tinha um nome. Em 1983, He Chia-jen abriu o primeiro campus, seguido pelo sucesso de instituições como Gil's Castle, Giraffe e Sesame Street English. A maioria dos 76 participantes recebeu o primeiro nome em inglês de seu primeiro professor de inglês. Desde as três variantes de romanização nos passaportes e os interrogatórios na alfândega dos aeroportos, até a reforma da Lei de Nomes em 2024 que permite aos povos indígenas listar seus nomes tribais separadamente, o ato de designar um nome nunca foi abolido; apenas a pessoa que concede o nome mudou."
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T07:25:57.343018+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.579302+00:00'
 ---
 
 # Nomes em inglês da infância dos taiwaneses: Mary, Kevin e o poder de nomear dos professores de cursos preparatórios
@@ -89,7 +89,7 @@ No fórum PTT, o usuário StupidClown postou em 2019 um texto de memórias onde 
 > 📝 **Nota do Curador**
 > Aqueles 30 segundos foram o momento em que o direito de nomear foi cedido pela primeira vez. O professor não estava hesitando se deveria dar um nome ou não, mas sim qual escolher, e os 30 pares de olhos da sala concordaram: "pode dar". Desde o dia em que os pais matriculam a criança em uma turma de inglês infantil, a propriedade do ato de nomear já foi transferida. No "improviso" mencionado por Chris Wang, há uma pergunta que não foi feita: quem permitiu que ele nomeasse dessa forma? A resposta é que todos permitiram, inclusive a própria criança.
 
-O estudo acadêmico mais completo sobre as práticas de escolha de nomes em inglês entre jovens taiwaneses é o artigo 〈Going by an English Name〉, publicado pelos estudiosos Barešová e Pikhart em 2020 na revista 《MDPI Social Sciences》, com uma amostra de 76 jovens taiwaneses entre 18 e 41 anos (61 mulheres e 15 homens) [^5]. O artigo é muito direto: "**the majority received their first English name from their first teacher of English at an educational institution**", ou seja, a maioria dos entrevistados recebeu seu primeiro nome em inglês de seu primeiro professor de inglês em uma instituição de ensino [^5]. O estudo também registra um detalhe por faixa etária: a maioria dos entrevistados com menos de 30 anos recebeu o nome entre os 8 e 11 anos; já os acima de 31 anos, a maioria recebeu entre os 12 e 13 anos. As escolas de inglês infantil estão empurrando o marco de "receber um nome em inglês" cada vez mais cedo para as novas gerações.
+O estudo acadêmico mais completo sobre as práticas de escolha de nomes em inglês entre jovens taiwaneses é o artigo 〈Going by an English Name〉, publicado pelos estudiosos Barešová e Pikhart em 2020 na revista 《MDPI Social Sciences》, com uma amostra de 76 jovens taiwaneses entre 18 e 41 anos (61 mulheres e 15 homens) [^5]. O artigo é muito direto: "**the majority received their first English name from their first teacher of English at an educational institution**", ou seja, a maioria dos entrevistados recebeu seu primeiro nome em inglês de seu primeiro professor de inglês em uma instituição de ensino [^5].
 
 ## NO CHINESE, ENGLISH PLEASE: As quatro redes de inglês infantil que surgiram em três anos
 
@@ -128,15 +128,15 @@ A resposta não é nenhum livro intitulado 《Dicionário de Nomes Ingleses》. 
 
 No fórum baby-kingdom de Hong Kong, um pai relembrou os livros de inglês que usava na infância: 「**Os personagens nos livros de inglês da Longman: Tom, Mary, Peter, Betty**」[^12]. No Plurk de Taiwan, há uma pista semelhante: 「Eu sou do grupo Peter/Mary e Tom/Sally」[^13]. O mesmo conjunto de materiais didáticos de inglês da Longman dominou o mercado de cursos de inglês para crianças em Hong Kong e Taiwan nas décadas de 1980 e 1990, implantando os mesmos quatro ou cinco nomes (Peter, Mary, Tom, Sally, Betty) na memória de duas gerações. O ponto central não é se os professores consultavam livros; a lista em suas mentes já havia sido fornecida pelos livros didáticos.
 
-Há um detalhe no artigo de Barešová e Pikhart que merece uma segunda leitura: o estudo registrou que, entre os 76 jovens taiwaneses pesquisados, os nomes incluíam Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, Heidi, sendo que **70,6% eram nomes tradicionais do top 1000 da SSA (Administração de Segurança Social dos EUA)**[^5]. Em outras palavras, a lista padrão das escolas de reforço e dos livros didáticos era, na verdade, um pacote dos nomes mais comuns para bebês nos Estados Unidos enviado diretamente para as salas de aula em Taiwan. A "Mary" que uma criança taiwanesa recebia era a Mary que foi o nome número um para recém-nascidos nos EUA na década de 1950.
+Barešová e Pikhart registraram nomes como Cindy, Michelle, Tina e Eason. Segundo as estatísticas mundiais do site The Meaning of the Name, **70,6%** dos nomes em inglês da amostra estavam entre os 1.000 mais frequentes[^5].
 
 ```tw-figure
 70,6%
-Nomes em inglês de jovens taiwaneses pertencem ao top 1000 de nomes tradicionais da SSA
-Barešová & Pikhart 2020 N=76
+Parcela dos nomes em inglês da amostra entre os 1.000 mais frequentes no mundo
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Este valor de 70,6% é a evidência de um território. As aulas de inglês para crianças em Taiwan não desenvolveram sua própria lógica de nomeação; elas herdaram a lógica de nomeação das famílias de classe média americana. Naquela época, os professores tinham uma referência muito específica na mente sobre "como deveria ser um nome em inglês": o que estava escrito nos livros didáticos, o que os alunos veteranos usavam e o que seus próprios professores ensinaram quando eles eram estudantes. É impossível determinar onde essa linha começou, pois ela está em constante autorreplicação.
+O ranking mostra a frequência desses nomes. De onde os professores tiravam suas listas é outra questão.
 
 > 💡 **Você sabia?**
 > A marca editorial Longman teve origem em 1724, nos arredores da Catedral de São Paulo, em Londres, no Reino Unido, e já dura quase 300 anos. Tom e Mary são o padrão (_default_) dos livros didáticos de inglês vendidos para todo o mundo de língua chinesa — um legado que a indústria editorial de língua inglesa do Império Britânico começou a acumular no século XVIII e que, no final do século XX, foi encapsulado em pacotes padronizados de ensino de inglês para crianças. Toda uma geração nomeada em Hong Kong e Taiwan foi, na verdade, nomeada por uma editora britânica.
@@ -264,14 +264,13 @@ Anos 1980 | Anos 2020
 Designados pelo professor | Escolhidos pelos próprios pais
 Referência: nomes nos livros da Longman | Referência: lista top names do SSA (EUA)
 Turma cheia de "Kevin K / Kevin C / Kevin S" | Aiden e Olivia raramente coincidem
-Primeiro nome recebido aos 8-11 anos | Nome recebido aos 3-5 anos (pré-escolar)
-Fonte: Barešová & Pikhart 2020 + compilação de mídia
+Fonte: Exemplos da escola e de casa
 ```
 
-O artigo de Barešová e Pikhart também registrou essa tendência de antecipação da idade: a maioria dos entrevistados com menos de 30 anos recebeu seu primeiro nome em inglês entre os 8 e 11 anos, enquanto a maioria dos maiores de 31 anos o recebeu entre os 12 e 13 anos[^5]. Ou seja, cada geração recuou de 3 a 4 anos. Estendendo essa linha, a geração das escolas infantis bilíngues da década de 2020 já viu a **idade de receber um nome em inglês ser antecipada para os 3 aos 5 anos** — antes mesmo da idade escolar formal.
+A maioria recebeu o primeiro nome em inglês antes do ensino fundamental ou nos primeiros anos dessa etapa. As idades por grupo indicam até que idade os participantes já tinham começado a estudar inglês na escola. Alguns tiveram aulas particulares mais cedo[^5].
 
 > 📝 **Nota do Curador**
-> O direito de nomear parece estar "voltando para casa" — saindo do professor do cursinho e retornando aos pais, e depois dos pais voltando para a própria criança (mudar de Mary para Chloe no ensino médio é um caminho comum). Ao mesmo tempo, a idade em que o ato de nomear intervém também está avançando — dos 8 anos para os 5 anos, e para os 3 anos. A velocidade com que o nome "volta para casa" e a velocidade da intervenção aumentam simultaneamente, anulando-se mutuamente. Portanto, aquele momento de "quando eu poderei realmente decidir como me chamo" pode nunca ter chegado de fato. Ele é apenas adiado para o próximo documento de identidade — universidade, passaporte, imigração, marca profissional — sendo entregue ao próximo sistema para continuar o interrogatório.
+> O direito de nomear parece estar "voltando para casa" — saindo do professor do cursinho e retornando aos pais, e depois dos pais voltando para a própria criança (mudar de Mary para Chloe no ensino médio é um caminho comum). Portanto, aquele momento de "quando eu poderei realmente decidir como me chamo" pode nunca ter chegado de fato. Ele é apenas adiado para o próximo documento de identidade — universidade, passaporte, imigração, marca profissional — sendo entregue ao próximo sistema para continuar o interrogatório.
 
 Existe um número comparativo em Hong Kong: de acordo com uma pesquisa de 2015 realizada pelos estudiosos Bacon-Shone, Bolton e Luke, do Centro de Estudos Sociais da Universidade de Hong Kong, "25,8% dos habitantes de Hong Kong possuem um nome próprio em inglês em seu nome legal, enquanto outros 38,3%, embora não tenham um nome em inglês no registro oficial, utilizam nomes em inglês no dia a dia" — totalizando **64,1%**[^37]. A diferença crucial é que, em Hong Kong, o nome em inglês pode constar no **cartão de identidade de Hong Kong**, enquanto em Taiwan o nome em inglês é sempre um apelido de sala de aula, não entrando no cartão de identidade nem no campo de nome oficial do passaporte[^38]. Hong Kong possui um status legal sustentado por sua história colonial; Taiwan tem apenas as mensalidades dos cursinhos pagas pelos próprios pais.
 
@@ -303,7 +302,7 @@ _（Imagens de destaque e de cena serão inseridas na Etapa 4 de integração de
 
 [^4]: [PTT StupidClown: Memórias do Sesame Street English no 4º ano do primário (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — O usuário kriss registrou a cena específica em que o professor de inglês, "após um tremor na mão e uma pausa de 30 segundos", deu o nome de Romeo a um menino gordo de 74 kg; é um dos casos mais completos em primeira pessoa do ritual de "atribuição improvisada" mencionado neste texto.
 
-[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — O estudo acadêmico mais completo sobre a prática atual de escolha de nomes em inglês entre jovens em Taiwan; N=76 (61 mulheres / 15 homens), idade 18-41, fornecendo três dados fundamentais: "a maioria recebe o primeiro nome de seu primeiro professor de inglês", "70,6% são nomes tradicionais do top 1000 da SSA" e "a idade de primeira adoção para menores de 30 anos é entre 8 e 11 anos".
+[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Escolha e frequência dos nomes em inglês (N=76, §3.1, §3.3).
 
 [^6]: [Instituição Educacional He Jia-ren: Filosofia Corporativa](https://www.hess.com.tw/about/) — Página oficial do Grupo He Jia-ren, registrando a fundação em 1983 pelo casal Karen Hess (a própria He Jia-ren) e Joseph Chu (Zhu Jia-zong), a criação da equipe de pesquisa de professores estrangeiros e locais em 1987, e a abertura da primeira livraria He Jia-ren em 1990.
 

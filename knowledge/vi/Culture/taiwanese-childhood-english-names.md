@@ -1,6 +1,6 @@
 ---
 title: 'Tên tiếng Anh của người Đài Loan khi còn nhỏ: Mary, Kevin và quyền đặt tên của giáo viên trung tâm dạy thêm'
-description: 'Ngày khai giảng đầu tiên, giáo viên tiếng Anh nhìn danh sách, đặt tên cho Trương Tam là John, cho A Đào là Mary, không ai giơ tay nói mình đã có tên. Năm 1983, Hà Gia Nhân mở trường phân hiệu đầu tiên, Kiddy Castle, Giraffe English, Sesame Street English tiếp tục được thành lập. Nghiên cứu cho thấy, tên tiếng Anh đầu tiên của đa số thanh niên Đài Loan đến từ giáo viên tiếng Anh đầu tiên, 70,6% nằm trong top 1000 tên truyền thống của SSA Mỹ. Từ ba hệ bính âm hộ chiếu, thẩm vấn tại hải quan sân bay, đến năm 2024 《Điều lệ Danh tính》 sửa đổi cho phép người bản địa đăng ký riêng danh tộc, hành động đặt tên bị chỉ định chưa bao giờ bị bãi bỏ, chỉ thay đổi người cấp tên.'
+description: 'Ngày khai giảng đầu tiên, giáo viên tiếng Anh nhìn danh sách, đặt tên cho Trương Tam là John, cho A Đào là Mary, không ai giơ tay nói mình đã có tên. Năm 1983, Hà Gia Nhân mở trường phân hiệu đầu tiên, Kiddy Castle, Giraffe English, Sesame Street English tiếp tục được thành lập. Đa số trong 76 người tham gia khảo sát được giáo viên tiếng Anh đầu tiên đặt tên tiếng Anh đầu tiên. Từ ba hệ bính âm hộ chiếu, thẩm vấn tại hải quan sân bay, đến năm 2024 《Điều lệ Danh tính》 sửa đổi cho phép người bản địa đăng ký riêng danh tộc, hành động đặt tên bị chỉ định chưa bao giờ bị bãi bỏ, chỉ thay đổi người cấp tên.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T06:46:34.937326+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.605225+00:00'
 ---
 
 # Những cái tên Anh văn trong tuổi thơ người Đài Loan: Mary, Kevin và quyền lực đặt tên của cô giáo
@@ -89,7 +89,7 @@ Diễn đàn PTT StupidClown có một bài nhớ lại từ năm 2019, tác gi�
 > 📝 **Ghi chú của nhà sáng tác**
 > 30 giây đó là lần đầu tiên quyền lực đặt tên được chuyển giao. Cô giáo không phải đang do dự có nên đặt tên không, mà là đang do dự đặt tên nào, và 30 cặp mắt trong lớp học đều đồng ý: hãy đặt tên đi. Từ ngày cha mẹ đưa con vào trung tâm tiếng Anh cho trẻ, hành động đặt tên thực tế đã được chuyển giao. Chữ "tức thời" trong "tức thời" của Chris Wang có một câu hỏi không được nêu ra: ai cho phép anh ta có thể đặt tên như thế? Câu trả lời là mọi người đều cho phép, kể cả trẻ con.
 
-Bài báo học thuật nghiên cứu thực hành đặt tên Anh văn của thanh niên Đài Loan, hiện tại đầy đủ nhất là bài của hai nhà khoa học Barešová và Pikhart năm 2020 được đăng trên 《MDPI Social Sciences》 có tiêu đề 〈Going by an English Name〉, mẫu là 76 thanh niên Đài Loan từ 18 đến 41 tuổi (nữ 61, nam 15)[^5]. Bài báo viết rất trực tiếp: "**the majority received their first English name from their first teacher of English at an educational institution**", phần lớn người được phỏng vấn có tên Anh văn đầu tiên đến từ cô giáo Anh văn đầu tiên[^5]. Bài báo cũng ghi lại chi tiết về một nhóm tuổi: những người được phỏng vấn dưới 30 tuổi hầu hết nhận tên từ 8 đến 11 tuổi; những người trên 31 tuổi hầu hết nhận được từ 12 đến 13 tuổi. Trung tâm tiếng Anh cho trẻ đã đẩy ngưỡng "nhận được tên Anh văn" này tiến lên thế hệ này.
+Bài báo học thuật nghiên cứu thực hành đặt tên Anh văn của thanh niên Đài Loan, hiện tại đầy đủ nhất là bài của hai nhà khoa học Barešová và Pikhart năm 2020 được đăng trên 《MDPI Social Sciences》 có tiêu đề 〈Going by an English Name〉, mẫu là 76 thanh niên Đài Loan từ 18 đến 41 tuổi (nữ 61, nam 15)[^5]. Bài báo viết rất trực tiếp: "**the majority received their first English name from their first teacher of English at an educational institution**", phần lớn người được phỏng vấn có tên Anh văn đầu tiên đến từ cô giáo Anh văn đầu tiên[^5].
 
 ## NO CHINESE, ENGLISH PLEASE: Bốn chuỗi trung tâm tiếng Anh trẻ em bùng nổ trong ba năm
 
@@ -128,15 +128,15 @@ Câu trả lời không phải từ bất kỳ cuốn 《Toàn bộ tên Anh vă
 
 Trên diễn đàn Baby-kingdom ở Hồng Kông, có cha mẹ nhớ lại sách tiếng Anh mà họ dùng thời nhỏ: "**Sách tiếng Anh Longman có những nhân vật: Tom, Mary, Peter, Betty**"[^12]. Đài Loan cũng có cùng một đường chỉ trên Plurk: "Tôi là Peter/Mary, Tom/Sally"[^13]. Cùng một bộ sách Longman, trong những năm 1980, 1990, đã lướt qua toàn bộ thị trường tiếng Anh cho trẻ ở Hồng Kông và Đài Loan, gieo cùng bốn năm năm cái tên (Peter, Mary, Tom, Sally, Betty) vào ký ức của hai thế hệ. Dù cô giáo có lật sách hay không, danh sách tên trong đầu cô giáo sớm đã là những cái tên từ sách giáo trình.
 
-Có một chi tiết trong bài báo của Barešová và Pikhart đáng đọc lần thứ hai: bài báo ghi lại 76 thanh niên Đài Loan mà họ điều tra, tên bao gồm Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, Heidi, **70.6% là tên truyền thống trong top 1000 của SSA (Cục Quản lý An sinh Xã hội Mỹ)**[^5]. Nói cách khác, danh sách default của trung tâm tiếng Anh và sách giáo trình, thực chất là lấy những tên Anh văn phổ biến nhất ở Mỹ và đóng gói gửi đến lớp học Đài Loan. Trẻ em Đài Loan nhận được Mary, là Mary thứ hạng đầu tiên ở các tân sinh ngoài Mỹ những năm 1950.
+Barešová và Pikhart ghi nhận những tên như Cindy, Michelle, Tina và Eason. Theo thống kê toàn cầu của The Meaning of the Name, **70,6%** số tên tiếng Anh của người tham gia nằm trong 1.000 tên phổ biến nhất[^5].
 
 ```tw-figure
 70.6%
-Tên Anh văn của thanh niên Đài Loan rơi vào tên truyền thống top 1000 SSA
-Barešová & Pikhart 2020 N=76
+Tỷ lệ tên tiếng Anh của người tham gia nằm trong 1.000 tên phổ biến nhất thế giới
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Con số 70.6% này là bằng chứng của một lãnh thổ. Trung tâm tiếng Anh cho trẻ ở Đài Loan không có logic đặt tên riêng của nó, nó kế thừa đuôi logic đặt tên của các gia đình tầng lớp trung lưu Mỹ. Khi đó những cô giáo đối với câu hỏi "tên Anh văn nên trông như thế nào", trong đầu có một reference rất cụ thể: những cái tên được viết trong sách giáo trình, những cái tên mà các anh chị khoá trước dùng, những cái tên mà cô giáo thấy lúc còn là học sinh. Từ đâu bắt đầu dòng này là không thể giải thích, vì nó đang tự nhân rộng.
+Bảng xếp hạng cho biết các tên này phổ biến đến đâu. Chỉ nhìn vào đó thì khó biết giáo viên lấy danh sách tên từ đâu.
 
 > 💡 **Bạn có biết không**
 > Longman (Longman) thương hiệu xuất bản này năm 1724 khởi sự bên trong Nhà thờ St. Paul ở London, Anh Quốc, cho tới bây giờ đã gần 300 năm rồi. Tom với Mary là lũy tích từ thế kỷ 18 của ngành xuất bản ngôn ngữ Đế quốc Anh, thế kỷ 20 cuối cùng gói vào một bộ tiêu chuẩn hóa giảng dạy tiếng Anh cho trẻ em, bán cho toàn bộ phạm vi Trung Quốc nói tiếng Hoa. Cả một thế hệ ở Hồng Kông và Đài Loan được ghi tên, thực tế là được một nhà xuất bản Anh quốc ghi tên.
@@ -262,14 +262,13 @@ Những năm 1980 | Những năm 2020
 Cô giáo trung tâm tiếng Anh cho trẻ ghi | Cha mẹ tự chọn
 Tham chiếu sách giáo trình Longman nhân vật | Tham chiếu danh sách tên hàng đầu SSA Mỹ
 Toàn bộ lớp cùng tên "Kevin K / Kevin C / Kevin S" | Aiden, Olivia không dễ trùng tên
-8-11 tuổi lần đầu tiên nhận tên | 3-5 tuổi trước học đường nhận tên
-Nguồn: Barešová & Pikhart 2020 + sắp xếp phương tiện truyền thông
+Nguồn: Ví dụ ở lớp và ở nhà
 ```
 
-Bài báo của Barešová và Pikhart cũng ghi lại xu hướng tuổi này đẩy sớm: những người được phỏng vấn dưới 30 tuổi phần lớn nhận tên Anh văn đầu tiên từ 8 đến 11 tuổi, những người trên 31 tuổi phần lớn từ 12 đến 13 tuổi[^5]. Nói cách khác, mỗi thế hệ đẩy sớm 3 đến 4 năm. Tiếp tục xu hướng này xuống thế hệ tiếp theo, thế hệ mầm non hai ngôn ngữ 2020, **tuổi nhận tên Anh văn đã đẩy sớm đến 3 đến 5 tuổi** — sớm hơn tuổi học đường.
+Đa số có tên tiếng Anh đầu tiên trước hoặc trong thời gian học tiểu học. Độ tuổi nêu cho từng nhóm cho biết muộn nhất là khi nào họ bắt đầu học tiếng Anh ở trường. Một số người đã học riêng từ trước[^5].
 
 > 📝 **Ghi chú của nhà sáng tác**
-> Quyền lực đặt tên có vẻ như đang quay về nhà — từ cô giáo trung tâm tiếng Anh cho trẻ quay về cha mẹ, rồi từ cha mẹ quay về trẻ con (lớp hai tự đổi Mary → Chloe là con đường phổ biến). Nhưng cùng lúc, hành động đặt tên can thiệp tuổi cũng đang đẩy sớm — từ 8 tuổi đến 5 tuổi đến 3 tuổi. Tốc độ quay về và tốc độ can thiệp tăng tốc cùng một lúc, hủy bỏ lẫn nhau. Vì vậy "khi nào tôi mới thực sự có thể quyết định gọi mình là gì" khoảnh khắc, có thể từ chưa bao giờ thực sự đến. Nó chỉ bị trì hoãn đến giấy tờ danh tính tiếp theo — đại học, hộ chiếu, di cư, thương hiệu nơi làm việc — giao cho hệ thống tiếp theo để tiếp tục kiểm tra.
+> Quyền lực đặt tên có vẻ như đang quay về nhà — từ cô giáo trung tâm tiếng Anh cho trẻ quay về cha mẹ, rồi từ cha mẹ quay về trẻ con (lớp hai tự đổi Mary → Chloe là con đường phổ biến). Vì vậy "khi nào tôi mới thực sự có thể quyết định gọi mình là gì" khoảnh khắc, có thể từ chưa bao giờ thực sự đến. Nó chỉ bị trì hoãn đến giấy tờ danh tính tiếp theo — đại học, hộ chiếu, di cư, thương hiệu nơi làm việc — giao cho hệ thống tiếp theo để tiếp tục kiểm tra.
 
 Hồng Kông có một số liệu đối lập: theo Trung tâm Nghiên cứu Khoa học Xã hội Đại học Hồng Kông, năm 2015, ba nhà khoa học Bacon-Shone, Bolton, Luke, "25.8% người Hồng Kông trong tên pháp lệnh có tên Anh văn được ghi, thêm 38.3% dù tên pháp lệnh không có tên Anh văn nhưng dùng tiếng Anh hàng ngày" — cộng lại là **64.1%**[^37]. Khác biệt chính yếu nhất ở chỗ: tên Anh văn ở Hồng Kông có thể vào **giấy tờ tùy thân Hồng Kông**, tên Anh văn ở Đài Loan luôn luôn là biệt danh lớp học, vào không được giấy tờ tùy thân, vào không được cột tên chính thức hộ chiếu[^38]. Hồng Kông có lịch sử thực dân hỗ trợ vị thế hợp pháp, Đài Loan chỉ có cha mẹ tự trả tiền trung tâm tiếng Anh cho trẻ.
 
@@ -301,7 +300,7 @@ _(Hình hero và hình cảnh đợi Stage 4 xâu dệt lại. Dự kiến ancho
 
 [^4]: [PTT StupidClown bảng kriss tiểu học lớp bốn Sesame English hồi ức (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — Người dùng mạng kriss ghi lại cô giáo Anh văn "tay rung một chút, tạm dừng lại 30 giây rồi" giúp gã 74 kg đặt tên Romeo cảnh cụ thể, một trong những trường hợp first-person hoàn chỉnh nhất về nghi lễ "ghi tên tức thời".
 
-[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Nghiên cứu học thuật đầy đủ nhất hiện nay về thực hành đặt tên Anh văn của thanh niên Đài Loan, N=76 (nữ 61 / nam 15), tuổi 18-41, cung cấp ba sự thật nền tảng mấu chốt "phần lớn người lấy tên Anh văn đầu tiên từ cô giáo Anh văn đầu tiên" "70.6% là tên truyền thống top 1000 SSA" "dưới 30 tuổi lần đầu nhận tên tuổi 8-11".
+[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Cách đặt tên tiếng Anh và mức độ phổ biến (N=76, §3.1, §3.3).
 
 [^6]: [Karen Hess tổ chức giáo dục: Triết lý doanh nghiệp](https://www.hess.com.tw/about/) — Trang doanh nghiệp chính thức tập đoàn Karen Hess, ghi lại năm 1983 được thành lập chung bởi Karen Hess (Karen Hess chính người) và Joseph Chu, năm 1987 thành lập đội nghiên cứu giáo viên nước ngoài, năm 1990 khai trương cửa hàng sách Karen Hess đầu tiên lịch sử phát triển hoàn chỉnh.
 

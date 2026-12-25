@@ -1,6 +1,6 @@
 ---
 title: "Taiwanese People's English Names in Childhood: Mary, Kevin, and the Naming Authority of Cram School Teachers"
-description: 'On the first day of class, the English teacher looked at the roster, naming Zhang San "John" and A-Tao "Mary" — no one raised their hand to say they already had one. In 1983, Ho Chia-jen opened the first branch, followed by the establishment of Giraffe, Giraffe English, and Sesame Street English. Research shows that most Taiwanese youths'' first English name came from their first English teacher, with 70.6% falling within the US SSA top 1000 traditional names. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.'
+description: 'On the first day of class, the English teacher looked at the roster, naming Zhang San "John" and A-Tao "Mary" — no one raised their hand to say they already had one. In 1983, Ho Chia-jen opened the first branch, followed by the establishment of Giraffe, Giraffe English, and Sesame Street English. Most of the 76 respondents got their first English name from their first English teacher. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T07:27:13.822543+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.489131+00:00'
 ---
 
 # Taiwanese Childhood English Names: Mary, Kevin, and the Naming Authority of Cram-School Teachers
@@ -89,7 +89,7 @@ A 2019 recollection on PTT’s StupidClown board records that the author, kriss,
 > 📝 **Curator’s Note**
 > Those 30 seconds were the first moment when naming authority was handed over. The teacher was not hesitating over whether to name the child, but over which name to give, and all 30 pairs of eyes in the classroom agreed: go ahead. From the day parents sent a child into a children’s English class, ownership of the act of naming had in fact already changed hands. In Chris Wang’s “off the cuff,” there is an unasked question: who allowed the teacher to name people this way? The answer is that everyone allowed it, including the child.
 
-The most complete academic paper to date on English-name practices among Taiwanese youth is “Going by an English Name,” published by Barešová and Pikhart in _MDPI Social Sciences_ in 2020, with a sample of 76 Taiwanese young people aged 18 to 41 (61 women and 15 men)[^5]. The paper states directly: “**the majority received their first English name from their first teacher of English at an educational institution**”; most respondents’ first English name came from their first English teacher[^5]. The paper also records an age-cohort detail: among respondents under 30, most received their name between ages 8 and 11; among those 31 and older, most received it between ages 12 and 13. Children’s English classes pushed the threshold for “getting an English name” earlier generation by generation.
+The most complete academic paper to date on English-name practices among Taiwanese youth is “Going by an English Name,” published by Barešová and Pikhart in _MDPI Social Sciences_ in 2020, with a sample of 76 Taiwanese young people aged 18 to 41 (61 women and 15 men)[^5]. The paper states directly: “**the majority received their first English name from their first teacher of English at an educational institution**”; most respondents’ first English name came from their first English teacher[^5].
 
 ## Four Children's English Chains That Exploded Within Three Years
 
@@ -128,15 +128,15 @@ The answer is not any one book called _A Complete Collection of English Names_. 
 
 On Hong Kong’s Baby Kingdom forum, one parent recalled the English books they used as children: “**the characters in the Longman English books: Tom, Mary, Peter, Betty**”[^12]. Taiwan’s Plurk has the same clue: “I was one of the Peter/Mary, Tom/Sally crowd”[^13]. The same Longman English materials swept through the children’s English markets of Hong Kong and Taiwan in the 1980s and 1990s, implanting the same four or five names (Peter, Mary, Tom, Sally, Betty) into the memories of two generations. Whether the teacher actually flipped through the book was not the point; the list in the teacher’s head had already been given by the textbook.
 
-There is a detail in Barešová and Pikhart’s paper worth reading twice: among the 76 Taiwanese young people they surveyed, names included Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, and Heidi, and **70.6% were traditional names in the SSA (U.S. Social Security Administration) top 1000**[^5]. In other words, the default list used by cram schools and textbooks was essentially a packaged transfer of the most common names among American babies into Taiwanese classrooms. The Mary received by children in Taiwan was Mary, the No. 1 name for American newborns in the 1950s.
+Barešová and Pikhart recorded names such as Cindy, Michelle, Tina and Eason. In the worldwide rankings from The Meaning of the Name, **70.6%** of the respondents’ English names were in the top 1,000[^5].
 
 ```tw-figure
 70.6%
-of Taiwanese youths’ English names fell within traditional SSA top 1000 names
-Barešová & Pikhart 2020 N=76
+Share of respondents’ English names among the 1,000 most common worldwide
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-This 70.6% is evidence of a map. Taiwan’s children’s English classes did not grow their own naming logic; they took up the tail end of American middle-class naming logic. At the time, teachers had a very concrete reference in mind for “what an English name should look like”: what was written in the textbook, what older students had used, what they themselves had been taught by their teachers when they were students. Where this line begins cannot be solved, because it was constantly copying itself.
+The ranking tells us how common those names were. Where teachers found the names on their lists is a separate question.
 
 > 💡 **Did You Know**
 > Longman, the publishing brand, began in the precincts of St. Paul’s Cathedral in London in 1724 and is now nearly 300 years old. Tom and Mary were defaults of an English textbook industry accumulated by the British Empire’s language publishing from the 18th century, then fitted at the end of the 20th century into standardized children’s English teaching packages and sold across the global Sinophone world. The generation named across Hong Kong and Taiwan was, in effect, named by a British publisher.
@@ -264,14 +264,13 @@ The reference sources for choosing names also changed. Teachers in the 1980s rel
 Assigned by cram-school teachers | Chosen by parents themselves
 Reference: character names in Longman textbooks | Reference: U.S. SSA top names list
 A whole class with duplicates such as “Kevin K / Kevin C / Kevin S” | Aiden and Olivia collide less often
-First received at ages 8-11 | Received before school age, around 3-5
-Sources: Barešová & Pikhart 2020 + media summaries
+Sources: Examples from classrooms and families
 ```
 
-Barešová and Pikhart’s paper also recorded this trend toward earlier ages: among respondents under 30, most received their first English name between ages 8 and 11; among those 31 and older, most did so between ages 12 and 13[^5]. In other words, each generation pushed it forward by three to four years. Extend the line further downward, and for the bilingual-kindergarten generation of the 2020s, **the age of receiving an English name has already moved forward to 3 to 5** — before school age.
+Most respondents got their first English name in preschool or elementary school. The ages listed for each cohort indicate how late they could have started English lessons at school. Some had already started learning privately[^5].
 
 > 📝 **Curator’s Note**
-> Naming authority seems to be coming home: from cram-school teachers back to parents, then from parents back to children themselves (changing from Mary to Chloe in high school is a common path). But at the same time, the age at which naming intervenes is also moving earlier: from 8 to 5 to 3. The speed of return and the speed of intervention both accelerate, canceling each other out. So the moment of “when do I truly get to decide what I am called?” may never really arrive. It is merely deferred to the next identity document, such as university records, passport, immigration file, or workplace brand, and handed to the next system for further interrogation.
+> Naming authority seems to be coming home: from cram-school teachers back to parents, then from parents back to children themselves (changing from Mary to Chloe in high school is a common path). So the moment of “when do I truly get to decide what I am called?” may never really arrive. It is merely deferred to the next identity document, such as university records, passport, immigration file, or workplace brand, and handed to the next system for further interrogation.
 
 Hong Kong offers a comparative figure: according to a 2015 survey by Bacon-Shone, Bolton, and Luke at the University of Hong Kong’s Social Sciences Research Centre, “25.8% of Hongkongers have English given names in their legal names, while another 38.3% use English names in everyday life even though those are not in their legal names” — a combined **64.1%**[^37]. The key difference is this: Hong Kong English names can enter the **Hong Kong identity card**; in Taiwan, English names remain classroom nicknames forever, unable to enter the national ID card or the official passport name field[^38]. Hong Kong has a legal status supported by colonial history; Taiwan has only cram-school tuition paid by parents themselves.
 
@@ -303,7 +302,7 @@ _(Hero and scene images to be inserted during Stage 4 media weaving. Expected an
 
 [^4]: [PTT StupidClown board, kriss’s fourth-grade Sesame Street English recollection (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — User kriss records the specific scene in which the English teacher “had a hand shake, paused for 30 seconds,” and named a 74-kilogram child Romeo; one of the most complete first-person cases of the “improvised assignment” ritual used in this article.
 
-[^5]: [Barešová & Pikhart: “Going by an English Name” (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — The most complete academic study to date on English-name practices among Taiwanese youth, N=76 (61 women / 15 men), ages 18-41; it provides three key ground truths: most people received their first English name from their first English teacher; 70.6% are traditional SSA top 1000 names; and among those under 30, the first-name age was 8-11.
+[^5]: [Barešová & Pikhart: “Going by an English Name” (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — How respondents got their names and how common those names were (N=76, §3.1, §3.3).
 
 [^6]: [Hess Educational Organization: Corporate Philosophy](https://www.hess.com.tw/about/) — Official Hess group corporate page, recording that the group was founded in 1983 by Karen Hess herself and Joseph Chu, that a local-and-foreign teacher R&D team was established in 1987, and that the first Hess Bookstore opened in 1990.
 

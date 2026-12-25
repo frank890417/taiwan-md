@@ -1,6 +1,6 @@
 ---
 title: 'Englische Vornamen von Taiwanern in der Kindheit: Mary, Kevin und die Namensgewalt der Nachhilfelehrer'
-description: 'Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Studien zeigen, dass der erste englische Name der meisten jungen Taiwaner von ihrem ersten Englischlehrer stammt; 70,6 % davon entfallen auf traditionelle Namen aus den Top 1000 der US SSA. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.'
+description: 'Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Die meisten der 76 Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T12:19:26.036356+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.476994+00:00'
 ---
 
 # Englische Namen aus der taiwanischen Kindheit: Mary, Kevin und die Namensgebungsmacht der Nachhilfelehrer
@@ -89,7 +89,7 @@ Ein Erinnerungsbeitrag von 2019 auf dem PTT-Brett StupidClown erzählt, wie der 
 > 📝 **Kuratorische Notiz**
 > Diese 30 Sekunden waren der Moment, in dem die Namensgebungsmacht zum ersten Mal übergeben wurde. Die Lehrkraft zögerte nicht, ob sie einen Namen vergeben sollte, sondern welchen – und alle 30 Augenpaare in der Klasse waren sich einig: Nur zu. Von dem Tag an, an dem die Eltern ihr Kind in eine Englischschule für Kinder schickten, war das Eigentum am Akt der Namensgebung bereits übergegangen. Im Wort „spontan" bei Chris Wang steckt eine nie gestellte Frage: Wer erlaubte der Lehrkraft, auf diese Weise Namen zu vergeben? Die Antwort: alle erlaubten es, das Kind selbst eingeschlossen.
 
-Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend ist „Going by an English Name" von Barešová und Pikhart, veröffentlicht 2020 in _MDPI Social Sciences_, mit einer Stichprobe von 76 taiwanischen jungen Menschen im Alter von 18 bis 41 Jahren (61 Frauen, 15 Männer)[^5]. Die Studie formuliert es ganz direkt: „**the majority received their first English name from their first teacher of English at an educational institution**" – die meisten Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft[^5]. Die Studie hält zudem ein Detail zur Altersgruppe fest: Bei den unter 30-Jährigen erhielten die meisten ihren Namen im Alter von 8 bis 11 Jahren, bei den über 31-Jährigen meist im Alter von 12 bis 13 Jahren. Die Englischschulen für Kinder haben die Schwelle für den Erhalt eines englischen Namens Generation für Generation weiter nach vorn verschoben.
+Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend ist „Going by an English Name" von Barešová und Pikhart, veröffentlicht 2020 in _MDPI Social Sciences_, mit einer Stichprobe von 76 taiwanischen jungen Menschen im Alter von 18 bis 41 Jahren (61 Frauen, 15 Männer)[^5]. Die Studie formuliert es ganz direkt: „**the majority received their first English name from their first teacher of English at an educational institution**" – die meisten Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft[^5].
 
 ## Vier Kinder-Englischschulen, die innerhalb von drei Jahren explodierten
 
@@ -128,15 +128,15 @@ Die Antwort ist nicht irgendein Buch mit dem Titel „Großes Lexikon englischer
 
 Im Hongkonger Forum baby-kingdom erinnert sich ein Elternteil an die englischen Bücher aus der eigenen Kindheit: „**In den Longman-Englischbüchern kamen folgende Figuren vor: Tom, Mary, Peter, Betty**"[^12]. Auf dem taiwanischen Plurk findet sich derselbe Hinweis: „Ich bin von Peter/Mary, Tom/Sally"[^13]. Ein und dasselbe Longman-Englischlehrmaterial überschwemmte in den 1980er- und 1990er-Jahren den gesamten Markt der Englischschulen für Kinder in Hongkong und Taiwan und pflanzte dieselben vier bis fünf Namen (Peter, Mary, Tom, Sally, Betty) in das Gedächtnis zweier Generationen. Ob die Lehrkraft tatsächlich im Buch nachschlug, war eigentlich nebensächlich – die Namensliste in ihrem Kopf stammte längst aus dem Lehrbuch.
 
-In der Studie von Barešová und Pikhart lohnt sich ein Detail, das man zweimal lesen sollte: Sie hielten für die 76 untersuchten taiwanischen jungen Menschen Namen wie Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace und Heidi fest, von denen **70,6 % zu den Top-1000-Klassikern der SSA (US-amerikanische Sozialversicherungsbehörde) zählten**[^5]. Mit anderen Worten: Die Standardlisten der Nachhilfeschulen und Lehrbücher lieferten im Grunde die häufigsten Namen amerikanischer Babys verpackt direkt ins taiwanische Klassenzimmer. Die Mary, die ein taiwanisches Kind bekam, war dieselbe Mary, die in den 1950er-Jahren der beliebteste Name für amerikanische Neugeborene war.
+Barešová und Pikhart nennen Beispiele wie Cindy, Michelle, Tina und Eason. Laut der weltweiten Statistik von The Meaning of the Name gehörten **70,6 %** der englischen Namen der Befragten zu den 1.000 häufigsten[^5].
 
 ```tw-figure
 70,6 %
-Der englische Name taiwanischer Jugendlicher fällt in die SSA-Top-1000-Klassiker
-Barešová & Pikhart 2020, N=76
+Anteil der englischen Namen der Befragten unter den 1.000 weltweit häufigsten Namen
+Barešová & Pikhart 2020, N=76 · The Meaning of the Name
 ```
 
-Diese 70,6 % sind der Beleg für eine ganze Landkarte. Die Englischschulen für Kinder in Taiwan haben keine eigene Namenslogik entwickelt, sondern lediglich das Ende der Namenslogik amerikanischer Mittelschichtsfamilien übernommen. Die damaligen Lehrkräfte hatten für die Frage, wie ein englischer Name auszusehen habe, eine sehr konkrete Referenz im Kopf: was im Lehrbuch stand, was der vorherige Jahrgang benutzt hatte, was ihnen selbst als Schülerin oder Schüler beigebracht worden war. Wo diese Linie beginnt, lässt sich nicht mehr auflösen, weil sie sich die ganze Zeit selbst reproduziert hat.
+Die Rangliste zeigt, wie verbreitet die Namen waren. Woher die Lehrkräfte ihre Listen hatten, bleibt offen.
 
 > 💡 **Wussten Sie schon?**
 > Der Verlag Longman entstand 1724 im Innenhof der St.-Pauls-Kathedrale in London und besteht damit seit fast 300 Jahren. Tom und Mary sind das Ergebnis einer Sprachverlagsindustrie des britischen Empire, die im 18. Jahrhundert zu wachsen begann und Ende des 20. Jahrhunderts ein standardisiertes Englischlernpaket für Kinder daraus schnürte, das als Standard-Schulbuch an den gesamten chinesischsprachigen Raum verkauft wurde. Die ganze Generation, die in Hongkong und Taiwan benannt wurde, wurde in Wirklichkeit von einem britischen Verlag benannt.
@@ -264,14 +264,13 @@ Auch die Referenzquelle für die Namenswahl hat sich verändert. Die Lehrkräfte
 Von der Nachhilfelehrkraft zugewiesen | Von den Eltern selbst ausgesucht
 Orientierung an Figurennamen aus Longman-Lehrbüchern | Orientierung an der US-amerikanischen SSA-Top-Names-List
 Ganze Klasse mit gleichem Namen: „Kevin K / Kevin C / Kevin S" | Aiden, Olivia – Namensgleichheit selten
-Erster Name im Alter von 8–11 Jahren | Name schon im Vorschulalter von 3–5 Jahren
-Quelle: Barešová & Pikhart 2020 + Medienrecherche
+Quelle: Beispiele aus Schule und Familie
 ```
 
-Die Studie von Barešová und Pikhart hält auch diesen Trend zur Vorverlagerung des Alters fest: Die unter 30-Jährigen erhielten ihren ersten englischen Namen mehrheitlich im Alter von 8 bis 11 Jahren, die über 31-Jährigen mehrheitlich im Alter von 12 bis 13 Jahren[^5]. Mit anderen Worten: Mit jeder Generation verschiebt sich das Alter um 3 bis 4 Jahre nach vorn. Führt man diese Linie weiter, liegt in der Generation der zweisprachigen Kindergärten der 2020er-Jahre das **Alter für den Erhalt eines englischen Namens bereits bei 3 bis 5 Jahren** – noch vor dem Schulalter.
+Die meisten erhielten ihren ersten englischen Namen vor oder während der Grundschulzeit. Die Altersangaben je Gruppe zeigen, wann der schulische Englischunterricht spätestens begann. Manche hatten schon früher Privatunterricht[^5].
 
 > 📝 **Kuratorische Notiz**
-> Die Namensgebungsmacht scheint auf dem Weg nach Hause zu sein – von der Nachhilfelehrkraft zurück zu den Eltern, und von den Eltern weiter zum Kind selbst (die Umbenennung von Mary zu Chloe in der Highschool ist ein gängiger Weg). Doch gleichzeitig verschiebt sich auch das Alter, in dem der Akt der Namensgebung eingreift, immer weiter nach vorn – von 8 auf 5 auf 3 Jahre. Das Tempo der Heimkehr und das Tempo des Eingriffs beschleunigen sich gleichzeitig und heben sich gegenseitig auf. Der Moment „Wann darf ich wirklich selbst entscheiden, wie ich heiße?" kommt deshalb womöglich nie wirklich. Er wird nur auf das nächste Identitätsdokument verschoben – Universität, Pass, Migration, berufliche Markenbildung –, wo ihn das nächste System weiter verhört.
+> Die Namensgebungsmacht scheint auf dem Weg nach Hause zu sein – von der Nachhilfelehrkraft zurück zu den Eltern, und von den Eltern weiter zum Kind selbst (die Umbenennung von Mary zu Chloe in der Highschool ist ein gängiger Weg). Der Moment „Wann darf ich wirklich selbst entscheiden, wie ich heiße?" kommt deshalb womöglich nie wirklich. Er wird nur auf das nächste Identitätsdokument verschoben – Universität, Pass, Migration, berufliche Markenbildung –, wo ihn das nächste System weiter verhört.
 
 Hongkong liefert eine Vergleichszahl: Laut einer Untersuchung des Sozialwissenschaftlichen Forschungszentrums der Universität Hongkong von 2015 durch die drei Wissenschaftler Bacon-Shone, Bolton und Luke haben „25,8 % der Hongkonger einen englischen Vornamen im gesetzlichen Namen, weitere 38,3 % benutzen zwar keinen englischen Namen im gesetzlichen Namen, aber im Alltag" – zusammen **64,1 %**[^37]. Der entscheidende Unterschied liegt darin: Der englische Name kann in Hongkong in den **Hongkonger Personalausweis** eingetragen werden, während der englische Name in Taiwan für immer nur ein Klassenzimmer-Spitzname bleibt – er kommt weder in den Personalausweis noch in das offizielle Namensfeld des Passes[^38]. Hongkong verfügt über einen durch die Kolonialgeschichte gestützten legalen Status, Taiwan hat nur das Nachhilfeschulgeld, das die Eltern selbst bezahlen.
 
@@ -303,7 +302,7 @@ _(Hero- und Szenenbilder werden in Stage 4 der Medienrecherche nachgetragen. Vor
 
 [^4]: [PTT-Brett StupidClown: kriss' Erinnerung an Sesame Street English in der vierten Grundschulklasse (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — Nutzer kriss schildert die konkrete Szene, in der eine Englischlehrkraft, „deren Hand kurz zitterte, nach einer 30-sekündigen Pause", dem 74 Kilogramm schweren Jungen den Namen Romeo gab; eines der vollständigsten Ich-Perspektiv-Beispiele für das Ritual der „spontanen Zuweisung" in diesem Artikel.
 
-[^5]: [Barešová & Pikhart: „Going by an English Name" (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Die bislang vollständigste wissenschaftliche Studie zur Praxis der Vergabe englischer Namen bei taiwanischer Jugend, N=76 (61 Frauen / 15 Männer), Alter 18–41; liefert die drei zentralen Fakten „die meisten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft", „70,6 % sind SSA-Top-1000-Klassiker" und „unter 30-Jährige erhielten ihren ersten Namen im Alter von 8–11 Jahren".
+[^5]: [Barešová & Pikhart: „Going by an English Name" (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Vergabe und Häufigkeit englischer Namen (N=76, §3.1, §3.3).
 
 [^6]: [Hess Educational Organization: Unternehmensphilosophie](https://www.hess.com.tw/about/) — Offizielle Unternehmensseite der Hess-Gruppe; dokumentiert die vollständige Firmengeschichte: 1983 gemeinsam vom Ehepaar Karen Hess (der Namensgeberin) und Joseph Chu gegründet, 1987 Aufbau eines Forschungs- und Entwicklungsteams aus einheimischen und ausländischen Lehrkräften, 1990 Eröffnung der ersten Hess-Buchhandlung.
 

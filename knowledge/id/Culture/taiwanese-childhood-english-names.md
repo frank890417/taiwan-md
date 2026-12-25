@@ -1,6 +1,6 @@
 ---
 title: 'Nama Inggris Orang Taiwan Saat Kecil: Mary, Kevin, dan Hak Penamaan Guru Kursus Bahasa Inggris'
-description: 'Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Penelitian menunjukkan bahwa sebagian besar nama Inggris pertama pemuda Taiwan berasal dari guru bahasa Inggris pertama mereka, dengan 70,6% di antaranya merupakan nama tradisional dalam daftar top 1000 SSA Amerika Serikat. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.'
+description: 'Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Sebagian besar dari 76 responden mendapat nama Inggris pertama dari guru bahasa Inggris pertama mereka. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T10:20:30.085192+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.540629+00:00'
 ---
 
 # Nama Bahasa Inggris Anak-anak Taiwan di Masa Kecil: Mary, Kevin, dan Hak Penamaan Guru Bimbingan Belajar
@@ -89,7 +89,7 @@ Sebuah tulisan kenangan di papan PTT StupidClown pada tahun 2019 menceritakan pe
 > 📝 **Catatan Kurator**
 > Tiga puluh detik itu adalah momen pertama ketika hak penamaan diserahkan. Guru tidak ragu apakah akan menamai atau tidak, tetapi dia ragu nama apa yang harus dipilih, dan 30 pasang mata di kelas setuju: lakukanlah. Sejak hari orang tua mengirim anak ke kelas bahasa Inggris, kepemilikan atas tindakan penamaan sebenarnya sudah berpindah tangan. Dalam kata "spontan" milik Chris Wang, ada pertanyaan yang tidak pernah terucap: Siapa yang mengizinkannya menamai seperti itu? Jawabannya adalah semua orang mengizinkan, termasuk anak itu sendiri.
 
-Studi akademis mengenai praktik pemberian nama bahasa Inggris di kalangan pemuda Taiwan, yang paling lengkap saat ini adalah penelitian oleh Barešová dan Pikhart pada tahun 2020 yang diterbitkan di _MDPI Social Sciences_ berjudul 〈Going by an English Name〉, dengan sampel 76 pemuda Taiwan berusia antara 18 hingga 41 tahun (61 perempuan, 15 laki-laki)[^5]. Dalam makalah tersebut tertulis secara lugas: "**the majority received their first English name from their first teacher of English at an educational institution**," mayoritas responden mendapatkan nama bahasa Inggris pertama mereka dari guru bahasa Inggris pertama di institusi pendidikan[^5]. Makalah itu juga mencatat detail rentang usia: responden di bawah 30 tahun, kebanyakan mendapat nama pada usia 8 hingga 11 tahun; sedangkan yang berusia di atas 31 tahun, kebanyakan mendapatkannya pada usia 12 hingga 13 tahun. Kelas bahasa Inggris telah mendorong batas "mendapatkan nama bahasa Inggris" dari generasi ke generasi.
+Studi akademis mengenai praktik pemberian nama bahasa Inggris di kalangan pemuda Taiwan, yang paling lengkap saat ini adalah penelitian oleh Barešová dan Pikhart pada tahun 2020 yang diterbitkan di _MDPI Social Sciences_ berjudul 〈Going by an English Name〉, dengan sampel 76 pemuda Taiwan berusia antara 18 hingga 41 tahun (61 perempuan, 15 laki-laki)[^5]. Dalam makalah tersebut tertulis secara lugas: "**the majority received their first English name from their first teacher of English at an educational institution**," mayoritas responden mendapatkan nama bahasa Inggris pertama mereka dari guru bahasa Inggris pertama di institusi pendidikan[^5].
 
 ## TIDAK ADA BAHASA TIONGKOA, TOLONG BAHASA INGGRIS: Empat Rantai Les Anak yang Meledak dalam Tiga Tahun
 
@@ -126,15 +126,15 @@ Jawabannya bukanlah buku "Kamus Nama Bahasa Inggris" mana pun. Peneliti topik in
 
 Di forum baby-kingdom Hong Kong, ada orang tua yang mengenang buku bahasa Inggris yang mereka gunakan saat kecil: "D karakter di buku bahasa Inggris Longman: Tom, Mary, Peter, Betty" [^12]. Di Plurk Taiwan juga terdapat benang merah yang sama: "Saya adalah Peter/Mary, Tom/Sally" [^13]. Seri buku teks bahasa Inggris Longman yang sama menyebar ke pasar Hong Kong, Taiwan, dan Amerika pada tahun 1980-an dan 1990-an, menanamkan empat hingga lima nama yang sama (Peter, Mary, Tom, Sally, Betty) dalam ingatan dua generasi. Apakah guru membaca buku atau tidak sebenarnya bukan poin utama; daftar di benak guru sudah diberikan oleh buku teks.
 
-Salah satu detail dalam makalah Barešová dan Pikhart patut dibaca ulang: Makalah tersebut mencatat 76 pemuda Taiwan yang mereka teliti, dengan nama-nama seperti Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, Heidi, di mana **70,6% adalah nama tradisional dari top 1000 SSA (Badan Jaminan Sosial AS)** [^5]. Dengan kata lain, daftar _default_ yang digunakan oleh bimbingan belajar dan buku teks sebenarnya adalah paket nama paling umum bagi bayi Amerika yang dikirim ke ruang kelas Taiwan. Mary yang didapatkan anak-anak Taiwan adalah Mary yang menduduki peringkat pertama di antara kelahiran baru di Amerika pada tahun 1950-an.
+Barešová dan Pikhart mencatat nama seperti Cindy, Michelle, Tina, dan Eason. Menurut statistik dunia dari The Meaning of the Name, **70,6%** nama Inggris responden masuk dalam 1.000 nama paling umum[^5].
 
 ```tw-figure
 70,6%
-Nama bahasa Inggris pemuda Taiwan termasuk dalam nama tradisional top 1000 SSA
-Barešová & Pikhart 2020 N=76
+Proporsi nama Inggris responden yang masuk dalam 1.000 nama paling umum di dunia
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Angka 70,6% ini adalah bukti pola. Anak-anak di kelas bahasa Inggris Amerika di Taiwan tidak menciptakan logika penamaan mereka sendiri; mereka mewarisi ekor dari logika penamaan keluarga kelas menengah Amerika. Pada saat itu, para guru memiliki referensi yang sangat spesifik dalam benak mereka mengenai "seperti apa seharusnya nama bahasa Inggris," yaitu apa yang tertulis di buku teks, apa yang digunakan oleh senior angkatan sebelumnya, dan apa yang diajarkan oleh guru ketika mereka masih murid. Dari mana garis ini dimulai tidak dapat dijawab karena ia terus mereplikasi dirinya sendiri.
+Peringkat itu menunjukkan seberapa umum nama tersebut. Dari mana guru mendapatkan daftar nama mereka masih menjadi pertanyaan.
 
 > 💡 **Tahukah Anda**
 > Merek penerbitan Longman berawal dari Gereja St Paul di London, Inggris pada tahun 1724, dan kini berusia hampir 300 tahun. Tom dan Mary adalah nama-nama yang dikumpulkan oleh industri penerbitan kekaisaran Inggris sejak abad ke-18, dan kemudian dibungkus dalam paket pengajaran bahasa Inggris anak-anak terstandarisasi di akhir abad ke-20 untuk dijual sebagai buku teks berbahasa Tionghoa di seluruh dunia. Generasi yang diberi nama di Hong Kong dan Taiwan sebenarnya dinamai oleh sebuah penerbit Inggris.
@@ -262,14 +262,13 @@ Dekade 1980 | Dekade 2020
 Ditentukan oleh Guru Bimbingan Belajar | Dipilih sendiri oleh Orang Tua
 Mengacu pada nama tokoh buku Longman | Mengacu pada daftar nama top SSA AS
 Seluruh kelas bernama "Kevin K / Kevin C / Kevin S" | Aiden, Olivia tidak mudah tumpang tindih
-Mendapatkan nama pertama di usia 8-11 tahun | Mendapatkan nama di usia prasekolah 3-5 tahun
-Sumber: Barešová & Pikhart 2020 + Kompilasi Media
+Sumber: Contoh di kelas dan di rumah
 ```
 
-Jurnal oleh Barešová dan Pikhart juga mencatat tren pergeseran usia ini: sebagian besar responden di bawah 30 tahun mendapatkan nama Inggris pertama mereka pada usia 8 hingga 11 tahun, sementara mayoritas yang berusia di atas 31 tahun mendapatkannya pada usia 12 hingga 13 tahun[^5]. Artinya, setiap generasi maju 3 hingga 4 tahun. Jika garis ini ditarik lebih jauh ke bawah, generasi anak prasekolah bilingual di dekade 2020 telah memajukan **usia mendapatkan nama Inggris menjadi 3 hingga 5 tahun**—lebih awal dari usia sekolah formal.
+Sebagian besar mendapat nama Inggris pertama sebelum atau selama sekolah dasar. Usia yang dicantumkan untuk tiap kelompok menunjukkan batas usia paling lambat mereka mulai belajar bahasa Inggris di sekolah. Sebagian sudah mengikuti les privat sebelumnya[^5].
 
 > 📝 **Catatan Kurator**
-> Hak penamaan tampaknya kembali ke rumah—dari guru bimbingan belajar ke orang tua, dan kemudian dari orang tua ke anak itu sendiri (perubahan nama dari Mary di SMA menjadi Chloe adalah jalur yang umum). Namun, pada saat yang sama, usia intervensi penamaan juga maju—dari 8 tahun menjadi 5 tahun menjadi 3 tahun. Kecepatan "pulang" dan kecepatan "intervensi" meningkat secara bersamaan, saling meniadakan. Jadi, momen ketika "kapan saya benar-benar bisa menentukan nama saya sendiri" mungkin tidak pernah benar-benar tiba. Momen itu hanya ditunda hingga dokumen identitas berikutnya—universitas, paspor, imigrasi, merek tempat kerja—diserahkan ke sistem berikutnya untuk diinterogasi.
+> Hak penamaan tampaknya kembali ke rumah—dari guru bimbingan belajar ke orang tua, dan kemudian dari orang tua ke anak itu sendiri (perubahan nama dari Mary di SMA menjadi Chloe adalah jalur yang umum). Jadi, momen ketika "kapan saya benar-benar bisa menentukan nama saya sendiri" mungkin tidak pernah benar-benar tiba. Momen itu hanya ditunda hingga dokumen identitas berikutnya—universitas, paspor, imigrasi, merek tempat kerja—diserahkan ke sistem berikutnya untuk diinterogasi.
 
 Hong Kong memiliki data pembanding: Menurut survei oleh Bacon-Shone, Bolton, dan Luke dari Pusat Penelitian Sosial Universitas Hong Kong pada tahun 2015, "25,8% orang Hong Kong memiliki nama Inggris dalam nama resmi mereka, dan 38,3% meskipun tidak memiliki nama Inggris dalam nama resmi, menggunakannya sehari-hari"—totalnya adalah **64,1%**[^37]. Perbedaan yang paling penting adalah: nama Inggris di Hong Kong dapat dimasukkan ke **Kartu Identitas Hong Kong**, sedangkan nama Inggris di Taiwan selamanya hanyalah julukan di kelas dan tidak dapat dimasukkan ke kartu identitas atau kolom nama resmi paspor[^38]. Hong Kong memiliki status legal yang didukung oleh sejarah kolonial, sementara Taiwan hanya memiliki biaya bimbingan belajar yang dibayar orang tua.
 
@@ -301,7 +300,7 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 
 [^4]: [PTT StupidClown Board Kenangan Bahasa Inggris Jalan Kacang SD Kelas Empat kriss (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — Pengguna internet kriss mencatat adegan spesifik di mana guru bahasa Inggris 'gemetar, berhenti selama 30 detik' dan menamai pria gemuk seberat 74 kg sebagai Romeo. Ini adalah salah satu kasus orang pertama yang paling lengkap dari upacara 'penunjukan spontan' dalam artikel ini.
 
-[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Studi akademis paling lengkap tentang praktik penamaan nama bahasa Inggris di kalangan pemuda Taiwan saat ini. N=76 (Wanita 61 / Pria 15), usia 18-41, memberikan tiga kebenaran dasar: 'Sebagian besar orang mendapatkan nama bahasa Inggris pertama dari guru bahasa Inggris pertama', '70,6% adalah nama tradisional top 1000 SSA', dan 'usia penamaan pertama di bawah 30 tahun adalah 8-11 tahun'.
+[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Pemberian nama Inggris dan frekuensi penggunaannya (N=76, §3.1, §3.3).
 
 [^6]: [He Jiaren Cultural Institution: Filosofi Perusahaan](https://www.hess.com.tw/about/) — Halaman perusahaan resmi dari Grup He Jiaren, mencatat pendirian bersama oleh Karen Hess (He Jiaren sendiri) dan Zhu Jiazong (Joseph Chu) pada tahun 1983, pembentukan tim penelitian dan pengembangan guru asing pada tahun 1987, dan peluncuran toko buku He Jiaren pertama pada tahun 1990.
 
