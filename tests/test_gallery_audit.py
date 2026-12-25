@@ -79,9 +79,11 @@ def test_bad_inputs_are_counted(tree):
     for i, src in enumerate([None, "https://[", SOURCE + "%FF", SOURCE + "a%2Fb",
                              SOURCE.replace("commons.", "foo@commons.") + "a.jpg"]):
         article(tree, f"Food/s{i}", imageSource=src)
+    for i, tag in enumerate(['!!bool foo', '!!int ""', '!!timestamp bad']):
+        article(tree, f"Food/t{i}").write_text(f"---\nx: {tag}\n---\n")
     for i, data in enumerate(["---\nx: [\n---\n", "---\n- list\n---\n",
                               "---\nimage: a\nimage: b\n---\n", "---\nx: y"]):
         article(tree, f"Food/y{i}").write_text(data)
     [group], counts = run(tree)
     assert group["status"] == "candidate"
-    assert counts["unmatched"] == 5 and counts["invalid"] == 4
+    assert counts["unmatched"] == 5 and counts["invalid"] == 7

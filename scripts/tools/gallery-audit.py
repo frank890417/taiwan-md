@@ -22,6 +22,12 @@ LICENSE = re.compile(r"CC BY(?:-SA)? (?:1\.0|2\.0|2\.5|3\.0|4\.0)|CC0(?: 1\.0)?|
 
 
 class HeaderLoader(yaml.SafeLoader):
+    def compose_node(self, parent, index):
+        # Explicit YAML tags can invoke constructors that raise non-YAML errors.
+        if getattr(self.peek_event(), "tag", None) is not None:
+            raise ValueError("explicit tags are unsupported")
+        return super().compose_node(parent, index)
+
     def construct_mapping(self, node, deep=False):
         result = super().construct_mapping(node, deep)
         if len(result) != len(node.value):
