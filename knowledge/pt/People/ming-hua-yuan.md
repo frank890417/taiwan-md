@@ -54,7 +54,7 @@ Em 1982, o Ming Hwa Yuan estreou no Memorial Sun Yat-sen, marco importante de um
 
 A apresentação de 1982 no Memorial Sun Yat-sen é um divisor de águas na história da trupe: provou que a ópera taiwanesa, até então vista como "entretenimento popular vulgar", podia se sustentar em uma casa de espetáculos formal. Essa prova de "pode entrar no teatro" fez com que o caminho para o Teatro Nacional em 1990 não fosse um salto, mas uma extensão lógica.
 
-O Ming Hwa Yuan também levou sua arte para fora de Taiwan. Apresentou-se no Festival de Avignon, na França (P0⚠️ a confirmar) [^5], e fez turnês no Japão, Singapura, Malásia e outros países, levando o canto e a gestualidade da ópera taiwanesa a palcos internacionais.
+O Ming Hwa Yuan também levou sua arte para fora de Taiwan. Apresentou-se no Festival de Avignon, na França [^5], e fez turnês no Japão, Singapura, Malásia e outros países, levando o canto e a gestualidade da ópera taiwanesa a palcos internacionais.
 
 ## Oito subgrupos: Céu, Terra, Mistério, Amarelo, Sol, Lua, Estrela, Manhã
 

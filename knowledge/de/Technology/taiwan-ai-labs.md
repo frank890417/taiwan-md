@@ -28,13 +28,13 @@ translatedAt: '2026-12-12T12:18:54.085911+00:00'
 
 # Taiwan AI Labs
 
-> **30-Sekunden-Überblick:** Die Taiwan AI Labs wurde im März 2017 von Du Yijin, dem „Vater von PTT“, gegründet und ist das erste nicht gewinnorientierte KI-Forschungsinstitut in Asien.[^1] Hintergrund zu Du Yijin: Er gründete 1995 als Student im zweiten Jahr PTT auf einem 486er-Computer in seinem Wohnheim, trat 2006 Microsoft bei und wechselte 2012 in die KI-Abteilung von Microsoft (Details zur Position in der APAC-Region siehe P0⚠️).[^2] Sprachmodelle: In Zusammenarbeit mit dem strategischen Partner Yating Smart wurde das unternehmensweite **FedGPT** entwickelt, das mit über 60 Milliarden Token an traditionellem chinesischem Korpus trainiert wurde.[^3] Kernbereiche: Intelligente Medizin, Abwehr kognitiver Kriegsführung und die COVID-19 Social Distancing App (dezentrales Bluetooth).[^4]
+> **30-Sekunden-Überblick:** Die Taiwan AI Labs wurde im März 2017 von Du Yijin, dem „Vater von PTT“, gegründet und ist das erste nicht gewinnorientierte KI-Forschungsinstitut in Asien.[^1] Hintergrund zu Du Yijin: Er gründete 1995 als Student im zweiten Jahr PTT auf einem 486er-Computer in seinem Wohnheim, trat 2006 Microsoft bei und wechselte 2012 in die KI-Abteilung von Microsoft.[^2] Sprachmodelle: In Zusammenarbeit mit dem strategischen Partner Yating Smart wurde das unternehmensweite **FedGPT** entwickelt, das mit über 60 Milliarden Token an traditionellem chinesischem Korpus trainiert wurde.[^3] Kernbereiche: Intelligente Medizin, Abwehr kognitiver Kriegsführung und die COVID-19 Social Distancing App (dezentrales Bluetooth).[^4]
 
 ## Gründungshintergrund und Kernphilosophie
 
 Taiwan AI Labs wurde im März 2017 von Du Yijin gegründet.[^1] Damals dominierten große internationale Technologiekonzerne die globale KI-Entwicklung. Du Yijin erkannte in Taiwan einzigartige Vorteile – insbesondere in den Bereichen Halbleiterhardware, Softwaretalente und die nationale Krankenaktenbank – und beschloss daher, das Labor zurück nach Taiwan zu gründen.
 
-Die Berufsbezeichnung von Du Yijin: In Pressemitteilungen von TSMC und einigen Medien wird er als „ehemaliger Forschungsdirektor für KI in APAC bei Microsoft“ genannt; Wikipedia führt ihn lediglich als Mitarbeiter der KI-Abteilung von Microsoft auf. Die genaue Stellenbeschreibung P0⚠️ weist Unterschiede auf, weshalb die offizielle LinkedIn-Seite oder die Website von Taiwan AI Labs als maßgeblich gelten sollten.[^2]
+Die Berufsbezeichnung von Du Yijin: In Pressemitteilungen von TSMC und einigen Medien wird er als „ehemaliger Forschungsdirektor für KI in APAC bei Microsoft“ genannt; Wikipedia führt ihn lediglich als Mitarbeiter der KI-Abteilung von Microsoft auf.
 
 Kernphilosophie: „Tech for Good“ (Technologie zum Wohle) und der „Open-Source-Geist“ – das Ziel ist nicht primär der kommerzielle Gewinn, sondern die Bewältigung gesellschaftlicher Probleme. Die Forschungsergebnisse werden in Open-Source- oder Kooperationsform mit Wissenschaft, Industrie und Regierung geteilt.
 
@@ -88,7 +88,7 @@ _Dieser Artikel wurde von der Community-Mitglied @idlccp02 verfasst und am 07.05
 
 [^1]: [Taiwan AI Labs: Über uns](https://ailabs.tw/zh/關於我們/) — Bestätigung der Positionierung als erste gemeinnützige KI-Forschungseinrichtung Asiens, gegründet im März 2017 von Du Yi-chin.
 
-[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Bestätigung der Gründung von PTT im Jahr 1995 im zweiten Studienjahr im Wohnheim mit einem 486-Computer; Eintritt bei Microsoft im Jahr 2006; Eintritt in die KI-Abteilung von Microsoft im Jahr 2012 (der genaue Titel „Research Director Asia Pacific“ weicht von der Beschreibung in P0⚠️ ab).
+[^2]: [Wikipedia: Du Yi-chin](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Bestätigung der Gründung von PTT im Jahr 1995 im zweiten Studienjahr im Wohnheim mit einem 486-Computer; Eintritt bei Microsoft im Jahr 2006; Eintritt in die KI-Abteilung von Microsoft im Jahr 2012.
 
 [^3]: [Taiwan AI Labs: Über uns](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Die Meilensteine auf der offiziellen Website dokumentieren, dass FedGPT mit über 60 Milliarden Token an traditionellem chinesischem Korpus trainiert wurde, entwickelt von dem strategischen Partner Yating Intelligence, sowie Du Yi-chins Präsentation der in Taiwan entwickelten Open-Source-Sprachmodelle TAIDE und TAME auf der AI Expo in den USA.
 

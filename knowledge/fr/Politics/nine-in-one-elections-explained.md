@@ -138,7 +138,7 @@ La « promotion » est le concept central de la gouvernance urbaine à Taïwan �
 
 Cet effet secondaire s'est produit pour la première fois à grande échelle lors de la création des cinq municipalités en 2010 : les cinq cantons de montagne (Wulai, Heping, Namasia, Taoyuan, Maolin) ont perdu leur chef élu. Le Yuan législatif a remédié à cela en janvier 2014 par l'amendement à la « Loi sur le régime local », créant le poste de « chef de district autochtone de montagne des municipalités spéciales ». La promotion de Taoyuan en décembre de la même année a vu le canton de Fuxing appliquer directement le nouveau système, sans passer par la phase de chef de district nommé.
 
-Mais pour les cantons/villes de plaine, la perte du statut de chef élu due à la promotion n'a toujours pas trouvé de remède généralisé [^10].
+
 
 ### Divergence institutionnelle : conseillers des municipalités spéciales vs législateurs
 
@@ -233,7 +233,6 @@ Portail principal de la curation de l'infrastructure démocratique : [Hub Politi
 
 [^9]: [Article 83-2 de la Loi sur le régime local — Base de données nationale des lois](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Dispositions sur les districts autochtones de montagne des municipalités spéciales aux articles 83-2 à 83-8 ; pour la promotion des cinq cantons de montagne en 2010 et l'adoption en troisième lecture le 14 janvier 2014, voir [Communiqué de presse du ministère de l'Intérieur](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
 
-[^10]: [The Reporter — La perte de l'électif après la promotion](https://www.twreporter.org/) — Analyse des effets secondaires de la promotion (lien d'article concret à compléter)
 
 [^11]: [Augmentation des indemnités des assistants de conseillers et chefs de villages/quartiers alignée sur la revalorisation militaire/fonction publique/enseignants ! Entrée en vigueur le 1er juillet, nouvelle hausse de 4 % au 1er janvier — Ministère de l'Intérieur](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Communiqué de presse du Département des affaires civiles du Ministère de l'Intérieur du 16 juillet 2026, indemnité de fonction des chefs de villages/quartiers portée de 50 000 à 54 000 NT$ mensuels à compter du 1er juillet 2026, zones autochtones de 60 000 à 64 800 NT$.
 

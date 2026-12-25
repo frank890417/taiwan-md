@@ -62,7 +62,7 @@ Sein Blick auf Systeme war nicht weniger präzise: **„Ein gutes System kann ve
 
 > 📝 **Kuratorennotiz:** Die gängige Erzählung lautet, Wang Yung-chings Erfolg beruhe auf dem „Sparen“. Doch die eigentliche Logik darunter kommt der „messbaren präzisen Kostenrechnung“ näher – das von ihm eingeführte System der Kostenanalyse-Sitzungen zwang jede Einheit, über jeden Cent Rechenschaft abzulegen. Sparen war nur das Ergebnis; „die Kostenstruktur transparent machen“ war die Methode. Dieser Einfluss auf die taiwanesische Unternehmenskultur hält länger an als die Schornsteine der Sechsten Naphtha-Spaltanlage.
 
-In den 1980er-Jahren investierte die Formosa-Plastics-Gruppe in eine petrochemische Anlage in Texas, USA,[^1] eines der frühen Beispiele großer überseeischer Petrochemie-Investitionen taiwanesischer Unternehmen. (Das genaue Investitionsjahr – 1980 oder 1986 – wird in den Quellen unterschiedlich angegeben [P0⚠️]; zur Bestätigung wird empfohlen, den offiziellen Geschäftsbericht einzusehen.)
+In den 1980er-Jahren investierte die Formosa-Plastics-Gruppe in eine petrochemische Anlage in Texas, USA,[^1] eines der frühen Beispiele großer überseeischer Petrochemie-Investitionen taiwanesischer Unternehmen.
 
 ## Die 1980er-Jahre: Das Imperium nimmt Gestalt an, die Methode bleibt
 

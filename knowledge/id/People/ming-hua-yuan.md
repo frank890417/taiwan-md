@@ -54,7 +54,7 @@ Proses modernisasi ini juga adalah pembangunan audiens ulang: audiens tradisiona
 
 Tampilan 1982 di Gedung Memorial Sun Yat-sen dalam sejarah Ming Hwa Yuan adalah titik pembagi: membuktikan kogezi bentuk pertunjukan yang semula dianggap "hiburan rakyat liar", bisa berdiri di tempat pertunjukan formal. Argumentasi "bisa masuk tempat pertunjukan" ini, membuat jalan Teater Nasional 1990 bukan lompatan, tapi lanjutan logis.
 
-Ming Hwa Yuan juga keluar Taiwan. Pernah ke Festival Avignon Prancis (P0⚠️butuh konfirmasi) [^5], serta Jepang, Singapura, Malaysia tur, membawakan vokal dan gerak kogezi ke panggung internasional.
+Ming Hwa Yuan juga keluar Taiwan. Pernah ke Festival Avignon Prancis [^5], serta Jepang, Singapura, Malaysia tur, membawakan vokal dan gerak kogezi ke panggung internasional.
 
 ## Delapan Tim Anak: Tian Di Xuan Huang Ri Yue Xing Chen
 

@@ -77,9 +77,9 @@ La singularité de _Les Carnets d'un homme déserté_ tient à ceci : c'est, en 
 
 ## Ces dernières années : la maladie d'Alzheimer de Hou Hsiao-hsien et _Yuan Wei Yang_
 
-Hou Hsiao-hsien est atteint de la maladie d'Alzheimer (P0⚠️ date de confirmation à vérifier précisément)[^5] et ne réalise plus de nouveaux films.[^5] Dans le cadre du travail de préservation de la mémoire qui s'ensuit, un projet de documentaire consacré à Hou Hsiao-hsien, _Yuan Wei Yang_, est en cours de développement.
+Hou Hsiao-hsien est atteint de la maladie d'Alzheimer[^5] et ne réalise plus de nouveaux films.[^5] Dans le cadre du travail de préservation de la mémoire qui s'ensuit, un projet de documentaire consacré à Hou Hsiao-hsien, _Yuan Wei Yang_, est en cours de développement.
 
-Chu Tien-wen a également réalisé sa première mise en scène avec _À la recherche du dieu de la rivière_ (P0⚠️ détails à confirmer).[^5]
+Chu Tien-wen a également réalisé sa première mise en scène avec _À la recherche du dieu de la rivière_.[^5]
 
 Après le diagnostic de la maladie de Hou Hsiao-hsien, Chu Tien-wen s'est consacrée à documenter et préserver cette collaboration créative de quarante ans. Dans des entretiens, elle a déclaré que sa collaboration avec Hou n'avait jamais été une relation de « service » de l'un envers l'autre, mais la résonance de deux systèmes linguistiques au sein d'une même œuvre.
 

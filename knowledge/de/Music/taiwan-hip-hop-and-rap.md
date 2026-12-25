@@ -391,7 +391,7 @@ Dieser Artikel verwendet 8 Bilder, die alle in `public/article-images/music/` ge
 
 [^51]: [Reporter: Lao Mo spricht über den realsten Hip-Hop](https://www.twreporter.org/a/opinion-hiphop-and-gender-politics) — Die Originalantworten von HaiTe und Yang Shuya sowie die Zusammenfassung des Musikers Lao Mo, der sagte, dass „die Haltung des direkten Gegenangriffs am realsten und am hiphopigsten“ sei.
 
-[^52]: [Yahoo News: HaiTe leitet She Vibes Hip-Hop Day, 8 weibliche Rapperinnen treten auf](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Bericht über das von HaiTe organisierte Showcase für ausschließlich Frauen, das am 14.06.2026 bei The Wall stattfand und die Teilnahme von acht Gruppen sowie die Kooperation mit der Menstruationsgerechtigkeit (die Veranstaltung war spore session 2026-06-09 WebSearch: Ursprünglicher Tippfehler 2025; Central News Agency am 10.05.2026 + iNDIEVOX Ticketbestätigung für den 14.06.2026).
+[^52]: [Yahoo News: HaiTe leitet She Vibes Hip-Hop Day, 8 weibliche Rapperinnen treten auf](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Bericht über das von HaiTe organisierte Showcase für ausschließlich Frauen, das am 14.06.2026 bei The Wall stattfand und die Teilnahme von acht Gruppen sowie die Kooperation mit der Menstruationsgerechtigkeit.
 
 [^53]: [Yahoo News: Line-up des She Vibes Hip-Hop Day veröffentlicht](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Der gleiche Bericht, der die Originalaussagen von HaiTe „Endlich eine Gelegenheit zu haben, ein Event zu veranstalten, das komplett für Mädchen ist“ und Majin „die gleichen Hoffnungen für junge Mädchen bringt, die Musik machen wollen“ zitiert.
 

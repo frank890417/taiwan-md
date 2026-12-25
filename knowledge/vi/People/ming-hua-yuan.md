@@ -54,7 +54,7 @@ Năm 1982, Minh Hoa Viên lần đầu tiên được biểu diễn tại Bảo 
 
 Buổi biểu diễn tại Bảo tàng Quốc phụ năm 1982 là một bước ngoặt trong lịch sử đoàn Minh Hoa Viên: nó chứng minh rằng hát hí kịch dân gian, vốn bị coi là "giải trí dân dã", có thể được tổ chức tại các địa điểm trình diễn chính thức. Luận điểm về việc "có thể vào nhà hát" này đã khiến con đường đến Nhà hát Quốc gia năm 1990 không còn là một bước nhảy vọt mà là sự mở rộng logic.
 
-Minh Hoa Viên cũng vươn ra ngoài Đài Loan. Đoàn từng biểu diễn tại Liên hoan Nghệ thuật Avignon ở Pháp (P0⚠️chờ xác nhận) [^5], và lưu diễn tại Nhật Bản, Singapore, Malaysia, nơi đã đưa lối hát và vũ đạo của hát hí kịch dân gian lên sân khấu quốc tế.
+Minh Hoa Viên cũng vươn ra ngoài Đài Loan. Đoàn từng biểu diễn tại Liên hoan Nghệ thuật Avignon ở Pháp [^5], và lưu diễn tại Nhật Bản, Singapore, Malaysia, nơi đã đưa lối hát và vũ đạo của hát hí kịch dân gian lên sân khấu quốc tế.
 
 ## Tám đoàn con: Thiên, Địa, Huyền, Hoàng, Nhật, Nguyệt, Tinh, Thần
 

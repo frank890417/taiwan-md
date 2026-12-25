@@ -186,7 +186,7 @@ He wrote until his final week. He wrote until his **youngest daughter** returned
 
 📝 **Curator's Note:** The National Culture and Arts Foundation's citation for his 16th National Cultural Arts Award in 2012 was very precise[^37]: "Continuous creation for 60 years, with works achieving outstanding and cumulative success; pioneering and original contributions to children's literature. The language of the works is free and lively, weaving prose with a unique aesthetic of simple language and shaping a harmonious and warm artistic style." These words read as if they were written for Lin Liang himself, and also for the entire era in which post-war Taiwan's children's literature grew from nothing into existence.
 
-🧬 _This article EVOLVED from the idlccp 2026-03-27 first edition, rewritten to include the full Stage 1 research (22 WebSearch + 11 WebFetch, [Research Report](../../reports/research/2026-04/林良.md)). The scene by the Jiulong River, verbatim quotes on the art of \_qianyu_, the scene of his daughter transcribing his work, and his final work 〈The Little Crow Passing Winter〉 were all added through this research.\_
+
 
 **Further Reading**:
 

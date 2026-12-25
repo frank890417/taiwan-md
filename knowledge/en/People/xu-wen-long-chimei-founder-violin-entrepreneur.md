@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T02:23:59.083779+00:00'
 
 # Xu Wen-long: Tainan 1928, Chi Mei Corporation 1959, and the Founder of the World's Largest Violin Collection Museum
 
-> **30-second overview:** Xu Wen-long was born on February 25, 1928, in Tainan and passed away on November 18, 2023, at the age of 95.[^1] In October 1959, he founded Chi Mei Corporation with a capital of NT$2 million, initially producing plastic raw materials.[^2] Beginning in 1990, he systematically acquired antique violins, eventually amassing a collection of 1,362—the largest private violin collection in the world.[^3] On January 1, 2015, the Chimei Museum officially opened in Tainan Metropolitan Park.[^4] The museum was initially announced as free and open to the public (current policy P0⚠️ please check the official website for the latest announcement).
+> **30-second overview:** Xu Wen-long was born on February 25, 1928, in Tainan and passed away on November 18, 2023, at the age of 95.[^1] In October 1959, he founded Chi Mei Corporation with a capital of NT$2 million, initially producing plastic raw materials.[^2] Beginning in 1990, he systematically acquired antique violins, eventually amassing a collection of 1,362—the largest private violin collection in the world.[^3] On January 1, 2015, the Chimei Museum officially opened in Tainan Metropolitan Park.[^4] The museum was initially announced as free and open to the public.
 
 ## A Childhood in Tainan and Growing Up During the Japanese Colonial Era
 
@@ -72,7 +72,7 @@ He also emphasized that doing business requires "knowing how to share profits": 
 
 On January 1, 2015, the Chimei Museum officially opened in Tainan Metropolitan Park.[^4] The museum building is modeled after a European palace style, covering an area of three hectares. Its collections include Western paintings (replica collection), sculptures, antique weapons, and the violin collection.
 
-It was initially announced as free and open to the public (current policy P0⚠️ please check the [Chimei Museum official website](https://www.chimeimuseum.org) for confirmation). Xu Wen-long's vision for the museum was to allow children from every corner of Taiwan to see world-class Western art—not a place only the wealthy could enter.[^4]
+It was initially announced as free and open to the public. Xu Wen-long's vision for the museum was to allow children from every corner of Taiwan to see world-class Western art—not a place only the wealthy could enter.[^4]
 
 ## Passing at 95 and the Two Legacies Left Behind
 

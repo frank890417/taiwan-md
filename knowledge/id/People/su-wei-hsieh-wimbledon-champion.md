@@ -51,7 +51,7 @@ Hsieh Su-wei total meraih tujuh gelar Grand Slam ganda putri: [^3]
 
 Wimbledon 2013 (pasangan Peng Shuai), Prancis Terbuka 2014, Wimbledon 2019, Wimbledon 2021 (pasangan Elise Mertens), Prancis Terbuka 2023 (pasangan Wang Xinyu), Wimbledon 2023, Australia Terbuka 2024 (pasangan Elise Mertens).
 
-(Catatan: Nama pasangan di Prancis Terbuka 2014, Wimbledon 2019, Wimbledon 2023, P0⚠️ menunggu konfirmasi Tianjixing.)
+
 
 Tujuh piala emas tersebut mencakup 11 tahun (2013-2024), mempertahankan daya saing ganda putri tingkat atas selama lebih dari sepuluh tahun dalam sistem turnamen yang sama, tidak hanya membutuhkan stabilitas teknis, tetapi juga kemampuan berkelanjutan untuk menemukan pasangan yang gaya bermainnya saling melengkapi. Hsieh Su-wei pernah bermitra dengan Peng Shuai (Wimbledon 2013), Mertens (Wimbledon 2021, Australia Terbuka 2024), Wang Xinyu (Prancis Terbuka 2023), keberhasilan dengan pasangan yang berbeda menunjukkan kemampuan adaptasi ganda putrinya bersifat lintas mitra, tidak bergantung pada kimia kolaborasi tunggal.
 
