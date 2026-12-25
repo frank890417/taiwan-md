@@ -402,3 +402,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-26 | 060647-twmd-data-refresh-am | 儀表板零過期、文章 1,524；文章分享圖第七天缺同樣五個套件；狀態板說語意索引停了，其實兩夜都有更新，缺的是紀錄 | 看到 down 先對 git，再決定要修什麼 | [→](memory/2026-12-26-060647-twmd-data-refresh-am.md) |
 | 2026-12-26 | 061500-twmd-embeddings-nightly | 語意索引重建 13 語 17,182 向量 0 fail，本機 bge-m3 通過 verify 並 push（9f7d83984d）；輸出 minified 與舊版格式不同 | 內容變動與格式變動要分開看，不然 diff 會把兩件事混成一團 | [→](memory/2026-12-26-061500-twmd-embeddings-nightly.md) |
 | 2026-12-26 | 064337-twmd-spore-harvest-am | 六支孢子補數字，零則新留言；Chrome 擴充十班後連上，但 Chrome 裡的 Threads 沒登入，提及仍看不到 | 前面的故障修好，才看得到後面那一個 | [→](memory/2026-12-26-064337-twmd-spore-harvest-am.md) |
+| 2026-12-26 | 070340-twmd-feedback-triage | 佇列空，寫入端四層活著，archive 對賬 215/215、留言對賬 214/215；甦醒檔沒讀完、quiz 未做 | 讀取成本付不起時要照實記，不寫成通過 | [→](memory/2026-12-26-070340-twmd-feedback-triage.md) |
