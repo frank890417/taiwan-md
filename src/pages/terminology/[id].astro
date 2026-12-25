@@ -42,6 +42,7 @@ import ShareLinks from '../../components/share/ShareLinks.astro';
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
   scrubTermField,
+  scrubTermNotes,
   hasTermEtymology,
   hasTermEvidence,
   termWording,
@@ -295,14 +296,8 @@ const forkPoint = scrub(p.forkPoint);
 const forkCause = scrub(p.forkCause);
 const usageExample = scrub(p.usageExample);
 const usageNote = scrub(p.usageNote);
-// Attribution-only notes (來源：… / CC0 credit) are metadata, not content — don't
-// render them as a 補充 section (leaked on ~230 caris-import entries, e.g. 辣眼睛).
-// Real source attribution still lives in the sources[] list below.
-const notesClean =
-  /^(來源|出處|資料來源|圖片來源|credit)/i.test((p.notes || '').trim()) ||
-  /CC0|caris-events|invade/i.test(p.notes || '')
-    ? ''
-    : p.notes;
+// 署名另列在來源清單，補充內容與索引卡使用同一套規則。
+const notesClean = scrubTermNotes(p.notes);
 const evidenceFields = {
   origin,
   taiwanPath,

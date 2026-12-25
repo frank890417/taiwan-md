@@ -14,6 +14,7 @@ import { test } from 'node:test';
 import {
   TERM_PLACEHOLDERS,
   scrubTermField,
+  scrubTermNotes,
   hasTermEtymology,
   hasTermEvidence,
   termWordingBucket,
@@ -149,7 +150,10 @@ test('E 正在分歧 / F 同詞不同語感：原句不動，佐證與否無關'
       f.faqAnswer,
       '「消息」台灣與中國都用，但語感不同；台灣這邊比較常說「訊息」。',
     );
-    assert.equal(f.heroSubtitle, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
+    assert.equal(
+      f.heroSubtitle,
+      '「消息」台灣與中國都用，台灣比較常說「訊息」。',
+    );
     assert.equal(f.seoLead, '「消息」台灣與中國都用，台灣比較常說「訊息」。');
     assert.ok(!f.heroSubtitle.includes('要說'), 'F 類頁首不寫「要說」（#156）');
   }
@@ -396,7 +400,9 @@ test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語�
     '「關注」台灣怎麼說？台灣與中國都用，台灣比較常說「追蹤」',
   );
   assert.ok(
-    lookup.description.startsWith('「關注」台灣與中國都用，台灣比較常說「追蹤」。'),
+    lookup.description.startsWith(
+      '「關注」台灣與中國都用，台灣比較常說「追蹤」。',
+    ),
   );
   const meaning = termSeo({
     china: '關注',
@@ -414,4 +420,72 @@ test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語�
     meaning.description,
   ])
     assert.ok(!s.includes('要說'), s);
+});
+
+test('用語備註：單獨的 CC0 署名不是說明', () => {
+  for (const label of [
+    '來源：',
+    'Source:',
+    '出典：',
+    'ソース：',
+    '출처:',
+    'Fuente:',
+    'Origen:',
+    'Source :',
+    'Quelle:',
+    'Nguồn:',
+    'Sumber:',
+    'Fonte:',
+    'स्रोत:',
+    'Источник:',
+    'المصدر:',
+  ]) {
+    assert.equal(scrubTermNotes(label + ' caris-events/invade (CC0)'), '');
+  }
+  assert.equal(scrubTermNotes(undefined), '');
+});
+
+test('用語備註：獨立署名後的用例在索引與已攤平的詞條頁都要保留', () => {
+  const note = '例句裡的「檢舉」與「舉報」。';
+  for (const separator of ['\n', '\r\n', ' ']) {
+    assert.equal(
+      scrubTermNotes('來源：caris-events/invade (CC0)' + separator + note),
+      note,
+    );
+  }
+  assert.equal(
+    scrubTermNotes('原條目（invade, CC0）對照「難受」係誤譯。'),
+    '原條目（invade, CC0）對照「難受」係誤譯。',
+  );
+  assert.equal(scrubTermNotes('They invade a space.'), 'They invade a space.');
+  assert.equal(scrubTermNotes('台灣的用例。'), '台灣的用例。');
+});
+
+test('用語備註：末尾署名、非署名用法及其他來源欄', () => {
+  assert.equal(
+    scrubTermNotes('說明文字。 原始來源：caris-events/invade (CC0)。'),
+    '說明文字。',
+  );
+  assert.equal(
+    scrubTermNotes('Source: caris-events/invade (CC0) A usage example.'),
+    'A usage example.',
+  );
+  assert.equal(scrubTermNotes('來源：其他資料庫'), '');
+  assert.equal(scrubTermNotes('來源不同的兩個詞。'), '來源不同的兩個詞。');
+  assert.equal(scrubTermNotes('CC0 是授權標記。'), 'CC0 是授權標記。');
+});
+
+test('用語備註：混合說明不留下分隔符，內部詞條引用只顯示詞名', () => {
+  const mixed = 'Source : caris-events/invade (CC0) ; Complété en août.';
+  assert.equal(scrubTermNotes(mixed), mixed);
+  assert.equal(
+    scrubTermNotes(
+      '同族還有 [挺](挺.yaml)。 原始來源：caris-events/invade (CC0)。',
+    ),
+    '同族還有 挺。',
+  );
+  assert.equal(
+    scrubTermNotes('[文章](https://example.org)'),
+    '[文章](https://example.org)',
+  );
 });

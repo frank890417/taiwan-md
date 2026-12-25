@@ -34,6 +34,21 @@ export const scrubTermField = (s: string | undefined | null): string => {
   return TERM_PLACEHOLDERS.has(v) ? '' : v;
 };
 
+// 舊詞庫及 12 語譯文共用同一段署名。詞條頁已把換行攤成空白。
+// 只扣掉能辨識的署名，不因句中提到授權或英文 invade 就刪掉整段。
+const importCredit =
+  /^(?:(?:來源|原始來源|出典|ソース|출처|source|fuente|origen|quelle|nguồn|sumber|fonte|स्रोत|источник|المصدر)\s*[:：]\s*)?caris-events\/invade\s*\(CC0\)(?:[。.]?$|\s+(?=[^\s;；,，.。]))/iu;
+
+export function scrubTermNotes(value?: string | null): string {
+  const note = (value || '').trim().replace(importCredit, '').trim();
+  // 保留原有的純來源欄處理。另有署名附在說明末尾的舊資料。
+  if (/^(?:來源|出處|資料來源|圖片來源|credit)\s*[:：]/i.test(note)) return '';
+  // 備註以純文字顯示，詞庫內部的 YAML 檔名不是網站連結。
+  return note
+    .replace(/\s+原始來源：caris-events\/invade \(CC0\)。?$/u, '')
+    .replace(/\[([^\[\]\n]+)\]\([^/()\s]+\.yaml\)/g, '$1');
+}
+
 /**
  * 來源欄一行 → 連結。詞庫慣例會在網址後面接全形括號說明
  * （「https://…/issues/1902（讀者以閩南語語源提出的反證）」），原本整串都當 href，
