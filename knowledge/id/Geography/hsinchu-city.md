@@ -63,7 +63,7 @@ Kantor Tamsui sebenarnya tidak berada di sini sejak awal. Kantor Tamsui dipisahk
 
 ![Gerbang Yingxi, Benteng Timur Hsinchu. Menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada tahun ke-9 Kaisar Daoguang (1829). Pada tahun 1902, orang Jepang meruntuhkan tiga gerbang lainnya dan tembok kota karena reformasi jalan perkotaan, hanya menyisakan gerbang timur ini. Sekarang merupakan monumen nasional.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Pada tahun 1902 (tahun ke-35 era Meiji), orang Jepang menerapkan reformasi jalan perkotaan di Hsinchu, meruntuhkan seluruh tembok bata-batu dan tiga menara gerbang lainnya, "hanya menyisakan Gerbang Yingxi di timur"[^2]. Sisa gerbang timur ini telah bertahan selama 197 tahun hingga hari ini, dan ditetapkan sebagai monumen nasional pada tahun 1985. Dalam proyek beautifikasi alun-alun gerbang timur pada tahun 1999, ditemukan pilar batu struktur bawah tanah parit pertahanan, yang merupakan satu-satunya sisa struktur parit kuno di Taiwan yang dibangun dengan metode tradisional.
 

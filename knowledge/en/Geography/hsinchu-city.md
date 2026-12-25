@@ -63,7 +63,7 @@ The Tamsui Hall was not originally located here. Established in 1723 (the first 
 
 ![Zhujian City's Yingxi Gate, Hsinchu's East Gate. The gate tower was built in 1829 when the brick-and-stone city was completed. In 1902, the Japanese demolished the other three gates and the city walls due to urban street rectification, leaving only this East Gate. It is now a National Monument.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 In 1902 (the 35th year of the Meiji era), the Japanese implemented urban street rectification in Hsinchu, demolishing the brick-and-stone walls and the other three gate towers, "leaving only the East Gate, Yingxi Gate"[^2]. This remaining East Gate stood for 197 years until today, being designated a National Monument in 1985. During the 1999 East Gate Square beautification project, stone piers of an underground moat structure were discovered, representing the only remaining ancient moat structure in Taiwan constructed using traditional methods.
 

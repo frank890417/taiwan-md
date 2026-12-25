@@ -63,7 +63,7 @@ translatedAt: '2026-11-02T11:53:17.434094+00:00'
 
 ![竹塹城迎曦門、新竹東門城。1829年（道光9年）に磚石城が完成した際に建てられた城楼。1902年、日本人が都市街道改正によって残る三つの門と城壁を取り壊し、この東門だけが残された。現在は国定古跡。](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 1902年（明治35年）、日本人は新竹で都市街道改正を実施し、磚石城壁と他の三つの城楼をすべて取り壊し、「東門の迎曦門だけが残された」[^2]。残ったこの東門は197年間持ちこたえて今日に至り、1985年に国定古跡に指定された。1999年の東門城広場美化工事では、護城河の地下構造物である石造りの橋脚が発見された。伝統工法で築かれた古い護城河の遺構としては、台湾で現在唯一確認されているものである。
 

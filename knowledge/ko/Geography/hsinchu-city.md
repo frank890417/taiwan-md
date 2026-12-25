@@ -63,7 +63,7 @@ translatedAt: '2026-12-24T21:01:02.439890+00:00'
 
 ![죽첩성 영희문, 신시 동문성. 1829년 도광 9년 벽돌 성곽 완공 시 지어진 성루로, 1902년 일본인이 도시 거리 정비 과정에서 나머지 세 개의 문과 성벽을 철거하고 이 동문만 남겼다. 현재 국정고적이다.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_영희문, 신시 동문성. 사진: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+영희문, 신시 동문성. 사진: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 1902년 메이지 35년에 일본인이 신시에서 도시 거리 정비를 실시하며 벽돌 성벽과 나머지 세 개의 성루를 모두 철거하고 '영희문'만 남겼다[^2]. 남아있는 이 동문은 오늘날까지 197년을 버텼으며, 1985년 국정고적으로 지정되었다. 1999년 동문성 광장 미화 공사 중 수로 아래 구조물인 석재 교각이 발견되었는데, 이는 대만에서 유일하게 전통적인 공법으로 건설된 고대 해자 유적이다.
 

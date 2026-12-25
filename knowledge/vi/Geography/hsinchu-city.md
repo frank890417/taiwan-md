@@ -63,7 +63,7 @@ Cục Tam Thủy ban đầu không ở đây. Cục Tam Thủy được tách ra
 
 ![Môn Nghênh Hy, Thành Đông Tân Trúc, tháp thành được xây dựng khi thành gạch hoàn thành vào năm thứ chín đời Đạo Quang (1829), chỉ còn lại Môn Đông này sau khi người Nhật phá hủy ba cổng và tường thành khác trong quá trình cải tạo đường phố đô thị năm 1902. Hiện là di tích quốc gia.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Vào năm thứ ba mười lăm đời Minh Trị (1902), người Nhật đã thực hiện cải tạo đường phố đô thị ở Tân Trúc và phá hủy toàn bộ tường thành gạch cùng ba tháp còn lại, "chỉ giữ lại Môn Đông Nghênh Hy" [^2]. Cánh cổng phía Đông này đã đứng vững suốt 197 năm cho đến ngày nay và được chỉ định là di tích quốc gia vào năm 1985. Trong quá trình cải tạo quảng trường Môn Đông vào năm 1999, các cấu trúc đá dưới hào nước đã được phát hiện, đây là tàn tích của một con hào cổ duy nhất trên toàn đảo được xây dựng bằng kỹ thuật truyền thống.
 

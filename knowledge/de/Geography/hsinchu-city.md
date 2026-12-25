@@ -63,7 +63,7 @@ Die Taiwan-Marineverwaltung war ursprünglich nicht hier. Die Taiwan-Marineverwa
 
 ![Eingangstor Yingxi von Zhuxian, Osttor der Ziegelstadt Hsinchu, Stadtmauer aus dem Jahr Daojiang 9 (1829), die nach Fertigstellung erbaut wurde; im Jahr 1902 durch japanische Straßenreformen wurden die anderen drei Tore und Mauern abgerissen, sodass nur dieses Osttor übrig blieb. Heute ist es ein staatliches Kulturerbe.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Im Jahr Meiji 35 (1902) führten die Japaner in Zhuxian eine Straßenreform durch und rissen die Ziegelmauern und die anderen drei Stadttore ab; „nur das Osttor Yingxi-Men wurde erhalten“ [^2]. Dieses verbliebene Osttor stand 197 Jahre bis heute und wurde 1985 als staatliches Kulturerbe ausgewiesen. Bei der Verschönerung des Platzes am Osttor im Jahr 1999 wurden unter dem Wassergraben Steinpfeiler gefunden, die das einzige erhaltene antike Wassergrabensystem darstellen, das nach traditionellen Methoden gebaut wurde.
 

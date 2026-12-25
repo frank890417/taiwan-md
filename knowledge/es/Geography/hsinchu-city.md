@@ -63,7 +63,7 @@ La oficina de Tamsui no pertenecía originalmente a este lugar. Se separó de la
 
 ![Puerta Yingxi de la ciudad de Zhūqiàn, puerta este de Hsinchu. Esta torre se construyó cuando se completó la muralla de ladrillo en 1829 (noveno año de Daoguang). En 1902, los japoneses demolieron las otras tres puertas y la muralla durante la reforma urbana, dejando solo esta puerta este. Hoy es un monumento nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 En 1902 (año 35 de la era Meiji), los japoneses implementaron una reforma urbana en Hsinchu, demoliendo toda la muralla de ladrillo y las otras tres puertas, «dejando únicamente la puerta este, Yingxi»[^2]. Esta puerta sobrevivió 197 años hasta hoy y fue designada monumento nacional en 1985. Durante las obras de embellecimiento de la plaza de la puerta este en 1999, se descubrieron los pilares de piedra del foso subterráneo, siendo la única estructura de un antiguo foso construida con métodos tradicionales que se conserva en Taiwán.
 

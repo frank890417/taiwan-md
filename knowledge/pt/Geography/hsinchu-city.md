@@ -63,7 +63,7 @@ A Intendência de Tamsui não ficava originalmente aqui. A Intendência foi sepa
 
 ![Porta Yinghsi, Porta Leste de Chuchien, torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829 (9º ano de Daoguang); em 1902, os japoneses demoliram as outras três portas e a muralha durante a reforma viária urbana, deixando apenas esta porta leste. Hoje é Monumento Nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Em 1902 (35º ano de Meiji), os japoneses implementaram a reforma viária urbana em Hsinchu, demolindo toda a muralha de tijolos e pedra e as outras três torres de porta, "mantendo apenas a Porta Leste Yinghsi"[^2]. Esta porta leste restante resistiu por 197 anos até hoje; em 1985 foi designada Monumento Nacional. Em 1999, durante as obras de embelezamento da praça da Porta Leste, descobriram-se pilares de ponte de pedra da estrutura subterrânea do fosso, o único vestígio de fosso antigo construído com método tradicional em Taiwan.
 

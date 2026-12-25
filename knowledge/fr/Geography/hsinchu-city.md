@@ -63,7 +63,7 @@ Le bureau de Tamsui n'était pas initialement situé ici. Il fut détaché du co
 
 ![La porte Yingxi de la citadelle de Zhùqiàn, porte est de Hsinchu. Cette tour fut construite lors de l'achèvement de la citadelle en briques et pierres en 1829. En 1902, les Japonais démolirent les trois autres portes et les remparts lors de la restructuration urbaine, ne laissant que cette porte est. Elle est aujourd'hui classée monument historique national.](/article-images/geography/hsinchu-east-gate-2015.webp)
 
-_La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
+La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 En 1902 (Meiji 35), les Japonais appliquèrent une réforme urbaine à Hsinchu, démolissant l'enceinte et les trois autres portes, « ne conservant que la porte est, Yingxi »[^2]. Cette porte a résisté pendant 197 ans jusqu'à aujourd'hui et fut classée monument historique en 1985. Lors de l'aménagement de la place de la porte est en 1999, des piliers en pierre du fossé ont été découverts, constituant les seules vestiges de fossé traditionnel encore visibles à Taïwan.
 
