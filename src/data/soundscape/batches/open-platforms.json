@@ -408,8 +408,8 @@
       "en": "Calling prices at Hukou market"
     },
     "description": {
-      "zh-TW": "走過湖口民生街的傳統市場，各攤輪流喊價，垃圾車也來了。",
-      "en": "Walking through the market on Minsheng Street, Hukou: sellers call out, and the garbage truck arrives."
+      "zh-TW": "走過湖口民生街的傳統市場，各攤輪流喊價。",
+      "en": "Walking through the traditional market on Minsheng Street, Hukou, as sellers call out their prices."
     },
     "category": "urban",
     "tags": ["市場", "叫賣"],
@@ -1158,46 +1158,6 @@
     "articles": ["Geography/宜蘭縣"]
   },
   {
-    "id": "sanxing-waterwheel",
-    "file": "sanxing-waterwheel.mp3",
-    "embedUrl": null,
-    "title": {
-      "zh-TW": "三星大隱村的水車",
-      "en": "A waterwheel in Dayin, Sanxing"
-    },
-    "description": {
-      "zh-TW": "宜蘭三星的小村子裡，一座水車在路旁轉。",
-      "en": "A waterwheel turning in a small village in Sanxing, Yilan, with traffic passing."
-    },
-    "category": "vanishing",
-    "tags": ["水車", "農村"],
-    "county": "宜蘭縣",
-    "place": "三星鄉大隱村",
-    "lat": 24.6691,
-    "lng": 121.70574,
-    "locationPrecision": "exact",
-    "recordedAt": "2014-07-25",
-    "recordedTime": "16:29",
-    "duration": 40.0,
-    "peaks": [
-      39, 27, 29, 33, 35, 49, 30, 40, 32, 39, 18, 48, 29, 43, 36, 30, 46, 33,
-      38, 31, 46, 45, 46, 54, 55, 70, 81, 85, 79, 85, 92, 68, 51, 47, 61, 56,
-      47, 38, 51, 42, 38, 39, 47, 35, 23, 58, 29, 32, 31, 29, 43, 24, 32, 21,
-      34, 23, 39, 33, 30, 41, 27, 44, 34, 31, 24, 41, 37, 23, 62, 30, 41, 28,
-      47, 28, 34, 100, 24, 45, 36, 27, 29, 52, 37, 24, 37, 26, 31, 29, 48, 28,
-      40, 57, 32, 37, 20, 10
-    ],
-    "author": "吳燦政（Wu, Tsan-Cheng）",
-    "authorUrl": "https://archive.org/search?query=creator%3A%22Wu%2CTsan-Cheng%22",
-    "license": "CC-BY-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "sourceName": "Radio Aporee（Internet Archive）",
-    "sourceUrl": "https://archive.org/details/aporee_24095_27988",
-    "changes": "從原檔第 6 秒起裁切 40 秒，音量調整 +3.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
-    "verifiedAt": "2026-12-25",
-    "articles": ["Geography/宜蘭縣"]
-  },
-  {
     "id": "hualien-zhonghua-market",
     "file": "hualien-zhonghua-market.mp3",
     "embedUrl": null,
@@ -1795,46 +1755,6 @@
     "articles": ["Food/金門高粱"]
   },
   {
-    "id": "jinlun-village-main-street-evening",
-    "file": "jinlun-village-main-street-evening.mp3",
-    "embedUrl": null,
-    "title": {
-      "zh-TW": "連假晚上的金崙部落大街",
-      "en": "Holiday evening on Jinlun's main street"
-    },
-    "description": {
-      "zh-TW": "2018 年清明連假，很多排灣族人回到金崙，晚上的部落大街很熱鬧。",
-      "en": "Many Paiwan people were home in Jinlun for the April 2018 holiday; this is the main street that evening."
-    },
-    "category": "indigenous",
-    "tags": ["排灣族", "部落"],
-    "county": "臺東縣",
-    "place": "太麻里鄉金崙",
-    "lat": 22.53399,
-    "lng": 120.96372,
-    "locationPrecision": "exact",
-    "recordedAt": "2018-04-05",
-    "recordedTime": "19:27",
-    "duration": 40.0,
-    "peaks": [
-      5, 6, 7, 6, 6, 11, 12, 13, 17, 8, 13, 13, 14, 14, 19, 13, 14, 12, 15, 18,
-      15, 15, 19, 20, 19, 13, 16, 19, 28, 29, 36, 59, 57, 70, 83, 53, 65, 57,
-      59, 46, 52, 53, 50, 47, 58, 62, 78, 100, 88, 58, 43, 29, 36, 21, 16, 14,
-      13, 15, 16, 19, 21, 17, 18, 20, 24, 18, 18, 26, 28, 31, 31, 27, 33, 42,
-      32, 36, 35, 44, 59, 54, 61, 52, 52, 37, 36, 21, 25, 30, 37, 24, 28, 21,
-      20, 31, 19, 3
-    ],
-    "author": "吳燦政（Wu, Tsan-Cheng）",
-    "authorUrl": "https://archive.org/search?query=creator%3A%22Wu%2CTsan-Cheng%22",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceName": "Radio Aporee（Internet Archive）",
-    "sourceUrl": "https://archive.org/details/aporee_39606_45264",
-    "changes": "從原檔第 12 秒起裁切 40 秒，音量調整 +10.4 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
-    "verifiedAt": "2026-12-25",
-    "articles": ["Geography/台東縣"]
-  },
-  {
     "id": "lanyu-ivalino-roadside",
     "file": "lanyu-ivalino-roadside.mp3",
     "embedUrl": null,
@@ -1910,46 +1830,6 @@
     "sourceName": "Radio Aporee（Internet Archive）",
     "sourceUrl": "https://archive.org/details/aporee_25911_29979",
     "changes": "從原檔第 226 秒起裁切 40 秒，音量調整 +8.5 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
-    "verifiedAt": "2026-12-25",
-    "articles": ["Geography/離島與海洋文化"]
-  },
-  {
-    "id": "lanyu-beach-village-broadcast",
-    "file": "lanyu-beach-village-broadcast.mp3",
-    "embedUrl": null,
-    "title": {
-      "zh-TW": "蘭嶼海邊聽見部落廣播",
-      "en": "A village broadcast heard from a Lanyu beach"
-    },
-    "description": {
-      "zh-TW": "傍晚在蘭嶼海邊，浪聲裡傳來部落的廣播。",
-      "en": "Late afternoon on a Lanyu beach, with a village broadcast drifting over the waves."
-    },
-    "category": "indigenous",
-    "tags": ["蘭嶼", "部落廣播", "海浪"],
-    "county": "臺東縣",
-    "place": "蘭嶼鄉海邊",
-    "lat": 22.02503,
-    "lng": 121.5524,
-    "locationPrecision": "exact",
-    "recordedAt": "2014-10-29",
-    "recordedTime": "17:30",
-    "duration": 40.0,
-    "peaks": [
-      29, 31, 36, 48, 52, 44, 51, 53, 46, 45, 36, 33, 43, 49, 47, 63, 77, 49,
-      58, 56, 52, 54, 46, 43, 43, 55, 65, 41, 41, 34, 27, 32, 77, 100, 57, 50,
-      31, 41, 39, 62, 48, 47, 37, 60, 54, 49, 51, 37, 44, 51, 59, 66, 58, 49,
-      56, 46, 57, 51, 71, 43, 61, 57, 51, 53, 42, 46, 52, 49, 37, 45, 47, 79,
-      38, 46, 44, 44, 46, 44, 72, 65, 43, 47, 54, 56, 62, 61, 75, 70, 67, 70,
-      51, 58, 68, 65, 45, 19
-    ],
-    "author": "吳燦政（Wu, Tsan-Cheng）",
-    "authorUrl": "https://archive.org/search?query=creator%3A%22Wu%2CTsan-Cheng%22",
-    "license": "CC-BY-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "sourceName": "Radio Aporee（Internet Archive）",
-    "sourceUrl": "https://archive.org/details/aporee_25960_30030",
-    "changes": "從原檔第 1 秒起裁切 40 秒，音量調整 +15.3 dB，頭尾淡入淡出，轉為 MP3 立體聲 128 kbps，移除檔案內嵌資訊",
     "verifiedAt": "2026-12-25",
     "articles": ["Geography/離島與海洋文化"]
   },
