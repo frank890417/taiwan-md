@@ -73,7 +73,7 @@ Este filme sobre a geração da virada do milênio, boates e noites enevoadas de
 Daí em diante, quase todos os filmes de Hou Hsiao-hsien trazem o nome de Lin Qiang. Em 2015, _A Assassina Nie Yinniang_ ganhou Melhor Diretor em Cannes; a trilha de Lin Qiang foi reconhecida no «Prêmio de Trilha Sonora» fora da competição principal — uma confirmação internacional da trilha eletrônica taiwanesa.[^12]
 
 > **💡 Você Sabia**
-> A primeira atuação de Lin Qiang também foi com Hou Hsiao-hsien. Em 1993, _Os Jovens_, ele interpretou um marginal da máfia taiwanesa. Aquela atuação fez Hou lembrar-se dele; ele próprio confirmou que preferia ficar atrás das câmeras.
+> A primeira aparição de Lin Qiang no cinema também esteve ligada a Hou Hsiao-hsien. Em dezembro de 1991, ele e Lo Ta-yu, que nunca tinham atuado em um filme, fizeram uma participação como cantores em _Dust of Angels_ (少年吔，安啦！), com apenas um dia de filmagem.[^19] O filme foi dirigido por Hsu Hsiao-ming, produzido por Hou Hsiao-hsien e concluído em 1992.[^20]
 
 ## De Taipé a Shanxi: Os Quinze Anos da China de Jia Zhangke
 
@@ -153,3 +153,7 @@ Aquele trem já partiu da plataforma da Estação de Taipé há muito tempo. O g
 [^17]: [Storm Media — Mais de 10 Anos nos Bastidores, Lin Qiang: Não Vou Mais Cantar](https://www.storm.mg/lifestyle/325203) — Entrevista 2017. Lin Qiang declara explicitamente por que não volta a cantar, atitude frente a trilhas comerciais e visão de trabalho.
 
 [^18]: [Criador de Música de Cinema Lin Qiang — Página do Vencedor do 20º Prêmio da Fundação Nacional de Cultura e Artes](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — Vencedor do 20º Prêmio Nacional de Artes 2018, avaliação oficial: «Estilo próprio na trilha de cinema asiático contemporâneo, participação ativa em criação artística transdisciplinar.»
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

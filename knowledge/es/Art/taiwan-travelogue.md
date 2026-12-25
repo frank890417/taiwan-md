@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T11:25:17.698223+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![Yang Shuang-zi el 20 de noviembre de 2024, en la ceremonia de los National Book Awards en Nueva York, de pie junto al trofeo con una chaqueta oscura y gesto sereno](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
@@ -75,15 +75,15 @@ El 8 de junio de 2015, ambas salieron de la unidad de cuidados paliativos y volv
 
 Eran once cuadernos completos, iniciados en 1999, cuando las hermanas tenían 15 años, y continuados hasta el día anterior a la muerte de la hermana menor.
 
-> 📝 **Nota curatorial**: Muchas crónicas del premio presentan a Yang Shuang-zi como una historia inspiradora de “convertir el dolor del duelo en logro literario”. Pero antes de publicar 《Taiwan Travelogue》 en 2020, la propia Yang Ruo-ci dijo en una entrevista con Openbook algo más grave: “Toda la vida que me queda me la dio mi hermana menor”[^11]. Desde ese día, cada año que vive lo entiende como tiempo prestado.
+> 📝 **Nota curatorial**: Muchas crónicas del premio presentan a Yang Shuang-zi como una historia inspiradora de “convertir el dolor del duelo en logro literario”. En un perfil publicado en 2020, Openbook recogió una frase que Yang Ruo-ci solía repetir: «Toda la vida que me queda se la debo a mi hermana menor».[^11] Desde aquel día, sentía que cada año de su vida era tiempo prestado.
 
 ## Una mujer llamada “Aoyama Chizuko” no existe, pero escribió un libro
 
-《Taiwan Travelogue》 fue publicado por primera vez por Spring Hill en marzo de 2020. En la cubierta, la atribución aparecía impresa así:
+《Taiwan Travelogue》 fue publicado por primera vez por Spring Hill en marzo de 2020.[^12] En la cubierta, la atribución aparecía impresa así:
 
 “**Aoyama Chizuko, autora / Yang Shuang-zi, traductora**”
 
-La faja del libro también decía “una novela ‘traducida’”. En vísperas de la publicación, una librera llegó a clasificarlo como “literatura japonesa traducida”. Hasta que Yang Shuang-zi reconoció públicamente, en entrevistas previas al lanzamiento, que Aoyama Chizuko era ficticia y que el libro entero lo había escrito ella misma[^12].
+La faja del libro también decía “una novela ‘traducida’”. En vísperas de la publicación, una librera llegó a clasificarlo como “literatura japonesa traducida”. Según Openbook, el 30 de marzo de 2020 Yang Shuang-zi explicó en Facebook que Aoyama Chizuko era un personaje ficticio y que ella misma había escrito todo el libro. Spring Hill lo confirmó en un comunicado el 10 de abril.[^11]
 
 El libro tiene cuatro capas de atribución ficticia. La capa exterior es la autoría y traducción de la cubierta. La segunda es el prólogo, firmado por “Niihi Sagako”, personaje ficticio que ya había aparecido en otras novelas de Yang Shuang-zi. La tercera es el cuerpo principal, 12 capítulos narrados en primera persona por Aoyama Chizuko, una escritora aristócrata ficticia de Nagasaki, que recuerda su viaje de 1938 a Taiwán, adonde fue invitada a dar conferencias y donde recorrió la línea ferroviaria longitudinal desde Taipéi y Taichung hasta Kaohsiung, acompañada por la intérprete taiwanesa Wang Chizuru. La cuarta es el epílogo, un “posfacio de la traductora” atribuido a Yang Ruo-hui, que imita el tono de una traductora que investiga el contexto de la autora original e incluye notas al pie ficticias[^13].
 
@@ -124,9 +124,9 @@ La traductora Lin King nació en Nueva York en diciembre de 1993 y tiene doble i
 
 Su principio de traducción coincide con el temperamento del libro. Dijo: “Para mí, traducir es una forma de volver a casa”. También dijo: “En el mundo editorial estadounidense, la traducción precisa es imposible y tampoco necesaria. Lo que buscan es una traducción ‘sin costuras’”. Ella perseguía lo contrario: hacer que el lector “sintiera” la existencia de la traducción. En el escenario del Booker, expresó esa posición con una metáfora alimentaria: “Espero que podamos empezar a considerar la traducción no solo como ‘puré de fruta’, sino como ‘trozos jugosos de fruta’, y etiquetarla con orgullo en el envase”[^25].
 
-En marzo de 2024, Graywolf Press publicó la edición estadounidense. El 20 de noviembre de 2024, en la ceremonia de Nueva York, ganó el premio de literatura traducida de la 75.ª edición de los National Book Awards: fue la primera obra taiwanesa en recibir ese galardón y el primer libro traducido del chino al inglés en obtenerlo. En la semana posterior al premio se reimprimieron 15.000 ejemplares más en Taiwán y 9.000 más en Estados Unidos[^26].
+El 12 de noviembre de 2024, Graywolf Press publicó la edición estadounidense.[^35] El 20 de noviembre de 2024, en la ceremonia de Nueva York, ganó el premio de literatura traducida de la 75.ª edición de los National Book Awards: fue la primera obra taiwanesa en recibir ese galardón y el primer libro traducido del chino al inglés en obtenerlo. En la semana posterior al premio se reimprimieron 15.000 ejemplares más en Taiwán y 9.000 más en Estados Unidos[^26].
 
-El 19 de diciembre de 2024, el presidente Lai Ching-te recibió a Yang Shuang-zi y Lin King en la Oficina Presidencial. A partir de ese mismo año, Lin King obtuvo también el Baifang Schell Book Prize for Translation 2025 y el ALTA First Translation Prize. La traducción japonesa de Miyake Kumiko ganó la 10.ª edición del Japan Translation Grand Prize. En 2025, Yang Shuang-zi obtuvo individualmente el 44.º Premio Wu San-lien en la categoría de literatura[^27].
+El 19 de diciembre de 2024, el presidente Lai Ching-te recibió a Yang Shuang-zi y Lin King en la Oficina Presidencial. A partir de ese mismo año, Lin King obtuvo también el Baifang Schell Book Prize for Translation 2025 y el ALTA First Translation Prize. La traducción japonesa de Yuko Miura ganó la 10.ª edición del Japan Translation Grand Prize.[^36] En 2025, Yang Shuang-zi obtuvo individualmente el 44.º Premio Wu San-lien en la categoría de literatura[^27].
 
 En marzo de 2026, la editorial británica And Other Stories publicó la edición del Reino Unido. En abril entró en la lista corta del Booker. El 19 de mayo recibió el premio en la Tate Modern de Londres. Tras el Booker, Chuang Jui-lin describió el efecto del premio en una entrevista así: “El efecto de la premiación de 《Taiwan Travelogue》 ya es más potente que cuando la escritora Han Kang ganó el Nobel de Literatura”. En los tres días posteriores a la premiación, Spring Hill hizo tres reimpresiones por un total de 70.000 ejemplares; sumadas a las 40.000 copias acumuladas durante los cinco años previos, la tirada total en Taiwán alcanzó los 110.000 ejemplares. Los derechos internacionales se han vendido a 24 países; en seis de ellos, Estados Unidos, Reino Unido, Australia, Japón, Corea del Sur y Finlandia, ya existen ediciones físicas[^28].
 
@@ -202,9 +202,9 @@ Este artículo usa 3 imágenes de Wikimedia Commons con licencia CC BY-SA 4.0, t
 
 [^10]: [Mirror Media: serie 雙子之愛](https://www.mirrormedia.mg/story/20170331pol011) — Detalles sobre cómo la hermana mayor asumió el registro de gastos el día en que murió la menor y tardó tres días en descifrar el sistema de signos de los cuadernos, con marcas de verificación, círculos y triángulos que solo la hermana menor entendía.
 
-[^11]: [Openbook: 人物》創造作者的小說？專訪《臺灣漫遊錄》作者楊双子（2020）](https://www.openbook.org.tw/article/p-63419) — Entrevista de Openbook con Yang Shuang-zi antes de la publicación del libro en 2020, donde pronuncia la frase central, luego citada con frecuencia: “Toda la vida que me queda me la dio mi hermana menor”.
+[^11]: [Openbook: entrevista con Yang Shuang-zi](https://www.openbook.org.tw/article/p-63419) — Publicada el 10 de abril de 2020. Recoge la publicación de Facebook del 30 de marzo, el comunicado de la editorial del 10 de abril y los recuerdos de la autora sobre su hermana.
 
-[^12]: [Wikipedia: 臺灣漫遊錄](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Detalles de la primera edición de Spring Hill en marzo de 2020, publicada inicialmente bajo la atribución “Aoyama Chizuko, autora / Yang Shuang-zi, traductora”, y de la revelación pública de la estructura de seudotraducción en vísperas de la publicación.
+[^12]: [Librería San Min: Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Ficha bibliográfica de la primera edición de Spring Hill.
 
 [^13]: [Wikipedia: 臺灣漫遊錄 — estructura de atribución ficticia del epílogo](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Incluye una explicación detallada de las cuatro capas de atribución ficticia del libro: autoría y traducción en la cubierta, prólogo escrito por el personaje ficticio Niihi Sagako, 12 capítulos del cuerpo principal y epílogo escrito como “posfacio de la traductora” bajo el nombre de Yang Ruo-hui.
 
@@ -249,3 +249,7 @@ Este artículo usa 3 imágenes de Wikimedia Commons con licencia CC BY-SA 4.0, t
 [^33]: [The Reporter: entrevista con Yang Shuang-zi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuang-zi explica su motivación de escritura sobre la relación entre Taiwán y China después del Movimiento Girasol 318 de 2014: “La cuestión clave era contestar: ¿qué diferencia hay, al final, entre Taiwán y China?”.
 
 [^34]: [U People: 雙胞胎的人生與寫作灌注於一人](https://topic.udn.com/event/2025_0310) — Entrevista de profundidad de U People, de United Daily News, donde Yang Shuang-zi menciona el pesar de que su hermana menor no alcanzara a ver el reconocimiento de 《Taiwan Travelogue》: “Ojalá este resultado hubiera llegado un poco antes; quizá mi hermana menor habría podido verlo”.
+
+[^35]: [Graywolf Press: catálogo de otoño de 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Indica el 12 de noviembre de 2024 como fecha de publicación de la edición estadounidense.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue gana el International Booker Prize 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — El comunicado identifica a Yuko Miura como traductora y menciona la 10.ª edición del premio japonés de traducción.

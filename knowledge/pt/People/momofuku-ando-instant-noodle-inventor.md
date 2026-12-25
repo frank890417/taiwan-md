@@ -47,9 +47,9 @@ Em 5 de março de 1910, em Puzih (朴仔腳), subprefeitura de Chiayi, Taiwan so
 
 Tainan, então centro comercial e cultural de Taiwan, ofereceu ao jovem Wu Pai-fu o solo mais fértil para seu aprendizado mercantil. A loja de tecidos do avô não era apenas seu playground, mas sua escola de negócios. Ali aprendeu a observar a demanda de mercado, calcular lucros e perdas, e, sobretudo, a encontrar oportunidades em redes complexas de relacionamento. Essas "orelhas proeminentes", que aos olhos dos mais velhos de Puzih sinalizavam "atração de riqueza", de fato prenunciavam sua aguçada intuição comercial.
 
-## O Comerciante de Tecidos do Mercado Yongle: A Aventura Comercial de Dadaocheng
+## O Comerciante de Tecidos de Yongle-cho: A Aventura Comercial de Dadaocheng
 
-Em 1932, aos 22 anos, Wu Pai-fu levou o capital inicial do avô para o distrito comercial mais vibrante de Taipé — o Mercado Yongle (永樂市場, hoje Dadaocheng). Ali fundou a "Toyo Boshoku" (東洋莫大小 / 東洋織品), dedicada à exportação de malhas e importação de produtos de fibra[^2] [^4].
+Em 1932, aos 22 anos, Wu Pai-fu usou a herança deixada pelo pai, administrada pelo avô, para abrir um negócio em Yongle-cho (永樂町, na atual Dadaocheng), em Taipé. Ali fundou a "Toyo Meriyasu" (東洋莫大小 / 東洋織品), que comprava malhas do Japão continental e as vendia em Taiwan[^2] [^4] [^25].
 
 Dadaocheng era então o entreposto de chá e tecidos de toda Taiwan, e o epicentro do capital étnico taiwanês. Wu Pai-fu negociava ali com comerciantes de toda a ilha, internalizando a importância de "canais de distribuição" e "marca". Estabeleceu linhas comerciais frequentes entre Taipé e Osaka, e em 1933 expandiu-se com a "Nitto Shokai" (日東商會) no norte de Osaka.
 
@@ -143,3 +143,5 @@ Nos últimos anos, Ando dedicou-se à internacionalização dos alimentos instan
 [^23]: [日本拉麵工業協會成立與專利轉讓](https://www.thenewslens.com/article/107298) — Ver dados suplementares no link original
 
 [^24]: [Space Ram: The Space Instant Ramen](https://lemelson.mit.edu/resources/momofuku-ando) — Ver dados suplementares no link original
+
+[^25]: [Biblioteca Provincial de Kanagawa: Mr. Noodle, Momofuku Ando (PDF)](https://www.klnet.pref.kanagawa.jp/uploads/2020/12/028andou.pdf) — Perfil biográfico: fundou a Toyo Meriyasu em 1932, em Yongle-cho, Taipé, com a herança do pai, comprando do Japão continental e vendendo em Taiwan

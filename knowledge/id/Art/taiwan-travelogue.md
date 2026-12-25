@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T11:35:02.991390+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![Yang Shuang-zi pada 20 November 2024 di upacara penghargaan National Book Awards AS di New York, berdiri tenang di samping trofi dengan mengenakan jas gelap](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
@@ -75,15 +75,15 @@ Musim gugur 2014, dokter memutuskan kanker payudara Yang Jo-hui sudah mendekati 
 
 Total 11 buku catatan, dari 1999 umur 15 tahun mulai catat sampai hari sebelum adik meninggal.
 
-> 📝 **Catatan Kurator**: Banyak liputan penghargaan menuliskan Yang Shuang-zi jadi "mengubah duka kehilangan keluarga jadi prestasi sastra" cerita motivasi. Tapi Yang Jo-ci sendiri, sebelum terbit _Catatan Perjalanan Taiwan_ 2020, saat wawancara Openbook ngomong satu kalimat lebih berat: "Sisa umurku semuanya adik yang kasih."[^11] Dari hari itu ia menjalani setiap tahun sebagai waktu pinjaman.
+> 📝 **Catatan Kurator**: Banyak liputan penghargaan menuliskan Yang Shuang-zi jadi "mengubah duka kehilangan keluarga jadi prestasi sastra" cerita motivasi. Dalam profil yang terbit pada 2020, Openbook mencatat satu kalimat yang kerap diucapkan Yang Jo-ci: “Seluruh sisa hidupku adalah pemberian adik perempuanku.”[^11] Sejak hari itu, ia menjalani setiap tahun sebagai waktu pinjaman.
 
 ## Seorang Wanita Bernama "Qingshan Chizuko" Tidak Ada, Tapi Ia Menulis Sebuah Buku
 
-_Catatan Perjalanan Taiwan_ Maret 2020 diterbitkan pertama kali Chun-shan Publishing. Kredit sampul dicetak begini:
+_Catatan Perjalanan Taiwan_ Maret 2020 diterbitkan pertama kali Chun-shan Publishing.[^12] Kredit sampul dicetak begini:
 
 "**Qingshan Chizuko・Penulis／Yang Shuang-zi・Penerjemah**"
 
-Belly band (pita buku) juga tertulis "Sebuah novel yang 'diterjemahkan'". Sebelum terbit, toko buku sempat mengklasifikasikannya ke "Sastra Terjemahan Jepang". Hingga Yang Shuang-zi di wawancara pra-terbit mengakui terbuka: Qingshan Chizuko fiktif, seluruh buku ditulisnya sendiri[^12].
+Belly band (pita buku) juga tertulis "Sebuah novel yang 'diterjemahkan'". Sebelum terbit, toko buku sempat mengklasifikasikannya ke "Sastra Terjemahan Jepang". Menurut Openbook, pada 30 Maret 2020 Yang Shuang-zi menjelaskan di Facebook bahwa Qingshan Chizuko adalah tokoh fiktif dan ia sendiri yang menulis seluruh buku. Chun-shan Publishing mengonfirmasinya dalam pernyataan pada 10 April.[^11]
 
 Buku ini punya empat lapis struktur pseudo-terjemahan. Lapis paling luar kredit penulis-penerjemah di sampul. Lapis kedua mukadimah, penulis bernama "Shinshi Sagako" (新日嵯峨子), tapi Shinshi Sagako adalah tokoh fiktif yang muncul di novel lain Yang Shuang-zi. Lapis ketiga isi 12 bab, penulis fiktif bangsawan Jepang Nagasaki Qingshan Chizuko orang pertama mengingat perjalanan 1938 dia diundang ke Taiwan ceramah, menelusuri rel kereta sumbu dari Taipei, Taichung sampai Kaohsiung, ditemani penerjemah wanita Taiwan Wang Chizuru (王千鶴). Lapis keempat catatan akhir, atas nama "Yang Jo-hui" tulis "Catatan Akhir Penerjemah", meniru nada penerjemah mengkaji sumber penulis asli, daftarin catatan kaki fiktif[^13].
 
@@ -124,9 +124,9 @@ Penerjemah Lin King (金翎) lahir 6 Desember 1993 di New York City, identitas g
 
 Prinsip terjemahnya cocok dengan nuansa buku. Ia bilang: "Bagi saya, terjemah adalah cara pulang." Ia juga bilang: "Di industri penerbitan AS, terjemahan presisi adalah mustahil, juga tidak perlu. Mereka mengejar terjemahan 'seamless' (tanpa jahitan)." Ia mengejar kebalikan, biar pembaca "merasakan" keberadaan terjemahan. Di panggung Booker ia pakai metafora makanan ungkapkan posisi ini: "Saya harap kita mulai menganggap terjemahan bukan 'fruit puree' (puree buah), tapi 'juicy fruit chunks' (potongan buah berair), dan dengan bangga menempelkannya di kemasan."[^25]
 
-Maret 2024 Graywolf Press terbit versi AS. 20 November 2024 upacara New York dapat Penghargaan Sastra Terjemahan ke-75 National Book Awards, karya Taiwan pertama dapat penghargaan ini, juga buku pertama terjemahan Mandarin ke Inggris dapat penghargaan ini. Seminggu pasca-menang, Taiwan cetak ulang 15.000, AS cetak ulang 9.000[^26].
+Graywolf Press menerbitkan edisi AS pada 12 November 2024.[^35] 20 November 2024 upacara New York dapat Penghargaan Sastra Terjemahan ke-75 National Book Awards, karya Taiwan pertama dapat penghargaan ini, juga buku pertama terjemahan Mandarin ke Inggris dapat penghargaan ini. Seminggu pasca-menang, Taiwan cetak ulang 15.000, AS cetak ulang 9.000[^26].
 
-19 Desember 2024, Presiden Lai Ching-te (賴清德) Istana Presiden mengaudien Yang Shuang-zi dan Lin King. Mulai tahun itu Lin King juga dapat Penghargaan Terjemahan Sastra Baifang Schell 2025, ALTA First Translation Prize. Terjemahan Jepang oleh Miyake Kumiko dapat Penghargaan Terjemah Jepang ke-10. Yang Shuang-zi pribadi 2025 dapat Penghargaan Wu San-lian (吳三連獎) kategori sastra ke-44[^27].
+19 Desember 2024, Presiden Lai Ching-te (賴清德) Istana Presiden mengaudien Yang Shuang-zi dan Lin King. Mulai tahun itu Lin King juga dapat Penghargaan Terjemahan Sastra Baifang Schell 2025, ALTA First Translation Prize. Terjemahan bahasa Jepang karya Yuko Miura meraih Penghargaan Penerjemahan Jepang ke-10.[^36] Yang Shuang-zi pribadi 2025 dapat Penghargaan Wu San-lian (吳三連獎) kategori sastra ke-44[^27].
 
 Maret 2026, And Other Stories UK terbit versi UK. April masuk daftar pendek Booker. 19 Mei London Tate Modern terima penghargaan. Zhuang Rui-lin pasca-Booker diwawancarai bilang: "Kali ini efek penghargaan _Catatan Perjalanan Taiwan_ sudah lebih kuat dari saat Han Kang dapat Nobel Sastra." Chun-shan tiga hari pasca-terima cetak ulang tiga kali total 70.000, ditambah 5 tahun sebelumnya 40.000, total cetak Taiwan 110.000. Hak cipta internasional sudah terjual 24 negara, di antaranya AS, UK, Australia, Jepang, Korea, Finlandia 6 negara sudah terbit fisik[^28].
 
@@ -202,9 +202,9 @@ Artikel ini pakai 3 gambar Wikimedia Commons CC BY-SA 4.0, semua cache di `publi
 
 [^10]: [Mirror Media: Seri Cinta Kembar](https://www.mirrormedia.mg/story/20170331pol011) — Detail hari adik meninggal kakak ambil alih catat, butuh 3 hari baca kode tanda centang, lingkaran, segitiga yang hanya adik sendiri paham.
 
-[^11]: [Openbook Majalah Membaca: Tokoh》Menciptakan Penulis Novel? Wawancara Penulis _Catatan Perjalanan Taiwan_ Yang Shuang-zi (2020)](https://www.openbook.org.tw/article/p-63419) — Yang Shuang-zi 2020 pra-terbit wawancara Openbook, ngomong "Sisa umurku semuanya adik yang kasih" kalimat inti yang terus dikutip.
+[^11]: [Openbook: wawancara dengan Yang Shuang-zi](https://www.openbook.org.tw/article/p-63419) — Terbit pada 10 April 2020. Memuat unggahan Facebook 30 Maret, pernyataan penerbit 10 April, dan kenangan penulis tentang adik perempuannya.
 
-[^12]: [Wikipedia: Catatan Perjalanan Taiwan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Maret 2020 Chun-shan Publishing terbit pertama, edisi pertama kredit "Qingshan Chizuru・Penulis／Yang Shuang-zi・Penerjemah", pra-terbit terbuka ungkap struktur pseudo-terjemahan.
+[^12]: [Toko Buku San Min: Catatan Perjalanan Taiwan](https://www.sanmin.com.tw/product/index/007659406) — Catatan bibliografis untuk edisi pertama Chun-shan Publishing.
 
 [^13]: [Wikipedia: Catatan Perjalanan Taiwan — Struktur Pseudo-terjemahan Catatan Akhir](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Mencatat empat lapis struktur pseudo-terjemahan lengkap (kredit sampul penulis-penerjemah / mukadimah tokoh fiktif Shinshi Sagako / isi 12 bab / catatan akhir atas nama "Yang Jo-hui" catatan akhir penerjemah) penjelasan detail.
 
@@ -249,3 +249,7 @@ Artikel ini pakai 3 gambar Wikimedia Commons CC BY-SA 4.0, semua cache di `publi
 [^33]: [The Reporter: Wawancara Yang Shuang-zi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuang-zi sendiri cerita 2014 pasca-318 Gerakan Bunga Matahari motivasinya nulis hubungan Taiwan-Tiongkok: "Kuncinya harus jawab: Taiwan dan Tiongkok bedanya apa?"
 
 [^34]: [U-People: Hidup dan Penulisan Kembar Tumpang ke Satu Orang](https://topic.udn.com/event/2025_0310) — Yang Shuang-zi terima United Daily News U-People wawancara mendalam, sebut adik belum sempat lihat _Catatan Perjalanan Taiwan_ menang penghargaan penyesalan: "Kalau hasil ini bisa lebih awal sedikit saja, adik mungkin bisa lihat."
+
+[^35]: [Graywolf Press: katalog musim gugur 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Mencantumkan 12 November 2024 sebagai tanggal terbit edisi AS.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue meraih International Booker Prize 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — Siaran pers menyebut Yuko Miura sebagai penerjemah serta Penghargaan Penerjemahan Jepang ke-10.

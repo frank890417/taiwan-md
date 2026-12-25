@@ -96,7 +96,7 @@ El número más impactante de Delta no es su facturación, sino su contribución
 
 **La clave está en que Delta convirtió la sostenibilidad de un lema en un modelo comercial.**
 
-En marzo de 2021, Delta anunció su ingreso a RE100, comprometiéndose a que el 100% de sus instalaciones globales usaran energía renovable para 2030, convirtiéndose en la primera empresa taiwanesa del sector manufacturero tecnológico en hacer este compromiso[^14]（el TSMC ya se había unido en 2020, siendo la quinta empresa taiwanesa[^15]）。La tarificación interna de carbono también comenzó temprano: desde 2014 se usó un "precio sombra" sin costo real; desde 2021 se cobró realmente 300 dólares estadounidenses por tonelada a las unidades de negocio; la reducción de emisiones de carbono año tras año fue del 13.5%, y en 2023 cayó otro 39%[^16]。
+En marzo de 2021, Delta anunció su ingreso a RE100, comprometiéndose a que el 100% de sus instalaciones globales usaran energía renovable para 2030, convirtiéndose en la primera empresa taiwanesa del sector manufacturero tecnológico en hacer este compromiso[^14]（el TSMC ya se había unido en 2020, siendo la quinta empresa taiwanesa[^15]）。La tarificación interna de carbono también comenzó temprano: desde 2014 se usó un "precio sombra" sin costo real; desde 2021 se cobró realmente 300 dólares estadounidenses por tonelada a las unidades de negocio; en 2022, el primer año completo, las emisiones directas e indirectas fueron un 13.5% inferiores a las de 2021, y en 2023 fueron un 39% inferiores a las de 2021[^16][^21]。
 
 > **📊 Fuente de datos**
 > Según el informe de CSR@天下, las tarifas de carbono también ayudaron a Delta a invertir en energía renovable.
@@ -190,7 +190,7 @@ En un mundo que necesita mayor eficiencia energética, mayor sostenibilidad y ma
 
 [^15]: [TSMC se une a RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC se unió oficialmente a RE100 el 27 de julio de 2020, siendo la quinta empresa taiwanesa en participar
 
-[^16]: [Sostenibilidad de Delta: la tarificación interna de carbono acelera RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — Desde 2014 se introdujo un precio sombra; desde 2021 se cobró realmente 300 dólares estadounidenses por tonelada; la reducción de emisiones de carbono año tras año fue del 13.5%, y en 2023 cayó otro 39%; una filial solicitó más de 20 millones de dólares estadounidenses para proyectos de reducción de emisiones, y el año siguiente redujo un 38% las emisiones de carbono
+[^16]: [Sostenibilidad de Delta: la tarificación interna de carbono acelera RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — Desde 2014 se introdujo un precio sombra; desde 2021 se cobró realmente 300 dólares estadounidenses por tonelada; una filial solicitó más de 20 millones de dólares estadounidenses para proyectos de reducción de emisiones, y el año siguiente redujo un 38% las emisiones de carbono
 
 [^17]: [Texas Instruments colabora con Delta - Tech News](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation estima que cada mejora del 1% en la eficiencia de las fuentes de alimentación para servidores puede ahorrar 1 millón de vatios por centro de datos
 
@@ -199,6 +199,8 @@ En un mundo que necesita mayor eficiencia energética, mayor sostenibilidad y ma
 [^19]: [Estadio principal de los Juegos Olímpicos de Kaohsiung - Central News Agency](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Diseñado por Ito Toyoo, con 8,844 paneles solares en el techo, en aquella época el sistema de generación solar fotovoltaica más grande del mundo en un solo edificio
 
 [^20]: [Cheng Ping asume el liderazgo - Business Weekly](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — En la reunión de accionistas de 2012, Cheng Chih-hua se retiró; Hai Yingjun asumió la presidencia y Cheng Ping como director ejecutivo; Cheng Ping, tras obtener un título de administración en Estados Unidos a los 27 años, comenzó a trabajar en las fábricas de Delta en China desde posiciones de liderazgo de base
+
+[^21]: [Informe de Delta Electronics sobre la tarificación interna del carbono](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Emisiones directas e indirectas (basadas en el mercado) un 13.5% menores en 2022 y un 39.0% menores en 2023, en ambos casos respecto a 2021
 
 ### Referencias adicionales
 

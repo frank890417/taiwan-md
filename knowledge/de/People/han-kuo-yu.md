@@ -111,7 +111,7 @@ Schlimmer war seine Leistung bei der Präsidentschaftswahl. Am 11. Januar 2020:
 - Han Kuo-yu / Chang Shan-cheng: **5.522.119 Stimmen** (38,61%)
 - Song Chu-yu / Yu Xiang: 1.050.600 Stimmen (4,26%)
 
-**Han Kuo-yu verlor mit einem Unterschied von 2,65 Millionen Stimmen**. Dieser Stimmenunterschied war der drittgrößte in der Geschichte der direkten Präsidentschaftswahlen Taiwans, nach dem Unterschied zwischen Ma Ying-jeou und Hsieh Chang-teng (2,21 Millionen) im Jahr 2008 und Tsai Ing-wen und Chu Li-lin (3,08 Millionen) im Jahr 2016.
+**Han Kuo-yu verlor mit einem Unterschied von 2,65 Millionen Stimmen**. Dieser Stimmenunterschied war der drittgrößte in der Geschichte der direkten Präsidentschaftswahlen Taiwans, nach dem Unterschied zwischen Lee Teng-hui und Peng Ming-min (3,54 Millionen) im Jahr 1996 und Tsai Ing-wen und Chu Li-lin (3,08 Millionen) im Jahr 2016.[^10]
 
 Die Han-Welle der Jahre 2018 wurde im Januar 2020 zum Ende der Han-Welle.
 
@@ -206,3 +206,5 @@ Die Wahrheit liegt möglicherweise dazwischen. Und Han Kuo-yu selbst ist womögl
 [^8]: [Amtsenthebung von Han Kuo-yu – Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Die Wikipedia-Seite dokumentiert vollständig das rechtliche Verfahren der Amtsenthebung, die Geschwindigkeit der Unterschriftensammlung (ursprünglich geschätzte vier Monate verkürzt auf zwei Monate) und die Details der Abstimmung mit 42 % Wahlbeteiligung in den verschiedenen Verwaltungsbezirken.
 
 [^9]: [Han Kuo-yu – Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Die Wikipedia-Seite dokumentiert den Hintergrund der Entscheidung von Chu Li-lin im November 2023, Han Kuo-yu als ersten Kandidaten für die nicht gewählten Mandate der KMT zu listen, und den Prozess seiner Wahl zum Präsidenten des Parlaments der 11. Legislaturperiode am 1. Februar 2024 mit 54 Stimmen.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

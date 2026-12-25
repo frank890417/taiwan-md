@@ -47,9 +47,9 @@ On March 5, 1910, Wu Baifu was born in Puzaijiao, Chiayi Prefecture, Taiwan, und
 
 Tainan, then a major commercial and cultural center in Taiwan, gave the young Wu Baifu exceptionally fertile ground for learning business. His grandfather’s fabric shop was not only his playground, but also his first classroom in commerce. There, he learned how to observe market demand, calculate profit and loss, and more importantly, how to find opportunities within complex interpersonal networks. To the elders of Puzi, his protruding ears symbolized an ability to “attract wealth,” and his later acuity in business did indeed seem to fulfill that prediction.
 
-## The Fabric Merchant of Yongle Market: A Commercial Venture in Dadaocheng
+## The Fabric Merchant of Yongle-cho: A Commercial Venture in Dadaocheng
 
-In 1932, at the age of twenty-two, Wu Baifu took start-up capital provided by his grandfather and went to Taipei’s most prosperous commercial district, Yongle Market, in today’s Dadaocheng. There, he founded “Toyo Meriyasu” (Toyo Textiles), which handled knitwear exports and the import of fiber products[^2] [^4].
+In 1932, at the age of twenty-two, Wu Baifu used the inheritance his father had left, which his grandfather managed, to go into business in Taipei’s Yongle-cho (永樂町), in today’s Dadaocheng. There, he founded “Toyo Meriyasu” (Toyo Textiles), which bought knitwear from mainland Japan and sold it in Taiwan[^2] [^4] [^25].
 
 At the time, Dadaocheng was Taiwan’s distribution hub for tea and textiles, as well as the most active center of Taiwanese national capital. Wu Baifu competed there with merchants from across Taiwan, and this experience gave him a deep understanding of the importance of “channels” and “brands.” He established frequent trade routes between Taipei and Osaka, and in 1933 went a step further by founding Nitto Shokai in Osaka’s Kita Ward.
 
@@ -143,3 +143,5 @@ In his later years, Momofuku Ando devoted himself to promoting the international
 [^23]: [The Establishment of Japan’s Ramen Industry Association and Patent Transfers](https://www.thenewslens.com/article/107298) — See the original link for supplementary details
 
 [^24]: [Space Ram: The Space Instant Ramen](https://lemelson.mit.edu/resources/momofuku-ando) — See the original link for supplementary details
+
+[^25]: [Kanagawa Prefectural Library: Mr. Noodle, Momofuku Ando (PDF)](https://www.klnet.pref.kanagawa.jp/uploads/2020/12/028andou.pdf) — Biographical file: founded Toyo Meriyasu in 1932 in Yongle-cho, Taipei, with his father’s inheritance, buying from mainland Japan and selling in Taiwan

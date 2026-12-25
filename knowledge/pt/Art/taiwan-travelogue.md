@@ -1,6 +1,6 @@
 ---
 title: "Diário de Viagem por Taiwan: Um Livro 'Traduzido pela Irmãzinha', do Campo de Flores a uma Mesa de Prêmio em Londres"
-description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora Chunshan publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autor: Qian Qishu; Tradutor: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
+description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora SpringHill publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autora: Chizuko Aoyama; Tradução: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Período de Dominação Japonesa',
     'História Colonial',
     'Lesbismo',
-    'Editora Chunshan',
+    'Editora SpringHill',
   ]
 subcategory: '文學作品'
 author: 'Taiwan.md'
@@ -36,16 +36,16 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-09-26T16:15:17.631351+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![Yang Shuangzi na cerimônia de entrega do Prêmio Nacional do Livro dos EUA em Nova York, em 20 de novembro de 2024, com um terno escuro ao lado da estátua do prêmio, com uma expressão calma](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _20 de novembro de 2024, Yang Shuangzi recebeu o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, na 75ª edição. Foto: Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **Resumo em 30 segundos:** 《Taiwan Travelogue》 é uma novela de ficção publicada em 2020 pela Spring Breeze Publishers, apresentada como uma "tradução falsa": a capa indica "escrita por Qingshan Qian Ziji, traduzida por Yang Shuangzi", mas Qingshan Qian Ziji não existe, e Yang Shuangzi também é um pseudônimo compartilhado por duas pessoas — a irmã mais velha Yang Ruohui, que faleceu há cinco anos, e a irmã mais nova Yang Ruoci, que ainda vive. Em novembro de 2024, em Nova York, o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, e em maio de 2026, em Londres, o Prêmio Internacional Booker no Tate Modern — pela primeira vez, a literatura taiwanesa conquistou esses dois grandes prêmios internacionais. O prêmio de 50 mil libras esterlinas foi dividido entre Yang Ruohui e a tradutora Jin Ling. Mais importante do que isso: a autora traduziu um romance japonês inexistente usando o nome de sua irmã falecida, transformando a história colonial em uma narrativa de duas mulheres compartilhando 12 pratos de comida.
+> **Resumo em 30 segundos:** Publicado em 2020 pela SpringHill Publishing, 《Taiwan Travelogue》 é um romance que se apresenta como tradução. A capa atribui a autoria a Chizuko Aoyama e a tradução a Yang Shuangzi. Mas Aoyama é fictícia, e Yang Shuangzi é o pseudônimo compartilhado por Yang Ruoci e sua irmã mais nova, Yang Ruohui, que morreu cinco anos antes da publicação. Em novembro de 2024, o livro ganhou o National Book Award de Literatura Traduzida em Nova York. Em maio de 2026, recebeu o International Booker Prize na Tate Modern, em Londres. Foi a primeira vez que uma obra da literatura taiwanesa venceu cada um desses prêmios. Yang Ruoci e a tradutora Lin King dividiram igualmente as 50 mil libras do Booker. Usando o nome da irmã falecida, a autora traduziu um romance japonês inexistente e contou a história colonial por meio de doze pratos compartilhados por duas mulheres.
 
 ## Cinquenta mil libras e um nome não mencionado
 
@@ -75,15 +75,15 @@ Em 8 de junho de 2015, as duas saem do quarto de cuidados paliativos e retornam 
 
 Exatamente 11 cadernos de anotações, registrados desde os 15 anos em 1999 até o dia anterior à morte da irmã.
 
-> 📝 **Notas do curador**: Muitas reportagens premiadas retratam Yang Gêmeos como uma história de superação que transforma o luto em conquistas literárias. Mas Yang Ruoci, em uma entrevista ao Openbook antes de publicar 《Taiwan Travelogue》em 2020, disse algo mais pesado: "Todo o meu tempo restante é emprestado da minha irmã."[^11] Ela tem vivido cada ano desde então como se fosse tempo emprestado.
+> 📝 **Notas do curador**: Muitas reportagens premiadas retratam Yang Gêmeos como uma história de superação que transforma o luto em conquistas literárias. Em um perfil publicado em 2020, a Openbook registrou uma frase que Yang Ruoci costumava dizer: «Devo à minha irmã mais nova toda a vida que me resta».[^11] Desde aquele dia, ela via cada ano que vivia como tempo emprestado.
 
 ## Uma mulher chamada Qingshan Qianchuruco não existe, mas ela escreveu um livro
 
-《Taiwan Travelogue》foi publicado em março de 2020 pela editora Primavera. A capa trazia o seguinte crédito:
+《Taiwan Travelogue》 foi publicado pela primeira vez em março de 2020 pela SpringHill Publishing.[^12] A capa trazia o seguinte crédito:
 
-«**Qingshan Qianchuruco, autor · Yang Shuangzi, tradutor**»
+«**Autora: Chizuko Aoyama · Tradução: Yang Shuangzi**»
 
-Na lombada estava escrito «um romance "traduzido"». Antes da publicação, um funcionário da livraria chegou a classificá-lo como «literatura japonesa traduzida». Até que Yang Shuangzi, em uma entrevista antes da publicação, confessou publicamente: Qingshan Qianchuruco é fictícia e todo o livro foi escrito por ela[^12].
+Na faixa promocional do livro lia-se «um romance "traduzido"». Antes da publicação, um funcionário da livraria chegou a classificá-lo como «literatura japonesa traduzida». Segundo a Openbook, em 30 de março de 2020 Yang Shuangzi explicou no Facebook que a autora creditada era fictícia e que ela própria escrevera todo o livro. A SpringHill Publishing confirmou isso em comunicado de 10 de abril.[^11]
 
 O livro tem quatro estruturas de farsa aninhadas. A camada mais externa é o crédito de autor e tradutor na capa. A segunda camada é o prefácio, assinado por «Xin Risagako», que é um personagem fictício que aparece em outras obras de Yang Shuangzi. A terceira camada é o corpo principal, com 12 capítulos, escrito em primeira pessoa por Qingshan Qianchuruco, uma aristocrata fictícia de Nagasaki, Japão, que recorda sua viagem a Taiwan em 1938, convidada para dar palestras, viajando ao longo do trem de prateleira do norte ao sul, de Taipei a Taichung e Kaohsiung, acompanhada pela intérprete taiwanesa Wang Qianchuruco. A quarta camada é o epílogo, escrito sob o pseudônimo de «Yang Ruohui», intitulado «palavras finais do tradutor», simulando o tom de um tradutor investigando a autenticidade do autor original, com notas de rodapé fictícias[^13].
 
@@ -112,11 +112,11 @@ O final do livro é uma separação. Wang Qianzhu rejeita a proposta de Qingshan
 
 > ⚠️ **Ponto controverso**: Usar a perspectiva fictíria de uma escritora japonesa para contar a história colonial de Taiwan — essa estrutura pode ser criticada como "reproduzir o olhar colonial"? Essa era uma discussão já presente desde a publicação do livro. Zhuang Rulin, como editora de Qingshan, perguntou diretamente no diálogo triplo de 2020: "Isso é uma resistência anticolonial, ou confirma que estamos profundamente controlados pelo império?"[^21] A resposta de Yang Shuangzi está nos comentários finais. Ela fez com que Qingshan Qianzhu fosse rejeitada por Wang Qianzhu no final da narrativa. O olhar colonial, rejeitado pelo colonizado. A própria estrutura fictícia do livro está representando essa rejeição.
 
-## Desde a secretaria de primavera até o Palácio Presidencial em Washington
+## Desde a redação da SpringHill até o Palácio Presidencial em Washington
 
-Quando _Taiwan Travelogue_ foi lançado na primeira edição em março de 2020, a primavera editorial (Spring and Summer) havia sido fundada há apenas um ano e três meses. A fundadora, Zhuang Ruiyin, deixou o cargo de editora-chefe no Verdadeiro Cidade (Wen Cheng) após sete anos, e em dezembro de 2018 fundou a primavera, com o posicionamento de foco local em profundidade, pesquisa política, social e histórica, e literatura[^22].
+Quando _Taiwan Travelogue_ foi lançado na primeira edição em março de 2020, a SpringHill Publishing havia sido fundada há apenas um ano e três meses. A fundadora, Zhuang Ruiyin, deixou o cargo de editora-chefe no Verdadeiro Cidade (Wen Cheng) após sete anos, e em dezembro de 2018 fundou a SpringHill, com o posicionamento de foco local em profundidade, pesquisa política, social e histórica, e literatura[^22].
 
-De agosto de 2019 a março de 2020, o livro passou por cinco edições na mesa de edição da primavera.
+De agosto de 2019 a março de 2020, o livro passou por cinco edições na mesa de edição da SpringHill.
 
 Depois de lançado, ganhou o Prêmio Dourado em 2021 na categoria de livros literários, acumulando aproximadamente 40.000 cópias impressas no mercado leitor taiwanês. Foi um sucesso moderado, mas não fenomenal, até novembro de 2024, quando ocorreu a cerimônia de prêmios nos Estados Unidos[^23].
 
@@ -124,11 +124,11 @@ A tradutora Lin King (Lin King) nasceu em dezembro de 1993 em Nova York, com ide
 
 O princípio de tradução dela coincide com o espírito de todo o livro. Ela disse: "Para mim, traduzir é uma forma de voltar a casa." Também disse: "Na indústria editorial norte-americana, uma tradução perfeita é impossível e não é necessária. Eles buscam uma tradução 'sem costuras'." Mas ela persegue o oposto, fazendo com que os leitores 'percebam' a existência da tradução. No palco do Prêmio Booker, ela usou uma metáfora culinária para expressar sua posição: "Espero que possamos começar a ver a tradução não apenas como 'purê', mas como 'grãos suculentos', e orgulhosamente rotular isso na embalagem."[^25]
 
-A edição norte-americana foi publicada em março de 2024 pela Graywolf Press. Em 20 de novembro de 2024, na cerimônia de prêmios em Nova York, ganhou o Prêmio de Literatura Traduzida do 75º Prêmio Nacional de Livros dos Estados Unidos — sendo a primeira obra taiuanesa a ganhar esse prêmio, e também o primeiro livro traduzido do chinês para o inglês a conquistar essa honraria. Dentro de uma semana após o anúncio do vencedor, Taiwan reimprimi 15.000 cópias e os Estados Unidos reimprimi 9.000 cópias[^26].
+A Graywolf Press publicou a edição norte-americana em 12 de novembro de 2024.[^35] Em 20 de novembro de 2024, na cerimônia de prêmios em Nova York, ganhou o Prêmio de Literatura Traduzida do 75º Prêmio Nacional de Livros dos Estados Unidos — sendo a primeira obra taiuanesa a ganhar esse prêmio, e também o primeiro livro traduzido do chinês para o inglês a conquistar essa honraria. Dentro de uma semana após o anúncio do vencedor, Taiwan reimprimi 15.000 cópias e os Estados Unidos reimprimi 9.000 cópias[^26].
 
-Em 19 de dezembro de 2024, o presidente Lai Ching-te recebeu Yang Shuangzi e Lin King no Palácio Presidencial. A partir de então, Lin King também recebeu o Prêmio de Literatura Traduzida Baifang Schell 2025 e o Prêmio de Primeira Tradução da ALTA. A versão traduzida para o japonês por Miyako San'yo ganhou o 10º Prêmio Nacional de Tradução do Japão. Yang Shuangzi individualmente ganhou a categoria literária do 44º Prêmio Wu Sanxian em 2025[^27].
+Em 19 de dezembro de 2024, o presidente Lai Ching-te recebeu Yang Shuangzi e Lin King no Palácio Presidencial. A partir de então, Lin King também recebeu o Prêmio de Literatura Traduzida Baifang Schell 2025 e o Prêmio de Primeira Tradução da ALTA. A tradução japonesa de Yuko Miura venceu a 10.ª edição do Grande Prêmio de Tradução do Japão.[^36] Yang Shuangzi individualmente ganhou a categoria literária do 44º Prêmio Wu Sanxian em 2025[^27].
 
-Em março de 2026, a editora britânica And Other Stories lançou a edição inglesa. Em abril, foi indicada para a lista curta do Prêmio Booker. Em 19 de maio, em Londres, recebeu o prêmio no Tate Modern. Zhuang Ruiyin, em uma entrevista após o Prêmio Booker, descreveu o efeito da vitória como "mais forte do que quando o escritor Han Jiang ganhou o Prêmio Nobel de Literatura." A primavera reimprimiu três vezes em três dias após o anúncio, adicionando 70.000 cópias, e somando às 40.000 cópias acumuladas nos cinco anos anteriores, o total impresso em Taiwan chegou a 110.000 cópias. Os direitos internacionais foram vendidos para 24 países, dos quais seis — Estados Unidos, Reino Unido, Austrália, Japão, Coreia e Finlândia — já publicaram edições físicas[^28].
+Em março de 2026, a editora britânica And Other Stories lançou a edição inglesa. Em abril, foi indicada para a lista curta do Prêmio Booker. Em 19 de maio, em Londres, recebeu o prêmio no Tate Modern. Zhuang Ruiyin, em uma entrevista após o Prêmio Booker, descreveu o efeito da vitória como "mais forte do que quando o escritor Han Jiang ganhou o Prêmio Nobel de Literatura." A SpringHill reimprimiu três vezes em três dias após o anúncio, adicionando 70.000 cópias, e somando às 40.000 cópias acumuladas nos cinco anos anteriores, o total impresso em Taiwan chegou a 110.000 cópias. Os direitos internacionais foram vendidos para 24 países, dos quais seis — Estados Unidos, Reino Unido, Austrália, Japão, Coreia e Finlândia — já publicaram edições físicas[^28].
 
 > 💡 **Você sabia**: Quando Lin King foi entrevistada no mesmo dia do discurso da banca do Prêmio Booker, foi perguntada sobre o maior aprendizado que ela tirou de _Taiwan Travelogue_. Ela não mencionou técnicas de tradução. Ela disse que viu "uma oportunidade relâmpago de uma 'trama falsa de tradução' brilhando no circuito da indústria editorial norte-americana". Um livro cujo conteúdo fala sobre tradução e cuja forma também é tradução (estrutura falsa de tradução), acertou justamente na curiosidade e ceticismo dos leitores norte-americanos sobre literatura traduzida, e ela aproveitou essa oportunidade.[^29]
 
@@ -152,7 +152,7 @@ Na tarde de 19 de junho de 2015, Yang Ruohui retornou para casa do quarto de cui
 
 São exatamente 11 cadernos, registrando desde que as irmãs tinham 15 anos, em 1999, até o dia anterior à morte de Ruohui. Cada centavo anotado.
 
-Cinco anos depois, na primavera de 2020, a editora Primavera publicou um livro. A capa trazia o nome "Qingshan Baiyunzi, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Qingshan Baiyunzi, com notas de rodapé fictícias.
+Cinco anos depois, na primavera de 2020, a editora SpringHill publicou um livro. A capa trazia o nome "Chizuko Aoyama, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Chizuko Aoyama, com notas de rodapé fictícias.
 
 Mais cinco anos e meia depois, em maio de 2026, no palco de Londres, Yang Shuangzi subiu vestindo um vestido preto, com Jin Ling ao seu lado. Abaixo, cinco jurados do Prêmio Booker tinham selecionado, de 128 livros, seis finalistas e, entre eles, este romance em chinês. Yang Shuangzi falou por quatro minutos sem mencionar a palavra "irmã".
 
@@ -202,9 +202,9 @@ Este artigo utiliza 3 imagens sob licença CC BY-SA 4.0 do Wikimedia Commons, to
 
 [^10]: [Mirror Weekly: Twin Love Series](https://www.mirrormedia.mg/story/20170331pol011) — Details of how, on the day of the younger sister's passing, the older sister took over the accounting books and spent three days deciphering the unique notation system of circles, triangles, and other marks that only the younger sister could understand.
 
-[^11]: [Openbook Reading Magazine: Character — Creating the Author's Novel? — Interview with Yang Shuangzi, Author of 'Taiwan Travelogue' (2020)](https://www.openbook.org.tw/article/p-63419) — Interview with Yang Shuangzi before the 2020 publication, where she revealed the core quote 'My remaining life is all given by my sister,' which was later widely cited.
+[^11]: [Openbook: entrevista com Yang Shuangzi](https://www.openbook.org.tw/article/p-63419) — Publicada em 10 de abril de 2020, registra a postagem de 30 de março no Facebook, o comunicado da editora de 10 de abril e as lembranças da autora sobre a irmã.
 
-[^12]: [Wikipedia: Taiwan Travelogue](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — First published in March 2020 by Spring Breeze Publishing House, initially credited under the name 'Qingshan Chunzushu · Author / Yang Shuangzi · Translator,' with details about the fake translation structure revealed before publication.
+[^12]: [Livraria San Min: Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Registro bibliográfico da primeira edição da SpringHill Publishing.
 
 [^13]: [Wikipedia: Taiwan Travelogue — Postscript Fake Structure](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Detailed explanation of the four-layer fake structure of the entire book: cover credited to the fictional translator Qingshan Chunzushu / preface written by the fictional character New Nichiren / main text of 12 chapters / postscript written under the name of 'Yang Ruohui' as the translator's afterword.
 
@@ -222,11 +222,11 @@ Este artigo utiliza 3 imagens sob licença CC BY-SA 4.0 do Wikimedia Commons, to
 
 [^20]: [Openbook: Como «traduzir» a Taiwan? — A história por trás da Taipei International Book Exhibition — Yang Shuangzi × Jin Ling em conversa com Zhuang Ruilin](https://www.openbook.org.tw/article/p-70181) — Conversa tripla com a participação de Yang Shuangzi, que relata como Wang Qianhe recusou a proposta de Qian Qianhe de «amigos para sempre» no final do livro, e como a «impossibilidade de dissolução» dos relacionamentos coloniais é o tema central da escrita.
 
-[^21]: [Openbook: Conversa tripla](https://www.openbook.org.tw/article/p-70181) — O editor-chefe da Primavera Zhuang Ruilin levanta questões perspicazes sobre a estrutura da tradução falsa: «Isso é uma resistência anticolonial, ou apenas uma confirmação de que estamos profundamente controlados pelo império?» Registra a dialética ética durante o processo editorial.
+[^21]: [Openbook: Conversa tripla](https://www.openbook.org.tw/article/p-70181) — O editor-chefe da SpringHill Zhuang Ruilin levanta questões perspicazes sobre a estrutura da tradução falsa: «Isso é uma resistência anticolonial, ou apenas uma confirmação de que estamos profundamente controlados pelo império?» Registra a dialética ética durante o processo editorial.
 
-[^22]: [Openbook: Registro da intervenção editorial de Zhuang Ruilin na conversa tripla](https://www.openbook.org.tw/article/p-70181) — Contexto de fundação de Primavera em dezembro de 2018, após Zhuang Ruilin deixar a editora Weichen, com foco em escrita local profunda.
+[^22]: [Openbook: Registro da intervenção editorial de Zhuang Ruilin na conversa tripla](https://www.openbook.org.tw/article/p-70181) — Contexto de fundação de SpringHill em dezembro de 2018, após Zhuang Ruilin deixar a editora Weichen, com foco em escrita local profunda.
 
-[^23]: [União de Notícias: «Taiwan Travelogue» ganha Prêmio Bocce Internacional — Zhuang Ruilin: Mais forte que o Nobel de Haruki Murakami](https://udn.com/news/story/6885/9521210) — O editor-chefe da Primavera Zhuang Ruilin estatísticas: antes do Prêmio Bocce, cerca de 40 mil cópias impressas nos cinco anos anteriores; três novas edições em três dias após o prêmio, totalizando 110 mil cópias impressas.
+[^23]: [União de Notícias: «Taiwan Travelogue» ganha Prêmio Bocce Internacional — Zhuang Ruilin: Mais forte que o Nobel de Haruki Murakami](https://udn.com/news/story/6885/9521210) — O editor-chefe da SpringHill Zhuang Ruilin estatísticas: antes do Prêmio Bocce, cerca de 40 mil cópias impressas nos cinco anos anteriores; três novas edições em três dias após o prêmio, totalizando 110 mil cópias impressas.
 
 [^24]: [Wikipedia: Lin King](https://en.wikipedia.org/wiki/Lin_King) — Biografia completa de Jin Ling: nascida em 6 de dezembro de 1993 em Nova York, formada na Escola Americana de Taipei em 2012, em Inglês e Estudos da Ásia Oriental na Universidade de Princeton em 2016, e mestrado em Tradução Literária na Universidade de Columbia em 2022.
 
@@ -249,3 +249,7 @@ Este artigo utiliza 3 imagens sob licença CC BY-SA 4.0 do Wikimedia Commons, to
 [^33]: [Reporter: Entrevista com Yang Shuangzi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuangzi compartilha sua motivação para escrever sobre relações entre Taiwan e China após o movimento das flores de maio de 2014: 'A pergunta crucial é: Taiwan e China são realmente diferentes?'
 
 [^34]: [Personagem: A vida e escrita de gêmeos em uma única pessoa](https://topic.udn.com/event/2025_0310) — Yang Shuangzi concede uma entrevista detalhada ao United Daily News, mencionando o luto por sua irmã que não pôde ver《臺灣漫遊錄》vencer o prêmio: 'Seria bom se esse resultado tivesse vindo um pouco mais cedo, talvez ela pudesse ter visto.'
+
+[^35]: [Graywolf Press: catálogo de outono de 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Informa a data de publicação da edição norte-americana: 12 de novembro de 2024.
+
+[^36]: [Chuokoron-Shinsha: Taiwan Travelogue vence o International Booker Prize de 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — O comunicado identifica Yuko Miura como tradutora e registra a 10.ª edição do prêmio japonês de tradução.

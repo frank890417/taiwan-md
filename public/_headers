@@ -36,3 +36,17 @@
 # iOS 通用連結要求這個檔以 JSON 送出
 /.well-known/apple-app-site-association
   Content-Type: application/json
+
+# 圖片：檔名不帶內容雜湊，所以不設 immutable。瀏覽器留一天，之後七天內先用舊的、
+# 背景換新。換圖（例如授權問題）最慢一天後讀者端生效，急件就換檔名。
+/article-images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/brand/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/og-images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
