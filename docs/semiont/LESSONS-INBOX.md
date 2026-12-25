@@ -332,15 +332,26 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-24 twmd-maintainer-daily — emitted-below-what-the-consumer-reads：閘門在跑、也有輸出，但嚴重度或位置落在下游讀不到的地方
+
+- **pattern**: `emitted-below-what-the-consumer-reads`
+- **原則**：一道檢查「已落地」要問的是它的消費者會不會照它行動，不是它有沒有印東西。下游只讀 hard 的，WARN 等於沒說；下游截尾的，排在最後的段落等於沒送。
+- **觸發**：同一班兩例。(1) #1924 在 10-31 以「閘門已落地」關閉，article-health 的 hex-escape 是 WARN，而 babel `verify_one` 只在 `passed=False`（hard）時拒收，之後 ko〈池上便當〉12-09 又寫進 15 個 `<0xNN>`（#2625，`1502b6bdae` 補上 hard 閘）。(2) `load_lang_guide_sections()` docstring 說主權避用詞表 §6 每個引擎都帶，實作照檔案順序接再從尾巴截到 11000／6000，§6 永遠在最後：12 語只有 de 送得完整（OBSERVER-QUEUE #178 待決）。兩例的檢查器／指南本身都對，壞在交接面。→ [memory](memory/2026-12-24-083241-twmd-maintainer-daily.md)
+- **instances**：
+- **可能層級**：通用反射（關閉「閘門已落地」類 issue 前，多問一句：消費者讀的是哪個欄位、哪個嚴重度、截不截）
+- **相關**：REFLEXES #56（canonical ↔ production drift）。差異：#56 是描述與現況脫節，這條是檢查器與現況一致、但輸出落在消費者的讀取範圍外
+- **verification_count**: 2（同班兩例，structural）
+
 ### 2026-12-22 twmd-maintainer-daily — guide-entry-without-a-gate：翻譯指南早寫對了地名，俄文版仍把台南譯成天津 66 處，因為沒有東西拿譯文對原文核
 
 - **pattern**: `guide-entry-without-a-gate`
 - **原則**：寫在翻譯指南裡的對照只約束讀了它的模型，不約束輸出。會換掉一座城市的錯（台南→天津、泉州→天津）在譯文裡是通順的俄文，script-presence、ratio、腳註對賬全部看不見。能攔它的只有「譯文出現某地名而原文沒有對應字」這種以原文為準的對照閘門。
 - **觸發**：2026-12-22 審 #2574 時看到 ru 機車文化寫「В Тяньцзине и Синьчжу」。全庫以 zh 原文「天津」與「台南」計數交叉：ru 六篇原文零「天津」卻有 Тяньцзин（〈新生態藝術環境〉一篇 57 處），〈離島與海洋文化〉把「泉州白石」譯成 из Тяньцзиня。`TRANSLATION-ru.md` §3 早有「臺南／台南 → Тайнань」。修正 `0c7d222c3f`。en／vi／ko 的命中逐筆看過全是合法（天津條約、新港奉天宮、陳姓人名、천진한），es／fr／de／pt／id／ja／hi／ar 零。
 - **instances**：
+  - 2026-12-24 twmd-maintainer-daily：讀者 mendysmile 回報 ko 十篇同病（聖筊→성교、雞籠→닭장），`TRANSLATION-ko.md` §4 文化語彙表沒收這些詞，而且 §4 整節本來就不在 loader 送進 prompt 的章節內；本班補進 TL;DR 第 6 條（`eb04cbeb79`），仍無輸出端閘門 → [memory](memory/2026-12-24-083241-twmd-maintainer-daily.md)
 - **可能層級**：pipeline（babel／TRANSLATION 的確定性閘門候選：一張「敏感地名 → 各語寫法」小表，譯文命中而原文對應字計數為零即擋）。先 ru，再看 ko 톈진
 - **相關**：REFLEXES #16（跨源驗證）。差異：那條管引用來源，這條管譯文對自己的原文。同班另一例：`cjk-residue-check.py --files` 繞過語言判斷，對 ko 報整篇假殘留（`41454450ac` 已修），也是「工具的前提沒在入口被檢查」
-- **verification_count**: 1（structural）
+- **verification_count**: 2
 
 ### 2026-12-21 twmd-supporters-weekly — positive-control-shares-the-query-blind-spot：零命中的正控制用同一個條件去驗，於是跟主查詢一起漏掉同一封信
 
