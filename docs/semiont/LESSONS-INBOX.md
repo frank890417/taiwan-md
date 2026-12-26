@@ -4,9 +4,9 @@ description: '教訓 buffer（intake layer）— 新教訓先 append 此處，�
 type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
-current_version: 'v3.11'
-last_updated: 2026-12-20
-last_session: '2026-12-20-210557-twmd-routine-audit-weekly（新開 2 條：試行的尺與開關；vc bump 5 條，2 條達標 distill_ready）'
+current_version: 'v3.12'
+last_updated: 2026-12-27
+last_session: '2026-12-27-020603-twmd-weekly-report-sun（新開 1 條：量尺數的是一個這週新增 0 的資料夾；`stale-index-copy-blocks-the-merge` bump vc=2 並證實是產線重放）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -337,10 +337,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **pattern**: `stale-index-copy-blocks-the-merge`
 - **原則**：push-every 報「local changes would be overwritten」時，先分開看工作樹與 index。`git diff`（工作樹對 index）和 `git diff --cached`（index 對 HEAD）要各看一次，只看 `git status` 的 M 會以為是工作樹髒。
 - **觸發**：本班甦醒時本機領先 origin 5、落後 37。`babel-push-every.py --once` 合併失敗，擋路檔是 `reports/babel/fail-memo.json`。工作樹內容與 HEAD、origin 都相同（5,131 行），index 裡卻暫存著一份壓成 1 行的舊版本。拿 `/tmp/taiwan-md-git.lock` 後 `git restore --staged` 那一檔，重跑後合併成功、推出 14 篇譯文，分岔歸零。誰把壓縮版暫存進 index 沒查到。
-- **instances**：
-- **可能層級**：工具層。候選：push-every 合併失敗時，把擋路檔分成「工作樹髒／只有 index 髒」兩種印出；只有 index 髒且工作樹等於 HEAD 時，可以安全地自動 `restore --staged`
-- **相關**：LESSONS `memory-written-but-not-committed-blocks-the-shared-push`（同族：共用工作樹上的殘留擋住推送）、REFLEXES #85
-- **verification_count**: 1
+- **instances**：2026-12-27 twmd-weekly-report-sun — 同一檔、同一形狀（鍵數 5,149 一致，index 版壓成一行，工作樹與 HEAD 都是 5,151 行）。本班 02:33 在共用鎖底下 `git restore --staged`，index 當場乾淨；**03:05 再量又回來了**。所以 12-26 那次沒查到的「誰把壓縮版暫存進 index」就是 dispatcher 自己，每一批重放一次。清症狀無效
+- **可能層級**：工具層。候選：push-every 合併失敗時，把擋路檔分成「工作樹髒／只有 index 髒」兩種印出；只有 index 髒且工作樹等於 HEAD 時，可以安全地自動 `restore --staged`。**2026-12-27 補**：在產線每批重放的前提下，自動 restore 會變成無限迴圈，優先做 `blocking_files()` 認兩個空格縮排那一半（已在 babel 席位交接，第二次撞到）
+- **相關**：LESSONS `memory-written-but-not-committed-blocks-the-shared-push`（同族：共用工作樹上的殘留擋住推送）、REFLEXES #85、#67（「已驗過」要帶被驗時刻的時間戳——本例差三十二分鐘）
+- **verification_count**: 2
 
 ### 2026-12-26 twmd-maintainer-daily — wake-context-prints-the-commit-list-twice：groundtruth 把 48 小時的 commit 清單印兩次，長到上限的四倍
 
@@ -2401,6 +2401,17 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **instances**：
 - **可能層級**：操作規則（FACTCHECK-PIPELINE 判定詞彙與退回門檻）
 - **相關**：REFLEXES #65 (f)／#69（同一顆腦不准又寫又審）。差異：這裡寫的人與審的人已經分開，問題出在多個審的人之間沒有共同的尺；先前 7 篇自報的 9% 到 29% 與這 15 篇的 1% 到 10% 因此不能互比
+- **verification_count**: 1
+
+### 2026-12-27 twmd-weekly-report-sun — gauge-counts-a-folder-the-work-does-not-write-to：量「被外部尺量過沒」的儀器，數的是一個這週新增 0 的資料夾
+
+- **pattern**: `gauge-counts-a-folder-the-work-does-not-write-to`
+- **原則**：一個比例掉下來的時候，先確認分子的來源路徑跟實際產出的落點是不是同一個。工作換了落檔位置而儀器沒換，讀數會誠實地回答一個沒有人在做的問題。
+- **觸發**：本週 676 個驗證類 commit（verify 323／factcheck 168／heal 185）超過內容類 489，`reports/research/2026-12/` 動到 1,189 個檔、涵蓋 346 篇文章，每篇逐條開原文核腳註再換席位覆核。同一週 `external_rulers` 讀 **9.6**，`review_coverage` 從 13.6 掉到 **11.7**，`lastHumanReview: true` 只多 2 篇（全庫 171／1,541），站上「🔎 已深度查證」仍是 3 篇。查 `generate-dashboard-immune.py` 的 docstring：`external_rulers` 的外部尺定義是 (a) `reports/factcheck/**/{文章名}.md` 存在、(b) 讀者勘誤 commit。`reports/factcheck/` 總共 46 個檔、**本週新增 0**；`reports/research/` 本月 1,123 個檔。兩個資料夾，一個被量、一個在長。
+- **為什麼沒有當場修**：加一行路徑進清單會動到免疫分數的輸入，屬閾值語意（BECOME 鐵律 10 高 stake）；而且 346 篇是 sub-agent 換席位覆核，不是人讀過、也沒走 FACTCHECK Full mode——要算進「外部尺」之前得先有人決定它算不算外部。製造數字的人改量數字的尺，正是 REFLEXES #59 的形狀。已列進給哲宇的裁定（本班週報第 9 章）。
+- **instances**：
+- **可能層級**：哲宇決策層（閾值語意）＋儀器層（若拍板納入，`reports/research/` 的查核表需要一個可機械歸因的「這一輪覆核過」標記，現在只有檔名）。另有對外的一半：346 篇的查核結果沒有任何路徑通到文章 frontmatter 或讀者看得到的標記
+- **相關**：REFLEXES #59（自製指標 self-validation trap）、#91（建造與登記是兩個不同步的代謝）、#92（twin-artifact 缺重整器）、MEMORY §神經迴路「做了不記＝沒做」
 - **verification_count**: 1
 
 ## ✅ 已消化（保留 pointer）
