@@ -1,6 +1,6 @@
 ---
 title: 'Dutch-Spanish-Ming-Zheng Period'
-description: 'In 1624, the Dutch East India Company built Fort Zeelandia at Tayouan in Tainan; in 1626, the Spanish entered Keelung and Tamsui, but were defeated by the Dutch in 1642. In 1662, Koxinga defeated the Dutch governor Coyett and established the Kingdom of Tungning, which lasted 21 years under three leaders — Koxinga, Zheng Jing, and Zheng Keshuang. In 1683, Shi Lang captured Penghu, and the Zheng regime surrendered to the Qing. Over sixty years, four regimes succeeded one another; the Han Chinese population grew from about 100,000 during the Dutch period to about 200,000 during the Ming-Zheng period, and Taiwan was drawn into the global maritime trade network.'
+description: 'In 1624, the Dutch East India Company built Fort Zeelandia at Tayouan in Tainan; in 1626, the Spanish entered Keelung and reached Tamsui in 1628, but were defeated by the Dutch in 1642. In 1662, Koxinga defeated the Dutch governor Coyett and established the Kingdom of Tungning, which lasted 21 years under three leaders — Koxinga, Zheng Jing, and Zheng Keshuang. In 1683, Shi Lang captured Penghu, and the Zheng regime surrendered to the Qing. Over sixty years, four regimes succeeded one another; the Han Chinese population grew from about 100,000 during the Dutch period to about 200,000 during the Ming-Zheng period, and Taiwan was drawn into the global maritime trade network.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T03:18:44.936132+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # The Dutch, Spanish, and Ming-Zheng Period
@@ -39,7 +39,7 @@ Shi Lang said this in order to argue that the Qing court should take control of 
 
 Sixty years earlier, this island had only just been written systematically into the map of world trade.
 
-> **30-second overview:** In 1624, the Dutch East India Company established a trading post at Tayouan in present-day Tainan, later known as Fort Zeelandia. In 1626, the Spanish entered Keelung and Tamsui. In 1642, the Dutch defeated the Spanish and unified control over Taiwan. In 1662, Koxinga defeated the Dutch governor Frederik Coyett and established the Kingdom of Tungning. In 1683, Shi Lang captured Penghu, and the Zheng regime surrendered. Over these sixty years, four regimes succeeded one another. Taiwan was transformed from a set of autonomous Indigenous societies into an immigrant society dominated by Han Chinese, while also being drawn into the maritime trade networks of East Asia and the wider world.
+> **30-second overview:** In 1624, the Dutch East India Company established a trading post at Tayouan in present-day Tainan, later known as Fort Zeelandia. In 1626, the Spanish entered Keelung. They reached Tamsui in 1628. In 1642, the Dutch defeated the Spanish and unified control over Taiwan. In 1662, Koxinga defeated the Dutch governor Frederik Coyett and established the Kingdom of Tungning. In 1683, Shi Lang captured Penghu, and the Zheng regime surrendered. Over these sixty years, four regimes succeeded one another. Taiwan was transformed from a set of autonomous Indigenous societies into an immigrant society dominated by Han Chinese, while also being drawn into the maritime trade networks of East Asia and the wider world.
 
 ## Formosa First Appears on European Maps
 
@@ -47,7 +47,7 @@ In 1596, a book titled _Itinerario_ was published in Amsterdam. Its author, Jan 
 
 This was one of the earliest appearances of “Formosa” in European written sources. Around the same period, the Chinese navigational manual _Shunfeng Xiangsong_ recorded “Xiao Liuqiu Jilongtou Mountain” at Taiwan’s northern tip, today Keelung Islet, and “Beigang Shamato Dawan Mountain” at its southern tip, today Maobitou. Both were important landmarks on East Asian sea routes.[^2]
 
-In 1624, after being expelled from Penghu by Ming forces, the Dutch East India Company (VOC) moved to Tayouan in Tainan and built Fort Zeelandia. Two years later, in 1626, the Spanish sailed north from the Philippines, building Fort San Salvador on Heping Island in Keelung and Fort Santo Domingo in Tamsui.[^3]
+In 1624, after being expelled from Penghu by Ming forces, the Dutch East India Company (VOC) moved to Tayouan in Tainan and built Fort Zeelandia. Two years later, in 1626, the Spanish sailed north from the Philippines and built Fort San Salvador on Heping Island in Keelung.[^3] A Spanish expedition reached the mouth of the Tamsui River in 1628, and the Spanish later established Fort Santo Domingo there.[^8][^9]
 
 The two great maritime powers of the seventeenth-century world occupied opposite ends of Taiwan, one in the south and one in the north.
 
@@ -136,4 +136,8 @@ Foreign styles and multiple cultures came to Taiwan by sea and entered the lives
 
 [^6]: [2-5 Taiwan as a Small Prefecture: The Beginning of Qing Imperial Rule — Taiwan History Beginner Village, National Museum of Taiwan History](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Records the Qing court’s internal debate over whether to govern Taiwan, the historical fact that Shi Lang first asked the Dutch whether they wished to return after he captured Taiwan, and Joseph-François-Marie-Anne de Moyriac de Mailla’s survey and mapmaking mission in Taiwan under Kangxi’s orders in 1710, later included in the French translation of the _Huangyu Quanlantu_, National Museum of Taiwan History catalog number 2003.015.0041.0002.
 
-[^7]: [Dutch and Spanish Colonial Period in Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Provides the spelling of Dutch governor Frederik Coyett’s name, supplementary details on Spanish rule in Keelung and Tamsui from 1626 to 1642, and information on the Dutch East India Company’s organization and population statistics in Taiwan.
+[^7]: [Dutch and Spanish Colonial Period in Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Provides the spelling of Dutch governor Frederik Coyett’s name, supplementary details on Spanish rule in northern Taiwan from 1626 to 1642, and information on the Dutch East India Company’s organization and population statistics in Taiwan.
+
+[^8]: [Study of Fort San Domingo and its surrounding historic buildings](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Distinguishes the construction at Keelung in 1626 from the start of fortification at Tamsui around 1628.
+
+[^9]: [Conservation plan for Fort San Domingo, Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung dates the expedition’s arrival at the river mouth to 1628 and the building of Fort Santo Domingo to 1629.
