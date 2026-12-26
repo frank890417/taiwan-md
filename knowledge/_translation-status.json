@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T19:02:52+08:00",
-    "zhCommitHead": "0a4a548c11",
+    "lastUpdated": "2026-12-26T19:13:03+08:00",
+    "zhCommitHead": "86f1add249",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1526,
-        "fresh": 1020,
-        "stale": 261,
+        "fresh": 1021,
+        "stale": 260,
         "metadata_stale": 35,
         "missing": 210,
         "orphan": 0
@@ -14251,19 +14251,19 @@
         "ja": {
           "path": "ja/Economy/taiwan-enterprise-ase-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：日月光半導體.md",
-          "sourceCommitSha": "a14b69e3c2",
-          "sourceContentHash": "sha256:c3a4908a0251609d",
-          "sourceBodyHash": "sha256:cbc4ef323a278cf9",
-          "translatedAt": "2026-12-02T14:53:11+08:00",
+          "sourceCommitSha": "042507944b",
+          "sourceContentHash": "sha256:5f4fad7962547f2f",
+          "sourceBodyHash": "sha256:9d646c212d394a22",
+          "translatedAt": "2026-12-26T11:03:18.789881+00:00",
           "translationLastCommit": "373465b6",
           "translationLastModified": "2026-12-02T19:52:22+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 15040,
+          "footnoteDefs": 53,
+          "bytes": 50402,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (53→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/taiwan-enterprise-ase-semiconductor.md",
@@ -14272,8 +14272,8 @@
           "sourceContentHash": "sha256:5f4fad7962547f2f",
           "sourceBodyHash": "sha256:9d646c212d394a22",
           "translatedAt": "2026-12-26T10:16:30.559742+00:00",
-          "translationLastCommit": "2f4dbef7",
-          "translationLastModified": "2026-12-02T18:54:30+08:00",
+          "translationLastCommit": "86f1add2",
+          "translationLastModified": "2026-12-26T19:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 53,
           "bytes": 46151,
@@ -38570,8 +38570,8 @@
           "sourceContentHash": "sha256:fe528ba938eb4460",
           "sourceBodyHash": "sha256:fd90d4f212f523bb",
           "translatedAt": "2026-12-26T09:19:32.174192+00:00",
-          "translationLastCommit": "54b0fe2c",
-          "translationLastModified": "2026-12-16T17:28:56+08:00",
+          "translationLastCommit": "86f1add2",
+          "translationLastModified": "2026-12-26T19:02:52+08:00",
           "inferred": false,
           "footnoteDefs": 62,
           "bytes": 46197,
