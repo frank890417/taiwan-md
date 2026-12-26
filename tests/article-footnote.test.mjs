@@ -403,3 +403,45 @@ test('五欄以上：短欄用內容長度，長欄到上限；腳註不計入�
   // 標題「欄0」是 1 + 0.6
   assert.deepEqual(colMins(html), [1.6, 6, 3, 1.6, 1.6]);
 });
+
+test('三欄 tw-versus 顯示每個表頭、資料與腳註', () => {
+  const md = [
+    '```tw-versus',
+    '比較三種命名方式',
+    '第一欄 | 第二欄 | 第三欄',
+    '甲 | 乙 | 丙[^1]',
+    '只有首欄',
+    '來源：命名研究',
+    '```',
+    '',
+    '[^1]: [訪談](https://example.com)',
+  ].join('\n');
+  const html = render(md);
+
+  assert.match(html, /<div class="tw-table-scroll"><table>/);
+  assert.match(html, /<caption>比較三種命名方式<\/caption>/);
+  assert.match(html, /<th scope="col">第三欄<\/th>/);
+  assert.match(html, /<td>丙<sup[^>]*id="fnref-1"/);
+  assert.match(html, /<tr><td>只有首欄<\/td><td><\/td><td><\/td><\/tr>/);
+  assert.match(html, /<p class="tw-mod-src">[^<]*命名研究<\/p>/);
+  assert.match(html, /<li id="fn-1">/);
+});
+
+test('四欄 tw-versus 的最後一格保留為純文字', () => {
+  const html = render(
+    '```tw-versus\n甲 | 乙 | 丙 | 丁\n一 | 二 | 三 | <em>四</em>\n```',
+  );
+
+  assert.match(html, /<th scope="col">丁<\/th>/);
+  assert.match(html, /<td>&lt;em&gt;四&lt;\/em&gt;<\/td>/);
+  assert.doesNotMatch(html, /<em>四<\/em>/);
+});
+
+test('兩欄 tw-versus 繼續使用並排的卡片', () => {
+  const html = render('```tw-versus\n甲 | 乙\n一 | 二\n```');
+
+  assert.match(html, /<div class="tw-versus">/);
+  assert.match(html, /class="tw-versus-head tw-versus-head--a">甲<\/div>/);
+  assert.match(html, /class="tw-versus-head tw-versus-head--b">乙<\/div>/);
+  assert.doesNotMatch(html, /<table>/);
+});

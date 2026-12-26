@@ -815,15 +815,36 @@ function renderTwModule(lang: string, raw: string): string {
   }
 
   if (lang === 'tw-versus') {
-    // line1: 左標題 | 右標題；其餘列: 左 | 右
+    // 第一列為欄名，其餘列為資料。兩欄用對比卡，三欄以上改用表格。
     const [head, ...rows] = lines;
-    const [lt = '', rt = ''] = head.split('|').map((s) => s.trim());
+    const headers = head.split('|').map((s) => s.trim());
+    const cells = rows.map((row) => row.split('|').map((s) => s.trim()));
+    const columnCount = cells.reduce(
+      (max, row) => Math.max(max, row.length),
+      headers.length,
+    );
+    if (columnCount > 2) {
+      const columns = Array.from({ length: columnCount }, (_, index) => index);
+      const caption = modTitle ? `<caption>${_esc(modTitle)}</caption>` : '';
+      const header = columns
+        .map(
+          (index) => `<th scope="col">${_escText(headers[index] ?? '')}</th>`,
+        )
+        .join('');
+      const body = cells
+        .map(
+          (row) =>
+            `<tr>${columns.map((index) => `<td>${_escText(row[index] ?? '')}</td>`).join('')}</tr>`,
+        )
+        .join('');
+      return `<div class="tw-table-scroll"><table>${caption}<thead><tr>${header}</tr></thead><tbody>${body}</tbody></table></div>${_src}`;
+    }
+    const [lt = '', rt = ''] = headers;
     // 每格內嵌側別標籤（桌機隱藏、手機顯示）—— 兩欄收摺成單欄時配對識別不丟失
     const tagA = `<span class="tw-versus-tag">${_esc(lt)}</span>`;
     const tagB = `<span class="tw-versus-tag">${_esc(rt)}</span>`;
-    const body = rows
-      .map((r) => {
-        const [l = '', rr = ''] = r.split('|').map((s) => s.trim());
+    const body = cells
+      .map(([l = '', rr = '']) => {
         return `<div class="tw-versus-row"><div class="tw-versus-cell">${tagA}${_escText(l)}</div><div class="tw-versus-cell">${tagB}${_escText(rr)}</div></div>`;
       })
       .join('');
