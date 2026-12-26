@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-16T02:46:02+08:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # Văn hóa cà phê Đài Loan: Hòn đảo với doanh số 600 triệu ly mỗi năm từ các cửa hàng tiện lợi
 
-> **Tóm tắt trong 30 giây:** Tại Đài Loan, 7-ELEVEN bán ra hơn 400 triệu ly cà phê pha máy mỗi năm, cộng thêm hơn 200 triệu ly từ FamilyMart, đưa tổng doanh số cà phê tại các cửa hàng tiện lợi vượt mức 600 triệu ly. Louisa Coffee hiện có khoảng 550 cửa hàng trên toàn Đài Loan, bám sát con số 570 của Starbucks. Hạt cà phê Alishan từng đạt đánh giá cấp đặc sản (specialty grade) trên 90 điểm tại các cuộc thi thử nếm quốc tế. Lịch sử cà phê của hòn đảo này chỉ mới kéo dài một trăm năm, nhưng mật độ và sự đa dạng đã bắt kịp châu Âu – nơi có truyền thống uống cà phê suốt ba trăm năm. Từ ly Americano giá 45 Đài tệ tại cửa hàng tiện lợi đến cà phê thủ công (hand-drip) giá 200 Đài tệ tại các quán độc lập, Đài Loan đã đáp ứng mọi nhu cầu cà phê thông qua một dải giá cực kỳ rộng lớn.
+> **Tóm tắt trong 30 giây:** Tại Đài Loan, 7-ELEVEN bán ra hơn 400 triệu ly cà phê pha máy mỗi năm, cộng thêm hơn 200 triệu ly từ FamilyMart, đưa tổng doanh số cà phê tại các cửa hàng tiện lợi vượt mức 600 triệu ly. Cuối năm 2023, Louisa Coffee có 546 cửa hàng tại Đài Loan, gần bằng 564 cửa hàng của Starbucks[^8]. Hạt cà phê Alishan từng đạt đánh giá cấp đặc sản (specialty grade) trên 90 điểm tại các cuộc thi thử nếm quốc tế. Lịch sử cà phê của hòn đảo này chỉ mới kéo dài một trăm năm, nhưng mật độ và sự đa dạng đã bắt kịp châu Âu – nơi có truyền thống uống cà phê suốt ba trăm năm. Từ ly Americano giá 45 Đài tệ tại cửa hàng tiện lợi đến cà phê thủ công (hand-drip) giá 200 Đài tệ tại các quán độc lập, Đài Loan đã đáp ứng mọi nhu cầu cà phê thông qua một dải giá cực kỳ rộng lớn.
 
 Năm 1956, Tào Chí Quang (Cao Zhiguang) đã mở một cửa hàng mang tên "Feng Da Coffee" (蜂大咖啡) tại đường Thành Đô, khu Ximending, Đài Bắc[^1]. Vào thời đại đó, người Đài Loan chủ yếu uống trà đen và nước gạo, cà phê vốn là thức uống của quân đội Mỹ và các nhà ngoại giao. Sự tồn tại của Feng Da Coffee gần như là một sự "lệch pha" với thời đại — một cửa hàng bán cà phê trong một thành phố chưa hề có văn hóa cà phê.
 
