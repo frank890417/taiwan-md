@@ -30,17 +30,17 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:83d81cce2c438e4f'
-sourceBodyHash: 'sha256:dd4ad0be3d863dd2'
-translatedAt: '2026-09-09T21:26:51+08:00'
+sourceCommitSha: '37da4e01b'
+sourceContentHash: 'sha256:95f3c2000e51dce4'
+sourceBodyHash: 'sha256:9d1f5603ebd41620'
+translatedAt: '2026-12-25T05:29:41.392537+00:00'
 ---
 
 # Huevo de té: cómo una grieta en el huevo se convirtió en el aroma de las tiendas de conveniencia de Taiwán
 
-> 30 segundos para ver: En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té; tres años después se añadieron los _onigiri_ (bolas de arroz) y la _oden_. La matriz estadounidense esperaba que las tiendas de Taiwán vendieran café, sándwiches y hamburguesas, pero el café solo duró un año; el huevo de té, con su cáscara agrietada sumergido en el caldo oscuro, fue el que permaneció. No es una invención exclusiva de Taiwán, sino un ejemplo concreto de cómo Taiwán transformó el formato de las tiendas de conveniencia externas en su vida cotidiana. Al leer este artículo, verás cómo un huevo conecta la comida callejera, la cadena de suministro de las tiendas, la seguridad alimentaria, el costo de los precios y las marcas locales.
+> 30 segundos para ver: En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té; en 1997 se añadieron los _onigiri_ (bolas de arroz) y la _oden_. La matriz estadounidense esperaba que las tiendas de Taiwán vendieran café, sándwiches y hamburguesas, pero el café solo duró un año; el huevo de té, con su cáscara agrietada sumergido en el caldo oscuro, fue el que permaneció. No es una invención exclusiva de Taiwán, sino un ejemplo concreto de cómo Taiwán transformó el formato de las tiendas de conveniencia externas en su vida cotidiana. Al leer este artículo, verás cómo un huevo conecta la comida callejera, la cadena de suministro de las tiendas, la seguridad alimentaria, el costo de los precios y las marcas locales.
 
-En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té. Tres años después, los _onigiri_ (bolas de arroz) y la _oden_ se sumaron a su equipo de alimentos cocidos. En ese entonces, la matriz estadounidense esperaba que Taiwán vendiera café, sándwiches y hamburguesas; el resultado fue que el café solo resistió un año, mientras que el huevo de té, con la cáscara agrietada y sumergido en un caldo oscuro, fue el que finalmente se mantuvo. [^1] [^2]
+En 1987, las 7-ELEVEN de Taiwán comenzaron a vender huevos de té. En 1997, los _onigiri_ (bolas de arroz) y la _oden_ se sumaron a su oferta de platos preparados. Cuando empezaron a venderse los huevos de té, la matriz estadounidense esperaba que Taiwán vendiera café, sándwiches y hamburguesas; el resultado fue que el café solo resistió un año, mientras que el huevo de té, con la cáscara agrietada y sumergido en un caldo oscuro, fue el que finalmente se mantuvo. [^1] [^2]
 
 Hoy, al entrar en una tienda de conveniencia de Taiwán, lo primero que se reconoce puede no ser el letrero, sino el vapor caliente que se mezcla de té, salsa de soja y anís estrellado junto a la olla de alimentos cocidos. El huevo de té no es un alimento inventado en Taiwán; en la esfera gastronómica china tiene diferentes prácticas y versiones locales. Sin embargo, Taiwán lo incorporó en un espacio de venta minorista originalmente proveniente de Estados Unidos, convirtiendo un huevo que requiere tiempo para absorber los sabores en algo cotidiano y disponible para llevar en cualquier momento.
 
@@ -53,7 +53,7 @@ _Leyenda de la imagen: Huevo de té en la olla de alimentos cocidos de una tiend
 
 ### El desayuno que no encajaba con la imaginación estadounidense
 
-La tarea temprana de las 7-ELEVEN de Taiwán no era inventar un nuevo snack, sino transformar la tienda de conveniencia de cadena de una «lugar para comprar cosas» a un «lugar donde se puede comer inmediatamente». Hsu Chung-jen primero intentó vender café siguiendo la dirección de la matriz, pero los hábitos alimenticios de Taiwán en ese momento, el tipo de alimentación fuera del hogar y el contexto del desayuno de los conductores de camiones en Estados Unidos eran diferentes. El café no generó demanda, pero el huevo de té fue comprado por ser familiar, barato y caliente. [^1]
+La tarea temprana de las 7-ELEVEN de Taiwán no era inventar un nuevo snack, sino transformar la tienda de conveniencia de cadena de un «lugar para comprar cosas» a un «lugar donde se puede comer inmediatamente». Hsu Chung-jen primero introdujo los huevos de té y después probó a vender café a petición del supervisor estadounidense, pero los hábitos alimenticios de Taiwán en ese momento, el tipo de alimentación fuera del hogar y el contexto del desayuno de los conductores de camiones en Estados Unidos eran diferentes. El café no generó demanda, pero el huevo de té fue comprado por ser familiar, barato y caliente. [^1]
 
 La preparación del huevo de té parece simple: primero se cuecen los huevos y se agrietan sus cáscaras, luego se colocan en un caldo de cocción con té, salsa de soja, alcohol y especias para cocinarlos lentamente. Diferentes establecimientos pueden usar té de fragancia, té oolong, té rojo o té pu'er; el sabor puede ser más dulce, más salado o tener aromas de anís estrellado y canela. Las grietas permiten que el color y el sabor penetren en la clara del huevo, y hacen que el patrón de cada huevo sea ligeramente diferente. [^1] [^3]
 
@@ -79,7 +79,7 @@ Los alimentos cocidos a granel tienen una característica fácil de pasar por al
 
 ### La «localización» de un huevo
 
-Hsu Chung-jen recordó más tarde que las 7-ELEVEN de Taiwán no copiaron directamente los productos estadounidenses, sino que observaron qué es lo que realmente compraban los taiwaneses en las tiendas. Se lanzó el Hot Dog Hamburguesa en 1990 y se añadieron los _onigiri_ y la _oden_ en 1997. Esta ruta acercó gradualmente los artículos de alimentos de la tienda a los hábitos alimenticios de Taiwán, centrados en alimentos de arroz y calientes. [^1]
+Hsu Chung-jen recordó más tarde que las 7-ELEVEN de Taiwán no copiaron directamente los productos estadounidenses, sino que observaron qué es lo que realmente compraban los taiwaneses en las tiendas. Se lanzó el perrito caliente «大亨堡» en 1990 y se añadieron los _onigiri_ y la _oden_ en 1997. Esta ruta acercó gradualmente los artículos de alimentos de la tienda a los hábitos alimenticios de Taiwán, centrados en alimentos de arroz y calientes. [^1]
 
 [Imagen: Wikimedia Commons Huevo de té]
 
@@ -118,7 +118,7 @@ Para la seguridad alimentaria, los alimentos más comunes no pueden basarse solo
 
 [Imagen: Wikimedia Commons Huevo de té]
 
-_Leyenda de la imagen: El huevo de té cortado muestra el patrón formado por la cáscara agrietada y el caldo de cocción. Fotografía: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página del archivo](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Leyenda de la imagen: El huevo de té cortado muestra el patrón formado por la cáscara agrietada y el caldo de cocción. Fotografía: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página del archivo](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 El patrón en la cáscara del huevo tiene así un segundo significado. Originalmente era el resultado de la penetración del caldo, luego se convirtió en la identificabilidad del producto. Los clientes pueden juzgar por la apariencia si es un huevo de té, pero no pueden juzgar el origen del huevo, el proceso o la seguridad solo por el patrón. Las grietas bonitas son la entrada, no la respuesta completa.
 
@@ -171,6 +171,6 @@ Referencias
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — ver complementos de datos en el enlace original
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — ver complementos de datos en el enlace original
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Este artículo es una pieza curada por Taiwan.md; las narraciones fácticas están verificadas ítem por ítem con las referencias; las notas del curador son opiniones explícitas._
