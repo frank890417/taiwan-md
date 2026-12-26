@@ -392,7 +392,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
             check=CHECK_NAME,
             severity=_parse_severity(options.get("cover_required_severity"), Severity.WARN),
             message=(
-                "沒有封面圖（frontmatter image）——卡片退成分類色塊、文章頂退成分類預設圖"
+                "未設定封面圖（frontmatter image），正文開頭不會自動補上封面"
                 + (f"；已記 imageNote：{str(note)[:40]}" if note else "")
             ),
             fix_suggestion=(
