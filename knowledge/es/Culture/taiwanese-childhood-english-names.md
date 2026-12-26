@@ -1,6 +1,6 @@
 ---
 title: 'Los nombres en inglés de los taiwaneses en la infancia: Mary, Kevin y el derecho de nombrar de los profesores de academias'
-description: 'El primer día de clase, el profesor de inglés miraba la lista y ponía John a Zhang San, Mary a A-Tao, nadie levantaba la mano para decir que ya tenía uno. En 1983, Ho Chia-jen abrió la primera sucursal, y luego se establecieron Gidibao, Giraffe y Sesame Street English. Los estudios muestran que el primer nombre en inglés de la mayoría de los jóvenes taiwaneses proviene de su primer profesor de inglés, y el 70,6 % se encuentra entre los 1000 nombres tradicionales más comunes según la SSA de EE. UU. Desde los tres sistemas de romanización del pasaporte y los interrogatorios en la aduana del aeropuerto, hasta la enmienda de 2024 a la «Ley de Nombres» que permite a los indígenas registrar sus nombres tribales por separado, la acción de asignar nombres nunca se ha abolido, solo ha cambiado la persona que los otorga.'
+description: 'El primer día de clase, el profesor de inglés miraba la lista y ponía John a Zhang San, Mary a A-Tao, nadie levantaba la mano para decir que ya tenía uno. En 1983, Ho Chia-jen abrió la primera sucursal, y luego se establecieron Gidibao, Giraffe y Sesame Street English. La mayoría de las 76 personas encuestadas recibió su primer nombre en inglés de su primer profesor de inglés. Desde los tres sistemas de romanización del pasaporte y los interrogatorios en la aduana del aeropuerto, hasta la enmienda de 2024 a la «Ley de Nombres» que permite a los indígenas registrar sus nombres tribales por separado, la acción de asignar nombres nunca se ha abolido, solo ha cambiado la persona que los otorga.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T07:28:09.490296+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.501232+00:00'
 ---
 
 # Los nombres ingleses de la infancia taiwanesa: Mary, Kevin y el derecho a nombrar de los profesores de academias privadas
@@ -89,7 +89,7 @@ En el foro StupidClown de PTT hay un recuerdo de 2019. El autor, kriss, fue envi
 > 📝 **Nota del curador**
 > Esos 30 segundos fueron la primera cesión del derecho a nombrar. La profesora no dudaba sobre si debía poner un nombre, sino sobre cuál poner; y los 30 pares de ojos del aula estaban de acuerdo: ponlo. Desde el día en que los padres llevan al niño a la clase de inglés infantil, la propiedad del acto de nombrar ya ha cambiado de manos. En el “improvisadamente” de Chris Wang hay una pregunta que nunca se formuló: ¿quién le permitió nombrar así? La respuesta es: todos se lo permitieron, incluido el propio niño.
 
-El estudio académico más completo hasta ahora sobre las prácticas de adopción de nombres ingleses entre jóvenes taiwaneses es “Going by an English Name”, de Barešová y Pikhart, publicado en 2020 en _MDPI Social Sciences_, con una muestra de 76 jóvenes taiwaneses de 18 a 41 años (61 mujeres y 15 hombres)[^5]. El artículo lo dice con claridad: “**the majority received their first English name from their first teacher of English at an educational institution**”; la mayoría de los entrevistados recibió su primer nombre inglés de su primer profesor de inglés[^5]. El artículo también registra un detalle por edad: la mayoría de los encuestados menores de 30 años recibió el nombre entre los 8 y los 11 años; entre los mayores de 31, la mayoría lo recibió entre los 12 y los 13. Las clases de inglés infantil fueron adelantando, generación tras generación, el umbral de “recibir un nombre inglés”.
+El estudio académico más completo hasta ahora sobre las prácticas de adopción de nombres ingleses entre jóvenes taiwaneses es “Going by an English Name”, de Barešová y Pikhart, publicado en 2020 en _MDPI Social Sciences_, con una muestra de 76 jóvenes taiwaneses de 18 a 41 años (61 mujeres y 15 hombres)[^5]. El artículo lo dice con claridad: “**the majority received their first English name from their first teacher of English at an educational institution**”; la mayoría de los entrevistados recibió su primer nombre inglés de su primer profesor de inglés[^5].
 
 ## NO CHINESE, ENGLISH PLEASE: Las cuatro cadenas de inglés infantil que estallaron en tres años
 
@@ -128,15 +128,15 @@ La respuesta no es ningún _Gran diccionario de nombres ingleses_. Quien investi
 
 En el foro hongkonés baby-kingdom, algunos padres recordaban los libros de inglés de su infancia: “**los personajes de los libros de Longman: Tom, Mary, Peter, Betty**”[^12]. En Plurk, en Taiwán, aparece la misma pista: “Yo era de Peter/Mary, Tom/Sally”[^13]. La misma serie de materiales Longman barrió el mercado de inglés infantil en Hong Kong y Taiwán durante las décadas de 1980 y 1990, e implantó en la memoria de dos generaciones los mismos cuatro o cinco nombres: Peter, Mary, Tom, Sally, Betty. No importa tanto si la profesora abría o no el libro; la lista que tenía en la cabeza ya se la había dado el manual.
 
-En el artículo de Barešová y Pikhart hay un detalle que merece una segunda lectura: de los 76 jóvenes taiwaneses investigados, los nombres incluían Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace y Heidi; **70,6% eran nombres tradicionales dentro del top 1000 de la SSA** (la Administración del Seguro Social de Estados Unidos)[^5]. Dicho de otro modo, la lista por defecto de las academias privadas y los manuales empaquetaba los nombres de bebés más comunes en Estados Unidos y los llevaba a las aulas de Taiwán. La Mary que recibía una niña taiwanesa era la Mary que ocupó el primer lugar entre las recién nacidas estadounidenses de la década de 1950.
+Barešová y Pikhart recogieron nombres como Cindy, Michelle, Tina y Eason. Según las estadísticas mundiales de The Meaning of the Name, el **70,6 %** de los nombres en inglés de la muestra figuraba entre los 1.000 más frecuentes[^5].
 
 ```tw-figure
 70,6%
-de los nombres ingleses de jóvenes taiwaneses caen dentro del top 1000 tradicional de la SSA
-Barešová & Pikhart 2020 N=76
+Proporción de los nombres en inglés de la muestra entre los 1.000 más frecuentes del mundo
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Ese 70,6% es prueba de una cartografía. Las clases de inglés infantil de Taiwán no desarrollaron una lógica propia de nombrar; recibieron el extremo final de la lógica de nombres de la clase media estadounidense. Para los profesores de entonces, la idea de “cómo debe verse un nombre inglés” tenía una referencia muy concreta: lo que aparecía escrito en el manual, lo que había usado la promoción anterior, lo que su propio profesor les había enseñado cuando eran estudiantes. Es imposible resolver dónde empezó esa línea, porque no dejó de reproducirse a sí misma.
+La clasificación indica lo comunes que eran los nombres. Queda por saber de dónde sacaban los docentes sus listas.
 
 > 💡 **¿Sabías que...?**
 > Longman, como marca editorial, nació en 1724 en el recinto de la catedral de San Pablo en Londres; hoy se acerca a los 300 años. Tom y Mary son el valor por defecto de los manuales de inglés que la industria editorial lingüística del Imperio británico empezó a acumular en el siglo XVIII, convirtió a fines del siglo XX en paquetes estandarizados de enseñanza de inglés infantil y vendió a todo el mundo sinófono. La generación nombrada en Hong Kong y Taiwán fue, en realidad, nombrada por una editorial británica.
@@ -209,9 +209,9 @@ NT$0 extra | Cupo de cambio de nombre | Limitado a una vez; se bloquea tras el u
 Fuente: Reglamentos de Aplicación de la Ley de Pasaportes, art. 14-1 (Alias extranjero) y evaluación de costes prácticos[^22][^28]
 ```
 
-La sociedad taiwanesa ya dio una muestra de lo que implica cambiar de nombre en 2021. Ese año, un restaurante de sushi lanzó una promoción para que quienes cambiaran su nombre a «Salmón» (_鮭魚_) comieran salmón gratis; 331 personas acudieron a las oficinas de registro civil para cambiar su nombre, un evento conocido históricamente como la «Rebelión del Salmón»[^29]. La respuesta de Chang Wan-yi, directora de la Administración de Registro Civil del Ministerio del Interior, se convirtió en una frase célebre: «**Una vez agotado el cupo de cambio de nombre, te quedarás con un nombre que es literalmente "salmón" (un juego de palabras con "irreal/absurdo")**»[^30]. Según el artículo 9 de la 《Ley de Nombres》, cada persona puede cambiar su nombre tres veces en la vida. Un seguimiento realizado cuatro años después reveló que, de esos 331 «salmones», el **80% ya había vuelto a su nombre original, mientras que el 20% seguía viviendo con el nombre de salmón**; los registros de los nombres cambiados permanecen para siempre en los archivos del registro civil[^29].
+La sociedad taiwanesa ya dio una muestra de lo que implica cambiar de nombre en 2021. Ese año, un restaurante de sushi lanzó una promoción para que quienes cambiaran su nombre a «Salmón» (_鮭魚_) comieran salmón gratis; 331 personas acudieron a las oficinas de registro civil para cambiar su nombre, un evento conocido históricamente como la «Rebelión del Salmón»[^29]. El Ministerio del Interior bromeó en Facebook con que, agotado el cupo, uno podía quedarse con «Salmón»[^30]. El artículo 9 de la ley de nombres permite hasta tres cambios de nombre de pila por un significado vulgar o indecoroso, una transcripción demasiado larga o un motivo especial[^39]. Cuatro años después, Taichung informó de que cerca del 80 % de las 50 personas registradas allí había solicitado recuperar su nombre anterior. Alrededor del 20 % aún llevaba «salmón» en el nombre[^29].
 
-El nombre extranjero del pasaporte y el nombre en chino del documento de identidad son dos líneas independientes: la primera está «limitada a una vez» y la segunda «limitada a tres veces». Pero ambas enseñan lo mismo: en Taiwán, una vez que un nombre se escribe en un documento oficial, adquiere peso, y cambiarlo tiene un precio. Por eso, esa vía más barata de añadir un alias por NT$1,300 es, en realidad, una especie de compromiso del sistema. Te dice: «Ese Kevin que te asignaron en la infancia no tiene por qué ser cambiado; permitiremos que coexista con tu nombre romanizado en la misma página».
+El nombre extranjero del pasaporte y el nombre en chino del documento de identidad son dos líneas independientes: la primera está «limitada a una vez» y la segunda «limitada a tres veces por los motivos citados». Pero ambas enseñan lo mismo: en Taiwán, una vez que un nombre se escribe en un documento oficial, adquiere peso, y cambiarlo tiene un precio. Por eso, esa vía más barata de añadir un alias por NT$1,300 es, en realidad, una especie de compromiso del sistema. Te dice: «Ese Kevin que te asignaron en la infancia no tiene por qué ser cambiado; permitiremos que coexista con tu nombre romanizado en la misma página».
 
 ## El nombre japonés del padre de Kolas: los pueblos indígenas fueron nombrados tres veces
 
@@ -264,14 +264,13 @@ Década de 1980 | Década de 2020
 Asignado por el profesor de academia | Elegido por los padres
 Referencia: personajes de manuales Longman | Referencia: lista de nombres principales de la SSA de Estados Unidos
 Toda la clase con homónimos: “Kevin K / Kevin C / Kevin S” | Aiden y Olivia chocan menos
-Primer nombre a los 8-11 años | Primer nombre a los 3-5 años, antes de la escolaridad
-Fuentes: Barešová & Pikhart 2020 + recopilaciones mediáticas
+Fuentes: Ejemplos del aula y del hogar
 ```
 
-El artículo de Barešová y Pikhart también registra esta tendencia a adelantar la edad: la mayoría de los encuestados menores de 30 años recibió su primer nombre inglés entre los 8 y los 11 años; la mayoría de los mayores de 31, entre los 12 y los 13[^5]. Es decir, cada generación adelantó el momento entre 3 y 4 años. Si extendemos esa línea hacia abajo, en la generación de jardines bilingües de la década de 2020, **la edad de recepción del nombre inglés ya se desplazó hasta los 3 a 5 años**, antes de la edad escolar.
+La mayoría recibió su primer nombre en inglés antes de la primaria o durante esa etapa. Para cada grupo, el estudio indica la edad máxima a la que sus integrantes empezaron a estudiar inglés en la escuela. Algunos ya habían tomado clases particulares[^5].
 
 > 📝 **Nota del curador**
-> El derecho a nombrar parece volver a casa: del profesor de academia a los padres, y luego de los padres al propio niño (el cambio de Mary a Chloe en secundaria es una ruta común). Pero, al mismo tiempo, la edad en que el acto de nombrar interviene también se adelanta: de 8 años a 5, de 5 a 3. La velocidad de regreso a casa y la velocidad de intervención se aceleran a la vez y se cancelan mutuamente. Por eso, el momento de “cuándo puedo decidir de verdad cómo me llamo” quizá nunca haya llegado. Solo fue postergado hasta el siguiente documento de identidad: universidad, pasaporte, migración, marca profesional; y entregado al siguiente sistema para seguir interrogándolo.
+> El derecho a nombrar parece volver a casa: del profesor de academia a los padres, y luego de los padres al propio niño (el cambio de Mary a Chloe en secundaria es una ruta común). Por eso, el momento de “cuándo puedo decidir de verdad cómo me llamo” quizá nunca haya llegado. Solo fue postergado hasta el siguiente documento de identidad: universidad, pasaporte, migración, marca profesional; y entregado al siguiente sistema para seguir interrogándolo.
 
 Hong Kong ofrece una cifra de contraste: según una encuesta de 2015 de Bacon-Shone, Bolton y Luke, del Centro de Investigación en Ciencias Sociales de la Universidad de Hong Kong, “25,8% de los hongkoneses tienen un nombre inglés como parte de su nombre legal, y otro 38,3% usa cotidianamente un nombre inglés aunque no forme parte de su nombre legal”; sumados, son **64,1%**[^37]. La diferencia clave es que el nombre inglés de Hong Kong puede entrar en la **cédula de identidad hongkonesa**; en Taiwán, el nombre inglés siempre es un apodo de aula: no entra en la cédula, ni en el campo oficial del pasaporte[^38]. Hong Kong tiene el estatus legal sostenido por una historia colonial; Taiwán solo tiene las cuotas de academias privadas pagadas por los padres.
 
@@ -303,7 +302,7 @@ _(Las imágenes de hero y escenas se incorporarán en la fase 4 de tejido mediá
 
 [^4]: [Recuerdo de kriss en el foro StupidClown de PTT sobre Sesame Street English en cuarto grado, 2019](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — El usuario kriss registra la escena concreta en que la profesora de inglés “le tembló un poco la mano y luego hizo una pausa de 30 segundos” antes de llamar Romeo a un niño de 74 kilos. Es uno de los casos en primera persona más completos del ritual de “asignación improvisada”.
 
-[^5]: [Barešová & Pikhart: “Going by an English Name” (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — El estudio académico más completo hasta ahora sobre las prácticas de nombres ingleses entre jóvenes taiwaneses. N=76 (61 mujeres / 15 hombres), edades 18-41. Aporta tres puntos clave: la mayoría recibió su primer nombre inglés del primer profesor de inglés; 70,6% son nombres tradicionales del top 1000 de la SSA; los menores de 30 años recibieron por primera vez el nombre entre los 8 y los 11 años.
+[^5]: [Barešová & Pikhart: “Going by an English Name” (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Elección y frecuencia de los nombres en inglés (N=76, §3.1, §3.3).
 
 [^6]: [Hess Educational Organization: filosofía corporativa](https://www.hess.com.tw/about/) — Página corporativa oficial del grupo Hess. Registra que fue fundado en 1983 por la pareja Karen Hess y Joseph Chu, que en 1987 creó un equipo de desarrollo con docentes taiwaneses y extranjeros, y que en 1990 abrió la primera librería Hess.
 
@@ -351,9 +350,9 @@ _(Las imágenes de hero y escenas se incorporarán en la fase 4 de tejido mediá
 
 [^28]: [Oficina de Asuntos Consulares: reglas sobre alias extranjeros en el pasaporte](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Reglas del artículo 14-1 de las Reglas de Aplicación de la Ley de Pasaportes sobre alias extranjero (_Foreign Alias_), incluyendo “no podrá añadirse un segundo alias extranjero”, “después del cambio, el nombre extranjero original deberá figurar como alias”, “tasa de solicitud NT$1.300, trámite normal 10 días hábiles, urgente 3 días hábiles”.
 
-[^29]: [Liberty Times: seguimiento a cuatro años de la rebelión del salmón](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Seguimiento de _Liberty Times_ a los 331 participantes que cambiaron su nombre durante la rebelión del salmón de 2021. Revela que 80% ya volvió a su nombre original, 20% sigue llevando “salmón” en el nombre, y los registros de cambio quedan para siempre en los archivos del registro civil.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Cuatro años después, Taichung informó de que cerca del 80 % de las 50 personas registradas allí había solicitado recuperar su nombre anterior. Alrededor del 20 % aún llevaba «salmón» en el nombre.
 
-[^30]: [Wikipedia: rebelión del salmón](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — La entrada registra la frase de Chang Wan-yi, directora del Departamento de Registro Civil del Ministerio del Interior: “Una vez agotado el cupo de cambio de nombre, de verdad harás honor al nombre ‘salmón’”, así como la base legal del artículo 9 de la Ley de Nombres, que limita los cambios a tres veces.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — El Ministerio del Interior bromeó en Facebook con que, agotado el cupo, uno podía quedarse con «Salmón».
 
 [^31]: [Wikipedia: movimiento de japonización](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — La entrada registra el inicio del _sōshi-kaimei_ el 11 de febrero de 1940, que a fines de 1941 alrededor de 1% había cambiado de nombre, y que entre 1940 y 1943 el acumulado fue de 126.000 personas, 2,06% de la población. También documenta la diferencia institucional entre el “sistema de permiso” de Taiwán y la “declaración voluntaria” de Corea, con exclusión de raciones para quienes se negaban.
 
@@ -370,3 +369,5 @@ _(Las imágenes de hero y escenas se incorporarán en la fase 4 de tejido mediá
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Registra la encuesta de Bacon-Shone, Bolton y Luke de 2015, del Centro de Investigación en Ciencias Sociales de la Universidad de Hong Kong: 25,8% de los hongkoneses tienen nombres ingleses como parte de su nombre legal, y otro 38,3% usa nombres ingleses aunque no sean parte de su nombre legal. Aporta la cifra ancla de 64,1% para el contraste con Taiwán.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Documenta la raíz institucional colonial por la cual los nombres ingleses pueden entrar en la cédula de identidad de Hong Kong (el inglés fue la única lengua oficial antes de 1974), formando un contraste institucional con Taiwán, donde el nombre inglés sigue siendo un apodo de aula y no entra en la cédula.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — El artículo 9 de la ley de nombres permite hasta tres cambios de nombre de pila por un significado vulgar o indecoroso, una transcripción demasiado larga o un motivo especial.

@@ -1,6 +1,6 @@
 ---
 title: 'Les prénoms anglais des Taïwanais durant leur enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours particuliers'
-description: "Le premier jour de classe, l'enseignant d'anglais consulte la liste et donne le prénom John à Zhang San et Mary à A-Tao ; personne ne lève la main pour dire qu'ils en ont déjà un. En 1983, He Jia-ren a ouvert la première succursale, suivie par la formation de Gimme, Giraffe et Sesame Street English. Les recherches montrent que le premier prénom anglais de la plupart des jeunes Taïwanais provient de leur premier professeur d'anglais, et 70,6 % d'entre eux figurent dans le top 1000 des prénoms traditionnels de l'SSA américain. Des trois systèmes de transcription des passeports aux interrogatoires de la douane à l'aéroport, jusqu'à la modification de la « Loi sur les noms » en 2024 permettant aux autochtones d'avoir leur propre nom de clan, l'acte de nomination imposé n'a jamais été aboli, seul le donneur de nom a changé."
+description: "Le premier jour de classe, l'enseignant d'anglais consulte la liste et donne le prénom John à Zhang San et Mary à A-Tao ; personne ne lève la main pour dire qu'ils en ont déjà un. En 1983, He Jia-ren a ouvert la première succursale, suivie par la formation de Gimme, Giraffe et Sesame Street English. La plupart des 76 personnes interrogées ont reçu leur premier prénom anglais de leur premier professeur d’anglais. Des trois systèmes de transcription des passeports aux interrogatoires de la douane à l'aéroport, jusqu'à la modification de la « Loi sur les noms » en 2024 permettant aux autochtones d'avoir leur propre nom de clan, l'acte de nomination imposé n'a jamais été aboli, seul le donneur de nom a changé."
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T07:25:29.831932+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.513406+00:00'
 ---
 
 # Les noms anglais des Taïwanais dans l'enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours privés
@@ -89,7 +89,7 @@ Sur le forum PTT StupidClown, un souvenir publié en 2019 raconte comment l'aute
 > 📝 **Note du curateur**
 > Ces 30 secondes sont le premier moment où le droit de nommer est cédé. Le professeur n'hésite pas sur le fait de donner ou non un nom ; il hésite sur le nom à donner, et les 30 paires d'yeux dans la classe approuvent : allez-y. Dès le jour où les parents inscrivent l'enfant dans un cours d'anglais pour enfants, la propriété du geste de nomination a en réalité déjà changé de mains. Dans le mot « improviste » de Chris Wang se cache une question qui n'a jamais été posée : qui l'a autorisé à nommer ainsi ? La réponse est : tout le monde l'a autorisé, y compris l'enfant lui-même.
 
-L'étude universitaire la plus complète à ce jour sur les pratiques de nomination en anglais des jeunes Taïwanais est l'article « Going by an English Name », publié en 2020 dans _MDPI Social Sciences_ par Barešová et Pikhart, à partir d'un échantillon de 76 jeunes Taïwanais âgés de 18 à 41 ans (61 femmes, 15 hommes)[^5]. L'article le dit très directement : « **the majority received their first English name from their first teacher of English at an educational institution** » ; la majorité des personnes interrogées ont reçu leur premier nom anglais de leur premier professeur d'anglais[^5]. L'article note aussi un détail générationnel : parmi les moins de 30 ans, la plupart ont reçu ce nom entre 8 et 11 ans ; parmi les plus de 31 ans, la plupart l'ont reçu entre 12 et 13 ans. Les cours d'anglais pour enfants ont avancé, génération après génération, le seuil où l'on « reçoit un nom anglais ».
+L'étude universitaire la plus complète à ce jour sur les pratiques de nomination en anglais des jeunes Taïwanais est l'article « Going by an English Name », publié en 2020 dans _MDPI Social Sciences_ par Barešová et Pikhart, à partir d'un échantillon de 76 jeunes Taïwanais âgés de 18 à 41 ans (61 femmes, 15 hommes)[^5]. L'article le dit très directement : « **the majority received their first English name from their first teacher of English at an educational institution** » ; la majorité des personnes interrogées ont reçu leur premier nom anglais de leur premier professeur d'anglais[^5].
 
 ## NO CHINESE, ENGLISH PLEASE : l'explosion de quatre chaînes d'écoles d'anglais pour enfants en trois ans
 
@@ -126,15 +126,15 @@ La réponse n'est pas un quelconque _Grand guide des prénoms anglais_. Les pers
 
 Sur le forum hongkongais Baby-Kingdom, des parents se souviennent des manuels d'anglais utilisés dans leur enfance : « **les personnages dans les livres d'anglais Longman : Tom, Mary, Peter, Betty** »[^12]. On trouve la même piste sur Plurk à Taïwan : « J'étais de la génération Peter/Mary, Tom/Sally »[^13]. Les mêmes supports d'anglais Longman, omniprésents dans les cours d'anglais pour enfants à Hong Kong et à Taïwan dans les années 1980 et 1990, ont inscrit les quatre ou cinq mêmes noms (Peter, Mary, Tom, Sally, Betty) dans la mémoire de deux générations. Que le professeur ouvre réellement le manuel ou non n'est pas le point essentiel ; la liste dans sa tête venait déjà du manuel.
 
-L'article de Barešová et Pikhart contient un détail qu'il vaut la peine de relire : parmi les 76 jeunes Taïwanais étudiés, les noms relevés incluent Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, Heidi, et **70,6 % relèvent des noms traditionnels du top 1000 de la SSA** (Social Security Administration des États-Unis)[^5]. Autrement dit, la liste par défaut des cours privés et des manuels consistait en réalité à emballer les prénoms américains les plus courants pour les envoyer dans les salles de classe de Taïwan. La Mary reçue par un enfant taïwanais était la Mary numéro un des naissances américaines des années 1950.
+Barešová et Pikhart ont relevé des prénoms comme Cindy, Michelle, Tina et Eason. Selon le classement mondial de The Meaning of the Name, **70,6 %** des prénoms anglais des personnes interrogées figurent parmi les 1 000 plus fréquents[^5].
 
 ```tw-figure
 70,6 %
-des noms anglais de jeunes Taïwanais relèvent des noms traditionnels du top 1000 de la SSA
-Barešová & Pikhart 2020 N=76
+Part des prénoms anglais des personnes interrogées parmi les 1 000 les plus fréquents au monde
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Ces 70,6 % sont la preuve d'une cartographie. Les cours d'anglais pour enfants à Taïwan n'ont pas développé leur propre logique de nomination ; ils ont repris le prolongement final de la logique de nomination des familles américaines de classe moyenne. À l'époque, les professeurs avaient en tête une référence très concrète de ce à quoi devait ressembler un « nom anglais » : ce qui était écrit dans les manuels, ce qu'avaient porté les élèves de la promotion précédente, ce que leur propre professeur leur avait enseigné lorsqu'ils étaient eux-mêmes élèves. Il est impossible de trouver le début de cette ligne, car elle n'a cessé de se reproduire elle-même.
+Ce classement indique la fréquence des prénoms. Il ne dit pas où les professeurs ont trouvé leurs listes.
 
 > 💡 **Le saviez-vous ?**
 > Longman est une maison d'édition née en 1724 dans l'enceinte de la cathédrale Saint-Paul à Londres ; elle approche désormais les 300 ans. Tom et Mary sont le résultat par défaut de l'industrie éditoriale linguistique de l'Empire britannique, accumulé depuis le XVIIIe siècle, emballé à la fin du XXe siècle dans un kit standardisé d'enseignement de l'anglais aux enfants, puis vendu à l'ensemble du monde sinophone. Toute la génération de Hong Kong et de Taïwan qui a été nommée l'a, en réalité, été par une maison d'édition britannique.
@@ -207,9 +207,9 @@ NT$0 supplémentaire | Quota de changement de nom à vie | Limité à une fois, 
 Source : Article 14-1 du Règlement d'application de la Loi sur les passeports (alias en langue étrangère) et évaluation pratique des coûts[^22][^28]
 ```
 
-En 2021, la société taïwanaise a fourni une démonstration grandeur nature du changement de nom. Cette année-là, une promotion d'un restaurant de sushis offrant des sushis gratuits à quiconque changerait son nom pour « Saumon » a conduit 331 personnes au bureau d'état civil, épisode resté dans les annales sous le nom de « chaos du saumon »[^29]. La réponse de la directrice du Département des affaires civiles du ministère de l'Intérieur, Chang Wan-yi, est devenue une phrase culte : « **Une fois le quota de changement de nom épuisé, c'est vraiment le « saumon » qui vous colle à la peau ** »[^30]. Selon l'article 9 de la Loi sur les noms, chaque personne peut changer de nom trois fois dans sa vie. Quatre ans plus tard, sur les 331 « saumons », **80 % avaient déjà repris leur nom d'origine, 20 % continuaient de vivre sous le nom de Saumon**, les noms modifiés restant à jamais consignés dans les archives de l'état civil[^29].
+En 2021, la société taïwanaise a fourni une démonstration grandeur nature du changement de nom. Cette année-là, une promotion d'un restaurant de sushis offrant des sushis gratuits à quiconque changerait son nom pour « Saumon » a conduit 331 personnes au bureau d'état civil, épisode resté dans les annales sous le nom de « chaos du saumon »[^29]. Le ministère de l’Intérieur a plaisanté sur Facebook sur le risque de rester « Saumon » une fois le quota épuisé[^30]. L’article 9 de la loi sur les noms limite à trois les changements de prénom motivés par un sens vulgaire ou indécent, une transcription trop longue ou un motif particulier[^39]. Quatre ans après, Taichung a indiqué que sur les 50 personnes enregistrées dans la ville, environ 80 % avaient demandé à reprendre leur ancien prénom. Environ 20 % portaient encore le mot « saumon »[^29].
 
-Le nom en langue étrangère du passeport et le nom chinois de la carte d'identité sont deux pistes indépendantes : la première « limitée à une fois », la seconde « limitée à trois fois ». Mais toutes deux enseignent la même leçon : à Taïwan, un nom inscrit sur un document officiel acquiert du poids, et le modifier a un coût. C'est pourquoi cette voie moins onéreuse, l'ajout d'un alias pour NT$1,300, constitue en réalité un compromis institutionnel. Elle dit : « Ce Kevin qu'on vous a assigné dans l'enfance n'a pas besoin d'être changé, nous permettons qu'il coexiste sur la même page que le nom en translittération. »
+Le nom en langue étrangère du passeport et le nom chinois de la carte d'identité sont deux pistes indépendantes : la première « limitée à une fois », la seconde « limitée à trois fois pour les motifs cités ». Mais toutes deux enseignent la même leçon : à Taïwan, un nom inscrit sur un document officiel acquiert du poids, et le modifier a un coût. C'est pourquoi cette voie moins onéreuse, l'ajout d'un alias pour NT$1,300, constitue en réalité un compromis institutionnel. Elle dit : « Ce Kevin qu'on vous a assigné dans l'enfance n'a pas besoin d'être changé, nous permettons qu'il coexiste sur la même page que le nom en translittération. »
 
 ## Le nom japonais du père de Kolas : les Autochtones nommés trois fois
 
@@ -262,14 +262,13 @@ Années 1980 | Années 2020
 Assignation par le professeur de cours privé | Choix par les parents eux-mêmes
 Référence aux personnages des manuels Longman | Référence à la liste américaine des top names de la SSA
 Toute la classe avec des homonymes « Kevin K / Kevin C / Kevin S » | Aiden, Olivia, moins de collisions
-Premier nom reçu entre 8 et 11 ans | Nom reçu avant l'âge scolaire, entre 3 et 5 ans
-Sources : Barešová & Pikhart 2020 + synthèses médiatiques
+Sources : Exemples en classe et en famille
 ```
 
-L'article de Barešová et Pikhart documente lui aussi cette tendance à l'abaissement de l'âge : parmi les personnes interrogées de moins de 30 ans, la plupart ont reçu leur premier nom anglais entre 8 et 11 ans ; parmi les plus de 31 ans, la plupart l'ont reçu entre 12 et 13 ans[^5]. Autrement dit, chaque génération avance le moment de trois à quatre ans. Si l'on prolonge cette ligne vers le bas, pour la génération des jardins d'enfants bilingues des années 2020, **l'âge d'obtention du nom anglais est déjà passé à 3-5 ans**, avant même l'âge scolaire.
+La plupart ont reçu leur premier prénom anglais avant ou pendant l’école primaire. Pour chaque tranche d’âge, l’étude précise à quel âge au plus tard les élèves avaient commencé l’anglais à l’école. Certains avaient déjà pris des cours particuliers[^5].
 
 > 📝 **Note du curateur**
-> Le droit de nommer semble rentrer à la maison : du professeur de cours privé aux parents, puis des parents à l'enfant lui-même (changer Mary en Chloe au lycée est une trajectoire courante). Mais en même temps, le geste de nomination intervient de plus en plus tôt : de 8 ans à 5 ans, puis à 3 ans. La vitesse du retour à la maison et la vitesse de l'intervention précoce s'accélèrent en même temps et s'annulent mutuellement. Le moment où l'on peut vraiment se demander « quand ai-je réellement décidé comment je m'appelle ? » n'est peut-être jamais arrivé. Il a seulement été reporté au document d'identité suivant : université, passeport, immigration, marque professionnelle, puis confié au système suivant pour poursuivre l'interrogatoire.
+> Le droit de nommer semble rentrer à la maison : du professeur de cours privé aux parents, puis des parents à l'enfant lui-même (changer Mary en Chloe au lycée est une trajectoire courante). Le moment où l'on peut vraiment se demander « quand ai-je réellement décidé comment je m'appelle ? » n'est peut-être jamais arrivé. Il a seulement été reporté au document d'identité suivant : université, passeport, immigration, marque professionnelle, puis confié au système suivant pour poursuivre l'interrogatoire.
 
 Hong Kong fournit un chiffre de comparaison : selon l'enquête menée en 2015 par Bacon-Shone, Bolton et Luke au Centre de recherche en sciences sociales de l'université de Hong Kong, « 25,8 % des Hongkongais ont un prénom anglais dans leur nom légal, et 38,3 % supplémentaires utilisent quotidiennement un prénom anglais bien qu'il ne fasse pas partie de leur nom légal » ; au total, cela fait **64,1 %**[^37]. La différence décisive est la suivante : à Hong Kong, le nom anglais peut entrer sur la **carte d'identité hongkongaise** ; à Taïwan, le nom anglais reste toujours un surnom de classe, n'entre pas sur la carte d'identité et n'entre pas dans la case officielle du passeport[^38]. Hong Kong dispose d'un statut juridique soutenu par son histoire coloniale ; Taïwan n'a que les frais de cours privés payés par les parents.
 
@@ -301,7 +300,7 @@ _(Images de héros et de scène à intégrer lors de l'étape 4 de tissage médi
 
 [^4]: [Souvenir de kriss sur PTT StupidClown, quatrième année d'école primaire chez Sesame Street English (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — L'internaute kriss raconte la scène où le professeur d'anglais « a eu la main qui tremble, puis s'est arrêté pendant 30 secondes » avant de nommer Romeo un enfant de 74 kg ; l'un des cas de première main les plus complets du rituel d'assignation improvisée cité dans cet article.
 
-[^5]: [Barešová & Pikhart : « Going by an English Name » (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Étude universitaire la plus complète à ce jour sur les pratiques de nomination en anglais des jeunes Taïwanais, N=76 (61 femmes / 15 hommes), 18-41 ans. Elle fournit trois points de vérité fondamentaux : « la majorité reçoit son premier nom anglais du premier professeur d'anglais », « 70,6 % relèvent des noms traditionnels du top 1000 de la SSA », et « les moins de 30 ans reçoivent leur premier nom entre 8 et 11 ans ».
+[^5]: [Barešová & Pikhart : « Going by an English Name » (_MDPI Social Sciences_ 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Choix et fréquence des prénoms anglais (N=76, §3.1, §3.3).
 
 [^6]: [Institution culturelle et éducative Hess : philosophie d'entreprise](https://www.hess.com.tw/about/) — Page officielle du groupe Hess, documentant sa fondation en 1983 par Karen Hess (Ho Chia-jen) et son mari Chu Chia-tsung (Joseph Chu), la création en 1987 d'une équipe de développement composée d'enseignants chinois et étrangers, et l'ouverture en 1990 de la première librairie Hess.
 
@@ -349,9 +348,9 @@ _(Images de héros et de scène à intégrer lors de l'étape 4 de tissage médi
 
 [^28]: [Bureau des affaires consulaires du ministère des Affaires étrangères : règles sur les alias en langue étrangère du passeport](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — Règles de l'article 14-1 des Règles d'application de la Loi sur les passeports relatives à l'alias en langue étrangère (_Foreign Alias_), avec les dispositions « aucun second alias en langue étrangère ne pourra être ajouté », « après modification, l'ancien nom en langue étrangère doit être inscrit comme alias », et les procédures pratiques : frais de NT$1 300, 10 jours ouvrés en ordinaire, 3 jours en accéléré.
 
-[^29]: [_Liberty Times_ : suivi du chaos du saumon quatre ans plus tard](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Reportage de suivi sur les 331 personnes ayant changé de nom lors du chaos du saumon de 2021 : quatre ans plus tard, 80 % ont repris leur nom d'origine, 20 % vivent encore avec un nom de saumon, et les enregistrements de changement de nom restent à jamais dans les archives de l'état civil.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Quatre ans après, Taichung a indiqué que sur les 50 personnes enregistrées dans la ville, environ 80 % avaient demandé à reprendre leur ancien prénom. Environ 20 % portaient encore le mot « saumon ».
 
-[^30]: [Wikipédia : chaos du saumon](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Entrée documentant la formule de Chang Wan-yi, directrice du département de l'état civil au ministère de l'Intérieur, « Une fois le quota de changements de nom épuisé, on devient vraiment un “saumon” de nom et de fait », ainsi que la base juridique de l'article 9 de la Loi sur les noms, qui limite les changements de nom à trois fois.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Le ministère de l’Intérieur a plaisanté sur Facebook sur le risque de rester « Saumon » une fois le quota épuisé.
 
 [^31]: [Wikipédia : mouvement de japonisation](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Entrée documentant le début de la politique de création de noms de clan et changement de noms le 1940/2/11, environ 1 % de changements de nom à la fin de 1941, 126 000 personnes de 1940 à 1943 (2,06 % de la population totale de l'époque), ainsi que la différence institutionnelle entre le « système d'autorisation » de Taïwan et la « déclaration volontaire mais exclusion des rations alimentaires en cas de refus » en Corée.
 
@@ -368,3 +367,5 @@ _(Images de héros et de scène à intégrer lors de l'étape 4 de tissage médi
 [^37]: [Wikipedia: Hongkonger name](https://en.wikipedia.org/wiki/Hongkonger_name) — Enquête Bacon-Shone, Bolton, Luke menée en 2015 par le Centre de recherche en sciences sociales de l'université de Hong Kong : « 25.8% of Hongkongers have English given names as part of their legal names; a further 38.3% of Hongkongers go by English given names even though those are not part of their legal names », fournissant le chiffre de comparaison décisif de 64,1 %.
 
 [^38]: [Wikipedia: Hong Kong identity card](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Documentation sur le système de carte d'identité hongkongais, montrant les racines coloniales du statut permettant au nom anglais d'entrer dans la carte d'identité légale (l'anglais étant l'unique langue officielle avant 1974), en contraste institutionnel avec Taïwan où le nom anglais reste toujours un surnom de classe et n'entre pas sur la carte d'identité.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — L’article 9 de la loi sur les noms limite à trois les changements de prénom motivés par un sens vulgaire ou indécent, une transcription trop longue ou un motif particulier.
