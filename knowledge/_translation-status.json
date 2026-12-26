@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T20:55:21+08:00",
-    "zhCommitHead": "69ee4c112a",
+    "lastUpdated": "2026-12-26T21:05:40+08:00",
+    "zhCommitHead": "e209157890",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1022,
-        "stale": 264,
+        "fresh": 1023,
+        "stale": 263,
         "metadata_stale": 31,
         "missing": 209,
         "orphan": 0
@@ -18254,8 +18254,8 @@
           "sourceContentHash": "sha256:bac8824ddb23f367",
           "sourceBodyHash": "sha256:5e7c82145cd46132",
           "translatedAt": "2026-12-26T11:13:28.342889+00:00",
-          "translationLastCommit": "86feed93",
-          "translationLastModified": "2026-11-05T00:26:46+08:00",
+          "translationLastCommit": "e2091578",
+          "translationLastModified": "2026-12-26T20:55:21+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 44647,
@@ -175422,8 +175422,8 @@
           "sourceContentHash": "sha256:bf8044b337b9df62",
           "sourceBodyHash": "sha256:7d39d5575561eb86",
           "translatedAt": "2026-12-26T11:58:39.359113+00:00",
-          "translationLastCommit": "932d0536",
-          "translationLastModified": "2026-12-16T20:15:57+08:00",
+          "translationLastCommit": "e2091578",
+          "translationLastModified": "2026-12-26T20:55:21+08:00",
           "inferred": false,
           "footnoteDefs": 47,
           "bytes": 44253,
@@ -285612,19 +285612,19 @@
         "ko": {
           "path": "ko/Culture/taiwan-kuaikuai-culture.md",
           "translatedFrom": "Culture/台灣乖乖文化.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:b95317cbf18e6ec7",
-          "sourceBodyHash": "sha256:2856e1a6d3a978a3",
-          "translatedAt": "2026-12-16T11:41:01.352580+00:00",
+          "sourceCommitSha": "c9470e0420",
+          "sourceContentHash": "sha256:68770e7778deca5c",
+          "sourceBodyHash": "sha256:ebb2f9615db63693",
+          "translatedAt": "2026-12-26T12:55:50.142390+00:00",
           "translationLastCommit": "eb04cbeb",
           "translationLastModified": "2026-12-24T09:23:24+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 9376,
+          "footnoteDefs": 46,
+          "bytes": 45602,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (46→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-kuaikuai-culture.md",
