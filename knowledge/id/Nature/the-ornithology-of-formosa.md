@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:28:37.917744+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada April 1862, seekor kulit kucing hutan biru dibawa oleh seorang pemburu dari gunung ke Danshui.
@@ -167,7 +167,7 @@ Burung-burung ini hidup di Formosa ribuan tahun. 1863 adalah tahun pertama kali 
 - **→ [Sejarah Alam Kepulauan Taiwan](/zh-tw/nature/台灣島嶼博物學)** — Kerangka sejarah alam yang lebih luas: Garis Wallace, migrasi Austronesia, perspektif lintas disiplin DNA pohon Ficus.
 - **→ [Perang Qing-Prancis](/zh-tw/history/清法戰爭)** — Sejarah lain pada masa yang sama tentang pertemuan Formosa dengan Barat, terpisah 22 tahun.
 - **→ [Charles Le Gendre](/zh-tw/people/李仙得)** — Tokoh Barat lain pada era yang sama yang mengubah narasi Formosa, menangani insiden Rover 1867.
-- **→ [Bangau Malam Berjambul Hitam](/zh-tw/nature/黑冠麻鷺)** — Spesimen Bangau Malam Berjambul Hitam yang dikumpulkan Swinhoe di Danshui 1865 adalah salah satu entri nama ini; burung yang dulu "langka", 160 tahun kemudian menjadi pemandangan sehari-hari di kampus dan taman Taipei, kelanjutan paling dramatis dari nama ini.
+- **→ [_Gorsachius melanolophus_](/zh-tw/nature/黑冠麻鷺)** — Museum Nasional Ilmu Pengetahuan Alam mencatat bahwa spesimen yang ditemukan di Kaohsiung pada Juni 1865 menjadi dasar catatan pertama burung ini di Taiwan. Swinhoe menerbitkan catatan itu dalam jurnal _Ibis_ pada 1866[^26]. Burung yang saat itu dianggap langka ini kini lazim terlihat di taman dan kampus di Taipei.
 - **→ [Beluk Ketupa](/id/nature/tawny-fish-owl)** — Salah satu spesies yang tidak tertulis Swinhoe di nama 1863; burung hantu terbesar Taiwan baru dicatat pertama kali oleh Nagamichi Kuroda 1916, adalah perwakilan burung tinggal yang "ditemukan" sejarah alam hanya di akhir masa kolonial Jepang.
 
 ---
@@ -227,3 +227,5 @@ Referensi sekunder berasal dari Fa-Ti Fan《British Naturalists in Qing China》
 [^24]: [Budaya Ramalan Burung Sisil Fulvetta Morrison — Pusat Informasi Lingkungan](https://e-info.org.tw/node/236611) — Fulvetta Morrison di Gaga suku Atayal dan Seediq disebut Sisil, burung suci untuk ramalan suara sebelum berburu; di bahasa Tsou disebut Oazomu; di bahasa Bunun memiliki nama khusus. Penamaan bahasa suku ini semuanya mendahului penamaan nama ilmiah Latin ratusan hingga ribuan tahun. Lihat juga [Komite Masyarakat Asli — Mitos dan Legenda Masyarakat Asli](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Deskripsi Swinhoe Sendiri tentang Daftar Fauna Formosa — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe mendeskripsikan daftar burung Taiwan-nya sebagai "a very fine list of the avifauna of this hitherto unknown island", kalimat ini muncul di ulangan Taiwan Panorama atas pencapaian Swinhoe, Semiont mempertahankan kalimat Inggris asli di artikel tapi menegaskan ini adalah penilaian dirinya sendiri bukan penilaian pihak ketiga.
+
+[^26]: [Museum Nasional Ilmu Pengetahuan Alam — Catatan spesies](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

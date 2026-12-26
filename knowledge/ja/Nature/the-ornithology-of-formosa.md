@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:31:05.644648+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **30秒で把握：** 1862年4月、青い雉の剥製が猟師によって山から下ろされ、淡水（ダンスイ）に運ばれてきた。
@@ -160,7 +160,7 @@ translatedAt: '2026-12-05T05:31:05.644648+00:00'
 - **→ [台湾島嶼博物学（台灣島嶼博物學）](/ja/nature/taiwan-island-natural-history/)** — より広い博物学の枠組み：ウォレス線、オーストロネシア移住、クワの木DNAの学際的視点
 - **→ [清仏戦争（清法戦爭）](/ja/history/sino-french-war-in-taiwan/)** — 同時期のフォルモサと西洋の別の交差の歴史、22年の時を隔てて
 - **→ [リゼンドル（李仙得）](/ja/people/charles-le-gendre/)** — 同時代にフォルモサの叙述を変えた別の西洋人、1867年のローバー号事件を処理した
-- **→ [ズグロミゾゴイ（黑冠麻鷺）](/ja/nature/malayan-night-heron/)** — 1865年にスウィンホーが淡水で採集した標本はこの目録の一項目。当時「希少」だったこの鳥は、160年後に台北の学校や公園の日常的な風景となった。目録の最もドラマチックな続篇だ。
+- **→ [ズグロミゾゴイ（黑冠麻鷺）](/ja/nature/malayan-night-heron/)** — 国立自然科学博物館によると、台湾での初記録は1865年6月に高雄で見つかった標本に基づき、スウィンホーが1866年に学術誌『Ibis』で報告した[^26]。当時は希少とされたこの鳥も、今では台北の公園や学校の敷地でよく見られる。
 
 ---
 
@@ -219,3 +219,5 @@ translatedAt: '2026-12-05T05:31:05.644648+00:00'
 [^24]: [モリソンヒメメジロのSisil鳥占い文化 — 環境資訊中心](https://e-info.org.tw/node/236611) — モリソンヒメメジロはタイヤル族・セデック族のGagaの中でSisil（シシル）と呼ばれ、猟の前に鳴き声で吉凶を占う聖なる鳥。ツォウ語ではOazomuと呼ばれ、ブヌン語でも別の固有の名が存在する。これらの民族語による命名はいずれもラテン学名より数百年から千年以上古い。[原住民族委員会 — 先住民の神話と伝説](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm)も参照。
 
 [^25]: [スウィンホーによるフォルモサの鳥類目録の自己評価 — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — スウィンホーは自身の台湾鳥類目録を「a very fine list of the avifauna of this hitherto unknown island」と自評した。この言葉はTaiwan Panoramaがスウィンホーの業績を紹介する文脈で複述しているものであり、本稿では英文原文を保持しつつ、これが第三者評価ではなく彼自身の評価であることを明示した。
+
+[^26]: [国立自然科学博物館 — ズグロミゾゴイ](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.
