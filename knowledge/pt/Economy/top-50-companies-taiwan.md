@@ -29,10 +29,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣前50大企業.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:b21ff410091f29bf'
-sourceBodyHash: 'sha256:eaa4c51c74a2903f'
-translatedAt: '2026-11-18T19:59:36.070064+00:00'
+sourceCommitSha: '269105f165'
+sourceContentHash: 'sha256:4def8bcd64aa70f8'
+sourceBodyHash: 'sha256:99c33f5484aedc06'
+translatedAt: '2026-12-26T01:14:04.991277+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumo em 30 segundos:** No fechamento de 19 de maio de 2026, a TSMC valia 57,18 trilhões de NTD, uma única empresa respondendo por 31,51% do índice ponderado de Taiwan, cerca de 40% do valor de mercado total da bolsa e 71% da fundição global de wafers. Atrás dela, 49 posições são divididas entre 12 holdings financeiras, 11 de semicondutores, 6 de manufatura eletrônica por contrato e 5 veteranos da indústria tradicional. O tripé "eletro-financo-tradicional" na verdade se apoia em uma perna só da eletrônica; a onda de IA a partir de 2024 puxou Quanta, Wistron, Wiwynn e Hon Hai Precision do pelotão intermediário para o topo, empilhando ainda mais a concentração. Ler a lista das 50 maiores equivale a ler um diagrama da anatomia econômica de Taiwan: onde está a coluna, onde está o ponto único de falha, onde estão as vísceras escondidas fora da tabela.
@@ -46,31 +47,31 @@ Os nomes naquele mapa são quase um resumo da lista das 50 maiores empresas de T
 
 ## Um mapa que fixa uma nação
 
-O ranking de fechamento do dia 19 de maio de 2026 era assim[^4]: em primeiro lugar, TSMC com valor de mercado de NT$ 57,18 trilhões ([2330](/pt/economy/tsmc)); em segundo, MediaTek com NT$ 5,06 trilhões (2454); em terceiro, Delta Electronics com NT$ 4,97 trilhões ([2308](/pt/economy/delta-electronics-taiwan-power-giant)); em quarto, Hon Hai com NT$ 3,43 trilhões ([2317](/pt/economy/foxconn-precision-industry)); e em quinto, ASE Technology com NT$ 2,11 trilhões (3711). Somente essas cinco empresas já somam um valor de mercado de NT$ 7,2 trilhões, o que representa mais da metade do valor total da bolsa de Taiwan.
+O ranking de fechamento em 19 de maio de 2026 era assim[^4]: o primeiro lugar foi a TSMC, com um valor de mercado de NT$ 57,18 trilhões ([2330](/pt/economy/tsmc)); o segundo, MediaTek, com NT$ 5,06 trilhões (2454); o terceiro, Delta Electronics, com NT$ 4,97 trilhões ([2308](/pt/economy/delta-electronics-taiwan-power-giant)); o quarto, Hon Hai, com NT$ 3,43 trilhões ([2317](/pt/economy/foxconn-precision-industry)); e o quinto, ASE Technology Holding, com NT$ 2,11 trilhões (3711). Somente essas cinco empresas juntas somam cerca de NT$ 72,75 trilhões, o que representa mais da metade do valor de mercado total da bolsa de Taiwan.
 
-Do sexto ao trigésimo lugar, é possível observar mais três camadas. O bloco de semicondutores conta com UMC ([2303](/pt/economy/united-microelectronics-corporation)), Alchip (3443), Winbond (2344), Nanya Technology (2408) e Chihmac (2360). O setor financeiro inclui Fubon Financial ([2881](/pt/economy/taiwan-enterprise-fubon-financial)), Cathay Financial ([2882](/pt/economy/taiwan-enterprise-cathay-financial)), CTBC Financial, Yuanta Financial, Mega Financial, Taishin Shin Kong Financial e E.SUN Financial ([2884](/pt/economy/esun-financial-holding-digital-banking-pioneer)). A fabricação eletrônica (EMS) e periféricos de IA incluem Quanta ([2382](/pt/economy/taiwanese-companies-quanta-computer)), Wiwynn (2345), Wistron (6669), AVC (3017), Hong Jeng (7769), Unimicron (3037), Formosa Advanced Materials (2383) e Kyocera AVX (2327). As indúras tradicionais e telecomunicações restaram apenas com Chunghwa Telecom (2412) e Nan Ya ([1303](/pt/economy/formosa-plastics-group)) conseguindo entrar no top 30[^5].
+Do sexto ao trigésimo lugar, é possível observar três camadas adicionais. O bloco de semicondutores inclui UMC ([2303](/pt/economy/united-microelectronics-corporation)), MediaTek (3443), Winbond (2344), Nanya Technology (2408) e Chih Macro (2360). O setor financeiro conta com Fubon Financial ([2881](/pt/economy/taiwan-enterprise-fubon-financial)), Cathay Financial ([2882](/pt/economy/taiwan-enterprise-cathay-financial)), CTBC Financial, Yuanta Financial, Mega Financial, Taishin Shin Kong Financial e E.SUN Financial ([2884](/pt/economy/esun-financial-holding-digital-banking-pioneer)). A fabricação eletrônica (EMS) e periféricos de IA incluem Quanta ([2382](/pt/economy/taiwanese-companies-quanta-computer)), Wiwynn (2345), Wiwynn (6669), AVC (3017), HongJing (7769), Unimicron (3037), EMC (2383) e Yageo (2327). As indústrias tradicionais e telecomunicações restaram apenas com a Chunghwa Telecom (2412) e a Nanya ([1303](/pt/economy/formosa-plastics-group)) conseguindo entrar no top 30[^5].
 
-As posições de 31 a 50 são ainda mais disputadas. Empresas veteranas que sustentaram o milagre econômico das décadas de 1970 e 1980, como China Steel ([2002](/pt/economy/taiwan-companies-china-steel)), Formosa Plastics ([6505]), Evergreen Marine ([2603](/pt/economy/evergreen-marine)) e Uni-President ([1216](/pt/economy/taiwan-enterprise-uni-president)), ocupam a parte final da lista. Fabricantes de eletrônicos e holdings financeiras como Wistron ([3231](/pt/economy/wistron-global-manufacturing-transformation-pioneer)), ASUS ([2357](/pt/economy/asus-computer)), Lite-On, Advantech (2395) e Alchip-KY (3661) alternam posições, com valores de mercado situados na faixa de NT$ 400 a 500 bilhões, mudando de lugar por apenas um ponto percentual de diferença[^6].
+As posições de 31 a 50 são ainda mais disputadas. Veteranos que sustentaram o milagre econômico das décadas de 1970 e 1980, como China Steel ([2002](/pt/economy/taiwan-companies-china-steel)), Formosa Plastics ([6505]), Evergreen Marine ([2603](/pt/economy/evergreen-marine)) e Uni-President ([1216](/pt/economy/taiwan-enterprise-uni-president)), ocupam a parte final da lista. Grupos de fabricantes eletrônicos e holdings financeiras, como Wistron ([3231](/pt/economy/wistron-global-manufacturing-transformation-pioneer)), ASUS ([2357](/pt/economy/asus-computer)), Lite-On, Advantech (2395) e Alchip (3661), revezam suas posições; seus valores de mercado orbitam a faixa de NT$ 400 bilhões a NT$ 500 bilhões, mudando de lugar com apenas um ponto percentual de diferença[^6].
 
-![Exterior do edifício Taipei 101. A sede da Bolsa de Valores de Taiwan está localizada neste marco de 508 metros de altura, onde soa o sino de abertura das 50 maiores empresas de Taiwan](/article-images/economy/taipei-101-twse-2023.webp)
+![Vista externa do edifício Taipei 101. A sede da Bolsa de Valores de Taiwan está localizada neste marco de 508 metros de altura, onde o sino de abertura das 50 maiores empresas de Taiwan ressoa.](/article-images/economy/taipei-101-twse-2023.webp)
 
-_Edifício 101 no distrito de Xinyi, Taipé. A sede da Bolsa de Valores de Taiwan está situada neste marco de 508 metros de altura; é daqui que o sino de abertura diária do mercado de Taiwan ressoa. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
+_Edifício Taipei 101, no distrito de Xinyi, Taipé. A sede da Bolsa de Valores de Taiwan está situada neste marco de 508 metros, e é daqui que o sino de abertura diária do mercado de Taiwan é tocado. Photo: Anas1712, 2023-05-11. [CC BY 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei_101_20230511_114624.jpg)._
 
-Fatiando as 50 maiores por setor (excluindo os dois ETFs Yuanta Taiwan 50 e Yuanta High Dividend):
+Fatiando as 50 maiores por setor (excluindo os ETFs Yuanta Taiwan 50 e Yuanta High Dividend):
 
-| Categoria de Indústria                                                        | Vagas           | Participação |
+| Categoria de Setor                                                            | Vagas           | Participação |
 | ----------------------------------------------------------------------------- | --------------- | ------------ |
-| Semicondutores (Fundição/Design IC/Empacotamento/Memória/Equipamentos)        | 11 vagas        | 23%          |
+| Semicondutores (Fundição/Design IC/Encapsulamento/Memória/Equipamentos)       | 11 vagas        | 23%          |
 | Financeiro (Holdings financeiras)                                             | 12 vagas        | 25%          |
 | Fabricação Eletrônica (inclui servidores de IA e PCs de marca)                | 6 vagas         | 13%          |
-| PCB / Substratos ABF / Resfriamento                                           | 5 vagas         | 10%          |
+| PCB / Substratos ABF / Dissipação térmica                                     | 5 vagas         | 10%          |
 | Indústria Tradicional (Petroquímica/Siderurgia/Transporte Marítimo/Alimentos) | 5 vagas         | 10%          |
 | Comunicação (Telecomunicações)                                                | 3 vagas         | 6%           |
 | Rede/Computação Industrial/Componentes Passivos/Óptica/Testes                 | 7 vagas         | 15%          |
-| Outros (Concessionárias de veículos)                                          | 1 vaga (limite) | 2%           |
+| Outros (Concessionárias de automóveis)                                        | 1 vaga (limite) | 2%           |
 
 > **💡 Você sabia?**
-> No meio de investimentos, usa-se há anos o termo "Eletrônico, Financeiro e Tradicional" para descrever o tripé do mercado de Taiwan. Mas ao analisar as 50 maiores de 2026, os setores de eletrônicos e semicondutores já ocupam 36% das vagas, o financeiro 25%, enquanto a indústria tradicional foi reduzida a 10%. Esse "tripé" é, na verdade, uma perna sustentando metade do corpo, outra perna (financeira) sustentando um quarto, e os dedos restantes divididos entre as indústrias tradicionais, comunicações e componentes passivos.
+> No meio de investimentos, usa-se há anos o mnemônico "Eletrônica, Financeiro e Tradicional" para descrever o tripé que sustenta a bolsa de Taiwan. Mas ao analisar as 50 maiores de 2026, os setores eletrônico e de semicondutores já ocupam 36% das vagas, o financeiro 25%, enquanto a indústria tradicional foi reduzida a 10%. Esse "tripé" é, na verdade, uma perna sustentando metade do corpo, outra (financeira) sustentando um quarto, e os dedos restantes divididos entre as indústrias tradicionais, comunicações e componentes passivos.
 
 ## As duas faces da montanha sagrada
 
