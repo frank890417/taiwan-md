@@ -36,7 +36,7 @@ translatedAt: '2026-07-24T12:35:28+08:00'
 
 ---
 
-Memasuki area pameran PostCity di Ars Electronica, Linz, Austria pada September 2017, terdapat sebuah ruang pameran dengan 23 mesin yang berbaris rapi. Setiap mesin memegang buku _Analects of Confuz_, dilengkapi dengan satu motor servo, satu chip IC, dan satu lampu LED. Tepat pada jam yang ditentukan, ke-23 mesin tersebut membuka halaman buku ke halaman berikutnya secara bersamaan dan membacakan "Belajar dan mengulang apa yang dipelajari, bukankah itu menyenangkan?" dengan suara sintetis. Seluruh ruangan terasa seperti ruang kelas virtual yang baru saja ditekan tombol putarnya[^3].
+Memasuki area pameran PostCity di Ars Electronica, Linz, Austria pada September 2017, terdapat sebuah ruang pameran dengan 23 mesin yang berbaris rapi. Setiap mesin memegang buku _Analek Konfusius_, dilengkapi dengan satu motor servo, satu chip IC, dan satu lampu LED. Saat pengunjung memasuki ruang pameran, mesin-mesin itu mulai membalik halaman secara otomatis dan membacakan kutipan dari _Analek Konfusius_ dengan suara murid sekolah dasar.[^18] Seluruh ruangan terasa seperti ruang kelas virtual yang baru saja ditekan tombol putarnya[^3].
 
 Karya ini berjudul _Reading Plan_. Penciptanya adalah seniman Taiwan Lien-Cheng Wang yang saat itu berusia 32 tahun. Tiga bulan kemudian, ia menerima salah satu penghargaan seni digital paling bergengsi di dunia dari Somerset House di London: Lumen Prize kategori patung[^1].
 
@@ -169,3 +169,5 @@ Dari 23 mesin yang membuka halaman secara bersamaan di Linz pada September 2017,
 [^16]: [Spesifikasi Teknis C-LAB Sound Lab: Teater Suara Imersif dengan 49.4 Saluran](https://www.soundlab.tw/) — Halaman spesifikasi teknis resmi, mencatat pembangunan bersama IRCAM Prancis dan instalasi array speaker 49.4 saluran.
 
 [^17]: [Tokyo Arts and Space: Profil Seniman Lien-Cheng Wang](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Halaman profil resmi, mencantumkan daftar lengkap pameran internasional termasuk di Belgium, Spain, France, dan London.
+
+[^18]: [Katalog pameran Ars Electronica 2017 — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Menjelaskan bahwa mesin mulai membalik halaman dan membaca dengan suara murid sekolah dasar begitu pengunjung masuk.
