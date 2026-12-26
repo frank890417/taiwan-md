@@ -21,6 +21,7 @@
  * 沒有就是檔名）。逐欄覆蓋：哪一欄有譯文就用譯文、拿掉那一欄的「中文原文」標籤，
  * 沒有的欄位照中文。fork_point 與 sources 不在譯文範圍，照原文。
  */
+import { scrubTermNotes } from '../utils/terminology-wording';
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { readdir, readFile } from 'fs/promises';
@@ -163,14 +164,8 @@ const PLACEHOLDERS = new Set([
 ]);
 const scrubFiller = (s: string): string =>
   PLACEHOLDERS.has((s || '').trim()) ? '' : (s || '').trim();
-// Attribution-only notes (來源：… / CC0 credit) are metadata, not card content.
-const scrubNotes = (s: string): string =>
-  /^(來源|出處|資料來源|圖片來源|credit)/i.test((s || '').trim()) ||
-  /CC0|caris-events|invade/i.test(s || '')
-    ? ''
-    : (s || '').trim();
 
-// Returns the per-term page slug for an entry, or '' if no page exists for it.
+// 只有具備對應詞條頁的卡片才會產生連結。
 // 外語版一律回 ''：/terminology/{詞} 是中文詞條頁，外語卡片只就地展開（第三期才有外語詞條頁）。
 function resolvePageSlug(t: TermEntry): string {
   if (!isZh) return '';
@@ -253,9 +248,9 @@ const cards: CardData[] = terms.map((t) => {
   const forkColor = forkTypeColors[t.fork_type] || '#999';
   const forkLabel = forkTypeLabels[t.fork_type] || t.fork_type;
   const tr = translations[t._slug || ''] || {};
-  const trNotes = trText(tr.notes);
+  const trNotes = scrubTermNotes(trText(tr.notes));
   const notesClean =
-    trNotes || scrubNotes((t.notes || '').split('\n').join(' '));
+    trNotes || scrubTermNotes((t.notes || '').split('\n').join(' '));
   // 中文 90 字約等於拉丁語系 180 字元
   const shortMax = trNotes ? 180 : 90;
   const notesShort =

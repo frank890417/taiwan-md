@@ -42,6 +42,7 @@ import ShareLinks from '../../components/share/ShareLinks.astro';
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
   scrubTermField,
+  scrubTermNoteBlocks,
   hasTermEtymology,
   hasTermEvidence,
   termWording,
@@ -364,14 +365,8 @@ const forkPoint = scrub(p.forkPoint);
 const forkCause = scrub(p.forkCause);
 const usageExample = scrub(p.usageExample);
 const usageNote = scrub(p.usageNote);
-// Attribution-only notes (來源：… / CC0 credit) are metadata, not content — don't
-// render them as a 補充 section (leaked on ~230 caris-import entries, e.g. 辣眼睛).
-// Real source attribution still lives in the sources[] list below.
-const notesClean =
-  /^(來源|出處|資料來源|圖片來源|credit)/i.test((p.notes || '').trim()) ||
-  /CC0|caris-events|invade/i.test(p.notes || '')
-    ? ''
-    : p.notes;
+// 署名另列在來源清單，補充內容與索引卡使用同一套規則。
+const notesBlocks = scrubTermNoteBlocks(p.notesBlocks);
 const evidenceFields = {
   origin,
   taiwanPath,
@@ -493,8 +488,7 @@ const hasStory = Boolean(
   originShown || taiwanPath || chinaPath || forkPoint || forkCause,
 );
 // 補充欄很長時（查證紀錄動輒上千字）先給第一段，其餘收合
-const notesBlocks = notesClean ? p.notesBlocks : [];
-const notesFold = notesBlocks.length > 1 && notesClean.length > 260;
+const notesFold = notesBlocks.length > 1 && notesBlocks.join(' ').length > 260;
 const notesOpen = notesFold ? notesBlocks.slice(0, 1) : notesBlocks;
 const notesRest = notesFold ? notesBlocks.slice(1) : [];
 const termTrigger = termEmbedTrigger(p.id);
