@@ -338,9 +338,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：push-every 報「local changes would be overwritten」時，先分開看工作樹與 index。`git diff`（工作樹對 index）和 `git diff --cached`（index 對 HEAD）要各看一次，只看 `git status` 的 M 會以為是工作樹髒。
 - **觸發**：本班甦醒時本機領先 origin 5、落後 37。`babel-push-every.py --once` 合併失敗，擋路檔是 `reports/babel/fail-memo.json`。工作樹內容與 HEAD、origin 都相同（5,131 行），index 裡卻暫存著一份壓成 1 行的舊版本。拿 `/tmp/taiwan-md-git.lock` 後 `git restore --staged` 那一檔，重跑後合併成功、推出 14 篇譯文，分岔歸零。誰把壓縮版暫存進 index 沒查到。
 - **instances**：2026-12-27 twmd-weekly-report-sun — 同一檔、同一形狀（鍵數 5,149 一致，index 版壓成一行，工作樹與 HEAD 都是 5,151 行）。本班 02:33 在共用鎖底下 `git restore --staged`，index 當場乾淨；**03:05 再量又回來了**。所以 12-26 那次沒查到的「誰把壓縮版暫存進 index」就是 dispatcher 自己，每一批重放一次。清症狀無效
+  - 2026-12-27 twmd-routine-sync（05:38）— 同一檔、同一形狀，三小時後第三次。push-every 連擋 3 輪，本機領先 14、落後 5。兩份各 5,150 鍵，逐鍵比對零差異；在共用鎖底下 `git restore --staged` 後合併成功
 - **可能層級**：工具層。候選：push-every 合併失敗時，把擋路檔分成「工作樹髒／只有 index 髒」兩種印出；只有 index 髒且工作樹等於 HEAD 時，可以安全地自動 `restore --staged`。**2026-12-27 補**：在產線每批重放的前提下，自動 restore 會變成無限迴圈，優先做 `blocking_files()` 認兩個空格縮排那一半（已在 babel 席位交接，第二次撞到）
 - **相關**：LESSONS `memory-written-but-not-committed-blocks-the-shared-push`（同族：共用工作樹上的殘留擋住推送）、REFLEXES #85、#67（「已驗過」要帶被驗時刻的時間戳——本例差三十二分鐘）
-- **verification_count**: 2
+- **verification_count**: 3
 
 ### 2026-12-26 twmd-maintainer-daily — wake-context-prints-the-commit-list-twice：groundtruth 把 48 小時的 commit 清單印兩次，長到上限的四倍
 
