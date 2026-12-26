@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T00:53:50+08:00",
-    "zhCommitHead": "285a7bde4b",
+    "lastUpdated": "2026-12-27T00:58:22+08:00",
+    "zhCommitHead": "5d92987cce",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1012,
-        "stale": 267,
+        "fresh": 1013,
+        "stale": 266,
         "metadata_stale": 38,
         "missing": 209,
         "orphan": 0
@@ -47877,8 +47877,8 @@
           "sourceContentHash": "sha256:b4550c192fb6ddf7",
           "sourceBodyHash": "sha256:30c75d0439b7d08c",
           "translatedAt": "2026-12-26T21:53:38+08:00",
-          "translationLastCommit": "99132c7f",
-          "translationLastModified": "2026-12-12T11:34:01+08:00",
+          "translationLastCommit": "5d92987c",
+          "translationLastModified": "2026-12-27T00:53:51+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 31694,
@@ -199881,8 +199881,8 @@
           "sourceContentHash": "sha256:1f556649b7600e4a",
           "sourceBodyHash": "sha256:ff34fa08e4657f51",
           "translatedAt": "2026-12-26T15:08:29.411788+00:00",
-          "translationLastCommit": "a7bb0269",
-          "translationLastModified": "2026-12-24T03:35:10+08:00",
+          "translationLastCommit": "5d92987c",
+          "translationLastModified": "2026-12-27T00:53:51+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 47341,
@@ -286520,19 +286520,19 @@
         "id": {
           "path": "id/Culture/taiwan-lantern-festival.md",
           "translatedFrom": "Culture/燈會.md",
-          "sourceCommitSha": "4cf8dde9ce",
-          "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
-          "sourceBodyHash": "sha256:2011fab7c2f0fd21",
-          "translatedAt": "2026-12-19T11:53:22+08:00",
+          "sourceCommitSha": "86ed7ea336",
+          "sourceContentHash": "sha256:62bb72240cc66dfd",
+          "sourceBodyHash": "sha256:2a9a8b76ac78e424",
+          "translatedAt": "2026-12-26T21:53:56+08:00",
           "translationLastCommit": "1046f21c",
           "translationLastModified": "2026-12-19T15:00:22+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 28476,
+          "footnoteDefs": 12,
+          "bytes": 32279,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/taiwan-lantern-festival.md",
