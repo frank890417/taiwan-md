@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T21:24:27+08:00",
-    "zhCommitHead": "33ec6f1b3d",
+    "lastUpdated": "2026-12-26T22:08:14+08:00",
+    "zhCommitHead": "a302b4d3bf",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1526,
-        "fresh": 1019,
-        "stale": 266,
+        "fresh": 1020,
+        "stale": 265,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1023,
-        "stale": 263,
+        "fresh": 1024,
+        "stale": 262,
         "metadata_stale": 31,
         "missing": 209,
         "orphan": 0
@@ -76,16 +76,16 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1027,
-        "stale": 261,
+        "fresh": 1028,
+        "stale": 260,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 998,
-        "stale": 290,
+        "fresh": 999,
+        "stale": 289,
         "metadata_stale": 33,
         "missing": 205,
         "orphan": 0
@@ -14756,19 +14756,19 @@
         "ko": {
           "path": "ko/Economy/united-microelectronics-corporation.md",
           "translatedFrom": "Economy/台灣企業：聯華電子.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:14c78e1ccf0bf096",
-          "sourceBodyHash": "sha256:f3ad39fefc5166a6",
-          "translatedAt": "2026-12-16T08:58:19.156319+00:00",
+          "sourceCommitSha": "8867563d08",
+          "sourceContentHash": "sha256:46348e12d803877a",
+          "sourceBodyHash": "sha256:ec2f817482238c1f",
+          "translatedAt": "2026-12-26T13:44:20.336823+00:00",
           "translationLastCommit": "54b0fe2c",
           "translationLastModified": "2026-12-16T17:28:56+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 13004,
+          "footnoteDefs": 49,
+          "bytes": 42974,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/united-microelectronics-corporation.md",
@@ -36494,19 +36494,19 @@
         "hi": {
           "path": "hi/Technology/taiwan-gaming-industry.md",
           "translatedFrom": "Technology/台灣遊戲產業與數位娛樂.md",
-          "sourceCommitSha": "b3d91b836c",
-          "sourceContentHash": "sha256:d2d08f4f883aa3cc",
-          "sourceBodyHash": "sha256:6159201bd426eed7",
-          "translatedAt": "2026-12-04T21:18:43.150169+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:a8e6a21132897072",
+          "sourceBodyHash": "sha256:86c0dba6aefbe551",
+          "translatedAt": "2026-12-26T13:34:06.096445+00:00",
           "translationLastCommit": "dd581b36",
           "translationLastModified": "2026-12-05T06:26:01+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 28209,
+          "footnoteDefs": 44,
+          "bytes": 90292,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/taiwan-gaming-industry.md",
@@ -38651,19 +38651,19 @@
         "pt": {
           "path": "pt/Technology/taiwan-5g-digital-transformation.md",
           "translatedFrom": "Technology/台灣5G網路建設與數位轉型.md",
-          "sourceCommitSha": "02a02dd2a7",
-          "sourceContentHash": "sha256:8ae63a433505bef3",
-          "sourceBodyHash": "sha256:07f01705cabacd50",
-          "translatedAt": "2026-12-16T07:50:09.290687+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:fe528ba938eb4460",
+          "sourceBodyHash": "sha256:fd90d4f212f523bb",
+          "translatedAt": "2026-12-26T13:24:56.829183+00:00",
           "translationLastCommit": "280a447c",
           "translationLastModified": "2026-12-16T16:10:14+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 25939,
+          "footnoteDefs": 62,
+          "bytes": 50529,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (62→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-5g-digital-transformation.md",
@@ -40153,8 +40153,8 @@
           "sourceContentHash": "sha256:82fcbda44cd64f08",
           "sourceBodyHash": "sha256:4021138193bca9f0",
           "translatedAt": "2026-12-26T12:25:35.552854+00:00",
-          "translationLastCommit": "4815429b",
-          "translationLastModified": "2026-11-18T02:07:03+08:00",
+          "translationLastCommit": "a302b4d3",
+          "translationLastModified": "2026-12-26T21:24:27+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 51324,
@@ -135751,8 +135751,8 @@
           "sourceContentHash": "sha256:ca320776f60af956",
           "sourceBodyHash": "sha256:1aff0583765171bf",
           "translatedAt": "2026-12-26T11:40:23.172840+00:00",
-          "translationLastCommit": "636b173b",
-          "translationLastModified": "2026-11-29T12:59:29+08:00",
+          "translationLastCommit": "a302b4d3",
+          "translationLastModified": "2026-12-26T21:24:27+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 48824,
@@ -202278,19 +202278,19 @@
         "en": {
           "path": "en/Food/taiwan-food-overview.md",
           "translatedFrom": "Food/台灣美食總覽.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:1ab18bf6c6736ca9",
-          "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
-          "translatedAt": "2026-11-18T16:47:42.906439+00:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:5ccfe1eaa6db58b2",
+          "sourceBodyHash": "sha256:29038b7008624dd3",
+          "translatedAt": "2026-12-26T13:54:36.093550+00:00",
           "translationLastCommit": "b20db69a",
           "translationLastModified": "2026-11-19T02:18:55+08:00",
           "inferred": false,
-          "footnoteDefs": 70,
-          "bytes": 74223,
+          "footnoteDefs": 73,
+          "bytes": 77239,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (73→70)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/taiwan-food-overview.md",
