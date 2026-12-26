@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T02:14:39+08:00",
-    "zhCommitHead": "7f6f434a0f",
+    "lastUpdated": "2026-12-27T02:31:16+08:00",
+    "zhCommitHead": "ab99d14f3b",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1526,
-        "fresh": 1024,
-        "stale": 261,
+        "fresh": 1026,
+        "stale": 259,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1526,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 254,
         "metadata_stale": 36,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "ko": {
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1033,
-        "stale": 255,
+        "fresh": 1034,
+        "stale": 254,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -51362,21 +51362,19 @@
         "en": {
           "path": "en/Art/mountain-makers-tsmc-documentary.md",
           "translatedFrom": "Art/造山者世紀的賭注.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:da8e78a538c5510d",
-          "sourceBodyHash": "sha256:076ca43fe3ac469d",
-          "translatedAt": "2026-11-18T04:53:12.467339+00:00",
+          "sourceCommitSha": "d2f1431f2b",
+          "sourceContentHash": "sha256:a529fc8daa273c29",
+          "sourceBodyHash": "sha256:bf7ded4935416801",
+          "translatedAt": "2026-12-26T18:21:00.209897+00:00",
           "translationLastCommit": "1d550788",
           "translationLastModified": "2026-11-18T14:30:00+08:00",
           "inferred": false,
           "footnoteDefs": 49,
-          "bytes": 52860,
+          "bytes": 53192,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/mountain-makers-tsmc-documentary.md",
@@ -93318,8 +93316,8 @@
           "sourceContentHash": "sha256:e18106fa61e52a70",
           "sourceBodyHash": "sha256:31082ee65a7dbf8d",
           "translatedAt": "2026-12-26T17:53:03.927311+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "6cb4c9dd",
+          "translationLastModified": "2026-12-27T02:14:40+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 20861,
@@ -202986,19 +202984,19 @@
         "en": {
           "path": "en/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:02+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:53:33+08:00",
           "translationLastCommit": "a51b3f61",
           "translationLastModified": "2026-10-15T02:44:48+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 12209,
+          "footnoteDefs": 21,
+          "bytes": 14630,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/rice-ball.md",
@@ -203105,19 +203103,19 @@
         "pt": {
           "path": "pt/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:24+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:54:01+08:00",
           "translationLastCommit": "c6646d31",
           "translationLastModified": "2026-10-15T13:24:14+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 13286,
+          "footnoteDefs": 21,
+          "bytes": 15898,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Food/rice-ball.md",
@@ -257677,7 +257675,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Geography/green-island.md",
+          "translatedFrom": "Geography/綠島.md",
+          "sourceCommitSha": "ff3feb3c55",
+          "sourceContentHash": "sha256:44dcb9f854c01f4d",
+          "sourceBodyHash": "sha256:5a9f29eb32207a50",
+          "translatedAt": "2026-12-26T18:21:19.856040+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 60,
+          "bytes": 56589,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -286466,8 +286478,8 @@
           "sourceContentHash": "sha256:62bb72240cc66dfd",
           "sourceBodyHash": "sha256:2a9a8b76ac78e424",
           "translatedAt": "2026-12-26T21:53:48+08:00",
-          "translationLastCommit": "e3c4d155",
-          "translationLastModified": "2026-12-19T14:59:55+08:00",
+          "translationLastCommit": "6cb4c9dd",
+          "translationLastModified": "2026-12-27T02:14:40+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28014,

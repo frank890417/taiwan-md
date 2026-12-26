@@ -19,45 +19,51 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-07-26T03:58:07+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T17:57:22.898979+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:** Taiwan punya lebih dari 18.000 bimbel, melebihi jumlah seluruh minimarket di Taiwan. Reformasi pendidikan digulirkan tiga puluh tahun, jumlah bimbel malah jadi tiga kali lipat. Kehebohan 1981 di Jalan Nanyang Taipei yang mengumpulkan seratus ribu siswa ulangan sudah usai, tapi kebutuhan bimbel tidak hilang, hanya tersebar dari "tanah suci ulangan" ke lorong-lorong setiap komunitas, menembus dari siswa SMA ke kelas lima SD. Satu keluarga Taiwan rata-rata mengeluarkan sekitar 1,7 juta dolar Taiwan untuk bimbel dari SD sampai lulus kuliah. Tagihan di balik ini sudah melampaui pendidikan, mengungkap bayangan masyarakat tentang "keadilan" yang terkunci di nilai ujian.
 
 ---
 
-## Satu Jalan Muat Seratus Ribu Kemuda
+## Satu Jalan yang Menampung Seratus Ribu Masa Muda
 
-1981, Jalan Nanyang di sebelah Stasiun Taipei, jalan kurang dari lima ratus meter itu dipadati 48 bimbel ulangan masuk universitas. Sekretaris Jenderal Persatuan Bimbel Taipei Zhang Hao-ran ingat: "Dulu bimbelnya berderetan, siswanya bisa banding-bandingin." [^1]
+Pada tahun 1981, Nanyang Street yang terletak di samping [Stasiun Taipei](/id/history/taipei-main-station/), sebuah jalan dengan panjang kurang dari lima ratus meter, dipadati oleh 48 lembaga bimbel khusus persiapan ujian ulang masuk universitas. Sekretaris Jenderal Asosiasi Pendidikan Tambahan Kota Taipei, Chang Hao-ran, mengenang: "Saat itu, satu tempat muncul menyusul tempat lainnya, sehingga siswa juga bisa melakukan perbandingan." [^1]
 
-Jumlah siswa melebihi seratus ribu. Di latar belakang populasi Taiwan saat itu belum dua puluh juta, artinya setiap dua ratus orang Taiwan ada satu yang sedang ulangan di Jalan Nanyang. Mereka datang dari seluruh Taiwan naik kereta ke Stasiun Taipei, keluar stasiun belok kanan lurus ke Jalan Nanyang, cari bimbel, sewa kos, beli buku referensi. Seluruh jalan penuh warung nasi, toko sewa buku, toko fotokopi, semua aktivitas komersial berputar pada satu target: tahun depan lulus universitas bagus.
+Jumlah siswanya mencapai lebih dari seratus ribu orang. Dengan latar belakang populasi seluruh Taiwan yang saat itu belum mencapai 20 juta jiwa, ini berarti satu dari setiap dua ratus orang Taiwan sedang menempuh ujian ulang di Nanyang Street. Mereka datang dari berbagai penjuru Taiwan menggunakan kereta api menuju Stasiun Taipei, lalu setelah keluar stasiun, berbelok ke kanan langsung menuju Nanyang Street untuk mencari bimbel, menyewa kamar kos, dan membeli buku referensi. Sepanjang jalan dipenuhi dengan toko bento, toko penyewaan buku, dan tempat fotokopi; semua aktivitas komersial berpusat pada satu tujuan: lulus masuk universitas ternama tahun depan.
 
-Kenapa Jalan Nanyang? 1960-an guru-guru ulangan ternama ada di Taipei, siswa tengah dan selatan harus ke utara. Jalan Nanyang dekat Stasiun Taipei, sewa lebih murah dari Da'an, bimbel bisa sewa seluruh apartemen diubah jadi ruang kelas. Satu kelas diisi ratusan orang, guru ternama berdiri di podium pegang mikrofon, debu kapur terbang sampai barisan terakhir. Musim panas tanpa AC, jendela dibuka lebar, suara kelas sebelah bercampur aduk.
+Mengapa harus Nanyang Street? Pada era 1960-an, guru-guru ternama untuk persiapan ujian ulang semuanya berada di Taipei, sehingga peserta ujian dari wilayah tengah dan selatan harus melakukan perjalanan ke utara. Nanyang Street terletak dekat dengan Stasiun Taipei, dengan harga sewa yang lebih murah dibandingkan Distrik Da'an, memungkinkan lembaga bimbel menyewa seluruh gedung apartemen untuk diubah menjadi ruang kelas. Satu ruang kelas bisa dijejali ratusan orang; guru ternama berdiri di podium memegang mikrofon, sementara debu kapur beterbangan hingga ke barisan paling belakang. Di musim panas tanpa pendingin ruangan (AC), semua jendela dibuka lebar, dan suara dari kelas sebelah bercampur aduk menjadi satu.
 
-Ini sudah lewat definisi lingkungan belajar, ini medan perang. Tapi di bawah sistem ujian gabungan, medan perang ini paling tidak punya satu aturan yang semua orang setuju: nilai menentukan segalanya.
+Ini sudah melampaui definisi lingkungan belajar; ini adalah medan perang. Namun, di bawah sistem ujian gabungan, medan perang ini setidaknya memiliki satu aturan yang disepakati semua orang: nilai menentukan segalanya.
 
----
+## Ujian Gabungan Telah Hilang, Namun Bimbel Justru Semakin Berkembang
 
-## Ujian Gabungan Hilang, Bimbel Malah Hidup Lebih Baik
+Pada tahun 2002, Ujian Masuk Universitas Gabungan (聯考) resmi menjadi bagian dari sejarah dan digantikan oleh skema penerimaan mahasiswa yang lebih beragam. Tujuan awal dari reformasi pendidikan adalah untuk mematahkan sistem "satu ujian menentukan masa depan" dan mengurangi tekanan pada siswa.
 
-2002, Ujian Gabungan Masuk Universitas (大學聯考) resmi jadi sejarah, diganti Skema Masuk Beragam (多元入學方案). Tujuan reformasi: memecah "satu ujian menentukan hidup", mengurangi tekanan siswa.
+![Papan nama kuning Digital Academy di dinding luar lantai dua sebuah gedung di Kota Keelung, dengan iklan kursus SMA dan TOEFL tertempel di jendela](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_Digital Academy cabang Keelung di Jalan Yi-lu, Kota Keelung; papan namanya bertuliskan program pascasarjana, ujian pegawai negeri, dan perusahaan milik negara, dengan iklan materi digital SMA tertempel di jendela, difoto pada 18 Mei 2024. Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-Hasilnya begini: sebelum 2002, bimbel se-Taiwan kira-kira 6.000. Hingga 2017, angka ini menggelembung jadi 18.492, tumbuh tiga kali [^2]. Di antaranya bimbel mata pelajaran 11.045, naik 2,7 kali dari 2003. Seluruh industri bimbel nilai produksi tahunan kira-kira 150 miliar dolar Taiwan [^3].
+Hasilnya adalah sebagai berikut: sebelum tahun 2002, terdapat sekitar 6.000 bimbel di seluruh Taiwan. Pada tahun 2017, angka ini membengkak menjadi 18.492, tumbuh tiga kali lipat[^2]. Dari jumlah tersebut, 11.045 adalah bimbel akademik (sains dan humaniora), meningkat 2,7 kali lipat dibandingkan tahun 2003. Nilai produksi tahunan dari seluruh industri pendidikan tambahan ini mencapai sekitar NT$150 miliar[^3].
 
-18.000 itu apa artinya? Total minimarket se-Taiwan kira-kira 12.000. Bimbel lebih banyak lima puluh persen dari minimarket.
+Apa arti dari 18.000 unit tersebut? Jumlah seluruh minimarket di Taiwan hanya sekitar 12.000 unit. Artinya, jumlah bimbel 50% lebih banyak daripada toko kelontong modern.
 
-Edisi Ketujuh _Tahun Pendidikan Republik Tiongkok_ di bab "Pendidikan Bimbel" mencatat perkembangan sistem pendidikan bimbel dan lanjutan, mempresentasikan wajah resmi industri raksasa di luar sistem pendidikan formal [^12]. Kenapa reformasi malah melahirkan lebih banyak bimbel? Karena aturan jadi lebih rumit.
+Edisi ketujuh 《Tahun Pendidikan Republik Tiongkok (Taiwan)》 dalam bab "Pendidikan Tambahan" mencatat evolusi sistem pendidikan tambahan dan pendidikan lanjutan, yang menunjukkan wajah resmi dari industri raksasa di luar sistem pendidikan formal ini[^12]. Mengapa reformasi pendidikan justru melahirkan lebih banyak bimbel? Karena aturannya menjadi semakin kompleks.
 
-Era ujian gabungan cuma satu aturan main: dapat nilai tinggi. Orang tua tahu bimbel apa, berapa lama, sampai tingkat apa cukup. Pasca skema beragam, ada Ujian Kemampuan Belajar (學測)、Ujian Mata Pelajaran (指考)、Rekomendasi Bintang (繁星推薦)、Pendaftaran Pribadi (個人申請)、Arsip Proses Belajar (學習歷程檔案), tiap jalur cara hitung nilai beda, strategi persiapan beda. Kecemasan orang tua ganti bentuk: dari "takut nilai jelek" jadi "takut nggak ngerti aturan".
+Pada era ujian gabungan, hanya ada satu aturan main: dapatkan nilai tinggi. Orang tua tahu apa yang harus dipelajari, berapa lama durasinya, dan sejauh mana tingkat persiapan yang cukup. Setelah sistem penerimaan beragam diterapkan, munculnya Ujian Kemampuan Akademik (學測), Ujian Masuk Universitas (指考), Rekomendasi Bintang (繁星推薦), Aplikasi Mandiri (個人申請), hingga Portofolio Pembelajaran (學習歷程檔案), masing-masing memiliki metode penilaian dan strategi persiapan yang berbeda. Kecemasan orang tua pun berubah bentuk: dari "takut nilai ujian buruk" menjadi "takut tidak memahami aturan".
 
-Nggak ngerti aturan, bayar orang biar ngerti, inilah logika bisnis bimbel.
+Ketika mereka tidak memahami aturan, mereka mengeluarkan uang untuk menyewa jasa agar bisa memahaminya—inilah logika bisnis di balik keberadaan bimbel.
 
 ---
 
@@ -77,19 +83,17 @@ Penelitian Akademia Sinica nemu satu hal kontrintuitif: siswa prestasinya paling
 
 ---
 
-## Ekonomi Guru Ternama: Gaji Tahunan Jutaan Dolar AS Si Pemakai Kapur
+## Ekonomi Guru Selebritas: Penjual Kapur Berpenghasilan Jutaan Dolar AS per Tahun
 
-Industri bimbel Taiwan pernah melahirkan spesies profesi unik: guru bimbel ternama (補教名師).
+Industri bimbingan belajar (bimbel) di Taiwan pernah melahirkan sebuah spesies profesi yang unik: guru selebritas bimbel (_cram school star teachers_).
 
-1996, jurnalis Chen Shu-mei dari _Taiwan Panorama_ nulis _Saat Kehijauan Usai — Catatan Guru Ternama Bimbel_, mencatat ketidakmasukakalan dan harga族群 ini. Seorang guru matematika ternama baru debut dua tahun penghasilan setahun hampir tiga juta dolar Taiwan; guru bahasa Inggris ternama lain setahun satu juta dolar AS. Pakaian bermerek, hunian mewah, penghasilan sejajar dokter pengacara [^7].
+Pada tahun 1996, reporter majalah 《Taiwan Guanghua》, Chen Shu-mei, menulis artikel berjudul 〈當繁華落盡──補習班名師列傳〉 (Ketika Kemegahan Memudar — Biografi Guru Selebritas Bimbel), yang mencatat absurditas dan harga yang harus dibayar oleh kelompok ini. Seorang guru matematika selebritas yang baru memulai kariernya selama dua tahun memiliki pendapatan tahunan hampir NT$3 juta; sementara seorang guru bahasa Inggris selebritas lainnya berpenghasilan satu juta dolar AS per tahun. Mereka mengenakan barang bermerek, tinggal di rumah mewah, dan memiliki penghasilan yang setara dengan dokter atau pengacara[^7].
 
-Tapi status sosial beda cerita. Seorang pengusaha bimbel senior sindir diri: "Status sosial mungkin cuma sedikit di atas pelacur, keduanya sama-sama cuma diinget pas dibutuhkan." Ada guru ternama mau beli kantor di gedung komersial, ditolak pengurus gedung [^7].
+Namun, status sosial adalah hal yang berbeda. Seorang pelaku industri bimbel senior mencela diri sendiri: "Status sosial kemungkinan besar hanya sedikit lebih tinggi daripada pelacur; keduanya memiliki karakteristik yang sama: hanya diingat saat orang membutuhkan." Ada seorang guru selebritas yang ingin membeli kantor di gedung komersial, namun ditolak oleh komite pengelola gedung tersebut[^7].
 
-Harganya nyata. Guru ternama tiap minggu ngajar empat puluh jam, libur semester tiap hari enam sampai delapan jam penuh. Seorang guru matematika muda karena berdiri terlalu lama kena banyak peradangan, tolak dirawat inap buru-buru ke kelas. Seorang guru matematika ternama dari 1970-an, jagoan dunia bimbel dua puluh tahun, menengah jadi Buddha makan sayur, donasi penghasilan, akhirnya di podium muntah darah meninggal, umur enam puluh [^7].
+Harga yang harus dibayar pun nyata. Para guru selebritas ini mengajar selama empat puluh jam seminggu, dan pada masa libur musim panas maupun musim dingin, jadwal mereka penuh dengan enam hingga delapan jam mengajar setiap hari. Seorang guru matematika muda menderita berbagai peradangan karena berdiri terlalu lama, namun ia menolak dirawat di rumah sakit dan justru bergegas pergi mengajar. Seorang guru matematika selebritas yang mulai mengajar sejak tahun 1970-an, yang telah mendominasi dunia bimbel selama lebih dari dua puluh tahun, memutuskan untuk menjadi penganut Buddha dan vegetarian di usia paruh baya serta menyumbangkan penghasilannya; ia akhirnya meninggal dunia karena muntah darah di ruang kelas pada usia enam puluh tahun[^7].
 
-2010-an, guru ternama bimbel dari podium ke layar TV. Lü Jie karena satu klip ngajar soal 4 Juni Tiananmen diunggah YouTube jadi selebritas, lalu transform jadi kreator pengetahuan sejarah [^8]. Gao Guo-hua dan Chen Zi-xuan perselingkuhan diliput media lebar, netizen sindir "Hidup Bimbel" [^9]. Gosip guru ternama menggantikan pengajaran mereka, jadi konten yang lebih diminati publik.
-
----
+Pada era 2010-an, guru selebritas bimbel berpindah dari podium kelas ke layar televisi. [Lu Chieh](/id/people/lu-chieh-history-teacher/) menjadi internet terkenal setelah sebuah cuplikan pelajarannya yang membahas peristiwa Tiananmen 6/4 diunggah ke YouTube, dan kemudian bertransformasi menjadi kreator konten berbasis pengetahuan sejarah[^8]. Perselingkuhan antara Kao Kuo-hua dan Chen Tzu-hsuan diberitakan secara luas oleh media, yang kemudian diejek oleh netizen sebagai "kehidupan bimbel" (_cram school life_)[^9]. Gosip mengenai guru selebritas bimbel kini menggantikan materi pengajaran mereka sebagai konten yang lebih menarik bagi publik.
 
 ## Warisan Bersama Asia Timur: Bimbel Adalah Struktur Wilayah
 
@@ -105,19 +109,20 @@ Reformasi bilang mau kurangi beban, tapi belum pernah jawab satu pertanyaan: kal
 
 ---
 
-## Pelajaran Terakhir Jalan Nanyang
+## Pelajaran Terakhir di Jalan Nanyang
 
-2023, Jalan Nanyang hanya tersisa tiga bimbel ulangan universitas, siswa kira-kira 2.500 orang [^1]. Toko lantai satu kebanyakan jadi toko minuman tangan dan warung makanan, lantai dua salon rambut.
+Pada tahun 2023, hanya tersisa tiga kelas persiapan ujian ulang universitas di Jalan Nanyang, dengan jumlah siswa sekitar 2.500 orang[^1]. Sebagian besar toko di lantai satu telah berubah menjadi kedai minuman boba dan kedai makanan ringan, sementara lantai dua digunakan sebagai salon kecantikan.
 
-Alasan siswa ulangan hilang jelas: angka lulus universitas mendekati seratus persen, ditambah jalur pindah jurusan dan pindah universitas lancar, nggak perlu taruh kemuda di ulangan. Perubahan regulasi bangunan juga bikin rumah era Jepang di Jalan Nanyang sulit daftar ulang jadi bimbel, sebagian pengusaha pindah ke jalan sekitar [^1].
+![Pemandangan Jalan Nanyang di Kota Taipei, sisi kiri dipenuhi sepeda motor yang parkir, sisi kanan gedung dengan papan nama vertikal](/article-images/society/nanyang-street-north-view-2016.webp)
+_Melihat ke arah utara Jalan Nanyang dari persimpangan Xiangyang, difoto pada 22 Juli 2016. Photo: [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-Tapi bimbel nggak hilang. Ia dari medan perang terpusat Jalan Nanyang, tersebar ke lorong-lorong setiap komunitas se-Taiwan. Dari 48 jadi 18.000. Dari medan perang siswa ulangan SMA, jadi rutinitas anak kelas lima SD.
+Alasan hilangnya para peserta ujian ulang sangatlah lugas: tingkat penerimaan universitas yang mendekati seratus persen, ditambah dengan lancarnya jalur pindah jurusan maupun pindah universitas, membuat orang tidak perlu lagi mempertaruhkan masa muda mereka untuk ujian ulang. Selain itu, perubahan regulasi bangunan juga membuat rumah-rumah tua dari era penjajahan Jepang di Jalan Nanyang sulit untuk didaftarkan kembali sebagai lembaga bimbel, sehingga sebagian pelaku bisnis pendidikan beralih ke blok jalan di sekitarnya[^1].
 
-Cerita Jalan Nanyang, permukaannya bangkit runtuh satu jalan. Di bawahnya tagihan kecemasan pendidikan masyarakat tiga puluh tahun, cuma cara bayarnya dari "ngepet di satu jalan" jadi "tersebar di belanja bulanan setiap keluarga".
+Namun, bimbel tidaklah menghilang. Ia telah berpindah dari medan tempur terpusat di Jalan Nanyang, menyebar ke gang-gang di setiap komunitas di seluruh Taiwan. Dari 48 lembaga menjadi 18.000 lembaga. Dari medan tempur bagi siswa SMA yang ingin ujian ulang, menjadi bagian dari keseharian anak-anak kelas lima SD.
 
-Survei lintas negara tunjukkan total pengeluaran pendidikan orang tua Taiwan dari SD sampai lulus kuliah cukup besar, biaya bimbel menduduki proporsi signifikan [^2]. Uang ini beli apa, masa depan anak, atau ketenangan orang tua, tiga puluh tahun belum ada yang bisa jawab pasti.
+Kisah Jalan Nanyang, di permukaan, adalah tentang pasang surut sebuah jalan. Namun di baliknya, ini adalah tagihan atas kecemasan pendidikan masyarakat selama tiga puluh tahun terakhir; hanya saja cara pembayarannya telah berubah dari "berkumpul di satu jalan" menjadi "tersebar dalam pengeluaran bulanan setiap keluarga".
 
----
+Survei lintas negara menunjukkan bahwa total pengeluaran rata-rata orang tua di Taiwan untuk pendidikan anak dari SD hingga universitas sangatlah besar, dengan biaya bimbel mencakup proporsi yang cukup signifikan[^2]. Apa yang sebenarnya dibeli dengan uang ini—apakah masa depan sang anak, atau ketenangan pikiran orang tua—tidak ada seorang pun yang bisa memberikan jawaban pasti selama tiga puluh tahun terakhir.
 
 ## Referensi
 
