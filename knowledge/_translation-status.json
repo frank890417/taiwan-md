@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T10:44:18+08:00",
-    "zhCommitHead": "d3d47e2dd4",
+    "lastUpdated": "2026-12-26T11:25:25+08:00",
+    "zhCommitHead": "afb2234503",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1019,
-        "stale": 266,
+        "fresh": 1021,
+        "stale": 264,
         "metadata_stale": 32,
         "missing": 209,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1024,
-        "stale": 267,
+        "fresh": 1025,
+        "stale": 266,
         "metadata_stale": 25,
         "missing": 210,
         "orphan": 0
@@ -76,16 +76,16 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1026,
-        "stale": 262,
+        "fresh": 1027,
+        "stale": 261,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 996,
-        "stale": 289,
+        "fresh": 997,
+        "stale": 288,
         "metadata_stale": 33,
         "missing": 208,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 980,
-        "stale": 276,
+        "fresh": 981,
+        "stale": 275,
         "metadata_stale": 61,
         "missing": 209,
         "orphan": 0
@@ -23742,19 +23742,19 @@
         "ko": {
           "path": "ko/Economy/taiwan-agriculture-and-rural-revitalization.md",
           "translatedFrom": "Economy/台灣農業與農村再生.md",
-          "sourceCommitSha": "7ee64d7512",
-          "sourceContentHash": "sha256:bea7a776566a0bbd",
-          "sourceBodyHash": "sha256:760025faea8ce9a0",
-          "translatedAt": "2026-12-09T03:27:12.792337+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:e7c2347e5ae3dc52",
+          "sourceBodyHash": "sha256:b9be1fa74d444c88",
+          "translatedAt": "2026-12-26T02:44:43.000600+00:00",
           "translationLastCommit": "a68fda68",
           "translationLastModified": "2026-12-09T12:24:09+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 17882,
+          "footnoteDefs": 40,
+          "bytes": 43180,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwan-agriculture-and-rural-revitalization.md",
@@ -23827,19 +23827,19 @@
         "pt": {
           "path": "pt/Economy/taiwan-agriculture-and-rural-revitalization.md",
           "translatedFrom": "Economy/台灣農業與農村再生.md",
-          "sourceCommitSha": "7ee64d7512",
-          "sourceContentHash": "sha256:bea7a776566a0bbd",
-          "sourceBodyHash": "sha256:760025faea8ce9a0",
-          "translatedAt": "2026-12-09T03:31:36.089240+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:e7c2347e5ae3dc52",
+          "sourceBodyHash": "sha256:b9be1fa74d444c88",
+          "translatedAt": "2026-12-26T02:56:26.969276+00:00",
           "translationLastCommit": "170ee817",
           "translationLastModified": "2026-12-09T12:04:34+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 21574,
+          "footnoteDefs": 40,
+          "bytes": 47042,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/taiwan-agriculture-and-rural-revitalization.md",
@@ -23895,19 +23895,19 @@
         "de": {
           "path": "de/Economy/taiwan-agriculture-and-rural-revitalization.md",
           "translatedFrom": "Economy/台灣農業與農村再生.md",
-          "sourceCommitSha": "7ee64d7512",
-          "sourceContentHash": "sha256:bea7a776566a0bbd",
-          "sourceBodyHash": "sha256:760025faea8ce9a0",
-          "translatedAt": "2026-12-09T01:57:27.796440+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:e7c2347e5ae3dc52",
+          "sourceBodyHash": "sha256:b9be1fa74d444c88",
+          "translatedAt": "2026-12-26T03:04:46.840740+00:00",
           "translationLastCommit": "c84252bc",
           "translationLastModified": "2026-12-09T10:48:41+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 21128,
+          "footnoteDefs": 40,
+          "bytes": 49373,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -26627,19 +26627,19 @@
         "vi": {
           "path": "vi/Economy/asus-computer.md",
           "translatedFrom": "Economy/台灣企業：華碩.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:ccde9abb3915fd43",
-          "sourceBodyHash": "sha256:a7817277d4b3bdbe",
-          "translatedAt": "2026-11-05T18:15:11.359122+00:00",
+          "sourceCommitSha": "3a46d0b2b0",
+          "sourceContentHash": "sha256:8426b05c13b8df66",
+          "sourceBodyHash": "sha256:8f5ed64769424726",
+          "translatedAt": "2026-12-26T03:16:50.246186+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 20029,
+          "footnoteDefs": 42,
+          "bytes": 54375,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→5)"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "id": {
           "path": "id/Economy/asus-computer.md",
@@ -93015,8 +93015,8 @@
           "sourceContentHash": "sha256:ddd3dfb599c9e0af",
           "sourceBodyHash": "sha256:bb607a59b07a0b78",
           "translatedAt": "2026-12-26T01:12:17.124164+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "afb22345",
+          "translationLastModified": "2026-12-26T10:44:18+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 49003,
@@ -126879,8 +126879,8 @@
           "sourceContentHash": "sha256:88aebff95a35d26f",
           "sourceBodyHash": "sha256:aafd2b7e115c1241",
           "translatedAt": "2026-12-26T01:58:17.676538+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "afb22345",
+          "translationLastModified": "2026-12-26T10:44:18+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 85010,
@@ -181402,19 +181402,19 @@
         "hi": {
           "path": "hi/People/tai-tzu-ying.md",
           "translatedFrom": "People/戴資穎.md",
-          "sourceCommitSha": "4cc4218b72",
-          "sourceContentHash": "sha256:1a1c26aae26ed9f8",
-          "sourceBodyHash": "sha256:72bb27cc8697bfee",
-          "translatedAt": "2026-12-04T21:07:44.338824+00:00",
+          "sourceCommitSha": "246b788b9c",
+          "sourceContentHash": "sha256:09508783c6cb88c7",
+          "sourceBodyHash": "sha256:d6c334a05958a296",
+          "translatedAt": "2026-12-25T09:05:30+08:00",
           "translationLastCommit": "b1765b74",
           "translationLastModified": "2026-12-05T05:08:15+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 35192,
+          "footnoteDefs": 3,
+          "bytes": 40616,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (3→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/tai-tzu-ying.md",
@@ -268994,19 +268994,19 @@
         "ko": {
           "path": "ko/Culture/traditional-festivals-and-celebrations.md",
           "translatedFrom": "Culture/傳統節慶與慶典.md",
-          "sourceCommitSha": "4cf8dde9ce",
-          "sourceContentHash": "sha256:d6e386f1d76f2803",
-          "sourceBodyHash": "sha256:247e2c886da4dda2",
-          "translatedAt": "2026-12-19T11:53:09+08:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:19c05588d79606a5",
+          "sourceBodyHash": "sha256:ae84cddab35581e9",
+          "translatedAt": "2026-12-25T09:04:09+08:00",
           "translationLastCommit": "47ba05ee",
           "translationLastModified": "2026-12-19T14:56:04+08:00",
           "inferred": false,
-          "footnoteDefs": 4,
-          "bytes": 17089,
+          "footnoteDefs": 5,
+          "bytes": 18005,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (5→4)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/traditional-festivals-and-celebrations.md",
