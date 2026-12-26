@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T05:53:20+08:00",
-    "zhCommitHead": "9089403b4c",
+    "lastUpdated": "2026-12-27T06:05:25+08:00",
+    "zhCommitHead": "51fa4d8f81",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1004,
+        "fresh": 1005,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ar": {
@@ -182378,7 +182378,21 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/yang-ying-feng.md",
+          "translatedFrom": "People/楊英風.md",
+          "sourceCommitSha": "a5ca1816e5",
+          "sourceContentHash": "sha256:5171db7e191fc877",
+          "sourceBodyHash": "sha256:983ffd7110d57dab",
+          "translatedAt": "2026-12-26T21:53:43.746916+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 76,
+          "bytes": 114083,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -257949,8 +257963,8 @@
           "sourceContentHash": "sha256:44dcb9f854c01f4d",
           "sourceBodyHash": "sha256:5a9f29eb32207a50",
           "translatedAt": "2026-12-26T20:11:07.568495+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "51fa4d8f",
+          "translationLastModified": "2026-12-27T05:53:20+08:00",
           "inferred": false,
           "footnoteDefs": 60,
           "bytes": 59913,
