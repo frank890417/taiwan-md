@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T20:35:08+08:00",
-    "zhCommitHead": "d2989e8583",
+    "lastUpdated": "2026-12-26T20:55:21+08:00",
+    "zhCommitHead": "69ee4c112a",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -29,8 +29,8 @@
       "ja": {
         "total_zh": 1526,
         "fresh": 1021,
-        "stale": 260,
-        "metadata_stale": 35,
+        "stale": 259,
+        "metadata_stale": 36,
         "missing": 210,
         "orphan": 0
       },
@@ -14862,8 +14862,8 @@
           "sourceContentHash": "sha256:46348e12d803877a",
           "sourceBodyHash": "sha256:ec2f817482238c1f",
           "translatedAt": "2026-12-26T11:50:00.045731+00:00",
-          "translationLastCommit": "5373afe5",
-          "translationLastModified": "2026-12-16T16:42:50+08:00",
+          "translationLastCommit": "69ee4c11",
+          "translationLastModified": "2026-12-26T20:35:09+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 92608,
@@ -57504,8 +57504,8 @@
           "sourceContentHash": "sha256:8b6467f84187fc1e",
           "sourceBodyHash": "sha256:4fb0418e27f2b0b0",
           "translatedAt": "2026-12-26T10:54:19.120781+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "69ee4c11",
+          "translationLastModified": "2026-12-26T20:35:09+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 94873,
@@ -176043,19 +176043,21 @@
         "ja": {
           "path": "ja/People/vh-band.md",
           "translatedFrom": "People/VH.md",
-          "sourceCommitSha": "fd2854dbad",
-          "sourceContentHash": "sha256:12627c86b39f3cf2",
-          "sourceBodyHash": "sha256:cac852a1ab84bcac",
-          "translatedAt": "2026-11-27T12:14:43+08:00",
+          "sourceCommitSha": "7be7303f03",
+          "sourceContentHash": "sha256:4257864beeeaffbc",
+          "sourceBodyHash": "sha256:238409c37fb89344",
+          "translatedAt": "2026-12-26T12:46:22.824846+00:00",
           "translationLastCommit": "8d203a38",
           "translationLastModified": "2026-11-27T13:12:10+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 14123,
+          "footnoteDefs": 42,
+          "bytes": 48754,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→7)"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "ko": {
           "path": "ko/People/vh-band.md",
