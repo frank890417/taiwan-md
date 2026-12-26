@@ -30,7 +30,7 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣辦桌文化.md'
-sourceCommitSha: '8996e4eaa'
+sourceCommitSha: 'be13f0452'
 sourceContentHash: 'sha256:050249e143e4dbb3'
 sourceBodyHash: 'sha256:22ecadf2b6d21f0e'
 translatedAt: '2026-12-25T06:04:12.524954+00:00'

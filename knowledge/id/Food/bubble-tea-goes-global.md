@@ -3,7 +3,15 @@ title: 'Bubble tea mendunia: merek, bola tapioka, dan cara membuka toko yang dij
 description: 'Februari 2017: 160 gerai Sharetea di Malaysia berganti nama. Tokonya tetap ada, bola tapiokanya juga, tetapi para franchisee tidak lagi menjual teh untuk kantor pusat di Taiwan. Bubble tea tidak dipatenkan; yang diekspor adalah lisensi, bahan baku, dan seluruh metode membuka toko. Artikel ini menelusuri bagaimana Sharetea membuka 1.400 gerai di 63 negara dan wilayah, apa yang didapat pabrik bola tapioka dan petani teh Mingjian, serta bagaimana Gong cha lahir di Kaohsiung, melewati modal Jepang dan Amerika, dan pada 2026 disepakati dijual kepada Bain Capital.'
 date: 2026-12-18
 category: 'Food'
-tags: ['bubble tea', 'minuman kocok', 'Sharetea', 'Gong cha', 'waralaba', 'rantai pasok']
+tags:
+  [
+    'bubble tea',
+    'minuman kocok',
+    'Sharetea',
+    'Gong cha',
+    'waralaba',
+    'rantai pasok',
+  ]
 subcategory: '飲食場景'
 author: '林思翰'
 featured: false
@@ -33,16 +41,17 @@ Ekspansi ke luar negeri bahkan lebih dulu daripada perkara ini. Xieja Ting (歇�
 
 ## Empat merek, empat cara jalan
 
-| Merek | Skala di luar negeri | Pengelola |
-| ----- | -------------------- | --------- |
-| Sharetea (日出茶太) | 63 negara dan wilayah, 1.400 gerai (Januari 2025)[^3] | Perusahaan terdaftar di bursa, 六角國際 |
-| CoCo都可 | Lebih dari 5.000 gerai di seluruh dunia, pelanggan non-Tionghoa lebih dari separuh[^6] | Keluarga pendiri Hung Chao-shui (洪肇水) |
-| 歇腳亭 | Lebih dari 500 gerai di seluruh dunia, sekitar 160 di Amerika Serikat[^6] | Perusahaan OTC (上櫃) Lian Fa International (聯發國際) |
-| KOI Thé | 17 negara, lebih dari 700 gerai[^6] | Ma Ya-fen (馬雅芬), adik perempuan pendiri 五十嵐, Ma Shao-wei (馬紹維) |
+| Merek               | Skala di luar negeri                                                                   | Pengelola                                                               |
+| ------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Sharetea (日出茶太) | 63 negara dan wilayah, 1.400 gerai (Januari 2025)[^3]                                  | Perusahaan terdaftar di bursa, 六角國際                                 |
+| CoCo都可            | Lebih dari 5.000 gerai di seluruh dunia, pelanggan non-Tionghoa lebih dari separuh[^6] | Keluarga pendiri Hung Chao-shui (洪肇水)                                |
+| 歇腳亭              | Lebih dari 500 gerai di seluruh dunia, sekitar 160 di Amerika Serikat[^6]              | Perusahaan OTC (上櫃) Lian Fa International (聯發國際)                  |
+| KOI Thé             | 17 negara, lebih dari 700 gerai[^6]                                                    | Ma Ya-fen (馬雅芬), adik perempuan pendiri 五十嵐, Ma Shao-wei (馬紹維) |
 
 Tiga baris terakhir berasal dari satu kolom industri tahun 2026; tanggal statistik tiap merek belum tentu sama.
 
 Perkiraan pasar global juga berbeda-beda. Fortune Business Insights memperkirakan nilainya 2,83 miliar dolar AS pada 2025, naik menjadi 4,78 miliar pada 2032, dengan pertumbuhan 7,81% per tahun.[^7] Research Nester menyebut 2,48 miliar dolar AS untuk 2025; menurut mereka tiga besar berturut-turut adalah Gong cha, Sharetea, dan CoCo, dengan pangsa pasar Gong cha 6,9%.[^8]
+
 ## Bola tapioka, daun teh, dan satu toko utuh
 
 Public Television (公視) pada 2019 pernah menelusuri rantai pasok ini. Sekitar 70% komposisi bola tapioka berupa singkong, yang banyak tumbuh di daerah tropis seperti Vietnam dan Indonesia. Pada paruh pertama 2019, Taiwan mengekspor 26.823 ton bola tapioka, hampir 90% lebih banyak dibanding periode yang sama tahun sebelumnya; nilainya 49,5 juta dolar AS, lebih dari dua kali lipat. Beberapa produsen Taiwan juga langsung mendirikan pabrik di Vietnam dan Thailand, serta memperoleh sertifikasi halal untuk menjual kepada warga Melayu dan Muslim Indonesia.[^5]

@@ -40,7 +40,7 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/鱔魚意麵.md'
-sourceCommitSha: '8996e4eaa'
+sourceCommitSha: 'be13f0452'
 sourceContentHash: 'sha256:dd1dd6c92c65eddb'
 sourceBodyHash: 'sha256:33bbf00febca421e'
 translatedAt: '2026-12-25T06:04:12.477293+00:00'

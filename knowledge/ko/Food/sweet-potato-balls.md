@@ -37,7 +37,7 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/地瓜球.md'
-sourceCommitSha: '8996e4eaa'
+sourceCommitSha: 'be13f0452'
 sourceContentHash: 'sha256:605ba99da79b7435'
 sourceBodyHash: 'sha256:2a3df7318f5c52b6'
 translatedAt: '2026-12-25T05:22:13.653885+00:00'

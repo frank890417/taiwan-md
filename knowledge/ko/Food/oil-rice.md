@@ -13,7 +13,7 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/油飯.md'
-sourceCommitSha: '8996e4eaa'
+sourceCommitSha: '22286539e'
 sourceContentHash: 'sha256:9645370116faf0ce'
 sourceBodyHash: 'sha256:e335b1f6c8cbb675'
 translatedAt: '2026-12-25T05:20:38.155738+00:00'

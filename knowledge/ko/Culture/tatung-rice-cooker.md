@@ -21,7 +21,7 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/電鍋.md'
-sourceCommitSha: '8996e4eaa'
+sourceCommitSha: '998b8bdb1'
 sourceContentHash: 'sha256:38bd6da6b374726e'
 sourceBodyHash: 'sha256:0397f50429259390'
 translatedAt: '2026-12-25T05:58:03.359553+00:00'
