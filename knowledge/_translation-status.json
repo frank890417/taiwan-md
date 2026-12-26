@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T03:37:01+08:00",
-    "zhCommitHead": "5cd9189a17",
+    "lastUpdated": "2026-12-27T03:47:43+08:00",
+    "zhCommitHead": "44cb0b4822",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1003,
+        "fresh": 1004,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "ar": {
@@ -203107,8 +203107,8 @@
           "sourceContentHash": "sha256:36d0b32d3c8c8f78",
           "sourceBodyHash": "sha256:073f735a25f84813",
           "translatedAt": "2026-12-26T21:54:01+08:00",
-          "translationLastCommit": "c6646d31",
-          "translationLastModified": "2026-10-15T13:24:14+08:00",
+          "translationLastCommit": "44cb0b48",
+          "translationLastModified": "2026-12-27T03:37:01+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 15898,
@@ -257769,8 +257769,8 @@
           "sourceContentHash": "sha256:44dcb9f854c01f4d",
           "sourceBodyHash": "sha256:5a9f29eb32207a50",
           "translatedAt": "2026-12-26T19:27:05.420104+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "44cb0b48",
+          "translationLastModified": "2026-12-27T03:37:01+08:00",
           "inferred": false,
           "footnoteDefs": 60,
           "bytes": 58066,
@@ -257780,7 +257780,21 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Geography/green-island.md",
+          "translatedFrom": "Geography/綠島.md",
+          "sourceCommitSha": "ff3feb3c55",
+          "sourceContentHash": "sha256:44dcb9f854c01f4d",
+          "sourceBodyHash": "sha256:5a9f29eb32207a50",
+          "translatedAt": "2026-12-26T19:37:27.020440+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 60,
+          "bytes": 118324,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -286599,8 +286613,8 @@
           "sourceContentHash": "sha256:62bb72240cc66dfd",
           "sourceBodyHash": "sha256:2a9a8b76ac78e424",
           "translatedAt": "2026-12-26T21:54:01+08:00",
-          "translationLastCommit": "43f4d2da",
-          "translationLastModified": "2026-12-19T16:10:51+08:00",
+          "translationLastCommit": "44cb0b48",
+          "translationLastModified": "2026-12-27T03:37:01+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 31778,

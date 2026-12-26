@@ -2,62 +2,68 @@
 title: "Taiwan's Cram School Culture: The Rise and Fall of One Street, and an Entire Society's Anxiety Bill"
 description: "In 1981, over 100,000 college retake students and 48 cram schools crowded into Nanyangstreet in Taipei. Forty years later only three remained, with fewer than 2,500 students, and the ground-floor storefronts had all become bubble tea shops. But cram schools didn't disappear — they moved into neighborhood alleys across the island, growing from 18,000 locations to more than there are convenience stores. Education reform promised to loosen things up; instead, the number of cram schools tripled."
 date: 2026-04-23
-tags:
-  - 'cram schools'
-  - 'education'
-  - 'college entrance'
-  - 'Nanyang Street'
-  - 'education reform'
-  - 'class'
-  - 'star tutors'
-  - 'East Asian education'
 category: 'Society'
+tags:
+  [
+    'cram schools',
+    'education',
+    'college entrance',
+    'Nanyang Street',
+    'education reform',
+    'class',
+    'star tutors',
+    'East Asian education',
+  ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 10
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-05-01T12:21:52+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T18:10:50.262727+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-second overview:** Taiwan has over 18,000 cram schools — more than the total number of convenience stores nationwide. Thirty years of education reform later, the number of cram schools has tripled. The spectacle of 100,000 retake students crowding onto Taipei's Nanyang Street in 1981 is over, but the demand for cram schooling has not disappeared — it has dispersed from a "retake pilgrimage site" into neighborhood alleys across the island, filtering down from high school students to fifth graders. From elementary school through university graduation, the average Taiwanese family spends approximately NT$1.7 million on cram school tuition for one child. The bill behind that number has long since exceeded education itself, exposing a society whose imagination of "fairness" has been locked into exam scores.
 
 ---
 
-## How Much Youth Can One Street Hold?
+## One Street Could Hold a Hundred Thousand Youth
 
-In 1981, on Nanyang Street beside Taipei Station — a road less than 500 meters long — 48 college retake cram schools were squeezed in side by side. Chang Hao-ran, secretary general of the Taipei Cram School Educators Association, recalled: "Back then they were one after another — students could comparison shop."[^1]
+In 1981, Nanyang Street—a stretch of road less than 500 meters long next to [Taipei Main Station](/en/history/taipei-main-station/)—was crowded with 48 cram schools dedicated to students retaking university entrance exams. Chang Hao-jan, the Secretary-General of the Taipei Cram School Association, recalled: "Back then, they were lined up one after another; students could easily compare them."[^1]
 
-Student numbers exceeded 100,000. Against a backdrop of fewer than 20 million people in Taiwan at the time, this meant that one in every 200 Taiwanese people was retaking college entrance exams on Nanyang Street. They took trains from all over the island to Taipei Station, turned right after exiting, and headed straight for Nanyang Street — to find a cram school, rent a room, and buy reference books. The whole street was dense with lunch box shops, book rental stores, and photocopying services, all oriented toward a single goal: get into a good university next year.
+The number of students exceeded 100,000. Against the backdrop of Taiwan's total population being under 20 million at the time, this meant that one in every two hundred Taiwanese people was retaking exams on Nanyang Street. They traveled by train from all over Taiwan to Taipei Main Station, turned right upon exiting, and headed straight for Nanyang Street to find cram schools, rent small rooms (_ya-fang_), and buy reference books. The entire street was filled with lunch box shops, second-hand bookstores, and photocopy shops, all commercial activities revolving around a single goal: getting into a good university next year.
 
-Why Nanyang Street? From the 1960s, the top retake instructors were all in Taipei, and students from central and southern Taiwan had to come north. Nanyang Street was close to Taipei Station, with cheaper rents than Da'an District — cram schools could rent entire apartment buildings and convert them into classrooms. A hundred students could be packed into one room, with a star teacher standing at the podium with a microphone, chalk dust drifting to the back row. No air conditioning in the summer, all the windows open, the sound of the class next door bleeding through.
+Why Nanyang Street? In the 1960s, the famous teachers for retakers were all located in Taipei, so students from central and southern Taiwan had to travel north. Nanyang Street was adjacent to Taipei Main Station, and rents were cheaper than in the Da'an District, allowing cram schools to rent entire apartment buildings and convert them into classrooms. A single classroom would be packed with hundreds of people, with famous teachers standing on podiums holding microphones while chalk dust flew all the way to the back row. In the summer without air conditioning, windows were thrown wide open, and the voices from neighboring classes would blend together.
 
-This had passed beyond any definition of a learning environment. It was a battlefield. But under the joint entrance exam system, that battlefield at least had one rule that everyone acknowledged: scores decided everything.
+This had already moved beyond the definition of a learning environment; it was a battlefield. But under the joint entrance examination system, this battlefield had at least one rule that everyone agreed upon: scores decided everything.
 
----
+## The Joint Entrance Examination Disappeared, but Cram Schools Thrived
 
-## The Joint Exam Disappeared — and Cram Schools Thrived
+In 2002, the College Joint Entrance Examination officially became a thing of the past, replaced by diverse admissions schemes. The original intention of education reform was to break the "one test decides your life" paradigm and alleviate student pressure.
 
-In 2002, the national university joint entrance examination was officially retired, replaced by a multiple-pathway admissions system. The original intention of education reform was to break the pattern of "one test determines your fate" and relieve student pressure.
+![A yellow Digital Academy sign on the second floor of a building in Keelung, with advertisements for high school and TOEFL courses on the windows](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_Digital Academy's Keelung branch on Yiyi Road, Keelung, with signs for graduate school, civil service exams, and state-owned enterprise exams, and advertisements for high school digital teaching materials on the windows, photographed on May 18, 2024. Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-The result was this: before 2002, there were roughly 6,000 cram schools in Taiwan. By 2017, that number had ballooned to 18,492 — three times as many.[^2] Among them, 11,045 were academic subject cram schools, up 2.7 times from 2003. The entire private tutoring industry generates annual revenue of approximately NT$150 billion.[^3]
+The result was this: before 2002, there were approximately 6,000 cram schools across Taiwan. By 2017, this number had ballooned to 18,492, a threefold increase[^2]. Among them, there were 11,045 academic and vocational cram schools, a 2.7-fold increase compared to 2003. The annual output value of the entire education industry is approximately NT$150 billion[^3].
 
-What does 18,000 mean? There are roughly 12,000 convenience stores in Taiwan. Cram schools outnumber convenience stores by 50 percent.
+What does 18,000 establishments represent? There are roughly 12,000 convenience stores in all of Taiwan. Cram schools outnumber convenience stores by 50%.
 
-The 7th Republic of China Education Yearbook, in its "Supplementary Education" chapter, records the institutional evolution of cram and continuing education, presenting the official face of this enormous industry existing outside the formal educational system.[^12] Why did education reform end up spawning more cram schools? Because the rules got more complicated.
+The seventh edition of the 《Republic of China Education Yearbook》 records the institutional evolution of cramming and continuing education in its "Supplementary Education" section, presenting the official face of this massive industry existing outside the formal education system[^12]. Why did education reform instead give rise to more cram schools? Because the rules became more complex.
 
-In the joint exam era, there was only one game rule: score high. Parents knew what to tutor, for how long, and how high the bar needed to be. After multiple-pathway admissions, there is the General Scholastic Ability Test (GSAT), the Advanced Subjects Test (AST), the star recommendation scheme, individual application tracks, and learning portfolio documentation — each pathway has different scoring methods and preparation strategies. Parental anxiety changed shape: from "afraid of scoring poorly" to "afraid of not understanding the rules."
+In the era of the joint entrance examination, there was only one set of rules: score high. Parents knew what needed tutoring, for how long, and to what level was sufficient. After the implementation of diverse admissions, with the General Scholastic Ability Test (GSAT), the Advanced Subjects Test (AST), the Stars Program, individual applications, and student portfolios, every channel has different scoring methods and different preparation strategies. Parental anxiety has simply changed shape: from "fear of performing poorly" to "fear of not understanding the rules."
 
-When you don't understand the rules, you pay someone to understand them for you. That is the commercial logic of cram schools.
-
----
+When people cannot understand the rules, they spend money to have someone else understand them for them—that is the business logic behind the existence of cram schools.
 
 ## The Class Map Inside Cram Schools
 
@@ -75,19 +81,17 @@ Academia Sinica research also uncovered a counterintuitive finding: students wit
 
 ---
 
-## The Economics of Star Tutors: The Chalk-Wielding Earner of $1 Million USD
+## The Economics of Star Teachers: Chalk-Wielding Millionaires
 
-Taiwan's cram school industry once gave rise to a unique professional species: the star tutor.
+Taiwan's supplementary education industry once gave rise to a unique professional species: the "star teacher" (_mingshi_).
 
-In 1996, Taiwan Panorama journalist Chen Shu-mei wrote "When the Glamour Fades — Biographies of Famous Cram School Teachers," documenting the absurdity and the cost of this group. A math star teacher only two years into the profession was earning nearly NT$3 million annually; another English star teacher was earning $1 million USD.[^7] They wore designer brands, lived in upscale homes, and earned on par with doctors and lawyers.
+In 1996, Chen Shu-mei, a reporter for _Taiwan Guanghua Magazine_, wrote an article titled "When the Glamour Fades — Biographies of Famous Cram School Teachers," documenting the absurdity and the cost associated with this group. One math star teacher, only two years into their career, had an annual income of nearly NT$3 million; another English star teacher earned US$1 million a year. They wore designer brands, lived in luxury mansions, and earned incomes on par with doctors and lawyers.[^7]
 
-Social status, though, was another matter. A veteran figure in the tutoring industry once quipped: "Social status is probably just above prostitutes. The two share the same characteristic: people only think of you when they need you." One tutor tried to buy an office in a commercial building, only to be rejected by the building management committee.[^7]
+Social status, however, was another matter. A veteran educator joked self-deprecatingly: "Our social status is likely only higher than that of prostitutes; both share the same characteristic: people only think of us when they need us." One star teacher attempted to purchase office space in a commercial building but was rejected by the building's management committee.[^7]
 
-The costs were real too. Star tutors taught forty hours a week, ramping up to six to eight hours daily through school holidays. One young math teacher developed multiple inflammatory conditions from standing too long, and refused hospitalization to keep teaching. One math star who had been teaching since the 1970s, commanding the tutoring world for over twenty years, converted to Buddhism in middle age, donated his income, and eventually died of a hemorrhage on the podium, aged 60.[^7]
+The costs were also real. Star teachers often taught forty hours a week, with their winter and summer breaks packed with six to eight hours of classes every single day. One young math teacher developed multiple types of inflammation from standing for too long, yet refused hospitalization to rush to class. Another math star teacher, who had been teaching since the 1970s and dominated the industry for over twenty years, turned to Buddhism in middle age, adopted a vegetarian diet, and donated much of their income, only to eventually collapse and die from coughing up blood while lecturing at the age of sixty.[^7]
 
-In the 2010s, star tutors moved from the podium onto TV screens. Lu Jie became an internet celebrity after a clip of him teaching about the Tiananmen Square Massacre went viral on YouTube, and he later transformed into a history knowledge content creator.[^8] Kao Kuo-hua's extramarital affair with Chen Zi-xuan was widely covered by media; netizens dubbed it "cram school life" (補教人生).[^9] The gossip of star tutors replaced their teaching as the content the public found more interesting.
-
----
+In the 2010s, star teachers moved from the lecture podium to the television screen. [Lu Jie](/en/people/lu-chieh-history-teacher/) became an internet celebrity after a clip of him discussing the June Fourth Tiananmen Square protests was uploaded to YouTube; he later transitioned into a creator of historical knowledge content.[^8] The extramarital affair between Kao Kuo-hua and Chen Zi-xuan received extensive media coverage, with netizens jokingly referring to it as "the cram school life" (_bujiao ren sheng_).[^9] Gossip surrounding star teachers began to replace their teaching as the content that captured the public's interest.
 
 ## A Regional Structure: East Asian Shared Burden
 
@@ -103,19 +107,20 @@ Education reform claimed to relieve pressure, but never answered one question: i
 
 ---
 
-## Nanyang Street's Last Lesson
+## The Final Lesson of Nanyang Street
 
-In 2023, Nanyang Street had only three college retake classes left, with approximately 2,500 students.[^1] Most ground-floor storefronts had become bubble tea shops and food stalls; the second floors were hair salons.
+In 2023, only three university retake classes remained on Nanyang Street, with approximately 2,500 students[^1]. Most ground-floor storefronts have been converted into bubble tea shops and snack stalls, while the second floors house hair salons.
 
-The disappearance of retake students has a direct cause: university acceptance rates are near 100 percent, and combined with accessible transfers between departments and institutions, there is no need to stake your youth on a retake year. Changes in building codes also made the old Japanese colonial-era buildings on Nanyang Street difficult to re-license as cram schools, and some tutoring operators shifted to nearby streets.[^1]
+![Street view of Nanyang Street in Taipei City; scooters are parked on the left, and a building with vertical signage hangs on the right](/article-images/society/nanyang-street-north-view-2016.webp)
+_Looking north toward Nanyang Street from the Xiangyang Road intersection, photographed on July 22, 2016. Photo: [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-But cram schools didn't disappear. They scattered from the concentrated battlefield of Nanyang Street into neighborhood alleys across all of Taiwan. From 48 to 18,000. From the battleground of high-school retake students to the daily routine of fifth graders.
+The reason for the disappearance of retakers is straightforward: university admission rates are approaching 100%, and with smooth channels for changing majors or transferring schools, there is no longer a need to gamble one's youth on retaking entrance exams. Furthermore, changes in building regulations have made it difficult to register the old houses from the Japanese colonial era on Nanyang Street as cram schools, leading some educators to relocate to nearby neighborhoods[^1].
 
-The Nanyang Street story, on the surface, is the rise and fall of one street. Underneath it is three decades of a society's anxiety bill for education — only the way the bill is paid has changed from "squeezed onto one street" to "distributed across every family's monthly expenses."
+But cram schools have not disappeared. They have shifted from the centralized battlefield of Nanyang Street to the alleys of every community across Taiwan. They have grown from 48 establishments to 18,000. What was once a battlefield for high school retakers has become a daily routine for fifth-grade elementary students.
 
-Cross-national surveys show that Taiwanese parents' total education spending from elementary school through university is considerable, with tutoring fees accounting for a significant share.[^2] Whether the money buys children's futures or parents' peace of mind — no one has been able to give a definitive answer in thirty years.
+On the surface, the story of Nanyang Street is about the rise and fall of a single street. Beneath it lies a thirty-year bill for society's educational anxiety; only the method of payment has changed from "crowding onto one street" to "being dispersed within the monthly expenditures of every household."
 
----
+International surveys show that the average total educational expenditure for Taiwanese parents—from elementary school through university—is substantial, with cram school fees accounting for a significant proportion[^2]. Whether this money buys a child's future or merely a parent's peace of mind is an answer no one has been able to provide definitively over the last thirty years.
 
 ## References
 
