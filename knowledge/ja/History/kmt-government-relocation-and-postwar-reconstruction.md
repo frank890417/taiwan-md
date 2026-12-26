@@ -178,4 +178,4 @@ translatedAt: '2026-12-17T03:15:10.910249+00:00'
 
 ---
 
-**関連記事**：[戒厳時期](/ja/history/martial-law-era/)、白色恐怖（白色恐怖）、[二二八事件](/ja/history/228-incident/)、[台湾経済奇跡](/ja/history/economic-miracle/)
+**関連記事**：[戒厳時期](/ja/history/martial-law-era/)、白色恐怖（白色恐怖）、[二二八事件](/ja/history/228-incident/)、[台湾経済奇跡](/ja/economy/economic-miracle/)
