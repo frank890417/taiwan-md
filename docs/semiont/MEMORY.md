@@ -334,3 +334,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-27 | 060624-twmd-data-refresh-am | 儀表板零過期、文章 1,524；營運狀態板補認漏寫前綴的班，探測器不再被標成異常；文章分享圖第八天缺同樣五個套件 | 往下傳「缺紀錄」之前先看一眼資料夾 | [→](memory/2026-12-27-060624-twmd-data-refresh-am.md) |
 | 2026-12-27 | 062000-twmd-embeddings-nightly | 13 語 bge-m3 重建全綠：17,205 向量、fail 0、verify PASS，commit `2714225d56` 已推上 origin；memory 本身待 commit | memory 寫在推送之前，推送失敗時紀錄還在 | [→](memory/2026-12-27-062000-twmd-embeddings-nightly.md) |
 | 2026-12-27 | 064217-twmd-spore-harvest-am | 六支孢子補數字，零則新留言，數字都停在高原；Chrome 擴充連得上，Threads 第二班仍未登入，提及仍看不到 | 沒有留言的日子，要判斷的只剩那個零算不算數 | [→](memory/2026-12-27-064217-twmd-spore-harvest-am.md) |
+| 2026-12-27 | 070420-twmd-feedback-triage | 取回 1 筆回報開成 #2823（/contribute/ 深色模式對比）；archive 對賬 216/216、留言對賬 215/216；甦醒檔讀完、測驗 3/3 | 讀完全文才放行，付得起的讀取才算通過 | [→](memory/2026-12-27-070420-twmd-feedback-triage.md) |
