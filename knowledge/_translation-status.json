@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T07:40:28+08:00",
-    "zhCommitHead": "69acc744b7",
+    "lastUpdated": "2026-12-27T07:52:22+08:00",
+    "zhCommitHead": "e017db420b",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1031,
+        "fresh": 1032,
         "stale": 261,
         "metadata_stale": 25,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "id": {
@@ -182398,8 +182398,8 @@
           "sourceContentHash": "sha256:5171db7e191fc877",
           "sourceBodyHash": "sha256:983ffd7110d57dab",
           "translatedAt": "2026-12-26T21:53:43.746916+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e017db42",
+          "translationLastModified": "2026-12-27T07:40:29+08:00",
           "inferred": false,
           "footnoteDefs": 76,
           "bytes": 114083,
@@ -256729,7 +256729,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/alishan.md",
+          "translatedFrom": "Geography/阿里山.md",
+          "sourceCommitSha": "cf8b469eba",
+          "sourceContentHash": "sha256:2797f0cbaef5081c",
+          "sourceBodyHash": "sha256:18b25a397fa5da63",
+          "translatedAt": "2026-12-26T23:40:52.444512+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 65785,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
