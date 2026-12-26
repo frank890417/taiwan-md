@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T04:44:04+08:00",
-    "zhCommitHead": "4e97b79556",
+    "lastUpdated": "2026-12-27T05:06:40+08:00",
+    "zhCommitHead": "9494ab259f",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,18 +36,18 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1029,
+        "fresh": 1030,
         "stale": 258,
         "metadata_stale": 31,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "es": {
         "total_zh": 1526,
-        "fresh": 1014,
+        "fresh": 1015,
         "stale": 274,
         "metadata_stale": 28,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "fr": {
@@ -182276,10 +182276,38 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/yang-ying-feng.md",
+          "translatedFrom": "People/楊英風.md",
+          "sourceCommitSha": "a5ca1816e5",
+          "sourceContentHash": "sha256:5171db7e191fc877",
+          "sourceBodyHash": "sha256:983ffd7110d57dab",
+          "translatedAt": "2026-12-26T20:44:27.522783+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 76,
+          "bytes": 53545,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/yang-ying-feng.md",
+          "translatedFrom": "People/楊英風.md",
+          "sourceCommitSha": "a5ca1816e5",
+          "sourceContentHash": "sha256:5171db7e191fc877",
+          "sourceBodyHash": "sha256:983ffd7110d57dab",
+          "translatedAt": "2026-12-26T20:55:15.725752+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 76,
+          "bytes": 57907,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -257760,8 +257788,8 @@
           "sourceContentHash": "sha256:44dcb9f854c01f4d",
           "sourceBodyHash": "sha256:5a9f29eb32207a50",
           "translatedAt": "2026-12-26T18:52:39.001142+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9494ab25",
+          "translationLastModified": "2026-12-27T04:44:04+08:00",
           "inferred": false,
           "footnoteDefs": 60,
           "bytes": 62039,
