@@ -20,10 +20,11 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/朱經武.md'
-sourceCommitSha: 'a9322956ed'
-sourceContentHash: 'sha256:79c87fb84a11dd9d'
-sourceBodyHash: 'sha256:619ef92c56c46024'
-translatedAt: '2026-11-27T02:28:44.602012+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:c739e36115b73548'
+sourceBodyHash: 'sha256:ebfd2d12ca29f901'
+translatedAt: '2026-12-26T05:05:52.714917+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Paul Chu (朱經武): 1987, ruptura da barreira do nitrogênio líquido, co-descobridor da supercondutividade de alta temperatura Tc=93K
@@ -64,29 +65,31 @@ O Tc subiu de 93K (1987) para 151K (2026); esses 39 anos de progresso mostram qu
 
 Quando o resultado foi publicado, Chu tinha 85 anos e ainda chefiava seu laboratório na Universidade de Houston.
 
-## Identidade acadêmica e honrarias
+## Identidade Acadêmica e Honrarias
 
-Chu é membro da Academia Nacional de Ciências dos EUA, da Academia Americana de Artes e Ciências, e foi eleito acadêmico da Academia Sinica em 1994. [^1] Publicou mais de 700 artigos acadêmicos e é há muito considerado candidato ao Prêmio Nobel de Física.
+Chu Jing-wu é membro da Academia Nacional de Ciências dos Estados Unidos e da Academia Americana de Artes e Ciências, tendo sido eleito acadêmico da Academia Sinica em 1994. [^1] Com mais de 700 artigos científicos publicados, ele tem sido considerado por muito tempo um candidato ao Prêmio Nobel de Física.
 
-As 700 publicações abrangem desde a ruptura supercondutora de 1987 até o avanço na PNAS em 2026 — quantidade e extensão temporal raras entre físicos experimentais. Representam não apenas volume, mas a capacidade de um laboratório manter-se na fronteira da mesma questão (como elevar a temperatura crítica) por quase meio século.
+Os 700 artigos abrangem desde a descoberta na supercondutividade em 1987 até os resultados mais recentes na PNAS em 2026; esse volume e amplitude temporal são raros entre físicos experimentais. Isso representa não apenas produtividade, mas a capacidade de um laboratório de manter uma pesquisa de ponta sobre o mesmo problema (como elevar a temperatura crítica) por quase meio século.
 
-Chu é frequentemente citado como nome cotado para o Nobel de Física, mas a condição de candidato pertence ao domínio de especulação externa, não a confirmação oficial. O Nobel de Física de 1987 pela supercondutividade de alta temperatura foi concedido no mesmo ano aos físicos suíços Bednorz e Müller (pelo trabalho pioneiro em supercondutores de óxido de cobre); o avanço do YBCO por Chu é visto como o desenvolvimento-chave subsequente, mas não recebeu reconhecimento equivalente.
+Chu Jing-wu tem sido frequentemente indicado externamente como candidato ao Prêmio Nobel de Física, mas a elegibilidade é especulação externa, não uma confirmação oficial. Em 1987, o Nobel de Física pela supercondutividade de alta temperatura foi concedido aos físicos suíços Bednorz e Müller (pelo trabalho pioneiro na descoberta de supercondutores de óxido de cobre); a descoberta do YBCO por Chu Jing-wu foi vista como um avanço crucial que se seguiu imediatamente, mas não recebeu o mesmo reconhecimento.
 
-O ano de concessão da Medalha Nacional de Ciências dos EUA carece de confirmação adicional. Suas honrarias acadêmicas confirmadas incluem: acadêmico da Academia Sinica (1994), membro da Academia Nacional de Ciências dos EUA, membro da Academia Americana de Artes e Ciências.
+Suas honrarias acadêmicas incluem: Acadêmico da Academia Sinica (1994), membro da Academia Nacional de Ciências dos Estados Unidos e da Academia Americana de Artes e Ciências.
 
-**Dito comum → leitura mais precisa**: Chu é frequentemente chamado de "pai da supercondutividade de alta temperatura", mas o título precisa de precisão: ele é co-descobridor do YBCO Tc=93K (em paralelo com Wu Mao-kun), enquanto Bednorz e Müller são os pioneiros anteriores dos supercondutores de óxido de cobre. "Pai" aqui refere-se a "quem rompeu a barreira prática da temperatura do nitrogênio líquido", não a quem inventou a direção de pesquisa da supercondutividade de alta temperatura em si.
+**Descrição comum $\rightarrow$ Leitura mais precisa**: Chu Jing-wu é frequentemente chamado de "Pai da Supercondutividade de Alta Temperatura", mas esse título exige uma localização precisa: ele é o co-descobridor do $T_c = 93\text{K}$ do YBCO (simultaneamente a Wu Mao-kun), enquanto Bednorz e Müller foram os pioneiros anteriores nos óxidos de cobre. O termo "Pai" neste contexto refere-se a "quem ultrapassou o limiar prático da temperatura do nitrogênio líquido", e não a quem inventou a própria direção de pesquisa em supercondutividade.
 
-> 🎙️ **Nota do curador**: O significado do número de 1987 (93K) na história da física não está em seu valor absoluto, mas em ter cruzado um limiar prático concreto. Tc > 77K = nitrogênio líquido utilizável = custo caindo de "apenas laboratórios de ponta" para "viável industrialmente". Esse único passo mudou todo o imaginário a jusante da pesquisa supercondutora.
+> 🎙️ **Nota do Curador**: O significado daquele número (93K) em janeiro de 1987 na história da física não reside no quão alto era o seu valor absoluto, mas no fato de ter cruzado um limiar de aplicação concreto. $T_c > 77\text{K} = \text{uso de nitrogênio líquido possível} = \text{o custo caiu de "apenas para laboratórios de elite" para "viável industrialmente"}$. Esse salto mudou toda a visão sobre as aplicações futuras da pesquisa em supercondutividade.
 >
-> O mandato de Chu na Universidade de Ciência e Tecnologia de Hong Kong (2001-2009) adicionou, à sua identidade de físico taiwanês-americano, a de construtor do ensino superior na Ásia. A coexistência desses dois papéis em sua trajetória representa um percurso típico dos talentos taiwaneses em engenharia e ciências na mobilidade global dos anos 1970-2000: base formada em Taiwan, pesquisa feita nos EUA, instituições construídas em outras partes da Ásia.
+> O mandato de Chu Jing-wu como reitor da Universidade de Ciência e Tecnologia de Hong Kong (2001–2009) deu a ele, além de sua identidade como físico de origem taiwanesa, o papel de construtor de instituições de ensino superior na Ásia. A coexistência dessas duas identidades representa uma trajetória típica da mobilidade global de talentos técnicos de Taiwan entre as décadas de 1970 e 2000: formação básica em Taiwan, pesquisa nos EUA e construção de sistemas em outras regiões da Ásia.
 >
-> Que em 2026, aos 85 anos, ainda publicasse na PNAS, é por si só uma declaração sobre vitalidade científica: a pesquisa supercondutora não acabou, e ele também não.
+> O fato de ele ainda publicar artigos na PNAS aos 85 anos, em 2026, é por si só uma declaração sobre a vitalidade científica: a pesquisa em supercondutividade não terminou, e ele também não.
 >
-> Da Física da Universidade Nacional Cheng Kung à Universidade da Califórnia em San Diego, da Universidade de Houston à Universidade de Ciência e Tecnologia de Hong Kong e de volta à PNAS, a carreira de Chu abrange quase meio século de pesquisa supercondutora: o Tc subiu de 93K a 151K, e ele esteve sempre ao lado dessa curva ascendente.
->
-> Entre a ruptura de 1987 e o artigo na PNAS de 2026 separam 39 anos. Nesse intervalo, a pesquisa supercondutora viveu vários ciclos de auge e vale; muitos físicos que entraram na área na época já migraram para outros temas; Chu não. Essa dedicação de longo prazo a um único problema é uma de suas características mais singulares entre físicos.
+> Da física na Universidade Nacional Cheng Kung à Universidade da Califórnia, San Diego; da Universidade de Houston à Universidade de Ciência e Tecnologia de Hong Kong; a trajetória de Chu Jing-wu é um modelo padrão da mobilidade global de talentos técnicos taiwaneses, ao mesmo tempo em que se torna uma exceção não padronizada devido àqueles 93K de 1987. Sua história demonstra que caminhos padronizados podem levar a resultados não padronizados, desde que se invista tempo suficiente no problema correto.
 
-**Leitura complementar**: [Paul Chu — Wikipédia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Marcos da supercondutividade de alta temperatura](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
+De Hunan para Taiwan; da Universidade Nacional Cheng Kung à Universidade da Califórnia, San Diego; da Universidade de Houston à Universidade de Ciência e Tecnologia de Hong Kong e, finalmente, à PNAS, a carreira de Chu Jing-wu abrange quase meio século de pesquisa em supercondutividade: com o $T_c$ passando de 93K para 151K, ele esteve sempre ao lado daquela curva ascendente de temperatura.
+
+Entre a descoberta de 1987 e o artigo na PNAS de 2026, passaram-se 39 anos. Nesses 39 anos, os picos e vales da pesquisa em supercondutividade alternaram diversas vezes; muitos físicos que entraram na área naquela época mudaram para outros temas; Chu Jing-wu não. Esse compromisso de longo prazo com um único problema é uma de suas características mais singulares entre os físicos.
+
+**Leitura adicional**: [Chu Jing-wu — Wikipédia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Marcos da Supercondutividade de Alta Temperatura](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
 
 ## Referências
 
