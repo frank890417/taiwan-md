@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T08:30:27+08:00",
-    "zhCommitHead": "08f8cbbc39",
+    "lastUpdated": "2026-12-26T10:10:12+08:00",
+    "zhCommitHead": "44187f9c1a",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1526,
-        "fresh": 1030,
-        "stale": 255,
+        "fresh": 1029,
+        "stale": 256,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
@@ -52,16 +52,16 @@
       },
       "fr": {
         "total_zh": 1526,
-        "fresh": 1017,
-        "stale": 268,
+        "fresh": 1016,
+        "stale": 269,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1022,
-        "stale": 269,
+        "fresh": 1024,
+        "stale": 267,
         "metadata_stale": 25,
         "missing": 210,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1024,
-        "stale": 264,
+        "fresh": 1026,
+        "stale": 262,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1526,
-        "fresh": 1029,
-        "stale": 263,
+        "fresh": 1028,
+        "stale": 264,
         "metadata_stale": 28,
         "missing": 206,
         "orphan": 0
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 976,
-        "stale": 280,
+        "fresh": 980,
+        "stale": 276,
         "metadata_stale": 61,
         "missing": 209,
         "orphan": 0
@@ -14909,19 +14909,19 @@
         "de": {
           "path": "de/Economy/united-microelectronics-corporation.md",
           "translatedFrom": "Economy/台灣企業：聯華電子.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:14c78e1ccf0bf096",
-          "sourceBodyHash": "sha256:f3ad39fefc5166a6",
-          "translatedAt": "2026-12-16T07:07:15.850852+00:00",
+          "sourceCommitSha": "8867563d08",
+          "sourceContentHash": "sha256:46348e12d803877a",
+          "sourceBodyHash": "sha256:ec2f817482238c1f",
+          "translatedAt": "2026-12-26T00:58:01.833239+00:00",
           "translationLastCommit": "6f325553",
           "translationLastModified": "2026-12-16T15:21:13+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 13571,
+          "footnoteDefs": 49,
+          "bytes": 47073,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -16023,21 +16023,19 @@
         "ja": {
           "path": "ja/Economy/top-50-companies-taiwan.md",
           "translatedFrom": "Economy/台灣前50大企業.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:b21ff410091f29bf",
-          "sourceBodyHash": "sha256:eaa4c51c74a2903f",
-          "translatedAt": "2026-11-18T19:25:06.286262+00:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:4def8bcd64aa70f8",
+          "sourceBodyHash": "sha256:99c33f5484aedc06",
+          "translatedAt": "2026-12-26T01:46:34.607795+00:00",
           "translationLastCommit": "d1f05c44",
           "translationLastModified": "2026-11-19T04:10:36+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 41553,
+          "bytes": 41756,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/top-50-companies-taiwan.md",
@@ -16135,21 +16133,19 @@
         "pt": {
           "path": "pt/Economy/top-50-companies-taiwan.md",
           "translatedFrom": "Economy/台灣前50大企業.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:b21ff410091f29bf",
-          "sourceBodyHash": "sha256:eaa4c51c74a2903f",
-          "translatedAt": "2026-11-18T19:59:36.070064+00:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:4def8bcd64aa70f8",
+          "sourceBodyHash": "sha256:99c33f5484aedc06",
+          "translatedAt": "2026-12-26T01:14:04.991277+00:00",
           "translationLastCommit": "7af0da97",
           "translationLastModified": "2026-11-19T04:10:58+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 37611,
+          "bytes": 37673,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/top-50-companies-taiwan.md",
@@ -26539,8 +26535,8 @@
       "zh": {
         "lastCommit": "269105f1",
         "lastModified": "2026-12-25T08:28:10+08:00",
-        "contentHash": "sha256:030cee268c1ea15a",
-        "bodyHash": "sha256:234ae272e17efb53"
+        "contentHash": "sha256:8426b05c13b8df66",
+        "bodyHash": "sha256:8f5ed64769424726"
       },
       "translations": {
         "en": {
@@ -26557,8 +26553,8 @@
           "bytes": 16149,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (42→7)"
         },
         "ja": {
           "path": "ja/Economy/asus-computer.md",
@@ -26574,8 +26570,8 @@
           "bytes": 19692,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (42→7)"
         },
         "ko": {
           "path": "ko/Economy/asus-computer.md",
@@ -26591,8 +26587,8 @@
           "bytes": 17027,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (42→7)"
         },
         "es": {
           "path": "es/Economy/asus-computer.md",
@@ -26609,7 +26605,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "fr": {
           "path": "fr/Economy/asus-computer.md",
@@ -26625,8 +26621,8 @@
           "bytes": 18309,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (42→7)"
         },
         "vi": {
           "path": "vi/Economy/asus-computer.md",
@@ -26643,7 +26639,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "id": {
           "path": "id/Economy/asus-computer.md",
@@ -26660,7 +26656,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "pt": {
           "path": "pt/Economy/asus-computer.md",
@@ -26677,7 +26673,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "hi": {
           "path": "hi/Economy/asus-computer.md",
@@ -26694,7 +26690,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "ar": {
           "path": "ar/Economy/asus-computer.md",
@@ -26711,7 +26707,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         },
         "ru": {
           "path": "ru/Economy/asus-computer.md",
@@ -26727,8 +26723,8 @@
           "bytes": 27463,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (42→7)"
         },
         "de": {
           "path": "de/Economy/asus-computer.md",
@@ -26745,7 +26741,7 @@
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "reason": "footnote-loss (42→5)"
         }
       }
     },
@@ -29548,19 +29544,19 @@
         "ko": {
           "path": "ko/Economy/acer-pc-industry-pioneer.md",
           "translatedFrom": "Economy/台灣企業：宏碁.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f4628301afebb26c",
-          "sourceBodyHash": "sha256:51e7134a2abf4bcf",
-          "translatedAt": "2026-07-16T00:45:14+08:00",
+          "sourceCommitSha": "246b788b9c",
+          "sourceContentHash": "sha256:0e0ed0673822db38",
+          "sourceBodyHash": "sha256:824a062d1223b15f",
+          "translatedAt": "2026-12-26T01:46:57.281328+00:00",
           "translationLastCommit": "adbe17d6",
           "translationLastModified": "2026-12-12T11:33:11+08:00",
           "inferred": false,
-          "footnoteDefs": 56,
-          "bytes": 58335,
+          "footnoteDefs": 58,
+          "bytes": 66598,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (58→56)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/acer-pc-industry-pioneer.md",
@@ -41259,19 +41255,19 @@
         "pt": {
           "path": "pt/Technology/taiwan-audio-industry-development.md",
           "translatedFrom": "Technology/台灣音響產業發展.md",
-          "sourceCommitSha": "301e4e5a4e",
-          "sourceContentHash": "sha256:118ecb4a3e16ef86",
-          "sourceBodyHash": "sha256:f60423948d02378a",
-          "translatedAt": "2026-12-14T09:24:22+08:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:ae4e277295861a7b",
+          "sourceBodyHash": "sha256:89fd144ceb361557",
+          "translatedAt": "2026-12-26T00:49:33.066427+00:00",
           "translationLastCommit": "8a653211",
           "translationLastModified": "2026-12-14T17:01:30+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 7023,
+          "footnoteDefs": 44,
+          "bytes": 44262,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→7)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-audio-industry-development.md",
@@ -93015,21 +93011,19 @@
         "vi": {
           "path": "vi/Society/taiwan-sports-olympics.md",
           "translatedFrom": "Society/台灣體育發展與奧運.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:e7727fb00a4fa3ab",
-          "sourceBodyHash": "sha256:77348d4fbb7640a8",
-          "translatedAt": "2026-10-10T01:44:43.164636+00:00",
+          "sourceCommitSha": "4481622b92",
+          "sourceContentHash": "sha256:ddd3dfb599c9e0af",
+          "sourceBodyHash": "sha256:bb607a59b07a0b78",
+          "translatedAt": "2026-12-26T01:12:17.124164+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 55,
-          "bytes": 45996,
+          "bytes": 49003,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwan-sports-olympics.md",
@@ -106274,8 +106268,8 @@
           "sourceContentHash": "sha256:0126eecee8489354",
           "sourceBodyHash": "sha256:fce9964e4563cc21",
           "translatedAt": "2026-12-25T22:52:50.124064+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "90ff3e78",
+          "translationLastModified": "2026-12-26T08:30:27+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 69493,
@@ -108467,19 +108461,19 @@
         "de": {
           "path": "de/Nature/trail-culture-and-civic-stewardship.md",
           "translatedFrom": "Nature/台灣步道文化與公民守護.md",
-          "sourceCommitSha": "c1e7d4e276",
-          "sourceContentHash": "sha256:d52ac46a55e0087a",
-          "sourceBodyHash": "sha256:7ff26ffe138f6405",
-          "translatedAt": "2026-12-05T23:32:55.361998+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:3ec5f8930edd7a18",
+          "sourceBodyHash": "sha256:8a9ab78ac501e6a5",
+          "translatedAt": "2026-12-26T01:36:28.172722+00:00",
           "translationLastCommit": "ba1906db",
           "translationLastModified": "2026-12-06T07:38:42+08:00",
           "inferred": false,
-          "footnoteDefs": 16,
-          "bytes": 24639,
+          "footnoteDefs": 36,
+          "bytes": 47901,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (36→16)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -126881,19 +126875,19 @@
         "vi": {
           "path": "vi/People/huai-te-indie-singer.md",
           "translatedFrom": "People/壞特.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2f12f91cbf28ef93",
-          "sourceBodyHash": "sha256:f96db07a5b8f044c",
-          "translatedAt": "2026-08-09T11:16:34+08:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:88aebff95a35d26f",
+          "sourceBodyHash": "sha256:aafd2b7e115c1241",
+          "translatedAt": "2026-12-26T01:58:17.676538+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 37,
-          "bytes": 61204,
+          "footnoteDefs": 38,
+          "bytes": 85010,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (38→37)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/huai-te-indie-singer.md",
@@ -170711,19 +170705,19 @@
         "de": {
           "path": "de/People/yu-tiao-musician.md",
           "translatedFrom": "People/魚條.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:bd29d1a24daa64e4",
-          "sourceBodyHash": "sha256:e1d78513cc7ffb2f",
-          "translatedAt": "2026-09-11T07:09:36+08:00",
+          "sourceCommitSha": "447bbbef9a",
+          "sourceContentHash": "sha256:3db99fea118172a5",
+          "sourceBodyHash": "sha256:ebefc3407e33fb28",
+          "translatedAt": "2026-12-26T01:14:31.659175+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 9702,
+          "footnoteDefs": 48,
+          "bytes": 42153,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (48→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -175407,19 +175401,19 @@
         "de": {
           "path": "de/People/cc-wei.md",
           "translatedFrom": "People/魏哲家.md",
-          "sourceCommitSha": "b490ef2cf9",
-          "sourceContentHash": "sha256:3d7fccce1bbb6e47",
-          "sourceBodyHash": "sha256:501cc28a481912c5",
-          "translatedAt": "2026-12-16T09:21:18.020123+00:00",
+          "sourceCommitSha": "1661b8dd86",
+          "sourceContentHash": "sha256:bf8044b337b9df62",
+          "sourceBodyHash": "sha256:7d39d5575561eb86",
+          "translatedAt": "2026-12-26T00:30:58.766051+00:00",
           "translationLastCommit": "e5279b4e",
           "translationLastModified": "2026-12-16T18:52:08+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 9460,
+          "footnoteDefs": 47,
+          "bytes": 46222,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (47→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -276168,8 +276162,8 @@
           "sourceContentHash": "sha256:aa3ebe9eed7f5927",
           "sourceBodyHash": "sha256:229f8e32b35605b0",
           "translatedAt": "2026-12-25T09:05:30+08:00",
-          "translationLastCommit": "0c20fecd",
-          "translationLastModified": "2026-12-16T13:15:24+08:00",
+          "translationLastCommit": "90ff3e78",
+          "translationLastModified": "2026-12-26T08:30:27+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 46890,
