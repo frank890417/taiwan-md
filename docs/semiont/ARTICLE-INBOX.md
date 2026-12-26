@@ -177,6 +177,49 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 2027 春節 NEW — 年菜、圍爐與初一到初五，全庫沒有春節本體條目
+
+- **Type**: `NEW`
+- **Category**: Culture
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-27 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2027-02-10（2027 春節連假 2/4 至 2/10 結束；過了改常青節慶條目）
+- **Notes**:
+  - **缺口確認**：`find knowledge -maxdepth 2 -name '*春節*' -o -name '*過年*' -o -name '*年夜飯*'` → 0 檔；INBOX 只有一條節慶 issue 提案提到春節（無獨立 entry）；DONE-LOG 年菜／過年／春聯／紅包 0 筆
+  - **時效**：2027 春節連假 2/4 至 2/10，除夕 2/5，補班日 2/9、2/10 之說須回人事行政總處原文核對；12 月底起年菜預購與年貨大街開跑
+  - **這題裡的人在哪**：返鄉與留守的人、做年菜的餐廳與飯店主廚、迪化街年貨大街攤商、春節值班的醫護與警消
+  - **必驗事實**：連假日期與補班安排（人事行政總處公告原文）；除夕到初五各地習俗要分閩南、客家與原住民，不一律寫成全台通則
+  - **寫法提醒**：避開「年味」「團圓」這類空話，從一桌年菜與一個返鄉的人寫起
+
+### 2027 揮汗有禮 NEW — 運動部每週 50 元運動幣，1/18 開跑
+
+- **Type**: `NEW`
+- **Category**: Society
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-27 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2027-01-18（開跑日；過了改寫成執行情形）
+- **Notes**:
+  - **缺口確認**：`find knowledge -maxdepth 2 -name '*揮汗*' -o -name '*運動幣*' -o -name '*運動券*'` → 0 檔；`git grep -l "揮汗"` → 3 檔順帶提及（〈Culture Hub〉〈楊勇緯〉〈蔡明亮〉），與政策無關；INBOX、DONE-LOG 0 筆
+  - **搜尋摘要所述（尚待原文核對）**：1/18 起跑、四季各 12 週共 48 週；每週完成 30 分鐘運動、8000 步、5 公里健走跑或 15 公里單車擇一，領 50 元運動幣，全年最高 2,400 元；每季 200 萬份；運動幣與健康幣預計 2027 年中整合
+  - **這題裡的人在哪**：每週靠步數與跑步紀錄領獎的民眾、65 歲以上門檻較低的長者、合作超商與量販通路、運動部承辦人員
+  - **必驗事實**：參加資格（設籍或居留）、各門檻數字、使用期限，一律回運動部公告與 CNA 原文；2026 年舊制 500 元運動幣 12-31 到期
+  - **敏感度**：政策題，只寫制度與數字，不評價成效
+
+### 日本新安保三文書與台日關係 NEW — 需哲宇裁定 framing
+
+- **Type**: `NEW`
+- **Category**: Politics
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-27 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2027-01-31（內閣 12-18 通過後的時效窗；過了改成常青的台日關係史條目）
+- **Notes**:
+  - **需哲宇裁定 framing**：外交與兩岸、在世政治人物，命中自主權邊界；是否寫、寫哪個切角由哲宇定
+  - **缺口確認**：`git grep -l "安保三文書\|國家安全保障戰略" -- 'knowledge/[A-Z]*/*.md'` → 0 檔（另 `git grep -l "安保"` 2 檔順帶提及）；無專條
+  - **搜尋摘要所述（標題層，不當事實）**：日本內閣 12-18 通過新國家安全保障戰略等文件，外交部表示歡迎，文件把台灣稱為重要夥伴
+
 ### 2027 立委補選 EVOLVE — 提名名單與登記結果更新
 
 - **Type**: `EVOLVE`
@@ -375,10 +418,10 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `EVOLVE`
 - **Category**: People
 - **Path**: `knowledge/People/何欣純.md`
-- **Priority**: `P1`
+- **Priority**: `P2`
 - **Status**: `pending`
 - **Requested**: 2026-12-12 by pr-chief（Source PR #2215）
-- **Angle-expires**: 2026-12-25（就職日；OBSERVER-QUEUE #104 的選舉年寫法到就職日為止）
+- **Angle-expires**: evergreen（12-27 探測器處置：就職日已過，改時態仍要做但沒有日期窗，P1 降 P2）
 - **Notes**:
   - 改正文「她將在 12 月 25 日就任」、延伸閱讀「即將接手的城市」、30 秒概覽「12 月 25 日就任」，並拿掉「選舉年說明」段；`featured` 是否恢復照 #104
   - 查核檔 `reports/factcheck/2026-12/pr2215-何欣純.md` §四寫的是冷讀前的版本（「改寫成直述」實際是刪掉），動這篇時順手更正
@@ -470,10 +513,10 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 - **Type**: `NEW`
 - **Category**: People
-- **Priority**: `P1`
+- **Priority**: `P2`
 - **Status**: `pending`
 - **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2026-12-25（就職日；過了改列一般人物缺口）
+- **Angle-expires**: evergreen（12-27 探測器處置：就職日已過，改列一般人物缺口，P1 降 P2，framing 仍待哲宇裁定）
 - **Notes**:
   - **需哲宇裁定 framing**：寫哪幾位、什麼順序、驗票中的雲林與花蓮要不要等，是策展門檻的決定。(A) 12/25 就職後先寫六都缺的三位（何欣純、陳亭妃、張善政），其餘照搜尋需求再開；(B) 22 位一次列進 INBOX 開放貢獻者；(C) 不主動開。**推薦 A**
   - **缺口確認**：站上定案資料 22 位得票最高者，`ls knowledge/People` 有條目的只有蔣萬安、李四川、賴瑞隆；內文提到：何欣純 1 檔、陳亭妃 2 檔、張善政 3 檔、高虹安 7 檔；INBOX `^### .*(何欣純|縣市長|就職)` 0 條
