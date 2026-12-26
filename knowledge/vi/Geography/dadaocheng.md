@@ -28,19 +28,20 @@ featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
 readingTime: 16
-researchReport: reports/research/2026-05/dadaocheng.md
-series: 'Loạt khu phố cổ lịch sử（Đài Bắc batch 1, P0-1）'
-image: /article-images/geography/dadaocheng-aerial-view-2010s.webp
-imageCredit: Yu tptw
-imageLicense: Attribution (CC)
-imageSource: https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg
+researchReport: 'reports/research/2026-05/dadaocheng.md'
+series: '歷史街區系列（台北 batch 1, P0-1）'
+image: '/article-images/geography/dadaocheng-aerial-view-2010s.webp'
+imageCredit: 'Yu tptw'
+imageLicense: 'Attribution (CC)'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Geography/大稻埕.md
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1aab357813ec41e3'
-sourceBodyHash: 'sha256:4f2293becc2b45da'
-translatedAt: '2026-08-09T10:41:15+08:00'
+translatedFrom: 'Geography/大稻埕.md'
+sourceCommitSha: '86ed7ea336'
+sourceContentHash: 'sha256:02c3e14d4762ceb1'
+sourceBodyHash: 'sha256:ae1820a217307ce4'
+translatedAt: '2026-12-26T14:22:53.260570+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Đà Đạo Thành: Ba thế kỷ trong 800 mét, từ Formosa Tea tới phát súng đầu tiên của sự kiện 228
@@ -147,6 +148,25 @@ Năm 1932, do công ty đĩa **Cổ Lôn Mỹ Á** (Columbia) Đài Loan sản x
 ![Cơ Ngơi Của Trần Thiên Lai ở Đà Đạo Thành (toà nhà lâu đài cửa hàng trà Tấm Ký), phố Quý Đức số 73. Được xây từ 1920-1923, kiến trúc kiểu hỗn hợp mô phỏng Baroque với chữ "錦記" ở giữa. Năm 1985 được danh sách vào danh sách cổ tích định danh thành phố Đài Bắc, năm 2018 hoàn thành tu sửa mở cửa lại.](/article-images/geography/dadaocheng-chen-tian-lai-residence-2014.webp)
 _Cơ Ngơi Của Trần Thiên Lai, phố Quý Đức số 73, sau tu sửa năm 2018 mở cửa lại. Photo: Nisa yeh from Taipei, Taiwan, CC BY-SA 2.0 via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg).\_
 
+## Nhìn từ tác phẩm 〈Nam nhai ân thịnh〉 về phố Dihua: Sự náo nhiệt của lễ Trung Nguyên năm 1930 qua con mắt của Quách Tuyết Hồ
+
+Trước cửa [Đạo Xá](https://www.instagram.com/p/B7-699fHkdM/) tại số 329, đoạn 1 phố Dihua, có đặt một bản sao của bức họa 〈Nam nhai ân thịnh〉 (Phố Nam sầm uất), khiến du khách qua đường thường dừng chân chụp ảnh. Nguyên tác là một bức tranh màu keo vẽ trên lụa do Quách Tuyết Hồ (Guo Xuehu) thực hiện vào năm 1930[^38], hiện đang được lưu giữ tại Bảo tàng Mỹ thuật Đài Bắc, và nội dung chính là con phố này[^25][^26].
+
+Năm 19 tuổi, Quách Tuyết Hồ đã tham gia Triển lãm Mỹ thuật Đài Loan (Taiwan Art Exhibition/Tae-chan) lần thứ nhất với tác phẩm 〈Tùng hạc phi tuyền〉[^39]. Nếu so với ngày nay, triển lãm này có thể được coi là một "triển lãm mỹ thuật toàn quốc". Năm kế tiếp, ông giành giải Đặc tuyển với tác phẩm 〈Vùng lân cận Viên Sơn〉; đến năm 1930, tác phẩm 〈Nam nhai ân thịnh〉 đã giúp ông giành giải thưởng tại Triển lãm Mỹ thuật Đài Loan lần thứ tư, khi đó Quách Tuyết Hồ mới 22 tuổi[^26][^27].
+
+"Phố Nam" là đoạn phố Dihua nằm gần miếu Thành Hoàng Hà Hải, kéo dài về phía Bắc đến khu vực Thập Liên Đống, và cũng có tên gọi là "Phố Bắc"[^36][^37]. Vào thời nhà Thanh, tên các con phố được phân chia chi tiết hơn; về phía Bắc miếu Thành Hoàng còn có các đoạn như Trung Nhai, Trung Bắc Nhai, Phổ Nguyện Nhai, v.v.[^36].
+
+Từ "ân thịnh" (殷賑) trong tiếng Nhật dùng để mô tả sự náo nhiệt và phồn hoa, hoàn toàn tương xứng với khung cảnh trong tranh[^33][^34][^35]. Thời điểm trong tranh là tháng Bảy âm lịch, trước miếu Thành Hoàng Hà Hải đông nghẹt người; các cửa hàng treo cờ hiệu "Trung Nguyên bán chạy" để lôi kéo khách hàng, và đặc sản nổi tiếng thời bấy giờ là mứt đu đủ cũng xuất hiện hai lần trên các biển hiệu[^28][^29].
+
+Lật lại những bức ảnh cũ năm đó, hai bên đường Vĩnh Lạc Đinh (nay là phố Dihua) đa số là các dãy nhà phố hai tầng; trong những bức ảnh chụp năm 1931, chỉ có một số ít tòa nhà cao hơn. Tuy nhiên, Quách Tuyết Hồ đã vẽ các dãy nhà hai tầng thành ba tầng với các biển hiệu xếp chồng lên nhau. Bức tranh kết hợp giữa góc nhìn ngước lên và góc nhìn từ trên cao (bird's-eye view), khiến người xem khi bước vào thế giới trong tranh có thể cảm nhận được diện mạo phồn hoa rực rỡ và náo nhiệt của Đại Đạo Đình trong các dịp lễ hội[^28][^30][^31][^32].
+
+![Cảnh phố Vĩnh Lạc Đinh (nay là phố Dihua) xuất bản năm 1934, phía gần là các dãy nhà phố hai tầng, phía xa có một tòa nhà cao hơn, hai bên treo các biển hiệu dọc, người đi bộ trên phố.](/article-images/geography/dadaocheng-eirakucho-street-1934.webp)
+_Cảnh phố Vĩnh Lạc Đinh (nay là phố Dihua), trích từ cuốn 《Tập ảnh giáo khoa Đài Loan》 phát hành năm 1934, trang gốc đã được cắt xén. Thuộc phạm vi công cộng, [Lưu trữ bởi Bảo tàng Lịch sử Quốc gia Đài Loan](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062)._
+
+Đường phố, cổng miếu và các cửa hàng là hình ảnh thu nhỏ của khu vực Phố Nam trước miếu Thành Hoàng Hà Hải vào khoảng những năm 1930. Qua nét bút của ông, sự náo nhiệt của mùa Trung Nguyên như được phóng đại lên. Những gì còn đọng lại trong tranh chính là bầu không khí đường phố mà những người con của vùng Đại Đạo Đình đã từng cảm nhận.
+
+Phía bên phải bức tranh có một tấm biển hiệu lớn nền xanh, viết chữ "Càn Nguyên Nguyên Đan Bản Phố" (乾元元丹本舖). Đi dọc theo phố Dihua từ Đạo Xá về phía Nam đến số 71 đoạn 1, chính là địa điểm cũ của tiệm Càn Nguyên. Tiệm thuốc sâm này đã rời khỏi tòa nhà này vào năm 2021, biển hiệu dọc đã được tháo xuống, nhưng hình chạm nổi nhân sâm bên cạnh cửa sổ tròn trên tường đầu hồi vẫn còn đó. Hầu hết các cửa hàng trong tranh đều đã thay đổi, nhưng khi đi đến đây, người ta vẫn có thể đối chiếu bức tranh với con phố trước mắt[^29].
+
 ## Gói Thuốc Lá Đó: Một Tảng Đá Nhỏ Ở Số 189 Phố Nam Kinh Tây
 
 Ngày 25 tháng 10 năm 1945, chính phủ Dân Quốc tiếp nhận lệnh đầu hàng của Nhật Bản tại hội trường công cộng Đài Bắc (hôm nay là trung tâm sơn tây). Một năm lẻ bốn tháng sau, ngày 27 tháng 2 năm 1947 chiều tối, một gói thuốc lá nhập lậu ở Đà Đạo Thành thắp lên vết thương sâu nhất của Đài Loan hậu chiến.
@@ -201,38 +221,40 @@ Từ phố quý đức đi bộ về phía tây vượt qua đường hoàn hà 
 
 Từ phía nam phố dị hoá đi nam vượt qua phố nam kinh tây là tới. **Đa số người đi qua con phố này sẽ không nhâng đầu nhìn tảng đá nhỏ đó**: nó được gắn vào bên cạnh toà nhà thương mại, vị trí cao ngang đầu gối. Trên đó khắc "Lâm Giang Thoại、Phó Học Thông、Trần Văn Khê 1947.2.27 nơi gốc sự kiện 228"。**Đây không phải là đài tưởng niệm quốc gia, không có hương hoa, không có hướng dẫn, không có ngày lễ quốc định**。Nhưng với những người biết sự kiện nào xảy ra chiều tối năm 1947, vị trí tảng đá này trực tiếp hơn bất kỳ đài tưởng niệm nào ở mức quốc gia. Từ đây nhìn ra, chính đối diện là miếu pháp chủ, được xây dựng vào thời Tấn Phong (khoảng thập niên 1850), sớm hơn 1947 gần một thế kỷ. **1947 chiều tối viên chức kiểm tra đó, Lâm Giang Thoại, Phó Học Thông, Trần Văn Khê, tất cả mọi người đều đi qua dưới sự chú ý của miếu này**.
 
-## 800 Mét Ba Thế Kỷ
+## Ba thế kỷ trên quãng đường 800 mét
 
-Từ năm 1851 khi Lâm Lam Điền mở cửa hàng đầu tiên, đến năm 2026 khi du khách vào bảo tàng phố Dị Hoá 207, phố này chứa 175 năm thời gian. **Năm giờ rưỡi sáng trên phố Dị Hoá rất yên tĩnh**: toà nhà lâu đài Trần Thiên Lai mở năm 1891 vẫn đứng tại vị trí ban đầu số 73 phố Quý Đức, lư hương ở miếu Hà Hải thành hoàng đã cháy 167 năm, mặt tiền kiểu Baroque của cửa hàng dược Khước Tân Sĩ từ 1917 tiếp tục đứng ở phố Dị Hoá Đoạn Một.
+Từ cửa hàng đầu tiên do Lâm Lam Điền (Lin Lantian) mở vào năm 1851 cho đến những du khách bước chân vào Bảo tàng Dihua Street 207 vào năm 2026, con phố này đã gói trọn 175 năm thời gian. **Phố Dihua lúc năm giờ rưỡi sáng rất yên tĩnh**: tòa nhà kiểu Tây của Trà hành Cẩm Ký (Jinji Tea Shop) do Trần Thiên Lai (Chen Tianlai) mở năm 1891 vẫn đứng nguyên tại vị trí số 73 đường Quý Đức, lư hương trước miếu Thành hoàng Hà Hải đã được thắp suốt 167 năm, và mặt tiền phong cách Baroque của hiệu thuốc Watson vào năm 1917 vẫn tiếp tục hiện hữu tại đoạn một phố Dihua.
 
-Đi bộ về phía nam năm phút tới số 189 phố Nam Kinh Tây, tảng đá nhỏ gắn vào bên cạnh toà nhà thương mại. Tên Lâm Giang Thoại, Phó Học Thông, Trần Văn Khê khắc trên đó 30 năm rồi, **đa số người đi ngang sẽ không dừng lại nhìn**.
+Đi về phía nam năm phút đến số 189 đường Nam Kinh Tây, có một tấm bia đá nhỏ khảm bên hông tòa nhà thương mại. Ba cái tên Lâm Giang Mại (Lin Jiangmai), Phó Học Thông (Fu Xuetong) và Trần Văn Khê (Chen Wenxi) đã được khắc ở đó hơn 30 năm, nhưng **đa số người qua đường sẽ không dừng lại để xem**.
 
-Từ năm 1709 bản đồ Trần Lại Chương tới năm 1853 người Đồng An tị nạn tới, từ năm 1869 Formosa Tea xuất khẩu sang New York tới năm 1885 Lưu Minh Truyền trường học phương Tây, từ năm 1921 bệnh viện Đại An của Tưởng Vệ Thủy tới năm 1932 bài hát Mong Xuân Phong của Thuần Thuần, từ năm 1947 gói thuốc lá đó tới phong trào chống mở rộng năm 1996, từ năm 2010 URS tới bảo tàng phố Dị Hoá 207 năm 2017, **800 mét phố chứa ba thế kỷ Đài Loan**.
+Từ số hiệu khai khẩn Đại Giai Lạp năm 1709 đến dòng người Đồng An lánh nạn tới đây vào năm 1853; từ xuất khẩu Formosa Tea sang New York năm 1869 đến Tây học đường của Lưu Minh Truyền (Liu Mingchuan) năm 1885; từ Bệnh viện Đại An của Tưởng Vệ Thủy (Chiang Wei-shui) năm 1921 đến bài hát thuần khiết 〈Vọng Xuân Phong〉 năm 1932; từ gói thuốc lá năm 1947 đến phong trào phản đối mở rộng đường năm 1996; từ URS năm 2010 đến Bảo tàng Dihua Street 207 năm 2017, **con phố dài 800 mét này chứa đựng ba thế kỷ của Đài Loan**.
 
-Lần sau bạn đi phố Dị Hoá, nhâng đầu nhìn những tinh hoa chạm khắc chim hoa trên những toà nhà lâu đài từ thập niên 1910, nhớ rằng dưới chân bạn đạp không chỉ là gạch ngói.
+Lần tới khi dạo bước trên phố Dihua, hãy ngẩng đầu nhìn những phù điêu hoa lá chim muông trên các tòa nhà kiểu Tây từ thập niên 1910, và hãy nhớ rằng thứ bạn đang giẫm dưới chân không chỉ đơn thuần là gạch đá.
 
-**Bài Viết Mở Rộng**:
+**Đọc thêm**:
 
-- [Đài Bắc Thành Phố: Một Thành Phố Với Ba Thời Gian, 1738 Miếu Rồng Sơn Nhìn 2004 Số 101](/vi/geography/taipei-city) — Panorama 12 quận Đài Bắc, vị trí Đà Đạo Thành trong ba phố
-- [Văn Hoá Phố Cổ Đài Loan Và Khu Thương Mại Phố](/vi/culture/taiwan-historic-streets-and-commercial-districts) — Tập tin chính phố cổ, so sánh Phố Dị Hoá với Lộc Cảng, Bành Xương, Tam Tước
-- [Văn Hoá Trà Đài Loan](/vi/culture/taiwanese-tea-culture-and-living-aesthetics) — Bối cảnh hoàn chỉnh của Formosa Tea và ngành trà Bắc Đài Loan
-- [Sự Kiện 228](/vi/history/228-incident) — Gói thuốc lá đó thắp lên sự kiện, các cuộc bắt giữ lần sau và chuyển đổi công lý
-- [Phong Trào Xã Hội Đài Loan Thời Kỳ Nhật Trị](/vi/history/social-movements-during-japanese-rule) — Tưởng Vệ Thủy và Hiệp Hội Văn Hoá ở số 199 phố Thái Bình
-- [Dân Giai Và Bài Hát Đài Loan](/vi/music/taiwan-folk-music-and-songs) — Bài Hát Mong Xuân Phong 1932 và Công Ty Đĩa Cổ Lôn Mỹ Á ở phố Thái Bình
-- [Bành Xương](/vi/geography/bangka) — Người Đồng An sơ tán từ Bành Xương Bát Giáp Trang tới Đà Đạo Thành sau cuộc tranh chấp hàng trên hàng dưới năm 1853, hai phố là kết quả luồng phân chia của cùng một cuộc tranh chấp
-- [Tây Môn Chợ](/vi/geography/ximending) — Cùng batch 1 khu phố cổ lịch sử sibling, 1896 khu vui chơi thời Nhật trị vs phố thương mại lĩnh chính thời Đại Thanh của Đà Đạo Thành, so sánh hai "khoảnh khắc hình thành phố"
-- [Đại Long Khustomok](/vi/geography/dalongdong) — Người Đồng An sơ tán sau khi thua cuộc tranh chấp hàng trên hàng dưới lần đầu rút tới Đại Long Khustomok với miếu Bảo An làm trung tâm phòng thủ, sau rồi mới dời tới Đà Đạo Thành—một trạm trung gian trong tường thuật Đà Đạo Thành phổ biến bị bỏ quên
-- [Sĩ Lâm](/vi/geography/shilin) — Cuộc tranh chấp giữa người Trạm Châu và người Tuyền Châu năm 1859 ở Sĩ Lâm và cuộc tranh chấp hàng trên hàng dưới năm 1853 ở Bành Xương là hai cuộc tranh chấp khác nhau, Sĩ Lâm là một kết quả luồng phân chia khác của người Trạm Châu bị người Tuyền Châu đốt phố sau khi xây dựng lại
+- [Thành phố Đài Bắc: Ba dòng thời gian trong một thành phố, chùa Long Sơn năm 1738 chứng kiến tòa nhà 101 của năm 2004](/vi/geography/taipei-city) — Toàn cảnh 12 quận Đài Bắc, vị trí của Đại Đạo Đình trong ba khu phố trung tâm
+- [Văn hóa phố cổ và các khu thương mại tại Đài Loan](/vi/culture/taiwan-historic-streets-and-commercial-districts) — Danh mục các phố cổ, sự đối chiếu giữa phố Dihua với Lộc Cảng, Mân Giáp và Tam Hiệp
+- [Văn hóa trà Đài Loan](/vi/culture/taiwanese-tea-culture-and-living-aesthetics) — Bối cảnh hoàn chỉnh của Formosa Tea và ngành trà Bắc Đài Loan
+- [Sự kiện 228](/vi/history/228-incident) — Sự kiện được châm ngòi từ gói thuốc lá năm 1947, cùng các cuộc trấn áp và công lý chuyển đổi sau đó
+- [Các phong trào xã hội Đài Loan thời kỳ Nhật trị](/vi/history/social-movements-during-japanese-rule) — Tưởng Vệ Thủy và Hiệp hội Văn hóa tại số 199 phố Thái Bình Đình
+- [Dân ca và ca khúc Đài Loan](/vi/music/taiwan-folk-music-and-songs) — Bài 〈Vọng Xuân Phong〉 năm 1932 và đĩa hát cổ của hãng Columbia tại phố Thái Bình Đình
+- [Quách Tuyết Hồ (Guo Xuehu)](/people/郭雪湖) — Họa sĩ tranh màu trưởng thành tại Đại Đạo Đình, các tác phẩm khác ngoài 〈Nam Nhai Ân Thịnh〉 và những năm tháng rời Đài Loan
+- [Mân Giáp](/vi/geography/bangka) — Những người Đồng An thất bại trong trận chiến Đỉnh Hạ Giao năm 1853 đã từ Bát Giáp Trang, Mân Giáp chạy đến Đại Đạo Đình; hai con phố là kết quả phân tách từ cùng một cuộc xung đột vũ trang
+- [Tây Môn Đình](/vi/geography/ximending) — "Anh em" cùng đợt với các khu phố lịch sử, sự đối chiếu giữa khu giải trí thời Nhật trị năm 1896 và khu thương mại thời kỳ Thanh trị tại Đại Đạo Đình về hai "thời điểm hình thành phố"
+- [Đại Long Đồng](/vi/geography/dalongdong) — Những người Đồng An thất bại trong trận chiến Đỉnh Hạ Giao năm 1853 trước tiên rút về Đại Long Đồng với miếu Bảo An làm trung tâm phòng thủ, sau đó mới chuyển đến Đại Đạo Đình — một trạm trung gian thường bị bỏ sót trong các câu chuyện về sự di chuyển tại Đại Đạo Đình
+- [Thị Lâm](/vi/geography/shilin) — Cuộc xung đột Trương - Tuyền năm 1859 và trận chiến Đỉnh Hạ Giao ở Mân Giáp năm 1853 là hai cuộc xung đột khác nhau; Thị Lâm là một kết quả phân tách khác sau khi người Trương Châu bị người Tuyền Châu đốt phá phố xá và tái thiết lại
 
-## Nguồn Hình Ảnh
+## Nguồn ảnh
 
-Bài viết này sử dụng 5 hình ảnh được phép CC / Attribution (hình chính + 4 hình nội dung), tất cả được cache ở `public/article-images/geography/` để tránh liên kết nóng tới máy chủ nguồn:
+Bài viết này sử dụng 6 hình ảnh thuộc giấy phép CC / Attribution / Phạm vi công cộng (1 ảnh bìa + 5 ảnh trong bài), tất cả đều được lưu trữ tại `public/article-images/geography/` để tránh việc liên kết trực tiếp đến máy chủ gốc:
 
-- [Aerial photographs of Dihua Street（Ảnh Chụp Không Khí Phố Dị Hoá）](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg) — Photo: Yu tptw, Attribution
-- [Taipei Xia-Hai City God Temple 20180729（Miếu Hà Hải Thành Hoàng Đài Bắc）](https://commons.wikimedia.org/wiki/File:Taipei_Xia-Hai_City_God_Temple_20180729.jpg) — Photo: Solomon203, CC BY-SA 4.0
-- [Chen Tian-lai Residence 12303134604（Cơ Ngơi Trần Thiên Lai）](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>) — Photo: Nisa yeh, CC BY-SA 2.0
-- [屈臣氏大藥房](https://commons.wikimedia.org/wiki/File:屈臣氏大藥房.jpg) — Photo: 寺人孟子, CC BY-SA 4.0
-- [Dihua Street Lunar New Year 20110203a（Phố Dị Hoá Tết Nguyên Đán）](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Photo: 玄史生, CC BY-SA 3.0
+- [Ảnh chụp từ trên cao của Phố Dị Hóa (迪化街空拍)](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg) — Ảnh: Yu tptw, Attribution
+- [Miếu Hà Hải Thành Hoàng Đài Bắc 20180729 (霞海城隍廟)](https://commons.wikimedia.org/wiki/File:Taipei_Xia-Hai_City_God_Temple_20180729.jpg) — Ảnh: Solomon203, CC BY-SA 4.0
+- [Cơ ngơi Trần Thiên Lai 12303134604 (陳天來故居)](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>) — Ảnh: Nisa yeh, CC BY-SA 2.0
+- [Tiệm thuốc Watson (屈臣氏大藥房)](https://commons.wikimedia.org/wiki/File:屈臣氏大藥房.jpg) — Ảnh: 寺人孟子, CC BY-SA 4.0
+- [Phố hàng Tết Phố Dị Hóa 20110203a (年貨大街)](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Ảnh: 玄史生, CC BY-SA 3.0
+- [Khu dân cư người Đài tại các khu vực Taiping-cho và Yongle-cho thuộc thành phố Đài Bắc (臺人居住區之臺北市太平町及永樂町通)](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062) — Tập ảnh giáo khoa Đài Loan của Hội Giáo dục Đài Loan 《臺灣教材寫真集》, 1934, lưu trữ tại Bảo tàng Lịch sử Quốc gia Đài Loan, Phạm vi công cộng (cắt phần Yongle-cho)
 
 ## Tài Liệu Tham Khảo
 
@@ -283,3 +305,33 @@ Bài viết này sử dụng 5 hình ảnh được phép CC / Attribution (hìn
 [^23]: [Trang Chủ Bảo Tàng Phố Dị Hoá 207](https://www.museum207.org/) — Năm 2017 được sáng lập bởi Lâm Văn Lan là bảo tàng tư nhân, biến phố Dị Hoá Đoạn Một số 207 căn nhà phố cũ năm 1962 ban đầu là cửa hàng dược thành bảo tàng trưng bày lịch sử sống ở Đà Đạo Thành, là đại diện bảo tồn dân gian tiêu biểu nhất bên ngoài kế hoạch URS (cơ sở tiền tiến tái sinh đô thị) của cục văn hóa thành phố Đài Bắc, cùng với các cơ sở URS 27, URS 44, URS 127 v.v... hình thành nhóm tụ tái sinh sáng tạo phố Dị Hoá.
 
 [^24]: [Wikipedia: Miếu Từ Thánh Đài Bắc](https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%A8%BB%E5%9F%95%E6%85%88%E8%81%96%E5%AE%AE) — Năm 1864 (năm thứ ba của thời Đồng Trị) do những người Đồng An ở Đà Đạo Thành tài trợ xây dựng miếu thờ Má Tổ, ở hôm nay quận Đại Đồng phố bảo an 49 hẻm giữa đường Yên Bình Bắc Đoạn 2, quảng trường miếu có hơn 10 quầy ăn vặt từ sáng sớm 5 giờ rưỡi kinh doanh tới chiều tối 2 giờ đóng cửa, miếu cung cấp bàn ghế cho nhà hàng sử dụng miễn phí, là nhóm tụ ăn vặt địa phương mà người dân địa phương hay dùng ở phía bắc Đà Đạo Thành, cùng với miếu Hà Hải thành hoàng phía nam hình thành vòng sống miếu tín ngưỡng Đà Đạo Thành ở hai đầu nam bắc.
+
+[^25]: [Instagram của Đạo Xá Thực Quán: Tác phẩm 〈Nam Nhai Ân Chấn〉 trước cửa tiệm](https://www.instagram.com/p/B7-699fHkdM/) — Bài đăng chính thức ngày 31 tháng 1 năm 2020 của Đạo Xá cho biết, sau khi được Quách Tuyết Hồ Cơ quan ủy quyền, bức họa này đã được trưng bày tại cửa hàng số 329, đoạn 1 phố Địch Hóa, trở thành địa điểm chụp ảnh nổi tiếng đối với thực khách và người qua đường.
+
+[^26]: [Bộ sưu tập của Bảo tàng Mỹ thuật Thành phố Đài Bắc: 〈Nam Nhai Ân Chấn〉](https://www.tfam.museum/collection/CollectionDetail.aspx?ddlLang=zh-tw&CID=3175) — Trang lưu trữ của bảo tàng ghi chép tác phẩm là tranh màu keo trên lụa sáng tác năm 1930, mô tả khung cảnh lễ hội tại cửa Miếu Thành Hoàng Hà Hải, phố Địch Hóa, Đại Đào Oanh, kèm theo tiểu sử nghệ sĩ Quách Tuyết Hồ, người sinh ra tại Đại Đào Oanh, Đài Bắc.
+
+[^27]: [Trung tâm Nghệ thuật Tôn Thái: Niên biểu của Quách Tuyết Hồ](https://www.lianggallery.com/wp-content/uploads/1.%E9%83%AD%E9%9B%AA%E6%B9%96_%E5%B9%B4%E8%A1%A8_%E4%B8%AD_20240217.pdf) — Tổng hợp theo từng năm các hồ sơ tham gia triển lãm và đạt giải của Quách Tuyết Hồ, liệt kê tác phẩm 〈Tùng Hạc Phi Tuyền〉 được tuyển chọn năm 1927, 〈Vân Sơn Phụ Cận〉 được đặc tuyển năm 1928, và 〈Nam Nhai Ân Chấn〉 giành giải thưởng tại Triển lãm Mỹ thuật Đài Loan lần thứ 4 năm 1930.
+
+[^28]: [CNA Culture+: Bí mật về độ cao của 〈Nam Nhai Ân Chấn〉](https://www.cna.com.tw/culture/article/20241104w002) — Chuyên đề trong thời gian diễn ra triển lãm lớn về tranh màu keo tại Bảo tàng Mỹ thuật Bắc Mỹ năm 2024, do giám tuyển Trần Uyển Trinh giải thích cách Quách Tuyết Hồ nâng cao các dãy nhà phố và xếp chồng các biển hiệu, đồng thời giới thiệu các lá cờ quảng cáo Trung Nguyên và biển hiệu kẹo đu đủ xuất hiện hai lần trong tranh.
+
+[^29]: [Tạp chí Quang Hoa Đài Loan: Những năm tháng vàng son trong 〈Nam Nhai Ân Chấn〉 của Quách Tuyết Hồ](https://www.taiwan-panorama.com/Articles/Details?Guid=0e47f5d6-0a0d-4d50-ae33-4c803a88c5f5&CatId=10) — Chuyên đề đối chiếu giữa tác phẩm và phố Địch Hóa ngày nay, ghi lại việc tiệm thuốc Càn Nguyên Sâm tọa lạc tại số 71 phố Địch Hóa đã đóng cửa và tháo dỡ biển hiệu vào năm 2021, cũng như phù điêu nhân sâm trên cửa sổ mắt bò ở tường đầu hồi tại địa điểm cũ.
+
+[^30]: [Bảo tàng Mở: Phố người Đài Loan tại Vĩnh Lạc Đinh (Thành phố Đài Bắc)](https://openmuseum.tw/muse/digi_object/53da9962aaa6383f776ce95281e53824) — Bưu thiếp thời kỳ Nhật trị được lưu trữ trong Kho lưu trữ số Lafayette, thời gian tạo được đánh dấu từ năm 1918–1923, hai bên khung hình đa phần là các dãy nhà phố hai tầng với tường đầu hồi trang trí phía trên.
+
+[^31]: [Ký ức Đài Loan: Phố Vĩnh Lạc Đinh (nay là đầu đoạn 1 phố Địch Hóa)](https://tm.ncl.edu.tw/article?u=005_001_0000358919) — Ảnh đen trắng năm 1931 do Ủy ban Văn hiến Thành phố Đài Bắc cung cấp và được Thư viện Quốc gia số hóa, chụp tại khu vực đầu đoạn 1 phố Địch Hóa ngày nay, phía bên trái khung hình có thể thấy các tòa nhà cao hơn hai tầng.
+
+[^32]: [Sidoli Radio: Trong đảo nhỏ](https://sidoli.tw/stories/85) — Bài viết giới thiệu về 〈Nam Nhai Ân Chấn〉, giải thích rằng khung hình kết hợp nhiều điểm nhìn từ ngước lên đến nhìn từ trên cao, đồng thời cố ý phóng đại tỷ lệ nhân vật và kiến trúc để tạo ra cảm giác thị giác như những tòa nhà chọc trời.
+
+[^33]: [Wikisource: Tây Kinh Phú](https://zh.wikisource.org/wiki/%E8%A5%BF%E4%BA%AC%E8%B3%A6) — 'Ân chấn' (殷賑) vốn là từ cổ trong tiếng Hán, có nghĩa là sung túc. Cụm từ 'hương ấp ân chấn' trong tác phẩm 〈Tây Kinh Phú〉 của Trương Hành thời Đông Hán là một ví dụ sử dụng sớm.
+
+[^34]: [Wikisource: Khang Hy Tự Điển, bộ Bối, nét thứ 7](https://zh.wikisource.org/wiki/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8/%E8%B2%9D%E9%83%A8/%E4%B8%83%E7%95%AB) — Mục từ chữ 'Chấn' (賑) dẫn giải theo 《Thuyết văn》, 《Nhĩ nhã》 và các chú giải cổ, giải thích 'ân chấn' là giàu có, đồng thời lấy 〈Tây Kinh Phú〉 làm ví dụ.
+
+[^35]: [Từ điển Weblio: Ân chấn](https://www.weblio.jp/content/%E6%AE%B7%E8%B3%91) — Mục từ trong 《Từ điển Đại Từuyên Kỹ thuật số》 của Nhật Bản, phát âm là いんしん (inshin), giải thích là trạng thái náo nhiệt và đầy sức sống, tức là phồn hoa.
+
+[^36]: [Wikipedia: Phố Địch Hóa](https://zh.wikipedia.org/zh-tw/%E8%BF%AA%E5%8C%96%E8%A1%97) — Liệt kê các tên phố cũ thời nhà Thanh tại đoạn 1 phố Địch Hóa ngày nay như Nam Nhai, Trung Nhai, Trung Bắc Nhai, Phổ Nguyện Nhai, Đỗ Thố Nhai, v.v., và cho biết Miếu Thành Hoàng Hà Hải nằm giữa Nam Nhai và Trung Nhai.
+
+[^37]: [Website chủ đề Đại Đào Oanh của Trường Tiểu học Vĩnh Lạc: Thập Liên Đống](https://sites.google.com/ylps.tp.edu.tw/dadaochen/%E8%B8%8F%E6%9F%A5%E6%99%AF%E9%BB%9E/%E5%8D%81%E9%80%A3%E6%A3%9F) — Giới thiệu dãy nhà Thập Liên Đống hoàn thành năm 1912 nằm ở đoạn Bắc phố Địch Hóa (từ phố Lương Châu đến cầu Đài Bắc), và khu vực này được gọi là 'Phố Bắc Đại Đào Oanh'.
+
+[^38]: [Wikipedia: Tranh màu keo (Kōsai)](https://zh.wikipedia.org/zh-tw/%E8%86%A0%E5%BD%A9%E7%95%AB) — Màu keo là phương pháp vẽ bằng cách pha trộn bột sắc tố khoáng chất với keo và nước, tại Đài Loan thời kỳ Nhật trị được gọi là 'Đông Dương họa'.
+
+[^39]: [Wikipedia: Triển lãm Mỹ thuật Đài Loan](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E7%BE%8E%E8%A1%93%E5%B1%95%E8%A6%BD%E6%9C%83) — Đài Triển là cuộc thi mỹ thuật do Phủ Tổng đốc hỗ trợ trong thời kỳ Nhật trị, quy trình bao gồm bình chọn các tác phẩm được tuyển chọn, sau đó mới chọn ra người đoạt giải từ danh sách đó.
