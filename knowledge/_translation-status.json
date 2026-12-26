@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T18:26:35+08:00",
-    "zhCommitHead": "bcba9b54ba",
+    "lastUpdated": "2026-12-26T18:36:24+08:00",
+    "zhCommitHead": "1f51e1f53f",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1021,
-        "stale": 270,
+        "fresh": 1022,
+        "stale": 269,
         "metadata_stale": 25,
         "missing": 210,
         "orphan": 0
@@ -53029,19 +53029,19 @@
         "vi": {
           "path": "vi/Art/contemporary-art.md",
           "translatedFrom": "Art/當代藝術.md",
-          "sourceCommitSha": "e70aa70f00",
-          "sourceContentHash": "sha256:3041eabbe02feebf",
-          "sourceBodyHash": "sha256:71f7a0b38a49387b",
-          "translatedAt": "2026-12-16T05:00:44.203155+00:00",
+          "sourceCommitSha": "1cc65997b3",
+          "sourceContentHash": "sha256:3b7a012ba4ddcf56",
+          "sourceBodyHash": "sha256:69b5674d9e77a7ad",
+          "translatedAt": "2026-12-26T10:27:02.631372+00:00",
           "translationLastCommit": "0882ff9b",
           "translationLastModified": "2026-12-16T13:20:47+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 17053,
+          "footnoteDefs": 57,
+          "bytes": 60968,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/contemporary-art.md",
@@ -105030,8 +105030,8 @@
           "sourceContentHash": "sha256:16d3cb60279984d2",
           "sourceBodyHash": "sha256:c89d2aee6557ac70",
           "translatedAt": "2026-12-26T09:39:16.145414+00:00",
-          "translationLastCommit": "415751b7",
-          "translationLastModified": "2026-12-17T10:47:29+08:00",
+          "translationLastCommit": "1f51e1f5",
+          "translationLastModified": "2026-12-26T18:26:35+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 49787,
@@ -135720,8 +135720,8 @@
           "sourceContentHash": "sha256:ca320776f60af956",
           "sourceBodyHash": "sha256:1aff0583765171bf",
           "translatedAt": "2026-12-26T08:43:19.734602+00:00",
-          "translationLastCommit": "9c18b201",
-          "translationLastModified": "2026-11-29T12:59:14+08:00",
+          "translationLastCommit": "1f51e1f5",
+          "translationLastModified": "2026-12-26T18:26:35+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 49970,
