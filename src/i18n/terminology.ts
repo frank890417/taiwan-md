@@ -14,6 +14,8 @@
  *     有幾個 key 目前只在中文頁用得到（hero.btn.*），
  *     有幾個只在外語頁用得到（hero.notice、card.zhOriginal、card.hkLabel 等），
  *     仍然 13 語都寫，免得哪天換頁面時掉回別的語言。
+ *   - 宣言：中文是 hero.titleSub＋intro1＋intro2，外語只有 hero.intro2 有舊文，開場就放那一句。
+ *   - roots.*：語言名多半由 Intl.DisplayNames 給，這裡只補它給不好的三個。
  *   - 各語言用詞照 docs/editorial/per-language/TRANSLATION-{lang}.md：台灣稱 Taiwan，
  *     中國稱 China（各語言的對應寫法），不用 Mainland、Chinese Taipei 這類說法。
  *     韓文照站上介面既有寫法用「대만」（指南寫 타이완 為 primary，但 ko 介面全站是 대만）。
@@ -37,6 +39,7 @@ export const terminologyUI = {
     'hero.notice':
       'The Chinese words are the entries themselves. Most explanations are still in Chinese for now and are marked “Original Chinese”; translations are on the way.',
     'hero.stat.terms': '{n} terms',
+    'hero.stat.types': '{n} types of divergence',
     'hero.stat.sources': '{n} sources',
     'hero.btn.converter': '🔄 Terminology converter →',
     'hero.btn.forkGraph': '🌿 Language branch tree →',
@@ -64,6 +67,13 @@ export const terminologyUI = {
       'Words still drifting apart: each side understands the other’s version but prefers its own.',
     'fork.F.desc':
       'The same word on both sides, used in different situations and with a different feel.',
+    'roots.from': 'Where words in Taiwan come from',
+    'roots.when': 'When they parted ways',
+    'roots.elsewhere': 'Other places say it differently',
+    'roots.nan': 'Taiwanese (Tâi-gí)',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Indigenous / Austronesian',
+    'roots.note': 'Only entries whose origin is documented and sourced.',
     'recent.title': 'Recently added',
     'search.placeholder': 'Search terms…',
     'search.aria': 'Search terminology entries',
@@ -100,6 +110,7 @@ export const terminologyUI = {
     'hero.notice':
       '見出しは中国語の単語そのものです。説明の多くはまだ中国語のままで、「中国語原文」と表示しています。翻訳は順次追加します。',
     'hero.stat.terms': '{n} 件の用語',
+    'hero.stat.types': '{n} 種類の分岐',
     'hero.stat.sources': '{n} 件の出典',
     'hero.btn.converter': '🔄 用語変換ツール →',
     'hero.btn.forkGraph': '🌿 言語の系統樹 →',
@@ -127,6 +138,13 @@ export const terminologyUI = {
       'いまも分かれつつある言葉。互いの言い方は通じますが、好みが違います。',
     'fork.F.desc':
       '同じ言葉でも、台湾と中国で使う場面やニュアンスが異なります。',
+    'roots.from': '台湾のことばはどこから来たか',
+    'roots.when': 'いつ分かれたか',
+    'roots.elsewhere': 'ほかの土地での言い方',
+    'roots.nan': '台湾語',
+    'roots.hak': '客家語',
+    'roots.map': '原住民族諸語・南島語',
+    'roots.note': '語源が明記され、出典のある項目だけを数えています。',
     'recent.title': '新着の用語',
     'search.placeholder': '用語を検索…',
     'search.aria': '用語の項目を検索',
@@ -163,6 +181,7 @@ export const terminologyUI = {
     'hero.notice':
       '표제어는 중국어 단어 그대로입니다. 설명은 아직 대부분 중국어이며 「중국어 원문」으로 표시해 두었습니다. 번역은 차례로 추가됩니다.',
     'hero.stat.terms': '{n}개 항목',
+    'hero.stat.types': '{n}가지 분화 유형',
     'hero.stat.sources': '{n}개 출처',
     'hero.btn.converter': '🔄 용어 변환기 →',
     'hero.btn.forkGraph': '🌿 언어 계통수 →',
@@ -189,6 +208,13 @@ export const terminologyUI = {
     'fork.E.desc':
       '지금도 갈라지고 있는 말입니다. 서로의 표현을 알아듣지만 선호가 다릅니다.',
     'fork.F.desc': '같은 단어라도 대만과 중국에서 쓰는 상황과 어감이 다릅니다.',
+    'roots.from': '대만의 말은 어디서 왔을까',
+    'roots.when': '언제 갈라졌을까',
+    'roots.elsewhere': '다른 곳에서는 이렇게',
+    'roots.nan': '대만어',
+    'roots.hak': '하카어',
+    'roots.map': '원주민어·남도어',
+    'roots.note': '어원이 명시되고 출처가 있는 항목만 셉니다.',
     'recent.title': '새로 추가된 용어',
     'search.placeholder': '용어 검색…',
     'search.aria': '용어 항목 검색',
@@ -226,6 +252,7 @@ export const terminologyUI = {
     'hero.notice':
       'Las palabras en chino son las propias entradas. Por ahora, la mayoría de las explicaciones siguen en chino y llevan la marca «Original en chino»; las traducciones irán llegando.',
     'hero.stat.terms': '{n} términos',
+    'hero.stat.types': '{n} tipos de divergencia',
     'hero.stat.sources': '{n} fuentes',
     'hero.btn.converter': '🔄 Conversor de terminología →',
     'hero.btn.forkGraph': '🌿 Árbol de ramas lingüísticas →',
@@ -253,6 +280,13 @@ export const terminologyUI = {
       'Palabras que aún se están separando: cada lado entiende la forma del otro, pero prefiere la suya.',
     'fork.F.desc':
       'La misma palabra a ambos lados, pero se usa en situaciones distintas y con otro matiz.',
+    'roots.from': 'De dónde vienen las palabras de Taiwán',
+    'roots.when': 'Cuándo se separaron',
+    'roots.elsewhere': 'En otros lugares se dice distinto',
+    'roots.nan': 'Taiwanés',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Lenguas indígenas / austronesias',
+    'roots.note': 'Solo entradas con origen documentado y fuentes.',
     'recent.title': 'Añadidos recientes',
     'search.placeholder': 'Buscar términos…',
     'search.aria': 'Buscar entradas de terminología',
@@ -290,6 +324,7 @@ export const terminologyUI = {
     'hero.notice':
       'Les mots chinois sont les entrées elles-mêmes. Pour l’instant, la plupart des explications restent en chinois et portent la mention « Original chinois » ; les traductions arrivent progressivement.',
     'hero.stat.terms': '{n} termes',
+    'hero.stat.types': '{n} types de divergence',
     'hero.stat.sources': '{n} sources',
     'hero.btn.converter': '🔄 Convertisseur de terminologie →',
     'hero.btn.forkGraph': '🌿 Arbre des branches linguistiques →',
@@ -317,6 +352,14 @@ export const terminologyUI = {
       'Des mots qui continuent de s’éloigner : chacun comprend la forme de l’autre, mais préfère la sienne.',
     'fork.F.desc':
       'Le même mot des deux côtés, employé dans d’autres situations et avec une autre nuance.',
+    'roots.from': 'Origine des mots de Taïwan',
+    'roots.when': 'Quand ils se sont séparés',
+    'roots.elsewhere': 'Ailleurs, on dit autrement',
+    'roots.nan': 'Taïwanais',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Langues autochtones / austronésiennes',
+    'roots.note':
+      'Seulement les entrées dont l’origine est documentée et sourcée.',
     'recent.title': 'Ajouts récents',
     'search.placeholder': 'Rechercher un terme…',
     'search.aria': 'Rechercher dans les entrées terminologiques',
@@ -354,6 +397,7 @@ export const terminologyUI = {
     'hero.notice':
       'Các từ tiếng Trung chính là mục từ. Hiện phần lớn lời giải thích vẫn bằng tiếng Trung và được đánh dấu “Nguyên văn tiếng Trung”; bản dịch sẽ được bổ sung dần.',
     'hero.stat.terms': '{n} mục từ',
+    'hero.stat.types': '{n} kiểu phân nhánh',
     'hero.stat.sources': '{n} nguồn',
     'hero.btn.converter': '🔄 Công cụ chuyển đổi thuật ngữ →',
     'hero.btn.forkGraph': '🌿 Cây phân nhánh ngôn ngữ →',
@@ -381,6 +425,13 @@ export const terminologyUI = {
       'Những từ vẫn đang tách xa nhau: hai bên hiểu cách nói của nhau nhưng mỗi bên chuộng cách của mình.',
     'fork.F.desc':
       'Cùng một từ ở cả hai bên, nhưng dùng trong hoàn cảnh khác và mang sắc thái khác.',
+    'roots.from': 'Từ ngữ Đài Loan đến từ đâu',
+    'roots.when': 'Tách ra từ khi nào',
+    'roots.elsewhere': 'Nơi khác nói khác',
+    'roots.nan': 'Tiếng Đài Loan (Tâi-gí)',
+    'roots.hak': 'Tiếng Khách Gia',
+    'roots.map': 'Tiếng bản địa / Nam Đảo',
+    'roots.note': 'Chỉ tính mục từ có nguồn gốc rõ ràng và có dẫn nguồn.',
     'recent.title': 'Mới thêm',
     'search.placeholder': 'Tìm thuật ngữ…',
     'search.aria': 'Tìm trong các mục thuật ngữ',
@@ -418,6 +469,7 @@ export const terminologyUI = {
     'hero.notice':
       'Kata-kata dalam bahasa Mandarin adalah entri itu sendiri. Untuk sementara sebagian besar penjelasan masih berbahasa Mandarin dan diberi tanda “Teks asli Mandarin”; terjemahannya akan menyusul.',
     'hero.stat.terms': '{n} istilah',
+    'hero.stat.types': '{n} jenis perbedaan',
     'hero.stat.sources': '{n} sumber',
     'hero.btn.converter': '🔄 Pengonversi Istilah →',
     'hero.btn.forkGraph': '🌿 Pohon cabang bahasa →',
@@ -445,6 +497,13 @@ export const terminologyUI = {
       'Kata yang masih terus menjauh: kedua pihak memahami bentuk pihak lain, tetapi lebih suka bentuknya sendiri.',
     'fork.F.desc':
       'Kata yang sama di kedua pihak, tetapi dipakai dalam situasi berbeda dan dengan nuansa berbeda.',
+    'roots.from': 'Dari mana kata-kata Taiwan berasal',
+    'roots.when': 'Kapan mulai berpisah',
+    'roots.elsewhere': 'Di tempat lain, lain pula sebutannya',
+    'roots.nan': 'Bahasa Taiwan (Tâi-gí)',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Bahasa pribumi / Austronesia',
+    'roots.note': 'Hanya entri yang asal-usulnya tercatat dan bersumber.',
     'recent.title': 'Baru ditambahkan',
     'search.placeholder': 'Cari istilah…',
     'search.aria': 'Cari entri terminologi',
@@ -482,6 +541,7 @@ export const terminologyUI = {
     'hero.notice':
       'As palavras em chinês são as próprias entradas. Por enquanto, a maioria das explicações continua em chinês e traz a marca “Original em chinês”; as traduções virão aos poucos.',
     'hero.stat.terms': '{n} termos',
+    'hero.stat.types': '{n} tipos de divergência',
     'hero.stat.sources': '{n} fontes',
     'hero.btn.converter': '🔄 Conversor de terminologia →',
     'hero.btn.forkGraph': '🌿 Árvore de ramos linguísticos →',
@@ -509,6 +569,13 @@ export const terminologyUI = {
       'Palavras que ainda estão se afastando: cada lado entende a forma do outro, mas prefere a sua.',
     'fork.F.desc':
       'A mesma palavra dos dois lados, usada em situações diferentes e com outro tom.',
+    'roots.from': 'De onde vêm as palavras de Taiwan',
+    'roots.when': 'Quando se separaram',
+    'roots.elsewhere': 'Noutros lugares diz-se de outra forma',
+    'roots.nan': 'Taiwanês',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Línguas indígenas / austronésias',
+    'roots.note': 'Só entradas com origem documentada e fontes.',
     'recent.title': 'Adicionados recentemente',
     'search.placeholder': 'Buscar termos…',
     'search.aria': 'Buscar nas entradas de terminologia',
@@ -545,6 +612,7 @@ export const terminologyUI = {
     'hero.notice':
       'चीनी शब्द ही प्रविष्टियाँ हैं। फ़िलहाल ज़्यादातर व्याख्याएँ अभी चीनी में हैं और उन पर “मूल चीनी पाठ” लिखा है; अनुवाद धीरे-धीरे जुड़ेंगे।',
     'hero.stat.terms': '{n} प्रविष्टियाँ',
+    'hero.stat.types': '{n} विभाजन-प्रकार',
     'hero.stat.sources': '{n} स्रोत',
     'hero.btn.converter': '🔄 शब्दावली परिवर्तक →',
     'hero.btn.forkGraph': '🌿 भाषा शाखा वृक्ष →',
@@ -572,6 +640,13 @@ export const terminologyUI = {
       'ऐसे शब्द जो अब भी अलग हो रहे हैं: दोनों पक्ष एक-दूसरे का रूप समझते हैं, पर अपना रूप पसंद करते हैं।',
     'fork.F.desc':
       'दोनों ओर एक ही शब्द, पर अलग स्थितियों में और अलग भाव के साथ इस्तेमाल होता है।',
+    'roots.from': 'ताइवान के शब्द कहाँ से आए',
+    'roots.when': 'कब अलग हुए',
+    'roots.elsewhere': 'दूसरी जगहों पर अलग शब्द',
+    'roots.nan': 'ताइवानी (Tâi-gí)',
+    'roots.hak': 'हक्का',
+    'roots.map': 'आदिवासी / ऑस्ट्रोनेशियाई भाषाएँ',
+    'roots.note': 'केवल वे प्रविष्टियाँ जिनका मूल दर्ज है और स्रोत दिए गए हैं।',
     'recent.title': 'हाल ही में जोड़े गए',
     'search.placeholder': 'शब्द खोजें…',
     'search.aria': 'शब्दावली प्रविष्टियाँ खोजें',
@@ -608,6 +683,7 @@ export const terminologyUI = {
     'hero.notice':
       'الكلمات الصينية هي المداخل نفسها. معظم الشروح ما زالت بالصينية حاليًا وعليها علامة «النص الصيني الأصلي»، والترجمات في الطريق.',
     'hero.stat.terms': 'المصطلحات: {n}',
+    'hero.stat.types': 'أنواع الافتراق: {n}',
     'hero.stat.sources': 'المصادر: {n}',
     'hero.btn.converter': '🔄 محوّل المصطلحات ←',
     'hero.btn.forkGraph': '🌿 شجرة تفرّع اللغة ←',
@@ -634,6 +710,13 @@ export const terminologyUI = {
       'كلمات ما زالت تفترق: يفهم كل جانب صيغة الآخر لكنه يفضّل صيغته.',
     'fork.F.desc':
       'الكلمة نفسها على الجانبين، لكنها تُستخدم في مواقف مختلفة وبإيحاء مختلف.',
+    'roots.from': 'من أين جاءت كلمات تايوان',
+    'roots.when': 'متى افترقت',
+    'roots.elsewhere': 'في أماكن أخرى يُقال بشكل مختلف',
+    'roots.nan': 'التايوانية',
+    'roots.hak': 'الهاكا',
+    'roots.map': 'لغات السكان الأصليين / الأسترونيزية',
+    'roots.note': 'تُحتسب فقط المداخل التي وُثِّق أصلها وذُكرت مصادرها.',
     'recent.title': 'أضيف حديثًا',
     'search.placeholder': 'ابحث عن مصطلح…',
     'search.aria': 'البحث في مداخل المصطلحات',
@@ -671,6 +754,7 @@ export const terminologyUI = {
     'hero.notice':
       'Китайские слова и есть сами статьи словаря. Пока большинство пояснений остаются на китайском и помечены «Китайский оригинал»; переводы появятся постепенно.',
     'hero.stat.terms': 'Записей: {n}',
+    'hero.stat.types': 'Типов расхождения: {n}',
     'hero.stat.sources': 'Источников: {n}',
     'hero.btn.converter': '🔄 Конвертер терминологии →',
     'hero.btn.forkGraph': '🌿 Дерево языковых ветвей →',
@@ -698,6 +782,14 @@ export const terminologyUI = {
       'Слова, которые всё ещё расходятся: каждая сторона понимает вариант другой, но предпочитает свой.',
     'fork.F.desc':
       'Одно и то же слово по обе стороны, но в других ситуациях и с другим оттенком.',
+    'roots.from': 'Откуда пришли слова Тайваня',
+    'roots.when': 'Когда они разошлись',
+    'roots.elsewhere': 'В других местах говорят иначе',
+    'roots.nan': 'Тайваньский язык',
+    'roots.hak': 'Хакка',
+    'roots.map': 'Языки коренных народов / австронезийские',
+    'roots.note':
+      'Учтены только записи с указанным происхождением и источниками.',
     'recent.title': 'Недавно добавленные',
     'search.placeholder': 'Искать термин…',
     'search.aria': 'Поиск по терминологическим статьям',
@@ -735,6 +827,7 @@ export const terminologyUI = {
     'hero.notice':
       'Die chinesischen Wörter sind die Einträge selbst. Die meisten Erklärungen sind vorerst noch auf Chinesisch und mit „Chinesisches Original“ gekennzeichnet; Übersetzungen folgen.',
     'hero.stat.terms': '{n} Begriffe',
+    'hero.stat.types': '{n} Arten der Abweichung',
     'hero.stat.sources': '{n} Quellen',
     'hero.btn.converter': '🔄 Terminologie-Konverter →',
     'hero.btn.forkGraph': '🌿 Sprachstammbaum →',
@@ -762,6 +855,13 @@ export const terminologyUI = {
       'Wörter, die sich noch auseinanderentwickeln: Beide Seiten verstehen die Variante der anderen, bevorzugen aber die eigene.',
     'fork.F.desc':
       'Dasselbe Wort auf beiden Seiten, aber in anderen Situationen und mit anderem Beiklang verwendet.',
+    'roots.from': 'Woher Taiwans Wörter kommen',
+    'roots.when': 'Wann sie sich trennten',
+    'roots.elsewhere': 'Anderswo sagt man es anders',
+    'roots.nan': 'Taiwanisch',
+    'roots.hak': 'Hakka',
+    'roots.map': 'Indigene / austronesische Sprachen',
+    'roots.note': 'Nur Einträge mit belegter Herkunft und Quellen.',
     'recent.title': 'Neu hinzugefügt',
     'search.placeholder': 'Begriffe suchen…',
     'search.aria': 'Terminologie-Einträge durchsuchen',
@@ -791,14 +891,16 @@ export const terminologyUI = {
     'meta.description':
       '收錄 {terms} 組台灣與中國用語對照：中國說法、台灣說法、詞源與分歧原因，引用 {sources} 個來源。查一個詞算不算中國用語、台灣怎麼說，也能用轉換器整段改寫。',
     'hero.title': '📖 用語保存計畫',
-    'hero.titleSub': '同一件事，台灣和中國怎麼說',
+    // 宣言（titleSub、intro1、intro2）是哲宇的字，2026-12-26 他要求放回開場，不改寫
+    'hero.titleSub': 'Terminology Preservation',
     'hero.intro1':
-      '台灣和中國常常用不同的詞講同一件事。這裡把兩邊的說法並排，告訴你它們從哪裡分開。',
+      'Taiwan.md 的文字讀起來像在台灣長大的人寫的，保留語言裡的生活經驗與文化記憶。',
     'hero.intro2':
-      '語言彼此滲透是常態。我們把脈絡攤開，保留哪些字、放下哪些字，由你自己決定。',
+      '語言彼此滲透是常態，把那份脈絡攤開——你保留哪些字、放下哪些字，由你自己決定。',
     'hero.notice':
       '中文詞就是詞條本身。說明大多還是中文，標著「中文原文」，各語言譯文陸續補上。',
     'hero.stat.terms': '{n} 個詞條',
+    'hero.stat.types': '{n} 種分歧類型',
     'hero.stat.sources': '{n} 個來源',
     'hero.btn.converter': '🔄 用語轉換器 →',
     'hero.btn.forkGraph': '🌿 語言分支樹 →',
@@ -822,8 +924,15 @@ export const terminologyUI = {
     'fork.D.desc': '底層來自台語、客語或原住民語，中國沒有對應的在地詞。',
     'fork.E.desc': '還在分歧中的詞，兩邊講法都聽得懂，但各有偏好。',
     'fork.F.desc': '同一個詞，兩邊語感不一樣，用起來的場合與味道有差。',
+    'roots.from': '台灣的詞，從哪裡來',
+    'roots.when': '什麼時候分開',
+    'roots.elsewhere': '別的地方怎麼說',
+    'roots.nan': '台語',
+    'roots.hak': '客語',
+    'roots.map': '原住民族語／南島語',
+    'roots.note': '數字是詞條數，只算寫明來歷、附有出處的。',
     'recent.title': '最新入庫',
-    'search.placeholder': '台灣或中國的說法都能查',
+    'search.placeholder': '台灣、香港、中國的說法',
     'search.aria': '搜尋用語詞條',
     'result.count': '{n} 個詞條',
     noResults: '找不到符合條件的詞條。',
