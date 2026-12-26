@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T16:11:15+08:00",
-    "zhCommitHead": "4041b73562",
+    "lastUpdated": "2026-12-26T16:22:58+08:00",
+    "zhCommitHead": "5c6e69a482",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1526,
-        "fresh": 1018,
-        "stale": 263,
+        "fresh": 1019,
+        "stale": 262,
         "metadata_stale": 35,
         "missing": 210,
         "orphan": 0
@@ -18784,8 +18784,8 @@
           "sourceContentHash": "sha256:3a90e00121c8edc1",
           "sourceBodyHash": "sha256:1495be681ba89f7c",
           "translatedAt": "2026-12-26T07:05:42.018741+00:00",
-          "translationLastCommit": "4cd3afde",
-          "translationLastModified": "2026-10-15T15:52:40+08:00",
+          "translationLastCommit": "5c6e69a4",
+          "translationLastModified": "2026-12-26T16:11:15+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 90854,
@@ -47036,8 +47036,8 @@
           "sourceContentHash": "sha256:0d9361df85a798ec",
           "sourceBodyHash": "sha256:93394e7cf49bf09a",
           "translatedAt": "2026-12-26T06:25:43.445446+00:00",
-          "translationLastCommit": "4fcdf128",
-          "translationLastModified": "2026-12-05T15:01:01+08:00",
+          "translationLastCommit": "5c6e69a4",
+          "translationLastModified": "2026-12-26T16:11:15+08:00",
           "inferred": false,
           "footnoteDefs": 55,
           "bytes": 99026,
@@ -153577,19 +153577,19 @@
         "ja": {
           "path": "ja/People/ximurong.md",
           "translatedFrom": "People/席慕蓉.md",
-          "sourceCommitSha": "4cc4218b72",
-          "sourceContentHash": "sha256:d991df46b210ff83",
-          "sourceBodyHash": "sha256:1f26407bb0738827",
-          "translatedAt": "2026-12-04T21:26:08.951262+00:00",
+          "sourceCommitSha": "9c49393587",
+          "sourceContentHash": "sha256:3b07386db92c5bb0",
+          "sourceBodyHash": "sha256:6365f55319f94f3c",
+          "translatedAt": "2026-12-26T08:11:42.568400+00:00",
           "translationLastCommit": "ef1088be",
           "translationLastModified": "2026-12-05T06:56:50+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 10965,
+          "footnoteDefs": 71,
+          "bytes": 53460,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (71→7)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/ximurong.md",
