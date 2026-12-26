@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T21:07:30+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Chen Yu-hsun: Penyihir Hangat dalam Film Komedi Taiwan
@@ -66,7 +66,7 @@ Setelah bertahun-tahun berkarya dengan tenang, Chen Yu-hsun merilis _Master Chef
 
 Keberhasilan _Master Chef_ terletak pada penggalian mendalam terhadap budaya tradisional Taiwan. Chen Yu-hsun menyajikan esensi budaya _banzhuo_ dalam bentuk komedi, membuat penonton muda mengenali nilai dari keterampilan tradisional.
 
-Film ini menghadirkan jajaran bintang seperti Yang Yo-ning dan [Brigitte Lin](/id/people/brigitte-lin-legendary-actress/), mencapai keseimbangan yang baik antara aspek komersial dan artistik. _Master Chef_ tidak hanya sukses secara box office, tetapi juga mendapat pengakuan dari kritikus.
+Film ini dibintangi Yang Yo-ning, Kimi Hsia, dan Lin Mei-hsiu[^6]. _Master Chef_ tidak hanya sukses secara box office, tetapi juga mendapat pengakuan dari kritikus.
 
 ## Realisme Magis: _The Vanished Valentine_
 
@@ -143,3 +143,5 @@ Setelah tiga puluh tahun berkarya, film-film Chen Yu-hsun tetap memiliki identit
 [^4]: Taipei Golden Horse Film Festival, Skenario Asli Terbaik untuk _Tropical Fish_ pada Golden Horse Awards ke-32, https://www.goldenhorse.org.tw/
 
 [^5]: Taiwan National Center for Traditional Arts (NCFTA), konteks perkembangan film komedi Taiwan, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — Katalog festival 2013 mencantumkan ketiga pemeran utama.

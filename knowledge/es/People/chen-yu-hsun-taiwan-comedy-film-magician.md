@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-03T20:05:12+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Chen Yu-hsun: El cálido mago de la comedia taiwanesa
@@ -66,7 +66,7 @@ Tras varios años de trabajo introspectivo, Chen Yu-hsun lanzó _Master Chef_ (�
 
 El éxito de _Master Chef_ se debió a su profunda exploración de la cultura tradicional taiwanesa. Chen presentó la esencia de la cultura del banquete mediante la comedia, permitiendo que las audiencias jóvenes reconocieran el valor de los oficios tradicionales.
 
-La película contó con un elenco estelar que incluía a Yang Yo-ning y [Brigitte Lin](/es/people/brigitte-lin-legendary-actress/), logrando un buen equilibrio entre el interés comercial y el artístico. _Master Chef_ no solo fue un éxito de taquilla, sino que también recibió el aplauso de la crítica.
+La película está protagonizada por Yang Yo-ning, Kimi Hsia y Lin Mei-hsiu[^6]. _Master Chef_ no solo fue un éxito de taquilla, sino que también recibió el aplauso de la crítica.
 
 ## Realismo mágico: _The Vanished Valentine_
 
@@ -143,3 +143,5 @@ Tras treinta años de trayectoria, las películas de Chen Yu-hsun siguen siendo 
 [^4]: Taipei Golden Horse Film Festival, Mejor Guion Original para _Tropical Fish_ en la 32.ª edición de los Premios Golden Horse, https://www.goldenhorse.org.tw/
 
 [^5]: Centro Nacional de Cine y Cultura Audiovisual, contexto del desarrollo del cine de comedia en Taiwán, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — El programa del festival de 2013 enumera a los tres protagonistas.
