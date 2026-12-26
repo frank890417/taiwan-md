@@ -8,7 +8,12 @@
  *     按下去才全部展開；全部詞條仍在 HTML 裡，沒有 JavaScript 也看得到、連得到。
  *   - 詞源、說明、來源在詞條頁，這裡不再整份重印（原本一頁 5.8MB、5 萬個節點）。
  *   - 分歧類型跟詞條頁用同一條誠實規則：A–D 沒有佐證就不標（import 預設 B 的那一千多條）。
- *   - 篩選條件寫進網址（q、topic、subcat、type、added），從詞條頁按上一頁會回到原本的結果。
+ *   - 篩選條件寫進網址（q、topic、subcat、type、added、from、era、also），從詞條頁按上一頁會回到原本的結果。
+ *
+ * 2026-12-26 同日第二輪（哲宇：宣言放回來、第一個區域深色底、不只台灣對中國）：
+ *   - 開場永遠深色（首頁同一組綠），宣言用他原本的字當主角；跟清單的交界是全站頁尾那排花磚。
+ *   - 對照詞混不同來源；「從哪裡來／什麼時候分開」一區可以從語言、時期、香港與東南亞的說法進清單。
+ *     來源語言是逐條讀過的名單（src/data/terminology-roots.ts），數字少就照實少，客語是 0。
  *
  * 外語版（2026-12-05 #2172，reports/design-terminology-i18n-2026-12-05.md）：
  *   - 詞條頁只有中文，外語列不連過去，說明就地展開（<details>）；
@@ -41,10 +46,13 @@ import {
   scrubTermField,
   scrubTermNotes,
 } from '../utils/terminology-wording';
+import { ROOT_LANGS, TERM_ROOTS } from '../data/terminology-roots';
 import {
+  TERM_ERAS,
   TERM_TOPICS,
   recentBatches,
   termAdded,
+  termEra,
   termTopic,
 } from '../utils/terminology-index';
 
@@ -95,10 +103,20 @@ const etymologyFields = [
 ] as const;
 
 interface Term extends TermRowData {
+  file: string;
+  southeastAsia: string;
   topic: string;
   /** 有說明的詞排前面，逛的人先看到有故事的 */
   rich: boolean;
 }
+
+// 檔名 → 來源語言
+const rootsOf = new Map<string, string[]>();
+for (const key of ROOT_LANGS)
+  for (const [file] of TERM_ROOTS[key])
+    rootsOf.set(file, [...(rootsOf.get(file) || []), key]);
+// 「—」是詞條註明那裡沒有這個說法
+const place = (v: unknown) => flat(v).replace(/^[—–-]$/, '');
 
 const today = new Date().toISOString().slice(0, 10);
 const terms: Term[] = [];
@@ -174,11 +192,20 @@ for (const file of (await readdir(termDir)).sort()) {
     if (hk) details.push({ label: tt('card.hkLabel'), text: hk, zh: false });
   }
 
+  const stem = file.replace(/\.yaml$/, '');
+  const hongkong = place(d.display?.hongkong);
+  const southeastAsia = place(d.display?.southeast_asia);
+
   terms.push({
     slug,
+    file: stem,
+    southeastAsia,
+    from: (rootsOf.get(stem) || []).join(' '),
+    era: sources.length ? termEra(flat(e.fork_point)) : '',
+    also: [hongkong && 'hk', southeastAsia && 'sea'].filter(Boolean).join(' '),
     taiwan,
     china: china === taiwan ? '' : china,
-    hongkong: flat(d.display?.hongkong),
+    hongkong,
     english: flat(d.english),
     gloss: trFlat(tr.gloss) || flat(d.english),
     subcategory: isZh ? flat(d.subcategory) : '',
@@ -244,10 +271,113 @@ const recent = recentBatches(terms).map((b) => ({
   label: dateFormat.format(new Date(`${b.date}T00:00:00Z`)),
 }));
 
-// ── 頁首的例子：真的詞條，挑大家每天會講的；詞條哪天不在了就少一列 ──────────
-const samples = ['影片', '計程車', '鳳梨', '馬鈴薯', '滑鼠']
-  .map((w) => terms.find((x) => x.taiwan.split(/\s*\/\s*/)[0] === w))
-  .filter((x): x is Term => Boolean(x?.china));
+// ── 從哪裡來、什麼時候分開、哪裡還有別的說法 ───────────────────────────────
+const byFile = new Map(terms.map((x) => [x.file, x]));
+const names = {
+  lang: new Intl.DisplayNames(lang, { type: 'language' }),
+  region: new Intl.DisplayNames(lang, { type: 'region' }),
+};
+const rootName = (key: string): string =>
+  ['map', 'nan', 'hak'].includes(key)
+    ? tt(`roots.${key}`)
+    : names.lang.of(key) || key;
+/** 清單上的短寫：「影片 / 視訊」「奧步（台語…）」只留第一個說法 */
+const short = (s: string) => s.split(/\s*[/／（(]/)[0];
+interface Layer {
+  attr: 'from' | 'era' | 'also';
+  key: string;
+  label: string;
+  count: number;
+  words: { term: Term; aside: string }[];
+}
+const pick = (files: string[], aside: (x: Term) => string = () => '') =>
+  files
+    .map((f) => byFile.get(f))
+    .filter((x): x is Term => Boolean(x))
+    .map((term) => ({ term, aside: aside(term) }));
+const count = (attr: Layer['attr'], key: string) =>
+  terms.filter((x) => x[attr].split(' ').includes(key)).length;
+
+const rootLayers: Layer[] = ROOT_LANGS.map((key) => {
+  const word = new Map(TERM_ROOTS[key]);
+  return {
+    attr: 'from',
+    key,
+    label: rootName(key),
+    count: count('from', key),
+    words: pick(
+      TERM_ROOTS[key].slice(0, 3).map(([f]) => f),
+      (x) => word.get(x.file) || '',
+    ),
+  };
+});
+const eraWords: Record<string, string[]> = {
+  pre1945: ['便當', '騎樓', '陣頭', '火車站'],
+  from1945: ['計程車', '高麗菜', '雞排', '紅綠燈'],
+  from1980: ['滑鼠', '便利商店', '珍珠奶茶', '夾娃娃機'],
+  from2000: ['影片', '行動支付', '隨身碟', '洗版'],
+};
+const eraLayers: Layer[] = TERM_ERAS.map(({ key, label }) => ({
+  attr: 'era',
+  key,
+  label,
+  count: count('era', key),
+  words: pick(eraWords[key].filter((f) => byFile.get(f)?.era === key)),
+}));
+const placeLayers: Layer[] = [
+  {
+    attr: 'also',
+    key: 'hk',
+    label: tt('card.hkLabel'),
+    count: count('also', 'hk'),
+    words: pick(['草莓', '機車', '餅乾'], (x) => short(x.hongkong)),
+  },
+  {
+    attr: 'also',
+    key: 'sea',
+    label: names.region.of('035') || '',
+    count: count('also', 'sea'),
+    words: pick(['捷運', '網路', '公車'], (x) => short(x.southeastAsia)),
+  },
+];
+const layerGroups = [
+  { title: tt('roots.from'), note: tt('roots.note'), layers: rootLayers },
+  { title: tt('roots.when'), note: '', layers: eraLayers },
+  { title: tt('roots.elsewhere'), note: '', layers: placeLayers },
+];
+const termHref = (x: Term) =>
+  x.slug
+    ? `/terminology/${encodeURIComponent(x.slug)}/`
+    : `?q=${encodeURIComponent(short(x.taiwan))}`;
+
+// ── 開場的例子：一個詞一種來歷，沒有對到來源語言的才列別的地方怎麼說 ─────────
+const samples = pick([
+  '便當',
+  '芭樂',
+  '瓦斯',
+  '辦桌',
+  '紐西蘭',
+  '騎樓',
+  '計程車',
+]).map(({ term }) => {
+  const roots = ROOT_LANGS.filter((k) => term.from.split(' ').includes(k));
+  const notes = roots.map((k) => ({
+    label: rootName(k),
+    word: new Map(TERM_ROOTS[k]).get(term.file) || '',
+  }));
+  // 外語版附一個短詞義；跟原詞一樣（New Zealand）就不重複
+  const gloss = isZh ? '' : short(term.gloss);
+  return {
+    term,
+    gloss: notes.some((n) => n.word === gloss) ? '' : gloss,
+    notes: notes.length
+      ? notes
+      : [
+          { label: tt('card.hkLabel'), word: short(term.hongkong) },
+          { label: tt('card.chinaLabel'), word: short(term.china) },
+        ].filter((x) => x.word),
+  };
+});
 
 // ── 貼簡體字也查得到：詞條與輸入都先轉成簡體再比，一簡對多繁（髮、發）才不會漏。
 // 只收詞條裡真的出現的字，「繁簡繁簡…」一長串 ─────────────────────────────
@@ -309,14 +439,43 @@ const mandarinArticleHref = isZh
 
     <header class="ti-head">
       <div class="ti-wrap ti-head-grid">
-        <div>
-          <h1 class="ti-title">{plain(tt('hero.title'))}</h1>
-          <p class="ti-sub">{tt('hero.titleSub')}</p>
-          <p class="ti-intro">{tt('hero.intro1')}</p>
+        <h1 class="ti-title">
+          {plain(tt('hero.title'))}
+          {isZh && <span lang="en">{tt('hero.titleSub')}</span>}
+        </h1>
+        <div class="ti-manifesto">
+          {isZh && <p>{tt('hero.intro1')}</p>}
+          <p>{tt('hero.intro2')}</p>
+        </div>
+        <ul class="ti-samples">
+          {
+            samples.map(({ term: x, gloss, notes }) => (
+              <li>
+                <a
+                  href={termHref(x)}
+                  data-q={x.slug ? undefined : short(x.taiwan)}
+                >
+                  <span class="ti-tw" lang={isZh ? undefined : 'zh-Hant-TW'}>
+                    {short(x.taiwan)}
+                  </span>
+                  {gloss && <span class="ti-gloss">{gloss}</span>}
+                  <span class="ti-from">
+                    {notes.map((n) => (
+                      <span>
+                        {n.label} {n.word && <bdi>{n.word}</bdi>}
+                      </span>
+                    ))}
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="ti-meta">
           <p class="ti-stats">
-            {termsLabel(terms.length)}<span aria-hidden="true"> · </span>{
-              tt('hero.stat.sources', { n: fmt(seenSources.size) })
-            }
+            <span>{termsLabel(terms.length)}</span>
+            <span>{tt('hero.stat.types', { n: fmt(forks.length) })}</span>
+            <span>{tt('hero.stat.sources', { n: fmt(seenSources.size) })}</span>
           </p>
           {
             tools.length > 0 && (
@@ -330,38 +489,6 @@ const mandarinArticleHref = isZh
               </p>
             )
           }
-        </div>
-        <div class="ti-samples">
-          <p aria-hidden="true">
-            <span>{tt('card.taiwanLabel')}</span>
-            <span>{tt('card.chinaLabel')}</span>
-          </p>
-          <ul>
-            {
-              samples.map((x) => (
-                <li>
-                  <a
-                    href={
-                      x.slug
-                        ? `/terminology/${encodeURIComponent(x.slug)}/`
-                        : `?q=${encodeURIComponent(x.taiwan)}`
-                    }
-                    data-q={x.slug ? undefined : x.taiwan}
-                  >
-                    <span class="ti-tw" lang={isZh ? undefined : 'zh-Hant-TW'}>
-                      {x.taiwan}
-                    </span>
-                    {!isZh && x.gloss && (
-                      <span class="ti-gloss">{x.gloss}</span>
-                    )}
-                    <span class="ti-cw" lang={isZh ? undefined : 'zh-Hant'}>
-                      {x.china}
-                    </span>
-                  </a>
-                </li>
-              ))
-            }
-          </ul>
         </div>
       </div>
     </header>
@@ -389,6 +516,57 @@ const mandarinArticleHref = isZh
         >
       </form>
     </div>
+
+    <div class="ti-seam" aria-hidden="true"></div>
+
+    <section class="ti-wrap ti-roots" id="ti-roots">
+      {
+        layerGroups.map((g) => (
+          <div class="ti-layers">
+            <h2>{g.title}</h2>
+            {g.note && <p class="ti-roots-note">{g.note}</p>}
+            <ul>
+              {g.layers.map((x) => (
+                <li>
+                  {x.count > 0 ? (
+                    <button
+                      type="button"
+                      aria-pressed="false"
+                      {...{ [`data-${x.attr}`]: x.key }}
+                    >
+                      <bdi>{x.label}</bdi>{' '}
+                      <span class="ti-n">{fmt(x.count)}</span>
+                    </button>
+                  ) : (
+                    <p>
+                      {x.label} <span class="ti-n">0</span>
+                    </p>
+                  )}
+                  <p>
+                    {x.words.map(({ term, aside }) => (
+                      <a
+                        href={termHref(term)}
+                        data-q={term.slug ? undefined : short(term.taiwan)}
+                      >
+                        <span lang={isZh ? undefined : 'zh-Hant-TW'}>
+                          {short(term.taiwan)}
+                        </span>
+                        {aside && <bdi>{aside}</bdi>}
+                      </a>
+                    ))}
+                    {x.count === 0 && (
+                      <a class="ti-add" href={contributeHref}>
+                        {plain(tt('footer.contribute'))}
+                      </a>
+                    )}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </section>
 
     <div class="ti-wrap ti-grid" id="ti-grid">
       <div class="ti-side" id="ti-side">
@@ -447,6 +625,7 @@ const mandarinArticleHref = isZh
             </p>
           ))
         }
+        {!isZh && <p class="ti-about">{tt('hero.intro1')}</p>}
         {!isZh && !hasTranslationFile && <p>{tt('hero.notice')}</p>}
 
         {
@@ -561,7 +740,6 @@ const mandarinArticleHref = isZh
     </div>
 
     <footer class="ti-wrap ti-foot">
-      <p>{tt('hero.intro2')}</p>
       <p>{tt('footer.note')}</p>
       <p>
         <a class="ti-link" href={contributeHref}
@@ -597,6 +775,7 @@ const mandarinArticleHref = isZh
   const results = document.getElementById('ti-results');
   const none = document.getElementById('no-results');
   const reset = document.getElementById('ti-reset');
+  const roots = document.getElementById('ti-roots');
   const narrow = window.matchMedia('(max-width: 899px)');
   const PAGE = 60;
 
@@ -628,6 +807,10 @@ const mandarinArticleHref = isZh
         subcat: li.dataset.s || '',
         type: li.dataset.f || '',
         added: li.dataset.d || '',
+        era: li.dataset.e || '',
+        // 一個詞可以有好幾層來源
+        from: (li.dataset.r || '').split(' '),
+        also: (li.dataset.a || '').split(' '),
         words,
         parts: words
           .flatMap((w) => w.split(/\s*[/／、（()）]\s*/))
@@ -637,14 +820,16 @@ const mandarinArticleHref = isZh
     }),
   }));
   const allRows = sections.flatMap((s) => s.rows);
-  const KEYS = ['q', 'topic', 'subcat', 'type', 'added'];
-  let state = { q: '', topic: '', subcat: '', type: '', added: '' };
+  const LAYERS = ['from', 'era', 'also'];
+  const FILTERS = ['topic', 'subcat', 'type', 'added', ...LAYERS];
+  const KEYS = ['q', ...FILTERS];
+  const BLANK = Object.fromEntries(KEYS.map((k) => [k, '']));
+  let state = BLANK;
   let limit = PAGE;
 
-  const passes = (r) =>
-    ['topic', 'subcat', 'type', 'added'].every(
-      (k) => !state[k] || r[k] === state[k],
-    );
+  const has = (r, k, v) =>
+    Array.isArray(r[k]) ? r[k].includes(v) : r[k] === v;
+  const passes = (r) => FILTERS.every((k) => !state[k] || has(r, k, state[k]));
   // 越像要找的詞越前面：整個一樣 → 開頭一樣 → 詞裡有 → 英文、香港說法或詞義裡有
   function score(r, q) {
     if (r.parts.includes(q)) return 0;
@@ -677,15 +862,18 @@ const mandarinArticleHref = isZh
     const el = page.querySelector(`[data-${attr}="${CSS.escape(value)}"]`);
     if (attr === 'added') return el?.dataset.label || value;
     if (attr === 'subcat') return value;
+    if (LAYERS.includes(attr)) return el?.querySelector('bdi')?.textContent;
     return el?.querySelector('span:not(.ti-n):not(.ti-fork)')?.textContent;
   };
 
   function render() {
     const q = norm(state.q);
-    const filters = KEYS.slice(1).filter((k) => state[k]);
+    const filters = FILTERS.filter((k) => state[k]);
     const home = !q && !filters.length;
     let total = 0;
     page.dataset.view = home ? 'home' : 'list';
+    // 從來歷挑進來的，那一區留著，方便換一個
+    roots.hidden = !home && !LAYERS.some((k) => state[k]);
 
     const found = q ? find(q, passes) : [];
     results.hidden = !found.length;
@@ -747,8 +935,12 @@ const mandarinArticleHref = isZh
         return b;
       }),
     );
-    for (const el of page.querySelectorAll('.ti-opt, .ti-subs .ti-chip')) {
-      const k = ['topic', 'type', 'subcat'].find((a) => a in el.dataset);
+    for (const el of page.querySelectorAll(
+      '.ti-opt, .ti-subs .ti-chip, .ti-roots button',
+    )) {
+      const k = ['topic', 'type', 'subcat', ...LAYERS].find(
+        (a) => a in el.dataset,
+      );
       el.setAttribute('aria-pressed', String(el.dataset[k] === state[k]));
     }
     for (const el of page.querySelectorAll('.ti-fork-desc'))
@@ -830,13 +1022,7 @@ const mandarinArticleHref = isZh
       (active.querySelector('button') || input).focus({ preventScroll: true });
     } else if (el === reset) {
       if (!d.keep) input.value = '';
-      update({
-        q: d.keep ? state.q : '',
-        topic: '',
-        subcat: '',
-        type: '',
-        added: '',
-      });
+      update({ ...BLANK, q: d.keep ? state.q : '' });
       input.focus({ preventScroll: true });
     } else if ('topic' in d) {
       update(
@@ -854,11 +1040,14 @@ const mandarinArticleHref = isZh
     } else if ('subcat' in d) {
       update({ subcat: state.subcat === d.subcat ? '' : d.subcat });
     } else if ('added' in d) {
-      update(
-        { added: d.added, topic: '', subcat: '', type: '' },
-        { force: true },
-      );
+      update({ ...BLANK, q: state.q, added: d.added }, { force: true });
       active.querySelector('button')?.focus({ preventScroll: true });
+    } else {
+      const k = LAYERS.find((a) => a in d);
+      if (!k) return;
+      const on = state[k] !== d[k];
+      update({ [k]: on ? d[k] : '' }, { force: on, scroll: on });
+      if (on) active.querySelector('button')?.focus({ preventScroll: true });
     }
   });
 
@@ -888,7 +1077,7 @@ const mandarinArticleHref = isZh
     const next = {};
     for (const k of KEYS) {
       const v = (p.get(k) || '').trim();
-      next[k] = k === 'q' || allRows.some((r) => r[k] === v) ? v : '';
+      next[k] = k === 'q' || allRows.some((r) => has(r, k, v)) ? v : '';
     }
     if (next.subcat)
       next.topic = allRows.find((r) => r.subcat === next.subcat).topic;
@@ -959,46 +1148,59 @@ const mandarinArticleHref = isZh
     font-weight: 400;
     color: var(--id-ink-3);
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
   }
 
-  /* ── 頁首 ── */
+  /* ── 開場：淺色模式也是深色，跟首頁開場同一組綠；接著的搜尋列同底，花磚收邊 ── */
   .ti-head {
-    padding-block: 1.75rem 0.75rem;
-    background: var(--id-brand-soft);
+    padding-block: 2.25rem 1.25rem;
+    color: #fff;
+    background: linear-gradient(#0e2018, #1a3c34);
   }
   .ti-head-grid {
     display: grid;
-    gap: 1.25rem 4rem;
+    gap: 1.5rem 4.5rem;
   }
   .ti-page .ti-title {
     margin: 0;
-    font-size: clamp(2.1rem, 9vw, 3.6rem);
-    font-weight: 900;
-    line-height: 1.15;
-    letter-spacing: 0;
-    color: var(--id-brand-strong);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.02em;
+    color: var(--id-night-brand-strong);
     text-wrap: balance;
   }
-  .ti-page .ti-sub {
-    margin-top: 0.4rem;
-    font-size: 1.1rem;
-    font-weight: 700;
+  .ti-title span {
+    display: inline-block;
+    margin-inline-start: 0.5rem;
+    font-family: var(--font-quote);
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: rgb(255 255 255 / 70%);
   }
-  .ti-page .ti-intro {
-    max-width: 34rem;
-    margin-top: 0.5rem;
+  .ti-manifesto {
+    display: grid;
+    gap: 1.1rem;
+    font-family: var(--font-quote);
+    font-size: clamp(1.3rem, 5.9vw, 1.7rem);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .ti-manifesto p {
     text-wrap: pretty;
   }
   .ti-page .ti-stats {
-    margin-top: 0.4rem;
-    font-size: 0.9rem;
-    color: var(--id-ink-2);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    font-size: 0.95rem;
+    color: rgb(255 255 255 / 75%);
   }
   .ti-page .ti-tools {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 1.25rem;
-    margin-top: 0.4rem;
+    gap: 0 1.5rem;
   }
   .ti-page .ti-tools a {
     display: inline-flex;
@@ -1007,44 +1209,131 @@ const mandarinArticleHref = isZh
     padding-block: 0.5rem;
     font-size: 0.95rem;
     font-weight: 700;
-    color: var(--id-brand);
+    color: var(--id-night-brand-strong);
   }
   .ti-page :is(.ti-tools a, .ti-link):hover {
-    color: var(--id-brand-strong);
     text-decoration: underline;
     text-underline-offset: 0.25em;
-  }
-  .ti-samples > p {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    font-size: 0.85rem;
-    color: var(--id-ink-2);
   }
   .ti-samples a {
     display: flex;
     align-items: baseline;
-    gap: 0.75rem;
-    padding-block: 0.4rem;
-    border-top: 1px solid color-mix(in srgb, var(--id-brand) 28%, transparent);
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.45rem;
+    border-top: 1px solid rgb(255 255 255 / 16%);
   }
   .ti-samples .ti-tw {
-    font-size: 1.35rem;
+    flex: none;
+    font-size: 1.5rem;
     font-weight: 900;
     line-height: 1.4;
-    color: var(--id-brand-strong);
+    color: #fff;
+  }
+  .ti-samples .ti-gloss {
+    margin-inline-end: auto;
+    font-size: 0.9rem;
+    overflow-wrap: normal;
+    word-break: keep-all;
+    color: rgb(255 255 255 / 85%);
   }
   .ti-samples a:hover .ti-tw {
+    color: var(--id-night-brand-strong);
+  }
+  .ti-from {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: baseline;
+    gap: 0 1rem;
+    font-size: 0.9rem;
+    color: rgb(255 255 255 / 70%);
+  }
+  .ti-from > span,
+  .ti-layers li > :last-child a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+  .ti-from bdi {
+    font-size: 1.05rem;
+    color: var(--id-night-brand-strong);
+  }
+  .ti-page :is(.ti-head, .ti-bar) :focus-visible {
+    outline-color: var(--id-night-brand-strong);
+  }
+  /* 花磚用頁尾那張圖，每頁本來就會載 */
+  .ti-seam {
+    height: 2.75rem;
+    background: #1a3c34 url('/images/footer-tiles.webp') center / auto 100%
+      repeat-x;
+  }
+  :root[data-theme='dark'] .ti-seam {
+    filter: brightness(0.82);
+  }
+
+  /* ── 從哪裡來、什麼時候分開 ── */
+  .ti-roots {
+    display: grid;
+    gap: 2rem 4.5rem;
+    padding-block: 2.5rem 1rem;
+  }
+  .ti-layers li {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    gap: 0 1rem;
+    align-items: baseline;
+    border-bottom: 1px solid var(--id-line);
+  }
+  .ti-layers li > :first-child {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.6rem 0;
+    font-weight: 700;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .ti-page .ti-layers button {
+    color: var(--id-brand);
+  }
+  .ti-page .ti-layers button:hover bdi,
+  .ti-layers button[aria-pressed='true'] bdi {
     text-decoration: underline;
     text-decoration-thickness: 2px;
-    text-underline-offset: 0.2em;
+    text-underline-offset: 0.25em;
   }
-  .ti-samples :is(.ti-tw, .ti-cw) {
-    flex: none;
+  .ti-layers li > :last-child {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
   }
-  .ti-samples .ti-cw {
-    margin-inline-start: auto;
-    text-align: end;
+  .ti-layers li > :last-child a {
+    padding-block: 0.45rem;
+    font-family: var(--font-title);
+    font-size: 1.1rem;
+  }
+  .ti-layers a:hover {
+    color: var(--id-brand);
+  }
+  .ti-layers a bdi {
+    font-family: var(--font-body, inherit);
+    font-size: 0.85rem;
+    color: var(--id-ink-3);
+  }
+  .ti-page .ti-layers .ti-add {
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--id-brand);
+  }
+  .ti-page .ti-roots-note {
+    font-size: 0.9rem;
+    color: var(--id-ink-2);
+  }
+  .ti-page .ti-about {
+    max-width: 44rem;
+    margin-bottom: 1.5rem;
     color: var(--id-ink-2);
   }
 
@@ -1054,7 +1343,7 @@ const mandarinArticleHref = isZh
     top: var(--header-h, 57px);
     z-index: 10;
     padding-block: 0.75rem;
-    background: var(--id-brand-soft);
+    background: #1a3c34;
   }
   .ti-search {
     display: flex;
@@ -1399,8 +1688,10 @@ const mandarinArticleHref = isZh
   }
 
   @media (max-width: 899px) {
-    /* 手機第一屏要留給搜尋：例子三個、最新兩批、每批三個 */
+    /* 手機第一屏要留給宣言與搜尋：例子三個、最新兩批、每批三個 */
     .ti-samples li:nth-child(n + 4),
+    .ti-page .ti-layers a:nth-child(n + 3),
+    .ti-page .ti-layers a:nth-child(n + 2):has(bdi),
     .ti-batches > :nth-child(n + 3),
     .ti-batches ul:has(+ .ti-more) .ti-row:nth-child(n + 4) {
       display: none;
@@ -1416,14 +1707,49 @@ const mandarinArticleHref = isZh
   }
   @media (min-width: 900px) {
     .ti-head {
-      padding-block: 2.5rem 1rem;
+      padding-block: 3.25rem 1.5rem;
     }
     .ti-head-grid {
-      grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem);
-      align-items: center;
+      grid-template-columns: minmax(0, 1fr) 23rem;
+      grid-template-rows: auto auto 1fr;
     }
-    .ti-page .ti-sub {
-      font-size: 1.25rem;
+    .ti-samples {
+      grid-area: 1 / 2 / 4 / 3;
+    }
+    .ti-page .ti-title {
+      font-size: 2.25rem;
+    }
+    .ti-title span {
+      font-size: 1.15rem;
+    }
+    .ti-manifesto {
+      font-size: 1.8rem;
+    }
+    .ti-manifesto p:only-child {
+      font-size: 2.3rem;
+    }
+    .ti-from > span {
+      white-space: nowrap;
+    }
+    .ti-meta {
+      align-self: end;
+    }
+    .ti-bar {
+      padding-block: 0.9rem;
+    }
+    .ti-seam {
+      height: 4rem;
+    }
+    .ti-roots {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: auto auto 1fr;
+      padding-top: 3.5rem;
+    }
+    .ti-layers:first-child {
+      grid-row: span 3;
+    }
+    .ti-layers li {
+      grid-template-columns: 11rem minmax(0, 1fr);
     }
     .ti-page .ti-toggle {
       display: none;

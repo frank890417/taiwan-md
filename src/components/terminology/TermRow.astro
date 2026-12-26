@@ -31,6 +31,10 @@ export interface TermRowData {
   notes: string;
   details: TermDetail[];
   sources: string[];
+  /** 從哪個語言來、什麼時候分開、哪裡還有別的說法（空白分隔的 key） */
+  from: string;
+  era: string;
+  also: string;
 }
 interface Props {
   term: TermRowData;
@@ -62,6 +66,9 @@ const attrs = filterable
       'data-d': c.added || undefined,
       'data-k': extra || undefined,
       'data-n': c.notes || undefined,
+      'data-r': c.from || undefined,
+      'data-e': c.era || undefined,
+      'data-a': c.also || undefined,
     }
   : {};
 const expandable = !c.slug && (c.details.length > 0 || c.sources.length > 0);

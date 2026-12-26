@@ -134,3 +134,19 @@ export function recentBatches<T extends { added: string }>(
       items: list.slice(0, perBatch),
     }));
 }
+
+/** 什麼時候分開：看詞源的 fork_point。邊界用 1945 終戰、1980、2000，標籤是年份，不用翻譯。 */
+export const TERM_ERAS = [
+  { key: 'pre1945', from: 0, label: '< 1945' },
+  { key: 'from1945', from: 1945, label: '1945–1979' },
+  { key: 'from1980', from: 1980, label: '1980–1999' },
+  { key: 'from2000', from: 2000, label: '2000 +' },
+] as const;
+export type TermEra = (typeof TERM_ERAS)[number]['key'];
+
+/** fork_point（「~1950s」「~1895（日治借詞）」…）→ 時期。看第一個年份，沒寫年份的回空字串。 */
+export function termEra(forkPoint = ''): TermEra | '' {
+  const m = forkPoint.match(/\d{4}/);
+  if (!m) return '';
+  return TERM_ERAS.findLast((e) => Number(m[0]) >= e.from)?.key ?? '';
+}
