@@ -27,6 +27,8 @@ export interface TermRowData {
   subcategory: string;
   forkKey: string;
   added: string;
+  /** 有詞條頁的列才帶：說明在詞條頁上，這裡只給搜尋用 */
+  notes: string;
   details: TermDetail[];
   sources: string[];
 }
@@ -59,6 +61,7 @@ const attrs = filterable
       'data-f': c.forkKey || undefined,
       'data-d': c.added || undefined,
       'data-k': extra || undefined,
+      'data-n': c.notes || undefined,
     }
   : {};
 const expandable = !c.slug && (c.details.length > 0 || c.sources.length > 0);
@@ -105,7 +108,9 @@ const Wrap = expandable ? 'details' : Fragment;
                   {d.label} {d.zh && <span class="ti-zh">{zhOriginal}</span>}
                 </dt>
               )}
-              <dd lang={d.zh ? 'zh-Hant' : undefined}>{d.text}</dd>
+              <dd class="ti-text" lang={d.zh ? 'zh-Hant' : undefined}>
+                {d.text}
+              </dd>
             </div>
           ))}
           {c.sources.length > 0 && (

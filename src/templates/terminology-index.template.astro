@@ -164,6 +164,8 @@ for (const file of (await readdir(termDir)).sort()) {
           zh: !isZh && !translated && /[\u4e00-\u9fff]/.test(text),
         });
     };
+    if (isZh && d.english)
+      details.push({ label: '', text: flat(d.english), zh: false });
     push('', notes, scrubTermNotes(trFlat(tr.notes)));
     for (const [k, label] of etymologyFields)
       push(label, zhText[k], trFlat(tr[k]));
@@ -183,8 +185,9 @@ for (const file of (await readdir(termDir)).sort()) {
     forkKey: showFork ? forkKey : '',
     added: termAdded(d.added, today),
     details,
-    // 只有來源、沒有說明的詞不值得一個展開箭頭
-    sources: details.length ? sources : [],
+    // 中文版說明在詞條頁；帶一份給搜尋（詞本身查不到時才翻說明）
+    notes: slug ? notes : '',
+    sources: slug ? [] : sources,
     topic: termTopic(flat(d.category), flat(d.subcategory)),
     rich: Boolean(notes || exceptions || Object.values(zhText).some(Boolean)),
   });
@@ -650,13 +653,25 @@ const mandarinArticleHref = isZh
     if (r.extra.includes(q)) return 3;
     return -1;
   }
-  const find = (q, ok) =>
-    allRows
-      .filter(ok)
+  // 說明內文：中文版在 data-n，就地展開的列讀展開區。用到才整理
+  const note = (r) =>
+    (r.note ??= norm(
+      [
+        r.li.dataset.n,
+        ...[...r.li.querySelectorAll('.ti-text')].map((x) => x.textContent),
+      ].join(' '),
+    ));
+  function find(q, ok) {
+    const hits = allRows
       .map((r) => [score(r, q), r])
       .filter((x) => x[0] >= 0)
       .sort((a, b) => a[0] - b[0])
       .map((x) => x[1]);
+    // 整個用語庫都沒有這個詞，才翻說明
+    return (
+      hits.length ? hits : allRows.filter((r) => note(r).includes(q))
+    ).filter(ok);
+  }
 
   const optionText = (attr, value) => {
     const el = page.querySelector(`[data-${attr}="${CSS.escape(value)}"]`);
@@ -674,8 +689,13 @@ const mandarinArticleHref = isZh
 
     const found = q ? find(q, passes) : [];
     results.hidden = !found.length;
-    results.firstElementChild.replaceChildren(
-      ...found.slice(0, limit).map((r) => {
+    // 載入更多只往後接，讀者展開的說明不收合
+    const list = results.firstElementChild;
+    const key = JSON.stringify(state);
+    if (list.dataset.key !== key) list.replaceChildren();
+    list.dataset.key = key;
+    list.append(
+      ...found.slice(list.children.length, limit).map((r) => {
         const li = r.li.cloneNode(true);
         li.hidden = false;
         return li;
@@ -761,11 +781,14 @@ const mandarinArticleHref = isZh
       if (state[k]) url.searchParams.set(k, state[k]);
       else url.searchParams.delete(k);
     }
-    history.replaceState(history.state, '', url);
+    history.replaceState({ ...history.state, tiLimit: limit }, '', url);
     if (scroll) toResults(force);
   }
 
   const setPanel = (open) => {
+    // 收起面板時焦點還在裡面，交還給「篩選」鈕
+    if (!open && narrow.matches && side.contains(document.activeElement))
+      toggle.focus({ preventScroll: true });
     side.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
   };
@@ -773,6 +796,11 @@ const mandarinArticleHref = isZh
     const open = !side.classList.contains('is-open');
     setPanel(open);
     if (open) toResults(true);
+  });
+
+  page.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && side.classList.contains('is-open'))
+      setPanel(false);
   });
 
   page.addEventListener('click', (e) => {
@@ -788,11 +816,15 @@ const mandarinArticleHref = isZh
       const before = list.querySelectorAll('.ti-row:not([hidden])').length;
       limit += PAGE;
       render();
+      history.replaceState({ ...history.state, tiLimit: limit }, '');
       // 鍵盤使用者接著從新出現的第一筆往下
-      list
-        .querySelectorAll('.ti-row:not([hidden])')
-        [before]?.querySelector('a, summary')
-        ?.focus({ preventScroll: true });
+      const next = list.querySelectorAll('.ti-row:not([hidden])')[before];
+      if (next) {
+        next.tabIndex = -1;
+        (next.querySelector('a, summary') || next).focus({
+          preventScroll: true,
+        });
+      }
     } else if (d.drop) {
       update(d.drop === 'topic' ? { topic: '', subcat: '' } : { [d.drop]: '' });
       (active.querySelector('button') || input).focus({ preventScroll: true });
@@ -862,10 +894,14 @@ const mandarinArticleHref = isZh
       next.topic = allRows.find((r) => r.subcat === next.subcat).topic;
     input.value = next.q;
     state = next;
+    limit = history.state?.tiLimit || PAGE;
     render();
     return KEYS.some((k) => next[k]);
   }
-  if (fromUrl()) requestAnimationFrame(() => toResults(true));
+  // 上一頁回來由瀏覽器還原捲動位置，不搶
+  const back =
+    performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
+  if (fromUrl() && !back) requestAnimationFrame(() => toResults(true));
 </script>
 
 <style is:global>
@@ -1366,7 +1402,7 @@ const mandarinArticleHref = isZh
     /* 手機第一屏要留給搜尋：例子三個、最新兩批、每批三個 */
     .ti-samples li:nth-child(n + 4),
     .ti-batches > :nth-child(n + 3),
-    .ti-batches .ti-row:nth-child(n + 4) {
+    .ti-batches ul:has(+ .ti-more) .ti-row:nth-child(n + 4) {
       display: none;
     }
   }
