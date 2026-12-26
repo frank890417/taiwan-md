@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T01:58:19+08:00",
-    "zhCommitHead": "92c06c483e",
+    "lastUpdated": "2026-12-27T02:11:48+08:00",
+    "zhCommitHead": "88b46f092d",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1526,
-        "fresh": 1023,
-        "stale": 262,
+        "fresh": 1024,
+        "stale": 261,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
@@ -76,16 +76,16 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1032,
-        "stale": 256,
+        "fresh": 1033,
+        "stale": 255,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1002,
-        "stale": 286,
+        "fresh": 1003,
+        "stale": 285,
         "metadata_stale": 33,
         "missing": 205,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1526,
-        "fresh": 1020,
-        "stale": 273,
+        "fresh": 1021,
+        "stale": 272,
         "metadata_stale": 27,
         "missing": 206,
         "orphan": 0
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 981,
-        "stale": 278,
+        "fresh": 982,
+        "stale": 277,
         "metadata_stale": 59,
         "missing": 208,
         "orphan": 0
@@ -93246,21 +93246,19 @@
         "en": {
           "path": "en/Society/taiwan-cram-school-culture.md",
           "translatedFrom": "Society/台灣補習班文化.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:31c0d75fa23d229b",
-          "sourceBodyHash": "sha256:2b22c43058efac00",
-          "translatedAt": "2026-05-01T12:21:52+08:00",
+          "sourceCommitSha": "54ede84f3f",
+          "sourceContentHash": "sha256:e18106fa61e52a70",
+          "sourceBodyHash": "sha256:31082ee65a7dbf8d",
+          "translatedAt": "2026-12-26T18:10:50.262727+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 15306,
+          "bytes": 17641,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+12 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-cram-school-culture.md",
@@ -132002,8 +132000,8 @@
           "sourceContentHash": "sha256:16e768f76dd45c53",
           "sourceBodyHash": "sha256:e0d2b115d502814f",
           "translatedAt": "2026-12-26T16:27:01.138335+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "88b46f09",
+          "translationLastModified": "2026-12-27T01:58:19+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 48361,
@@ -203124,19 +203122,19 @@
         "hi": {
           "path": "hi/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:27+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:54:05+08:00",
           "translationLastCommit": "6c6bad12",
           "translationLastModified": "2026-10-15T14:07:18+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 26764,
+          "footnoteDefs": 21,
+          "bytes": 30930,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/rice-ball.md",
@@ -203158,36 +203156,36 @@
         "ru": {
           "path": "ru/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:32+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:54:10+08:00",
           "translationLastCommit": "9afdf022",
           "translationLastModified": "2026-10-15T12:55:52+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 20371,
+          "footnoteDefs": 21,
+          "bytes": 23477,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:34+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:54:15+08:00",
           "translationLastCommit": "2886b81e",
           "translationLastModified": "2026-10-15T12:58:40+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 13241,
+          "footnoteDefs": 21,
+          "bytes": 15775,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -286400,8 +286398,8 @@
           "sourceContentHash": "sha256:62bb72240cc66dfd",
           "sourceBodyHash": "sha256:2a9a8b76ac78e424",
           "translatedAt": "2026-12-26T21:53:33+08:00",
-          "translationLastCommit": "2fc0d79d",
-          "translationLastModified": "2026-12-19T18:01:02+08:00",
+          "translationLastCommit": "88b46f09",
+          "translationLastModified": "2026-12-27T01:58:19+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30403,
@@ -286515,19 +286513,19 @@
         "pt": {
           "path": "pt/Culture/taiwan-lantern-festival.md",
           "translatedFrom": "Culture/燈會.md",
-          "sourceCommitSha": "4cf8dde9ce",
-          "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
-          "sourceBodyHash": "sha256:2011fab7c2f0fd21",
-          "translatedAt": "2026-12-19T11:53:25+08:00",
+          "sourceCommitSha": "86ed7ea336",
+          "sourceContentHash": "sha256:62bb72240cc66dfd",
+          "sourceBodyHash": "sha256:2a9a8b76ac78e424",
+          "translatedAt": "2026-12-26T21:54:01+08:00",
           "translationLastCommit": "43f4d2da",
           "translationLastModified": "2026-12-19T16:10:51+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 30304,
+          "footnoteDefs": 12,
+          "bytes": 31778,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/taiwan-lantern-festival.md",

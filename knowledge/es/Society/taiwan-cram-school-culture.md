@@ -2,60 +2,68 @@
 title: 'La cultura de los cram schools en Taiwán: el auge y caída de una calle, y la factura de ansiedad de toda una sociedad'
 description: 'En 1981, la calle Nanyang de Taipéi albergaba a cien mil estudiantes repetidores y 48 academias de repaso. Cuarenta años después solo quedan tres, con menos de 2.500 alumnos, y los locales de la planta baja se han convertido en tiendas de bubble tea. Pero las academias no han desaparecido: se han mudado a las callejones de cada barrio, pasando de 18.000 establecimientos a una presencia más numerosa que las tiendas de conveniencia. La reforma educativa prometió relajar las exigencias, y el número de academias se triplicó.'
 date: 2026-04-23
-tags:
-  - cram schools
-  - educación
-  - acceso a la universidad
-  - calle Nanyang
-  - reforma educativa
-  - clase social
-  - profesores estrella de academias
-  - educación en Asia Oriental
 category: 'Society'
+tags:
+  [
+    'cram schools',
+    'educación',
+    'acceso a la universidad',
+    'calle Nanyang',
+    'reforma educativa',
+    'clase social',
+    'profesores estrella de academias',
+    'educación en Asia Oriental',
+  ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 10
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-05-01T22:19:10+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T17:50:56.168482+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Panorama en 30 segundos:** Taiwán tiene más de 18.000 academias de repaso (cram schools), más que todas las tiendas de conveniencia del país juntas. Tras treinta años de reforma educativa, el número de academias se ha triplicado. La escena de 1981, cuando cien mil estudiantes repetidores se congregaban en la calle Nanyang de Taipéi, ya pertenece al pasado, pero la necesidad de repasar no ha desaparecido: simplemente se ha dispersado desde la "capital de los repetidores" hasta los callejones de cada barrio, y ha descendido desde los estudiantes de bachillerato hasta los niños de quinto de primaria. Una familia taiwanesa gasta en promedio aproximadamente 1,7 millones de dólares taiwaneses en clases particulares desde la primaria hasta la universidad. La pregunta detrás de esta factura va mucho más allá de la educación: revela una sociedad cuya noción de "equidad" permanece atrapada en los resultados de los exámenes.
 
 ---
 
-## Una calle que contenía cien mil juventudes
+## Una calle que puede albergar cien mil juventudes
 
-En 1981, la calle Nanyang, junto a la estación de Taipéi, albergaba 48 academias de repaso para estudiantes repetidores del examen de acceso a la universidad en apenas quinientos metros de longitud. Zhang Haoran, secretario general de la Asociación de Educación Complementaria de la Ciudad de Taipéi, recuerda: "En aquella época se abrían una tras otra, y los estudiantes podían comparar."[^1]
+En 1981, la calle Nanyang, situada junto a la [estación de Taipéi](/es/history/taipei-main-station/), contaba con 48 academias preparatorias para el ingreso universitario en menos de quinientos metros. Chang Hao-ran, secretario general de la Asociación de Educación Complementaria de la ciudad de Taipéi, recuerda: «En aquel entonces, una academia seguía a la otra, y los estudiantes también podían comparar».[^1]
 
-El número de alumnos superaba los cien mil. En un país con menos de veinte millones de habitantes, esto significaba que uno de cada doscientos taiwaneses estaba repitiendo el examen en la calle Nanyang. Llegaban en tren desde todos los rincones de la isla, salían por la derecha de la estación de Taipéi y se dirigían directamente a la calle Nanyang: buscaban academia, alquilaban una habitación y compraban libros de referencia. Toda la calle estaba llena de tiendas de bento, librerías de alquiler y copisterías; toda la actividad comercial giraba en torno a un solo objetivo: aprobar el examen el año siguiente y entrar en una buena universidad.
+El número de estudiantes superaba los cien mil. En el contexto de una población total en Taiwán de menos de veinte millones de personas en aquel momento, esto significaba que uno de cada doscientos taiwaneses estaba preparándose para repetir el examen en la calle Nanyang. Viajaban en tren desde todos los rincones del país hasta la estación de Taipéi y, al salir, giraban a la derecha para dirigirse directamente a la calle Nanyang en busca de academias, habitaciones de alquiler o libros de texto. Toda la calle estaba repleta de tiendas de comida para llevar, librerías de segunda mano y centros de fotocopiado; toda la actividad comercial giraba en torno a un único objetivo: entrar en una buena universidad el año siguiente.
 
-¿Por qué la calle Nanyang? En los años sesenta, los profesores más prestigiosos para repetidores estaban en Taipéi, y los estudiantes del centro y el sur del país debían trasladarse al norte. La calle Nanyang estaba cerca de la estación de tren y el alquiler era más barato que en el distrito de Da'an, lo que permitía a las academias alquilar edificios enteros y convertirlos en aulas. Un aula podía albergar a cien personas, con un profesor estrella al frente usando un micrófono, y el polvo de tiza volando hasta la última fila. En los veranos sin aire acondicionado, todas las ventanas permanecían abiertas y las voces de las clases contiguas se mezclaban entre sí.
+¿Por qué la calle Nanyang? En la década de 1960, los profesores estrella de las clases de repaso se encontraban en Taipéi, por lo que los estudiantes del centro y sur del país debían viajar al norte. La calle Nanyang estaba cerca de la estación de Taipéi y el alquiler era más barato que en el distrito de Da'an, lo que permitía a las academias alquilar edificios enteros para convertirlos en aulas. En un aula se amontonaban cientos de personas; los profesores estrella subían al estrado con un micrófono mientras el polvo de la tiza volaba hasta la última fila. En los veranos sin aire acondicionado, las ventanas permanecían abiertas de par en par y los sonidos de las clases de las aulas contiguas se mezclaban entre sí.
 
-Aquello iba más allá de la definición de entorno de estudio: era un campo de batalla. Pero bajo el sistema de examen de acceso unificado, ese campo de batalla tenía al menos una regla aceptada por todos: las calificaciones lo decidían todo.
+Esto ya superaba la definición de un entorno de aprendizaje; era un campo de batalla. Pero bajo el sistema del examen unificado, este campo de batalla tenía al menos una regla aceptada por todos: la puntuación lo decidía todo.
 
----
+## El examen unificado desapareció, pero las academias prosperaron
 
-## El examen unificado desapareció, las academias prosperaron
+En 2002, el Examen de Admisión Universitaria (聯考) pasó oficialmente a la historia, siendo sustituido por esquemas de admisión diversificados. La intención original de la reforma educativa era romper con el modelo de «un solo examen decide tu destino» y reducir la presión sobre los estudiantes.
 
-En 2002, el examen de acceso a la universidad (大學聯考) pasó oficialmente a la historia, reemplazado por un sistema de admisión diversificada. La intención original de la reforma educativa era romper con la lógica de "un examen define toda la vida" y reducir la presión sobre los estudiantes.
+![Letrero amarillo de la academia Digital Xue Tang en la segunda planta de un edificio; en las ventanas hay anuncios de cursos para secundaria y TOEFL](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_La sede de Digital Xue Tang en Keelung, situada en la calle Yiyi, muestra en su letrero servicios para posgrado, exámenes para funcionarios y empresas estatales; en las ventanas se ven anuncios de materiales digitales para secundaria. Foto: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-El resultado fue el siguiente: antes de 2002, había aproximadamente 6.000 academias en todo Taiwán. En 2017, esa cifra se había disparado hasta 18.492, un crecimiento del triple[^2]. De ellas, 11.045 eran academias de ciencias y humanidades, un aumento de 2,7 veces respecto a 2003. La producción anual estimada de toda la industria de educación complementaria rondaba los 150.000 millones de dólares taiwaneses[^3].
+El resultado fue el siguiente: antes de 2002, había unas 6.000 academias en todo Taiwán. Para 2017, esta cifra se había inflado hasta alcanzar las 18.492, un crecimiento de tres veces[^2]. De ellas, 11.045 eran academias de ciencias y letras, lo que supone un incremento de 2,7 veces respecto a 2003. El valor de producción anual de toda la industria de la enseñanza privada es de aproximadamente NT$150.000 millones[^3].
 
-¿Qué significa 18.000 academias? Las tiendas de conveniencia de todo el país suman aproximadamente 12.000. Las academias superan a las tiendas de conveniencia en un cincuenta por ciento.
+¿Qué significa tener 18.000 academias? En todo Taiwán hay alrededor de 12.000 tiendas de conveniencia sumando todas las cadenas. Las academias superan en un 50 % al número de tiendas de conveniencia.
 
-La séptima edición del _Anuario Educativo de la República de China_ dedica una sección a la "educación complementaria", documentando la evolución institucional de la educación de repaso y ofreciendo el panorama oficial de esta enorme industria fuera del sistema educativo formal[^12]. ¿Por qué la reforma educativa generó más academias? Porque las reglas se volvieron más complejas.
+La séptima edición del 《Anuario Educativo de la República de China (Taiwán)》, en su sección sobre «Educación de refuerzo», registra la evolución institucional de la educación de repaso y formación continua, presentando la cara oficial de esta enorme industria que opera fuera del sistema educativo formal[^12]. ¿Por qué la reforma educativa terminó porgestar más academias? Porque las reglas se volvieron más complejas.
 
-En la época del examen unificado solo existía un conjunto de reglas: sacar una nota alta. Los padres sabían qué repasar, durante cuánto tiempo y hasta qué nivel era suficiente. Tras la admisión diversificada, el sistema incluía el examen estandarizado (學測), el examen de asignaturas (指考), la admisión por recomendación estelar (繁星推薦), la solicitud individual (個人申請) y el portafolio de aprendizaje (學習歷程檔案), cada uno con distintas formas de puntuación y estrategias de preparación. La ansiedad de los padres cambió de forma: de "sacar mala nota" a "no entender las reglas".
+En la era del examen unificado solo había una regla de juego: sacar una puntuación alta. Los padres sabían qué reforzar, durante cuánto tiempo y hasta qué nivel era suficiente. Tras la diversificación de la admisión, con el Examen de Aptitud Académica (學測), el Examen de Admisión Universitaria (指考), la Recomendación de Estrellas (繁星推薦), la Solicitud Individual (個人申請) y el Portafolio de Aprendizaje (學習歷程檔案), cada vía tiene diferentes métodos de puntuación y distintas estrategias de preparación. La ansiedad de los padres cambió de forma: pasó de «miedo a no sacar buena nota» a «miedo a no entender las reglas».
 
-Cuando no se entienden las reglas, se paga a alguien para que las explique. Esa es la lógica comercial de la existencia de las academias.
+Cuando no entiendes las reglas, pagas para que alguien te las explique; esa es la lógica comercial detrás de la existencia de las academias.
 
 ---
 
@@ -75,19 +83,17 @@ La investigación de la Academia Sinica reveló además algo contraintuitivo: lo
 
 ---
 
-## La economía del profesor estrella: el gis que vale millones de dólares
+## La economía de los profesores estrella: profesionales de la tiza con salarios millonarios
 
-La industria de las academias en Taiwán dio lugar a una especie profesional singular: el profesor estrella de academia (補教名師).
+La industria del repaso en Taiwán ha dado lugar a una especie profesional única: el profesor estrella de academia.
 
-En 1996, la periodista Chen Shumei de la revista _Taiwan Panorama_ escribió un artículo titulado _"Cuando el esplendor se apaga: biografías de profesores estrella de academias"_, que documentaba lo absurdo y el precio de este grupo. Un profesor de matemáticas con solo dos años de experiencia ganaba cerca de tres millones de dólares taiwaneses al año; un profesor de inglés facturaba un millón de dólares estadounidenses anuales. Vestían marcas de lujo, vivían en mansiones y sus ingresos estaban a la par con los de médicos y abogados[^7].
+En 1996, la periodista Chen Shu-mei escribió un artículo para la revista 《Taiwan Guanghua》 titulado 〈Cuando el esplendor se apaga: biografías de profesores estrella de academias〉, en el que registraba lo absurdo y el coste de este grupo social. Un profesor estrella de matemáticas, con solo dos años de trayectoria, percibía unos ingresos anuales cercanos a los NT$3 millones; otro profesor estrella de inglés ganaba un millón de dólares al año. Vestían marcas de lujo, vivían en mansiones y sus ingresos estaban al mismo nivel que los de médicos o abogados[^7].
 
-Pero el estatus social era otro asunto. Un veterano del sector lo resumió con ironía: "Nuestro estatus social probablemente solo supera al de las prostitutas; ambos comparten la misma característica: la gente solo piensa en ellos cuando los necesita." Un profesor estrella que quiso comprar una oficina en un edificio comercial fue rechazado por la junta de propietarios[^7].
+Sin embargo, el estatus social es otra historia. Un veterano del sector de las academias se burlaba de sí mismo diciendo: «Es muy probable que nuestro estatus social sea solo superior al de las prostitutas; ambos comparten la misma característica: la gente solo piensa en nosotros cuando los necesita». Incluso hubo un profesor estrella que intentó comprar una oficina en un edificio comercial y fue rechazado por la junta de propietarios del inmueble[^7].
 
-El precio también era real. Los profesores estrella daban clases cuarenta horas a la semana, y en vacaciones de verano tenían de seis a ocho horas diarias sin descanso. Un joven profesor de matemáticas desarrolló múltiples inflamaciones por estar de pie tantas horas y rechazó la hospitalización para ir a dar clase. Un veterano profesor de matemáticas, que había enseñado desde los años setenta y dominado el mundo de las academias durante más de dos décadas, se convirtió al budismo en la mediana edad, donó sus ingresos y finalmente murió vomitando sangre en la tarima, a los sesenta años[^7].
+El coste personal también es real. Los profesores estrella imparten clases cuarenta horas a la semana, y durante las vacaciones de verano e invierno, sus agendas están completas con seis a ocho horas diarias. Un joven profesor de matemáticas desarrolló múltiples inflamaciones debido a permanecer demasiado tiempo de pie, pero rechazó la hospitalización para acudir a clase. Otro profesor estrella de matemáticas, que enseñaba desde la década de 1970 y dominó el sector durante más de veinte años, se convirtió al budismo en su mediana edad, adoptando una dieta vegetariana y donando sus ingresos; finalmente, falleció tras escupir sangre en medio de una clase, a los sesenta años[^7].
 
-En la década de 2010, los profesores estrella pasaron de la tarima a la pantalla de televisión. Lü Jie se hizo viral en YouTube tras subir un fragmento de clase sobre los hechos de Tiananmen de 1989 y luego se reconvirtió en creador de contenido de divulgación histórica[^8]. El romance extramatrimonial entre Gao Guohua y Chen Zixuan fue ampliamente cubierto por los medios, y los internautas lo bautizaron como "la vida de academia" (補教人生)[^9]. Los escándalos de los profesores estrella reemplazaron a su labor docente como contenido de mayor interés para el público.
-
----
+En la década de 2010, los profesores estrella pasaron del estrado a las pantallas de televisión. [Lü Jie](/es/people/lu-chieh-history-teacher/) se convirtió en un fenómeno de internet tras subirse a YouTube un fragmento de una clase sobre el 4 de junio en Tiananmen, transformándose posteriormente en un creador de contenido histórico[^8]. El romance extramatrimonial entre Gao Guohua y Chen Zixuan fue ampliamente cubierto por los medios, lo que llevó a los internautas a apodarlo irónicamente como «la vida de academia»[^9]. Los cotilleos sobre estos profesores han sustituido a su enseñanza, convirtiéndose en el contenido que más interesa al público.
 
 ## Un destino compartido en Asia Oriental: el repaso como estructura regional
 
@@ -103,19 +109,20 @@ La reforma educativa prometió reducir la presión, pero nunca respondió a una 
 
 ---
 
-## La última clase en la calle Nanyang
+## La última lección de la calle Nanyang
 
-En 2023, en la calle Nanyang solo quedaban tres academias para estudiantes repetidores universitarios, con aproximadamente 2.500 alumnos[^1]. Los locales de la planta baja se han convertido en su mayoría en tiendas de bebidas de burbujas y puestos de comida; los pisos superiores albergan salones de belleza.
+En 2023, en la calle Nanyang solo quedaban tres clases preparatorias para el examen de ingreso a la universidad, con aproximadamente 2.500 estudiantes[^1]. La mayoría de los locales de la planta baja se han convertido en tiendas de té con perlas y puestos de comida, mientras que la segunda planta alberga salones de belleza.
 
-La razón de la desaparición de los repetidores es directa: la tasa de admisión universitaria se acerca al cien por cien, y los canales de cambio de carrera y de transferencia entre universidades son accesibles, por lo que ya no es necesario apostar la juventud a repetir el examen. Además, los cambios en la normativa urbanística dificultan que los edificios antiguos de la era colonial japonesa en la calle Nanyang puedan registrarse legalmente como academias, lo que ha llevado a parte del sector a trasladarse a calles aledañas[^1].
+![Paisaje de la calle Nanyang en Taipéi; a la izquierda hay muchas motocicletas aparcadas y a la derecha un edificio con un letrero vertical](/article-images/society/nanyang-street-north-view-2016.webp)
+_Vista hacia el norte de la calle Nanyang desde la intersección de Xiangyang, tomada el 22 de julio de 2016. Photo: [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-Pero las academias no han desaparecido. Desde el campo de batalla centralizado de la calle Nanyang, se han dispersado hasta los callejones de cada barrio en toda la isla. De 48 academias a 18.000. Del campo de batalla de los repetidores de bachillerato a la cotidianidad de los niños de quinto de primaria.
+La razón por la que los estudiantes que repiten el examen han desaparecido es muy directa: la tasa de admisión universitaria se acerca al cien por cien y, sumado a que los canales para cambiar de carrera o de universidad son fluidos, ya no es necesario apostar la juventud a un nuevo intento. Además, los cambios en las normativas de construcción han dificultado que las antiguas casas de la era del dominio japonés en la calle Nanyang puedan registrarse como academias, lo que ha provocado que algunos proveedores de educación privada se trasladen a barrios cercanos[^1].
 
-La historia de la calle Nanyang, en apariencia, es el auge y caída de una calle. En el fondo, es la factura de treinta años de ansiedad educativa de toda una sociedad, solo que la forma de pagarla ha cambiado: de "amontonarse en una calle" a "dispersarse en el gasto mensual de cada familia".
+Pero las academias no han desaparecido. Han pasado de ser un campo de batalla concentrado en la calle Nanyang a dispersarse por los callejones de cada comunidad en todo Taiwán. De 48 centros han pasado a ser 18.000. De ser el campo de batalla de estudiantes de secundaria que repiten el examen, se han convertido en parte de la rutina diaria de niños de quinto grado de primaria.
 
-Encuestas transnacionales muestran que el gasto educativo promedio de los padres taiwaneses desde la primaria hasta la universidad es considerable, y las clases de repaso representan una proporción significativa[^2]. Lo que se compra con ese dinero —el futuro de los hijos o la tranquilidad de los padres— es una pregunta que en treinta años nadie ha podido responder con certeza.
+La historia de la calle Nanyang es, superficialmente, el auge y la caída de una calle. En el fondo, es la factura de la ansiedad educativa de una sociedad durante los últimos treinta años; solo que la forma de pagar ha cambiado de «amontonarse en una sola calle» a «dispersarse en el gasto mensual de cada familia».
 
----
+Las encuestas internacionales muestran que el gasto educativo total promedio de los padres en Taiwán, desde la escuela primaria hasta la universidad, es considerable, y las tasas de las academias representan una proporción significativa[^2]. Lo que se compra con este dinero —si es realmente el futuro de los hijos o la tranquilidad de los padres— es algo para lo que nadie ha podido dar una respuesta definitiva en treinta años.
 
 ## Referencias
 
