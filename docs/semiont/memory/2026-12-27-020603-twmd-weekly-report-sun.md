@@ -65,7 +65,7 @@
 | CONSCIOUSNESS 反映最新狀態   | ❌ 本 routine 範圍不含；快照齡 20 小時，報告開頭已備註                                                                                                                                                          |
 | 自我檢查工具 PASS            | ✅ `prose-health hard=0`（warn 25：10 處全形分號在表格欄位、10 處破折號密度 11/15 之內、對位句型 3 處過 §11 三題判準）；pytest 16＋node 3 過；`verify-commit-scope` 四次全 OK                                   |
 | dossier                      | ✅ `reports/weekly/dossier/2026-12-27.md`（1,556,986 chars，遠超 5KB hard gate）                                                                                                                                |
-| 週報                         | ✅ `reports/weekly/2026-12-27.md`（20,882 bytes，略高於 v4 sweet spot 10–18KB，反思每章仍壓在一段內）／10 章節全觸及                                                                                            |
+| 週報                         | ✅ `reports/weekly/2026-12-27.md`（手寫完 20,882 bytes，提交前格式化把表格補齊欄寬後 25,728 bytes；略高於 v4 sweet spot 10–18KB，漲的是表格留白不是散文，反思每章仍壓在一段內）／10 章節全觸及                  |
 | §11 雙紀律                   | ✅ 對位句型 grep 3（上限 3，逐處過三題判準）、破折號 11（上限 15／1500 字）                                                                                                                                     |
 | 診斷 a–j 全節                | ✅ 一鍵 `weekly-checkup.sh` 跑完，每面一行結論進報告第 6 章                                                                                                                                                     |
 | 寄信 API status              | ❌ **無 200、無 message id**。j 節預檢 `cf-relay no-key`，`cf-mail-relay.key` 不存在、環境變數未設，照 pipeline 不重試也不降級（沒有密鑰就沒有通道）。BCC 名單 18 人未寄出。**第五個送不出去的週日**，佇列 #140 |
