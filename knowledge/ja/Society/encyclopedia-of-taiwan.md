@@ -86,9 +86,9 @@ translatedAt: '2026-09-21T21:38:54+08:00'
 **関連読物：**
 
 - 文化部 — 本計画を主導する政府機関
-- [Wikipedia](維基百科) — 同時期のWeb 2.0協働百科全書のパラダイム
+- [Wikipedia](/ja/technology/wikipedia-in-taiwan/) — 同時期のWeb 2.0協働百科全書のパラダイム
 - [Pan Science](/ja/society/pansci) — 民間の科学技術コミュニティと知識プラットフォームの対比事例、記事、講座、動画からクリエーターのサービスまで、知識がどのようにプラットフォーム経済の中で変換されるかを示す
-- [National Cultural Memory Library](國家文化記憶庫) — 本計画の用語を受け入れる後継プラットフォーム
+- [National Cultural Memory Library](/ja/technology/national-cultural-memory-bank/) — 本計画の用語を受け入れる後継プラットフォーム
 
 ---
 
