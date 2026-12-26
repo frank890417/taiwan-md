@@ -2,60 +2,68 @@
 title: "La culture des cours de soutien à Taïwan : le déclin d'une rue, et la facture d'anxiété d'une société entière"
 description: "En 1981, la rue Nanyang à Taipei accueillait cent mille candidats libres et 48 cours de soutien. Quarante ans plus tard, il n'en reste que trois, avec moins de 2 500 étudiants, et les rez-de-chaussée sont devenus des boutiques de bubble tea. Mais les cours de soutien n'ont pas disparu : ils se sont installés dans les ruelles de chaque quartier, passant de 18 000 établissements à un nombre supérieur à celui des supérettes. La réforme de l'éducation promettait d'alléger la pression, mais le nombre de cours de soutien a triplé."
 date: 2026-04-23
-tags:
-  - 'cours de soutien'
-  - 'éducation'
-  - "examens d'entrée"
-  - 'rue Nanyang'
-  - "réforme de l'éducation"
-  - 'classes sociales'
-  - 'professeurs stars du soutien scolaire'
-  - "éducation en Asie de l'Est"
 category: 'Society'
+tags:
+  [
+    'cours de soutien',
+    'éducation',
+    "examens d'entrée",
+    'rue Nanyang',
+    "réforme de l'éducation",
+    'classes sociales',
+    'professeurs stars du soutien scolaire',
+    "éducation en Asie de l'Est",
+  ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 10
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-05-01T22:19:06+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T17:53:03.927311+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **En 30 secondes :** Taïwan compte plus de 18 000 cours de soutien, soit davantage que le nombre total de supérettes sur l'île. Trente ans après le début de la réforme de l'éducation, leur nombre a triplé. Le spectacle de cent mille candidats libres rassemblés dans la rue Nanyang à Taipei en 1981 appartient au passé, mais le besoin de soutien scolaire n'a pas disparu : il s'est simplement dispersé des ruelles de chaque quartier, touchant désormais les élèves de CM2 après avoir concerné les lycéens. Une famille taïwanaise dépense en moyenne environ 1,7 millions de dollars taïwanais pour les cours de soutien entre l'école primaire et la fin des études universitaires. La question derrière cette facture dépasse depuis longtemps le cadre de l'éducation : elle révèle une société dont l'imagination de l'« équité » est enfermée dans les résultats aux examens.
 
 ---
 
-## Une rue qui contenait cent mille jeunesses
+## Une seule rue peut contenir cent mille jeunesses
 
-En 1981, la rue Nanyang, à proximité de la gare de Taipei, comptait sur moins de cinq cents mètres 48 classes préparatoires pour candidats libres aux examens d'entrée à l'université. Zhang Haoran, secrétaire général de l'Association des cours de soutien de la ville de Taipei, se souvient : « À l'époque, les établissements s'enchaînaient les uns après les autres, et les étudiants pouvaient comparer. »[^1]
+En 1981, la rue Nanyang, située à côté de la [gare de Taipei](/fr/history/taipei-main-station/), comptait 48 classes de préparation aux examens d'entrée à l'université sur une distance de moins de cinq cents mètres. Chang Hao-ran, secrétaire général de l'Association des centres de soutien scolaire de Taipei, se souvient : « À l'époque, les établissements se succédaient les uns après les autres, ce qui permettait aux étudiants de comparer. »[^1]
 
-Les élèves étaient plus de cent mille. Sur une population nationale de moins de vingt millions d'habitants à l'époque, cela signifiait qu'un Taïwanais sur deux cents était un candidat libre dans la rue Nanyang. Ils arrivaient de tout le pays par train à la gare de Taipei, tournaient à droite en sortant, et se rendaient directement dans la rue Nanyang pour trouver un cours de soutien, louer une chambre et acheter des manuels de préparation. La rue entière regorgeait de restaurants de bento, de librairies de location et de photocopieurs, toutes les activités commerciales gravitant autour d'un seul objectif : réussir les examens pour entrer dans une bonne université l'année suivante.
+Le nombre d'étudiants dépassait les cent mille. Dans le contexte de l'époque, où la population totale de Taïwan était inférieure à vingt millions d'habitants, cela signifiait qu'une personne sur deux cents était en train de repasser ses examens dans la rue Nanyang. Ils venaient de tout le pays en train jusqu'à la gare de Taipei, puis, en sortant, tournaient à droite pour se précipiter vers la rue Nanyang afin de trouver un centre de soutien, louer une chambre ou acheter des livres de référence. Toute la rue était remplie de restaurants de _bento_, de librairies d'occasion et de centres de photocopie ; toute l'activité commerciale gravitait autour d'un seul objectif : réussir l'entrée dans une bonne université l'année suivante.
 
-Pourquoi la rue Nanyang ? Dans les années 1960, les professeurs stars de préparation étaient tous à Taipei, et les candidats du centre et du sud du pays devaient monter au nord. La rue Nanyang était proche de la gare de Taipei, les loyers y étaient moins chers que dans le district de Da'an, et les cours de soutien pouvaient louer des immeubles entiers pour les transformer en salles de classe. Une salle pouvait accueillir plus de cent personnes, le professeur debout sur l'estrade avec un microphone, la poussière de craie volant jusqu'au dernier rang. En été, sans climatisation, toutes les fenêtres étaient ouvertes et les voix des classes voisines se mélangeaient.
+Pourquoi la rue Nanyang ? Dans les années 1960, les professeurs renommés pour la préparation aux examens se trouvaient tous à Taipei, obligeant les candidats du centre et du sud de l'île à monter vers le nord. La rue Nanyang était proche de la gare de Taipei et les loyers y étaient moins chers que dans le district de Da'an, permettant aux centres de soutien de louer des immeubles entiers pour les transformer en salles de classe. Une seule salle pouvait accueillir plus d'une centaine de personnes, avec l'enseignant célèbre sur l'estrade tenant un micro, tandis que la poussière de craie volait jusqu'au dernier rang. En été, sans climatisation, les fenêtres étaient grandes ouvertes et les voix des classes voisines se mélangeaient.
 
-Cela dépassait la définition d'un environnement d'apprentissage : c'était un champ de bataille. Mais sous le système d'examens d'entrée unifiés, ce champ de bataille avait au moins une règle acceptée par tous : les résultats décidaient de tout.
+Cela dépassait déjà la définition d'un environnement d'apprentissage : c'était un champ de bataille. Mais sous le système des examens nationaux, ce champ de bataille avait au moins une règle acceptée par tous : le score décide de tout.
 
----
+## L'examen national a disparu, mais les centres de soutien prospèrent davantage
 
-## Les examens unifiés ont disparu, les cours de soutien se sont portés mieux
+En 2002, l'examen national d'entrée à l'université (_Liankao_) est officiellement entré dans l'histoire, remplacé par des programmes d'admission diversifiés. L'intention initiale de la réforme de l'éducation était de briser le principe du « destin scellé par un seul examen » et d'alléger la pression sur les étudiants.
 
-En 2002, les examens d'entrée unifiés à l'université ont officiellement été abandonnés au profit d'un système d'admission diversifiée. L'intention initiale de la réforme de l'éducation était de briser le principe d'« un seul examen pour toute une vie » et de réduire la pression sur les élèves.
+![Enseigne jaune de Digital Academy sur le mur extérieur du deuxième étage d'un bâtiment à Keelung, avec des publicités pour des cours de lycée et du TOEFL sur les fenêtres](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_Digital Academy Keelung, située sur Yiyi Road à Keelung, affiche sur son enseigne des cours pour l'études supérieures, les examens de la fonction publique et les entreprises d'État ; des publicités pour des supports pédagogiques numériques pour le lycée sont apposées sur les fenêtres. Photo prise le 18 mai 2024. Photo : [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-Le résultat a été le suivant : avant 2002, Taïwan comptait environ 6 000 cours de soutien. En 2017, ce chiffre avait grimpé à 18 492, soit une multiplication par trois[^2]. Parmi eux, 11 045 étaient des cours de soutien en sciences et lettres, soit 2,7 fois plus qu'en 2003. Le chiffre d'affaires annuel de l'industrie du soutien scolaire était d'environ 150 milliards de dollars taïwanais[^3].
+Le résultat est le suivant : avant 2002, on comptait environ 6 000 centres de soutien scolaire à Taïwan. En 2017, ce chiffre avait gonflé pour atteindre 18 492 établissements, soit une croissance par trois[^2]. Parmi eux, les 11 045 centres de matières académiques (littéraires et scientifiques) représentaient une augmentation de 2,7 fois par rapport à 2003. La valeur annuelle de l'ensemble de l'industrie de l'éducation est d'environ NT$ 150 milliards[^3].
 
-18 000 établissements, cela représente quoi ? Le nombre total de supérettes dans tout le pays est d'environ 12 000. Les cours de soutien sont cinquent pour cent plus nombreux que les supérettes.
+Que représente le chiffre de 18 000 établissements ? On compte environ 12 000 supérettes (_convenience stores_) sur l'ensemble du territoire taïwanais. Les centres de soutien sont donc 50 % plus nombreux que les supérettes.
 
-La septième édition de l'Annuaire de l'éducation de la République de Chine consacre un chapitre à l'« éducation de soutien », présentant l'aspect officiel de cette vaste industrie en dehors du système éducatif formel[^12]. Pourquoi la réforme de l'éducation a-t-elle engendré davantage de cours de soutien ? Parce que les règles sont devenues plus complexes.
+La septième édition de l'《Annuaire de l'éducation de la République de Chine》, dans sa section consacrée à « l'éducation par soutien scolaire », retrace l'évolution institutionnelle du système d'enseignement privé et de formation continue, présentant ainsi le visage officiel de cette industrie massive opérant en dehors du système éducatif formel[^12]. Pourquoi la réforme de l'éducation a-t-elle, au contraire, engendré davantage de centres de soutien ? Parce que les règles sont devenues plus complexes.
 
-À l'époque des examens unifiés, il n'y avait qu'un seul ensemble de règles : obtenir un score élevé. Les parents savaient quoi faire préparer, pendant combien de temps et jusqu'à quel niveau. Après l'introduction de l'admission diversifiée, le système comprenait les examens standardisés (學測), les examens d'entrée (指考), les recommandations par étoiles (繁星推薦), les candidatures individuelles (個人申請) et les dossiers d'apprentissage (學習歷程檔案), chaque voie ayant ses propres modes de notation et stratégies de préparation. L'anxiété des parents a changé de forme : elle est passée de « peur d'échouer aux examens » à « peur de ne pas comprendre les règles ».
+À l'époque de l'examen national, il n'y avait qu'une seule règle du jeu : obtenir un score élevé. Les parents savaient quoi réviser, pendant combien de temps et jusqu'à quel niveau de maîtrise. Depuis l'introduction des admissions diversifiées, entre le _Xuece_ (examen de l'aptitude scolaire), le _Zhikao_ (examen d'entrée à l'université), la recommandation _Fanxing_, les candidatures individuelles et le dossier de parcours d'apprentissage, chaque voie possède ses propres méthodes de calcul de points et ses propres stratégies de préparation. L'anxiété des parents a simplement changé de forme : elle est passée de la « peur d'échouer à l'examen » à la « peur de ne pas comprendre les règles ».
 
-Quand on ne comprend pas les règles, on paie quelqu'un pour les comprendre : c'est la logique commerciale de l'existence des cours de soutien.
+Et quand on ne comprend pas les règles, on paie quelqu'un pour les comprendre : voilà la logique commerciale qui justifie l'existence des centres de soutien.
 
 ---
 
@@ -75,19 +83,17 @@ L'étude de l'Académie sinique a également révélé un résultat contre-intui
 
 ---
 
-## L'économie des professeurs stars : des craies qui valent des millions de dollars
+## L'économie des professeurs vedettes : ces « travailleurs à la craie » aux salaires de millions de dollars
 
-L'industrie du soutien scolaire à Taïwan a engendré une espèce professionnelle unique : les professeurs stars du soutien scolaire.
+L'industrie du soutien scolaire à Taïwan a donné naissance à une espèce professionnelle unique : les professeurs vedettes (_míngshī_).
 
-En 1996, la journaliste Chen Shumei du magazine Taiwan Panorama a publié un article intitulé « Quand la splendeur s'éteint — Portraits de professeurs stars des cours de soutien », documentant l'absurdité et le coût de ce milieu. Un professeur de mathématiques à peine lancé depuis deux ans gagnait près de trois millions de dollars taïwanais par an ; un professeur d'anglais gagnait un million de dollars américains par an. Ils portaient des marques de luxe, vivaient dans des résidences somptueuses, et leurs revenus rivalisaient avec ceux des médecins et des avocats[^7].
+En 1996, Chen Shu-mei, journaliste pour le magazine _Taiwan Guanghua_, a écrit un article intitulé 《當繁華落盡──補習班名師列傳》 (Quand la splendeur s'éteint — Portraits de professeurs stars des cours de soutien), documentant l'absurdité et le coût humain de ce groupe. Un professeur de mathématiques, après seulement deux ans de carrière, percevait un revenu annuel de près de NT$3 millions ; un autre professeur d'anglais gagnait un million de dollars par an. Ils portaient des marques de luxe, habitaient dans des villas et leurs revenus étaient comparables à ceux des médecins ou des avocats[^7].
 
-Mais le statut social en était un autre. Un professionnel du secteur a lancé avec autodérision : « Notre statut social est probablement à peine supérieur à celui des prostituées, les deux ayant la même caractéristique : on n'y pense que lorsqu'on en a besoin. » Un professeur star voulant acheter des bureaux dans un immeuble commercial s'est vu refuser par le syndic de copropriété[^7].
+Cependant, le statut social est une autre affaire. Un acteur chevronné du secteur s'est autodérisoirement déclaré : « Le statut social est probablement juste supérieur à celui des prostituées ; les deux partagent la même caractéristique : on ne pense à eux que lorsque l'on en a besoin. » Un professeur célèbre a même été refusé par le comité de gestion d'un immeuble de bureaux lorsqu'il a voulu y acheter un local[^7].
 
-Le coût était réel aussi. Les professeurs stars enseignaient quarante heures par semaine, et pendant les vacances d'été, six à huit heures par jour sans interruption. Un jeune professeur de mathématiques, souffrant de multiples inflammations dues à une station debout prolongée, a refusé d'être hospitalisé pour aller faire cours. Un professeur de mathématiques qui enseignait depuis les années 1970, ayant dominé le monde du soutien scolaire pendant plus de vingt ans, s'est tourné vers le bouddhisme à la quarantaine, est devenu végétarien, a fait don de ses revenus, et est finalement mort d'une hémorragie en pleine salle de cours, à l'âge de soixante ans[^7].
+Le prix à payer est également bien réel. Ces professeurs donnent des cours quarante heures par semaine, et leurs vacances scolaires sont souvent saturées de six à huit heures de cours par jour. Un jeune professeur de mathématiques a développé diverses inflammations à force de rester debout trop longtemps, mais il a refusé d'être hospitalisé pour se précipiter à ses cours. Un professeur de mathématiques, enseignant depuis les années 1970 et figure incontournable du milieu pendant plus de vingt ans, s'est tourné vers le bouddhisme et le végétarisme à l'âge mûr, faisant don de ses revenus, avant de s'effondrer et de mourir en crachant du sang sur son estrade, à l'âge de soixante ans[^7].
 
-Dans les années 2010, les professeurs stars sont passés de l'estrade aux écrans de télévision. Lü Jie est devenu une célébrité du web après qu'une vidéo de l'un de ses cours sur les événements de la place Tian'anmen a été mise en ligne sur YouTube, avant de se reconvertir en créateur de contenu éducatif en histoire[^8]. La liaison extraconjugale entre Gao Guohua et Chen Zixuan a fait l'objet d'une couverture médiatique abondante, les internautes surnommant l'affaire « la vie de soutien scolaire »[^9]. Les potins sur les professeurs stars ont remplacé leur enseignement pour devenir le contenu qui intéresse le plus le grand public.
-
----
+Dans les années 2010, les professeurs vedettes sont passés de l'estrade aux écrans de télévision. [Lü Jie](/fr/people/lu-chieh-history-teacher/) est devenu une célébrité du web après qu'un extrait de son cours sur les événements de la place Tian'anmen à Pékin a été mis en ligne sur YouTube, avant de se reconvertir en créateur de contenus historiques[^8]. L'infidélité entre Gao Guohua et Chen Zixuan a fait l'objet d'une couverture médiatique massive, les internautes la surnommant ironiquement « une vie de soutien scolaire » (_bǔjiào rénshēng_)[^9]. Les potins sur ces professeurs ont fini par supplanter leur enseignement, devenant le contenu qui intéresse le plus le grand public.
 
 ## Un destin partagé en Asie de l'Est : le soutien scolaire comme structure régionale
 
@@ -103,19 +109,20 @@ La réforme de l'éducation promettait de réduire la pression, mais elle n'a ja
 
 ---
 
-## Le dernier cours de la rue Nanyang
+## La dernière leçon de la rue Nanyang
 
-En 2023, la rue Nanyang ne comptait plus que trois classes préparatoires pour candidats libres aux examens universitaires, avec environ 2 500 étudiants[^1]. Les commerces du rez-de-chaussée sont pour la plupart devenus des boutiques de bubble tea et des stands de street food, les étages supérieurs abritant des salons de coiffure.
+En 2023, il ne restait plus que trois centres de préparation aux examens d'entrée à l'université dans la rue Nanyang, pour environ 2 500 étudiants[^1]. La plupart des commerces au rez-de-chaussée sont devenus des boutiques de boissons à base de thé ou des étals de nourriture de rue, tandis que le deuxième étage abrite des salons de coiffure.
 
-La raison de la disparition des candidats libres est simple : le taux d'admission à l'université approche les cent pour cent, et les passerelles de réorientation et de transfert entre universités sont fluides, ce qui rend inutile de parier sa jeunesse sur un examen à repasser. Par ailleurs, l'évolution des réglementations de construction rend difficile la reconversion des anciens bâtiments de l'époque coloniale japonaise de la rue Nanyang en établissements de soutien scolaire, poussant certains opérateurs à se déplacer dans les rues avoisinantes[^1].
+![Vue de la rue Nanyang à Taipei, avec des motos garées sur la gauche et un immeuble arborant une enseigne verticale sur la droite](/article-images/society/nanyang-street-north-view-2016.webp)
+_Vue de la rue Nanyang depuis l'intersection de Xiangyang Road, prise le 22 juillet 2016. Photo : [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-Mais les cours de soutien n'ont pas disparu. Du champ de bataille concentré de la rue Nanyang, ils se sont dispersés dans les ruelles de chaque quartier à travers tout le pays. De 48 établissements, on est passé à 18 000. Du champ de bataille des candidats libres au lycée, ils sont devenus le quotidien d'enfants de CM2.
+La raison de la disparition des candidats aux examens de rattrapage est directe : le taux d'admission à l'université avoisine les 100 %, et avec la fluidité des procédures de changement de filière ou de transfert d'établissement, il n'est plus nécessaire de miser sa jeunesse sur une nouvelle tentative. De plus, l'évolution des réglementations sur la construction rend difficile l'enregistrement des vieilles maisons de l'époque coloniale japonaise situées dans la rue Nanyang en tant que centres de soutien scolaire ; certains prestataires ont donc migré vers les quartiers voisins[^1].
 
-L'histoire de la rue Nanyang est, en apparence, celle du déclin d'une rue. En dessous se cache la facture de trente ans d'anxiété éducative d'une société, dont le mode de paiement est simplement passé de « se rassembler dans une rue » à « se répartir dans les dépenses mensuelles de chaque famille ».
+Pourtant, le soutien scolaire n'a pas disparu. Il est passé du champ de bataille centralisé de la rue Nanyang à une dispersion dans les ruelles de chaque communauté à travers Taïwan. On est passé de 48 établissements à 18 000. Ce qui était autrefois le terrain de lutte des lycéens en préparation d'examens est devenu le quotidien des enfants de CM2.
 
-Des enquêtes transnationales montrent que les dépenses éducatives totales des parents taïwanais entre l'école primaire et l'université sont considérables, les frais de soutien scolaire en représentant une part significative[^2]. Ce que cet argent achète — l'avenir de l'enfant ou la tranquillité d'esprit des parents — reste une question à laquelle personne n'a pu répondre avec certitude depuis trente ans.
+L'histoire de la rue Nanyang semble, en surface, être celle de l'ascension et du déclin d'une seule rue. En réalité, elle représente la facture de l'anxiété éducative d'une société sur trente ans ; seule la manière de payer a changé, passant d'un « regroupement dans une seule rue » à des « dépenses mensuelles dispersées dans chaque foyer ».
 
----
+Des enquêtes internationales montrent que les dépenses éducatives totales moyennes des parents taïwanais, de l'école primaire jusqu'à l'université, sont considérables, et les frais de soutien scolaire en représentent une part importante[^2]. Ce que cet argent achète réellement — l'avenir de l'enfant ou la tranquillité d'esprit des parents — est une question à laquelle personne n'a pu apporter de réponse définitive depuis trente ans.
 
 ## Références
 

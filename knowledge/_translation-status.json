@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T02:11:48+08:00",
-    "zhCommitHead": "88b46f092d",
+    "lastUpdated": "2026-12-27T02:14:39+08:00",
+    "zhCommitHead": "7f6f434a0f",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1014,
-        "stale": 265,
+        "fresh": 1015,
+        "stale": 264,
         "metadata_stale": 38,
         "missing": 209,
         "orphan": 0
@@ -93301,8 +93301,8 @@
           "sourceContentHash": "sha256:e18106fa61e52a70",
           "sourceBodyHash": "sha256:31082ee65a7dbf8d",
           "translatedAt": "2026-12-26T17:50:56.168482+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "3364fac8",
+          "translationLastModified": "2026-12-27T02:11:48+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 19814,
@@ -203088,19 +203088,19 @@
         "id": {
           "path": "id/Food/rice-ball.md",
           "translatedFrom": "Food/飯糰.md",
-          "sourceCommitSha": "7e660a586",
-          "sourceContentHash": "sha256:e9a6e5affb601108",
-          "sourceBodyHash": "sha256:b9d952385b4be9e2",
-          "translatedAt": "2026-10-15T01:07:22+08:00",
+          "sourceCommitSha": "a3bb80ee5c",
+          "sourceContentHash": "sha256:36d0b32d3c8c8f78",
+          "sourceBodyHash": "sha256:073f735a25f84813",
+          "translatedAt": "2026-12-26T21:53:56+08:00",
           "translationLastCommit": "9764a310",
           "translationLastModified": "2026-10-15T13:56:33+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 12474,
+          "footnoteDefs": 21,
+          "bytes": 14804,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (21→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Food/rice-ball.md",
@@ -286449,8 +286449,8 @@
           "sourceContentHash": "sha256:62bb72240cc66dfd",
           "sourceBodyHash": "sha256:2a9a8b76ac78e424",
           "translatedAt": "2026-12-26T21:53:45+08:00",
-          "translationLastCommit": "c62eccab",
-          "translationLastModified": "2026-12-19T14:51:56+08:00",
+          "translationLastCommit": "3364fac8",
+          "translationLastModified": "2026-12-27T02:11:48+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 32527,
