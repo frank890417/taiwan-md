@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T11:25:25+08:00",
-    "zhCommitHead": "afb2234503",
+    "lastUpdated": "2026-12-26T11:31:58+08:00",
+    "zhCommitHead": "2101affe20",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,16 +68,16 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1005,
-        "stale": 273,
+        "fresh": 1006,
+        "stale": 272,
         "metadata_stale": 38,
         "missing": 210,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1027,
-        "stale": 261,
+        "fresh": 1028,
+        "stale": 260,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -16027,8 +16027,8 @@
           "sourceContentHash": "sha256:4def8bcd64aa70f8",
           "sourceBodyHash": "sha256:99c33f5484aedc06",
           "translatedAt": "2026-12-26T01:46:34.607795+00:00",
-          "translationLastCommit": "d1f05c44",
-          "translationLastModified": "2026-11-19T04:10:36+08:00",
+          "translationLastCommit": "2101affe",
+          "translationLastModified": "2026-12-26T11:25:25+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 41756,
@@ -48178,21 +48178,19 @@
         "id": {
           "path": "id/Art/taiwanese-prose.md",
           "translatedFrom": "Art/台灣散文.md",
-          "sourceCommitSha": "c860b3c684",
-          "sourceContentHash": "sha256:9f56c23ee6489760",
-          "sourceBodyHash": "sha256:2c9c292fec3fdb34",
-          "translatedAt": "2026-12-09T02:17:04.081594+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:f0186c22463cf783",
+          "sourceBodyHash": "sha256:6df73eabedd95357",
+          "translatedAt": "2026-12-26T03:26:29.026992+00:00",
           "translationLastCommit": "3f5ae1a1",
           "translationLastModified": "2026-12-09T10:17:24+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 14691,
+          "bytes": 15604,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Art/taiwanese-prose.md",
@@ -276141,19 +276139,19 @@
         "pt": {
           "path": "pt/Culture/renjian-magazine.md",
           "translatedFrom": "Culture/人間雜誌.md",
-          "sourceCommitSha": "b5b5f55230",
-          "sourceContentHash": "sha256:2ffcb35d7f3de902",
-          "sourceBodyHash": "sha256:b931a657eacbce86",
-          "translatedAt": "2026-12-16T04:47:18.540813+00:00",
+          "sourceCommitSha": "4481622b92",
+          "sourceContentHash": "sha256:aa3ebe9eed7f5927",
+          "sourceBodyHash": "sha256:229f8e32b35605b0",
+          "translatedAt": "2026-12-25T09:05:16+08:00",
           "translationLastCommit": "e820ddcd",
           "translationLastModified": "2026-12-16T13:08:09+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 20382,
+          "footnoteDefs": 9,
+          "bytes": 21645,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (9→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/renjian-magazine.md",
