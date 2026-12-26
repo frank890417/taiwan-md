@@ -20,10 +20,11 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/朱經武.md'
-sourceCommitSha: 'a9322956ed'
-sourceContentHash: 'sha256:79c87fb84a11dd9d'
-sourceBodyHash: 'sha256:619ef92c56c46024'
-translatedAt: '2026-11-27T02:01:22.259541+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:c739e36115b73548'
+sourceBodyHash: 'sha256:ebfd2d12ca29f901'
+translatedAt: '2026-12-26T05:07:37.755209+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Chu Ching-wu: 1987 Durchbruch der Flüssigstickstoff-Temperatur, Mitentdecker des Hochtemperatur-Supraleiters Tc=93K
@@ -64,29 +65,29 @@ Der Anstieg von Tc=93K (1987) auf Tc=151K (2026) zeigt, dass die Hochtemperatur-
 
 Als diese Leistung veröffentlicht wurde, war Chu Ching-wu 85 Jahre alt und leitete noch immer sein Labor an der University of Houston.
 
-## Akademische Identität und Ehrungen
+## Akademische Identität und Auszeichnungen
 
-Chu Ching-wu ist Mitglied der National Academy of Sciences (USA), der American Academy of Arts and Sciences und wurde 1994 zum Akademiemitglied der Academia Sinica gewählt. [^1] Er veröffentlichte über 700 wissenschaftliche Arbeiten und gilt seit langem als Kandidat für den Nobelpreis für Physik.
+Chu Ching-wu ist Mitglied der National Academy of Sciences (USA) sowie der American Academy of Arts and Sciences und wurde 1994 zum Academician der Academia Sinica gewählt. [^1] Er hat über 700 wissenschaftliche Arbeiten veröffentlicht und gilt seit langem als potenzieller Nobelpreisträger für Physik.
 
-Die 700 Arbeiten spannen den Bogen vom Supraleiter-Durchbruch 1987 bis zum PNAS-Ergebnis 2026 – diese Quantität und Zeitspanne sind unter Experimentalphysikern selten. Sie stehen nicht nur für Produktivität, sondern dafür, dass ein Labor über fast ein halbes Jahrhundert hinweg an ein und derselben Frage (wie sich die kritische Temperatur steigern lässt) forschungsführend blieb.
+Die 700 Publikationen erstrecken sich vom Durchbruch bei der Hochtemperatur-Supraleitung im Jahr 1987 bis hin zu den neuesten Ergebnissen in den PNAS im Jahr 2026 – eine Menge und ein Zeitspanne, die unter Experimentalphysikern selten sind. Dies repräsentiert nicht nur die Produktivität, sondern die Fähigkeit eines Labors, über fast ein halbes Jahrhundert hinweg an derselben Fragestellung (wie die Sprungtemperatur erhöht werden kann) an der Forschungsfront zu bleiben.
 
-Chu Ching-wu wurde lange Zeit von außen als Nobelpreiskandidat für Physik gehandelt, doch diese Kandidatur beruht auf Spekulationen, nicht auf offizieller Bestätigung. Der Nobelpreis für Hochtemperatur-Supraleitung 1987 ging noch im selben Jahr an die Schweizer Physiker Bednorz und Müller (für ihre Pionierarbeit zur Entdeckung von Kupferoxid-Supraleitern); Chu Ching-wus YBCO-Durchbruch gilt als unmittelbar daran anschließender entscheidender Fortschritt, erhielt jedoch nicht die gleiche Anerkennung.
+Chu Ching-wu wird von außen regelmäßig als Kandidat für den Nobelpreis für Physik genannt, doch diese Nominierungen basieren auf Spekulationen und sind keine offiziellen Bestätigungen. Der Nobelpreis für Hochtemperatur-Supraleitung wurde 1987 schließlich den Schweizer Physikern Bednorz und Müller verliehen (für ihre Pionierarbeit bei der Entdeckung von Kuprat-Supraleitern). Chu Ching-wus YBCO-Durchbruch wurde als unmittelbar darauf folgender, entscheidender Fortschritt angesehen, erhielt jedoch keine vergleichbare Anerkennung.
 
-Das Verleihungsjahr der National Medal of Science (USA) bedarf weiterer Bestätigung. Zu seinen bestätigten akademischen Ehrungen zählen: Akademiemitglied der Academia Sinica (1994), Mitglied der National Academy of Sciences (USA), Mitglied der American Academy of Arts and Sciences.
+Zu seinen akademischen Auszeichnungen gehören: Academician der Academia Sinica (1994), Mitglied der National Academy of Sciences (USA) und Mitglied der American Academy of Arts and Sciences.
 
-**Gängige Bezeichnung → präzisere Lesart:** Chu Ching-wu wird oft als „Vater der Hochtemperatur-Supraleitung“ bezeichnet, doch dieser Titel bedarf präziser Einordnung: Er ist der Mitentdecker von YBCO mit Tc=93K (gleichzeitig mit Wu Maokun), während Bednorz und Müller die früheren Pioniere der Kupferoxid-Supraleitung sind. „Vater“ bezeichnet in diesem Kontext „denjenigen, der die praktische Schwelle der Flüssigstickstoff-Temperatur durchbrach“, nicht den Erfinder der Forschungsrichtung Hochtemperatur-Supraleitung selbst.
+**Gängige Bezeichnung $\rightarrow$ Präzisere Einordnung**: Chu Ching-wu wird oft als „Vater der Hochtemperatur-Supraleitung“ bezeichnet, doch dieser Titel bedarf einer genauen Definition: Er ist Mitentdecker von YBCO mit einem $T_c$ von 93 K (zeitgleich mit Wu Mo-kun), während Bednorz und Müller die früheren Pioniere der Kuprat-Supraleiter waren. „Vater“ bezieht sich in diesem Kontext auf die Person, die „die praktische Schwelle der Flüssigstickstoff-Temperatur durchbrochen hat“, nicht auf die Erfindung des Forschungsfeldes der Hochtemperatur-Supraleitung an sich.
 
-> 🎙️ **Kuratorennotiz:** Die Bedeutung der Zahl von Januar 1987 (93K) in der Physikgeschichte liegt nicht in ihrem absoluten Wert, sondern darin, dass sie eine konkrete Anwendungsschwelle überschritt. Tc > 77K = Flüssigstickstoff nutzbar = Kosten sinken von „nur Spitzenlabore“ auf „industriell machbar“. Dieser eine Schritt veränderte die gesamte nachgelagerte Vorstellungskraft der Supraleiterforschung.
+> 🎙️ **Kuratorische Notiz**: Die Bedeutung jener Zahl (93 K) im Januar 1987 für die Geschichte der Physik liegt nicht in ihrem absoluten Wert, sondern darin, dass sie eine konkrete Anwendungsschwelle überschritt. $T_c > 77\text{ K} = \text{Flüssigstickstoff ist nutzbar} =$ die Kosten sinken von „nur für Spitzenlabore machbar“ auf „industriell rentabel“. Dieser Schritt veränderte die gesamte Vorstellung der nachgelagerten Anwendungen der Supraleiterforschung.
 >
-> Chu Ching-wus Amtszeit als HKUST-Präsident (2001–2009) fügte seiner Identität als taiwanischer Physiker die Rolle eines Hochschulbauers in Asien hinzu. Das Nebeneinander dieser beiden Identitäten repräsentiert eine typische Bahn taiwanischer MINT-Talente in der globalen Mobilität der 1970er bis 2000er Jahre: Grundausbildung in Taiwan, Forschung in den USA, Institutionenaufbau in anderen Teilen Asiens.
+> Chu Ching-wus Amtszeit als Präsident des Hong Kong University of Science and Technology (2001–2009) verlieh ihm neben seiner Identität als Physiker taiwanischer Abstammung zusätzlich die Rolle eines Gestalters der Hochschulbildung in Asien. Das Nebeneinander dieser beiden Identitäten steht stellvertretend für den typischen Pfad der globalen Mobilität taiwanischer MINT-Talente zwischen 1970 und 2000: Taiwan lieferte das Fundament, die USA die Forschung und andere Teile Asiens den Aufbau von Institutionen.
 >
-> Dass er 2026 mit 85 Jahren noch eine PNAS-Arbeit veröffentlichte, ist selbst eine Aussage über wissenschaftliche Vitalität: Die Supraleiterforschung ist nicht zu Ende, er auch nicht.
+> Dass er im Jahr 2026 mit 85 Jahren immer noch PNAS-Publikationen veröffentlicht, ist an sich eine Aussage über die Vitalität der Wissenschaft: Die Forschung an Supraleitern ist nicht am Ende, und er auch nicht.
 >
-> Vom Physikstudium an der Cheng Kung University zur University of California, San Diego, von der University of Houston zur HKUST – Chu Ching-wus Lebensweg ist ein Standardmodell der globalen Mobilität taiwanischer MINT-Talente, das zugleich durch jenes 93K von 1987 zu einem nicht-standardmäßigen Ausnahmefall wurde. Seine Geschichte zeigt: Standardpfade können zu nicht-standardmäßigen Ergebnissen führen, vorausgesetzt, man investiert ausreichend lange Zeit in die richtige Frage.
+> Von der Physik an der National Cheng Kung University über die University of California, San Diego und die University of Houston bis hin zur Hong Kong University of Science and Technology – Chu Ching-wus Karriereweg ist ein Standardmodell für die globale Mobilität taiwanischer MINT-Talente, der jedoch durch jene 93 K von 1987 zu einem außergewöhnlichen Sonderfall wurde. Seine Geschichte zeigt: Ein Standardpfad kann zu nicht-standardmäßigen Ergebnissen führen, vorausgesetzt, man investiert genügend Zeit in die richtige Frage.
 
-Von Hunan nach Taiwan, von der Cheng Kung University zur University of California, San Diego, von der University of Houston zur Hong Kong University of Science and Technology und weiter zu PNAS – Chu Ching-wus Laufbahn spannt sich über fast ein halbes Jahrhundert Supraleiterforschung: Tc von 93K auf 151K, er blieb stets an der Seite dieser aufsteigenden Temperaturkurve.
+Von Hunan nach Taiwan, von der National Cheng Kung University zur University of California, San Diego, von der University of Houston zur Hong Kong University of Science and Technology und schließlich zu den PNAS – Chu Ching-wus Karriere umfasst fast ein halbes Jahrhundert Supraleiterforschung: Von 93 K bis 151 K blieb er stets an der Kurve des Temperaturanstiegs.
 
-Zwischen dem Durchbruch von 1987 und der PNAS-Arbeit von 2026 liegen 39 Jahre. In diesen 39 Jahren wechselten sich Höhen und Tiefen der Supraleiterforschung mehrfach ab, viele der Physiker, die damals in das Feld eingestiegen waren, wandten sich anderen Themen zu; Chu Ching-wu nicht. Diese langfristige Hingabe an ein einziges Problem ist eine seiner einzigartigsten Eigenschaften unter Physikern.
+Zwischen dem Durchbruch von 1987 und der PNAS-Publikation im Jahr 2026 liegen 39 Jahre. In diesen 39 Jahren wechselten die Höhen und Tiefen der Supraleiterforschung mehrfach; viele Physiker, die damals in dieses Gebiet eingestiegen sind, haben sich anderen Themen zugewandt. Chu Ching-wu hat das nicht getan. Diese langfristige Hingabe an eine einzige Fragestellung ist eines seiner markantesten Merkmale unter Physikern.
 
 **Weiterführende Literatur**: [Chu Ching-wu — Wikipedia](https://zh.wikipedia.org/wiki/朱經武) ｜ [ETHW: Meilensteine der Hochtemperatur-Supraleitung](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987)
 

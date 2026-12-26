@@ -17,14 +17,16 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/people/tsai-a-ga-book-signing-tainan-2013.webp'
+imageCredit: 'Picture33286 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%94%A1%E9%98%BF%E5%98%8E%E6%8F%AA%E4%BD%A0%E9%80%97%E9%99%A3%E7%8E%A9%E5%8F%B0%E7%81%A3_%E5%8F%B0%E5%8D%97%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E7%B0%BD%E6%9B%B8%E6%9C%83_20130601.jpg'
 readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 translatedFrom: 'People/蔡阿嘎.md'
-sourceCommitSha: '5af60752ce'
+sourceCommitSha: '2c1ee273ee'
 sourceContentHash: 'sha256:2fc7b754782e2c72'
 sourceBodyHash: 'sha256:3835f3eeb33c205d'
-translatedAt: '2026-11-29T05:03:23.319230+00:00'
+translatedAt: '2026-12-26T04:52:00.821565+00:00'
 ---
 
 > **30-Sekunden-Überblick:**
