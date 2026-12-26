@@ -1,7 +1,12 @@
 ---
 title: 'PTT Batititi: Quảng trường công cộng kiên định nhất Đài Loan'
-description: 'Khởi nguồn từ một quảng trường công cộng mọc lên từ ký túc xá, vào năm 1995, Đỗ Dịch Cẩn (Du Yijin) đã dùng một chiếc máy tính 486 tại ký túc xá nam số 8 để thiết lập nên PTT. Với ba mươi năm duy trì tinh thần tự quản của sinh viên, phi lợi nhuận và không quảng cáo, nền tảng này đã tích lũy được hơn 1,5 triệu tài khoản đăng ký cùng 20.000 bảng tin. PTT đã thúc đẩy chế độ định danh sớm hơn cả cơ chế bỏ phiếu của Reddit, và vào năm 2014, nơi đây đã trở thành trung tâm thông tin và huy động lực lượng cho phong trào Thái Dương Hoa. Các thuật ngữ như "hương dân" (người dùng mạng) hay "dẫn phong hướng" (dắt mũi dư luận) đã thấm sâu vào ngôn ngữ đời thường tại Đài Loan, và các phóng viên cũng coi đây là nguồn đề tài quan trọng. Năm 2018, do liên quan đến tin giả từ các tài khoản ảo, PTT đã tạm dừng xét duyệt tài khoản mới, điều này tương đương với việc đóng lại cánh cửa đối với thế hệ trẻ. Sau sự trỗi dậy của Threads, phản xạ đầu tiên khi muốn "xem xu hướng dư luận" đã có sự thay đổi.'
+description: 'Khởi nguồn từ một quảng trường công cộng mọc lên từ ký túc xá, vào năm 1995, Đỗ Dịch Cẩn (Du Yijin) đã dựng lên PTT bằng một chiếc máy tính 486 tại ký túc xá nam số 8. Trải qua ba mươi năm tự quản sinh viên, hoạt động phi lợi nhuận và không quảng cáo, nền tảng này đã tích lũy được hơn 1,5 triệu tài khoản đăng ký cùng hai vạn bảng tin (bulletin boards). PTT đã thúc đẩy chế độ định danh sớm hơn cả cơ chế bỏ phiếu của Reddit và trở thành trung tâm thông tin cũng như huy động lực lượng trong phong trào Thái Dương Hoa năm 2014. Các thuật ngữ như "hương dân" (người dùng mạng) hay "dẫn phong hướng" (dắt mũi dư luận) đã thấm sâu vào ngôn ngữ đời thường của người Đài Loan, và các phóng viên cũng coi đây là nguồn đề tài quan trọng. Năm 2018, do liên quan đến tin giả từ các tài khoản ảo, PTT đã tạm dừng xét duyệt tài khoản mới, điều này tương đương với việc đóng lại cánh cửa đối với thế hệ trẻ; sau khi Threads trỗi dậy, phản xạ đầu tiên để "xem xu hướng dư luận" cũng đã thay đổi.'
 date: 2026-03-21
+image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp'
+imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: 'Trong thời gian diễn ra phong trào Thái Dương Hoa năm 2014, trên lều có treo một tấm biển màu vàng viết tay "Ptt.cc Đài Trung Hương Dân Phục Vụ Đài"'
 category: 'Technology'
 tags:
   [
@@ -20,10 +25,11 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '2456494561'
-sourceContentHash: 'sha256:60611b82daa63ad0'
-sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-12-16T09:53:31.696772+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:b2f73125db26b1fa'
+sourceBodyHash: 'sha256:a6ab79059ee4ef53'
+translatedAt: '2026-12-26T04:25:41.405455+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # PTT PiTiTi: Quảng trường công cộng ngoan cố nhất Đài Loan
@@ -44,11 +50,14 @@ Tháng 9 năm 1995, Đỗ Dịch Cẩn (Du Yijin), khi đó là sinh viên năm 
 
 ---
 
-## "Đẩy", "Hú", "→": Một hệ thống đánh giá độc đáo
+## 推, Hú, →: Một hệ thống đánh giá độc đáo
 
-Thiết kế đặc trưng nhất của PTT là hệ thống "đẩy-hú văn" (推噓文). Mỗi người dùng có thể phản hồi một bài viết theo ba cách: "Đẩy" (tích cực, hiển thị màu đỏ), "Hú" (tiêu cực, hiển thị màu xanh dương) và "→" (trung lập, mũi tên màu xám). Các lượt đẩy hay hú sẽ hiển thị trực tiếp dưới bài viết, tạo thành một sự đánh giá tức thời từ đám đông.
+Thiết kế mang tính nhận diện cao nhất của PTT chính là hệ thống "Đẩy-Hú" (Push/Boo). Mỗi người dùng có thể đưa ra ba loại phản hồi đối với một bài viết: 「推」 (Push - tích cực, hiển thị màu trắng), 「噓」 (Boo - tiêu cực, hiển thị màu đỏ), và 「→」 (Trung lập, mũi tên màu đỏ)[^9][^10]. Các lượt đẩy hay hú sẽ được hiển thị trực tiếp ngay dưới bài viết, tạo thành một hệ thống đánh giá tức thời từ cộng đồng.
 
-Hệ thống này là một trong những thực thể triển khai sớm nhất của BBS tiếng Trung, xuất hiện trước cả cơ chế upvote/downvote của Reddit. Khác với Reddit, các lượt đẩy/hú trên PTT gắn liền với ID người dùng; mọi người đều thấy bạn đã "hú" điều gì, và nếu "hú" sai bạn sẽ bị "phản hú" (反噓). Chế độ định danh này khiến bản thân việc đẩy/hú trở thành một không gian thảo luận khác — đôi khi các bình luận còn thú vị hơn cả nội dung chính của bài viết.
+![Giao diện văn bản nền đen của PTT, một hàng dài các bình luận hiển thị "Push" hoặc mũi tên, tài khoản, nội dung bình luận và thời gian](/article-images/technology/ptt-push-comments-example-2012.webp)
+_Giao diện bình luận trên PTT, nơi cư dân mạng nối đuôi nhau để lại những câu nói cùng cấu trúc. Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
+
+Hệ thống này là một trong những mô hình thực thi sớm nhất của các BBS sử dụng tiếng Trung, xuất hiện trước cả cơ chế upvote/downvote của Reddit. Khác với Reddit, các lượt đẩy hay hú trên PTT đều gắn liền với ID người dùng; khi bạn "hú" một nội dung nào đó, mọi người đều có thể nhìn thấy, và nếu bạn "hú" sai, bạn sẽ bị "phản hú" (boo back). Chế độ định danh này khiến bản thân việc đẩy hay hú trở thành một không gian thảo luận khác — đôi khi các bình luận còn thú vị hơn cả nội dung chính của bài viết.
 
 ---
 
@@ -112,18 +121,22 @@ Dù mức độ hoạt động giảm xuống, PTT vẫn giữ một vị trí k
 
 ## Tài liệu tham khảo
 
-[^1]: [PiTiTi — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — Tổng hợp của Wikipedia tiếng Trung về bối cảnh thành lập, quá trình phát triển và chế độ quản trị trạm PTT.
+[^1]: [Pttiti — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — Tổng hợp của Wikipedia tiếng Trung về bối cảnh thành lập, quá trình phát triển và chế độ quản trị hệ thống của PTT
 
-[^2]: [Sự thành lập của PTT — Hương dân Bách khoa](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — Hương dân Bách khoa ghi chép về nguồn gốc thành lập PTT cùng các nguyên tắc tự quản sinh viên và hoạt động phi lợi nhuận.
+[^2]: [Sự thành lập của PTT — PTT Hương Dân Bách Khoa](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — Ptt Hương Dân Bách Khoa ghi chép về nguồn gốc thành lập PTT cùng các nguyên tắc tự quản sinh viên và vận hành phi lợi nhuận
 
-[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — Wikipedia tiếng Anh ghi nhận các dữ liệu quản trị như số lượng người dùng đăng ký thời kỳ đầu và cấu trúc kỹ thuật của PTT.
+[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — Wikipedia tiếng Anh lưu trữ các dữ liệu quản trị như số lượng người dùng đăng ký thời kỳ đầu và cấu trúc kỹ thuật của PTT
 
-[^4]: [Ban Gossiping (八卦板) — Hương dân Bách khoa](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — Mục ghi chép của Hương dân Bách khoa về quá trình thành lập và văn hóa của Ban Gossiping.
+[^4]: [Bản Gossiping (Bát Quái) — PTT Hương Dân Bách Khoa](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — Mục ghi chép của Ptt Hương Dân Bách Khoa về quá trình thành lập bản Gossiping và văn hóa diễn đàn
 
-[^5]: [Văn hóa "Hương dân" huyền thoại của PTT — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Bài viết chuyên sâu trên tạp chí Taiwan Panorama bản tiếng Anh giới thiệu về sự hình thành và ảnh hưởng của văn hóa hương dân PTT.
+[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Bài viết chuyên sâu trên ấn bản tiếng Anh của tạp chí Taiwan Panorama giới thiệu về sự hình thành và ảnh hưởng của văn hóa Hương Dân tại PTT
 
-[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Bản tin tiếng Anh của Taipei Times về quyết định tạm dừng xét duyệt tài khoản mới của PTT do sự cố tin giả.
+[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Báo Taipei Times bản tiếng Anh đưa tin về quyết định tạm dừng xét duyệt tài khoản mới của PTT do sự cố tin giả
 
-[^7]: [Trang web chính thức của PTT PiTiTi](https://www.ptt.cc/) — Trang web chính thức của PTT, nơi tích lũy hàng vạn ban và kho dữ liệu bài viết suốt ba mươi năm.
+[^7]: [Trang web chính thức của PTT Pttiti](https://www.ptt.cc/) — Trang web chính thức của PTT, nơi tích lũy hàng vạn bản tin (board) và kho dữ liệu bài viết trong suốt 30 năm
 
-[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Trang web chính thức của viện nghiên cứu AI do Đỗ Dịch Cẩn thành lập sau khi rời Microsoft về Đài Loan vào năm 2017.
+[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Trang web chính thức của viện nghiên cứu AI do Đỗ Dịch Cẩn thành lập sau khi rời Microsoft về Đài Loan vào năm 2017
+
+[^9]: [Màu đỏ rõ rệt — PTT Hương Dân Bách Khoa (Pixnet)](https://pttpedia.pixnet.net/blog/post/13586555) — Giải thích trong hệ thống bình luận (push/boo): "Bình luận đẩy (push) có màu trắng, bình luận chê (boo) có màu đỏ"
+
+[^10]: [Mã nguồn pttbbs comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — Mã nguồn do phía PTT công khai, trong đó kiểu hiển thị "kinh điển nổi bật" thiết lập "Đẩy" (push) là màu trắng sáng và "→" là màu đỏ sáng
