@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-26T06:42:50+08:00",
+  "_generated": "2026-12-27T06:42:30+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 177,
@@ -10361,9 +10361,9 @@
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 24,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 25,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10466,6 +10466,16 @@
           "reposts": 16,
           "comments": 4,
           "shares": 9
+        },
+        {
+          "dPlus": 25,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
+          "views": 1798,
+          "likes": 74,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
         }
       ]
     },
@@ -10556,16 +10566,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 6501,
+        "views": 6512,
         "likes": 434,
         "reposts": 58,
         "comments": 20,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 22,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 23,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10684,6 +10694,16 @@
           "harvestDate": "2026-12-26 06:42",
           "batch": "batch-2026-12-26-6-spores",
           "views": 6501,
+          "likes": 434,
+          "reposts": 58,
+          "comments": 20,
+          "shares": 43
+        },
+        {
+          "dPlus": 23,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
+          "views": 6512,
           "likes": 434,
           "reposts": 58,
           "comments": 20,
@@ -10870,16 +10890,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 544,
+        "views": 546,
         "likes": 1,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 4,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10922,6 +10942,16 @@
           "reposts": 0,
           "comments": 1,
           "shares": 0
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
+          "views": 546,
+          "likes": 1,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
         }
       ]
     },
@@ -10936,16 +10966,16 @@
       "url": "https://x.com/taiwandotmd/status/2135596197620617393",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 202,
+        "views": 203,
         "likes": 1,
         "reposts": 1,
         "comments": 0,
         "shares": 1
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 4,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10978,6 +11008,16 @@
           "reposts": 1,
           "comments": 0,
           "shares": 1
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
+          "views": 203,
+          "likes": 1,
+          "reposts": 1,
+          "comments": 0,
+          "shares": 1
         }
       ]
     },
@@ -10999,9 +11039,9 @@
         "shares": null
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 4,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -11029,6 +11069,16 @@
           "dPlus": 3,
           "harvestDate": "2026-12-26 06:42",
           "batch": "batch-2026-12-26-6-spores",
+          "views": null,
+          "likes": 0,
+          "reposts": null,
+          "comments": 0,
+          "shares": null
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
           "views": null,
           "likes": 0,
           "reposts": null,
@@ -11068,16 +11118,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
       "template": "B 冷知識型",
       "metrics": {
-        "views": 217,
+        "views": 222,
         "likes": 2,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 2,
-        "harvestDate": "2026-12-26 06:42",
-        "batch": "batch-2026-12-26-6-spores",
+        "dPlus": 3,
+        "harvestDate": "2026-12-27 06:42",
+        "batch": "batch-2026-12-27-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -11096,6 +11146,16 @@
           "harvestDate": "2026-12-26 06:42",
           "batch": "batch-2026-12-26-6-spores",
           "views": 217,
+          "likes": 2,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
+        },
+        {
+          "dPlus": 3,
+          "harvestDate": "2026-12-27 06:42",
+          "batch": "batch-2026-12-27-6-spores",
+          "views": 222,
           "likes": 2,
           "reposts": 0,
           "comments": 1,
