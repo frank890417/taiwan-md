@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T01:37:57+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Sixteen Years of Spanish Rule in Northern Taiwan: Colonial Attempts from Heping Island to Tamsui
@@ -65,7 +65,7 @@ The opening act of this colonization was a famine.
 
 In 1627, suffering from food shortages, Vargas sent 20 soldiers to the Tamsui River to purchase supplies from the Guijou (Keelung) indigenous people. After the unit stayed for one or two months, they were met with a joint resistance from nearby tribes; the captain and seven soldiers were killed, and the survivors fled back to Keelung. [^1]
 
-In 1628, Vargas sent 100 soldiers to attack. The indigenous people were overwhelmed and fled, allowing the Spanish military to enter the villages and seize grain. The indigenous people ceded land to negotiate peace, and the Spanish built Fort Santo Domingo (now Fort San Domingo) in the area as an outpost, while the Guijou people relocated elsewhere. [^1]
+In 1628, Vargas sent 100 soldiers to attack. The indigenous people were overwhelmed and fled, allowing the Spanish military to enter the villages and seize grain. The indigenous people ceded land to negotiate peace, and the Spanish built Fort Santo Domingo as an outpost in the area of today’s Fort San Domingo, while the Guijou people relocated elsewhere. [^1]
 
 In July 1629, the Dutch sent troops north to attack the Tamsui fortress but were defeated due to the strength of the Spanish fortifications. By this point, the Spanish controlled the area from western Keelung to Tamsui. [^1]
 
@@ -93,7 +93,7 @@ In 1637, to reduce expenditures, Governor Coquila ordered the destruction of For
 
 In August 1642, the Dutch launched a large-scale attack on Keelung, seizing the high ground on Heping Island. The Spanish military no longer had the strength to resist and surrendered to the Dutch in late August, withdrawing from Taiwan. [^1]
 
-The sixteen years of Spanish rule in northern Taiwan left behind not a regime, but several place names and fragments of castle walls: Fort San Salvador on Heping Island, Fort San Domingo at the mouth of the Tamsui River, and the name "El Morro."
+The sixteen years of Spanish rule in northern Taiwan can still be traced at the site of Fort San Salvador on Heping Island, at the former fort site by the Tamsui River estuary, and in the name “Hermosa.” The Spanish dismantled their Fort Santo Domingo.[^2] The main fort standing at Fort San Domingo today is the second Fort Antonio, begun by the Dutch in 1644 and completed in 1646.[^3]
 
 **Further Reading**:
 
@@ -104,3 +104,7 @@ The sixteen years of Spanish rule in northern Taiwan left behind not a regime, b
 ## References
 
 [^1]: [Spanish Rule in Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Manila's strategy for Taiwan and Martín de San Martín's 1619 memorandum; the 1626-05-05 expedition and 5-12 entry into Keelung Harbor; the 5-16 occupation ceremony and Fort San Salvador; early famine; the 1627–1628 Tamsui Guijou conflict and Fort Santo Domingo; the failed 1629 Dutch attack on Tamsui; the 1632 Taipei Basin exploration and Kavalan conflict; the 250–300 man garrison and supply ships; regional divisions; the 1637 troop reductions and the 1642 Dutch capture of Keelung.
+
+[^2]: [Tamsui Historical Museum — Fort San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Explains the Spanish demolition and the later Dutch construction near the old site.
+
+[^3]: [Tamsui Historical Museum — Fort San Domingo cultural route](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Dates construction of the second Fort Antonio, whose main structure survives, to 1644–1646.

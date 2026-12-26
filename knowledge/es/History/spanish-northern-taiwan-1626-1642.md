@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T02:05:15+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Dieciséis años de España en el norte de Taiwán: de la Isla de la Paz a Tamsui, un intento colonial
@@ -65,7 +65,7 @@ Así comenzó la empresa colonial: con una hambruna.
 
 En 1627, aquejado por la escasez, Carreño envió veinte soldados al río Tamsui para comprar grano al pueblo de Quiliu. Tras permanecer uno o dos meses, la tropa fue atacada por una coalición de aldeas vecinas; el capitán y siete soldados cayeron, y los supervivientes huyeron de vuelta a Keelung.[^1]
 
-En 1628, Carreño despachó cien soldados al ataque; los indígenas, superados, huyeron, y los españoles requisaron el grano en la aldea. Los indígenas cedieron tierras a cambio de paz, y los españoles construyeron allí la ciudad de Santo Domingo (hoy Fuerte Rojo) como base, mientras Quiliu se reubicaba en otro lugar.[^1]
+En 1628, Carreño despachó cien soldados al ataque; los indígenas, superados, huyeron, y los españoles requisaron el grano en la aldea. Los indígenas cedieron tierras a cambio de paz, y los españoles construyeron allí el fuerte de Santo Domingo (en la zona del actual Fuerte Rojo) como base, mientras Quiliu se reubicaba en otro lugar.[^1]
 
 En julio de 1629, los holandeses enviaron tropas al norte para asaltar el fuerte de Tamsui, pero fueron rechazados gracias a la solidez de las defensas. Para entonces, España controlaba ya la franja desde Keelung hacia el oeste hasta Tamsui.[^1]
 
@@ -93,7 +93,7 @@ En 1637, el gobernador Corcuera, para recortar gastos, ordenó demoler la ciudad
 
 En agosto de 1642, los holandeses lanzaron un gran asalto contra Keelung, apoderándose de las alturas de la Isla de la Paz. Los españoles, sin fuerzas para resistir, se rindieron a finales de agosto y abandonaron Taiwán.[^1]
 
-Dieciséis años de España en el norte de Taiwán no dejaron un régimen, sino unos cuantos topónimos y tramos de muralla: la ciudad de San Salvador en la Isla de la Paz, el Fuerte Rojo en la desembocadura del río Tamsui, y el nombre de «Isla Hermosa».
+Los dieciséis años de presencia española en el norte de Taiwán aún pueden rastrearse en el emplazamiento del fortín de San Salvador en la isla Heping, en el antiguo emplazamiento fortificado de la desembocadura del río Tamsui y en el nombre «Hermosa». Los españoles derribaron su fuerte de Santo Domingo.[^2] El edificio principal del actual Fuerte Rojo corresponde al segundo fuerte de Antonio, cuya construcción iniciaron los neerlandeses en 1644 y terminaron en 1646.[^3]
 
 **Lecturas complementarias**:
 
@@ -104,3 +104,7 @@ Dieciséis años de España en el norte de Taiwán no dejaron un régimen, sino 
 ## Referencias
 
 [^1]: [Período del dominio español en Taiwán (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Estrategia de Manila hacia Taiwán y memorial de Martínez de 1619, salida el 1626-05-05 y entrada en el puerto de Keelung el 5-12, ceremonia de toma de posesión el 5-16 y ciudad de San Salvador, hambruna inicial, conflictos de 1627–1628 en Quiliu y ciudad de Santo Domingo, fracaso del ataque holandés a Tamsui en 1629, exploración de la cuenca de Taipéi en 1632 y conflicto con los Kavalan, guarnición de 250–300 hombres y navíos de abastecimiento, división provincial, reducción de tropas en 1637 y toma de Keelung por los holandeses en 1642.
+
+[^2]: [Museo Histórico de Tamsui — Fuerte de San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Explica el derribo del fuerte español y la posterior construcción neerlandesa cerca del antiguo emplazamiento.
+
+[^3]: [Museo Histórico de Tamsui — Ruta cultural del Fuerte Rojo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Data la construcción del segundo fuerte de Antonio, cuyo edificio principal se conserva, entre 1644 y 1646.

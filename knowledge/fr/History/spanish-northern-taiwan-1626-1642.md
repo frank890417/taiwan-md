@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T02:05:16+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Seize ans de l'Espagne dans le nord de Taïwan : des tentatives coloniales de l'île Heping à Tamsui
@@ -65,7 +65,7 @@ L'ouverture de cette colonie fut marquée par la famine.
 
 En 1627, face à la pénurie alimentaire, Vázquez envoya vingt soldats vers la rivière Tamsui pour tenter d'acheter des provisions auprès des autochtones de la communauté Guijou. Après un ou deux mois de présence, l'unité fut confrontée à une résistance coordonnée des tribus voisines ; le chef et sept soldats furent tués, et les survivants s'enfuirent vers Keelung. [^1]
 
-En 1628, Vázquez envoya cent soldats pour une attaque. Les autochtones, dépassés, prirent la fuite, et l'armée espagnole entra dans les villages pour piller les stocks de nourriture. Les autochtones cédèrent des terres pour obtenir la paix, et les Espagnols construisirent sur place la ville de San Domingo (aujourd'hui le Fort San Domingo) comme base, tandis que la communauté Guijou se déplaça ailleurs. [^1]
+En 1628, Vázquez envoya cent soldats pour une attaque. Les autochtones, dépassés, prirent la fuite, et l'armée espagnole entra dans les villages pour piller les stocks de nourriture. Les autochtones cédèrent des terres pour obtenir la paix, et les Espagnols construisirent sur place le fort de Santo Domingo (dans le secteur de l’actuel fort San Domingo) comme base, tandis que la communauté Guijou se déplaça ailleurs. [^1]
 
 En juillet 1629, les Néerlandais envoyèrent une armée vers le nord pour attaquer la forteresse de Tamsui, mais ils furent mis en déroute par la solidité des fortifications. À ce stade, l'Espagne contrôlait la zone allant de l'ouest de Keelung jusqu'à Tamsui. [^1]
 
@@ -93,7 +93,7 @@ En 1637, afin de réduire les dépenses, le gouverneur des Philippines, Coquila,
 
 En août 1642, les Néerlandais lancèrent une offensive massive sur Keelung et s'emparèrent des points hauts de l'île Heping. L'armée espagnole n'ayant plus la force de résister, elle se rendit à la fin du mois d'août, marquant le retrait définitif de l'Espagne de Taïwan. [^1]
 
-Ces seize années de présence espagnole dans le nord de Taïwan n'ont pas laissé un régime politique, mais quelques noms de lieux et des vestiges de murailles : la ville de San Salvador sur l'île Heping, le Fort San Domingo à l'embouchure de la rivière Tamsui, et le nom d'« Elmosah ».
+Ces seize années de présence espagnole dans le nord de Taïwan se lisent encore dans le site du fort San Salvador sur l’île Heping, dans l’ancien site fortifié à l’embouchure du Tamsui et dans le nom « Hermosa ». Les Espagnols ont démoli leur fort Santo Domingo.[^2] Le bâtiment principal du fort San Domingo actuel correspond au second fort Antonio, dont les Néerlandais ont commencé la construction en 1644 et l’ont achevée en 1646.[^3]
 
 **Lectures complémentaires** :
 
@@ -104,3 +104,7 @@ Ces seize années de présence espagnole dans le nord de Taïwan n'ont pas laiss
 ## Références
 
 [^1]: [Période de domination espagnole à Taïwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Stratégie de Manille pour Taïwan et mémorandum de Martín en 1619 ; expédition du 05-05-1626 et entrée dans le port de Keelung le 12 ; cérémonie d'occupation du 16 et ville de San Salvador ; famine initiale ; conflit de 1627–1628 entre la communauté Guijou de Tamsui et les Espagnols ainsi que construction de San Domingo ; échec de l'attaque néerlandaise à Tamsui en 1629 ; exploration du bassin de Taipei et conflit avec les Kavalan en 1632 ; garnison de 250–300 hommes et navires de ravitaillement ; division des zones ; réduction des troupes en 1637 et prise de Keelung par les Néerlandais en 1642.
+
+[^2]: [Musée historique de Tamsui — Fort San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Relate la démolition du fort espagnol, puis la construction néerlandaise à proximité de l’ancien site.
+
+[^3]: [Musée historique de Tamsui — Parcours culturel du fort San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Le second fort Antonio, dont le bâtiment principal subsiste, a été construit entre 1644 et 1646.
