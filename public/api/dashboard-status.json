@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T18:09:28.777Z",
+  "generated_at": "2026-12-26T22:07:12.905Z",
   "routines": {
-    "fetched_at": "2026-12-27T02:09:26+08:00",
+    "fetched_at": "2026-12-27T06:06:17+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -14,7 +14,7 @@
         "grid14": [
           {
             "date": "2026-12-14",
-            "state": "missed"
+            "state": "fired"
           },
           {
             "date": "2026-12-15",
@@ -96,7 +96,7 @@
           },
           {
             "date": "2026-12-18",
-            "state": "missed"
+            "state": "fired"
           },
           {
             "date": "2026-12-19",
@@ -208,7 +208,7 @@
         "cadence_human": "每週日 03:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T03:03:55+08:00",
+        "last_fire": "2026-12-27T03:06:59+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -264,7 +264,7 @@
           },
           {
             "date": "2026-12-27",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -340,7 +340,7 @@
         "cadence_human": "每週六 22:00",
         "enabled": false,
         "status": "disabled",
-        "last_fire": null,
+        "last_fire": "2026-07-12T23:54:15+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -472,7 +472,7 @@
         "cadence_human": "每週日 01:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T01:06:11+08:00",
+        "last_fire": "2026-12-27T01:06:07+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -528,7 +528,7 @@
           },
           {
             "date": "2026-12-27",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -670,7 +670,7 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-26T05:39:15+08:00",
+        "last_fire": "2026-12-27T05:39:14+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -726,7 +726,7 @@
           },
           {
             "date": "2026-12-27",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -736,7 +736,7 @@
         "cadence_human": "每週日 04:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T04:29:02+08:00",
+        "last_fire": "2026-12-27T04:08:48+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -792,7 +792,7 @@
           },
           {
             "date": "2026-12-27",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       },
@@ -1132,7 +1132,7 @@
         "cadence_human": "每週日 02:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T02:08:14+08:00",
+        "last_fire": "2026-12-27T02:06:03+08:00",
         "grid14": [
           {
             "date": "2026-12-14",
@@ -1188,7 +1188,7 @@
           },
           {
             "date": "2026-12-27",
-            "state": "idle"
+            "state": "fired"
           }
         ]
       }
@@ -1335,12 +1335,6 @@
   },
   "incidents": [
     {
-      "ts": "2026-12-22",
-      "level": "yellow",
-      "text": "MEMORY.md 索引 inline 126 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md"
-    },
-    {
       "ts": "2026-10-23",
       "level": "yellow",
       "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 726 天）、rd-gdp（年資料，期間到 2024-12-31，已 726 天）、ghg-emissions（年資料，期間到 2024-12-31，已 726 天）、museums（年資料，期間到 2024-12-31，已 726 天）、isbn-titles（年資料，期間到 2024-12-31，已 726 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
@@ -1355,29 +1349,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-26T17:50:05Z",
-      "conclusion": "success",
-      "title": "PR Submission Comment: PR Submission Comment"
+      "ts": "2026-12-26T21:47:52Z",
+      "conclusion": "failure",
+      "title": "Incremental build shadow: Incremental build shadow"
     },
     {
-      "ts": "2026-12-26T17:49:47Z",
-      "conclusion": "success",
-      "title": "PR Frontmatter Gate: fix(i18n): 修正〈魏哲家〉四語版的《遠見雜誌》刊名"
+      "ts": "2026-12-26T21:40:24Z",
+      "conclusion": "failure",
+      "title": "Incremental build shadow: Incremental build shadow"
     },
     {
-      "ts": "2026-12-26T17:49:47Z",
+      "ts": "2026-12-26T21:40:18Z",
       "conclusion": "success",
-      "title": "Translation PR Check: fix(i18n): 修正〈魏哲家〉四語版的《遠見雜誌》刊名"
+      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=macm4max）"
     },
     {
-      "ts": "2026-12-26T17:49:47Z",
-      "conclusion": "success",
-      "title": "PR Content Review: fix(i18n): 修正〈魏哲家〉四語版的《遠見雜誌》刊名"
+      "ts": "2026-12-26T21:40:18Z",
+      "conclusion": "failure",
+      "title": "Python tests: 🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=macm4max）"
     },
     {
-      "ts": "2026-12-26T17:49:47Z",
-      "conclusion": "success",
-      "title": "PR Submission Standard: fix(i18n): 修正〈魏哲家〉四語版的《遠見雜誌》刊名"
+      "ts": "2026-12-26T21:39:52Z",
+      "conclusion": "cancelled",
+      "title": "Deploy to Cloudflare: Merge branch 'main' of https://github.com/frank890417/taiwan-md"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T06:05:12.676578",
+  "lastUpdated": "2026-12-27T06:05:18.030983",
   "schemaVersion": "v2-2026-05-16",
   "featureFlag": "IMMUNE_V2",
   "immuneScore": 58,
@@ -94,12 +94,12 @@
   },
   "reviewCoverageSplit": {
     "stock": {
-      "total": 1191,
+      "total": 1194,
       "reviewed": 171,
-      "pct": 14.4
+      "pct": 14.3
     },
     "new30d": {
-      "total": 333,
+      "total": 330,
       "reviewed": 0,
       "pct": 0.0
     },
@@ -124,8 +124,8 @@
     "files_with_grade": 1524
   },
   "freshnessDetail": {
-    "editorial_days_old": 2,
-    "avg_plugin_days_old": 92.2,
+    "editorial_days_old": 3,
+    "avg_plugin_days_old": 92.0,
     "plugin_count": 44,
     "source": "git log %ai (not fs mtime — worktree-safe)"
   },
@@ -139,270 +139,270 @@
     "plugin_count": 44,
     "healthy_count": 43,
     "unhealthy_count": 1,
-    "editorial_age_days": 2,
+    "editorial_age_days": 3,
     "age_watch_days": 30,
     "plugins": [
       {
         "plugin": "active_html",
-        "plugin_age_days": 11,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "ai_residue",
-        "plugin_age_days": 1,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "atom_provenance",
-        "plugin_age_days": 2,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "attribution_vague",
-        "plugin_age_days": 163,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "body_internal_links",
-        "plugin_age_days": 112,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "chronicle_lead",
-        "plugin_age_days": 134,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "cjk_punct",
-        "plugin_age_days": 236,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "claim_echo",
-        "plugin_age_days": 13,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "correction_meta",
-        "plugin_age_days": 155,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "cross_reference",
-        "plugin_age_days": 7,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "curation_consistency",
-        "plugin_age_days": 39,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "curation_gap",
-        "plugin_age_days": 52,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "fence_prose",
-        "plugin_age_days": 14,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "footnote_density",
-        "plugin_age_days": 97,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_format",
-        "plugin_age_days": 91,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_reference",
-        "plugin_age_days": 65,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "footnote_url",
-        "plugin_age_days": 78,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "format_structure",
-        "plugin_age_days": 236,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "frontmatter_format",
-        "plugin_age_days": 7,
-        "healthy": true,
-        "age_watch": false
-      },
-      {
-        "plugin": "frontmatter_title",
-        "plugin_age_days": 78,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "gh_footnote_leak",
         "plugin_age_days": 12,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "heading_format",
-        "plugin_age_days": 56,
+        "plugin": "ai_residue",
+        "plugin_age_days": 2,
         "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "heading_presence",
-        "plugin_age_days": 53,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "hex_escape",
-        "plugin_age_days": 56,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "image_alt",
-        "plugin_age_days": 224,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "image_health",
-        "plugin_age_days": 52,
-        "healthy": true,
-        "age_watch": true
-      },
-      {
-        "plugin": "law_citation",
-        "plugin_age_days": 14,
-        "healthy": false,
         "age_watch": false
       },
       {
-        "plugin": "link_target",
+        "plugin": "atom_provenance",
         "plugin_age_days": 3,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "link_url_mangle",
-        "plugin_age_days": 133,
+        "plugin": "attribution_vague",
+        "plugin_age_days": 164,
         "healthy": true,
         "age_watch": true
       },
       {
-        "plugin": "lookalike_codepoint",
-        "plugin_age_days": 6,
+        "plugin": "body_internal_links",
+        "plugin_age_days": 113,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "chronicle_lead",
+        "plugin_age_days": 135,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "cjk_punct",
+        "plugin_age_days": 237,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "claim_echo",
+        "plugin_age_days": 14,
         "healthy": true,
         "age_watch": false
       },
       {
-        "plugin": "media_richness",
-        "plugin_age_days": 155,
+        "plugin": "correction_meta",
+        "plugin_age_days": 156,
         "healthy": true,
         "age_watch": true
       },
       {
-        "plugin": "paragraph_rhythm",
+        "plugin": "cross_reference",
+        "plugin_age_days": 8,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "curation_consistency",
+        "plugin_age_days": 40,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "curation_gap",
+        "plugin_age_days": 53,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "fence_prose",
+        "plugin_age_days": 15,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "footnote_density",
+        "plugin_age_days": 98,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "footnote_format",
+        "plugin_age_days": 92,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "footnote_reference",
         "plugin_age_days": 66,
         "healthy": true,
         "age_watch": true
       },
       {
+        "plugin": "footnote_url",
+        "plugin_age_days": 79,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "format_structure",
+        "plugin_age_days": 237,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "frontmatter_format",
+        "plugin_age_days": 8,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "frontmatter_title",
+        "plugin_age_days": 79,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "gh_footnote_leak",
+        "plugin_age_days": 13,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "heading_format",
+        "plugin_age_days": 57,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "heading_presence",
+        "plugin_age_days": 54,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "hex_escape",
+        "plugin_age_days": 57,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "image_alt",
+        "plugin_age_days": 225,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "image_health",
+        "plugin_age_days": 1,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "law_citation",
+        "plugin_age_days": 15,
+        "healthy": false,
+        "age_watch": false
+      },
+      {
+        "plugin": "link_target",
+        "plugin_age_days": 4,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "link_url_mangle",
+        "plugin_age_days": 134,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "lookalike_codepoint",
+        "plugin_age_days": 7,
+        "healthy": true,
+        "age_watch": false
+      },
+      {
+        "plugin": "media_richness",
+        "plugin_age_days": 156,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
+        "plugin": "paragraph_rhythm",
+        "plugin_age_days": 67,
+        "healthy": true,
+        "age_watch": true
+      },
+      {
         "plugin": "prettier_url_stability",
-        "plugin_age_days": 90,
+        "plugin_age_days": 91,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "prose_health",
-        "plugin_age_days": 112,
+        "plugin_age_days": 113,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "quote_fidelity",
-        "plugin_age_days": 155,
+        "plugin_age_days": 156,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "rationale_presence",
-        "plugin_age_days": 217,
+        "plugin_age_days": 218,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "seo_meta",
-        "plugin_age_days": 107,
+        "plugin_age_days": 108,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "spore_writing",
-        "plugin_age_days": 144,
+        "plugin_age_days": 145,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "subcategory_translation_parity",
-        "plugin_age_days": 109,
+        "plugin_age_days": 110,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "subcategory_valid",
-        "plugin_age_days": 131,
+        "plugin_age_days": 132,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "terminology",
-        "plugin_age_days": 236,
+        "plugin_age_days": 237,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "viz_health",
-        "plugin_age_days": 24,
+        "plugin_age_days": 25,
         "healthy": true,
         "age_watch": false
       },
       {
         "plugin": "wikilink_target",
-        "plugin_age_days": 155,
+        "plugin_age_days": 156,
         "healthy": true,
         "age_watch": true
       },
       {
         "plugin": "word_count",
-        "plugin_age_days": 155,
+        "plugin_age_days": 156,
         "healthy": true,
         "age_watch": true
       }

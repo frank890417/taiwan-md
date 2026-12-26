@@ -733,7 +733,7 @@
     "region": "central",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B0%8F%E6%99%82%E5%80%99%E7%9A%84%E8%8B%B1%E6%96%87%E5%90%8D%E5%AD%97",
     "lang": "zh-TW",
-    "desc": "開班第一天，英文老師看著名單，把張三取名 John、阿桃取名 Mary，沒人舉手說自己已經有了。1983 年何嘉仁開了第一家分校，吉的堡、長頸鹿、芝麻街美語接著成軍。研究顯示，多數台灣青年的第一個英文名來自第一位英文老師，70.6% 落在美國 SSA top 1000 的傳統名字。從護照拼音三系、機場海關的審問，到 2024 年《姓名條例》修法允許原住民單列族名，被指派的命名動作從未廢除，只是換了發名字的人。",
+    "desc": "開班第一天，英文老師看著名單，把張三取名 John、阿桃取名 Mary，沒人舉手說自己已經有了。1983 年何嘉仁開了第一家分校，吉的堡、長頸鹿、芝麻街美語接著成軍。76 位受訪者中，多數人的第一個英文名來自第一位英文老師。從護照拼音三系、機場海關的審問，到 2024 年《姓名條例》修法允許原住民單列族名，被指派的命名動作從未廢除，只是換了發名字的人。",
     "city": "台中"
   },
   {
@@ -2046,14 +2046,14 @@
     "city": "新竹"
   },
   {
-    "title": "華碩電腦：從台北一間公寓起家，做到主機板世界第一的台灣品牌",
+    "title": "華碩電腦：四個宏碁工程師做主機板，做成全球第五大電腦品牌",
     "lat": 25.038627,
     "lng": 121.557132,
     "category": "economy",
     "region": "north",
     "link": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E8%8F%AF%E7%A2%A9",
     "lang": "zh-TW",
-    "desc": "華碩（ASUS）是台灣品牌，1989 年由四位前宏碁工程師在台北民生東路的一間公寓創立，資本額只有新台幣 1,000 萬元。它從主機板起家，全球主機板市占超過四成、連續 15 年第一，個人電腦出貨排名全球第五。和許多台灣科技廠不同，華碩很早就決定經營自有品牌、不做純代工，2008 年把代工業務分拆成和碩，從此專心經營品牌。",
+    "desc": "華碩（ASUS）是台灣品牌，1989 年由徐世昌、廖敏雄、童子賢、謝偉琦四位前宏碁工程師創立，總部在台北關渡。它靠主機板起家，2007 年推出小筆電 Eee PC，2008 年把代工業務切給和碩，專心做自己的品牌，2026 年起不再推出新手機。2025 年，華碩的個人電腦出貨排名全球第五，AI 伺服器業績也第一次超過千億元。",
     "city": "台北"
   },
   {
@@ -13365,6 +13365,17 @@
     "city": "台北"
   },
   {
+    "title": "Wintersonnenwende: Tangyuan zuerst für Ahnen, Türen, Fenster und Rinder, zuletzt für die Menschen",
+    "lat": 23.56772,
+    "lng": 119.579806,
+    "category": "culture",
+    "region": "islands",
+    "link": "/culture/dongzhi-winter-solstice",
+    "lang": "zh-TW",
+    "desc": "Am 22. Dezember 2026 um 4:50 Uhr morgens begann in Taiwan der kürzeste Tag des Jahres. Präfekturchroniken aus der Qing-Zeit verzeichnen bereits Tangyuan (Klebreisklößchen) als Opfer für Götter und Ahnen sowie den Brauch Xianghao, bei dem an Türen und Geräten je ein Klößchen klebt. Die Menschen auf den Penghu-Inseln formten Jimugou anstelle der drei Opfertiere, die Hakka hefteten Banyuan an Rinderhörner. Heute sind Tangyuan das ganze Jahr im Tiefkühlregal erhältlich, Tiramisu- und Koriandersorten wechseln sich im Angebot ab, doch das Ritual hält sich an das Datum. Die Liste, wer zuerst bedient wird, schrumpft in der Wohnung und wird am Schreibtisch neu gefüllt.",
+    "city": "澎湖"
+  },
+  {
     "title": "Der Hafen von Kaohsiung: Wie ein Hafen Takao, Hamasen und die Industriestadt miteinander verband",
     "lat": 22.616704,
     "lng": 120.280168,
@@ -14575,6 +14586,17 @@
     "city": "嘉義"
   },
   {
+    "title": "Dadaocheng: tres siglos en 800 metros, del Formosa Tea al primer disparo del 228",
+    "lat": 25.034936,
+    "lng": 121.565742,
+    "category": "geography",
+    "region": "north",
+    "link": "/geography/dadaocheng",
+    "lang": "zh-TW",
+    "desc": "A las cinco y media de la mañana, la calle Dihua está en silencio. El edificio occidental de la antigua casa de té Chin Ki, que Chen Tianlai abrió en 1891 en la calle Gui De, sigue en su lugar original, y el incensario del templo del Dios de la Ciudad Xia Hai lleva 167 años encendido. En 1851 unas cuantas familias abrieron tiendas aquí; en 1853 los Tong'an huyeron de la violencia y se instalaron; en 1869 las primeras 120.000 jin de Formosa Tea salieron de Tamsui rumbo a Nueva York; en 1885 Liu Mingchuan estableció aquí la primera escuela de estilo occidental de Taiwán; en 1921 Jiang Weishui abrió el Hospital Da'an en Ping Ancho como punto de partida político de la Asociación Cultural; el 27 de febrero de 1947, por la tarde, un paquete de cigarrillos de contrabando frente a la puerta de la cafetería Tianma Tea House encendió el Incidente del 228. Una calle que comerció con té, albergó una escuela moderna y se convirtió en la herida más profunda de la posguerra taiwanesa: 800 metros contienen tres siglos.",
+    "city": "台北"
+  },
+  {
     "title": "Gongguan: el laboratorio del Imperio japonés, los salones clandestinos de la ley marcial y las chuletas de pollo frito de los estudiantes de la NTU: tres siglos en 500 metros",
     "lat": 25.026578,
     "lng": 121.567325,
@@ -15178,6 +15200,17 @@
     "lang": "zh-TW",
     "desc": "À cinq heures du matin, les parcs à huîtres au large de Dongshi sont encore dans l'eau, fournissant la moitié des huîtres du pays. À cent kilomètres, Alishan a vu son chemin de fer forestier de 66,6 km ouvrir en 1912. À côté de la gare à grande vitesse de Taibao, le Musée du Palais Sud a mis 15 ans à ouvrir, accueillant 760 000 visiteurs en 2018. En 1991, la préfecture du comté de Chiayi a déménagé de la ville de Chiayi à Taibao, mais le pays entier associe toujours «Chiayi» à la ville. Trente-cinq ans plus tard, 490 000 habitants entourent une ville de 270 000 découpée, avec un indice de vieillissement de 174 % — le plus élevé de Taïwan.",
     "city": "嘉義"
+  },
+  {
+    "title": "Dadaocheng : 800 mètres, trois siècles, de Formosa Tea au premier coup de feu du 28 février",
+    "lat": 25.03522,
+    "lng": 121.567689,
+    "category": "geography",
+    "region": "north",
+    "link": "/geography/dadaocheng",
+    "lang": "zh-TW",
+    "desc": "À cinq heures et demie du matin, la rue Dihua est très calme. La maison de commerce Jinji Tea Company, que Chen Tian-lai ouvrit en 1891 rue Guide, se dresse encore à son emplacement d'origine ; l'encensoir du temple Xia-Hai du dieu de la Cité brûle depuis 167 ans. En 1851, quelques familles ouvrirent ici des boutiques ; en 1853, des gens de Tong'an y arrivèrent en fuyant les violences ; en 1869, le premier lot de 120 000 jin de Formosa Tea partit de Tamsui pour New York ; en 1885, Liu Mingchuan y fonda la première école occidentale de Taïwan ; en 1921, Chiang Wei-shui ouvrit l'hôpital Da'an à Taiping-chō, point de départ politique de l'Association culturelle taïwanaise ; le soir du 27 février 1947, un paquet de cigarettes de contrebande devant le Tianma Tea House alluma l'incident du 28 février. Commerce du thé, école occidentale, puis blessure la plus profonde de Taïwan après-guerre : 800 mètres contiennent trois siècles.",
+    "city": "台北"
   },
   {
     "title": "Gongguan : laboratoire de l'Empire japonais, salon clandestin sous la loi martiale, escalopes de poulet frit des étudiants de NTU, trois siècles en 500 mètres",
@@ -17479,14 +17512,14 @@
     "city": "台北"
   },
   {
-    "title": "王連晟（蝦爸）：23台の機械が同時に『論語』を翻す台湾のサウンド・インスタレーション・アーティスト",
+    "title": "王連晟（ワン・リエンション／Lien-Cheng Wang）：23台の機械に同時に『論語』をめくる台湾のサウンド・インスタレーション・アーティスト",
     "lat": 25.040027,
     "lng": 121.570095,
     "category": "art",
     "region": "north",
     "link": "/ja/art/wang-lien-cheng-artist",
     "lang": "ja",
-    "desc": "1985年台北生まれ。東華大学情報工学科、台北芸術大学テクノロジー芸術研究所出身。2017年、作品『Reading Plan』（23台の自動ページめくり機械が『論語』を同時に朗読する）でロンドン・ルメン賞（Lumen Prize）彫刻部門大賞を受賞。翌2018年には台北美術賞大賞も受賞。台湾のサウンドアート集団i/O Labのメンバー、2009-2010年「失声祭」主宰、FAB DAO「百岳計画」の6人のアーティストの一人。現在、台北芸術大学新媒體芸術系助理教授。2022年北美館（台北市立美術館）『混沌の境界』での自動動作する5組のインスタレーションから、2025年関渡美術館『機械のその後』における仏像・キリスト像・道教神祇の自動化プラットフォームによるAI倫理の審問まで、王連晟はアルゴリズム・機械・音響の3つの糸を同じ現代サウンドアート史に書き込んだ台湾のクリエイターである。",
+    "desc": "1985年台北生まれ。東華大学情報工学士、台北芸術大学科技芸術修士。2017年に『読書計画』（23台の自動書物めくり機による『論語』朗読）でルーメン賞（Lumen Prize）彫刻部門首位を受賞。アルゴリズム、機械、音を現代サウンドアート史に刻む台湾のクリエイター。",
     "city": "台北"
   },
   {
@@ -18421,7 +18454,7 @@
     "region": "north",
     "link": "/ja/culture/taiwanese-childhood-english-names",
     "lang": "ja",
-    "desc": "開講初日、英語の先生が名簿を見て、張三をジョン、阿桃をメアリーと名付けたが、誰も手を挙げて「すでに英語名を持っている」とは言わなかった。1983年、何嘉仁が最初の分校を開き、キディキャッスル、キリン英語、セサミストリート英語が相次いで設立された。研究によると、台湾の若者の大多数の最初の英語名は最初の英語の先生から来ており、70.6%が米国SSAトップ1000の伝統的な名前に含まれる。パスポートのローマ字表記3方式や空港税関での尋問から、2024年の『姓名条例』改正で原住民が単独で族名を名乗れるようになるまで、割り当てられる命名行為は決して廃止されず、ただ名付ける人が変わっただけだ。",
+    "desc": "開講初日、英語の先生が名簿を見て、張三をジョン、阿桃をメアリーと名付けたが、誰も手を挙げて「すでに英語名を持っている」とは言わなかった。1983年、何嘉仁が最初の分校を開き、キディキャッスル、キリン英語、セサミストリート英語が相次いで設立された。回答者76人のうち、過半数が最初の英語名を初めて英語を教わった先生からもらった。パスポートのローマ字表記3方式や空港税関での尋問から、2024年の『姓名条例』改正で原住民が単独で族名を名乗れるようになるまで、割り当てられる命名行為は決して廃止されず、ただ名付ける人が変わっただけだ。",
     "city": "台北"
   },
   {
@@ -18535,14 +18568,14 @@
     "city": "苗栗"
   },
   {
-    "title": "疫病が去り、花火が伝統となる時：台湾の祭礼文化における予期せぬ進化",
+    "title": "疫病が去り、花火が伝統となる時：台湾の祭礼文化における意外な進化",
     "lat": 24.145568,
     "lng": 120.668229,
     "category": "culture",
     "region": "central",
     "link": "/ja/culture/traditional-festivals-and-celebrations",
     "lang": "ja",
-    "desc": "台湾の祭礼文化の意外な進化史。塩水（イェンスイ）の蜂炮は1885年の疫病対策として始まった爆竹が起源であり、140年後の現在ではオーストラリアABCテレビにより「世界で最も危険な祭典トップ10」の一つに選ばれている。大甲媽祖（ダージャ・マーゾゥ）は甲午戦争によって湄洲への航路を断たれたことで、新港へとルートを変え、九天八夜に及ぶ年間約200万人規模の巡礼路を築き上げた。中秋節のバーベキューは1980年代の広告が生んだ新伝統であり、今や中秋節の代名詞となっている。台湾の祭礼は書き換えられ続けることで存続しているのだ。",
+    "desc": "台湾の祭礼文化の進化史。塩水蜂炮は1885年の疫病対策の爆竹に始まり、140年後にはオーストラリアABC局により世界十大最危険祭典の一つに選ばれた。大甲媽祖は甲午戦争で航路を断たれ、新港へルートを変えたことで、年間約200万人が訪れる巡礼路へと進化した。中秋節のバーベキューは1970年代の自発的な習慣であり、1986年の広告がそれを後押ししたに過ぎない。台湾の祭礼は書き換えられ続けることで存続している。",
     "city": "台中"
   },
   {
@@ -18949,7 +18982,7 @@
     "region": "south",
     "link": "/ja/economy/taiwan-enterprise-ase-semiconductor",
     "lang": "ja",
-    "desc": "1984年、建設業から転身した張姚宏影（ちょう・ようえい）母子3人は、資金を半導体封止・テスト分野へと投入し、高雄市楠梓区にASE（日月光）を設立しました。1989年には台湾初の専門封止・テスト上場企業となり、1998年には韓国のK&Sを買収して「封止＋テスト」の一気通貫サービスを開始。40年後には2024年の売上高が101億米ドル、世界シェア約45%に達し、半導体に「服を着せ、健康診断を行う」隠れたチャンピオン（インビジブル・チャンピオン）として世界のトップに君臨しています。",
+    "desc": "ASEグループの設立当初は3年連続の赤字でした。モトローラが買収を打診した際、張虔生の母である張姚宏影はヒューストンのビルを売却し、その資金を高雄に持ち帰って会社を救いました。1999年、ASEグループは逆にモトローラの中壢工場と韓国工場を買収し、後に世界最大の封止・テスト（OSAT）企業となりました。かつては低付加価値なビジネスと見なされていたこの分野は、今やAIチップ出荷前の最終工程を担う重要な存在となっています。しかし、同社が台湾に残したものには、2013年以降に後勁の川下で収穫できなくなった菜田も含まれています。",
     "city": "高雄"
   },
   {
@@ -19668,14 +19701,14 @@
     "city": "台北"
   },
   {
-    "title": "飯糰：朝の「安眠薬」から欧米で爆発的人気となった「台湾版ブリトー」へ",
+    "title": "おにぎり（飯糰）：朝の「睡眠薬」から欧米で爆発的人気の「台湾版ブリトー」へ",
     "lat": 24.753243,
     "lng": 121.754712,
     "category": "food",
     "region": "north",
     "link": "/ja/food/rice-ball",
     "lang": "ja",
-    "desc": "清代の糯米食文化から江南の粢飯が海を越えて変遷し、台湾式飯糰は独自の「老油条（二度揚げ油条）」と「手捏（手で握る）製法」により台湾朝食の魂となった。本稿ではその歴史的前史、製造技法、現代的な創作フレーバー、そして国際的に議論を呼ぶ「暈炭（炭水化物過多による眠気）文化」を深く解説する。",
+    "desc": "清代の糯米食文化から江南の粢飯（ツーズァン）へと続く歴史、台湾独自の「揚げパン（油条）」と「手捏ぎ技法」が織りなす台湾朝食の魂。その歴史的背景、製法、現代の革新的な味、そして国際的に話題の「炭水化物酔い文化」を深く解析します。",
     "city": "宜蘭"
   },
   {
@@ -19998,14 +20031,14 @@
     "city": "台南"
   },
   {
-    "title": "台湾の塩酥雞",
+    "title": "台湾のヤンスージー：3,000軒以上が「第一家」を名乗る理由、かつて教える際にお金を取らなかったから",
     "lat": 25.047136,
     "lng": 121.514104,
     "category": "food",
     "region": "north",
     "link": "/ja/food/taiwanese-popcorn-chicken-redux",
     "lang": "ja",
-    "desc": "1975年、レストラン経営に失敗した台南出身の陳廷智が西門町に屋台を出し、伝統の漬けダレで鶏肉を揚げた。50年後、塩酥雞は夜市も店舗も必要とせず、一台の屋台と一つの油鍋だけで成り立つ台湾の数少ない屋台小吃となった——CNNは二度にわたり台湾の必食べリストに選出したが、最も本格的な食べ方は、深夜に道端であの紙袋を待つことである。",
+    "desc": "2012年、台北の大直で人気の塩酥鶏（ヤンスージー）店が看板から「第一家」の文字を外しました。店主によると、他店への苦情電話がよく入るそうで、台湾全土に同じ名前を掲げる店が3,000軒以上あるといいます。1975年の西門町から、1979年に創業した台南の友愛塩酥鶏に至るまで、この商売は技術を無償で教えた師匠たちや、親戚同士での伝承によって、一軒、また一軒と広がっていきました。あまり人気のない鶏胸肉を小さく切って揚げるスタイルは、露天商たちの家族を養い、夜食を求める人々の憩いの場となってきました。",
     "city": "台北"
   },
   {
@@ -20207,14 +20240,14 @@
     "city": "嘉義"
   },
   {
-    "title": "大稲埕：800メートルに三つの世紀、Formosa Teaから二二八の第一発まで",
+    "title": "大稻埕：800メートルに刻まれた3世紀、Formosa Teaから二二八事件の第一声まで",
     "lat": 25.05606,
     "lng": 121.515328,
     "category": "geography",
     "region": "north",
     "link": "/ja/geography/dadaocheng",
     "lang": "ja",
-    "desc": "早朝5時半の迪化街はとても静かです。陳天来が1891年に貴徳街で開いた錦記茶行の洋館は、今も元の場所に立っています。霞海城隍廟の香炉は167年にわたって燃え続けてきました。1851年に数戸の人々がここで店を開き、1853年に同安人が避難して移り住み、1869年に最初の12万斤のFormosa Teaが淡水からニューヨークへ運ばれ、1885年に劉銘伝がここに台湾初の西学堂を設け、1921年に蔣渭水が太平町で大安医院を開いて文化協会の政治的出発点とし、1947年2月27日の夕方には天馬茶房の入口で一包みの密売たばこが二二八を点火しました。茶葉で商売をし、西学堂を開き、さらに戦後台湾で最も深い傷跡の場でもあったこの800メートルには、三つの世紀が収められています。",
+    "desc": "早朝5時半の迪化街はとても静かです。陳天来が1891年に貴徳街に開いた錦記茶行の洋館は今も当時の場所にあり、霞海城隍廟の香炉は167年間燃え続けています。1851年に数軒の家族がここで店を開き、1853年には同安からの避難民が訪れ、1869年には最初の12万斤のFormosa Teaが淡水からニューヨークへと運ばれました。1885年には劉銘傳がここに台湾初の西学堂を設立し、1921年には蔣渭水が太平町に大安医院を開いて文化協会の政治的起点となりました。そして1947年2月27日の夕方、天馬茶房の入り口で一包の密輸たばこが火を灯したことが二二八事件の始まりとなりました。茶葉貿易、西学堂の運営、そして戦後台湾の最も深い傷跡。この800メートルには3世紀の歴史が詰まっています。",
     "city": "台北"
   },
   {
@@ -20282,6 +20315,17 @@
     "lang": "ja",
     "desc": "1928年、日本人が台北南郊に帝国第六の大学「台北帝国大学」を建て、校門外の温州街、青田街、永康街一帯は教授宿舎街でした。戦後1949年、宿舎は外省学者に接収され、温州街18巷16弄1-1号の小屋は軟禁中の殷海光の居間となり、新生南路3段16巷の紫藤廬は関税署官舎から党外文青サロンへと変わり、温州街25号は台静農が1990年まで執筆した書斎でした。1972〜75年、キャンパス内の台大哲学科事件で13人の教授が巻き込まれました。1999年、MRT新店線が開通し、公館円環は台大生の「食事ATM」になりました。日本帝国の研究室、戒厳期の地下サロン、現代学生のチキンカツ、三世紀が500メートルに重なっています。",
     "city": "台北"
+  },
+  {
+    "title": "緑島：鰹節、花鹿、観光客、何度も生業を変えてきた島",
+    "lat": 22.037995,
+    "lng": 121.553445,
+    "category": "geography",
+    "region": "east",
+    "link": "/ja/geography/green-island",
+    "lang": "ja",
+    "desc": "1976年、緑島で生まれたばかりの子鹿の価格は、教師二人の年収を上回りました。それ以前には、島の鰹節が船に積み込まれ大阪へと運ばれていました。その後、鹿茸の価格下落や鰹節の日本市場喪失を経て、耕作放棄地となった農地や空き家が目立つ漁村は観光地へと姿を変えました。この記事では、刑務所の壁の外にある緑島を描きます。火山、温泉、暗礁に乗り上げたクルーズ船、信者から背を向ける観音像、道を横切るカニ、そしてここで何度も仕事を変えてきた島民たちの姿を紹介します。",
+    "city": "台東"
   },
   {
     "title": "亀山島：宜蘭の人が毎日見つめる家の方角、島の人は帰れない家",
@@ -25168,6 +25212,17 @@
     "city": "台北"
   },
   {
+    "title": "Ray：台湾人がNPCのように扱われるのが嫌だ、それでもカメラの前では台湾出身だと語る",
+    "lat": 25.048067,
+    "lng": 121.51059,
+    "category": "people",
+    "region": "north",
+    "link": "/ja/people/ray-youtuber",
+    "lang": "ja",
+    "desc": "2023年7月、淡江中学の学生であったRayは、日本のコンビニエンスストアの前でアメリカのストリーマーKai Cenatを見つけ、そこからアメリカの配信界へと足を踏み入れました。彼はGQの動画でパスポートと台湾のインスタント麺（維力炸醬麵）を披露し、ネットユーザーから「最強の外交官」と呼ばれましたが、その3ヶ月後にはアメリカの番組で「台湾人はNPCのようだ」と発言しました。この記事では、多くの人が国家の代表として期待する若者が、配信の中でどのように自身の故郷に対する見解を書き換え続けてきたのかを描きます。",
+    "city": "台北"
+  },
+  {
     "title": "阿神：11年間の毎日投稿の後、「永久停止更新」のはずがなぜ新作があるのか",
     "lat": 23.572047,
     "lng": 119.560831,
@@ -25553,6 +25608,17 @@
     "city": "高雄"
   },
   {
+    "title": "VH（Vast & Hazy）：観客がたった2人だったステージから、2千人が歌うアンコールの大合唱へ",
+    "lat": 22.626018,
+    "lng": 120.298985,
+    "category": "people",
+    "region": "south",
+    "link": "/ja/people/vh-band",
+    "lang": "ja",
+    "desc": "2011年に淡江大学の金韶奨のために結成された学生バンド。卒業後2年間活動を休止しましたが、2016年に咖咖と易祺のデュオとして再始動しました。彼らは観客がわずか2人というライブを経験し、2022年には2千人規模のZepp単独公演を完売させました。音楽ファンからは「出口系バンド」と呼ばれていますが、彼ら自身は「聴き手が歌の中に答えを見つけることを期待しているわけではなく、誰かが歌の中に暗闇の中の光を見つけ、自らの力で答えを見つけ出せることを願っている」と語ります。2026年に易祺が裏方に回った後も、VHは楽曲制作を続けていきます。",
+    "city": "高雄"
+  },
+  {
     "title": "魏如萱：自然捲のボーカル「Waa」から2度の金曲歌后へ、ただ声を届けたいと願った20年",
     "lat": 23.995577,
     "lng": 121.599492,
@@ -25663,6 +25729,17 @@
     "city": "台中"
   },
   {
+    "title": "席慕蓉：「出塞曲」で受賞してから8年後、彼女は初めて草原を目にした",
+    "lat": 25.025259,
+    "lng": 121.568929,
+    "category": "people",
+    "region": "north",
+    "link": "/ja/people/ximurong",
+    "lang": "ja",
+    "desc": "1989年、席慕蓉はモンゴル国境沿いの公路で迎えに来た甥に会いましたが、彼のモンゴル名の発音をうまく習得できませんでした。台湾で育ったこの詩人は、『七里香』が一年余りで第10版まで売れ、『出塞曲』は早くも蔡琴によって民謡として歌われましたが、詩の中に描かれた塞外の景色はすべて想像によるものでした。中学2年生の地理の授業でクラス全員に笑われたこと、公務員が大陸へ渡れない禁止令が46歳まで彼女を阻んだこと。その後30年間、彼女は何度も現地を訪れましたが、「故郷ではただの聴講生に過ぎない」と語り続けています。",
+    "city": "台北"
+  },
+  {
     "title": "許文龍：1928年生まれの台南出身、奇美実業を1959年に設立し、世界最大のバイオリンコレクションを持つ博物館の創設者へ",
     "lat": 22.935941,
     "lng": 120.233872,
@@ -25729,6 +25806,17 @@
     "city": "台中"
   },
   {
+    "title": "楊英風（ヤン・インフォン）：タロコ渓谷の山水シリーズを止めた理由、彼が目指したのは「環境芸術家」だった",
+    "lat": 24.162061,
+    "lng": 121.621007,
+    "category": "people",
+    "region": "east",
+    "link": "/ja/people/yang-ying-feng",
+    "lang": "ja",
+    "desc": "1970年2月、大阪万博の開幕まで残り1ヶ月という時、日本の工場の専門家たちは時間が足りず、楊英風の「鳳凰」を引き受ける勇気はないと言いました。しかし、彼は完成させました。宜蘭出身のこの彫刻家は、『豊年』誌で11年間美術編集を務め、発泡スチロールを削り出してタロコ渓谷の断崖を表現し、ニューヨークのウォール街に「円」と「方」を打ち立てました。後に、教え子である朱銘のために自身の山水シリーズを中断したこともあります。彼の言葉を借りれば、「私は彫刻家になりたいのではない、環境芸術家になりたいのだ」ということです。",
+    "city": "花蓮"
+  },
+  {
     "title": "楊右任",
     "lat": 24.9873,
     "lng": 121.294738,
@@ -25784,14 +25872,14 @@
     "city": "屏東"
   },
   {
-    "title": "魚條（Fish Stick）：名前は屋台の串揚げ、音楽は殴りかかるポスト・ハードコア",
+    "title": "魚條：ボーカルが美秀集團の制作を手掛け、自身のバンドも15年続けてきた軌跡",
     "lat": 25.025544,
     "lng": 121.563343,
     "category": "people",
     "region": "north",
     "link": "/ja/people/yu-tiao-musician",
     "lang": "ja",
-    "desc": "2019年12月31日、魚条（Fish Stick）は一年最後の日に初の完全版アルバム『治本』をリリースした。台北市立中正高校の同級生3人が、2011年末から2019年まで活動し、5人から3人に縮小、2016年の春浪大賞4位、上海への招待演奏を経験した。「説教はしない」と言いながら、吼えた一曲一曲はどんな声明よりも直球だった。",
+    "desc": "2016年5月、美秀集團の初単独公演の最中に弦が切れてしまいました。その時、客席から一人の人物が駆け上がり、バッグから予備の弦を取り出して交換したのです。彼は魚條（Fish Stick）のボーカルである張皓棠で、当時は楽器店でアルバイトをしていました。その後、彼は他のバンドのプロデューサーとして活動する傍ら、自身のバンドは5人から3人へ、そしてメンバー表に残る2人へと変化しながら、『治本』『雲和沙』『忘形』といった作品を生み出してきました。台湾のインディーズバンドのレコードの一部は、このように別のバンドのミュージシャンによって作り上げられているのです。",
     "city": "台北"
   },
   {
@@ -27269,6 +27357,17 @@
     "city": "馬祖"
   },
   {
+    "title": "台湾の5Gネットワーク構築とデジタルトランスフォーメーション：信号を先に広げ、用途は後から探す",
+    "lat": 22.634791,
+    "lng": 120.294506,
+    "category": "technology",
+    "region": "south",
+    "link": "/ja/technology/taiwan-5g-digital-transformation",
+    "lang": "ja",
+    "desc": "2020年6月30日、蔡英文氏は中華電信の5G開通式でロボットアームを見学しました。事業者が周波数帯にNT$1421.91億を投じ、政府が基地局を補助したことで、2022年第1四半期には電波人口カバー率が94.36%に達しました。6年後の5Gユーザーは約1,240万人にのぼり、NCC（国家通信伝播委員会）の調査では、アップグレードの最大の理由は契約更新時の特典でした。工場や衛生所へ次々と導入が進む一方で、スマートフォンで4Gに頼らない5Gを本格的に利用できるのは2026年末になってからです。",
+    "city": "高雄"
+  },
+  {
     "title": "台湾AIスクール：かけられなかった電話と、1万人のAIエンジニア",
     "lat": 23.469631,
     "lng": 120.958091,
@@ -27852,6 +27951,17 @@
     "city": "南投"
   },
   {
+    "title": "뤼다오: 가다랑어, 대륙사슴, 관광객, 여러 번의 생업 변화를 겪은 섬",
+    "lat": 22.66336,
+    "lng": 121.49111,
+    "category": "geography",
+    "region": "east",
+    "link": "/ko/geography/green-island",
+    "lang": "ko",
+    "desc": "1976년, 뤼다오에서 태어난 암사슴 한 마리의 가격은 교사 두 명의 연봉을 합친 것보다 높았습니다. 그보다 더 이전에는 섬에서 생산된 가다랑어가 배에 실려 오사카로 운송되었습니다. 이후 녹용 가격이 하락하고 가다랑어의 일본 시장이 사라지자, 버려진 농지와 빈 어촌은 관광 명소가 되었습니다. 이 글은 교도소 담장 너머의 뤼다오를 다룹니다. 화산, 온천, 암초에 부딪힌 크루즈, 신도를 등지고 있는 관음보살, 길을 건너는 게, 그리고 이곳에서 끊임없이 직업을 바꿔온 섬 주민들의 이야기입니다.",
+    "city": "台東"
+  },
+  {
     "title": "구링가: 일본인이 남긴 책거리, 양덕창의 소년, 국민정부의 궁전",
     "lat": 25.028892,
     "lng": 121.572949,
@@ -28248,6 +28358,17 @@
     "city": "台北"
   },
   {
+    "title": "대만의 회랑 문화와 거리 풍경: 땅은 집주인의 것이지만, 길은 모두에게 내어주어야 한다",
+    "lat": 25.062969,
+    "lng": 121.512685,
+    "category": "lifestyle",
+    "region": "north",
+    "link": "/ko/lifestyle/taiwan-arcade-culture-and-streetscapes",
+    "lang": "ko",
+    "desc": "2000년 9월, 판차오의 회랑 아래에서 월병을 팔던 사람이 NT$2,400의 벌금을 부과받았고, 이 사건은 결국 헌법재판소까지 이어졌습니다. '팅짜이쟈오(亭仔腳)'라고도 불리는 회랑은 청나라 시대 거리 건물에서부터 존재했으며, 1900년 총독부가 법규에 명시하여 집주인이 자신의 토지 위에 지붕이 있는 길을 내어주도록 했습니다. 백 년이 지난 지금, 이 길에는 오토바이와 국수 노점, 제비집이 공존하며 바닥의 높낮이가 일정하지 않아 휠체어를 이용하는 사람들은 종종 차도로 나갈 수밖에 없습니다. 이 글은 누가 이 길을 내어주었는지, 누가 이 길을 지나갈 수 있는지, 그리고 누가 집집마다 방문하여 바닥을 평평하게 이어 붙였는지에 대해 다룹니다.",
+    "city": "台北"
+  },
+  {
     "title": "우체국: 1888년 먼저 문을 연 곳, 정권이 바뀌어도 카운터는 그대로",
     "lat": 25.035953,
     "lng": 121.561691,
@@ -28523,6 +28644,17 @@
     "city": "台東"
   },
   {
+    "title": "양잉펑: 타로코 산수 시리즈를 멈춘 이유, 그는 '환경 예술가'가 되고 싶었다",
+    "lat": 23.858475,
+    "lng": 120.921149,
+    "category": "people",
+    "region": "central",
+    "link": "/ko/people/yang-ying-feng",
+    "lang": "ko",
+    "desc": "1970년 2월, 오사카 만국 박람회 개막을 한 달 앞두고 일본 공장의 전문가들은 시간이 너무 촉박하여 양잉펑의 봉황 작업을 맡을 수 없다고 했다. 하지만 그는 해냈다. 이 이란 출신의 조각가는 《풍년》 잡지의 미술 편집으로 11년간 활동했으며, 스티로폼을 깎아 타로코의 절벽을 표현했고, 뉴욕 월스트리트에 원과 사각형을 세웠다. 이후 그는 제자 주밍을 위해 자신의 산수 시리즈를 중단했다. 그의 말은 이렇다. \"나는 조각가가 되고 싶은 것이 아니라, 환경 예술가가 되고 싶다.\"",
+    "city": "南投"
+  },
+  {
     "title": "어조: 이름은 길거리 분식 같은데, 소리는 사람 패는 하드코어",
     "lat": 25.038775,
     "lng": 121.560638,
@@ -28796,6 +28928,17 @@
     "lang": "zh-TW",
     "desc": "Às cinco da manhã, as estantes de ostras na costa de Dongshi ainda estão na água; metade das ostras de todo o país vem deste mar. A cem quilômetros dali, a ferrovia florestal de Alishan, que se estende por 66,6 km e foi inaugurada em 1912, chega até as vastas áreas de floresta. No meio do caminho, ao lado da estação de trem de alta velocidade de Taibao, o Museu do Palácio Sul levou 15 anos para ser construído e recebeu 760 mil visitantes em 2018. Quando a sede do condado de Chiayi foi transferida da cidade de Chiayi para Taibao em 1991, o país passou a acreditar que Chiayi era apenas a cidade de Chiayi. Trinta e cinco anos depois, os 490 mil habitantes deste condado orbitam uma cidade de 270 mil pessoas que foi separada, apresentando um índice de envelhecimento de 174%, o mais alto de Taiwan.",
     "city": "嘉義"
+  },
+  {
+    "title": "Dadaocheng: Três séculos em 800 metros, do Formosa Tea ao primeiro tiro do Incidente 228",
+    "lat": 25.032871,
+    "lng": 121.569022,
+    "category": "geography",
+    "region": "north",
+    "link": "/geography/dadaocheng",
+    "lang": "zh-TW",
+    "desc": "A Rua Dihua é muito silenciosa às cinco e meia da manhã. O edifício de estilo ocidental da Casa de Chá Jinji, aberta por Chen Tian-lai na Rua Guidi em 1891, ainda permanece no mesmo local; o incensário do Templo de Xiahai City God queima há 167 anos. Em 1851, algumas famílias abriram negócios aqui; em 1853, refugiados de Tong'an chegaram; em 1869, o primeiro lote de 120.000 jin de Formosa Tea foi transportado de Tamsui para Nova York; em 1885, Liu Ming-chuan estabeleceu aqui a primeira escola de estudos ocidentais de Taiwan; em 1921, Chiang Wei-shui abriu o Hospital Da'an na Taiping-cho, marcando o ponto de partida político da Associação Cultural; em 27 de fevereiro de 1947, ao entardecer, um maço de tabaco ilegal aceso em frente ao Tea House Tianma desencadeou o Incidente 228. Negócios de chá, uma escola ocidental e a ferida mais profunda do pós-guerra em Taiwan — 800 metros que carregam três séculos.",
+    "city": "台北"
   },
   {
     "title": "Rua Guling: a rua de livros deixada pelos japoneses, o adolescente de Yang Dechang, o palácio do Governo Nacionalista",
@@ -30041,6 +30184,17 @@
     "city": "嘉義"
   },
   {
+    "title": "Đà Đạo Thành: Ba thế kỷ trong 800 mét, từ Formosa Tea tới phát súng đầu tiên của sự kiện 228",
+    "lat": 25.030238,
+    "lng": 121.562881,
+    "category": "geography",
+    "region": "north",
+    "link": "/geography/dadaocheng",
+    "lang": "zh-TW",
+    "desc": "Vào lúc năm giờ rưỡi sáng, phố Dị Hoá rất yên tĩnh. Toà nhà lâu đài trà của Trần Thiên Lai mở năm 1891 tại phố Quý Đức vẫn đứng tại vị trí ban đầu, lư hương ở miếu Hà Hải thành hoàng đã cháy 167 năm. Từ năm 1851 khi có vài hộ gia đình mở cửa hàng ở đây, đến năm 1853 khi người Đồng An đến tị nạn, năm 1869 khi lô trà oolong Đài Loan đầu tiên 120.000 tấn được xuất khẩu từ Đàm Thủy sang New York, năm 1885 khi Lưu Minh Truyền xây dựng trường học phương Tây đầu tiên ở Đà Đạo Thành, năm 1921 khi Tưởng Vệ Thủy mở bệnh viện Đại An tại Thái Bình Chợ làm điểm khởi đầu của Hiệp Hội Văn Hoá Đài Loan, và năm 1947 khi gói thuốc lá nhập lậu ở cửa tiệm chè Thiên Mã thắp lên sự kiện 228. Phố này kinh doanh trà, xây dựng các trường học phương Tây, và là một vết thương sâu nhất của Đài Loan hậu chiến, ba thế kỷ chứa đựng trong 800 mét.",
+    "city": "台北"
+  },
+  {
     "title": "Phố Cổ Lĩnh: Con phố sách người Nhật để lại, thanh niên của Dương Đức Xương, cung điện của Chính phủ Quốc dân",
     "lat": 25.029329,
     "lng": 121.562745,
@@ -30314,6 +30468,17 @@
     "lang": "zh-TW",
     "desc": "Tưởng Vạn An là Thị trưởng Đài Bắc thuộc Trung Quốc Quốc dân đảng, từng làm luật sư tại Hoa Kỳ và đảm nhiệm hai nhiệm kỳ lập pháp viên, đắc cử trong cuộc đua ba bên năm 2022. Trong nhiệm kỳ của mình, ông đã giúp Đại Cự Đản nhận giấy phép sử dụng, chính quyền thành phố thu hồi ưu đãi hệ số sử dụng đất của Kinh Hoa Thành, thúc đẩy chỉnh trang đô thị, tăng gấp đôi tiền thưởng sinh con, tổ chức Đại hội Thể thao Thế hệ mới Song Bắc, dỡ bỏ cầu vượt Hòa Bình Tân Sinh và vòng xoay Công quán, đồng thời tranh luận với Viện Hành chính về trợ cấp MRT sau khi sửa đổi Luật Quy hoạch Tài chính, cũng như nhiều lần thay mặt Thị trưởng gửi lời xin lỗi tại Lễ tưởng niệm sự kiện 228.",
     "city": "台北"
+  },
+  {
+    "title": "Whyte: Sinh viên ưu tú học y khoa suốt 9 năm và quyết định tạm dừng cuộc sống để bảo lưu",
+    "lat": 24.801319,
+    "lng": 120.963249,
+    "category": "people",
+    "region": "north",
+    "link": "/people/huai-te-indie-singer",
+    "lang": "zh-TW",
+    "desc": "Ngày 21 tháng 8 năm 2021, Whyte trong chiếc mũ đen và kính râm đã lên sân khấu nhận giải Nghệ sĩ mới xuất sắc nhất tại Giải thưởng Âm nhạc Golden Melody lần thứ 32. Cô nói trước ống kính: \"Xin các bạn đừng sợ hãi.\" Tên thật của cô là Lâm Chi Nghi, quê ở Hương Sơn, Tân Trúc, tốt nghiệp trường Nữ trung Tân Trúc và đã theo học khoa Y tại Học viện Y khoa Quốc phòng trong suốt 9 năm, bao gồm một năm bảo lưu vào năm thứ ba đại học và một năm chậm tốt nghiệp (do mất 3 năm để hoàn thành 2 năm thực tập vì không đi theo bác sĩ hướng dẫn). Sau khi hoàn thành chương trình đào tạo bác sĩ thực tập và nhận bằng Cử nhân Y khoa, cô đã nhận giải thưởng ngay cả khi ban ngày vẫn đang đeo khẩu trang làm bác sĩ thực tập trong phòng mổ. Trên đường đua của những người giỏi học nhất Đài Loan, đó là năm cô quyết định nhấn nút tạm dừng.",
+    "city": "新竹"
   },
   {
     "title": "Thẩm Bá Dương: Nghiên cứu về chiến tranh nhận thức của Trung Quốc, sau đó bị phía Trung Quốc đánh dấu tọa độ trên ảnh vệ tinh",

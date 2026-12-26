@@ -1,12 +1,12 @@
 {
-  "totalArticles": 17325,
+  "totalArticles": 17350,
   "totalCategories": 15,
-  "estimatedContributors": 88,
-  "totalTags": 9480,
+  "estimatedContributors": 89,
+  "totalTags": 9438,
   "categories": [
     {
       "name": "people",
-      "count": 4222
+      "count": 4230
     },
     {
       "name": "society",
@@ -14,7 +14,7 @@
     },
     {
       "name": "culture",
-      "count": 1758
+      "count": 1759
     },
     {
       "name": "history",
@@ -22,15 +22,15 @@
     },
     {
       "name": "economy",
-      "count": 1270
+      "count": 1271
     },
     {
       "name": "food",
-      "count": 1218
+      "count": 1220
     },
     {
       "name": "geography",
-      "count": 1201
+      "count": 1212
     },
     {
       "name": "technology",
@@ -42,7 +42,7 @@
     },
     {
       "name": "art",
-      "count": 682
+      "count": 684
     },
     {
       "name": "nature",
@@ -68,7 +68,7 @@
   "topTags": [
     {
       "name": "人物",
-      "count": 56
+      "count": 55
     },
     {
       "name": "YouTuber",
@@ -76,11 +76,11 @@
     },
     {
       "name": "企業",
-      "count": 44
+      "count": 43
     },
     {
       "name": "Economy",
-      "count": 38
+      "count": 37
     },
     {
       "name": "ODM",
@@ -123,10 +123,6 @@
       "count": 23
     },
     {
-      "name": "경제",
-      "count": 23
-    },
-    {
       "name": "建築",
       "count": 23
     },
@@ -135,52 +131,56 @@
       "count": 22
     },
     {
-      "name": "기업",
-      "count": 22
-    },
-    {
       "name": "高雄",
       "count": 21
     },
     {
-      "name": "経済",
+      "name": "경제",
+      "count": 20
+    },
+    {
+      "name": "기업",
       "count": 19
+    },
+    {
+      "name": "経済",
+      "count": 18
     }
   ],
   "languageDistribution": {
-    "es": 1315,
-    "hi": 1318,
-    "ko": 1317,
-    "en": 1316,
-    "pt": 1316,
-    "ja": 1316,
-    "de": 1317,
-    "fr": 1316,
-    "ru": 1320,
+    "es": 1317,
+    "hi": 1323,
+    "ko": 1319,
+    "en": 1317,
+    "pt": 1318,
+    "ja": 1318,
+    "de": 1319,
+    "fr": 1318,
+    "ru": 1321,
     "zh-TW": 1526,
-    "vi": 1315,
-    "id": 1316,
-    "ar": 1317
+    "vi": 1317,
+    "id": 1319,
+    "ar": 1318
   },
-  "lastUpdated": "2026-12-25T22:04:58.696Z",
+  "lastUpdated": "2026-12-26T22:05:03.309Z",
   "stars": 1311,
   "forks": 203,
   "zhPages": 1524,
   "languagePages": {
     "zh-TW": 1524,
-    "en": 1316,
-    "ja": 1316,
-    "ko": 1317,
-    "es": 1315,
-    "fr": 1316,
-    "vi": 1315,
-    "id": 1316,
-    "pt": 1316,
-    "hi": 1318,
-    "ar": 1317,
-    "ru": 1320,
-    "de": 1317
+    "en": 1317,
+    "ja": 1318,
+    "ko": 1319,
+    "es": 1317,
+    "fr": 1318,
+    "vi": 1317,
+    "id": 1319,
+    "pt": 1318,
+    "hi": 1323,
+    "ar": 1318,
+    "ru": 1321,
+    "de": 1319
   },
-  "enPages": 1316,
+  "enPages": 1317,
   "totalPages": 1524
 }
