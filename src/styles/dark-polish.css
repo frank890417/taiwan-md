@@ -1022,6 +1022,15 @@
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   color: var(--color-ink-soft);
 }
+/* 分類標籤、「閱讀全文」與「查看全部」（2026-12-26）：分類色是為亮底調的深色，深色
+ * 模式往字色靠才看得清楚，配方同首頁 TopicIndex 的 --topic-dark。--card-cat 由
+ * ArticleCard 寫在行內；首頁展廳那兩種卡自己用 filter 提亮，不重複處理。 */
+:root[data-theme='dark']
+  .article-card:not(.hall-entry-pick, .book-note-pick)
+  :is(.article-card-badge, .article-card-pill, .article-card-cta),
+:root[data-theme='dark'] .related-view-all {
+  --card-cat-ink: color-mix(in srgb, var(--card-cat) 45%, var(--color-ink));
+}
 /* Thumb placeholder bg (#f8fafc / #e8efec) + foot divider (#f1f5f9). */
 :root[data-theme='dark']
   .explore-page
