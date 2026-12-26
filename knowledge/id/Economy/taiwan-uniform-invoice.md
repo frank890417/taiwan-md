@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-05T10:09:21.850314+00:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.900589+00:00'
 ---
 
 # Faktur: Kertas Tahun 1951 yang Mengubah Seluruh Rakyat Menjadi Pemeriksa Pajak
@@ -161,12 +161,12 @@ Jika semua ini dilihat bersama, Anda akan menemukan sesuatu yang terjadi untuk p
 
 Mampu bertahan hingga layak ditanya seperti ini, sendiri sudah memerlukan ketahanan yang cukup lama. Taiwan bukan satu-satunya tempat yang memikirkan trik ini, tetapi sejauh yang diverifikasi, belum ada yang kedua menjadikannya rutina selama puluhan tahun. Ekonom perilaku Joana Naritomi mempelajari mekanisme struktural serupa di São Paulo, Brasil, dan menemukan bahwa penjualan yang dilaporkan oleh produsen meningkat minimal 21% dalam empat tahun: mengubah konsumen menjadi pengawas pajak, memang efektif[^20]. Tetapi "efektif" dan "bertahan lama" adalah dua hal yang berbeda.
 
-Georgia pada 2012 membawa ide serupa pulang, alasan resmi penghentiannya adalah "tidak menunjukkan hasil", tetapi think tank yang mengajukan penelitian itu sendiri mengatakan kalimat itu tidak pernah didukung analisis publik—sebenarnya alasannya tampaknya adalah uang: volume laporan harian bukti sah dari puncak lebih dari dua juta lembar, turun hingga hanya tersisa tiga puluh ribu lembar sebelum ditutup, pemerintah baru tidak menaruhkan anggaran untuk mempertahankan peluang menang yang menarik, kurang dari setahun sudah ditutup[^21]; Korea Selatan dari 2005 hingga 2011, akhirnya juga menyerahkan undian, hanya menyisakan mekanisme hadiah melaporkan pedagang yang tidak menerbitkan struk[^22]; Sementara di Afrika jauh, Tanzania baru memulai pilot pada 2022, dan 2026 masih bersiap meluncurkan versi nasional[^23]. Tempat lain sering tidak tahan lama, Taiwan sudah 75 tahun, tidak satu pun periode terputus.
+Georgia pada 2012 membawa ide serupa pulang, alasan resmi penghentiannya adalah "tidak menunjukkan hasil", tetapi think tank yang mengajukan penelitian itu sendiri mengatakan kalimat itu tidak pernah didukung analisis publik—sebenarnya alasannya tampaknya adalah uang: volume laporan harian bukti sah dari puncak lebih dari dua juta lembar, turun hingga hanya tersisa tiga ratus ribu lembar sebelum ditutup, pemerintah baru tidak menaruhkan anggaran untuk mempertahankan peluang menang yang menarik, kurang dari setahun sudah ditutup[^21]; Korea Selatan memulai undian struk kartu kredit pada 2000 dan menambahkan undian struk tunai pada 2005. Undian kartu kredit berakhir pada 2006 dan undian struk tunai pada 2011. Imbalan bagi orang yang melaporkan pedagang yang tidak menerbitkan struk tunai tetap ada[^22]; Sementara di Afrika jauh, Tanzania baru memulai pilot pada 2022, dan 2026 masih bersiap meluncurkan versi nasional[^23]. Tempat lain sering tidak tahan lama, Taiwan sudah 75 tahun, tidak satu pun periode terputus.
 
 ```tw-bars
 Taiwan 75 tahun tanpa periode terputus, tidak ada kasus kedua yang bertahan begitu lama
 *Taiwan | 75 | 1951 hingga kini, tanpa periode terputus
-Korea Selatan | 6 | 2005–2011, ditutup beralih ke hadiah pelaporan
+Korea Selatan (struk tunai) | 6 | 2005–2011
 Georgia | 1 | 2012 dimulai, kurang setahun ditutup
 Sumber: Departemen Keuangan, ISET Policy Institute, Kantor Pajak Nasional Korea Selatan
 ```
@@ -246,7 +246,7 @@ Jadi lain kali, saat kamu di minimarket bayar, kasir menanyakan "mau pakai carri
 
 [^21]: [Eksperimen Lotre Pajak Georgia Setelah Tujuh Tahun (Bahasa Inggris)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — Institut Kebijakan ISET (think tank Georgia), mencatat bahwa lotre pajak di Georgia dimulai pada awal 2012, seharusnya berlanjut hingga Januari 2013, tetapi dihentikan lebih awal pada 12 November 2012, hanya berjalan kurang dari setahun, dan membentuk kontras tajam dengan operasi Taiwan selama tujuh puluh tahun. Alasan penghentian resmi secara verbatim: "on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement" (dengan alasan kinerja yang tidak memuaskan; tetapi belum ada analisis publik untuk mendukung pernyataan ini); artikel itu sendiri menganalisis secara verbatim: "alasan utama lotre dihentikan sebelum waktunya adalah karena alokasi anggaran yang tidak mencukupi," dan mencatat volume pelaporan harian kuitansi "turun dari sekitar 2 juta...menjadi hanya 300.000 pada akhir" (dari sekitar 2 juta menjadi hanya 300 ribu).
 
-[^22]: [Penghapusan Sistem Hadiah Kuitansi Tunai (Bahasa Korea)](https://www.asiae.co.kr/article/2011012719254328325) — Asia Economic 2011-01-27, mencatat secara verbatim "Menurut pejabat pajak pada tanggal 27, diketahui bahwa peraturan pembayaran hadiah kuitansi tunai telah dihapus melalui pengumuman terbaru" (peraturan pembayaran hadiah kuitansi tunai dicabut oleh otoritas pajak pada tanggal 27); dan mengonfirmasi sistem ini didirikan pada tahun 2005; laporan itu sendiri tidak menyebutkan alasan spesifik untuk penghapusan, hanya menelusuri sejarah sistem. Yang dipertahankan setelah penghapusan adalah "sistem kompensasi pelaporan" (mekanisme hadiah untuk pedagang yang tidak mengeluarkan kuitansi), dan tidak ada mekanisme undian; pengurang pajak berdasarkan laporan adalah insentif umum independen lainnya, bukan pengganti undian seperti yang disebutkan dalam teks ini. Oleh karena itu, perbandingan Taiwan—Korea harus ditulis sebagai "Korea pernah memilikinya dari 2005-2011 dan telah menghapusnya."
+[^22]: [Penghapusan Sistem Hadiah Kuitansi Tunai (Bahasa Korea)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · Korea Selatan (struk tunai) 2005–2011 · [국세청 (2003)](https://eiec.kdi.re.kr/epic_txt/2003/R0303182.HWP) · [국세청 고시 제1999-49호 (1999-12-31)](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2224&nttSn=41702) · [국세청 (2006-01-19)](https://epts.kdi.re.kr/archive/frwdHist/view2?EPIC_NUM=78396)
 
 [^23]: [Kekuatan Kuitansi: Meningkatkan Kepatuhan PPN di Tanzania melalui Insentif Pelanggan](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — Bahasa Inggris, Chr. Michelsen Institute (CMI), mencatat secara verbatim "Otoritas Pendapatan Tanzania (TRA), bekerja sama dengan peneliti CMI, meluncurkan lotre kuitansi di Wilayah Pajak Tegeta dari Juli hingga September pada tahun 2022." Pemerintah Tanzania mengumumkan melalui sistem manajemen faktur elektronik bahwa mereka akan meluncurkan undian kuitansi nasional "Tuzo ya Uzalendo" untuk periode anggaran 2026/27 (diajukan oleh Menteri Keuangan Khamis Mussa Omar pada 11 Juni 2026, disetujui secara definitif oleh parlemen pada 23 Juni 2026), yang dikonfirmasi silang oleh beberapa media keuangan independen ([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), tetapi kedua situs menolak akses dengan kode 403, sehingga tidak dapat diverifikasi secara verbatim; kredibilitas ditandai sebagai sumber sekunder otoritatif yang disilangkan, bukan sumber primer kata demi kata.
 

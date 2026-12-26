@@ -403,3 +403,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-26 | 061500-twmd-embeddings-nightly | 語意索引重建 13 語 17,182 向量 0 fail，本機 bge-m3 通過 verify 並 push（9f7d83984d）；輸出 minified 與舊版格式不同 | 內容變動與格式變動要分開看，不然 diff 會把兩件事混成一團 | [→](memory/2026-12-26-061500-twmd-embeddings-nightly.md) |
 | 2026-12-26 | 064337-twmd-spore-harvest-am | 六支孢子補數字，零則新留言；Chrome 擴充十班後連上，但 Chrome 裡的 Threads 沒登入，提及仍看不到 | 前面的故障修好，才看得到後面那一個 | [→](memory/2026-12-26-064337-twmd-spore-harvest-am.md) |
 | 2026-12-26 | 070340-twmd-feedback-triage | 佇列空，寫入端四層活著，archive 對賬 215/215、留言對賬 214/215；甦醒檔沒讀完、quiz 未做 | 讀取成本付不起時要照實記，不寫成通過 | [→](memory/2026-12-26-070340-twmd-feedback-triage.md) |
+| 2026-12-26 | 094654-twmd-maintainer-daily | 收 26 支投稿 PR、退回 1 支、關 7 則讀者回報；合併後在 main 補修四輪（飯糰年份調和、發票壞連結、燈會與大稻埕撐不住的句子、用語卡片外語署名） | 形式閘門全綠的 PR，事實錯誤落在句子比腳註多寫的那一步 | [→](memory/2026-12-26-094654-twmd-maintainer-daily.md) |

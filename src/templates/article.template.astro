@@ -478,12 +478,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             )
         }
 
-        <!-- Hero image (if frontmatter declares one) — moved out of the
-             ArticleHero background and into the article body so its
-             credit/license info has visible context. Hero section above
-             becomes solid color when frontmatter.image is set; articles
-             without an explicit image still get the category default cover
-             behind the hero. 2026-05-04.
+        <!-- ArticleHero uses a dark background. An explicit cover appears here
+             with its credit and license. There is no category fallback.
 
              2026-07-27：正文自己已經放了同一張圖時（476 篇譯文含 80 篇中文
              源文都是這樣寫的）這裡讓位，畫面上只留作者自己擺的那張——判斷在

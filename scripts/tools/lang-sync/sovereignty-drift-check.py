@@ -6,14 +6,14 @@
 « Taipei chinois »。`retranslation-drift-check.py` 只比數字與拉丁專名，而且那篇舊譯文少一章，
 按章對齊會直接報「結構變了」；`sovereignty-lexicon-check.py` 是絕對比對，語境判不了。
 這支只問差值：某個主權寫法在新譯文裡變多了，中文對應的詞有沒有跟著變多？沒有就列出來。
-整篇計數、不按章對齊，所以章節數不等的譯文也量得到。
+先量全文；原文未改且譯文二級標題穩定時，另找跨節抵銷的候選。
 
 三組寫法，各自綁中文原文的詞：
   中華台北   ← 中華台北／中華臺北／中華奧會
   再統一     ← 統一／併吞（中文寫「統一」，譯文卻從「統一」變成「重新統一」）
   台灣屬中國 ← 中國台灣／中國臺灣／台灣省／中國的一部分 等
 
-已知限制：同一篇裡一處改好、一處改壞會互相抵銷；中文同時增減同一個詞時會少報。
+已知限制：同節內增減仍會抵銷；段落搬家也可能列為候選；中文同時增減同一個詞時會少報。
 報出來的是「要人讀」，不是錯誤判定。
 
 用法：
@@ -75,10 +75,35 @@ def body_of(text: str) -> str:
     return URL_RE.sub(" ", FN_DEF_RE.sub("", text))
 
 
+def sections(text: str) -> dict[str, str]:
+    """只在譯文內對齊。重複標題或不完整的程式碼區塊不猜位置。"""
+    parts: dict[str, list[str]] = {"前言": []}
+    current = "前言"
+    fence = ""
+    for line in text.splitlines():
+        if fence:
+            if re.fullmatch(r" {0,3}" + fence[0] + "{%d,}[ \t]*" % len(fence), line):
+                fence = ""
+        elif match := re.match(r"^ {0,3}(`{3,}|~{3,})", line):
+            fence = match[1]
+        elif re.match(r"^ {0,3}##[ \t]+\S", line):
+            current = line.strip()
+            if current in parts:
+                return {}
+            parts[current] = []
+        parts[current].append(line)
+    if fence or len(parts) == 1:
+        return {}
+    return {heading: "\n".join(lines) for heading, lines in parts.items()}
+
+
 def compare(old: str, new: str, zh_old: str, zh_new: str) -> list[str]:
     """回傳候選說明；四個參數都是全文。"""
     o, n, zo, zn = map(body_of, (old, new, zh_old, zh_new))
     out = []
+    before = sections(o) if zh_old == zh_new else {}
+    after = sections(n) if before else {}
+    aligned = bool(before) and list(before) == list(after)
     for name, (zh_re, tr_re) in GROUPS.items():
         a, b = len(tr_re.findall(o)), len(tr_re.findall(n))
         # 中文自己也會寫外文原名（「Taiwan, Province of China」），一起算進中文這邊
@@ -86,6 +111,16 @@ def compare(old: str, new: str, zh_old: str, zh_new: str) -> list[str]:
         if b - a > max(0, zb - za):
             forms = sorted({m.group(0) for m in tr_re.finditer(n)})
             out.append(f"「{name}」類寫法 {a}→{b}，中文對應詞 {za}→{zb}：{'、'.join(forms[:4])}")
+        elif aligned and a >= b > 0:
+            # 全文沒有增加，仍可能從某節消失、在另一節出現。
+            for heading, text in after.items():
+                prev = len(tr_re.findall(before[heading]))
+                hits = tr_re.findall(text)
+                if len(hits) > prev:
+                    out.append(
+                        f"「{name}」類寫法 {heading[:80]!r} {prev}→{len(hits)}"
+                        f"（全文 {a}→{b}，請核對是否移段）"
+                    )
     return out
 
 

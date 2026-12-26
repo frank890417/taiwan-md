@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f04522'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-20T22:54:52.126989+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.803999+00:00'
 ---
 
 # Thành Tân Trúc: Từ thành bằng tre năm 1733 đến cái nôi của TSMC năm 1980
@@ -62,7 +62,8 @@ Cục Tam Thủy ban đầu không ở đây. Cục Tam Thủy được tách ra
 96 năm sau, vào năm thứ bảy đời Đạo Quang (1827), các sĩ tử như Trịnh Dụng Tích đã đề xuất cải tạo thành gạch. Sau khi được chấp thuận, công trình bắt đầu vào năm 1828 và hoàn thành vào mùa thu năm 1829. Thành có chu vi 860 trượng (khoảng 2.752 km), cao 1 trượng 5 xích (khoảng 4.8m) [^2]. Bốn cổng thành được đặt tên là "Nghênh Hy", "Dập Sảng", "Ca Huân" và "Củng Thần". Toàn bộ công trình tiêu tốn khoảng 147.498 lượng bạc.
 
 ![Môn Nghênh Hy, Thành Đông Tân Trúc, tháp thành được xây dựng khi thành gạch hoàn thành vào năm thứ chín đời Đạo Quang (1829), chỉ còn lại Môn Đông này sau khi người Nhật phá hủy ba cổng và tường thành khác trong quá trình cải tạo đường phố đô thị năm 1902. Hiện là di tích quốc gia.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Vào năm thứ ba mười lăm đời Minh Trị (1902), người Nhật đã thực hiện cải tạo đường phố đô thị ở Tân Trúc và phá hủy toàn bộ tường thành gạch cùng ba tháp còn lại, "chỉ giữ lại Môn Đông Nghênh Hy" [^2]. Cánh cổng phía Đông này đã đứng vững suốt 197 năm cho đến ngày nay và được chỉ định là di tích quốc gia vào năm 1985. Trong quá trình cải tạo quảng trường Môn Đông vào năm 1999, các cấu trúc đá dưới hào nước đã được phát hiện, đây là tàn tích của một con hào cổ duy nhất trên toàn đảo được xây dựng bằng kỹ thuật truyền thống.
 
@@ -122,12 +123,13 @@ Bối cảnh đằng sau câu nói của Tôn Vận Tuần là: vào những nă
 
 Vào ngày 15 tháng 12 năm 1980, khi khu công nghệ chính thức khai trương, **Liên Hoa Điện tử là doanh nghiệp đầu tiên** trong số 7 công ty tiến vào. Liên Điện được thành lập từ Viện Nghiên cứu Công nghiệp vào ngày 22 tháng 5 năm 1980, là công ty mạch tích hợp đầu tiên của Đài Loan, sớm hơn TSMC 7 năm [^13].
 
-Vào ngày 21 tháng 2 năm 1987, mục TSMC trên Wikipedia ghi từng chữ: "**Công ty Sản xuất Mạch Tích hợp Đài Loan (Taiwan Semiconductor Manufacturing Company, Ltd.) chính thức thành lập tại Khu Công nghiệp Khoa học Tân Trúc, tỉnh Trung Hoa Dân Quốc vào ngày 21 tháng 2 năm 1987**" [^14]. Năm 1985, Trương Trung Mô được mời trở về Đài Loan để làm Viện trưởng Viện Nghiên cứu Công nghiệp kiêm Chủ tịch Liên Điện; năm 1987, TSMC được thành lập với sự hỗ trợ của chính phủ và hợp tác với Philips.
+Bảy năm sau, ngày 21 tháng 2 năm 1987, TSMC được thành lập tại Khu Khoa học Tân Trúc[^14]. Năm 1985, Từ Hiền Tu (徐賢修), Chủ tịch Hội đồng quản trị Viện Nghiên cứu Công nghệ Công nghiệp (ITRI), đã hai lần đến New York mời Trương Trung Mưu trở về Đài Loan. Tháng 8 năm đó, ông Trương nhậm chức viện trưởng ITRI. Trước đó, ông từng từ chối lời mời của Lý Quốc Đỉnh và Tôn Vận Tuyền[^24]. Năm 1987, ông thành lập TSMC với sự hỗ trợ của chính phủ. Philips là một trong những cổ đông nước ngoài lớn của công ty.
 
 Kể từ ngày đó, câu chuyện khu công nghệ Tân Trúc đã bị che lấp bởi ba chữ "TSMC".
 
-![Nhà máy wafer TSMC Tân Trúc, Khu Công nghiệp Khoa học Tân Trúc. Trong số 7 doanh nghiệp đầu tiên tiến vào vào ngày Giám quốc họ Giang cắt băng vào ngày 15 tháng 12 năm 1980, Liên Điện là công ty đầu tiên; 7 năm sau, TSMC được tách ra từ Viện Nghiên cứu Công nghiệp và gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Nhà máy wafer TSMC Tân Trúc. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Nhà máy wafer TSMC Tân Trúc, Khu Công nghiệp Khoa học Tân Trúc. Trong số 7 doanh nghiệp đầu tiên tiến vào vào ngày Giám quốc họ Giang cắt băng vào ngày 15 tháng 12 năm 1980, Liên Điện là công ty đầu tiên; 7 năm sau, TSMC được tách ra từ Viện Nghiên cứu Công nghiệp và gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Nhà máy wafer TSMC Tân Trúc. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Vào quý 4 năm 2025, TSMC bắt đầu sản xuất hàng loạt quy trình 2 nanomet (N2) tại nhà máy Bảo Sơn (Fab 20) ở Tân Trúc, với mục tiêu sản lượng hàng tháng đạt 6 đến 6.5 vạn tấm vào cuối năm 2026 [^15]. Doanh thu toàn năm của Chu Kho là **1.70 nghìn tỷ Đài tệ**, tăng trưởng 12.25% so với năm trước, với 584 nhà cung cấp và 179.000 người lao động [^6]. Một thành phố cấp tỉnh với 450.000 dân đã chống đỡ một cụm bán dẫn có doanh thu hơn một nửa GDP của Việt Nam.
 
@@ -169,8 +171,9 @@ Tước vị "Đô Thành Hoàng" ngang bằng Tuần phủ, **cao hơn tước 
 
 Các món ăn ở cổng miếu còn nổi tiếng hơn cả miếu. Cơm thịt khô họ Liễu được thành lập năm 1931; cửa hàng A Thành đã hơn 80 năm; và bánh viên họ Trịnh truyền thừa ba đời trở lên: các tiểu thương quanh Miếu Thành Hoàng phần lớn là chợ hình thành từ cuối thời Nhật đến sau khi giành lại độc lập, kết hợp bánh ngọc (Gongyuan), bánh mì gạo (Mifen), cơm thịt khô và bánh tráng để tạo nên bản đồ ẩm thực tiêu biểu của Tân Trúc. Ngày nay, du khách đến Tân Trúc hầu hết đều ghé qua cổng miếu trước, nhưng logic lịch sử của cổng miếu là: **trước có ngôi miếu với tước vị Đô Thành Hoàng, sau đó mới có các tiểu thương tụ tập quanh miếu, và cuối cùng là khu chợ đêm được mở rộng bởi thế hệ thứ hai và thứ ba sau chiến tranh**.
 
-![Quảng trường trước Miếu Thành Hoàng Tân Trúc. Hoàn thành vào năm thứ mười ba đời Càn Long (1748), nhận tấm biển 'Kim Môn Bảo Tràng' từ hoàng đế Quang Tự (Qing) và phong cho Thành Hoàng Tân Trúc với tước vị tương đương Tuần phủ hành tỉnh là 'Uy Linh Công Tân Trúc Đô Thành Hoàng', ngôi miếu duy nhất trên toàn đảo có tước vị Đô Thành Hoàng.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Miếu Thành Hoàng Tân Trúc. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Quảng trường trước Miếu Thành Hoàng Tân Trúc. Hoàn thành vào năm thứ mười ba đời Càn Long (1748), nhận tấm biển 'Kim Môn Bảo Tràng' từ hoàng đế Quang Tự (Qing) và phong cho Thành Hoàng Tân Trúc với tước vị tương đương Tuần phủ hành tỉnh là 'Uy Linh Công Tân Trúc Đô Thành Hoàng', ngôi miếu duy nhất trên toàn đảo có tước vị Đô Thành Hoàng.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Miếu Thành Hoàng Tân Trúc. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## Năm 1956 + 1958: Câu chuyện hai trường đại học tái lập ở Đài Loan
 
@@ -220,13 +223,13 @@ Lần tới khi đến Tân Trúc, đừng chỉ nhìn vào các nhà máy bán 
 
 ## Nguồn hình ảnh
 
-Bài viết này sử dụng 3 hình ảnh được cấp phép CC BY-SA từ Wikimedia Commons, và hình ảnh chính đã được lưu vào `public/article-images/geography/` để tránh các liên kết nóng đến máy chủ nguồn:
+Dưới đây là nguồn và thông tin bản quyền của từng ảnh trong số ba ảnh lấy từ Wikimedia Commons.
 
-- **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
-- **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.
-- **Cảnh §Miếu Thành Hoàng 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Quảng trường trước Miếu Thành Hoàng Tân Trúc, ngôi miếu duy nhất trên toàn đảo nhận được tước vị "Đô Thành Hoàng" từ triều đình nhà Thanh.
+- **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
+- **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.
+- **Cảnh §Miếu Thành Hoàng 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Quảng trường trước Miếu Thành Hoàng Tân Trúc, ngôi miếu duy nhất trên toàn đảo nhận được tước vị "Đô Thành Hoàng" từ triều đình nhà Thanh.
 
-Điều khoản cấp phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Để có thêm hình ảnh về khu công nghệ Tân Trúc, Bảo tàng Di tích Đội Chim Dơi Đen, hoặc Bảo tàng Thủ công mỹ nghệ thủy tinh, vui lòng xin cấp phép từ [Cục Văn hóa Thành phố Tân Trúc](https://culture.hccg.gov.tw/), [Trang du lịch Thành phố Tân Trúc](https://tourism.hccg.gov.tw/), hoặc [Cục Quản lý Khu Công nghệ Khoa học Tân Trúc](https://www.sipa.gov.tw/).
 
@@ -258,7 +261,7 @@ Bài viết này sử dụng 3 hình ảnh được cấp phép CC BY-SA từ Wi
 
 [^13]: [Liên Hoa Điện tử — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — Lịch sử công ty: Thành lập vào ngày 22 tháng 5 năm 1980 từ Viện Nghiên cứu Công nghiệp; là công ty mạch tích hợp đầu tiên của Đài Loan; ký hợp đồng chuyển giao công nghệ IC với RCA của Mỹ vào năm 1976; lịch sử đầy đủ về việc Cao Hưng Thành quyết định chuyển đổi Liên Điện thành công ty sản xuất wafer thuần túy.
 
-[^14]: [TSMC — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — Nguồn verbatim gốc: "Công ty Sản xuất Mạch Tích hợp Đài Loan chính thức thành lập tại Khu Công nghiệp Khoa học Tân Trúc, tỉnh Trung Hoa Dân Quốc vào ngày 21 tháng 2 năm 1987", bao gồm lịch sử về việc Trương Trung Mô trở về làm Viện trưởng Viện Nghiên cứu Công nghiệp kiêm Chủ tịch Liên Điện năm 1985, và sự thành lập TSMC với sự hợp tác của Viện Nghiên cứu Công nghiệp và Philips vào năm 1987.
+[^14]: [Báo cáo thường niên 2014 của TSMC — Giới thiệu công ty](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Ngày thành lập và địa chỉ trụ sở tại Khu Khoa học Tân Trúc.
 
 [^15]: [Báo cáo sản xuất quy trình N2 của TSMC - Báo Kinh tế Nhật báo 2025](https://money.udn.com/) — Báo cáo ngành: Bắt đầu sản xuất hàng loạt tại nhà máy Bảo Sơn (Fab 20) vào quý 4 năm 2025, mục tiêu sản lượng hàng tháng đạt 6 đến 6.5 vạn tấm vào cuối năm 2026.
 
@@ -277,3 +280,5 @@ Bài viết này sử dụng 3 hình ảnh được cấp phép CC BY-SA từ Wi
 [^22]: [Lịch sử sáp nhập Đại học Quốc립 Dương Minh Giao Thông — Trang web chính thức của Đại học Quốc립 Dương Minh Giao Thông](https://www.nycu.edu.tw/) — Lịch sử giáo dục đại học hoàn chỉnh: Ngày 1 tháng 2 năm 2021, Đại học Giao thông và Đại học Dương Minh chính thức sáp nhập thành "Đại học Quốc립 Dương Minh Giao Thông"; Đại học Giao thông tái lập ở Đài Loan vào phố Bảo Ái, Thành Tân Trúc năm 1958; Thanh Hoa tái lập ở Khu Đông Tân Trúc năm 1956.
 
 [^23]: [Lũng Ân Trạch (Tân Trúc) — Wikipedia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — Nguồn verbatim gốc: "Vào năm thứ năm mươi tư đời Khang Hi (1715), Vương Thế Kiệt và cháu trai đã khai hoang vùng Nam Thế, Bắc Thế bằng cách dẫn nước từ suối Cửu Khung. Diện tích tưới tiêu ban đầu là 114 giáp, sau đó được mở rộng dần, đến năm thứ ba đời Ung Chính (1725), diện tích tưới tiêu đạt 400 giáp". Vị trí lịch sử của Lũng Ân Trạch cùng với Gia Nghĩa Đạo Tướng Trạch và Chương Gia Bát Bảo Trạch là "Ba con kênh cổ lớn của Đài Loan".
+
+[^24]: [Tai Sounds (LINE TODAY) — Những năm ở ITRI của Trương Trung Mưu](https://today.line.me/tw/v2/article/EX055Vn) — Bài viết dựa trên tập hai cuốn tự truyện, thuật lại những lời mời và hai lần ông Từ đến gặp ông Trương.

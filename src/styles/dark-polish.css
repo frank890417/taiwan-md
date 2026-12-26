@@ -1124,7 +1124,7 @@
  *
  * Each page opts into readerSettings and carries a wrapper class
  * (.about-page, .contribute-page, .changelog-page, .resources-page,
- * .term-page, .term-detail-page, .converter-page, .error-page,
+ * .term-detail-page, .converter-page, .error-page,
  * .projects-page). These templates predate color tokens and use a mix
  * of scoped-class hex + Tailwind arbitrary values. Every rule below is
  * scoped to its page wrapper + gated on data-theme=dark, so light mode
@@ -1603,96 +1603,7 @@
   border-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
 }
 
-/* ── TERMINOLOGY INDEX (.term-page) ──────────────────────────────── */
-/* main bg-[#f8f8f8] → body bg. PageHero + footer are #1a1a2e (dark,
- * kept). Filter bar + cards need flipping. */
-:root[data-theme='dark'] .term-page[class*='bg-[#f8f8f8]'] {
-  background-color: var(--color-bg);
-}
-/* Sticky filter bar (bg-white + #e5e5e5 border). */
-:root[data-theme='dark'] .term-page > div[class~='bg-white'] {
-  background-color: var(--color-bg);
-  border-bottom-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page [class*='border-[#e5e5e5]'] {
-  border-color: var(--color-border);
-}
-/* Filter + subcat buttons (white bg / #444 / #666). Active stays
- * #1a1a2e / per-fork-color (JS-toggled). */
-:root[data-theme='dark'] .term-page .filter-btn,
-:root[data-theme='dark'] .term-page .subcat-btn {
-  background: var(--color-surface);
-  border-color: var(--color-border);
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-page .filter-btn.active,
-:root[data-theme='dark'] .term-page .subcat-btn.active {
-  color: #fff;
-}
-/* Search input + result count. */
-:root[data-theme='dark'] .term-page #term-search {
-  background: var(--color-surface);
-  border-color: var(--color-border);
-  color: var(--color-ink);
-}
-/* Term cards (white bg / #eee border / #1a1a2e word / grey china/hk). */
-:root[data-theme='dark'] .term-page .term-card {
-  background: color-mix(in srgb, var(--color-ink) 6%, transparent);
-  border-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .term-card:hover,
-:root[data-theme='dark'] .term-page .term-card:focus {
-  border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
-}
-:root[data-theme='dark'] .term-page .taiwan-word {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page .card-notes-short,
-:root[data-theme='dark'] .term-page .expand-section p {
-  color: var(--color-ink-soft);
-}
-/* 外語版才有（2026-12-05 #2172）：詞義行（#333）是外語讀者唯一讀得懂的那一行，
- * 不能跟著卡片底色一起消失；「中文原文」標籤原本是淺黃底深黃字，暗色下改半透明。 */
-:root[data-theme='dark'] .term-page .card-gloss {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page .zh-orig {
-  background: color-mix(in srgb, #f0c75e 16%, transparent);
-  color: #f0c75e;
-}
-:root[data-theme='dark'] .term-page .fork-tree-btn {
-  border-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .fork-tree-btn:hover {
-  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
-}
-:root[data-theme='dark'] .term-page .expand-content,
-:root[data-theme='dark'] .term-page .expand-english {
-  border-top-color: var(--color-border);
-}
-:root[data-theme='dark'] .term-page .expand-toggle:hover {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page a.taiwan-word-link:hover {
-  color: var(--color-accent);
-}
-/* Fork-tree popup modal (bg-white / #1a1a2e title / #555 body). */
-:root[data-theme='dark'] .term-page #fork-popup > div[class~='bg-white'] {
-  background: var(--color-surface);
-}
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#1a1a2e]'] {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#555]'],
-:root[data-theme='dark'] .term-page #fork-popup [class*='text-[#333]'] {
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .term-page .fork-popup-close {
-  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
-  color: var(--color-ink);
-}
-
-/* 詞條頁（.term-detail-page）2026-12-25 起顏色全讀 tokens.css，深色自動切換，這裡不用補。 */
+/* 詞條頁（.term-detail-page）2026-12-25、總覽頁（.ti-page）2026-12-26 起顏色全讀 tokens.css，深色自動切換，這裡不用補。 */
 
 /* ── TERMINOLOGY CONVERTER (.converter-page) ─────────────────────── */
 /* Outer bg-[#f8f8f8] → body bg. PageHero #1a1a2e stays. */

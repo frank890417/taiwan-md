@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-05T14:01:39.160478+00:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.844698+00:00'
 ---
 
 # Invoices: The Paper from 1951 That Turned All Citizens into Tax Inspectors
@@ -161,12 +161,12 @@ Putting these together reveals something that happened for the first time in sev
 
 To be worthy of being questioned in this way, one must first have endured long enough. Taiwan is not the only place that thought of this tactic, but according to all available research, no other place has turned it into a daily routine for over seventy years. Behavioral economist Joana Naritomi studied a similarly structured mechanism in São Paulo, Brazil, and found that vendors' reported sales increased by at least 21% within four years: turning consumers into tax supervisors is indeed effective[^20]. However, being "effective" and "lasting long" are two different things.
 
-Georgia brought a similar idea home in 2012; the official reason for its termination was "lack of effectiveness," but the think tank that proposed the study itself stated that this claim has never been publicly analyzed or substantiated—the real reason appears to be money. The daily volume of valid receipts dropped from a peak of over two million to just 300,000 before the program was shuttered; the new government did not invest the budget necessary to maintain attractive winning probabilities, and the program folded in less than a year[^21]. South Korea implemented it from 2005 to 2011, eventually abandoning the lottery and leaving only a reward mechanism for reporting merchants who fail to issue receipts[^22]. Meanwhile, in Tanzania, Africa, a pilot program only began in 2022, with plans to launch a nationwide version by 2026[^23]. While other places often fail to sustain it for long, Taiwan has lasted seventy-five years without a single interruption.
+Georgia brought a similar idea home in 2012; the official reason for its termination was "lack of effectiveness," but the think tank that proposed the study itself stated that this claim has never been publicly analyzed or substantiated—the real reason appears to be money. The daily volume of valid receipts dropped from a peak of over two million to just 300,000 before the program was shuttered; the new government did not invest the budget necessary to maintain attractive winning probabilities, and the program folded in less than a year[^21]. South Korea began holding draws for credit card receipts in 2000 and added draws for cash receipts in 2005. The credit card draws ended in 2006 and the cash receipt draws in 2011. Rewards for reporting merchants who failed to issue cash receipts remained in place[^22]. Meanwhile, in Tanzania, Africa, a pilot program only began in 2022, with plans to launch a nationwide version by 2026[^23]. While other places often fail to sustain it for long, Taiwan has lasted seventy-five years without a single interruption.
 
 ```tw-bars
 Taiwan has sustained it for 75 years without interruption; no other case has lasted this long.
 *Taiwan | 75 | Since 1951, uninterrupted
-South Korea | 6 | 2005–2011, ended lottery to keep reporting rewards
+South Korea (cash receipts) | 6 | 2005–2011
 Georgia | 1 | Launched in 2012, folded in less than a year
 Source: Ministry of Finance, ISET, National Tax Service of Korea
 ```
@@ -246,7 +246,7 @@ So next time, when you are checking out at a convenience store and the clerk ask
 
 [^21]: [The Georgian Tax Lottery Experiment After Seven Years (English)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — ISET Policy Institute (Georgian think tank), which states that Georgia's tax lottery was implemented in early 2012, originally scheduled until January 2013, but terminated early on November 12, 2012, lasting less than a year, forming a strong contrast to Taiwan's seventy-plus years of operation. The official reason for termination is explicitly: "on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement"; the article itself states: "the key reason the lottery was prematurely terminated was due to insufficient budget allocation," and mentions that the daily reported volume of qualified receipts dropped "from around 2 million...to only 300,000 by the end."
 
-[^22]: [Abolition of Cash Receipt Lottery Prize System (Korean)](https://www.asiae.co.kr/article/2011012719254328325) — Asia Economic News, January 27, 2011, which states: "According to officials from the National Taxation Bureau on the 27th, it is known that the cash receipt prize payment regulations were abolished through a recent notice," and confirms that this system was established in 2005; the report itself does not state the specific reason for abolition, only traces the history of the system. What remained after the abolition was the "reporting compensation mechanism" (prize for reporting non-issuing merchants), with no lottery mechanism; tax deduction listing is another independent general benefit and is not described in this article as a replacement measure, so the main text avoids conflating the two. Therefore, the comparison between Taiwan and Korea should state that "Korea had one from 2005–2011, which has been abolished."
+[^22]: [Abolition of Cash Receipt Lottery Prize System (Korean)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · South Korea (cash receipts) 2005–2011 · [국세청 (2003)](https://eiec.kdi.re.kr/epic_txt/2003/R0303182.HWP) · [국세청 고시 제1999-49호 (1999-12-31)](https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2224&nttSn=41702) · [국세청 (2006-01-19)](https://epts.kdi.re.kr/archive/frwdHist/view2?EPIC_NUM=78396)
 
 [^23]: [The power of receipts: Enhancing VAT compliance in Tanzania through customer incentives](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — English, Chr. Michelsen Institute (CMI), which states: "The Tanzania Revenue Authority (TRA), in collaboration with CMI researchers, launched a receipt lottery in Tegeta Tax Region from July to September in 2022." The Tanzanian government announced that it would launch a national receipt lottery "Tuzo ya Uzalendo" through the electronic invoice management system for the 2026/27 fiscal year (proposed by Finance Minister Khamis Mussa Omar on June 11, 2026, and passed by parliament on June 23, 2026), which is confirmed by multiple independent financial media ([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), but both were inaccessible via HTTP with a 403 error, so they cannot be directly verified word-for-word; the credibility is marked as authoritative secondary cross-reference, not primary verbatim.
 

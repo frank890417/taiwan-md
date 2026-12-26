@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:364604d6f06a611b'
-sourceBodyHash: 'sha256:9ec573e685ec042a'
-translatedAt: '2026-12-24T22:18:10+08:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.822864+00:00'
 ---
 
 # Hsinchu : de la cité de bambou de 1733 au berceau de TSMC en 1980
@@ -62,7 +62,8 @@ Le bureau de Tamsui n'était pas initialement situé ici. Il fut détaché du co
 96 ans plus tard, en 1827, des érudits comme Zheng Yongxi proposèrent au gouverneur Sun Erzhun de reconstruire une citadelle en briques et pierres. Les travaux débutèrent en 1828 pour s'achever à l'automne 1829. La nouvelle enceinte mesurait environ 2 752 mètres de circonférence avec des murs de 4,8 mètres de haut[^2]. Les quatre portes furent nommées Yingxi, Yishuang, Jiaxun et Gongchen. La construction coûta environ 147 498 taels d'argent.
 
 ![La porte Yingxi de la citadelle de Zhùqiàn, porte est de Hsinchu. Cette tour fut construite lors de l'achèvement de la citadelle en briques et pierres en 1829. En 1902, les Japonais démolirent les trois autres portes et les remparts lors de la restructuration urbaine, ne laissant que cette porte est. Elle est aujourd'hui classée monument historique national.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG.\_
+
+La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 En 1902 (Meiji 35), les Japonais appliquèrent une réforme urbaine à Hsinchu, démolissant l'enceinte et les trois autres portes, « ne conservant que la porte est, Yingxi »[^2]. Cette porte a résisté pendant 197 ans jusqu'à aujourd'hui et fut classée monument historique en 1985. Lors de l'aménagement de la place de la porte est en 1999, des piliers en pierre du fossé ont été découverts, constituant les seules vestiges de fossé traditionnel encore visibles à Taïwan.
 
@@ -124,8 +125,9 @@ Sept ans plus tard, le 21 février 1987, TSMC fut fondée dans le parc scientifi
 
 Depuis ce jour, l'histoire du parc scientifique est devenue indissociable de trois lettres : TSMC.
 
-![Usine de wafers de TSMC à Hsinchu, Parc scientifique de Hsinchu. Parmi les sept premières entreprises installées lors de l'inauguration par Chiang Ching-kuo le 15 décembre 1980, UMC fut la première ; sept ans plus tard, TSMC, issue de l'ITRI, a lié ce parc à la chaîne d'approvisionnement mondiale des semi-conducteurs.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Usine de wafers de TSMC à Hsinchu. Photo : Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Usine de wafers de TSMC à Hsinchu, Parc scientifique de Hsinchu. Parmi les sept premières entreprises installées lors de l'inauguration par Chiang Ching-kuo le 15 décembre 1980, UMC fut la première ; sept ans plus tard, TSMC, issue de l'ITRI, a lié ce parc à la chaîne d'approvisionnement mondiale des semi-conducteurs.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Usine de wafers de TSMC à Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 En 2025, le processus 2 nm (N2) de TSMC débutera sa production de masse à l'usine de Baoshan (Fab 20), avec un objectif de capacité mensuelle de 60 000 à 65 000 wafers d'ici fin 2026[^15]. Le chiffre d'affaires annuel du parc en 2025 atteindra **1,70 billion de NT$**, avec une croissance de 12,25 %, 584 entreprises et 179 000 emplois[^6]. Une ville de 450 000 habitants soutient un cluster dont le chiffre d'affaires dépasse la moitié du PIB national du Vietnam.
 
@@ -157,8 +159,9 @@ Le Temple de la Divinité de la Ville fut achevé en 1748[^5]. Son statut a ét�
 
 C'est le seul temple de Taïwan à avoir reçu ce titre suprême de la cour Qing[^5]. La gastronomie autour du temple est tout aussi célèbre : les stands de nouilles, de boulettes et de riz braisé forment une carte culinaire emblématique. L'ordre historique est clair : **d'abord le temple de haut rang, puis les marchands autour, puis le marché nocturne touristique actuel.**
 
-![La place devant le Temple de la Divinité de la Ville de Hsinchu. Achevé en 1748, ce temple fut honoré en 1890 par l'empereur Guangxu avec le titre de "Divinité de la Capitale", le seul de ce rang à Taïwan.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Le Temple de la Divinité de la Ville de Hsinchu. Photo : Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![La place devant le Temple de la Divinité de la Ville de Hsinchu. Achevé en 1748, ce temple fut honoré en 1890 par l'empereur Guangxu avec le titre de "Divinité de la Capitale", le seul de ce rang à Taïwan.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Le Temple de la Divinité de la Ville de Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958 : Le rétablissement des deux universités
 
@@ -200,13 +203,13 @@ La prochaine fois que vous visiterez Hsinchu, ne regardez pas seulement les usin
 
 ## Sources des images
 
-Cet article utilise 3 images sous licence CC BY-SA de Wikimedia Commons :
+Les sources et les droits des trois images de Wikimedia Commons sont indiqués ci-dessous.
 
-- **Hero** : [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — La porte Yingxi, seule porte conservée après la réforme urbaine de 1902.
-- **Scène TSMC** : [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Usine de wafers de TSMC.
-- **Scène Temple** : [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Place devant le Temple de la Divinité de la Ville.
+- **Hero** : [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — La porte Yingxi, seule porte conservée après la réforme urbaine de 1902.
+- **Scène TSMC** : [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Usine de wafers de TSMC.
+- **Scène Temple** : [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Place devant le Temple de la Divinité de la Ville.
 
-Conditions de licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Pour les images complémentaires (vue aérienne du parc, musée du verre), veuillez contacter le [Bureau de la culture de Hsinchu](https://culture.hccg.gov.tw/), le [Site touristique de Hsinchu](https://tourism.hccg.gov.tw/) ou l' [Administration du Parc scientifique](https://www.sipa.gov.tw/).
 

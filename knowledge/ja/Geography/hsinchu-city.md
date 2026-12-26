@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-02T11:53:17.434094+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.806954+00:00'
 ---
 
 # 新竹市：1733年に竹を植えて築いた竹塹、1980年に台積電を生んだ揺籃
@@ -62,7 +62,8 @@ translatedAt: '2026-11-02T11:53:17.434094+00:00'
 96年後の1827年（道光7年）、進士の鄭用錫らが閩浙総督の孫爾準に磚石城への改築を建議した。許可を得て1828年に着工し、1829年秋に磚石城壁が完成した。周囲860丈（約2,752メートル）、壁の高さ1丈5尺（約4.8メートル）[^2]。四つの城門はそれぞれ「迎曦」「挹爽」「歌薫」「拱辰」と名づけられた。城全体に約14万7,498両の銀が費やされた。
 
 ![竹塹城迎曦門、新竹東門城。1829年（道光9年）に磚石城が完成した際に建てられた城楼。1902年、日本人が都市街道改正によって残る三つの門と城壁を取り壊し、この東門だけが残された。現在は国定古跡。](/article-images/geography/hsinchu-east-gate-2015.webp)
-_迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 1902年（明治35年）、日本人は新竹で都市街道改正を実施し、磚石城壁と他の三つの城楼をすべて取り壊し、「東門の迎曦門だけが残された」[^2]。残ったこの東門は197年間持ちこたえて今日に至り、1985年に国定古跡に指定された。1999年の東門城広場美化工事では、護城河の地下構造物である石造りの橋脚が発見された。伝統工法で築かれた古い護城河の遺構としては、台湾で現在唯一確認されているものである。
 
@@ -122,12 +123,13 @@ _迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](
 
 科学園区が1980年12月15日に正式開幕したその日、最初に入居した7社のうち、**聯華電子が第一号だった**。聯電は1980年5月22日に工研院からのスピンオフとして設立され、台湾初の集積回路会社であり、台積電より7年早い[^13]。
 
-7年後の1987年2月21日、ウィキペディア台積電項目の逐語記録。「**台湾積体電路製造股份有限公司（英語：Taiwan Semiconductor Manufacturing Company, Ltd.）は1987年2月21日、中国台湾省新竹科学工業園区で正式に設立された。**」[^14]。1985年、張忠謀（ちょう・ちゅうぼう／モリス・チャン）は孫運璿の招きに応じて台湾に戻り、工研院院長兼聯電董事長に就任した。1987年に政府の支持を得て台積電を設立し、工研院とフィリップスが合弁出資した。
+7年後の1987年2月21日、台積電（TSMC）が新竹科学工業園区に設立された[^14]。1985年、工業技術研究院（工研院）の董事長だった徐賢修は、ニューヨークに張忠謀を2度訪ね、台湾に戻るよう要請した。張は同年8月に工研院院長に就任した。それ以前にも李國鼎と孫運璿から誘いを受けていたが、断っていた[^24]。1987年、張は政府の支援を受けて台積電を設立した。フィリップスは主要な外国株主だった。
 
 その日から、新竹科学園区の物語は「台積電」という三文字によって、他のすべての層が覆い隠されることになった。
 
-![台積電新竹晶圓工場、新竹科学園区。1980年12月15日、蔣経国がテープカットを行った当日に入居した最初の7社のうち、聯電が第一号だった。7年後、台積電が工研院からのスピンオフとしてこの園区を世界の半導体サプライチェーンに組み込んだ。](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-\_台積電新竹晶圓工場。Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).\_
+![台積電新竹晶圓工場、新竹科学園区。1980年12月15日、蔣経国がテープカットを行った当日に入居した最初の7社のうち、聯電が第一号だった。7年後、台積電が工研院からのスピンオフとしてこの園区を世界の半導体サプライチェーンに組み込んだ。](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+台積電新竹晶圓工場。 Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 2025年第4四半期、台積電の2ナノメートルプロセス（N2）が新竹の宝山工場（Fab 20）で量産を開始し、月産能力の目標は2026年末までに6万〜6.5万枚に達するとされる[^15]。竹科の2025年通年の売上高は**1.70兆台湾ドル**、前年比12.25%増、企業数584社、就業者数17.9万人である[^6]。45万人の省轄市が、ベトナムの国全体のGDPの半分を上回る売上高を持つ半導体産業集積を支えているのだ。
 
@@ -169,8 +171,9 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 廟の前の食べ物は、廟そのものよりも有名だ。柳家肉燥飯は1931年創業、阿城號は80年以上、鄭家魚丸は三代以上続く老舗。城隍廟前の屋台の多くは日治末期から光復後にかけて形成された市場で、貢丸スープ、米粉、肉燥飯（そぼろご飯）、潤餅（台湾風春巻き）を組み合わせて、新竹を代表するグルメ地図を作り上げた。今日、観光客が新竹を訪れればほぼ真っ先に廟口へ向かうが、廟口の歴史的な論理はこうだ。**まず都城隍の位階を持つ廟があり、次にその廟を囲むように屋台が形成され、そして戦後の二世・三世の代に観光夜市へと拡大した**のである。
 
-![新竹都城隍廟の廟前広場。1748年（乾隆13年）落成。1890年、光緒帝が「金門保障」の御匾を欽賜し、新竹城隍を行省巡撫に相当する位階の「威霊公新竹都城隍」に晋封した、台湾唯一の都城隍位階を持つ廟。](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-\_新竹都城隍廟。Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).\_
+![新竹都城隍廟の廟前広場。1748年（乾隆13年）落成。1890年、光緒帝が「金門保障」の御匾を欽賜し、新竹城隍を行省巡撫に相当する位階の「威霊公新竹都城隍」に晋封した、台湾唯一の都城隍位階を持つ廟。](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+新竹都城隍廟。 KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956年＋1958年：二つの大学が台湾で復校した物語
 
@@ -220,13 +223,13 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 ## 画像出典
 
-本記事ではWikimedia CommonsのCC BY-SAライセンス画像を3枚使用しており、hero画像は出典サーバーへのホットリンクを避けるため`public/article-images/geography/`にキャッシュしている。
+Wikimedia Commons の画像3点について、出典と権利表記を個別に記載します。
 
-- **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、CC BY-SA 4.0）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
-- **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（CC BY-SA）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。
-- **Scene §城隍廟1748**：[Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)（CC BY-SA）— 新竹都城隍廟の廟前広場。清廷から「都城隍」の位階を欽賜された台湾唯一の廟。
+- **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、Public domain）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
+- **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（Arusanov, Public domain）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。
+- **Scene §城隍廟1748**：[Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)（KOKUYO, CC BY-SA 3.0）— 新竹都城隍廟の廟前広場。清廷から「都城隍」の位階を欽賜された台湾唯一の廟。
 
-ライセンス条項：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 新竹科学園区の空撮、黒蝙蝠中隊文物陳列館、ガラス工芸博物館などの追加画像については、[新竹市文化局](https://culture.hccg.gov.tw/)、[新竹市観光旅遊網](https://tourism.hccg.gov.tw/)、[新竹科学園区管理局](https://www.sipa.gov.tw/)を通じて利用許可を申請することを勧める。
 
@@ -258,7 +261,7 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 [^13]: [聯華電子 — ウィキペディア](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — 1980年5月22日に工研院からのスピンオフとして設立され、台湾初の集積回路会社であること、1976年に工研院がアメリカのRCA社とIC技術移転許諾契約を結んだこと、1995年に曹興誠（そう・こうせい／ツァオ・シンチェン）が聯電を純粋なファウンドリへ転換させると決定したことを含む、完全な会社沿革。
 
-[^14]: [台湾積体電路製造 — ウィキペディア](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — 「台湾積体電路製造股份有限公司は1987年2月21日、中国台湾省新竹科学工業園区で正式に設立された」という原典verbatim出典。1985年に張忠謀が台湾へ戻り工研院院長兼聯電董事長に就任したこと、1987年に工研院とフィリップスの合弁により創立された歴史を含む。
+[^14]: [台積電2014年年次報告書 — 会社概要](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — 設立日と新竹科学工業園区にある本社所在地を明記。
 
 [^15]: [台積電2ナノメートルN2プロセス始動 — 経済日報2025年報道](https://money.udn.com/) — 2025年第4四半期に新竹の宝山工場（Fab 20）で量産を開始し、月産能力の目標を2026年末までに6万〜6.5万枚とする、産業報道。
 
@@ -277,3 +280,5 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 [^22]: [国立陽明交通大学合併沿革 — 国立陽明交通大学公式サイト](https://www.nycu.edu.tw/) — 2021年2月1日に国立交通大学と国立陽明大学が正式に合併して「国立陽明交通大学」となったこと、1958年に交通大学が台湾で復校し新竹市光復路博愛街に置かれたこと、1956年に国立清華大学が台湾で復校し新竹東区赤土崎に置かれたことを含む、完全な高等教育沿革。
 
 [^23]: [隆恩圳（新竹）— ウィキペディア](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — 「清の康熙54年（1715年）、王世傑とその甥が南勢・北勢の荒れ地を開墾するため、九芎林渓から水を引いて水路を開削した。初期の灌漑面積は114甲であったが、その後次第に拡張され、雍正3年（1725年）には灌漑面積が400甲に達した」という原典verbatim出典。隆恩圳が嘉義の道将圳、彰化の八堡圳と並んで「台湾三大古圳」と称される歴史的地位。
+
+[^24]: [太報（LINE TODAY）— 張忠謀の自伝に見る工研院時代](https://today.line.me/tw/v2/article/EX055Vn) — 自伝下巻をもとに、李國鼎と孫運璿の誘い、徐賢修の2度の訪問と台湾に戻る決断を紹介。

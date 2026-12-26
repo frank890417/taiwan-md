@@ -1,6 +1,6 @@
 ---
 title: 'Nama Inggris Orang Taiwan Saat Kecil: Mary, Kevin, dan Hak Penamaan Guru Kursus Bahasa Inggris'
-description: 'Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Penelitian menunjukkan bahwa sebagian besar nama Inggris pertama pemuda Taiwan berasal dari guru bahasa Inggris pertama mereka, dengan 70,6% di antaranya merupakan nama tradisional dalam daftar top 1000 SSA Amerika Serikat. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.'
+description: 'Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Sebagian besar dari 76 responden mendapat nama Inggris pertama dari guru bahasa Inggris pertama mereka. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.'
 date: 2026-06-17
 category: 'Culture'
 tags:
@@ -28,7 +28,7 @@ verification:
     [
       '何嘉仁 1983 / 吉的堡 1986 / 長頸鹿 1986 / 芝麻街 1987',
       'NO CHINESE, ENGLISH PLEASE 為芝麻街美語 1987 引進口號（天下雜誌）',
-      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% SSA top 1000',
+      'Barešová & Pikhart 2020 MDPI Social Sciences 9(4)/60 N=76 / 70.6% worldwide top 1000 (The Meaning of the Name)',
       '護照條例施行細則第 14 條「國家語言讀音逐字音譯」+ 第五款「以一次為限」',
       '2019/8/9 外授領一字第 1086603416 號令：國語 → 國家語言',
       '通用拼音 2002/8/22 行政院備查；漢語拼音 2009/1/1 生效',
@@ -36,7 +36,7 @@ verification:
       '創氏改名 2.06%（12.6 萬人）/ 朝鮮 80%（喜多由浩 產經新聞）',
       '1946/5/21 修正臺灣省人民回復原有姓名辦法 + 3 個月限期 + 字典隨意分配',
       'Kolas Yotaka 2024 依新法成為首位身分證完全去漢字者',
-      '鮭魚之亂改名 3 次上限 + 4 年後 80% 已改回',
+      '姓名條例第 9 條：依第一項第六款（字義不雅、音譯過長或特殊原因）改名以三次為限；鮭魚之亂 4 年後八成改回為台中市 50 人的統計',
       '統一星巴克 1998/3/28 天母西路首店',
     ]
   single_source:
@@ -64,10 +64,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣人小時候的英文名字.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:2903e3b196ae9d4b'
-sourceBodyHash: 'sha256:9aed0f1a904887ba'
-translatedAt: '2026-12-05T10:20:30.085192+00:00'
+sourceCommitSha: 'a9aad749a'
+sourceContentHash: 'sha256:5edee244dbc608b4'
+sourceBodyHash: 'sha256:1da24d664c73acbd'
+translatedAt: '2026-12-25T05:31:57.540629+00:00'
 ---
 
 # Nama Bahasa Inggris Anak-anak Taiwan di Masa Kecil: Mary, Kevin, dan Hak Penamaan Guru Bimbingan Belajar
@@ -89,7 +89,7 @@ Sebuah tulisan kenangan di papan PTT StupidClown pada tahun 2019 menceritakan pe
 > 📝 **Catatan Kurator**
 > Tiga puluh detik itu adalah momen pertama ketika hak penamaan diserahkan. Guru tidak ragu apakah akan menamai atau tidak, tetapi dia ragu nama apa yang harus dipilih, dan 30 pasang mata di kelas setuju: lakukanlah. Sejak hari orang tua mengirim anak ke kelas bahasa Inggris, kepemilikan atas tindakan penamaan sebenarnya sudah berpindah tangan. Dalam kata "spontan" milik Chris Wang, ada pertanyaan yang tidak pernah terucap: Siapa yang mengizinkannya menamai seperti itu? Jawabannya adalah semua orang mengizinkan, termasuk anak itu sendiri.
 
-Studi akademis mengenai praktik pemberian nama bahasa Inggris di kalangan pemuda Taiwan, yang paling lengkap saat ini adalah penelitian oleh Barešová dan Pikhart pada tahun 2020 yang diterbitkan di _MDPI Social Sciences_ berjudul 〈Going by an English Name〉, dengan sampel 76 pemuda Taiwan berusia antara 18 hingga 41 tahun (61 perempuan, 15 laki-laki)[^5]. Dalam makalah tersebut tertulis secara lugas: "**the majority received their first English name from their first teacher of English at an educational institution**," mayoritas responden mendapatkan nama bahasa Inggris pertama mereka dari guru bahasa Inggris pertama di institusi pendidikan[^5]. Makalah itu juga mencatat detail rentang usia: responden di bawah 30 tahun, kebanyakan mendapat nama pada usia 8 hingga 11 tahun; sedangkan yang berusia di atas 31 tahun, kebanyakan mendapatkannya pada usia 12 hingga 13 tahun. Kelas bahasa Inggris telah mendorong batas "mendapatkan nama bahasa Inggris" dari generasi ke generasi.
+Studi akademis mengenai praktik pemberian nama bahasa Inggris di kalangan pemuda Taiwan, yang paling lengkap saat ini adalah penelitian oleh Barešová dan Pikhart pada tahun 2020 yang diterbitkan di _MDPI Social Sciences_ berjudul 〈Going by an English Name〉, dengan sampel 76 pemuda Taiwan berusia antara 18 hingga 41 tahun (61 perempuan, 15 laki-laki)[^5]. Dalam makalah tersebut tertulis secara lugas: "**the majority received their first English name from their first teacher of English at an educational institution**," mayoritas responden mendapatkan nama bahasa Inggris pertama mereka dari guru bahasa Inggris pertama di institusi pendidikan[^5].
 
 ## TIDAK ADA BAHASA TIONGKOA, TOLONG BAHASA INGGRIS: Empat Rantai Les Anak yang Meledak dalam Tiga Tahun
 
@@ -100,6 +100,7 @@ Adegan ketika guru melihat daftar tersebut didukung oleh empat perusahaan bimbin
 1986 | Kiddie堡 + Giraffe muncul bersamaan | Kiddie堡 di Taipei, Giraffe di Zhongli, masing-masing membuka cabang pertama
 1987 | Sesame Street English masuk pasar | Diimpor dari merek berlisensi AS, meneriakkan "NO CHINESE, ENGLISH PLEASE"
 1999 | Bahasa Inggris wajib SD | Diterapkan oleh Kementerian Pendidikan selama sembilan tahun; nama bahasa Inggris naik status dari ritual bimbingan belajar menjadi catatan sekolah
+Sumber: Riwayat empat lembaga dan kebijakan bahasa Inggris di sekolah[^6][^7][^8][^9]
 ```
 
 Karen Hess memulai kariernya pada tahun 1983, dengan pendiri Karen Hess (dirinya sendiri) dan Joseph Chu[^6]. Pada tahun 1987, grup ini mengembangkan tim penelitian guru asing dan lokal; Kiddie堡 membuka cabang pertamanya pada tahun 1986, dan Giraffe meluncurkan materi ajar anak pertama mereka, _Chevady's World_, pada tahun 1988[^7]. Sesame Street English juga dimulai pada tahun 1986, dengan membuka pusat "Pengajaran Bahasa Inggris Anak Usia Dini" pertama pada tahun 1987, dan program bahasa Inggris mereka tayang di T.V. dan Hwa Shi pada tahun 1989[^8]. Sesame Street English mendirikan kantor pusat Taiwan pada tahun 1987 sebagai merek berlisensi yang diimpor; majalah _The World_ mencatat slogan yang mereka teriakkan pada tahun 2025: "**NO CHINESE, ENGLISH PLEASE**", dan hingga tahun 2025, mereka memiliki 103 cabang dan 500.000 siswa[^9].
@@ -114,6 +115,7 @@ Empat Rantai Les Anak 1983-1987 | Sejarah Penamaan Negara Kontemporer
 Karen Hess 1983 / Kiddie堡 1986 / Giraffe 1986 / Sesame Street 1987 | Pencabutan pembatasan tahun 1987 / Kunjungan keluarga ke Tiongkok dibuka tahun 1987 / Adopsi paspor
 Keempatnya didirikan secara padat dalam tiga tahun | Gerbang keberangkatan negara baru saja terbuka
 Slogan "ENGLISH PLEASE" di lapangan pengajaran | Standar kantor imigrasi untuk nama bahasa Inggris masih diperdebatkan
+Sumber: Kronologi lembaga pendidikan dan kebijakan pemerintah[^6][^9][^21]
 ```
 
 Empat rantai les anak yang meledak dalam tiga tahun ini terjadi bersamaan dengan pencabutan pembatasan pada tahun 1987, kunjungan keluarga ke Tiongkok yang dibuka, dan adopsi paspor. Ketika negara baru saja membuka gerbang keberangkatan, masyarakat sipil sudah mulai menyiapkan nama "untuk digunakan di luar" bagi anak-anak mereka. Tindakan sipil ini berjalan lebih cepat daripada sektor publik; standar resmi tentang bagaimana "nama bahasa Mandarin harus diubah menjadi alfabet Latin" pada kolom paspor masih diperdebatkan selama 15 tahun sebelum mencapai kesepakatan.
@@ -126,15 +128,15 @@ Jawabannya bukanlah buku "Kamus Nama Bahasa Inggris" mana pun. Peneliti topik in
 
 Di forum baby-kingdom Hong Kong, ada orang tua yang mengenang buku bahasa Inggris yang mereka gunakan saat kecil: "D karakter di buku bahasa Inggris Longman: Tom, Mary, Peter, Betty" [^12]. Di Plurk Taiwan juga terdapat benang merah yang sama: "Saya adalah Peter/Mary, Tom/Sally" [^13]. Seri buku teks bahasa Inggris Longman yang sama menyebar ke pasar Hong Kong, Taiwan, dan Amerika pada tahun 1980-an dan 1990-an, menanamkan empat hingga lima nama yang sama (Peter, Mary, Tom, Sally, Betty) dalam ingatan dua generasi. Apakah guru membaca buku atau tidak sebenarnya bukan poin utama; daftar di benak guru sudah diberikan oleh buku teks.
 
-Salah satu detail dalam makalah Barešová dan Pikhart patut dibaca ulang: Makalah tersebut mencatat 76 pemuda Taiwan yang mereka teliti, dengan nama-nama seperti Angela, Elena, Claire, Cindy, Michelle, Tina, Eason, Jack, James, Jessica, Nicole, Grace, Heidi, di mana **70,6% adalah nama tradisional dari top 1000 SSA (Badan Jaminan Sosial AS)** [^5]. Dengan kata lain, daftar _default_ yang digunakan oleh bimbingan belajar dan buku teks sebenarnya adalah paket nama paling umum bagi bayi Amerika yang dikirim ke ruang kelas Taiwan. Mary yang didapatkan anak-anak Taiwan adalah Mary yang menduduki peringkat pertama di antara kelahiran baru di Amerika pada tahun 1950-an.
+Barešová dan Pikhart mencatat nama seperti Cindy, Michelle, Tina, dan Eason. Menurut statistik dunia dari The Meaning of the Name, **70,6%** nama Inggris responden masuk dalam 1.000 nama paling umum[^5].
 
 ```tw-figure
 70,6%
-Nama bahasa Inggris pemuda Taiwan termasuk dalam nama tradisional top 1000 SSA
-Barešová & Pikhart 2020 N=76
+Proporsi nama Inggris responden yang masuk dalam 1.000 nama paling umum di dunia
+Barešová & Pikhart 2020 N=76 · The Meaning of the Name
 ```
 
-Angka 70,6% ini adalah bukti pola. Anak-anak di kelas bahasa Inggris Amerika di Taiwan tidak menciptakan logika penamaan mereka sendiri; mereka mewarisi ekor dari logika penamaan keluarga kelas menengah Amerika. Pada saat itu, para guru memiliki referensi yang sangat spesifik dalam benak mereka mengenai "seperti apa seharusnya nama bahasa Inggris," yaitu apa yang tertulis di buku teks, apa yang digunakan oleh senior angkatan sebelumnya, dan apa yang diajarkan oleh guru ketika mereka masih murid. Dari mana garis ini dimulai tidak dapat dijawab karena ia terus mereplikasi dirinya sendiri.
+Peringkat itu menunjukkan seberapa umum nama tersebut. Dari mana guru mendapatkan daftar nama mereka masih menjadi pertanyaan.
 
 > 💡 **Tahukah Anda**
 > Merek penerbitan Longman berawal dari Gereja St Paul di London, Inggris pada tahun 1724, dan kini berusia hampir 300 tahun. Tom dan Mary adalah nama-nama yang dikumpulkan oleh industri penerbitan kekaisaran Inggris sejak abad ke-18, dan kemudian dibungkus dalam paket pengajaran bahasa Inggris anak-anak terstandarisasi di akhir abad ke-20 untuk dijual sebagai buku teks berbahasa Tionghoa di seluruh dunia. Generasi yang diberi nama di Hong Kong dan Taiwan sebenarnya dinamai oleh sebuah penerbit Inggris.
@@ -207,9 +209,9 @@ NT$0 tambahan | Kuota ganti nama seumur hidup | Dibatasi satu kali, setelah digu
 Sumber: Peraturan Pelaksanaan Undang-Undang Paspor Pasal 14-1 (Nama Alias Asing) dan penilaian biaya praktis [^22][^28]
 ```
 
-Masyarakat Taiwan pernah mendemonstrasikan urusan ganti nama ini pada tahun 2021. Saat itu, sebuah restoran sushi mengadakan promosi yang memberikan salmon gratis bagi mereka yang mengganti nama menjadi "Salmon" (_鮭魚/Guīyú_). Sebanyak 331 orang pergi ke kantor pendaftaran sipil untuk mengganti nama, sebuah peristiwa yang dikenal dalam sejarah sebagai "Kekacauan Salmon" [^29]. Tanggapan dari Direktur Departemen Pendaftaran Sipil Kementerian Dalam Negeri, Chang Wan-yi, kemudian menjadi kalimat ikonik: "**Begitu kuota ganti nama habis, Anda benar-benar akan terjebak dengan nama 'Salmon' tersebut**" [^30]. Berdasarkan Pasal 9 Undang-Undang Nama, setiap orang dapat mengganti nama sebanyak 3 kali seumur hidup. Penelusuran empat tahun kemudian menunjukkan bahwa dari 331 orang bernama Salmon, **80% telah kembali ke nama asli mereka, sementara 20% masih menjalani hidup dengan nama Salmon**, dan catatan nama yang pernah diubah akan tetap tersimpan selamanya dalam arsip pendaftaran sipil [^29].
+Masyarakat Taiwan pernah mendemonstrasikan urusan ganti nama ini pada tahun 2021. Saat itu, sebuah restoran sushi mengadakan promosi yang memberikan salmon gratis bagi mereka yang mengganti nama menjadi "Salmon" (_鮭魚/Guīyú_). Sebanyak 331 orang pergi ke kantor pendaftaran sipil untuk mengganti nama, sebuah peristiwa yang dikenal dalam sejarah sebagai "Kekacauan Salmon"[^29]. Kementerian Dalam Negeri berseloroh di Facebook bahwa orang yang menghabiskan kuotanya bisa tetap bernama “Salmon”[^30]. Pasal 9 Undang-Undang Nama membatasi perubahan nama pemberian hingga tiga kali jika maknanya kasar atau tidak senonoh, transliterasinya terlalu panjang, atau ada alasan khusus[^39]. Empat tahun kemudian, pemerintah Taichung melaporkan bahwa dari 50 orang yang mengganti nama di kota itu, sekitar 80% mengajukan permohonan kembali ke nama lama. Sekitar 20% masih menyandang nama “Salmon”[^29].
 
-Nama asing pada paspor dan nama Tionghoa pada kartu identitas adalah dua jalur yang independen; yang pertama "dibatasi satu kali", sedangkan yang kedua "dibatasi tiga kali". Namun, apa yang diajarkan oleh kedua jalur ini adalah hal yang sama: di Taiwan, setelah sebuah nama tertulis di dokumen resmi, ia memiliki bobot, dan mengubahnya kembali akan memakan biaya. Oleh karena itu, jalur yang lebih murah—menambahkan alias seharga NT$1.300—sebenarnya merupakan sebuah kompromi sistemik. Sistem ini mengatakan, "Nama 'Kevin' yang diberikan kepada Anda saat masa kanak-kanak tidak perlu diubah; kami akan membiarkannya berdampingan dengan nama ejaan resmi Anda di halaman yang sama."
+Nama asing pada paspor dan nama Tionghoa pada kartu identitas adalah dua jalur yang independen; yang pertama "dibatasi satu kali", sedangkan yang kedua "dibatasi tiga kali untuk alasan di atas". Namun, apa yang diajarkan oleh kedua jalur ini adalah hal yang sama: di Taiwan, setelah sebuah nama tertulis di dokumen resmi, ia memiliki bobot, dan mengubahnya kembali akan memakan biaya. Oleh karena itu, jalur yang lebih murah—menambahkan alias seharga NT$1.300—sebenarnya merupakan sebuah kompromi sistemik. Sistem ini mengatakan, "Nama 'Kevin' yang diberikan kepada Anda saat masa kanak-kanak tidak perlu diubah; kami akan membiarkannya berdampingan dengan nama ejaan resmi Anda di halaman yang sama."
 
 ## Nama Jepang Ayah Kolas: Masyarakat Pribumi Dinamai Tiga Kali
 
@@ -262,14 +264,13 @@ Dekade 1980 | Dekade 2020
 Ditentukan oleh Guru Bimbingan Belajar | Dipilih sendiri oleh Orang Tua
 Mengacu pada nama tokoh buku Longman | Mengacu pada daftar nama top SSA AS
 Seluruh kelas bernama "Kevin K / Kevin C / Kevin S" | Aiden, Olivia tidak mudah tumpang tindih
-Mendapatkan nama pertama di usia 8-11 tahun | Mendapatkan nama di usia prasekolah 3-5 tahun
-Sumber: Barešová & Pikhart 2020 + Kompilasi Media
+Sumber: Contoh di kelas dan di rumah
 ```
 
-Jurnal oleh Barešová dan Pikhart juga mencatat tren pergeseran usia ini: sebagian besar responden di bawah 30 tahun mendapatkan nama Inggris pertama mereka pada usia 8 hingga 11 tahun, sementara mayoritas yang berusia di atas 31 tahun mendapatkannya pada usia 12 hingga 13 tahun[^5]. Artinya, setiap generasi maju 3 hingga 4 tahun. Jika garis ini ditarik lebih jauh ke bawah, generasi anak prasekolah bilingual di dekade 2020 telah memajukan **usia mendapatkan nama Inggris menjadi 3 hingga 5 tahun**—lebih awal dari usia sekolah formal.
+Sebagian besar mendapat nama Inggris pertama sebelum atau selama sekolah dasar. Usia yang dicantumkan untuk tiap kelompok menunjukkan batas usia paling lambat mereka mulai belajar bahasa Inggris di sekolah. Sebagian sudah mengikuti les privat sebelumnya[^5].
 
 > 📝 **Catatan Kurator**
-> Hak penamaan tampaknya kembali ke rumah—dari guru bimbingan belajar ke orang tua, dan kemudian dari orang tua ke anak itu sendiri (perubahan nama dari Mary di SMA menjadi Chloe adalah jalur yang umum). Namun, pada saat yang sama, usia intervensi penamaan juga maju—dari 8 tahun menjadi 5 tahun menjadi 3 tahun. Kecepatan "pulang" dan kecepatan "intervensi" meningkat secara bersamaan, saling meniadakan. Jadi, momen ketika "kapan saya benar-benar bisa menentukan nama saya sendiri" mungkin tidak pernah benar-benar tiba. Momen itu hanya ditunda hingga dokumen identitas berikutnya—universitas, paspor, imigrasi, merek tempat kerja—diserahkan ke sistem berikutnya untuk diinterogasi.
+> Hak penamaan tampaknya kembali ke rumah—dari guru bimbingan belajar ke orang tua, dan kemudian dari orang tua ke anak itu sendiri (perubahan nama dari Mary di SMA menjadi Chloe adalah jalur yang umum). Jadi, momen ketika "kapan saya benar-benar bisa menentukan nama saya sendiri" mungkin tidak pernah benar-benar tiba. Momen itu hanya ditunda hingga dokumen identitas berikutnya—universitas, paspor, imigrasi, merek tempat kerja—diserahkan ke sistem berikutnya untuk diinterogasi.
 
 Hong Kong memiliki data pembanding: Menurut survei oleh Bacon-Shone, Bolton, dan Luke dari Pusat Penelitian Sosial Universitas Hong Kong pada tahun 2015, "25,8% orang Hong Kong memiliki nama Inggris dalam nama resmi mereka, dan 38,3% meskipun tidak memiliki nama Inggris dalam nama resmi, menggunakannya sehari-hari"—totalnya adalah **64,1%**[^37]. Perbedaan yang paling penting adalah: nama Inggris di Hong Kong dapat dimasukkan ke **Kartu Identitas Hong Kong**, sedangkan nama Inggris di Taiwan selamanya hanyalah julukan di kelas dan tidak dapat dimasukkan ke kartu identitas atau kolom nama resmi paspor[^38]. Hong Kong memiliki status legal yang didukung oleh sejarah kolonial, sementara Taiwan hanya memiliki biaya bimbingan belajar yang dibayar orang tua.
 
@@ -301,7 +302,7 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 
 [^4]: [PTT StupidClown Board Kenangan Bahasa Inggris Jalan Kacang SD Kelas Empat kriss (2019)](https://www.ptt.cc/bbs/StupidClown/M.1554441033.A.21E.html) — Pengguna internet kriss mencatat adegan spesifik di mana guru bahasa Inggris 'gemetar, berhenti selama 30 detik' dan menamai pria gemuk seberat 74 kg sebagai Romeo. Ini adalah salah satu kasus orang pertama yang paling lengkap dari upacara 'penunjukan spontan' dalam artikel ini.
 
-[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60/htm) — Studi akademis paling lengkap tentang praktik penamaan nama bahasa Inggris di kalangan pemuda Taiwan saat ini. N=76 (Wanita 61 / Pria 15), usia 18-41, memberikan tiga kebenaran dasar: 'Sebagian besar orang mendapatkan nama bahasa Inggris pertama dari guru bahasa Inggris pertama', '70,6% adalah nama tradisional top 1000 SSA', dan 'usia penamaan pertama di bawah 30 tahun adalah 8-11 tahun'.
+[^5]: [Barešová & Pikhart: Going by an English Name (MDPI Social Sciences 9(4)/60, 2020)](https://www.mdpi.com/2076-0760/9/4/60) — Pemberian nama Inggris dan frekuensi penggunaannya (N=76, §3.1, §3.3).
 
 [^6]: [He Jiaren Cultural Institution: Filosofi Perusahaan](https://www.hess.com.tw/about/) — Halaman perusahaan resmi dari Grup He Jiaren, mencatat pendirian bersama oleh Karen Hess (He Jiaren sendiri) dan Zhu Jiazong (Joseph Chu) pada tahun 1983, pembentukan tim penelitian dan pengembangan guru asing pada tahun 1987, dan peluncuran toko buku He Jiaren pertama pada tahun 1990.
 
@@ -349,9 +350,9 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 
 [^28]: [Bagian Urusan Konsuler Kementerian Luar Negeri: Aturan Nama Samaran Asing Paspor](https://www.boca.gov.tw/cp-2-4226-c0eff-1.html) — SOP operasional untuk aturan nama samaran asing (Foreign Alias) dalam Pasal 14-1 Peraturan Pelaksanaan Undang-Undang Paspor, termasuk "tidak boleh menambahkan nama samaran asing kedua," "nama asing asli harus dicatat sebagai nama samaran setelah perubahan," dan "biaya aplikasi NT$1.300, 10 hari kerja biasa, 3 hari kerja darurat."
 
-[^29]: [Liberty Times: Pelacakan Empat Tahun Kekacauan Sarden](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Liberty Times melacak status 331 orang yang mengganti nama selama kekacauan sarden pada tahun 2021 empat tahun kemudian, mengungkap bahwa 80% telah kembali ke nama asli mereka, 20% masih menggunakan nama sarden, dan catatan perubahan selalu disimpan dalam arsip kependudukan.
+[^29]: [NOWnews, 2025-09-10](https://www.nownews.com/news/6729476) — Empat tahun kemudian, pemerintah Taichung melaporkan bahwa dari 50 orang yang mengganti nama di kota itu, sekitar 80% mengajukan permohonan kembali ke nama lama. Sekitar 20% masih menyandang nama “Salmon”.
 
-[^30]: [Wikipedia: Kekacauan Sarden](https://zh.wikipedia.org/zh-tw/%E9%AE%AD%E9%AD%9A%E4%B9%8B%E4%BA%82) — Entri kekacauan sarden mencatat kutipan terkenal dari Kepala Biro Kependudukan Kementerian Dalam Negeri, Zhang Wan-yi, "Setelah kuota penggantian nama habis, mereka benar-benar menjadi 'Sarden'," dan sumber hukum Pasal 9 Undang-Undang Nama yang membatasi perubahan hingga tiga kali.
+[^30]: [自由時報, 2021-03-17](https://news.ltn.com.tw/news/life/breakingnews/3469721) — Kementerian Dalam Negeri berseloroh di Facebook bahwa orang yang menghabiskan kuotanya bisa tetap bernama “Salmon”.
 
 [^31]: [Wikipedia: Gerakan Sinikwa (皇民化運動)](https://zh.wikipedia.org/zh-tw/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95) — Entri Gerakan Sinikwa mencatat data-data kunci seperti dimulainya perubahan nama keluarga pada 11 Februari 1940, sekitar 1% yang mengubah nama pada akhir tahun 1941, dan total 126.000 orang (2,06% dari populasi saat itu) antara tahun 1940-1943, serta perbedaan sistem Taiwan 'izin' versus Korea 'pendaftaran sukarela tetapi penolakan akan menghilangkan alokasi pangan'.
 
@@ -368,3 +369,5 @@ _ (Gambar hero dan pemandangan akan ditambahkan pada Tahap 4. Jangkar yang dihar
 [^37]: [Wikipedia: Nama Orang Hongkonger](https://en.wikipedia.org/wiki/Hongkonger_name) — Survei Bacon-Shone, Bolton, Luke tahun 2015 dari Pusat Penelitian Ilmu Sosial Universitas Hong Kong mencatat '25,8% orang Hongkong memiliki nama depan bahasa Inggris sebagai bagian dari nama hukum mereka; dan 38,3% orang Hongkong menggunakan nama depan bahasa Inggris meskipun itu bukan bagian dari nama hukum mereka', memberikan angka jangkar yang tajam untuk perbandingan dengan Taiwan yaitu 64,1%.
 
 [^38]: [Wikipedia: Kartu Identitas Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong_identity_card) — Dokumen sistem kartu identitas Hong Kong mencatat akar sejarah sistem kolonial di mana nama bahasa Inggris dapat masuk ke dalam identitas hukum (bahasa Inggris adalah satu-satunya bahasa resmi sebelum 1974), yang membentuk perbandingan struktural dengan Taiwan, 'nama bahasa Inggris selamanya hanya julukan di kelas dan tidak bisa dimasukkan ke kartu identitas'.
+
+[^39]: [姓名條例 § 9 I (6), II](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0030011&flno=9) — Pasal 9 Undang-Undang Nama membatasi perubahan nama pemberian hingga tiga kali jika maknanya kasar atau tidak senonoh, transliterasinya terlalu panjang, atau ada alasan khusus.

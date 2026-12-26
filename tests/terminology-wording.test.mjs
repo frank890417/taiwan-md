@@ -14,6 +14,8 @@ import { test } from 'node:test';
 import {
   TERM_PLACEHOLDERS,
   scrubTermField,
+  scrubTermNotes,
+  scrubTermNoteBlocks,
   hasTermEtymology,
   hasTermEvidence,
   termWordingBucket,
@@ -423,6 +425,87 @@ test('termSeo：F 類（台灣與中國都用）標題不寫成「台灣用語�
     assert.ok(!s.includes('要說'), s);
 });
 
+test('用語備註：單獨的 CC0 署名不是說明', () => {
+  for (const label of [
+    '來源：',
+    'Source:',
+    '出典：',
+    'ソース：',
+    '출처:',
+    'Fuente:',
+    'Origen:',
+    'Source :',
+    'Quelle:',
+    'Nguồn:',
+    'Sumber:',
+    'Fonte:',
+    'स्रोत:',
+    'Источник:',
+    'المصدر:',
+  ]) {
+    assert.equal(scrubTermNotes(label + ' caris-events/invade (CC0)'), '');
+  }
+  assert.equal(scrubTermNotes(undefined), '');
+});
+
+test('用語備註：獨立署名後的用例在索引與已攤平的詞條頁都要保留', () => {
+  const note = '例句裡的「檢舉」與「舉報」。';
+  for (const separator of ['\n', '\r\n', ' ']) {
+    assert.equal(
+      scrubTermNotes('來源：caris-events/invade (CC0)' + separator + note),
+      note,
+    );
+  }
+  assert.equal(
+    scrubTermNotes('原條目（invade, CC0）對照「難受」係誤譯。'),
+    '原條目（invade, CC0）對照「難受」係誤譯。',
+  );
+  assert.equal(scrubTermNotes('They invade a space.'), 'They invade a space.');
+  assert.equal(scrubTermNotes('台灣的用例。'), '台灣的用例。');
+});
+
+test('用語備註：末尾署名、非署名用法及其他來源欄', () => {
+  assert.equal(
+    scrubTermNotes('說明文字。 原始來源：caris-events/invade (CC0)。'),
+    '說明文字。',
+  );
+  assert.equal(
+    scrubTermNotes('Source: caris-events/invade (CC0) A usage example.'),
+    'A usage example.',
+  );
+  assert.equal(scrubTermNotes('來源：其他資料庫'), '');
+  assert.equal(scrubTermNotes('來源不同的兩個詞。'), '來源不同的兩個詞。');
+  assert.equal(scrubTermNotes('CC0 是授權標記。'), 'CC0 是授權標記。');
+});
+
+test('用語備註：混合說明不留下分隔符，內部詞條引用只顯示詞名', () => {
+  const mixed = 'Source : caris-events/invade (CC0) ; Complété en août.';
+  assert.equal(scrubTermNotes(mixed), 'Complété en août.');
+  assert.equal(
+    scrubTermNotes(
+      '同族還有 [挺](挺.yaml)。 原始來源：caris-events/invade (CC0)。',
+    ),
+    '同族還有 挺。',
+  );
+  assert.equal(
+    scrubTermNotes('[文章](https://example.org)'),
+    '[文章](https://example.org)',
+  );
+});
+
+test('用語備註：署名後直接接中文標點也保留說明', () => {
+  for (const sep of ['，', '。', '；']) {
+    assert.equal(
+      scrubTermNotes(
+        '來源：caris-events/invade (CC0)' +
+          sep +
+          '「繃不住」強調強忍之後控制失敗。',
+      ),
+      '「繃不住」強調強忍之後控制失敗。',
+    );
+  }
+});
+
 test('termSourceLabel：網域加解碼後的路徑，解不開照原樣', () => {
   assert.deepEqual(
     termSourceLabel('https://zh.wiktionary.org/wiki/%E5%B0%8F%E5%BF%83'),
@@ -454,4 +537,44 @@ test('notesBlocks：分段後的字跟原本的 notes 一樣，只差空白', as
   for (const e of entries)
     assert.equal(bare(e.notesBlocks.join('')), bare(e.notes), e.id);
   assert.ok(entries.find((e) => e.id === 'speechless').notesBlocks.length > 3);
+});
+
+test('詞條補充：清理分段後仍保留用例、段落及網頁連結', () => {
+  const credit = '來源：caris-events/invade (CC0)';
+  const link = '見[說明](https://example.org)。';
+  assert.deepEqual(scrubTermNoteBlocks([credit]), []);
+  assert.deepEqual(scrubTermNoteBlocks([credit, '例：[挺](挺.yaml)', link]), [
+    '例：挺',
+    link,
+  ]);
+  assert.deepEqual(scrubTermNoteBlocks([credit + '。用例']), ['用例']);
+});
+
+test('用語備註：外語的結尾署名與 ؛ । 分隔的開頭署名也要剝掉', () => {
+  assert.equal(
+    scrubTermNotes(
+      'Very tasty, said of food. Original source: caris-events/invade (CC0).',
+    ),
+    'Very tasty, said of food.',
+  );
+  assert.equal(
+    scrubTermNotes('元の説明です。元のソース：caris-events/invade (CC0)。'),
+    '元の説明です。',
+  );
+  assert.equal(
+    scrubTermNotes('شرح. المصدر الأصلي: caris-events/invade (CC0)'),
+    'شرح.',
+  );
+  assert.equal(
+    scrubTermNotes('व्याख्या। मूल स्रोत: caris-events/invade (CC0)।'),
+    'व्याख्या।',
+  );
+  assert.equal(
+    scrubTermNotes('المصدر: caris-events/invade (CC0)؛ 2026-08 شرح'),
+    '2026-08 شرح',
+  );
+  assert.equal(
+    scrubTermNotes('स्रोत: caris-events/invade (CC0)। 2026-11-14 व्याख्या'),
+    '2026-11-14 व्याख्या',
+  );
 });

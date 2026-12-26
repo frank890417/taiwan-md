@@ -1,0 +1,149 @@
+---
+/**
+ * TermRow.astro — 用語庫總覽頁的一列（主題清單與「最新入庫」共用）。
+ *
+ * 中文版：有詞條頁的整列是連結。沒有詞條頁的（中國沒有對應說法，或兩邊同詞）說明就地展開。
+ * 外語版：詞條頁只有中文，所以一律就地展開；還沒有譯文的說明標「中文原文」。
+ * 樣式在 src/templates/terminology-index.template.astro（.ti-*，不用 scoped：一頁兩千多列）。
+ */
+import {
+  termSourceLabel,
+  termSourceLink,
+} from '../../utils/terminology-wording';
+
+export interface TermDetail {
+  label: string;
+  text: string;
+  /** 外語版還沒有譯文，照中文顯示 */
+  zh: boolean;
+}
+export interface TermRowData {
+  slug: string;
+  taiwan: string;
+  china: string;
+  hongkong: string;
+  english: string;
+  gloss: string;
+  subcategory: string;
+  forkKey: string;
+  added: string;
+  /** 有詞條頁的列才帶：說明在詞條頁上，這裡只給搜尋用 */
+  notes: string;
+  details: TermDetail[];
+  sources: string[];
+  /** 從哪個語言來、什麼時候分開、哪裡還有別的說法（空白分隔的 key） */
+  from: string;
+  era: string;
+  also: string;
+}
+interface Props {
+  term: TermRowData;
+  isZh: boolean;
+  forkLabel: string;
+  chinaPrefix: string;
+  zhOriginal: string;
+  sourcesLabel: string;
+  /** 主題清單才帶篩選用的 data-*；「最新入庫」只是捷徑 */
+  filterable?: boolean;
+}
+const {
+  term: c,
+  isZh,
+  forkLabel,
+  chinaPrefix,
+  zhOriginal,
+  sourcesLabel,
+  filterable = false,
+} = Astro.props;
+
+const extra = [c.hongkong, c.english, isZh ? '' : c.gloss]
+  .filter(Boolean)
+  .join(' ');
+const attrs = filterable
+  ? {
+      'data-s': c.subcategory || undefined,
+      'data-f': c.forkKey || undefined,
+      'data-d': c.added || undefined,
+      'data-k': extra || undefined,
+      'data-n': c.notes || undefined,
+      'data-r': c.from || undefined,
+      'data-e': c.era || undefined,
+      'data-a': c.also || undefined,
+    }
+  : {};
+const expandable = !c.slug && (c.details.length > 0 || c.sources.length > 0);
+const Tag = c.slug ? 'a' : expandable ? 'summary' : 'div';
+const Wrap = expandable ? 'details' : Fragment;
+---
+
+<li class="ti-row" {...attrs}>
+  <Wrap
+    ><Tag
+      class="ti-hit"
+      href={c.slug ? `/terminology/${encodeURIComponent(c.slug)}/` : undefined}
+      ><span class="ti-tw" lang={isZh ? undefined : 'zh-Hant-TW'}
+        >{c.taiwan}</span
+      >{
+        c.china && (
+          <span class="ti-cn">
+            {[
+              chinaPrefix,
+              <span class="ti-cw" lang={isZh ? undefined : 'zh-Hant'}>
+                {c.china}
+              </span>,
+            ]}
+          </span>
+        )
+      }{
+        c.forkKey && (
+          <span
+            class="ti-fork"
+            data-fork={c.forkKey}
+            title={forkLabel}
+            role="img"
+            aria-label={forkLabel}
+          />
+        )
+      }{!isZh && c.gloss && <span class="ti-gloss">{c.gloss}</span>}</Tag
+    >{
+      expandable && (
+        <dl class="ti-body">
+          {c.details.map((d) => (
+            <div>
+              {(d.label || d.zh) && (
+                <dt>
+                  {d.label} {d.zh && <span class="ti-zh">{zhOriginal}</span>}
+                </dt>
+              )}
+              <dd class="ti-text" lang={d.zh ? 'zh-Hant' : undefined}>
+                {d.text}
+              </dd>
+            </div>
+          ))}
+          {c.sources.length > 0 && (
+            <div>
+              <dt>{sourcesLabel}</dt>
+              {c.sources.map((raw) => {
+                const link = termSourceLink(raw);
+                if (!link) return <dd>{raw}</dd>;
+                const { host, path } = termSourceLabel(link.href);
+                return (
+                  <dd>
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {host + path}
+                    </a>
+                    {link.label.slice(link.href.length)}
+                  </dd>
+                );
+              })}
+            </div>
+          )}
+        </dl>
+      )
+    }</Wrap
+  >
+</li>

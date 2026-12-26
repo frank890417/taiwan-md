@@ -332,6 +332,26 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-26 twmd-maintainer-daily — stale-index-copy-blocks-the-merge：工作樹跟 HEAD 一樣，擋住合併的是 index 裡一份舊的暫存版本
+
+- **pattern**: `stale-index-copy-blocks-the-merge`
+- **原則**：push-every 報「local changes would be overwritten」時，先分開看工作樹與 index。`git diff`（工作樹對 index）和 `git diff --cached`（index 對 HEAD）要各看一次，只看 `git status` 的 M 會以為是工作樹髒。
+- **觸發**：本班甦醒時本機領先 origin 5、落後 37。`babel-push-every.py --once` 合併失敗，擋路檔是 `reports/babel/fail-memo.json`。工作樹內容與 HEAD、origin 都相同（5,131 行），index 裡卻暫存著一份壓成 1 行的舊版本。拿 `/tmp/taiwan-md-git.lock` 後 `git restore --staged` 那一檔，重跑後合併成功、推出 14 篇譯文，分岔歸零。誰把壓縮版暫存進 index 沒查到。
+- **instances**：
+- **可能層級**：工具層。候選：push-every 合併失敗時，把擋路檔分成「工作樹髒／只有 index 髒」兩種印出；只有 index 髒且工作樹等於 HEAD 時，可以安全地自動 `restore --staged`
+- **相關**：LESSONS `memory-written-but-not-committed-blocks-the-shared-push`（同族：共用工作樹上的殘留擋住推送）、REFLEXES #85
+- **verification_count**: 1
+
+### 2026-12-26 twmd-maintainer-daily — wake-context-prints-the-commit-list-twice：groundtruth 把 48 小時的 commit 清單印兩次，長到上限的四倍
+
+- **pattern**: `wake-context-prints-the-commit-list-twice`
+- **原則**：甦醒包的段落上限是讀者的預算，超出上限的段落要先看是不是重複，再談放寬。
+- **觸發**：本班 wake-context 781KB，groundtruth 段 515KB（上限 130KB）。主因是 48 小時 commit 清單（2,169 筆）印了兩次：一次 origin/main、一次本機 HEAD。逐筆比對後，本機版是同一集合少 37 筆、多 5 筆。本班 origin 清單只照類別讀摘要（babel 批次 166、用語庫 97、部門合併、圖片與查證），沒有逐行讀。昨天 feedback-triage 的紀錄已提過 groundtruth 超上限、`--shift` 仍給全量，本班同型復發，而且更大。
+- **instances**：12-25 feedback-triage（超上限）、12-26 maintainer（515KB）
+- **可能層級**：工具層。候選（一檔改動）：本機落後時只印本機 HEAD 與 origin 的差集，不印兩份全量。放寬上限是哲宇的決定，本條不動上限
+- **相關**：BECOME §Step 1 wake-context 讀到 END、LESSONS-INBOX Defer「Full mode 載入清單 vs footprint 估算」
+- **verification_count**: 2
+
 ### 2026-12-25 twmd-maintainer-daily — memory-written-but-not-committed-blocks-the-shared-push：寫好的紀錄沒 commit，留在工作樹擋住推送 22 小時
 
 - **pattern**: `memory-written-but-not-committed-blocks-the-shared-push`

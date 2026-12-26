@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-02T12:12:31.503355+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.826430+00:00'
 ---
 
 # Hsinchu City: The Bamboo Fortress Planted in 1733, the Cradle That Grew TSMC in 1980
@@ -62,7 +62,8 @@ The Tamsui Hall was not originally located here. Established in 1723 (the first 
 96 years later, in 1827 (the 7th year of the Daoguang reign), Jinshi Zheng Yongxi and others proposed to Governor-General Sun Erzhun of Fujian and Zhejiang the construction of a brick-and-stone city. After approval, construction began in 1828, and the brick-and-stone walls were completed in the autumn of 1829, with a circumference of 860 zhang (approximately 2,752 meters) and a wall height of 1 zhang 5 chi (approximately 4.8 meters)[^2]. The four city gates were named "Yingxi" (Welcoming the Dawn), "Yishuang" (Embracing the Cool Breeze), "Gexun" (Singing of the Warm Breeze), and "Gongchen" (Arching to the Emperor). The entire city cost approximately 147,498 taels of silver.
 
 ![Zhujian City's Yingxi Gate, Hsinchu's East Gate. The gate tower was built in 1829 when the brick-and-stone city was completed. In 1902, the Japanese demolished the other three gates and the city walls due to urban street rectification, leaving only this East Gate. It is now a National Monument.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 In 1902 (the 35th year of the Meiji era), the Japanese implemented urban street rectification in Hsinchu, demolishing the brick-and-stone walls and the other three gate towers, "leaving only the East Gate, Yingxi Gate"[^2]. This remaining East Gate stood for 197 years until today, being designated a National Monument in 1985. During the 1999 East Gate Square beautification project, stone piers of an underground moat structure were discovered, representing the only remaining ancient moat structure in Taiwan constructed using traditional methods.
 
@@ -122,12 +123,13 @@ The context of Sun Yun-suan's remark was this: in the 1970s, there was a proposa
 
 On December 15, 1980, the day the Science Park was formally unveiled, among the first seven companies to move in, **United Microelectronics Corporation (UMC) was the first**. UMC was spun off from ITRI on May 22, 1980, making it Taiwan's first integrated circuit company—seven years before TSMC[^13].
 
-Seven years later, on February 21, 1987, the Wikipedia TSMC article states verbatim: "**Taiwan Semiconductor Manufacturing Company, Ltd. was formally established on February 21, 1987, in the Hsinchu Science-Based Industrial Park, Taiwan Province, Republic of China.**"[^14] In 1955, Morris Chang was invited by Sun Yun-suan to return to Taiwan to serve as ITRI president and UMC chairman; in 1987, with government support, he founded TSMC as a joint venture between ITRI and Philips.
+Seven years later, on February 21, 1987, TSMC was founded in Hsinchu Science Park[^14]. In 1985, ITRI chairman Hsu Hsien-hsiu visited Morris Chang twice in New York to invite him back to Taiwan. Chang became president of ITRI that August. He had previously declined invitations from K. T. Li and Sun Yun-suan[^24]. With government backing, Chang founded TSMC in 1987. Philips was a major foreign shareholder.
 
 From that day on, the story of Hsinchu Science Park was overshadowed by the three characters "TSMC."
 
-![TSMC Hsinchu wafer fab, Hsinchu Science Park. Among the first seven companies that moved in on December 15, 1980, when Chiang Ching-kuo cut the ribbon, UMC was the first; seven years later TSMC spun off from ITRI, binding this park into the global semiconductor supply chain.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_TSMC Hsinchu wafer fab. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![TSMC Hsinchu wafer fab, Hsinchu Science Park. Among the first seven companies that moved in on December 15, 1980, when Chiang Ching-kuo cut the ribbon, UMC was the first; seven years later TSMC spun off from ITRI, binding this park into the global semiconductor supply chain.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+TSMC Hsinchu wafer fab. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 In the fourth quarter of 2025, TSMC's 2-nanometer process (N2) began mass production at the Baoshan plant (Fab 20) in Hsinchu, with a monthly capacity target of 60,000 to 65,000 wafers by the end of 2026[^15]. Hsinchu Science Park's total revenue for 2025 was **NT$1.70 trillion**, a year-on-year increase of 12.25%, with 584 firms and 179,000 employees[^6]. A provincial city of 450,000 people supporting a semiconductor cluster with revenue greater than half of Vietnam's entire GDP.
 
@@ -169,8 +171,9 @@ The "Metropolitan City God" rank is equivalent to a provincial governor, **above
 
 The food at the temple entrance is more famous than the temple itself. Liu's Braised Pork Rice was founded in 1931; Acheng Hao is over 80 years old; Zheng's Fish Balls have been passed down for more than three generations: the temple-front stalls mostly formed as a market from the late Japanese colonial period through the post-war retrocession era, combining meatball soup, rice noodles, braised pork rice, and spring rolls into Hsinchu's most representative food map. Today, almost every tourist who visits Hsinchu goes to the temple entrance first, but the historical logic of the temple entrance is: **first there was the temple with its Metropolitan City God rank, then the stalls that formed around the temple, then the tourist night market that expanded in the second and third post-war generations.**
 
-![The plaza in front of the Hsinchu Metropolitan City God Temple. Completed in 1748, the 13th year of the Qianlong reign. In 1890, the Guangxu Emperor bestowed the imperial plaque "Jinmen Baozhang" and elevated the Hsinchu City God to the rank of "Weiling Gong, Metropolitan City God of Hsinchu," equivalent to a provincial governor—the only temple in Taiwan to receive the Metropolitan City God designation.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Hsinchu Metropolitan City God Temple. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![The plaza in front of the Hsinchu Metropolitan City God Temple. Completed in 1748, the 13th year of the Qianlong reign. In 1890, the Guangxu Emperor bestowed the imperial plaque "Jinmen Baozhang" and elevated the Hsinchu City God to the rank of "Weiling Gong, Metropolitan City God of Hsinchu," equivalent to a provincial governor—the only temple in Taiwan to receive the Metropolitan City God designation.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Hsinchu Metropolitan City God Temple. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: The Story of Two Universities Re-Established in Taiwan
 
@@ -220,13 +223,13 @@ Next time you visit Hsinchu, don't just look at the chip fabs inside the park. T
 
 ## Image Credits
 
-This article uses 3 Wikimedia Commons CC BY-SA-licensed images:
+The three images from Wikimedia Commons have the following sources and rights statements.
 
-- **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (CC BY-SA 4.0) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
-- **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.
-- **Scene §City God Temple 1748:** [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — The plaza in front of the Hsinchu Metropolitan City God Temple, the only temple in Taiwan to receive the Qing court's official "Metropolitan City God" designation.
+- **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
+- **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.
+- **Scene §City God Temple 1748:** [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — The plaza in front of the Hsinchu Metropolitan City God Temple, the only temple in Taiwan to receive the Qing court's official "Metropolitan City God" designation.
 
-License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 For supplementary images of Hsinchu Science Park aerial views, the Black Bat Squadron Historical Exhibition Hall, the Glass Craft Museum, etc., authorization is recommended through the [Hsinchu City Bureau of Cultural Affairs](https://culture.hccg.gov.tw/), [Hsinchu City Tourism Website](https://tourism.hccg.gov.tw/), and [Hsinchu Science Park Administration](https://www.sipa.gov.tw/).
 
@@ -258,7 +261,7 @@ For supplementary images of Hsinchu Science Park aerial views, the Black Bat Squ
 
 [^13]: [United Microelectronics Corporation (UMC) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — Complete company history: Founded on May 22, 1980, as a spin-off from the Industrial Technology Research Institute (ITRI); it was Taiwan's first integrated circuit company. In 1976, ITRI signed an IC technology transfer license agreement with the US RCA Corporation. In 1995, Tsao Hsing-cheng decided to transform UMC into a pure foundry.
 
-[^14]: [Taiwan Semiconductor Manufacturing Company (TSMC) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — Original verbatim source: "Taiwan Semiconductor Manufacturing Company Limited was officially established on February 21, 1987, in the Hsinchu Science Park, Taiwan Province." Includes history: Morris Chang returned to Taiwan in 1985 to serve as President of ITRI and Chairman of UMC; in 1987, ITRI and Philips established a joint venture.
+[^14]: [TSMC 2014 Annual Report — Company profile](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Founding date and headquarters in Hsinchu Science Park.
 
 [^15]: [TSMC 2nm N2 Process Launch — Economic Daily News 2025 Report](https://money.udn.com/) — Industry report: Mass production will launch in the fourth quarter of 2025 at the Hsinchu Baoshan Plant (Fab 20). The monthly capacity target is to reach 60,000 to 65,000 wafers by the end of 2026.
 
@@ -277,3 +280,5 @@ For supplementary images of Hsinchu Science Park aerial views, the Black Bat Squ
 [^22]: [Merger History of National Yang Ming Chiao Tung University — Official Website of National Yang Ming Chiao Tung University](https://www.nycu.edu.tw/) — Complete higher education history: On February 1, 2021, National Chiao Tung University and National Yang Ming University officially merged to form "National Yang Ming Chiao Tung University." National Chiao Tung University was re-established in Taiwan in 1958 at Kuangfu Road, Bo'ai Street, Hsinchu City. National Tsing Hua University was re-established in Taiwan in 1956 at Chituhzi, East District, Hsinchu.
 
 [^23]: [Long'en Canal (Hsinchu) — Wikipedia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — Original verbatim source: "In the 54th year of Kangxi (1715), Wang Shijie and his nephew dug an irrigation canal drawing water from the Jiuxionglin Stream to reclaim the barren lands of Nanshi and Beishi. The initial irrigation area was 114 jia, and subsequent expansions brought the irrigation area to 400 jia by the 3rd year of Yongzheng (1725)." Historical status: Long'en Canal is listed alongside Jiaying Daojiang Canal and Zhanghua Babao Canal as one of "Taiwan's Three Great Ancient Canals."
+
+[^24]: [Tai Sounds (LINE TODAY) — Chang’s years at ITRI](https://today.line.me/tw/v2/article/EX055Vn) — An account of the invitations and Hsu’s two visits based on the second volume of Chang’s autobiography.
