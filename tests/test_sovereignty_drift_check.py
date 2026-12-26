@@ -37,3 +37,51 @@ def test_reports_when_zh_did_not_change(old, new, zh):
 ])
 def test_silent_when_explained(old, new, zh_old, zh_new):
     assert mod.compare(old, new, zh_old, zh_new) == []
+
+
+def test_offset_between_stable_sections():
+    old = "## A\nChinese Taipei\n\n## B\nTaiwan"
+    new = "## A\nTaiwan\n\n## B\nChinese Taipei"
+    notes = mod.compare(old, new, "台灣", "台灣")
+    assert len(notes) == 1
+    assert "## B" in notes[0] and "0→1" in notes[0]
+    assert not mod.compare(old, new, "台灣", "台灣與中華台北")
+    assert not mod.compare(old, new.replace("## B", "## C"), "台灣", "台灣")
+    assert not mod.compare(old, new.replace("## B", "## A"), "台灣", "台灣")
+
+
+def test_whole_article_still_wins():
+    old = "## A\nTaiwan\n## B\nTaiwan"
+    new = old.replace("Taiwan", "Chinese Taipei")
+    for s in [new, new.replace("## A", "## C")]:
+        notes = mod.compare(old, s, "台灣", "台灣")
+        assert len(notes) == 1 and "0→2" in notes[0]
+
+
+@pytest.mark.parametrize("separator", ["", "\n~~~md\n## example\n~~~", "\n```\n## example\n```"])
+def test_no_guessing_within_section_or_code(separator):
+    old = f"## A\nChinese Taipei{separator}\nTaiwan"
+    new = f"## A\nTaiwan{separator}\nChinese Taipei"
+    assert mod.compare(old, new, "台灣", "台灣") == []
+
+
+def test_no_offset_when_original_changes_or_headings_move():
+    old = "## A\nChinese Taipei\n## B\nTaiwan"
+    new = "## A\nTaiwan\n## B\nChinese Taipei"
+    assert not mod.compare(old, new, "中文", "中文有改")
+    assert not mod.compare(old, "## B\nChinese Taipei\n## A\nTaiwan", "原文", "原文")
+    assert not mod.compare(old, new + "\n~~~", "原文", "原文")
+    assert not mod.compare(old, "## A\nTaiwan\n## B\nTaiwan", "原文", "原文")
+
+
+def test_offset_even_if_total_decreases():
+    old = "Chinese Taipei twice: Chinese Taipei\n## A\nTaiwan"
+    new = "Taiwan\n## A\nChinese Taipei"
+    notes = mod.compare(old, new, "台灣", "台灣")
+    assert len(notes) == 1 and "## A" in notes[0] and "2→1" in notes[0]
+
+
+def test_duplicate_titles_in_both_versions_are_ambiguous():
+    old = "## A\nTaiwan\n## A\nChinese Taipei\n## B\nTaiwan"
+    new = "## A\nTaiwan\n## A\nTaiwan\n## B\nChinese Taipei"
+    assert mod.compare(old, new, "台灣", "台灣") == []
