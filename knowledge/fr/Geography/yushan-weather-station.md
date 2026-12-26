@@ -141,8 +141,8 @@ Du chalet en bois de l'époque de la domination japonaise à la station météor
 
 ## Lectures complémentaires
 
-- [Le Yushan : du « Mont Xin-gao » au point le plus élevé de l'âme de Taïwan](../Geography/玉山.md) — Un dialogue profond explorant l'écologie naturelle des pics du Yushan, l'histoire de la montagne sacrée des peuples autochtones et l'éthique contemporaine de la randonnée.
-- [Ressources des sites web officiels de Taïwan](../About/台灣官方網站資源.md) — Comprendre les sources de données officielles des diverses données gouvernementales ouvertes de Taïwan et des réseaux d'observation météorologique et géographique.
+- [Le Yushan : du « Mont Xin-gao » au point le plus élevé de l'âme de Taïwan](/fr/geography/yushan-jade-mountain/) — Un dialogue profond explorant l'écologie naturelle des pics du Yushan, l'histoire de la montagne sacrée des peuples autochtones et l'éthique contemporaine de la randonnée.
+- [Ressources des sites web officiels de Taïwan](/fr/about/taiwan-official-resources/) — Comprendre les sources de données officielles des diverses données gouvernementales ouvertes de Taïwan et des réseaux d'observation météorologique et géographique.
 
 ---
 

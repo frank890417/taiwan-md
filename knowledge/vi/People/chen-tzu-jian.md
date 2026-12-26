@@ -73,9 +73,9 @@ Vào tháng 11 năm 2024, trong một hoạt động thảo luận các thế h�
 
 **Đọc thêm**
 
-- [Bát Nhị](八炯.md) — Từ YouTuber gốc Đài Loan đến người kể chuyện phá hủy chế độ áp đảo của Trung Quốc, cùng viết thêm vào thương hiệu cá nhân của mình
-- [A Đình](阿滴.md) — Kênh YouTuber song ngữ một triệu người theo dõi, phát triển tiếng Anh ngoại giao, phản ánh với Rétin như "tiếng Anh phát tán ngoại giao vs tiếng Trung châm biếm"
-- [Trần Thịnh Kỵ](張志祺.md) — Trình chiếu Golden Disk, các nhà sáng tạo nội dung số cùng thế hệ làm sao để biến chủ đề thành chương trình một cách khác
+- [Bát Nhị](/vi/people/pa-chiung-political-youtuber/) — Từ YouTuber gốc Đài Loan đến người kể chuyện phá hủy chế độ áp đảo của Trung Quốc, cùng viết thêm vào thương hiệu cá nhân của mình
+- [A Đình](/vi/people/ray-du-english-youtuber/) — Kênh YouTuber song ngữ một triệu người theo dõi, phát triển tiếng Anh ngoại giao, phản ánh với Rétin như "tiếng Anh phát tán ngoại giao vs tiếng Trung châm biếm"
+- [Trần Thịnh Kỵ](/vi/people/shasha77-chang-chih-chi/) — Trình chiếu Golden Disk, các nhà sáng tạo nội dung số cùng thế hệ làm sao để biến chủ đề thành chương trình một cách khác
 
 ---
 

@@ -152,11 +152,11 @@ Por isso, olhando para trás, o ponto mais contra-intuitivo do AAMA Taipei Cradl
 
 **Leitura complementar**:
 
-- [Ecossistema de Startups](../Economy/新創生態系.md): Panorama do ecossistema de startups de Taiwan, dos desafios iniciais a aceleradoras, capital de risco e busca de unicórnios, ver onde o AAMA se situa na paisagem
-- [Lin Chi-wei: De marca de jogos de tabuleiro premiada internacionalmente, a plataforma de software de 200 mil criadores](../People/林啟維.md): Ex-aluno da 13.ª turma do AAMA, fundador do Portaly, perfil de um empreendedor que "cada vez volta a zero e reaprende"
-- [Empresa de Taiwan: Advantech](../Economy/台灣企業：研華科技.md): Um dos doadores da Fundação AAMA, também parceiro do "Programa de Co-criação Empresarial AIoT"
-- [SLP Taipei Leadership Program](../Economy/SLP台北創業領導計畫.md): Outro programa-irmão que não aposta em participação
-- [Economia de Criadores Autónomos de Taiwan](../Economy/台灣自媒體創作者經濟.md): Entender a vaga de economia de criadores onde estão ex-alunos recentes do AAMA (como Portaly)
+- [Ecossistema de Startups](/pt/economy/taiwan-startup-ecosystem-overview/): Panorama do ecossistema de startups de Taiwan, dos desafios iniciais a aceleradoras, capital de risco e busca de unicórnios, ver onde o AAMA se situa na paisagem
+- [Lin Chi-wei: De marca de jogos de tabuleiro premiada internacionalmente, a plataforma de software de 200 mil criadores](/pt/people/lin-chi-wei-social-innovator/): Ex-aluno da 13.ª turma do AAMA, fundador do Portaly, perfil de um empreendedor que "cada vez volta a zero e reaprende"
+- [Empresa de Taiwan: Advantech](/pt/economy/advantech-technology/): Um dos doadores da Fundação AAMA, também parceiro do "Programa de Co-criação Empresarial AIoT"
+- [SLP Taipei Leadership Program](/pt/economy/slp-taipei-startup-leadership-program/): Outro programa-irmão que não aposta em participação
+- [Economia de Criadores Autónomos de Taiwan](/pt/economy/taiwan-self-media-creator-economy/): Entender a vaga de economia de criadores onde estão ex-alunos recentes do AAMA (como Portaly)
 
 ## Fontes das imagens
 
