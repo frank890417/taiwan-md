@@ -127,8 +127,8 @@
      透上來、把字吃掉。它自己用不透明的 --color-surface。
    - 卡片「裡面」的零件（article-card-title、tf-card-desc 這類 `card-*`）：
      卡片本身已經有底，零件再各鋪一層，每段文字後面就多一塊灰色方框。
-     例外：查證狀態標籤與縮圖佔位（stage／thumbwrap／rowthumb／thumb-ph）
-     自己寫死淺色底，要靠這條壓暗，所以留在規則裡。
+     例外：縮圖佔位（thumbwrap／rowthumb／thumb-ph）自己寫死淺色底，
+     要靠這條壓暗，所以留在規則裡。查證狀態標籤有自己的深色規則（見下方）。
    用 :where() 包起來，權重跟原本一樣，不影響後面各頁的覆寫。 */
 :root[data-theme='dark']
   [class*='card']:not([class*='category-card']):not(
@@ -144,7 +144,6 @@
       .hub-card,
       [class*='card']
         [class*='card-']:not(
-          .article-card-stage,
           .article-card-thumbwrap,
           .article-card-rowthumb,
           .article-card-thumb-ph
@@ -1004,27 +1003,21 @@
 /* 查證狀態 pill (.article-card-stage，2026-08-18) — 沿用 §curation 深色面
  * 同一套 color-mix(accent) 配方（見上方 .curation-notice / .curation-badge
  * dark 規則），accent 在 dark token 是臺灣青 #45c2ab（2026-12-02 前是淺藍 #60a5fa），跟 --color-ink 的近白
- * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。 */
-:root[data-theme='dark'] .explore-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .category-page .article-card-stage.is-incubating {
+ * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。
+ * 2026-12-26：原本只認 explore / latest / timeline / category 四個頁面外殼，文章頁
+ * 底部兩排推薦卡與內嵌卡漏掉，字還是深綠 #1a3c34 落在深色卡上。拿掉頁面外殼，
+ * 全站同一套；:where() 壓低權重，首頁、時間軸、旅遊頁自己的配色照舊優先。 */
+:root:where([data-theme='dark']) .article-card-stage.is-incubating {
   border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
   background: color-mix(in srgb, var(--color-accent) 14%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .category-page .article-card-stage.is-verified {
+:root:where([data-theme='dark']) .article-card-stage.is-verified {
   border-color: color-mix(in srgb, var(--color-accent) 55%, transparent);
   background: color-mix(in srgb, var(--color-accent) 20%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .category-page .article-card-stage.is-standard {
+:root:where([data-theme='dark']) .article-card-stage.is-standard {
   border-color: var(--color-border);
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   color: var(--color-ink-soft);
