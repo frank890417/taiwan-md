@@ -120,13 +120,37 @@
    例外清單第三項 `fn-card`（2026-08-28 腳註來源卡）：這條給的是 6% 白的
    **半透明**底，貼在頁面上的卡沒問題，但腳註卡是浮在正文之上的懸浮層——
    半透明會讓底下的文字直接透出來，讀者看到兩層字疊在一起。它自己在
-   FootnoteCard.astro 裡定義了不透明的深色面。 */
+   FootnoteCard.astro 裡定義了不透明的深色面。
+
+   底色另外排除兩種（2026-12-26），框線照舊：
+   - `.hub-card`：主題頁 header 那張紙卡鋪在花磚牆上，半透明會讓花磚直接
+     透上來、把字吃掉。它自己用不透明的 --color-surface。
+   - 卡片「裡面」的零件（article-card-title、tf-card-desc 這類 `card-*`）：
+     卡片本身已經有底，零件再各鋪一層，每段文字後面就多一塊灰色方框。
+     例外：縮圖佔位（thumbwrap／rowthumb／thumb-ph）自己寫死淺色底，
+     要靠這條壓暗，所以留在規則裡。查證狀態標籤有自己的深色規則（見下方）。
+   用 :where() 包起來，權重跟原本一樣，不影響後面各頁的覆寫。 */
 :root[data-theme='dark']
   [class*='card']:not([class*='category-card']):not(
     [class*='supporter-card']
   ):not([class*='fn-card']) {
-  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
   border-color: var(--color-border);
+}
+:root[data-theme='dark']
+  [class*='card']:not([class*='category-card']):not(
+    [class*='supporter-card']
+  ):not([class*='fn-card']):not(
+    :where(
+      .hub-card,
+      [class*='card']
+        [class*='card-']:not(
+          .article-card-thumbwrap,
+          .article-card-rowthumb,
+          .article-card-thumb-ph
+        )
+    )
+  ) {
+  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
 }
 
 /* TableOfContents / sidebar containers */
@@ -979,30 +1003,33 @@
 /* 查證狀態 pill (.article-card-stage，2026-08-18) — 沿用 §curation 深色面
  * 同一套 color-mix(accent) 配方（見上方 .curation-notice / .curation-badge
  * dark 規則），accent 在 dark token 是臺灣青 #45c2ab（2026-12-02 前是淺藍 #60a5fa），跟 --color-ink 的近白
- * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。 */
-:root[data-theme='dark'] .explore-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-incubating,
-:root[data-theme='dark'] .category-page .article-card-stage.is-incubating {
+ * 前景在深色底上對比遠高於 4.5:1。standard 態沒有語意色，退到中性 surface。
+ * 2026-12-26：原本只認 explore / latest / timeline / category 四個頁面外殼，文章頁
+ * 底部兩排推薦卡與內嵌卡漏掉，字還是深綠 #1a3c34 落在深色卡上。拿掉頁面外殼，
+ * 全站同一套；:where() 壓低權重，首頁、時間軸、旅遊頁自己的配色照舊優先。 */
+:root:where([data-theme='dark']) .article-card-stage.is-incubating {
   border-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
   background: color-mix(in srgb, var(--color-accent) 14%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-verified,
-:root[data-theme='dark'] .category-page .article-card-stage.is-verified {
+:root:where([data-theme='dark']) .article-card-stage.is-verified {
   border-color: color-mix(in srgb, var(--color-accent) 55%, transparent);
   background: color-mix(in srgb, var(--color-accent) 20%, transparent);
   color: var(--color-ink);
 }
-:root[data-theme='dark'] .explore-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .latest-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .timeline-page .article-card-stage.is-standard,
-:root[data-theme='dark'] .category-page .article-card-stage.is-standard {
+:root:where([data-theme='dark']) .article-card-stage.is-standard {
   border-color: var(--color-border);
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   color: var(--color-ink-soft);
+}
+/* 分類標籤、「閱讀全文」與「查看全部」（2026-12-26）：分類色是為亮底調的深色，深色
+ * 模式往字色靠才看得清楚，配方同首頁 TopicIndex 的 --topic-dark。--card-cat 由
+ * ArticleCard 寫在行內；首頁展廳那兩種卡自己用 filter 提亮，不重複處理。 */
+:root[data-theme='dark']
+  .article-card:not(.hall-entry-pick, .book-note-pick)
+  :is(.article-card-badge, .article-card-pill, .article-card-cta),
+:root[data-theme='dark'] .related-view-all {
+  --card-cat-ink: color-mix(in srgb, var(--card-cat) 45%, var(--color-ink));
 }
 /* Thumb placeholder bg (#f8fafc / #e8efec) + foot divider (#f1f5f9). */
 :root[data-theme='dark']
