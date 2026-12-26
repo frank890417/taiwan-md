@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T19:13:03+08:00",
-    "zhCommitHead": "86f1add249",
+    "lastUpdated": "2026-12-26T19:49:32+08:00",
+    "zhCommitHead": "87d65ef7b5",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1020,
-        "stale": 266,
+        "fresh": 1021,
+        "stale": 265,
         "metadata_stale": 31,
         "missing": 209,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1022,
-        "stale": 269,
+        "fresh": 1023,
+        "stale": 268,
         "metadata_stale": 25,
         "missing": 210,
         "orphan": 0
@@ -69,15 +69,15 @@
       "id": {
         "total_zh": 1526,
         "fresh": 1008,
-        "stale": 272,
-        "metadata_stale": 37,
+        "stale": 271,
+        "metadata_stale": 38,
         "missing": 209,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1025,
-        "stale": 263,
+        "fresh": 1026,
+        "stale": 262,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -18250,19 +18250,19 @@
         "ko": {
           "path": "ko/Economy/taiwanese-companies-realtek-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：瑞昱半導體.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:49009cebe0259785",
-          "sourceBodyHash": "sha256:dec8acb87bfd42a2",
-          "translatedAt": "2026-11-04T16:17:03.108613+00:00",
+          "sourceCommitSha": "52076ef1b4",
+          "sourceContentHash": "sha256:bac8824ddb23f367",
+          "sourceBodyHash": "sha256:5e7c82145cd46132",
+          "translatedAt": "2026-12-26T11:13:28.342889+00:00",
           "translationLastCommit": "86feed93",
           "translationLastModified": "2026-11-05T00:26:46+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 12389,
+          "footnoteDefs": 48,
+          "bytes": 44647,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (48→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwanese-companies-realtek-semiconductor.md",
@@ -53033,8 +53033,8 @@
           "sourceContentHash": "sha256:3b7a012ba4ddcf56",
           "sourceBodyHash": "sha256:69b5674d9e77a7ad",
           "translatedAt": "2026-12-26T10:27:02.631372+00:00",
-          "translationLastCommit": "0882ff9b",
-          "translationLastModified": "2026-12-16T13:20:47+08:00",
+          "translationLastCommit": "87d65ef7",
+          "translationLastModified": "2026-12-26T19:13:03+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 60968,
@@ -135747,19 +135747,19 @@
         "pt": {
           "path": "pt/People/bobby-chen-indie-music-pioneer.md",
           "translatedFrom": "People/陳昇.md",
-          "sourceCommitSha": "963668c44b",
-          "sourceContentHash": "sha256:62dd044f9d1285a1",
-          "sourceBodyHash": "sha256:b39a89251e94292a",
-          "translatedAt": "2026-11-29T04:43:22.827860+00:00",
+          "sourceCommitSha": "b3b0bd860b",
+          "sourceContentHash": "sha256:ca320776f60af956",
+          "sourceBodyHash": "sha256:1aff0583765171bf",
+          "translatedAt": "2026-12-26T11:40:23.172840+00:00",
           "translationLastCommit": "636b173b",
           "translationLastModified": "2026-11-29T12:59:29+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 15527,
+          "footnoteDefs": 56,
+          "bytes": 48824,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/bobby-chen-indie-music-pioneer.md",
@@ -153017,19 +153017,19 @@
         "vi": {
           "path": "vi/People/tsai-ming-liang.md",
           "translatedFrom": "People/蔡明亮.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:9ed1f7923fa72bf2",
-          "sourceBodyHash": "sha256:0c0888dfd516b33c",
-          "translatedAt": "2026-11-18T14:03:24.182488+00:00",
+          "sourceCommitSha": "30a82d69b4",
+          "sourceContentHash": "sha256:aafa4043f4de4d61",
+          "sourceBodyHash": "sha256:d8420843019d6a17",
+          "translatedAt": "2026-12-26T11:22:24.179522+00:00",
           "translationLastCommit": "1533fabc",
           "translationLastModified": "2026-11-18T22:12:33+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 15493,
+          "footnoteDefs": 57,
+          "bytes": 59368,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/tsai-ming-liang.md",
@@ -153663,8 +153663,8 @@
           "sourceContentHash": "sha256:3b07386db92c5bb0",
           "sourceBodyHash": "sha256:6365f55319f94f3c",
           "translatedAt": "2026-12-26T09:29:00.690419+00:00",
-          "translationLastCommit": "cc45d490",
-          "translationLastModified": "2026-12-05T06:57:33+08:00",
+          "translationLastCommit": "87d65ef7",
+          "translationLastModified": "2026-12-26T19:13:03+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 62196,
@@ -176128,19 +176128,21 @@
         "id": {
           "path": "id/People/vh-band.md",
           "translatedFrom": "People/VH.md",
-          "sourceCommitSha": "fd2854dbad",
-          "sourceContentHash": "sha256:12627c86b39f3cf2",
-          "sourceBodyHash": "sha256:cac852a1ab84bcac",
-          "translatedAt": "2026-11-27T04:03:31.505969+00:00",
+          "sourceCommitSha": "7be7303f03",
+          "sourceContentHash": "sha256:4257864beeeaffbc",
+          "sourceBodyHash": "sha256:238409c37fb89344",
+          "translatedAt": "2026-12-26T11:32:08.979896+00:00",
           "translationLastCommit": "0932707c",
           "translationLastModified": "2026-11-27T12:36:27+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 11408,
+          "footnoteDefs": 42,
+          "bytes": 43849,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→7)"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -0"
         },
         "pt": {
           "path": "pt/People/vh-band.md",
