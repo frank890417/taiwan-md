@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T21:05:40+08:00",
-    "zhCommitHead": "e209157890",
+    "lastUpdated": "2026-12-26T21:24:27+08:00",
+    "zhCommitHead": "33ec6f1b3d",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -60,16 +60,16 @@
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1024,
-        "stale": 267,
+        "fresh": 1025,
+        "stale": 266,
         "metadata_stale": 25,
         "missing": 210,
         "orphan": 0
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1009,
-        "stale": 270,
+        "fresh": 1010,
+        "stale": 269,
         "metadata_stale": 38,
         "missing": 209,
         "orphan": 0
@@ -14824,19 +14824,19 @@
         "id": {
           "path": "id/Economy/united-microelectronics-corporation.md",
           "translatedFrom": "Economy/台灣企業：聯華電子.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:14c78e1ccf0bf096",
-          "sourceBodyHash": "sha256:f3ad39fefc5166a6",
-          "translatedAt": "2026-12-16T07:04:01.689575+00:00",
+          "sourceCommitSha": "8867563d08",
+          "sourceContentHash": "sha256:46348e12d803877a",
+          "sourceBodyHash": "sha256:ec2f817482238c1f",
+          "translatedAt": "2026-12-26T13:15:46.951738+00:00",
           "translationLastCommit": "1f19fc87",
           "translationLastModified": "2026-12-16T15:58:21+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 11973,
+          "footnoteDefs": 49,
+          "bytes": 45113,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Economy/united-microelectronics-corporation.md",
@@ -18733,8 +18733,8 @@
           "sourceContentHash": "sha256:3a90e00121c8edc1",
           "sourceBodyHash": "sha256:1495be681ba89f7c",
           "translatedAt": "2026-12-26T12:07:41.626781+00:00",
-          "translationLastCommit": "218f94fd",
-          "translationLastModified": "2026-10-15T14:35:28+08:00",
+          "translationLastCommit": "33ec6f1b",
+          "translationLastModified": "2026-12-26T21:05:41+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 56203,
@@ -40115,19 +40115,19 @@
         "vi": {
           "path": "vi/Technology/digital-id-and-digital-government.md",
           "translatedFrom": "Technology/數位身分證與數位政府.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:b266b1831a82667c",
-          "sourceBodyHash": "sha256:557151344a289bcc",
-          "translatedAt": "2026-11-17T18:05:26.438785+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:82fcbda44cd64f08",
+          "sourceBodyHash": "sha256:4021138193bca9f0",
+          "translatedAt": "2026-12-26T13:06:09.914181+00:00",
           "translationLastCommit": "04e144d4",
           "translationLastModified": "2026-11-18T02:27:53+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 27426,
+          "footnoteDefs": 41,
+          "bytes": 59582,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (41→13)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/digital-id-and-digital-government.md",
@@ -153021,8 +153021,8 @@
           "sourceContentHash": "sha256:aafa4043f4de4d61",
           "sourceBodyHash": "sha256:d8420843019d6a17",
           "translatedAt": "2026-12-26T11:22:24.179522+00:00",
-          "translationLastCommit": "1533fabc",
-          "translationLastModified": "2026-11-18T22:12:33+08:00",
+          "translationLastCommit": "33ec6f1b",
+          "translationLastModified": "2026-12-26T21:05:41+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 59368,
