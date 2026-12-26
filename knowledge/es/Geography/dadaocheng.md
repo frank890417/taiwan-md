@@ -2,9 +2,7 @@
 title: 'Dadaocheng: tres siglos en 800 metros, del Formosa Tea al primer disparo del 228'
 description: "A las cinco y media de la mañana, la calle Dihua está en silencio. El edificio occidental de la antigua casa de té Chin Ki, que Chen Tianlai abrió en 1891 en la calle Gui De, sigue en su lugar original, y el incensario del templo del Dios de la Ciudad Xia Hai lleva 167 años encendido. En 1851 unas cuantas familias abrieron tiendas aquí; en 1853 los Tong'an huyeron de la violencia y se instalaron; en 1869 las primeras 120.000 jin de Formosa Tea salieron de Tamsui rumbo a Nueva York; en 1885 Liu Mingchuan estableció aquí la primera escuela de estilo occidental de Taiwán; en 1921 Jiang Weishui abrió el Hospital Da'an en Ping Ancho como punto de partida político de la Asociación Cultural; el 27 de febrero de 1947, por la tarde, un paquete de cigarrillos de contrabando frente a la puerta de la cafetería Tianma Tea House encendió el Incidente del 228. Una calle que comerció con té, albergó una escuela moderna y se convirtió en la herida más profunda de la posguerra taiwanesa: 800 metros contienen tres siglos."
 date: 2026-05-21
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '歷史街區 / 台北市大同區'
 tags:
   [
     'Dadaocheng',
@@ -24,21 +22,26 @@ tags:
     'Formosa Tea',
     'Serie de barrios históricos',
   ]
-readingTime: 16
+subcategory: '歷史街區 / 台北市大同區'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-21
 lastHumanReview: false
-featured: false
+readingTime: 16
+researchReport: 'reports/research/2026-05/dadaocheng.md'
+series: '歷史街區系列（台北 batch 1, P0-1）'
+image: '/article-images/geography/dadaocheng-aerial-view-2010s.webp'
+imageCredit: 'Yu tptw'
+imageLicense: 'Attribution (CC)'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/大稻埕.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1aab357813ec41e3'
-sourceBodyHash: 'sha256:4f2293becc2b45da'
-translatedAt: '2026-06-16T17:05:07Z'
-image: /article-images/geography/dadaocheng-aerial-view-2010s.webp
-imageCredit: Yu tptw
-imageLicense: Attribution (CC)
-imageSource: https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg
+sourceCommitSha: '86ed7ea336'
+sourceContentHash: 'sha256:02c3e14d4762ceb1'
+sourceBodyHash: 'sha256:ae1820a217307ce4'
+translatedAt: '2026-12-26T14:17:02.008276+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Dadaocheng: tres siglos en 800 metros, del Formosa Tea al primer disparo del 228
@@ -145,6 +148,25 @@ En 1932, la canción «**Wang Chunfeng**» (望春風), producida por la sucursa
 ![Antigua residencia de Chen Tianlai (edificio occidental de la casa de té Chin Ki), número 73 de Gui De Street. Construido entre 1920 y 1923, la fachada neobarroca tiene las palabras «錦記» en el centro. Declarado monumento histórico municipal de Taipéi en 1985, se completó su restauración en 2018 y se reabrió al público.](/article-images/geography/dadaocheng-chen-tian-lai-residence-2014.webp)
 _Antigua residencia de Chen Tianlai, número 73 de Gui De Street, reabierta tras su restauración en 2018. Foto: Nisa yeh from Taipei, Taiwan, CC BY-SA 2.0 vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg).\_
 
+## Dihua Street a través de 〈Nanji Yinzhì〉: el bullicio del Festival de Zhongyuan en 1930 según los ojos de Guo Xue-hu
+
+Frente a la entrada de [Daoshe](https://www.instagram.com/p/B7-699fHkdM/), en el número 329 de Dihua Street, hay una reproducción de 〈Nanji Yinzhì〉 (Bullicio en la Calle Sur) donde los turistas suelen detenerse para hacer fotos. La obra original es una pintura de pigmentos minerales sobre seda realizada por Guo Xue-hu en 1930[^38], que actualmente se encuentra en el Museo de Bellas Artes de Taipéi y representa esta misma calle[^25][^26].
+
+A los 19 años, Guo Xue-hu fue seleccionado para la primera Exposición de Arte de Taiwán (Tai-zhan) con su obra 〈Songhe Feiquan〉[^39]. En términos actuales, la Tai-zhan podría compararse con una «exposición nacional de arte». Al año siguiente, obtuvo una mención especial con 〈Cerca de Yuanshan〉 y, para 1930, 〈Nanji Yinzhì〉 le valió el premio de la cuarta edición de la Tai-zhan; ese año, Guo Xue-hu tenía 22 años[^26][^27].
+
+La «Calle Sur» (Nanji) se refiere al tramo de Dihua Street situado frente al Templo de Xia Hai Cheng Huang, que se extiende hacia el norte hasta la zona de Shilian-dong, y también se le conoce como «Calle Norte» (Beiji)[^36][^37]. Durante la dinastía Qing, los nombres de las calles eran aún más detallados: al norte del templo había varios tramos adicionales como Zhongjie, Zhongbeijie y Puyuanjie[^36].
+
+El término 「Yinzhì」 (殷賑), en japonés, describe un lugar animado y próspero, lo cual encaja perfectamente con la escena de la pintura[^33][^34][^35]. La estación representada es el séptimo mes del calendario lunar; frente al Templo de Xia Hai Cheng Huang hay una multitud de gente, y los comercios cuelgan banderines de 「Gran venta de Zhongyuan」 para atraer clientes. El producto local de la época, el dulce de papaya, también aparece dos veces en los letreros[^28][^29].
+
+Al revisar las fotografías antiguas de aquel entonces, ambos lados de Yongle-cho (la actual Dihua Street) consistían mayoritariamente en casas de dos plantas; en una foto de 1931, solo unos pocos edificios eran notablemente más altos. Sin embargo, Guo Xue-hu pintó las casas de dos plantas como si fueran de tres, con letreros apilados capa tras capa. La composición combina una perspectiva contrapicada y una vista de pájaro; al adentrarse en la obra, se puede percibir el aspecto próspero, deslumbrante y ruidoso que tenía Dadaocheng durante las festividades[^28][^30][^31][^32].
+
+![Paisaje urbano de Yongle-cho (actual Dihua Street) publicado en 1934. En primer plano se ven casas de dos plantas, al fondo un edificio más alto, letreros verticales a ambos lados y peatones caminando por la calle.](/article-images/geography/dadaocheng-eirakucho-street-1934.webp)
+_Paisaje urbano de Yongle-cho (actual Dihua Street), extraído del 《Taiwan Jiaocai Xiezhenji》 publicado en 1934, página original recortada. Dominio público, [colección del Museo Nacional de Historia de Taiwán](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062)._
+
+La calle, la entrada del templo y los comercios son un microcosmos de lo que era el área de la Calle Sur frente al Templo de Xia Hai Cheng Huang hacia 1930. Gracias a su pincel, el bullicio de la temporada de Zhongyuan se ve amplificado. Lo que la obra preserva es la atmósfera callejera tal como la sintieron los hijos de Dadaocheng.
+
+En el lado derecho de la imagen hay un alto letrero de fondo azul con las palabras 「Qianyuan Yuan-dan Benpu」. Si caminas desde Daoshe por Dihua Street hacia el sur hasta el número 71, llegarás al antiguo emplazamiento de Qianyuan. Esta botica de ginseng y medicina tradicional dejó este edificio en 2021; el letrero vertical ya ha sido retirado, pero el relieve de ginseng junto a la ventana circular del muro lateral aún permanece. La mayoría de los comercios de la pintura han cambiado, pero al llegar aquí, todavía es posible contrastar la obra con la calle que tienes ante tus ojos[^29].
+
 ## Aquel paquete de cigarrillos: la pequeña placa de piedra en el número 189 de Nanjing West Road
 
 El 25 de octubre de 1945, el Gobierno Nacionalista aceptó la rendición japonesa en el Salón Público de Taipéi (hoy Salón Chung Shan). Un año y cuatro meses después, el 27 de febrero de 1947, por la tarde, un paquete de cigarrillos de contrabando encendió la herida más profunda de la posguerra taiwanesa.
@@ -199,38 +221,40 @@ Caminando hacia el oeste por Gui De Street, cruzando Huanhe North Road y saliend
 
 Caminando hacia el sur desde el extremo sur de Dihua Street, cruzando Nanjing West Road, se llega. **La mayoría de las personas que pasan por esta calle no levantan la vista hacia esa pequeña placa de piedra**: está incrustada en el lateral de un edificio comercial, a una altura aproximada de las rodillas. Lleva grabado: «Lin Jiangmai, Fu Xue Tong, Chen Wenxi — 27.2.1947 — Lugar de origen del Incidente del 228». **Este no es un monumento nacional, no tiene flores ni incienso, no tiene guías turísticos, no es día festivo nacional**. Pero para quienes saben lo que ocurrió aquella tarde de 1947, la ubicación de esta placa es más directa que cualquier monumento a nivel central. Desde aquí, enfrente está el templo del Dios Principal de la Ley, construido durante el reinado de Xianfeng (aproximadamente década de 1850), casi un siglo antes de 1947. **Los agentes anticontrabando, Lin Jiangmai, Fu Xue Tong y Chen Wenxi de aquella tarde de 1947 caminaron todos bajo la mirada de este templo**.
 
-## 800 metros, tres siglos
+## Tres siglos en 800 metros
 
-Desde la primera tienda abierta por Lin Lantian en 1851 hasta los turistas que entran en el Museo del Número 207 de Dihua Street en 2026, esta calle contiene 175 años de historia. **A las cinco y media de la mañana, la calle Dihua está en silencio**: el edificio occidental de la antigua casa de té Chin Ki, que Chen Tianlai abrió en 1891, sigue en su lugar original en el número 73 de Gui De Street; el incensario frente al templo del Dios de la Ciudad Xia Hai lleva 167 años encendido; la fachada neobarroca de la antigua farmacia Watsons de 1917 sigue en pie en la sección 1 de Dihua Street.
+Desde la primera tienda abierta por Lin Laizhang en 1851 hasta los turistas que entran en el Museo de la calle Dihua n.º 207 en 2026, esta calle alberga 175 años de historia. **A las cinco y media de la mañana, la calle Dihua es muy tranquila**: el edificio de estilo occidental de la casa de té Jinji, abierta por Chen Tianlai en 1891, aún se mantiene en su ubicación original en el n.º 73 de la calle Guide; el incensario frente al templo Xia Hai de la ciudad de Xiahai lleva ardiendo 167 años; y la fachada barroca de la farmacia Watson's de 1917 sigue en pie en la sección 1 de la calle Dihua.
 
-Cinco minutos al sur, en el número 189 de Nanjing West Road, la pequeña placa de piedra está incrustada en el lateral del edificio comercial. Los nombres de Lin Jiangmai, Fu Xue Tong y Chen Wenxi llevan ahí grabados más de 30 años; **la mayoría de los transeúntes no se detienen a mirar**.
+Caminando cinco minutos hacia el sur, hasta el n.º 189 de la calle Nanjing West, encontrarás una pequeña placa de piedra incrustada en el lateral de un edificio comercial. Los nombres de Lin Jiangmai, Fu Xue Tong y Chen Wenxi han estado grabados allí durante más de 30 años; **la mayoría de los transeúntes no se detienen a mirar**.
 
-Desde el permiso de colonización Dajiala de 1709 hasta la huida de los Tong'an en 1853; desde la exportación del Formosa Tea a Nueva York en 1869 hasta la Escuela de Estilos Occidentales de Liu Mingchuan en 1885; desde el Hospital Da'an de Jiang Weishui en 1921 hasta «Wang Chunfeng» de Chun Chun en 1932; desde aquel paquete de cigarrillos en 1947 hasta el movimiento contra el ensanchamiento de 1996; desde URS en 2010 hasta el Museo del Número 207 de Dihua Street en 2017, **800 metros de calle contienen tres siglos de Taiwán**.
+Desde la concesión de tierras Dajia La en 1709 hasta la llegada de los refugiados de Tong'an en 1853; desde la exportación de _Formosa Tea_ a Nueva York en 1869 hasta la escuela de estudios occidentales de Liu Mingchuan en 1885; desde el Hospital Da'an de Jiang Weishui en 1921 hasta la canción «Wang Chunfeng» de 1932; desde aquel paquete de cigarrillos de 1947 hasta el movimiento contra la ampliación de calles en 1996; desde el URS en 2010 hasta el Museo de la calle Dihua n.º 207 en 2017, **800 metros de calle contienen tres siglos de Taiwán**.
 
-La próxima vez que camines por Dihua Street, levanta la vista hacia los relieves de flores y pájaros en los edificios occidentales de la década de 1910 y recuerda que bajo tus pies no hay solo ladrillos y tejas.
+La próxima vez que camines por la calle Dihua, levanta la vista para ver los relieves de flores y aves de aquellos edificios de estilo occidental de la década de 1910, y recuerda que lo que pisas no son solo ladrillos y tejas.
 
-**Lecturas complementarias**:
+**Lecturas adicionales**:
 
-- [Taipéi: tres tiempos en una ciudad, el templo Longshan de 1738 mirando al 101 de 2004](/es/geography/taipei-city) — Panorama de los 12 distritos de Taipéi, la posición de Dadaocheng dentro de las tres ciudades-barrio
-- [Cultura de las calles antiguas y distritos comerciales de Taiwán](/es/culture/taiwan-historic-streets-and-commercial-districts) — Catálogo principal de calles antiguas, comparación entre Dihua Street, Lukang, Bangka y Sanxia
-- [Cultura del té de Taiwán](/es/culture/taiwanese-tea-culture-and-living-aesthetics) — El Formosa Tea y el contexto completo de la industria del té en el norte de Taiwán
-- [Incidente del 228](/es/history/228-incident) — El incidente encendido por aquel paquete de cigarrillos en 1947, la represión posterior y la justicia transicional
-- [Movimientos sociales en Taiwán durante el período japonés](/es/history/social-movements-during-japanese-rule) — Jiang Weishui y la Asociación Cultural en el solar 199 de Ping Ancho
-- [Baladas y canciones populares de Taiwán](/es/music/taiwan-folk-music-and-songs) — «Wang Chunfeng» de 1932 y Columbia Records en Ping Ancho
-- [Bangka](/es/geography/bangka) — Los Tong'an derrotados en la lucha Ding Xia Jiao de 1853 huyeron desde Bajiazhuang en Bangka hasta Dadaocheng: las dos calles son el resultado de la misma pelea callejera
-- [Ximending](/es/geography/ximending) — Barrio histórico hermano del mismo lote 1: zona de entretenimiento japonés de 1896 vs. calle comercial Qing de Dadaocheng, dos momentos de «formación de calle» en contraste
-- [Dalongdong](/es/geography/dalongdong) — Los Tong'an derrotados en la lucha Ding Xia Jiao de 1853 se retiraron primero a Donglongdong con el templo Bao'an como centro de defensa, y luego se trasladaron a Dadaocheng: la estación intermedia omitida en la narrativa habitual de Dadaocheng
-- [Shilin](/es/geography/shilin) — La lucha entre Zhangzhou y Quanzhou de 1859 y la lucha Ding Xia Jiao de Bangka de 1853 fueron dos peleas callejeras distintas; Shilin es otro resultado de la dispersión, reconstruido tras la quema de la calle de los Zhangzhou por parte de los Quanzhou
+- [Taipéi: tres tiempos en una ciudad, el templo Longshan de 1738 observando el 101 de 2004](/es/geography/taipei-city) — Panorama de los 12 distritos de Taipéi y la posición de Dadaocheng entre las tres calles principales.
+- [Cultura de las calles antiguas y distritos comerciales de Taiwán](/es/culture/taiwan-historic-streets-and-commercial-districts) — Catálogo de las principales calles antiguas, comparando Dihua con Lukang,艋舺 (Bangka) y Sanxia.
+- [Cultura del té en Taiwán](/es/culture/taiwanese-tea-culture-and-living-aesthetics) — El contexto completo del _Formosa Tea_ y la industria del té en el norte de Taiwán.
+- [Incidente del 228](/es/history/228-incident) — El suceso provocado por aquel paquete de cigarrillos en 1947, la represión posterior y la justicia transicional.
+- [Movimientos sociales en Taiwán durante el periodo de ocupación japonesa](/es/history/social-movements-during-japanese-rule) — Jiang Weishui y la Asociación Cultural en el n.º 199 de Taiheicho.
+- [Folclore y canciones populares de Taiwán](/es/music/taiwan-folk-music-and-songs) — La canción «Wang Chunfeng» de 1932 y los discos de Columbia en Taiheicho.
+- [Guo Xuehu](/people/郭雪湖) — Pintor de colores sobre papel que creció en Dadaocheng; sus obras más allá de 《Nan Jie Yin Zheng》 y sus años fuera de Taiwán.
+- [Bangka](/es/geography/bangka) — Tras la derrota de los habitantes de Tong'an en el conflicto Dingxiaojiao de 1853, estos huyeron de Bangka hacia Dadaocheng; ambas calles son el resultado de la división de un mismo enfrentamiento armado.
+- [Ximending](/es/geography/ximending) — Distritos históricos de la misma generación; el área de entretenimiento durante el periodo japonés en 1896 frente a la calle comercial de Dadaocheng durante el gobierno Qing, una comparación de dos "momentos de formación urbana".
+- [Dalongdong](/es/geography/dalongdong) — Tras la derrota en el conflicto Dingxiaojiao de 1853, los habitantes de Tong'an se retiraron primero a Dalongdong usando el templo Bao'an como centro defensivo antes de trasladarse a Dadaocheng; una estación intermedia omitida en la narrativa habitual de Dadaocheng.
+- [Shilin](/es/geography/shilin) — El conflicto entre Zhangzhou y Quanzhou de 1859 y el conflicto Dingxiaojiao en Bangka de 1853 fueron dos enfrentamientos distintos; Shilin es otro resultado derivado tras la reconstrucción de la zona después de que los habitantes de Zhangzhou vieran sus calles quemadas por los de Quanzhou.
 
-## Créditos de imágenes
+## Fuentes de las imágenes
 
-Este artículo utiliza 5 imágenes con licencia CC / Attribution (hero + 4 inline), todas almacenadas en caché en `public/article-images/geography/` para evitar enlaces directos a los servidores de origen:
+Este artículo utiliza 6 imágenes con licencias CC / Attribution / Dominio público (1 imagen principal + 5 imágenes en el texto), todas almacenadas en caché en `public/article-images/geography/` para evitar enlaces directos a los servidores de origen:
 
-- [Fotografías aéreas de Dihua Street](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg) — Foto: Yu tptw, Attribution
-- [Templo del Dios de la Ciudad Xia Hai de Taipéi 20180729](https://commons.wikimedia.org/wiki/File:Taipei_Xia-Hai_City_God_Temple_20180729.jpg) — Foto: Solomon203, CC BY-SA 4.0
-- [Residencia de Chen Tian-lai 12303134604](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>) — Foto: Nisa yeh, CC BY-SA 2.0
-- [Antigua farmacia Watsons](https://commons.wikimedia.org/wiki/File:屈臣氏大藥房.jpg) — Foto: 寺人孟子, CC BY-SA 4.0
-- [Dihua Street Año Nuevo Lunar 20110203a](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Foto: 玄史生, CC BY-SA 3.0
+- [Aerial photographs of Dihua Street（迪化街空拍）](https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihua_Street.jpg) — Foto: Yu tptw, Attribution
+- [Taipei Xia-Hai City God Temple 20180729（霞海城隍廟）](https://commons.wikimedia.org/wiki/File:Taipei_Xia-Hai_City_God_Temple_20180729.jpg) — Foto: Solomon203, CC BY-SA 4.0
+- [Chen Tian-lai Residence 12303134604（陳天來故居）](<https://commons.wikimedia.org/wiki/File:Chen_Tian-lai_Residence_(12303134604).jpg>) — Foto: Nisa yeh, CC BY-SA 2.0
+- [Farmacia Watson's (屈臣氏大藥房)](https://commons.wikimedia.org/wiki/File:屈臣氏大藥房.jpg) — Foto: 寺人孟子, CC BY-SA 4.0
+- [Dihua Street Lunar New Year 20110203a（年貨大街）](https://commons.wikimedia.org/wiki/File:Dihua_Street_Lunar_New_Year_20110203a.jpg) — Foto: 玄史生, CC BY-SA 3.0
+- [Zonas residenciales taiwanesas: calles Taihei-cho y Yongle-cho en Taipéi (臺人居住區之臺北市太平町及永樂町通)](https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2004.020.0107.0062) — 《臺灣教材寫真集》 de la Asociación Educativa de Taiwán, 1934, colección del Museo Nacional de Historia de Taiwán, dominio público (recorte de la sección de Yongle-cho).
 
 ## Referencias
 
@@ -281,3 +305,33 @@ Este artículo utiliza 5 imágenes con licencia CC / Attribution (hero + 4 inlin
 [^23]: [Sitio web del Museo del Número 207 de Dihua Street](https://www.museum207.org/) — Museo privado fundado en 2017 por Lin Wenlan, que convirtió el edificio antiguo de 1962 en el número 207 de la sección 1 de Dihua Street, que había sido una herboristería, en un museo que exhibe la historia de la vida en Dadaocheng; es el caso de conservación privada más representativo fuera del programa URS (Urban Regeneration Station) de la Oficina de Asuntos Culturales de la Ciudad de Taipéi, y junto con las bases URS 27, URS 44, URS 127, etc., forma un clúster de revitalización cultural creativa en Dihua Street.
 
 [^24]: [Wikipedia: Templo Cisheng de Taipéi](https://zh.wikipedia.org/zh-tw/%E5%A4%A7%E7%A8%BB%E5%9F%95%E6%85%88%E8%81%96%E5%AE%AE) — Templo dedicado a Mazu construido en 1864 (tercer año del reinado de Tongzhi) por los Tong'an de Dadaocheng, ubicado en la zona actual del callejón 49 de Bao'an Street y la sección 2 de Yanping North Road, distrito Datong; la plaza frente al templo alberga más de 10 puestos de comida que abren desde las cinco y media de la mañana hasta las dos de la tarde; la administración del templo proporciona mesas y sillas gratuitas a los vendedores, formando un pequeño enclave gastronómico frecuentado por residentes locales en el extremo norte de Dadaocheng, y junto con el templo del Dios de la Ciudad Xia Hai en el extremo sur, constituye los dos extremos del círculo de vida templaria de Dadaocheng.
+
+[^25]: [Instagram de Daoshe Shican: 〈Bullicio en la calle sur〉 frente a la tienda](https://www.instagram.com/p/B7-699fHkdM/) — Publicación oficial de Daoshe del 31 de enero de 2020, que explica que, tras obtener la autorización de la Fundación Guo Xue-hu, la obra se exhibe frente a su tienda en el número 329 de Section 1, Dihua Street, convirtiéndose en un popular punto para fotos entre clientes y transeúntes.
+
+[^26]: [Colección del Museo de Bellas Artes de Taipei: Bullicio en la calle sur](https://www.tfam.museum/collection/CollectionDetail.aspx?ddlLang=zh-tw&CID=3175) — Página de la colección del museo que registra la obra como una pintura sobre seda con pigmentos adhesivos (nippo-ga) de 1930, que describe la escena festiva frente al Templo de la Diosa de la Ciudad de Xiahai en Dihua Street, Daduocheng, e incluye una breve biografía del artista Guo Xue-hu, nacido en Daduocheng, Taipei.
+
+[^27]: [Centro de Arte Zuncai: Cronología de Guo Xue-hu](https://www.lianggallery.com/wp-content/uploads/1.%E9%83%AD%E9%9B%AA%E6%B9%96_%E5%B9%B4%E8%A1%A8_%E4%B8%AD_20240217.pdf) — Recopilación anual de los registros de exposiciones y premios de Guo Xue-hu, enumerando su selección para 〈Cascada entre pinos y rocas〉 en 1927, la mención especial para 〈Cerca de el Monte Yushan〉 en 1928, y el premio de la 4.ª Exposición de Arte de Taiwán por 〈Bullicio en la calle sur〉 en 1930.
+
+[^28]: [CNA Culture+: El secreto de la altura en 〈Bullicio en la calle sur〉](https://www.cna.com.tw/culture/article/20241104w002) — Reportaje especial durante la gran exposición de pintura con pigmentos adhesivos en el Museo de Bellas Artes de Taiwán en 2024, donde el curador Chen Yuan-zhen explica cómo Guo Xue-hu elevó las casas de la calle y apiló los letreros, además de presentar las banderas promocionales del Festival de los Fantasmas (Zhongyuan) y el letrero de dulces de papaya que aparece dos veces en la obra.
+
+[^29]: [Revista Taiwan Guanghua: Los años dorados en 〈Bullicio en la calle sur〉 de Guo Xue-hu](https://www.taiwan-panorama.com/Articles/Details?Guid=0e47f5d6-0a0d-4d50-ae33-4c803a88c5f5&CatId=10) — Un reportaje especial que contrasta la pintura con la actual Dihua Street, registrando que la farmacia de ginseng Gan Yuan se encontraba en el número 71 de Dihua Street, cerró en 2021 y retiró su letrero, así como el relieve de ginseng en la ventana tipo ojo de buey del hastial del antiguo lugar.
+
+[^30]: [Museo Abierto: Calle de los taiwaneses en Yongle-cho (Taipei)](https://openmuseum.tw/muse/digi_object/53da9962aaa6383f776ce95281e53824) — Postal de la época del dominio japonés conservada en el Lafayette Digital Repository, con fecha de creación entre 1918 y 1923; la imagen muestra principalmente casas de dos plantas a ambos lados con hastiales decorativos en la parte superior.
+
+[^31]: [Memoria de Taiwán: Calle Yongle-cho (actual inicio de Section 1, Dihua Street)](https://tm.ncl.edu.tw/article?u=005_001_0000358919) — Fotografía en blanco y negro de 1931 digitalizada por la Biblioteca Nacional y proporcionada por la Comisión de Documentación de la Ciudad de Taipei; muestra el inicio de la actual Section 1 de Dihua Street, con edificios de más de dos plantas visibles a la izquierda.
+
+[^32]: [Sidoli Radio: Un artículo sobre 〈Bullicio en la calle sur〉](https://sidoli.tw/stories/85) — Un artículo dedicado a 〈Bullicio en la calle sur〉 que explica cómo la obra combina múltiples puntos de vista, incluyendo contrapicados y vistas de pájaro, y cómo amplía deliberadamente la proporción de las personas y los edificios para crear una sensación visual similar a la de los rascacielos.
+
+[^33]: [Wikisource: Rito de la Capital Occidental (Xijing Fu)](https://zh.wikisource.org/wiki/%E8%A5%BF%E4%BA%AC%E8%B3%A6) — «Yinzhen» (殷賑) es originalmente un término chino antiguo que significa prosperidad. El uso temprano se encuentra en la frase «pueblos y aldeas prósperos» (鄉邑殷賑) del 〈Rito de la Capital Occidental〉 de Zhang Heng, durante la Dinastía Han Oriental.
+
+[^34]: [Wikisource: Diccionario Kangxi, sección de conchas (貝), siete trazos](https://zh.wikisource.org/wiki/%E5%BA%B7%E7%86%99%E5%AD%97%E5%85%B8/%E8%B2%9D%E9%83%A8/%E4%B8%83%E7%95%AB) — La entrada para el carácter «zhen» (賑) cita los textos 《Shuowen》 y 《Erya》 junto con comentarios antiguos, interpretando «Yinzhen» como riqueza, utilizando el 〈Rito de la Capital Occidental〉 como ejemplo.
+
+[^35]: [Diccionario Weblio: Yinzhen (殷賑)](https://www.weblio.jp/content/%E6%AE%B7%E8%B3%91) — Entrada del diccionario japonés 《Digital Daijisen»; su pronunciación es _inshin_, y se define como un estado vibrante y animado, es decir, próspero.
+
+[^36]: [Wikipedia: Dihua Street](https://zh.wikipedia.org/zh-tw/%E8%BF%AA%E5%8C%96%E8%A1%97) — Enumera los nombres de las calles que conforman la actual Section 1 de Dihua Street durante la dinastía Qing, tales como Nanjié, Zhongjié, Zhongbeijié, Puyuanjié y Ducuojié, y señala que el Templo de la Diosa de la Ciudad de Xiahai se encuentra entre Nanjié y Zhongjié.
+
+[^37]: [Sitio web temático de Daduocheng de la Escuela Primaria Yongle: Shilian-dong](https://sites.google.com/ylps.tp.edu.tw/dadaochen/%E8%B8%8F%E6%9F%A5%E6%99%AF%E9%BB%9E/%E5%8D%81%E9%80%A3%E6%A3%9F) — Presenta los edificios Shilian-dong terminados en 1912, situados en el sector norte de Dihua Street (entre Liangzhou Street y el Puente de Taipei), refiriéndose a esta zona como la «Calle Norte de Daduocheng».
+
+[^38]: [Wikipedia: Pintura con pigmentos adhesivos (Nippo-ga)](https://zh.wikipedia.org/zh-tw/%E8%86%A0%E5%BD%A9%E7%95%AB) — La pintura con pigmentos adhesivos consiste en mezclar polvos de pigmentos minerales con cola y agua para pintar; durante el periodo del dominio japonés, esto se denominaba «pintura de estilo oriental» (Toyo-ga) en Taiwán.
+
+[^39]: [Wikipedia: Exposición de Arte de Taiwán](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E7%BE%8E%E8%A1%93%E5%B1%95%E8%A6%BD%E6%9C%83) — La Exposición de Arte de Taiwán fue un concurso de arte apoyado por el Gobierno General durante el periodo del dominio japonés, donde primero se seleccionaban las obras para ser exhibidas y luego se elegían a los ganadores entre ellas.
