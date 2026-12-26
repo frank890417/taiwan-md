@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T06:55:30+08:00",
-    "zhCommitHead": "2b1d04f35c",
+    "lastUpdated": "2026-12-27T07:05:55+08:00",
+    "zhCommitHead": "3c9fddb4f5",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1526,
-        "fresh": 1028,
-        "stale": 254,
+        "fresh": 1029,
+        "stale": 253,
         "metadata_stale": 36,
         "missing": 208,
         "orphan": 0
@@ -55965,19 +55965,19 @@
         "ja": {
           "path": "ja/Art/century-of-taiwanese-watercolor-painting.md",
           "translatedFrom": "Art/台灣水彩畫的百年流變.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:0b51fe43b7a1bf00",
-          "sourceBodyHash": "sha256:de90bfe09eb0461c",
-          "translatedAt": "2026-11-04T16:33:13.627708+00:00",
+          "sourceCommitSha": "9c172c2d94",
+          "sourceContentHash": "sha256:0c3cc2da89e9ff37",
+          "sourceBodyHash": "sha256:fbee196c93fff505",
+          "translatedAt": "2026-12-26T22:55:58.847679+00:00",
           "translationLastCommit": "a981b384",
           "translationLastModified": "2026-11-05T00:33:58+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 13654,
+          "footnoteDefs": 64,
+          "bytes": 56094,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (64→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/century-of-taiwanese-watercolor-painting.md",
@@ -182330,8 +182330,8 @@
           "sourceContentHash": "sha256:5171db7e191fc877",
           "sourceBodyHash": "sha256:983ffd7110d57dab",
           "translatedAt": "2026-12-26T21:07:01.340754+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7cd54f7a",
+          "translationLastModified": "2026-12-27T06:55:31+08:00",
           "inferred": false,
           "footnoteDefs": 76,
           "bytes": 60293,
