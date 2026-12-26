@@ -20,15 +20,16 @@ lastVerified: 2026-05-07
 lastHumanReview: true
 readingTime: 7
 translatedFrom: 'People/魏德聖.md'
-sourceCommitSha: 'e68f61c1ab'
-sourceContentHash: 'sha256:b9fcebae450b7cc6'
-sourceBodyHash: 'sha256:8e85b124b5c4181a'
-translatedAt: '2026-12-15T05:16:25.982090+00:00'
+sourceCommitSha: '758c26050b'
+sourceContentHash: 'sha256:466df09a240825d4'
+sourceBodyHash: 'sha256:c932d2bb9e2786fb'
+translatedAt: '2026-12-26T04:20:24.152445+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-# Wei Te-sheng: Sutradara Epik Taiwan dari Yongkang 1969, dari Kesuksesan Box Office "Cape No. 7" hingga Kompetisi Utama Venesia
+# Wei Te-sheng: Kelahiran Yongkang 1969, Sutradara Epik Taiwan dari Box Office 《Cape No. 7》 yang Menembus NT$100 Juta hingga Kompetisi Utama Venesia
 
-> **Ringkasan 30 Detik:** Wei Te-sheng lahir pada 16 Agustus 1969 di Yongkang, Tainan (sekarang Distrik Yongkang, Kota Tainan).[^1] Ia menempuh pendidikan di jurusan teknik elektro Far Eastern Polytechnic (sekarang Universitas Teknologi Far Eastern), dan setelah lulus, ia terjun ke dunia film sebagai asisten sutradara.[^1] Pada tahun 2008, ia menyutradarai "Cape No. 7" yang meraup box office sekitar NT$530 juta, menjadikannya film terlaris di Taiwan pada saat itu.[^2] Pada tahun 2011, "Seediq Bale" masuk dalam nominasi kompetisi utama Festival Film Internasional Venesia ke-68 untuk memperebutkan Golden Lion.[^3] Di tahun yang sama, "Seediq Bale" memenangkan kategori Film Terbaik di Golden Horse Awards ke-48.[^4] Saat ini ia sedang mempersiapkan proyek epik "Trilogi Taiwan".
+> **Ringkasan 30 Detik:** Wei Te-sheng lahir pada 16 Agustus 1969 di Yongkang, Tainan (sekarang Distrik Yongkang, Kota Tainan).[^1] Ia menempuh pendidikan di jurusan teknik elektro Far Eastern Institute of Technology (sekarang Far Eastern University) dan setelah lulus, ia memasuki industri film sebagai asisten sutradara.[^1] Pada tahun 2008, ia menyutradarai 《Cape No. 7》 yang meraup pendapatan box office sekitar NT$530 juta, menjadikannya film terlaris di Taiwan pada saat itu.[^2] Pada tahun 2011, 《Seediq Bale》 masuk dalam nominasi kompetisi utama di Festival Film Internasional Venesia ke-68 untuk memperebutkan Golden Lion.[^3] Di tahun yang sama, 《Seediq Bale》 memenangkan Film Terbaik pada Golden Horse Awards ke-48.[^4] Saat ini ia sedang mempersiapkan proyek epik 《Trilogi Taiwan》.
 
 ## Sutradara kelahiran Yongkang, Tainan
 
@@ -46,23 +47,21 @@ Lingkungan investasi film di Taiwan memberitahunya bahwa tema ini adalah jalan b
 
 Logika "membuka jalan terlebih dahulu, baru menempuh jalan yang diinginkan" adalah kunci untuk memahami karier profesional Wei Te-sheng. Ia bukanlah sutradara yang "kebetulan membuat film laris", melainkan seseorang dengan tujuan jangka panjang yang jelas dan mencapainya secara strategis.
 
-## "Cape No. 7": Box Office NT$530 Juta Mengubah Wajah Film Taiwan
+## 《Cape No. 7》: Pendapatan Box Office NT$530 Juta Mengubah Wajah Film Taiwan
 
-Pada tahun 2008, Wei Te-sheng menyutradarai sekaligus membiayai sendiri "Cape No. 7", menggunakan dana pinjaman sebesar NT$5 juta sebagai biaya produksi awal, dengan menggabungkan kisah cinta modern dan memori sejarah masa pendudukan Jepang.[^2] Selama masa syuting, hampir semua teman-temannya bersikap pesimis; ada yang langsung mengatakan kepadanya, "Kamu pasti akan kabur (karena terlilit utang)." Tanggapannya adalah: "Saya merasa film saya sangat bagus."[^5]
+Pada tahun 2008, Wei Te-sheng menyutradarai dan mendanai sendiri film 《Cape No. 7》, menggunakan dana pinjaman sebesar NT$5 juta sebagai biaya produksi awal, yang memadukan kisah cinta modern dengan ingatan sejarah masa pendudukan Jepang. [^2] Selama masa syuting, hampir semua teman-temannya bersikap pesimis; seseorang bahkan langsung mengatakan kepadanya, "Kamu pasti akan melarikan diri." Tanggapannya adalah: "Saya merasa film saya sangat bagus." [^5]
 
-Setelah dirilis, film ini mencetak rekor box office di Taiwan sekitar NT$530 juta.[^2] Angka ini memecahkan rekor sejarah film lokal Taiwan dan membangkitkan kembali kepercayaan penonton bahwa "kisah Taiwan dapat diceritakan dengan baik".
+Setelah dirilis, film ini mencetak rekor box office di Taiwan sebesar sekitar NT$530 juta. [^2] Angka ini memecahkan rekor sejarah film lokal Taiwan, sekaligus membangkitkan kembali kepercayaan penonton bahwa "cerita Taiwan dapat diceritakan dengan baik".
 
-> 📝 **Catatan Kurator**: Di balik "keajaiban" _Cape No. 7_ terdapat sebuah premis yang mudah diabaikan: tekanan finansial pada diri Wei Te-sheng sangat besar; jika box office gagal, ia secara pribadi akan menanggung utang yang masif. Ia bertaruh tanpa jaring pengaman apa pun; hal ini mengubah pepatah "hanya mereka yang percaya yang dapat melihat keajaiban" dari sekadar kata-kata motivasi murahan menjadi deskripsi situasi yang nyata.[^5]
+> 📝 **Catatan Kurator**: Di balik "keajaiban" 《Cape No. 7》 terdapat sebuah premis yang mudah diabaikan: Wei Te-sheng sendiri menghadapi tekanan finansial yang sangat besar; jika box office gagal, ia secara pribadi akan menanggung utang yang masif. Ia mempertaruhkan segalanya tanpa jaring pengaman apa pun; hal ini mengubah ungkapan "hanya mereka yang percaya yang dapat melihat keajaiban" dari sekadar kata-kata motivasi murahan menjadi sebuah deskripsi nyata yang terjadi di lapangan. [^5]
 
-## "Seediq Bale": Anggaran NT$700 Juta, Kompetisi Utama Venesia, dan Film Terbaik Golden Horse
+## 《Seediq Bale》: Anggaran NT$700 Juta, Kompetisi Utama Venesia, dan Film Cerita Terbaik Golden Horse
 
-Kesuksesan "Cape No. 7" memungkinkan Wei Te-sheng memperoleh dana produksi yang sebelumnya mustahil didapatkan. Pada tahun 2011, ia menyutradarai "Seediq Bale" (yang terbagi menjadi dua bagian: _The Sun Flag_ dan _Rainbow Bridge_), dengan tema Peristiwa Wushe, yaitu perlawanan suku Seediq terhadap penjajahan Jepang pada tahun 1930. Anggaran produksinya sekitar NT$700 juta, lebih dari seratus kali lipat biaya produksi "Cape No. 7".[^3]
+Kesuksesan 《Cape No. 7》 memungkinkan Wei Te-sheng memperoleh pendanaan produksi yang sebelumnya mustahil didapatkan. Pada tahun 2011, ia menyutradarai 《Seediq Bale》 (terbagi menjadi dua bagian, 《The Sun Flag》 dan 《Rainbow Bridge》), yang mengangkat tema Peristiwa Wushe, yaitu perlawanan suku asli Seediq terhadap penjajahan Jepang pada tahun 1930 di Taiwan. Anggaran produksinya mencapai sekitar NT$700 juta, lebih dari seratus kali lipat biaya produksi 《Cape No. 7》. [^3]
 
-Film ini masuk dalam **Kompetisi Utama Festival Film Internasional Venesia ke-68** untuk memperebutkan Golden Lion.[^3] Di tahun yang sama, film ini meraih penghargaan Film Terbaik di Golden Horse Awards ke-48.[^4]
+Film ini masuk dalam nominasi **Kompetisi Utama Festival Film Internasional Venesia ke-68** untuk memperebutkan Golden Lion (bukan Festival Film Berlin atau Busan). [^3] Pada tahun yang sama, film ini memenangkan Penghargaan Film Cerita Terbaik pada Golden Horse Awards ke-48. [^4]
 
-(Catatan: Beberapa data salah mencantumkan Festival Film Berlin atau Busan; acuan yang benar adalah Kompetisi Utama Venesia sebagaimana dikonfirmasi oleh P0.)
-
-Saat membahas sudut pandang interpretasi Peristiwa Wushe, Wei Te-sheng pernah berkata: "**Kebanyakan orang menafsirkan Peristiwa Wushe dari sudut pandang Jepang atau orang Han, tidak ada seorang pun yang melihatnya dari sudut pandang seorang pria di medan perang.**" Ia ingin menampilkan kebanggaan masyarakat adat: "Orang Han sering mengatakan ingin membantu mereka, tetapi tidak pernah mencoba untuk memahami kebanggaan mereka."[^5] Sudut pandang inilah yang menjadi kontribusi inti "Seediq Bale" dalam sejarah film: ia memberikan narasi film arus utama pertama yang benar-benar berasal dari perspektif suku Seediq mengenai Peristiwa Wushe.
+Saat membahas perspektif interpretasi Peristiwa Wushe, Wei Te-sheng pernah berkata: "**Kebanyakan orang saat menginterpretasikan Peristiwa Wushe melihat dari sudut pandang Jepang atau orang Han, tidak ada satu pun yang melihat dari sudut pandang seorang pria di medan perang.**" Ia berharap dapat menampilkan kebanggaan masyarakat adat: "Orang Han sering mengatakan ingin membantu mereka, tetapi tidak pernah mencoba untuk memahami kebanggaan mereka." [^5] Perspektif inilah yang menjadi kontribusi inti 《Seediq Bale》 dalam sejarah perfilman: ia memberikan narasi film arus utama pertama yang benar-benar berasal dari sudut pandang suku Seediq mengenai Peristiwa Wushe.
 
 ## Proyek Epik "Trilogi Taiwan"
 
@@ -90,14 +89,14 @@ Lahir di Yongkang, Tainan pada tahun 1969; pada tahun 2000 ia menggunakan NT$500
 
 ## Referensi
 
-[^1]: [Wikipedia: Wei Te-sheng](https://zh.wikipedia.org/zh-tw/魏德聖) — Mengonfirmasi kelahiran pada 16 Agustus 1969 di Yongkang, Tainan (sekarang Distrik Yongkang, Kota Tainan), dan lulus dari jurusan teknik elektro Far Eastern Polytechnic.
+[^1]: [Wikipedia: Wei Te-sheng](https://zh.wikipedia.org/zh-tw/魏德聖) — Mengonfirmasi kelahiran pada 16 Agustus 1969 di Yongkang, Kabupaten Tainan (sekarang Distrik Yongkang, Kota Tainan), dan lulus dari Departemen Teknik Elektro Far Eastern Institute of Technology.
 
-[^2]: [Taiwan Film Database: "Cape No. 7"](https://taiwancinema.bamid.gov.tw/) — Mengonfirmasi rilis "Cape No. 7" pada tahun 2008, dengan box office menembus angka ratusan juta (sekitar NT$530 juta; disarankan merujuk statistik resmi untuk angka pasti).
+[^2]: [Database Film Taiwan: 《Cape No. 7》](https://taiwancinema.bamid.gov.tw/) — Mengonfirmasi bahwa 《Cape No. 7》 dirilis pada tahun 2008 dan pendapatan box office melampaui NT$100 juta (sekitar NT$530 juta).
 
-[^3]: [Wikipedia: Seediq Bale](https://zh.wikipedia.org/zh-tw/賽德克·巴萊) — Mengonfirmasi "Seediq Bale" masuk dalam nominasi Kompetisi Utama Festival Film Internasional Venesia ke-68 untuk memperebutkan Golden Lion (bukan Berlin/Busan).
+[^3]: [Wikipedia: Seediq Bale](https://zh.wikipedia.org/zh-tw/賽德克·巴萊) — Mengonfirmasi bahwa 《Seediq Bale》 masuk dalam kompetisi utama di Festival Film Internasional Venesia ke-68 pada tahun 2011 untuk memperebutkan Golden Lion (bukan Berlin/Busan).
 
-[^4]: [Golden Horse Awards: Film Terbaik ke-48](https://www.goldenhorse.org.tw/fpp/completed/detail/53) — Mengonfirmasi "Seediq Bale" memenangkan kategori Film Terbaik di Golden Horse Awards ke-48.
+[^4]: [Golden Horse Awards: Film Terbaik ke-48](https://www.goldenhorse.org.tw/fpp/completed/detail/53) — Mengonfirmasi bahwa 《Seediq Bale》 memenangkan penghargaan Film Terbaik pada Golden Horse Awards ke-48.
 
-[^5]: [Next Magazine: Bagaimana Wei Te-sheng Mewujudkan Mimpi Film Besarnya (2020)](https://businesstoday.com.tw/article/category/183016/post/202008050003/) — Mencakup kutipan seperti "teman bilang kamu pasti akan kabur", "hanya mereka yang percaya yang dapat melihat keajaiban", serta latar belakang pendanaan dan rencana "Trilogi Taiwan".
+[^5]: [Next Magazine: Bagaimana Wei Te-sheng Mewujudkan Mimpi Film Besarnya (2020)](https://businesstoday.com.tw/article/category/183016/post/202008050003/) — Memuat kutipan seperti "Teman bilang Anda pasti akan melarikan diri" dan "Hanya orang yang percaya yang dapat melihat keajaiban", serta latar belakang pendanaan dan rencana 《Trilogi Taiwan》.
 
-[^6]: [Taiwan Film Network: Wawancara Eksklusif Wei Te-sheng: Keberanian dan Cape No. 7 yang Dibangun dari 50 Juta](https://taiwancinema.bamid.gov.tw/Infofeatures/InfofeaturesContent/?ContentUrl=57066) — Laporan mendalam tentang proses produksi _Cape No. 7_, termasuk catatan tangan pertama mengenai penggalangan dana dan tantangan produksi.
+[^6]: [Taiwan Film Online: Wawancara Eksklusif Wei Te-sheng: Keberanian dan Cape No. 7 yang Dibangun dengan NT$50 Juta](https://taiwancinema.bamid.gov.tw/Infofeatures/InfofeaturesContent/?ContentUrl=57066) — Laporan mendalam mengenai proses produksi 《Cape No. 7》, termasuk catatan tangan pertama mengenai penggalangan dana dan tantangan produksi.
