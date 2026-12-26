@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-03T20:05:15+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Trần Ngọc Huân: Nhà ảo thuật ấm áp của điện ảnh hài Đài Loan
@@ -66,7 +66,7 @@ Sau nhiều năm trầm tĩnh, năm 2013, Trần Ngọc Huân ra mắt "Tổng p
 
 Thành công của "Tổng phổ sư" nằm ở việc khai thác sâu sắc văn hóa truyền thống Đài Loan. Trần Ngọc Huân đã trình bày tinh hoa của văn hóa tiệc bàn dưới hình thức hài kịch, giúp khán giả trẻ nhận ra giá trị của các kỹ nghệ truyền thống.
 
-Bộ phim quy tụ dàn sao như Dương Hữu Ninh (Steven Yang) và [Lâm Thanh Hà](/vi/people/brigitte-lin-legendary-actress/), đạt được sự cân bằng tốt giữa tính thương mại và tính nghệ thuật. "Tổng phổ sư" không chỉ thành công về doanh thu mà còn nhận được sự đánh giá cao từ giới phê bình.
+Phim có sự tham gia của các diễn viên chính Dương Hựu Ninh (Yang Yo-ning), Hạ Vu Kiều (Kimi Hsia) và Lâm Mỹ Tú (Lin Mei-hsiu)[^6]. "Tổng phổ sư" không chỉ thành công về doanh thu mà còn nhận được sự đánh giá cao từ giới phê bình.
 
 ## Chủ nghĩa hiện thực huyền ảo: "Ngày lễ tình nhân biến mất"
 
@@ -143,3 +143,5 @@ Sau ba mươi năm sáng tạo, phim của Trần Ngọc Huân vẫn có bản s
 [^4]: Liên hoan phim Kim Mã Đài Bắc, Kịch bản gốc xuất sắc nhất cho "Cá nhiệt đới" tại Giải Kim Mã lần thứ 32, https://www.goldenhorse.org.tw/
 
 [^5]: Trung tâm Văn hóa Điện ảnh và Thính thị Quốc gia, bối cảnh phát triển của điện ảnh hài Đài Loan, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — Chương trình liên hoan phim năm 2013 ghi tên ba diễn viên chính.

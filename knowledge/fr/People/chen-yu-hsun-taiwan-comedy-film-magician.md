@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T23:21:44+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Chen Yu-hsun : le magicien chaleureux de la comédie taïwanaise
@@ -66,7 +66,7 @@ Après plusieurs années de travail plus discret, Chen Yu-hsun sort en 2013 _Mas
 
 Le succès de _Master Chef_ repose sur son exploration profonde de la culture traditionnelle taïwanaise. Chen Yu-hsun présente l'essence de la culture des banquets sous forme de comédie, permettant au jeune public de découvrir la valeur des savoir-faire traditionnels.
 
-Réunissant des stars telles que Yang Yo-ning et [林青霞](/fr/people/brigitte-lin-legendary-actress/), le film trouve un excellent équilibre entre dimension commerciale et artistique. _Master Chef_ a non seulement réussi au box-office, mais a également été salué par la critique.
+Yang Yo-ning, Kimi Hsia et Lin Mei-hsiu tiennent les rôles principaux du film[^6]. _Master Chef_ a non seulement réussi au box-office, mais a également été salué par la critique.
 
 ## Réalisme magique : _Someday in Time_
 
@@ -143,3 +143,5 @@ Après trente ans de création, les films de Chen Yu-hsun conservent leur identi
 [^4]: Taipei Golden Horse Film Festival, Meilleur scénario original pour _Tropical Fish_ aux 32e Golden Horse Awards, https://www.goldenhorse.org.tw/
 
 [^5]: Centre national du cinéma et des arts visuels, Contexte du développement de la comédie taïwanaise, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — Le programme du festival de 2013 indique les trois interprètes principaux.

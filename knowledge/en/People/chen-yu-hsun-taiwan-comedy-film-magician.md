@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T21:07:21+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # Chen Yu-hsun: The Warm Magician of Taiwanese Comedy Film
@@ -66,7 +66,7 @@ After years of quiet cultivation, Chen Yu-hsun released Zone Pro Site in 2013, a
 
 Zone Pro Site's success lies in its deep excavation of Taiwanese traditional culture. Chen presents the essence of banquet culture through comedy, letting young audiences recognize the value of traditional craftsmanship.
 
-The film assembled a star cast including Yang Yu-ning and [Brigitte Lin](/en/people/brigitte-lin-legendary-actress/), striking a good balance between commercial appeal and artistry. Zone Pro Site was not only a box-office hit but also won critical acclaim.
+The film stars Yang Yo-ning, Kimi Hsia, and Lin Mei-hsiu[^6]. Zone Pro Site was not only a box-office hit but also won critical acclaim.
 
 ## Magical Realism: My Missing Valentine
 
@@ -143,3 +143,5 @@ Three decades into his career, Chen Yu-hsun's films remain highly identifiable b
 [^4]: Taipei Golden Horse Film Festival, 32nd Golden Horse Awards Tropical Fish Best Original Screenplay, https://www.goldenhorse.org.tw/
 
 [^5]: National Film and Audiovisual Institute, Development trajectory of Taiwanese comedy film, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — The 2013 festival program lists the three lead cast members.

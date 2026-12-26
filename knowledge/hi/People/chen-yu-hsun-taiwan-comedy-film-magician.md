@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bdb'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-02T21:07:33+08:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # चेन यू-हुन: ताइवानी कॉमेडी फिल्मों के जादुई कलाकार
@@ -66,7 +66,7 @@ translatedAt: '2026-12-02T21:07:33+08:00'
 
 'ज़ोंग पु शी' की सफलता ताइवानी पारंपरिक संस्कृति की गहरी खोज में निहित है। चेन यू-हुन ने कॉमेडी के माध्यम से पारंपरिक भोज संस्कृति के सार को प्रस्तुत किया, जिससे युवा दर्शकों को पारंपरिक कौशल के मूल्य का पता चला।
 
-फिल्म में यांग यू-निंग (Yang You-ning) और [लिंन चिंग-श्या](/hi/people/brigitte-lin-legendary-actress/) जैसे सितारों की फौज शामिल थी, जिसने व्यावसायिकता और कलात्मकता के बीच एक अच्छा संतुलन बनाया। 'ज़ोंग पु शी' न केवल बॉक्स ऑफिस पर सफल रही, बल्कि समीक्षकों द्वारा भी सराही गई।
+फ़िल्म में यांग यो-निंग (Yang Yo-ning), किमी श्या (Kimi Hsia) और लिन मेई-श्योउ (Lin Mei-hsiu) मुख्य भूमिकाओं में हैं[^6]। 'ज़ोंग पु शी' न केवल बॉक्स ऑफिस पर सफल रही, बल्कि समीक्षकों द्वारा भी सराही गई।
 
 ## जादुई यथार्थवाद: 'द मिसिंग वैलेंटाइन डे'
 
@@ -143,3 +143,5 @@ translatedAt: '2026-12-02T21:07:33+08:00'
 [^4]: ताइपे गोल्डन हॉर्स फिल्म फेस्टिवल, 32वें गोल्डन हॉर्स पुरस्कारों में 'ट्रॉपिकल फिश' के लिए सर्वश्रेष्ठ मूल पटकथा, https://www.goldenhorse.org.tw/
 
 [^5]: नेशनल फिल्म एंड ऑडियो-Visual कल्चर सेंटर, ताइवानी कॉमेडी फिल्मों के विकास का क्रम, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — 2013 के फ़िल्म महोत्सव की कार्यक्रम सूची में तीनों मुख्य कलाकार दर्ज हैं।
