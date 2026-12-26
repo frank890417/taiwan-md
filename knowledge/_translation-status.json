@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T16:42:50+08:00",
-    "zhCommitHead": "5de5cbc830",
+    "lastUpdated": "2026-12-26T17:00:50+08:00",
+    "zhCommitHead": "1562305c8a",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,16 +68,16 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1005,
-        "stale": 275,
+        "fresh": 1006,
+        "stale": 274,
         "metadata_stale": 37,
         "missing": 209,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1023,
-        "stale": 265,
+        "fresh": 1024,
+        "stale": 264,
         "metadata_stale": 28,
         "missing": 210,
         "orphan": 0
@@ -135716,19 +135716,19 @@
         "id": {
           "path": "id/People/bobby-chen-indie-music-pioneer.md",
           "translatedFrom": "People/陳昇.md",
-          "sourceCommitSha": "963668c44b",
-          "sourceContentHash": "sha256:62dd044f9d1285a1",
-          "sourceBodyHash": "sha256:b39a89251e94292a",
-          "translatedAt": "2026-11-29T04:43:11.096779+00:00",
+          "sourceCommitSha": "b3b0bd860b",
+          "sourceContentHash": "sha256:ca320776f60af956",
+          "sourceBodyHash": "sha256:1aff0583765171bf",
+          "translatedAt": "2026-12-26T08:43:19.734602+00:00",
           "translationLastCommit": "9c18b201",
           "translationLastModified": "2026-11-29T12:59:14+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 14756,
+          "footnoteDefs": 56,
+          "bytes": 49970,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/bobby-chen-indie-music-pioneer.md",
@@ -172043,8 +172043,8 @@
           "sourceContentHash": "sha256:c71d88b3672e438f",
           "sourceBodyHash": "sha256:efb275bfd8c40017",
           "translatedAt": "2026-12-26T07:53:22.223673+00:00",
-          "translationLastCommit": "5866c7c9",
-          "translationLastModified": "2026-11-27T10:09:03+08:00",
+          "translationLastCommit": "1562305c",
+          "translationLastModified": "2026-12-26T16:42:50+08:00",
           "inferred": false,
           "footnoteDefs": 65,
           "bytes": 49939,
@@ -174587,19 +174587,19 @@
         "pt": {
           "path": "pt/People/ray-youtuber.md",
           "translatedFrom": "People/Ray.md",
-          "sourceCommitSha": "eefa7d218d",
-          "sourceContentHash": "sha256:43af240dcd6499a6",
-          "sourceBodyHash": "sha256:8534564c871aadef",
-          "translatedAt": "2026-12-19T15:38:43+08:00",
+          "sourceCommitSha": "0983f6ca43",
+          "sourceContentHash": "sha256:9bf47c4c219b3b86",
+          "sourceBodyHash": "sha256:d671031d66cbdb87",
+          "translatedAt": "2026-12-26T08:51:53.795898+00:00",
           "translationLastCommit": "fe315633",
           "translationLastModified": "2026-12-19T18:22:12+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 7549,
+          "footnoteDefs": 55,
+          "bytes": 47524,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (55→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/ray-youtuber.md",
@@ -269897,8 +269897,8 @@
           "sourceContentHash": "sha256:eda76f93558997df",
           "sourceBodyHash": "sha256:9e4e9d503842ea3f",
           "translatedAt": "2026-12-26T06:54:45.793767+00:00",
-          "translationLastCommit": "6e5567d6",
-          "translationLastModified": "2026-08-10T06:11:54+08:00",
+          "translationLastCommit": "1562305c",
+          "translationLastModified": "2026-12-26T16:42:50+08:00",
           "inferred": false,
           "footnoteDefs": 79,
           "bytes": 59088,
