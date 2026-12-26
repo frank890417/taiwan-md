@@ -27,7 +27,7 @@ translatedFrom: 'People/魏哲家.md'
 sourceCommitSha: '1661b8dd86'
 sourceContentHash: 'sha256:bf8044b337b9df62'
 sourceBodyHash: 'sha256:7d39d5575561eb86'
-translatedAt: '2026-12-26T00:30:58.766051+00:00'
+translatedAt: '2026-12-26T17:38:31+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -59,7 +59,7 @@ Als er nach seiner Promotion auf Jobsuche ging, war der erste, der ihn interview
 
 ## Das Geschäft mit Fingerabdruck- und Sensortechnologie aus 8-Zoll-Fabriken
 
-Nach seinem Eintritt bei TSMC übernahm C.C. Wei zunächst die 8-Zoll-Wafer-Fabriken[^11]. Bei seiner Vorstellung durch das ITRI wurde besonders hervorgehoben, dass er im Jahr 2003 sein Team anführte, um die Ausbeute des 0,13-Mikrometer-Kupferprozesses zu steigern[^10]. Auch sein Kollege [Liu De-yih](/de/people/mark-liu/) nutzte dies als Beispiel und erklärte, dass es gerade dank ihm sei, die Ausbeute so zu erhöhen, um den Abstand zur Konkurrenz zu vergrößern[^9].
+Nach seinem Eintritt bei TSMC übernahm C.C. Wei zunächst die 8-Zoll-Wafer-Fabriken[^11]. Bei seiner Vorstellung durch das ITRI wurde besonders hervorgehoben, dass er im Jahr 2003 sein Team anführte, um die Ausbeute des 0,13-Mikrometer-Kupferprozesses zu steigern[^10]. Auch sein Kollege [Mark Liu](/de/people/mark-liu/) nutzte dies als Beispiel und erklärte, dass es gerade dank ihm sei, die Ausbeute so zu erhöhen, um den Abstand zur Konkurrenz zu vergrößern[^9].
 
 Im Zuge einer Umstrukturierung bei TSMC im Jahr 2008 wurden ihm alle Mainstream-Prozesse übertragen[^11]. Während der Begriff „Mainstream-Technologie“ imposant klingt, sprach Morris Chang dies direkter aus: Er meinte, das sei lediglich eine schönere Bezeichnung für die Verwaltung der älteren Technologien in den 6-Zoll- und 8-Zoll-Fabriken[^4].
 
@@ -86,11 +86,11 @@ Das Wort „zuhören“ tauchte später erneut in seinen Reden auf. Bei seiner V
 
 ## Wer viel nachdenkt wird Vorsitzender, wer schnell entscheidet wird President
 
-Im Jahr 2012 übernahm C.C. Wei das Amt des Co-Chief Operating Officer; laut _Liberty Times_ trat er erst zu diesem Zeitpunkt in den Vordergrund[^5]. Im darauffolgenden Jahr wurde er gemeinsam mit Young Liu zum General Manager und Co-Chief Executive Officer ernannt[^12]. Im April 2017 wurde er zudem zum 11. Vorsitzenden der Semiconductor Industry Association (SIA) in Taiwan gewählt[^13].
+Im Jahr 2012 übernahm C.C. Wei das Amt des Co-Chief Operating Officer; laut _Liberty Times_ trat er erst zu diesem Zeitpunkt in den Vordergrund[^5]. Im darauffolgenden Jahr wurde er gemeinsam mit Mark Liu zum General Manager und Co-Chief Executive Officer ernannt[^12]. Im April 2017 wurde er zudem zum 11. Vorsitzenden der Semiconductor Industry Association (SIA) in Taiwan gewählt[^13].
 
-Als Morris Chang am 5. Juni 2018 in den Ruhestand trat, übergab er das Unternehmen an zwei Personen. Ein Bericht der _Central News Agency_ vom selben Tag beschrieb seine Überlegungen: Young Liu denke viel nach, weshalb man ihn zum Chairman ernannte, um die letzte Instanz bei Entscheidungen zu bilden. C.C. Wei hingegen entscheide schnell, weshalb er als President die operative Leitung übernehmen sollte. Morris Chang war der Ansicht, dass sich die Persönlichkeiten der beiden ergänzten und er sich die Synergie „eins plus eins ist größer als zwei“ erhoffte[^14].
+Als Morris Chang am 5. Juni 2018 in den Ruhestand trat, übergab er das Unternehmen an zwei Personen. Ein Bericht der _Central News Agency_ vom selben Tag beschrieb seine Überlegungen: Mark Liu denke viel nach, weshalb man ihn zum Chairman ernannte, um die letzte Instanz bei Entscheidungen zu bilden. C.C. Wei hingegen entscheide schnell, weshalb er als President die operative Leitung übernehmen sollte. Morris Chang war der Ansicht, dass sich die Persönlichkeiten der beiden ergänzten und er sich die Synergie „eins plus eins ist größer als zwei“ erhoffte[^14].
 
-Bereits als die Nachricht im Vorjahr bekannt wurde, gab es Zweifel in der Außenwelt. Ein Kommentator fragte: Da Morris Chang schließlich der Gründer sei, ob der übernehmende Chairman wohl denselben Prestige genießen könne[^15]? In den folgenden sechs Jahren war die Arbeitsteilung wie folgt: C.C. Wei war für die Kunden verantwortlich, während Young Liu das Unternehmen nach außen repräsentierte und mit der Regierung kommunizierte; gemeinsam bewältigten sie den Technologiekrieg zwischen den USA und China sowie die Pandemie[^4]. Die Geschichte von Young Liu findet sich in seinem eigenen Eintrag.
+Bereits als die Nachricht im Vorjahr bekannt wurde, gab es Zweifel in der Außenwelt. Ein Kommentator fragte: Da Morris Chang schließlich der Gründer sei, ob der übernehmende Chairman wohl denselben Prestige genießen könne[^15]? In den folgenden sechs Jahren war die Arbeitsteilung wie folgt: C.C. Wei war für die Kunden verantwortlich, während Mark Liu das Unternehmen nach außen repräsentierte und mit der Regierung kommunizierte; gemeinsam bewältigten sie den Technologiekrieg zwischen den USA und China sowie die Pandemie[^4]. Die Geschichte von Mark Liu findet sich in seinem eigenen Eintrag.
 
 Im Jahr nach C.C. Weis Amtsantritt als President schrumpfte die globale Halbleiterindustrie um 12 %, während der Umsatz von TSMC im Gegenzug auf fast NT$ 1,07 Billionen anstieg und damit einen damaligen Rekord aufstellte. Das ITRI hielt zudem fest, dass TSMC unter seiner Führung das weltweit erste Halbleiterunternehmen war, das die Extreme Ultraviolet Lithography (EUV) in die Massenproduktion einführte[^10].
 
@@ -109,11 +109,11 @@ Sein Argument dafür ist Vertrauen: TSMC tritt nicht in Konkurrenz zu seinen Kun
 
 Bei jener Zeremonie beschrieb Hon Hai-Vorsitzender Young Liu diesen älteren Mitstudenten mit drei Worten: „früh, viel, schwierig“. Als er auf das „Schwierige“ zu sprechen kam, nannte er Technologie, Geopolitik und einen weiteren Punkt: den Gründer. Der Morris Chang, dem Wei Zhe-jia gegenübersteht, sei schwieriger als der Terry Gou, dem er selbst gegenübersteht. Diese Ansprache brachte die Anwesenden zum Lachen[^17].
 
-Am 4. Juni 2024 ging Liu De-yih in den Ruhestand, woraufhin Wei Zhe-jia den Posten des Vorstandsvorsitzenden übernahm und auch das Amt des Präsidenten fortführte[^18]. Damit endete die Ära der Doppelspitze bei TSMC[^4]. Ein Bericht von 《Digital Age》 über die damalige Hauptversammlung hielt zudem einen Satz fest, den er über Morris Chang sagte: „Der Gründer Chang ist unersetzlich; vergleichen Sie mich nicht mit ihm.“[^19]
+Am 4. Juni 2024 ging Mark Liu in den Ruhestand, woraufhin Wei Zhe-jia den Posten des Vorstandsvorsitzenden übernahm und auch das Amt des Präsidenten fortführte[^18]. Damit endete die Ära der Doppelspitze bei TSMC[^4]. Ein Bericht von 《Digital Age》 über die damalige Hauptversammlung hielt zudem einen Satz fest, den er über Morris Chang sagte: „Der Gründer Chang ist unersetzlich; vergleichen Sie mich nicht mit ihm.“[^19]
 
 Über Nvidia sagte er: „Ich habe mich auch schon bei Jensen Huang darüber beschwert, dass seine Produkte zu teuer sind, aber sie sind tatsächlich wertvoll. Deshalb muss ich auch anfangen, ihm meinen Wert zu zeigen.“[^19]
 
-Im November 2025 erhielten er und Liu De-yih gemeinsam in San Jose, Kalifornien, den Noyce Prize, der von der Semiconductor Industry Association verliehen wird. Wei Zhe-jia sagte, dieser Preis gehöre nicht nur ihm persönlich, sondern er wolle ihn dem gesamten TSMC-Team widmen[^20].
+Im November 2025 erhielten er und Mark Liu gemeinsam in San Jose, Kalifornien, den Noyce Prize, der von der Semiconductor Industry Association verliehen wird. Wei Zhe-jia sagte, dieser Preis gehöre nicht nur ihm persönlich, sondern er wolle ihn dem gesamten TSMC-Team widmen[^20].
 
 ## Er hielt ein Blatt Papier im Weißen Haus hervor
 
@@ -173,7 +173,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 ## Weiterführende Literatur
 
 - [Morris Chang](/de/people/tsmc-morris-chang) — Die vollständige Geschichte des TSMC-Gründers, der von einer Abteilung mit 12.000 Mitarbeitern in die Geschäftsentwicklung versetzt wurde
-- [K.C. Liu](/de/people/mark-liu) — Der Vorstandsvorsitzende, der von 2018 bis 2024 an seiner Seite stand und für die externe Kommunikation sowie den Kontakt zur Regierung zuständig war
+- [Mark Liu](/de/people/mark-liu) — Der Vorstandsvorsitzende, der von 2018 bis 2024 an seiner Seite stand und für die externe Kommunikation sowie den Kontakt zur Regierung zuständig war
 - [Taiwanische Unternehmen: TSMC](/de/economy/tsmc) — Die Geschichte des Unternehmens selbst, seine Finanzen und geopolitischen Aspekte; auch der vollständige Ablauf der Ankündigung durch das Weiße Haus ist dort zu finden
 - [Jensen Huang](/de/people/jensen-huang) — Der Kunde, über den C.C. Wei sich beklagte, dass die „Dinge zu teuer“ seien
 - [Halbleiterindustrie](/de/technology/taiwan-semiconductor-industry) — Wie die gesamte Wertschöpfungskette entstanden ist, in der TSMC angesiedelt ist
@@ -196,29 +196,29 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^8]: [104 Career:魏哲家 über Hu Zheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — Das Vorwort, das魏哲家 für die Memoiren von Hu Zheng-ming schrieb und erklärt, dass Wu Ching-yuan, Ma Zuo-ping und Hu Zheng-ming Kommilitonen an der Universität waren.
 
-[^9]: [CommonWealth Magazine: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Liu De-yan, Wu Chung-yu, Hu Zheng-da und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
+[^9]: [CommonWealth Magazine: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Mark Liu, Wu Chung-yu, Hu Zheng-da und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
 
 [^10]: [ITRI:院士魏哲家](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Vorstellungsseite des ITRI-Fellows, die Titel bei STMicroelectronics und Atmel auflistet, seinen Eintritt bei TSMC im Jahr 1998 sowie Details zur 0,13-Mikrometer-Ausbeute und dem Upgrade der 8-Zoll-Fabriken nennt.
 
-[^11]: [Inside Weekly: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Liu De-yan und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
+[^11]: [Inside Weekly: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Mark Liu und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
 
-[^12]: [Digital Age: Morris Chang übergibt CEO-Posten](https://www.bnext.com.tw/article/30018/BN-ARTICLE-30018) — Personalbericht nach der Vorstandssitzung 2013, wonach Liu De-yan und魏哲家 zu General Managern und Co-CEOs befördert wurden.
+[^12]: [Digital Age: Morris Chang übergibt CEO-Posten](https://www.bnext.com.tw/article/30018/BN-ARTICLE-30018) — Personalbericht nach der Vorstandssitzung 2013, wonach Mark Liu und魏哲家 zu General Managern und Co-CEOs befördert wurden.
 
 [^13]: [ETtoday:魏哲家 zum Vorsitzenden der Semiconductor Industry Association gewählt](https://finance.ettoday.net/news/899182) — Bericht vom 6. April 2017 über die Ergebnisse der 11. Vorstandswahl der Taiwan Semiconductor Industry Association.
 
-[^14]: [Central News Agency: Die Ära nach Morris Chang bei TSMC beginnt](https://www.cna.com.tw/news/afe/201806050202.aspx) — Bericht vom 5. Juni 2018, der erläutert, warum Morris Chang Liu De-yan zum Vorsitzenden und魏哲家 zum Präsidenten ernannte.
+[^14]: [Central News Agency: Die Ära nach Morris Chang bei TSMC beginnt](https://www.cna.com.tw/news/afe/201806050202.aspx) — Bericht vom 5. Juni 2018, der erläutert, warum Morris Chang Mark Liu zum Vorsitzenden und魏哲家 zum Präsidenten ernannte.
 
 [^15]: [TechNews: Kann das Doppelspitzen-Modell von TSMC ein Vorbild werden?](https://finance.technews.tw/2017/10/08/tsmc-manage-system/) — Kommentar vom Oktober 2017, der das Design der parallelen Führung vorstellt und Fragen zur Autorität des nachfolgenden Vorsitzenden aufwirft.
 
-[^16]: [Digital Age: Liu De-yih und魏哲家 als neue Akademiker des ITRI gewählt](https://www.bnext.com.tw/article/59810/itri-tsmc-cc-wei-mark-semiconductor-president) — Bericht über die Zertifizierungszeremonie am 27. Oktober 2020, einschließlich der von Wei Zhe-jia zitierten fünf Phasen aus „How the Mighty Fall“.
+[^16]: [Digital Age: Mark Liu und魏哲家 als neue Akademiker des ITRI gewählt](https://www.bnext.com.tw/article/59810/itri-tsmc-cc-wei-mark-semiconductor-president) — Bericht über die Zertifizierungszeremonie am 27. Oktober 2020, einschließlich der von Wei Zhe-jia zitierten fünf Phasen aus „How the Mighty Fall“.
 
 [^17]: [Liberty Finance: Liu Yang-wei sagt, die Gründerrolle, der Wei Zhe-jia gegenübersteht, sei schwieriger als seine eigene](https://ec.ltn.com.tw/article/breakingnews/4593347) — Bericht vom 29. Februar 2024 über Hon Hai-Vorstandsvorsitzender Liu Yang-wei, der Wei Zhe-jia während der Zeremonie mit den Attributen „früh, viel und schwierig“ beschrieb.
 
-[^18]: [Liberty Finance: Wei Zhe-jia heute](https://ec.ltn.com.tw/article/breakingnews/5315751) — Porträtbericht vom Januar 2026, in dem festgehalten wird, dass Liu De-yih am 4. Juni 2024 in den Ruhestand ging und Wei Zhe-jia als Vorstandsvorsitzender und Präsident nachfolgte.
+[^18]: [Liberty Finance: Wei Zhe-jia heute](https://ec.ltn.com.tw/article/breakingnews/5315751) — Porträtbericht vom Januar 2026, in dem festgehalten wird, dass Mark Liu am 4. Juni 2024 in den Ruhestand ging und Wei Zhe-jia als Vorstandsvorsitzender und Präsident nachfolgte.
 
 [^19]: [Digital Age: Wei Zhe-jia über Jensen Huang und den Wert von TSMC](https://www.bnext.com.tw/article/79315/) — Bericht über die Hauptversammlung vom 5. Juni 2024, der seine Originalzitate darüber enthält, dass Morris Chang unersetzlich sei und zur Preisgestaltung der Nvidia-Produkte.
 
-[^20]: [Taipei Times: TSMC-Vorsitzender und ehemaliger Vorsitzender erhalten Auszeichnung](https://www.taipeitimes.com/News/biz/archives/2025/11/22/2003847615) — Bericht vom 22. November 2025 über Wei Zhe-jia und Liu De-yih, die in San Jose den Robert Noyce Prize entgegennahmen, einschließlich ihrer Dankesreden.
+[^20]: [Taipei Times: TSMC-Vorsitzender und ehemaliger Vorsitzender erhalten Auszeichnung](https://www.taipeitimes.com/News/biz/archives/2025/11/22/2003847615) — Bericht vom 22. November 2025 über Wei Zhe-jia und Mark Liu, die in San Jose den Robert Noyce Prize entgegennahmen, einschließlich ihrer Dankesreden.
 
 [^21]: [Central News Agency: TSMC investiert weitere 100 Milliarden US-Dollar in den USA](https://www.cna.com.tw/news/aopl/202503040026.aspx) — Bericht über die Ankündigung des Weißen Hauses am 3. März 2025, der die gemeinsam von Trump und Wei Zhe-jia bekannt gegebenen Investitionssummen dokumentiert.
 
