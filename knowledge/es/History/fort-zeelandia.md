@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia: los cuatro nombres de una fortaleza'
-description: 'En 1624, los holandeses reconstruyeron un fuerte en Dawan, Tainan, llamado inicialmente Fort Oranje y renombrado Fort Zeelandia dos años después. En 1662, tras nueve meses de asedio por Koxinga, el gobernador holandés entregó las llaves, convirtiéndolo en la ciudad real del Reino de Tungning. Durante la dinastía Qing, sus muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia». Cuatro nombres, cuatro periodos de dominio.'
+description: 'En 1624, los holandeses reconstruyeron un fuerte en Dawan, Tainan, llamado inicialmente Fort Oranje. La sede de la compañía ordenó en 1626 que pasara a llamarse Fort Zeelandia. El aviso llegó a Dawan en 1627. En 1662, tras nueve meses de asedio por Koxinga, el gobernador holandés entregó las llaves, convirtiéndolo en la ciudad real del Reino de Tungning. Durante la dinastía Qing, sus muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia». Cuatro nombres, cuatro periodos de dominio.'
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-25T01:38:00+08:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia: los cuatro nombres de una fortaleza
 
-> **Resumen en 30 segundos:** En agosto de 1624, la Compañía Neerlandesa de las Indias Orientales reconstruyó un fuerte en Dawan, Tainan, bautizado como Fort Oranje, que fue renombrado Fort Zeelandia en 1626. La torre principal se completó en 1634, convirtiéndose en el centro neurálgico del dominio holandés en Taiwán. En febrero de 1662, tras un asedio de nueve meses por parte de Koxinga, el gobernador holandés entregó las llaves, y el lugar pasó a ser la ciudad de Anping y la residencia real del Reino de Tungning. Durante la dinastía Qing, los muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia».
+> **Resumen en 30 segundos:** En agosto de 1624, la Compañía Neerlandesa de las Indias Orientales reconstruyó un fuerte en Dawan, Tainan, bautizado como Fort Oranje. La sede de la compañía ordenó en 1626 que pasara a llamarse Fort Zeelandia. El aviso llegó a Dawan en 1627. La torre principal se completó en 1634, convirtiéndose en el centro neurálgico del dominio holandés en Taiwán. En febrero de 1662, tras un asedio de nueve meses por parte de Koxinga, el gobernador holandés entregó las llaves, y el lugar pasó a ser la ciudad de Anping y la residencia real del Reino de Tungning. Durante la dinastía Qing, los muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia».
 
 ---
 
@@ -46,7 +46,7 @@ Una sola fortaleza ha tenido cuatro nombres a lo largo de la historia de Taiwán
 
 En 1624, los holandeses construyeron un fuerte en la costa de Dawan, al que llamaron «Fort Oranje» (Fortaleza de Orange), en honor al Príncipe de Orange, líder de la guerra de independencia de los Países Bajos. [^1]
 
-El 29 de septiembre de 1626, la junta de diecisiete directores de la sede central en Ámsterdam ordenó el cambio de nombre a «Fort Zeelandia» (Fortaleza de Zelanda), en honor a la provincia de Zelanda, una de las siete provincias neerlandesas. En junio de 1627, la gobernación de Batavia envió una notificación exigiendo que las autoridades de Dawan anunciaran el cambio de nombre mediante disparos de cañón y la entrega de sombreros a los ciudadanos, siguiendo la costumbre holandesa. [^1]
+El 29 de septiembre de 1626, la junta de diecisiete directores de la sede central en Ámsterdam ordenó el cambio de nombre a «Fort Zeelandia» (Fortaleza de Zelanda), en honor a la provincia de Zelanda, una de las siete provincias neerlandesas. En junio de 1627, las autoridades de Dawan recibieron, por medio de la gobernación de Batavia, una notificación que les ordenaba anunciar el cambio de nombre mediante disparos de cañón y la entrega de sombreros a los ciudadanos, siguiendo la costumbre holandesa. [^1][^2]
 
 En 1662, Koxinga (Zheng Chenggong) tomó el control del fuerte y lo renombró como la ciudad de Anping. Los tres sucesores de la dinastía Zheng residieron aquí, por lo que el pueblo lo llamaba la «Ciudad Real». [^1]
 
@@ -102,4 +102,6 @@ En 2022, ambos monumentos históricos fueron fusionados bajo el nombre de «Rest
 
 ## Referencias
 
-[^1]: [Fuerte de Anping (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Construcción del fuerte sencillo en 1623-10-25 y ataque con fuego al año siguiente; reconstrucción de Fort Oranje en el sitio original en 1624-08; cambio de nombre a Fort Zeelandia en 1626-09-29; finalización de la torre principal superior en 1632 y de la inferior en 1634; fuerte exterior entre 1637–1639; fuerte de Utrecht en 1639; Fort Provintia en 1653; baluarte noreste en 1660; desembarco en 1661 y bombardeo el 1662-01-25; rendición el 02-01 y entrega de llaves el 02-09; la ciudad de Anping y la Ciudad Real de la dinastía Ming de Tungning; abandono durante la dinastía Qing y la Guerra del Cámbano en 1868; construcción del Yizai Jin Cheng en 1874; fotografía de Thomson en 1871; nivelación de la ciudad interior por Japón en 1897 y designación como sitio histórico en 1933; monumentos históricos nacionales en 1983 y 2004; fusión y cambio de nombre a Restos del Fuerte Zeelandia en 2022.
+[^1]: [Fuerte de Anping (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Construcción del fuerte sencillo en 1623-10-25 y ataque con fuego al año siguiente; reconstrucción de Fort Oranje en el sitio original en 1624-08; orden de cambiar el nombre a Fort Zeelandia en 1626-09-29; finalización de la torre principal superior en 1632 y de la inferior en 1634; fuerte exterior entre 1637–1639; fuerte de Utrecht en 1639; Fort Provintia en 1653; baluarte noreste en 1660; desembarco en 1661 y bombardeo el 1662-01-25; rendición el 02-01 y entrega de llaves el 02-09; la ciudad de Anping y la Ciudad Real de la dinastía Ming de Tungning; abandono durante la dinastía Qing y la Guerra del Cámbano en 1868; construcción del Yizai Jin Cheng en 1874; fotografía de Thomson en 1871; nivelación de la ciudad interior por Japón en 1897 y designación como sitio histórico en 1933; monumentos históricos nacionales en 1983 y 2004; fusión y cambio de nombre a Restos del Fuerte Zeelandia en 2022.
+
+[^2]: [Archivo Nacional de la Memoria Cultural de Taiwán — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Estudio histórico del Parque Nacional de Taijiang](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — La primera fuente fecha la orden de la sede el 29 de septiembre de 1626. La segunda registra que el aviso llegó a Dawan a través de Batavia en junio de 1627.
