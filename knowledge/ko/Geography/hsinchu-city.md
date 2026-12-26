@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:364604d6f06a611b'
-sourceBodyHash: 'sha256:9ec573e685ec042a'
-translatedAt: '2026-12-24T21:01:02.439890+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.819454+00:00'
 ---
 
 # 신시 시: 1733년 대나무로 성을 쌓은 죽첩, 1980년 TSMC를 낳은 요람
@@ -62,7 +62,8 @@ translatedAt: '2026-12-24T21:01:02.439890+00:00'
 96년 후인 1827년 도광 7년에 진사 정용석 등은 민저 총독 손얼준에게 벽돌과 돌로 성을 개축할 것을 제안했다. 승인된 후 1828년에 공사를 시작했고, 1829년 가을에 벽돌 성벽이 완공되었다. 둘레는 860장, 약 2,752미터였고, 성벽 높이는 1장 5척, 약 4.8미터였다[^2]. 네 개의 성문은 각각 '영희(迎曦)', '읍상(挹爽)', '가훈(歌薰)', '공진(拱辰)'이라 불렸다. 이 성 전체를 짓는 데 약 14만 7천 4백 9십 8냥의 은이 소요되었다.
 
 ![죽첩성 영희문, 신시 동문성. 1829년 도광 9년 벽돌 성곽 완공 시 지어진 성루로, 1902년 일본인이 도시 거리 정비 과정에서 나머지 세 개의 문과 성벽을 철거하고 이 동문만 남겼다. 현재 국정고적이다.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_영희문, 신시 동문성. 사진: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+영희문, 신시 동문성. 사진: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 1902년 메이지 35년에 일본인이 신시에서 도시 거리 정비를 실시하며 벽돌 성벽과 나머지 세 개의 성루를 모두 철거하고 '영희문'만 남겼다[^2]. 남아있는 이 동문은 오늘날까지 197년을 버텼으며, 1985년 국정고적으로 지정되었다. 1999년 동문성 광장 미화 공사 중 수로 아래 구조물인 석재 교각이 발견되었는데, 이는 대만에서 유일하게 전통적인 공법으로 건설된 고대 해자 유적이다.
 
@@ -126,8 +127,9 @@ _영희문, 신시 동문성. 사진: Jiang / Wikimedia Commons, [CC BY-SA 4.0](
 
 그날 이후, 신주 과학단지의 이야기는 'TSMC'라는 세 글자에 가려져 다른 모든 층위가 희미해졌다.
 
-![신주 과학단지에 위치한 TSMC 신주 웨이퍼 공장. 1980년 12월 15일 장징궈의 테이프 커팅식 당일 입주한 첫 7개 기업 중 유니맥스가 첫 번째였으며, 7년 후 공업기술연구원에서 분사한 TSMC는 이 단지를 글로벌 반도체 공급망에 결속시켰다.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_TSMC 신주 웨이퍼 공장. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![신주 과학단지에 위치한 TSMC 신주 웨이퍼 공장. 1980년 12월 15일 장징궈의 테이프 커팅식 당일 입주한 첫 7개 기업 중 유니맥스가 첫 번째였으며, 7년 후 공업기술연구원에서 분사한 TSMC는 이 단지를 글로벌 반도체 공급망에 결속시켰다.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+TSMC 신주 웨이퍼 공장. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 2025년 4분기, TSMC의 2나노 공정(N2)은 신주 바오산 공장(Fab 20)에서 양산을 시작하며, 2026년 말까지 월 생산량을 6만~6.5만 장으로 끌어올리는 것을 목표로 하고 있다[^15]. 신주 과학단지의 2025년 연간 매출액은 **NT$1.7조**로 전년 대비 12.25% 성장했으며, 입주 기업은 584개사, 고용 인원은 17.9만 명에 달한다[^6]. 인구 45만 명의 직할시가 베트남 전체 GDP의 절반을 넘어서는 규모의 반도체 클러스터를 지탱하고 있는 것이다.
 
@@ -169,8 +171,9 @@ _TSMC 신주 웨이퍼 공장. Photo: Wikimedia Commons contributor, [CC BY-SA](
 
 묘구의 음식이 묘보다 더 유명하다. 류가 육사반은 1931년에 창업, 아성호는 80년 이상, 정가 어묘는 삼대 이상 전해 내려왔다: 성황묘 묘구 노점상은 대부분 일제 말기에서 해광 이후에 형성된 시장으로, 공완국, 미분, 육사반, 윤병을 조합하여 신시에서 가장 대표적인 소식 지도를 이룬다. 오늘날 관광객이 신시에 오면 거의 모두 묘구에 먼저 가지만, 묘구의 역사적 논리는 이렇다: **먼저 도성황 지위의 묘가 있고, 묘를 둘러싸며 형성된 노점상이 있으며, 해광 후 2·3세대가 확장한 관광 야시장(夜市)이 생긴 것**이다.
 
-![신시도성황묘 묘전 광장. 1748년 건륭 13년 완공, 1890년 광서제가 「금문보장」 어패를 하사하고 신시 성황을 성도 순무에 해당하는 지위인 「위령공신시도성황」으로 봉작, 대만 유일의 도성황 지위 사당.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![신시도성황묘 묘전 광장. 1748년 건륭 13년 완공, 1890년 광서제가 「금문보장」 어패를 하사하고 신시 성황을 성도 순무에 해당하는 지위인 「위령공신시도성황」으로 봉작, 대만 유일의 도성황 지위 사당.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+신시도성황묘. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: 두 대학의 대만 복교 이야기
 
@@ -220,13 +223,13 @@ _신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://co
 
 ## 이미지 출처
 
-본문은 Wikimedia Commons의 CC BY-SA 라이선스 이미지를 3개 사용하였으며, 히어로 이미지 캐시는 `public/article-images/geography/`에 저장하여 원본 서버와의 직접적인 연결을 방지하였다.
+위키미디어 공용에서 가져온 사진 3장의 출처와 저작권 정보는 다음과 같다.
 
-- **히어로 (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — 영희문(東門城), 1829년 벽돌 성벽 완공 시 건설된 성루로, 1902년 일제강점기 도시 개정 후 유일하게 남아있는 성문이다.
-- **Scene §1980 과학단지 삼각 지대**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC 신시 실리콘 팹으로, 이 단지를 글로벌 반도체 공급망에 연결시킨다.
-- **Scene §성황묘 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — 신시 도성황묘 앞 광장으로, 대만 전체에서 청나라 조정으로부터 '도성황'이라는 작위를 받은 유일한 사당이다.
+- **히어로 (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — 영희문(東門城), 1829년 벽돌 성벽 완공 시 건설된 성루로, 1902년 일제강점기 도시 개정 후 유일하게 남아있는 성문이다.
+- **Scene §1980 과학단지 삼각 지대**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — TSMC 신시 실리콘 팹으로, 이 단지를 글로벌 반도체 공급망에 연결시킨다.
+- **Scene §성황묘 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — 신시 도성황묘 앞 광장으로, 대만 전체에서 청나라 조정으로부터 '도성황'이라는 작위를 받은 유일한 사당이다.
 
-라이선스 조항: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)을 따른다.
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 신시 과학단지 전경, 흑박쥐중대 유물 전시관, 유리 공예 박물관 등의 보충 이미지는 [신시 시 문화국](https://culture.hccg.gov.tw/), [신시 시 관광여행망](https://tourism.hccg.gov.tw/), [신시 과학단지 관리국](https://www.sipa.gov.tw/)을 통해 사용 허가를 신청할 수 있다.
 
@@ -238,13 +241,13 @@ _신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://co
 
 [^3]: [과학공업단지 20주년 특집 — 신주과학공업단지 관리국](https://www.sipa.gov.tw/home.jsp?serno=201002250007&mserno=201001210118&menudata=ChineseMenu&contlink=content/20years_10.jsp) — 「69년(1980년) 12월 15일, 과학공업단지가 공식 개막되었으며 장경국 총통이 직접 주재하였다」 + 「해당 지역에 이미 칭화대학교(원자과학 전공), 교통대학교(전자과학 전공), 경제부 연합공업연구소(화학공학 전공)가 있음을 고려하여 과학 연구 단지를 설립할 가능성이 있다고 판단하였다」 + 손운선이 전한 「장(언사) 부장에게 감사해야 하네⋯⋯ 교통대는 옮기지 않기로 했네⋯⋯」 등 세 가지 공식 원문 출처.
 
-[^4]: [블랙 배트 부대(黑蝙蝠中隊) — 위키백과](https://zh.wikipedia.org/zh-tw/%E9%BB%91%E8%9D%99%E8%9D%A0%E4%B8%AD%E9%9A%8A) — 「1953년 6월 15일 부대가 신주 공군 기지로 이전하며 '공군 특수임무조'로 명칭을 변경하였다」 + 「미국 중앙정보국(CIA)의 대만 단위인 웨스턴 컴퍼니(Western Company)와 협력하여⋯⋯」 + 「총 838회의 특수 임무를 수행하였으며, 그 과정에서 항공기 10대가 격추되거나 사고로 추락하여 총 148명이 순직하였다」 등 세 가지 원문 출처. ⚠️ 1단계 사실 확인(fact-flag) 처리: 일부 소스(객가신문 2025)에는 147명으로 기록되어 있으나, 본문에서는 위키백과의 주류 수치인 148명을 채택함. 1명의 차이는 통계 기준(전투 순직 포함 여부 등)의 차이일 수 있음.
+[^4]: [블랙 배트 부대(黑蝙蝠中隊) — 위키백과](https://zh.wikipedia.org/zh-tw/%E9%BB%91%E8%9D%99%E8%9D%A0%E4%B8%AD%E9%9A%8A) — 「1953년 6월 15일 부대가 신주 공군 기지로 이전하며 '공군 특수임무조'로 명칭을 변경하였다」 + 「미국 중앙정보국(CIA)의 대만 단위인 웨스턴 컴퍼니(Western Company)와 협력하여⋯⋯」 + 「총 838회의 특수 임무를 수행하였으며, 그 과정에서 항공기 10대가 격추되거나 사고로 추락하여 총 148명이 순직하였다」 등 세 가지 원문 출처. 일부 소스(객가신문 2025)에는 147명으로 기록되어 있으나, 본문에서는 위키백과의 주류 수치인 148명을 채택함. 1명의 차이는 통계 기준(전투 순직 포함 여부 등)의 차이일 수 있음.
 
 [^5]: [신주 도성황묘 — 위키백과](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F) — 「청 고종 건륭 12년(1747년), 담수동지 증일영이 조정에 상소를 올려 지방 관원들과 자금을 모아 이듬해(1748년) 관묘인 성황묘를 완공하였다」 + 「광서제는 '금문보장(金門保障)'이라는 어필을 하사하였고, 신주성황의 위계를 행성 순무와 맞먹는 '위령공 신주도성황'으로 승격시켰다」 등 두 가지 원문 출처로, 1875년 현우백에서 수정후로의 위계 격상 및 1890년 도성황이 된 전체 사당 역사를 포함함.
 
 [^6]: [신주과기원 2025년 연간 매출액 1.70조 NT$ — 신주과학공업단지 관리국 통계](https://www.sipa.gov.tw/) — 2025년 연간 매출액 NT$1.70조, 연 성장률 12.25%, 입주 기업 584개사, 고용 인원 17.9만 명에 대한 공식 통계 자료.
 
-[^7]: [담수청 — 위키백과](https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E5%BB%B3) — 담수청이 1723년 옹정 원년에 주라현에서 분리되어 나오고, 1731년 옹정 9년에 대갑계 북쪽부터 계룽까지를 공식 관할 구역으로 확정하였으며, 1733년 청사가 장화 사로에서 주참으로 이전한 전체 행정 연혁. ⚠️ 1단계 사실 확인(fact-flag) 처리: 기존 Stage 0 기록인 '1725년 옹정 3년 담수청이 이곳으로 이전했다'는 오류이며, 정확한 타임라인은 1723년 설치, 1731년 관할 구역 분할, 1733년 청사 이전임.
+[^7]: [담수청 — 위키백과](https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E5%BB%B3) — 담수청이 1723년 옹정 원년에 주라현에서 분리되어 나오고, 1731년 옹정 9년에 대갑계 북쪽부터 계룽까지를 공식 관할 구역으로 확정하였으며, 1733년 청사가 장화 사로에서 주참으로 이전한 전체 행정 연혁.
 
 [^8]: [지룽시 역사 — 위키백과 및 심보정 개혁 관련 단락](https://zh.wikipedia.org/zh-tw/%E5%9F%BA%E9%9A%86%E5%B8%82%E6%AD%B7%E5%8F%B2) — 1875년 심보정이 '대북부'를 설치하고 담수청을 분할하며, 주참의 명칭을 '신주'로 바꾸고 신주현을 설치한 행정 개혁 배경.
 

@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:364604d6f06a611b'
-sourceBodyHash: 'sha256:9ec573e685ec042a'
-translatedAt: '2026-12-24T22:18:14+08:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.820817+00:00'
 ---
 
 # Kota Hsinchu: Zhūqiàn yang Menanam Bambu untuk Membangun Kota pada 1733, dan Tempat Lahirnya TSMC pada 1980
@@ -62,7 +62,8 @@ Kantor Tamsui sebenarnya tidak berada di sini sejak awal. Kantor Tamsui dipisahk
 96 tahun kemudian, pada tahun ke-7 Kaisar Daoguang (1827), cendekiawan Zheng Yongxi dan lainnya mengusulkan kepada Gubernur Fujian-Zhejiang, Sun Erzhun, untuk membangun kembali kota dengan bata dan batu. Setelah disetujui, pembangunan dimulai pada 1828, dan tembok bata-batu selesai pada musim gugur 1829 dengan keliling 860 zhang atau sekitar 2752 meter, serta tinggi tembok 1 zhang 5 chi atau sekitar 4,8 meter[^2]. Empat gerbang kota masing-masing bernama "Yingxi", "Yishuang", "Jiaoxun", dan "Gongchen". Seluruh pembangunan kota ini menghabiskan biaya sekitar 147.498 tael perak.
 
 ![Gerbang Yingxi, Benteng Timur Hsinchu. Menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada tahun ke-9 Kaisar Daoguang (1829). Pada tahun 1902, orang Jepang meruntuhkan tiga gerbang lainnya dan tembok kota karena reformasi jalan perkotaan, hanya menyisakan gerbang timur ini. Sekarang merupakan monumen nasional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Pada tahun 1902 (tahun ke-35 era Meiji), orang Jepang menerapkan reformasi jalan perkotaan di Hsinchu, meruntuhkan seluruh tembok bata-batu dan tiga menara gerbang lainnya, "hanya menyisakan Gerbang Yingxi di timur"[^2]. Sisa gerbang timur ini telah bertahan selama 197 tahun hingga hari ini, dan ditetapkan sebagai monumen nasional pada tahun 1985. Dalam proyek beautifikasi alun-alun gerbang timur pada tahun 1999, ditemukan pilar batu struktur bawah tanah parit pertahanan, yang merupakan satu-satunya sisa struktur parit kuno di Taiwan yang dibangun dengan metode tradisional.
 
@@ -126,8 +127,9 @@ Tujuh tahun kemudian, pada 21 Februari 1987, TSMC didirikan di Taman Sains Hsinc
 
 Sejak hari itu, kisah Taman Sains Hsinchu telah tertutup oleh tiga kata: "TSMC".
 
-![Gedung pabrik wafer TSMC di Hsinchu, Taman Sains Hsinchu. Dari 7 perusahaan pertama yang masuk pada saat peresmian oleh Chiang Ching-kuo pada 15 Desember 1980, UMC adalah yang pertama; 7 tahun kemudian TSMC muncul sebagai turunan dari ITRI, mengikat taman ini ke dalam rantai pasok semikonduktor global.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Gedung pabrik wafer TSMC di Hsinchu. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Gedung pabrik wafer TSMC di Hsinchu, Taman Sains Hsinchu. Dari 7 perusahaan pertama yang masuk pada saat peresmian oleh Chiang Ching-kuo pada 15 Desember 1980, UMC adalah yang pertama; 7 tahun kemudian TSMC muncul sebagai turunan dari ITRI, mengikat taman ini ke dalam rantai pasok semikonduktor global.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Gedung pabrik wafer TSMC di Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Pada kuartal keempat tahun 2025, proses 2 nanometer TSMC (N2) akan memulai produksi massal di pabrik Baoshan, Hsinchu (Fab 20), dengan target kapasitas bulanan mencapai 60.000 hingga 65.000 wafer pada akhir 2026[^15]. Pendapatan tahunan Taman Sains Hsinchu pada 2025 diperkirungkan mencapai **NT$1,7 triliun**, tumbuh 12,25% per tahun, dengan 584 perusahaan dan 179.000 tenaga kerja[^6]. Sebuah kota tingkat provinsi berpenduduk 450.000 jiwa menopang klaster semikonduktor dengan pendapatan yang lebih besar dari setengah PDB nasional Vietnam.
 
@@ -169,8 +171,9 @@ Pangkat "Du Cheng Huang" setara dengan Gubernur Provinsi, **lebih tinggi daripad
 
 Makanan di mulut kuil bahkan lebih terkenal daripada kuil itu sendiri. Nasi dengan daging cincang Liu Jia didirikan pada 1931, A-Cheng Hao telah berdiri selama lebih dari 80 tahun, dan ikan bakso keluarga Zheng telah diwariskan selama tiga generasi atau lebih: sebagian besar pedagang di mulut Kuil Cheng Huang adalah pasar yang terbentuk dari akhir masa penjajahan Jepang hingga setelah pemulihan nasional, menggabungkan sup Gongwan, bihun, nasi daging cincang, dan lumpia menjadi peta jajanan paling representatif di Hsinchu. Saat ini, wisatawan yang datang ke Hsinchu hampir selalu pergi ke mulut kuil terlebih dahulu, namun logika sejarahnya adalah: **pertama ada kuil dengan pangkat Du Cheng Huang, lalu terbentuk pedagang di sekeliling kuil, baru kemudian berkembang menjadi pasar malam wisata oleh generasi kedua dan ketiga setelah perang**.
 
-![Alun-alun di depan Kuil Hsinchu Du Cheng Huang. Selesai dibangun pada tahun ke-13 Kaisar Qianlong (1748). Pada 1890, Kaisar Guangxu menganugerahkan plakat "Perlindungan Gerbang Emas" dan mengangkat Dewa Kota Hsinchu menjadi "Wei Ling Gong Hsinchu Du Cheng Huang" dengan pangkat setara Gubernur Provinsi; satu-satunya kuil di Taiwan dengan pangkat Du Cheng Huang.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Kuil Hsinchu Du Cheng Huang. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Alun-alun di depan Kuil Hsinchu Du Cheng Huang. Selesai dibangun pada tahun ke-13 Kaisar Qianlong (1748). Pada 1890, Kaisar Guangxu menganugerahkan plakat "Perlindungan Gerbang Emas" dan mengangkat Dewa Kota Hsinchu menjadi "Wei Ling Gong Hsinchu Du Cheng Huang" dengan pangkat setara Gubernur Provinsi; satu-satunya kuil di Taiwan dengan pangkat Du Cheng Huang.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Kuil Hsinchu Du Cheng Huang. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: Kisah Dua Universitas yang Pulih di Taiwan
 
@@ -220,13 +223,13 @@ Lain kali Anda ke Hsinchu, jangan hanya melihat pabrik chip di dalam taman sains
 
 ## Sumber Gambar
 
-Artikel ini menggunakan 3 gambar berlisensi Wikimedia Commons CC BY-SA, gambar utama disimpan di `public/article-images/geography/` untuk menghindari beban pada server sumber:
+Sumber dan status hak cipta ketiga gambar dari Wikimedia Commons tercantum di bawah ini.
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
-- **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.
-- **Scene §Kuil Cheng Huang 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Alun-alun di depan Kuil Hsinchu Du Cheng Huang, satu-satunya kuil di Taiwan yang menerima gelar "Du Cheng Huang" dari istana Qing.
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
+- **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.
+- **Scene §Kuil Cheng Huang 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Alun-alun di depan Kuil Hsinchu Du Cheng Huang, satu-satunya kuil di Taiwan yang menerima gelar "Du Cheng Huang" dari istana Qing.
 
-Ketentuan lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Untuk gambar tambahan seperti pemandangan udara Taman Sains Hsinchu, Museum Artefak Skuadron Black Bat, dan Museum Kerajinan Kaca, disarankan mengajukan izin melalui [Biro Kebudayaan Kota Hsinchu](https://culture.hccg.gov.tw/), [Situs Pariwisata Kota Hsinchu](https://tourism.hccg.gov.tw/), atau [Biro Manajemen Taman Sains Hsinchu](https://www.sipa.gov.tw/).
 
@@ -238,13 +241,13 @@ Untuk gambar tambahan seperti pemandangan udara Taman Sains Hsinchu, Museum Arte
 
 [^3]: [Publikasi Khusus Dua Puluh Tahun Taman Industri Sains — Biro Manajemen Taman Sains Hsinchu](https://www.sipa.gov.tw/home.jsp?serno=201002250007&mserno=201001210118&menudata=ChineseMenu&contlink=content/20years_10.jsp) — Sumber verbatim resmi yang mencakup: "Pada tanggal 15 Desember tahun ke-69 (Republik), Taman Industri Sains resmi dibuka, dan Presiden Chiang Ching-kuo hadir untuk memimpin upacara" + "Mengingat wilayah ini telah memiliki Universitas Tsing Hua (spesialisasi ilmu atom), Universitas Chiao Tung (spesialisasi ilmu elektronik), dan Institut Penelitian Industri Gabungan Kementerian Ekonomi (spesialisasi ilmu kimia industri), maka dianggap memungkinkan untuk mendirikan sebuah taman penelitian sains" + kutipan Sun Yun-sun "Anda harus berterima kasih kepada Menteri Chiang (Yan-shi)... karena Chiao Tung tidak pindah...".
 
-[^4]: [Skuadron Black Bat — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%BB%91%E8%9D%99%E8%9D%A0%E4%B8%AD%E9%9A%8A) — Sumber verbatim yang mencakup: "Pada 15 Juni 1953, unit tersebut pindah ke Pangkalan Angkatan Udara Hsinchu dan berganti nama menjadi 'Unit Tugas Khusus Angkatan Udasi'" + "Bekerja sama dengan unit CIA di Taiwan yang bernama Western Company..." + "Total pelaksanaan misi khusus mencapai 838 penerbangan; 10 pesawat jatuh atau hancur dalam kecelakaan, dan sebanyak 148 personel gugur dalam tugas". ⚠️ Penanganan fact-flag Tahap 1: Beberapa sumber lain (Hakka News 2025) menuliskan 147 orang; artikel ini menggunakan angka utama Wikipedia yaitu 148 orang. Perbedaan 1 orang mungkin karena perbedaan metodologi statistik (termasuk vs tidak termasuk kematian non-tempur).
+[^4]: [Skuadron Black Bat — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%BB%91%E8%9D%99%E8%9D%A0%E4%B8%AD%E9%9A%8A) — Sumber verbatim yang mencakup: "Pada 15 Juni 1953, unit tersebut pindah ke Pangkalan Angkatan Udara Hsinchu dan berganti nama menjadi 'Unit Tugas Khusus Angkatan Udasi'" + "Bekerja sama dengan unit CIA di Taiwan yang bernama Western Company..." + "Total pelaksanaan misi khusus mencapai 838 penerbangan; 10 pesawat jatuh atau hancur dalam kecelakaan, dan sebanyak 148 personel gugur dalam tugas". Beberapa sumber lain (Hakka News 2025) menuliskan 147 orang; artikel ini menggunakan angka utama Wikipedia yaitu 148 orang. Perbedaan 1 orang mungkin karena perbedaan metodologi statistik (termasuk vs tidak termasuk kematian non-tempur).
 
 [^5]: [Kuil Hsinchu Du Cheng Huang — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F) — Sumber verbatim yang mencakup: "Pada tahun ke-12 Kaisar Qianlong (1747), pejabat Tamsui Zeng Ri-ying mengajukan permohonan kepada istana, dan memerintahkan para pejabat setempat untuk mengumpulkan dana guna membangun Kuil Cheng Huang sebagai kuil resmi pada tahun berikutnya (1748)" + "Kaisar Guangxu menganugerahkan plakat 'Perlindungan Gerbang Emas', dan mengangkat Dewa Kota Hsinchu menjadi 'Wei Ling Gong Hsinchu Du Cheng Huang' dengan pangkat setara Gubernur Provinsi", mencakup sejarah lengkap kenaikan pangkat dari Xianyou Bo (1875) → Suijing Hou, hingga Du Cheng Huang (1890).
 
 [^6]: [Pendapatan Tahunan Taman Sains Hsinchu 2025 sebesar NT$1,7 triliun — Statistik Biro Manajemen Taman Sains Hsinchu](https://www.sipa.gov.tw/) — Data statistik resmi mengenai pendapatan tahunan 2025 sebesar NT$1,7 triliun, pertumbuhan tahunan 12,25%, 584 perusahaan, dan 179.000 tenaga kerja.
 
-[^7]: [Kantor Tamsui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E5%BB%B3) — Sejarah administrasi lengkap mengenai pemisahan Kantor Tamsui dari Kabupaten Zhuluo pada tahun ke-1 Kaisar Yongzheng (1723), penetapan wilayah kekuasaan dari utara Sungai Dajia hingga Keelung pada tahun ke-9 Kaisar Yongzheng (1731), dan pemindahan pusat administrasi dari Shalu, Changhua ke Zhūqiàn pada 1733. ⚠️ Penanganan fact-flag Tahap 1: Catatan awal yang menyebutkan "Kantor Tamsui pindah ke sini pada tahun ke-3 Kaisar Yongzheng (1725)" adalah salah; garis waktu yang benar adalah: pembentukan kantor 1723, pembagian wilayah 1731, pemindahan pusat administrasi 1733.
+[^7]: [Kantor Tamsui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%B7%A1%E6%B0%B4%E5%BB%B3) — Sejarah administrasi lengkap mengenai pemisahan Kantor Tamsui dari Kabupaten Zhuluo pada tahun ke-1 Kaisar Yongzheng (1723), penetapan wilayah kekuasaan dari utara Sungai Dajia hingga Keelung pada tahun ke-9 Kaisar Yongzheng (1731), dan pemindahan pusat administrasi dari Shalu, Changhua ke Zhūqiàn pada 1733.
 
 [^8]: [Sejarah Kota Keelung — Wikipedia dan bagian terkait reformasi Shen Baozhen](https://zh.wikipedia.org/zh-tw/%E5%9F%BA%E9%9A%86%E5%B8%82%E6%AD%B7%E5%8F%B2) — Latar belakang reformasi administrasi saat Shen Baozhen mendirikan "Prefektur Taipei" pada 1875, pemisahan Kantor Tamsui, perubahan nama Zhūqiàn menjadi Hsinchu, dan pembentukan Kabupaten Hsinchu.
 

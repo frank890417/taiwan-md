@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-02T05:45:11+08:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.824490+00:00'
 ---
 
 # Hsinchu: de la ciudad amurallada con bambú en 1733 a la cuna de TSMC en 1980
@@ -62,7 +62,8 @@ La oficina de Tamsui no pertenecía originalmente a este lugar. Se separó de la
 96 años después, en 1827 (séptimo año de Daoguang), el erudito Zheng Yongxi (鄭用錫) y otros propusieron al gobernador general de Min-Zhe, Sun Erzhun (孫爾準), la reconstrucción de una muralla de ladrillo y piedra. Tras la aprobación, las obras comenzaron en 1828 y la muralla se completó en el otoño de 1829, con una circunferencia de 860 zhang (aprox. 2752 metros) y una altura de 1 zhang y 5 chi (aprox. 4,8 metros)[^2]. Las cuatro puertas se llamaron Yingxi (迎曦), Yishuang (挹爽), Jiaoxun (歌薰) y Gongchen (拱辰). La construcción costó aproximadamente 147.498 taeles de plata.
 
 ![Puerta Yingxi de la ciudad de Zhūqiàn, puerta este de Hsinchu. Esta torre se construyó cuando se completó la muralla de ladrillo en 1829 (noveno año de Daoguang). En 1902, los japoneses demolieron las otras tres puertas y la muralla durante la reforma urbana, dejando solo esta puerta este. Hoy es un monumento nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 En 1902 (año 35 de la era Meiji), los japoneses implementaron una reforma urbana en Hsinchu, demoliendo toda la muralla de ladrillo y las otras tres puertas, «dejando únicamente la puerta este, Yingxi»[^2]. Esta puerta sobrevivió 197 años hasta hoy y fue designada monumento nacional en 1985. Durante las obras de embellecimiento de la plaza de la puerta este en 1999, se descubrieron los pilares de piedra del foso subterráneo, siendo la única estructura de un antiguo foso construida con métodos tradicionales que se conserva en Taiwán.
 
@@ -122,12 +123,13 @@ El contexto de las palabras de Sun Yun-suan es este: en la década de 1970, hubo
 
 El día de la inauguración del parque científico, el 15 de diciembre de 1980, entre las primeras siete empresas instaladas, **United Microelectronics Corporation (UMC) fue la primera**. UMC se derivó de ITRI y se fundó el 22 de mayo de 1980; fue la primera empresa de circuitos integrados en Taiwán, siete años antes que TSMC[^13].
 
-Siete años después, el 21 de febrero de 1987, el artículo de Wikipedia sobre TSMC dice: «**Taiwan Semiconductor Manufacturing Company, Ltd. se fundó oficialmente el 21 de febrero de 1987 en el Parque Industrial Científico de Hsinchu, provincia de Taiwán, China.**»[^14]. En 1985, Morris Chang (張忠謀) regresó a Taiwán por invitación de Sun Yun-suan para ser presidente de ITRI y presidente de UMC; en 1987, con el apoyo del gobierno, fundó TSMC como una empresa conjunta entre ITRI y Philips.
+Siete años después, el 21 de febrero de 1987, se fundó TSMC en el Parque Científico de Hsinchu[^14]. En 1985, Hsu Hsien-hsiu, presidente del consejo del ITRI, visitó dos veces a Morris Chang en Nueva York para invitarlo a regresar a Taiwán. Chang asumió la dirección del ITRI en agosto de ese año. Antes había declinado las invitaciones de K. T. Li y Sun Yun-suan[^24]. En 1987 fundó TSMC con apoyo estatal. Philips fue uno de sus principales accionistas extranjeros.
 
 Desde ese día, la historia del Parque Científico de Hsinchu ha sido eclipsada por las tres letras "TSMC".
 
-![Planta de obleas de TSMC en Hsinchu, Parque Científico de Hsinchu. Entre las primeras siete empresas que se instalaron el 15 de diciembre de 1980, UMC fue la primera; siete años después, TSMC surgió de ITRI, vinculando este parque a la cadena de suministro global de semiconductores.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Planta de obleas de TSMC en Hsinchu. Foto: Contribuidor de Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Planta de obleas de TSMC en Hsinchu, Parque Científico de Hsinchu. Entre las primeras siete empresas que se instalaron el 15 de diciembre de 1980, UMC fue la primera; siete años después, TSMC surgió de ITRI, vinculando este parque a la cadena de suministro global de semiconductores.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Planta de obleas de TSMC en Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 En el cuarto trimestre de 2025, el proceso de 2 nanómetros (N2) de TSMC iniciará la producción en masa en la planta de Baoshan (Fab 20), con un objetivo de capacidad mensual de entre 60.000 y 65.000 obleas para finales de 2026[^15]. El volumen de negocios anual del Parque Científico en 2025 será de **NT$1,7 billones**, con un crecimiento anual del 12,25%, 584 empresas y 179.000 empleados[^6]. Una ciudad provincial de 450.000 habitantes sostiene un clúster de semiconductores cuyo volumen de negocios supera la mitad del PIB nacional de Vietnam.
 
@@ -169,8 +171,9 @@ El rango de "Du Chenghuang" es equivalente a un gobernador provincial, **superio
 
 La comida en la entrada del templo es incluso más famosa que el templo mismo. _Liǔ Jiā Ròu Zào Fàn_ se fundó en 1931, _Ā Chéng Hào_ lleva más de 80 años, y los _Zhèng Jiā Yú Wán_ tienen tres generaciones: la mayoría de los puestos frente al templo son mercados formados entre el final de la era japonesa y la posguerra, combinando bolas de carne, fideos de arroz, arroz con carne picada y rollos de tortilla para crear el mapa gastronómico representativo de Hsinchu. Hoy, los turistas suelen ir primero a la entrada del templo, pero la lógica histórica es: **primero el templo de alto rango, luego los puestos alrededor del templo, y finalmente el mercado nocturno turístico expandido por las generaciones posteriores**.
 
-![Plaza frente al Templo de la Ciudad de Hsinchu. Completado en 1748 (decimotercer año de Qianlong); en 1890 el emperador Guangxu otorgó la placa "Protección de la Puerta Dorada" y elevó al Dios de la Ciudad al rango de gobernador provincial, siendo el único templo con este estatus en Taiwán.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Templo de la Ciudad de Hsinchu. Foto: Contribuidor de Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Plaza frente al Templo de la Ciudad de Hsinchu. Completado en 1748 (decimotercer año de Qianlong); en 1890 el emperador Guangxu otorgó la placa "Protección de la Puerta Dorada" y elevó al Dios de la Ciudad al rango de gobernador provincial, siendo el único templo con este estatus en Taiwán.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Templo de la Ciudad de Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: La historia del restablecimiento de dos universidades en Taiwán
 
@@ -220,13 +223,13 @@ La próxima vez que visites Hsinchu, no te limites a ver las fábricas de chips 
 
 ## Fuentes de imágenes
 
-Este artículo utiliza 3 imágenes con licencia CC BY-SA de Wikimedia Commons. Las imágenes principales se almacenan en `public/article-images/geography/` para evitar el hotlinking:
+A continuación se indican la fuente y los derechos de cada una de las tres imágenes de Wikimedia Commons.
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
-- **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.
-- **Escena §Templo de la Ciudad 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Plaza frente al Templo de la Ciudad de Hsinchu, el único templo con rango imperial "Du Chenghuang".
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
+- **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.
+- **Escena §Templo de la Ciudad 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Plaza frente al Templo de la Ciudad de Hsinchu, el único templo con rango imperial "Du Chenghuang".
 
-Términos de licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Para imágenes adicionales del Parque Científico, el Museo de Vidrio o el museo del Escuadrón Black Bat, se recomienda solicitar autorización a través de la [Oficina de Cultura de la Ciudad de Hsinchu](https://culture.hccg.gov.tw/), el [Sitio de Turismo de Hsinchu](https://tourism.hccg.gov.tw/) o la [Administración del Parque Científico de Hsinchu](https://www.sipa.gov.tw/).
 
@@ -258,7 +261,7 @@ Para imágenes adicionales del Parque Científico, el Museo de Vidrio o el museo
 
 [^13]: [UMC — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — Historia de la fundación de UMC en 1980 y su relación con ITRI y la tecnología de IC.
 
-[^14]: [TSMC — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — Datos sobre la fundación de TSMC en 1987 y su origen derivado de ITRI.
+[^14]: [TSMC, informe anual de 2014 — Perfil de la empresa](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Fecha de fundación y sede en el Parque Científico de Hsinchu.
 
 [^15]: [Inicio del proceso de 2 nm de TSMC — Reportaje de Economic Daily News 2025](https://money.udn.com/) — Información sobre la producción masiva en la planta de Baoshan.
 
@@ -277,3 +280,5 @@ Para imágenes adicionales del Parque Científico, el Museo de Vidrio o el museo
 [^22]: [Evolución de la fusión de la Universidad Nacional Yang Ming Chiao Tung — Sitio oficial de la universidad](https://www.nycu.edu.tw/) — Detalles sobre la fusión de 2021 y la historia de las universidades en Hsinchu.
 
 [^23]: [Canal Long'en (Hsinchu) — Wikipedia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — Historia de la construcción del canal para el riego en la zona de Nanshi.
+
+[^24]: [Tai Sounds (LINE TODAY) — Los años de Chang en el ITRI](https://today.line.me/tw/v2/article/EX055Vn) — Relato de las invitaciones y de las dos visitas de Hsu basado en el segundo tomo de la autobiografía de Chang.

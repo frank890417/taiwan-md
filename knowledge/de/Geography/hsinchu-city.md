@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-03T17:51:29.345345+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.817542+00:00'
 ---
 
 # Hsinchu: Die Bambusstadt von 1733, die Wiege von TSMC aus dem Jahr 1980
@@ -62,7 +62,8 @@ Die Taiwan-Marineverwaltung war ursprünglich nicht hier. Die Taiwan-Marineverwa
 96 Jahre später, im Jahr Daojiang 7 (1827), schlug Zheng Yongxi (鄭用錫) und andere Befürworter vor, die Stadt mit Ziegeln zu erbauen. Nach Genehmigung begann der Bau im Jahr 1828, und im Herbst 1829 wurde die Ziegelstadt fertiggestellt, mit einem Umfang von 860 Zhang (ca. 2752 Meter) und einer Höhe von 1 Zhang 5 Chi (ca. 4,8 Meter) [^2]. Die vier Stadttore wurden „Yingxi“, „Yishuang“, „Gaochun“ und „Gongchen“ genannt. Der gesamte Bau kostete etwa 147.498 Silbertael.
 
 ![Eingangstor Yingxi von Zhuxian, Osttor der Ziegelstadt Hsinchu, Stadtmauer aus dem Jahr Daojiang 9 (1829), die nach Fertigstellung erbaut wurde; im Jahr 1902 durch japanische Straßenreformen wurden die anderen drei Tore und Mauern abgerissen, sodass nur dieses Osttor übrig blieb. Heute ist es ein staatliches Kulturerbe.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).\_
+
+Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Im Jahr Meiji 35 (1902) führten die Japaner in Zhuxian eine Straßenreform durch und rissen die Ziegelmauern und die anderen drei Stadttore ab; „nur das Osttor Yingxi-Men wurde erhalten“ [^2]. Dieses verbliebene Osttor stand 197 Jahre bis heute und wurde 1985 als staatliches Kulturerbe ausgewiesen. Bei der Verschönerung des Platzes am Osttor im Jahr 1999 wurden unter dem Wassergraben Steinpfeiler gefunden, die das einzige erhaltene antike Wassergrabensystem darstellen, das nach traditionellen Methoden gebaut wurde.
 
@@ -122,12 +123,13 @@ Der Hintergrund dieser Aussage von Sun Yun-szean ist folgender: In den 1970er Ja
 
 Am Tag der offiziellen Eröffnung des Wissenschafts- und Industrieparks am 15. Dezember 1980 war **United Electronics (聯華電子) das erste unter die sieben ansässigen Unternehmen**. United Electronics wurde am 22. Mai 1980 vom Industrial Research Institute abgeleitet und ist das erste integrierte Schaltkreisunternehmen Taiwans, sieben Jahre vor TSMC [^13].
 
-Sieben Jahre später, am 21. Februar 1987, sagt der Wikipedia-Artikel über Taiwan Semiconductor Manufacturing Company: „Taiwan Semiconductor Manufacturing Company, Ltd. wurde am 21. Februar 1987 im Hsinchu Science Park in der Provinz China Taiwan offiziell gegründet“ [^14]. Im Jahr 1985 kehrte Morris Chang (張忠謀) auf Einladung von Sun Yun-szean nach Taiwan zurück und übernahm die Leitung des Industrial Research Institute und war Direktor von United Electronics; 1987 wurde TSMC mit Unterstützung der Regierung gegründet, ein Joint Venture zwischen dem Industrial Research Institute und Philips.
+Sieben Jahre später, am 21. Februar 1987, wurde TSMC im Wissenschaftspark Hsinchu gegründet[^14]. 1985 besuchte der Vorstandsvorsitzende des ITRI, Hsu Hsien-hsiu, Morris Chang zweimal in New York, um ihn zur Rückkehr nach Taiwan zu bewegen. Im August übernahm Chang die Leitung des ITRI. Frühere Einladungen von K. T. Li und Sun Yun-suan hatte er abgelehnt[^24]. 1987 gründete er mit staatlicher Unterstützung TSMC. Philips war ein wichtiger ausländischer Anteilseigner.
 
 Von diesem Tag an wurde die Geschichte des Hsinchu Science Parks durch das Wort „TSMC“ über alle anderen Ebenen überschattet.
 
-![Waferfabrik von TSMC in Hsinchu Science Park. Eines der ersten 7 Unternehmen, die am 15. Dezember 1980 bei der Zeremonie teilnahmen; sieben Jahre später entstand TSMC aus dem Industrial Research Institute und band diesen Park in die globale Halbleiterlieferkette ein.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Waferfabrik von TSMC in Hsinchu Science Park. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Waferfabrik von TSMC in Hsinchu Science Park. Eines der ersten 7 Unternehmen, die am 15. Dezember 1980 bei der Zeremonie teilnahmen; sieben Jahre später entstand TSMC aus dem Industrial Research Institute und band diesen Park in die globale Halbleiterlieferkette ein.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Waferfabrik von TSMC in Hsinchu Science Park. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Im vierten Quartal 2025 begann TSMC mit der Massenproduktion des 2-nm-Prozesses (N2) im Fab 20 in Baoshan, Hsinchu, mit einem monatlichen Produktionsziel von 6 bis 65.000 Wafern bis Ende 2026 [^15]. Der Jahresumsatz von Zhuxian im Jahr 2025 belief sich auf **1,7 Billionen NTD** mit einem jährlichen Wachstum von 12,25 %, und es gab 584 Unternehmen mit 179.000 Beschäftigten [^6]. Eine Kreisstadt mit 450.000 Einwohnern stützt ein Halbleiterzentrum mit einem Umsatz, der die Hälfte des BIP Vietnams übersteigt.
 
@@ -169,8 +171,9 @@ Der Rang „Stadtgods“ ist höher als der Kreisrang „Xianyou Bo“ oder der 
 
 Das Essen vor dem Tempel war berühmter als der Tempel selbst. Liu Family Rouzao Rice wurde 1931 gegründet; Acheng Hao existiert seit über 80 Jahren; die Zheng Family Gongyuan hat eine Tradition von drei Generationen oder mehr: Die Verkaufsstände vor dem Stadtgods-Tempel waren größtenteils Märkte, die am Ende der japanischen Herrschaft und nach der Wiedererlangung entstanden, und sie haben Gongyuan-Suppe, Mifen, Rouzao Rice und Runbing zu einer charakteristischen Essenskarte von Hsinchu zusammengestellt. Heute kommen Touristen in Hsinchu fast immer zuerst zum Tempelvorplatz, aber die historische Logik des Tempelvorplatzes ist: **Zuerst gab es den Tempel mit dem Rang „Stadtgods“, dann entstanden die Verkaufsstände um den Tempel herum, und erst danach entwickelte sich der Nachtmarkt durch die zweite und dritte Generation nach dem Krieg.**
 
-![Platz vor dem Stadtgods-Tempel von Hsinchu. Er wurde 1748 fertiggestellt; im Jahr 1890 erhielt er die königliche Plakette „Jinmen Garantie“ und der Stadtgods wurde zum Rang eines Provinzvorstehers erhoben, was ihn zum einzigen „Stadtgods“-Tempel auf Taiwan machte.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Stadtgods-Tempel von Hsinchu. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Platz vor dem Stadtgods-Tempel von Hsinchu. Er wurde 1748 fertiggestellt; im Jahr 1890 erhielt er die königliche Plakette „Jinmen Garantie“ und der Stadtgods wurde zum Rang eines Provinzvorstehers erhoben, was ihn zum einzigen „Stadtgods“-Tempel auf Taiwan machte.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Stadtgods-Tempel von Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: Die Geschichte der Wiedereröffnung zweier Universitäten auf Taiwan
 
@@ -220,13 +223,13 @@ Wenn Sie das nächste Mal nach Hsinchu kommen, schauen Sie nicht nur in den Park
 
 ## Bildquellen
 
-Dieser Text verwendet 3 Bilder mit CC BY-SA Lizenz von Wikimedia Commons. Das Hero-Bild wird in `public/article-images/geography/` gecacht, um Hotlinking zu vermeiden:
+Quellen und Rechte der drei Bilder aus Wikimedia Commons sind einzeln aufgeführt.
 
-- **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
-- **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.
-- **Szene §Stadtgods-Tempel 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Platz vor dem Stadtgods-Tempel von Hsinchu, der einzige Tempel auf Taiwan mit dem Titel „Stadtgods“, verliehen vom Qing-Hof.
+- **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
+- **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.
+- **Szene §Stadtgods-Tempel 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Platz vor dem Stadtgods-Tempel von Hsinchu, der einzige Tempel auf Taiwan mit dem Titel „Stadtgods“, verliehen vom Qing-Hof.
 
-Lizenzbedingungen: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Für zusätzliche Bilder wie den Überblick über den Hsinchu Science Park, das Museum der Schwarzen Fledermäuse oder das Glasmuseum wenden Sie sich bitte an die Kulturbehörde von Hsinchu City (https://culture.hccg.gov.tw/), die Tourismuswebsite von Hsinchu City (https://tourism.hccg.gov.tw/) oder die Hsinchu Science Park Authority (https://www.sipa.gov.tw/).
 
@@ -258,7 +261,7 @@ Für zusätzliche Bilder wie den Überblick über den Hsinchu Science Park, das 
 
 [^13]: [United Electronics — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — Die vollständige Unternehmensgeschichte: Gegründet am 22. Mai 1980 vom Industrial Research Institute, das erste integrierte Schaltkreisunternehmen Taiwans; der IC-Technologietransfervertrag zwischen dem Industrial Research Institute und RCA der USA im Jahr 1976; die Geschichte von Cao Xingcheng (曹興誠), der United Electronics 1995 in ein reines Wafergeschäft umgewandelt hat.
 
-[^14]: [Taiwan Semiconductor Manufacturing — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — Originalzitat: „Taiwan Semiconductor Manufacturing Company, Ltd. wurde am 21. Februar 1987 im Hsinchu Science Park in der Provinz China Taiwan offiziell gegründet“, einschließlich der Geschichte von Morris Chang (張忠謀), der 1985 nach Taiwan zurückkehrte und Direktor des Industrial Research Institute und Vorstandsvorsitzender von United Electronics war, und der Gründung durch Joint Venture zwischen dem Industrial Research Institute und Philips im Jahr 1987.
+[^14]: [TSMC, Geschäftsbericht 2014 — Unternehmensprofil](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Gründungsdatum und Firmensitz im Wissenschaftspark Hsinchu.
 
 [^15]: [TSMC N2-Prozessstart — Berichterstattung der Economic Daily 2025](https://money.udn.com/) — Industrielle Berichterstattung: Die Massenproduktion des 2-nm-Prozesses (N2) im Fab 20 in Baoshan, Hsinchu, begann im vierten Quartal 2025 mit einem monatlichen Produktionsziel von 6 bis 65.000 Wafern bis Ende 2026.
 
@@ -277,3 +280,5 @@ Für zusätzliche Bilder wie den Überblick über den Hsinchu Science Park, das 
 [^22]: [Geschichte der Fusion von NTU — Offizielle Website der National Yangming University of Science and Technology](https://www.nycu.edu.tw/) — Die vollständige Hochschulgeschichte: Am 1. Februar 2021 verschmolzen die National Taiwan University und die National Yangming University zur „National Yangming University of Science and Technology“; die NTU kehrte 1958 nach Taiwan zurück und wählte die Guangfu Road, Boai Street, Hsinchu City; Tsinghua University kehrte 1956 nach Taiwan zurück und wählte das Gebiet von Chituqi in Dong District.
 
 [^23]: [Longenzhen (Hsinchu) — Wikipedia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — Originalzitat: „Im Jahr Qing Kangxi 54 (1715) wurde der Kanal durch Wang Shijie und seinen Neffen angelegt, um die brachliegenden Gebiete von Nansi und Beisi zu bewässern. Die anfängliche Bewässerungsfläche betrug 114 Jia, später wurde sie erweitert, bis im Jahr Yongzheng 3 (1725) die Fläche 400 Jia erreichte.“; der historische Status des Longenzhen als einer der „Drei alten Kanäle Taiwans“ zusammen mit dem Chiayi Daojiang Canal und dem Changhua Babao Canal.
+
+[^24]: [Tai Sounds (LINE TODAY) — Changs Zeit am ITRI](https://today.line.me/tw/v2/article/EX055Vn) — Bericht über die Einladungen und die beiden Besuche von Hsu nach dem zweiten Band von Changs Autobiografie.

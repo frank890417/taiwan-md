@@ -32,15 +32,15 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a080d46f3075a396'
-sourceBodyHash: 'sha256:c9f1ea2022062b04'
-translatedAt: '2026-11-02T12:08:36.096646+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.810938+00:00'
 ---
 
 # Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980
@@ -62,7 +62,8 @@ A Intendência de Tamsui não ficava originalmente aqui. A Intendência foi sepa
 96 anos depois, em 1827 (7º ano de Daoguang), o graduado Cheng Yung-hsi (鄭用錫) e outros propuseram ao Governador-Geral de Min-Zhe Sun Erh-chun (孫爾準) a reconstrução em tijolos e pedra. Aprovada, a obra começou em 1828, e no outono de 1829 a muralha de tijolos e pedra foi concluída, com perímetro de 860 jang (cerca de 2752 metros), altura de 1 jang 5 chi (cerca de 4,8 metros)[^2]. As quatro portas chamavam-se respectivamente "Yinghsi" (迎曦), "Yishuang" (挹爽), "Kohsun" (歌薰) e "Kungchen" (拱辰). A cidade inteira custou cerca de 147.498 taéis de prata.
 
 ![Porta Yinghsi, Porta Leste de Chuchien, torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829 (9º ano de Daoguang); em 1902, os japoneses demoliram as outras três portas e a muralha durante a reforma viária urbana, deixando apenas esta porta leste. Hoje é Monumento Nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).\_
+
+Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).
 
 Em 1902 (35º ano de Meiji), os japoneses implementaram a reforma viária urbana em Hsinchu, demolindo toda a muralha de tijolos e pedra e as outras três torres de porta, "mantendo apenas a Porta Leste Yinghsi"[^2]. Esta porta leste restante resistiu por 197 anos até hoje; em 1985 foi designada Monumento Nacional. Em 1999, durante as obras de embelezamento da praça da Porta Leste, descobriram-se pilares de ponte de pedra da estrutura subterrânea do fosso, o único vestígio de fosso antigo construído com método tradicional em Taiwan.
 
@@ -122,12 +123,13 @@ O contexto desta frase de Sun Yun-suan (孫運璿) é: nos anos 1970, houve prop
 
 No dia da inauguração formal, 15 de dezembro de 1980, entre as primeiras 7 empresas instaladas, **a United Microelectronics Corporation (UMC, 聯華電子) era a primeira**. A UMC foi criada em 22 de maio de 1980 como spin-off do ITRI, primeira empresa de circuitos integrados de Taiwan, 7 anos antes da TSMC[^13].
 
-7 anos depois, em 21 de fevereiro de 1987, o verbete da Wikipédia sobre a TSMC transcreve: "**Taiwan Semiconductor Manufacturing Company, Ltd. (TSMC) foi formalmente estabelecida em 21 de fevereiro de 1987 no Parque Científico Industrial de Hsinchu, Província de Taiwan, China**"[^14]. Em 1985, Morris Chang (張忠謀) atendeu ao convite de Sun Yun-suan para retornar a Taiwan como presidente do ITRI e chairman da UMC; em 1987, com apoio do governo, fundou a TSMC, com capital do ITRI e da Philips.
+Sete anos depois, em 21 de fevereiro de 1987, a TSMC foi fundada no Parque Científico de Hsinchu[^14]. Em 1985, Hsu Hsien-hsiu, presidente do conselho do ITRI, visitou Morris Chang duas vezes em Nova York para convidá-lo a voltar a Taiwan. Chang assumiu a direção do ITRI em agosto daquele ano. Antes, havia recusado os convites de K. T. Li e Sun Yun-suan[^24]. Em 1987, fundou a TSMC com apoio do governo. A Philips era uma das principais acionistas estrangeiras.
 
 Daquele dia em diante, a história do Parque Científico de Hsinchu foi ofuscada pelas três letras "TSMC".
 
-![Fábrica da TSMC em Hsinchu, Parque Científico de Hsinchu. No dia da inauguração em 15 de dezembro de 1980, a UMC era a primeira das 7 empresas iniciais; 7 anos depois, a TSMC nasceu do ITRI, amarrando este parque à cadeia global de suprimentos de semicondutores.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Fábrica da TSMC em Hsinchu. Foto: Contribuidor Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Fábrica da TSMC em Hsinchu, Parque Científico de Hsinchu. No dia da inauguração em 15 de dezembro de 1980, a UMC era a primeira das 7 empresas iniciais; 7 anos depois, a TSMC nasceu do ITRI, amarrando este parque à cadeia global de suprimentos de semicondutores.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Fábrica da TSMC em Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 No 4º trimestre de 2025, o processo de 2 nm (N2) da TSMC iniciou produção em volume na Fábrica 20 (Fab 20) em Paoshan (寶山), Hsinchu, com meta de capacidade mensal de 60 a 65 mil wafers até o final de 2026[^15]. O Parque Científico de Hsinchu faturou **1,70 trilhão de TWD** em 2025, crescimento de 12,25%, 584 empresas, 179 mil empregados[^6]. Uma cidade provincial de 450 mil habitantes sustenta um cluster de semicondutores com faturamento superior a metade do PIB do Vietnã.
 
@@ -169,8 +171,9 @@ O posto de "Tu Ch'eng-huang" (都城隍, Deus da Cidade Capital) equivale a gove
 
 A comida na frente do templo é mais famosa que o templo. O Arroz com Carne da Família Liu (柳家肉燥飯) fundado em 1931, a marca A-cheng (阿城號) com mais de 80 anos, as Almôndegas de Peixe da Família Cheng (鄭家魚丸) três gerações: as bancas da frente do Templo do Deus da Cidade formaram-se no final da era japonesa até pós-Retrocesso, combinando sopa de almôndegas, macarrão de arroz, arroz com carne, crepes (潤餅) no mapa gastronômico mais representativo de Hsinchu. Hoje turistas vão quase todos primeiro à frente do templo, mas a lógica histórica é: **primeiro o templo com posto de Deus da Cidade Capital, depois as bancas ao redor, depois a expansão da 2ª e 3ª geração pós-guerra em mercado noturno turístico**.
 
-![Praça frontal do Templo do Deus da Cidade Capital de Hsinchu. Concluído em 1748 (13º ano de Qianlong), em 1890 o Imperador Guangxu concedeu a placa 'Chin-men pao-chang' e elevou o Deus da Cidade ao posto equivalente a governador de província 'Wei-ling Kung Hsin-chu Tu Ch'eng-huang', único templo com posto de Deus da Cidade Capital em Taiwan.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Templo do Deus da Cidade Capital de Hsinchu. Foto: Contribuidor Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Praça frontal do Templo do Deus da Cidade Capital de Hsinchu. Concluído em 1748 (13º ano de Qianlong), em 1890 o Imperador Guangxu concedeu a placa 'Chin-men pao-chang' e elevou o Deus da Cidade ao posto equivalente a governador de província 'Wei-ling Kung Hsin-chu Tu Ch'eng-huang', único templo com posto de Deus da Cidade Capital em Taiwan.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Templo do Deus da Cidade Capital de Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: a história das duas universidades que se restauraram em Taiwan
 
@@ -220,13 +223,13 @@ Na próxima ida a Hsinchu, não fique só no parque olhando fábricas de chips. 
 
 ## Fontes das imagens
 
-Este artigo usa 3 imagens do Wikimedia Commons licenciadas CC BY-SA, imagem hero em cache em `public/article-images/geography/` para evitar hotlink:
+As fontes e os direitos das três imagens do Wikimedia Commons estão indicados abaixo.
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
-- **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.
-- **Cena §Templo do Deus da Cidade 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Praça frontal do Templo do Deus da Cidade Capital de Hsinchu, único templo em Taiwan com posto de Deus da Cidade Capital concedido pela corte Qing.
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
+- **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.
+- **Cena §Templo do Deus da Cidade 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Praça frontal do Templo do Deus da Cidade Capital de Hsinchu, único templo em Taiwan com posto de Deus da Cidade Capital concedido pela corte Qing.
 
-Termos de licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão Morcego Negro, Museu de Artesanato em Vidro e outras imagens complementares sugerem-se solicitar autorização à [Bureau de Assuntos Culturais de Hsinchu](https://culture.hccg.gov.tw/), [Site de Turismo de Hsinchu](https://tourism.hccg.gov.tw/), [Administração do Parque Científico de Hsinchu](https://www.sipa.gov.tw/).
 
@@ -258,7 +261,7 @@ Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão 
 
 [^13]: [United Microelectronics Corporation — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E8%8F%AF%E9%9B%BB%E5%AD%90) — 22 de maio de 1980 spin-off do ITRI, primeira empresa de circuitos integrados de Taiwan; 1976 ITRI assinou acordo de licenciamento de tecnologia IC com RCA americana; 1995 Robert Tsao (曹興誠) decidiu transformar UMC em pure-play foundry, evolução completa da empresa.
 
-[^14]: [Taiwan Semiconductor Manufacturing — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — "Taiwan Semiconductor Manufacturing Company, Ltd. foi formalmente estabelecida em 21 de fevereiro de 1987 no Parque Científico Industrial de Hsinchu, Província de Taiwan, China" fonte verbatim original; contém 1985 Morris Chang retorna a Taiwan como presidente do ITRI e chairman da UMC; 1987 ITRI + Philips joint venture funda TSMC.
+[^14]: [TSMC, relatório anual de 2014 — Perfil da empresa](https://investor.tsmc.com/static/annualReports/2014/chinese/c_2_1.html) — Data de fundação e sede no Parque Científico de Hsinchu.
 
 [^15]: [TSMC processo 2 nm N2 inicia produção — Economic Daily News 2025](https://money.udn.com/) — 4º trimestre 2025 na Fábrica 20 (Fab 20) em Paoshan, Hsinchu, inicia produção em volume; meta capacidade mensal 60 a 65 mil wafers até final de 2026, reportagem industrial.
 
@@ -277,3 +280,5 @@ Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão 
 [^22]: [Evolução da fusão da Universidade Nacional Yang Ming Chiao Tung — Site Oficial da NYCU](https://www.nycu.edu.tw/) — 1º de fevereiro de 2021 fusão formal da Universidade Nacional Chiao Tung com Universidade Nacional Yang Ming formando "Universidade Nacional Yang Ming Chiao Tung"; 1958 Chiao Tung restaurou-se em Taiwan na Rua Kuangfu, Rua Boai, Hsinchu; 1956 Tsing Hua restaurou-se em Taiwan em Chituqi, Distrito Leste, evolução completa do ensino superior.
 
 [^23]: [Canal Longen (Hsinchu) — Wikipédia](<https://zh.wikipedia.org/wiki/%E9%9A%86%E6%81%A9%E5%9C%B3_(%E6%96%B0%E7%AB%B9)>) — "No 54º ano de Kangxi (1715), Wang Shih-chieh (王世傑) e seu sobrinho, para abrir terras baldias de Nanshih e Peishih, desviaram água do Ribeirão Chiu-chiung-lin (九芎林溪) escavando canal. Inicialmente irrigava 114 chia (甲), depois expandido sucessivamente, até 3º ano de Yongzheng (1725) área irrigada já atingia 400 chia" fonte verbatim original; Canal Longen junto com Canal Taochiang (道將圳) de Chiayi e Canal Pupao (八堡圳) de Changhua chamados "três grandes canais antigos de Taiwan".
+
+[^24]: [Tai Sounds (LINE TODAY) — Os anos de Chang no ITRI](https://today.line.me/tw/v2/article/EX055Vn) — Relato dos convites e das duas visitas de Hsu com base no segundo volume da autobiografia de Chang.
