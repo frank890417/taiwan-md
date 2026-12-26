@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-05T01:59:42.148349+00:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.938465+00:00'
 ---
 
 # Fatura: aquele papel de 1951 que transformou toda a população em fiscais tributários
@@ -161,12 +161,12 @@ Juntando tudo, aparece uma coisa que não acontecia há setenta e cinco anos. O 
 
 Para chegar ao ponto de ser questionado dessa forma, é preciso, antes de tudo, ter resistido por tempo suficiente. Taiwan não é o único lugar que teve essa ideia, mas, em tudo o que foi verificado, ainda não se viu um segundo caso que a tenha mantido como parte do cotidiano por mais de setenta anos. A economista comportamental Joana Naritomi estudou um mecanismo de estrutura semelhante em São Paulo, no Brasil, e descobriu que o faturamento declarado pelas empresas aumentou pelo menos 21% em quatro anos: transformar os consumidores em supervisores fiscais é, de fato, eficaz[^20]. No entanto, ser "eficaz" e "duradouro" são coisas diferentes.
 
-A Geórgia implementou uma ideia semelhante em 2012, e o motivo oficial para o encerramento foi a "falta de eficácia", mas o próprio think tank que propôs o estudo afirma que essa frase nunca foi acompanhada de uma análise pública comprobatória — a verdadeira razão parece ser financeira: o volume diário de comprovantes qualificados caiu de um pico de mais de dois milhões para apenas 300 mil antes do encerramento; o novo governo não investiu orçamento para manter as chances de premiação atraentes, e o sistema foi descontinuado em menos de um ano[^21]. A Coreia do Sul operou de 2005 a 2011 e também acabou abandonando os sorteios, mantendo apenas o mecanismo de bônus por denunciar estabelecimentos que não emitiam recibos[^22]; já na Tanzânia, na África, um projeto-piloto começou em 2022 e há planos para lançar uma versão nacional em 2026[^23]. Em outros lugares, as iniciativas costumam não durar muito; Taiwan resiste há setenta e cinco anos, sem interrupções.
+A Geórgia implementou uma ideia semelhante em 2012, e o motivo oficial para o encerramento foi a "falta de eficácia", mas o próprio think tank que propôs o estudo afirma que essa frase nunca foi acompanhada de uma análise pública comprobatória — a verdadeira razão parece ser financeira: o volume diário de comprovantes qualificados caiu de um pico de mais de dois milhões para apenas 300 mil antes do encerramento; o novo governo não investiu orçamento para manter as chances de premiação atraentes, e o sistema foi descontinuado em menos de um ano[^21]. A Coreia do Sul introduziu sorteios para comprovantes de cartão de crédito em 2000 e para recibos de pagamento em dinheiro em 2005. Os primeiros terminaram em 2006 e os segundos em 2011. A recompensa por denunciar comerciantes que não emitiam recibos de pagamento em dinheiro foi mantida[^22]; já na Tanzânia, na África, um projeto-piloto começou em 2022 e há planos para lançar uma versão nacional em 2026[^23]. Em outros lugares, as iniciativas costumam não durar muito; Taiwan resiste há setenta e cinco anos, sem interrupções.
 
 ```tw-bars
 Taiwan mantém o sistema ininterruptamente por 75 anos, sem um segundo caso tão duradouro
 *Taiwan | 75 | De 1951 até hoje, sem interrupções
-Coreia do Sul | 6 | 2005–2011, encerrado e substituído por bônus de denúncia
+Coreia do Sul (recibos de pagamento em dinheiro) | 6 | 2005–2011
 Geórgia | 1 | Iniciado em 2012, encerrado em menos de um ano
 Fonte: Ministério das Finanças, ISET Policy Research Institute, Receita Nacional da Coreia do Sul
 ```
@@ -246,7 +246,7 @@ Portanto, da próxima vez que você estiver pagando em uma loja de conveniência
 
 [^21]: [O Experimento da Loteria Fiscal da Geórgia Após Sete Anos (em inglês)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — Instituto de Pesquisa de Políticas ISET (think tank georgiano), registra loteria fiscal georgiana começou início 2012, prevista até jan/2013, encerrada antecipadamente em 12/11/2012, durou menos de um ano, contraste forte com 70+ anos de Taiwan. Motivo oficial textual: "on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement" (por ineficiência; mas nunca houve análise, pelo menos pública, que sustente essa frase); análise do próprio artigo textual: "the key reason the lottery was prematurely terminated was due to insufficient budget allocation" (causa-chave foi orçamento insuficiente), e registra declaração diária de comprovantes válidos "from around 2 mln...to only 300,000 by the end" (de ~2 milhões caiu para 300 mil no fim).
 
-[^22]: [Sistema de prêmio de loteria de recibo em dinheiro abolido (em coreano)](https://www.asiae.co.kr/article/2011012719254328325) — Asia Economy 2011-01-27, textualmente: "27일 국세청 관계자에 따르면 최근 고시를 통해 현금영수증 당첨금 지급규정을 폐지한 것으로 알려졌다" (27, segundo fonte da Receita Nacional, recentemente por portaria aboliu regulamento de pagamento de prêmio de recibo em dinheiro), e confirma sistema criado em 2005; reportagem não traz motivo concreto da abolição, só traça histórico. Após abolição ficou "신고보상금제도" (prêmio por denúncia de loja que não emite recibo), não tem mais sorteio; dedução itemizada na declaração é outro benefício geral independente, não reportado como substituto do sorteio, texto evitou misturar as duas coisas. Por isso comparação Taiwan-Coreia deve escrever "Coreia teve 2005-2011, já abolido".
+[^22]: [Sistema de prêmio de loteria de recibo em dinheiro abolido (em coreano)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · Coreia do Sul (recibos de pagamento em dinheiro) 2005–2011 · [대한민국 정책브리핑 (2004)](https://www.korea.kr/news/policyNewsView.do?newsId=65084307) · [국세청 (2006-01-19)](https://www.korea.kr/news/policyNewsView.do?newsId=115084166)
 
 [^23]: [O poder dos recibos: Melhorando conformidade do IVA na Tanzânia através de incentivos ao cliente](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — Em inglês, Chr. Michelsen Institute (CMI), textualmente: "The Tanzania Revenue Authority (TRA), in collaboration with CMI-researchers, launched a receipt lottery in Tegeta Tax Region from July to September in 2022". Governo tanzaniano orçamento 2026/27 (ministro Khamis Mussa Omar apresentou 11/06/2026, parlamento aprovou 23/06/2026 em três votações) anunciou lançará versão nacional de loteria de recibo "Tuzo ya Uzalendo" via sistema eletrônico de gestão de faturas, este ponto confirmado por várias mídias financeiras independentes cruzadas ([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), mas ambas deram 403 no HTTP, não puderam conferir textual direto, confiabilidade marcada como fonte secundária autoritária cruzada, não primária textual.
 

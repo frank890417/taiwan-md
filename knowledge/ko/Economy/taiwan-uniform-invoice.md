@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-05T13:25:41.064808+00:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.925909+00:00'
 ---
 
 # 발권: 1951년 그 종이 한 장이 전 국민을 세무 조사관으로 만들었다
@@ -153,12 +153,12 @@ _재정부 세무서 공식 수령 APP 교학. 발권이 휴대폰 속 번호 �
 
 이러한 질문을 받을 자격을 갖출 만큼 버텼다는 것 자체가 이미 충분히 오래 버텨왔음을 의미한다. 타이완이 이 방식을 떠올린 유일한 곳은 아니지만, 조사 가능한 범위 내에서 이를 70년 넘게 일상적인 제도로 유지해 온 두 번째 사례는 아직 찾아볼 수 없다. 행동경제학자 조아나 나리토미(Joana Naritomi)는 브라질 상파울루의 유사한 구조를 가진 메커니즘을 연구했는데, 소비자를 세무 감독자로 만듦으로써 업체가 신고하는 매출액이 4년 이내에 최소 21% 증가했다는 사실을 발견했다[^20]. 하지만 '효과적'인 것과 '오래 살아남는' 것은 별개의 문제다.
 
-조지아는 2012년 유사한 아이디어를 도입했으나, 공식적인 중단 사유는 '성과 미비'였다. 그러나 이 연구를 제안한 싱크탱크 스스로도 이 문구에 대한 공개적인 분석이나 근거가 전혀 없다고 밝혔다. 실제 원인은 돈이었던 것으로 보인다. 적격 증빙의 일일 신고량이 최고 200만 장 이상에서 종료 직전에는 30만 장까지 급감했고, 새 정부가 매력적인 당첨 확률을 유지하기 위해 예산을 투입하지 않으면서 채 1년도 되지 않아 사업이 종료되었다[^21]. 한국은 2005년부터 2011년까지 시행하다가 결국 추첨 제도를 포기하고 영수증 미발행 업체를 신고할 때 주는 포상금 제도만 남겼다[^22]. 멀리 아프리카의 탄자니아는 2022년에야 시범 운영을 시작했으며, 2026년에는 전국적인 확대 실시를 준비 중이다[^23]. 다른 곳들은 대개 오래 버티지 못했지만, 타이완은 75년 동안 단 한 차례의 공백도 없이 이어져 왔다.
+조지아는 2012년 유사한 아이디어를 도입했으나, 공식적인 중단 사유는 '성과 미비'였다. 그러나 이 연구를 제안한 싱크탱크 스스로도 이 문구에 대한 공개적인 분석이나 근거가 전혀 없다고 밝혔다. 실제 원인은 돈이었던 것으로 보인다. 적격 증빙의 일일 신고량이 최고 200만 장 이상에서 종료 직전에는 30만 장까지 급감했고, 새 정부가 매력적인 당첨 확률을 유지하기 위해 예산을 투입하지 않으면서 채 1년도 되지 않아 사업이 종료되었다[^21]. 한국은 2000년 신용카드 영수증 추첨을 시작했고 2005년에는 현금영수증 추첨도 도입했다. 신용카드 추첨은 2006년에, 현금영수증 추첨은 2011년에 폐지됐다. 현금영수증 미발급 신고 포상금 제도는 남았다[^22]. 멀리 아프리카의 탄자니아는 2022년에야 시범 운영을 시작했으며, 2026년에는 전국적인 확대 실시를 준비 중이다[^23]. 다른 곳들은 대개 오래 버티지 못했지만, 타이완은 75년 동안 단 한 차례의 공백도 없이 이어져 왔다.
 
 ```tw-bars
 타이완은 75년 동안 끊김 없이 지속되었으며, 이만큼 오래 유지된 사례는 없다.
 *타이완 | 75 | 1951년부터 현재까지, 중단 없음
-한국 | 6 | 2005–2011, 추첨 폐지 후 신고 포상금만 유지
+한국(현금영수증) | 6 | 2005–2011
 조지아 | 1 | 2012년 시작, 1년도 안 되어 종료
 출처: 재정부, ISET 정책연구원, 한국 국세청
 ```
@@ -238,7 +238,7 @@ _재정부 세무서 공식 수령 APP 교학. 발권이 휴대폰 속 번호 �
 
 [^21]: [The Georgian Tax Lottery Experiment After Seven Years(영문)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — ISET 정책연구원(조지아 싱크탱크), 조지아 세무 복권 2012년 초 시행, 원예정 2023년 1월까지, 2012-11-12 조기 종료, 1년도 못 버팀, 타이완 70여 년과 강렬 대비. 공식 종료 이유 자자구구: "on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement"(효과 불명 이유로, 하지만 이 말 정당화할 공개 분석 최소한도 없음); 글 자체 분석 자자구구: "the key reason the lottery was prematurely terminated was due to insufficient budget allocation"(진짜 이유는 예산 배정 부족), 적격 증빙 일일 신고량 "from around 2 mln...to only 300,000 by the end"(약 200만 장서 종료 직전 30만 장으로 곤두박질) 기록.
 
-[^22]: [현금영수증 복권당첨금 제도 폐지(한문)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 2011-01-27, 자자구구 "27일 국세청 관계자 따르면 최근 고시 통해 현금영수증 당첨금 지급 규정 폐지된 것 알려졌다"(27일 국세청 폐지 현금영수증 당첨금 지급 규정), 해당 제도 2005년 설립 확인; 보도 자체 폐지 구체 이유 명시 안 함, 제도 연혁만 추적. 폐지 후 보류된 건 '신고보상금제도'(미발행 업체 신고 포상금 제도), 추첨 제도 더 이상 아님; 신고 열거 공제 별도 독립 일반 혜택, 본 보도 추첨 대체 조치로 기록 아님, 본문 양자 동일시 안 함. 고로 타이완-한국 비교 "한국 2005~2011년 있었음, 폐지됨" 표기.
+[^22]: [현금영수증 복권당첨금 제도 폐지](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · 한국(현금영수증) 2005–2011 · [대한민국 정책브리핑 (2004)](https://www.korea.kr/news/policyNewsView.do?newsId=65084307) · [국세청 (2006-01-19)](https://www.korea.kr/news/policyNewsView.do?newsId=115084166)
 
 [^23]: [The power of receipts: Enhancing VAT compliance in Tanzania through customer incentives](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — 영문, Chr. Michelsen Institute(CMI), 자자구구 "The Tanzania Revenue Authority (TRA), in collaboration with CMI-researchers, launched a receipt lottery in Tegeta Tax Region from July to September in 2022". 탄자니아 정부 2026/27년도 예산(재정부장 카미스 무사 오마르 Khamis Mussa Omar 2026-06-11 제출·국회 2026-06-23 삼독 통과) 전자발권 관리 시스템 통해 전국판 영수증 추첨 'Tuzo ya Uzalendo' 출시 발표, 이 절 다수 독립 재경 매체 보도 교차 확인([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), 단 둘 다 HTTP 시 403 거부로 원페이지 직접 자자구구 대조 불가, 신뢰도 '권위 이차 교차' 표기, '일차 자자구구' 아님.
 
