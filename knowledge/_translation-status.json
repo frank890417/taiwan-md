@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T02:31:16+08:00",
-    "zhCommitHead": "ab99d14f3b",
+    "lastUpdated": "2026-12-27T02:51:25+08:00",
+    "zhCommitHead": "512a07a199",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,18 +36,18 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 258,
         "metadata_stale": 31,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "es": {
         "total_zh": 1526,
-        "fresh": 1013,
+        "fresh": 1014,
         "stale": 274,
         "metadata_stale": 28,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "fr": {
@@ -93350,8 +93350,8 @@
           "sourceContentHash": "sha256:e18106fa61e52a70",
           "sourceBodyHash": "sha256:31082ee65a7dbf8d",
           "translatedAt": "2026-12-26T17:57:22.898979+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "512a07a1",
+          "translationLastModified": "2026-12-27T02:31:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 17321,
@@ -203090,8 +203090,8 @@
           "sourceContentHash": "sha256:36d0b32d3c8c8f78",
           "sourceBodyHash": "sha256:073f735a25f84813",
           "translatedAt": "2026-12-26T21:53:56+08:00",
-          "translationLastCommit": "9764a310",
-          "translationLastModified": "2026-10-15T13:56:33+08:00",
+          "translationLastCommit": "512a07a1",
+          "translationLastModified": "2026-12-27T02:31:17+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14804,
@@ -257692,10 +257692,38 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Geography/green-island.md",
+          "translatedFrom": "Geography/綠島.md",
+          "sourceCommitSha": "ff3feb3c55",
+          "sourceContentHash": "sha256:44dcb9f854c01f4d",
+          "sourceBodyHash": "sha256:5a9f29eb32207a50",
+          "translatedAt": "2026-12-26T18:31:41.872236+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 60,
+          "bytes": 54516,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Geography/green-island.md",
+          "translatedFrom": "Geography/綠島.md",
+          "sourceCommitSha": "ff3feb3c55",
+          "sourceContentHash": "sha256:44dcb9f854c01f4d",
+          "sourceBodyHash": "sha256:5a9f29eb32207a50",
+          "translatedAt": "2026-12-26T18:41:25.512103+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 60,
+          "bytes": 61024,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -286512,8 +286540,8 @@
           "sourceContentHash": "sha256:62bb72240cc66dfd",
           "sourceBodyHash": "sha256:2a9a8b76ac78e424",
           "translatedAt": "2026-12-26T21:53:56+08:00",
-          "translationLastCommit": "1046f21c",
-          "translationLastModified": "2026-12-19T15:00:22+08:00",
+          "translationLastCommit": "512a07a1",
+          "translationLastModified": "2026-12-27T02:31:17+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 32279,
