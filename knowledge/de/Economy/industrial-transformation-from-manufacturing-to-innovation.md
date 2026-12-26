@@ -27,7 +27,7 @@ translatedFrom: 'Economy/台灣產業轉型升級.md'
 sourceCommitSha: 'b353bb0d09'
 sourceContentHash: 'sha256:9f8566eba5ef0bff'
 sourceBodyHash: 'sha256:26feb4fc928324b1'
-translatedAt: '2026-12-26T15:04:54.170551+00:00'
+translatedAt: '2026-12-26T17:22:22+00:00'
 patchedBy: 'ollama:gemma4:26b'
 ---
 
@@ -221,7 +221,7 @@ Giant (巨大機械) wurde 1972 von Liu Jin-biao (劉金標) in Taichung-Dajia g
 
 ### Das Chip-Reich von MediaTek
 
-MediaTek wurde 1997 von United Ocean Electronics (聯華電子) abgespalten und begann zunächst mit optischen Speicherchips (DVD); ab 2003 wechselte man zu Smartphone-Chips[^10]. Die „Turnkey Solution“ von MediaTek ermöglichte chinesischen Nachahmerstellern die schnelle Produktion kostengünstiger Smartphones und etablierte sie in den 2010er Jahren als führender Anbieter von Mittelklasse-Smartphone-Chips; mit der Einführung der Dimensity 5G Chips im Jahr 2019 konkurrierte man direkt mit Qualcomm auf dem Markt für High-End-SoCs. Mit einem globalen Smartphone-Chipanteil von über 30 % im Jahr 2024 ist MediaTek ein Vertreter des taiwanesischen fabless Halbleiterunternehmens und das konkrete Ergebnis der Positionierung in der Mittelklasse sowie der kontinuierlichen hohen F&E-Investitionen.
+MediaTek wurde 1997 von United Microelectronics Corporation (UMC, 聯華電子) abgespalten und begann zunächst mit optischen Speicherchips (DVD); ab 2003 wechselte man zu Smartphone-Chips[^10]. Die „Turnkey Solution“ von MediaTek ermöglichte chinesischen Nachahmerstellern die schnelle Produktion kostengünstiger Smartphones und etablierte sie in den 2010er Jahren als führender Anbieter von Mittelklasse-Smartphone-Chips; mit der Einführung der Dimensity 5G Chips im Jahr 2019 konkurrierte man direkt mit Qualcomm auf dem Markt für High-End-SoCs. Mit einem globalen Smartphone-Chipanteil von über 30 % im Jahr 2024 ist MediaTek ein Vertreter des taiwanesischen fabless Halbleiterunternehmens und das konkrete Ergebnis der Positionierung in der Mittelklasse sowie der kontinuierlichen hohen F&E-Investitionen.
 
 ---
 
@@ -248,7 +248,7 @@ MediaTek wurde 1997 von United Ocean Electronics (聯華電子) abgespalten und 
 
 [^5]: [Hsinchu Science Park — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80) — Gegründet am 15. Dezember 1980, ist es Taiwans erster Wissenschaftspark, der das Modell des Stanford Industrial Park in Silicon Valley (Symbiose aus Universität und Unternehmen) anwandte; er wurde vom NSC geplant und bildete Ende der 1980er Jahre den Kerncluster der taiwanesischen Halbleiterindustrie.
 
-[^6]: [Industrial Research Institute — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%B7%A5%E6%A5%AD%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E9%99%A2) — Die staatliche Forschungseinrichtung, die 1973 gegründet wurde und im Jahr 1976 19 Ingenieure (darunter Tsao Ching-cheng und Shi Chin-tai) mit RCA-Halbleitertechnologie ausbildete; sie war der technische Wiegeort für Halbleiterunternehmen wie United Ocean Electronics (1980), TSMC (1987) und World Advanced.
+[^6]: [Industrial Technology Research Institute (ITRI) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%B7%A5%E6%A5%AD%E6%8A%80%E8%A1%93%E7%A0%94%E7%A9%B6%E9%99%A2) — Die staatliche Forschungseinrichtung, die 1973 gegründet wurde und im Jahr 1976 19 Ingenieure (darunter Tsao Hsing-cheng und Shih Chin-tai) mit RCA-Halbleitertechnologie ausbildete; sie war der technische Wiegeort für Halbleiterunternehmen wie United Microelectronics Corporation (UMC, 1980), TSMC (1987) und Vanguard International Semiconductor.
 
 [^7]: [Taiwan Semiconductor Manufacturing Company — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E7%A9%8D%E9%AB%94%E9%9B%BB%E8%B7%AF%E8%A3%BD%E9%80%A0) — Gegründet von Morris Chang im Jahr 1987 als weltweit erstes reines Auftragsfertigungsunternehmen (pure-play foundry). Mit über 60 % des globalen Wafermarktes im Jahr 2024 deckt es fortschrittliche Prozesse wie 3 nm und 2 nm ab und ist der Ursprung des Begriffs „Schutzschild des Landes“.
 
@@ -256,7 +256,7 @@ MediaTek wurde 1997 von United Ocean Electronics (聯華電子) abgespalten und 
 
 [^9]: [Giant Group — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%B7%A8%E5%A4%A7%E9%9B%86%E5%9C%98) — Der Fahrradhersteller, gegründet von Liu Jin-biao (劉金標) im Jahr 1972 in Taichung-Dajia; anfänglich Auftragsfertiger für Schwinn, später die eigene Marke „Giant“ in Europa und Amerika. Im Jahr 1986 wurde das erste Auslandshandelsbüro in den Niederlanden eröffnet, und 1992 trat man in den chinesischen Markt ein – ein Paradebeispiel für den Wandel der taiwanesischen Fertigung vom Auftragsfertiger zum Markenbetrieb.
 
-[^10]: [MediaTek — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E7%99%BC%E7%A7%91%E6%8A%80) — Abgespalten von United Ocean Electronics (聯華電子) im Jahr 1997; anfänglich mit DVD-Speicherchips, ab 2003 mit Smartphone-Chips. Mit der Einführung der Dimensity 5G Serie im Jahr 2019 konkurrierte man mit Qualcomm auf dem Markt für High-End-SoCs und ist ein Vertreter des taiwanesischen fabless Halbleiterunternehmens.
+[^10]: [MediaTek — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%AF%E7%99%BC%E7%A7%91%E6%8A%80) — Abgespalten von United Microelectronics Corporation (UMC, 聯華電子) im Jahr 1997; anfänglich mit DVD-Speicherchips, ab 2003 mit Smartphone-Chips. Mit der Einführung der Dimensity 5G Serie im Jahr 2019 konkurrierte man mit Qualcomm auf dem Markt für High-End-SoCs und ist ein Vertreter des taiwanesischen fabless Halbleiterunternehmens.
 
 ### Zugehörige offizielle Ressourcen
 
