@@ -549,3 +549,32 @@ test('詞條補充：清理分段後仍保留用例、段落及網頁連結', ()
   ]);
   assert.deepEqual(scrubTermNoteBlocks([credit + '。用例']), ['用例']);
 });
+
+test('用語備註：外語的結尾署名與 ؛ । 分隔的開頭署名也要剝掉', () => {
+  assert.equal(
+    scrubTermNotes(
+      'Very tasty, said of food. Original source: caris-events/invade (CC0).',
+    ),
+    'Very tasty, said of food.',
+  );
+  assert.equal(
+    scrubTermNotes('元の説明です。元のソース：caris-events/invade (CC0)。'),
+    '元の説明です。',
+  );
+  assert.equal(
+    scrubTermNotes('شرح. المصدر الأصلي: caris-events/invade (CC0)'),
+    'شرح.',
+  );
+  assert.equal(
+    scrubTermNotes('व्याख्या। मूल स्रोत: caris-events/invade (CC0)।'),
+    'व्याख्या।',
+  );
+  assert.equal(
+    scrubTermNotes('المصدر: caris-events/invade (CC0)؛ 2026-08 شرح'),
+    '2026-08 شرح',
+  );
+  assert.equal(
+    scrubTermNotes('स्रोत: caris-events/invade (CC0)। 2026-11-14 व्याख्या'),
+    '2026-11-14 व्याख्या',
+  );
+});
