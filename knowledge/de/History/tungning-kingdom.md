@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T08:41:12+08:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # Das Königreich Dongning: Ein einundzwanzigjähriges Regime, das Taiwan in seinen Staatsnamen aufnahm
@@ -101,7 +101,9 @@ Auch die Selbst定位 (Selbstidentifikation) des Regimes spiegelte sich in diplo
 
 Am 17. März des Folgejahres verstarb Zheng Jing im Alter von vierzig Jahren infolge einer Jagdverletzung. Vor seinem Tod vertraute er die Regierungsführung dem Aufseher Zheng Keyi an, doch die Verwandten der Familie Zheng verbündeten sich mit Feng Xifan und Liu Guoxuan für einen Staatsstreich. Zheng Keyi wurde getötet, woraufhin der erst zwölfjährige Zheng Kechang als Nachfolger ausgerufen wurde. [^1]
 
-Im Juni 1683 wurde Shi Lang auf Befehl des Kaisers Kangxi nach Taiwan entsandt. Am 10. Juli besiegte er in den Gewässern von Penghu die Flotte unter Liu Guoxuan und nahm am 16. Juni Penghu ein. [^1] Im September reichte Zheng Kechang nach Rücksprache mit seinen Ministern eine Kapitulationsurkunde ein; der Prinz Zhu Shugui beging Selbstmord, während er die Kleidung der Ming-Dynastie trug. Am 8. Oktober nahm Shi Lang die Kapitulation in Taiwan entgegen – das Ende von Dongning. [^1]
+Im Juli 1683 griffen Qing-Truppen unter Shi Lang Penghu an. Das erste Gefecht am 10. Juli verlief für sie erfolglos. Am 16. Juli besiegten sie die Flotte unter Liu Guoxuan. Danach geriet Penghu unter die Kontrolle der Qing[^3].
+
+Als Zhu Shugui, Fürst von Ningjing, vom Fall Penghus erfuhr, nahm er sich das Leben. Im September ließ Zheng Keshuang ein Kapitulationsgesuch überbringen. Im Oktober traf Shi Lang in Taiwan ein und nahm anschließend die Kapitulation entgegen. Damit endete die Herrschaft von Tungning[^4].
 
 Von der Übernahme von Fort Zeelandia im Februar 1662 bis zur Kapitulation Zheng Kechangs im Oktober 1683 vergingen insgesamt einundzwanzig Jahre – dies ist auch die Zeitrechnung, die das Nationalmuseum für Taiwan Geschichte verwendet. Das Qing-Regime ließ daraufhin die kaiserlichen Verwandten der Ming-Dynastie, den Adel der Familie Zheng sowie zivile und militärische Beamte massenhaft in das chinesische Festland umに移 (umsetzen); auch die königlichen Gräber von Zheng Chenggong und Zheng Jing auf Taiwan wurden vollständig umgebettet. [^1] Ein Regime, das unter dem Namen „Dongning“ stand, hinterließ am Ende nicht einmal seine Gräber auf der Insel.
 
@@ -116,3 +118,7 @@ Von der Übernahme von Fort Zeelandia im Februar 1662 bis zur Kapitulation Zheng
 [^1]: [Die Ming-Zheng-Zeit in Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — Eroberung Taiwans 1661 und Landung bei Luerhmen; Kapitulationsurkunde vom 01.02.1662; Verwaltung mit einer Präfektur/zwei Kreisen sowie einer Präfektur/zwei Präfekturen/drei Aufsichtsbehörden; militärische Kolonisation und Konflikte mit Indigenen; tatsächliches Herrschaftsgebiet; die sechs Ämter und der Generalbevollmächtigte von Dongning; Handel mit Japan und England; Westfeldzug 1673–1680; Tod von Zheng Jing und Staatsstreich 1681; Seeschlacht von Penghu 1683 und Kapitulation; Umsiedlungen durch das Qing-Regime; unter Bezugnahme auf Quellen wie „Xianwang Shilu“, „Haishang Jianwenlu“, „Minhai Jiyao“ und „Taiwan Waiji“.
 
 [^2]: [Chen Yonghua (Ming-Zheng) (Wikipedia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Geboren 1634; Beiname Fufu; Vater Chen Ding fiel im Kampf; 1656 durch Empfehlung von Wang Zhongxiao; Unterstützung der Thronbesteigung von Zheng Jing und Ernennung zum Berater; Staatsführung ab 1664; Politik der militärischen Kolonisation sowie Zucker- und Salzproduktion; Errichtung des Konfuziustempels und Einführung des Prüfungssystems 1666; Baojia-System; Generalbevollmächtigter von Dongning 1674; Rücktritt aufgrund politischer Verdrängung und Tod 1680; posthumer Titel Wenzheng.
+
+[^3]: [Datierung der Gefechte von Penghu](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Bildungsportal — Der Ausgang der Seeschlacht von Penghu](https://market.cloud.edu.tw/resources/web/1660498) — Die Belege unterscheiden das erste Gefecht am 10. Juli und die Entscheidung am 16. Juli, nach der die Qing Penghu kontrollierten.
+
+[^4]: [Shi Lang — Aufzeichnungen zur Befriedung der See, zweiter Band](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Shi Wanshou — Studie zur Debatte um Taiwan](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — Dokumentiert werden der Tod des Fürsten nach dem Fall Penghus, die Eingabe Zheng Keshuangs, Shi Langs Ankunft und die anschließende Kapitulation.
