@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T13:23:45+08:00",
-    "zhCommitHead": "6e51f6da58",
+    "lastUpdated": "2026-12-27T13:33:17+08:00",
+    "zhCommitHead": "18c9a18b4e",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1022,
+        "fresh": 1023,
         "stale": 273,
         "metadata_stale": 27,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "de": {
@@ -174427,8 +174427,8 @@
           "sourceContentHash": "sha256:3463177ebe9fdca9",
           "sourceBodyHash": "sha256:d7c716083d44ab8d",
           "translatedAt": "2026-12-27T03:47:00.896724+00:00",
-          "translationLastCommit": "028d1146",
-          "translationLastModified": "2026-11-04T23:06:11+08:00",
+          "translationLastCommit": "18c9a18b",
+          "translationLastModified": "2026-12-27T13:23:46+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 46966,
@@ -215391,8 +215391,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T04:43:57.349242+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "18c9a18b",
+          "translationLastModified": "2026-12-27T13:23:46+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 53707,
@@ -215428,7 +215428,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T05:24:11.586727+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 73691,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
