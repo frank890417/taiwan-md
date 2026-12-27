@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T16:46:09+08:00",
-    "zhCommitHead": "fe49be66db",
+    "lastUpdated": "2026-12-27T16:58:00+08:00",
+    "zhCommitHead": "35893b26eb",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1528,
-        "fresh": 1033,
+        "fresh": 1034,
         "stale": 261,
         "metadata_stale": 25,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "id": {
@@ -215463,8 +215463,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T07:01:15.928942+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1de02f41",
+          "translationLastModified": "2026-12-27T16:46:10+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 48122,
@@ -246105,8 +246105,8 @@
           "sourceContentHash": "sha256:8bac020341fbb0e6",
           "sourceBodyHash": "sha256:2684dda5481de0f6",
           "translatedAt": "2026-12-27T08:00:34.377113+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1de02f41",
+          "translationLastModified": "2026-12-27T16:46:10+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 48831,
@@ -283951,7 +283951,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/taiwan-weiya-year-end-banquet.md",
+          "translatedFrom": "Culture/台灣的尾牙.md",
+          "sourceCommitSha": "d005b9cbf4",
+          "sourceContentHash": "sha256:f040451fcb714a72",
+          "sourceBodyHash": "sha256:4cd6dfa4158b98c9",
+          "translatedAt": "2026-12-27T08:46:38.032301+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 61902,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
