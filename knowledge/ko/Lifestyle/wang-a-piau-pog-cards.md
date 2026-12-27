@@ -84,4 +84,4 @@ translatedAt: '2026-12-27T10:00:39.566152+00:00'
 
 [^10]: 신당인우. (2022년 9월 24일). 클래식 레트로 어린이 놀이: 당신도 딱지 부자였나요? https://ntdfriends.com.tw/Videos/videos/1663919450125
 
-[^11]: [타이완 고선부(考選部) 《국가 엘리트(國家菁英)》 제14권 제3호](https://wwwc.moex.gov.tw/main/Quarterly/wHandQuarterly_File.ashx?quarterly_id=436#page=6) — 타이완의 일부 연구에서는 민국력 출생 연도를 기준으로 민국 50~59년생을 ‘5학년 세대’, 60~69년생을 ‘6학년 세대’로 구분한다.
+[^11]: [타이완 고선부(考選部) 《국가 엘리트(國家菁英)》 제14권 제3호](https://wwwc.moex.gov.tw/main/Quarterly/wHandQuarterly_File.ashx?quarterly_id=436#page=6) — 타이완의 일부 연구에서는 민국력 출생 연도를 기준으로 민국 50년부터 59년까지 태어난 사람을 ‘5학년 세대’, 60년부터 69년까지 태어난 사람을 ‘6학년 세대’로 구분한다.
