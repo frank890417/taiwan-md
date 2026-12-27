@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T15:32:41.795763+00:00'
 ---
 
@@ -169,7 +169,7 @@ Otro aspecto invisible es el arte y la cultura. Este hombre de la informática s
 
 Y al hablar de «valor invisible», es imposible evitar mencionar su relación con TSMC. En el año 2000, Morris Chang invitó a Shih Chen-rong a ser director independiente de TSMC; ocupó el cargo durante 21 años hasta que dejó su puesto en 2021, habiendo sido también presidente del Comité de Remuneraciones de TSMC en el proceso[^58]. La impresionante cantidad de acciones de TSMC que posee proviene, en gran medida, del intercambio de acciones realizado cuando vendió Deqi a TSMC[^59]. En un evento público a principios de 2026, alguien le preguntó cuántas acciones de TSMC tenía exactamente; su respuesta fue muy característica de él: «Tengo tantas que ni yo mismo lo sé».[^60]
 
-Sin embargo, nunca ha tratado estas acciones como activos para la especulación. Él afirma: «Considero que las acciones son bienes raíces; no compro ni vendo acciones, simplemente cobro los dividendos y las mantengo a largo plazo».[^61] Y no lo dice solo por decir. En 2021, donó 500 acciones de TSMC junto con sus dividendos en efectivo durante cinco años a la Universidad Nacional Yang Ming Chiao Tung, aclarando explícitamente que solo donaba los dividendos y no el capital principal de las acciones; en sus palabras, se trata de «no tocar el "capital semilla"»[^62]. Incluso al donar dinero, pone en práctica su lógica de «tomar lo implícito para dejar lo duradero».
+Sin embargo, nunca ha tratado estas acciones como activos para la especulación. Él afirma: «Considero que las acciones son bienes raíces; no compro ni vendo acciones, simplemente cobro los dividendos y las mantengo a largo plazo».[^61] Y no lo dice solo por decir. En 2021, firmó una carta de intención en la que se comprometió a donar durante cinco años los dividendos en efectivo de 500.000 acciones de TSMC para apoyar a la Universidad Nacional Yang Ming Chiao Tung. Aclaró que conservaría las acciones, en sus palabras, «no tocar el capital principal»[^62]. Incluso al donar dinero, pone en práctica su lógica de «tomar lo implícito para dejar lo duradero».
 
 > 💡 **¿Sabías que...?** Aunque Shih Chen-rong dedicó toda su vida a construir una marca, la capitalización bursátil de Acer nunca ha sido considerada enorme. Tomando como referencia el mismo día de negociación del 6 de julio de 2026, la capitalización de TSMC era de aproximadamente NT$64.44 billones, mientras que la de Acer era de unos NT$99.9 mil millones; una diferencia de más de seiscientas veces[^63]. Lo interesante es que Shih Chen-rong nunca evita esta brecha. Él mismo dijo en inglés: «If we are talking about making money, we are not good as TSMC» (Si hablamos de ganar dinero, no somos tan buenos como TSMC). Pero acto seguido añadió la otra mitad de la frase: si se trata de la contribución e influencia en la industria de alta tecnología, considera que Acer desempeña un papel fundamental[^64]. Él ya había encontrado la respuesta a esta diferencia utilizando su propio marco de «lo explícito frente a lo implícito»: ganar dinero es algo explícito, pero el talento y la influencia son implícitos, y en su vida, él siempre ha apostado por lo segundo.
 
@@ -326,7 +326,7 @@ Aquel niño que creció en Lukang viendo a su madre vender huevos de pato, al fi
 
 [^61]: [China Times: Stan Shih habla sobre su participación accionaria en TSMC](https://www.chinatimes.com/realtimenews/20260224002810-260404) — China Times registra textualmente las palabras de Stan Shih: "Creo que las acciones son bienes raíces; no compro ni vendo acciones, solo recibo dividendos, las mantengo a largo plazo".
 
-[^62]: [Liberty Times Finance: Stan Shih dona los dividendos de 500 acciones de TSMC por 5 años a la Universidad de Yang Ming Chiao Tung](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance (02-08-2021) registra textualmente la donación de Stan Shih de "los dividendos en efectivo de 500 acciones de TSMC durante un período de 5 años", indicando claramente que "no se utilizará el 'capital principal' (refiriéndose a las acciones de TSMC)", es decir, solo dona los dividendos sin tocar el capital.
+[^62]: [Liberty Times Finance: Stan Shih se compromete a donar cinco años de dividendos en efectivo de 500.000 acciones de TSMC](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance informó el 02-08-2021 que Stan Shih firmó una carta de intención para donar, durante cinco años, los dividendos en efectivo de 500.000 acciones de TSMC en apoyo de la Universidad Nacional Yang Ming Chiao Tung. Las acciones seguirían siendo suyas.
 
 [^63]: [Yahoo Finance: Capitalización bursátil de TSMC y Acer (06-07-2026)](https://tw.stock.yahoo.com/quote/2330.TW) — Calculado con el precio de las acciones y el número de acciones en circulación al 6 de julio de 2026: la capitalización de TSMC (2330) es de aproximadamente NT$ 64.44 billones y la de Acer (2353) es de aproximadamente NT$ 99.97 mil millones, con una diferencia de unas 644.6 veces entre ambas. Las cifras financieras fluctúan con el precio de las acciones; este dato corresponde a una fecha específica.
 

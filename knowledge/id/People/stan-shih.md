@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T18:18:10.679026+00:00'
 ---
 
@@ -169,7 +169,7 @@ Hal tak terlihat lainnya adalah seni dan budaya. Orang yang berkecimpung di duni
 
 Dan ketika berbicara tentang "nilai yang tak terlihat", kita tidak bisa menghindari hubungannya dengan TSMC. Pada tahun 2000, Morris Chang mengundang Shih Chen-rong untuk menjabat sebagai direktur independen TSMC; ia menjabat selama 21 tahun hingga akhirnya mundur pada tahun 2021, dan di antaranya ia juga pernah menjabat sebagai ketua komite remunerasi TSMC[^58]. Sebagian besar dari sejumlah besar saham TSMC yang ia miliki diperoleh melalui pertukaran saham saat menjual Deqi kepada TSMC pada masa itu[^59]. Dalam sebuah acara publik di awal tahun 2026, seseorang bertanya kepadanya berapa banyak sebenarnya saham TSMC yang ia miliki, dan jawabannya sangat khas dirinya: "Saking banyaknya, saya sendiri tidak tahu ada berapa lembar."[^60]
 
-Namun, ia tidak pernah menganggap saham-saham ini sebagai aset untuk diperdagangkan. Ia berkata: "Saya merasa saham adalah properti yang tidak bergerak; saya tidak jual beli saham, saya hanya mengambil dividen dan memegangnya dalam jangka panjang."[^61] Kalimat ini bukan sekadar ucapan belaka. Pada tahun 2021, ia menyumbangkan 500 lembar saham TSMC beserta dividen tunai selama lima tahun kepada National Yang Ming Chiao Tung University, dan menyatakan dengan jelas bahwa ia hanya menyumbangkan dividen tanpa menyentuh modal sahamnya; dengan kata-katanya sendiri, itu adalah "tidak menggunakan 'modal induk'"[^62]. Bahkan dalam hal berdonasi pun, ia mempraktikkan logika "mengambil yang implisit, menyimpan untuk jangka panjang" tersebut.
+Namun, ia tidak pernah menganggap saham-saham ini sebagai aset untuk diperdagangkan. Ia berkata: "Saya merasa saham adalah properti yang tidak bergerak; saya tidak jual beli saham, saya hanya mengambil dividen dan memegangnya dalam jangka panjang."[^61] Kalimat ini bukan sekadar ucapan belaka. Pada 2021, ia menandatangani surat pernyataan niat untuk menyumbangkan dividen tunai dari 500.000 lembar saham TSMC selama lima tahun guna mendukung National Yang Ming Chiao Tung University. Ia menegaskan bahwa sahamnya akan tetap ia miliki, atau menurut istilahnya sendiri, ia tidak akan menyentuh “modal induk”[^62]. Bahkan dalam hal berdonasi pun, ia mempraktikkan logika "mengambil yang implisit, menyimpan untuk jangka panjang" tersebut.
 
 > 💡 **Tahukah Anda?** Shih Chen-rong, yang menghabiskan seumur hidupnya membangun merek, sebenarnya tidak pernah memiliki kapitalisasi pasar Acer yang sangat besar. Jika melihat pada hari perdagangan yang sama yaitu 6 Juli 2026, kapitalisasi pasar TSMC sekitar NT$64,44 triliun, sedangkan Acer sekitar NT$99,7 miliar—keduanya berbeda lebih dari enam ratus kali lipat[^63]. Menariknya, Shih Chen-rong tidak pernah menghindari kesenjangan ini. Ia pernah mengatakannya sendiri dalam bahasa Inggris: "If we are talking about making money, we are not good as TSMC." (Jika berbicara tentang mencari uang, kami tidak sebaik TSMC.) Namun ia segera menyambungnya dengan kalimat kedua: jika bicara mengenai kontribusi dan pengaruh terhadap industri teknologi tinggi, ia percaya Acer memainkan peran yang sangat penting[^64]. Ia telah lama menggunakan kerangka berpikirnya sendiri tentang "eksplisit vs implisit" untuk menemukan jawaban atas kesenjangan ini: mencari uang adalah hal yang eksplisit, sedangkan talenta dan pengaruh adalah hal yang implisit, dan sepanjang hidupnya, ia selalu bertaruh pada yang terakhir.
 
@@ -326,7 +326,7 @@ Anak yang tumbuh besar di Lukang sambil melihat ibunya berjualan telur bebek itu
 
 [^61]: [China Times: Stan Shih Berbicara tentang Kepemilikan Saham TSMC](https://www.chinatimes.com/realtimenews/20260224002810-260404) — China Times mencatat secara verbatim pernyataan Stan Shih, "Menurut saya saham adalah aset tidak bergerak, saya tidak jual beli saham, saya hanya mengambil dividen dan menyimpannya untuk jangka panjang".
 
-[^62]: [Liberty Times Finance: Stan Shih Menyumbangkan Dividen 5 Tahun dari 500 Lembar Saham TSMC kepada Yang Ming University of Science and Technology](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance (02-08-2021) mencatat secara verbatim donasi Stan Shih berupa "dividen tunai dari 500 lembar saham TSMC selama periode 5 tahun", dengan menyatakan secara jelas bahwa ia "tidak menggunakan 'modal induk' (merujuk pada saham TSMC)", melainkan hanya menyumbangkan dividen tanpa menyentuh modal pokok.
+[^62]: [Liberty Times Finance: Stan Shih Berkomitmen Menyumbangkan Dividen Tunai Lima Tahun dari 500.000 Lembar Saham TSMC](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance melaporkan pada 2 Agustus 2021 bahwa Stan Shih menandatangani surat pernyataan niat untuk menyumbangkan dividen tunai dari 500.000 lembar saham TSMC selama lima tahun guna mendukung National Yang Ming Chiao Tung University. Ia mengatakan akan tetap memegang saham tersebut.
 
 [^63]: [Yahoo Finance: Kapitalisasi Pasar TSMC dan Acer (06-07-2026)](https://tw.stock.yahoo.com/quote/2330.TW) — Dihitung berdasarkan harga saham dan jumlah saham yang beredar pada tanggal yang sama, 6 Juli 2026: kapitalisasi pasar TSMC (2330) sekitar NT$ 64,44 triliun, dan Acer (2353) sekitar NT$ 99,97 miliar, dengan selisih sekitar 644,6 kali. Angka keuangan berfluktuasi sesuai harga saham; ini adalah data untuk tanggal spesifik tersebut.
 

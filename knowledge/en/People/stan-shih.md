@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T10:36:12.954603+00:00'
 ---
 
@@ -169,7 +169,7 @@ Another invisible area is the arts. This man who built computers immersed himsel
 
 And when discussing "invisible value," one cannot avoid his relationship with TSMC. In 2000, Morris Chang invited Shih Chun-rug to serve as an independent director of TSMC. He served for 21 years until stepping down in 2021, during which time he also served as the chairman of TSMC's remuneration committee[^58]. Most of the staggering number of TSMC shares he held were obtained through stock swaps when DeGe Semiconductor was sold to TSMC[^59]. At a public event in early 2026, when someone asked him exactly how many TSMC shares he owned, his answer was characteristically himself: "So many that even I don't know how many I have."[^60]
 
-However, he never treated these shares as assets for speculation. He said: "I feel that stocks are like real estate; I don't trade stocks, I just take the dividends and hold them long-term."[^61] This was not just talk. In 2021, he donated 500 TSMC shares worth five years of cash dividends to National Yang Ming Chiao Tung University, explicitly stating that he was only donating the dividends and not the principal—in his words, "not touching the 'mother money'"[^62]. Even in his donations, he was practicing his logic of "taking the implicit and leaving for the long term."
+However, he never treated these shares as assets for speculation. He said: "I feel that stocks are like real estate; I don't trade stocks, I just take the dividends and hold them long-term."[^61] This was not just talk. In 2021, he signed a letter of intent pledging five years of cash dividends on 500,000 TSMC shares to support National Yang Ming Chiao Tung University. He made clear that he would keep the shares themselves—in his words, he would not touch the “mother money”[^62]. Even in his donations, he was practicing his logic of "taking the implicit and leaving for the long term."
 
 > 💡 **Did you know?** Despite spending a lifetime building a brand, Acer's market capitalization has never been considered massive. On the same trading day of July 6, 2026, TSMC's market cap was approximately NT$64.44 trillion, while Acer's was approximately NT$99.97 billion—a difference of over six hundred times[^63]. Interestingly, Shih Chun-rug never avoids this gap. He once said in English: "If we are talking about making money, we are not good as TSMC." But he immediately followed up with the second half: regarding contributions and influence on the high-tech industry, he believes Acer plays a very important role[^64]. He had long used his own framework of "explicit vs. implicit" to find an answer for this gap: making money is explicit, while talent and influence are implicit, and throughout his life, he has always bet on the latter.
 
@@ -326,7 +326,7 @@ The child who grew up in Lukang watching his mother sell duck eggs has, in the e
 
 [^61]: [China Times: Stan Shih on TSMC Holdings](https://www.chinatimes.com/realtimenews/20260224002810-260404) — China Times verbatim record of Stan Shih's statement: "I feel that stocks are all real estate; I don't trade stocks, I just take the dividends for long-term holding."
 
-[^62]: [Liberty Times Finance: Stan Shih Donates 5 Years of TSMC Dividends from 500 Shares to Yang Ming University of Science and Technology](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance (2021-08-02) verbatim record of Stan Shih's donation of "cash dividends from 500 shares of TSMC stock for a period of 5 years," explicitly stating he will "not touch the 'mother fund' (referring to the TSMC shares)" and will only donate dividends without touching the principal.
+[^62]: [Liberty Times Finance: Stan Shih Pledges Five Years of Cash Dividends on 500,000 TSMC Shares to Support NYCU](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Times Finance reported on 2021-08-02 that Stan Shih signed a letter of intent to donate five years of cash dividends on 500,000 TSMC shares to support National Yang Ming Chiao Tung University. He said he would keep the underlying shares.
 
 [^63]: [Yahoo Finance: TSMC and Acer Market Capitalization (2026-07-06)](https://tw.stock.yahoo.com/quote/2330.TW) — Calculated based on stock prices and shares outstanding on July 6, 2026: TSMC (2330) market cap is approximately NT$64.44 trillion, and Acer (2353) is approximately NT$99.97 billion, a difference of about 644.6 times. Financial figures fluctuate with stock prices; this represents a specific day's data.
 
