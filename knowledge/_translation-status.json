@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T22:25:46+08:00",
-    "zhCommitHead": "94914a0c73",
+    "lastUpdated": "2026-12-27T22:47:22+08:00",
+    "zhCommitHead": "25f24e71a7",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1528,
-        "fresh": 1004,
+        "fresh": 1005,
         "stale": 292,
         "metadata_stale": 28,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 272,
         "metadata_stale": 27,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "de": {
@@ -61121,8 +61121,8 @@
           "sourceContentHash": "sha256:e16ef71375df641d",
           "sourceBodyHash": "sha256:336e916eda09b456",
           "translatedAt": "2026-12-27T14:02:45.956922+00:00",
-          "translationLastCommit": "4593d0ce",
-          "translationLastModified": "2026-11-29T05:59:45+08:00",
+          "translationLastCommit": "25f24e71",
+          "translationLastModified": "2026-12-27T22:25:46+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 51471,
@@ -138569,8 +138569,8 @@
           "sourceContentHash": "sha256:ea16dd3e72c97709",
           "sourceBodyHash": "sha256:b7692f4874413c14",
           "translatedAt": "2026-12-27T12:50:07.637177+00:00",
-          "translationLastCommit": "636b173b",
-          "translationLastModified": "2026-11-29T12:59:29+08:00",
+          "translationLastCommit": "25f24e71",
+          "translationLastModified": "2026-12-27T22:25:46+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 45127,
@@ -252689,7 +252689,21 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-27T14:26:12.475761+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 67371,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -294532,7 +294546,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/taiwan-new-years-eve.md",
+          "translatedFrom": "Culture/台灣的跨年.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:579a4ee422f8d9d4",
+          "sourceBodyHash": "sha256:e6a057aaddadef6a",
+          "translatedAt": "2026-12-27T14:36:48.212091+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 81459,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
