@@ -36,7 +36,7 @@ translatedAt: '2026-07-25T21:33:44+08:00'
 
 ---
 
-Pénétrez dans la salle d'exposition PostCity du festival Ars Electronica de Linz, en Autriche, en septembre 2017 : une pièce est rangée avec 23 machines alignées. Chacune tient un exemplaire des _Analectes_ (Lunyu), est équipée d'un servomoteur, d'une puce IC et d'une LED. À l'heure pile, les 23 machines font tourner la page suivante de leurs livres et lisent à voix haute, en voix synthétique, « Apprendre et réviser régulièrement, n'est-ce pas une source de joie ? ». La pièce entière ressemble à une salle de classe virtuelle sur laquelle on aurait appuyé sur le bouton lecture[^3].
+Pénétrez dans la salle d'exposition PostCity du festival Ars Electronica de Linz, en Autriche, en septembre 2017 : une pièce est rangée avec 23 machines alignées. Chacune tient un exemplaire des _Analectes_ (Lunyu), est équipée d'un servomoteur, d'une puce IC et d'une LED. Quand le public entre dans la salle, les machines commencent à tourner les pages automatiquement et lisent des passages des _Analectes_ avec des voix d’élèves de l’école primaire.[^18] La pièce entière ressemble à une salle de classe virtuelle sur laquelle on aurait appuyé sur le bouton lecture[^3].
 
 Cette œuvre s'intitule _Reading Plan_ (Plan de lecture). Son auteur est l'artiste taïwanais Lien-Cheng Wang, alors âgé de 32 ans. Trois mois plus tard, il reçoit à Londres, au Somerset House, l'un des prix les plus importants au monde dans le domaine des arts numériques : le premier prix de sculpture du Lumen Prize (Prix Lumen)[^1].
 
@@ -169,3 +169,5 @@ De ces 23 machines tournant les pages simultanément à Linz en septembre 2017, 
 [^16]: [C-LAB 聲響實驗室技術規格：49.4 聲道沈浸式聲音劇場](https://www.soundlab.tw/) — Page des spécifications techniques officielles du C-LAB Sound Lab, enregistrant la construction en collaboration avec l'IRCAM français (Institut de Recherche et Coordination Acoustique/Musique) en 2018, le premier théâtre sonore immersif du pays équipé d'un réseau de haut-parleurs 49.4 canaux.
 
 [^17]: [Tokyo Arts and Space：Lien-Cheng Wang 藝術家檔案](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Page officielle de l'artiste de Tokyo Arts and Space, recueillant la liste complète des traces d'expositions internationales de Lien-Cheng Wang (prix New Technology Art d'Allemagne, festival d'art audiovisuel moderne MADATAC d'Espagne, centre national de musique GRAME de Lyon en France, espace hacker musical Somerset House à Londres, résidence au Village international des arts de Baozangyan à Taïpei, etc.).
+
+[^18]: [Catalogue d’Ars Electronica 2017 — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Décrit le déclenchement du feuilletage et de la lecture à l’entrée du public dans la salle.
