@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T21:36:18+08:00",
-    "zhCommitHead": "c5e890b2ba",
+    "lastUpdated": "2026-12-27T21:46:15+08:00",
+    "zhCommitHead": "aceb96c58b",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1528,
-        "fresh": 1036,
+        "fresh": 1037,
         "stale": 258,
         "metadata_stale": 30,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ja": {
@@ -125000,7 +125000,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/yu-kwang-chung.md",
+          "translatedFrom": "People/余光中.md",
+          "sourceCommitSha": "832174f8c2",
+          "sourceContentHash": "sha256:0f94fabffc81dcbe",
+          "sourceBodyHash": "sha256:98c1d70964e724cd",
+          "translatedAt": "2026-12-27T13:36:38.005238+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 73,
+          "bytes": 51352,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -169555,8 +169569,8 @@
           "sourceContentHash": "sha256:f569d10c8abdd985",
           "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
           "translatedAt": "2026-12-27T11:55:16.890110+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "aceb96c5",
+          "translationLastModified": "2026-12-27T21:36:18+08:00",
           "inferred": false,
           "footnoteDefs": 87,
           "bytes": 56563,
