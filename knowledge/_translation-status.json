@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T15:56:28+08:00",
-    "zhCommitHead": "8c7c2fdde4",
+    "lastUpdated": "2026-12-27T16:11:22+08:00",
+    "zhCommitHead": "166729f124",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1024,
-        "stale": 273,
+        "fresh": 1025,
+        "stale": 272,
         "metadata_stale": 27,
         "missing": 204,
         "orphan": 0
       },
       "de": {
         "total_zh": 1528,
-        "fresh": 988,
+        "fresh": 989,
         "stale": 277,
         "metadata_stale": 59,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       }
     },
@@ -10974,8 +10974,8 @@
           "sourceContentHash": "sha256:9f8566eba5ef0bff",
           "sourceBodyHash": "sha256:26feb4fc928324b1",
           "translatedAt": "2026-12-27T06:23:04.284094+00:00",
-          "translationLastCommit": "415751b7",
-          "translationLastModified": "2026-12-17T10:47:29+08:00",
+          "translationLastCommit": "166729f1",
+          "translationLastModified": "2026-12-27T15:56:29+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 34840,
@@ -123486,8 +123486,8 @@
           "sourceContentHash": "sha256:5af4d19680c09362",
           "sourceBodyHash": "sha256:6f005bbfdba948e8",
           "translatedAt": "2026-12-27T02:19:34+08:00",
-          "translationLastCommit": "ab72f06d",
-          "translationLastModified": "2026-10-10T23:41:59+08:00",
+          "translationLastCommit": "166729f1",
+          "translationLastModified": "2026-12-27T15:56:29+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 27020,
@@ -123556,21 +123556,19 @@
         "ru": {
           "path": "ru/People/constant-and-change-band.md",
           "translatedFrom": "People/康士坦的變化球.md",
-          "sourceCommitSha": "160c9d82d",
-          "sourceContentHash": "sha256:37d8610a843cfcf0",
-          "sourceBodyHash": "sha256:f8b9d7518607d1e1",
-          "translatedAt": "2026-07-27T10:39:08+08:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:5af4d19680c09362",
+          "sourceBodyHash": "sha256:6f005bbfdba948e8",
+          "translatedAt": "2026-12-27T02:19:45+08:00",
           "translationLastCommit": "7d2147b6",
           "translationLastModified": "2026-10-10T23:19:55+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 34742,
+          "bytes": 35537,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+9 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/constant-and-change-band.md",
@@ -246109,7 +246107,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T08:00:34.377113+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 48831,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
