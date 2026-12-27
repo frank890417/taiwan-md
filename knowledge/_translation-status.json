@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T07:52:22+08:00",
-    "zhCommitHead": "e017db420b",
+    "lastUpdated": "2026-12-27T08:24:57+08:00",
+    "zhCommitHead": "94ff39c441",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1017,
+        "fresh": 1018,
         "stale": 264,
         "metadata_stale": 38,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1036,
-        "stale": 254,
+        "fresh": 1037,
+        "stale": 253,
         "metadata_stale": 28,
         "missing": 208,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1005,
+        "fresh": 1006,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "ar": {
@@ -132125,21 +132125,19 @@
         "pt": {
           "path": "pt/People/bernard-tseng.md",
           "translatedFrom": "People/曾博恩.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:988940bbd49c885d",
-          "sourceBodyHash": "sha256:5b25bf3684001b40",
-          "translatedAt": "2026-09-13T22:59:34.887913+00:00",
+          "sourceCommitSha": "54ede84f3f",
+          "sourceContentHash": "sha256:16e768f76dd45c53",
+          "sourceBodyHash": "sha256:e0d2b115d502814f",
+          "translatedAt": "2026-12-27T00:03:03.423901+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 51,
-          "bytes": 50424,
+          "bytes": 54473,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+13 -4"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/bernard-tseng.md",
@@ -182415,8 +182413,8 @@
           "sourceContentHash": "sha256:5171db7e191fc877",
           "sourceBodyHash": "sha256:983ffd7110d57dab",
           "translatedAt": "2026-12-26T22:05:50.347665+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "94ff39c4",
+          "translationLastModified": "2026-12-27T07:52:23+08:00",
           "inferred": false,
           "footnoteDefs": 76,
           "bytes": 75651,
@@ -256746,13 +256744,41 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Geography/alishan.md",
+          "translatedFrom": "Geography/阿里山.md",
+          "sourceCommitSha": "cf8b469eba",
+          "sourceContentHash": "sha256:2797f0cbaef5081c",
+          "sourceBodyHash": "sha256:18b25a397fa5da63",
+          "translatedAt": "2026-12-26T23:52:46.918619+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 55114,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Geography/alishan.md",
+          "translatedFrom": "Geography/阿里山.md",
+          "sourceCommitSha": "cf8b469eba",
+          "sourceContentHash": "sha256:2797f0cbaef5081c",
+          "sourceBodyHash": "sha256:18b25a397fa5da63",
+          "translatedAt": "2026-12-27T00:14:13.371656+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 108762,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
