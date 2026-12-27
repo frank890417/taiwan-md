@@ -59,7 +59,7 @@ Sie beschloss nicht zu schlagen zurück — sie zog sich nach innen zurück. Von
 
 ## Die Zeit, in der sie jeden Balkon hinunterspringen wollte
 
-Im Dezember 2004 veröffentlichte Mavis Fan mit dem Lin Weihe Studio (in derselben Zeit arbeitete sie auch mit Musikern wie [Chen Jianqi](/people/Chen-Jianqi/) zusammen) ihr siebtes Album „Ist es noch einen anderen Weg wert?" — sie nannte es selbst das „Musik-Tagebuch" dieser drei Jahre[^16].
+Im Dezember 2004 veröffentlichte Mavis Fan mit dem Lin Weihe Studio (in derselben Zeit arbeitete sie auch mit Musikern wie [Chen Jianqi](/de/people/chen-chien-chi-music-producer/) zusammen) ihr siebtes Album „Ist es noch einen anderen Weg wert?" — sie nannte es selbst das „Musik-Tagebuch" dieser drei Jahre[^16].
 
 Im April 2005 veröffentlichte sie ein Buch mit dem Titel „Wirr Schreiben", das den Prozess ihrer Depression von 2001 bis 2003 vollständig dokumentierte[^17].
 
@@ -110,11 +110,11 @@ Ihr nächstes „Verschwinden" könnte auch nicht das nächste Verschwinden sein
 
 **Weiterlesen**:
 
-- [Yang Chengling](/people/Yang-Chengling) — Eine weitere taiwanesische Sängerin, die vom Star-Image zu neuer Identität fand. 25 Jahre lang hat sie „definiert werden" Stück für Stück zurückgeholt, bis der Produzent-Eintrag ihren Namen trägt
-- [Wei Ruoxuan](/people/Wei-Ruoxuan) — Die gleiche Flugbahn im späten 2000er Jahren, aus dem Mainstream in die unabhängige Musikszene, die Stimme vertrauter als das Gesicht
-- [Chen Jianqi](/people/Chen-Jianqi) — Produzent, der gleichzeitig mit dem Lin Weihe Studio aktiv war, Kontext der Zeit von „Ist es noch einen anderen Weg wert?"
-- [Zheng Yinong](/people/Zheng-Yinong) — Eine andere Songwriterin, die ihren Zusammenbruch öffentlich machte und nutzte das Werk, um andere zusammengebrochene Menschen zu trösten
-- [Ke Zhitang](/people/Ke-Zhitang) — Ein weiterer langjähriger Creator an der Grenze zwischen Mainstream und Indie, der in seinen eigenen Rhythmen arbeitet
+- [Yang Chengling](/de/people/rainie-yang/) — Eine weitere taiwanesische Sängerin, die vom Star-Image zu neuer Identität fand. 25 Jahre lang hat sie „definiert werden" Stück für Stück zurückgeholt, bis der Produzent-Eintrag ihren Namen trägt
+- [Wei Ruoxuan](/de/people/waa-wei-singer/) — Die gleiche Flugbahn im späten 2000er Jahren, aus dem Mainstream in die unabhängige Musikszene, die Stimme vertrauter als das Gesicht
+- [Chen Jianqi](/de/people/chen-chien-chi-music-producer/) — Produzent, der gleichzeitig mit dem Lin Weihe Studio aktiv war, Kontext der Zeit von „Ist es noch einen anderen Weg wert?"
+- [Zheng Yinong](/de/people/cheng-i-nung/) — Eine andere Songwriterin, die ihren Zusammenbruch öffentlich machte und nutzte das Werk, um andere zusammengebrochene Menschen zu trösten
+- [Ke Zhitang](/de/people/ke-zhi-tang-musician/) — Ein weiterer langjähriger Creator an der Grenze zwischen Mainstream und Indie, der in seinen eigenen Rhythmen arbeitet
 
 ---
 
