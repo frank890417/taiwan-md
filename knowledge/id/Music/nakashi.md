@@ -130,8 +130,8 @@ Yang ia maksud adalah hakikat dari Nakashi. Keahlian ini tidak pernah ditujukan 
 - [Evolusi Lagu Taiwan](/music/taiwanese-hokkien-song-evolution/): Narasi yang sudah ada mengenai Nakashi sebagai tempat persemaian lagu bahasa Taiwan, mulai dari budaya menyanyi keliling hingga lagu bahasa Taiwan kontemporer.
 - [Jody Chiang](/people/jody-chiang/): Bagaimana memulai dengan menyanyi keliling di usia sepuluh tahun dan latar belakang Nakashi Beitou membawanya ke posisi diva jutaan dolar.
 - [Budaya KTV Taiwan](/id/music/ktv-culture/): Bagaimana karaoke dan KTV mengambil alih pasar yang ditinggalkan oleh pengiring manusia.
-- [Musik Populer Taiwan](/music/taiwanese-pop-music/): Dari pasang surut industri rekaman hingga larangan era darurat militer, melihat bagaimana musik populer Taiwan berkembang di luar bilik.
-- [Musik Film dan TV Taiwan](/id/music/taiwanese-film-and-tv-soundtrack/): Contoh kontemporer di mana Lin Sheng-hsiang membawa nuansa Nakashi ke dalam skor film 《Big Buddha Plus》.
+- [Musik Populer Taiwan](/id/music/golden-melodies-legacy-taiwan-pop-music/): Dari pasang surut industri rekaman hingga larangan era darurat militer, melihat bagaimana musik populer Taiwan berkembang di luar bilik.
+- [Musik Film dan TV Taiwan](/id/music/taiwan-screen-scoring-from-cinema-to-games/): Contoh kontemporer di mana Lin Sheng-hsiang membawa nuansa Nakashi ke dalam skor film 《Big Buddha Plus》.
 
 ## Referensi
 
