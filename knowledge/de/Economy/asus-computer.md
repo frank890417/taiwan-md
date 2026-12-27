@@ -202,7 +202,7 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 [^3]: [Global Views Monthly: Mut zum Kampf gegen den Strom](https://www.gvm.com.tw/article/5895) — August-Ausgabe 1999; berichtet über das zweite Jahr der Unternehmensgründung, die gleichzeitige Einführung des 486-Mainboards mit IBM, die Hochpreisstrategie und Qualitätsmanagementpraktiken.
 
-[^4]: [Next Magazine: ASUS Spotlight – Shih Chong-tangs alte und neue Liebe](https://www.businesstoday.com.tw/article/category/80393/post/200401150024/) — Januar 2004; berichtet über Branchengeschichten, in denen Liao Min-hsiung und Hsu Shih-chang Fehler für Intel behoben haben.
+[^4]: [Business Today: ASUS Spotlight – Shih Chong-tangs alte und neue Liebe](https://www.businesstoday.com.tw/article/category/80393/post/200401150024/) — Januar 2004; berichtet über Branchengeschichten, in denen Liao Min-hsiung und Hsu Shih-chang Fehler für Intel behoben haben.
 
 [^5]: [Engadget: The past, present and future of ASUS, according to its chairman](https://www.engadget.com/2015-08-16-asus-chairman-jonney-shih-interview.html) — Ein Interview mit Shih Chong-tang aus dem Jahr 2015 über Gründungsfinanzierung, das 486-Mainboard, leere Labore und die Bedingungen für eine halbjährige Auszeit.
 
@@ -214,7 +214,7 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 [^9]: [Global Views Monthly: Wenn ein Löwe nicht ausreicht – Shih Chong-tang will, dass ASUS das Quadrat eines Löwen wird](https://www.gvm.com.tw/article/11862) — August-Ausgabe 2007; berichtet über den ursprünglichen Namen, das Stammkapital, den Umsatz im ersten Jahr, die Löwen-Strategie, die Pressekonferenz zur Abspaltung und den Eee PC.
 
-[^10]: [Next Magazine: Bruch der Fünf Tiger – ASUS in der Krise?](https://www.businesstoday.com.tw/article/category/80393/post/200401150004/) — Januar 2004; berichtet über den Umsatz von 2003, das Ziel von NT$300 Milliarden und Shih Chong-tangs Gespräch über sein Eingeständnis von Fehlern im Juni des Vorjahres.
+[^10]: [Business Today: Bruch der Fünf Tiger – ASUS in der Krise?](https://www.businesstoday.com.tw/article/category/80393/post/200401150004/) — Januar 2004; berichtet über den Umsatz von 2003, das Ziel von NT$300 Milliarden und Shih Chong-tangs Gespräch über sein Eingeständnis von Fehlern im Juni des Vorjahres.
 
 [^11]: [ASUS: About ASUS Leadership](https://www.asus.com/about-asus-leadership/) — Die offizielle Seite des Managementteams von ASUS; dokumentiert den Beginn der Amtszeit von Shih Chong-tang als Chairman und die der beiden Co-CEOs.
 
