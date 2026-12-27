@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T12:05:54+08:00",
-    "zhCommitHead": "b50fb94e65",
+    "lastUpdated": "2026-12-27T12:11:05+08:00",
+    "zhCommitHead": "32e3b2bb67",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1007,
-        "stale": 284,
+        "fresh": 1008,
+        "stale": 283,
         "metadata_stale": 33,
         "missing": 202,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1526,
-        "fresh": 1023,
-        "stale": 272,
+        "fresh": 1024,
+        "stale": 271,
         "metadata_stale": 27,
         "missing": 204,
         "orphan": 0
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 987,
-        "stale": 276,
+        "fresh": 988,
+        "stale": 275,
         "metadata_stale": 59,
         "missing": 204,
         "orphan": 0
@@ -84575,8 +84575,8 @@
           "sourceContentHash": "sha256:7b9ddc27e79cfff3",
           "sourceBodyHash": "sha256:c056dbb5b10849c1",
           "translatedAt": "2026-12-27T03:29:30.561428+00:00",
-          "translationLastCommit": "87453a58",
-          "translationLastModified": "2026-11-19T06:06:59+08:00",
+          "translationLastCommit": "32e3b2bb",
+          "translationLastModified": "2026-12-27T12:05:55+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 51573,
@@ -84607,21 +84607,19 @@
         "de": {
           "path": "de/Society/taiwan-generations.md",
           "translatedFrom": "Society/台灣的年級生世代.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:944961172baec589",
-          "sourceBodyHash": "sha256:a58d373686bc006c",
-          "translatedAt": "2026-11-18T20:45:35.312313+00:00",
+          "sourceCommitSha": "d2f1431f2b",
+          "sourceContentHash": "sha256:7b9ddc27e79cfff3",
+          "sourceBodyHash": "sha256:c056dbb5b10849c1",
+          "translatedAt": "2026-12-27T04:10:12.938510+00:00",
           "translationLastCommit": "f306b1df",
           "translationLastModified": "2026-11-19T06:16:16+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 41667,
+          "bytes": 42196,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -174382,19 +174380,19 @@
         "hi": {
           "path": "hi/People/wanwan-taiwan-blog-cartoonist.md",
           "translatedFrom": "People/彎彎.md",
-          "sourceCommitSha": "3b7782fae",
-          "sourceContentHash": "sha256:6d7c4f0a7bc27360",
-          "sourceBodyHash": "sha256:0ccf79c2a83c6e98",
-          "translatedAt": "2026-11-04T14:42:55.773379+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:3463177ebe9fdca9",
+          "sourceBodyHash": "sha256:d7c716083d44ab8d",
+          "translatedAt": "2026-12-27T04:07:29.475941+00:00",
           "translationLastCommit": "0d62b43f",
           "translationLastModified": "2026-11-04T23:20:08+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 72528,
+          "bytes": 75060,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "sha-lost-hash-mismatch"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/wanwan-taiwan-blog-cartoonist.md",
@@ -174418,19 +174416,19 @@
         "ru": {
           "path": "ru/People/wanwan-taiwan-blog-cartoonist.md",
           "translatedFrom": "People/彎彎.md",
-          "sourceCommitSha": "3b7782fae",
-          "sourceContentHash": "sha256:6d7c4f0a7bc27360",
-          "sourceBodyHash": "sha256:0ccf79c2a83c6e98",
-          "translatedAt": "2026-11-04T14:40:50.744338+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:3463177ebe9fdca9",
+          "sourceBodyHash": "sha256:d7c716083d44ab8d",
+          "translatedAt": "2026-12-27T04:09:05.437348+00:00",
           "translationLastCommit": "c6dbd0bb",
           "translationLastModified": "2026-11-04T23:25:54+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 56814,
+          "bytes": 57779,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "sha-lost-hash-mismatch"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/wanwan-taiwan-blog-cartoonist.md",
@@ -256881,8 +256879,8 @@
           "sourceContentHash": "sha256:2797f0cbaef5081c",
           "sourceBodyHash": "sha256:18b25a397fa5da63",
           "translatedAt": "2026-12-27T02:17:20.073289+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "32e3b2bb",
+          "translationLastModified": "2026-12-27T12:05:55+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 76139,
