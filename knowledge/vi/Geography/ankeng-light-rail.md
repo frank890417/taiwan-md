@@ -105,7 +105,7 @@ Cục kỹ thuật tàu điện ngầm Tân Bắc cũng liệt kê một số th
 
 Cần phân biệt hai điều ở đây: lời giải thích của chính phủ có thể giải thích tại sao giả thuyết lập kế hoạch bị thực tế thay đổi, nhưng không thể đưa "trong tương lai sẽ được cải thiện" làm "hiện tại đã tiện lợi". Khi tuyến đến Ankang, chỉ đại diện cho sự hoàn thành của tuyến chính. Việc cư dân có thể đi mà không cần đi đường vòng, không cần chờ đợi quá lâu, và đi an toàn, mới là câu trả lời cho việc họ có lên tàu hàng ngày hay không.
 
-## 203 triệu lượt trong năm 2025: Sự tiện lợi bắt đầu, thói quen còn đang hình thành
+## 2,03 triệu lượt trong năm 2025: Sự tiện lợi bắt đầu, thói quen còn đang hình thành
 
 Công ty Tàu điện ngầm Tân Bắc công bố, khứ hành của tuyến lạc sân Ankang trong năm 2025 ổn định ở mức 2,03 triệu lượt. Cùng một thông báo cũng nhấn mạnh, tuyến lạc sân Ankang chủ yếu phục vụ nhu cầu đi làm và kết nối, đồng thời liên tục phát triển thông qua "thẻ nhỏ dân sự" hướng đi làm. [^13]
 
