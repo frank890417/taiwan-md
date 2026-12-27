@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-13T01:31:49.609339+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die „Yang-Liu“-Strömung war 2026 im Bürgermeisterwahlkampf in Taipeh der Name, den die Anhänger des DPP-Kandidaten Shen Bo-yang für ihre Kampagne verwendeten. Als Shen im Mai von der DPP nominiert wurde, lag er in den Umfragen deutlich zurück. Nach den Straßenbegehungen auf dem Nachtmarkt Ningxia im August und dem Nachtmarkt Gongguan im September ging „Yang-Liu“ auf Threads viral. Die Anhänger nannten sich Wassertröpfchen, und Banner, Kleinzubehör und Scheibenwischer-Accessoires trugen die Online-Aufmerksamkeit auf die Straße. Am 28. November erhielt er 664.586 Stimmen bzw. 45,69 %, das zweithöchste Ergebnis, das ein DPP-Kandidat jemals bei einer Bürgermeisterwahl in Taipeh erzielte, lag aber mit 117.079 Stimmen hinter dem wiedergewählten Chiang Wan-an. Die offene Frage, die die Strömung hinterlässt, lautet: Wie lassen sich Online-Aufmerksamkeit, Politik und Wählerstimmen ineinander umrechnen?
 
 Am Abend des 18. August 2026 ging Shen Bo-yang über den Nachtmarkt Ningxia, um Stimmen zu werben. Ein Unterstützer hielt ein selbstgemachtes Werbeplakat mit „Yang-Liu“ hoch, und das Bild erschien in den Medien. Dieser Moment gilt allgemein als der eigentliche Beginn des Durchbruchs dieses Begriffs.[^5] Laut QSearch-Daten, die die Central Broadcasting Corporation zitierte, wuchs das Aufkommen der Threads-Beiträge, die „Yang-Liu“ erwähnten, danach um etwa das 60-Fache. Einen Monat später, nach der Straßenbegehung auf dem Nachtmarkt Gongguan, stieg das Aufkommen noch einmal um etwa das 6-Fache.[^1]
 
-Dieser Beitrag beschreibt das Phänomen „Yang-Liu“: wie Anhänger, Plattformen, Wahlkampfteam und Gegner es gemeinsam geprägt haben und warum es die Aufmerksamkeit stark steigern konnte, die Wahl aber nicht gewann. Shen Bo-yangs eigene kriminologische Forschung, die Schwarzbär-Akademie und die chinesische Strafverfolgung gegen ihn finden sich im Personenartikel [Shen Bo-yang](/de/people/puma-shen); die Auszählung und die Analyse nach Bezirken stehen unter [Bürgermeisterwahl Taipeh 2026](/politics/2026 台北市長選舉).
+Dieser Beitrag beschreibt das Phänomen „Yang-Liu“: wie Anhänger, Plattformen, Wahlkampfteam und Gegner es gemeinsam geprägt haben und warum es die Aufmerksamkeit stark steigern konnte, die Wahl aber nicht gewann. Shen Bo-yangs eigene kriminologische Forschung, die Schwarzbär-Akademie und die chinesische Strafverfolgung gegen ihn finden sich im Personenartikel [Shen Bo-yang](/de/people/puma-shen); die Auszählung und die Analyse nach Bezirken stehen unter [Bürgermeisterwahl Taipeh 2026](/de/politics/2026-taipei-mayoral-election/).
 
 ## Eine als aussichtslos geltende Kandidatur wird zunächst zur „Strömung“ erklärt
 
@@ -162,7 +162,7 @@ Ein Kandidat, der als chancenlos galt, holte mit Nachtmärkten, Bannern, Threads
 
 - [Shen Bo-yang](/de/people/puma-shen) — Porträt: Kriminologie, Schwarzbär-Akademie, von China zur Fahndung ausgeschrieben und Kandidatur 2026
 - [Chiang Wan-an](/de/people/chiang-wan-an) — Bürgermeister von Taipeh, 2026 wiedergewählt
-- [Bürgermeisterwahl in Taipeh 2026](/politics/2026 台北市長選舉) — Auszählungsdaten der Zentralen Wahlkommission, Verwaltungsbezirke und Wahlbeteiligung
+- [Bürgermeisterwahl in Taipeh 2026](/de/politics/2026-taipei-mayoral-election/) — Auszählungsdaten der Zentralen Wahlkommission, Verwaltungsbezirke und Wahlbeteiligung
 - [Kommunalwahlen 2026 (Neun-in-Eins-Wahl)](/de/politics/2026-local-elections-taiwan) — Landesweiter Überblick über die am selben Tag abgehaltenen Wahlen
 - [Han-Welle](/politics/韓流) — Politische Bewegung der Unterstützer von Han Kuo-yu seit 2018
 - [Wahlkampfveranstaltungen](/de/politics/taiwan-campaign-rallies) — Wahlkampfkultur in Taiwan
