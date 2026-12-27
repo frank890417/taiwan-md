@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-15T05:05:47.390694+00:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # La culture du café à Taïwan : une île où les supérettes vendent six cents millions de tasses par an
 
-> **En 30 secondes :** Les 7-Eleven de Taïwan vendent plus de 400 millions de tasses de café fraîchement préparé par an, auxquelles s'ajoutent plus de 200 millions chez FamilyMart, pour un total dépassant 600 millions de tasses annuelles dans les supérettes. Louisa Coffee compte environ 550 enseignes à travers l'île, rivalisant avec les 570 points de vente de Starbucks. Les grains d'Alishan ont obtenu des notes supérieures à 90 lors de compétitions internationales de cupping, se hissant au rang du café de spécialité. L'histoire du café sur cette île ne remonte qu'à un siècle, mais sa densité et sa diversité ont déjà rattrapé celles de l'Europe, qui boit du café depuis trois cents ans. Du café américain à 45 NTD en supérette au café filtre à 200 NTD dans un café indépendant, Taïwan couvre l'ensemble des besoins grâce à une gamme de prix sans équivalent.
+> **En 30 secondes :** Les 7-Eleven de Taïwan vendent plus de 400 millions de tasses de café fraîchement préparé par an, auxquelles s'ajoutent plus de 200 millions chez FamilyMart, pour un total dépassant 600 millions de tasses annuelles dans les supérettes. Fin 2023, Louisa Coffee comptait 546 points de vente à Taïwan, contre 564 pour Starbucks[^8]. Les grains d'Alishan ont obtenu des notes supérieures à 90 lors de compétitions internationales de cupping, se hissant au rang du café de spécialité. L'histoire du café sur cette île ne remonte qu'à un siècle, mais sa densité et sa diversité ont déjà rattrapé celles de l'Europe, qui boit du café depuis trois cents ans. Du café américain à 45 NTD en supérette au café filtre à 200 NTD dans un café indépendant, Taïwan couvre l'ensemble des besoins grâce à une gamme de prix sans équivalent.
 
 En 1956, Cao Zhiguang ouvrait un établissement nommé « Bee Da Coffee » (蜂大咖啡) sur Chengdu Road dans le quartier de Ximending à Taipei[^1]. À cette époque, les Taïwanais buvaient du thé au lait de riz et du thé noir — le café était la boisson des militaires et diplomates américains. L'existence même de Bee Da Coffee relevait presque de l'anachronisme : un café dans une ville qui n'avait pas encore de culture du café.
 

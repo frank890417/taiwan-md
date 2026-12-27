@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-14T07:01:55.949846+00:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # Budaya Kopi Taiwan: Pulau yang Menjual 600 Juta Cangkir Kopi di Convenience Store Setiap Tahun
 
-> **Ringkasan 30 Detik:** 7-ELEVEN Taiwan menjual lebih dari 400 juta cangkir kopi seduhan tiap tahun, ditambah FamilyMart lebih dari 200 juta cangkir, total kopi convenience store melebihi 600 juta cangkir per tahun. Louisa Coffee memiliki sekitar 550 cabang di seluruh Taiwan, hampir setara dengan 570 cabang Starbucks. Bijian kopi Alishan meraih nilai 90+ poin tingkat spesialitas di kompetisi cangkir internasional. Sejarah kopi pulau ini hanya berumur seratus tahun, tetapi kepadatan dan keberagamannya sudah mengejar Eropa yang sudah tiga ratus tahun minum kopi. Dari Americano convenience store 45 NT$ hingga pour-over spesialitas 200 NT$ di kafe independen, Taiwan menampung kebutuhan kopi semua orang dengan rentang harga yang luas.
+> **Ringkasan 30 Detik:** 7-ELEVEN Taiwan menjual lebih dari 400 juta cangkir kopi seduhan tiap tahun, ditambah FamilyMart lebih dari 200 juta cangkir, total kopi convenience store melebihi 600 juta cangkir per tahun. Pada akhir 2023, Louisa Coffee memiliki 546 gerai di Taiwan, hampir menyamai Starbucks dengan 564 gerai[^8]. Bijian kopi Alishan meraih nilai 90+ poin tingkat spesialitas di kompetisi cangkir internasional. Sejarah kopi pulau ini hanya berumur seratus tahun, tetapi kepadatan dan keberagamannya sudah mengejar Eropa yang sudah tiga ratus tahun minum kopi. Dari Americano convenience store 45 NT$ hingga pour-over spesialitas 200 NT$ di kafe independen, Taiwan menampung kebutuhan kopi semua orang dengan rentang harga yang luas.
 
 1956, Cao Zhi-guang (曹志光) membuka toko bernama "Fengda Coffee" (蜂大咖啡) di Jalan Chengdu, Ximending, Taipei[^1]. Di era itu orang Taiwan minum teh merah dan susu kedelai, kopi adalah minuman tentara AS dan diplomat. Keberadaan Fengda Coffee hampir seperti anakronisme——sebuah toko yang menjual kopi di kota yang belum punya budaya kopi.
 
