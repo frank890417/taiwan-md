@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T21:01:42+08:00",
-    "zhCommitHead": "5349dd3949",
+    "lastUpdated": "2026-12-27T21:25:20+08:00",
+    "zhCommitHead": "7b540d5645",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1528,
-        "fresh": 1003,
+        "fresh": 1004,
         "stale": 292,
         "metadata_stale": 28,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 272,
         "metadata_stale": 27,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "de": {
@@ -125027,10 +125027,38 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/yu-kwang-chung.md",
+          "translatedFrom": "People/余光中.md",
+          "sourceCommitSha": "832174f8c2",
+          "sourceContentHash": "sha256:0f94fabffc81dcbe",
+          "sourceBodyHash": "sha256:98c1d70964e724cd",
+          "translatedAt": "2026-12-27T13:02:05.566679+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 73,
+          "bytes": 74071,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/yu-kwang-chung.md",
+          "translatedFrom": "People/余光中.md",
+          "sourceCommitSha": "832174f8c2",
+          "sourceContentHash": "sha256:0f94fabffc81dcbe",
+          "sourceBodyHash": "sha256:98c1d70964e724cd",
+          "translatedAt": "2026-12-27T13:13:05.362235+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 73,
+          "bytes": 86224,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -131264,8 +131292,8 @@
           "sourceContentHash": "sha256:c94adb5a210b8508",
           "sourceBodyHash": "sha256:93d5963fc8000e94",
           "translatedAt": "2026-12-27T11:19:10.551030+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7b540d56",
+          "translationLastModified": "2026-12-27T21:01:43+08:00",
           "inferred": false,
           "footnoteDefs": 109,
           "bytes": 95659,
