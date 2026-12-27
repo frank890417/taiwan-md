@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T11:28:14+08:00",
-    "zhCommitHead": "4940741287",
+    "lastUpdated": "2026-12-27T11:41:13+08:00",
+    "zhCommitHead": "eb47067c4f",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1526,
-        "fresh": 1003,
-        "stale": 290,
+        "fresh": 1004,
+        "stale": 289,
         "metadata_stale": 28,
         "missing": 205,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 986,
-        "stale": 277,
+        "fresh": 987,
+        "stale": 276,
         "metadata_stale": 59,
         "missing": 204,
         "orphan": 0
@@ -61171,19 +61171,19 @@
         "de": {
           "path": "de/Lifestyle/taiwan-postal-service-history.md",
           "translatedFrom": "Lifestyle/台灣郵政.md",
-          "sourceCommitSha": "28abca0209",
-          "sourceContentHash": "sha256:5f00da1138d0a958",
-          "sourceBodyHash": "sha256:3422a46a0cbc8816",
-          "translatedAt": "2026-11-29T03:08:22+08:00",
+          "sourceCommitSha": "80934b46be",
+          "sourceContentHash": "sha256:e16ef71375df641d",
+          "sourceBodyHash": "sha256:336e916eda09b456",
+          "translatedAt": "2026-12-27T03:29:53.104044+00:00",
           "translationLastCommit": "e2a21eba",
           "translationLastModified": "2026-11-29T06:04:18+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 24103,
+          "footnoteDefs": 48,
+          "bytes": 51604,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (48→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -84571,21 +84571,19 @@
         "ar": {
           "path": "ar/Society/taiwan-generations.md",
           "translatedFrom": "Society/台灣的年級生世代.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:944961172baec589",
-          "sourceBodyHash": "sha256:a58d373686bc006c",
-          "translatedAt": "2026-11-19T05:01:09+08:00",
+          "sourceCommitSha": "d2f1431f2b",
+          "sourceContentHash": "sha256:7b9ddc27e79cfff3",
+          "sourceBodyHash": "sha256:c056dbb5b10849c1",
+          "translatedAt": "2026-12-27T03:29:30.561428+00:00",
           "translationLastCommit": "87453a58",
           "translationLastModified": "2026-11-19T06:06:59+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 50338,
+          "bytes": 51573,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/taiwan-generations.md",
@@ -155643,8 +155641,8 @@
           "sourceContentHash": "sha256:5a267f533bfab440",
           "sourceBodyHash": "sha256:7ffdd70e857a9801",
           "translatedAt": "2026-12-27T01:47:20.438796+00:00",
-          "translationLastCommit": "a6c1c088",
-          "translationLastModified": "2026-11-27T14:22:16+08:00",
+          "translationLastCommit": "eb47067c",
+          "translationLastModified": "2026-12-27T11:28:14+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 59484,
