@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T02:15:57+08:00",
-    "zhCommitHead": "8d9dc637fa",
+    "lastUpdated": "2026-12-28T02:57:14+08:00",
+    "zhCommitHead": "02c2380b2a",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,34 +28,34 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 249,
         "metadata_stale": 36,
-        "missing": 200,
+        "missing": 199,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1528,
-        "fresh": 1039,
+        "fresh": 1040,
         "stale": 254,
         "metadata_stale": 31,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "es": {
         "total_zh": 1528,
-        "fresh": 1022,
+        "fresh": 1023,
         "stale": 271,
         "metadata_stale": 28,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1528,
-        "fresh": 1020,
+        "fresh": 1021,
         "stale": 273,
         "metadata_stale": 30,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "vi": {
@@ -47605,7 +47605,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Art/cloud-gate-dance-theatre.md",
+          "translatedFrom": "Art/雲門舞集.md",
+          "sourceCommitSha": "da751a1f65",
+          "sourceContentHash": "sha256:9cffde5d8defb97f",
+          "sourceBodyHash": "sha256:77b00028fa0831ed",
+          "translatedAt": "2026-12-27T18:41:03.254623+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 50271,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -246178,8 +246192,8 @@
           "sourceContentHash": "sha256:8bac020341fbb0e6",
           "sourceBodyHash": "sha256:2684dda5481de0f6",
           "translatedAt": "2026-12-27T16:18:27.090924+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "02c2380b",
+          "translationLastModified": "2026-12-28T02:15:57+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 45263,
@@ -290746,13 +290760,41 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/taiwan-christmas.md",
+          "translatedFrom": "Culture/台灣的聖誕節.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:6c0087c9776cdcce",
+          "sourceBodyHash": "sha256:a302f8bbe91220cd",
+          "translatedAt": "2026-12-27T18:34:24.981994+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 35,
+          "bytes": 35207,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Culture/taiwan-christmas.md",
+          "translatedFrom": "Culture/台灣的聖誕節.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:6c0087c9776cdcce",
+          "sourceBodyHash": "sha256:a302f8bbe91220cd",
+          "translatedAt": "2026-12-27T18:50:15.664068+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 35,
+          "bytes": 40669,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -294547,7 +294589,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/taiwan-new-years-eve.md",
+          "translatedFrom": "Culture/台灣的跨年.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:579a4ee422f8d9d4",
+          "sourceBodyHash": "sha256:e6a057aaddadef6a",
+          "translatedAt": "2026-12-27T18:26:19.198595+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 51321,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/taiwan-new-years-eve.md",
