@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T23:36:06+08:00",
-    "zhCommitHead": "c4c30663de",
+    "lastUpdated": "2026-12-27T23:36:45+08:00",
+    "zhCommitHead": "bb4c7d7137",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -84475,8 +84475,8 @@
           "sourceContentHash": "sha256:7b9ddc27e79cfff3",
           "sourceBodyHash": "sha256:c056dbb5b10849c1",
           "translatedAt": "2026-12-27T15:13:29.810505+00:00",
-          "translationLastCommit": "18cdeb01",
-          "translationLastModified": "2026-11-19T06:53:49+08:00",
+          "translationLastCommit": "bb4c7d71",
+          "translationLastModified": "2026-12-27T23:36:06+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 40413,
@@ -138491,8 +138491,8 @@
           "sourceContentHash": "sha256:ea16dd3e72c97709",
           "sourceBodyHash": "sha256:b7692f4874413c14",
           "translatedAt": "2026-12-27T13:57:47.243817+00:00",
-          "translationLastCommit": "76f46d33",
-          "translationLastModified": "2026-11-29T12:58:30+08:00",
+          "translationLastCommit": "bb4c7d71",
+          "translationLastModified": "2026-12-27T23:36:06+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 48355,

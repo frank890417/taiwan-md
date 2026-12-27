@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-18T22:21:20.664389+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T15:15:36.789966+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **En 30 secondes :** Les Taïwanais se désignent par « génération de la [numéro] année » (年級生), en prenant le chiffre des dizaines de l'année de naissance selon le calendrier de la République de Chine (ROC). La cinquième génération (五年級) regroupe les nés de 1961 à 1970 (ROC 50-59), jusqu'à la neuvième génération (2001-2010). Le terme « génération fraise » (草莓族), utilisé comme une insulte depuis trente ans, visait à sa première apparition imprimée en 1993 les jeunes de vingt ans, aujourd'hui quinquagénaires[^1] ; il s'est ensuite transmis aux septième, huitième et neuvième générations. Les cibles ont changé, l'étiquette non. Ce qui a véritablement bougé entre ces cinq cohortes, c'est l'escalator de la méritocratie (« l'effort porte ses fruits ») : il a ralenti vers 2002, le lien entre salaires réels et productivité s'est rompu[^2] ; l'entrée a été surélevée par les prix immobiliers, le ratio prix des logements/revenus à Taipei passant de 6,4 fois en 2004 à 15,41 en 2025[^3] ; puis il s'est scindé en deux : celui qui ne dépend que des salaires est pratiquement à l'arrêt, tandis que celui soutenu par l'apport parental des familles continue de fonctionner. Cet article vise à décortiquer cette étiquette.
@@ -71,35 +72,35 @@ Qui plus est, ce terme tient aussi juridiquement. La Haute Cour de Taïwan a sta
 
 Renversons la perspective : quiconque veut dire aujourd'hui « les jeunes d'aujourd'hui, c'est la Génération fraise » devrait se souvenir que les premières visées de ce mot étaient, très probablement, eux-mêmes.
 
-## Pas d'enfance commune : des épiceries de quartier à TikTok
+## Pas d'enfance commune : de l'épicerie de quartier à TikTok
 
-Si une muraille sépare vraiment les générations, c'est avec des enfances qu'elle a été bâtie. En déployant l'enfance de cinq générations, on découvre une chose silencieuse : ils n'ont presque rien en commun qui soit partagé dans la mémoire.
+S'il existe réellement un mur entre les générations, ce mur est bâti avec les souvenirs d'enfance. En examinant l'enfance des cinq générations, on remarque un fait frappant et silencieux : elles n'ont presque rien en commun dans leurs souvenirs.
 
-L'enfance de la génération « 5e-6e année » se déroulait dans les épiceries de quartier (kàn-á-tiàm). La poupée Tatung Baby, mise sur le marché en 1969, n'était offerte qu'à l'achat de NT$10 000 d'électroménagers ; ce petit bonhomme vêtu de rouge trônant dans le salon était la preuve qu'une famille était passée du statut d'ouvriers à celui de classe moyenne[^7]. Yakult s'implante à Taïwan en 1964, une bouteille à NT$2, livrée porte à porte par les « mamans Yakult » portant leur glacière[^8]. Sur le chemin du retour de l'école : nouilles Prince, nouilles Science, jeu des pogs (ang-á-piau), billes. Allumée, la télévision diffusait le spectacle de marionnettes à gaine de Huang Chun-hsiung, _Le Grand Confucius de Yunzhou_, diffusé sur TTV en 1970 ; Shih Yen-wen y combattit pendant 583 épisodes, atteignant 97 % de part d'audience, si populaire qu'il fut interdit en 1974 sous prétexte qu'il « nuisait au travail agricole et au repos »[^9].
+L'enfance des élèves de CM1-CM2 (cinquième et sixième années de primaire) se déroulait dans les _gānzǎidiàn_ (épiceries de quartier). Le « Bébé Tatung », commercialisé en 1969, n'était offert qu'à partir d'un achat de NT$10 000 d'appareils électroménagers ; ce petit personnage vêtu de rouge trônant dans le salon était la preuve sociale du passage d'une famille de la classe ouvrière à la classe moyenne[^7]. Yakult a implanté son usine à Taïwan en 1964, et chaque bouteille coûtait deux dollars, livrée de porte en porte par les « mamans Yakult » portant des glacières sur le dos[^8]. Sur le chemin de l'école, on trouvait des nouilles _wángzǐmiàn_, des _kēxuémiàn_, des bonbons _wāngzǎibiāo_ ou des billes. À la télévision, le [budaixi](/fr/culture/taiwanese-glove-puppetry-budaixi/) (théâtre de marionnettes) de Huang Chun-hsiung, 《雲州大儒俠》, était diffusé sur TTV en 1970 ; Shi Yan-wen y jouait pendant 583 épisodes, atteignant un taux d'audience record de 97 %, avant d'être interdit de diffusion en 1974 sous prétexte qu'il « entravait le travail agricole »[^9].
 
-![五瓶塑膠小瓶裝養樂多並排，紅白包裝的養樂多是台灣家庭冰箱常見的乳酸菌飲料](/article-images/society/yakult-bottles.webp)
-_Cinq bouteilles de Yakult, boisson lactée emblématique des épiceries de quartier et des supérettes de la génération « 5e-6e année ». Photo : kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
+![Cinq petites bouteilles de Yakult alignées ; les emballages rouge et blanc de Yakult sont des boissons probiotiques courantes dans les réfrigérateurs des foyers taïwanais](/article-images/society/yakult-bottles.webp)
+_Cinq bouteilles de Yakult, boisson emblématique des épiceries et de l'alimentation générale pour les élèves de CM1-CM2. Photo : kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
-Enfance de la génération « 5e-6e année » | Enfance de la génération « 3e année »
-Pogs et billes de l'épicerie de quartier | Dcard, Xiaohongshu dans le téléphone
-Tatung Baby, mamans Yakult | Stories Instagram, vidéos courtes TikTok
-Le Grand Confucius de Yunzhou, 97 % d'audience | Défilement infini nourri par l'algorithme
-Une rue entière regarde le même spectacle | Une personne regarde une vidéo que l'algorithme ne lui destine qu'à elle
-Sources : documents et reportages sur Tatung Baby, Yakult et *Le Grand Confucius de Yunzhou* (diffusion TTV 1970, 97 % d'audience, interdiction)[^7][^8][^9]
+Enfance (CM1-CM2) | Enfance (3ème/9ème année)
+Bonbons wāngzǎibiāo et billes de l'épicerie | Dcard et Xiaohongshu sur smartphone
+Bébé Tatung et mamans Yakult | Stories IG et vidéos courtes TikTok
+97 % d'audience pour le budaixi de Huang Chun-hsiung | Défilement infini dicté par l'algorithme
+Tout un quartier regarde la même pièce | Une personne seule défile des vidéos personnalisées
+Source : Documents historiques et rapports relatifs au Bébé Tatung, à Yakult et à 《雲州大儒俠》 (incluant la diffusion sur TTV en 1970, le taux d'audience de 97 % et l'interdiction de diffusion) [^7][^8][^9]
 ```
 
-La jeunesse de la génération « 7e année » a changé d'interface. Le bipper (BB Call) atteint son pic en 1999 avec plus de quatre millions de foyers équipés à Taïwan[^10] ; les couples s'échangeaient des mots d'amour en chiffres — 520, 1314 — clignotant sur le minuscule écran. Une fois en ligne, le « ding-dong » de Yahoo! Messenger, le « tudu-du » de connexion MSN, les blogs et albums de Wretch.cc composaient tout un langage codé qui n'appartenait qu'à eux[^4]. En 1997, le Tamagotchi (surnommé « poulet électronique ») débarque, au point d'être revendu jusqu'à NT$1 500 dans les grands magasins de Kaohsiung ; les élèves s'occupaient de leur animal virtuel en classe, au point que le ministre de l'Éducation de l'époque plaisantait à demi-mot sur la création d'un « poulailler » à l'école pour les élever ensemble[^11].
+Pour les adolescents de la génération « septième année » (collège), l'interface a changé. Le bipeur (BB Call) a atteint son apogée en 1999 avec plus de quatre millions d'abonnés à Taïwan[^10] ; les couples communiquaient par codes numériques, comme le « 520 » ou le « 1314 », clignotant sur de petits écrans. Après l'arrivée d'Internet, le « ding-dong » de Yahoo! Instant Messenger, le son de connexion de MSN, ainsi que les blogs et albums photos de [Wuming Xiaozhan](/fr/culture/wretch/), ont formé un ensemble de codes secrets que seule leur génération pouvait comprendre[^4]. En 1997, l'arrivée des animaux virtuels (Tamagotchi) a provoqué une telle ruée dans les grands magasins de Kaohsiung que certains se revendaient NT$1 500 sur le marché noir ; les élèves passaient leurs cours à s'occuper de leur animal virtuel, au point que le ministre de l'Éducation de l'époque avait plaisanté en suggérant d'installer des « poulaillers » dans les écoles pour les élever ensemble[^11].
 
-![一台 1990 年代藍色數字傳呼機，金屬外殼小螢幕顯示數字，是 BB Call 時代的隨身聯絡裝置](/article-images/society/bb-call-pager.webp)
-_Bipper numérique (BB Call) des années 1990, outil de communication de la génération « 7e année » pour envoyer « 520 » « 1314 ». Photo : Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
+![Un pager numérique bleu des années 1990, avec un petit écran à boîtier métallique affichant des chiffres, était le dispositif de communication mobile de l'ère BB Call](/article-images/society/bb-call-pager.webp)
+_Un pager numérique (BB Call) des années 1990, outil de communication utilisé par les collégiens pour envoyer des messages comme « 520 » ou « 1314 ». Photo : Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-Pour la génération « 8e année », la scène se déplace sur PTT et Facebook. En 2009, _Happy Farm_ fait fureur : tout Taïwan demande « As-tu volé des légumes aujourd'hui ? ». La génération « 3e année », elle, baigne entièrement dans l'algorithme : Instagram, TikTok, Xiaohongshu, Dcard. Ce qui change, ce n'est pas seulement la plateforme, c'est la manière même de regarder : pour la génération « 5e année », une rue entière regardait le même _Grand Confucius de Yunzhou_ le soir. Pour la génération « 3e année », chacun fait défiler seul une vidéo que l'algorithme ne nourrit que pour lui.
+À l'ère de la huitième année (fin de collège), la scène est devenue PTT et Facebook. En 2009, avec _FarmVille_, tout Taïwan se demandait si « vous aviez volé des légumes aujourd'hui ». La neuvième année (fin de collège/début lycée), elle, est totalement immergée dans les algorithmes : IG, TikTok, Xiaohongshu, Dcard. Ce n'est pas seulement la plateforme qui a changé, mais la manière même de consommer : pour la génération des CM1-CM2, tout un quartier regardait le même épisode de 《雲州大儒俠》 le soir. Pour la génération de la neuvième année, chaque individu fait défiler sur son propre écran des vidéos courtes sélectionnées par un algorithme pour lui seul.
 
-> 📝 **Note de la curation**
-> Nous avons l'habitude d'expliquer le fossé générationnel par des « différences de valeurs » : la génération d'avant aime se battre, celle d'après aime s'allonger. Mais ce qui est plus proche de la vérité, c'est peut-être quelque chose de plus physique : ils n'ont jamais regardé le même écran ensemble. La mémoire collective a besoin du « collectif » comme prémisse, et en quarante ans, des épiceries de quartier aux algorithmes de niche, les médias taïwanais se sont fragmentés, passant de « tout le village autour d'un seul téléviseur » à « chaque personne avec son propre téléphone qui ne lui montre que ce qu'il veut voir ». Au fond, ils n'ont tout simplement pas grandi dans la même pièce. La nostalgie est donc elle aussi fragmentée : le serveur que vous likez, personne d'autre ne peut y accéder.
+> 📝 **Note du commissaire d'exposition**
+> Nous avons l'habitude d'expliquer le fossé générationnel par une « différence de valeurs » : l'ancienne génération aime se battre (_pàn_), la nouvelle aime rester allongée (_tǎng_). Mais la vérité est peut-être plus physique : ils n'ont jamais regardé la même image en même temps. La mémoire collective nécessite le préalable du « collectif », or, en quarante ans, des épiceries de quartier aux algorithmes de segmentation, les médias taïwanais sont passés de « tout un village autour d'un seul téléviseur » à « un téléphone par personne, conçu pour soi ». En fin de compte, ils n'ont tout simplement pas grandi dans la même pièce. La nostalgie est donc aussi fragmentée : le serveur sur lequel vous avez aimé une image est inaccessible pour les autres.
 
-C'est aussi pour cela que la nostalgie a tant de marché à Taïwan, tout en étant si fragmentée. Une enquête sur les snacks nostalgiques en 2018 a recueilli 1 523 questionnaires ; ce sont les membres de la génération « 7e année » qui y ont le plus participé, à 38,2 % ; les premiers choisis — bonbons en boîte métallique, caramels Morinaga, nouilles Prince, nouilles Science, 77 Milk — correspondent chacun avec précision au chemin du retour de l'école d'une génération précise[^12].
+C'est aussi pourquoi la nostalgie est si florissante à Taïwan, tout en étant si segmentée. Une enquête de 2018 sur les snacks nostalgiques a recueilli 1 523 questionnaires ; ce sont les collégiens (septième année) qui y ont le plus participé (38,2 %). Les premiers résultats du vote — bonbons aux fruits en boîte métallique, bonbons au lait Morinaga, _wángzǐmiàn_, _kēxuémiàn_, et les produits laitiers _qīqī rǔjiā_ — correspondent chacun avec précision au chemin de l'école d'une génération spécifique[^12].
 
 ## Chaque génération est le cobaye des autres
 
