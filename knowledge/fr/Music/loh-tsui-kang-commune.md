@@ -121,7 +121,7 @@ On peut appeler cela une tragédie. On peut aussi en faire la fin la plus punk q
 
 ## Pour aller plus loin
 
-- [Musique indépendante taïwanaise](/fr/music/indie-music/) — De Crystal Records à Underworld à l’ère du streaming, trente ans de scène musicale indépendante taïwanaise
+- [Musique indépendante taïwanaise](/fr/music/indie-music-scene/) — De Crystal Records à Underworld à l’ère du streaming, trente ans de scène musicale indépendante taïwanaise
 - [Fire EX.](/fr/music/fire-ex/) — Même punk en taïwanais pour documenter une époque, vingt-cinq ans depuis le sud de Taïwan, Kaohsiung
 - [Histoire du rock taïwanais](/fr/music/rock-history/) — Du underground à la lumière, l’histoire complète du rock taïwanais
 - [Musique populaire et Golden Melody Awards](/fr/music/golden-melody/) — Quarante ans de Golden Melody Awards, miroir annuel de l’industrie musicale taïwanaise
