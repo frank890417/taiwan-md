@@ -196,23 +196,23 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 ## Referenzen
 
-[^1]: [Business Weekly: Abschied von Acer, Entwicklung von Nischenmärkten – ASUS](https://www.gvm.com.tw/article/4284) — Juni-Ausgabe 1996; berichtet über das Ausscheiden von vier Personen bei Acer, das erste 486-Mainboard und die Debatte um Shih Chong-tang und den Börsengang.
+[^1]: [Global Views Monthly: Abschied von Acer, Entwicklung von Nischenmärkten – ASUS](https://www.gvm.com.tw/article/4284) — Juni-Ausgabe 1996; berichtet über das Ausscheiden von vier Personen bei Acer, das erste 486-Mainboard und die Debatte um Shih Chong-tang und den Börsengang.
 
 [^2]: [Fortune: The man behind the netbook craze](https://fortune.com/2009/11/20/the-man-behind-the-netbook-craze) — Ein Porträt über Shih Chong-tang aus dem Jahr 2009, das die Einladung im Café, den Entwicklungsprozess des Eee PC sowie den Verkaufsstart und Marktanteil beschreibt.
 
-[^3]: [Business Weekly: Mut zum Kampf gegen den Strom](https://www.gvm.com.tw/article/5895) — August-Ausgabe 1999; berichtet über das zweite Jahr der Unternehmensgründung, die gleichzeitige Einführung des 486-Mainboards mit IBM, die Hochpreisstrategie und Qualitätsmanagementpraktiken.
+[^3]: [Global Views Monthly: Mut zum Kampf gegen den Strom](https://www.gvm.com.tw/article/5895) — August-Ausgabe 1999; berichtet über das zweite Jahr der Unternehmensgründung, die gleichzeitige Einführung des 486-Mainboards mit IBM, die Hochpreisstrategie und Qualitätsmanagementpraktiken.
 
 [^4]: [Next Magazine: ASUS Spotlight – Shih Chong-tangs alte und neue Liebe](https://www.businesstoday.com.tw/article/category/80393/post/200401150024/) — Januar 2004; berichtet über Branchengeschichten, in denen Liao Min-hsiung und Hsu Shih-chang Fehler für Intel behoben haben.
 
 [^5]: [Engadget: The past, present and future of ASUS, according to its chairman](https://www.engadget.com/2015-08-16-asus-chairman-jonney-shih-interview.html) — Ein Interview mit Shih Chong-tang aus dem Jahr 2015 über Gründungsfinanzierung, das 486-Mainboard, leere Labore und die Bedingungen für eine halbjährige Auszeit.
 
-[^6]: [Business Weekly: Talente durch Weitsicht führen](https://www.gvm.com.tw/article/6155) — Februar-Ausgabe 2000; berichtet über die Gewinne von 1995, Kommentare von Tung Tzu-hsien und Ma Meng-ming sowie Shih Chong-tangs Ausführungen zu Servern.
+[^6]: [Global Views Monthly: Talente durch Weitsicht führen](https://www.gvm.com.tw/article/6155) — Februar-Ausgabe 2000; berichtet über die Gewinne von 1995, Kommentare von Tung Tzu-hsien und Ma Meng-ming sowie Shih Chong-tangs Ausführungen zu Servern.
 
 [^7]: [Digital Age: Ein rationaler Poet und ein emotionaler Boss](https://www.bnext.com.tw/article/4957/BN-ARTICLE-4957) — Ein Porträt über Tung Tzu-hsien aus dem Jahr 2004, das den Prozess der Erstellung von Mainboard-Handbüchern beschreibt.
 
 [^8]: [ASUS: About ASUS History](https://www.asus.com/about-asus-history/) — Offizielle Unternehmensgeschichte von ASUS, die die Marktführerschaft bei Mainboards im Jahr 1995, den Börsengang 1996 und die Auslieferungsvolumina im Jahr 2006 auflistet.
 
-[^9]: [Business Weekly: Wenn ein Löwe nicht ausreicht – Shih Chong-tang will, dass ASUS das Quadrat eines Löwen wird](https://www.gvm.com.tw/article/11862) — August-Ausgabe 2007; berichtet über den ursprünglichen Namen, das Stammkapital, den Umsatz im ersten Jahr, die Löwen-Strategie, die Pressekonferenz zur Abspaltung und den Eee PC.
+[^9]: [Global Views Monthly: Wenn ein Löwe nicht ausreicht – Shih Chong-tang will, dass ASUS das Quadrat eines Löwen wird](https://www.gvm.com.tw/article/11862) — August-Ausgabe 2007; berichtet über den ursprünglichen Namen, das Stammkapital, den Umsatz im ersten Jahr, die Löwen-Strategie, die Pressekonferenz zur Abspaltung und den Eee PC.
 
 [^10]: [Next Magazine: Bruch der Fünf Tiger – ASUS in der Krise?](https://www.businesstoday.com.tw/article/category/80393/post/200401150004/) — Januar 2004; berichtet über den Umsatz von 2003, das Ziel von NT$300 Milliarden und Shih Chong-tangs Gespräch über sein Eingeständnis von Fehlern im Juni des Vorjahres.
 
@@ -238,7 +238,7 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 [^21]: [Digital Age: ASUS: Monatliche Verkaufszahlen des Nexus 7 liegen fast bei einer Million Einheiten](https://www.bnext.com.tw/article/25221/BN-ARTICLE-25221) — Bericht vom 1. November 2012 über die Auslieferungsmengen des Nexus 7 und die Tablet-Ziele für das Folgejahr.
 
-[^22]: [Vision Magazine: Shih Chong-tang orientiert sich an Morris Chang – Kann ein „Duale-Leiter-System“ den Rückgang des Geschäfts retten?](https://www.gvm.com.tw/article/55290) — Bericht vom 13. Dezember 2018 über die Entschuldigung von Shih Chong-tang, den Marktanteil bei Mobiltelefonen und die Verkaufszahlen des ROG Phone.
+[^22]: [Global Views Monthly: Shih Chong-tang orientiert sich an Morris Chang – Kann ein „Duale-Leiter-System“ den Rückgang des Geschäfts retten?](https://www.gvm.com.tw/article/55290) — Bericht vom 13. Dezember 2018 über die Entschuldigung von Shih Chong-tang, den Marktanteil bei Mobiltelefonen und die Verkaufszahlen des ROG Phone.
 
 [^23]: [Digital Age: Größte Veränderung in der Geschichte von ASUS! CEO Shen Zhen-lai übergibt an die neue Generation](https://www.bnext.com.tw/article/51651/asus-ceo-transition) — Bericht vom Dezember 2018 über die Details zu den einmaligen Kosten in Höhe von NT$6,2 Milliarden und die Neuausrichtung auf Mobiltelefone.
 
@@ -246,7 +246,7 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 [^25]: [Digital Age: ASUS räumt auf! Shih Chong-tang: Keine neuen Mobiltelefone mehr, alle Ressourcen fließen in den KI-Kampf!](https://www.bnext.com.tw/article/89808/asus-market-) — Bericht vom 19. Januar 2026 über die Bestätigung des ASUS-Verwaltungsratsvorsitzenden Shih Chong-tang bezüglich des vorübergehenden Rückzugs aus dem Mobilfunkmarkt.
 
-[^26]: [Vision Magazine: ASUS Jahresfeier: Shih Chong-tang: Es gibt Strategien gegen den Speichermangel, aber Mobiltelefone werden vom Markt verschwinden](https://www.gvm.com.tw/article/127463) — Bericht vom 16. Januar 2026 über das Verschwinden einheimischer Mobiltelefone vom Markt, nachdem ASUS die Einführung neuer Modelle eingestellt hat.
+[^26]: [Global Views Monthly: ASUS Jahresfeier: Shih Chong-tang: Es gibt Strategien gegen den Speichermangel, aber Mobiltelefone werden vom Markt verschwinden](https://www.gvm.com.tw/article/127463) — Bericht vom 16. Januar 2026 über das Verschwinden einheimischer Mobiltelefone vom Markt, nachdem ASUS die Einführung neuer Modelle eingestellt hat.
 
 [^27]: [ROG: 20 years in the Republic of Gamers, part one](https://rog.asus.com/uk/articles/gaming/20-years-in-the-republic-of-gamers-part-one-early-triumphs-with-motherboards-laptops-graphics-cards-and-more/) — Offizieller Rückblick von ASUS zum 20-jährigen Jubiläum über Project G, Pluto, Crosshair und G70.
 
