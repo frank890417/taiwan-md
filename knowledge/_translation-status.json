@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T15:25:11+08:00",
-    "zhCommitHead": "70877b5446",
+    "lastUpdated": "2026-12-27T15:44:09+08:00",
+    "zhCommitHead": "eb7bc7c246",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -60,34 +60,34 @@
       },
       "vi": {
         "total_zh": 1528,
-        "fresh": 1032,
-        "stale": 262,
+        "fresh": 1033,
+        "stale": 261,
         "metadata_stale": 25,
         "missing": 209,
         "orphan": 0
       },
       "id": {
         "total_zh": 1528,
-        "fresh": 1021,
-        "stale": 264,
+        "fresh": 1022,
+        "stale": 263,
         "metadata_stale": 37,
         "missing": 206,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1039,
-        "stale": 254,
+        "fresh": 1040,
+        "stale": 253,
         "metadata_stale": 27,
         "missing": 208,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1528,
-        "fresh": 1007,
+        "fresh": 1008,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "ar": {
@@ -10906,8 +10906,8 @@
           "sourceContentHash": "sha256:9f8566eba5ef0bff",
           "sourceBodyHash": "sha256:26feb4fc928324b1",
           "translatedAt": "2026-12-27T05:52:31.900268+00:00",
-          "translationLastCommit": "c84fa685",
-          "translationLastModified": "2026-12-25T14:34:19+08:00",
+          "translationLastCommit": "eb7bc7c2",
+          "translationLastModified": "2026-12-27T15:25:12+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 35043,
@@ -10953,21 +10953,19 @@
         "vi": {
           "path": "vi/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
           "translatedFrom": "Economy/台灣產業轉型升級.md",
-          "sourceCommitSha": "66d82982de",
-          "sourceContentHash": "sha256:d25d9026ab841b3f",
-          "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
-          "translatedAt": "2026-12-17T02:53:45.014087+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:9f8566eba5ef0bff",
+          "sourceBodyHash": "sha256:26feb4fc928324b1",
+          "translatedAt": "2026-12-27T07:26:45.766357+00:00",
           "translationLastCommit": "647e386f",
           "translationLastModified": "2026-12-17T11:01:44+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 43339,
+          "bytes": 46334,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+15 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
@@ -10989,21 +10987,19 @@
         "pt": {
           "path": "pt/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
           "translatedFrom": "Economy/台灣產業轉型升級.md",
-          "sourceCommitSha": "66d82982de",
-          "sourceContentHash": "sha256:d25d9026ab841b3f",
-          "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
-          "translatedAt": "2026-12-17T02:10:55.449420+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:9f8566eba5ef0bff",
+          "sourceBodyHash": "sha256:26feb4fc928324b1",
+          "translatedAt": "2026-12-27T07:31:50.215835+00:00",
           "translationLastCommit": "9e3ea33f",
           "translationLastModified": "2026-12-17T10:56:11+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 33071,
+          "bytes": 36035,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+15 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
@@ -123420,8 +123416,8 @@
           "sourceContentHash": "sha256:5af4d19680c09362",
           "sourceBodyHash": "sha256:6f005bbfdba948e8",
           "translatedAt": "2026-12-27T02:19:24+08:00",
-          "translationLastCommit": "f74fbaae",
-          "translationLastModified": "2026-07-27T18:59:24+08:00",
+          "translationLastCommit": "eb7bc7c2",
+          "translationLastModified": "2026-12-27T15:25:12+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 24200,
@@ -123486,21 +123482,19 @@
         "id": {
           "path": "id/People/constant-and-change-band.md",
           "translatedFrom": "People/康士坦的變化球.md",
-          "sourceCommitSha": "160c9d82d",
-          "sourceContentHash": "sha256:37d8610a843cfcf0",
-          "sourceBodyHash": "sha256:f8b9d7518607d1e1",
-          "translatedAt": "2026-07-25T01:11:51+08:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:5af4d19680c09362",
+          "sourceBodyHash": "sha256:6f005bbfdba948e8",
+          "translatedAt": "2026-12-27T02:19:34+08:00",
           "translationLastCommit": "ab72f06d",
           "translationLastModified": "2026-10-10T23:41:59+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 20157,
+          "bytes": 27020,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+9 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/constant-and-change-band.md",
@@ -246064,7 +246058,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T07:32:14.859322+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 98683,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"

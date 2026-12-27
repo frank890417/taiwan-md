@@ -1,19 +1,20 @@
 ---
-title: 'La evolución del lanzamiento curvo de KST: «Una banda no se sostiene por la perseverancia; si no es divertido, se disuelve»'
-description: 'Formado en 2013 en Taipéi, este cuarteto de música independiente fusiona el concepto de «todo fluye» del filósofo griego Heráclito con la metáfora del lanzamiento curvo del béisbol. El vocalista ARNY, nacido en Filipinas y ex bajista de Firefly, cuenta con dos décadas de experiencia; el baterista Xiaomi, a pesar de la artritis reumatoide que le impide doblar el pulgar, sigue tocando; el bajista Jinmao afirma que «una banda no se sostiene por la perseverancia; si no es divertido, se disuelve». Desde un concierto con dos espectadores en el Legacy hasta los 5.000 en el Centro de Música Popular de Taiwán en 2023, su trayectoria de diez años se caracteriza por una evolución constante sin estallidos virales ni éxitos instantáneos.'
+title: 'El lanzamiento de KST: «Una banda no sobrevive por insistencia, si deja de ser divertido, se acaba» — Diez años de trayectoria'
+description: 'Banda independiente de Taipéi formada en 2013; su nombre une la filosofía de Heráclito con un lanzamiento de béisbol. Una evolución constante sin éxitos virales, solo música.'
 date: 2026-04-18
 category: 'People'
 tags:
   [
     'Personajes',
     'KST',
-    'La evolución del lanzamiento curvo de KST',
-    'Música independiente',
+    'Constant Curveball',
+    'Banda',
     'Post-rock',
-    'Premios Golden Melody',
-    'Personas varadas',
-    'Cambio',
-    'Línea Mianyue',
+    'Música independiente',
+    'Golden Melody Awards',
+    'Personas encalladas',
+    'Gengdie',
+    'Mianyue Line',
     'ARNY',
     'Jinmao',
     'Xiaomi',
@@ -26,177 +27,185 @@ featured: false
 lastVerified: 2026-04-18
 lastHumanReview: true
 researchReport: 'reports/research/2026-04/康士坦的變化球.md'
+image: '/article-images/people/taipei-music-center-concert-hall-night-2024.webp'
+imageCredit: 'Junyu-K / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:202409%5F%E8%87%BA%E5%8C%97%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83%E8%A1%A8%E6%BC%94%E5%BB%B3%5F%E6%99%9A%E9%96%93%E6%99%AF%E8%B1%A1A.jpg'
 readingTime: 15
 translatedFrom: 'People/康士坦的變化球.md'
-sourceCommitSha: '160c9d82d'
-sourceContentHash: 'sha256:37d8610a843cfcf0'
-sourceBodyHash: 'sha256:f8b9d7518607d1e1'
-translatedAt: '2026-07-27T06:21:30+08:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:5af4d19680c09362'
+sourceBodyHash: 'sha256:6f005bbfdba948e8'
+translatedAt: '2026-12-27T02:19:27+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Resumen en 30 segundos:** KST (La evolución del lanzamiento curvo de KST) es un cuarteto de música independiente formado en Taipéi en 2013: el vocalista ARNY (Wu Yingran, nacido en Filipinas con 20 años de experiencia como músico), el guitarrista Creed (Zhao Zuyi), el bajista Jinmao (Chen Youxiang) y el baterista Xiaomi (Zhang Yiyun, cuyo pulgar no puede doblarse debido a la artritis reumatoide pero que sigue tocando). En 2016, su primer álbum [〈Personas varadas〉](https://www.youtube.com/watch?v=NhJCYJs0XIA) abordaba la parálisis laboral; en 2020, el álbum _Gengdie_ (Cambios) fue nominado al Mejor Grupo en la 32.ª edición de los Premios Golden Melody; en 2023, realizaron su primer gran concierto en solitario con 5.000 personas en el Centro de Música Popular de Taiwán (North Music Hall); en 2025, la gira mundial _Línea Mianyue_ concluye en Hong Kong. Surgieron el mismo año que Scumbags (Cao Dong Meiyou Paidui); los críticos musicales señalan que «si Scumbags representa la veintena sin nada que perder, KST es Scumbags diez años después: con perspectiva tras experimentar alegrías y tristezas reales, pero con la palabra contenida». El nombre del grupo proviene de Heráclito: todo fluye, lo único constante es el cambio mismo.
+> **Resumen en 30 segundos:** KST (Constant Curveball) es una banda independiente de cuatro integrantes formada en Taipéi en 2013: el vocalista ARNY (Wu Ying-ran, nacido en Filipinas y músico con 20 años de experiencia), el guitarrista Creed (Chao Tsu-yi), el bajista Jinmao (Chen You-xiang) y la batería Xiaomi (Chang Yi-yun, quien sigue tocando a pesar de no poder doblar su pulgar debido a la artritis reumatoide). En 2016 lanzaron su primer álbum [〈Personas encalladas〉](https://www.youtube.com/watch?v=NhJCYJs0XIA), que retrata la parálisis laboral; en 2020, _Gengdie_ fue nominada a la 32.ª edición de los Golden Melody Awards como Mejor Banda; en 2023 realizaron su primer gran concierto individual para 5,000 personas en el Taipei Music Center; y en 2025 cerrarán su gira mundial con _Mianyue Line_ en Hong Kong. Surgieron el mismo año que No Party For Cao Dong; los críticos dicen: «Si Cao Dong es tener veinte años y no tener nada, KST es un Cao Dong diez años después: con perspectiva tras experimentar la alegría y la tristeza, pero con palabras contenidas». Su nombre proviene de Heráclito: todo fluye, lo único que no cambia es el cambio mismo.
 
-El 2 de septiembre de 2023, a las 19:30, en el Centro de Música Popular de Taiwán. Comenzaba el concierto de diez años de KST. [^1]
+2 de septiembre de 2023, 19:30, Taipei Music Center. Comienza el concierto del décimo aniversario de KST. [^1]
 
-El vocalista ARNY se encuentra en el escenario, frente a 5.000 personas. No hace un largo agradecimiento; solo dice una frase que resume una década:
+ARNY, el vocalista, está en el escenario frente a 5,000 personas. No lanza un agradecimiento estruendoso; solo dice una frase que resume diez años:
 
-> «De dos espectadores a 5.000 personas, este camino ha tomado 10 años.» [^1]
+> «De dos espectadores a 5,000 personas, este camino ha durado 10 años». [^1]
 
-¿Por qué esta frase silenció a la audiencia presente? Porque no es una exageración. En 2013, su primer concierto en una sala de música independiente (LiveHouse) contó realmente con solo dos espectadores en la audiencia. Diez años después, no lograron su posición mediante un estallido viral, ni por una canción temática de un drama idol, ni por apariciones en programas de variedades: simplemente, mediante álbumes sucesivos, transformaron a dos oyentes en cinco mil.
+¿Por qué esta frase dejó en silencio al público? Porque no es una exageración. En su primer concierto en un LiveHouse en 2013, realmente solo había dos personas. Diez años después, no han llegado a la cima gracias a la fama repentina, ni por ser el tema de un drama televisivo, ni por programas de variedades: lo han logrado álbum tras álbum, convirtiendo a dos oyentes en cinco mil.
 
-📝 **Nota del curador:** En Taiwán, desde la década de 2010, ha habido muchos grupos de música independiente, pero aquellos que han pasado de las salas LiveHouse a los escenarios de diez mil personas en el North Music Hall, y que han mostrado una evolución clara en cada álbum, son contados con los dedos de una mano. KST lo logró, y lo hizo sin complejos de idol.
+📝 Nota del curador: En Taiwán hay muchas bandas independientes desde la década de 2010, pero muy pocas han logrado pasar de los LiveHouse a llenar recintos de miles de personas en el Taipei Music Center con una evolución tan evidente en cada disco. KST lo ha conseguido sin la carga de mantener una imagen de ídolos.
 
-### Nacido en Filipinas, ex bajista de Firefly
+### Nacido en Filipinas, ex bajista de Fire EX.
 
-ARNY (Wu Yingran) no es el tipo de «músico independiente joven» que solemos imaginar. Nació en Filipinas en la década de 1980 y creció en Taiwán. Su familia es extranjera. [^2] Cuenta con más de 20 años de experiencia en la industria musical de Taiwán: ha trabajado como productor, arreglista y compositor de bandas sonoras.
+ARNY (Wu Ying-ran) no es el típico «joven músico independiente». Nació en Filipinas en la década de 1980 y se mudó a Taiwán para crecer. Su familia es extranjera. [^2] Tiene más de 20 años de trayectoria en la escena musical de Taiwán: ha trabajado como productor, arreglista y compositor de bandas sonoras.
 
-Al revisar su trayectoria en bandas anteriores y sus experiencias en vivo, aparece una larga lista de nombres: **guitarrista de Strawberry Savior**, **bajista de Firefly (2006)**, guitarrista habitual en conciertos en vivo de Huang Yao, guitarrista en vivo de Guo Caijie, guitarrista en vivo de Wan Fang (2012). [^2] Cuando en 2013 formó KST junto con Creed, Jinmao y Xiaomi, no era un «novato», sino un **profesional que ya llevaba 10 años trabajando en la industria musical de Taiwán**, decidido a formar su propia banda.
+Al revisar su historial con otras bandas y actuaciones en vivo, aparece una larga lista: **guitarrista de Strawberry Savior**, **bajista de Fire EX. (2006)**, guitarrista habitual en los conciertos de Huang Jie, guitarrista de Frances Kao y de Wanfang (2012). [^2] Cuando formó KST en 2013 junto a Creed, Jinmao y Xiaomi, no era un «novato», sino un **profesional con 10 años de experiencia en la industria musical de Taiwán** que decidió fundar su propia banda.
 
-Esta identidad explica más tarde por qué KST es diferente a la mayoría de los grupos de música independiente: desde su primer álbum, su música era relativamente madura. No había esa «grosería de banda nueva» porque ninguno de los cuatro miembros era inexperto.
+Esta identidad explica por qué KST es diferente a la mayoría de las bandas independientes: su música fue relativamente madura desde el primer álbum. No hubo esa «tosquedad de banda nueva», porque ninguno de los cuatro era principiante.
 
-### La baterista de la fábrica de estigmas
+### La baterista con una fábrica tatuada
 
-La baterista Xiaomi (Zhang Yiyun) tiene dos características que la hacen muy reconocible: es una aficionada a la fotografía, especialmente a tomar fotos de ruinas; en su mano tiene tatuada **una fábrica**: esta es su declaración personal sobre «recopilar paisajes». [^3]
+La baterista Xiaomi (Chang Yi-yun) tiene dos rasgos distintivos: es aficionada a la fotografía, especialmente de ruinas; y tiene **una fábrica** tatuada en su mano: es su declaración personal sobre «coleccionar paisajes». [^3]
 
-Pero lo que realmente la convierte en el miembro más conmovedor de este grupo es lo siguiente: **hace dos años, durante la producción del álbum, descubrió que padecía artritis reumatoide; hasta la fecha, su pulgar no puede doblarse, pero sigue tocando la batería y actuando en el escenario**. [^3]
+Pero lo que realmente la convierte en el miembro más conmovedor de la banda es esto: **hace dos años, mientras producía un álbum, descubrió que padecía artritis reumatoide; hasta hoy su pulgar no puede doblarse, pero sigue tocando la batería y actuando en el escenario**. [^3]
 
-Esta no es una historia de emoción fabricada por la prensa del grupo. Ella nunca ha enfatizado este hecho en entrevistas. Fue mencionada incidentalmente cuando los miembros fueron interrogados en una entrevista, como si se tratara de un hecho de fondo ya aceptado.
+Esto no es una historia de relaciones públicas diseñada para conmover. Ella nunca lo ha enfatizado en entrevistas. Los miembros simplemente lo mencionan cuando se les pregunta, como si fuera un hecho cotidiano que ya han aceptado.
 
-Un baterista cuyo pulgar no puede doblarse, capaz de terminar una canción de 7 minutos como 〈Hi There〉 y de recorrer todo el escenario en el North Music Hall con 5.000 personas: esta es una metáfora del esqueleto de KST: **su perseverancia no depende de la fuerza de voluntad para aguantar, sino de una tenacidad cotidiana que no necesita explicaciones**.
+Una baterista con un pulgar que no puede doblar, capaz de completar los 7 minutos de 〈Hi There〉 y de tocar frente a 5,000 personas en el Taipei Music Center: esto es una metáfora de la esencia de KST: **su persistencia no se basa en forzar la voluntad, sino en una resiliencia cotidiana que no necesita explicaciones**.
 
-### Cómo se paralizó a las personas varadas
+### Cómo se encallan las personas
 
-El 16 de diciembre de 2016, KST lanzó su primer álbum _Ren Ge Qian De Ren_ (Personas varadas) en el Legacy de Taipéi. [^4] El estribillo de la canción principal [〈Personas varadas〉](https://www.youtube.com/watch?v=NhJCYJs0XIA) contiene una serie de paralelismos que luego se convertirían en la voz de millones de trabajadores:
+El 16 de diciembre de 2016, KST lanzó su primer álbum, _Personas encalladas_, en Legacy Taipei. [^4] La letra de la canción principal, [〈Personas encalladas〉](https://www.youtube.com/watch?v=NhJCYJs0XIA), contiene una serie de paralelismos que se convirtieron en el eco de millones de trabajadores:
 
 > «La vida paralizada se acostumbra a la vida que odio  
-> La vida paralizada se acostumbra a ser muy mala  
+> La vida paralizada se acostumbra a ser un desastre  
 > La vida paralizada se acostumbra a las relaciones dolorosas  
 > La vida paralizada se acostumbra a gastar todo el dinero cada mes» [^4]
 
-El núcleo de esta canción es una observación muy afilada: **la razón por la que las personas quedan varadas no es porque no sepan cómo moverse, sino porque saben pero eligen no hacerlo**. En una entrevista, el grupo describió este fenómeno como el «autoengaño de las personas modernas»: [^5]
+El núcleo de esta canción es una observación aguda: **la razón por la que alguien se encalla no es porque no sepa cómo moverse, sino porque sabe qué hacer pero elige no hacerlo**. La banda describe este fenómeno como «el autoengaño del hombre moderno»: [^5]
 
-> «En realidad, todos sabemos lo que debemos hacer para que la vida cambie realmente, pero siempre nos acostumbramos a permanecer en nuestra zona de confort, buscando excusas obvias para dar pasos en falso.» [^5]
+> «En realidad todos sabemos qué debemos hacer para que la vida cambie de verdad, pero siempre tenemos el hábito de quedarnos en nuestra zona de confort, buscando excusas razonables para seguir estancados». [^5]
 
-El video musical (MV) de 〈Personas varadas〉 tiene dos versiones, un detalle poco mencionado: una es la **versión documental en blanco y negro** del director ganador del Golden Horse, Su Zhexian, y la otra es la **versión dramática pasional** del director de la nueva generación, Zeng Weiwei (los miembros actúan por primera vez). [^4] Misma canción, misma letra, dos tratamientos visuales radicalmente diferentes: uno es una observación contenida, el otro es una dramatización directa. Esta elección es el ADN estético de KST: **no tratan a la audiencia como niños, dejan que elijas cómo interpretar esta canción**.
+El video musical de 〈Personas encalladas〉 tiene dos versiones, un detalle poco mencionado: una es la **versión documental en blanco y negro** del director Su Zhe-hsien, y la otra es la **versión dramática apasionada** del director emergente Tseng Wai-yu (marcando la primera actuación actoral de los miembros). [^4] La misma canción, la misma letra, pero dos tratamientos visuales opuestos: uno es una observación contenida, el otro es un drama directo. Esta elección es parte del ADN estético de KST: **no tratan al oyente como a un niño; dejan que cada uno elija cómo interpretar la canción**.
 
-### Las cosas hermosas ocurren después del fondo
+### Las cosas bellas suceden después del fondo
 
-En 2020, se lanzó _Gengdie_ (Cambios), nominado al Mejor Grupo en la 32.ª edición de los Premios Golden Melody. [^6]
+En 2020 se lanzó _Gengdie_, nominado a la 32.ª edición de los [Golden Melody Awards](/es/music/pop-music-and-golden-melody-awards/) como Mejor Banda. [^6]
 
-La canción más famosa de este álbum es [〈¿Podría ocurrir algo hermoso en mi cuerpo?〉](https://www.youtube.com/watch?v=n7xF4UYrkq8): el título en sí mismo está en voz pasiva. No es «voy a perseguir», es «¿podría ocurrir en mí?». Esta elección gramatical capturó con precisión el estado de ánimo de una generación completa durante la pandemia de COVID: **no es rendirse, no es abandonar, es seguir adelante a medias**.
+La canción más famosa de este álbum es [〈¿Podrían pasar cosas bellas en mi vida?〉](https://www.youtube.com/watch?v=n7xF4UYrkq8): el título mismo está en voz pasiva. No es «yo voy a perseguir», sino «¿podrían pasarme a mí?». Esta elección gramatical capturó con precisión el sentimiento de una generación durante la pandemia de COVID: **no es rendirse ni dejarlo todo, es seguir adelante casi por inercia**.
 
-El contexto de creación de esta canción es crucial: **ARNY la escribió en 2017, en su momento más bajo**. [^2] 2017 fue un año difícil para KST: la respuesta del mercado no fue la esperada, el sentido de logro de su carrera en bandas anteriores comenzaba a desvanecerse, y la nueva banda aún no se había estabilizado. Sin embargo, esta canción con voz pasiva se convirtió en su segundo punto álgido.
+El contexto de creación de esta canción es clave: **ARNY la escribió en 2017, durante su momento más bajo**. [^2] El 2017 fue un año difícil para KST: la respuesta del mercado no fue la esperada, la sensación de logro de sus bandas anteriores empezaba a desvanecerse y la nueva banda aún no se había asentado. Como resultado, esta canción con tono pasivo se convirtió en su segundo pico de éxito.
 
-En el mismo álbum _Gengdie_, hay dos obras representativas más: [〈Lao Dao〉](https://www.youtube.com/watch?v=ABbDXVsgRk8) escribe el caos de la era mediante un susurro opresivo casi rap; [〈Hi There〉](https://www.youtube.com/watch?v=gnL-bVDf7Tc) es un arco emocional de 7 minutos, que comienza con un monólogo suave y termina con un grito feroz, con una letra intermedia que dice: «Lo que se fue no es la juventud». [^7]
+_Gengdie_ cuenta también con otras dos obras representativas: [〈Murmullos〉](https://www.youtube.com/watch?v=ABbDXVsgRk8), que usa un monólogo casi tipo rap para describir el caos de la época; y [〈Hi There〉](https://www.youtube.com/watch?v=gnL-bVDf7Tc), una curva emocional de 7 minutos que va desde un monólogo suave hasta gritos intensos, con una frase central: «Lo que se ha ido no es la juventud». [^7]
 
-Los críticos musicales más tarde hicieron una comparación precisa entre KST y Scumbags, que surgió el mismo año:
+Los críticos compararon más tarde a KST con [No Party For Cao Dong](/es/people/no-party-for-cao-dong/), que surgió en el mismo año, de forma muy precisa:
 
-> «Si Scumbags representa la veintena sin nada que perder (〈Chou Nu Er〉), _Ren Ge Qian De Ren_ de KST es Scumbags diez años después: con perspectiva tras experimentar alegrías y tristezas reales, pero con la palabra contenida.» [^8]
+> «Si Cao Dong es tener veinte años y no tener nada (con _Chou Nu Er_), KST con _Personas encalladas_ es un Cao Dong diez años después: con perspectiva tras experimentar la alegría y la tristeza, pero con palabras contenidas». [^8]
 
-Esta comparación es clave: **Scumbags es una furia hacia afuera; KST es una aceptación hacia adentro**. Ambas actitudes son emociones reales de la música independiente de Taiwán desde 2016.
+Esta comparación es fundamental: **Cao Dong es ira hacia el exterior; KST es aceptación hacia el interior**. Ambas posturas representan las emociones reales de la música independiente en Taiwán después de 2016.
 
-### De dos espectadores en el Legacy a 5.000 en el North Music Hall
+### De dos personas en Legacy a 5,000 en el Taipei Music Center
 
-El 2 de septiembre de 2023, 5.000 personas en el North Music Hall. [^1]
+2 el de septiembre de 2023, 5,000 personas en el Taipei Music Center. [^1]
 
-Esta fue la primera vez que el grupo subió a un escenario de esta escala tras 10 años de formación. Las entradas se agotaron. Pero más importante que las taquillas fue que, en esta actuación, **incorporaron por primera vez tecnología XR para crear una experiencia inmersiva**, y colaboraron con el Teatro Yueyan para el diseño del escenario. [^1] La razón de esta actualización tecnológica no fue mostrar «también tenemos la capacidad de hacer grandes eventos», sino un propósito específico: visualizar el concepto central del álbum _Línea Mianyue_: una **vía férrea que ya ha dejado de operar pero que sigue avanzando hacia lo desconocido**.
+Fue la primera vez que la banda se subía a un escenario de esta magnitud tras 10 años de formación. Las entradas se agotaron. Pero más importante que la taquilla fue que, en este concierto, **incorporaron por primera vez tecnología XR para crear una experiencia inmersiva** y colaboraron con el grupo teatral Yue Yan en el diseño escénico. [^1] La banda no hizo esta actualización tecnológica para presumir de su capacidad de llenar grandes recintos, sino con un propósito concreto: visualizar el concepto central del álbum _Mianyue Line_: **una vía férrea que ya ha dejado de funcionar pero que sigue avanzando hacia lo desconocido**.
 
-El 31 de agosto de 2024, trasladaron la misma configuración al Centro de Música Popular de Taiwán (Hail Yin Hall) en Kaohsiung: su primer gran concierto en solitario en Kaohsiung. [^9] Producido por el equipo FREES (liderado por Er Ma), con «nuevas visuales del universo Mianyue». El 28 de marzo de 2025, la gira mundial _Línea Mianyue_ concluyó en el Hall Macpherson de Hong Kong, cerrando un viaje de 1,5 años. [^10]
+El 31 de agosto de 2024, llevaron la misma configuración al Kaohsiung Music Center (Ocean Sound Hall), marcando su primer gran concierto individual en Kaohsiung. [^9] Producido por el equipo FREES (liderado por Er Ma), con una «nueva estética visual del universo Mianyue Line». El 28 de marzo de 2025, la gira mundial de _Mianyue Line_ concluirá en el MacPherson de Hong Kong, cerrando un viaje de un año y medio. [^10]
 
-De LiveHouse al North Music Hall, del North Music Hall al Centro de Música Popular de Kaohsiung, de Taiwán a Hong Kong: esta línea de crecimiento tomó exactamente diez años. En comparación con los cantantes mainstream de la música pop mandarina, esta velocidad es lenta. Pero KST no buscaba correr rápido.
+De los LiveHouse al Taipei Music Center, de allí a Kaohsiung, y de Taiwán a Hong Kong: esta curva de crecimiento ha tomado diez años completos. Comparado con los cantantes de pop mandarín mainstream, es un ritmo lento. Pero KST no tiene prisa por correr.
 
-### La vía férrea abandonada de Alishan
+### Esa vía forestal abandonada en Alishan
 
-El nombre del álbum _Línea Mianyue_ de 2023 fue propuesto por **la baterista Xiaomi**. [^11]
+El nombre del álbum de 2023, _Mianyue Line_, fue una propuesta de la **baterista Xiaomi**. [^11]
 
-La Línea Mianyue es una rama del Ferrocarril Forestal de Alishan, que conecta la Estación Alishan con la Estación Mianyue. En 1983, dejó de operar debido a un derrumbe; posteriormente, algunas secciones fueron reparadas y otras se convirtieron en populares destinos de senderismo. Para una aficionada a la fotografía, especialmente a las ruinas como Xiaomi, esta vía férrea es una imagen familiar: **una ruta cuya misión ha llegado a su fin, pero que sigue avanzando hacia un destino desconocido**.
+![Línea Mianyue en Alishan: una fila de túneles arqueados en la pared de la montaña que se interrumpe en un desprendimiento](/article-images/people/mianyue-line-destroyed-section-2020.webp)
+_Un tramo dañado de la línea forestal Mianyue en Alishan; el túnel está cortado por un desprendimiento en la pared de la montaña. Foto: [Industrial Wales / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The%5Fdestroyed%5Fpart%5Fof%5Fthe%5FAFR%5FMianyue%5FLine%5F2020-03-03.jpg), CC BY-SA 2.0_
 
-KST amplió esta imagen al tema central de un álbum: **un grupo de diez años, que ya ha completado la tarea de «demostrarse a sí mismo», ¿hacia dónde va ahora?**
+La línea Mianyue es una rama del ferrocarril forestal de Alishan que conecta la estación de Alishan con la estación de Mianyue. En 1983 dejó de funcionar debido a desprendimientos; desde entonces, algunos tramos han sido restaurados y otros se han convertido en populares rutas de senderismo. Para Xiaomi, aficionada a la fotografía de ruinas, este ferrocarril es una imagen familiar: **un camino cuya misión ha terminado, pero que sigue avanzando hacia un destino desconocido**.
 
-Esta madurez en la autodefinición es una pregunta que la mayoría de los grupos de música independiente de Taiwán, tras diez años de formación, no se atreven a hacer. La mayoría de los grupos o se disuelven a los diez años, o entran en un modo de «mantener a los fanáticos existentes». KST eligió un tercer camino: **reconocer que la vieja tarea está completa y luego avanzar hacia una nueva dirección**.
+KST expandió esta imagen para convertirla en el tema del álbum: **una banda con diez años de trayectoria ya ha cumplido su misión de «demostrarse a sí misma», ¿hacia dónde va ahora?**
 
-📝 **Nota del curador:** 〈Línea Mianyue〉 es una obra pura de post-rock sin voz. El grupo declara con instrumentos puros: hemos superado la etapa de «demostrar quiénes somos con letras», ahora queremos hablar con el sonido mismo.
+Esta madurez en su autodefinición es una pregunta que la mayoría de las bandas independientes taiwanesas con 10 años de vida no se atreven a hacerse. La mayoría o bien se disuelven tras una década, o entran en modo «mantener a los fans actuales». KST eligió un tercer camino: **reconocer que la misión antigua ha terminado y partir hacia una nueva dirección**.
 
-### No es perseverancia, es diversión
+📝 Nota del curador: 〈Mianyue Line〉 es una pieza de post-rock puro sin voz. La banda utiliza solo instrumentos para declarar: ya hemos pasado la etapa de «usar letras para demostrar quiénes somos», ahora hablaremos a través del sonido mismo.
 
-Si solo se pudiera resumir con una frase por qué KST ha podido durar 10 años, por qué cada álbum ha evolucionado y por qué no se han disuelto, el bajista Jinmao dijo una frase:
+### No es insistencia, es diversión
 
-> «Una banda no se sostiene por la perseverancia; si no es divertido, se disuelve.» [^12]
+Si hubiera que resumir en una frase por qué KST ha durado 10 años, por qué cada álbum evoluciona y por qué no se han separado, el bajista Jinmao lo dijo claramente:
 
-Esta frase no es una queja ni un humor, es la filosofía real de un grupo que ha recorrido 10 años. Añadió otra frase para complementarla:
+> «Una banda no sobrevive por insistencia, si deja de ser divertido, se acaba». [^12]
 
-> «O bien disfrutas del proceso, o bien ganas dinero; no puedes no obtener ninguno de los dos, de lo contrario solo serás explotado por la discográfica.» [^12]
+Esta frase no es una queja ni un chiste; es la filosofía real de una banda que lleva 10 años en camino. Añadió algo más para complementar:
 
-Esta dicotomía entre dinero y felicidad rara vez se discute abiertamente en la música independiente. La mayoría de los grupos o romantizan su pobreza o presentan el éxito como «el significado supera al dinero». Jinmao dejó las reglas del juego claras: **hacer música es un trabajo para adultos, no puede ser ni divertido ni rentable**.
+> «O lo disfrutas, o ganas dinero; no puedes quedarte sin ninguna de las dos, porque entonces solo serás explotado por la discográfica». [^12]
 
-Este pragmatismo tiene la misma base que los 20 años de experiencia de ARNY: han superado la etapa de necesitar romantizarse a sí mismos.
+Esta dicotomía entre dinero y felicidad es algo que rara vez se discute abiertamente en la escena independiente. La mayoría de las bandas o romantizan su pobreza o presentan el éxito como «el significado por encima del dinero». Jinmao pone las reglas sobre la mesa: **estar en una banda es un trabajo de adultos; no puedes estar infeliz y no ganar dinero al mismo tiempo**.
 
-En 2025, Jinmao también fundó su propia discográfica «Wangyou Shui» (Wonder Water), a la que se unió Creed. [^13] Esto no es una separación del grupo, es una extensión del negocio: la banda continúa, pero comienzan a trabajar en la industria musical más allá de la banda misma.
+Este pragmatismo comparte la misma base que los 20 años de carrera de ARNY: ya han pasado la etapa de necesitar romantizar su situación.
 
-### Scumbags diez años después
+En 2025, Jinmao fundará su propio sello, «Wonder Water» (Wangyou Shui), al cual se unirá Creed. [^13] Esto no es una separación, sino una extensión profesional: la banda continúa, pero ellos empiezan a trabajar en la industria musical más allá de la ejecución musical.
 
-Volviendo a la frase del crítico: «KST es Scumbags diez años después». [^8]
+### El Cao Dong de diez años después
 
-La precisión de esta frase radica en que dice dos cosas simultáneamente: **KST y Scumbags pertenecen a la generación de la música independiente que estalló en 2016, pero la música de KST es la observación de Scumbags llevada diez años más adelante**. Scumbags escribe la furia de los jóvenes recién egresados contra el sistema; KST escribe la impotencia de los jóvenes que llevan diez años trabajando contra sí mismos.
+Volviendo a la frase del crítico: «KST es un Cao Dong diez años después». [^8]
 
-Ambas actitudes son estados de vida reales de los trabajadores taiwaneses: solo difieren en la secuencia temporal. La audiencia de 〈Da Feng Chui〉 (El gran viento sopla) se convertirá, diez años después, en la audiencia de 〈Personas varadas〉. Estos dos grupos no son rivales, son **dos etapas de una misma generación**.
+La precisión de esta frase radica en que dice dos cosas a la vez: **KST pertenece a la misma generación de música independiente que estalló en 2016 que Cao Dong, pero su música es la observación de Cao Dong llevada diez años más allá**. Cao Dong escribe sobre la ira de los jóvenes recién integrados en la sociedad; KST escribe sobre la impotencia de los jóvenes tras diez años de trabajo.
 
-En 2024, KST lanzó el nuevo sencillo 〈Bing〉 (Hielo) en colaboración con Cheer Chen y Jude: Cheer Chen escribió la letra para esta canción. Esta es la primera vez que KST colabora con cantantes top de la música pop mandarina. La evaluación de Cheer Chen sobre la letra de Xiaomi: «¡La letra que escribió es súper perfecta! El uso del lenguaje afilado dio a la canción la fuerza del renacimiento». [^13]
+Ambas posturas son estados reales de la vida laboral en Taiwán, solo que en diferentes momentos temporales. El público de 〈Da Feng Chui〉 se convertirá, diez años después, en el público de 〈Personas encalladas〉. Estas dos bandas no son rivales, son **dos etapas de una misma generación**.
 
-### Este es un álbum escrito para los varados
+En 2024, KST lanzó el sencillo 〈Ice〉 (Bing) en colaboración con Cheer Chen y Jude. Cheer Chen escribió la letra. Es la primera vez que KST colabora con figuras de primer nivel del pop mandarín. Cheer Chen elogió a Xiaomi por su composición: «¡La letra es perfecta! El uso de las palabras es agudo y le da a la canción una fuerza de renacimiento». [^13]
 
-De los dos espectadores en el Legacy en 2013, a los 5.000 en el North Music Hall en 2023, los 5.000 en el Centro de Música Popular de Kaohsiung en 2024, y el Hall Macpherson en Hong Kong en 2025: KST ha recorrido 10 años.
+### Este es un álbum escrito para los que se encallan
 
-No hubo momentos de estallido viral, ni fama en programas de variedades, ni canciones temáticas de dramas de idol. Hubo cuatro músicos de mediana edad (ARNY con 20 años de experiencia, Creed como guitarrista y vocalista, la visión comercial pragmática de Jinmao, Xiaomi tocando a pesar de no poder doblar el pulgar) + un miembro que se separó (VJ Qitai se fue en junio de 2022) + álbumes sucesivos que mejoraban cada vez más.
+Desde los dos espectadores en Legacy en 2013, hasta las 5,000 personas en el Taipei Music Center en 2023, las 5,000 en Kaohsiung en 2024 y el MacPherson de Hong Kong en 2025: KST ha recorrido 10 años.
 
-Lo que dejan son tres álbumes: uno escrito sobre los varados (2016 _Ren Ge Qian De Ren_), uno escrito sobre los cambios (2020 _Gengdie_), uno escrito sobre un futuro desconocido (2023 _Línea Mianyue_) — más 〈Hielo〉 de 2024 en colaboración con Cheer Chen.
+No hubo momentos de fama explosiva, ni éxito en programas de televisión, ni temas de dramas. Lo que hay son cuatro músicos maduros (ARNY con 20 años de experiencia, Creed como guitarrista y vocalista, la visión pragmática de Jinmao y Xiaomi tocando a pesar de su pulgar) + un exmiembro (el VJ Qi-tai, que dejó la banda en junio de 2022) + álbum tras álbum mejorando.
 
-El nombre del grupo proviene de una antigua proposición de Heráclito: **todo fluye, nada permanece**. Han demostrado con 10 años de trabajo que Heráclito tenía razón: lo único constante es el cambio permanente.
+Su legado son tres álbumes: uno sobre encallarse (2016 _Personas encalladas_), uno sobre el cambio (2020 _Gengdie_) y uno sobre un futuro desconocido (2023 _Mianyue Line_), además de 〈Ice〉, su colaboración con Cheer Chen en 2024.
 
-Y esa Línea Mianyue de Alishan sigue avanzando en sus canciones.
+El nombre de la banda proviene de una antigua premisa de Heráclito: **todo fluye, nada permanece**. Han demostrado con 10 años de trabajo que Heráclito tenía razón: lo único que no cambia es que todo está siempre cambiando.
 
-**Lectura recomendada**:
+Y esa línea Mianyue en Alishan sigue avanzando en sus canciones.
 
-- [Scumbags (Cao Dong Meiyou Paidui)](/es/people/no-party-for-cao-dong) — Grupo de música independiente que surgió el mismo año en 2016, escribe sobre la furia de recién egresados; KST escribe sobre la varadura diez años después: dos etapas de la misma generación.
-- [Wu Wei-xuan (Wei Ru Xuan)](/es/people/waa-wei-singer) — Pertenece al mismo ecosistema de música independiente de la década de 2010, sigue la ruta de la voz humana en lugar del post-rock.
-- [Cicada](/es/people/cicada-band) — Sigue la ruta del post-rock puro instrumental sin voz, formando un contraste con el «post-rock + voz» de KST.
-- [Lu Guangzhong (Lu Guangzhong)](/es/people/crowd-lu-indie-folk-treasure) — Otra ruta de la música independiente: cantante de obras que cruza las tres orillas doradas (premios).
-- [Premios Golden Melody](/es/music/pop-music-and-golden-melody-awards) — La coordenada del escenario donde KST fue nominado al Mejor Grupo en la 32.ª edición de los Premios Golden Melody.
-- [Música independiente de Taiwán](/es/music/indie-music-scene) — La genealogía de la generación de la música independiente, desde Natural Violent hasta KST, Scumbags y Five Five Five.
-- [Música popular de Taiwán](/es/music/golden-melodies-legacy-taiwan-pop-music) — El entorno de la industria de la música pop mandarina.
+**Lecturas recomendadas**:
+
+- [No Party For Cao Dong](/es/people/no-party-for-cao-dong) — Banda independiente que surgió en 2016; escriben sobre la ira de los recién graduados; KST escribe sobre el encallamiento diez años después. Dos etapas de una misma generación.
+- [Wei Ru-xuan](/es/people/waa-wei-singer) — Cantante que forma parte del ecosistema de música independiente de la década de 2010, con un enfoque en la voz más que en el post-rock.
+- [Cicada](/es/people/cicada-band) — Banda de post-rock instrumental puro sin voz, que contrasta con el estilo «post-rock + voz» de KST.
+- [Lu Guang-zhong](/es/people/crowd-lu-indie-folk-treasure) — Otra vía en la música independiente: un cantante polifacético que ha ganado múltiples premios importantes.
+- [Golden Melody Awards](/es/music/pop-music-and-golden-melody-awards) — El escenario donde KST fue nominada como Mejor Banda en la 32.ª edición.
+- [Música independiente de Taiwán](/es/music/indie-music-scene) — La genealogía de la generación de música independiente, desde Ziran Juan hasta KST, Cao Dong y Accusefive.
+- [Música pop de Taiwán](/es/music/golden-melodies-legacy-taiwan-pop-music) — El entorno de la industria del pop mandarín.
 
 ## Referencias
 
-[^1]: [Concierto en solitario de 5.000 personas de KST en el North Music Hall 2023 - CNA](https://www.cna.com.tw/news/amov/202308110046.aspx) — El 02-09-2023, el concierto de diez años de _Línea Mianyue_ se llevó a cabo en el Auditorio del Centro de Música Popular de Taiwán, el concierto en solitario de mayor escala en 10 años de formación; incorporaron por primera vez tecnología XR para crear una experiencia inmersiva y colaboraron con el Teatro Yueyan; el discurso de ARNY al subir al escenario: «De dos espectadores a 5.000 personas, este camino ha tomado 10 años».
+[^1]: [Concierto de KST en el Taipei Music Center para 5,000 personas en 2023 - CNA](https://www.cna.com.tw/news/amov/202308110046.aspx) — El 02-09-2023 se celebró el concierto del décimo aniversario de _Mianyue Line_ en la sala principal del Taipei Music Center; fue su mayor concierto tras 10 años. Incorporó tecnología XR y colaboró con el grupo teatral Yue Yan. Comentario de ARNY: «De dos espectadores a 5,000 personas, este camino ha durado 10 años».
 
-[^2]: [Contexto y carrera musical de ARNY Wu Yingran - Qian Houzi Official](https://www.facebook.com/ActivatorCoLtd/) — ARNY nació en Filipinas y creció en Taiwán; 20 años de experiencia laboral en música como productor, arreglista y compositor de bandas sonoras; experiencias profesionales anteriores/en vivo: guitarra en Strawberry Savior, bajo en Firefly (2006), guitarra en vivo para Huang Yao / Guo Caijie / Wan Fang (2012); 〈¿Podría ocurrir algo hermoso en mi cuerpo?〉 fue escrito en 2017, en su momento más bajo.
+[^2]: [Antecedentes y carrera musical de ARNY (Wu Ying-ran) - Oficial de Qianhouzi](https://www.facebook.com/ActivatorCoLtd/) — ARNY nació en Filipinas y creció en Taiwán; tiene 20 años de experiencia como productor, arreglista y compositor. Experiencia previa: guitarra en Strawberry Savior, bajo en Fire EX. (2006), guitarrista para Huang Jie, Frances Kao y Wanfang (2012). 〈¿Podrían pasar cosas bellas en mi vida?〉 fue escrita en 2017, su momento más difícil.
 
-[^3]: [Xiaomi Zhang Yiyun padece artritis reumatoide pero sigue tocando la batería - Entrevista del 10.º aniversario de YSOLIFE](https://ysolife.com/kst-10th-anniversary-interview/) — La baterista Xiaomi Gail (Zhang Yiyun) es aficionada a la fotografía, especialmente a las ruinas, tiene una fábrica tatuada en la mano; hace 2 años, durante la producción del álbum, descubrió que padecía artritis reumatoide, hasta la fecha su pulgar no puede doblarse pero sigue actuando; propuso el concepto del álbum _Línea Mianyue_.
+[^3]: [Xiaomi (Chang Yi-yun) sigue tocando la batería a pesar de sufrir artritis reumatoide - Entrevista del décimo aniversario de YSOLIFE](https://ysolife.com/kst-10th-anniversary-interview/) — La baterista Xiaomi (Gail/Chang Yi-yun) es aficionada a la fotografía de ruinas y tiene una fábrica tatuada. Hace 2 años descubrió su artritis; su pulgar no puede doblarse pero sigue actuando. Propuso el concepto del álbum _Mianyue Line_.
 
-[^4]: [Lanzamiento del álbum _Ren Ge Qian De Ren_ y doble versión del MV - BIOS monthly](https://www.biosmonthly.com/article/8381) — Lanzado el 16-12-2016 en el Legacy de Taipéi; la letra «La vida paralizada se acostumbra a la vida que odio / La vida paralizada se acostumbra a ser muy mala» se convirtió en el himno de los trabajadores; el MV de 〈Personas varadas〉 tiene dos versiones: versión documental en blanco y negro del director ganador del Golden Horse Su Zhexian + versión dramática pasional del director de la nueva generación Zeng Weiwei (los miembros actúan por primera vez).
+[^4]: [Lanzamiento del álbum _Personas encalladas_ y dos versiones de su MV - BIOS monthly](https://www.biosmonthly.com/article/8381) — Lanzado el 16-12-2016 en Legacy Taipei. La letra «La vida paralizada se acostumbra a la vida que odio...» se convirtió en un himno para trabajadores. El MV tiene dos versiones: la documental en blanco y negro del director Su Zhe-hsien y la versión dramática de Tseng Wai-yu.
 
-[^5]: [Contexto de escritura de 〈Personas varadas〉 - Reportaje en vivo del lanzamiento del primer álbum de Blow吹音乐](https://blow.streetvoice.com/31294/) — El grupo explica el motivo de escritura de 〈Personas varadas〉: «En realidad, todos sabemos lo que debemos hacer para que la vida cambie realmente, pero siempre nos acostumbramos a permanecer en nuestra zona de confort, buscando excusas obvias para dar pasos en falso». Un diagnóstico del fenómeno del autoengaño de las personas modernas.
+[^5]: [Contexto de escritura de 〈Personas encalladas〉 - Reportaje del lanzamiento del primer álbum en Blow Music](https://blow.streetvoice.com/31294/) — La banda explica el motivo: «En realidad todos sabemos qué debemos hacer... pero siempre tenemos el hábito de quedarnos en nuestra zona de confort». Un diagnóstico del autoengaño moderno.
 
-[^6]: [Álbum _Gengdie_ y nominación a la 32.ª edición de los Premios Golden Melody - Medium You You Dian Chang Gu Shi](https://medium.com/tom-phan-%E7%94%A8%E7%9C%BC%E7%9D%9B%E8%B5%B0%E8%B7%AF%E7%9A%84%E4%BA%BA/%E6%9B%B4%E8%BF%AD-%E5%BA%B7%E5%A3%AB%E5%9D%A6%E7%9A%84%E8%AE%8A%E5%8C%96%E7%90%83-%E5%94%AF%E4%B8%80%E4%B8%8D%E8%AE%8A%E7%9A%84%E5%B0%B1%E6%98%AF%E8%AE%8A-14b52f28bfdd) — En 2020, _Gengdie_ tiene cuatro obras representativas que definen el sonido medio del grupo: 〈Lao Dao〉, 〈Dui Bu Qi Wo Zuo Bu Dao Da Ying Ni De Shi〉, 〈Hi There〉, 〈¿Podría ocurrir algo hermoso en mi cuerpo?〉; nominado al Mejor Grupo en la 32.ª edición de los Premios Golden Melody (en esa edición, Firefly se llevó el premio).
+[^6]: [Álbum _Gengdie_ y nominación a los 32nd Golden Melody Awards - Medium](https://medium.com/tom-phan-%E7%94%A8%E7%9C%BC%E7%9D%9B%E8%B5%B0%E8%B7%AF%E7%9A%84%E4%BA%BA/%E6%9B%B4%E8%BF%AD-%E5%BA%B7%E5%A3%AB%E5%9D%A6%E7%9A%84%E8%AE%8A%E5%8C%96%E7%90%83-%E5%94%AF%E4%B8%80%E4%B8%8D%E8%AE%8A%E7%9A%84%E5%B0%B1%E6%98%AF%E8%AE%8A-14b52f28bfdd) — En 2020, temas como 〈Murmullos〉, 〈Lo siento, no puedo cumplir lo que prometiste〉, 〈Hi There〉 y 〈¿Podrían pasar cosas bellas en mi vida?〉 definieron su sonido medio. Nominados a Mejor Banda (ganada por Fire EX.).
 
-[^7]: [Análisis crítico de la estructura de 7 minutos de 〈Hi There〉 - Medium](https://medium.com/tom-phan-%E7%94%A8%E7%9C%BC%E7%9D%9B%E8%B5%B0%E8%B7%AF%E7%9A%84%E4%BA%BA/) — 〈Hi There〉 acordes F#m-D7-A-F#m7; comienza con un monólogo suave → sección de gritos feroz; letra «Lo que se fue no es la juventud»; estructura de arco emocional de 7 minutos.
+[^7]: [Análisis de la estructura de 7 minutos de 〈Hi There〉 - Medium](https://medium.com/tom-phan-%E7%94%A8%E7%9C%BC%E7%9D%9B%E8%B5%B0%E8%B7%AF%E7%9A%84%E4%BA%BA/) — Progresión de acordes F#m-D7-A-F#m7; comienza con un monólogo suave y llega a gritos intensos. Letra: «Lo que se ha ido no es la juventud». Estructura de curva emocional de 7 minutos.
 
-[^8]: [Comparación crítica entre KST y Scumbags (Cao Dong Meiyou Paidui) - The News Lens](https://www.thenewslens.com/article/186214) — Comparación crítica clave: «Si Scumbags (Cao Dong Meiyou Paidui) representa la veintena sin nada que perder (〈Chou Nu Er〉), _Ren Ge Qian De Ren_ de KST es Scumbags diez años después: con perspectiva tras experimentar alegrías y tristezas reales, pero con la palabra contenida». Ambos surgieron el mismo año en 2016, definiendo la línea divisoria de la música independiente de Taiwán.
+[^8]: [Comparación crítica entre KST y No Party For Cao Dong - The News Lens](https://www.thenewslens.com/article/186214) — Comparación clave: «Si Cao Dong es tener veinte años y no tener nada... KST es un Cao Dong diez años después». Ambos marcaron un antes y un después en la música independiente de Taiwán en 2016.
 
-[^9]: [31-08-2024 Centro de Música Popular de Taiwán Hail Yin Hall - KST Official Kktix](https://i-chen.kktix.cc/) — 31 de agosto de 2024, 19:30, Centro de Música Popular de Taiwán Hail Yin Hall, primer gran concierto en solitario de la banda en Kaohsiung; precios de entrada: de pie 2.800 / asiento 1.200-2.500; producido por el equipo FREES (liderado por Er Ma), nuevas visuales del universo Mianyue.
+[^9]: [31-08-2024 Kaohsiung Music Center Ocean Sound Hall - Oficial KST Kktix](https://i-chen.kktix.cc/) — Primer gran concierto en Kaohsiung; precios: de pie NT$2,800 / asientos NT$1,200-2,500. Producido por el equipo FREES con estética visual del universo Mianyue Line.
 
-[^10]: [28-03-2025 Final de la gira mundial en el Hall Macpherson de Hong Kong - IG de KST](https://www.instagram.com/kst_officials/) — 28-03-2025, 20:00, se llevó a cabo el final de la gira mundial _Línea Mianyue_ en el Hall Macpherson de Hong Kong, 38 Nelson Street, Mong Kok, Kowloon; precios HK$488-688; actuación de cierre de un viaje de 1,5 años.
+[^10]: [Fin de la gira mundial en MacPherson, Hong Kong - IG de KST](https://www.instagram.com/kst_officials/) — 28-03-2025 a las 20:00 en MacPherson, Hong Kong; precios HK$488-688. Cierre de un viaje de 1.5 años.
 
-[^11]: [Origen del tema de _Línea Mianyue_ - Sound of Life Entrevista](https://zh.soundoflife.com/blogs/people/kst-track-to-sleeping-moon-concert-interview) — La baterista Xiaomi propuso usar la vía férrea forestal abandonada de Alishan «Línea Mianyue» como tema del álbum; esta vía férrea dejó de operar en 1983 debido a un derrumbe, algunas secciones se convirtieron en populares destinos de senderismo; la banda la utiliza como metáfora de «una vía férrea cuya misión ha llegado a su fin pero que sigue avanzando hacia un viaje desconocido».
+[^11]: [Origen del tema de _Mianyue Line_ - Entrevista Sound of Life](https://zh.soundoflife.com/blogs/people/kst-track-to-sleeping-moon-concert-interview) — Xiaomi propuso la línea forestal abandonada de Alishan como tema. La vía dejó de funcionar en 1983 por desprendimientos; la banda la usa como metáfora de una misión terminada que sigue avanzando hacia lo desconocido.
 
-[^12]: [Filosofía de fundación de Jinmao - Entrevista del 10.º aniversario de BIOS monthly](https://www.biosmonthly.com/article/11333) — Cita central del bajista Jinmao SionC: «Una banda no se sostiene por la perseverancia; si no es divertido, se disuelve» + «O bien disfrutas del proceso, o bien ganas dinero; no puedes no obtener ninguno de los dos, de lo contrario solo serás explotado por la discográfica». + Definición de post-rock: «El prefijo 'post' representa cambio y progreso».
+[^12]: [Filosofía de fundación de Jinmao - Entrevista del décimo aniversario de BIOS monthly](https://www.biosmonthly.com/article/11333) — Cita central de Jinmao (SionC): «Una banda no sobrevive por insistencia, si deja de ser divertido, se acaba» y «O lo disfrutas o ganas dinero...». Define el post-rock como cambio y progreso.
 
-[^13]: [Nuevo sencillo de 2024 〈Hielo〉 × Cheer Chen × Jude - VERSE](https://www.verse.com.tw/article/kst-constant-and-change-kpmc-2024) — En 2024, KST lanzó el nuevo sencillo 〈Hielo〉, en colaboración con Cheer Chen y Jude; tema: obsesión y perfeccionismo paranoico; Cheer Chen evalúa la letra de Xiaomi: «¡La letra que escribió es súper perfecta! El uso del lenguaje afilado dio a la canción la fuerza del renacimiento». Jinmao fundó en 2025 la nueva discográfica «Wangyou Shui» (Wonder Water), a la que se unió Creed.
+[^13]: [Nuevo sencillo 〈Ice〉 (2024) × Cheer Chen × Jude - VERSE](https://www.verse.com.tw/article/kst-constant-and-change-kpmc-2024) — Colaboración con Cheer Chen y Jude sobre la obsesión y el perfeccionismo. Cheer Chen elogió la letra de Xiaomi como «perfecta y aguda». Jinmao fundará «Wonder Water» en 2025 con Creed.
 
-[^14]: [KST - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E7%9A%84%E8%AE%8A%E5%8C%96%E7%90%83) — La banda se formó en Taipéi en 2013; miembros actuales: ARNY (Wu Yingran) voz y guitarra, Creed (Zhao Zuyi) guitarra, Jinmao (Chen Youxiang) bajo, Xiaomi (Zhang Yiyun) batería; miembro original VJ Qitai (Hou Qitai) se separó en junio de 2022.
+[^14]: [KST (Constant Curveball) - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E7%9A%84%E8%AE%8A%E5%8C%96%E7%90%83) — Formada en 2013 en Taipéi. Miembros actuales: ARNY (voz/guitarra), Creed (guitarra), Jinmao (bajo), Xiaomi (batería). Exmiembro: VJ Qi-tai (dejó la banda en junio de 2022).
 
-[^15]: [Página principal de la banda _Ren Ge Qian De Ren_ en StreetVoice](https://streetvoice.com/ConstantanChange/) — Lanzado en la plataforma StreetVoice en septiembre de 2014; primer álbum _Ren Ge Qian De Ren_ lanzado en diciembre de 2016; comunidad de Instagram @kst_officials con más de 101K seguidores; canal oficial de YouTube @kst4815 es la plataforma principal de lanzamiento de MV oficiales.
+[^15]: [Página de la banda _Personas encalladas_ en StreetVoice](https://streetvoice.com/ConstantanChange/) — Lanzada en StreetVoice en 2014. Primer álbum en 2016. Instagram @kst_officials (101k+ seguidores). YouTube oficial @kst4815.
 
-[^16]: [MV oficial de 〈Línea Mianyue〉 - YouTube](https://www.youtube.com/watch?v=F5mg14R5BWw) — La canción homónima de 2023 _Línea Mianyue_ es una obra pura de post-rock sin voz; las visuales del MV reflejan la imagen de la vía férrea abandonada de Alishan; declara la etapa madura de «hablar con el sonido mismo».
+[^16]: [MV oficial de 〈Mianyue Line〉 - YouTube](https://www.youtube.com/watch?v=F5mg14R5BWw) — Canción del mismo nombre en el álbum de 2023; post-rock instrumental sin voz. El visual evoca la vía forestal de Alishan.
 
-[^17]: [MV oficial de 〈Dui Bu Qi Wo Zuo Bu Dao Da Ying Ni De Shi〉 Hoax - YouTube](https://www.youtube.com/watch?v=grhmRInuUOc) — Obra representativa de 2020 _Gengdie_, la disposición musical puede evocar fácilmente el eco de 2016 _Ren Ge Qian De Ren_; refuerza los elementos de rock, melodía irresistible para headbang; tema de culpa laboral y relacional.
+[^17]: [MV oficial de 〈Lo siento, no puedo cumplir lo que prometiste〉 - YouTube](https://www.youtube.com/watch?v=grhmRInuUOc) — Obra representativa de _Gengdie_ (2020); elementos rock intensos y melodía para headbanging; temas de culpa laboral y relacional.
