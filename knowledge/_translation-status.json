@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T13:43:09+08:00",
-    "zhCommitHead": "733a1dddba",
+    "lastUpdated": "2026-12-27T15:10:20+08:00",
+    "zhCommitHead": "1485d57980",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,34 +28,34 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 255,
         "metadata_stale": 36,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1528,
-        "fresh": 1031,
-        "stale": 259,
+        "fresh": 1032,
+        "stale": 258,
         "metadata_stale": 31,
         "missing": 207,
         "orphan": 0
       },
       "es": {
         "total_zh": 1528,
-        "fresh": 1016,
+        "fresh": 1017,
         "stale": 275,
         "metadata_stale": 28,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1528,
-        "fresh": 1013,
+        "fresh": 1014,
         "stale": 277,
         "metadata_stale": 30,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "vi": {
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1528,
-        "fresh": 1020,
-        "stale": 265,
+        "fresh": 1021,
+        "stale": 264,
         "metadata_stale": 37,
         "missing": 206,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1038,
+        "fresh": 1039,
         "stale": 254,
         "metadata_stale": 27,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1528,
-        "fresh": 1006,
+        "fresh": 1007,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ar": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1023,
+        "fresh": 1024,
         "stale": 273,
         "metadata_stale": 27,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "de": {
         "total_zh": 1528,
-        "fresh": 987,
+        "fresh": 988,
         "stale": 277,
         "metadata_stale": 59,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       }
     },
@@ -10906,21 +10906,19 @@
         "ko": {
           "path": "ko/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
           "translatedFrom": "Economy/台灣產業轉型升級.md",
-          "sourceCommitSha": "66d82982de",
-          "sourceContentHash": "sha256:d25d9026ab841b3f",
-          "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
-          "translatedAt": "2026-12-17T02:13:58.419840+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:9f8566eba5ef0bff",
+          "sourceBodyHash": "sha256:26feb4fc928324b1",
+          "translatedAt": "2026-12-27T05:52:31.900268+00:00",
           "translationLastCommit": "c84fa685",
           "translationLastModified": "2026-12-25T14:34:19+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 33187,
+          "bytes": 35043,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+15 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
@@ -10978,21 +10976,19 @@
         "id": {
           "path": "id/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
           "translatedFrom": "Economy/台灣產業轉型升級.md",
-          "sourceCommitSha": "66d82982de",
-          "sourceContentHash": "sha256:d25d9026ab841b3f",
-          "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
-          "translatedAt": "2026-12-17T02:10:41.311327+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:9f8566eba5ef0bff",
+          "sourceBodyHash": "sha256:26feb4fc928324b1",
+          "translatedAt": "2026-12-27T06:23:04.284094+00:00",
           "translationLastCommit": "415751b7",
           "translationLastModified": "2026-12-17T10:47:29+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 32210,
+          "bytes": 34840,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+15 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
@@ -170418,8 +170414,8 @@
           "sourceContentHash": "sha256:96ba142abdfdf763",
           "sourceBodyHash": "sha256:9f0548080856e8b0",
           "translatedAt": "2026-12-27T05:01:36.461892+00:00",
-          "translationLastCommit": "6d9868c8",
-          "translationLastModified": "2026-12-25T07:50:35+08:00",
+          "translationLastCommit": "1485d579",
+          "translationLastModified": "2026-12-27T13:43:09+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 85530,
@@ -174478,8 +174474,8 @@
           "sourceContentHash": "sha256:3463177ebe9fdca9",
           "sourceBodyHash": "sha256:d7c716083d44ab8d",
           "translatedAt": "2026-12-27T04:07:29.475941+00:00",
-          "translationLastCommit": "0d62b43f",
-          "translationLastModified": "2026-11-04T23:20:08+08:00",
+          "translationLastCommit": "1485d579",
+          "translationLastModified": "2026-12-27T13:43:09+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 75060,
@@ -215331,7 +215327,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T05:43:34.653827+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 48401,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/tianbula-taiwanese-tempura.md",
@@ -215419,10 +215429,38 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T06:23:25.195163+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 46117,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T06:31:33.970031+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 97372,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -215445,7 +215483,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T07:01:15.928942+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 48122,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -245965,10 +246017,38 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T05:52:52.308716+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 49373,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T06:02:15.336865+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 51084,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -246000,7 +246080,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T06:51:01.534774+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 75845,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
