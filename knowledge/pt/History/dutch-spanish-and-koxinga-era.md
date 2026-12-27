@@ -1,6 +1,6 @@
 ---
 title: 'Período Holandês-Espanhol-Ming-Zheng'
-description: 'Em 1624, a Companhia Holandesa das Índias Orientais construiu o Forte Zeelandia em Tayouan, Tainan; em 1626, os espanhóis entraram em Keelung e Tamsui, sendo derrotados pelos holandeses em 1642; em 1662, Zheng Chenggong derrotou o governador holandês Coyett, estabelecendo o Reino de Tungning, que durou 21 anos sob três líderes — Zheng Chenggong, Zheng Jing e Zheng Keshuang — até que, em 1683, Shi Lang conquistou Penghu e os Zheng se renderam aos Qing. Em sessenta anos, quatro regimes se sucederam, a população han cresceu de cerca de 100.000 no período holandês para cerca de 200.000 no período Ming-Zheng, e Taiwan foi incorporada à rede global de comércio marítimo.'
+description: 'Em 1624, a Companhia Holandesa das Índias Orientais construiu o Forte Zeelandia em Tayouan, Tainan; em 1626, os espanhóis chegaram a Keelung e, em 1628, a Tamsui, sendo derrotados pelos holandeses em 1642; em 1662, Zheng Chenggong derrotou o governador holandês Coyett, estabelecendo o Reino de Tungning, que durou 21 anos sob três líderes — Zheng Chenggong, Zheng Jing e Zheng Keshuang — até que, em 1683, Shi Lang conquistou Penghu e os Zheng se renderam aos Qing. Em sessenta anos, quatro regimes se sucederam, a população han cresceu de cerca de 100.000 no período holandês para cerca de 200.000 no período Ming-Zheng, e Taiwan foi incorporada à rede global de comércio marítimo.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T03:22:43.144142+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Período Holandês, Ming e Zheng
@@ -39,7 +39,7 @@ Seng Lang dizia isso para argumentar que a corte Qing deveria assumir o controle
 
 Sessenta anos antes, esta ilha foi registrada pela primeira vez de forma sistemática nos mapas comerciais globais.
 
-> **Visão em 30 segundos:** Em 1624, a Companhia das Índias Orientais da Holanda estabeleceu um comércio em Tainan (chamado Jilong City), em 1626 os espanhóis chegam a Keelung e Tamsui, em 1642 os holandeses derrotam os espanhóis e unificam a ilha, em 1662 Zheng Chengguo derrota o comandante holandês Frederik Coyett e funda o Reino de Dongning, em 1683 Seng Lang conquista Penghu e Zheng se rende à Qing. Em sessenta anos, quatro governos sucederam-se em Taiwan, transformando a ilha de uma sociedade autônoma indígena em uma sociedade migrante majoritariamente chinesa, enquanto é puxada para a rede comercial marítima do leste asiático e global.
+> **Visão em 30 segundos:** Em 1624, a Companhia das Índias Orientais da Holanda estabeleceu um comércio em Tainan (chamado Jilong City), em 1626 os espanhóis chegam a Keelung e em 1628 a Tamsui, em 1642 os holandeses derrotam os espanhóis e unificam a ilha, em 1662 Zheng Chengguo derrota o comandante holandês Frederik Coyett e funda o Reino de Dongning, em 1683 Seng Lang conquista Penghu e Zheng se rende à Qing. Em sessenta anos, quatro governos sucederam-se em Taiwan, transformando a ilha de uma sociedade autônoma indígena em uma sociedade migrante majoritariamente chinesa, enquanto é puxada para a rede comercial marítima do leste asiático e global.
 
 ## A primeira aparição de Formosa em mapas europeus
 
@@ -47,7 +47,7 @@ Em 1596, em Amsterdã, foi publicada uma obra intitulada _Itinerário do Comérc
 
 Este é um dos primeiros registros de "Formosa" em documentos europeus. Ao mesmo tempo, o livro chinês _Jingshi youxing_ ("Viagem a favor do vento") registra no extremo norte de Taiwan a "Montanha do Grito do Galho da Ilha Pequena Liusiu" (hoje Ilha de Keelung) e no extremo sul a "Montanha da Baía de Nanpo de Norte" (hoje Cabo de Xihou), importantes marcos nas rotas marítimas do leste asiático.[^2]
 
-Em 1624, após os holandeses da Companhia das Índias Orientais (VOC) expulsarem os mandarins de Penghu, avançaram sobre Tainan e ergueram Jilong City. Dois anos depois, em 1626, os espanhóis desembarcaram no norte de Taiwan, ergueram a "Cidade de São Salvador" em Keelung e a "Cidade de São Domingos" em Tamsui.[^3]
+Em 1624, após os holandeses da Companhia das Índias Orientais (VOC) expulsarem os mandarins de Penghu, avançaram sobre Tainan e ergueram Jilong City. Dois anos depois, em 1626, os espanhóis seguiram das Filipinas para o norte de Taiwan e ergueram o Forte de San Salvador na ilha de Heping, em Keelung.[^3] Em 1628, uma expedição espanhola chegou à foz do rio Tamsui. Os espanhóis estabeleceram ali, mais tarde, o Forte de Santo Domingo.[^8][^9]
 
 As duas maiores potências marítimas do século XVII, ao sul e ao norte, ocuparam partes da ilha de Taiwan.
 
@@ -136,4 +136,8 @@ Culturas estrangeiras e diversidade, via mar, chegaram a Taiwan e integraram-se 
 
 [^6]: [2-5 Pequena Prefeitura de Taiwan: o início do domínio Qing — Nova Rota da História de Taiwan, Museu Nacional da História de Taiwan](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Documenta os debates internos da corte Qing sobre o domínio de Taiwan, a consulta com os holandeses após a conquista por Seng Lang, e o mapa de Mailla de 1710, incluído na edição francesa do _Huayi quanlan tu_ (número de acervo 2003.015.0041.0002).
 
-[^7]: [Período holandês de Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Fornece detalhes adicionais sobre o nome do comandante holandês Frederik Coyett, o período de domínio espanhol em Keelung e Tamsui (1626-1642), e informações sobre a organização e estatísticas populacionais da VOC em Taiwan.
+[^7]: [Período holandês de Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Fornece detalhes adicionais sobre o nome do comandante holandês Frederik Coyett, o período de domínio espanhol no norte de Taiwan (1626–1642), e informações sobre a organização e estatísticas populacionais da VOC em Taiwan.
+
+[^8]: [Estudo do Forte de San Domingo e dos edifícios históricos vizinhos](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Distingue a construção do forte em Keelung em 1626 do início das fortificações em Tamsui por volta de 1628.
+
+[^9]: [Plano de conservação do Forte de San Domingo em Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung situa a chegada da expedição à foz em 1628 e a construção do Forte de Santo Domingo em 1629.

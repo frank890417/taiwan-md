@@ -1,6 +1,6 @@
 ---
 title: 'Período neerlandés-español-Ming-Zheng'
-description: 'En 1624, la Compañía Neerlandesa de las Indias Orientales construyó el Fuerte Zeelandia en Tayouan, Tainan; en 1626, los españoles entraron en Keelung y Tamsui, y en 1642 fueron derrotados por los neerlandeses; en 1662, Zheng Chenggong derrotó al gobernador neerlandés Coyett, estableciendo el Reino de Tungning, que duró 21 años bajo tres líderes: Zheng Chenggong, Zheng Jing y Zheng Keshuang; en 1683, Shi Lang tomó Penghu y los Zheng se rindieron a los Qing. En sesenta años se sucedieron cuatro regímenes, la población han pasó de unos 100.000 en el período neerlandés a unos 200.000 en el período Ming-Zheng, y Taiwán quedó integrado en la red comercial marítima global.'
+description: 'En 1624, la Compañía Neerlandesa de las Indias Orientales construyó el Fuerte Zeelandia en Tayouan, Tainan; en 1626, los españoles llegaron a Keelung y, en 1628, a Tamsui, y en 1642 fueron derrotados por los neerlandeses; en 1662, Zheng Chenggong derrotó al gobernador neerlandés Coyett, estableciendo el Reino de Tungning, que duró 21 años bajo tres líderes: Zheng Chenggong, Zheng Jing y Zheng Keshuang; en 1683, Shi Lang tomó Penghu y los Zheng se rindieron a los Qing. En sesenta años se sucedieron cuatro regímenes, la población han pasó de unos 100.000 en el período neerlandés a unos 200.000 en el período Ming-Zheng, y Taiwán quedó integrado en la red comercial marítima global.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T03:15:52.984571+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Período neerlandés, español y Ming-Zheng
@@ -39,7 +39,7 @@ Shi Lang dijo esto para demostrar que la corte Qing debía asumir el control de 
 
 Sesenta años antes, la isla había sido incorporada por primera vez de manera sistemática al mapa del comercio mundial.
 
-> **Panorama en 30 segundos:** En 1624, la Compañía Neerlandesa de las Indias Orientales estableció en la actual Tainan la factoría de Tayouan, luego conocida como fuerte Zeelandia. En 1626, los españoles entraron en Keelung y Tamsui. En 1642, los neerlandeses derrotaron a España y unificaron toda la isla bajo su control. En 1662, Zheng Chenggong derrotó al gobernador neerlandés Frederik Coyett y fundó el Reino de Tungning. En 1683, Shi Lang tomó Penghu y los Zheng se rindieron. En sesenta años se sucedieron cuatro regímenes; Taiwán pasó de ser una sociedad indígena autónoma a una sociedad migratoria de mayoría han, y al mismo tiempo quedó integrada en las redes marítimas de comercio de Asia oriental y del mundo.
+> **Panorama en 30 segundos:** En 1624, la Compañía Neerlandesa de las Indias Orientales estableció en la actual Tainan la factoría de Tayouan, luego conocida como fuerte Zeelandia. En 1626, los españoles llegaron a Keelung y, en 1628, a Tamsui. En 1642, los neerlandeses derrotaron a España y unificaron toda la isla bajo su control. En 1662, Zheng Chenggong derrotó al gobernador neerlandés Frederik Coyett y fundó el Reino de Tungning. En 1683, Shi Lang tomó Penghu y los Zheng se rindieron. En sesenta años se sucedieron cuatro regímenes; Taiwán pasó de ser una sociedad indígena autónoma a una sociedad migratoria de mayoría han, y al mismo tiempo quedó integrada en las redes marítimas de comercio de Asia oriental y del mundo.
 
 ## Formosa aparece por primera vez en los mapas europeos
 
@@ -47,7 +47,7 @@ En 1596 se publicó en Ámsterdam el _Itinerario de las Indias Orientales_. Su a
 
 Fue una de las primeras apariciones de “Formosa” en la documentación europea. En la misma época, el manual náutico chino _Shunfeng xiangsong_ registraba el “monte Jilongtou de Xiao Liuqiu” en el extremo norte de Taiwán, hoy el islote de Keelung, y el “monte Dawan de Shamatou en Beigang” en el extremo sur, hoy Maobitou; ambos eran hitos importantes en las rutas marítimas de Asia oriental.[^2]
 
-En 1624, después de ser expulsada de Penghu por las fuerzas Ming, la Compañía Neerlandesa de las Indias Orientales (VOC) se trasladó a Tayouan, en Tainan, y levantó el fuerte Zeelandia. Dos años más tarde, en 1626, los españoles avanzaron hacia el norte desde Filipinas y construyeron el fuerte de San Salvador en la isla Heping de Keelung, y el fuerte de Santo Domingo en Tamsui.[^3]
+En 1624, después de ser expulsada de Penghu por las fuerzas Ming, la Compañía Neerlandesa de las Indias Orientales (VOC) se trasladó a Tayouan, en Tainan, y levantó el fuerte Zeelandia. Dos años más tarde, en 1626, los españoles avanzaron hacia el norte desde Filipinas y construyeron el fuerte de San Salvador en la isla Heping, en Keelung.[^3] En 1628 una expedición española llegó a la desembocadura del río Tamsui, donde después se estableció el fuerte de Santo Domingo.[^8][^9]
 
 Las dos grandes potencias marítimas del siglo XVII ocuparon sendos extremos de Taiwán: una en el sur y otra en el norte.
 
@@ -136,4 +136,8 @@ Los estilos extranjeros y la diversidad cultural llegaron a Taiwán por el camin
 
 [^6]: [2-5 臺灣小府：清帝國統治的開始 — 臺灣史新手村，國立臺灣歷史博物館](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Registra el debate interno de la corte Qing sobre si gobernar Taiwán, el hecho histórico de que Shi Lang consultó primero a los neerlandeses sobre su disposición a gobernar Taiwán después de tomarla, y la llegada de Joseph-François-Marie-Anne de Moyriac de Mailla a Taiwán por orden de Kangxi en 1710 para realizar mediciones y elaborar un mapa, luego incluido en la traducción francesa del _Mapa completo del Imperio_ (Museo Nacional de Historia de Taiwán, número de colección 2003.015.0041.0002).
 
-[^7]: [臺灣荷西殖民時期 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Aporta la grafía del nombre del gobernador neerlandés Frederik Coyett, detalles complementarios sobre el período de dominio español en Keelung y Tamsui (1626-1642), y datos sobre la organización de la Compañía Neerlandesa de las Indias Orientales en Taiwán y la estadística poblacional.
+[^7]: [臺灣荷西殖民時期 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Aporta la grafía del nombre del gobernador neerlandés Frederik Coyett, detalles complementarios sobre el período de dominio español en el norte de Taiwán (1626–1642), y datos sobre la organización de la Compañía Neerlandesa de las Indias Orientales en Taiwán y la estadística poblacional.
+
+[^8]: [Estudio del Fuerte San Domingo y su entorno histórico](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Distingue la construcción en Keelung en 1626 del comienzo de las fortificaciones de Tamsui hacia 1628.
+
+[^9]: [Plan de conservación del Fuerte San Domingo de Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung fecha la llegada a la desembocadura en 1628 y la construcción del fuerte de Santo Domingo en 1629.
