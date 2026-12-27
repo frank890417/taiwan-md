@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T13:33:17+08:00",
-    "zhCommitHead": "18c9a18b4e",
+    "lastUpdated": "2026-12-27T13:42:21+08:00",
+    "zhCommitHead": "5d50238db5",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1528,
-        "fresh": 1031,
+        "fresh": 1032,
         "stale": 260,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "ja": {
@@ -215408,8 +215408,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T03:48:47.392961+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5d50238d",
+          "translationLastModified": "2026-12-27T13:33:18+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 44926,
@@ -245942,7 +245942,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T05:33:39.458058+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 43743,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -245966,8 +245980,8 @@
           "sourceContentHash": "sha256:8bac020341fbb0e6",
           "sourceBodyHash": "sha256:2684dda5481de0f6",
           "translatedAt": "2026-12-27T04:52:45.941130+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5d50238d",
+          "translationLastModified": "2026-12-27T13:33:18+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 46083,
