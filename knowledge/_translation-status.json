@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T08:49:55+08:00",
-    "zhCommitHead": "05047da4eb",
+    "lastUpdated": "2026-12-27T09:01:47+08:00",
+    "zhCommitHead": "588961683d",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1526,
-        "fresh": 984,
+        "fresh": 985,
         "stale": 277,
         "metadata_stale": 59,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       }
     },
@@ -55986,8 +55986,8 @@
           "sourceContentHash": "sha256:0c3cc2da89e9ff37",
           "sourceBodyHash": "sha256:fbee196c93fff505",
           "translatedAt": "2026-12-26T23:06:22.050180+00:00",
-          "translationLastCommit": "0cc3f679",
-          "translationLastModified": "2026-11-05T01:27:33+08:00",
+          "translationLastCommit": "39d7f358",
+          "translationLastModified": "2026-12-27T08:49:56+08:00",
           "inferred": false,
           "footnoteDefs": 64,
           "bytes": 53243,
@@ -169425,7 +169425,21 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-27T00:50:17.371325+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 56814,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
