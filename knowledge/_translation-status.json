@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T19:31:06+08:00",
-    "zhCommitHead": "719fc2dbe3",
+    "lastUpdated": "2026-12-27T19:45:43+08:00",
+    "zhCommitHead": "3d8ec143fc",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1528,
-        "fresh": 989,
+        "fresh": 990,
         "stale": 277,
         "metadata_stale": 59,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       }
     },
@@ -51414,8 +51414,8 @@
           "sourceContentHash": "sha256:a529fc8daa273c29",
           "sourceBodyHash": "sha256:bf7ded4935416801",
           "translatedAt": "2026-12-27T10:48:16.278651+00:00",
-          "translationLastCommit": "ad3b4543",
-          "translationLastModified": "2026-11-18T12:53:07+08:00",
+          "translationLastCommit": "3d8ec143",
+          "translationLastModified": "2026-12-27T19:31:06+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 54525,
@@ -131275,7 +131275,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/ju-ming.md",
+          "translatedFrom": "People/朱銘.md",
+          "sourceCommitSha": "1c0c39c167",
+          "sourceContentHash": "sha256:c94adb5a210b8508",
+          "sourceBodyHash": "sha256:93d5963fc8000e94",
+          "translatedAt": "2026-12-27T11:31:29.519148+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 109,
+          "bytes": 64924,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -283990,8 +284004,8 @@
           "sourceContentHash": "sha256:f040451fcb714a72",
           "sourceBodyHash": "sha256:4cd6dfa4158b98c9",
           "translatedAt": "2026-12-27T09:39:44.155007+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "3d8ec143",
+          "translationLastModified": "2026-12-27T19:31:06+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 52394,
