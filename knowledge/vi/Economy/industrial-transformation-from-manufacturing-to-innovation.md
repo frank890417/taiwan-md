@@ -14,16 +14,21 @@ tags:
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
-difficulty: 'intermediate'
-readingTime: 15
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
+image: '/article-images/economy/nanzih-epz-yamaha-guitar-factory-1971.webp'
+imageCredit: '中國農村復興聯合委員會 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:1971%E9%AB%98%E9%9B%84%E6%A5%A0%E6%A2%93%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%EF%BC%9A%E5%B1%B1%E8%91%89%E6%A8%82%E5%99%A8%E5%B7%A5%E5%BB%A0.jpg'
+difficulty: 'intermediate'
+readingTime: 15
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:d25d9026ab841b3f'
-sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-12-17T02:53:45.014087+00:00'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:9f8566eba5ef0bff'
+sourceBodyHash: 'sha256:26feb4fc928324b1'
+translatedAt: '2026-12-27T07:26:45.766357+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Đài Loan chuyển đổi công nghiệp: Từ nước sản xuất lớn sang nước sáng tạo mạnh mẽ
@@ -38,51 +43,55 @@ Việc chuyển đổi công nghiệp của Đài Loan là yếu tố quyết đ
 
 ---
 
-## Bốn giai đoạn phát triển công nghiệp
+## Bốn giai đoạn tiến hóa của ngành công nghiệp
 
-### Giai đoạn thứ nhất: Xã hội nông nghiệp (1945-1960)
+### Giai đoạn 1: Xã hội nông nghiệp (Thập niên 1945-1960)
 
-Ban đầu sau chiến tranh, Đài Loan chủ yếu dựa vào nông nghiệp, trong đó nông nghiệp chiếm hơn 30% GDP, ngô, đường là các sản phẩm xuất khẩu chính.
+Trong thời kỳ đầu sau chiến tranh, Đài Loan chủ yếu dựa vào nông nghiệp, đóng góp của ngành này chiếm hơn 30% GDP; các nông sản như gạo và đường mía là mặt hàng xuất khẩu chủ lực để đổi lấy ngoại tệ.
 
-**Hỗ trợ kinh tế Mỹ và cải cách đất đai: Hai trụ cột tái thiết sau chiến tranh**
+**Viện trợ Mỹ và cải cách ruộng đất: Hai trụ cột tái thiết sau chiến tranh**
 
-Từ năm 1950 đến 1965, tổng khoản hỗ trợ kinh tế của Mỹ đối với Đài Loan ước tím khoảng 1,5 tỷ USD, mỗi năm cung cấp trung bình khoảng 100 triệu USD vật tư, công nghệ và vốn, chiếm khoảng 40% tổ chứnh vốn của Đài Loan thời đó[^1]. Hỗ trợ kinh tế của Mỹ không chỉ bù đắp thiếu thốn tài nguyên sau chiến tranh, mà còn xây dựng vốn đầu tư ban đầu cho các ngành công nghiệp cơ bản như nhựa, thủy tinh và nhựa tổng hợp, là nguồn lực ngoại quan trọng giúp Đài Loan chuyển từ nông nghiệp sang công nghiệp nhẹ.
+Trong khoảng thời gian từ năm 1950 đến 1965, tổng viện trợ kinh tế từ Hoa Kỳ đổ vào Đài Loan đạt khoảng 1,5 tỷ USD, trung bình mỗi năm cung cấp khoảng 100 triệu USD dưới dạng vật tư, kỹ thuật và hỗ trợ tài chính, chiếm khoảng 40% quá trình hình thành vốn của Đài Loan thời kỳ đó[^1]. Viện trợ Mỹ không chỉ bù đắp sự thiếu hụt vật tư sau chiến tranh mà còn thiết lập nguồn vốn ban đầu cho các ngành công nghiệp cơ bản như sợi hóa học, thủy tinh và nhựa, là nguồn lực ngoại lực then chốt giúp Đài Loan chuyển dịch từ nông nghiệp sang công nghiệp nhẹ.
 
-Trong thời gian này, cải cách đất đai được thực hiện theo ba giai đoạn: năm 1949 thực hiện "Giảm thuê ba năm năm" (37.5% thu nhập năm 1949) giới hạn chi phí thuê đất của người thuê đất không quá 37,5% tổng thu nhập năm 1949[^2]. Năm 1951, chính phủ cho người dùng đất công tiếp tục thu hút đất vào tay các người thuê. Năm 1953, chính sách "Người nông dân có ruộng của chính họ" bắt buộc thu hồi đất chủ sở hữu vượt quá mức giữ lại, sau đó bán lại cho người thuê. Ba giai đoạn này đã giúp hơn 280.000 gia đình thuê đất được sở hữu ruộng đất riêng, phá vỡ lớp tầng chủ địa cổ đại truyền thống, giải phóng lực lượng lao động nông nghiệp thành nguồn cung cho công nghiệp nhẹ và lực lượng lao động thành thị trong tương lai. Các khoản bù đắp cho chủ đất được chuyển sang cổ phiếu các công ty công nhân nghiệp lớn như Tập đoàn Đá, Tập đoàn Giấy, Công ty Nông nghiệp và Kinh tế, Công ty Kinh tế Họa Hổ, hoàn thành quá trình chuyển đổi từ vốn đất sang vốn công nghiệp.
+Cải cách ruộng đất được thực hiện đồng thời trong giai đoạn này qua ba bước: Năm 1949, chính sách "Giảm tô 375" (三七五減租) đã giới hạn mức thuê đất của tá điền ở mức 37,5% sản lượng thu hoạch[^2]. Năm 1951, chính sách "Phát lĩnh đất công" (公地放領) cho phép tá điền được thuê các vùng đất canh tác thuộc sở hữu nhà nước. Năm 1953, chính sách "Người cày có ruộng" (耕者有其田) thực hiện trưng thu cưỡng chế phần đất vượt quá hạn mức lưu giữ của địa chủ để bán lại cho tá điền. Qua ba giai đoạn này, hơn 280.000 hộ tá điền đã có được đất canh tác riêng, làm tan rã tầng lớp địa chủ truyền thống và giải phóng nguồn nhân lực dư thừa từ nông thôn, trở thành nguồn cung lao động cho ngành công nghiệp nhẹ và đô thị sau này. Khoản bồi thường mà các địa chủ nhận được một phần đã được chuyển đổi thành đầu tư công nghiệp (như cổ phiếu của bốn công ty nhà nước lớn là Đài Nê, Đài Chỉ, Nông Lâm và Công Khoáng), hoàn tất sự chuyển đổi lịch sử từ vốn đất đai sang vốn công nghiệp.
 
-### Giai đoạn thứ hai: Thời kỳ công nghiệp nhẹ (1960-1980)
+### Giai đoạn 2: Thời đại công nghiệp nhẹ (Thập niên 1960-1980)
 
-Với chính sách khu công nghiệp xuất khẩu, Đài Loan phát triển công nghiệp nhẹ dựa trên lao động. Ngành may tạo thành phần xuất khẩu lớn, điện tử gia đình như điện thoại và tivi xây dựng nền tảng cho ngành công nghệ cao, trong khi Tập đoàn Dầu khí đóng vai trò xác định cấu trúc ngành hoá chất. Thập kỷ này là biểu tượng của "gia đình là nhà nhà máy", với số lượng lớn gia đình tham gia vào chuỗi sản xuất xuất khẩu dưới dạng thợ làng.
+Thông qua chính sách khu chế xuất, Đài Loan đã phát triển ngành công nghiệp nhẹ thâm dụng lao động. Ngành dệt may (may mặc, giày da) trở thành mặt hàng xuất khẩu chủ lực; việc lắp ráp đồ gia dụng như tivi, radio đã tạo nền móng cho ngành điện tử; trong khi Tập đoàn Formosa (台塑集團) đặt ra khung xương cho ngành hóa dầu. Đặc điểm của thời đại này là "phòng khách chính là nhà máy", khi một lượng lớn các hộ gia đình tham gia vào chuỗi sản xuất xuất khẩu dưới hình thức gia công.
 
-**Thay đổi lớn từ thay thế nhập khẩu sang chuyển hướng xuất khẩu**
+**Bước ngoặt chính sách từ thay thế nhập khẩu sang hướng về xuất khẩu**
 
-Vào đầu thập niên 1960, thị trường nội địa của Đài Loan gặp phải giới hạn trong việc thay thế nhập khẩu, quy mô kinh tế hạn chế, sản phẩm nội địa khó mở rộng. Vào năm 1960, chính phủ ban hành "Luật khuyến khích đầu tư" cung cấp ưu đãi thuế và hỗ trợ thu hút đầu tư nước ngoài. Năm 1965, qua "Bộ luật thiết lập khu công nghiệp xuất khẩu", và ngày 3 tháng 12 năm 1966 thành lập khu công nghiệp đầu tiên trên thế giới "Khu công nghiệp xuất khẩu Kiểm Long"[^3]. Chương trình mô phỏng này do Bộ trưởng Kinh tế Lê Quốc Đình chỉ đạo, cho phép các công ty xử lý nguyên liệu nhập khẩu trong khu vực và xuất khẩu toàn bộ sản phẩm không bị thuế, thiết kế này sau này trở thành mẫu học cho khu công nghiệp đặc khu của khu vực biên giới phía đông, và khu công nghiệp Yishan ở Singapore. Vào năm 1969 thành lập khu công nghiệp xuất khẩu Nanzi, năm 1971 thành lập khu công nghiệp xuất khẩu ở Taichung, tổng cộng ba khu công nghiệp này tạo việc làm hơn 60.000 người lao động, tạo nguồn thu ngoại tệ quan trọng cho công thương của Đài Loan.
+Đầu thập niên 1960, Đài Loan đối mặt với nút thắt về quy mô thị trường của quá trình công nghiệp hóa theo hướng thay thế nhập khẩu: thị trường nội địa có hạn và hàng nội địa khó có thể mở rộng thêm. Năm 1960, chính phủ công bố 《Điều lệ Khuyến khích Đầu tư》 nhằm cung cấp các ưu đãi thuế để thu hút vốn đầu tư nước ngoài. Năm 1965, 《Điều lệ Thiết lập và Quản lý Khu Chế xuất》 được thông qua, và vào ngày 3 tháng 12 năm 1966, khu chế xuất đầu tiên trên thế giới là "[Khu Chế xuất Cao Hùng](/vi/history/kaohsiung-export-processing-zone/)" đã được thành lập[^3]. Hệ thống đổi mới này do Bộ trưởng Kinh tế Lý Quốc Đỉnh (李國鼎) dẫn dắt, cho phép các doanh nghiệp gia công nguyên liệu nhập khẩu trong khu vực và toàn bộ sản phẩm xuất khẩu đều được miễn thuế. Mô hình thiết kế này sau đó đã trở thành khuôn mẫu học tập cho Đặc khu Thâm Quyến và Khu công nghiệp Jurong của Singapore. Năm 1969, Khu Chế xuất Nam Chế được thành lập, tiếp theo là Khu Chế xuất Đài Trung vào năm 1971; ba khu chế xuất lớn này đã tạo việc làm cho hơn 60.000 lao động, và lượng ngoại tệ thu về đã trở thành nền tảng then chốt giúp Đài Loan xóa bỏ thâm hụt thương mại.
 
-**Mười công trình quốc gia: Đầu tư hạ tầng về tinh thần quốc gia**
+![Nữ kỹ thuật viên đội mũ bảo hộ đang làm việc với kính hiển vi trong nhà máy](/article-images/economy/taichung-epz-microscope-worker-1971.webp)
+_Năm 1971, tại một nhà máy thuộc Khu Chế xuất Đài Trung, một nữ kỹ thuật viên đang làm việc qua kính hiển vi. Ảnh: [Ủy ban Liên hợp Phục hưng Nông thôn Trung Quốc / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1971%E8%87%BA%E4%B8%AD%E5%8A%A0%E5%B7%A5%E5%87%BA%E5%8F%A3%E5%8D%80%E5%B7%A5%E5%BB%A0%E5%B7%A5%E4%BA%BA%E4%BD%9C%E6%A5%AD%E6%83%85%E5%BD%A2.jpg), Public domain_
 
-Sau khủng hoảng dầu năm 1973, Thủ tướng Ngô Jình Quốc khuyến khích "Mười công trình quốc gia" (1974-1979), tổng vốn đầu tư khoảng 209,4 tỷ NT$ (chiếm 25-30% GDP), bao gồm sáu công trình hạ tầng (Đại lộ cao tốc Thây Hùng, điện hóa đường sắt, đường quốc lục Bắc thẳng đơn, Sân bay quốc tế Taoyuan, cảng Taichung, cảng Suao) và ba công trình công nghiệp nặng (Thép Bắc, Thuyền Đại, hoá chất) cùng nhà máy điện hạt nhân[^4]. Mười công trình quốc gia không chỉ duy trì tăng trưởng kinh tế của Đài Loan trong bối cảnh giá năng lượng tăng cao và suy giảm kinh tế toàn cầu, mà còn tạo nền tảng cho sự phát triển sau này của hạ tầng và công nghiệp nặng, là ví dụ tiêu biểu của mô hình "nền kinh tế phát triển".
+**Mười công trình trọng điểm: Đầu tư hạ tầng theo ý chí quốc gia**
 
-### Giai đoạn thứ ba: Công nghiệp nặng và công nghệ cao (1980-2000)
+Sau cuộc khủng hoảng dầu mỏ lần thứ nhất năm 1973, Viện hành chính do Tưởng Kinh Quốc (蔣經國) đứng đầu đã thúc đẩy "[Mười công trình trọng điểm](/vi/history/ten-major-construction-projects/)" (1974-1979), với tổng vốn đầu tư khoảng 209,4 tỷ Tân Đài tệ (chiếm 25-30% GDP thời bấy giờ). Các dự án bao gồm sáu hạng mục hạ tầng cơ bản (Cao tốc Trung Sơn, điện khí hóa đường sắt, Đường sắt Bắc Hồi, Sân bay Quốc tế Đào Viên, Cảng Đài Trung, Cảng Tô Ái), ba ngành công nghiệp nặng (Thép Trung Nguyệt, Đóng tàu Trung Thuyền, Công nghiệp Hóa dầu) và các nhà máy điện hạt nhân[^4]. Mười công trình trọng điểm không chỉ duy trì sự tăng trưởng kinh tế của Đài Loan trong bối cảnh suy thoái toàn cầu do giá dầu tăng vọt, mà còn đặt nền móng hạ tầng và công nghiệp nặng cho quá trình nâng cấp ngành nghề sau này, là một ví dụ điển hình của mô hình "quốc gia phát triển".
 
-Sau khi hoàn thành mười công trình quốc gia, công nghiệp nặng và công nghệ cao phát triển song song. Về phía hoá chất, mười công trình hoàn thành, ngành thép được Thép Bắc đóng vai trò then chốt, bán dẫn lại dựa vào việc thành lập Tập đoàn Bán dẫn toàn cầu (TSMC) năm 1987 xây dựng nền tảng cho ngành chế tạo bán dẫn, chuỗi ngành PC cũng được hoàn thiện trong thập kỷ này.
+### Giai đoạn 3: Công nghiệp nặng và Công nghệ cao (Thập niên 1980-2000)
 
-**Khu khoa học công nghệ Kiểm Trì và ngành bán dẫn: Bối trại công nghệ cao**
+Sau khi thúc đẩy Mười công trình trọng điểm, công nghiệp nặng và công nghệ cao đã tiến triển song hành. Về hóa dầu, dự án Lục Thanh (六輕) đã hoàn thành; về ngành thép, Công ty Thép Trung Nguyệt (中鋼) đóng vai trò trụ cột; về bán dẫn, sự ra đời của TSMC vào năm 1987 đã đặt nền móng cho dịch vụ đúc chip (wafer foundry), và chuỗi ngành nghề PC cũng được thiết lập hoàn chỉnh trong giai đoạn này.
 
-Ngày 15 tháng 12 năm 1980, Khu khoa học công nghệ Kiểm Trì chính thức thành lập, là khu công nghệ đầu tiên của Đài Loan, được Bộ Khoa học và Công nghệ lên kế hoạch, áp dụng mô hình của khu công nghiệp công nghệ San Francisco và Stanford ở Mỹ (kết hợp giữa trường đại học và doanh nghiệp)[^5]. Khu vực Kiểm Trì thu hút các doanh nhân trả lời Mỹ và sinh viên về nước học tập, cùng với việc Cơ quan Nghiên cứu Công nghệ Sản xuất (IER) thúc đẩy phát triển công nghệ bán dẫn, vào cuối thập niên 1980 trở thành trung tâm tập trung của ngành bán dẫn của Đài Loan.
+**Khu Khoa học Công nghệ Tân Trúc và ngành bán dẫn: Cái nôi của công nghệ cao**
 
-Lịch sử xây dựng nền tảng ngành bán dẫn có thể truy vết về năm 1973 khi Ban Nghiên cứu Điện tử IER được thành lập, năm 1976 nhận bản quyền công nghệ bán dẫn RCA và gửi 19 kỹ sư đào tạo tại Mỹ (bao gồm Cao Hùng Chí, Thị Văn Tài...), những người này trở thành nhân tài kỹ thuật cho các công ty như United Microelectronics Corporation (UMC, 1980), TSMC (1987), và Công ty Thế giới Tiên tiến[^6]. Trong vòng 14 năm, Đài Loan đã xây dựng từ con số không đến chuỗi cung ứng hoàn chỉnh của ngành bán dẫn, và năm 2024 thị phần toàn cầu của TSMC trong ngành chế tạo bán dẫn đạt hơn 60%[^7], là nguồn gốc của danh xưng "Núi Bảo vệ Quốc gia".
+Ngày 15 tháng 12 năm 1980, Khu Khoa học Công nghệ Tân Trúc chính thức được thành lập. Đây là khu công nghệ đầu tiên của Đài Loan, do Ủy ban Khoa học và Công nghệ Quốc gia (NSTC) chủ trì quy hoạch theo mô hình Khu Công nghiệp Stanford tại Thung lũng Silicon, Hoa Kỳ (kết hợp giữa đại học và doanh nghiệp để cùng cộng sinh)[^5]. Trong giai đoạn đầu, Khu Tân Trúc đã thu hút các kiều bào Mỹ và các trí thức du học về nước khởi nghiệp. Cùng với sự nuôi dưỡng tích cực các công nghệ bán dẫn từ Viện Nghiên cứu Công nghệ Công nghiệp (ITRI), vào cuối thập niên 1980, nơi đây đã trở thành hạt nhân tập trung của [ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry/) Đài Loan.
 
-### Giai đoạn thứ tư: Thời kỳ nền kinh tế kiến thức (2000 đến nay)
+![Các cột trụ màu gạch đỏ tại cổng chính của Khu Khoa học Công nghệ Tân Trúc trên đường Quang Phục](/article-images/technology/hsinchu-science-park-main-gate-2025.webp)
+_Cột trụ cổng chính tại đoạn 1 đường Quang Phục, giao với đường Khu 1, Khu Khoa học Công nghệ Tân Trúc, tháng 12 năm 2025. Ảnh: [T Gordon Cheng / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hsinchu%5FScience%5FPark%5F%E5%85%89%E5%BE%A9%E8%B7%AF%E5%9C%92%E5%8D%80%E5%A4%A7%E9%96%80%E7%AB%8B%E6%9F%B1%5F2025-12-02.jpg), CC BY-SA 4.0_
 
-Đài Loan chuyển sang công nghiệp dựa trên kiến thức và hướng tới công nghệ. Ngành bán dẫn chiếm vị trí đầu bảng xuất khẩu toàn cầu, máy móc tinh tế từ thiết bị chuyên dụng đến thiết bị tự động hóa toàn nhà, công nghiệp sinh học y tế tiếp tục phát triển trong lĩnh vực dược phẩm và thiết bị y tế, trong khi công nghệ xanh lại xây dựng chuỗi cung ứng tiềm năng trong lĩnh vực năng lượng mặt trời và gió.
+Lịch sử đặt nền móng cho ngành bán dẫn có thể truy nguyên từ việc thành lập Viện Nghiên cứu Điện tử thuộc ITRI vào năm 1973. Năm 1976, sau khi nhận được chuyển giao công nghệ bán dẫn từ RCA, 19 kỹ sư đã được cử sang Mỹ để đào tạo (bao gồm những người như Tào Hưng Thành, Sử Khâm Thái), nhóm người này đã trở thành lực lượng nòng cốt về kỹ thuật cho các công ty như United Microelectronics (UMC), TSMC và Vanguard International Semiconductor sau này[^6]. Năm 1980, UMC được thành lập; năm 1987, TSMC do Trương Chung Mưu (Morris Chang) sáng lập; năm 1994, UMC đầu tư 160 triệu USD để xây dựng nhà máy đúc chip 8 inch. Trong vòng 14 năm đó, Đài Loan đã đi từ con số không để thiết lập một chuỗi ngành nghề bán dẫn hoàn chỉnh. Đến năm 2024, thị phần đúc chip toàn cầu của TSMC đã vượt quá 60%[^7], đây cũng chính là nguồn gốc của danh hiệu "Ngọn núi hộ quốc" (護國神山).
 
-**So sánh các "bốn con rắn" châu Á: Đặc trưng của mô hình Đài Loan**
+### Giai đoạn 4: Thời đại kinh tế tri thức (Từ năm 2000 đến nay)
 
-Vào thập niên 1960-1990, bốn con rắn châu Á (Đài Loan, Hàn Quốc, Hồng Kông, Singapore) cùng phục hưng thành các nền kinh tế mới nông nghiệp, mỗi quốc gia đi theo con đường phát triển khác nhau. **Mô hình Hàn Quốc** dựa vào tập đoàn tài chính (Chaebol) thúc đẩy công nghiệp nặng quy mô lớn, Samsung, LG, Hyundai... các tập đoàn này phát triển thép, thuyền, ô tô, điện tử với sự hỗ trợ của chính phủ. **Mô hình Singapore** dựa trên sứ mạu chính phủ mạnh mẽ thu hút các công ty đa quốc gia đặt trụ sở, xây dựng trung tâm thương mại và dịch vụ tài chính. **Mô hình Hồng Kông** dựa trên thị trường tự do và hệ thống pháp luật Anh xây dựng trục trung tâm tài chính và thương mại, thiếu nền tảng công nghiệp sản xuất.
+Đài Loan chuyển hướng sang cấu trúc ngành thâm dụng tri thức và định hướng công nghệ. Ngành bán dẫn chiếm vị thế dẫn đầu toàn cầu về đúc chip; ngành máy móc chính xác mở rộng từ máy công cụ sang các thiết bị tự động hóa toàn nhà máy; lĩnh vực y sinh tiến vào mảng gia công dược phẩm và thiết bị y tế; trong khi công nghệ năng lượng xanh đã thiết lập được vị trí trong chuỗi cung ứng theo từng giai đoạn về điện mặt trời và điện gió.
 
-**Đặc trưng của mô hình Đài Loan** nằm ở sự kết hợp của doanh nghiệp nhỏ lẻ và công nghiệp bán dẫn. Vào thập niên 1980, doanh nghiệp nhỏ lẻ của Đài Loan (dưới 200 nhân viên) chiếm hơn 97% tổng số doanh nghiệp, là động lực chính cho "gia đình là nhà nhà máy" và công thương dây chuyền. Trong thời gian này, ngành bán dẫn và PC được các cơ quan nghiên cứu nhà nước (IER) nuôi dạy, hỗ trợ bằng quỹ khoa học và công nghệ (Quỹ Phát triển Khoa học và Công nghệ) chuyển đổi thành doanh nghiệp tư nhân công nghệ cao. Loại hình "doanh nghiệp nhỏ lẻ linh hoạt xuất khẩu + hỗ trợ công nghệ cao chiến lược" này, so sánh với mô hình tập đoàn tập trung của Hàn Quốc, chính phủ chủ động của Singapore, và dịch vụ tài chính của Hồng Kông, xây dựng một cấu trúc công nghiệp khác phối hợp và có khả năng chịu đựng tốt hơn, trở thành yếu tố quan trọng giúp Đài Loan vững mạnh trong bão tây tài chính châu Á năm 1997 và khủng hoảng tài chính toàn cầu năm 2008.
+**So sánh bốn con rồng châu Á: Đặc trưng của mô hình Đài Loan**
 
----
+Trong giai niên 1960-1990, bốn con rồng châu Á (Đài Loan, Hàn Quốc, Hồng Kông, Singapore) cùng được xếp vào nhóm các nền kinh tế công nghiệp hóa mới nổi, nhưng mỗi nơi đều chọn một con đường phát triển khác nhau. **Mô hình Hàn Quốc** dựa trên các Chaebol (tập đoàn gia đình) để dẫn dắt các ngành công nghiệp nặng quy mô lớn; dưới sự hỗ trợ của chính phủ, các tập đoàn như Samsung, LG, Hyundai đã phát triển mạnh mẽ trong các lĩnh vực thép, đóng tàu, ô tô và điện tử. **Mô hình Singapore** dựa vào chính phủ quyền lực để thu hút các tập đoàn đa quốc gia đặt nhà máy, xây dựng trung tâm thương mại chuyển khẩu và dịch vụ tài chính. **Mô hình Hồng Kông** dựa trên thị trường tự do và hệ thống pháp luật Anh để thiết lập trung tâm tài chính và thương mại, nhưng thiếu nền tảng sản xuất hoàn chỉnh.
+
+**Sự độc đáo của mô hình Đài Loan** nằm ở sự kết hợp giữa "doanh nghiệp vừa và nhỏ + gia công công nghệ cao": Vào thập niên 1980, các doanh nghiệp vừa và nhỏ tại Đài Loan (dưới 200 nhân viên) chiếm hơn 97% tổng số doanh nghiệp, trở thành động lực cốt lõi của mô hình "phòng khách chính là nhà máy" và thặng dư thương mại. Cùng thời điểm đó, ngành bán dẫn và PC được nuôi dưỡng bởi các viện nghiên cứu công lập (ITRI) và được hỗ trợ chuyển đổi sang các công ty công nghệ cao tư nhân thông qua nguồn vốn quốc gia (Quỹ Phát triển Quốc gia). Sự kết hợp giữa "xuất khẩu linh hoạt của doanh nghiệp vừa và nhỏ + sự hỗ trợ chiến lược cho công nghệ cao" này, so với sự tập trung vào Chaebol của Hàn Quốc, sự dẫn dắt của chính phủ tại Singapore hay dịch vụ tài chính của Hồng Kông, đã tạo nên một cấu trúc ngành phân tán và có khả năng chống chịu tốt hơn. Đây chính là chìa khóa giúp Đài Loan duy trì sự ổn định tương đối trong cuộc khủng hoảng tài chính châu Á năm 1997 và cuộc khủng hoảng tài chính toàn cầu năm 2008.
 
 ## Các thách thức chính trong chuyển đổi
 
