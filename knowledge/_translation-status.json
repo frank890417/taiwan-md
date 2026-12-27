@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T15:10:20+08:00",
-    "zhCommitHead": "1485d57980",
+    "lastUpdated": "2026-12-27T15:12:30+08:00",
+    "zhCommitHead": "e29511612f",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1528,
-        "fresh": 1032,
-        "stale": 260,
+        "fresh": 1033,
+        "stale": 259,
         "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
@@ -10868,21 +10868,19 @@
         "en": {
           "path": "en/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
           "translatedFrom": "Economy/台灣產業轉型升級.md",
-          "sourceCommitSha": "66d82982de",
-          "sourceContentHash": "sha256:d25d9026ab841b3f",
-          "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
-          "translatedAt": "2026-12-17T03:00:39.175806+00:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:9f8566eba5ef0bff",
+          "sourceBodyHash": "sha256:26feb4fc928324b1",
+          "translatedAt": "2026-12-27T07:11:36.132855+00:00",
           "translationLastCommit": "d71a7fed",
           "translationLastModified": "2026-12-17T11:33:12+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 34820,
+          "bytes": 36479,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+15 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/industrial-transformation-from-manufacturing-to-innovation.md",
@@ -215472,8 +215470,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T05:24:11.586727+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e2951161",
+          "translationLastModified": "2026-12-27T15:10:20+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 73691,
@@ -246086,8 +246084,8 @@
           "sourceContentHash": "sha256:8bac020341fbb0e6",
           "sourceBodyHash": "sha256:2684dda5481de0f6",
           "translatedAt": "2026-12-27T06:51:01.534774+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e2951161",
+          "translationLastModified": "2026-12-27T15:10:20+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 75845,
