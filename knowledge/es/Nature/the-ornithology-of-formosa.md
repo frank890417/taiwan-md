@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:32:50.133498+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **Panorama en 30 segundos:** En abril de 1862, un cazador bajó de la montaña una piel azul de faisán y la llevó a Tamsuy.
@@ -165,7 +165,7 @@ Estas aves llevaban miles de años en Formosa. 1863 fue el año en que fueron **
 - **→ [台灣島嶼博物學](/zh-tw/nature/台灣島嶼博物學)** — Un marco de historia natural más amplio: la línea de Wallace, las migraciones austronesias y la perspectiva interdisciplinar del ADN del árbol de la corteza.
 - **→ [清法戰爭](/zh-tw/history/清法戰爭)** — Otro episodio del encuentro de Formosa con Occidente en el mismo periodo, separado por 22 años.
 - **→ [李仙得](/zh-tw/people/李仙得)** — Otro occidental que transformó la narrativa de Formosa en la misma época, que en 1867 gestionó el incidente del _Rover_.
-- **→ [黑冠麻鷺](/zh-tw/nature/黑冠麻鷺)** — El espécimen de mirlo piquero de corona negra recolectado por Swinhoe en Tamsuy en 1865 forma parte de este catálogo; el ave considerada «rara» en su época se ha convertido, 160 años después, en un paisaje cotidiano de los campus y parques de Taipéi, la secuela más dramática de aquel catálogo.
+- **→ [黑冠麻鷺](/zh-tw/nature/黑冠麻鷺)** — El Museo Nacional de Ciencias Naturales sitúa el primer registro de esta ave en Taiwán en junio de 1865, a partir de un ejemplar hallado en Kaohsiung. Swinhoe publicó el registro en la revista _Ibis_ en 1866[^26]. El ave, considerada rara entonces, hoy es habitual en los parques y campus de Taipéi.
 
 ---
 
@@ -224,3 +224,5 @@ Las fuentes secundarias consultadas incluyen _British Naturalists in Qing China_
 [^24]: [Fulvetta de Morrison, Sisil y la cultura del augurio aviar — Centro de Información Ambiental](https://e-info.org.tw/node/236611) — La fulvetta de Morrison se llama Sisil en la _gaga_ atayal y seediq, donde es un ave sagrada cuyo canto se interpreta como augurio antes de salir de caza; en lengua tsou se llama Oazomu; en bunun tiene otro nombre específico. Todos estos nombres en lenguas indígenas son cientos o miles de años más antiguos que la nomenclatura latina. Véase también [Consejo de Pueblos Indígenas — Mitos y leyendas indígenas](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Autoevaluación de Swinhoe sobre su catálogo de la fauna de Formosa — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe describió su propio catálogo de aves de Taiwán como «a very fine list of the avifauna of this hitherto unknown island». La frase aparece en la reseña de _Taiwan Panorama_ sobre los logros de Swinhoe; en este artículo se reproduce en inglés aclarando que se trata de una autoevaluación, no de un juicio de terceros.
+
+[^26]: [Museo Nacional de Ciencias Naturales — Registro de la especie](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.
