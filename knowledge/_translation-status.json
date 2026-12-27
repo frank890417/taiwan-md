@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T18:03:32+08:00",
-    "zhCommitHead": "7da3a727de",
+    "lastUpdated": "2026-12-27T18:23:13+08:00",
+    "zhCommitHead": "174b95d856",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1037,
+        "fresh": 1038,
         "stale": 253,
         "metadata_stale": 36,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "ko": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1041,
+        "fresh": 1042,
         "stale": 252,
         "metadata_stale": 27,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "hi": {
@@ -11008,8 +11008,8 @@
           "sourceContentHash": "sha256:9f8566eba5ef0bff",
           "sourceBodyHash": "sha256:26feb4fc928324b1",
           "translatedAt": "2026-12-27T08:25:29.464944+00:00",
-          "translationLastCommit": "b885aee3",
-          "translationLastModified": "2026-12-17T10:11:49+08:00",
+          "translationLastCommit": "174b95d8",
+          "translationLastModified": "2026-12-27T18:03:32+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 79843,
@@ -283925,7 +283925,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/taiwan-weiya-year-end-banquet.md",
+          "translatedFrom": "Culture/台灣的尾牙.md",
+          "sourceCommitSha": "d005b9cbf4",
+          "sourceContentHash": "sha256:f040451fcb714a72",
+          "sourceBodyHash": "sha256:4cd6dfa4158b98c9",
+          "translatedAt": "2026-12-27T10:03:55.949506+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 55274,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/taiwan-weiya-year-end-banquet.md",
@@ -283985,7 +283999,21 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/taiwan-weiya-year-end-banquet.md",
+          "translatedFrom": "Culture/台灣的尾牙.md",
+          "sourceCommitSha": "d005b9cbf4",
+          "sourceContentHash": "sha256:f040451fcb714a72",
+          "sourceBodyHash": "sha256:4cd6dfa4158b98c9",
+          "translatedAt": "2026-12-27T10:13:30.271663+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 53361,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
