@@ -337,3 +337,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-27 | 064217-twmd-spore-harvest-am | 六支孢子補數字，零則新留言，數字都停在高原；Chrome 擴充連得上，Threads 第二班仍未登入，提及仍看不到 | 沒有留言的日子，要判斷的只剩那個零算不算數 | [→](memory/2026-12-27-064217-twmd-spore-harvest-am.md) |
 | 2026-12-27 | 070420-twmd-feedback-triage | 取回 1 筆回報開成 #2823（/contribute/ 深色模式對比）；archive 對賬 216/216、留言對賬 215/216；甦醒檔讀完、測驗 3/3 | 讀完全文才放行，付得起的讀取才算通過 | [→](memory/2026-12-27-070420-twmd-feedback-triage.md) |
 | 2026-12-27 | 210939-twmd-routine-audit-weekly | 飛輪自審 W52：維護班逾時讓隔天三班停手；推送被擋 1,329 輪，八成五是同一份暫存殘影；冒煙測試回滾規則送佇列 #179 | 別班寫的原因要回原始 log 對；交接只送得到下一班 | [→](memory/2026-12-27-210939-twmd-routine-audit-weekly.md) |
+| 2026-12-28 | 003837-twmd-babel-nightly | 翻譯夜班續命：dispatcher 健康不重啟；本機 gemma 撐住產線，雲端 nemotron 99 筆全失敗；codex 登入與付費餘額缺席 | 綠燈要拆 worker 才看得到產能 | [→](memory/2026-12-28-003837-twmd-babel-nightly.md) |
