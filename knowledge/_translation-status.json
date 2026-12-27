@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T05:20:34+08:00",
-    "zhCommitHead": "a41142cf83",
+    "lastUpdated": "2026-12-28T05:35:19+08:00",
+    "zhCommitHead": "163e44450e",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1528,
-        "fresh": 1029,
-        "stale": 272,
+        "fresh": 1030,
+        "stale": 271,
         "metadata_stale": 27,
         "missing": 200,
         "orphan": 0
       },
       "de": {
         "total_zh": 1528,
-        "fresh": 993,
+        "fresh": 994,
         "stale": 277,
         "metadata_stale": 59,
-        "missing": 199,
+        "missing": 198,
         "orphan": 0
       }
     },
@@ -109002,21 +109002,19 @@
         "ru": {
           "path": "ru/Nature/malayan-night-heron.md",
           "translatedFrom": "Nature/黑冠麻鷺.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:55a53c683cb2fe02",
-          "sourceBodyHash": "sha256:d2a2bc2c14be17d0",
-          "translatedAt": "2026-11-06T02:40:43+08:00",
+          "sourceCommitSha": "45b238c574",
+          "sourceContentHash": "sha256:cc4f9e966856ae20",
+          "sourceBodyHash": "sha256:15f2c44a00147413",
+          "translatedAt": "2026-12-27T18:35:25+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 46614,
+          "bytes": 39434,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+18 -18"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Nature/malayan-night-heron.md",
@@ -196861,7 +196859,21 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Food/ginger-duck.md",
+          "translatedFrom": "Food/薑母鴨與冬令進補.md",
+          "sourceCommitSha": "2379d5f295",
+          "sourceContentHash": "sha256:fe5807d6f1632b74",
+          "sourceBodyHash": "sha256:cad56094d9437abb",
+          "translatedAt": "2026-12-27T21:25:25.125484+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 47589,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -290922,8 +290934,8 @@
           "sourceContentHash": "sha256:6c0087c9776cdcce",
           "sourceBodyHash": "sha256:a302f8bbe91220cd",
           "translatedAt": "2026-12-27T19:37:33.497086+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "163e4445",
+          "translationLastModified": "2026-12-28T05:20:35+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 60544,
