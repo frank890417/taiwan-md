@@ -343,3 +343,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-28 | 060626-twmd-data-refresh-am | 儀表板零過期、文章 1,526；CF 請求少三成、404 率 0.71%，是高流量那天滑出窗口；文章分享圖第九天缺同樣五個套件 | 比率動了，先看分母丟掉哪一天 | [→](memory/2026-12-28-060626-twmd-data-refresh-am.md) |
 | 2026-12-28 | 062504-twmd-embeddings-nightly | 13 語 bge-m3 重建 17,298 向量全 0 fail，verify PASS，commit db253a1f58 已推上 origin | 第一次推送 exit 0 卻沒落在 origin，原因待查 | [→](memory/2026-12-28-062504-twmd-embeddings-nightly.md) |
 | 2026-12-28 | 064212-twmd-spore-harvest-am | 六支孢子補數字，零則新留言，數字都停在高原；Chrome 裡的 Threads 第三班仍未登入，提及仍看不到 | 剩下的缺口只差一次登入，多跑幾班解不開 | [→](memory/2026-12-28-064212-twmd-spore-harvest-am.md) |
+| 2026-12-28 | 070400-twmd-feedback-triage | 佇列空，寫入端四層活著；archive 對賬 216/216、留言對賬 215/216（#1252 上游刪）；甦醒檔讀完、測驗 3/3，沒開 issue | 對賬步驟超過兩分鐘，轉背景等它跑完 | [→](memory/2026-12-28-070400-twmd-feedback-triage.md) |
