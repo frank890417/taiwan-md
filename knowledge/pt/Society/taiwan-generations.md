@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-19T05:57:34+08:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T15:37:49.781690+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumo em 30 segundos:** Em Taiwan, as pessoas se identificam pelo "ano escolar" baseado no dígito da década do calendário Minguo: o 5º ano refere-se aos nascidos entre os anos 50 e 59 (1961–1970), seguindo até o 9º ano (2001–2010). O termo "Geração Morango" (草莓族, _Cǎoméi zú_), usado para criticar há trinta anos, quando surgiu em 1993, referia-se aos alunos do 5º ano que tinham vinte e poucos anos na época e hoje têm mais de cinquenta[^1]; depois, o rótulo desceu para os alunos do 7º, 8º e 9º ano. Os alvos das críticas mudaram várias vezes, mas o rótulo não mudou uma vírgula. O que realmente se moveu entre as cinco gerações foi a escada rolante da ideia de que "o esforço traz recompensa": ela desacelerou por volta de 2002, quando os salários reais se desconectaram da produtividade[^2]; ao mesmo tempo, a entrada dessa escada foi elevada pelos preços dos imóveis — a relação preço da casa/renda em Taipé saltou de 6,4 vezes em 2004 para 15,41 vezes em 2025[^3] — e então ela se dividiu em duas: a trilha que depende apenas do salário quase parou, enquanto a trilha que conta com o valor da entrada fornecido pelos pais continua se movendo. Este artigo busca dissecar esse rótulo.
@@ -71,35 +72,35 @@ Além disso, o termo tem sustentação jurídica. O Tribunal Superior de Taiwan 
 
 Devolvendo a bola: cada pessoa que hoje deseja dizer "os jovens de agora são morangos" deveria lembrar que o alvo original desse termo, muito provavelmente, era ela mesma.
 
-## Infância sem pontos comuns: da mercearia ao TikTok
+## Sem uma infância em comum: da mercearia de bairro ao TikTok
 
-Se existe um muro entre as gerações, esse muro foi construído com a infância. Ao observar a infância das cinco gerações, nota-se algo silencioso: elas quase não compartilham memórias comuns.
+Se existe realmente um muro entre as gerações, esse muro foi construído com a infância. Ao observar a infância das cinco gerações, você notará algo silencioso: elas quase não compartilham as mesmas memórias.
 
-A infância dos alunos do 5º e 6º ano acontecia nas mercearias (_kan-tsá-tiám_). O Tatung Baby (大同寶寶), lançado em 1969, era dado como brinde ao comprar NT$10.000 em eletrodomésticos; aquele bonequinho de roupa vermelha na sala de estar era o símbolo de uma família que ascendia da classe trabalhadora para a classe média[^7]. O Yakult estabeleceu fábrica em Taiwan em 1964; por dois dólares a garrafa, era entregue de casa em casa pelas "Mães Yakult" com suas caixas térmicas[^8]. No caminho da escola, havia macarrão instantâneo, salgadinhos e bolinhas de gude. Ao ligar a TV, o teatro de fantoches _Yunzhou Daryouxia_ (雲州大儒俠), de Huang Chun-hsiung (黃俊雄), estreou na TTV em 1970; Shi Yan-wen (史豔文) atuou por 583 episódios, alcançando 97% de audiência, sendo tão popular que foi proibido em 1974 sob a justificativa de "atrapalhar o descanso do trabalho agrícola"[^9].
+A infância dos alunos do 5º e 6º ano acontecia nas _kanzai-dian_ (mercearias de bairro). O Tatung Baby, lançado em 1969, só era dado como brinde após a compra de NT$10.000 em eletrodomésticos; aquela pequena boneca de roupa vermelha na sala de estar era o símbolo de uma família que ascendia da classe trabalhadora para a classe média[^7]. A Yakult estabeleceu sua fábrica em Taiwan em 1964, custando dois novos dólares por garrafa e sendo entregue de casa em casa pelas "Mães Yakult", que carregavam caixas térmicas nas costas[^8]. No caminho da escola, havia o macarrão instantâneo _Wangzi Mian_, o _Kexue Mian_, doces da marca _Wanzai Biao_ e bolinhas de gude. Ao ligar a TV, o [teatro de fantoches](/pt/culture/taiwanese-glove-puppetry-budaixi/) de Huang Chun-hsiung, 《Yunzhou Dayouxia》, era exibido na TTV em 1970; Shi Yan-wen atuou por 583 episódios, alcançando uma audiência de 97%, sendo tão popular que foi proibido de ser transmitido em 1974 sob a justificativa de "atrapalhar o descanso e o trabalho agrícola"[^9].
 
-![Cinco pequenas garrafas plásticas de Yakult alinhadas; as embalagens vermelhas e brancas são bebidas probióticas comuns nas geladeiras das famílias taiwanesas](/article-images/society/yakult-bottles.webp)
-_Cinco garrafas de Yakult, bebida icônica das mercearias para os alunos do 5º e 6º ano. Foto: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
+![Cinco pequenas garrafas plásticas de Yakult lado a lado; as embalagens vermelhas e brancas da Yakult são bebidas probióticas comuns nas geladeiras das famílias taiwanesas](/article-images/society/yakult-bottles.webp)
+_Cinco garrafas de Yakult, uma bebida icônica para os alunos do 5º e 6º ano nas mercearias e lojas de conveniência. Photo: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
 Infância do 5º/6º ano | Infância do 9º ano
-Bolinhas de gude e marcas de mercearia | Dcard e Xiaohongshu no celular
+Doces Wanzai Biao e bolinhas de gude na mercearia | Dcard e Xiaohongshu no celular
 Tatung Baby e Mães Yakult | Stories do IG e vídeos curtos do TikTok
-Teatro de fantoches com 97% de audiência | Scroll infinito alimentado por algoritmos
-Uma rua inteira vendo a mesma peça | Uma pessoa vendo um vídeo feito só para ela
-Fonte: Materiais históricos sobre Tatung Baby, Yakult e *Yunzhou Daryouxia* (incluindo exibição na TTV em 1970, audiência de 97% e proibição) [^7][^8][^9]
+97% de audiência no teatro de fantoches de Huang Chun-hsiung | Scroll infinito alimentado por algoritmos
+Uma rua inteira assistindo à mesma peça | Uma pessoa deslizando vídeos feitos só para ela
+Fonte: Registros históricos e reportagens sobre o Tatung Baby, Yakult e 《Yunzhou Dayouxia》 (incluindo a exibição na TTV em 1970, audiência de 97% e proibição)[^7][^8][^9]
 ```
 
-A juventude do 7º ano mudou a interface. O pager (BB Call) atingiu o auge em 1999, com mais de quatro milhões de usuários em Taiwan[^10]; casais usavam números para expressar sentimentos, como 520 ou 1314, piscando em telas minúsculas. Com a internet, os sons do Yahoo! Instant Messenger, o "ding-ding" do MSN e os blogs e álbuns do Womyl formaram um código que só eles entendiam[^4]. Em 1997, os bichinhos virtuais (_Tamagotchi_) chegaram, sendo tão disputados em lojas de departamentos em Kaohsiung que o preço subiu NT$1.500 no mercado paralelo; estudantes passavam a aula cuidando de seus pets digitais, ao ponto de o então Ministro da Educação brincar que talvez fosse necessário criar um "galinheiro" nas escolas para criá-los juntos[^11].
+A juventude da "Geração 7" mudou a interface. O _pager_ (BB Call) atingiu seu auge em 1999, com mais de quatro milhões de assinantes em Taiwan[^10]; casais usavam números para expressar sentimentos, como o "520" ou "1314" piscando na pequena tela. Após a chegada da internet, o som de "ding-dong" do Yahoo! Messenger, o toque de login do MSN, os blogs e álbuns de fotos do [Womyl](/pt/culture/wretch/) formaram um conjunto de códigos que só eles conheciam[^4]. Em 1997, os bichinhos virtuais chegaram ao cenário; em lojas de departamentos em Kaohsiung, a demanda era tão alta que um aparelho era revendido por NT$1.500, e os estudantes passavam o tempo na aula alimentando seus pets digitais, a ponto de o então Ministro da Educação brincar que talvez fosse necessário criar um "galinheiro" nas escolas para criá-los juntos[^11].
 
-![Um pager digital azul dos anos 1990, com uma pequena tela de metal exibindo números; era o dispositivo de comunicação portátil da era BB Call](/article-images/society/bb-call-pager.webp)
-_Pager digital (BB Call) dos anos 1990, ferramenta usada pelos alunos do 7º ano para enviar "520" e "1314". Foto: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
+![Um pager digital azul dos anos 1990, com uma pequena tela de metal exibindo números; era o dispositivo de comunicação portátil da era do BB Call](/article-images/society/bb-call-pager.webp)
+_Pager digital (BB Call) dos anos 1990, ferramenta de comunicação usada pela Geração 7 para enviar mensagens como "520" e "1314". Photo: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-Ao chegar no 8º ano, o palco era o PTT e o Facebook. Em 2009, o _FarmVille_ fazia todo o país perguntar: "Você roubou vegetais hoje?". Já o 9º ano está imerso em algoritmos: IG, TikTok, Xiaohongshu, Dcard. Não mudou apenas a plataforma, mas a própria forma de consumir: na geração do 5º ano, uma rua inteira assistia à mesma peça de teatro à noite; na geração do 9º ano, cada indivíduo desliza vídeos curtos que o algoritmo selecionou exclusivamente para ele.
+Ao chegar na "Geração 8", o palco passou a ser o PTT e o Facebook. Em 2009, com o _FarmVille_, toda Taiwan perguntava: "Você roubou vegetais hoje?". Já a "Geração 9" está mergulhada nos algoritmos: IG, TikTok, Xiaohongshu e Dcard. O que mudou não foram apenas as plataformas, mas a própria forma de consumir: na geração do 5º ano, uma rua inteira assistia à mesma peça de 《Yunzhou Dayouxia》 à noite. Na geração do 9º ano, cada indivíduo desliza vídeos curtos que o algoritmo selecionou exclusivamente para ele.
 
 > 📝 **Nota do Curador**
-> Costumamos usar a "diferença de valores" para explicar o abismo geracional: uma geração ama o esforço, a outra ama o descanso. Mas a verdade talvez seja algo mais físico: eles nunca assistiram à mesma tela juntos. A memória coletiva exige o pressuposto do "coletivo", e nestes quarenta anos, da mercearia ao algoritmo segmentado, a mídia em Taiwan fragmentou-se de "uma vila reunida em torno de uma TV" para "cada pessoa com um celular que só mostra o que ela quer ver". No fim das contas, eles simplesmente não cresceram na mesma sala. Por isso, a nostalgia também é individual: o servidor que você curte é inacessível para os outros.
+> Costumamos usar a "diferença de valores" para explicar o abismo geracional: uma geração ama o esforço, a outra prefere o descanso. Mas o que mais se aproxima da verdade talvez seja algo mais físico: eles nunca viram a mesma imagem juntos. A memória coletiva exige o pressuposto do "coletivo", e nestes quarenta anos — das mercearias de bairro aos algoritmos de segmentação — a mídia em Taiwan fragmentou-se de "uma vila reunida em torno de uma TV" para "cada pessoa com um celular que só mostra o que ela quer ver". No fim das contas, eles simplesmente não cresceram na mesma sala. Por isso, a nostalgia também é individual: o servidor onde você curtiu algo é inacessível para os outros.
 
-É por isso que a nostalgia tem tanto mercado em Taiwan, mas é tão segmentada. Uma pesquisa sobre lanches nostálgicos de 2018 coletou 1.523 questionários; os maiores participantes foram os alunos do 7º ano (38,2%). Os primeiros colocados — balas de frutas em lata, balas de leite Morinaga, macarrão instantâneo e outros — correspondem precisamente ao caminho da escola de cada geração[^12].
+É por isso que a nostalgia tem tanto mercado em Taiwan, mas é tão segmentada. Uma pesquisa de 2018 sobre lanches nostálgicos coletou 1.523 questionários; os maiores investidores foram justamente os da Geração 7, representando 38,2%. Os itens mais votados — balas de frutas em lata, balas de leite Morinaga, _Wangzi Mian_, _Kexue Mian_ e o doce _Qi Qi Ru Jia_ — correspondem precisamente ao caminho de volta para casa de cada geração[^12].
 
 ## Cada geração é o rato de laboratório da outra
 
