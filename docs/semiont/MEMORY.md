@@ -339,3 +339,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-27 | 210939-twmd-routine-audit-weekly | 飛輪自審 W52：維護班逾時讓隔天三班停手；推送被擋 1,329 輪，八成五是同一份暫存殘影；冒煙測試回滾規則送佇列 #179 | 別班寫的原因要回原始 log 對；交接只送得到下一班 | [→](memory/2026-12-27-210939-twmd-routine-audit-weekly.md) |
 | 2026-12-28 | 003837-twmd-babel-nightly | 翻譯夜班續命：dispatcher 健康不重啟；本機 gemma 撐住產線，雲端 nemotron 99 筆全失敗；codex 登入與付費餘額缺席 | 綠燈要拆 worker 才看得到產能 | [→](memory/2026-12-28-003837-twmd-babel-nightly.md) |
 | 2026-12-28 | 011408-twmd-supporters-weekly | 零封新贊助信，換條件再查也是零，no-op；SSOT 停在 24 筆、NT$11,700；Anton Lee 與匿名 NT$500 十二月續扣沒到 | 零封要對照扣款節律讀，月底的零才像安靜 | [→](memory/2026-12-28-011408-twmd-supporters-weekly.md) |
+| 2026-12-28 | 053837-twmd-routine-sync | 對賬零漂移；主工作樹落後 0，領先的十筆是翻譯在攢批；八條 launchd 維持原狀，等佇列 #179 | 領先是堵住還是攢批，要看推送 log | [→](memory/2026-12-28-053837-twmd-routine-sync.md) |
