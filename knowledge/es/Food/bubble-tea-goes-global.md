@@ -51,13 +51,13 @@ La expansión internacional empezó antes que el litigio. Sharetea ya se había 
 
 Los datos de las tres últimas filas provienen de una misma columna sectorial publicada en 2026. Las fechas de recuento pueden variar según la marca.
 
-Las consultoras de mercado también discrepan sobre el tamaño del mercado mundial. Fortune Business Insights lo estimó en 2.830 millones de dólares estadounidenses para 2025 y proyectó que llegaría a 4.780 millones en 2032, con un crecimiento anual del 7,81 %.[^7] Research Nester estimó 2.480 millones de dólares en 2025 y situó a Gong cha, Chatime y CoCo como las tres marcas principales, en ese orden. Atribuyó a Gong cha una cuota del 6,9 %.[^8]
+Las consultoras de mercado también discrepan sobre el tamaño del mercado mundial. Fortune Business Insights lo estimó en 2.830 millones de dólares estadounidenses para 2025 y proyectó que llegaría a 4.780 millones en 2032, con un crecimiento anual compuesto del 7,81 %.[^7] Research Nester estimó 2.480 millones de dólares en 2025 y situó a Gong cha, Chatime y CoCo como las tres marcas principales, en ese orden. Atribuyó a Gong cha una cuota del 6,9 %.[^8]
 
 ## Perlas, hojas de té y una tienda completa
 
 En 2019, la televisión pública taiwanesa PTS analizó esta cadena de suministro. La yuca, cultivada principalmente en regiones tropicales como Vietnam e Indonesia, representa el 70 % de la composición de las perlas. Durante el primer semestre de ese año, Taiwán exportó 26.823 toneladas métricas de perlas, casi un 90 % más que en el mismo periodo del año anterior. Su valor superó el doble y llegó a 49,5 millones de dólares estadounidenses. También hay empresas taiwanesas que abren fábricas en Vietnam o Tailandia y obtienen la certificación halal para vender a consumidores malayos y musulmanes de Indonesia.[^5]
 
-Los productores de té de Mingjian, en Nantou, también obtuvieron parte de los beneficios. Cuando pasó el auge del té en lata, la industria local perdió impulso. Las bebidas de té preparadas a mano recuperaron la demanda de la variedad Sijichun: el precio de compra de la hoja fresca pasó de 10 dólares taiwaneses por jin taiwanés (600 gramos) en 2016 a 30 en 2018.[^5] El artículo sobre el [té de Mingjian y Puchung](/es/food/mingjian-puchung-tea/) cuenta la historia de los cultivos de esta zona.
+Los productores de té de Mingjian, en Nantou, también obtuvieron parte de los beneficios. Cuando pasó el auge del té en lata, la industria local perdió impulso. Las bebidas de té preparadas a mano recuperaron la demanda de la variedad Sijichun: el precio de compra de la hoja fresca pasó de 10 dólares taiwaneses por jin taiwanés (600 gramos) en 2016 a 30 en 2018.[^5] El artículo sobre el [té Puchung de Mingjian](/es/food/mingjian-puchung-tea/) cuenta la historia de los cultivos de esta zona.
 
 Hay otra forma de hacer negocio que ni siquiera requiere poner una marca en el rótulo. La empresa POSSMEI (伯思美) diseña tiendas completas para inversores extranjeros: enseña a preparar las bebidas, suministra los ingredientes y diseña la carta. La marca queda en manos del comprador. Su objetivo es convertirse en «la Foxconn del té de burbujas».[^5] Un local de té con leche en una esquina del extranjero, sin vínculo aparente con Taiwán, podría haber abierto de esta manera.
 
@@ -67,7 +67,7 @@ Según las estadísticas del Ministerio de Finanzas, las tiendas taiwanesas de b
 
 ## Gong cha se vendió tres veces
 
-Gong cha nació en Kaohsiung en 2006 y llegó a Hong Kong en 2009. Después, un socio surcoreano la llevó a Seúl. En tres años, la cadena abrió unas 300 tiendas en Corea del Sur. En 2014, el fondo japonés de capital privado Unison Capital compró una participación mayoritaria en el negocio surcoreano. Más adelante, la empresa surcoreana adquirió a su vez el 70 % de la matriz taiwanesa. En 2019, la estadounidense TA Associates tomó el control por unos 288 millones de dólares estadounidenses, según la columna de FoodNEXT.[^6]
+Gong cha nació en Kaohsiung en 2006 y llegó a Hong Kong en 2009. Después, un socio surcoreano la llevó a Seúl. En tres años, la cadena abrió 300 tiendas en Corea del Sur. En 2014, el fondo japonés de capital privado Unison Capital compró una participación mayoritaria en el negocio surcoreano. Más adelante, la empresa surcoreana adquirió a su vez el 70 % de la matriz taiwanesa. En 2019, la estadounidense TA Associates tomó el control por unos 288 millones de dólares estadounidenses, según la columna de FoodNEXT.[^6]
 
 En agosto de 2026, Bain Capital anunció la compra del negocio mundial de Gong cha a TA y otros accionistas. En aquel momento, Gong cha tenía unos 2.200 locales en 33 mercados. Las partes no revelaron el precio y preveían cerrar la operación en el cuarto trimestre.[^10] Varios medios publicaron cifras superiores a 635 millones de dólares estadounidenses.[^6]
 
