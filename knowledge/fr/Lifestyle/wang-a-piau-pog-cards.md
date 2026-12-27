@@ -1,12 +1,12 @@
 ---
-title: "Les wang-a-piau : des tracts électoraux aux champs de bataille de l'enfance, les cartes de combat de la mémoire taïwanaise"
-description: "Dans les années 1950, les écoliers taïwanais s'affrontaient dans les cours d'école avec des cartes rondes imprimées de personnages de marionnettes en sac (budaixi) et de mangas. Inspiré du jeu japonais « menko », puis transformé par l'essor de l'industrie plastique, le wang-a-piau porte en lui la mémoire collective de plusieurs générations et reflète l'évolution socioculturelle de Taïwan."
+title: "Wāngzǐbiāo : des tracts électoraux aux champs de bataille de l'enfance, les cartes de combat de la mémoire taïwanaise"
+description: "Dans les années 1950, les enfants de Taïwan s'affrontaient avec des cartes rondes illustrées. Entre influences japonaises et évolution des matériaux, le wāngzǐbiāo reflète les mutations socioculturelles du pays."
 date: 2026-04-27
 category: 'Lifestyle'
 tags:
   [
-    "jeux d'enfance",
-    'wang-a-piau',
+    "jeux d'enfants",
+    'wāngzǐbiāo',
     'culture taïwanaise',
     'nostalgie',
     'jeux',
@@ -21,78 +21,76 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/尪仔標.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:20a6968836a636ac'
-sourceBodyHash: 'sha256:b413f755105bbf3c'
-translatedAt: '2026-11-04T18:04:01.942063+00:00'
+sourceCommitSha: '2fe85be770'
+sourceContentHash: 'sha256:0be8cf3565143126'
+sourceBodyHash: 'sha256:e51c3469d976c084'
+translatedAt: '2026-12-27T18:35:15+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **En bref (30 secondes) :** À partir des années 1950, le « wang-a-piau » (petites cartes de jeu rondes) était bien plus qu'un simple jeu d'enfant à Taïwan — c'était un marqueur de statut entre pairs. Plus on en collectionnait, plus on pesait dans la cour de récréation. Hérité des jeux de cartes chinois anciens (yèzi xì) et inspiré des jeux d'enfants japonais, ces cartes, d'abord en métal puis en plastique, ont arboré des motifs allant des marionnettes en sac aux personnages de mangas, avec des règles de jeu variées, portant la mémoire collective de plusieurs générations taïwanaises. Fait singulier : à Taïwan, même les tracts électoraux étaient recyclés par les enfants en wang-a-piau, devenant des armes insolites sur les champs de bataille de l'enfance.
+> **Aperçu en 30 secondes :** Dès les années 1950, le « wāngzǐbiāo » (尪仔標) était pour les enfants de Taïwan bien plus qu'un simple jeu ; c'était un étalon du statut social — plus on en collectionnait, plus on avait d'influence dans la cour de récréation. Ces cartes plates, influencées par le _yèzǐxì_ chinois et les jeux d'enfants japonais, existaient en papier, en métal ou en plastique, avec des motifs allant du théâtre de marionnettes (_bùdàixì_) aux bandes dessinées. Fait singulier : à Taïwan, même les tracts électoraux pouvaient être transformés par les enfants en « wāngzǐbiāo », devenant ainsi des armes alternatives sur leurs champs de bataille enfantins.
 
-Dans les années 1950 à Taïwan, à chaque élection, les rues se couvraient de tracts portant le portrait des candidats. Ces documents de propagande politique, aux yeux des adultes, trouvaient une seconde vie inattendue entre les mains des enfants : pliés et découpés avec ingéniosité, ils se transformaient en wang- a-piau que les enfants se disputaient avec passion[^1]. Ces cartes illustrées de figures politiques devenaient, après les cours, les protagonistes de batailles acharnées dans les cours d'école. Ce phénomène de transformation du sérieux politique en jeu d'enfance constitue un pan unique du paysage culturel taïwanais, conférant au wang-a-piau une dimension de mémoire sociale d'autant plus riche.
+Dans le Taïwan des années 1950, chaque période électorale voyait les rues s'encombrer de tracts arborant le portrait des candidats. Ces documents politiques, aux yeux des adultes, ont trouvé une seconde vie inattendue entre les mains des enfants : habilement pliés et découpés, ils devenaient des « wāngzǐbiāo » [^1] que tout le monde s'arrachait. Ces cartes représentant des figures politiques devenaient les protagonistes de combats acharnés dans les cours d'école après les cours. Ce phénomène, transformant la politique sérieuse en jeu enfantin, constitue un paysage culturel unique à Taïwan et confère au wāngzǐbiāo une mémoire sociale particulièrement riche.
 
-### Les multiples facettes du wang-a-piau : noms, origines et évolution des matériaux
+### Les multiples visages du wāngzǐbiāo : noms, origines et évolution des matériaux
 
-Le terme « wang-a-piau » provient du taïwanais (hokkien). « Wang-a » signifie « image » ou « figurine », et « piau » désigne une étiquette ou une carte[^2]. Ce jeu possède cependant une riche variété de noms régionaux à travers Taïwan : « bian-bian », « pin-pin », « dou-pian », « yang-pian », « hua-pian »[^3]. À Keelung et Chiayi, on l'appelle « ang-a-sian » ou « ang-a » ; à Taoyuan, « bia-gong » ; à Taichung, « qiao-qiao ». Ces appellations multiples reflètent les particularités linguistiques et les contextes culturels des différentes régions de Taïwan.
+Le terme « wāngzǐbiāo » provient du taïwanais (_hō-ló-oē_), où « wāngzǐ » désigne une image ou une forme humaine, et « biāo » signifie une étiquette ou une carte [^2]. Cependant, ce jeu possède de nombreux surnoms à travers Taïwan, tels que _piānpiān_, _pīnpīn_, _dòupiàn_, _yángpiàn_ ou _huàpiàn_ [^3]. À Keelung ou à Chiayi, on l'appelle « āngzāixiān » ou « āngzā » ; les habitants de Taoyuan l'appellent « bǐagōng », tandis qu'à Taichung, on parle de « qiàoqiào ». Cette diversité terminologique reflète les particularités linguistiques et les contextes culturels des différentes régions de Taïwan.
 
-L'histoire du wang-a-piau remonte aux « madiao pai » (cartes madiao) et au « yèzi xì » (jeu des feuilles) de la dynastie Ming en Chine[^2]. Plus récemment, il est étroitement lié aux « petites images » inclues dans les paquets de cigarettes occidentales à la fin du XIXe siècle, images qui étaient appelées « xiāngyān páizi » (cartes de cigarettes) à Shanghai et ont évolué en « yáng huà » (images occidentales)[^4]. Durant la période de domination japonaise (1895-1945), le jeu japonais « menko » (面子) fut introduit à Taïwan, et sa mécanique consistant à lancer des cartes au sol pour les retourner a profondément influencé le développement du wang-a-piau[^5].
+En remontant l'histoire du wāngzǐbiāo, ses racines se trouvent dans le _mǎdiàopái_ et le _yèzǐxì_ de la dynastie Ming en Chine [^2]. À l'époque moderne, il est étroitement lié aux « petites cartes » glissées dans les paquets de cigarettes occidentaux à la fin du XIXe siècle ; ces illustrations raffinées étaient appelées « cartes de cigarettes » (_xiāngyān páizi_) à Shanghai et ont évolué vers le style _yánghuà_ [^4]. Durant la période de domination japonaise (1895-1945), le jeu japonais _menzi_ a été introduit à Taïwan ; sa mécanique consistant à lancer les cartes au sol pour qu'elles se retournent afin de remporter la manche a profondément influencé le développement du wāngzǐbiāo [^5].
 
-Les premiers wang-a-piau taïwanais étaient fabriqués artisanalement à partir de papier de canne à sucre ou de papier de crottin de cheval, les images étant d'abord collées puis découpées ; ils étaient principalement en usage avant les années 1950[^3]. Avec le progrès des temps, autour des années 1960, l'essor de l'industrie plastique entraîna une transformation des matériaux : du celluloïd (plastique ancien) au carton rigide, les wang-a-piau en plastique finirent par se généraliser et devenir la norme[^3].
+Selon les descriptions des collections du Musée national d'histoire de Taïwan, des fabricants ont commencé à produire ce type de jeu après la Seconde Guerre mondiale, favorisant sa popularité auprès des enfants. Les exemplaires conservés, tels que les « Da Hua wāngzǐbiāo » ou ceux illustrés par les personnages de bandes dessinées _Guāiguāi_, sont en papier [^4][^6]. La Base de données de la mémoire culturelle nationale répertorie également des versions métalliques ainsi que les modèles en plastique qui se sont généralisés avec l'essor de l'industrie plastique à Taïwan [^3].
 
-### L'empreinte des époques dans les motifs et l'ingéniosité au verso
+### Empreintes d'époque et ingéniosité du verso
 
-Les motifs des wang-a-piau sont d'une grande diversité et constituent le meilleur reflet des tendances de chaque époque. Outres les marionnettes de budaixi (comme Shi Yanwen et Ha Ma Er Chi), les personnages de mangas et les héros historiques, on trouvait couramment les douze animaux du zodiaque, des séries animalières, des généraux de guerre (comme Yue Fei, Zhang Fei, Cheng Yaojin), ainsi que les personnages des séries télévisées populaires de l'époque[^3][^6]. La série des personnages du manga Guaï-Guaï (« obéissant ») fait notamment partie des souvenirs communs de nombreuses personnes. La beauté, la rareté et la popularité de ces motifs servaient souvent de critère aux enfants pour juger de la valeur d'un wang-a-piau[^3].
+Les motifs des wāngzǐbiāo sont riches et variés, servant de vecteurs privilégiés aux tendances de l'époque. Outre les marionnettes de théâtre _bùdàixì_ (comme Shǐ Yànwén ou Hāmǎ èrqí), les personnages de bandes dessinées, les héros historiques, on retrouve fréquemment le zodiaque, des séries d'animaux, des généraux célèbres (tels que Yue Fei, Zhāng Fēi ou Chéng Yǎojīn) ainsi que des personnages de séries télévisées populaires [^3][^6]. La série des personnages de la bande dessinée _Guāiguāi_ constitue notamment un souvenir partagé par de nombreuses générations. La finesse du dessin, la rareté et la popularité de ces motifs déterminaient souvent la valeur d'une carte aux yeux des enfants [^3].
 
-Au-delà du motif de face, le verso des wang-a-piau regorgeait également d'ingéniosité. Certains portaient un emploi du temps scolaire imprimé, censé rendre leur présence à la maison plus acceptable aux yeux des parents. Certaines séries comportaient même au verso les valeurs et couleurs des cartes de jeu d'échecs, de poker ou de mahjong, leur conférant une fonction de jeu de hasard — ce qui suscitait parfois des débats moraux dans les cours d'école[^2].
+Au-delà du motif frontal, le verso des cartes révèle une grande ingéniosité. Certains comportaient des tableaux d'emploi du temps, une astuce supposée pour permettre aux parents d'accepter plus facilement que l'enfant rapporte les cartes à la maison. D'autres séries affichaient des symboles de jeu d'échecs chinois, de cartes à jouer ou de mah-jong, conférant au jeu une dimension de pari qui a parfois suscité des débats moraux en milieu scolaire [^2].
 
-### Des règles de jeu variées : souffler, frapper, retourner — les tactiques de l'enfance
+### Des modes de jeu variés : tactiques enfantines entre souffle et frappe
 
-Les modes de jeu du wang-a-piau sont d'une grande variété, et leur caractère fortement compétitif et collectionneur plaisait particulièrement aux garçons[^3]. Les règles les plus courantes incluent :
+Les règles du wāngzǐbiāo sont extrêmement variées. Son caractère compétitif et l'aspect collectionneur ont particulièrement séduit les jeunes garçons [^3]. Les méthodes courantes incluent :
 
-- **Souffler les cartes (shān pái) :** Les joueurs placent leurs wang-a-piau face cachée en pile au sol et soufflent à tour de rôle avec la paume de la main. Si un joueur parvient à retourner la carte de l'adversaire face visible, il remporte cette carte[^2]. Ce mode de jeu, qui met à l'épreuve la force du poignet et l'habileté, est une scène classique gravée dans les souvenirs d'enfance de beaucoup.
+- **Le souffle (_ān pái_)** : les joueurs disposent les cartes face cachée au sol et, à tour de rôle, utilisent la paume de leur main pour souffler de l'air. Si une carte adverse se retourne face visible, le joueur remporte la carte [^2]. Ce mode exige force et précision, et reste une image classique des souvenirs d'enfance.
+- **Le tir (_tán pái_)** : chaque joueur tient une carte et utilise son doigt pour la projeter. Si l'on parvient à superposer sa carte sur celle de l'adversaire, on remporte la carte adverse [^7]. C'est un mode de combat plus direct où le sort se joue en un instant.
+- **La frappe (_jī pái_)** : elle se divise en deux variantes, « disperser » ou « retourner ». Pour _disperser_, on empile plusieurs cartes et on frappe la pile avec une autre carte ; les cartes ainsi éparpillées reviennent au frappeur [^2]. Pour _retourner_, on frappe successivement les cartes de l'adversaire pour les faire basculer [^2].
+- **Le tirage (_xiān pái / yín tǒng_)** : un joueur fait office de croupier, mélange les cartes et les divise en plusieurs piles. Après mise des joueurs, le gagnant est déterminé par la valeur des numéros [^2].
+- **Comparaison de motifs ou de valeurs** : les joueurs montrent leurs cartes simultanément. Le vainqueur est désigné selon le contenu (rang social du personnage, niveau de maîtrise martiale), selon un système type « pierre-papier-ciseaux », ou directement par la valeur numérique/le symbole. Parfois, il fallait même « débattre » d'un récit historique pour trancher [^2].
+- **L'insertion de la carte maîtresse** : les joueurs forment des piles de même nombre de cartes et y insèrent une « carte maîtresse » prédéfinie ; les règles sont alors plus complexes [^8].
 
-- **Lancer les cartes (tán pái) :** Chaque joueur tient un wang-a-piau et le lance à tour de rôle avec le doigt. Si sa carte atterrit sur celle de l'adversaire, il remporte la carte adverse[^7]. C'est un mode de confrontation plus direct, où la victoire se décide souvent en un instant.
+Pour obtenir un avantage, les enfants développaient des techniques de « modification » : utiliser du correcteur blanc pour épaissir la carte et augmenter son poids, ou la chauffer légèrement avec un briquet pour la courber afin de faciliter le souffle ou le tir [^3]. Il était aussi courant de coller deux cartes ensemble pour l'épaisseur, de les frotter au sol pour déformer les bords, ou même de brûler les contours pour qu'ils rebiquent [^9]. Ces « astuces » étaient perçues comme des preuves d'intelligence et de tactique dans le monde enfantin de l'époque, bien qu'elles provoquent souvent des disputes sur la triche et l'équité.
 
-- **Frapper les cartes (jī pái) :** Il existe deux variantes : « disperser » et « retourner ». Dans la variante « disperser », plusieurs wang-a-piau sont empilés et les joueurs frappent à tour de rang le milieu de la pile avec une seule carte ; les cartes qui se dispersent reviennent à celui qui a frappé[^2]. Dans la variante « retourner », les joueurs frappent à tour de rôle la carte de l'adversaire pour la retourner face visible et remporter la victoire[^2].
+### Signification culturelle et liens avec la sphère sinophone
 
-- **Retourner les cartes (xiān pái) — jeu de mise :** Un joueur est banquier, mélange les cartes et les répartit en plusieurs piles. Les joueurs misent, puis comparent les numéros pour déterminer le gagnant[^2].
+Avant l'ère du jeu vidéo, le wāngzǐbiāo, aux côtés des billes ou des lances en bambou, composait le riche univers ludique des enfants taïwanais [^3]. Posséder de nombreuses cartes signifiait souvent jouir d'un statut et d'un prestige élevés auprès des pairs [^10]. Ce jeu développait aussi indirectement la pensée stratégique, la coordination œil-main et les compétences sociales. De plus, en s'appuyant sur les récits de personnages, le wāngzǐbiāo servait de vecteur d'initiation à la culture chinoise (romans historiques et classiques) [^2].
 
-- **Comparer les motifs ou les valeurs :** Les joueurs révèlent simultanément leurs cartes et déterminent le vainqueur selon le contenu du motif (rang officiel ou habilité martiale des personnages), le motif (pierre-feuille-ciseaux), ou en comparant directement les numéros ou couleurs imprimés. Il arrivait même qu'il faille « débattre » d'histoires ou d'intrigues historiques pour trancher[^2].
+Il est important de noter que le wāngzǐbiāo n'est pas exclusif à Taïwan ; il a circulé dans toute la sphère sinophone (Chine continentale, Hong Kong, Macao, Singapour, etc.). À Taïwan, les cartes sont principalement rondes, d'environ 4 à 5 cm de diamètre, avec des bords ondulés ou dentelés ; à Hong Kong, il s'agissait plutôt de cartons rectangulaires d'environ 2 cm [^2]. Récemment, en Chine continentale, une variante utilisant les couvercles de boîtes de cigarettes est apparue chez les écoliers, suscitant l'attention des autorités éducatives.
 
-- **Insertion d'une carte maîtresse :** Les joueurs posent le même nombre de cartes en pile, insèrent une « carte maîtresse » prédéfinie, puis frappent ou pressent à tour de rôle, selon des règles plus complexes[^8].
-
-Pour obtenir un avantage dans le jeu, les enfants développaient même diverses techniques de « modification » : appliquer du correcteur liquide (type Tipp-Ex) pour alourdir la carte, ou chauffer légèrement le wang-a-piau avec un briquet pour le courber légèrement et faciliter le souffle ou le lancer[^3]. Il était aussi courant de coller deux cartes ensemble pour augmenter l'épaisseur, de frotter les bords au sol pour les déformer, ou de brûler légèrement les bords pour les recourber[^9]. Ces « petites ruses » constituaient, dans l'univers enfantin de l'époque, une démonstration d'intelligence et de tactique, mais suscitaient aussi fréquemment des disputes entre pairs au sujet de la « tricherie » et de l'« équité ».
-
-### La signification culturelle du wang-a-piau et ses liens avec la Grande Chine
-
-À une époque où les jeux vidéo n'avaient pas encore envahi le quotidien, le wang-a-piau, aux côtés des billes, des fusils en bambou et autres jeux d'enfance, constituait l'univers ludique riche des enfants taïwanais[^3]. Posséder un grand nombre de wang-a-piau conférait souvent un statut et un prestige supérieurs parmi les pairs[^10]. Le jeu développait aussi, de façon informelle, la pensée stratégique, la coordination œil-main et les compétences en interaction sociale. En outre, à travers la mise en scène de récits de personnages, le wang-a-piau servait de médium d'« éveil à la culture chinoise », initiant les enfants aux romans historiques et aux romans classiques en chapitres.
-
-Il convient de noter que le wang-a-piau se retrouve dans l'ensemble de la Grande Chine (y compris la Chine continentale, Hong Kong, Macao, Singapour, entre autres) et n'est pas propre à Taïwan. Taïwan privilégie les wang-a-piau ronds d'environ 4 à 5 cm de diamètre, aux bords ondulés ou dentelés, tandis que Hong Kong utilise davantage de cartons rectangulaires épais d'environ 2 cm[^2]. Ces dernières années, dans les écoles primaires de Chine continentale, un dérivé fabriqué à partir de couvercles de paquets de cigarettes, appelé « yān kǎ » (烟卡), s'est développé avec des règles similaires, attirant l'attention des autorités éducatives.
-
-Aujourd'hui, bien que le wang-a-piau ait progressivement disparu du marché grand public des jeux d'enfance, il occupe une place irremplaçable dans le cœur de nombreuses personnes nées dans les années 1950 à 1970[^5][^10]. De nombreux collectionneurs conservent précieusement leurs wang-a-piau jaunis par le temps, et à travers ces petites cartes, reviennent à la pureté de leur enfance, allant jusqu'à raconter ces histoires aux générations suivantes[^5]. Le wang-a-piau est l'un des symboles culturels du développement de la société taïwanaise, témoignant de la mémoire de croissance partagée par toute une génération.
+Aujourd'hui, bien que le wāngzǐbiāo ait progressivement disparu du marché grand public, il occupe toujours une place irremplaçable dans le cœur de ceux qui ont fréquenté les classes de CM1/CM2 entre 1961 et 1980 [^11] [^5][^10]. De nombreux collectionneurs conservent encore ces cartes jaunies, se remémorant leur enfance ou racontant ces histoires aux plus jeunes [^5]. Le wāngzǐbiāo est l'un des symboles culturels du développement de la société taïwanaise, enregistrant la mémoire collective d'une génération.
 
 ### Conclusion
 
-Du « yèzi xì » de la dynastie Ming au jeu « menko » de la période coloniale japonaise, puis au « wang-a-piau » tel qu'il s'est développé localement à Taïwan, ce jeu d'enfance a traversé plusieurs siècles d'évolution. À une époque où les jeux vidéo n'existaient pas encore, il était la monnaie d'échange sociale dans les cours d'école et un vecteur de transmission culturelle, témoignant de la manière dont la langue, l'industrie et la culture populaire taïwanaises se sont entrelacées sur ces petites cartes.
+Des jeux _yèzǐxì_ de la dynastie Ming au jeu _menzi_ de l'époque japonaise, jusqu'au wāngzǐbiāo localisé de Taïwan, ce jeu a évolué sur plusieurs siècles. Avant l'avènement du numérique, il était une monnaie sociale dans les cours d'école et un vecteur de transmission culturelle, témoignant de la manière dont la langue, l'industrie et la culture populaire de Taïwan se sont entremêlées sur de petites cartes de papier.
 
 ## Références
 
-[^1]: Ban Dai Hu Zi. (5 novembre 2014). Souvenirs des tracts électoraux d'antan (1/2). Tiré de https://wooamooa.pixnet.net/blog/posts/9396768901
+[^1]: Ban Dai Huzi. (5 novembre 2014). Souvenirs des premiers tracts électoraux (1/2). Tiré de https://wooamooa.pixnet.net/blog/posts/9396768901
 
-[^2]: Wikipédia. (s.d.). Wang-a-piau. Tiré de https://zh.wikipedia.org/zh-tw/%E7%BF%81%E4%BB%94%E6%A8%99
+[^2]: Wikipédia. (s.d.). Wāngzǐbiāo. Tiré de https://zh.wikipedia.org/zh-tw/%E7%BF%81%E4%BB%94%E6%A8%99
 
-[^3]: Banque nationale de mémoire culturelle. (s.d.). Wang-a-piau. Tiré de https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=130939
+[^3]: Base de données de la mémoire culturelle nationale. (s.d.). Wāngzǐbiāo. Tiré de https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=130939
 
-[^4]: Banque nationale de mémoire culturelle. (s.d.). Wang-a-piau Da Hua. Tiré de https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000048690
+[^4]: Base de données de la mémoire culturelle nationale. (s.d.). Da Hua wāngzǐbiāo. Tiré de https://tcmb.culture.tw/zh-tw/detail?indexCode=MOCCOLLECTIONS&id=11000048690
 
-[^5]: Facebook. (28 février 2026). Le « wang-a-piau » occupe une place irremplaçable. Pour beaucoup de personnes âgées... Tiré de https://www.facebook.com/groups/4859434374140886/posts/25922884104035940/
+[^5]: Facebook. (28 février 2026). Le « wāngzǐbiāo » occupe une place irremplaçable. Pour beaucoup d'ancienne génération... Tiré de https://www.facebook.com/groups/4859434374140886/posts/25922884104035940/
 
-[^6]: Réseau de collections du Musée national d'histoire de Taïwan. (13 mars 2015). Wang-a-piau aux personnages du manga Guaï-Guaï. Tiré de https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.2580.0123
+[^6]: Site des collections du Musée national d'histoire de Taïwan. (13 mars 2025). Wāngzǐbiāo aux personnages de la bande dessinée Guāiguāi. Tiré de https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2010.019.2580.0123
 
-[^7]: Facebook. (14 novembre 2019). Ceux qui ont joué au #wang-a-piau, levez la main ! (en essuyant discrètement une larme de nostalgie). Tiré de https://www.facebook.com/TaiwanCulturalMemoryBank/posts/%E7%8E%A9%E9%81%8E-%E5%B0%AA%E4%BB%94%E6%A8%99-%E7%9A%84%E8%AB%8B%E8%88%89%E6%89%8B%E9%BB%98%E9%BB%98%E7%95%99%E4%B8%8B%E6%99%82%E4%BB%A3%E7%9A%84%E7%9C%BC%E6%B7%9A-%E6%AF%8F%E5%80%8B%E5%B9%B4%E4%BB%A3%E7%9A%84%E5%B0%8F%E5%AD%A9%E9%83%BD%E6%9C%89%E5%B1%AC%E6%96%BC%E8%87%AA%E5%B7%B1%E7%9A%84%E5%AF%B6%E7%89%A9%E5%83%8F%E6%96%B0%E7%94%B2%E8%9F%B2%E7%8E%8B%E8%80%85%E9%81%8E%E6%88%B2%E9%96%83%E5%8D%A1%E7%90%83%E5%93%A1%E5%8D%A1%E6%98%8E%E6%98_834770/
+[^7]: Facebook. (14 novembre 2019). Levez la main si vous avez déjà joué au #wāngzǐbiāo ? (Les larmes d'une époque...). Tiré de https://www.facebook.com/TaiwanCulturalMemoryBank/posts/%E7%8E%A9%E9%81%8E-%E5%B0%AA%E4%BB%94%E6%A8%99-%E7%9A%84%E8%AB%8B%E8%88%89%E6%89%8B%E9%BB%98%E9%BB%98%E7%95%99%E4%B8%8B%E6%99%82%E4%BB%A3%E7%9A%84%E7%9C%BC%E6%B7%9A-%E6%AF%8F%E5%80%8B%E5%B9%B4%E4%BB%A3%E7%9A%84%E5%B0%8F%E5%AD%A9%E9%83%BD%E6%9C%89%E5%B1%AC%E6%96%BC%E8%87%AA%E5%B7%B1%E7%9A%84%E5%AF%B6%E7%89%A9%E5%83%8F%E6%96%B0%E7%94%B2%E8%9F%B2%E7%8E%8B%E8%80%85%E9%81%8E%E6%88%B2%E9%96%83%E5%8D%A1%E7%90%83%E5%93%A1%E5%8D%A1%E6%98%8E%E6%98_834770/
 
-[^8]: Facebook. (25 juin 2019). Zhuge Shilang — Le wang-a-piau, jeu d'enfance. Tiré de https://www.facebook.com/JhugeShiro/videos/%E5%85%92%E6%99%82%E7%AB%A5%E7%8E%A9%E5%B0%AA%E4%BB%94%E6%A8%99%E4%BD%A0%E9%83%BD%E6%80%8E%E9%BA%BC%E7%8E%A9/658271267974100/
+[^8]: Facebook. (25 juin 2019). Zhūgé Sìláng — Le jeu d'enfance wāngzǐbiāo. Tiré de https://www.facebook.com/JhugeShiro/videos/%E5%85%92%E6%99%82%E7%AB%A5%E7%8E%A9%E5%B0%AA%E4%BB%94%E6%A8%99%E4%BD%A0%E9%83%BD%E6%80%8E%E9%BA%BC%E7%8E%A9/658271267974100/
 
-[^9]: YouTube. (6 août 2019). Un collectionneur passionné passe 5 ans à rassembler les souvenirs de sa jeunesse. Tiré de https://www.youtube.com/watch?v=bKUk0yG0ewo
+[^9]: YouTube. (6 août 2019). Un terroriste tombe amoureux des jouets, collectionne les souvenirs de sa jeunesse pendant 5 ans. Tiré de https://www.youtube.com/watch?v=bKUk0yG0ewo
 
-[^10]: Amis de New Tang Television. (24 septembre 2022). Jeux d'enfance classiques et nostalgiques : étiez-vous aussi un riche collectionneur de wang-a-piau ? Tiré de https://ntdfriends.com.tw/Videos/videos/1663919450125
+[^10]: New Tang Dynasty Friends. (24 septembre 2022). Jeux classiques nostalgiques : étiez-vous aussi un magnat du wāngzǐbiāo ? Tiré de https://ntdfriends.com.tw/Videos/videos/1663919450125
+
+[^11]: [Revue « National Elite » du Ministère de l'Examen et de la Sélection, Vol. 14, No. 3](https://wwwc.moex.gov.tw/main/Quarterly/wHandQuarterly_File.ashx?quarterly_id=436#page=6) — Note : certaines études taïwanaises utilisent les années de naissance selon le calendrier de la République de Chine pour désigner les niveaux scolaires (ex: les années 50 de la RDC correspondent aux élèves de CM1).
