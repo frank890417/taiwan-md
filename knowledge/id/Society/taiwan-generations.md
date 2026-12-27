@@ -37,10 +37,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣的年級生世代.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:944961172baec589'
-sourceBodyHash: 'sha256:a58d373686bc006c'
-translatedAt: '2026-11-18T19:58:54.564884+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:7b9ddc27e79cfff3'
+sourceBodyHash: 'sha256:c056dbb5b10849c1'
+translatedAt: '2026-12-27T14:02:24.686813+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:** Orang Taiwan menggunakan label "generasi ke-N" berdasarkan puluhan tahun Minguo kelahiran: generasi kelima adalah Minguo 50–59 (1961–1970), berurutan hingga generasi kesembilan (2001–2010). "Generasi Stroberi" yang dikata selama tiga puluh tahun, saat pertama kali tercetak pada 1993, menargetkan generasi yang saat itu berusia dua puluhan, kini sudah lima puluhan, yaitu generasi kelima[^1]; kemudian label itu turun ke generasi ketujuh, kedelapan, kesembilan. Orang yang dikata berganti beberapa gelombang, labelnya tidak berubah satu hurupun. Yang benar-benar bergerak di antara kelima generasi adalah tangga berjalan "usaha pasti berbaloi" di bawah kaki: ia melambat sekitar 2002, gaji real dan produktivitas terputus kaitannya[^2]; pintu masuknya dinaikkan oleh harga rumah, rasio harga rumah terhadap pendapatan Taipei dari 6,4 kali (2004) naik jadi 15,41 kali (2025)[^3]; lalu belah jadi dua, jalur murni gaji hampir berhenti, jalur modal orang tua masih bergerak. Tulisan ini ingin membongkar label itu.
@@ -71,35 +72,35 @@ Lebih dari itu, istilah ini di sisi hukum juga bertahan. Pengadilan Tinggi Taiwa
 
 Kembalikan bolanya: setiap orang yang sekarang ingin berkata "orang muda sekarang memang Generasi Stroberi", seharusnya ingat, yang pertama dimaki oleh kata ini, kemungkinan besar adalah dirinya sendiri.
 
-## Tidak Ada Kenangan Masa Kecil yang Sama: Dari Toko Kelontong ke TikTok
+## Masa Kecil yang Berbeda: Dari Toko Kelontong hingga TikTok
 
-Jika benar-benar ada dinding di antara generasi, dinding itu dibangun dari kenangan masa kecil. Jika masa kecil kelima generasi dibuka dan dibandingkan, Anda akan menemukan satu hal yang diam-diam: mereka hampir tidak memiliki satu pun kenangan bersama.
+Jika memang ada dinding pemisah antar-generasi, maka dinding itu dibangun dari masa kecil. Jika kita melihat kembali masa kecil kelima generasi ini, Anda akan menemukan satu hal yang sunyi: mereka hampir tidak memiliki ingatan kolektif yang sama.
 
-Masa kecil generasi kelima dan keenam berada di toko kelontong. Tatung Baby yang diluncurkan pada 1969, saat itu dibutuhkan pembelian alat elektronik senilai NT$10.000 untuk mendapatkannya, boneka kecil berkaos merah itu diletakkan di ruang tamu, menjadi bukti identitas sebuah keluarga yang naik dari buruh ke kelas menengah[^7]. Yakult mendirikan pabrik di Taiwan pada 1964, satu botol NT$2, dikirim ke setiap rumah oleh "Ibu Yakult" yang menggendong kotak pendingin[^8]. Di jalan pulang sekolah ada Prince Noodles, Science Noodles, wangzi biao, dan kelereng. Menyalakan TV, drama wayang potehi Huang Junxiong "Yunzhou Dayuxia" tayang di TTV pada 1970, Shi Yanwen bertarung selama 583 episode, mencatat rating 97%, begitu populer hingga 1974 dilarang tayang dengan alasan "mengganggu istirahat kerja pertanian"[^9].
+Masa kecil generasi kelas 5 dan 6 berada di toko kelontong (_kanzai-ten_). Boneka Tatung (Dàtóng Bǎobǎo) yang diluncurkan pada tahun 1969, saat itu hanya diberikan jika seseorang membeli peralatan listrik senilai NT$10.000; boneka berbaju merah tersebut yang diletakkan di ruang tamu merupakan bukti status sebuah keluarga yang telah naik kelas dari pekerja menjadi kelas menengah[^7]. Yakult mendirikan pabriknya di Taiwan pada tahun 1964, dengan harga dua dolar per botol, yang diantarkan dari rumah ke rumah oleh "Ibu Yakult" yang menggendong kotak pendingin[^8]. Di jalan pulang sekolah, ada mi Wangzi, mi Kexue, permen Wāngzǐbiāo, dan kelereng. Saat televisi dinyalakan, pertunjukan [boneka tangan](/id/culture/taiwanese-glove-puppetry-budaixi/) karya Huang Chun-hsiung berjudul 《Yunzhou Darouxia》 disiarkan di TTV pada tahun 1970; Shi Yan-wen memainkan 583 episode berturut-turut dan mencetak tingkat penayangan sebesar 97%, hingga sangat populer sampai akhirnya dilarang tayang pada tahun 1974 dengan alasan "mengganggu waktu istirahat kerja petani"[^9].
 
-![Lima botol Yakult kemasan plastik kecil berjajar, Yakult kemasan merah putih adalah minuman lactobacillus yang biasa ditemukan di kulkas keluarga Taiwan](/article-images/society/yakult-bottles.webp)
-_Yakult kemasan 5 botol, minuman ikonik toko kelontong dan warung generasi kelima dan keenam. Foto: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
+![Lima botol plastik kecil Yakult yang berjajar, kemasan merah putih Yakult adalah minuman probiotik yang umum ditemukan di kulkas keluarga Taiwan](/article-images/society/yakult-bottles.webp)
+_Lima botol Yakult, minuman ikonik di toko kelontong dan toko kelontong generasi kelas 5 dan 6. Photo: kxz Chen, CC BY-SA 2.0 via Wikimedia Commons._
 
 ```tw-versus
-Masa kecil generasi kelima & keenam | Masa kecil generasi kesembilan
-wangzi biao & kelereng di toko kelontong | Dcard & Xiaohongshu di HP
-Tatung Baby, Ibu Yakult | IG Stories, video pendek TikTok
-Wayang potehi Huang Junxiong rating 97% | Gulir tak terbatas yang disuapi algoritma
-Seluruh jalan menonton drama yang sama | Satu orang menonton video yang hanya disajikan untuk dirinya
-Sumber: Sejarah & liputan Tatung Baby, Yakult, dan "Yunzhou Dayuxia" (termasuk tayang TTV 1970, rating 97%, & dilarang)[^7][^8][^9]
+Masa Kecil Kelas 5 & 6 | Masa Kecil Kelas 9
+Permen Wāngzǐbiāo & kelereng di toko kelontong | Dcard & Xiaohongshu di ponsel
+Boneka Tatung & Ibu Yakult | IG Story & video pendek TikTok
+Rating 97% boneka tangan Huang Chun-hsiung | Gulir tanpa batas yang disuapi algoritma
+Satu jalan menonton drama yang sama | Satu orang menggulir video yang hanya untuknya
+Sumber: Data sejarah dan laporan terkait Boneka Tatung, Yakult, dan 《Yunzhou Darouxia》 (termasuk siaran TTV tahun 1970, rating 97%, dan pelarangan tayang) [^7][^8][^9]
 ```
 
-Masa muda generasi ketujuh berganti antarmuka. Pager (BB Call) puncak penggunaannya pada 1999, lebih dari 4 juta rumah tangga di seluruh Taiwan[^10], pasangan mengirimkan perasaan lewat angka, 520, 1314 berkedip di layar kecil. Setelah online, suara "ding dong" Yahoo! Messenger, "tut tut tut" MSN online, blog dan album Wretch, membentuk satu set kode rahasia yang hanya mereka pahami[^4]. Tamagotchi hadir di Taiwan pada 1997, di toko departemen Kaohsiung diserbu hingga satu unit dijual kembali sampai NT$1.500, siswa di kelas sibuk merawat hewan peliharaan elektronik, bahkan Menteri Pendidikan saat itu setengah bercanda berkata, mungkin sekolah bisa menyediakan "kandang ayam" untuk merawatnya bersama[^11].
+Masa remaja generasi kelas 7 berganti antarmuka. Pager (BB Call) mencapai puncaknya pada tahun 1999 dengan lebih dari empat juta pengguna di seluruh Taiwan[^10]; pasangan kekasih menggunakan angka untuk mengirim pesan cinta, seperti 520 atau 1314 yang berkedip di layar kecil. Setelah adanya internet, bunyi "ding-dong" dari Yahoo! Messenger, suara "ding-ding-ding" saat masuk ke MSN, serta blog dan album foto di [Wimeng Xiaozhan](/id/culture/wretch/), membentuk satu set kode rahasia yang hanya mereka pahami[^4]. Pada tahun 1997, Tamagotchi muncul; di departemen store Kaohsiung, permintaannya begitu tinggi hingga harganya melonjak NT$1.500 di pasar gelap. Para siswa di kelas sibuk memberi makan hewan peliharaan digital mereka, sampai-sampai Menteri Pendidikan saat itu sempat bercanda bahwa mungkin sekolah bisa membangun "kandang ayam" agar mereka bisa memeliharanya bersama[^11].
 
-![Pager digital biru era 1990-an, bodi logam layar kecil menampilkan angka, alat komunikasi pribadi era BB Call](/article-images/society/bb-call-pager.webp)
-_Pager digital era 1990-an (BB Call), alat komunikasi generasi ketujuh untuk kirim "520" "1314". Foto: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
+![Sebuah pager digital berwarna biru dari tahun 1990-an, layar kecil dengan cangkang logam menampilkan angka, merupakan perangkat komunikasi portabel di era BB Call](/article-images/society/bb-call-pager.webp)
+_Pager digital (BB Call) tahun 1990-an, alat komunikasi yang digunakan generasi kelas 7 untuk mengirim pesan "520" dan "1314". Photo: Solomon203, CC BY-SA 3.0 via Wikimedia Commons._
 
-Sampai generasi kedelapan, panggungnya adalah PTT dan Facebook. Happy Farm 2009, seluruh Taiwan bertanya "Hari ini kamu curi sayur belum?". Generasi kesembilan seluruhnya tenggelam di algoritma: IG, TikTok, Xiaohongshu, Dcard. Yang berubah tidak hanya platform, cara menonton itu sendiri pun berubah: generasi kelima, orang-orang di satu jalan menonton "Yunzhou Dayuxia" yang sama di malam hari. Generasi kesembilan ini, sendirian menggeser layar menonton video pendek yang hanya disajikan algoritma untuk dirinya sendiri.
+Memasuki generasi kelas 8, panggungnya adalah PTT dan Facebook. Pada tahun 2009, ada FarmVille, di mana seluruh Taiwan bertanya "apakah hari ini Anda sudah mencuri sayur?". Generasi kelas 9 justru tenggelam sepenuhnya dalam algoritma: IG, TikTok, Xiaohongshu, dan Dcard. Yang berubah bukan hanya platformnya, tetapi cara menonton itu sendiri: generasi kelas 5, orang-orang di satu jalan menonton drama 《Yunzhou Darouxia》 yang sama di malam hari. Generasi kelas 9, satu orang menggulir video pendek yang algoritmanya hanya disuapkan untuk dirinya sendiri.
 
 > 📝 **Catatan Kurator**
-> Kita terbiasa menggunakan "perbedaan nilai" untuk menjelaskan kesenjangan generasi: generasi atas suka berjuang, generasi bawah suka "lying flat". Tapi yang lebih dekat dengan kebenaran, mungkin adalah sesuatu yang lebih fisik: mereka tidak pernah menonton layar yang sama bersama-sama. Kenangan kolektif memerlukan prasyarat "kolektif", dan dalam empat puluh tahun dari toko kelontong ke algoritma terfragmentasi, media Taiwan telah pecah dari "seluruh desa mengelilingi satu TV" menjadi "setiap orang punya HP yang hanya menampilkan konten untuk dirinya sendiri". Pada akhirnya, mereka tumbuh dewasa di ruangan yang sama sekali berbeda. Nostalgia pun jadi masing-masing: server yang kamu like, orang lain tidak bisa akses.
+> Kita terbiasa menggunakan "perbedaan nilai" untuk menjelaskan kesenjangan generasi: generasi sebelumnya suka berjuang keras, generasi berikutnya suka rebahan. Namun, yang lebih mendekati kebenaran mungkin adalah sesuatu yang lebih fisik: mereka tidak pernah melihat gambar yang sama secara bersamaan. Memori kolektif membutuhkan prasyarat berupa "kolektivitas", namun dalam empat puluh tahun dari era toko kelontong hingga algoritma personalisasi ini, media di Taiwan telah pecah dari "satu desa mengelilingi satu televisi" menjadi "setiap orang memegang satu ponsel yang hanya menampilkan apa yang ingin mereka lihat". Singkatnya, mereka tidak tumbuh besar di ruangan yang sama. Oleh karena itu, nostalgia pun menjadi sangat terfragmentasi: server tempat Anda memberikan _like_ mungkin tidak bisa diakses oleh orang lain.
 
-Inilah mengapa nostalgia di Taiwan begitu memiliki pasar, namun begitu terfragmentasi. Survei camilan nostalgia 2018 mengumpulkan 1.523 kuesioner, partisipan terbanyak justru dari generasi ketujuh, mencapai 38,2%; yang terpilih di peringkat atas, permen buah kaleng, permen susu Morinaga, Prince Noodles, Science Noodles, QQ Niujia, masing-masing tepat sasaran mengingat jalan pulang sekolah suatu generasi[^12].
+Inilah sebabnya mengapa nostalgia memiliki pasar yang besar di Taiwan, namun juga sangat tersegmentasi. Sebuah survei camilan nostalgia pada tahun 2018 mengumpulkan 1.523 kuesioner, dan partisipan terbanyak adalah generasi kelas 7 dengan proporsi 38,2%. Beberapa makanan teratas yang terpilih adalah permen buah kaleng, permen susu Morinaga, mi Wangzi, mi Kexue, dan Chichichu Milk; masing-masing secara akurat merujuk pada perjalanan pulang sekolah generasi tertentu[^12].
 
 ## Setiap Generasi Adalah Tikus Percobaan Orang Lain
 
