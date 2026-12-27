@@ -86,9 +86,9 @@ Die Zukunft der taiwanesischen Wissenssouveränität liegt vielleicht nicht im �
 **Weiterführende Literatur:**
 
 - Kulturministerium — Regierungsbehörde, die dieses Projekt leitete
-- [Wikipedia](維基百科) — Web 2.0-Kollaborationsmodell der Enzyklopädie in derselben Ära
+- [Wikipedia](/de/technology/wikipedia-in-taiwan/) — Web 2.0-Kollaborationsmodell der Enzyklopädie in derselben Ära
 - [Panx](/de/society/pansci) — Gegenüberstellung mit zivilgesellschaftlichen Wissensplattformen und Wissensgemeinschaften, die zeigen, wie Wissen in der Plattformökonomie transformiert wird
-- [Nationale Kulturerinnerungsdatenbank](國家文化記憶庫) — Nachfolgeplattform, die die Themen dieser Enzyklopädie aufnahm
+- [Nationale Kulturerinnerungsdatenbank](/de/technology/national-cultural-memory-bank/) — Nachfolgeplattform, die die Themen dieser Enzyklopädie aufnahm
 
 ---
 

@@ -86,9 +86,9 @@ Tương lai của chủ quyền tri thức Đài Loan, có lẽ không nằm ở
 **Đọc thêm:**
 
 - Bộ Văn hóa — Cơ quan chính phủ dẫn dắt dự án này
-- [Wikipedia](維基百科) — Mô hình bách khoa hợp tác Web 2.0 cùng thời kỳ
+- [Wikipedia](/vi/technology/wikipedia-in-taiwan/) — Mô hình bách khoa hợp tác Web 2.0 cùng thời kỳ
 - [Khoa học phổ thông](/vi/society/pansci) — Tường trình so sánh với nền tảng tri thức cộng đồng dân sự, từ bài viết, khóa học, video cho tới dịch vụ cho nhà sáng tạo, cho thấy cách tri thức được biến đổi trong nền kinh tế nền tảng
-- [Thư viện Văn hóa Quốc gia](國家文化記憶庫) — Nền tảng tiếp nối các mục của dự án này
+- [Thư viện Văn hóa Quốc gia](/vi/technology/national-cultural-memory-bank/) — Nền tảng tiếp nối các mục của dự án này
 
 ---
 
