@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T08:41:03+08:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # The Kingdom of Tungning: Twenty-One Years of a Dynasty That Wrote Taiwan into Its Name
@@ -101,7 +101,9 @@ The Revolt of the Three Feudatories broke out in 1673, and Zheng Jing responded 
 
 On March 17 of the following year, Zheng Jing died at age forty due to injuries sustained while hunting. Before his death, he entrusted the regency to Zheng Ke'e, but a coup led by Zheng clan relatives alongside Feng Xifan and Liu Guoxuan resulted in Zheng Ke'e's murder. The twelve-year-old Zheng Keqiang was subsequently installed. [^1]
 
-In June 1683, Shi Lang was dispatched by the Kangxi Emperor to conquer Taiwan. On July 10, he crushed the navy led by Liu Guoxuan in the waters of Penghu, and on the 16th, he occupied Penghu. [^1] In September, after consulting with his ministers, Zheng Keqiang submitted a petition of surrender; Zhu Shugui, the Prince of Ningjing, committed suicide while wearing Ming-style clothing. On October 8, Shi Lang entered Taiwan to accept the surrender, marking the fall of Tungning. [^1]
+In July 1683, Qing forces under Shi Lang attacked Penghu and suffered a setback in the first engagement on July 10. On July 16, they defeated the fleet led by Liu Guoxuan, and Penghu subsequently came under Qing control[^3].
+
+On hearing of the fall of Penghu, Zhu Shugui, Prince of Ningjing, took his own life. In September, Zheng Keshuang sent envoys to submit a petition of surrender. In October, Shi Lang arrived in Taiwan and subsequently received the surrender, bringing the Tungning regime to an end[^4].
 
 From the takeover of Fort Zeelandia in February 1662 to Zheng Keqiang's surrender in October 1683, a total of twenty-one years elapsed—this is also the calculation method adopted by the National Taiwan Museum of History. The Qing government subsequently forcibly relocated Ming imperial clansmen, the Zheng royal family, and civil/military officials to mainland China; even the royal tombs of Koxinga and Zheng Jing in Taiwan were all relocated. [^1] A regime named "Tungning" ultimately left not even its graves on the island.
 
@@ -116,3 +118,7 @@ From the takeover of Fort Zeelandia in February 1662 to Zheng Keqiang's surrende
 [^1]: [Ming Zheng Period in Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — The 1661 conquest of Taiwan and landing at Luerhmen; the surrender on 1662-02-01; the administrative system of one prefecture/two counties and one prefecture/two _zhou_/three commissions; military-agricultural settlement and conflicts with indigenous peoples; effective territory; the six departments and General Controller of Tungning; trade with Japan and Britain; the 1673–1680 western expedition; Zheng Jing's death and the coup in 1681; the Battle of Penghu and surrender in 1683; Qing relocation of remains; cites historical sources such _Xianwang Shilu_, _Haishang Jianwenlu_, _Minhai Jiyao_, and _Taiwan Waiji_.
 
 [^2]: [Chen Yonghua (Ming Zheng) (Wikipedia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Born 1634; courtesy name Fu-fu; father Chen Ding died for the cause; recommended by Wang Zhongxiao in 1656; supported Zheng Jing and served as Consultative Military Advisor; managed state affairs in 1664; military colony and sugar/salt policies; established Confucian temple and civil service exams in 1666; _Baojia_ system; General Controller of Tungning in 1674; marginalized, resigned, and died in 1680; posthumous name Wenzheng.
+
+[^3]: [Study of the dates of the fighting at Penghu](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Ministry of Education learning portal — Outcome of the Battle of Penghu](https://market.cloud.edu.tw/resources/web/1660498) — The sources distinguish the first engagement on July 10 from the decisive battle on July 16, after which the Qing took control of Penghu.
+
+[^4]: [Shi Lang — Records of the Pacification of the Seas, second volume](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Shi Wanshou — A study of the debate over retaining Taiwan](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — These sources describe the prince's death after the fall of Penghu, followed by the surrender petition, Shi Lang's arrival in Taiwan, and acceptance of the surrender.

@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T00:54:23.450996+00:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # Kerajaan Tungning: Dua Puluh Satu Tahun, Sebuah Dinasti yang Menulis Taiwan ke dalam Namanya
@@ -99,7 +99,9 @@ Pada tahun 1673, Pemberontakan Tiga Ksatrap meletus, Cheng Ching merespons Keng 
 
 Tahun berikutnya pada 17 Maret, Cheng Ching meninggal dunia karena cedera saat berburu, berusia empat puluh tahun. Sebelum wafat, ia menyerahkan pengawasan Cheng K'o-fang kepada Liu Kuo-hsuan, tetapi kerabat Zheng bersama Feng Hsi-fan dan Liu Kuo-hsuan bergabung mengadakan kudeta, Cheng K'o-fang dibunuh, dan Cheng K'o-shuang yang baru berusia dua belas tahun diangkat sebagai penguasa.[^1]
 
-Pada bulan Juni 1683, Shih Lang atas perintah K'ang-hsi menyerbu Taiwan, pada 10 Juli menghancurkan angkatan laut yang dipimpin Liu Kuo-hsuan di perairan P'eng-hu, dan pada tanggal 16 menduduki P'eng-hu.[^1] Bulan September, Cheng K'o-shuang bersama para menteri berunding lalu menyerahkan surat kapitulasi, Raja Ning-ching Chu Shu-kuei memakai pakaian adat Ming lalu bunuh diri. Pada 8 Oktober, Shih Lang masuk Taiwan menerima kapitulasi, Tung-ning runtuh.[^1]
+Pada Juli 1683, pasukan Qing di bawah Shi Lang menyerang Penghu dan mengalami kemunduran dalam pertempuran pertama pada 10 Juli. Pada 16 Juli mereka mengalahkan armada Liu Guoxuan. Setelah itu, Penghu jatuh ke tangan Qing[^3].
+
+Setelah mendengar bahwa Penghu telah jatuh, Zhu Shugui, Pangeran Ningjing, mengakhiri hidupnya. Pada September, Zheng Keshuang mengirim utusan untuk menyampaikan permohonan menyerah. Pada Oktober, Shi Lang tiba di Taiwan dan kemudian menerima penyerahan. Dengan demikian, pemerintahan Tungning berakhir[^4].
 
 Dari Februari 1662 menerima Kastil Zeelandia hingga Oktober 1683 Cheng K'o-shuang menyerah ke Qing, total dua puluh satu tahun——ini juga cara penghitungan yang dipakai Museum Sejarah Nasional Taiwan. Pemerintah Qing kemudian memindahkan massal keluarga kerajaan Ming, keluarga kerajaan Zheng, serta pejabat sipil dan militer ke Tiongkok daratan, makam raja Cheng Ch'eng-kung dan Cheng Ching di Taiwan pun semuanya dipindahkan. Suatu政权 yang bernama "Tung-ning", pada akhirnya bahkan makam pun tidak tertinggal di pulau ini.[^1]
 
@@ -114,3 +116,7 @@ Dari Februari 1662 menerima Kastil Zeelandia hingga Oktober 1683 Cheng K'o-shuan
 [^1]: [Masa Ming-Zheng Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — Serangan ke Taiwan pada 1661 dan pendaratan di Luermen, surat penyerahan 1 Februari 1662, satu fu dua xian dan satu fu dua zhou tiga si, sistem tunas di pertanian dan konflik dengan orang asli, jangkauan penguasaan aktual, enam departemen dan Sistem Total Dongning, perdagangan dengan Jepang dan Inggris, ekspedisi barat 1673–1680, kematian Zheng Jing dan kudeta 1681, Perang Laut Penghu dan penyerahan ke Qing 1683, pemakaman ulang oleh pengadilan Qing; entri mengutip catatan sejarah seperti "Xianwang Shilu", "Haishang Jianwenlu", "Minhai Jiyao", "Taiwan Waiji", dll.
 
 [^2]: [Chen Yonghua (Ming-Zheng) (Wikipedia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Lahir 1634, nama kesayangan Fufu, ayah Chen Ding gugur untuk negara, 1656 direkomendasikan oleh Wang Zhongxiao, mendukung Zheng Jing dan menjadi penasehat militer serta konsultan, 1664 mengelola pemerintahan, kebijakan tunas pertanian dan gula-garam, 1666 mendirikan Kong Miao dan ujian kejujuran, sistem baojia, 1674 Sistem Total Dongning, 1680 disingkirkan, mengundurkan diri, dan meninggal dunia, anugerah gelar posum Wenzheng.
+
+[^3]: [Kajian tentang tanggal pertempuran Penghu](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Portal pendidikan — Hasil Pertempuran Penghu](https://market.cloud.edu.tw/resources/web/1660498) — Sumber-sumber ini membedakan pertempuran awal pada 10 Juli dan pertempuran penentu pada 16 Juli, setelah itu Penghu dikuasai Qing.
+
+[^4]: [Shi Lang — Catatan penenteraman lautan, jilid kedua](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Shi Wanshou — Kajian tentang perdebatan mengenai Taiwan](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — Sumber-sumber ini memaparkan kematian pangeran setelah Penghu jatuh, permohonan menyerah, tibanya Shi Lang, dan penerimaan penyerahan.

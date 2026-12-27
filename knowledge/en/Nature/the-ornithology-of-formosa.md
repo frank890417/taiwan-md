@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:30:50.248815+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **30-second overview:** In April 1862, a blue pheasant skin was carried out of the mountains by a hunter and brought down to Tamsui.
@@ -160,7 +160,7 @@ These birds had lived on Formosa for thousands of years. 1863 was the first year
 - **→ Taiwan Island Natural History (台灣島嶼博物學)** — a wider natural history frame: Wallace's Line, Austronesian migration, paper mulberry DNA — interdisciplinary perspectives.
 - **→ The Sino-French War (清法戰爭)** — another segment of Formosa's encounter with the West around the same period, 22 years apart.
 - **→ Charles W. Le Gendre (李仙得)** — another westerner who reshaped the Formosa narrative around the same time, dealing with the _Rover_ Incident in 1867.
-- **→ Malayan Night Heron (黑冠麻鷺)** — Swinhoe's 1865 Tamsui collection of the Malayan night heron is one of the entries in this list; what was a "rare" bird then has become 160 years later an everyday sight in Taipei's parks and campuses, the most dramatic sequel to the list.
+- **→ Malayan Night Heron (黑冠麻鷺)** — The National Museum of Natural Science traces Taiwan’s first record of the Malayan night heron to a specimen found in Kaohsiung in June 1865. Swinhoe published the record in _Ibis_ in 1866[^26]. Once considered rare, the bird is now a familiar sight in Taipei’s parks and on its campuses.
 
 ---
 
@@ -219,3 +219,5 @@ Secondary sources include Fa-Ti Fan's _British Naturalists in Qing China_, _Taiw
 [^24]: [Sisil bird augury and Morrison's fulvetta — Environmental Information Center](https://e-info.org.tw/node/236611) — In the Atayal and Seediq Gaga, the Morrison's fulvetta is called Sisil — the sacred bird whose call is read as augury before going out to hunt. In Tsou it is called Oazomu; the Bunun have yet another name. All these indigenous-language names predate the Latin scientific name by hundreds to thousands of years. See also [Council of Indigenous Peoples — Indigenous Mythology](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Swinhoe's self-description of his Formosa fauna list — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe described his Taiwan bird list as "a very fine list of the avifauna of this hitherto unknown island"; the line is preserved in Taiwan Panorama's recapping of his achievements. The present article keeps the verbatim English while clarifying that this is his self-assessment, not a third-party verdict.
+
+[^26]: [National Museum of Natural Science — Malayan Night Heron](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

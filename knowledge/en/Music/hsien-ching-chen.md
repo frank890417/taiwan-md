@@ -196,11 +196,11 @@ On the night her phone was taken away, she said it “felt like I wasn’t here.
 
 **Further Reading**:
 
-- [Taiwanese Hip-Hop and Rap Development](台灣嘻哈與饒舌發展.md): how Soft Lipa, KAO!INC., and Taiwanese rap grew from the underground into the mainstream
-- [From Deserts Chang to Anpu](張懸與安溥.md): another Taiwanese female voice that wrote literature and poeticity into song
-- [Taiwanese Independent Music](台灣獨立音樂.md): how the StreetVoice generation grew by bypassing record companies
-- [Taiwanese Pop Music](台灣流行音樂.md): the full arc from the record industry to the streaming era
-- [Golden Melody Awards](金曲獎.md): how the Golden Melody system defines “new artist” and “Mandarin female singer”
+- [Taiwanese Hip-Hop and Rap Development](/en/music/taiwan-hip-hop-and-rap/): how Soft Lipa, KAO!INC., and Taiwanese rap grew from the underground into the mainstream
+- [From Deserts Chang to Anpu](/en/music/deserts-chang-and-anpu/): another Taiwanese female voice that wrote literature and poeticity into song
+- [Taiwanese Independent Music](/en/music/indie-music-scene/): how the StreetVoice generation grew by bypassing record companies
+- [Taiwanese Pop Music](/en/music/golden-melodies-legacy-taiwan-pop-music/): the full arc from the record industry to the streaming era
+- [Golden Melody Awards](/en/music/pop-music-and-golden-melody-awards/): how the Golden Melody system defines “new artist” and “Mandarin female singer”
 
 ## References
 

@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T02:08:51+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Dezesseis anos de Espanha no norte de Taiwan: das tentativas coloniais na Ilha Heping até Tamsui
@@ -65,7 +65,7 @@ O início da colonização foi marcado pela escassez de alimentos.
 
 Em 1627, devido à falta de comida, Valdez enviou 20 soldados ao rio Tamsui para tentar comprar mantimentos dos indígenas da aldeia Guijou. Após um ou dois meses, a unidade foi alvo de uma resistência conjunta de tribos próximas; o líder e sete soldados foram mortos, e os demais fugiram de volta para Keelung. [^1]
 
-Em 1628, Valdez enviou 100 soldados em um ataque; os indígenas não resistiram e fugiram, permitindo que as forças espanholas entrassem nas aldeias para saquear mantimentos. Os indígenas cederam terras para selar a paz, e os espanhóis construíram a cidade de Santo Domingo (atual Forte Vermelho) como base, enquanto o povo Guijou mudou-se para outro local. [^1]
+Em 1628, Valdez enviou 100 soldados em um ataque; os indígenas não resistiram e fugiram, permitindo que as forças espanholas entrassem nas aldeias para saquear mantimentos. Os indígenas cederam terras para selar a paz, e os espanhóis construíram o Forte de Santo Domingo (na área do atual Forte Vermelho) como base, enquanto o povo Guijou mudou-se para outro local. [^1]
 
 Em julho de 1629, os holandeses enviaram tropas para atacar o forte de Tamsui, mas foram derrotados devido à solidez das fortificações. Com isso, a Espanha passou a controlar a área entre o oeste de Keelung e Tamsui. [^1]
 
@@ -93,7 +93,7 @@ Em 1637, para reduzir gastos, o governador das Filipinas, Coquila, ordenou a des
 
 Em agosto de 1642, os holandeses lançaram um grande ataque a Keelung, tomando os pontos altos na Ilha Heping. As forças espanholas não tinham mais condições de resistir e, no final de agosto, renderam-se aos holandeses, retirando-se de Taiwan. [^1]
 
-Os dezesseis anos de presença espanhola no norte de Taiwan não deixaram um regime político, mas sim alguns nomes de lugares e trechos de muralhas: a cidade de San Salvador na Ilha Heping, o Forte Vermelho na foz do rio Tamsui e o nome "El Morro".
+Os vestígios de dezasseis anos de presença espanhola no norte de Taiwan podem ser seguidos no sítio do Forte de San Salvador, na ilha de Heping, no antigo sítio fortificado na foz do Tamsui e no nome «Hermosa». Os espanhóis demoliram o seu Forte de Santo Domingo.[^2] A estrutura principal hoje visível no Forte Vermelho é o segundo Forte de António, cuja construção os neerlandeses começaram em 1644 e concluíram em 1646.[^3]
 
 **Leitura adicional**:
 
@@ -104,3 +104,7 @@ Os dezesseis anos de presença espanhola no norte de Taiwan não deixaram um reg
 ## Referências
 
 [^1]: [Período de Domínio Espanhol em Taiwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Estratégia de Manila para Taiwan e o memorando de Martín de 1619; a expedição de 05/05/1626 e entrada no porto de Keelung em 12/05; cerimônia de ocupação em 16/05 e cidade de San Salvador; escassez de alimentos no início do desembarque; conflitos em Tamsui com a aldeia Guijou entre 1627–1628 e a cidade de Santo Domingo; fracasso do ataque holandês a Tamsui em 1629; exploração da bacia de Taipé e conflito com Kavalan em 1632; guarnição de 250–300 pessoas e navios de suprimentos; divisões regionais; redução de tropas em 1637 e a tomada de Keelung pelos holandeses em 1642.
+
+[^2]: [Museu Histórico de Tamsui — Forte de San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Descreve a demolição do forte espanhol e a construção neerlandesa junto ao antigo sítio.
+
+[^3]: [Museu Histórico de Tamsui — Roteiro cultural do Forte Vermelho](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — A estrutura principal do segundo Forte de António, construído entre 1644 e 1646, mantém-se de pé.

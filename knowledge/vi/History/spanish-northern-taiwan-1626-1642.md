@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-24T18:12:26.467761+00:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Tây Ban Nha tại Bắc Đài Loan mười sáu năm: Từ đảo Hòa Bình đến Đàn Thủy — những nỗ lực thực dân
@@ -65,7 +65,7 @@ Một màn mở đầu của sự thực dân hóa, là nạn đói lương th�
 
 Năm 1627, Valdés bị thiếu lương thực phái 20 binh sĩ đến sông Đàn Thủy, chuẩn bị từ xã Quỳ Nhu thu mua lương thực từ người bản địa. Đoàn quân lưu lại một, hai tháng sau bị các bộ lạc lân cận liên hợp phản kháng, đội trưởng và bảy binh sĩ bị giết, những người còn lại trốn về Cơ Long.[^1]
 
-Năm 1628, Valdés phái 100 binh sĩ tấn công, người bản địa không chống đỡ được nên trốn chạy, quân Tây Ban Nha vào làng cướp lương thực. Người bản địa nhường đất cầu hòa, Tây Ban Nha người ta xây thành Santo Domingo (nay là Thành Hồng Mao) làm cứ điểm, xã Quỳ Nhu thì dời đi nơi khác.[^1]
+Năm 1628, Valdés phái 100 binh sĩ tấn công, người bản địa không chống đỡ được nên trốn chạy, quân Tây Ban Nha vào làng cướp lương thực. Người bản địa nhường đất cầu hòa, người Tây Ban Nha xây pháo đài Santo Domingo (ở khu vực thành Hồng Mao ngày nay) làm cứ điểm, xã Quỳ Nhu thì dời đi nơi khác.[^1]
 
 Tháng 7 năm 1629, Hà Lan phái quân lên Bắc tấn công 요새 Đàn Thủy, vì công trình phòng thủ kiên cố mà tan vỡ. Đến đây Tây Ban Nha đã kiểm soát từ Cơ Long về phía tây đến khu vực Đàn Thủy.[^1]
 
@@ -93,7 +93,7 @@ Năm 1637, Toàn quyền Philippines Corcuera (科奎拉) để giảm chi phí,
 
 Tháng 8 năm 1642, quân Hà Lan tấn công lớn Keelung, chiếm lấy điểm cao trên đảo Hòa Bình (和平島). Quân Tây Ban Nha đã vô lực chống cự, cuối tháng 8 đầu hàng quân Hà Lan, rút khỏi Đài Loan.[^1]
 
-Mười sáu năm Tây Ban Nha tại Bắc Đài Loan, để lại không phải chính quyền, mà là một vài địa danh và vài đoạn tường thành: thành San Salvador trên đảo Hòa Bình, thành Hồng Mao (紅毛) ở cửa sông Tân Thủy, cũng như cái tên "Formosa" (艾爾摩沙).
+Dấu ấn mười sáu năm hiện diện của người Tây Ban Nha ở miền bắc Đài Loan vẫn có thể tìm thấy qua di chỉ pháo đài San Salvador trên đảo Hòa Bình, địa điểm pháo đài cũ ở cửa sông Đạm Thủy và cái tên “Hermosa”. Người Tây Ban Nha đã phá bỏ pháo đài Santo Domingo của họ.[^2] Công trình chính còn đứng vững ở thành Hồng Mao ngày nay là pháo đài Antonio thứ hai, do người Hà Lan khởi công năm 1644 và hoàn thành năm 1646.[^3]
 
 **Mở rộng đọc**:
 
@@ -104,3 +104,7 @@ Mười sáu năm Tây Ban Nha tại Bắc Đài Loan, để lại không phải
 ## Tài liệu tham khảo
 
 [^1]: [Thời kỳ Tây Ban Nha thống trị Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Chiến lược của Manila đối với Taiwan và Bản ghi nhớ năm 1619 của Martínez, ngày 5-5-1626 xuất chinh và ngày 12-5 vào Cảng Keelung, ngày 16-5 lễ chiếm đóng và thành phố San Salvador, nạn đói đầu kỳ đổ bộ, xung đột năm 1627–1628 tại xã Quỳ Nhu Đàn Thủy và thành phố Santo Domingo, năm 1629 quân Hà Lan tấn công Đàn Thủy thất bại, năm 1632 thám hiểm bồn địa Taipei và xung đột Cavalan, 250–300 lính đóng quân và tàu tiếp tế, phân chia tỉnh khu, năm 1637 cắt giảm quân lực và năm 1642 quân Hà Lan công chiếm Keelung.
+
+[^2]: [Bảo tàng Di tích Lịch sử Đạm Thủy — Thành Hồng Mao](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Giải thích việc người Tây Ban Nha phá bỏ pháo đài và người Hà Lan dựng công trình gần địa điểm cũ.
+
+[^3]: [Bảo tàng Di tích Lịch sử Đạm Thủy — Tuyến tham quan văn hóa thành Hồng Mao](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Pháo đài Antonio thứ hai được xây từ năm 1644 đến 1646. Công trình chính vẫn còn đến nay.

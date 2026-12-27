@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:29:02.942594+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **Visão geral de 30 segundos:** Em abril de 1862, uma pele de faisão azul foi trazida por caçadores da montanha até Tamsui.
@@ -165,7 +165,7 @@ Estas aves vivem em Formosa há milénios. 1863 foi o primeiro ano em que **fora
 - **→ [História natural das ilhas de Taiwan](/zh-tw/nature/台灣島嶼博物學)** — Quadro mais amplo de história natural: linha de Wallace, migração austronésia, visão interdisciplinar do DNA de _Ficus_.
 - **→ [Guerra Franco-Chinesa](/zh-tw/history/清法戰爭)** — Outro encontro de Formosa com o Ocidente no mesmo período, 22 anos depois.
 - **→ [Charles Le Gendre](/zh-tw/people/李仙得)** — Outro ocidental contemporâneo que mudou a narrativa de Formosa, tratou do incidente do Rover em 1867.
-- **→ [Garceta-de-coroa-preta](/zh-tw/nature/黑冠麻鷺)** — O espécime coletado por Swinhoe em Tamsui em 1865 faz parte desta ficha; ave "rara" na época, 160 anos depois tornou-se paisagem quotidiana em campi e parques de Taipé, a continuação mais dramática do catálogo.
+- **→ [_Gorsachius melanolophus_](/zh-tw/nature/黑冠麻鷺)** — O Museu Nacional de Ciências Naturais faz remontar o primeiro registo desta ave em Taiwan a um espécime encontrado em Kaohsiung em junho de 1865. Swinhoe publicou o registo na revista _Ibis_ em 1866[^26]. Na época, a ave era considerada rara. Hoje, é comum em parques e campi de Taipé.
 - **→ [Coruja-pescadora-de-Taiwan](/pt/nature/tawny-fish-owl)** — Uma das espécies que Swinhoe não incluiu no catálogo de 1863; a maior coruja de Taiwan só foi registada pela primeira vez em 1916 por Nagamichi Kuroda, ave residente representativa "encontrada" pela história natural já no final do período japonês.
 
 ---
@@ -225,3 +225,5 @@ As fontes secundárias vêm de Fa-Ti Fan _British Naturalists in Qing China_, Ta
 [^24]: [Cultura de augúrio do Sisil do Chapim-de-Morrison — Centro de Informação Ambiental](https://e-info.org.tw/node/236611) — Chapim-de-Morrison no Gaga de Atayal e Seediq chama-se Sisil, ave sagrada para augúrio antes da caçada; em Tsou chama-se Oazomu; em Bunun tem outro nome próprio. Estes nomes em línguas indígenas antecedem a nomenclatura científica latina em centenas a milénios. Ver também [Conselho dos Povos Indígenas — Mitos e Lendas Indígenas](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Auto-descrição de Swinhoe da lista de avifauna de Formosa — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe auto-avalia o seu catálogo de aves de Taiwan como "a very fine list of the avifauna of this hitherto unknown island", frase que aparece na recontagem do Taiwan Panorama sobre os feitos de Swinhoe, o artigo mantém o original em inglês mas assinala que é a sua auto-avaliação e não comentário de terceiros.
+
+[^26]: [Museu Nacional de Ciências Naturais — Registo da espécie](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

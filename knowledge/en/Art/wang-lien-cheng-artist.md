@@ -36,7 +36,7 @@ translatedAt: '2026-05-01T12:53:58+08:00'
 
 ---
 
-Walk into the PostCity exhibition hall at Ars Electronica in Linz, Austria, in September 2017: one of the rooms holds 23 machines lined up in tidy rows. Each one cradles a copy of the Analects of Confucius, each fitted with a servo motor, an IC chip, and an LED light. On the hour, all 23 machines simultaneously turn to the next page and recite "Is it not pleasant to learn with a constant perseverance and application?" in synthetic voices. The whole room feels like a virtual classroom someone has pressed Play on.[^3]
+Walk into the PostCity exhibition hall at Ars Electronica in Linz, Austria, in September 2017: one of the rooms holds 23 machines lined up in tidy rows. Each one cradles a copy of the Analects of Confucius, each fitted with a servo motor, an IC chip, and an LED light. When visitors enter the room, the machines automatically begin turning pages and reading passages from the _Analects_ in the voices of primary school students.[^18] The whole room feels like a virtual classroom someone has pressed Play on.[^3]
 
 The work is called _Reading Plan_. Its author is Wang Lien-Cheng, a 32-year-old Taiwanese artist at the time. Three months later, he collected what would become one of the most important digital art prizes that year — the Lumen Prize Sculpture Award — from London's Somerset House.[^1]
 
@@ -169,3 +169,5 @@ From those 23 machines turning pages simultaneously in Linz in September 2017, t
 [^16]: [C-LAB Sound Lab technical specifications: 49.4-channel immersive sound theater](https://www.soundlab.tw/) — Official C-LAB Sound Lab technical specs page, documenting the 2018 partnership with France's IRCAM to build the nation's first immersive sound theater with a 49.4-channel speaker array.
 
 [^17]: [Tokyo Arts and Space: Lien-Cheng Wang artist profile](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Official Tokyo Arts and Space artist page with Wang Lien-Cheng's complete international exhibition record (Belgium's Ars&D Award for New Technology Art, Spain's MADATAC Festival, France's GRAME National Centre of Music in Lyon, London's Somerset House Music Hackspace, Treasure Hill Artist Village Taipei residency, and others).
+
+[^18]: [Ars Electronica 2017 exhibition catalogue — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Describes visitors entering the room as the trigger for the machines to turn pages and read in the voices of primary school students.

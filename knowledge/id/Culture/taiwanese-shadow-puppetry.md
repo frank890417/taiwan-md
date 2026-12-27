@@ -77,9 +77,9 @@ Zhang Decheng meninggal 1995, jarak dari pertunjukan pertamanya sudah lebih dari
 
 **Bacaan Lanjutan**
 
-- [布袋戲 (Wayang Potehi)](布袋戲) — Sama-sama di Taiwan mengalami tekanan Kōminka, larangan TV, dan transformasi komersial, keduanya adalah dua aliran utama wayang tradisional Taiwan
-- [台灣廟會與陣頭文化 (Budaya Pesta Kuil dan Parade Taiwan)](台灣廟會與陣頭文化) — Wayang kulit awalnya tampil di halaman kuil, domain pesta kuil adalah titik awal bersama semua seni pertunjukan tradisional Taiwan
-- [客家文化與語言 (Budaya dan Bahasa Hakka)](客家文化與語言) — Sisi lain budaya suku di selatan Taiwan, hidup berdampingan dengan wayang kulit beraliran Hoklo di ekosistem budaya Taiwan selatan
+- [布袋戲 (Wayang Potehi)](/id/culture/taiwanese-glove-puppetry-budaixi/) — Sama-sama di Taiwan mengalami tekanan Kōminka, larangan TV, dan transformasi komersial, keduanya adalah dua aliran utama wayang tradisional Taiwan
+- [台灣廟會與陣頭文化 (Budaya Pesta Kuil dan Parade Taiwan)](/id/culture/taiwan-temple-festivals-and-performance-troupes/) — Wayang kulit awalnya tampil di halaman kuil, domain pesta kuil adalah titik awal bersama semua seni pertunjukan tradisional Taiwan
+- [客家文化與語言 (Budaya dan Bahasa Hakka)](/id/culture/hakka-culture-and-language/) — Sisi lain budaya suku di selatan Taiwan, hidup berdampingan dengan wayang kulit beraliran Hoklo di ekosistem budaya Taiwan selatan
 
 ## Referensi
 

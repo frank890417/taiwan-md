@@ -1,6 +1,6 @@
 ---
 title: 'Die spanische, niederländische und Ming-Cheng-Ära'
-description: '1624 errichtete die Niederländische Ostindien-Kompanie Fort Zeelandia in Tayouan, Tainan. 1626 drangen Spanier nach Keelung und Tamsui vor, wurden jedoch 1642 von den Niederländern besiegt. Im Jahr 1662 besiegte Zheng Chenggong den niederländischen Gouverneur Auwers und gründete das Königreich Tungning. Unter der Herrschaft von drei Anführern – Zheng Chenggong, Zheng Jing und Zheng Kesong – bestand dieses Reich 21 Jahre lang, bis Shi Lang 1683 die Penghu-Inseln eroberte und die Familie Zheng sich der Qing-Dynastie unterwarf. In diesen sechzig Jahren gab es vier Regierungswechsel; die chinesische Bevölkerung wuchs von etwa 100.000 in der niederländischen Zeit auf etwa 200.000 in der Ming-Cheng-Ära an, während Taiwan zunehmend in das globale maritime Handelsnetzwerk integriert wurde.'
+description: '1624 errichtete die Niederländische Ostindien-Kompanie Fort Zeelandia in Tayouan, Tainan. 1626 erreichten die Spanier Keelung und 1628 Tamsui, wurden jedoch 1642 von den Niederländern besiegt. Im Jahr 1662 besiegte Zheng Chenggong den niederländischen Gouverneur Auwers und gründete das Königreich Tungning. Unter der Herrschaft von drei Anführern – Zheng Chenggong, Zheng Jing und Zheng Kesong – bestand dieses Reich 21 Jahre lang, bis Shi Lang 1683 die Penghu-Inseln eroberte und die Familie Zheng sich der Qing-Dynastie unterwarf. In diesen sechzig Jahren gab es vier Regierungswechsel; die chinesische Bevölkerung wuchs von etwa 100.000 in der niederländischen Zeit auf etwa 200.000 in der Ming-Cheng-Ära an, während Taiwan zunehmend in das globale maritime Handelsnetzwerk integriert wurde.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T02:33:10.892515+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Die Zeit der Holländer, Spanier und Ming-Cheng
@@ -39,7 +39,7 @@ Shilang argumentierte damit, dass der Qing-Hof Taiwan übernehmen müsse, aber e
 
 Sechzig Jahre zuvor war diese Insel zum ersten Mal systematisch auf der Weltkarte des Handels verzeichnet worden.
 
-> **30-Sekunden-Überblick:** 1624 gründete die Niederländische Ostindien-Kompanie (VOC) in Tainan das Großhandelsgeschäft (später Fort Zeelandia); 1626 kamen Spanier nach Keelung und Tamsui; 1642 besiegte die Niederlande Spanien und kontrollierten ganz Taiwan; 1662 besiegte Zheng Chenggong den niederländischen Kommandanten Coyett und gründete das Königreich Dongning; 1683 eroberte Shilang Penghu, und die Zheng-Dynastie kapitulierte. In diesen sechs Jahrzehnten wechselten vier Herrschaften ab: Taiwan wandelte sich von einer autonomen indigener Gesellschaft zu einer hauptsächlich chinesisch besiedelten Einwandererszengesellschaft und wurde gleichzeitig in das maritime Handelsnetzwerk Ostasiens und der Welt eingebunden.
+> **30-Sekunden-Überblick:** 1624 gründete die Niederländische Ostindien-Kompanie (VOC) in Tainan das Großhandelsgeschäft (später Fort Zeelandia); 1626 erreichten die Spanier Keelung und 1628 Tamsui; 1642 besiegte die Niederlande Spanien und kontrollierten ganz Taiwan; 1662 besiegte Zheng Chenggong den niederländischen Kommandanten Coyett und gründete das Königreich Dongning; 1683 eroberte Shilang Penghu, und die Zheng-Dynastie kapitulierte. In diesen sechs Jahrzehnten wechselten vier Herrschaften ab: Taiwan wandelte sich von einer autonomen indigener Gesellschaft zu einer hauptsächlich chinesisch besiedelten Einwandererszengesellschaft und wurde gleichzeitig in das maritime Handelsnetzwerk Ostasiens und der Welt eingebunden.
 
 ## Formosa erscheint zum ersten Mal auf europäischen Karten
 
@@ -47,7 +47,7 @@ Im Jahr 1596 veröffentlichte Amsterdam ein „Handbuch der indischen Wasserwege
 
 Dies ist einer der frühesten Verweise auf „Formosa“ in europäischen Schriften. Gleichzeitig erwähnten chinesische Navigationsbücher wie _Shunfeng Xiangsong_ (Windzufrieden) wichtige Orientierungspunkte an den nördlichen und südlichen Enden Taiwans: „Xiaoliuqiu Jigeitoushan“ (heutiges Keelung-Insel) im Norden und „Beigang Shamatou Dawanshan“ (heutiges Maobitou) im Süden, beides wichtige Punkte auf der Ostasien-Route. [^2]
 
-Im Jahr 1624 baute die VOC in Tainan nach der Vertreibung durch chinesische Truppen von Penghu Fort Zeelandia. Zwei Jahre später, im Jahr 1626, stiegen Spanier aus den Philippinen vom Norden auf und errichteten „St. Salvador“ auf Keelung-Insel und „Santo Domingo“ in Tamsui. [^3]
+Im Jahr 1624 baute die VOC in Tainan nach der Vertreibung durch chinesische Truppen von Penghu Fort Zeelandia. Zwei Jahre später, 1626, segelten die Spanier von den Philippinen nach Norden und errichteten Fort San Salvador auf der Insel Heping in Keelung.[^3] 1628 erreichte eine spanische Expedition die Mündung des Tamsui-Flusses. Dort errichteten die Spanier später Fort Santo Domingo.[^8][^9]
 
 Im 17. Jahrhundert kontrollierten zwei Großmächte der Weltmeere jeweils ein Stück Taiwan – eine im Süden, eine im Norden.
 
@@ -136,4 +136,8 @@ Exotische Einflüsse und multikulturelle Elemente kamen über das Meer nach Taiw
 
 [^6]: [Taiwanische kleine Präfektur: Beginn der kaiserlichen Herrschaft — Taiwan History Novice Village, Nationales Museum für Taiwanische Geschichte](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Beschreibt die interne Debatte des Qing-Hofs über die Verwaltung Taiwans, die Tatsache, dass Shilang nach der Eroberung von Taiwan zuerst die Niederländer befragte, und die Vermessungen durch Joseph-François-Marie-Anne de Moyriac de Mailla im Jahr 1710 auf Befehl Kangxis (später in die französische Übersetzung des _Huangyu Quanlan Tu_ aufgenommen; Katalog Nr. 2003.015.0041.0002).
 
-[^7]: [Kolonialzeit von Taiwan – Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Bietet ergänzende Details zum Namen Coyett und die Zeit der spanischen Herrschaft in Keelung/Tamsui (1626–1642), sowie Informationen über die Organisation und Demografie der VOC in Taiwan.
+[^7]: [Kolonialzeit von Taiwan – Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Bietet ergänzende Details zum Namen Coyett und die Zeit der spanischen Herrschaft in Nordtaiwan (1626–1642), sowie Informationen über die Organisation und Demografie der VOC in Taiwan.
+
+[^8]: [Studie zu Fort San Domingo und den umliegenden historischen Gebäuden](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Unterscheidet den Festungsbau in Keelung 1626 vom Beginn der Befestigung in Tamsui um 1628.
+
+[^9]: [Erhaltungsplan für Fort San Domingo in Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung datiert die Ankunft an der Flussmündung auf 1628 und den Bau von Fort Santo Domingo auf 1629.

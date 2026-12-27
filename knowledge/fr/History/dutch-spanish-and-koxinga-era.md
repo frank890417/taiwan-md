@@ -1,6 +1,6 @@
 ---
 title: "Période espagnole et de l'époque de Zheng Ming"
-description: "En 1624, la Compagnie néerlandaise des Indes orientales a construit le fort Zeelandia à Tayouan, Tainan. En 1626, les Espagnols sont arrivés à Keelung et Tamsui avant d'être vaincus par les Néerlandais en 1642. En 1662, Koxinga (Zheng Chenggong) a vaincu le gouverneur néerlandais Autreng et a établi le royaume de Tungning. Sous la direction de trois dirigeants — Zheng Chenggong, Zheng Jing et Zheng Keshuang — ce régime a duré 21 ans jusqu'en 1683, lorsque Shi Lang a conquis Penghu, entraînant la reddition de la dynastie Zheng à la dynastie Qing. En soixante ans, quatre régimes se sont succédé, la population Han étant passée d'environ 100 000 à l'époque néerlandaise à environ 200 000 à l'époque de Zheng Ming, intégrant ainsi Taïwan dans le réseau mondial du commerce maritime."
+description: "En 1624, la Compagnie néerlandaise des Indes orientales a construit le fort Zeelandia à Tayouan, Tainan. En 1626, les Espagnols sont arrivés à Keelung, puis à Tamsui en 1628 avant d'être vaincus par les Néerlandais en 1642. En 1662, Koxinga (Zheng Chenggong) a vaincu le gouverneur néerlandais Autreng et a établi le royaume de Tungning. Sous la direction de trois dirigeants — Zheng Chenggong, Zheng Jing et Zheng Keshuang — ce régime a duré 21 ans jusqu'en 1683, lorsque Shi Lang a conquis Penghu, entraînant la reddition de la dynastie Zheng à la dynastie Qing. En soixante ans, quatre régimes se sont succédé, la population Han étant passée d'environ 100 000 à l'époque néerlandaise à environ 200 000 à l'époque de Zheng Ming, intégrant ainsi Taïwan dans le réseau mondial du commerce maritime."
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-17T03:15:39.013921+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Période néerlandaise, espagnole et Ming-Zheng
@@ -39,7 +39,7 @@ Shi Lang tenait ces propos pour démontrer que la cour Qing devait prendre le co
 
 Soixante ans plus tôt, cette île venait seulement d’être inscrite pour la première fois de manière systématique sur la carte du commerce mondial.
 
-> **Aperçu en 30 secondes :** En 1624, la Compagnie néerlandaise des Indes orientales établit un comptoir à Tayouan, dans l’actuelle Tainan, plus tard connu sous le nom de fort Zeelandia. En 1626, les Espagnols entrèrent à Keelung et Tamsui. En 1642, les Néerlandais vainquirent les Espagnols et unifièrent Taïwan sous leur domination. En 1662, Zheng Chenggong vainquit le gouverneur néerlandais Frederik Coyett et fonda le royaume de Tungning. En 1683, Shi Lang prit les Pescadores, et les Zheng capitulèrent. En soixante ans, quatre régimes se succédèrent ; Taïwan passa de sociétés autochtones autonomes à une société d’immigration à majorité han, tout en étant entraînée dans les réseaux maritimes commerciaux de l’Asie orientale et du monde.
+> **Aperçu en 30 secondes :** En 1624, la Compagnie néerlandaise des Indes orientales établit un comptoir à Tayouan, dans l’actuelle Tainan, plus tard connu sous le nom de fort Zeelandia. En 1626, les Espagnols arrivèrent à Keelung, puis à Tamsui en 1628. En 1642, les Néerlandais vainquirent les Espagnols et unifièrent Taïwan sous leur domination. En 1662, Zheng Chenggong vainquit le gouverneur néerlandais Frederik Coyett et fonda le royaume de Tungning. En 1683, Shi Lang prit les Pescadores, et les Zheng capitulèrent. En soixante ans, quatre régimes se succédèrent ; Taïwan passa de sociétés autochtones autonomes à une société d’immigration à majorité han, tout en étant entraînée dans les réseaux maritimes commerciaux de l’Asie orientale et du monde.
 
 ## Formose apparaît pour la première fois sur les cartes européennes
 
@@ -47,7 +47,7 @@ En 1596, un ouvrage intitulé _Itinerario_ fut publié à Amsterdam. Son auteur,
 
 C’est l’une des premières apparitions de « Formose » dans les sources européennes. À la même époque, le manuel nautique chinois _Shunfeng xiangsong_ mentionnait, au nord de Taïwan, le « mont Jilongtou de Petit Liuqiu » (aujourd’hui l’îlot de Keelung) et, au sud, le « mont Dawan de Shamatou à Beigang » (aujourd’hui Maobitou), tous deux repères importants sur les routes maritimes d’Asie orientale.[^2]
 
-En 1624, après avoir été chassée des Pescadores par les forces Ming, la Compagnie néerlandaise des Indes orientales (VOC) se replia vers Tayouan, à Tainan, et y construisit le fort Zeelandia. Deux ans plus tard, en 1626, les Espagnols remontèrent depuis les Philippines et édifièrent le fort San Salvador sur l’île Heping, à Keelung, ainsi que le fort Santo Domingo à Tamsui.[^3]
+En 1624, après avoir été chassée des Pescadores par les forces Ming, la Compagnie néerlandaise des Indes orientales (VOC) se replia vers Tayouan, à Tainan, et y construisit le fort Zeelandia. Deux ans plus tard, en 1626, les Espagnols remontèrent des Philippines et édifièrent le fort San Salvador sur l’île Heping, à Keelung.[^3] En 1628, une expédition espagnole atteignit l’embouchure du fleuve Tamsui. Les Espagnols y établirent ensuite le fort Santo Domingo.[^8][^9]
 
 Au XVIIe siècle, deux grandes puissances maritimes mondiales occupaient chacune une partie de Taïwan, l’une au sud, l’autre au nord.
 
@@ -136,4 +136,8 @@ L’exotisme et la diversité culturelle arrivèrent à Taïwan par la mer et en
 
 [^6]: [2-5 臺灣小府：清帝國統治的開始 — 臺灣史新手村，國立臺灣歷史博物館](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Documente les débats internes de la cour Qing sur l’opportunité de gouverner Taïwan, le fait historique que Shi Lang demanda d’abord aux Néerlandais s’ils souhaitaient administrer Taïwan après l’avoir conquise, ainsi que le voyage de Joseph-François-Marie-Anne de Moyriac de Mailla à Taïwan vers 1710 sur ordre de Kangxi pour y effectuer des relevés et dresser une carte, plus tard incluse dans la traduction française de l’_Atlas impérial complet_, conservée au Musée national d’histoire de Taïwan sous le numéro 2003.015.0041.0002.
 
-[^7]: [臺灣荷西殖民時期 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Fournit l’orthographe du nom du gouverneur néerlandais Frederik Coyett, des précisions complémentaires sur la période de domination espagnole à Keelung et Tamsui, 1626-1642, ainsi que sur l’organisation de la Compagnie néerlandaise des Indes orientales à Taïwan et les statistiques démographiques.
+[^7]: [臺灣荷西殖民時期 — 維基百科](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Fournit l’orthographe du nom du gouverneur néerlandais Frederik Coyett, des précisions complémentaires sur la période de domination espagnole dans le nord de Taïwan (1626–1642), ainsi que sur l’organisation de la Compagnie néerlandaise des Indes orientales à Taïwan et les statistiques démographiques.
+
+[^8]: [Étude du fort San Domingo et des bâtiments historiques voisins](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Distingue la construction du fort de Keelung en 1626 du début des travaux de fortification à Tamsui vers 1628.
+
+[^9]: [Plan de conservation du fort San Domingo à Tamsui](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Chen Kuo-tung situe l’arrivée à l’embouchure en 1628 et la construction du fort Santo Domingo en 1629.

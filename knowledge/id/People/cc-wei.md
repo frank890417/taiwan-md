@@ -196,7 +196,7 @@ Buku itu berjudul 《拿出辦法來》 (Berikan Solusinya), dan Wei Zhe-jia men
 
 [^8]: [104 Career: Wei Zhe-jia Berbicara tentang Hu Zheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — Kata pengantar yang ditulis oleh Wei Zhe-jia untuk memoar Hu Zheng-ming, menjelaskan bahwa Wu Qing-yuan, Ma Zuo-ping, dan Hu Zheng-ming adalah teman sekelas di universitas.
 
-[^9]: [CommonWealth Magazine: Sisi Wei Zhe-jia yang Tidak Anda Ketahui](https://www.gvm.com.tw/article/18852) — Liu De-yin, Wu Zhong-yu, Hu Zheng-da, dan lainnya berbicara tentang Wei Zhe-jia, serta mencatat kisahnya saat menanggapi evaluasi Morris Chang dan masa pengembangan bisnisnya.
+[^9]: [Global Views Monthly: Sisi Wei Zhe-jia yang Tidak Anda Ketahui](https://www.gvm.com.tw/article/18852) — Liu De-yin, Wu Zhong-yu, Hu Zheng-da, dan lainnya berbicara tentang Wei Zhe-jia, serta mencatat kisahnya saat menanggapi evaluasi Morris Chang dan masa pengembangan bisnisnya.
 
 [^10]: [ITRI: Fellow Wei Zhe-jia](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Halaman pengenalan Fellow ITRI, mencantumkan jabatan di STMicroelectronics dan STMicroelectronics, bergabung dengan TSMC pada tahun 1998, yield proses 0.13 mikron, dan peningkatan pabrik 8 inci.
 

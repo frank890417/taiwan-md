@@ -36,7 +36,7 @@ translatedAt: '2026-05-01T20:54:23+08:00'
 
 ---
 
-Al entrar en el espacio PostCity del Festival Ars Electronica de Linz, Austria, en septiembre de 2017, una sala exhibía 23 máquinas alineadas con orden. Cada una sostenía un ejemplar de los Analectas, equipada con un servomotor, un chip IC y una tira de luces LED. Cuando llegaba la hora en punto, las 23 máquinas pasaban la página al unísono y recitaban con voz sintética: "学而时习之，不亦说乎" ("¿No es un placer aprender y poner en práctica lo aprendido?"). Toda la sala parecía un aula virtual a la que alguien hubiera dado al botón de reproducir[^3].
+Al entrar en el espacio PostCity del Festival Ars Electronica de Linz, Austria, en septiembre de 2017, una sala exhibía 23 máquinas alineadas con orden. Cada una sostenía un ejemplar de los Analectas, equipada con un servomotor, un chip IC y una tira de luces LED. Cuando entraba el público, las máquinas empezaban a pasar las páginas automáticamente y a leer pasajes de las _Analectas_ con voces de escolares de primaria.[^18] Toda la sala parecía un aula virtual a la que alguien hubiera dado al botón de reproducir[^3].
 
 La obra se titulaba Reading Plan (Plan de lectura). Su autor era Wang Lien-Cheng, un artista taiwanés de 32 años por entonces. Tres meses después, recogía en el Somerset House de Londres uno de los premios de arte digital más importantes del mundo: el premio Lumen Prize en la categoría de Escultura[^1].
 
@@ -169,3 +169,5 @@ Desde las 23 máquinas pasando páginas al unísono en Linz en septiembre de 201
 [^16]: [C-LAB 聲響實驗室技術規格：49.4 聲道沈浸式聲音劇場](https://www.soundlab.tw/) — Página de especificaciones técnicas oficial del Laboratorio de Sonido C-LAB, que documenta la construcción en 2018 en colaboración con el IRCAM francés (Institut de Recherche et Coordination Acoustique/Musique) y la instalación de una matriz de altavoces de 49.4 canales en el primer teatro de sonido inmersivo del país.
 
 [^17]: [Tokyo Arts and Space：Lien-Cheng Wang 藝術家檔案](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Página oficial de artista de Tokyo Arts and Space, que recoge la lista completa de exposiciones internacionales de Wang Lien-Cheng (premio New Technological Art de Bélgica, festival MADATAC de arte audiovisual contemporáneo de España, GRAME Centro Nacional de Música de Lyon, espacio de música y hacking del Somerset House de Londres, residencia en el pueblo internacional de artistas Treasure Hill de Taipéi, entre otros).
+
+[^18]: [Catálogo de Ars Electronica 2017 — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Indica que al entrar el público las máquinas pasan las páginas y leen con voces de escolares de primaria.

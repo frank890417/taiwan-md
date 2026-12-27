@@ -1,6 +1,6 @@
 ---
 title: 'Thời kỳ Tây Ban Nha và Minh Trịnh'
-description: 'Năm 1624, Công ty Đông Ấn Hà Lan xây dựng thành Fort Zeelandia tại Đại Viên, Tainan; năm 1626, người Tây Ban Nha tiến vào Cơ Long và Đạm Thủy nhưng bị Hà Lan đánh bại vào năm 1642. Năm 1662, Trịnh Thành Công đánh bại Thống đốc Hà Lan là Coen, thiết lập Vương quốc Đông Ninh, trải qua sự lãnh đạo của ba vị thủ lĩnh gồm Trịnh Thành Công, Trịnh Kinh, Trịnh Khắc Sảng và cai trị trong 21 năm. Đến năm 1683, Thi Lang đánh chiếm Bành Hồ, nhà họ Trịnh đầu hàng nhà Thanh. Trong vòng 60 năm đã có sự luân chuyển của bốn chính quyền, dân số người Hán tăng từ khoảng 100.000 người thời Hà Lan lên khoảng 200.000 người thời Minh Trịnh, đưa Đài Loan cuốn vào mạng lưới thương mại hàng hải toàn cầu.'
+description: 'Năm 1624, Công ty Đông Ấn Hà Lan xây dựng thành Fort Zeelandia tại Đại Viên, Tainan; năm 1626, người Tây Ban Nha đến Cơ Long rồi đến Đạm Thủy vào năm 1628 nhưng bị Hà Lan đánh bại vào năm 1642. Năm 1662, Trịnh Thành Công đánh bại Thống đốc Hà Lan là Coen, thiết lập Vương quốc Đông Ninh, trải qua sự lãnh đạo của ba vị thủ lĩnh gồm Trịnh Thành Công, Trịnh Kinh, Trịnh Khắc Sảng và cai trị trong 21 năm. Đến năm 1683, Thi Lang đánh chiếm Bành Hồ, nhà họ Trịnh đầu hàng nhà Thanh. Trong vòng 60 năm đã có sự luân chuyển của bốn chính quyền, dân số người Hán tăng từ khoảng 100.000 người thời Hà Lan lên khoảng 200.000 người thời Minh Trịnh, đưa Đài Loan cuốn vào mạng lưới thương mại hàng hải toàn cầu.'
 date: 2026-03-17
 category: 'History'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:63ac1f41561d9b5f'
-sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-12-18T13:22:52.116471+00:00'
+sourceCommitSha: '413e58e92f'
+sourceContentHash: 'sha256:0ea03b4115d9f09b'
+sourceBodyHash: 'sha256:bd06c2c0fb7770fd'
+translatedAt: '2026-12-26T16:45:19.228118+00:00'
 ---
 
 # Thời kỳ Hà Lan – Tây Ban Nha – Minh Trị (Đài Loan)
@@ -39,7 +39,7 @@ Lời nói của Tống Thái Bình nhằm biện minh cho việc triều Thanh 
 
 Sáu mươi năm trước đó, hòn đảo này mới chỉ lần đầu tiên được vẽ vào bản đồ thương mại thế giới một cách có hệ thống.
 
-> **Tóm tắt trong 30 giây:** Năm 1624, Công ty Đông Ấn Đức Hà Lan thành lập trạm thương mại lớn tại Đài Nam (sau này gọi là Thành trì Đắc Lợi); năm 1626, người Tây Ban Nha xuất hiện ở vịnh biển Bắc Kỳ; năm 1642, Hà Lan đánh bại Tây Ban Nha và thống nhất toàn đảo; năm 1662, Chế Bảng đánh bại tổng quản nhà Hà Lan và lập ra Nhà vua Đông Ninh; năm 1683, Tống Thái Bình chiếm lĩnh đảo Bạch, nhà Chế đầu hàng. Trong sáu mươi năm, bốn nhà nước thay đổi quyền lực, Đài Loan chuyển đổi từ xã hội tự quản của người bản địa thành xã hội nhập cư chủ yếu là người Hán, đồng thời bị cuốn vào mạng lưới thương mại biển của Đông Á và toàn cầu.
+> **Tóm tắt trong 30 giây:** Năm 1624, Công ty Đông Ấn Đức Hà Lan thành lập trạm thương mại lớn tại Đài Nam (sau này gọi là Thành trì Đắc Lợi); năm 1626, người Tây Ban Nha đến Cơ Long rồi đến Đạm Thủy vào năm 1628; năm 1642, Hà Lan đánh bại Tây Ban Nha và thống nhất toàn đảo; năm 1662, Chế Bảng đánh bại tổng quản nhà Hà Lan và lập ra Nhà vua Đông Ninh; năm 1683, Tống Thái Bình chiếm lĩnh đảo Bạch, nhà Chế đầu hàng. Trong sáu mươi năm, bốn nhà nước thay đổi quyền lực, Đài Loan chuyển đổi từ xã hội tự quản của người bản địa thành xã hội nhập cư chủ yếu là người Hán, đồng thời bị cuốn vào mạng lưới thương mại biển của Đông Á và toàn cầu.
 
 ## Lần đầu tiên “Formosa” xuất hiện trên bản đồ châu Âu
 
@@ -47,7 +47,7 @@ Năm 1596, Amsterdam xuất bản một cuốn sách mang tên _Ghi chép về c
 
 Đây là một trong những nguồn tài liệu sớm nhất mang tên “Formosa” xuất hiện ở châu Âu. Cùng thời kỳ, sách hàng hải Trung Quốc _Thuyết hợp gió_ ghi lại “chó cánh đồng bằng nhỏ ở phía bắc Đài Loan” (nay là đảo Bạch Kỳ) và “vịnh biển lớn ở phía nam Đài Loan” (nay là Mũi Mèo), cả hai đều là những dấu mốc quan trọng trên tuyến đường hàng hải Đông Á.[^2]
 
-Năm 1624, Công ty Đông Ấn Đức Hà Lan (VOC) bị quân Minh đuổi khỏi đảo Bạch, nên chuyển sang Đài Nam, xây dựng Thành trì Đắc Lợi. Hai năm sau, năm 1626, người Tây Ban Nha từ Philippines đi lên phía bắc, xây dựng “Thành Đức Xứ Đắc Lợi” tại Bạch Kỳ và “Thành Đức Xứ Đắc Lợi” tại vịnh biển Bắc Kỳ.
+Năm 1624, Công ty Đông Ấn Đức Hà Lan (VOC) bị quân Minh đuổi khỏi đảo Bạch, nên chuyển sang Đài Nam, xây dựng Thành trì Đắc Lợi. Hai năm sau, vào năm 1626, người Tây Ban Nha đi từ Philippines lên phía bắc và xây pháo đài San Salvador trên đảo Hòa Bình ở Cơ Long.[^3] Năm 1628, một đoàn viễn chinh Tây Ban Nha đến cửa sông Đạm Thủy. Sau đó, người Tây Ban Nha lập pháo đài Santo Domingo tại đây.[^8][^9]
 
 Hai cường quốc hàng hải lớn thế giới thế kỷ 17 — một ở phía nam, một ở phía bắc — đều khóc hại một góc bờ của Đài Loan.
 
@@ -136,4 +136,8 @@ Về mặt hiện vật, hàng hóa và phong tục văn hóa nhập khẩu vào
 
 [^6]: [2-5 Nhỏ phủ Đài Loan: Khởi đầu của sự cai trị Đế quốc Thanh — Làng học sinh lịch sử Đài Loan, Bảo tàng Lịch sử Đài Loan Quốc gia](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-5) — Ghi chép tranh luận nội bộ của triều Thanh về việc có nên cai trị Đài Loan hay không; sự kiện Tống Thái Bình hỏi ý kiến người Hà Lan sau khi chiếm lĩnh Đài Loan; hoạt động đo đạc của Moyriac de Mailla theo lệnh của hoàng đế Kangxi vào năm 1710 (sau này được đưa vào bản dịch tiếng Pháp của _Bản đồ Toàn quốc Hoàng gia_, Bảo tàng Lịch sử Đài Loan Quốc gia, số tài liệu 2003.015.0041.0002).
 
-[^7]: [Thời kỳ thuộc địa Đài Loan của Hà Lan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Cung cấp thông tin bổ sung về tên đầy đủ của tổng quản nhà Hà Lan Frederik Coyett, chi tiết về thời gian cai trị của Tây Ban Nha ở Bạch Kỳ và vịnh biển Bắc Kỳ (1626–1642), cũng như tổ chức và thống kê dân số của Công ty Đông Ấn Đức Hà Lan ở Đài Loan.
+[^7]: [Thời kỳ thuộc địa Đài Loan của Hà Lan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E8%8D%B7%E8%A5%BF%E6%AE%96%E6%B0%91%E6%99%82%E6%9C%9F) — Cung cấp thông tin bổ sung về tên đầy đủ của tổng quản nhà Hà Lan Frederik Coyett, chi tiết về thời kỳ cai trị của Tây Ban Nha ở miền bắc Đài Loan (1626–1642), cũng như tổ chức và thống kê dân số của Công ty Đông Ấn Đức Hà Lan ở Đài Loan.
+
+[^8]: [Nghiên cứu pháo đài San Domingo và các công trình lịch sử lân cận](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0G258505150028547604/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91100%E5%B9%B4%E5%BA%A6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A2%E6%96%87%E8%B3%87%E6%95%B4%E5%82%99%E5%B9%B3%E5%8F%B0%E5%A7%94%E8%A8%97%E6%A1%88-%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%8A%E5%85%B6%E9%80%B1%E9%81%AD%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%BE%A4%28%E5%A3%93%E7%B8%AE%29.pdf#page=23) — Phân biệt việc xây thành ở Cơ Long năm 1626 với việc bắt đầu xây công sự ở Đạm Thủy vào khoảng năm 1628.
+
+[^9]: [Kế hoạch bảo tồn pháo đài San Domingo ở Đạm Thủy](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=10) — Trần Quốc Đống ghi đoàn viễn chinh đến cửa sông năm 1628 và pháo đài Santo Domingo được xây năm 1629.

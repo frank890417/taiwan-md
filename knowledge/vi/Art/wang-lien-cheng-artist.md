@@ -37,7 +37,7 @@ translatedAt: '2026-08-09T09:26:48+08:00'
 
 ---
 
-Bước vào Triển lãm Nghệ thuật Điện tử Linz, Áo (Ars Electronica) vào tháng 9 năm 2017, trong hội trường PostCity, có một phòng trưng bày với 23 chiếc máy xếp thẳng hàng. Mỗi chiếc cầm một quyển « Luận Ngữ », mỗi chiếc được trang bị một động cơ servo, một con chíp IC, một đèn LED. Đến giờ điểm, 23 chiếc máy cùng lúc lật sang trang tiếp theo, dùng giọng tổng hợp nhân tạo đọc « Học, rồi thường thực hành nó, hay không phải là vui vẻ ». Toàn bộ hội trường giống như một lớp học ảo bấm nút phát[^3].
+Bước vào Triển lãm Nghệ thuật Điện tử Linz, Áo (Ars Electronica) vào tháng 9 năm 2017, trong hội trường PostCity, có một phòng trưng bày với 23 chiếc máy xếp thẳng hàng. Mỗi chiếc cầm một quyển « Luận Ngữ », mỗi chiếc được trang bị một động cơ servo, một con chíp IC, một đèn LED. Khi khách bước vào phòng trưng bày, các máy bắt đầu tự động lật trang và đọc những đoạn trích từ _Luận Ngữ_ bằng giọng học sinh tiểu học.[^18] Toàn bộ hội trường giống như một lớp học ảo bấm nút phát[^3].
 
 Tác phẩm này có tên « Kế hoạch Đọc sách » (Reading Plan). Tác giả là Vương Liên Thành, một nghệ sĩ Đài Loan 32 tuổi lúc bấy giờ. Ba tháng sau, anh nhận lấy một trong những Giải thưởng Nghệ thuật Số Hạng toàn cầu quan trọng nhất năm đó từ Somerset House ở London: Giải thưởng Lumen (Lumen Prize) hạng Mục điêu khắc[^1].
 
@@ -170,3 +170,5 @@ Từ 23 chiếc máy lật trang đồng thời vào tháng 9 năm 2017 ở Linz
 [^16]: [C-LAB Phòng Thí nghiệm Âm thanh Thông số Kỹ thuật: Nhà hát Âm thanh Ngâm mình 49.4 Kênh](https://www.soundlab.tw/) — Trang Thông số Kỹ thuật chính thức Phòng Thí nghiệm Âm thanh C-LAB, ghi nhận Xây dựng 2018 Hợp tác giữa Đài Loan và IRCAM (Trung tâm Nghiên cứu và Âm nhạc Tích hợp Âm thanh) Pháp, Trang thiết bị Lắp đặt Mảng Loa 49.4 Kênh của Nhà hát Âm thanh Ngâm mình trong Nước Lần thứ nhất.
 
 [^17]: [Tokyo Arts and Space: Hồ sơ Nghệ sĩ Vương Liên Thành Lien-Cheng Wang](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Trang Nghệ sĩ chính thức Tokyo Arts and Space, ghi nhận Hồ sơ Triển lãm Quốc tế Vương Liên Thành (Giải thưởng Công nghệ Mới Bỉ, Lễ hội Nghệ thuật Âm thanh Video Hiện đại MADATAC Tây Ban Nha, Trung tâm Âm nhạc Quốc gia GRAME Lyon Pháp, Không gian Âm nhạc Hacker Somerset House London, Nơi ở Cộng đồng Nghệ thuật Quốc tế Bảo tàng Kho Đài Bắc, v.v.) Danh sách Hoàn chỉnh.
+
+[^18]: [Danh mục triển lãm Ars Electronica 2017 — Kế hoạch Đọc sách](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Mô tả việc các máy tự động lật trang và đọc bằng giọng học sinh tiểu học khi khách bước vào phòng.

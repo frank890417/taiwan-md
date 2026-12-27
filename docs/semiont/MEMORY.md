@@ -325,6 +325,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-26 | 064337-twmd-spore-harvest-am | 六支孢子補數字，零則新留言；Chrome 擴充十班後連上，但 Chrome 裡的 Threads 沒登入，提及仍看不到 | 前面的故障修好，才看得到後面那一個 | [→](memory/2026-12-26-064337-twmd-spore-harvest-am.md) |
 | 2026-12-26 | 070340-twmd-feedback-triage | 佇列空，寫入端四層活著，archive 對賬 215/215、留言對賬 214/215；甦醒檔沒讀完、quiz 未做 | 讀取成本付不起時要照實記，不寫成通過 | [→](memory/2026-12-26-070340-twmd-feedback-triage.md) |
 | 2026-12-26 | 094654-twmd-maintainer-daily | 收 26 支投稿 PR、退回 1 支、關 7 則讀者回報；合併後在 main 補修四輪（飯糰年份調和、發票壞連結、燈會與大稻埕撐不住的句子、用語卡片外語署名） | 形式閘門全綠的 PR，事實錯誤落在句子比腳註多寫的那一步 | [→](memory/2026-12-26-094654-twmd-maintainer-daily.md) |
+| 2026-12-27 | 083000-twmd-maintainer-daily | 合併 47 支投稿 PR、退回 2 支；修好參與頁夜間模式（#2823）；main pytest 載入面超限拉回綠；#2813 衝突用 merge-tree 解 | 重譯從還沒合併的舊母稿出發，會把正在審的修正寫回去 | [→](memory/2026-12-27-083000-twmd-maintainer-daily.md) |
 | 2026-12-27 | 003703-twmd-babel-nightly | 翻譯夜班續命：產線健康；補 39 篇缺 slug，十二語佇列接上；測驗抽到沒讀的清單，記為未做 | 偵測器天天叫、建議工具壞了，該做的事就變貴；測驗過不了就照實寫 | [→](memory/2026-12-27-003703-twmd-babel-nightly.md) |
 | 2026-12-27 | 010607-news-lens-weekly | 探測器第六週：春節、揮汗有禮兩題 NEW 入 INBOX，日本安保文件待哲宇裁定；上週三條兌現；產線關閉 propose 0 孢子 | 探測器的題這週首次有被接走，必驗事實要留給開工的人 | [→](memory/2026-12-27-010607-news-lens-weekly.md) |
 | 2026-12-27 | 020603-twmd-weekly-report-sun | 週體檢 W52：346 篇逐條覆核、1,189 份查核表，而 external_rulers 只數另一個資料夾（46 檔、本週 0）；桶 1 兩項一守一沒守；寄信第五週無密鑰 | 製造數字的人要改量數字的尺時先停手；清掉的症狀三十二分鐘後被產線放回來 | [→](memory/2026-12-27-020603-twmd-weekly-report-sun.md) |

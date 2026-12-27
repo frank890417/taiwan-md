@@ -180,4 +180,4 @@ Se em 2050 alguém quiser saber no que os taiwaneses de 1949 se importavam, talv
 
 ---
 
-**Leitura complementar**: [Período da lei marcial](/pt/history/martial-law-era/), Terror Branco, [Incidente 228 (二二八事件)](二二八事件), [Milagre econômico](/pt/economy/economic-miracle/)
+**Leitura complementar**: [Período da lei marcial](/pt/history/martial-law-era/), Terror Branco, [Incidente 228 (二二八事件)](/pt/history/228-incident/), [Milagre econômico](/pt/economy/economic-miracle/)

@@ -59,7 +59,7 @@ Di balik 10 rekor dunia, tersembunyi fakta struktural lebih besar: di era itu, a
 
 ## Posisi "Antilope yang Melompat" dalam Sejarah Atletik Taiwan
 
-Sebelum Chi Cheng, standar tertinggi Taiwan di panggung atletik internasional adalah [Yang Chuan-kwang](楊傳廣): perak sepuluh cabang Olimpiade Roma 1960, medali Olimpiade pertama Taiwan, tonggak sejarah atletik putra. Olimpiade Meksiko 1968 Chi Cheng, adalah tonggak kedua, dan itu jalan yang lebih sulit: ia adalah atletik putri, keberhasilannya tidak memiliki teladan pendahulu.
+Sebelum Chi Cheng, standar tertinggi Taiwan di panggung atletik internasional adalah [Yang Chuan-kwang](/id/people/yang-chuan-kwang-asian-iron-man/): perak sepuluh cabang Olimpiade Roma 1960, medali Olimpiade pertama Taiwan, tonggak sejarah atletik putra. Olimpiade Meksiko 1968 Chi Cheng, adalah tonggak kedua, dan itu jalan yang lebih sulit: ia adalah atletik putri, keberhasilannya tidak memiliki teladan pendahulu.
 
 Jalan Yang Chuan-kwang, adalah anak laki-laki suku Amis berbekal bakat dan pelatihan UCLA; jalan Chi Cheng, adalah anak perempuan Hsinchu berbekal satu per satu memecahkan rekor. Titik awal dua jalan berbeda, ujungnya sama-sama puncak sejarah atletik Taiwan.
 

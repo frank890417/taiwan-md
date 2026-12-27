@@ -36,7 +36,7 @@ translatedAt: '2026-09-12T12:53:10+08:00'
 
 ---
 
-Betritt man im September 2017 die Ausstellung „PostCity“ beim Elektronischen Kunstfestival in Linz (Österreich), so befindet sich dort ein Raum, in dem 23 Maschinen aufgeräumt stehen. Jede Maschine hält ein Exemplar des „Lunyu“ in den Händen, ist mit einem Servomotor, einem IC-Chip und einer LED-Lichterkette ausgestattet. Im Takt der Stunde drehen alle 23 Maschinen die Seiten gleichzeitig um und vorlesen mit synthetischer Stimme: „Lernen und wiederholen, ist das nicht eine Freude?“ Der ganze Raum fühlt sich an wie ein virtuelles Klassenzimmer, das auf die Wiedergabe geklickt wurde[^3].
+Betritt man im September 2017 die Ausstellung „PostCity“ beim Elektronischen Kunstfestival in Linz (Österreich), so befindet sich dort ein Raum, in dem 23 Maschinen aufgeräumt stehen. Jede Maschine hält ein Exemplar des „Lunyu“ in den Händen, ist mit einem Servomotor, einem IC-Chip und einer LED-Lichterkette ausgestattet. Wenn Besucherinnen und Besucher den Ausstellungsraum betreten, beginnen die Maschinen automatisch zu blättern und lesen aus den _Gesprächen des Konfuzius_ mit den Stimmen von Grundschulkindern vor.[^18] Der ganze Raum fühlt sich an wie ein virtuelles Klassenzimmer, das auf die Wiedergabe geklickt wurde[^3].
 
 Dieses Werk heißt „Reading Plan“ (Leseplan). Der Urheber ist der 32-jährige taiwanesische Künstler Wang Lien-Cheng. Drei Monate später nahm er in London den Preis für das wichtigste digitale Kunstwerk des Jahres entgegen: Den Lumen Prize in der Skulpturkategorie[^1]。
 
@@ -169,3 +169,5 @@ Von den 23 synchronen Buchmaschinen in Linz im September 2017 bis zu den selbsts
 [^16]: [Technische Spezifikation des C-LAB Sound Labs: 49.4-Kanal-Immersions-Klangtheater](https://www.soundlab.tw/) — Offizielle technische Spezifikationsseite des C-LAB Sound Labs, dokumentiert den Start im Jahr 2018 in Zusammenarbeit mit dem französischen IRCAM (Institut für Akustik und Musikforschung), einschließlich der Installation des ersten 49.4-Kanal-Lautsprecher-Arrays in Taiwan.
 
 [^17]: [Tokyo Arts and Space: Künstlerprofil Wang Lien-Cheng](https://www.tokyoartsandspace.jp/en/creator/index/W/1040.html) — Offizielle Künstlerseite des Tokyo Arts and Space, enthält die vollständige Liste der internationalen Ausstellungen von Wang Lien-Cheng (Neuer Technologie-Kunstpreis in Belgien, MADATAC Modernes Audiovisuelle Kunstfestival in Spanien, GRAMME Nationales Musikzentrum in Lyon, Frankreich, Musik-Hackspace im Somerset House in London, Künstlerresidenz im Treasure Hill International Art Village in Taipeh etc.).
+
+[^18]: [Ars Electronica 2017, Ausstellungskatalog — Reading Plan](https://ars.electronica.art/aeblog/files/2017/08/FEkatalog2017_KERN_web-DS.pdf#page=18) — Beschreibt, wie das Betreten des Raums das Blättern und Vorlesen mit Grundschulstimmen auslöst.

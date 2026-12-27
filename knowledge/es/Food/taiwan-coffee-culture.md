@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-15T04:03:40.173621+00:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # La cultura del café en Taiwán: una isla donde las tiendas de conveniencia venden seiscientos millones de tazas al año
 
-> **Resumen en 30 segundos:** 7-ELEVEN en Taiwán vende más de 400 millones de tazas de café preparado al año, y FamilyMart supera los 200 millones. Las ventas anuales de café en tiendas de conveniencia superan los 600 millones de tazas. Louisa Coffee cuenta con aproximadamente 550 sucursales en todo el país, práximamente a la par de las 570 de Starbucks. Los granos de café de Alishan han obtenido puntuaciones de especialidad superiores a 90 puntos en catas internacionales. La historia del café en esta isla tiene apenas cien años, pero su densidad y diversidad ya rivalizan con Europa, donde se lleva trescientos años bebiendo café. Desde el americano de 45 dólares taiwaneses en una tienda de conveniencia hasta el café de preparación manual de 200 dólares taiwaneses en una cafetería independiente, Taiwán abarca todas las necesidades de café de su población a través de un amplio rango de precios.
+> **Resumen en 30 segundos:** 7-ELEVEN en Taiwán vende más de 400 millones de tazas de café preparado al año, y FamilyMart supera los 200 millones. Las ventas anuales de café en tiendas de conveniencia superan los 600 millones de tazas. A finales de 2023, Louisa Coffee tenía 546 sucursales en Taiwán, frente a las 564 de Starbucks[^8]. Los granos de café de Alishan han obtenido puntuaciones de especialidad superiores a 90 puntos en catas internacionales. La historia del café en esta isla tiene apenas cien años, pero su densidad y diversidad ya rivalizan con Europa, donde se lleva trescientos años bebiendo café. Desde el americano de 45 dólares taiwaneses en una tienda de conveniencia hasta el café de preparación manual de 200 dólares taiwaneses en una cafetería independiente, Taiwán abarca todas las necesidades de café de su población a través de un amplio rango de precios.
 
 En 1956, Cao Zhiguang abrió una cafetería llamada "Feng Da Coffee" en la calle Chengdu, en el distrito de Ximending, Taipéi[^1]. En aquella época, los taiwaneses bebían té negro y leche de arroz; el café era una bebida para militares y diplomáticos estadounidenses. La existencia de Feng Da Coffee era casi un anacronismo: una cafetería vendiendo café en una ciudad que aún no tenía cultura cafetera.
 

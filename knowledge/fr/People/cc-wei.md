@@ -70,7 +70,7 @@ Après 2024, les projets de construction d'usines de TSMC en Arizona (États-Uni
 
 Du département de génie électronique de NCTU au doctorat de Yale, puis de l'expérience forgée chez Texas Instruments aux 26 années passées chez TSMC — le parcours de C.C. Wei est une accumulation sans raccourci : chaque titre a été le prolongement naturel du précédent, jusqu'au sommet de la plus importante entreprise de semi-conducteurs au monde.
 
-**Pour aller plus loin** : [C.C. Wei — Wikipédia](https://zh.wikipedia.org/zh-tw/魏哲家) ｜ [TSMC : Direction](https://www.tsmc.com/english/aboutTSMC/executives) ｜ [CommonWealth Magazine : entretien avec C.C. Wei](https://www.gvm.com.tw/article/18852)
+**Pour aller plus loin** : [C.C. Wei — Wikipédia](https://zh.wikipedia.org/zh-tw/魏哲家) ｜ [TSMC : Direction](https://www.tsmc.com/english/aboutTSMC/executives) ｜ [Global Views Monthly : entretien avec C.C. Wei](https://www.gvm.com.tw/article/18852)
 
 ## Références
 
@@ -82,4 +82,4 @@ Du département de génie électronique de NCTU au doctorat de Yale, puis de l'e
 
 [^4]: [TSMC officiel : Direction](https://www.tsmc.com/english/aboutTSMC/executives) — Données officielles sur la direction actuelle de TSMC.
 
-[^5]: [CommonWealth Magazine : entretien approfondi avec C.C. Wei](https://www.gvm.com.tw/article/18852) — Philosophie personnelle de C.C. Wei et orientation du développement technologique de TSMC, incluant ses principales déclarations publiques après son accession à la présidence du conseil d'administration.
+[^5]: [Global Views Monthly : entretien approfondi avec C.C. Wei](https://www.gvm.com.tw/article/18852) — Philosophie personnelle de C.C. Wei et orientation du développement technologique de TSMC, incluant ses principales déclarations publiques après son accession à la présidence du conseil d'administration.

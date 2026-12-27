@@ -29,10 +29,10 @@ imageCredit: 'Sdfery / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg'
 translatedFrom: 'History/西班牙北台灣十六年.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:f4c559f74b831681'
-sourceBodyHash: 'sha256:668bc7ad11b86341'
-translatedAt: '2026-10-25T02:08:53+08:00'
+sourceCommitSha: '81855d7d39'
+sourceContentHash: 'sha256:3f20f6a967586761'
+sourceBodyHash: 'sha256:cb10d301014bdef7'
+translatedAt: '2026-12-26T16:56:53.286156+00:00'
 ---
 
 # Seizeize Jahre spanisches Nordtaiwan: Koloniale Versuche von Hepingdao bis Tamsui
@@ -65,7 +65,7 @@ Der Beginn einer Kolonialisierung war eine Hungersnot.
 
 Im Jahr 1627 schickte Vargas, der unter Nahrungsmangel litt, 20 Soldaten zum Tamsui-Fluss, um Lebensmittel von den Ureinwohnern der Guijou She zu kaufen. Die Truppe blieb ein bis zwei Monate vor Ort, wurde jedoch durch einen vereinten Widerstand nahegelegener Stämme angegriffen; der Anführer und sieben Soldaten wurden getötet, der Rest floh zurück nach Keelung. [^1]
 
-1628 schickte Vargas 100 Soldaten auf einen Angriff. Die Ureinwohner konnten sich nicht wehren und flohen, woraufhin das spanische Militär in die Dörfer eindrang, um Vorräte zu rauben. Die Ureinwohner zogen Land ab, um Frieden zu schließen, woraufhin die Spanier vor Ort die Stadt Santo Domingo (das heutige Fort San Domingo) als Stützpunkt errichteten; die Guijou She siedelten an einen anderen Ort um. [^1]
+1628 schickte Vargas 100 Soldaten auf einen Angriff. Die Ureinwohner konnten sich nicht wehren und flohen, woraufhin das spanische Militär in die Dörfer eindrang, um Vorräte zu rauben. Die Ureinwohner zogen Land ab, um Frieden zu schließen, woraufhin die Spanier vor Ort Fort Santo Domingo (in der Gegend des heutigen Fort San Domingo) als Stützpunkt errichteten; die Guijou She siedelten an einen anderen Ort um. [^1]
 
 Im Juli 1629 schickte die niederländische Armee Truppen nach Norden, um die Festung in Tamsui anzugreifen, scheiterte jedoch aufgrund der starken Befestigungsanlagen. Damit kontrollierten die Spanier das Gebiet von westlich von Keelung bis nach Tamsui. [^1]
 
@@ -93,7 +93,7 @@ Um die Ausgaben zu senken, befahl der Gouverneur der Philippinen, Coquilla, 1637
 
 Im August 1642 startete das niederländische Heer eine großangelegte Offensive auf Keelung und eroberte die strategisch wichtigen Höhen auf Hepingdao. Das spanische Militär war nicht mehr in der Lage zu leisten Widerstand, kapitulierte Ende August vor den Niederländern und zog sich aus Taiwan zurück. [^1]
 
-Die sechzehn Jahre des spanischen Nordtaiwans hinterließen keine politische Macht, sondern lediglich einige Ortsnamen und Mauerreste: die Stadt San Salvador auf Hepingdao, das Fort San Domingo am Tamsui-Mund, und den Namen „Elmos“.
+Die sechzehn Jahre spanischer Präsenz in Nordtaiwan lassen sich am Standort von Fort San Salvador auf der Insel Heping, am früheren Festungsstandort an der Mündung des Tamsui und am Namen „Hermosa“ nachvollziehen. Die Spanier rissen Fort Santo Domingo ab.[^2] Das Hauptgebäude des heutigen Fort San Domingo ist das zweite Fort Antonio, das die Niederländer 1644 begannen und 1646 fertigstellten.[^3]
 
 **Weiterführende Literatur**:
 
@@ -104,3 +104,7 @@ Die sechzehn Jahre des spanischen Nordtaiwans hinterließen keine politische Mac
 ## Referenzen
 
 [^1]: [Spanische Herrschaft in Taiwan (Wikipedia)](https://zh.wikipedia.org/zh-tw/臺灣西班牙統治時期) — Manilas Strategie gegenüber Taiwan und das Memorandum von Martín aus dem Jahr 1619; die Expedition am 05.05.1626 und der Einzug in den Hafen von Keelung am 12.05.; die Besetzungszeremonie am 16.05. und San Salvador; die Hungersnot zu Beginn der Landung; die Konflikte mit der Guijou She in Tamsui (1627–1628) und Santo Domingo; das Scheitern des niederländischen Angriffs auf Tamsui 1629; die Erkundung des Beckens von Taipeh und die Konflikte mit den Kavalan im Jahr 1632; die Garnison von 250–300 Mann und die Versorgungsschiffe; die regionale Einteilung; die Truppenreduzierung 1637 und die Eroberung Keelungs durch die Niederländer 1642.
+
+[^2]: [Historisches Museum Tamsui — Fort San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Beschreibt den Abriss von Fort Santo Domingo durch die Spanier und den anschließenden niederländischen Festungsbau in der Nähe.
+
+[^3]: [Historisches Museum Tamsui — Kulturweg Fort San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Das zweite Fort Antonio wurde 1644 bis 1646 erbaut. Sein Hauptgebäude ist erhalten.

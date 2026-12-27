@@ -946,8 +946,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 href={`${langUrlPrefix}/${category}`}
                 data-ga-section="article_related"
                 data-ga-label="view_all_category"
-                class="inline-flex items-center gap-2 rounded-full border-[1.5px] px-6 py-[0.65rem] font-['Inter',system-ui,sans-serif] text-[0.88rem] font-medium no-underline transition-all duration-200 hover:bg-black/[0.04]"
-                style={`color:${categoryInfo.color}; border-color:${categoryInfo.color}30;`}
+                class="related-view-all inline-flex items-center gap-2 rounded-full border-[1.5px] px-6 py-[0.65rem] font-['Inter',system-ui,sans-serif] text-[0.88rem] font-medium no-underline transition-all duration-200 hover:bg-black/[0.04]"
+                style={`--card-cat:${categoryInfo.color}; color:var(--card-cat-ink, var(--card-cat)); border-color:${categoryInfo.color}30;`}
               >
                 {t('article.viewAll')} {categoryInfo.name}
                 <Fragment set:html={iconSvg('chevron')} />
@@ -1091,7 +1091,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               var badge = card.querySelector('.article-card-badge');
               if (badge) {
                 badge.textContent = m.name;
-                badge.style.color = col;
+                badge.style.setProperty('--card-cat', col);
                 badge.style.background = col + '14';
                 badge.style.borderColor = col + '28';
               }
@@ -1105,7 +1105,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 else desc.remove();
               }
               var cta = card.querySelector('.article-card-cta');
-              if (cta) cta.style.color = col;
+              if (cta) cta.style.setProperty('--card-cat', col);
               var ctaLabel = card.querySelector('.article-card-cta-label');
               if (ctaLabel)
                 ctaLabel.textContent = a.readingTime
