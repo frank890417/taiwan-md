@@ -41,15 +41,13 @@ The central hearth is the heart of the family: elders render judgments here, and
 > **Did you know?**
 > The slate houses of Kucapungane use "dry-stack" construction — no adhesive of any kind, relying purely on the weight and interlocking of the slabs for structural integrity. When modern engineers tested this method, they found that this flexible stacking actually absorbs seismic energy better than cement mortar. Taiwan's indigenous peoples, without any engineering formulas, arrived through experience at a primitive version of the modern concept of "seismic isolation."
 
-## Fort San Domingo: A Fortress with Four Owners
+## Fort San Domingo: Successive Forts at Tamsui
 
-In 1628, the Spanish built a wooden fortification on a commanding height at the mouth of the Tamsui River, intended to repel the Dutch who might advance southward. They failed to stop anyone: in 1642, soldiers of the Dutch East India Company stormed the fort, tore down the wood, and rebuilt it in red brick and limestone, naming it Fort Antonio. This structure — later called "Hongmao Cheng" (紅毛城, the Red-Hair Fort) by Taiwanese people — then began an extraordinary journey of 350 years and four successive owners.
+The Spanish built Fort San Domingo above the Tamsui River estuary in 1628. According to the Tamsui Historical Museum, they demolished the fort before the Dutch expelled them from northern Taiwan in 1642.[^6] The Dutch built the first Fort Antonio at Tamsui later that year, using earth and bamboo. Heavy rain damaged it, and fires destroyed bamboo buildings. Work on a replacement began in 1644. The surviving stone-and-brick fortress was completed in 1646.[^7]
 
-The Dutch built solidly. The walls exceeded 1.5 meters in thickness, and the angles of the bastions were calculated to give gunners coverage in all directions. The bastion system was the most advanced military architecture in 17th-century Europe, and Fort San Domingo is its sole surviving example in Taiwan. When Koxinga expelled the Dutch, the fortress was not destroyed but repurposed. Under Qing rule it briefly served as a prison; where Dutch cannon had pointed at the sea to the north, Qing chains bound the people of the island.
+That square Dutch fortress is the building visitors see today. It became known locally as Hongmaocheng (紅毛城), or the Red-Hair Fort. The name Fort San Domingo commemorates the earlier Spanish fort.[^6][^7]
 
-In 1867, Britain obtained usage rights through a lease and added a Victorian-style red-brick residence next door as a consulate. This was directly linked to the 1858 Treaty of Tientsin: British interest in the tea and camphor trade of northern Taiwan grew following the opening of Tamsui to commerce, and Britain needed a formal diplomatic presence. The then-consul John Gibson oversaw construction; the brick walls used Xiamen-fired brick, timber was imported from Southeast Asia, and the arcade design echoed the tropical colonial architecture of British India — an architectural vocabulary spanning three continents, now at home at a river mouth in northern Taiwan.
-
-When Britain and the Republic of China severed diplomatic relations in 1972, the British government first handed the keys of Fort San Domingo to the Australian embassy for safekeeping; it was not until 1980 that the Republic of China government formally reclaimed it. This building has belonged to the Spanish, the Dutch, the British, and Taiwan. If Taiwan is a place of cultural hybridity, Fort San Domingo is the most tangible evidence — every layer of brick records a different owner, a different era, a different imperial logic.
+In the nineteenth century, Britain leased the Dutch fort for use as a consulate. The red-brick Victorian residence beside it was completed in 1891.[^6][^8] After the British consulate closed in 1972, Britain arranged for Australia and then the United States to look after the property. Ownership passed to the Republic of China government in 1980.[^8]
 
 ## Moriyama Matsunosuke: The Imperial Architect's Taiwanese Legacy
 
@@ -157,3 +155,9 @@ Taiwan's architectural history is not a straight line; it is more like multiple 
 [^4]: [National Dr. Sun Yat-sen Memorial Hall: Founding history](https://www.yatsen.gov.tw/cp.aspx?n=6493) — The hall's account of the design competition, Chiang Kai-shek's request, approval of the revised design, construction, and inauguration.
 
 [^5]: [The News Lens: Cheng Han's interview with Wang Da-hong](https://www.thenewslens.com/article/254094) — Wang's account of his design aims and the repeated changes to the eaves during construction.
+
+[^6]: [Tamsui Historical Museum: Fort San Domingo](https://en.tshs.ntpc.gov.tw/xmdoc/cont?lang=en&xsmsid=0G292396897604829770) — Explains the Spanish fort's demolition, the surviving Dutch structure, and the later British consular buildings.
+
+[^7]: [Tamsui Historical Museum: Cultural Route, Fort San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Distinguishes the earth-and-bamboo fort of 1642 from the stone-and-brick replacement begun in 1644 and completed in 1646.
+
+[^8]: [Tamsui Historical Museum: Conservation Plan for the Fort San Domingo Historic Site](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=32) — Documents the 1891 residence and the Australian and American custodianship after 1972. The [museum's account of the site's later history](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L278517970333728749&xsmsid=0L278361548074264140) records the transfer in 1980.
