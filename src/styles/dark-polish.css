@@ -1398,6 +1398,79 @@
   color: var(--color-ink);
 }
 
+/* ── CONTRIBUTE pass 2 (#2823) ─────────────────────────────────────
+ * Reader report: in dark mode many prompts/contents on /contribute/
+ * were unreadable. Measured on the live page (WCAG contrast): the copy-
+ * paste prompt <code> blocks sat at 1.06–1.34 (dark green / indigo /
+ * plum text kept from light mode), and several headings our pass-1
+ * rules already targeted still lost to the template's Astro-scoped
+ * selectors (same specificity, loaded later). Every rule below is
+ * prefixed with `body` so it wins that tie without !important. */
+:root[data-theme='dark'] body .contribute-page code,
+:root[data-theme='dark'] body .token-donation code {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .contribute-page .ai-prompt,
+:root[data-theme='dark'] body .contribute-page .how-card code,
+:root[data-theme='dark'] body .token-donation .prompt-box {
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+}
+:root[data-theme='dark'] body .contribute-page .path-btn.secondary,
+:root[data-theme='dark'] body .token-donation .path-btn.secondary {
+  color: var(--color-ink);
+  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
+  border-color: var(--color-border);
+}
+:root[data-theme='dark'] body .contribute-page .guide-link {
+  color: #9fd4a8;
+  border-bottom-color: #4a7c59;
+}
+:root[data-theme='dark'] body .contribute-page .guide-content h4 {
+  color: #9fd4a8;
+}
+:root[data-theme='dark'] body .contribute-page .guide-warning {
+  color: #fca5a5;
+  background: rgba(220, 38, 38, 0.14);
+}
+:root[data-theme='dark'] body .contribute-page .guide-content strong {
+  color: inherit;
+}
+:root[data-theme='dark'] body .contribute-page .semiont-concept summary,
+:root[data-theme='dark'] body .contribute-page .semiont-subdesc {
+  color: #a5b4fc;
+}
+:root[data-theme='dark'] body .contribute-page .organism-dashboard-link {
+  color: var(--color-ink-soft);
+}
+:root[data-theme='dark'] body .token-donation h2,
+:root[data-theme='dark'] body .token-donation h3,
+:root[data-theme='dark'] body .support-section h2,
+:root[data-theme='dark'] body .support-section h3 {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .support-section p,
+:root[data-theme='dark'] body .support-section .support-note {
+  color: var(--color-ink-soft);
+}
+:root[data-theme='dark'] body .support-section a:not(.support-cta) {
+  color: #9fd4a8;
+}
+:root[data-theme='dark'] body .support-section .support-cta {
+  background: #4a7c59;
+  color: #ffffff;
+}
+:root[data-theme='dark']
+  body
+  .contribute-page
+  .path-card.semiont
+  .ai-prompt
+  code {
+  color: var(--color-ink);
+}
+:root[data-theme='dark'] body .contribute-page .semiont-concept a {
+  color: #a5b4fc;
+}
+
 /* ── CHANGELOG (.changelog-page) ─────────────────────────────────── */
 /* PageHero here has default light bgTone (no bg fill) → title is
  * text-[#1a1a2e] on the now-dark body. Lift title + subtitle + meta. */
