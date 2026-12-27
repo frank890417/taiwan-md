@@ -48,7 +48,7 @@ La relevancia histórica de este liderazgo en procesos radica en que TSMC logró
 
 ## Codirector de operaciones (COO) de TSMC junto con Mark Liu
 
-En 2012, C.C. Wei y Mark Liu fueron nombrados conjuntamente codirectores de operaciones (COO) de TSMC, estableciendo las bases de un modelo de cogestión.[^2]
+En 2012, C.C. Wei y Mark Liu fueron nombrados conjuntamente codirectores de operaciones (COO) de TSMC, estableciendo las bases de un modelo de cogestión.[^2] La entrevista que Global Views realizó en 2013 documenta el ascenso de C.C. Wei a codirector general y sus funciones anteriores en fabricación y desarrollo de negocios.[^5]
 
 **Lectura convencional → Lectura más precisa:** El "sistema de doble cabezuela" de TSMC suele interpretarse como una distribución de poder o una disposición transitoria, pero los resultados indican que fue un mecanismo de sucesión diseñado meticulosamente por Morris Chang: permitir que dos candidatos se complementaran dentro de un mismo marco y que la organización determinara quién estaba mejor preparado para presidir el consejo.
 
@@ -62,7 +62,7 @@ Este período de reparto de funciones (2018-2024) constituyó la prueba de fuego
 
 El 4 de junio de 2024, Mark Liu se jubiló formalmente y C.C. Wei fue nombrado presidente del consejo de TSMC, conservando simultáneamente el cargo de director general. Actualmente ocupa ambos cargos.[^3] Se trata de la posición más alta que ha alcanzado tras 26 años de servicio en TSMC, y asumió el liderazgo en el momento de mayor complejidad geopolítica: con los proyectos de construcción de fábricas en Estados Unidos, Japón y Alemania avanzando de forma simultánea.
 
-Tras asumir la presidencia del consejo, Wei ha subrayado en múltiples apariciones públicas la ventaja de liderazgo tecnológico de TSMC y la importancia de mantener la confianza de sus clientes actuales, continuando el marco operativo de "la tecnología no tiene bando" establecido por su predecesor.[^5]
+En la presentación de resultados de TSMC del 18 de julio de 2024, Wei destacó el liderazgo tecnológico y la importancia de conservar la confianza de los clientes.[^6]
 
 A partir de 2024, los planes de construcción de TSMC en Arizona (Estados Unidos), Kumamoto (Jónichí) y Dresde (Alemania) avanzan en paralelo. Para un líder con una base cultural eminentemente técnica, este es un desafío externo completamente nuevo: gestionar las expectativas políticas en múltiples ubicaciones y los estándares de ejecución de ingeniería representa la prueba más inmediata tras la llegada de Wei a la presidencia.
 
@@ -82,4 +82,6 @@ De la carrera de Electrónica en la NCTU al doctorado en Yale, y de la forja en 
 
 [^4]: [TSMC oficial: Alta dirección](https://www.tsmc.com/english/aboutTSMC/executives) — Datos oficiales de la alta dirección vigente de TSMC.
 
-[^5]: [Global Views Magazine: Entrevista en profundidad con C.C. Wei](https://www.gvm.com.tw/article/18852) — Filosofía personal de C.C. Wei y dirección del desarrollo tecnológico de TSMC, incluyendo sus principales declaraciones públicas tras asumir la presidencia del consejo.
+[^5]: [Global Views Magazine: Entrevista en profundidad con C.C. Wei](https://www.gvm.com.tw/article/18852) — Reportaje de 2013 publicado en el número de enero de 2014 y actualizado en línea el 26 de diciembre de 2023. Repasa el nombramiento de Wei como codirector general y su trayectoria anterior.
+
+[^6]: [TSMC: transcripción de la presentación de resultados del segundo trimestre de 2024](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-08/5122725a56670882d777a8e8bfe0ed247cc55330/TSMC%202Q24%20Transcript.pdf#page=4) — Intervención de Wei del 18 de julio de 2024 sobre el liderazgo tecnológico y la confianza de los clientes.
