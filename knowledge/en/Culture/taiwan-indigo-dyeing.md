@@ -2,34 +2,38 @@
 title: 'Indigo Dyeing: Two Centuries Later, Cultivating the Same Strobilanthes cusia'
 description: 'In August 1999, Chen Ching-lin guided the Sanxia Dye Workshop in producing the first blue scarf in over seventy years. From a major Qing-era export to just ten remaining households by 1940, this craft requiring patience for living bacteria now yields distinct answers in Sanxia, Miaoli, Taiping, and Chingliao: Is the goal of revival to restore a living vat of color, or to build a sellable brand?'
 date: 2026-07-05
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '工藝與美學'
 tags:
-  - 'Indigo Dyeing'
-  - 'Sanxia'
-  - 'Joye Hut'
-  - 'Taiping Blue'
-  - 'Strobilanthes cusia'
-  - 'Indigo'
-  - 'Chingliao'
-  - 'Hakka Blue Shirt'
-  - 'Chen Ching-lin'
-  - 'Cheng Mei-shu'
+  [
+    'Indigo Dyeing',
+    'Sanxia',
+    'Joye Hut',
+    'Taiping Blue',
+    'Strobilanthes cusia',
+    'Indigo',
+    'Chingliao',
+    'Hakka Blue Shirt',
+    'Chen Ching-lin',
+    'Cheng Mei-shu',
+  ]
+subcategory: '工藝與美學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-07-05
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Culture/藍染.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1670373f1f6c3b4a'
-sourceBodyHash: 'sha256:e04eb558f9b5295b'
-translatedAt: '2026-07-07T00:38:21+08:00'
+researchReport: 'reports/research/2026-07/藍染.md'
 image: '/article-images/culture/sanxia-indigo-tiedye-2020.webp'
 imageCredit: '總統府（Kenny Mori 攝）'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2020._08.24_%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A7%80%E3%80%8C%E4%B8%89%E5%B3%BD%E8%97%8D%E6%9F%93%E9%81%8A%E5%AE%A2%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83%E3%80%8D_(50261214293).jpg'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Culture/藍染.md'
+sourceCommitSha: 'b353bb0d09'
+sourceContentHash: 'sha256:796071d658e54938'
+sourceBodyHash: 'sha256:dc50ad2759951553'
+translatedAt: '2026-12-27T02:55:34.878112+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Close-up of Sanxia indigo tie-dye cloud-pattern fabric, with varying shades of indigo creating symmetrical cloud motifs](/article-images/culture/sanxia-indigo-tiedye-2020.webp)
@@ -142,19 +146,19 @@ Japan's Tokushima BUAISOU brand has given a clear stance on this question: they 
 
 ## Whose Blue?
 
-Indigo dyeing is often labeled "Hakka craft," but this label itself deserves unpacking.
+Indigo dyeing is often labeled as "Hakka craft," but this label itself deserves to be deconstructed.
 
-Northern Taiwan's indigo craft was introduced to the Taipei Basin's surrounding mountains by Quanzhou Anxi people planting _Strobilanthes cusia_ during the Qing dynasty, not a single ethnic group's technology[^37]; both Minnan and Hakka historically used this craft extensively. Hakka blue shirts (big-front shirts) in the southern Liukwei area form another independent system, traditionally using _Indigofera tinctoria_, a different botanical family from Sanxia's _Strobilanthes cusia_, with slightly different dyeing methods, often "requiring eight dyes to achieve that depth"[^38]. The blue shirt's stand collar is hand-sewn from seven layers of fabric, a structure physically durable and wear-resistant, endowed with a dual meaning of "hard neck": both the collar's physical stiffness and symbolizing Hakka people's honest, unyielding character[^39]. This term originally carried derogatory connotations, later shifting from derogatory to commendatory, becoming a positive symbol of Hakka self-identity.
+The indigo dyeing craft in northern Taiwan was introduced to the mountainous areas surrounding the Taipei Basin during the Qing Dynasty by people from Anxi, Quanzhou, who planted _da-chin_ (_Strobilanthes cusia_)[^37]; it is not a technique belonging to a single ethnic group. Historically, both Hoklo and Hakka groups have made extensive use of this craft. In the Liudui area of southern Taiwan, the Hakka blue shirt (_lan-sam_, specifically the _da-jin_ or wide-lapel style) developed its own distinct system. It traditionally uses _mu-lan_ (indigo), which is a different plant family from the _da-chin_ used in northern Sanxia, and the dyeing methods also differ slightly; often, "it takes eight dyeings to reach such a deep shade[^38]." The standing collar of the blue shirt is hand-sewn using seven layers of fabric. This physically durable construction has been imbued with the dual meaning of _heng-keng_ (hard neck): it refers both to the physical stiffness of the collar and symbolizes the honest, unyielding character of the Hakka people[^39]. Originally a derogatory term, it later transitioned into a positive symbol of Hakka self-identity.
 
-![Hakka blue shirt (big-front shirt) displayed at Meinong Hakka Cultural Museum](/article-images/culture/hakka-blueshirt-meinong-2023.webp)
-_Hakka blue shirt (big-front shirt), traditionally dyed with *Indigofera tinctoria* in the southern Liukwei area. Collar and cuff trim decorations are key identification features. Photo: WEI, WAN-CHEN, CC BY-SA 4.0._
+![A Hakka blue shirt (_da-jin_ style) on display at the Meinong Hakka Cultural Museum](/article-images/culture/hakka-blueshirt-meinong-2023.webp)
+_Hakka blue shirt (\_da-jin_ style); traditionally dyed with _mu-lan_ in the Liudui area, the contrasting trim on the collar and cuffs is a key identifying feature. Photo: WEI, WAN-CHEN, CC BY-SA 4.0.\_
 
-Meinong's "Chin Hsing Hsing" Hsieh Ching-lai, apprenticed in Fuzhou at sixteen, opened business on Meinong's Yong'an Old Street in 1932, and could still personally cut fabric until passing at 102, called a "national treasure-level blue shirt master." Chin Hsing Hsing remains the only shop in Meinong still making traditional blue shirts[^40]. Researcher Wang Hui-ling, fearing the blue shirt sewing craft would be lost, personally interviewed old masters, cross-referenced documents, and found the most traditional sewing methods, publishing monographs like _Blue Shirts and Women's Embroidery_[^41].
+Hsieh Ching-lai of Meinong's "Jin Xing Hang" went to Fuzhou at age 16 to apprentice under a master. He started his business in 1932 on Yong'an Old Street in Meinong and continued to personally cut fabric until he passed away at the age of 102. Known as a "national treasure-level blue shirt master," Jin Xing Hang remains the only shop in Meinong still producing traditional blue shirts[^40]. Researcher Wang Hui-ling, concerned about the loss of blue shirt sewing techniques, conducted interviews with veteran masters and compared historical documents to identify the most traditional sewing methods, eventually publishing books such as _Blue Shirts and Needlework_[^41].
 
-As for whether indigenous peoples also have indigo traditions, this requires honest stratified viewing, not a single sentence dismissal. Atayal evidence is relatively solid: the Ministry of Culture's National Cultural Memory Bank explicitly records that Atayal traditional dyeing and weaving plants include blue series such as _Indigofera tinctoria_, mountain indigo, and _Rothmannia_[^42]. This is official cultural asset archiving, medium-to-strong evidence strength, but currently no specific dyeing process or academic paper verification found. Bunu evidence is much weaker: traditional clothing color schemes indeed contain blue-black, but no clear data points to specific dye plants. Pingpu (plains indigenous) situation is even thinner: most records mentioning "blue" refer to embroidery thread colors on clothing, not independent dyeing craft. These groups' evidence strengths differ and cannot be written as equally strong parallel narratives.
+As for whether Indigenous peoples also have a tradition of indigo dyeing, this is an issue that requires an honest, nuanced approach rather than a sweeping generalization. The evidence for the [Atayal people](/en/culture/atayal-people/) is relatively solid: the Ministry of Culture's [National Cultural Memory Bank](/en/technology/national-cultural-memory-bank/) explicitly records that among the traditional plants used for dyeing and weaving by the Atayal, blue tones include _mu-lan_, mountain indigo, and _long-chuan-hua_ (false rue) [^42]. As this is an official cultural heritage record, the strength of evidence is medium-to-strong, though specific dyeing processes or academic papers providing corroboration are currently lacking. The evidence for the Bunun people is much weaker: while their traditional clothing colors do include blue-black, there is no data explicitly identifying the specific dye plants used. The situation for Plains Indigenous peoples is even weaker: most records mentioning "blue" refer to the color of embroidery thread on garments rather than an independent fabric dyeing craft. Because the strength of evidence varies across these groups, they cannot be presented as equivalent parallel narratives.
 
 > 📝 **Curator's Note**
-> A preface in a Hakka Council research report quotes mainland scholar Hsieh Chung-kuang (1999): Hakka women's "planting ch'ing and dyeing cloth" may have been a skill learned from the She people in their Huazhou homeland, not a Han native skill brought to Taiwan[^43]. This claim belongs to an internal academic textual-research viewpoint, not a settled conclusion, but placed alongside the earlier fact of Quanzhou Anxi people introducing _Strobilanthes cusia_ and Minnan-Hakka sharing the craft, it points to the same thing: the answer to "whose craft is this?" has never been limited to one ethnic group.
+> In the preface of a research report by the Council of Hakka Affairs, a study by mainland scholar Xie Zhongguang (1999) is cited: Hakka women "growing indigo to dye cloth" may have learned this skill from the She people in their original homelands in South China, rather than it being an indigenous Han technique brought to Taiwan[^43]. This is an academic viewpoint rather than a definitive conclusion, but when placed alongside the fact that people from Anxi, Quanzhou introduced _da-chin_ and that Hoklo and Hakka shared the craft, it points to the same thing: regarding the question of "whose craft this is," the answer has never belonged to just one ethnic group.
 
 ## Can Dye Sludge Return to the Fields? Is "Natural" Always Eco-friendly?
 
