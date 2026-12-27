@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T10:06:45+08:00",
-    "zhCommitHead": "149e3f455e",
+    "lastUpdated": "2026-12-27T10:41:00+08:00",
+    "zhCommitHead": "666303cd91",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -76,34 +76,34 @@
       },
       "pt": {
         "total_zh": 1526,
-        "fresh": 1037,
-        "stale": 253,
+        "fresh": 1038,
+        "stale": 252,
         "metadata_stale": 28,
         "missing": 208,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1006,
-        "stale": 285,
+        "fresh": 1007,
+        "stale": 284,
         "metadata_stale": 33,
         "missing": 202,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1526,
-        "fresh": 1002,
+        "fresh": 1003,
         "stale": 290,
         "metadata_stale": 28,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1526,
-        "fresh": 1022,
+        "fresh": 1023,
         "stale": 272,
         "metadata_stale": 27,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "de": {
@@ -56067,19 +56067,19 @@
         "pt": {
           "path": "pt/Art/century-of-taiwanese-watercolor-painting.md",
           "translatedFrom": "Art/台灣水彩畫的百年流變.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:0b51fe43b7a1bf00",
-          "sourceBodyHash": "sha256:de90bfe09eb0461c",
-          "translatedAt": "2026-11-04T17:23:46.238304+00:00",
+          "sourceCommitSha": "9c172c2d94",
+          "sourceContentHash": "sha256:0c3cc2da89e9ff37",
+          "sourceBodyHash": "sha256:fbee196c93fff505",
+          "translatedAt": "2026-12-27T02:07:08.446771+00:00",
           "translationLastCommit": "57abb4f9",
           "translationLastModified": "2026-11-05T01:31:32+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 15285,
+          "footnoteDefs": 64,
+          "bytes": 55317,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (64→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Art/century-of-taiwanese-watercolor-painting.md",
@@ -84554,21 +84554,19 @@
         "hi": {
           "path": "hi/Society/taiwan-generations.md",
           "translatedFrom": "Society/台灣的年級生世代.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:944961172baec589",
-          "sourceBodyHash": "sha256:a58d373686bc006c",
-          "translatedAt": "2026-11-18T20:33:44.115162+00:00",
+          "sourceCommitSha": "d2f1431f2b",
+          "sourceContentHash": "sha256:7b9ddc27e79cfff3",
+          "sourceBodyHash": "sha256:c056dbb5b10849c1",
+          "translatedAt": "2026-12-27T02:16:59.389774+00:00",
           "translationLastCommit": "e8f3e2f2",
           "translationLastModified": "2026-11-19T06:06:31+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 59299,
+          "bytes": 63154,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Society/taiwan-generations.md",
@@ -169411,8 +169409,8 @@
           "sourceContentHash": "sha256:f569d10c8abdd985",
           "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
           "translatedAt": "2026-12-27T00:25:20.318770+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "666303cd",
+          "translationLastModified": "2026-12-27T10:06:45+08:00",
           "inferred": false,
           "footnoteDefs": 87,
           "bytes": 70182,
@@ -256851,10 +256849,38 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Geography/alishan.md",
+          "translatedFrom": "Geography/阿里山.md",
+          "sourceCommitSha": "cf8b469eba",
+          "sourceContentHash": "sha256:2797f0cbaef5081c",
+          "sourceBodyHash": "sha256:18b25a397fa5da63",
+          "translatedAt": "2026-12-27T02:17:20.073289+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 76139,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/alishan.md",
+          "translatedFrom": "Geography/阿里山.md",
+          "sourceCommitSha": "cf8b469eba",
+          "sourceContentHash": "sha256:2797f0cbaef5081c",
+          "sourceBodyHash": "sha256:18b25a397fa5da63",
+          "translatedAt": "2026-12-27T02:29:31.325094+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 89751,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
