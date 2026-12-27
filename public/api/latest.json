@@ -1,8 +1,62 @@
 {
-  "_generated": "2026-12-25T22:05:13.667Z",
+  "_generated": "2026-12-26T22:05:16.231Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
+      {
+        "title": "大稻埕：800 公尺三個世紀，從 Formosa Tea 到二二八第一槍",
+        "desc": "清晨五點半的迪化街很安靜。陳天來 1891 年在貴德街開的錦記茶行洋樓還站在原位置，霞海城隍廟的香爐燒了 167 年。1851 年幾戶人家在這裡開店、1853 年同安人逃難來、1869 年第一批 12 萬斤 Formosa Tea 從淡水運到紐約、1885 年劉銘傳在這裡設了台灣第一個西學堂、1921 年蔣渭水在太平町開大安醫院做文化協會的政治起點、1947 年 2 月 27 日傍晚一包私菸在天馬茶房門口點燃二二八。茶葉做生意、辦過西學堂、又是戰後台灣最深的一道傷口，800 公尺裝著三個世紀。",
+        "category": "geography",
+        "href": "/geography/%E5%A4%A7%E7%A8%BB%E5%9F%95",
+        "date": "2026-12-26T09:04:12+08:00",
+        "readingTime": 16,
+        "image": "/article-images/geography/dadaocheng-aerial-view-2010s.webp"
+      },
+      {
+        "title": "台灣燈會：一座會移動的國家級節慶舞台",
+        "desc": "台灣燈會從 1990 年台北的元宵燈會出發，經過主辦城市輪替、地方創意與數位科技加入，逐漸成為結合民俗、藝術、觀光與公共治理的國家級節慶。它不只是在夜裡點亮一座主燈，也把每一座城市的地景、產業、交通與集體想像帶到全台灣，並留下大型文化活動如何與日常生活協商的治理課題。",
+        "category": "culture",
+        "href": "/culture/%E7%87%88%E6%9C%83",
+        "date": "2026-12-26T09:04:12+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山",
+        "desc": "1908年郭雪湖生於台北大稻埕，本名郭金火，兩歲喪父，母親靠揀茶葉與織毛線養家，卻借貸買進口顏料支持他學畫。1927年他以松壑飛泉入選第一屆台灣美術展覽會，與陳進、林玉山並稱台展三少年，1928年圓山附近獲特選，1930年南街殷賑描繪迪化街霞海城隍廟口的中元普渡。戰後膠彩畫被視為日本畫，他1964年離台赴日，後定居舊金山，2012年以104歲逝世。",
+        "category": "people",
+        "href": "/people/%E9%83%AD%E9%9B%AA%E6%B9%96",
+        "date": "2026-12-26T09:04:12+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/kuo-xiaohai-temple-2006.webp"
+      },
+      {
+        "title": "台灣美食總覽：沒有一道菜是純粹台灣的，每一道菜都是最台灣的",
+        "desc": "1949 年的嘉義噴水池圓環旁，林添壽把雞肉切片鋪在白飯上、淋上閩南滷汁；戰後駐台美軍進駐水上機場後帶大量火雞來台，這碗才從雞肉飯演化成火雞肉飯。從原住民石板烤山豬、客家薑絲炒大腸、眷村川味牛肉麵到 1986 年台中發明的珍珠奶茶，再到 2025 年米其林收進的 419 家餐廳。這座島嶼花了四百年把每一道借來的菜煮成自己的方式。",
+        "category": "food",
+        "href": "/food/%E5%8F%B0%E7%81%A3%E7%BE%8E%E9%A3%9F%E7%B8%BD%E8%A6%BD",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": null,
+        "image": "/article-images/food/taiwan-food-overview-raohe-night-market-2023.webp"
+      },
+      {
+        "title": "飯糰：從晨間的「安眠藥」到歐美爆紅的「台灣版捲餅」",
+        "desc": "從清代糯米食文化到江南粢飯的跨海演變，台式飯糰以其獨特的「老油條」與「手捏工法」成為台灣早餐的靈魂。本文深度解析其歷史前傳、製作工藝、現代創新口味及引發國際熱議的「暈碳文化」。",
+        "category": "food",
+        "href": "/food/%E9%A3%AF%E7%B3%B0",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 15,
+        "image": "/article-images/food/taiwanese-fantuan-pork-floss-sydney-2009.webp"
+      },
+      {
+        "title": "發票：1951 年那張把全民變成稅務稽查員的紙",
+        "desc": "每兩個月開獎一次、末三碼對中就能換兩百元，這張紙同時是收據、彩券，也是給國家的報告。1950 年底財政廳長任顯群研擬兩份辦法，1951 年元旦上路，讓消費者為了對獎向店家要發票，一年把營業稅收拉高七成五；1986 年營業稅改加值型後，它又成為企業勾稽交易鏈的憑證。設計者 1955 年以知匪不報入獄、2019 年才撤銷判決，制度則七十五年一期未斷，直到 2024 年集點樹抽獎被揭以權重放大中獎率。",
+        "category": "economy",
+        "href": "/economy/%E7%99%BC%E7%A5%A8",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
       {
         "title": "囧星人：她把觀眾當朋友，說書、吵架、認錯都在他們面前",
         "desc": "余玥用假鬍子遮牙套，在 YouTube 花五十小時準備、十分鐘說完一本書，2017 年靠觀眾按月付錢養活節目，一度每月超過四十萬元。她把觀眾當朋友，中間很少有人替她擋一下。對記者開直播、跟合作作家鬧翻、上線抓網軍程式又道歉，也都發生在同一群人眼前。這是一個台灣知識網紅與群眾相處十三年的故事。",
@@ -49,6 +103,51 @@
         "image": "/article-images/food/twbc-taiwanese-fried-chicken-pack-2007.webp"
       },
       {
+        "title": "王連晟（蝦爸）：讓 23 台機器同時翻《論語》的台灣聲音裝置藝術家",
+        "desc": "1985 年生於台北，東華資工系、北藝大科技藝術所出身。2017 年他以《閱讀計畫》（23 台自動翻書機械同時朗讀《論語》）在倫敦拿下流明獎（Lumen Prize）雕塑類首獎，隔年再拿台北美術獎首獎。他是台灣聲音藝術團體 i/O Lab 成員、失聲祭 2009-2010 主理人、FAB DAO 百岳計畫六位藝術家之一，現任北藝大新媒體藝術系助理教授。從 2022 年北美館《混沌邊界》五組自動運行裝置，到 2025 年關渡美術館《機器之後》用佛像、基督像、道教神祇的自動化平台審問 AI 倫理，王連晟是把演算法、機械、聲音三條線寫進同一部當代聲音藝術史的台灣創作者。",
+        "category": "art",
+        "href": "/art/%E7%8E%8B%E9%80%A3%E6%99%9F",
+        "date": "2026-12-25T17:07:01+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "唐鳳：她每一次有名的決定，都是在拒絕「天才」這個標籤",
+        "desc": "8 歲被同學踹昏、14 歲拒絕保送建中、24 歲跨性別出櫃但拒絕當代言人、35 歲入閣談的第一個條件是「沒辦公室」。2025 年 12 月 2 日她在斯德哥爾摩接受 Right Livelihood Award，台上說的不是「我」，是「我們」。",
+        "category": "people",
+        "href": "/people/%E5%94%90%E9%B3%B3",
+        "date": "2026-12-25T17:07:01+08:00",
+        "readingTime": 14,
+        "image": "/article-images/people/audrey-tang-portrait-2016.webp"
+      },
+      {
+        "title": "曾博恩：算得出笑點，算不準社會",
+        "desc": "1990 年生的曾博恩，從建中課桌椅上的耳機，到台大外文心理雙修、倫敦大學腦與心智科學、巴黎第六大學整合生物學碩士，最後在博士班申請前夕轉身投入單口喜劇。他與謝政豪共創薩泰爾娛樂，把台灣脫口秀從卡米地的 Open Mic 推進到一萬三千人的小巨蛋，也用同一份神經科學家的精準，算錯了鄭南榕梗、外送員影片、和娛樂稅官司的社會情緒重量。",
+        "category": "people",
+        "href": "/people/%E6%9B%BE%E5%8D%9A%E6%81%A9",
+        "date": "2026-12-25T17:07:01+08:00",
+        "readingTime": 22,
+        "image": "/article-images/people/brian-tseng-night-show-2019.webp"
+      },
+      {
+        "title": "阿神：十一年日更之後，「永久停更」為何仍有新片",
+        "desc": "自述十一年間每天日更從未中斷的台灣遊戲實況創作者，2009年建立頻道，2021年停止日更、放下YouTube正職改為佛系上傳，2023年宣布主頻道自10月15日起永久停止更新，只保留直播與和馬田共同製作的「搞神馬」。三年後主頻道重新出現Minecraft合作長片，頻道簡介仍寫著「退休我爽才拍片」：退休撤回的不是創作本身，是觀眾曾握有的固定下集日。",
+        "category": "people",
+        "href": "/people/%E9%98%BF%E7%A5%9E",
+        "date": "2026-12-25T17:07:01+08:00",
+        "readingTime": 18,
+        "image": "/article-images/people/ashan-2026-return-minecraft.webp"
+      },
+      {
+        "title": "台灣補習班文化：一條街的興衰，與一整個社會的焦慮帳單",
+        "desc": "1981年，台北南陽街擠進十萬名重考生和48家補習班。四十年後只剩三家，學生不到2,500人，一樓全變成手搖飲店。但補習班沒有消失，它搬進了每個社區的巷弄，從18,000家長成比便利商店還多的存在。教改說要鬆綁，結果補習班數量翻了三倍。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E8%A3%9C%E7%BF%92%E7%8F%AD%E6%96%87%E5%8C%96",
+        "date": "2026-12-25T17:07:01+08:00",
+        "readingTime": 10,
+        "image": "/article-images/society/nanyang-street-taipei-2008.webp"
+      },
+      {
         "title": "楊英風：停下太魯閣山水系列，他說要當的是「環境藝術家」",
         "desc": "1970 年 2 月，離大阪萬國博覽會開幕剩一個月，日本工廠的專家說時間太短，不敢接楊英風的鳳凰。他做出來了。這位宜蘭出生的雕塑家替《豐年》當過十一年美術編輯，用保麗龍切出太魯閣的山壁，在紐約華爾街立起一個圓與一個方，後來為了學生朱銘停下自己的山水系列。他的說法是：「我不是要當雕刻家，我是要當環境藝術家」。",
         "category": "people",
@@ -85,6 +184,51 @@
         "image": "/article-images/art/ni-chiang-huai-tianliao-river-1926.webp"
       },
       {
+        "title": "藍染：兩百年後，種回同一株馬藍",
+        "desc": "1999 年 8 月，陳景林指導三峽染工坊染出七十多年來第一條藍巾。從清代出口大宗到 1940 年僅剩 10 戶，這門要靠活菌等待的手藝，如今在三峽、苗栗、太平、菁寮各自長出不同的答案：復振的目的，是找回一缸活的顏色，還是找到一個能賣的品牌？",
+        "category": "culture",
+        "href": "/culture/%E8%97%8D%E6%9F%93",
+        "date": "2026-12-25T17:01:12+08:00",
+        "readingTime": null,
+        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
+      },
+      {
+        "title": "臺灣漫遊錄：一本「妹妹翻譯的書」，從春山走到了倫敦的領獎台",
+        "desc": "2015 年 6 月妹妹楊若暉過世那天，楊若慈打開她留下的帳本開始記帳，花三天才看懂打勾打圈的密碼。五年後春山出版的《臺灣漫遊錄》掛名「青山千鶴子著・楊双子譯」——譯者那欄寫的是已逝的妹妹。2024 紐約 NBA、2026 倫敦布克獎，她用妹妹的名字翻譯了一本不存在的書。",
+        "category": "art",
+        "href": "/art/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84",
+        "date": "2026-12-25T17:01:12+08:00",
+        "readingTime": null,
+        "image": "/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp"
+      },
+      {
+        "title": "康士坦的變化球：「樂團不是靠堅持，不好玩就散了」的十年",
+        "desc": "2013 年成立於台北的四人獨立樂團，團名結合希臘哲學家 Heraclitus 的「萬物皆流」與棒球投手的變化球。主唱 ARNY 是菲律賓出生、曾在滅火器打過貝斯的 20 年音樂人；鼓手小米罹患類風濕性關節炎至今拇指無法彎曲仍然打鼓；貝斯手金毛說「樂團不是靠堅持，不好玩就散了」。他們從 Legacy 兩人觀眾唱到 2023 年北流 5,000 人，中間沒有暴紅、沒有爆款單曲——只有十年的穩步進化。",
+        "category": "people",
+        "href": "/people/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E7%9A%84%E8%AE%8A%E5%8C%96%E7%90%83",
+        "date": "2026-12-25T17:01:12+08:00",
+        "readingTime": 15,
+        "image": "/article-images/people/taipei-music-center-concert-hall-night-2024.webp"
+      },
+      {
+        "title": "彎彎：胡家瑋替 MSN 世代畫的光頭人，和讓它「變成歷史人物」的決定",
+        "desc": "彎彎本名胡家瑋，是台灣網路圖文創作的開山鼻祖。2000 年代初，她畫的光頭人被上班族換上 MSN 大頭貼，替他們喊出「我想下班」；2007 年她的部落格成為台灣第一個瀏覽人次破億的部落格，後來又跨進 LINE 貼圖與 WEBTOON。當了媽媽之後，她的創作轉向親子日常，也決定讓永遠不老的光頭人跟自己一起退場，「變成歷史人物」。",
+        "category": "people",
+        "href": "/people/%E5%BD%8E%E5%BD%8E",
+        "date": "2026-12-25T17:01:12+08:00",
+        "readingTime": 13,
+        "image": "/article-images/people/wanwan-2008-book-fair.webp"
+      },
+      {
+        "title": "台灣產業轉型升級：從製造大國到創新強國",
+        "desc": "戰後台灣從農業走到知識經濟：1950 至 1965 年接受美援約 15 億美元，1966 年成立全球第一個加工出口區高雄加工出口區，1974 至 1979 年推動十大建設，1980 年新竹科學園區成立，1987 年台積電創立。2016 年政府推 5+2 產業創新計畫、2020 年提 6 大核心戰略產業。2024 年台積電全球晶圓代工市佔率超過 60%，聯發科手機晶片市佔率超過 30%；政府並訂下 2030 年研發支出占 GDP 達 4% 的目標。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E7%94%A2%E6%A5%AD%E8%BD%89%E5%9E%8B%E5%8D%87%E7%B4%9A",
+        "date": "2026-12-25T17:01:12+08:00",
+        "readingTime": 15,
+        "image": "/article-images/economy/nanzih-epz-yamaha-guitar-factory-1971.webp"
+      },
+      {
         "title": "蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字",
         "desc": "「蘭嶼」是 1947 年才有的名字，起因之一是島上的蝴蝶蘭。蘭嶼部落文化基金會前執行長說，達悟語裡蘭花的意思近於「一般的雜草」。這座 45 平方公里的火山島，有研究者記下 935 處達悟語小地名，也留下測候所、管訓農場、566 戶水泥國宅與核廢料貯存場。本文從地名寫起，走過水芋田、地下屋、1904 年的警察攻島，到颱風後的修屋與 2026 年橫渡到巴丹的大船。",
         "category": "geography",
@@ -94,187 +238,52 @@
         "image": "/article-images/geography/lanyu-yayo-aerial-2014.webp"
       },
       {
-        "title": "台灣郵政：信少了三成，郵差還在跑山路",
-        "desc": "2026 年夏天，陽明山郵差陳建學騎二十公里山路，去看一位九十六歲的收件人。從 2016 到 2025 年，台灣寄出的函件少了三成，郵局裡的存款卻多了四分之一。法律要求中華郵政在全國遞送郵件，除了天災等不可抗力，不能自己喊停。這篇寫一間名字改過兩次的國營公司怎麼走到今天，從存摺、郵資、改名、工時，一路寫到 2026 年那座塞了車的分揀中心。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E9%83%B5%E6%94%BF",
-        "date": "2026-12-25T16:24:44+08:00",
+        "title": "台灣麵食文化",
+        "desc": "1895年，漁民洪芋頭在台南水仙宮前的紙燈籠微光下賣著一碗碗熱麵，「度小月」擔仔麵的傳奇由此開始。1949年國民政府遷台後，駐紮高雄岡山空軍基地的四川籍廚師用在地辣豆瓣醬、美援牛肉罐頭與美援麵粉，做出並非來自四川的川味紅燒牛肉麵；1973年維力炸醬麵開創「乾溼分離」速食乾麵的先河。從異鄉記憶到島嶼認同，這些麵寫下移民社會如何在新土地上重建家園。",
+        "category": "food",
+        "href": "/food/%E5%8F%B0%E7%81%A3%E9%BA%B5%E9%A3%9F%E6%96%87%E5%8C%96",
+        "date": "2026-12-25T16:33:57+08:00",
         "readingTime": 15,
-        "image": "/article-images/lifestyle/taipei-red-green-post-boxes.webp"
+        "image": "/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp"
       },
       {
-        "title": "楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉",
-        "desc": "楊牧說自己不相信詩是強烈刺激下的反應，卻在台大的期末考場寫完〈有人問我公理和正義的問題〉。他 15 歲用「葉珊」投稿，32 歲改名，一輩子沒有加入詩社。這篇從花蓮中學的海邊寫到金門、柏克萊、西雅圖和東華大學，看他怎麼把林宅血案和一座山寫進詩裡。",
-        "category": "people",
-        "href": "/people/%E6%A5%8A%E7%89%A7",
-        "date": "2026-12-25T16:16:45+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/yang-mu-portrait.webp"
-      },
-      {
-        "title": "台灣政治環境與選舉制度：同一天選出的總統與國會，卡住了卻沒有走到重選",
-        "desc": "2026 年 5 月 19 日，立法院表決彈劾總統賴清德，56 票同意、50 票不同意，離門檻 76 票還差 20 票。1997 年修憲讓總統直接任命行政院長，國會換到倒閣權，代價是可能被解散。三次倒閣都沒過，2024 年起覆議連敗、憲法法庭只剩 8 人、行政院長 11 次不副署。這篇從選票怎麼變成席次講起，看總統、行政院長和立法院卡住時，手上各有什麼工具。",
-        "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E6%94%BF%E6%B2%BB%E7%92%B0%E5%A2%83%E8%88%87%E9%81%B8%E8%88%89%E5%88%B6%E5%BA%A6",
-        "date": "2026-12-25T15:59:36+08:00",
-        "readingTime": 16,
-        "image": "/article-images/society/legislative-yuan-assembly-hall-2024.webp"
-      },
-      {
-        "title": "雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場",
-        "desc": "1973 年，一群年輕舞者在台北信義路麵店樓上租了十餘坪排練，連錄音機都是朋友送的。這個叫雲門的現代舞團，到嘉義體育館跳先民渡海，到美濃體育館義演，1988 年停團、2008 年排練場燒光，又靠四千多筆民間捐款在淡水蓋起劇場。2026 年夏天，戶外公演走到第 31 年，觀眾席地坐在兩廳院廣場上，野餐、等開場，開演前先跟著一起伸展身體。",
+        "title": "造山者：世紀的賭注 — 一部把片名磨掉一個字，才能說出口的台灣半導體史詩",
+        "desc": "2025 年 6 月 13 日上映的紀錄片《造山者》，講台灣半導體不可取代的史詩。但它原本的片名叫《矽盾》。蕭菊貞為了拍下這個產業的「生於憂患」走了五年、訪了 80 多人，卻在片名上把最尖的那個字磨掉——這座島在誇耀自己最強的籌碼時，連怎麼說都得先掂量對岸會怎麼聽。",
         "category": "art",
-        "href": "/art/%E9%9B%B2%E9%96%80%E8%88%9E%E9%9B%86",
-        "date": "2026-12-25T15:50:02+08:00",
+        "href": "/art/%E9%80%A0%E5%B1%B1%E8%80%85%E4%B8%96%E7%B4%80%E7%9A%84%E8%B3%AD%E6%B3%A8",
+        "date": "2026-12-25T16:33:57+08:00",
         "readingTime": null,
-        "image": "/article-images/art/cloud-gate-plaza-audience-2014.webp"
+        "image": "/article-images/technology/hsinchu-science-park-main-gate-2025.webp"
       },
       {
         "title": "明華園：在廟口搭了十幾年戲台，把歌仔戲搬回戲院",
         "desc": "1966 年，明華園在屏東滿州戲院演完最後一場戲，創辦人陳明吉說，將來要第一個回到舞台。這個 1929 年在台南起家的歌仔戲班搬到潮州，改在廟口搭台。1982 年拿到的總冠軍後來被註銷，1983 年他們帶著《濟公活佛》走進國父紀念館，後來又進了國家戲劇院。有人批評它唱得太少，團長說戲曲本來就有唱作唸打，家族後來分出八個子團，廟口的戲接著演。",
         "category": "people",
         "href": "/people/%E6%98%8E%E8%8F%AF%E5%9C%92",
-        "date": "2026-12-25T15:47:03+08:00",
+        "date": "2026-12-25T16:33:57+08:00",
         "readingTime": 14,
         "image": "/article-images/people/ming-hwa-yuan-xing-troupe-2018.webp"
       },
       {
-        "title": "朱銘：刻水牛一夕成名，隔年他帶著太極去了東京",
-        "desc": "1976 年，朱銘的木雕水牛在台北一夕成名。隔年他到日本展出，帶去的是太極。朋友勸他別丟下水牛，老師楊英風力挺他。後來他又放下太極，在紐約布魯克林的車庫裡刻起滿街的人。這篇從那間車庫寫起，寫他怎麼一次次離開已經成名的作品，楊英風用一塊玉石考了他什麼，《門》為什麼改名叫《仲門》，還有他在金山替作品留下的美術館。",
+        "title": "草東沒有派對：從陽明山草東街到兩座金曲最佳樂團的十二年",
+        "desc": "2012 年在台北陽明山草東街成立的四人獨立樂團，2016 年自費壓 2,000 張手工 CD《醜奴兒》三天賣光，2017 年以〈大風吹〉在第一輪壓倒性擊敗五月天、拿下金曲三座。2021 年鼓手凡凡在防疫旅館過世，樂團沉默將近兩年，2023 年以獻給凡凡的《瓦合》回歸，2024 年再奪金曲三冠——領獎當晚無人上台，經紀人代領宣告：「草東沒有派對從來都不是只有站在舞台上的 4 個人。」",
         "category": "people",
-        "href": "/people/%E6%9C%B1%E9%8A%98",
-        "date": "2026-12-25T15:39:42+08:00",
-        "readingTime": 16,
-        "image": "/article-images/art/ju-ming-portrait-2010.webp"
-      },
-      {
-        "title": "余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年",
-        "desc": "1972 年 1 月，余光中在台北廈門街的家裡用二十分鐘寫成〈鄉愁〉。這首詩後來選進中國的語文教材，也被溫家寶引用。他一生還譯《梵谷傳》、跟現代詩人打筆戰、替高雄控訴一枝煙囪，也寫過〈狼來了〉，那篇文章的評價至今沒有共識。這篇從廈門街寫到西子灣，看他在〈鄉愁〉之外留下什麼。",
-        "category": "people",
-        "href": "/people/%E4%BD%99%E5%85%89%E4%B8%AD",
-        "date": "2026-12-25T15:39:22+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/yu-kwang-chung-interview-fisfisa.webp"
-      },
-      {
-        "title": "薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓",
-        "desc": "薑母是老薑，鴨多半是公的紅面番鴨。這道常被說成流傳三千年的補品，要到 1980 年代初，才由雲林來的侯翔笙姊弟和病後創業的田正德等人，煮成台北街頭的一門生意。這篇從百齡橋下的一通廣播電話寫起，看它怎麼撐過米酒漲到一百三、酒測和火鍋料，又為什麼一到夏天就拉下鐵門，也看它跟泉州、廈門那兩鍋鴨怎麼互相影響。",
-        "category": "food",
-        "href": "/food/%E8%96%91%E6%AF%8D%E9%B4%A8%E8%88%87%E5%86%AC%E4%BB%A4%E9%80%B2%E8%A3%9C",
-        "date": "2026-12-25T15:34:18+08:00",
-        "readingTime": 14,
-        "image": "/article-images/food/ginger-duck-hot-pot-2016.webp"
-      },
-      {
-        "title": "台灣現代詩：從一個被排字工人扶正的「轉」字，到一本沒有油墨的詩集",
-        "desc": "1955 年 10 月，林亨泰把「轉」字歪著排進〈輪子〉，印刷工人以為是錯字，動手扶正。台灣的新詩從日文寫起，1930 年代有每期只發行 75 冊的《風車》，1956 年有「橫的移植」，1970 年代有唐文標的砲火與被叫作「方言詩」的台語詩，接著是夏宇自印的詩集與 34.7 萬人按讚的「晚安詩」。這篇寫的是同一個問題怎麼被問了好幾次：什麼樣的字，才算是詩的字。",
-        "category": "art",
-        "href": "/art/%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E8%A9%A9",
-        "date": "2026-12-25T15:27:06+08:00",
-        "readingTime": 16,
-        "image": "/article-images/art/yu-kwang-chung-yilan-senior-high-2011.webp"
-      },
-      {
-        "title": "太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地",
-        "desc": "1986 年成立的太魯閣國家公園，前身是一場關於立霧溪的取捨：台電的水力計畫被擱置，開了十七個隧道的施工道路後來變成白楊步道。界線劃下的那一年，大同、大禮部落也被圈進園區，族人從 1994 年抗議到 2022 年的說明會，要求的都是土地與生活。2024 年花蓮地震後，燕子口、砂卡礑、九曲洞至今封閉，管理處說「恢復」並不等於變回以前的樣子。",
-        "category": "geography",
-        "href": "/geography/%E5%A4%AA%E9%AD%AF%E9%96%A3%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92",
-        "date": "2026-12-25T15:25:00+08:00",
-        "readingTime": 16,
-        "image": "/article-images/geography/taroko-zhuilu-old-trail-2019.webp"
-      },
-      {
-        "title": "墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿",
-        "desc": "1984 年墾丁國家公園管理處成立，社頂居民不能再上山打獵、採藥，里長帶頭喊著要把管理處趕出墾丁。二十年後，一位獵人出身的員工領著承辦人走進毛柿林，部落從此自己巡山、自己解說。獵槍少了，1994 年起放回山裡的梅花鹿也繁衍到三千多隻。2026 年，管理處又開課請在地獵人來抓鹿。保護線由政府畫下，線裡的居民後來也成了守線的人。",
-        "category": "geography",
-        "href": "/geography/%E5%A2%BE%E4%B8%81",
-        "date": "2026-12-25T15:24:28+08:00",
-        "readingTime": 16,
-        "image": "/article-images/geography/kenting-seaview-tower-landscape.webp"
-      },
-      {
-        "title": "刈包：從福州虎咬豬到 BAO London 的米其林符號",
-        "desc": "1927 年新竹仕紳黃旺成的日記裡，「虎咬豬」是尾牙桌上慰勞職工的點心。一百年後，倫敦 Soho 的 Lexington Street 排隊隊伍在等同一個對折麵食，米其林指南把它寫進必比登推介。這顆白胖摺疊的小吃，吃進了台灣四百年的福州移民史、土地公尾牙的勞資儀式，跟一個從台北飛到倫敦的藝術家如何把它端進國際餐桌。",
-        "category": "food",
-        "href": "/food/%E5%88%88%E5%8C%85",
-        "date": "2026-12-25T14:57:50+08:00",
-        "readingTime": null,
-        "image": "/article-images/food/gua-bao-yuanfang-2023.webp"
-      },
-      {
-        "title": "台灣辦桌：暴雨裡照樣開桌的武場，和一套正在收棚的人神鬼三界",
-        "desc": "一場 120 桌的辦桌，傍晚暴雨淹到小腿、鱒魚游走十幾條，總鋪師汪義勇袖子一挽下水捉魚，最後只少一條。三百年來辦桌就是這樣，主家沒喊停就得開桌。如今這門手藝正在分岔：菜進了五星飯店與米其林、紅回海外，那套全村出動、橫跨人神鬼三界的儀式知識，卻在沒人接班裡安靜失傳。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E8%BE%A6%E6%A1%8C%E6%96%87%E5%8C%96",
-        "date": "2026-12-25T14:57:50+08:00",
-        "readingTime": 12,
-        "image": "/article-images/food/bando-ghost-festival-banquet-2017.webp"
-      },
-      {
-        "title": "台灣火鍋：一鍋入魂的島嶼味蕾演化史",
-        "desc": "一鍋入魂的國民美食，年產值高達數百億。1926 年岡山余水勝以扁擔叫賣羊肉，開出現存最早台式火鍋店之一的大新羊肉爐；日治時期鋤燒蔚為風潮，被視為「文明食」，1949 年後各省移民帶進麻辣鍋與打邊爐，潮汕沙茶經「再地方化」成為靈魂沾醬。1979 年蔣介石御廚蔣陸寧開出台灣第一家麻辣鍋店「寧記」，1981 年天喜迷你火鍋開啟一人一鍋時代。火鍋的演變，正是島嶼社會變遷與族群融合的縮影。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E7%81%AB%E9%8D%8B",
-        "date": "2026-12-25T14:56:16+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作",
-        "desc": "1929年，台中州農事試驗場選出水稻新品種台中65號，對日照鈍感，第一、二期作都能栽培，後來成為台灣栽培面積最廣的品種與育種母本。育成主持人末永仁1886年生於日本福岡，1910年來台，1915年調任台中試驗場主任，提出幼苗插植法突破日本型粳稻在亞熱帶提早抽穗的難題。1939年他病逝台中，享年53歲，被稱為蓬萊米之母。",
-        "category": "people",
-        "href": "/people/%E6%9C%AB%E6%B0%B8%E4%BB%81",
-        "date": "2026-12-25T14:45:15+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/suenaga-zhuzihu-seed-field.webp"
-      },
-      {
-        "title": "高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年",
-        "desc": "1901年台灣鼠疫大流行，死亡逾3000人，民政長官後藤新平請細菌學者高木友枝來台主持防疫。他1902年接掌總督府醫學校13年，教出杜聰明、賴和與蔣渭水，1909年創設總督府研究所，1911年以德文出版《台灣的衛生狀況》28章。1919年他轉任台灣電力首任社長，主持日月潭水力開發，1929年離台。杜聰明稱他為台灣醫學衛生之父，這個稱號背後是衛生警察與殖民治理的同一套制度。",
-        "category": "people",
-        "href": "/people/%E9%AB%98%E6%9C%A8%E5%8F%8B%E6%9E%9D",
-        "date": "2026-12-25T14:45:15+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/takagi-ntu-medical-humanities.webp"
-      },
-      {
-        "title": "台灣的 AI 日常——當人工智慧走進街頭巷尾",
-        "desc": "社區診所裡，醫師 25 秒完成過去要 20 分鐘的糖尿病風險評估；超商店長 3 分鐘搞定昔日 15 分鐘的鮮食訂購；LINE 上回覆客服問題的，往往不是人。台灣人每天與 AI 互動十幾次，卻很少意識到這件事。從部署到約兩萬間基層診所的 AI-on-DM、月活躍 2,200 萬的 LINE，到無人機農噴與因材網，AI 沿著既有的生活基礎設施，由下而上長成一座 AI 島。",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3AI%E6%97%A5%E5%B8%B8",
-        "date": "2026-12-25T14:43:28+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "台灣人工智慧學校：那通沒打完的電話，跟一萬名 AI 工程師",
-        "desc": "2020 年 3 月 27 日，陳昇瑋慎重打電話給天下雜誌主編：他想開一種免費的全民程式課。兩天後他直排輪跌倒，13 天後不治，44 歲。他過世時，自己 2018 年創辦的台灣人工智慧學校（AIA）已訓練超過 6,000 人。同期科技部「AI 小國大戰略」喊 5 年 160 億，他靠台塑、奇美、英業達等六家企業 1.8 億民間募資自己開了學校。八年後校友破萬。AIA 是台灣產業升級裡，最不像台灣的一塊拼圖。",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%AD%B8%E6%A0%A1",
-        "date": "2026-12-25T14:43:28+08:00",
+        "href": "/people/%E8%8D%89%E6%9D%B1%E6%B2%92%E6%9C%89%E6%B4%BE%E5%B0%8D",
+        "date": "2026-12-25T16:33:57+08:00",
         "readingTime": 18,
-        "image": "/article-images/technology/taiwan-ai-academy-chen-shengwei-portrait-2018.webp"
-      },
-      {
-        "title": "交工樂隊：替王爺慶生被噓下台之後，他們把嗩吶請進搖滾樂",
-        "desc": "1998 年，林生祥帶樂團回美濃替神明慶生，鄉親嫌他的音樂沒有鑼鼓嗩吶，把他噓下台。他和鍾永豐在廢棄菸樓錄出兩張客語專輯，一張替反水庫運動唱歌，一張寫返鄉種菊花的阿成，2002 年拿下金曲獎最佳樂團。這支用農村換工習俗命名的樂團只維持了幾年，錄音裡那台鐵牛車，2017 年從美濃運到台北的演唱會。",
-        "category": "music",
-        "href": "/music/%E4%BA%A4%E5%B7%A5%E6%A8%82%E9%9A%8A",
-        "date": "2026-12-25T13:00:21+08:00",
-        "readingTime": "16min",
-        "image": "/article-images/music/lin-sheng-xiang-media-monopoly-protest-2012.webp"
-      },
-      {
-        "title": "桂綸鎂：從西門町街頭到金馬影后，二十多年只演有感覺的角色",
-        "desc": "高中時，桂綸鎂在西門町被《藍色大門》劇組攔下，2002 年從孟克柔開始演戲。她先去法國里昂讀了一年書，後來在《不能說的秘密》演路小雨，2012 年以《女朋友。男朋友》拿下金馬獎最佳女主角。為了演洗衣店女工，她到洗衣店體驗女工生活，為了演陪泳女，她提前兩個月住進武漢學方言。她說自己對角色、對劇本有感覺才會演，也曾在得獎之後停下來，去法國重新上了一個月的表演課。",
-        "category": "people",
-        "href": "/people/%E6%A1%82%E7%B6%B8%E9%8E%82",
-        "date": "2026-12-25T12:37:20+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/gwei-lun-mei-2014.webp"
+        "image": "/article-images/people/caodong-the-servile-2016.webp"
       }
     ],
     "en": [
+      {
+        "title": "Invoice: The 1951 Slip That Turned Every Citizen into a Tax Auditor",
+        "desc": "Drawn once every two months, matching the last three digits wins NT$200. This slip serves simultaneously as a receipt, a lottery ticket, and a report to the state. At the end of 1950, Finance Director Ren Xianqun drafted two measures, which took effect on New Year's Day 1951, prompting consumers to ask merchants for invoices to check the winning numbers and raising business tax revenue by 75% in a single year. After the business tax was changed to a value-added tax in 1986, it also became the voucher for cross-checking corporate transaction chains. The designer was imprisoned in 1955 for failing to report known communists, and the conviction was only overturned in 2019. The system has run uninterrupted for 75 years, with no draws missed, until 2024, when the \"point-collection tree\" lottery was revealed to have used weighting to inflate winning odds.",
+        "category": "economy",
+        "href": "/en/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
       {
         "title": "Bowling: From US Military Clubs to Six Gold Medals at the Bangkok Asian Games—The Rise, Fall, and Afterglow of Taiwan's UFO Ball",
         "desc": "In the 1990s, bowling was Taiwan's most craze-inducing national sport. Using the self-invented \"UFO Ball\" technique, Taiwan swept six gold medals at the 1998 Bangkok Asian Games, with bowling alleys across Taiwan once exceeding 600 locations and daily revenues reaching 300,000 TWD.",
@@ -283,6 +292,15 @@
         "date": "2026-12-25T17:50:40+08:00",
         "readingTime": 10,
         "image": ""
+      },
+      {
+        "title": "Hsinchu City: The Bamboo Fortress Planted in 1733, the Cradle That Grew TSMC in 1980",
+        "desc": "In 1733, the 11th year of the Yongzheng reign, Magistrate Xu Zhimin of the Tamsui Subprefecture planted thorny bamboo all around the settlement, enclosing a circular earthen wall 1,408 meters in circumference. In 1829, the brick-and-stone city was completed; the East Gate, Yingximen (Gate of Greeting the Dawn), still stands beside its moat today. 247 years later, on December 15, 1980, Chiang Ching-kuo cut the red ribbon for Taiwan's first science park, just 5 kilometers from Yingximen. Between 1953 and 1974, 148 members of the Black Bat Squadron took off from this Wind City to conduct reconnaissance over mainland China and never came back. A provincial city of 450,000 people that held the Cold War front line, the earliest Han-built city in northern Taiwan, two top universities, and the starting point of 90% of the world's advanced semiconductor chips. The nickname 'Wind City' sounds literary, but every industry in this city is connected to the wind.",
+        "category": "geography",
+        "href": "/en/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
       },
       {
         "title": "Black Bat Squadron: Unnamed Heroes of the Dark Night and a Lonely Flight Across the Strait",
@@ -328,6 +346,24 @@
         "date": "2026-12-25T13:59:07+08:00",
         "readingTime": 18,
         "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
+      },
+      {
+        "title": "Taiwanese People's English Names in Childhood: Mary, Kevin, and the Naming Authority of Cram School Teachers",
+        "desc": "On the first day of class, the English teacher looked at the roster, naming Zhang San \"John\" and A-Tao \"Mary\" — no one raised their hand to say they already had one. In 1983, Hess opened its first branch. Kid Castle, Giraffe English and Sesame Street English followed. Most of the 76 respondents got their first English name from their first English teacher. From the three passport romanization systems to airport customs interrogations, to the 2024 amendment of the Name Act allowing Indigenous people to list their tribal names separately, the act of assigned naming has never been abolished — only the person giving the names has changed.",
+        "category": "culture",
+        "href": "/en/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:35:49+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Tea Eggs: How a Cracked Egg Became the Scent of Taiwan’s Convenience Stores",
+        "desc": "In 1987, Hsu Chung-jen introduced cracked tea eggs to Taiwan’s 7-ELEVEN. While coffee failed to catch on, the tea egg endured. From braising liquid and shell cracks to food safety, this unassuming egg records how Taiwan domesticated foreign retail formats into daily life, bringing the cost and care of affordable food back into view.",
+        "category": "food",
+        "href": "/en/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "Taiwan's Garbage Truck Culture: When World-Famous Melodies Become a Collective Call for Civil Society",
@@ -508,45 +544,27 @@
         "date": "2026-12-25T04:19:00+08:00",
         "readingTime": null,
         "image": ""
-      },
-      {
-        "title": "Taiwanese Architecture",
-        "desc": "The dry-stone slab houses of the Paiwan and Rukai peoples can sway during earthquakes without collapsing; the Dutch rebuilt Fort San Domingo using bastion systems; Moriyama Matsunosuke left behind over twenty red-brick government buildings; Wang Da-hong laid the foundation for modern architecture with his Harvard training; Taipei 101 stands firm in a seismic zone thanks to its 660-ton tuned mass damper; and Huang Sheng-yuan builds wall-less public structures amidst the rice fields of Yilan. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as \"insisting on locality within globalization.\"",
-        "category": "art",
-        "href": "/en/art/taiwanese-architecture",
-        "date": "2026-12-24T16:04:10+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "How to Read the Taiwan Map: Four Hundred Years from Sweet Potato to Satellite",
-        "desc": "In 1554, a Portuguese cartographer drew a blurry island called 'I. Fremosa' across eight sheets of sheepskin. He never set foot there. Four hundred and seventy years later, what Google Maps shows you for Taiwan depends on which country you are in — this is not a technical question, it is a political one.",
-        "category": "geography",
-        "href": "/en/geography/how-to-read-the-taiwan-map",
-        "date": "2026-12-24T16:04:08+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "Taiwan Travelogue: A Book 'Translated by Her Younger Sister,' from SpringHill to the London Prize Stage",
-        "desc": "On the day her younger sister Yang Jo-hui died in June 2015, Yang Jo-tzu opened the account books she had left behind and began keeping records, taking three days to decipher the code of check marks and circles. Five years later, SpringHill Publishing released Taiwan Travelogue under the byline 'written by Chizuko Aoyama, translated by Yang Shuang-zi' - the translator's name was that of her deceased sister. From the 2024 National Book Awards in New York to the 2026 Booker Prize in London, she translated a nonexistent book in her sister's name.",
-        "category": "art",
-        "href": "/en/art/taiwan-travelogue",
-        "date": "2026-12-24T16:04:02+08:00",
-        "readingTime": null,
-        "image": "/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp"
-      },
-      {
-        "title": "Taiwan's Education System: Exams Changed Repeatedly, What Changed NTU's Gates Was a Quota Rule",
-        "desc": "A taxi driver in Sanxia changed his daughter's high school preference to the school closest to home. Three years later, she got into National Tsing Hua University through a new system where \"every high school gets the same small quota.\" Taiwan has repeatedly reformed school admissions, from the four institutions that introduced a joint entrance exam in 1954 to high school admission and the three university pathways: Star Recommendation, Application, and Placement. In exam-free high school admissions, Comprehensive Assessment Program results can help rank applicants when applications exceed the available places. This article walks through the current system to see which reform actually changed who walks through the school gates, and why cram schools still exist.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/taiwan-education-system",
-        "date": "2026-12-24T15:41:41+08:00",
-        "readingTime": null,
-        "image": "/article-images/lifestyle/edu-geography-class-taiwan-1950.webp"
       }
     ],
     "ja": [
+      {
+        "title": "領収書：1951年に国民を税務調査員に変えた一枚の紙",
+        "desc": "二ヶ月に一度抽選が行われ、下三桁が一致すれば200元を受け取れるこの紙は、領収書であり、宝くじでもあり、国家への報告書でもあります。1950年末、財政庁長の任顕群が二つの策を立案し、1951年の元旦に施行されました。これにより消費者は当選確認のために店から領収書を求めるようになり、一年間で営業税収を75%も押し上げました。1986年に営業税が付加価値税へと変わると、企業間の取引チェーンを照合するための証憑としての役割も担うようになりました。設計者は1955年に「匪を知りて報じず」の罪で投獄されましたが、2019年になってようやく判決が取り消されました。制度は75年間途切れることなく続いてきましたが、2024年にはポイント集めによる抽選において、重み付けによって当選率を操作していたことが発覚しました。",
+        "category": "economy",
+        "href": "/ja/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "新竹市：1733年に竹を植えて築いた竹塹、1980年に台積電を生んだ揺籃",
+        "desc": "1733年（雍正11年）、淡水同知の徐治民が竹塹の四方に茨竹を植え、周囲1,408メートルの円形土城を築いた。1829年に磚石城が完成し、東門の迎曦門は今も護城河のそばに立っている。247年後の1980年12月15日、蔣経国は迎曦門から5キロメートル離れた場所で台湾初の科学園区のテープカットを行った。1953年から1974年にかけて、黒蝙蝠中隊の148人がこの風城から中国大陸への偵察に飛び立ち、二度と戻らなかった。45万人が住む省轄市が、冷戦最前線、北部で最も早く築かれた漢人都市、二つの頂尖大学、そして世界の半導体先端チップ90%の起点を支えている。風城という綽名は文学的だが、この街のすべての産業は風と関係している。",
+        "category": "geography",
+        "href": "/ja/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "台湾の人工知能開発と未来戦略：ハードウェアの入場券は手に入れた、次の戦いはどこにあるか",
         "desc": "2024年10月8日、ノーベル物理学賞がホップフィールドとヒントンに授与され、翌日には化学賞がAlphaFoldの3名に贈られた。同年5月29日、ジェンスン・ファンが台北の寧夏夜市でモリス・チャンと牡蠣オムレツを食べた。台湾は世界のAIサーバーの90%、先進ウェーハの72%を製造しているが、42年間のニューラルネットワークと50年間のタンパク質折りたたみ難題の解決には不在だった。PTT創設者の杜奕瑾によるTaiwan AI Labsから、国家科学技術委員会が賭ける繁体字中国語LLMモデルTAIDEまで、この島が単なる受託製造工場で十分なのか？",
@@ -573,6 +591,24 @@
         "date": "2026-12-25T13:59:07+08:00",
         "readingTime": 18,
         "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
+      },
+      {
+        "title": "台湾人の子供の頃の英語名：メアリー、ケビンと学習塾の先生の命名権",
+        "desc": "開講初日、英語の先生が名簿を見て、張三をジョン、阿桃をメアリーと名付けたが、誰も手を挙げて「すでに英語名を持っている」とは言わなかった。1983年、何嘉仁が最初の分校を開き、キディキャッスル、キリン英語、セサミストリート英語が相次いで設立された。回答者76人のうち、過半数が最初の英語名を初めて英語を教わった先生からもらった。パスポートのローマ字表記3方式や空港税関での尋問から、2024年の『姓名条例』改正で原住民が単独で族名を名乗れるようになるまで、割り当てられる命名行為は決して廃止されず、ただ名付ける人が変わっただけだ。",
+        "category": "culture",
+        "href": "/ja/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:35:49+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "茶葉蛋：一個裂開的蛋，是如何煮成台灣便利商店的氣味的",
+        "desc": "1987年、徐重仁（ジョ・チョンレン／シュー・チョンレン）が裂け目のある茶葉蛋を台湾の7-ELEVENに置いたところ、コーヒーは売れなかったが茶葉蛋は残った。一鍋の滷汁（ルーヂー）、蛋殻のひび割れから食品安全まで、この目立たない卵は台湾がいかに外来の制度を日常へと煮込んだかを記録し、手頃な食べ物のコストとケアを再び見える化した。",
+        "category": "food",
+        "href": "/ja/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "台湾のゴミ収集車文化：世界の名曲が市民社会の「集団召喚」へと変わる時",
@@ -780,45 +816,162 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "謝淑薇：新竹1986年、台湾初のグランドスラム覇者と7度の女子ダブルス優勝",
-        "desc": "新竹生まれ、台湾バス運転手の父親の全面的な支援のもとで育ったプロテニス選手。2013年に彭帥と組んでウィンブルドン女子ダブルスで優勝し、台湾史上初のグランドスラム覇者となった。同年、シングルスランキングで世界23位に到達。11年間で異なるパートナーとともに7つのグランドスラム女子ダブルスタイトルを獲得。2021年、35歳で全豪オープンシングルスベスト4入りを果たし、台湾女性として初の快挙となった。2025年、ウィンブルドンで再び女子ダブルス決勝に進出し、準優勝を獲得。",
-        "category": "people",
-        "href": "/ja/people/su-wei-hsieh-wimbledon-champion",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "許文龍：1928年生まれの台南出身、奇美実業を1959年に設立し、世界最大のバイオリンコレクションを持つ博物館の創設者へ",
-        "desc": "台湾のアクリル界の父。1959年に資本金NT$200万で奇美実業を設立し、63歳でABSエンジニアリングプラスチックにおいて世界一の地位を築きました。企業は幸福を追求するための手段であると信じ、1984年には週休二日制を導入しました。1990年からはアンティークバイオリンの収集を開始し、累計1,362挺という世界最多の個人コレクションを誇ります。2015年には台南都会公園に奇美博物館を開館し、あらゆる場所の子どもたちが最高峰の西洋芸術に触れられる環境を整えました。95年の生涯を通じて、ビジネスと文化の両面でランドマークを残しました。",
-        "category": "people",
-        "href": "/ja/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "『天下雑誌』：台湾の「成功」に四十年にわたり順位を付け、資本に最も近い場所に立つ",
-        "desc": "1981 年 6 月、『天下』という経済誌が戒厳令下の孤島で創刊され、初刷 1 万部は 2 日で完売しました。発起人は経済学者の高希均で、魂を吹き込んだのは、かつて United Press International、ニューヨーク・タイムズの記者だった殷允芃でした。四十年後、それは台湾で最も信頼されるメディアの一つとなり、二千大、50 大、幸福城市の「成功の定義者」にもなりました。その信頼性の源泉と、ランキングの権力の源泉は、同じ距離にあります。",
-        "category": "society",
-        "href": "/ja/society/commonwealth-magazine",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/society/diane-ying-magsaysay.webp"
-      },
-      {
-        "title": "九合一選挙とは？ 9つの職位、4度の昇格、30年の地方自治進化史",
-        "desc": "九合一選挙は9種類の地方公職が同日に投票されるものです：直轄市長、直轄市議員、県市長、県市議員、郷鎮市長、郷鎮市民代表、山地原住民区長、区民代表、村里長。任期はいずれも4年。2026年の投票日は11月28日（土）、午前8時開始、投票時間は中央選挙委員会の告示によります。この枠組みが形作られたのは2014年で、台北・高雄の昇格、五都昇格、桃園昇格、直轄市長民選が30年かけて積み重ねられた結果です。",
-        "category": "politics",
-        "href": "/ja/politics/nine-in-one-elections-explained",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 13,
-        "image": ""
       }
     ],
     "ko": [
+      {
+        "title": "타이완 전기밥솥: 스위치 하나가 바꾼 반세기의 일상",
+        "desc": "1958년 황관에 이어 1960년 다퉁 TAC-6이 등장했다. 일본에서 온 전기밥솥은 타이완의 쌀과 전력 사정, 찌고 삶는 조리법에 맞춰 달라졌다. 5~10암페어짜리 가정용 전력량계와 섭씨 230도의 가열 설정, 붉은 혼수품에서 타이완 사람들을 따라 건너간 해외의 부엌까지, 부엌의 시간을 바꾼 전기밥솥의 발자취를 따라간다.",
+        "category": "culture",
+        "href": "/ko/culture/tatung-rice-cooker",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "타이난 장어 이면: 논두렁의 장어가 줄고, 솥 앞의 센 불은 대대로 전해진다",
+        "desc": "2013년 블로그 글에 타이난 사카리바의 한 노포 장어 이면 가게 벽에 '장어 볶음 27초'라 적혀 있었다. 작가 위푸(魚夫)는 랴오(廖) 씨 형제가 푸저우(福州) 스승에게 '칼질(刀子)' 공부를 배웠다고 기록했다. 블로거 머다예(貓大爺)는 막내아들 아위안(阿源)이 열네 살부터 아버지와 장어 볶음을 팔았고, 조카 아장(阿江)이 열일곱 살에 삼촌에게 배웠다고 적었다. 논두렁의 장어는 줄었지만, 불 세기, 양념 양, 걸쭉함은 여전히 몇 가문의 솥 앞 손에 달려 있다.",
+        "category": "food",
+        "href": "/ko/food/eel-noodles",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/food/eel-noodles-soup-bowl-2016.webp"
+      },
+      {
+        "title": "유반(油飯): \"과시\"의 찹쌀에서 생명의 무게를 담은 미월례(彌月禮)까지",
+        "desc": "2026년의 타이완 거리에서 유반은 여전히 많은 사람들이 새 생명을 축하하기 위해 선택하는 음식이다. 한족 이민의 전통에서 유래하여 타이완에서 짠맛과 단맛이 어우러진 \"미식가 비율\"로 발전한 이 요리는 찹쌀과 홍총두(紅蔥頭)를 결합하여 타이완 가정이 생명의 전환점에서 보내는 가장 묵직한 축복이 되었다.",
+        "category": "food",
+        "href": "/ko/food/oil-rice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "고구마볼(地瓜球)의 유래: 중정교(中正橋) 아래의 한 이야기, 그리고 노점상들이 기름솥 앞에서 눌러 만든 속 빈 공간",
+        "desc": "고구마볼의 유래, 가장 널리 전해지는 이야기는 이것이다: 신베이(新北) 중정교 아래, 은퇴한 노인의 고구마밭이 굴착기에 망가졌고, 그가 고구마를 튀겨 야시장에 팔러 나갔으며, \"나중에 개량을 거쳐\" 고구마볼이 되었다는 것. 이야기는 여기까지지만, 기름솥 앞의 공부는 계속된다: 2019년 전후 입문한 류자이훙(劉在泓)은 처음에 일곱여덟 번만 눌렀고, 대타로 나갔을 때 친구에게 지적받아 스무서른 번으로 고쳤다. 사츠(社子) 야시장 입구의 한 노점은 알 하나하나를 체로 눌러 단단하게 만든다.",
+        "category": "food",
+        "href": "/ko/food/sweet-potato-balls",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 12,
+        "image": "/article-images/food/digua-qiu-taitung-night-market-2021.webp"
+      },
+      {
+        "title": "대만 반저(辦桌): 폭우 속에서도 차려지는 무술의 장, 그리고 서서히 사라져가는 신과 인간의 의식",
+        "desc": "120개 테이블 규모의 반저 현장, 해 질 녘 폭우가 종아리까지 차오르고 송어가 수십 마리나 헤엄쳐 다니는 상황에서도 총푸스(總鋪師) 왕이융은 소매를 걷어붙이고 물속에서 물고기를 잡았다. 결국 단 한 마리만이 부족했다. 지난 300년 동안 반저는 늘 이랬다. 주인이 멈추라고 하지 않는 한 잔치는 계속되어야 한다. 오늘날 이 기술은 두 갈래로 나뉘고 있다. 요리는 5성급 호텔과 미슐랭 식당으로 들어가거나 해외로 진출하고 있지만, 온 마을이 동원되어 신과 인간의 세계를 가로지르는 그 의식적 지식은 후계자가 없어 조용히 사라져가고 있다.",
+        "category": "food",
+        "href": "/ko/food/taiwan-banquet-culture",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 12,
+        "image": "/article-images/food/bando-ghost-festival-banquet-2017.webp"
+      },
+      {
+        "title": "영수증: 1951년 전 국민을 세무 조사관으로 만든 그 종이",
+        "desc": "두 달마다 한 번씩 추첨하며, 마지막 세 자리가 일치하면 200달러를 받을 수 있는 이 종이는 영수증이자 복권이며, 동시에 국가에 제출하는 보고서이기도 합니다. 1950년 말 재정청장 임현군(任顯群)이 두 가지 방안을 연구하여 1951년元旦부터 시행되었고, 소비자들이 당첨 확인을 위해 상점에 영수증을 요구하게 함으로써 연간 영업세를 75%나 끌어올렸습니다. 1986년 영업세가 부가가치세제로 전환된 후에는 기업 간 거래 체인을 검증하는 증빙 자료가 되었습니다. 설계자는 1955년 '비밀을 알고도 신고하지 않았다'는 죄목으로 투옥되었다가 2019년에야 판결이 취소되었으며, 이 제도는 75년 동안 끊이지 않고 이어져 오다 2024년 포인트 적립 나무 추첨에서 가중치를 조작해 당첨률을 높인 사실이 밝혀지기에 이르렀습니다.",
+        "category": "economy",
+        "href": "/ko/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "천산훠(陳三火): 깨진 화병을 운명에 맡겨 사찰 지붕의 전전(剪黏)을 살려내다",
+        "desc": "국가 중요 전통 공예 전전(剪黏) 보존자. 1949년 타이난 마도에서 태어났으며, 중학교 졸업 후 형을 따라 사찰 전전을 배우며 대만 전역의 사찰 복구 작업을 수행해 왔다. 2002년 921 대지진 이후 펑위안 츠제궁을 복구하던 중, 사찰 측에서 버린 깨진 화병 조각들을 모아 달마상을 완성하였고, 이를 통해 파편이 스스로 형태를 결정하게 하는 '공대전(以摃代剪)' 방식을 발전시켰다. 2020년 문화부로부터 전전 공예의 첫 번째 보존자로 인정받았으며, 2021년 국가 공예 성취상을 수상했다. 현재는 '전전 가족'을 설립하여 제자를 양성하고 학교 전통 예술 교육에 참여하고 있다.",
+        "category": "people",
+        "href": "/ko/people/chen-san-huo-jiannian-artist",
+        "date": "2026-12-25T23:54:45+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Jiujiu Shoes: 가장 인기 있던 번역 영상을 삭제하고 나서야 비로소 자신만의 지식 크리에이터가 되다",
+        "desc": "중앙대학교 화학과 출신의 지식형 크리에이터. 대학 기숙사에서 외국 밈(meme)을 번역하며 시작했으나, 이후 크리에이터로서 독자적인 입지를 다지기 위해 가장 많은 조회수를 가져다주던 번역 작품들을 삭제하고 20개월이라는 긴 전환기를 거쳤다. 스테이크의 미오글로빈에 대해 다룬 영상 하나로 유명세를 얻었으며, 자료 조사, 대본 작성, 독학을 통해 정리한 채널 운영 방식을 정착시켰다. 타이중에 기반을 두고 1인 제작자에서 스튜디오 운영 및 《Jiujiu 독서》 프로그램까지 확장해 나가고 있다.",
+        "category": "people",
+        "href": "/ko/people/chiuchiu-shoes-youtuber",
+        "date": "2026-12-25T23:54:45+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "뤼제: 하나의 회피된 2·28 질문에서 스물여덟 강의 대만사로",
+        "desc": "원래 법학을 공부하려 했으나, 지원서를 잘못 적어 사학과에 들어가게 된 입시 명강사. 그는 학원 강단에서 한 강의 영상으로 대중의 시선에 들어오게 되었고, 역사는 단순한 암기가 아니라 사료, 사실, 사관 세 층위의 분별임을 강조한다. 2026년, 스물여덟 개의 역사 현장을 뼈대로 한 대만사 강좌를 선보이며, 자유, 민주, 문화, 정체성, 국제적 위치를 한 지도 위에 끌어들였다. 그는 역사가 역사를 알게 하는 것이 아니라 인간을 알게 하는 것이라고 말한다. 이야기는 재미있을 수 있지만, 검증 가능한 출구를 남겨야 한다.",
+        "category": "people",
+        "href": "/ko/people/lu-chieh-history-teacher",
+        "date": "2026-12-25T23:54:45+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "채건아: 네 번의 금구슬 노래여왕, 싱가포르인은 어떻게 대만을 무대로 만들었는가",
+        "desc": "1996년 싱가포르 바에서 키보드 연주자에게 침묵을 요구받은 것부터, 2022년 제33회 금구슬 시상식에서 4관왕을 차지하는 데까지, 채건아는 26년 동안 자신을 중화 언어 음악계에서 유일한 네 번의 금구슬 노래여왕 기록 보유자로 살아갔다. 그녀는 대만에서 태어나지 않았지만, 금구슬 시상식, 정착지, 협업 파트너, 가장 많이 불린 노래 모두가 대만에 뿌리내렸다 — 외국 예술인의 본토 정체성, 2006년 와나라 계약을 해지하고 타이베이로 이사해 '천야 음악 스튜디오'를 설립한 결정에서 비롯되었다.",
+        "category": "people",
+        "href": "/ko/people/tanya-chua-singer",
+        "date": "2026-12-25T23:54:45+08:00",
+        "readingTime": 22,
+        "image": ""
+      },
+      {
+        "title": "원주민 정명 운동: 「산포」에서 헌법 속의 집단 주체로",
+        "desc": "1990년대 원주민 정명 운동은 겉으로는 명칭 변경을 둘러싼 논쟁이었으나, 실제로는 국가가 누구에게 명칭할 권리가 있는지, 누가 정치적 주체가 될 수 있는지, 그리고 누구의 토지와 자치권이 제도적으로 인정되어야 하는지를 요구하는 것이었다. 1984년 원주민 인권 촉진 조직의 설립부터 1991년과 1992년 헌법 개정 투쟁, 그리고 1994년 「원주민」과 1997년 「원주민족」이 헌법에 기입되기까지의 이 역사는 부족 조직, 교회, 국민대회 대표, 입법위원 및 제도 밖의 투쟁이 함께 주도했으며, 제도적 흔적은 서로 당기는 과정을 보존하고 있다.",
+        "category": "politics",
+        "href": "/ko/politics/indigenous-name-rectification",
+        "date": "2026-12-25T23:54:45+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "타이완 군인 마을 역사",
+        "desc": "1940년대 말 국민정부가 군속을 수용하기 위해 군인 마을을 건설한 이래, 대나무 울타리와 황토, 철판으로 지어진 10평도 안 되는 임시 거처에서 시작해, 미얀마 북부에서 철수한 운난 반공 구국군 군속을 수용한 타오위안 충정신촌에 이르기까지, 망명과 정착, 고향과 타향의 변증법을 거쳐 대나무 울타리에서 국영 주택으로 진화하며 타이완 다문화의 중요한 유전자가 되었다.",
+        "category": "history",
+        "href": "/ko/history/taiwan-military-dependents-villages-history",
+        "date": "2026-12-25T18:30:38+08:00",
+        "readingTime": 12,
+        "image": "/article-images/history/xianguang-second-village-guishan-2008.webp"
+      },
+      {
+        "title": "대만 합창단: 영성에서 아시아 5강으로의 갑자",
+        "desc": "1957년 여천성(呂泉生)과 곽위보(辜偉甫)가 영성아동합창단을 창립하여 투박한 향야 소곡을 정교한 합창곡으로 편곡하였다. 60여 년 후, 타이베이 아러는 헝가리 무대에 국기를 직접 가져가고, 바오루이 국중합창단은 세계 챔피언 3연패를 달성하며, 오카이합창단은 55개의 국제 대상을 수상하였다. 캠퍼스 보급에서 국제 전문화까지, 이 아름다운 소리 뒤에는 완전한 생태계가 있으며, 정치적 탄압 속에서 존엄을 지켜온 합창단의 역사가 있다.",
+        "category": "music",
+        "href": "/ko/music/choir",
+        "date": "2026-12-25T18:30:38+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "선보정: 하나의 포대, 하나의 산길, 그리고 청나라 조정이 마주할 수밖에 없었던 대만",
+        "desc": "모단사 사건 이후 명을 받들어 대만으로 파견된 해방흠차대신은 푸저우 선정국을 주도했던 인물이다. 1874년 6월 안핑에 도착한 그는 외교 위기를 측량, 성곽 축조, 현 설치 및 군사 도로 건설로 전환했다. 억재금성을 축조하고, 헝춘현을 설치하며, 후산 삼로 개산을 추진하고, 정성공의 사당 건립을 상소했다. 이러한 통치 공정은 대만을 청나라 국가 영토 안에 더욱 견고하게 편입시켰으나, 동시에 원주민의 자율성을 압축했다. 그는 대만의 성(省) 승격을 기다리지 못했으나, 상소문에 이미 성제를 도입해야 할 이유를 적어 내려갔다. 하나의 포대로부터 시작된, 청나라 말기 대만이 국가에 의해 다시 측정되기 시작한 역사이다.",
+        "category": "people",
+        "href": "/ko/people/shen-pao-chen",
+        "date": "2026-12-25T18:30:38+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "배달 플랫폼: 버튼 하나로 집까지, 도시의 시간을 누가 대신 뛰고 있는가",
+        "desc": "2019년 이후 배달이 새로운 서비스에서 타이완 도시의 일상적 기반 시설로 변모했다: 음식점은 이를 통해 새로운 손님을 만나고, 소비자는 대기 시간을 줄이며, 배달원은 스마트폰, 오토바이, 도로 사이에서 보이지 않는 시간과 위험을 떠안는다. 2026년 10월 21일, 공정거래위원회(공평회)는 우버가 그랩 지분 13.1%를 보유한 점을 핵심으로 한 네 가지 이유를 들어 193억 신타이완달러 규모의 인수합병을 표결로 금지했으며, 푸드판다는 기존 브랜드로 남고 시장은 양강 구도를 유지하게 됐다. 공평회는 향후 재신청 가능성도 열어두었다.",
+        "category": "lifestyle",
+        "href": "/ko/lifestyle/food-delivery-platforms-taiwan",
+        "date": "2026-12-25T18:30:38+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "타이완 우정: 한 통의 편지가 제도, 산길, 그리고 일상을 어떻게 가로지르는가",
+        "desc": "1888년 류명전(劉銘傳)이 타이베이부성(臺北府城)에 타이완 우정 총국을 설치하고, 1895년 일본 식민지 군우가 인계받았으며, 2003년 중화우정 주식회사로 개편되었다. 우편배달부의 편지 배달, 우정 저축부터 i우박(아이박스)에 이르기까지, 이 낡아보이는 네트워크가 진정으로 전달하는 것은 국가 서비스가 어떻게 각 가정에 도달하는가이다.",
+        "category": "lifestyle",
+        "href": "/ko/lifestyle/taiwan-postal-service-history",
+        "date": "2026-12-25T18:30:38+08:00",
+        "readingTime": 8,
+        "image": "/article-images/lifestyle/taipei-red-green-post-boxes.webp"
+      },
+      {
+        "title": "신시 시: 1733년 대나무로 성을 쌓은 죽첩, 1980년 TSMC를 낳은 요람",
+        "desc": "1733년 옹정 11년, 담수동지 서치민이 사방에 가시나무를 심어 둘레 1,408미터의 원형 흙성을 쌓았다. 1829년 전석성 완공, 동문 영희문은 오늘도 호성 옆에 서 있다. 247년 후, 1980년 12월 15일, 장경국이 영희문에서 5킬로미터 떨어진 곳에서 대만 최초의 과학단지 리본을 잘랐다. 1953년부터 1974년 사이, 흑박쥐중대 148명이 이 바람의 도시에서 이륙해 중국 대륙를 정찰하고 돌아오지 못했다. 45만 명이 사는 성할시가 냉전 전선, 북부 최초 건성, 두 개의 명문 대학, 그리고 글로벌 반도체 90% 고급 칩의 출발점을 떠받치고 있다. 바람의 도시라는 별명은 문학적이지만, 이 도시의 모든 산업은 바람과 관련이 있다.",
+        "category": "geography",
+        "href": "/ko/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "평푸족(平埔族): '행정적 규격화'에서 시라야족의 제17족으로 거듭난 백년의 부활",
         "desc": "2026년 7월 30일, 행정원이 시라야족을 제17번째 법정 원주민으로 공식 승인하며 평푸족의 백년에 걸친 '행정적 소멸'이 종결되었다. 네덜란드 통치기 호구 조사상의 4만 명에서 1950년대 국민정부 등록 누락으로 인한 집단적 은폐를 거쳐, 오늘날 8개 부족이 승인을 기다리는 이 과정은 타이완 다문화 사관의 새로운 장을 열었다.",
@@ -928,169 +1081,34 @@
         "image": ""
       },
       {
-        "title": "대만 현대시",
-        "desc": "1956년 1월 15일, 기현이 타이베이에서 \"신시는 횡적인 이식이지 종적인 계승이 아니다\"라고 선언하자, 현대시사, 란싱, 창세기 세 대형 시사의 102명 시인들이 급진적인 모더니즘 실험을 시작했다. 아무도 예상하지 못했던 이 서구화 운동이 20년 후 뜻밖에 가장 향토적인 시 혁명을 낳았다: 1977년 향토문학 논쟁의 총결산에서 오성이 《토》로 들판으로 돌아왔고, 향양이 타이완어 시 이론을 구축했으며, 가장 급진적인 반란 속에서 시인들은 뜻밖에 가장 깊은 층위의 토착적 정체성을 발견했다.",
+        "title": "대만 현대시: 식자공이 바로잡은 '轉' 자부터 잉크 없는 시집까지",
+        "desc": "1955년 10월, 임형태(林亨泰)가 〈바퀴〉에 '轉' 자를 비뚤게 배치하자 인쇄공은 오타로 생각하여 직접 바로잡았습니다. 대만의 신시는 일본어로 시작되어, 1930년대에는 매호 75부만 발행되던 《풍차》가 있었고, 1956년에는 '횡적 이식'이 있었으며, 1970년대에는 당문표(唐文標)의 포화와 '방언시'라 불린 대만어 시가 있었습니다. 이어 샤위(夏宇)가 자비로 출판한 시집과 34.7만 명이 좋아요를 누른 '잘 자요 시'에 이르기까지, 이 글은 하나의 질문이 어떻게 여러 번 던져졌는지를 다룹니다: 어떤 글자여야 비로소 시의 글자라고 할 수 있는가.",
         "category": "art",
         "href": "/ko/art/taiwanese-modern-poetry",
         "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 6,
-        "image": ""
-      },
-      {
-        "title": "왕롄성(Wang Lien-Cheng, 蝦爸): 23대의 기계로 《논어》를 동시에 넘기는 타이완의 사운드 설치 미술가",
-        "desc": "1985년 타이베이 출생. 동화대학교 정보공학 전공, 타이베이예술대학교 테크놀로지 아트 석사. 2017년 《독서 계획》(23대의 자동 페이지 넘김 기계가 동시에 《논어》를 낭독하는 작품)으로 런던 루멘 프라이즈(Lumen Prize) 조각 부문 대상을 수상했으며, 이듬해 타이베이 미술상 대상을 수상했다. 타이완 사운드 아트 그룹 i/O Lab 멤버이자 실성제(失聲祭) 2009-2010 디렉터이며, FAB DAO 백악 프로젝트의 6인 예술가 중 한 명이다. 현재 타이베이예술대학교 뉴미디어 아트 학과 조교수로 재직 중이다.",
-        "category": "art",
-        "href": "/ko/art/wang-lien-cheng-artist",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "대만의 디지털 영상 및 애니메이션 산업",
-        "desc": "애니메이션 외주 제작 강국으로 시작된 대만의 디지털 영상 산업은 1978년 설립된 홍광 애니메이션(Hung Guang Animation)이 디즈니의 해외 제작 파트너가 되며 성장했습니다. 전성기에는 직원이 1,500명을 넘어 '동양의 디즈니'라 불리기도 했습니다. 1998년에는 《마법 할머니》가 금마장 최우수 애니메이션 부문에 후보로 올랐고, 시기 애니메이션(Siki Animation)은 2년 연속 데이타임 에미상을 수상했으며, 재현 영상(Re-appearance Image)은 《반교》로 제56회 금마장 최우수 시각효과상을 거머쥐었습니다. 홍광이 디즈니를 위해 《뮬란》을 그렸으나 정작 뮬란의 주인은 될 수 없었던 것처럼, 타인의 꿈을 그려주던 단계에서 스스로 꿈을 만드는 단계로 나아가는 과정은 이 섬이 반세기 동안 써 내려온 전환의 역사입니다.",
-        "category": "technology",
-        "href": "/ko/technology/taiwan-digital-animation-industry",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "대만 환경운동사",
-        "desc": "1982년 대만 대학생들이 루강에서 듀폰 공장 설립에 반대하며 대만 환경운동의 막을 열었다. 1986년 녹색 굴 사건으로 타이난 연안의 중금속 오염이 드러났고, 1987년 환경보호연맹이 결성되었으며, 1988년 ‘나는 대만을 사랑한다, 반핵 대행진’에 수만 명이 모였다. 2000년 아마스호 유조선 기름 유출로 컨딩 해역이 큰 타격을 입었다. 2018년 정부가 플라스틱 제한령을 시행했고, 2021년부터 체인 음료점에서 플라스틱 빨대 사용을 금지했다. 대만 해역에는 32종의 고래류가 서식하며, 연안에서 매년 약 14,000톤의 쓰레기가 수거된다. 이후 운동은 항쟁 방식에서 정책 제안과 감시로 전환되었다.",
-        "category": "nature",
-        "href": "/ko/nature/taiwan-environmental-movement-history",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 12,
-        "image": "/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp"
-      },
-      {
-        "title": "리메이슈 (李梅樹)",
-        "desc": "대만의 외광파 사실주의 화가로, 1935년 《휴식하는 여인》으로 대만전람회 특선 1위를 차지했다. 또한 대만에서 유일하게 아카데미 미학을 바탕으로 전통 사찰 재건을 주도한 예술가이기도 하다. 1947년부터 36년간 산샤 조사묘(祖師廟)의 재건을 주도하며, 장인들에게 전통 도안에서 벗어나 임모 대신 실경을 바탕으로 작업할 것을 요구했다. 임옥산, 곽설호 등 화가들에게 밑그림을 그리게 하고 예술 전문학교 학생들을 사찰로 불러 창작 활동을 하게 함으로써, 이 시골 사찰이 '동양의 예술 전당'이라 불리게 만들었다. 말년에는 국립예술전문의 교수로 재직하며 조소과를 창설했다.",
-        "category": "people",
-        "href": "/ko/people/li-mei-shu",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "차오싱청(曹興誠): 파운드리 업계의 영웅에서 반공·수호 타이완의 '팔불거사'까지",
-        "desc": "1984년 장중머우(張忠謀)에게 파운드리 모델을 제안했으나 외면당했고, 1995년에는 '합작 방식'으로 TSMC에 도전했다. '통일 투표'를 추진했던 이 UMC 창립자는 중국 진출 실패와 홍콩의 정세 변화를 겪은 후, 2022년 30억 대만 달러를 기부해 국방을 지원하며 기술 패권가에서 반공 대장군으로 놀라운 변신을 마쳤다.",
-        "category": "people",
-        "href": "/ko/people/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "삽(Shovel) 초인과 섬의 동시성: 타이완의 재난 자원봉사 문화가 국가 정체성에 미치는 영향",
-        "desc": "2025년 마타우안 홍수의 '삽 초인'을 시작으로, 1999년 921 지지(Jiji) 대지진 이후 축적된 타이완의 재난 자원봉사 문화, 마타우안 부족의 홍수 창세 신화와 공동체 회복력, 자제(Tzu Chi) 모델과 광푸(Guangfu) 현장의 분산된 지휘 체계를 살펴보고, 천젠녠(陳建年)의 〈우리는 동포〉가 이번 홍수 속에서 구체적인 행동으로 변모한 순간을 탐구한다.",
-        "category": "society",
-        "href": "/ko/society/taiwan-disaster-volunteer-culture",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 14,
-        "image": "/article-images/society/guangfu-921-memorial-2003.webp"
-      },
-      {
-        "title": "Books.com.tw: 온라인 서점에서 타이완인의 '감도 높은 라이프스타일'을 선도하는 이커머스의 장자(長子)로",
-        "desc": "1995년 말 설립되어 1996년 서비스를 시작한 Books.com.tw는 타이완 최초의 온라인 서점이다. '7-ELEVEN 편의점 수령 및 결제'라는 전략을 통해 타이완 이커머스 시장의 신뢰와 물류 문제를 해결했으며, 이후 유니(統一) 편의점 그룹에 합류하며 타이완 최대 규모의 도서 및 라이프스타일 플랫폼으로 성장했다. 이 글에서는 이 기업이 어떻게 골목 어귀까지 책을 배달하며 유니 그룹 디지털 영토에서 가장 뿌리 깊은 핵심 기업으로 성장했는지 살펴본다.",
-        "category": "economy",
-        "href": "/ko/economy/books-com-tw",
-        "date": "2026-12-25T14:34:19+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "우바이푸(안도 모모후쿠): 자이 푸쯔 출신 인스턴트 라면의 아버지, 닛신 공식 약력에는 타이완이 나오지 않는다",
-        "desc": "2024년 여름, 닛신 창업자 안도 모모후쿠의 오사카 이케다 시절 이웃이 자이현 푸쯔를 찾아왔다. 그가 태어난 집을 보고 싶었지만 눈에 들어온 것은 울타리와 빈터, 나무 몇 그루뿐이었다. 안도 모모후쿠의 본명은 우바이푸(吳百福)다. 타이완에서 자라 22세에 타이베이에서 메리야스 제품을 팔며 사업을 시작했고, 48세에 치킨라멘을, 61세에 컵누들을 내놓았다. 1961년에는 핑둥 출신 장궈원(張國文)의 인스턴트 라면 특허 출원권을 사들였다. 누가 먼저 발명했는지는 지금도 말이 엇갈리고, 닛신 공식 사이트의 연보에서는 타이완을 찾을 수 없다.",
-        "category": "people",
-        "href": "/ko/people/momofuku-ando-instant-noodle-inventor",
-        "date": "2026-12-25T13:59:07+08:00",
-        "readingTime": 18,
-        "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
-      },
-      {
-        "title": "타이완의 쓰레기차 문화: 세계적인 명곡이 시민 사회의 집단적 소환 신호가 되기까지",
-        "desc": "저녁 무렵 베토벤의 〈엘리제를 위하여〉나 바다제프스카의 〈소녀의 기도〉가 들리면 주민들이 분리한 쓰레기를 들고 골목 어귀로 나온다.",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/taiwan-garbage-truck-music",
-        "date": "2026-12-25T12:12:54+08:00",
-        "readingTime": 18,
-        "image": "/article-images/lifestyle/taipei-garbage-truck-xindong-street.webp"
-      },
-      {
-        "title": "타이완 음악 산업과 스트리밍 시대: KKBOX가 음반사의 문을 두드려 열자, 청취자는 남의 가게로 갔다",
-        "desc": "2004년 KKBOX는 음반사를 설득해 월정액 합법 음악을 내놓았다. 음악 연간 생산액이 123억에서 45억 타이완 달러로 줄어든 때다. 지금 음반 매출의 80%는 디지털이지만 주로 쓰이는 것은 해외 플랫폼이다. 2024년 모회사 상장은 무산됐고 2026년 마지막 메이구이다중도 닫았다.",
-        "category": "music",
-        "href": "/ko/music/taiwan-music-industry-and-the-streaming-era",
-        "date": "2026-12-25T12:03:10+08:00",
-        "readingTime": 15,
-        "image": "/article-images/music/kkbox-music-awards-taipei-arena-2016.webp"
-      },
-      {
-        "title": "타이완의 군 복무: 기간은 생일이, 갈 곳은 제비 한 장이 정한다",
-        "desc": "1950년대 먀오리현 난좡의 르아촨은 어깨띠를 두르고 온 가족과 사진을 찍으며 입대를 준비했다. 그 뒤 타이완 남성의 복무 기간은 3년에서 2년, 다시 4개월로 줄었다가 2024년에 1년으로 돌아왔다. 2004년 말과 2005년 초에 태어난 사람은 하루 차이로 복무 기간이 8개월 갈린다. 둥인을 뽑은 신병, 신앙 때문에 감옥에 간 청년, 아들의 면회를 기다리는 아버지는 저마다 이 제도의 한 면과 마주쳤다. 전역한 뒤에도 교육소집이 있으며, 2027년부터는 4년 연속으로 해마다 14일씩 받는다.",
-        "category": "society",
-        "href": "/ko/society/military-service-in-taiwan",
-        "date": "2026-12-25T11:21:39+08:00",
-        "readingTime": 17,
-        "image": "/article-images/society/conscription-navy-recruits-2008.webp"
-      },
-      {
-        "title": "타이완 기업: 델타 일렉트로닉스 (台達電子)",
-        "desc": "13세에 푸젠의 부모를 떠나 외삼촌을 따라 타이완으로 온 망명 학생이 1971년 30만 위안으로 신좡에서 창업: 델타 일렉트로닉스가 어떻게 TV 부품에서 시작해 세계 최대 전원 공급 장치 제조사가 되었고 창업자의 이름이 우주로 날아갔는가",
-        "category": "economy",
-        "href": "/ko/economy/delta-electronics-taiwan-power-giant",
-        "date": "2026-12-25T10:06:25+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "채건아: 네 번의 금구슬 노래여왕, 싱가포르인은 어떻게 대만을 무대로 만들었는가",
-        "desc": "1996년 싱가포르 바에서 키보드 연주자에게 침묵을 요구받은 것부터, 2022년 제33회 금구슬 시상식에서 4관왕을 차지하는 데까지, 채건아는 26년 동안 자신을 중화 언어 음악계에서 유일한 네 번의 금구슬 노래여왕 기록 보유자로 살아갔다. 그녀는 대만에서 태어나지 않았지만, 금구슬 시상식, 정착지, 협업 파트너, 가장 많이 불린 노래 모두가 대만에 뿌리내렸다 — 외국 예술인의 본토 정체성, 2006년 와나라 계약을 해지하고 타이베이로 이사해 '천야 음악 스튜디오'를 설립한 결정에서 비롯되었다.",
-        "category": "people",
-        "href": "/ko/people/tanya-chua-singer",
-        "date": "2026-12-25T08:44:48+08:00",
-        "readingTime": 22,
-        "image": ""
-      },
-      {
-        "title": "퉁쯔셴: 타이베이 공업전문학교에서 시작해 콴타를 애플의 최대 OEM 파트너로 만들다",
-        "desc": "대만 전자 산업 기업가. 타이베이 공업전문학교 전자과를 졸업했으며, 국립 타이완 대학교 전기공학과 출신은 아니다. 1989년 에이수스(ASUS)를 공동 창업하였고, 2008년元旦 브랜드 사업과 OEM 사업의 분할을 주도하며 콴타 컴퓨터(Pegatron)를 설립하여 애플, 소니 등의 브랜드 제품을 생산하는 위탁 생산 기업으로 성장시켰다. 2019년에는 성품서점에 지분을 투자하며 \"사회에는 병원이 필요하듯 서점도 필요하다\"는 신념을 밝혔다. 또한 기술 업계에서 에너지 정책에 대해 가장 공개적으로 목소리를 내는 기업가 중 한 명으로, 오랫동안 '원자력과 재생에너지의 공존'을 주장해 왔다.",
-        "category": "people",
-        "href": "/ko/people/tung-tzu-hsien-tech-humanist",
-        "date": "2026-12-25T08:44:48+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "린바이리: 1949년 상하이 출생, 콴타 컴퓨터 창업주이자 20년간 암과 싸워온 노트북 OEM의 왕",
-        "desc": "1949년 상하이에서 태어나 대만에서 학창 시절을 보낸 노트북 제조의 거물. 1988년 량츠전 등과 함께 콴타 컴퓨터(Quanta Computer)를 설립하였으며, 처음부터 휴대용 컴퓨터를 만들어 설계 통합 능력을 바탕으로 한때 세계 최대의 노트북 제조업체로 성장했습니다. 2005년 폐선암 진단을 받은 후에도 20년 넘게 투병하며 경영을 이어오며 의지력에 관한 공적인 기록을 남겼습니다. 2025년 콴타 컴퓨터는 매출 2조 대만 달러를 돌파하며 포춘 500대 기업에 진입했고, NVIDIA의 중요한 AI 서버 파트너가 되었습니다. 2026년에도 이사회 의장직을 유지하고 있어 경영권 승계 문제는 계속해서 외부의 관심을 받고 있습니다.",
-        "category": "people",
-        "href": "/ko/people/lin-bai-li",
-        "date": "2026-12-25T08:38:57+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "주징우: 1987년 액체 질소 온도를 돌파한 고온 초전도 Tc=93K의 공동 발견자",
-        "desc": "고온 초전도 분야의 공동 발견자. 후난에서 태어나 대만에서 성장했으며, 성공대학교 물리학과 졸업 후 미국으로 건너가 박사 학위를 취득했다. 1979년부터 휴스턴 대학교에서 초전도 연구팀을 구성했다. 1987년 1월, 임계 온도가 93K에 달하는 이트륨 바륨 구리 산화물을 발견하여 처음으로 액체 질소 온도 문턱을 돌파함으로써 고온 초전도가 최첨단 실험실을 넘어 산업적 실현 가능성을 갖게 했다. 2001년부터 2009년까지 홍콩과학기술대학교 총장을 역임했으며, 2026년 85세의 나이에도 미국 국립과학원 회보(PNAS)에 Tc=151K라는 새로운 돌파구를 발표하는 등 온도가 계속 상승하는 그 곡선을 한 번도 떠난 적이 없다.",
-        "category": "people",
-        "href": "/ko/people/chu-ching-wu",
-        "date": "2026-12-25T08:21:20+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "허팡이: 이란 1971, 그레이엄 무용단 수석무용수에서 2024 금마상 메인 비주얼 무용수로",
-        "desc": "대만 현대무용가, 이란 출생, 타이베이 국립예술대학 무용과 졸업 후 미국으로 건너가 1995년 오디션을 통해 마사 그레이엄 무용단에 입단, 4년 후 수석무용수로 승격하여 국제 최정상 현대무용단 수석 자리에 오른 드문 대만인 중 한 명이 되었다. 2007년 귀국해 '라팡'을 설립, 무용 교육과 장르 간 협업을 추진했다. 2020년 다큐멘터리 《내 마음 내 길》 개봉, 2024년 금마영화제 메인 비주얼 안무 담당, 최근 신체 노화와 무용수 경력 전환에 대해 지속적으로 공개 발언하고 있다.",
-        "category": "people",
-        "href": "/ko/people/fang-yi-sheu-body-storyteller",
-        "date": "2026-12-25T08:21:20+08:00",
-        "readingTime": 7,
-        "image": ""
+        "readingTime": 16,
+        "image": "/article-images/art/yu-kwang-chung-yilan-senior-high-2011.webp"
       }
     ],
     "es": [
+      {
+        "title": "La factura: aquel papel de 1951 que convirtió a toda la ciudadanía en inspectores fiscales",
+        "desc": "Se sortea cada dos meses y con solo acertar los tres últimos dígitos se canjean 200 dólares taiwaneses; ese papel es a la vez recibo, boleto de lotería e informe al Estado. A finales de 1950 el director de Hacienda Jen Hsien-chun redactó dos medidas que entraron en vigor el 1 de enero de 1951: los consumidores pedían factura para participar en el sorteo y en un año el impuesto sobre ventas subió un 75 %; en 1986, al pasar a IVA, la factura se volvió también el comprobante para que las empresas crucen sus cadenas de transacciones. Su creador fue encarcelado en 1955 por «no denunciar a un comunista» y su sentencia no se revocó hasta 2019; el sistema lleva 75 años sin interrupción, hasta que en 2024 se reveló que el sorteo «árbol de puntos» usaba ponderaciones que inflaban la probabilidad de los habituales.",
+        "category": "economy",
+        "href": "/es/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Hsinchu: de la ciudad amurallada con bambú en 1733 a la cuna de TSMC en 1980",
+        "desc": "En 1733, el oficial Xu Zhimin plantó bambú para rodear la ciudad; en 1980, Chiang Ching-kuo inauguró el parque científico que daría origen a TSMC.",
+        "category": "geography",
+        "href": "/es/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "La isla que persigue al camión de la basura: de la crisis de residuos al milagro del reciclaje en Taiwán",
         "desc": "El giro de la \"isla de la basura\": en 1993, la tasa de reciclaje en Taiwán era casi nula; hoy, tras políticas como el \"residuo cero en suelo\" y el pago por bolsa (PAYT), la tasa alcanza el 55%.",
@@ -1180,6 +1198,24 @@
         "date": "2026-12-25T13:59:07+08:00",
         "readingTime": 18,
         "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
+      },
+      {
+        "title": "Los nombres en inglés de los taiwaneses en la infancia: Mary, Kevin y el derecho de nombrar de los profesores de academias",
+        "desc": "El primer día de clase, el profesor de inglés miraba la lista y ponía John a Zhang San, Mary a A-Tao, nadie levantaba la mano para decir que ya tenía uno. En 1983, Ho Chia-jen abrió la primera sucursal, y luego se establecieron Gidibao, Giraffe y Sesame Street English. La mayoría de las 76 personas encuestadas recibió su primer nombre en inglés de su primer profesor de inglés. Desde los tres sistemas de romanización del pasaporte y los interrogatorios en la aduana del aeropuerto, hasta la enmienda de 2024 a la «Ley de Nombres» que permite a los indígenas registrar sus nombres tribales por separado, la acción de asignar nombres nunca se ha abolido, solo ha cambiado la persona que los otorga.",
+        "category": "culture",
+        "href": "/es/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Huevo de té: cómo una grieta en el huevo se convirtió en el aroma de las tiendas de conveniencia de Taiwán",
+        "desc": "En 1987, Hsu Chung-jen introdujo el huevo de té agrietado en las 7-ELEVEN de Taiwán; el café no se vendía, pero el huevo de té permaneció. Desde el caldo de cocción y las grietas de la cáscara hasta la seguridad alimentaria, este humilde huevo registra cómo Taiwán transformó un sistema externo en vida cotidiana, haciendo visible nuevamente el costo de los alimentos asequibles y el cuidado que conllevan.",
+        "category": "food",
+        "href": "/es/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "La cultura de los camiones de basura en Taiwán: cuando la música clásica se convierte en un llamado colectivo para la sociedad civil",
@@ -1324,45 +1360,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": "/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp"
-      },
-      {
-        "title": "Whyte ?te: la estudiante de honor de nueve años en Medicina que pulsó el botón de pausa",
-        "desc": "El 21 de agosto de 2021, Whyte ?te subió al escenario con sombrero negro y gafas de sol para recibir el premio al Mejor Artista Nuevo en la 32.ª edición de los Premios Golden Melody. Ante las cámaras dijo: «Por favor, no tengan miedo». Su nombre real es Lin Chih-yi, es de Xiangshan, Hsinchu, estudió en la Escuela Secundaria Femenina de Hsinchu y cursó nueve años de Medicina en la Academia Médica Militar Nacional —incluido un año sabático en tercer curso y un año de retraso en la graduación (las dos prácticas clínicas obligatorias le llevaron tres años por no poder asistir a consultas externas). Completó la formación como médica interna y obtuvo el título de licenciada en Medicina; cuando ganó el premio, de día seguía con mascarilla en el quirófano como médica interna. En la pista de los mejores estudiantes de Taiwán, ese año en que pulsó el botón de pausa.",
-        "category": "people",
-        "href": "/es/people/huai-te-indie-singer",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Lin Liang: Lo sencillo es sencillo, pero debe ser sencillo y con sabor",
-        "desc": "En 1946, un joven que desembarcó en Keelung desde Xiamen cargando una caja de libros; en 1948 ingresó al recién fundado Guoyu Daily como editor de la sección infantil, y escribió durante setenta y tres años. Propuso el «arte del lenguaje sencillo», defendiendo que los niños merecen ser tratados como lectores completos; su columna «Hablar a partir de imágenes» se publicó desde 1951 hasta una semana antes de su fallecimiento a los 95 años, acumulando casi seis mil artículos. Su colección de ensayos «Pequeño Sol» ha superado las 130 reimpresiones; en 2012 recibió el Premio Nacional de Artes Literarias, y en 2018 se convirtió en el galardonado de mayor edad en la historia de la literatura infantil taiwanesa.",
-        "category": "people",
-        "href": "/es/people/lin-liang-childrens-literature",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Long Yingtai: de Daliao 1952, del \"Colección Fuego Salvaje\" a la primera ministra de Cultura de Taiwán como intelectual pública",
-        "desc": "Nacida el 13/2/1952 en el municipio de Daliao, condado de Kaohsiung. Maestría en literatura inglesa y estadounidense por la Universidad Estatal de Kansas; la descripción de su doctorado presenta discrepancias. \"Colección Fuego Salvaje\" publicado por primera vez en diciembre de 1985, reeditado 24 veces en 21 días, superó los 100.000 ejemplares en 4 meses. Primera ministra de Cultura de Taiwán (2012-2014, nombrada por Ma Ying-jeou). \"Gran río, gran mar: 1949\" publicado en 2009.",
-        "category": "people",
-        "href": "/es/people/lung-ying-tai",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Shi Wen-long: Tainan 1928, Chimei Industrial 1959, fundador del museo con la mayor colección de violines del mundo",
-        "desc": "Padre del acrílico en Taiwán, en 1959 fundó Chimei Industrial con un capital de NT$2 millones; a los 63 años llevó el plástico de ingeniería ABS al primer puesto mundial. Creía que la empresa es un medio para buscar la felicidad, por lo que en 1984 ya instauró la semana laboral de cinco días. Desde 1990 comenzó a adquirir violines antiguos, acumulando 1.362 unidades, la mayor colección privada del mundo; en 2015 el Museo Chimei abrió en el Parque Metropolitano de Tainan, permitiendo que niños de cualquier rincón pudieran contemplar arte occidental de primer nivel. Una vida de 95 años que dejó un hito tanto en los negocios como en la cultura.",
-        "category": "people",
-        "href": "/es/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
       }
     ],
     "fr": [
+      {
+        "title": "Factures : ce papier de 1951 qui a transformé chaque citoyen en inspecteur fiscal",
+        "desc": "Tirée tous les deux mois, avec la possibilité de gagner NT$200 si les trois derniers chiffres correspondent, cette feuille est à la fois un reçu, un ticket de loterie et un rapport destiné à l'État. Fin 1950, le directeur du département des finances Ren Hsien-chun a élaboré deux mesures qui ont été mises en œuvre le jour de l'An 1951, incitant les consommateurs à réclamer leurs factures auprès des commerçants pour participer au tirage, ce qui a augmenté les recettes de la taxe sur le chiffre d'affaires de 75 % en un an. Après le passage à la taxe sur la valeur ajoutée en 1986, elle est devenue une preuve permettant aux entreprises de vérifier les chaînes de transactions. Le concepteur a été emprisonné en 1955 pour avoir caché des informations sur des bandits et n'a vu sa condamnation annulée qu'en 2019 ; le système, lui, n'a jamais cessé depuis 75 ans, jusqu'à ce que le tirage de l'arbre à points numériques en 2024 soit révélé comme utilisant un système de pondération pour augmenter artificiellement les taux de gain.",
+        "category": "economy",
+        "href": "/fr/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Hsinchu : de la cité de bambou de 1733 au berceau de TSMC en 1980",
+        "desc": "En 1733, une enceinte de bambous fut érigée à Zhùqiàn ; en 1980, le parc scientifique naissait, devenant le cœur mondial des semi-conducteurs.",
+        "category": "geography",
+        "href": "/fr/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "Peuples Pingpu : de la « formatage administratif » à la renaissance séculaire du peuple Siraya en tant que 17e tribu",
         "desc": "Le 30 juillet 2026, l'Exécutif a officiellement reconnu les Siraya comme le 17e peuple autochtone légal, mettant fin à un siècle de « disparition administrative » des peuples Pingpu.",
@@ -1481,6 +1499,24 @@
         "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
       },
       {
+        "title": "Les prénoms anglais des Taïwanais durant leur enfance : Mary, Kevin et le pouvoir de nomination des professeurs de cours particuliers",
+        "desc": "Le premier jour de classe, l'enseignant d'anglais consulte la liste et donne le prénom John à Zhang San et Mary à A-Tao ; personne ne lève la main pour dire qu'ils en ont déjà un. En 1983, He Jia-ren a ouvert la première succursale, suivie par la formation de Gimme, Giraffe et Sesame Street English. La plupart des 76 personnes interrogées ont reçu leur premier prénom anglais de leur premier professeur d’anglais. Des trois systèmes de transcription des passeports aux interrogatoires de la douane à l'aéroport, jusqu'à la modification de la « Loi sur les noms » en 2024 permettant aux autochtones d'avoir leur propre nom de clan, l'acte de nomination imposé n'a jamais été aboli, seul le donneur de nom a changé.",
+        "category": "culture",
+        "href": "/fr/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "L'œuf au thé : comment une œuf fissuré est devenu l'odeur des dépanneurs taïwanais",
+        "desc": "En 1987, Hsu Chung-jen a introduit l'œuf au thé fissuré dans les 7-ELEVEN de Taïwan ; si le café ne s'est pas vendu, l'œuf au thé a perduré. De la marmite de marinade aux fissures de la coquille, en passant par la sécurité alimentaire, cet œuf modeste enregistre comment Taïwan a transformé un format étranger en quotidien, rendant visibles les coûts et le soin portés à la nourriture abordable.",
+        "category": "food",
+        "href": "/fr/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
+      },
+      {
         "title": "La culture des camions-poubelles à Taïwan : quand les chefs-d'œuvre classiques deviennent l'appel collectif d'une société civile",
         "desc": "Le soir, aux premières notes de la « Lettre à Élise » de Beethoven ou de « La Prière d’une vierge » de Tekla Bądarzewska, les voisins sortent avec leurs déchets triés.",
         "category": "lifestyle",
@@ -1596,45 +1632,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 24,
         "image": "/article-images/music/nine-one-one-2016.webp"
-      },
-      {
-        "title": "L'industrie de la fabrication d'instruments à Taïwan : les mains taïwanaises au cœur des sons du monde",
-        "desc": "À la fin des années 1940, Zhang Lianchang, un artisan peintre de Houli, a démonté un saxophone japonais noirci par le feu en près de quatre cents pièces et a soudé le premier instrument à vent taïwanais avec de l'argent fondu. À partir de cet instrument de récupération, Houli s'est transformé en un pôle d'instruments regroupant environ trente usines ; Jupiter, à Guoling (Zhongli), a intégré les orchestres scolaires américains ; les guitares Yamaha de la zone industrielle de Nanzi ont été exportées dans plus de soixante-dix pays ; et les mécanismes de boîtes à musique Kyōzakura de Wufeng résonnent encore aujourd'hui dans les boutiques d'Otaru. Cette mémoire d'une chaîne d'approvisionnement sonore est bien plus précieuse que n'importe quel chiffre de part de marché.",
-        "category": "music",
-        "href": "/fr/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 22,
-        "image": "/article-images/music/saxophone-craft-object-2017.webp"
-      },
-      {
-        "title": "Deng Yuxian : Hakka 1906, avril l'attente de la pluie — Le père de la chanson taïwanaise, trente-neuf ans",
-        "desc": "Compositeur qui a fondé la chanson populaire taïwanaise sur l'harmonie occidentale, né dans une famille lettrée hakka de Longtan, Taoyuan, sous le nom de Deng Bingyan, il a été instituteur après son diplôme de l'école normale. En 1933, il est engagé comme compositeur exclusif par Columbia Records et compose en moins de deux ans ses quatre chefs-d'œuvre : « Les Quatre Saisons rouges », « Chagrin d'une nuit de lune », « Attendant le vent du printemps », « Fleur de la nuit de pluie », connus collectivement sous le nom « Avril, l'attente de la pluie ». Sous le joug de la guerre, il retourne enseigner à l'école publique de Qionglin à Hsinchu, et meurt en 1944 à l'hôpital de Zhudong à l'âge de 39 ans, mais ses quatre mélodies continuent d'être reprises et transmises par des générations de chanteurs jusqu'à aujourd'hui.",
-        "category": "people",
-        "href": "/fr/people/deng-yu-xian-taiwanese-song-composer",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/people/teng-yu-hsien-bust-longtan-lake-2016.webp"
-      },
-      {
-        "title": "Whyte ?te : l'élève modèle de neuf ans de fac de médecine qui a appuyé sur pause",
-        "desc": "Le 21 août 2021, Whyte ?te, noire casquette et lunettes de soleil, est montée sur scène recevoir le prix de la meilleure nouvelle artiste aux 32e Golden Melody Awards. Elle a dit face caméra : « S'il vous plaît, n'ayez pas peur. » Son vrai nom est Lin Chih-yi, elle est originaire du district de Xiangshan à Hsinchu, a fréquenté le lycée pour filles de Hsinchu, a étudié la médecine à l'Académie militaire de médecine pendant neuf ans — incluant une année de césure en troisième année et une année de redoublement (deux ans de stage clinique étalés sur trois ans faute de pouvoir suivre les consultations). Elle a terminé sa formation d'interne et obtenu sa licence de médecine ; au moment de recevoir le prix, elle portait encore un masque en salle d'opération le jour, en tant qu'interne. Sur la voie des meilleurs élèves de Taïwan, l'année où elle a appuyé sur pause.",
-        "category": "people",
-        "href": "/fr/people/huai-te-indie-singer",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Huang Chun-ming : de Luyuan 1935, « Les jours où l'on regarde la mer » à « La grande poupée de mon fils », le chroniqueur des petites gens",
-        "desc": "Écrivain de la littérature de terroir profondément enraciné à Yilan, dont le cœur de création repose sur les personnages issus des classes populaires. Diplômé de l'Institut normal de Taipei, il a longtemps exercé comme instituteur primaire, transformant le quotidien rural en matière romanesque. « Les jours où l'on regarde la mer » dépeint des femmes marginalisées avec un regard sans jugement, tandis que « La grande poupée de mon fils » raconte l'histoire d'un père se faisant clown pour subvenir aux besoins de sa famille, œuvre adaptée au cinéma par Hou Hsiao-hsien en 1983. Lors de la controverse sur la littérature de terroir en 1977, il fut l'un des auteurs les plus discutés. Lauréat du prix littéraire Wu San-lien et du Prix national des arts, il a consacré ses dernières années à porter attention aux plus vulnérables à travers la troupe de théâtre pour enfants Huang Da-yu.",
-        "category": "people",
-        "href": "/fr/people/huang-chun-ming-taiwanese-literary-master",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
       }
     ],
     "vi": [
+      {
+        "title": "Hóa đơn: Tờ giấy năm 1951 đã biến toàn dân thành kiểm soát viên thuế",
+        "desc": "Cứ hai tháng quay số một lần, chỉ cần khớp ba chữ số cuối là có thể đổi được NT$200; tờ giấy này vừa là biên lai, vừa là vé số, đồng thời cũng là bản báo cáo gửi tới quốc gia. Cuối năm 1950, Cục trưởng Cục Tài chính Nhậm Hiển Quần (Ren Xianqun) đã nghiên cứu hai phương án và bắt đầu triển khai vào ngày Tết Dương lịch năm 1951, khiến người tiêu dùng phải đòi hóa đơn từ cửa hàng để đối số, giúp doanh thu thuế kinh doanh tăng vọt 75% chỉ trong một năm. Sau khi thuế kinh doanh chuyển sang hình thức giá trị gia tăng vào năm 1986, nó lại trở thành chứng từ để các doanh nghiệp đối soát chuỗi giao dịch. Người thiết kế hệ thống này từng phải ngồi tù vào năm 1955 vì tội \"biết về phiến quân mà không báo cáo\" và mãi đến năm 2019 mới được tuyên trắng án; trong khi đó, chế độ này đã duy trì liên tục suốt 75 năm qua, cho đến tận năm 2024 khi vụ việc gian lận tăng tỷ lệ trúng thưởng thông qua trọng số điểm tích lũy trên cây quà tặng bị phanh phui.",
+        "category": "economy",
+        "href": "/vi/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Thành Tân Trúc: Từ thành bằng tre năm 1733 đến cái nôi của TSMC năm 1980",
+        "desc": "Năm 1733, Đồng tri phủ Tam Thủy (Tamsui) họ Từ đã trồng tre bao quanh để dựng nên một thành đất hình tròn. 247 năm sau, vào ngày 15 tháng 12 năm 1980, Giám quốc (Chiang Ching-kuo) đã cắt băng khánh thành khu công nghệ cao đầu tiên của Đài Loan.",
+        "category": "geography",
+        "href": "/vi/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "Ngô Bách Phúc (Ando Momofuku): cha đẻ mì ăn liền quê ở Phác Tử, Chiayi, và phần tiểu sử trên trang chủ Nissin không nhắc tới Đài Loan",
         "desc": "Mùa hè năm 2024, hàng xóm cũ của Ando Momofuku, người sáng lập Nissin, từ Ikeda, Osaka tìm đến Phác Tử, Chiayi để xem ngôi nhà nơi ông chào đời, nhưng chỉ thấy một hàng rào, bãi đất trống và vài cái cây. Ando Momofuku tên gốc là Ngô Bách Phúc, lớn lên ở Đài Loan, 22 tuổi khởi nghiệp bán hàng dệt kim tại Đài Bắc, 48 tuổi ra mắt Chicken Ramen, 61 tuổi ra mắt Cup Noodles. Năm 1961, ông mua lại quyền đăng ký bằng sáng chế mì ăn liền của Trương Quốc Văn, người Bình Đông. Ai phát minh trước thì đến nay mỗi bên nói một kiểu, còn trong niên biểu cuộc đời ông trên trang chủ Nissin không tìm thấy Đài Loan.",
@@ -1652,6 +1670,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "Tên tiếng Anh của người Đài Loan khi còn nhỏ: Mary, Kevin và quyền đặt tên của giáo viên trung tâm dạy thêm",
+        "desc": "Ngày khai giảng đầu tiên, giáo viên tiếng Anh nhìn danh sách, đặt tên cho Trương Tam là John, cho A Đào là Mary, không ai giơ tay nói mình đã có tên. Năm 1983, Hà Gia Nhân mở trường phân hiệu đầu tiên, Kiddy Castle, Giraffe English, Sesame Street English tiếp tục được thành lập. Đa số trong 76 người tham gia khảo sát được giáo viên tiếng Anh đầu tiên đặt tên tiếng Anh đầu tiên. Từ ba hệ bính âm hộ chiếu, thẩm vấn tại hải quan sân bay, đến năm 2024 《Điều lệ Danh tính》 sửa đổi cho phép người bản địa đăng ký riêng danh tộc, hành động đặt tên bị chỉ định chưa bao giờ bị bãi bỏ, chỉ thay đổi người cấp tên.",
+        "category": "culture",
+        "href": "/vi/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Trứng trà: Một quả trứng nứt, làm sao thành mùi của cửa hàng tiện lợi Đài Loan",
+        "desc": "Năm 1987, Từ Trọng Nhân đặt trứng trà có vết nứt vào 7-ELEVEN Đài Loan, cà phê không bán chạy, nhưng trứng trà lại tồn tại. Từ một nồi nước dùng, vết nứt vỏ trứng đến an toàn thực phẩm, quả trứng tầm thường này ghi lại cách Đài Loan nấu nên một thể chế nước ngoài thành thói quen hàng ngày, cũng để chi phí thực phẩm giá rẻ và việc chăm sóc được nhìn thấy lại.",
+        "category": "food",
+        "href": "/vi/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "Ngành âm nhạc Đài Loan và thời streaming: KKBOX gõ cửa các hãng đĩa, rồi người nghe bước vào cửa hàng của người khác",
@@ -1690,13 +1726,13 @@
         "image": ""
       },
       {
-        "title": "Đồng Tử Hiền: Xuất thân từ Trường Công nghiệp Kỹ thuật Đài Bắc, đưa Pegatron trở thành đối tác gia công lớn nhất của Apple",
-        "desc": "Doanh nhân ngành điện tử Đài Loan, tốt nghiệp khoa Điện tử trường Công nghiệp Kỹ thuật Đài Bắc thay vì khoa Điện kỹ thuật Đại học Quốc gia Đài Loan. Năm 1989, ông đồng sáng lập ASUS; vào ngày đầu năm 2008, ông đã chủ đạo việc tách rời mảng thương hiệu và mảng gia công để thành lập Pegatron Corporation, trở thành nhà máy gia công cho các thương hiệu như Apple và Sony. Năm 2019, ông đầu tư vào Eslite Bookstore với quan điểm rằng \"một xã hội cần có hiệu sách cũng giống như cần có bệnh viện\"; ông cũng là một trong những doanh nhân bày tỏ quan điểm công khai nhất về chính sách năng lượng trong ngành công nghệ, với lập trường ủng hộ lâu dài cho việc \"cùng tồn tại giữa hạt nhân và năng lượng xanh\".",
+        "title": "Tong Tử Hiền: Xuất thân từ Trường Công nghiệp Đài Bắc, đưa Pegatron trở thành đối tác gia công lớn nhất của Apple",
+        "desc": "Doanh nhân ngành điện tử Đài Loan, tốt nghiệp khoa Điện tử Trường Công nghiệp Đài Bắc. Năm 1989, ông cùng ba đồng nghiệp tại Acer sáng lập ASUS; năm 2008, ông dẫn dắt việc tách rời mảng thương hiệu và gia công để thành lập Pegatron, trở thành nhà sản xuất cho Apple, Sony... Ông cũng là người ủng hộ quan điểm \"hạt nhân và năng lượng tái tạo cùng tồn tại\".",
         "category": "people",
         "href": "/vi/people/tung-tzu-hsien-tech-humanist",
         "date": "2026-12-25T08:44:48+08:00",
         "readingTime": 7,
-        "image": ""
+        "image": "/article-images/people/tung-tzu-hsien-monte-jade-dinner-2022.webp"
       },
       {
         "title": "Lịch sử đi nước ngoài của Đài Loan: từ 'phê duyệt của Bộ trưởng An ninh' đến 'được chấp nhận trên toàn thế giới' – câu chuyện di chuyển biên giới của cư dân đảo",
@@ -1769,15 +1805,6 @@
         "date": "2026-12-25T08:21:20+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "Thành Tân Trúc: Từ thành bằng tre năm 1733 đến cái nôi của TSMC năm 1980",
-        "desc": "Năm 1733, Đồng tri phủ Tam Thủy (Tamsui) họ Từ đã trồng tre bao quanh để dựng nên một thành đất hình tròn. 247 năm sau, vào ngày 15 tháng 12 năm 1980, Giám quốc (Chiang Ching-kuo) đã cắt băng khánh thành khu công nghệ cao đầu tiên của Đài Loan.",
-        "category": "geography",
-        "href": "/vi/geography/hsinchu-city",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
       },
       {
         "title": "Hoa Liên: 129 năm che giấu, tái tên dân tộc Sakizaya, 0403 lại đẩy xa",
@@ -1877,36 +1904,36 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 16,
         "image": ""
-      },
-      {
-        "title": "Long Ứng Đài: Cao Hùng 1952, từ \"Tập Lửa Dã\" đến Bộ trưởng Văn hóa đầu tiên của Đài Loan — nhà trí thức công cộng",
-        "desc": "Sinh năm 1952, ngày 13 tháng 2, tại Cao Hùng. Thạc sĩ Văn học Anh-Mỹ tại Đại học Bang Kansas, bằng tiến sĩ có sự khác biệt mô tả. \"Tập Lửa Dã\" lần đầu năm 1985 tháng 12, tái bản 24 lần trong 21 ngày, vượt quá một trăm nghìn bản trong 4 tháng. Bộ trưởng Văn hóa đầu tiên của Đài Loan (2012–2014, do tổng thống Mã Anh Cửu bổ nhiệm). \"Những câu chuyện lớn năm 1949\" xuất bản năm 2009.",
-        "category": "people",
-        "href": "/vi/people/lung-ying-tai",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Hứa Văn Long: Từ Tainan năm 1928, Chimei Industrial năm 1959 đến người sáng lập bảo tàng sở hữu nhiều đàn violin nhất thế giới",
-        "desc": "Cha đẻ của ngành nhựa acrylic Đài Loan, năm 1959 ông đã thành lập Chimei Industrial với số vốn NT$2 triệu, và ở tuổi 63 đã đưa nhựa kỹ thuật ABS lên vị trí số một thế giới. Ông tin rằng doanh nghiệp là phương tiện để theo đuổi hạnh phúc, vì vậy đã thực hiện chế độ nghỉ cuối tuần từ năm 1984. Từ năm 1990, ông bắt đầu thu mua các loại đàn violin cổ, tích lũy được 1.362 cây đàn, trở thành bộ sưu tập cá nhân lớn nhất thế giới; năm 2015, Bảo tàng Chimei khai trương tại Công viên Đô thị Tainan, giúp trẻ em ở mọi nơi đều có thể tiếp cận nghệ thuật phương Tây đỉnh cao. Với 95 năm cuộc đời, ông đã để lại những dấu ấn biểu tượng trong cả lĩnh vực kinh doanh lẫn văn hóa.",
-        "category": "people",
-        "href": "/vi/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Hóa đơn: Tờ giấy năm 1951 đã biến toàn dân thành kiểm soát viên thuế",
-        "desc": "Cứ hai tháng quay số một lần, chỉ cần khớp ba chữ số cuối là có thể đổi được NT$200; tờ giấy này vừa là biên lai, vừa là vé số, đồng thời cũng là bản báo cáo gửi tới quốc gia. Cuối năm 1950, Cục trưởng Cục Tài chính Nhậm Hiển Quần (Ren Xianqun) đã nghiên cứu hai phương án và bắt đầu triển khai vào ngày Tết Dương lịch năm 1951, khiến người tiêu dùng phải đòi hóa đơn từ cửa hàng để đối số, giúp doanh thu thuế kinh doanh tăng vọt 75% chỉ trong một năm. Sau khi thuế kinh doanh chuyển sang hình thức giá trị gia tăng vào năm 1986, nó lại trở thành chứng từ để các doanh nghiệp đối soát chuỗi giao dịch. Người thiết kế hệ thống này từng phải ngồi tù vào năm 1955 vì tội \"biết về phiến quân mà không báo cáo\" và mãi đến năm 2019 mới được tuyên trắng án; trong khi đó, chế độ này đã duy trì liên tục suốt 75 năm qua, cho đến tận năm 2024 khi vụ việc gian lận tăng tỷ lệ trúng thưởng thông qua trọng số điểm tích lũy trên cây quà tặng bị phanh phui.",
-        "category": "economy",
-        "href": "/vi/economy/taiwan-uniform-invoice",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
       }
     ],
     "id": [
+      {
+        "title": "Bubble tea mendunia: merek, bola tapioka, dan cara membuka toko yang dijual ke luar negeri",
+        "desc": "Februari 2017: 160 gerai Sharetea di Malaysia berganti nama. Tokonya tetap ada, bola tapiokanya juga, tetapi para franchisee tidak lagi menjual teh untuk kantor pusat di Taiwan. Bubble tea tidak dipatenkan; yang diekspor adalah lisensi, bahan baku, dan seluruh metode membuka toko. Artikel ini menelusuri bagaimana Sharetea membuka 1.400 gerai di 63 negara dan wilayah, apa yang didapat pabrik bola tapioka dan petani teh Mingjian, serta bagaimana Gong cha lahir di Kaohsiung, melewati modal Jepang dan Amerika, dan pada 2026 disepakati dijual kepada Bain Capital.",
+        "category": "food",
+        "href": "/id/food/bubble-tea-goes-global",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 5,
+        "image": ""
+      },
+      {
+        "title": "Faktur: Kertas 1951 yang Mengubah Seluruh Rakyat Menjadi Pemeriksa Pajak",
+        "desc": "Undian diadakan setiap dua bulan; jika tiga digit terakhir cocok, bisa ditukar dengan NT$200. Kertas ini sekaligus adalah kwitansi, undian, dan juga laporan untuk negara. Pada akhir 1950, Kepala Keuangan Ren Xiangqun merancang dua kebijakan, yang berlaku pada 1 Januari 1951, membuat konsumen meminta faktur ke toko untuk mengecek undian, dan dalam setahun menaikkan penerimaan pajak usaha sebesar 75 persen. Setelah pajak usaha diubah menjadi jenis nilai tambah pada 1986, ia juga menjadi bukti rantai transaksi perusahaan. Perancangnya dipenjara pada 1955 karena tidak melaporkan keberadaan kominis, baru dicabut putusannya pada 2019. Sistem ini berjalan 75 tahun tanpa henti, sampai 2024 undian pohon kumpul poin terbukti menggunakan bobot untuk memperbesar peluang menang.",
+        "category": "economy",
+        "href": "/id/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Kota Hsinchu: Zhūqiàn yang Menanam Bambu untuk Membangun Kota pada 1733, dan Tempat Lahirnya TSMC pada 1980",
+        "desc": "Pada tahun 1733 (tahun ke-11 Kaisar Yongzheng), Xu Zhimin dari Tamsui menanam bambu di sekeliling Zhūqiàn untuk membentuk benteng tanah melingkar sepanjang 1408 meter. Pada 1829, benteng batu selesai dibangun, dan Gerbang Yingxi masih berdiri di tepi parit pertahanan hingga kini. 247 tahun kemudian, pada 15 Desember 1980, Chiang Ching-kuo meresmikan taman sains pertama di Taiwan hanya 5 km dari gerbang tersebut. Antara 1953–1974, 148 anggota Skuadron Black Bat gugur dalam misi pengintaian ke Tiongkok daratan. Sebagai kota tingkat provinsi berpenduduk 450.000 jiwa, Hsinchu adalah garis depan Perang Dingin, kota Han tertua di utara, rumah bagi dua universitas papan atas, dan titik awal klaster semikonduktor global yang menyumbang 90% chip canggih. Julukan \"Kota Angin\" terdengar puitis, namun semua industri di sini memang berkaitan dengan angin.",
+        "category": "geography",
+        "href": "/id/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "Wu Pai-fu (Momofuku Ando): Bapak Mi Instan Kelahiran Puzi, Chiayi, dan Riwayat Hidup di Situs Resmi Nissin yang Tidak Menyebut Taiwan",
         "desc": "Pada musim panas 2024, tetangga lama Momofuku Ando, pendiri Nissin, dari Ikeda, Osaka, datang ke Puzi, Chiayi, untuk melihat rumah tempat ia dilahirkan, tetapi yang terlihat hanya pagar, tanah kosong, dan beberapa pohon. Momofuku Ando bernama asli Wu Pai-fu. Ia besar di Taiwan, memulai usaha pada usia 22 tahun dengan berjualan barang rajut di Taipei, meluncurkan Chicken Ramen pada usia 48 tahun, dan Cup Noodles pada usia 61 tahun. Pada 1961 ia membeli hak permohonan paten mi instan milik Chang Kuo-wen, orang Pingtung. Siapa yang lebih dulu menemukannya, sampai sekarang masing-masing pihak punya versi sendiri, sedangkan dalam kronologi hidupnya di situs resmi Nissin, Taiwan tidak ditemukan.",
@@ -1924,6 +1951,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "Nama Inggris Orang Taiwan Saat Kecil: Mary, Kevin, dan Hak Penamaan Guru Kursus Bahasa Inggris",
+        "desc": "Pada hari pertama kelas dimulai, guru bahasa Inggris melihat daftar nama, memberi nama John kepada Zhang San dan Mary kepada A-Tao, tanpa ada yang mengangkat tangan untuk mengatakan bahwa mereka sudah memiliki nama. Pada tahun 1983, He Jia-ren membuka cabang pertama, diikuti oleh kemunculan lembaga seperti Gilibao, Giraffe, dan Sesame Street English. Sebagian besar dari 76 responden mendapat nama Inggris pertama dari guru bahasa Inggris pertama mereka. Dari tiga sistem romanisasi paspor dan pemeriksaan bea cukai bandara, hingga amandemen Peraturan Nama tahun 2024 yang mengizinkan suku bangsa asli mencantumkan nama suku mereka secara terpisah, tindakan penamaan yang ditugaskan ini tidak pernah dihapuskan, hanya saja orang yang memberikan nama tersebut telah berganti.",
+        "category": "culture",
+        "href": "/id/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Telur Teh: Telur yang Retak, Bagaimana Ia Menjadi Aroma di Minimarket Taiwan",
+        "desc": "Pada tahun 1987, Xu Chong-ren memasukkan telur teh yang retak ke dalam 7-ELEVEN Taiwan; kopi tidak laku, tetapi telur teh tetap bertahan. Dari kuah rebusan hingga keretakan cangkang, telur biasa ini mencatat bagaimana sistem asing diolah menjadi rutinitas sehari-hari di Taiwan, dan membuat biaya serta perawatan makanan terjangkau terlihat kembali.",
+        "category": "food",
+        "href": "/id/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "Industri Musik Taiwan dan Era Streaming: KKBOX Mengetuk Pintu Label, Pendengar Akhirnya Masuk ke Toko Orang Lain",
@@ -2131,54 +2176,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "Lin Liang: Sederhana memang sederhana, tetapi harus sederhana dan bermakna",
-        "desc": "Seorang pemuda yang turun dari kapal di Keelung membawa sekotak buku dari Xiamen pada tahun 1946, pada tahun 1948 masuk ke Guoyu Ribao yang baru diterbitkan sebagai editor versi anak-anak, dan sejak itu menulis selama tujuh puluh tiga tahun. Ia mengemukakan \"Seni Bahasa Sederhana\", berpendapat bahwa anak-anak layak diperlakukan sebagai pembaca utuh, kolom \"Bicara Melihat Gambar\" ditulis dari tahun 1951 hingga seminggu sebelum wafatnya pada usia 95 tahun, menumpuk hampir enam ribu artikel. Kumpulan esai \"Matahari Kecil\" diterbitkan ulang lebih dari seratus tiga puluh kali, pada 2012 menerima Penghargaan Seni Nasional, pada 2018 menjadi penerima penghargaan tertua dalam sejarah sastra anak-anak Taiwan.",
-        "category": "people",
-        "href": "/id/people/lin-liang-childrens-literature",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "Lung Ying-tai: Daliao 1952, dari 'Wild Fire' hingga Menteri Budaya Pertama Taiwan, Seorang Intelektual Publik",
-        "desc": "Lahir pada 13 Februari 1952 di Kecamatan Daliao, Kabupaten Kaohsiung. Magister Sastra Inggris-Amerika dari Universitas Negeri Kansas, ada perbedaan deskripsi mengenai gelar doktor. Pada Desember 1985, 'Wild Fire' diterbitkan pertama kali, terbit ulang 24 kali dalam 21 hari, melebihi 100.000 eksemplar dalam 4 bulan. Menjadi Menteri Budaya pertama Taiwan pada 2012-2014 (dilantik oleh Ma Ying-jeou). 'Besar Sungai, Besar Laut 1949' diterbitkan pada 2009.",
-        "category": "people",
-        "href": "/id/people/lung-ying-tai",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Ming Hwa Yuan: Didirikan 1929 di Tainan, Kekaisaran Gezi Opera Keluarga Chen Empat Generasi",
-        "desc": "Kelompok Gezi Opera yang bermula dari halaman kuil di Tainan, didirikan pada 1929 oleh Chen Ming-ji, dan pindah ke Chaozhou, Pingtung pada 1962. Generasi kedua Chen Sheng-fu menerapkan strategi terbalik di tengah benturan televisi dan film, tetap bertahan pada pertunjukan langsung, serta memperkenalkan pencahayaan, mekanisme panggung, akrobat udara, dan proyeksi layar air. Melalui seri \"Ji Gong Huo Fo\" ia menciptakan standar teater berkapasitas puluhan ribu penonton, pertama kali tampil di Gedung Peringatan Bapak Negara pada 1982, dan masuk ke Teater Nasional pada 1990. Delapan sub-kelompok di bawah naungannya—Tian, Di, Xuan, Huang, Ri, Yue, Xing, Chen—dikelola bersama oleh empat generasi keluarga, dan tur keempat \"San Xi\" pada 2024 menyambut ulang tahun ke-95 pembentukan kelompok.",
-        "category": "people",
-        "href": "/id/people/ming-hua-yuan",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Hsieh Su-wei: Hsinchu 1986, Juara Grand Slam Pertama Taiwan dengan Tujuh Gelar Ganda Putri",
-        "desc": "Pemain tenis profesional yang lahir di Hsinchu dan tumbuh besar berkat dukungan penuh ayahnya yang bekerja sebagai sopir bus Taiwan Formosa Plastics. Pada tahun 2013, ia berpasangan dengan Peng Shuai untuk memenangkan gelar ganda putri Wimbledon, menjadikannya pemenang Grand Slam pertama dalam sejarah Taiwan, sementara peringkat tunggalnya naik ke posisi ke-23 dunia pada tahun yang sama. Selama sebelas tahun, ia mengumpulkan tujuh trofi Grand Slam ganda putri bersama berbagai pasangan berbeda. Pada tahun 2021, di usia 35 tahun, ia menjadi wanita Taiwan pertama yang mencapai semifinal tunggal di Australian Open, dan pada tahun 2025, ia kembali mencapai final ganda putri di Wimbledon dan meraih posisi runner-up.",
-        "category": "people",
-        "href": "/id/people/su-wei-hsieh-wimbledon-champion",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Xu Wenlong: Tainan 1928, Chimei Industrial 1959 hingga pendiri museum dengan koleksi biola terbanyak di dunia",
-        "desc": "Bapak Akrilik Taiwan, mendirikan Chimei Industrial pada 1959 dengan modal NT$2 juta, pada usia 63 tahun membuat plastik rekayasa ABS menjadi nomor satu di dunia. Ia percaya bahwa perusahaan adalah sarana untuk mengejar kebahagiaan, pada 1984 telah menerapkan sistem libur dua hari seminggu. Mulai 1990 mengoleksi biola kuno, mengumpulkan 1.362 unit menjadi koleksi pribadi terbesar di dunia; pada 2015 Museum Chimei dibuka di Taman Metropolitan Tainan, memungkinkan anak-anak dari mana pun untuk menyaksikan seni Barat kelas atas. Dalam 95 tahun hidupnya, ia meninggalkan landmark masing-masing di bidang bisnis dan budaya.",
-        "category": "people",
-        "href": "/id/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
       }
     ],
     "pt": [
+      {
+        "title": "Faturas: o papel de 1951 que transformou toda a população em auditores fiscais",
+        "desc": "Com sorteios bimestrais onde acertar os três últimos dígitos garante NT$200, este papel funciona simultaneamente como recibo, bilhete de loteria e relatório para o Estado. No final de 1950, o Diretor do Departamento de Finanças, Ren Hsien-chun, elaborou dois regulamentos que entraram em vigor no Ano Novo de 1951, levando os consumidores a exigirem faturas dos comerciantes para conferir os prêmios, o que elevou a arrecadação do imposto sobre vendas em 75% num ano. Após a transição para o imposto sobre o valor agregado em 1986, tornou-se também um comprovante para as empresas cruzarem as cadeias de transações. O seu criador foi preso em 1955 por omitir informações sobre criminosos, tendo sua sentença anulada apenas em 2019; o sistema manteve-se ininterrupto por 75 anos, até que em 2024 o sorteio da árvore de pontos acumulados foi exposto por manipular pesos para aumentar artificialmente as taxas de premiação.",
+        "category": "economy",
+        "href": "/pt/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980",
+        "desc": "Em 1733, o 11º ano de Yongzheng, o intendente de Tamsui Hsu Chih-min plantou bambu espinhoso ao redor, cercando uma cidade de terra circular de 1408 metros. Em 1829, a cidade de tijolos e pedra foi concluída, e a Porta Leste Yinghsi ainda está de pé junto ao fosso. 247 anos depois, em 15 de dezembro de 1980, Chiang Ching-kuo cortou a fita do primeiro parque científico de Taiwan a 5 km da Porta Yinghsi. Entre 1953 e 1974, 148 membros do Esquadrão Morcego Negro partiram desta cidade do vento para reconhecer a China continental, nunca mais voltando. Uma cidade provincial de 450 mil habitantes que sustenta a linha de frente da Guerra Fria, a cidade han mais antiga do norte, duas universidades de ponta, e o ponto de partida de 90% dos chips avançados globais. O apelido \"cidade do vento\" é literário, mas todas as indústrias desta cidade estão relacionadas ao vento.",
+        "category": "geography",
+        "href": "/pt/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "Wu Pai-fu (Momofuku Ando): o pai do macarrão instantâneo nasceu em Puzi, Chiayi, e a biografia no site da Nissin não menciona Taiwan",
         "desc": "No verão de 2024, antigos vizinhos de Momofuku Ando, fundador da Nissin, em Ikeda (Osaka), foram a Puzi, em Chiayi, para ver a casa onde ele nasceu. Encontraram só uma cerca, um terreno vazio e algumas árvores. Momofuku Ando, cujo nome original era Wu Pai-fu, cresceu em Taiwan, começou a carreira aos 22 anos vendendo malhas em Taipé, lançou o Chicken Ramen aos 48 e o Cup Noodles aos 61. Em 1961, comprou de Chang Kuo-wen, de Pingtung, os direitos sobre um pedido de patente de macarrão instantâneo. Quem inventou primeiro é algo em que até hoje cada lado tem a sua versão, e na cronologia de vida publicada no site da Nissin não se encontra Taiwan.",
@@ -2196,6 +2214,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "Nomes em inglês de taiwaneses na infância: Mary, Kevin e o poder de nomear dos professores de cursos preparatórios",
+        "desc": "No primeiro dia de aula, o professor de inglês olhou para a lista e deu o nome de John para Zhang San e Mary para A-Tao; ninguém levantou a mão para dizer que já tinha um nome. Em 1983, He Chia-jen abriu o primeiro campus, seguido pelo sucesso de instituições como Gil's Castle, Giraffe e Sesame Street English. A maioria dos 76 participantes recebeu o primeiro nome em inglês de seu primeiro professor de inglês. Desde as três variantes de romanização nos passaportes e os interrogatórios na alfândega dos aeroportos, até a reforma da Lei de Nomes em 2024 que permite aos povos indígenas listar seus nomes tribais separadamente, o ato de designar um nome nunca foi abolido; apenas a pessoa que concede o nome mudou.",
+        "category": "culture",
+        "href": "/pt/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Ovo de chá: como um ovo rachado se tornou o cheiro das lojas de conveniência de Taiwan",
+        "desc": "Em 1987, Hsu Chung-jen colocou ovos de chá rachados no 7-ELEVEN de Taiwan; o café não vendeu, mas os ovos de chá ficaram. De um caldo de cozimento, rachaduras na casca à segurança alimentar, este ovo discreto registra como Taiwan transformou um sistema importado em cotidiano, e fez o custo e o cuidado da comida acessível serem vistos novamente.",
+        "category": "food",
+        "href": "/pt/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "A indústria musical de Taiwan e o streaming: o KKBOX bateu à porta das gravadoras; o público foi parar em outra loja",
@@ -2243,13 +2279,13 @@
         "image": ""
       },
       {
-        "title": "Tung-Jen (Tung) Yeh: De Taipei Tech para tornar a Pegatron a maior parceira de fabricação da Apple",
-        "desc": "Empreendedor do setor eletrônico de Taiwan, graduado em Eletrônica pela Taipei Tech, e não em Engenharia Elétrica pela NTU. Em 1989, cofundou a ASUS; no Ano Novo de 2008, liderou a separação entre as divisões de marca e fabricação para fundar a Pegatron Corporation, tornando-se fornecedora de marcas como Apple e Sony. Em 2019, tornou-se acionista da Eslite Bookstore, acreditando que \"uma sociedade precisa de livrarias assim como precisa de hospitais\"; ele também é um dos empresários do setor tecnológico com as posições mais públicas sobre políticas energéticas, defendendo há muito tempo a \"coexistência de energia nuclear e renovável\".",
+        "title": "Tung Tzu-hsien: de Taipei Tech para o topo, tornando a Pegatron a maior parceira de fabricação da Apple",
+        "desc": "Empreendedor do setor eletrônico de Taiwan, graduado em Eletrônica pela Taipei Tech. Em 1989, cofundou a ASUS e, em 2008, liderou a separação entre marca e fabricação para fundar a Pegatron. É um defensor da coexistência de energia nuclear e renovável.",
         "category": "people",
         "href": "/pt/people/tung-tzu-hsien-tech-humanist",
         "date": "2026-12-25T08:44:48+08:00",
         "readingTime": 7,
-        "image": ""
+        "image": "/article-images/people/tung-tzu-hsien-monte-jade-dinner-2022.webp"
       },
       {
         "title": "História de Taiwan a sair do país: da \"aprovação da Polícia Militar\" à \"livre circulação mundial\" a narrativa transfronteiriça dos ilhéus",
@@ -2295,15 +2331,6 @@
         "date": "2026-12-25T08:38:57+08:00",
         "readingTime": 12,
         "image": ""
-      },
-      {
-        "title": "Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980",
-        "desc": "Em 1733, o 11º ano de Yongzheng, o intendente de Tamsui Hsu Chih-min plantou bambu espinhoso ao redor, cercando uma cidade de terra circular de 1408 metros. Em 1829, a cidade de tijolos e pedra foi concluída, e a Porta Leste Yinghsi ainda está de pé junto ao fosso. 247 anos depois, em 15 de dezembro de 1980, Chiang Ching-kuo cortou a fita do primeiro parque científico de Taiwan a 5 km da Porta Yinghsi. Entre 1953 e 1974, 148 membros do Esquadrão Morcego Negro partiram desta cidade do vento para reconhecer a China continental, nunca mais voltando. Uma cidade provincial de 450 mil habitantes que sustenta a linha de frente da Guerra Fria, a cidade han mais antiga do norte, duas universidades de ponta, e o ponto de partida de 90% dos chips avançados globais. O apelido \"cidade do vento\" é literário, mas todas as indústrias desta cidade estão relacionadas ao vento.",
-        "category": "geography",
-        "href": "/pt/geography/hsinchu-city",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
       },
       {
         "title": "Condado de Hualien: Os Sakizaya, invisíveis por 129 anos; o Taroko recuperado pelo nome, e a tragédia do 0403 que o afastou novamente",
@@ -2421,36 +2448,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "Wei Te-sheng: De Yongkang 1969, o diretor de épicos taiwaneses que levou 'Cape No. 7' ao sucesso de bilheteria e a Veneza",
-        "desc": "Diretor de cinema taiwanês, nascido em 1969 em Yongkang, Tainan. Após se formar em Engenharia Elétrica no Far Eastern University of Technology, ingressou na indústria cinematográfica como assistente de direção. Em 2008, seu filme dirigido e financiado por ele mesmo, 'Cape No. 7', arrecadou cerca de NT$ 530 milhões, reacendendo a confiança do público em histórias taiwanesas; em 2011, 'Seediq Bale', baseado no Incidente de Wushe, foi selecionado para a Competição Principal do 68º Festival de Cinema de Veneza e venceu o prêmio de Melhor Filme no 48º Golden Horse Awards. Atualmente, prepara o projeto épico 'Trilogia de Taiwan', com um orçamento total estimado em mais de NT$ 4,5 bilhões.",
-        "category": "people",
-        "href": "/pt/people/wei-te-sheng-taiwanese-epic-filmmaker",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Xu Wenlong: Tainan 1928, Chimei Industrial 1959, fundador do museu com a maior coleção de violinos do mundo",
-        "desc": "Pai do acrílico de Taiwan, fundou a Chimei Industrial em 1959 com capital de NT$2 milhões, e aos 63 anos levou o plástico de engenharia ABS ao primeiro lugar mundial. Ele acreditava que a empresa é um meio para buscar a felicidade, implementando a semana de cinco dias já em 1984. A partir de 1990, começou a adquirir violinos antigos, acumulando 1.362 unidades, a maior coleção particular do mundo; em 2015, o Museu Chimei foi inaugurado no Parque Metropolitano de Tainan, permitindo que crianças de qualquer canto possam ver arte ocidental de alto nível. Uma vida de 95 anos, deixando um marco tanto nos negócios quanto na cultura.",
-        "category": "people",
-        "href": "/pt/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Wang Yung-ching: De uma loja de arroz à luta de vinte anos pelo Kaohsiung Sixth Naphtha Cracker e o drama da disputa de herança após sua morte",
-        "desc": "De aprendiz em uma loja de arroz ao \"Deus da Gestão\", ele percorreu a cadeia industrial mais longa da história industrial de Taiwan ao longo de seus 92 anos. Nascido em 1917 em uma família de agricultores pobres em Xindian, Taipei, abandonou os estudos aos 15 anos e pegou emprestados 200 ienes para abrir uma loja de arroz, registrando o ciclo de consumo de cada residência; fundou a Formosa Plastics em 1954; propôs o projeto do sexto craqueador de nafta em 1973, que foi repetidamente rejeitado pelo governo, lutando por quase vinte anos até ser aprovado e iniciar a produção em Mailiao, Yunlin, em 1998; também fundou o Hospital Chang Gung em nome de sua mãe. Faleceu em Nova York em 2008 aos 92 anos, deixando uma disputa de herança entre seus três núcleos familiares que se estendeu até por volta de 2022.",
-        "category": "people",
-        "href": "/pt/people/yung-ching-wang-formosa-plastics-founder",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
       }
     ],
     "hi": [
+      {
+        "title": "इनवॉइस: 1951 का वह कागज़ जिसने पूरे देश को टैक्स निरीक्षक बना दिया",
+        "desc": "हर दो महीने में एक बार होने वाली लॉटरी, जिसमें अंतिम तीन अंक मिलने पर NT$200 मिलते हैं; यह कागज़ एक रसीद, एक लॉटरी टिकट और देश के लिए एक रिपोर्ट भी है। 1950 के अंत में वित्त विभाग के प्रमुख रेन सिएन-चुन ने दो विधियों का मसौदा तैयार किया, जो 1951 के नए साल से लागू हुईं। इसने उपभोक्ताओं को पुरस्कार जीतने के लिए दुकानदारों से इनवॉइस मांगने के लिए प्रेरित किया, जिससे एक वर्ष में व्यावसायिक कर राजस्व में 75% की वृद्धि हुई; 1986 में जब व्यावसायिक कर को मूल्यवर्धित कर (VAT) में बदल दिया गया, तो यह उद्यमों के बीच लेनदेन श्रृंखला के सत्यापन का प्रमाण बन गया। इसके डिजाइनर को 1955 में 'आतंकवादियों की सूचना न देने' के आरोप में जेल हुई थी, और 2019 में ही उनकी सजा रद्द की गई। यह प्रणाली पिछले 75 वर्षों से निरंतर जारी है, जब तक कि 2024 में डिजिटल पॉइंट संग्रह प्रणाली द्वारा पुरस्कार जीतने की दर को कृत्रिम रूप से बढ़ाने का मामला सामने नहीं आया।",
+        "category": "economy",
+        "href": "/hi/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "ह्सिन्चु शहर: 1733 में बांस लगाकर बसाया गया झूजियान, 1980 में टीएसएमसी के उद्गम स्थल के रूप में उभरा",
+        "desc": "1733 में योंगझेंग के 11वें वर्ष में, दानशुई के टोंगझी शू झीमिन ने चारों ओर माकिनो बांस लगाकर 1408 मीटर का गोलाकार मिट्टी का किला घेरा। 1829 में ईंट-पत्थर का किला पूरा हुआ, पूर्वी द्वार यिंगशी गेट आज भी खंदक के किनारे खड़ा है। 247 साल बाद, 15 दिसंबर 1980 को, च्यांग चिंग-कुओ ने यिंगशी गेट से 5 किमी दूर ताइवान के पहले विज्ञान पार्क का लाल फीता काटा। 1953 और 1974 के बीच, ब्लैक बैट स्क्वाड्रन के 148 लोग इस पवन नगर से उड़ान भरकर मुख्यभूमि चीन की टोह लेने गए, फिर कभी नहीं लौटे। 4.5 लाख आबादी वाला प्रांतीय शहर, जिसने शीत युद्ध की अग्रिम पंक्ति, उत्तर में सबसे पहले बसाया गया शहर, दो शीर्ष विश्वविद्यालय, और वैश्विक सेमीकंडक्टर के 90% उन्नत चिप्स का उद्गम स्थल थामा। 'पवन नगर' यह उपनाम बहुत साहित्यिक है, लेकिन इस शहर के सभी उद्योग हवा से जुड़े हैं।",
+        "category": "geography",
+        "href": "/hi/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "वू पाई-फू (मोमोफुकु एंडो): चियाई के पुत्ज़ू में जन्मे इंस्टेंट नूडल्स के जनक, जिनकी निसिन वेबसाइट वाली जीवनी में ताइवान का ज़िक्र नहीं",
         "desc": "2024 की गर्मियों में निसिन के संस्थापक मोमोफुकु एंडो के ओसाका के इकेदा वाले पुराने पड़ोसी चियाई के पुत्ज़ू आए। वे वह घर देखना चाहते थे जहाँ उनका जन्म हुआ था, पर दिखे सिर्फ़ एक घेरा, ख़ाली ज़मीन और कुछ पेड़। मोमोफुकु एंडो का मूल नाम वू पाई-फू था। वे ताइवान में पले-बढ़े, 22 साल की उम्र में ताइपे में बुने हुए कपड़े बेचकर कारोबार शुरू किया, 48 की उम्र में चिकन रामेन और 61 की उम्र में कप नूडल्स बाज़ार में उतारा। 1961 में उन्होंने पिंगतुंग के चांग कुओ-वेन से इंस्टेंट नूडल्स के पेटेंट आवेदन का अधिकार ख़रीदा। पहला आविष्कार किसका था, इस पर आज भी सबकी अपनी-अपनी बात है, और निसिन की वेबसाइट पर उनके जीवन के कालक्रम में ताइवान कहीं नहीं मिलता।",
@@ -2477,6 +2495,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "ताइवानियों के बचपन के अंग्रेजी नाम: मैरी, केविन और कोचिंग शिक्षकों का नामकरण अधिकार",
+        "desc": "कक्षा के पहले दिन, अंग्रेजी शिक्षक ने सूची देखी और झांग सान का नाम जॉन और आ ताओ का नाम मैरी रख दिया; किसी ने भी हाथ उठाकर यह नहीं कहा कि उनके पास पहले से ही कोई नाम है। 1983 में हो जियारेन ने पहली शाखा खोली, जिसके बाद जिबो, जिराफ़ और सेसमी स्ट्रीट अमेरिकन इंग्लिश जैसी संस्थाएं बनीं। 76 प्रतिभागियों में से ज़्यादातर को उनका पहला अंग्रेज़ी नाम उनके पहले अंग्रेज़ी शिक्षक ने दिया था। पासपोर्ट स्पेलिंग की तीन प्रणालियों और हवाई अड्डे के सीमा शुल्क पूछताछ से लेकर, 2024 के 'नाम विनियमन' संशोधन तक जो स्वदेशी लोगों को अलग जनजातीय नाम रखने की अनुमति देता है, नियुक्त किया गया नामकरण कार्य कभी समाप्त नहीं हुआ है, बस नाम देने वाले लोग बदल गए हैं।",
+        "category": "culture",
+        "href": "/hi/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "चाय के अंडे: एक टूटा हुआ अंडा कैसे ताइवान के सुविधा स्टोर की गंध बन गया",
+        "desc": "1987 में, होसु चुंग-जेन ने ताइवान के 7-ELEVEN में चाय के अंडे की शुरुआत की। जबकि कॉफी विफल हो गई, चाय का अंडा कायम रहा। ब्रेज़ से किए गए तरल और खोल की दरारों से लेकर खाद्य सुरक्षा तक, यह साधारण अंडा दर्ज करता है कि कैसे ताइवान ने विदेशी खुदरा प्रारूपों को दैनिक जीवन में पकाया, और सस्ती खाद्य सामग्री की लागत और देखभाल को फिर से दृष्टि में लाया।",
+        "category": "food",
+        "href": "/hi/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "ताइवान का संगीत उद्योग और स्ट्रीमिंग: KKBOX ने रिकॉर्ड कंपनियों के दरवाज़े खुलवाए, श्रोता किसी और की दुकान में चले गए",
@@ -2596,15 +2632,6 @@
         "image": ""
       },
       {
-        "title": "ह्सिन्चु शहर: 1733 में बांस लगाकर बसाया गया झूजियान, 1980 में टीएसएमसी के उद्गम स्थल के रूप में उभरा",
-        "desc": "1733 में योंगझेंग के 11वें वर्ष में, दानशुई के टोंगझी शू झीमिन ने चारों ओर माकिनो बांस लगाकर 1408 मीटर का गोलाकार मिट्टी का किला घेरा। 1829 में ईंट-पत्थर का किला पूरा हुआ, पूर्वी द्वार यिंगशी गेट आज भी खंदक के किनारे खड़ा है। 247 साल बाद, 15 दिसंबर 1980 को, च्यांग चिंग-कुओ ने यिंगशी गेट से 5 किमी दूर ताइवान के पहले विज्ञान पार्क का लाल फीता काटा। 1953 और 1974 के बीच, ब्लैक बैट स्क्वाड्रन के 148 लोग इस पवन नगर से उड़ान भरकर मुख्यभूमि चीन की टोह लेने गए, फिर कभी नहीं लौटे। 4.5 लाख आबादी वाला प्रांतीय शहर, जिसने शीत युद्ध की अग्रिम पंक्ति, उत्तर में सबसे पहले बसाया गया शहर, दो शीर्ष विश्वविद्यालय, और वैश्विक सेमीकंडक्टर के 90% उन्नत चिप्स का उद्गम स्थल थामा। 'पवन नगर' यह उपनाम बहुत साहित्यिक है, लेकिन इस शहर के सभी उद्योग हवा से जुड़े हैं।",
-        "category": "geography",
-        "href": "/hi/geography/hsinchu-city",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
-      },
-      {
         "title": "किमन काउंटी: 1949 के वे 56 घंटे, जिन्होंने किमन के 75 वर्षों का भाग्य तय किया",
         "desc": "किमन, श्यामेन के च्याओ यू द्वीप से केवल 1.8 किमी दूर है, जबकि ताइपे से 358 किमी। 1387 में च्यांगशा हाउ चाउ तेह-ह्सिंग ने यहाँ किला बनवाया, जिसका अर्थ था \"सोने की तरह मजबूत, समुद्री द्वार का शक्तिशाली प्रहरी\"। 25 अक्टूबर 1949 को तड़के 2 बजे कम्युनिस्ट सेना की तीन रेजिमेंटों के 9,086 सैनिकों ने गुनिंगतौ तट पर लैंडिंग की, जिसे राष्ट्रवादी सेना ने 56 घंटों की भीषण लड़ाई में खदेड़ दिया। 23 अगस्त 1958 को शाम 5:30 बजे शुरू हुए 44 दिनों में, 474,910 तोप के गोले 151 वर्ग किमी के द्वीप पर गिरे, जिसके बाद \"एक दिन मार, दो दिन नहीं\" की नीति 21 साल चली। आज 1.45 लाख लोग किमन में पंजीकृत हैं, भोर 4 बजे शुई तौ बंदरगाह से श्यामेन जाने वाली नावें ताइपे जाने वाली उड़ानों से ज्यादा हैं। ये हुआ-चेंग के परपोते 67 साल से माफी की मांग कर रहे हैं।",
         "category": "geography",
@@ -2693,36 +2720,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "ह्सू वेन-लॉन्ग: ताइनान 1928, चिमे इंडस्ट्रीज 1959 से लेकर दुनिया के सबसे बड़े वायलिन संग्रहालय के संस्थापक तक",
-        "desc": "ताइवान के एक्रिलिक के जनक, जिन्होंने 1959 में NT$2 मिलियन की पूंजी के साथ चिमे इंडस्ट्रीज की स्थापना की और 63 वर्ष की आयु तक ABS इंजीनियरिंग प्लास्टिक को विश्व में नंबर एक बना दिया। उनका मानना है कि उद्यम खुशी प्राप्त करने का एक साधन है, इसीलिए उन्होंने 1984 में ही सप्ताह में दो दिन का अवकाश लागू कर दिया था। 1990 से प्राचीन वायलिनों का संग्रह करना शुरू किया, और अब उनके पास 1362 वायलिनों का संग्रह है जो दुनिया में किसी व्यक्तिगत संग्रह में सबसे अधिक है; 2015 में ताइनान मेट्रोपॉलिटन पार्क में चिमे संग्रहालय खुला, जिससे किसी भी कोने के बच्चे शीर्ष पश्चिमी कला को देख सकें। अपने 95 वर्षों के जीवन में, उन्होंने वाणिज्य और संस्कृति दोनों क्षेत्रों में एक मील का पत्थर स्थापित किया है।",
-        "category": "people",
-        "href": "/hi/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "वांग युंग-चिंग: चावल की दुकान से लेकर छह रिफाइनरियों तक का बीस वर्षों का संघर्ष, और उनके निधन के बाद संपत्ति विवाद का बड़ा नाटक",
-        "desc": "चावल की दुकान के प्रशिक्षु से लेकर 'प्रबंधन के देवता' बनने तक, उन्होंने 92 वर्षों में ताइवान के औद्योगिक इतिहास की सबसे लंबी आपूर्ति श्रृंखला को पूरा किया। 1917 में ताइपे शिनडियन के एक गरीब किसान परिवार में जन्मे, उन्होंने 15 वर्ष की आयु में पढ़ाई छोड़ दी और चावल की दुकान खोलने के लिए 200 जापानी येन उधार लिए, जहाँ उन्होंने घर-घर जाकर प्रत्येक परिवार के चावल उपयोग चक्र का रिकॉर्ड रखा; 1954 में ताइवान प्लास्टिक की स्थापना की, 1973 में छह रिफाइनरियों (काओशुंग रिफाइनरी प्रोजेक्ट) का प्रस्ताव दिया जिसे सरकार ने बार-बार अस्वीकार कर दिया, और लगभग बीस वर्षों के संघर्ष के बाद अनुमति मिली, जिसका 1998 में युनलिन मैलियाओ में बड़े पैमाने पर उत्पादन शुरू हुआ; साथ ही अपनी माँ के नाम पर चांगगेंग अस्पताल की स्थापना की। 2008 में न्यूयॉर्क में 92 वर्ष की आयु में उनका निधन हुआ, और उनके बाद तीन परिवारों के बीच संपत्ति का विवाद 2022 के आसपास तक चला।",
-        "category": "people",
-        "href": "/hi/people/yung-ching-wang-formosa-plastics-founder",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "इनवॉइस: 1951 का वह कागज़ जिसने पूरे देश को टैक्स निरीक्षक बना दिया",
-        "desc": "हर दो महीने में एक बार होने वाली लॉटरी, जिसमें अंतिम तीन अंक मिलने पर NT$200 मिलते हैं; यह कागज़ एक रसीद, एक लॉटरी टिकट और देश के लिए एक रिपोर्ट भी है। 1950 के अंत में वित्त विभाग के प्रमुख रेन सिएन-चुन ने दो विधियों का मसौदा तैयार किया, जो 1951 के नए साल से लागू हुईं। इसने उपभोक्ताओं को पुरस्कार जीतने के लिए दुकानदारों से इनवॉइस मांगने के लिए प्रेरित किया, जिससे एक वर्ष में व्यावसायिक कर राजस्व में 75% की वृद्धि हुई; 1986 में जब व्यावसायिक कर को मूल्यवर्धित कर (VAT) में बदल दिया गया, तो यह उद्यमों के बीच लेनदेन श्रृंखला के सत्यापन का प्रमाण बन गया। इसके डिजाइनर को 1955 में 'आतंकवादियों की सूचना न देने' के आरोप में जेल हुई थी, और 2019 में ही उनकी सजा रद्द की गई। यह प्रणाली पिछले 75 वर्षों से निरंतर जारी है, जब तक कि 2024 में डिजिटल पॉइंट संग्रह प्रणाली द्वारा पुरस्कार जीतने की दर को कृत्रिम रूप से बढ़ाने का मामला सामने नहीं आया।",
-        "category": "economy",
-        "href": "/hi/economy/taiwan-uniform-invoice",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
       }
     ],
     "ar": [
+      {
+        "title": "الفاتورة الموحدة: تلك الورقة التي حولت جميع المواطنين إلى مدققي ضرائب في عام 1951",
+        "desc": "يتم السحب مرة كل شهرين، ومطابقة آخر ثلاثة أرقام تفوز بـ NT$200، فهذه الورقة في آنٍ واحد إيصال، ويانصيب، وتقرير للدولة. في أواخر عام 1950، وضع مدير المالية رين شيانغ تشيوان خطتين، وبدأ العمل بهما في أول يناير 1951، مما دفع المستهلكين لطلب الفواتير من المتاجر للتحقق من الأرقام الرابحة، فارتفعت إيرادات ضريبة الأعمال بنسبة 75% في عام واحد؛ وبعد تحول ضريبة الأعمال إلى النوع ذي القيمة المضافة في عام 1986، أصبحت الفاتورة أيضاً مستنداً لتدقيق سلسلة معاملات الشركات. سُجن المصمم في عام 1955 بتهمة \"معرفة متمردين وعدم الإبلاغ عنهم\"، ولم تُلغَ إدانته إلا في عام 2019، بينما استمر النظام دون انقطاع لمدة خمسة وسبعين عاماً، حتى كشفت فضيحة \"سحب شجرة تجميع النقاط\" في عام 2024 عن تلاعب بأوزان احتمالات الفوز.",
+        "category": "economy",
+        "href": "/ar/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "مدينة هسينتشو: من \"جو تشيان\" المحاطة بالخيزران عام 1733، إلى مهد شركة TSMC عام 1980",
+        "desc": "في عام 1733، قام شو تشي مين بزراعة الخيزران حول مدينة جو تشيان لتشكيل سور ترابي بطول 1408 أمتار. وفي عام 1829، اكتمل بناء السور الحجري، ولا تزال بوابة يينغ شي قائمة بجانب الخندق المائي حتى اليوم. وبعد 247 عامًا، وتحديدًا في 15 ديسمبر 1980، قص تشيانغ جينغ كو الشريط الأحمر لأول منطقة علمية في تايوان على بعد 5 كيلومترات من البوابة. بين عامي 1953 و1974، انطلق 148 فردًا من سرب الخفافيش السود من هذه \"مدينة الرياح\" لاستطلاع الصين القارية ولم يعودوا أبدًا. مدينة تابعة للمقاطعة يسكنها 450 ألف نسمة، شكلت جبهة الحرب الباردة، وأقدم مدينة صينية مبنية في الشمال، وتضم جامعتين رائدتين، ونقطة انطلاق لـ 90% من الرقائق عالية المستوى عالميًا. لقب \"مدينة الرياح\" يحمل طابعًا أدبيًا، لكن جميع صناعات هذه المدينة مرتبطة بالرياح.",
+        "category": "geography",
+        "href": "/ar/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "وو باي-فو (موموفوكو أندو): أبو النودلز سريعة التحضير المولود في بوتسي بتشياي، وسيرته على موقع نيسين لا تذكر تايوان",
         "desc": "في صيف 2024 جاء إلى بوتسي في تشياي جيران قدامى لموموفوكو أندو، مؤسس نيسين، من مدينة إيكيدا في أوساكا، راغبين في رؤية البيت الذي وُلد فيه، فلم يروا سوى سياج وأرض خالية وبضع أشجار. اسم موموفوكو أندو الأصلي هو وو باي-فو، وقد نشأ في تايوان، وبدأ عمله في الثانية والعشرين ببيع منسوجات التريكو في تايبيه، وطرح «تشيكن رامن» في الثامنة والأربعين و«كب نودلز» في الحادية والستين. وفي عام 1961 اشترى من تشانغ كو-وين، ابن بينغتونغ، حقوق طلب براءة اختراع للنودلز سريعة التحضير. أما من اخترعها أولًا فلكل طرف روايته حتى اليوم، ولا أثر لتايوان في التسلسل الزمني لحياته على موقع نيسين.",
@@ -2740,6 +2758,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "الأسماء الإنجليزية التايوانية في مرحلة الطفولة: ماري، كيفن، وسلطة معلمي معاهد التقوية",
+        "desc": "في اليوم الأول من الفصل الدراسي، نظر معلم اللغة الإنجليزية إلى القائمة، وأطلق اسم جون على تشانغ سان، واسم ماري على آ تاو، ولم يرفع أحد يده ليقول إن لديه اسماً بالفعل. في عام 1983، افتتح هو جيا رين أول فرع، وتبعه تأسيس معاهد جي بورو، والزرافة، وسيسامي ستريت للغة الإنجليزية. حصل معظم المشاركين الـ76 على أول اسم إنجليزي لهم من أول من درّسهم الإنجليزية. من طرق كتابة الأسماء في جوازات السفر، إلى استجوابات الجمارك في المطارات، وصولاً إلى تعديل \"قانون الأسماء\" في عام 2024 الذي يسمح للسكان الأصليين بإدراج أسماء قبائلهم بشكل منفصل، لم تُلغَ عملية التسمية المفروضة أبداً، بل تغير الأشخاص الذين يمنحون تلك الأسماء فقط.",
+        "category": "culture",
+        "href": "/ar/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "بيض الشاي: كيف أصبحت بيضة مشققة رائحة متاجر الراحة التايوانية",
+        "desc": "في عام 1987، قدم شو تشونغ-جين بيض الشاي المشقوق إلى متاجر 7-ELEVEN في تايوان. في حين فشل القهوة، استمر بيض الشاي. من سائل التحمير والشقوق في القشرة إلى سلامة الغذاء، تسجل هذه البيضة المتواضعة كيف طهت تايوان الصيغ الخارجية للبيع بالتجزئة إلى الحياة اليومية، مما أعاد تسليط الضوء على تكلفة ورعاية الغذاء الميسور.",
+        "category": "food",
+        "href": "/ar/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "صناعة الموسيقى في تايوان وعصر البث: KKBOX طرقت أبواب شركات التسجيلات، ثم دخل المستمعون متجر غيرها",
@@ -2956,45 +2992,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "وانغ يونغ تشينغ: من متجر أرز، وعشرين عاماً من الكفاح من أجل المجمع السادس للبتروكيماويات، ودراما نزاع الميراث بعد وفاته",
-        "desc": "من متدرب في متجر أرز إلى «إله الإدارة»، أمضى 92 عاماً في إكمال أطول سلسلة صناعية في تاريخ تايوان الصناعي. وُلد عام 1917 في عائلة فلاحية فقيرة في سينديان، تايبيه، وترك المدرسة في سن 15 عاماً واقترض 200 ين ياباني لفتح متجر أرز، وسجل يدوياً دورة استهلاك الأرز لكل أسرة؛ أسس شركة تايوان للبلاستيك عام 1954، واقترح المجمع السادس للبتروكيماويات عام 1973 فرفضته الحكومة مراراً، وناضل قرابة عشرين عاماً حتى حصل على الموافقة، وبدأ الإنتاج الكمي في مايلياو، يونلين عام 1998؛ كما تبرع بمستشفى تشانغ غونغ باسم والدته. توفي في نيويورك عام 2008 عن عمر يناهز 92 عاماً، وامتد نزاع الميراث بين أسرتيه الثلاث حتى حوالي عام 2022.",
-        "category": "people",
-        "href": "/ar/people/yung-ching-wang-formosa-plastics-founder",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "مجلة \"تيان شيا\": رتبت \"نجاح\" تايوان لأربعين عاماً، تقف في أقرب مكان إلى رأس المال",
-        "desc": "في يونيو 1981، أُطلقت مجلة مالية باسم \"تيان شيا\" في جزيرة معزولة تحت الأحكام العرفية، وباعَت طبعتها الأولى البالغة عشرة آلاف نسخة في يومين. كان المبادر هو عالم الاقتصاد كاو هسي-تشون، وروحه هي إن يون-بونغ (داين يينغ) التي عملت مراسلة في يو بي آي ونيويورك تايمز. بعد أربعين عاماً، أصبحت واحدة من أكثر وسائل الإعلام موثوقية في تايوان، وأصبحت \"معرّفة النجاح\" في تصنيفات \"ألفي شركة كبرى\" و\"أكبر 50 مجموعة\" و\"المدن السعيدة\". مصدر مصداقيتها، ومصدر سلطتها في التصنيف، هما المسافة نفسها.",
-        "category": "society",
-        "href": "/ar/society/commonwealth-magazine",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/society/diane-ying-magsaysay.webp"
-      },
-      {
-        "title": "ما هي انتخابات \"التسعة في واحد\"؟ تسعة مناصب، أربع ترقيات، وتاريخ ثلاثين عامًا من تطور الحكم المحلي",
-        "desc": "انتخابات \"التسعة في واحد\" هي التصويت على تسعة مناصب محلية في يوم واحد: عمدة مدينة خاصة، عضو مجلس مدينة خاصة، عمدة محافظة/مدينة، عضو مجلس محافظة/مدينة، عمدة بلدة/مدينة، ممثل مواطن لبلدة/مدينة، رئيس منطقة للسكان الأصليين في الجبال، ممثل منطقة، ورئيس قرية/حي؛ وجميعها لفترة ولاية مدتها أربع سنوات. يوم الاقتراع لعام 2026 هو السبت 28 نوفمبر، وتبدأ العملية في الثامنة صباحًا، وتعتمد مواعيد التصويت على إعلانات اللجنة المركزية للانتخابات. تشكل هذا الهيكل فقط في عام 2014، وهو نتيجة عقود من التطور شملت ترقية مدن تايبيه وكاوشيونغ والمدن الخمس وترقية تاويوان.",
-        "category": "politics",
-        "href": "/ar/politics/nine-in-one-elections-explained",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "فن الوسائط الجديدة في تايوان",
-        "desc": "من تجارب الفيديو إلى الميتافيرس، طور فن الوسائط الجديدة في تايوان مساراً فريداً على مدار أربعين عاماً: فاز هوانغ شين-جيان بجائزة أفضل تجربة واقع افتراضي (VR) في الدورة الأولى لمهرجان فينيسيا السينمائي عام 2017 عن عمله «غرفة في الرمال»، وشارك يوان قوانغ-مينغ في بينالي تايوان عام 2024 بعمل «حرب يومية»، بينما جعل العمل الميكانيكي الضخم «Luxury Kinetic Art» 697 بتلة ميكانيكية تتنفس مع الضوء والصوت، كما جالت جولة «هوانغ يي وكوكا» التي تعرض رقصة التفاعل بين الإنسان والآلة أكثر من عشرين مدينة. ورغم هشاشة سوق المقتنيات واعتماد النظام البيئي على الدعم الحكومي، لا تزال هذه الجزيرة التي يسكنها 23 مليون نسمة تحقق أمراً نادراً: منح الآلات روحاً.",
-        "category": "art",
-        "href": "/ar/art/taiwan-new-media-art",
-        "date": "2026-12-25T04:33:48+08:00",
-        "readingTime": null,
-        "image": ""
       }
     ],
     "ru": [
+      {
+        "title": "Чеки: тот самый документ 1951 года, который превратил каждого гражданина в налогового инспектора",
+        "desc": "Раз в два месяца проводятся розыгрыши, где совпадение последних трех цифр приносит NT$200. Этот листок бумаги одновременно является квитанцией, лотерейным билетом и отчетом перед государством. В конце 1950 года глава Департамента финансов Жэнь Сяньцюнь разработал два регламента, которые вступили в силу в новогоднюю ночь 1951 года. Это побудило потребителей требовать чеки у продавцов ради участия в розыгрыше, что увеличило поступления налога с продаж на 75% за год. После перехода на систему налога на добавленную стоимость в 1986 году чеки стали подтверждением цепочек транзакций для бизнеса. Дизайнер системы был заключен в тюрьму в 1955 году за «сокрытие информации о преступниках» и только в 2019 году его приговор был отменен. Сама система непрерывно функционирует уже 75 лет, вплоть до 2024 года, когда была разоблачена схема с цифровыми баллами, искусственно завышавшая шансы на выигрыш.",
+        "category": "economy",
+        "href": "/ru/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Хсиньчжу: от бамбуковой крепости Чучьань 1733 года до колыбели ТСМК 1980 года",
+        "desc": "В 1733 году (11-й год Юнчжэня) туньчжи Даньшуй Сюй Чжиминь посадил камышовый бамбук по периметру, очертив круглую земляную крепость длиной 1408 метров. В 1829 году завершилось строительство кирпично-каменного города, и восточные ворота Инси до сих пор стоят у рва. Через 247 лет, 15 декабря 1980 года, Цзян Цзинго в 5 километрах от Инсы перерезал красную ленту на первом в Тайване научном парке. С 1953 по 1974 год 148 человек из эскадрильи «Чёрные летучие мыши» взлетали с этой базы в «Ветряном городе» на разведку материкового Китая и не возвращались. Город областного подчинения с 450 тысячами жителей удерживает линию холодной войны, старейший ханский город на севере, два ведущих университета и точку отсчёта 90 % передовых полупроводников мира. Название «Ветряной город» звучит поэтично, но вся промышленность этого города связана с ветром.",
+        "category": "geography",
+        "href": "/ru/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "У Байфу (Момофуку Андо): отец лапши быстрого приготовления родом из Пуцзы в Цзяи, а в биографии на сайте Nissin Тайвань не упомянут",
         "desc": "Летом 2024 года давние соседи Момофуку Андо, основателя Nissin, из города Икэда в Осаке приехали в Пуцзы (Цзяи), чтобы увидеть дом, где он родился, но увидели только ограду, пустырь и несколько деревьев. Настоящее имя Момофуку Андо — У Байфу. Он вырос на Тайване, в 22 года начал своё дело в Тайбэе с торговли трикотажем, в 48 выпустил Chicken Ramen, а в 61 — Cup Noodles. В 1961 году он купил у Чжан Говэня, уроженца Пиндуна, права на патентную заявку на лапшу быстрого приготовления. Кто изобрёл её первым, каждая сторона до сих пор рассказывает по-своему, а в хронике жизни на сайте Nissin Тайваня не найти.",
@@ -3012,6 +3030,24 @@
         "date": "2026-12-25T14:34:19+08:00",
         "readingTime": null,
         "image": ""
+      },
+      {
+        "title": "Английские имена тайваньцев в детстве: Мэри, Кевин и право учителей курсов на выбор имени",
+        "desc": "В первый день занятий учитель английского посмотрел в список и назвал Чжан Саня Джоном, а А Тао — Мэри; никто не поднял руки, чтобы сказать, что у них уже есть имена. В 1983 году Хэ Цзяжэнь открыл первый филиал, за которым последовали школы Gibber, Giraffe и Sesame Street English. Большинство из 76 опрошенных получили первое английское имя от своего первого учителя английского языка. От трех систем транскрипции в паспортах и допросов на таможне аэропортов до поправок к «Закону об именах» 2024 года, позволяющих коренным народам выделять название племени — акт наделения именем никогда не отменялся, менялись лишь те, кто его дает.",
+        "category": "culture",
+        "href": "/ru/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:35:49+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Чайное яйцо: Треснувшая скорлупа стала запахом тайваньского магазина удобства",
+        "desc": "В 1987 году Сюй Чжунжэнь положил треснувшее чайное яйцо в тайваньский 7-ELEVEN, кофе не стал бестселлером, но чайное яйцо осталось. От одного котла маринада, трещин на скорлупе до безопасности пищевых продуктов — это яйцо записало, как Тайвань превратил импортированную систему в повседневность, и помог нам заново увидеть стоимость дешёвых продуктов питания и заботу о них.",
+        "category": "food",
+        "href": "/ru/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "Музыкальная индустрия Тайваня и стриминг: KKBOX достучался до лейблов, а слушатели ушли в чужой магазин",
@@ -3131,15 +3167,6 @@
         "image": ""
       },
       {
-        "title": "Хсиньчжу: от бамбуковой крепости Чучьань 1733 года до колыбели ТСМК 1980 года",
-        "desc": "В 1733 году (11-й год Юнчжэня) туньчжи Даньшуй Сюй Чжиминь посадил камышовый бамбук по периметру, очертив круглую земляную крепость длиной 1408 метров. В 1829 году завершилось строительство кирпично-каменного города, и восточные ворота Инси до сих пор стоят у рва. Через 247 лет, 15 декабря 1980 года, Цзян Цзинго в 5 километрах от Инсы перерезал красную ленту на первом в Тайване научном парке. С 1953 по 1974 год 148 человек из эскадрильи «Чёрные летучие мыши» взлетали с этой базы в «Ветряном городе» на разведку материкового Китая и не возвращались. Город областного подчинения с 450 тысячами жителей удерживает линию холодной войны, старейший ханский город на севере, два ведущих университета и точку отсчёта 90 % передовых полупроводников мира. Название «Ветряной город» звучит поэтично, но вся промышленность этого города связана с ветром.",
-        "category": "geography",
-        "href": "/ru/geography/hsinchu-city",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
-      },
-      {
         "title": "Хуалянь: сакирайя, скрывавшиеся 129 лет, и тароко, возвращенные благодаря восстановлению названия, снова ушли далеко после 0403",
         "desc": "В 1878 году цинские войска связали главу племени Дагухувань Гуму Палик к дереву цзядэн и подвергли его линчи, после чего сакирайя прятались среди амисов 129 лет; в 2004 году тароко выделились из тайя, став 12-м народом, в 2007 году второе правительство Чэнь Шуйбянь официально признало сакирайю 13-м народом; в 7:58 утра 3 апреля 2024 года те 98 секунд землетрясения 0403 магнитудой 7,1 разнесли в Национальном парке Таруко Яньцзюко, Цюцюдун и тропу Шакадан, в 2024 году туристов осталось всего 210 тысяч, тогда как в обычные годы — 6,6 миллиона. На этом участке земли шириной всего 5 км между горами и морем судьбы шести коренных народов всегда дрожали вместе с тектоническими плитами.",
         "category": "geography",
@@ -3237,36 +3264,27 @@
         "date": "2026-12-25T07:50:35+08:00",
         "readingTime": 7,
         "image": ""
-      },
-      {
-        "title": "Вэй Дэшэн: Из Юнкан 1969-го, от кассового успеха «Seediq Bale» до главного конкурса Венецианского кинофестиваля — эпический режиссер Тайваня",
-        "desc": "Тайваньский кинорежиссер, родился в 1969 году в Юнкан, Тайнань. После окончания факультета электротехники Дальнего Востока начал карьеру в киноиндустрии в качестве помощника режиссера. В 2008 году его фильм «Cape No. 7», снятый и профинансированный самостоятельно, собрал около NT$530 миллионов, вернув зрителям веру в тайваньские истории. В 2011 году фильм «Seediq Bale», основанный на событиях инцидента в Вушэ, вошел в основной конкурс 68-го Венецианского кинофестиваля и получил награду за лучший художественный фильм на 48-й премии Золотая маска. В настоящее время он готовит эпический проект «Тайваньская трилогия», общий бюджет которого оценивается более чем в NT$4,5 миллиарда.",
-        "category": "people",
-        "href": "/ru/people/wei-te-sheng-taiwanese-epic-filmmaker",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Сюй Вэньлун: Тайнань 1928, Чимей Индастри 1959 — основатель музея с наибольшим в мире собранием скрипок",
-        "desc": "Отец тайваньского акрила, в 1959 году основал компанию Чимей Индастри с капиталом NT$2 млн, в 63 лет сделал ABS-инженерный пластик мировым лидером. Он верил, что предприятие — средство достижения счастья, и уже в 1984 году ввел пятидневную рабочую неделю. С 1990 года начал собирать антикварные скрипки, накопив 1362 экземпляра — крупнейшую частную коллекцию в мире; в 2015 году музей Чимей открылся в Тайнаньском метрополитенском парке, позволяя детям из любых уголков увидеть высшие образцы западного искусства. 95-летняя жизнь оставила по вехе в бизнесе и культуре.",
-        "category": "people",
-        "href": "/ru/people/xu-wen-long-chimei-founder-violin-entrepreneur",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "Ван Юнцин: от рисовой лавки до борьбы за проект «Шести нефтехимических заводов» на протяжении двадцати лет и последовавшая за его смертью драма из-за наследства",
-        "desc": "Пройдя путь от подмастерья в рисовой лавке до «бога менеджмента», он за свои 92 года жизни проложил самую длинную производственную цепочку в истории промышленности Тайваня. Родился в 1917 году в бедной крестьянской семье в Синьдяне, Тайбэй; в 15 лет бросил школу и занял 200 японских иен, чтобы открыть рисовую лавку, где обходил каждый дом, записывая цикл потребления риса каждой семьей. В 1954 году основал Taiwan Plastics; в 1973 году предложил проект «Шести нефтехимических заводов» (Kaohsiung Sixth Naphtha Cracker), который неоднократно отклонялся правительством, и после почти двадцати лет борьбы получил разрешение, начав массовое производство в Майляо, Юньлин, в 1998 году. Также основал больницу Чангэн в честь своей матери. Скончался в Нью-Йорке в 2008 году в возрасте 92 лет; споры между тремя ветвями его семьи за наследство продолжались вплоть до 2022 года.",
-        "category": "people",
-        "href": "/ru/people/yung-ching-wang-formosa-plastics-founder",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 7,
-        "image": ""
       }
     ],
     "de": [
+      {
+        "title": "Rechnungen: Das Papier aus dem Jahr 1951, das die gesamte Bevölkerung zu Steuerprüfern machte",
+        "desc": "Alle zwei Monate findet eine Ziehung statt, bei der man mit den letzten drei Ziffernen NT$200 gewinnen kann. Dieses Papier ist gleichzeitig Quittung, Lotterie und ein Bericht an den Staat. Ende 1950 entwarf der Leiter des Finanzministeriums, Ren Xianqun, zwei Regelungen, die am Neujahrstag 1951 in Kraft traten. Dies veranlasste Verbraucher dazu, bei Händlern nach Rechnungen zu fragen, um die Gewinnzahlen abzugleichen, was die Umsatzsteuerinnahmen innerhalb eines Jahres um 75 % steigerte. Nach der Umstellung der Umsatzsteuer auf das Mehrwertsystem im Jahr 1986 wurde sie zum Beleg für die Überprüfung von Transaktionsketten in Unternehmen. Der Designer wurde 1955 unter dem Vorwurf, Verbrechen zu kennen, ohne sie zu melden, inhaftiert; sein Urteil wurde erst 2019 aufgehoben. Das System besteht seit 75 Jahren ohne Unterbrechung, bis 2024 durch die Manipulation der Gewinnwahrscheinlichkeit bei den Sammelbaum-Gewinnspielen Unregelmäßigkeiten bekannt wurden.",
+        "category": "economy",
+        "href": "/de/economy/taiwan-uniform-invoice",
+        "date": "2026-12-26T08:58:06+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
+      },
+      {
+        "title": "Hsinchu Stadt: Von der 1733 mit Bambus befestigten Stadt Zhūqiàn zur Wiege von TSMC im Jahr 1980",
+        "desc": "Im Jahr 1733, im elften Jahr der Regierungszeit von Kaiser Yongzheng, pflanzte Xu Zhimin, der Beamte von Danshui, Bambus in der Umgebung und errichtete so eine kreisförmige Erdbefestigung mit einem Umfang von 1408 Metern. Im Jahr 1829 wurde die Steinmauer fertiggestellt; das Osttor, das Yingxi-Tor, steht noch heute am Stadtgraben. 247 Jahre später, am 15. Dezember 1980, schnitt Chiang Ching-kuo in nur fünf Kilometern Entfernung vom Yingxi-Tor das rote Band für Taiwans ersten Wissenschaftspark durch. Zwischen 1953 und 1974 starteten 148 Mitglieder der Black Bat Squadron von dieser „Stadt des Windes“ aus zu Aufklärungsflügen über dem chinesischen Festland und kehrten nie zurück. Diese Provinzhauptstadt mit 450.000 Einwohnern bildet das Rückgrat der Kalten Krieg-Frontlinie, beherbergt die älteste Stadtgründung im Norden, zwei Spitzenuniversitäten und ist der Ursprung von 90 % der weltweiten High-End-Halbleiterchips. Der Spitzname „Stadt des Windes“ klingt literarisch, doch tatsächlich sind alle Industrien in dieser Stadt mit dem Wind verbunden.",
+        "category": "geography",
+        "href": "/de/geography/hsinchu-city",
+        "date": "2026-12-25T16:31:30+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
+      },
       {
         "title": "Taiwanische Homophon-Tabukultur: Warum die Zahl „Vier“ die Gesellschaft dazu bringt, Stockwerke zu überspringen?",
         "desc": "Aufblasbare Aufzugsknöpfe springen von der 3. direkt in die 5. Etage, und Kellner bezeichnen eine Gruppe von vier Gästen als „3+1“, da die Aussprache von „Vier“ dem Wort für „Tod“ ähnelt, was zu einer kollektiven Vermeidung in der Gesellschaft führt. Das Linkou Chang Gung Memorial Hospital in Guishan, Taoyuan, nutzt den Ortsnamen geschickt aus; ein Nummernschild mit der Aufschrift „AMG-8888“ wurde 2017 für NT$ 889.000 versteigert. Bei Hochzeitsgeldumschlägen wird auf gerade Zahlen geachtet, während die Zahlen „4“ und „8“ gemieden werden. Während die Sensibilität gegenüber der Zahl „Vier“ im Norden weniger stark ausgeprägt ist als im Süden, vermeiden kommerzielle Einrichtungen sie einheitlich als Sicherheitsmaßnahme. Von Stockwerken und Speisekarten bis hin zu den Beträgen in Geldumschlägen – Zahlen sind nicht nur Ziffern, sondern Träger von Hoffnungen und Ängsten.",
@@ -3284,6 +3302,24 @@
         "date": "2026-12-25T13:59:07+08:00",
         "readingTime": 18,
         "image": "/article-images/people/ando-noodle-research-hut-replica.webp"
+      },
+      {
+        "title": "Englische Vornamen von Taiwanern in der Kindheit: Mary, Kevin und die Namensgewalt der Nachhilfelehrer",
+        "desc": "Am ersten Tag des Kurses sah der Englischlehrer auf die Liste, nannte Zhang San „John“ und A-Tao „Mary“, ohne dass jemand protestierte, weil er bereits einen Namen habe. 1983 eröffnete He Chia-jen die erste Zweigstelle, woraufhin Bildungsinstitute wie Jidibao, Giraffe und Sesame Street English folgten. Die meisten der 76 Befragten erhielten ihren ersten englischen Namen von ihrer ersten Englischlehrkraft. Von der dreifachen Schreibweise im Reisepass und Befragungen beim Zoll am Flughafen bis hin zur Gesetzesänderung des „Namensgesetzes“ im Jahr 2024, die es indigenen Völkern erlaubt, ihre Stammesnamen separat zu führen – der Akt der Namenszuweisung wurde nie abgeschafft, nur die Person, die den Namen vergibt, hat sich geändert.",
+        "category": "culture",
+        "href": "/de/culture/taiwanese-childhood-english-names",
+        "date": "2026-12-25T13:34:30+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "Teebegg (Tee-Eier): Ein zerbrochenes Ei, das zum Aroma der taiwanesischen Convenience Stores gebacken wurde",
+        "desc": "Im Jahr 1987 ließ Xu Chongren (徐重仁) zerbrochene Teebeggs in den 7-ELEVEN in Taiwan. Während Kaffee nicht gut verkauft wurde, blieben die Teebeggs übrig. Von dem Kochsud und der Eiweißstruktur bis zur Lebensmittelsicherheit dokumentiert dieses unauffällige Ei, wie Taiwan aus fremden Systemen Alltag machte und den Wert sowie die Pflege einfacher Lebensmittel neu sichtbar gemacht hat.",
+        "category": "food",
+        "href": "/de/food/taiwan-tea-eggs",
+        "date": "2026-12-25T13:29:49+08:00",
+        "readingTime": 10,
+        "image": "/article-images/food/tea-egg-taiwan.webp"
       },
       {
         "title": "Taiwans Müllwagen-Kultur: Wenn Weltklassik zum kollektiven Ruf der Zivilgesellschaft wird",
@@ -3385,15 +3421,6 @@
         "image": ""
       },
       {
-        "title": "Hsinchu Stadt: Von der 1733 mit Bambus befestigten Stadt Zhūqiàn zur Wiege von TSMC im Jahr 1980",
-        "desc": "Im Jahr 1733, im elften Jahr der Regierungszeit von Kaiser Yongzheng, pflanzte Xu Zhimin, der Beamte von Danshui, Bambus in der Umgebung und errichtete so eine kreisförmige Erdbefestigung mit einem Umfang von 1408 Metern. Im Jahr 1829 wurde die Steinmauer fertiggestellt; das Osttor, das Yingxi-Tor, steht noch heute am Stadtgraben. 247 Jahre später, am 15. Dezember 1980, schnitt Chiang Ching-kuo in nur fünf Kilometern Entfernung vom Yingxi-Tor das rote Band für Taiwans ersten Wissenschaftspark durch. Zwischen 1953 und 1974 starteten 148 Mitglieder der Black Bat Squadron von dieser „Stadt des Windes“ aus zu Aufklärungsflügen über dem chinesischen Festland und kehrten nie zurück. Diese Provinzhauptstadt mit 450.000 Einwohnern bildet das Rückgrat der Kalten Krieg-Frontlinie, beherbergt die älteste Stadtgründung im Norden, zwei Spitzenuniversitäten und ist der Ursprung von 90 % der weltweiten High-End-Halbleiterchips. Der Spitzname „Stadt des Windes“ klingt literarisch, doch tatsächlich sind alle Industrien in dieser Stadt mit dem Wind verbunden.",
-        "category": "geography",
-        "href": "/de/geography/hsinchu-city",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
-      },
-      {
         "title": "Kinmen County: Die 56 Stunden von 1949 bestimmten das Schicksal von Kinmen für 75 Jahre",
         "desc": "Kinmen liegt nur 1,8 Kilometer von Xiamens Stadtrand, aber 358 Kilometer von Taipeh entfernt. 1387 baute der Kommandant Zhou Dexing eine Festung und gab ihr den Namen „fest wie Gold und Silber, stark wie ein Turm am MeeresTor“. Am 25. Oktober 1949, genau um zwei Uhr morgens, landeten 9.086 Soldaten der Volksarmee in drei Divisionen am Strand von Guningtou; die Republik-China-Armee kämpfte 56 Stunden lang und vertrieb sie. 1958 begannen am 23. August um 17:30 vierundvierzig Tage der Bombardierung, in denen 474.910 Granaten auf die 151 Quadratkilometer große Insel fielen; danach folgten 21 Jahre des „Einzel- und Paarfeuers“. Heute leben 145.000 Menschen in Kinmen; im Wasserhafen starten um vier Uhr morgens mehr Schnellboote nach Xiamen als Flüge nach Taipeh. Der Enkelsohn von Ye Huacheng wartete 67 Jahre auf Entschuldigung.",
         "category": "geography",
@@ -3475,15 +3502,6 @@
         "image": "/article-images/society/diane-ying-magsaysay.webp"
       },
       {
-        "title": "Rechnungen: Das Papier aus dem Jahr 1951, das die gesamte Bevölkerung zu Steuerprüfern machte",
-        "desc": "Alle zwei Monate findet eine Ziehung statt, bei der man mit den letzten drei Ziffernen NT$200 gewinnen kann. Dieses Papier ist gleichzeitig Quittung, Lotterie und ein Bericht an den Staat. Ende 1950 entwarf der Leiter des Finanzministeriums, Ren Xianqun, zwei Regelungen, die am Neujahrstag 1951 in Kraft traten. Dies veranlasste Verbraucher dazu, bei Händlern nach Rechnungen zu fragen, um die Gewinnzahlen abzugleichen, was die Umsatzsteuerinnahmen innerhalb eines Jahres um 75 % steigerte. Nach der Umstellung der Umsatzsteuer auf das Mehrwertsystem im Jahr 1986 wurde sie zum Beleg für die Überprüfung von Transaktionsketten in Unternehmen. Der Designer wurde 1955 unter dem Vorwurf, Verbrechen zu kennen, ohne sie zu melden, inhaftiert; sein Urteil wurde erst 2019 aufgehoben. Das System besteht seit 75 Jahren ohne Unterbrechung, bis 2024 durch die Manipulation der Gewinnwahrscheinlichkeit bei den Sammelbaum-Gewinnspielen Unregelmäßigkeiten bekannt wurden.",
-        "category": "economy",
-        "href": "/de/economy/taiwan-uniform-invoice",
-        "date": "2026-12-25T07:50:35+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/invoice-tk3c-receipt-2007.webp"
-      },
-      {
         "title": "Was ist die Neun-in-eins-Wahl? Neun Ämter, vier Aufwertungen, dreißig Jahre Entwicklung der lokalen Selbstverwaltung",
         "desc": "Bei der Neun-in-eins-Wahl werden neun lokale öffentliche Ämter an einem Tag gewählt: Bürgermeister regierungsunmittelbarer Städte, Ratsmitglieder regierungsunmittelbarer Städte, Landräte und Bürgermeister von Landkreisen und Städten, Ratsmitglieder von Landkreisen und Städten, Bürgermeister von Gemeinden und Städten, Volksvertreter von Gemeinden und Städten, Bezirksvorsteher der Bergindigenenbezirke, Bezirksvertreter sowie Dorf- und Nachbarschaftsvorsteher. Alle Amtszeiten betragen vier Jahre. Der Wahltag 2026 ist Samstag, der 28. November, die Wahllokale öffnen um 8 Uhr morgens; die genaue Wahlzeit richtet sich nach der Bekanntmachung der Zentralen Wahlkommission. Dieses Format besteht erst seit 2014 und ist das Ergebnis von dreißig Jahren Aufwertung von Taipeh und Kaohsiung, der fünf regierungsunmittelbaren Städte und Taoyuans sowie der Direktwahl der Bürgermeister regierungsunmittelbarer Städte.",
         "category": "politics",
@@ -3518,24 +3536,6 @@
         "date": "2026-12-23T01:01:05+08:00",
         "readingTime": 10,
         "image": ""
-      },
-      {
-        "title": "Die taiwanische Motorradkultur",
-        "desc": "Diese Insel hat die weltweit höchste Motorraddichte: 23 Millionen Menschen nutzen über 14 Millionen Motorräder – nicht aus Leidenschaft, sondern weil der öffentliche Nahverkehr seit Jahren unzureichend ist. 1961 fertigte SYM mit einer Lizenz von Honda das erste lokal produzierte Motorrad an, während Kymco später mit einer Jahresproduktion von 570.000 Fahrzeugen weltweit auf Platz fünf aufstieg. Lu Xue-sen, der einst für die Xbox mitentwickelte, gründete Gogoro mit dem Ziel, die gesamte Insel durch einen Batteriewechsel in nur 6 Sekunden zu einem Testgelände für elektrische Zweiräder zu machen. Doch unter den kaskadenartigen Fahrzeugströmen der Taipei-Brücke verbirgt sich eine Tragik: jährlich sterben etwa 3.000 Menschen im Straßenverkehr, während traditionelle Motorradwerkstätten um ihre wirtschaftliche Existenz kämpfen.",
-        "category": "lifestyle",
-        "href": "/de/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-23T00:49:47+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "Sozialbewegungen in Taiwan während der japanischen Kolonialzeit",
-        "desc": "Am 30. Januar 1921 reichte Lin Hsien-tang gemeinsam mit 178 Personen eine Petition an den japanischen Kaiserlichen Reichstag ein, in der die Einrichtung eines taiwanesischen Parlaments gefordert wurde. Am 17. Oktober desselben Jahres wurde die Taiwanesische Kulturvereinigung gegründet, mit Chiang Wei-shui als Geschäftsführer. Am 10. Juli 1927 wurde die Taiwanesische Volkspartei gegründet, die erste Partei der Taiwaner unter japanischer Herrschaft. 1925 wurden beim Erlin-Zuckerrohrbauern-Vorfall 93 Personen verhaftet. 1926 wurde der Taiwanesische Bauernverband gegründet, der in seiner Blütezeit 24.100 Mitglieder zählte. 1928 wurde die Taiwanesische Kommunistische Partei in Shanghai gegründet. Alle 15 Parlamentspetitionen scheiterten; drei politische Strömungen entstanden gleichzeitig, konkurrierten jedoch miteinander. 1931 starb Chiang Wei-shui an einer Krankheit.",
-        "category": "history",
-        "href": "/de/history/social-movements-during-japanese-rule",
-        "date": "2026-12-23T00:33:15+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
       }
     ]
   }

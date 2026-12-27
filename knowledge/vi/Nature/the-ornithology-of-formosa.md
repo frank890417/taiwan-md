@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-05T05:33:18.506653+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Tháng 4 năm 1862, một mảnh lông màu xanh lam của chim kiến được một người săn bắn từ núi mang xuống hòn đảo.
@@ -164,7 +164,7 @@ Những con chim này đã sống hàng ngàn năm trên đảo. Năm 1863 là n
 - **Bảo Tàng Tự Nhiên Đảo Đài Loan (台灣島嶼博物學)** — Khung bảo tàng tự nhiên rộng hơn: đường Wallace, di cư Nam Đảo, DNA cây cối.
 - **Chiến Tranh Pháp Thanh (清法戰爭)** — Một sự kiện khác cùng thời kỳ Formosa gặp Tây phương, cách nhau 22 năm.
 - **Charles Le Gendre (李仙得)** — Một phương Tây khác cùng thời kỳ thay đổi cách kể chuyện Formosa, năm 1867 xử lý vụ tàu Rover.
-- **Chim Mũi Vàng (黑冠麻鷺)** — Mẫu chim mũi vàng của Swinhoe năm 1865 tại Đạm Thủy là một trong những loài trong danh sách này; một loài "hiếm" lúc đó, 160 năm sau trở thành cảnh quan hàng ngày tại trường học và công viên Đài Bắc, là tiếp nối kỳ diệu nhất của danh sách.
+- **_Gorsachius melanolophus_ (黑冠麻鷺)** — Theo Bảo tàng Khoa học Tự nhiên Quốc gia, ghi nhận đầu tiên về loài chim này ở Đài Loan dựa trên một mẫu vật được tìm thấy ở Cao Hùng vào tháng 6 năm 1865. Swinhoe công bố ghi nhận này trên tạp chí _Ibis_ vào năm 1866[^26]. Từng được xem là hiếm, loài chim này nay thường xuất hiện ở các công viên và khuôn viên trường học tại Đài Bắc.
 - **Chim Cú Vàng (黃魚鴞)** — Một loài mà Swinhoe không ghi vào danh sách 1863; con cú lớn nhất Đài Loan phải đợi đến 1916 mới được Kuroda Naganori ghi chép lần đầu, là loài chim bản địa cuối cùng được bảo tàng tự nhiên "tìm thấy" thời kỳ thực dân Nhật Bản.
 
 ---
@@ -224,3 +224,5 @@ Các tài liệu thứ cấp tham khảo bao gồm Fa-Ti Fan《British Naturalis
 [^24]: [Văn Hóa Sisil của Chim Xước Xanh — Trung Tâm Thông Tin Môi Trường](https://e-info.org.tw/node/236611) — Chim xước xanh trong ngôn ngữ Gaga của người Atayal gọi là Sisil, là con chim thiêng liêng người thợ săn nghe tiếng nó trước khi ra ngoài; trong tiếng Tsou, gọi là Oazomu; trong tiếng Bunun, có tên khác. Những cái tên ngôn ngữ này gọi hàng ngàn năm trước tên khoa học La-tinh. Xem thêm [Ủy Ban Tự Trị Dân Tộc — Truyền Thuyết và Câu Chuyện Dân Tộc](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [Mô Tả Bản Thân Swinhoe về Danh Sách Chim — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — Swinhoe tự mô tả danh sách chim của ông là "a very fine list of the avifauna of this hitherto unknown island" (danh sách chim rất tuyệt vời của hòn đảo chưa bao giờ được biết đến này), câu này xuất hiện trong bài tóm tắt của Taiwan Panorama về thành tựu của Swinhoe, Semiont giữ nguyên câu trích dẫn tiếng Anh nhưng làm rõ đây là lời tự mình nói, không phải nhận xét bên thứ ba.
+
+[^26]: [Bảo tàng Khoa học Tự nhiên Quốc gia — Ghi nhận về loài](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

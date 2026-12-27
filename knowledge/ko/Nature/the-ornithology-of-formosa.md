@@ -23,10 +23,10 @@ featured: false
 lastVerified: 2026-04-24
 lastHumanReview: true
 translatedFrom: 'Nature/福爾摩沙鳥類學.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:d1293bcf641ce299'
+sourceCommitSha: 'fffa96c4b1'
+sourceContentHash: 'sha256:50e5dbe981fddf85'
 sourceBodyHash: 'sha256:44c9000276437d2c'
-translatedAt: '2026-12-07T23:45:48.601485+00:00'
+translatedAt: '2026-12-26T16:35:19.749141+00:00'
 ---
 
 > **30초 개요:** 1862년 4월, 푸른 꿩 한 마리의 가죽이 산에서부터 수리개(淡水)로 운반되었다.
@@ -165,7 +165,7 @@ translatedAt: '2026-12-07T23:45:48.601485+00:00'
 - **→ [대만 섬 박물학](/zh-tw/nature/台灣島嶼博物學)** — 더 넓은 박물학의 틀: 월래스 선, 남도 이주, 종이나무 DNA의 학제적 시각.
 - **→ [청프랑스 전쟁](/zh-tw/history/清法戰爭)** — 같은 시기 포르모사와 서양이 교류한 또 다른 역사로, 22년의 시차가 있다.
 - **→ [리샨더](/zh-tw/people/李仙得)** — 같은 시대 포르모사의 서사를 바꾼 또 다른 서양인으로, 1867년 로바호(羅發號) 사건을 처리했다.
-- **→ [검은머리왜가리](/zh-tw/nature/黑冠麻鷺)** — 1865년 스원후가 수리개에서 채집한 검은머리왜가리 표본은 이 목록의 항목 중 하나이다. 당년에는 「희귀」했던 새가 160년 후 타이베이의 캠퍼스와 공원에서 흔한 풍경이 되었으니, 이 목록의 가장 극적인 후일담이라 할 수 있다.
+- **→ [_Gorsachius melanolophus_ (黑冠麻鷺)](/zh-tw/nature/黑冠麻鷺)** — 국립자연과학박물관에 따르면, 대만 최초 기록의 근거가 된 표본은 1865년 6월 가오슝에서 발견되었다. 스윈호는 이 기록을 1866년 학술지 《Ibis》에 발표했다[^26]. 당시에는 희귀하다고 여겨졌지만, 지금은 타이베이의 공원과 학교에서 흔히 볼 수 있다.
 
 ---
 
@@ -224,3 +224,5 @@ translatedAt: '2026-12-07T23:45:48.601485+00:00'
 [^24]: [눈썹직박구리 Sisil 새점 문화 — 환경정보센터](https://e-info.org.tw/node/236611) — 눈썹직박구리는 타이야족, 세이더크족 가가에서 Sisil이라 불리며, 사냥 전 울음소리를 듣고 길흉을 점치는 신성한 새이다. 족우어에서는 Oazomu, 부농어에서는 별도의 고유 이름으로 불린다. 이들 족어 명명은 라틴어 학명 명명보다 수백~수천 년 앞선다. 참고: [원주민위원회 — 원주민 신화전설](https://www.apc.gov.tw/portal/kids/tale/atayal_txt.htm).
 
 [^25]: [스원후의 포르모사 동물상 목록 자기 평가 — Taiwan Panorama](https://www.taiwan-panorama.com/zh/Articles/Details?Guid=c6fa9d92-4c13-4e9e-bd57-3bd138d9e48a) — 스원후가 자신의 대만 조류 목록을 「a very fine list of the avifauna of this hitherto unknown island」이라 자평한 문장으로, Taiwan Panorama의 스원후 성취 복술에 등장한다. 본문에서는 이 문장을 영어 원문으로 유지하되, 이것이 제3자의 평가가 아닌 자기 자신에 대한 평가임을 명시했다.
+
+[^26]: [국립자연과학박물관 — 종 기록](https://www.nmns.edu.tw/ch/research/specimen/featured/Collection-000530/) — Robert Swinhoe, _Ibis_ (1866), pp. 122–123.

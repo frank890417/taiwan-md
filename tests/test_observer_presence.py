@@ -107,6 +107,29 @@ def test_signal_memory_ignores_routine_prefix_and_explicit_alias(tmp_path, monke
     assert handle == "manual-login-restore"
 
 
+def test_signal_memory_ignores_handle_that_dropped_the_twmd_prefix(tmp_path, monkeypatch):
+    """漏前綴的 routine handle 不可以被當成觀察者痕跡（2026-12-27 週體檢桶 1）。"""
+    _, memory_dir = setup_repo(tmp_path, monkeypatch)
+    write_memory(memory_dir, "2026-08-01", "060000", "manual-login-restore")
+    write_memory(memory_dir, "2026-08-25", "010607", "weekly-report-sun")  # 漏 twmd- 前綴
+    handles = MODULE.load_routine_handles()
+    assert MODULE.is_routine_handle("weekly-report-sun", handles) is True
+    d, handle = MODULE.signal_memory(handles)
+    # 正面：仍撈得到真人那一筆；負面：漂移的 routine handle 不可以是答案
+    assert (d, handle) == ("2026-08-01", "manual-login-restore")
+    assert handle != "weekly-report-sun"
+
+
+def test_signal_memory_keeps_human_handle_that_is_not_a_routine_with_prefix(tmp_path, monkeypatch):
+    """補前綴後對不上排程表的 handle 仍是真人痕跡（不可以順手一起吞掉）。"""
+    _, memory_dir = setup_repo(tmp_path, monkeypatch)
+    write_memory(memory_dir, "2026-08-30", "120000", "travel-visual")
+    handles = MODULE.load_routine_handles()
+    assert MODULE.is_routine_handle("travel-visual", handles) is False
+    d, handle = MODULE.signal_memory(handles)
+    assert (d, handle) == ("2026-08-30", "travel-visual")
+
+
 def test_signal_memory_missing_dir_fails_loud(tmp_path, monkeypatch):
     _, memory_dir = setup_repo(tmp_path, monkeypatch)
     shutil.rmtree(memory_dir)

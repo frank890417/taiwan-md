@@ -466,7 +466,7 @@ const otherCategories = categories
               <li>
                 <a
                   href={langUrlPrefix === '' ? '/' : langUrlPrefix}
-                  style={`color: ${categoryInfo.color};`}>{t('article.home')}</a
+                  class="text-[var(--hub-accent)]">{t('article.home')}</a
                 >
               </li>
               <li
@@ -480,8 +480,7 @@ const otherCategories = categories
           <div class="hub-title flex flex-wrap items-baseline gap-2">
             {!catTile && <span class="text-[1.5rem]">{categoryInfo.icon}</span>}
             <h1
-              class="m-0 text-[1.5rem] font-extrabold"
-              style={`color: ${categoryInfo.color}`}
+              class="m-0 text-[1.5rem] font-extrabold text-[var(--hub-accent)]"
             >
               {categoryInfo.name}
             </h1>
@@ -516,7 +515,7 @@ const otherCategories = categories
                 <div class="header-hook-prose" set:html={hubHook} />
                 <a
                   href="#hub-essay"
-                  class="mt-2 inline-block text-[0.82rem] font-semibold text-[var(--categoryColor)] no-underline transition-all duration-150 hover:underline"
+                  class="mt-2 inline-block text-[0.82rem] font-semibold text-[var(--hub-accent)] no-underline transition-all duration-150 hover:underline"
                 >
                   {t('category.readGuide')}
                 </a>
@@ -1189,6 +1188,18 @@ const otherCategories = categories
     background-position: center top;
     /* 一塊 8×4 片、燒成 1600×800：鋪成 800 寬，一片磚 100 px（高解析螢幕剛好一比一） */
     background-size: 800px auto;
+  }
+  /* 紙卡上的分類色（麵包屑、標題、導讀連結）。分類色是為亮底調的深色，
+     深色模式往字色靠才看得清楚，配方同首頁 TopicIndex 的 --topic-dark。 */
+  .hub-card {
+    --hub-accent: var(--categoryColor);
+  }
+  :global(:root[data-theme='dark']) .hub-card {
+    --hub-accent: color-mix(
+      in srgb,
+      var(--categoryColor) 45%,
+      var(--color-ink)
+    );
   }
   /* 全站的 img 規則會給最高 400px 與 12px 圓角，紙卡上那片磚要蓋掉 */
   .hub-head.has-tile {

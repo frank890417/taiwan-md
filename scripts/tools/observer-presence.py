@@ -102,7 +102,19 @@ def load_routine_handles():
 
 
 def is_routine_handle(handle, routine_handles):
-    return handle.startswith("twmd-") or handle in routine_handles
+    """routine 自己的紀錄一律不算觀察者痕跡——包含檔名漏掉 `twmd-` 前綴的那些。
+
+    排程班寫 memory 時偶爾把 handle 寫成 `news-lens-weekly` 而不是
+    `twmd-news-lens-weekly`（REFLEXES #86 handle 漂移）。補上前綴後命中排程表
+    的，仍然是 routine：少了這一條，缺席判定會把 routine 自己的紀錄讀成「哲宇
+    在場」。2026-12-27 週體檢量到 7 個漂移 handle、14 份紀錄，最新一份正是當天
+    凌晨的探測器班，而它就是當時印出來的在場佐證。
+    """
+    return (
+        handle.startswith("twmd-")
+        or handle in routine_handles
+        or f"twmd-{handle}" in routine_handles
+    )
 
 
 def signal_memory(routine_handles):

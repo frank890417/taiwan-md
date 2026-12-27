@@ -24,7 +24,9 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 TPE = timezone(timedelta(hours=8))
-WAKE_FILE = "wake-context.latest.md"
+# 三個 tier 各落一個檔；只認 latest 會把 lean／core 班判成「沒讀」（REFLEXES #99，
+# 來源 pilot-ruler-watches-only-the-old-path，2026-12-27 self-evolve 補上）
+WAKE_FILES = ("wake-context.latest.md", "wake-context.lean.md", "wake-context.core.md")
 ROUTINE_RE = re.compile(r"(twmd-[a-z0-9-]+|taiwanmd-routine-[a-z0-9-]+|semiont-heartbeat)")
 # 計費權重（以一般 input token = 1 為單位；Anthropic 公開價目的相對比例）
 W_INPUT, W_CACHE_WRITE_5M, W_CACHE_WRITE_1H, W_CACHE_READ, W_OUTPUT = 1.0, 1.25, 2.0, 0.1, 5.0
@@ -143,11 +145,11 @@ def analyse(path: Path):
                         cmd = inp.get("command", "")
                         if "wake-context.py" in cmd and wake_run_idx is None:
                             wake_run_idx = len(calls)
-                        if WAKE_FILE in cmd and re.search(r"\b(head|tail|sed -n|awk)\b", cmd):
+                        if any(w in cmd for w in WAKE_FILES) and re.search(r"\b(head|tail|sed -n|awk)\b", cmd):
                             head_tail_on_wake = True
                     elif name == "Read":
                         fp = inp.get("file_path", "")
-                        if fp.endswith(WAKE_FILE):
+                        if fp.endswith(WAKE_FILES):
                             reads.append((len(calls), inp.get("offset") or 1, inp.get("limit")))
                             read_tool_ids[c.get("id")] = True
                         elif fp.endswith("BECOME_TAIWANMD.md"):
@@ -234,6 +236,8 @@ def main() -> int:
 
     since = datetime.fromisoformat(a.since).replace(tzinfo=TPE)
     until = datetime.fromisoformat(a.until).replace(tzinfo=TPE) if a.until else None
+    if until and len(a.until) == 10:  # 只給日期 = 含當天整天（原本 < 當天 00:00，把當天全切掉）
+        until += timedelta(days=1)
     rows = []
     for proj in sorted(Path(a.projects_dir).glob(f"*{a.match}*")):
         for f in proj.glob("*.jsonl"):

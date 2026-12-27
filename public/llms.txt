@@ -15,14 +15,14 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1524** Chinese (SSOT), translated into 12 languages (en 1314 / ja 1314 / ko 1315 / es 1313 / fr 1314 / vi 1313 / id 1314 / pt 1314 / hi 1316 / ar 1315 / ru 1318 / de 1315) = 17,299 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 68% / ja 67% / ko 67% / es 67% / fr 67% / vi 67% / id 66% / pt 67% / hi 65% / ar 66% / ru 67% / de 64%
+- Total articles: **1524** Chinese (SSOT), translated into 12 languages (en 1315 / ja 1316 / ko 1317 / es 1315 / fr 1316 / vi 1315 / id 1317 / pt 1316 / hi 1321 / ar 1316 / ru 1319 / de 1317) = 17,324 across 13 languages
+- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 67% / ja 67% / ko 68% / es 66% / fr 66% / vi 68% / id 67% / pt 68% / hi 66% / ar 66% / ru 67% / de 64%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
 - People profiles: 390+
-- Contributors: 88
+- Contributors: 89
 - All articles include frontmatter metadata (title, description, date, tags, category, lastVerified)
 - All claims are backed by verifiable sources with URLs (footnote density: 19%+ A-grade)
-- Average revisions per article: 7.9 (community-maintained, not generate-and-forget)
+- Average revisions per article: 8 (community-maintained, not generate-and-forget)
 
 ## What's Special About This Source
 

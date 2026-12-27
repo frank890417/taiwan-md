@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia: A Castle with Four Names'
-description: 'In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje, then renaming it Fort Zeelandia two years later. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the "Fort Zeelandia Remains." Four names, four regimes.'
+description: 'In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje. Company headquarters ordered the name changed to Fort Zeelandia in 1626. Dayuan received the notice in 1627. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the "Fort Zeelandia Remains." Four names, four regimes.'
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-25T01:37:57+08:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia: A Castle with Four Names
 
-> **30-second overview:** In August 1624, the Dutch East India Company rebuilt a fort at Dayuan in Tainan, naming it Fort Oranje; in 1626 it was renamed Fort Zeelandia. The main fortress was completed in 1634, becoming the central hub of Dutch rule in Taiwan. In February 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett surrendered the keys, and the site became the Ming-Zheng's Anping Town and royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture's Cultural Heritage Bureau merged two national historic sites within Anping Old Fort and renamed them the "Fort Zeelandia Remains."
+> **30-second overview:** In August 1624, the Dutch East India Company rebuilt a fort at Dayuan in Tainan, naming it Fort Oranje. Company headquarters ordered the name changed to Fort Zeelandia in 1626. Dayuan received the notice in 1627. The main fortress was completed in 1634, becoming the central hub of Dutch rule in Taiwan. In February 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett surrendered the keys, and the site became the Ming-Zheng's Anping Town and royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture's Cultural Heritage Bureau merged two national historic sites within Anping Old Fort and renamed them the "Fort Zeelandia Remains."
 
 ---
 
@@ -46,7 +46,7 @@ A castle in Taiwan's history has borne four different names.
 
 In 1624, the Dutch built a fort on the Dayuan coast, naming it "Fort Oranje" to commemorate the Prince of Orange who led the Dutch War of Independence.[^1]
 
-On September 29, 1626, the Amsterdam Chamber of Seventeen ordered it renamed "Fort Zeelandia" after Zeeland, one of the seven Dutch provinces. In June 1627, the Batavia Governor-General relayed the order, requiring Dayuan authorities to announce the name change with cannon salutes and hat distributions to citizens per Dutch custom.[^1]
+On September 29, 1626, the Amsterdam Chamber of Seventeen ordered it renamed "Fort Zeelandia" after Zeeland, one of the seven Dutch provinces. In June 1627, Dayuan authorities received the order via the Governor-General in Batavia, with instructions to announce the name change with cannon salutes and hat distributions to citizens per Dutch custom.[^1][^2]
 
 In 1662, Koxinga took possession of the castle, renaming it Anping Town; three generations of Zheng rulers resided here, so it was popularly called the "Royal Capital."[^1]
 
@@ -102,4 +102,6 @@ In 2022, the two national historic sites were merged and renamed the "Fort Zeela
 
 ## References
 
-[^1]: [Anping Old Fort (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — 1623-10-25 simple fort built and fire attack the following year; 1624-08 rebuilt on site as Fort Oranje; 1626-09-29 renamed Fort Zeelandia; 1632 upper main fortress and 1634 completion; 1637–1639 outer fortress; 1639 Fort Utrecht; 1653 Fort Provintia; 1660 northeast bastion; 1661 landing and 1662-01-25 bombardment; 2-01 surrender; 2-09 key handover; Ming-Zheng Anping Town and Royal Capital; Qing neglect and 1668 Camphor War; 1874 Eternal Golden Castle; 1871 Thomson photography; Japanese era 1897 inner fortress leveled and 1933 historic site designation; 1983 and 2004 two national historic sites; 2022 merger and rename to Fort Zeelandia Remains.
+[^1]: [Anping Old Fort (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — 1623-10-25 simple fort built and fire attack the following year; 1624-08 rebuilt on site as Fort Oranje; 1626-09-29 order to rename it Fort Zeelandia; 1632 upper main fortress and 1634 completion; 1637–1639 outer fortress; 1639 Fort Utrecht; 1653 Fort Provintia; 1660 northeast bastion; 1661 landing and 1662-01-25 bombardment; 2-01 surrender; 2-09 key handover; Ming-Zheng Anping Town and Royal Capital; Qing neglect and 1668 Camphor War; 1874 Eternal Golden Castle; 1871 Thomson photography; Japanese era 1897 inner fortress leveled and 1933 historic site designation; 1983 and 2004 two national historic sites; 2022 merger and rename to Fort Zeelandia Remains.
+
+[^2]: [Taiwan Cultural Memory Bank — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Historical survey of Taijiang National Park](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — The first dates the order from headquarters to September 29, 1626. The second records that Dayuan received notice via Batavia in June 1627.

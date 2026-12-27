@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia: Vier Namen für eine Festung'
-description: '1624 errichteten die Niederländer eine Festung in Dajuan, Tainan, die zunächst Fort Oranje hieß und zwei Jahre später in Fort Zeelandia umbenannt wurde. 1662 belagerte Koxinga die Festung neun Monate lang; nach der Kapitulation des niederländischen Gouverneurs Coen wurde sie zur königlichen Residenz der Ming-Zheng-Dynastie. Während der Qing-Zeit wurden die Mauern für den Bau der Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“. Vier Namen, vier Herrschaftsepochen.'
+description: '1624 errichteten die Niederländer eine Festung in Dajuan, Tainan, die zunächst Fort Oranje hieß. Die Unternehmenszentrale ordnete 1626 die Umbenennung in Fort Zeelandia an. Die Mitteilung erreichte Dajuan 1627. 1662 belagerte Koxinga die Festung neun Monate lang; nach der Kapitulation des niederländischen Gouverneurs Coen wurde sie zur königlichen Residenz der Ming-Zheng-Dynastie. Während der Qing-Zeit wurden die Mauern für den Bau der Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“. Vier Namen, vier Herrschaftsepochen.'
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-25T02:48:26+08:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia: Vier Namen für eine Festung
 
-> **30-Sekunden-Überblick:** Im August 1624 errichtete die Niederländische Ostindien-Kompanie in Dajuan, Tainan, eine Festung namens Fort Oranje, die 1626 in Fort Zeelandia umbenannt wurde. Nach der Fertigstellung des Hauptturms im Jahr 1634 wurde sie zum Zentrum der niederländischen Herrschaft über Taiwan. Im Februar 1662 übergab der niederländische Gouverneur Coen nach einer neunmonatigen Belagerung durch Koxinga die Schlüssel, woraufhin der Ort zur Stadt Anping und zur königlichen Residenz der Ming-Zheng-Dynastie wurde. In der Qing-Zeit wurden die Mauern für den Bau des Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“.
+> **30-Sekunden-Überblick:** Im August 1624 errichtete die Niederländische Ostindien-Kompanie in Dajuan, Tainan, eine Festung namens Fort Oranje. Die Unternehmenszentrale ordnete 1626 die Umbenennung in Fort Zeelandia an. Die Mitteilung erreichte Dajuan 1627. Nach der Fertigstellung des Hauptturms im Jahr 1634 wurde sie zum Zentrum der niederländischen Herrschaft über Taiwan. Im Februar 1662 übergab der niederländische Gouverneur Coen nach einer neunmonatigen Belagerung durch Koxinga die Schlüssel, woraufhin der Ort zur Stadt Anping und zur königlichen Residenz der Ming-Zheng-Dynastie wurde. In der Qing-Zeit wurden die Mauern für den Bau des Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“.
 
 ---
 
@@ -46,7 +46,7 @@ Eine Festung hat im Laufe der taiwanischen Geschichte vier verschiedene Namen ge
 
 1624 errichteten die Niederländer an der Küste von Dajuan eine Festung namens „Fort Oranje“ (奧蘭治城), zu Ehren des Prinzen von Oranien, der den niederländischen Unabhängigkeitskrieg anführte. [^1]
 
-Am 29. September 1626 ordnete der Rat der siebzehn Direktoren der Hauptverwaltung in Amsterdam die Umbenennung in „Fort Zeelandia“ (熱蘭遮城) an, benannt nach der Provinz Zeeland, einer der sieben niederländischen Provinzen. Im Juni 1627 übermittelte das Generalgouvernement in Batavia die Mitteilung, dass die Behörden in Dajuan die Umbenennung gemäß niederländischer Sitte durch Kanonenschüsse und die Verteilung von Hüten an die Bürger bekannt geben sollten. [^1]
+Am 29. September 1626 ordnete der Rat der siebzehn Direktoren der Hauptverwaltung in Amsterdam die Umbenennung in „Fort Zeelandia“ (熱蘭遮城) an, benannt nach der Provinz Zeeland, einer der sieben niederländischen Provinzen. Im Juni 1627 erhielten die Behörden in Dajuan über das Generalgouvernement in Batavia die Mitteilung, dass sie die Umbenennung gemäß niederländischer Sitte durch Kanonenschüsse und die Verteilung von Hüten an die Bürger bekannt geben sollten. [^1][^2]
 
 1662 übernahm Koxinga (鄭成功) die Festung, benannte sie in die Stadt Anping um, und da drei Generationen der Zheng-Familie hier residierten, wurde sie im Volksmund auch als „Königliche Residenz“ (王城) bezeichnet. [^1]
 
@@ -102,4 +102,6 @@ Im Jahr 2022 wurden die beiden nationalen Denkmäler zusammengeführt und in „
 
 ## Referenzen
 
-[^1]: [Anping Fort (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Bau der einfachen Befestigung am 25.10.1623 und Brandangriff im Folgejahr; Wiederaufbau von Fort Oranje am ursprünglichen Standort im August 1624; Umbenennung in Fort Zeelandia am 29.09.1626; Fertigstellung des oberen Hauptturms 1632 und des unteren 1634; Außenfestung 1637–1639; Fort Utrecht 1639; Fort Provintia 1653; Nordost-Bastion 1660; Landung 1661 und Beschuss am 25.01.1662; Kapitulation am 01.02.; Schlüsselübergabe am 09.02.; Anping als Stadt der Ming-Zheng-Dynastie; Verfall in der Qing-Zeit und Kampferkrieg 1868; Yizai Jin Cheng 1874; Fotografie durch Thomson 1871; japanische Ära (Ebene der Innenstadt 1897 und Denkmalstatus 1933); nationale Denkmäler 1983 und 2004; Zusammenführung und Umbenennung in „Relikte des Fort Zeelandia“ im Jahr 2022.
+[^1]: [Anping Fort (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Bau der einfachen Befestigung am 25.10.1623 und Brandangriff im Folgejahr; Wiederaufbau von Fort Oranje am ursprünglichen Standort im August 1624; Anordnung der Umbenennung in Fort Zeelandia am 29.09.1626; Fertigstellung des oberen Hauptturms 1632 und des unteren 1634; Außenfestung 1637–1639; Fort Utrecht 1639; Fort Provintia 1653; Nordost-Bastion 1660; Landung 1661 und Beschuss am 25.01.1662; Kapitulation am 01.02.; Schlüsselübergabe am 09.02.; Anping als Stadt der Ming-Zheng-Dynastie; Verfall in der Qing-Zeit und Kampferkrieg 1868; Yizai Jin Cheng 1874; Fotografie durch Thomson 1871; japanische Ära (Ebene der Innenstadt 1897 und Denkmalstatus 1933); nationale Denkmäler 1983 und 2004; Zusammenführung und Umbenennung in „Relikte des Fort Zeelandia“ im Jahr 2022.
+
+[^2]: [Nationales Kulturerbeportal — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Historische Untersuchung zum Taijiang-Nationalpark](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — Die erste Quelle datiert die Anordnung der Zentrale auf den 29. September 1626. Die zweite belegt, dass die Mitteilung im Juni 1627 über Batavia nach Dajuan gelangte.

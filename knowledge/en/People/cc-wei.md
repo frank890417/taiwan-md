@@ -196,7 +196,7 @@ The book is titled 《拿出辦法來》 (_Come Up with a Solution_). Wei Zhe-ji
 
 [^8]: [104 Workplace: C.C. Wei on Hu Cheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — A preface written by C.C. Wei for Hu Cheng-ming's memoirs, explaining that Wu, Qing-yuan, Ma Zuo-ping, and Hu Cheng-ming were classmates in university.
 
-[^9]: [CommonWealth Magazine: The C.C. Wei You Don't Know](https://www.gvm.com.tw/article/18852) — Featuring accounts from Liu, De-yan, Wu, Chung-yu, Hu, Cheng-ta, and others regarding C.C. Wei, and recording his response to Morris Chang's critique and his time in business development.
+[^9]: [Global Views Monthly: The C.C. Wei You Don't Know](https://www.gvm.com.tw/article/18852) — Featuring accounts from Liu, De-yan, Wu, Chung-yu, Hu, Cheng-ta, and others regarding C.C. Wei, and recording his response to Morris Chang's critique and his time in business development.
 
 [^10]: [ITRI: Academician C.C. Wei](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — The ITRI Academician introduction page, listing titles at STMicroelectronics and STMicroelectronics (ST), joining TSMC in 1998, the 0.13-micron yield, and the 8-inch fab upgrade.
 

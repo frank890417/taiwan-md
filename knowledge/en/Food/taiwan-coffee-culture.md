@@ -19,9 +19,9 @@ featured: false
 lastVerified: 2026-04-06
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
 translatedAt: '2026-12-13T17:41:23+00:00'
 ---
 

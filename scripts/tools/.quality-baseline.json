@@ -1,6 +1,6 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-25T22:05:05Z",
+  "timestamp": "2026-12-26T22:05:10Z",
   "total": 1526,
   "flagged": 854,
   "files": [
@@ -2782,7 +2782,7 @@
     {
       "file": "food/台灣美食總覽.md",
       "score": 4,
-      "reasons": "未人工審核; 分號11個; 英式短句開場5處"
+      "reasons": "未人工審核; 分號12個; 英式短句開場5處"
     },
     {
       "file": "food/東泉辣椒醬.md",

@@ -19,43 +19,51 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
+image: '/article-images/society/nanyang-street-taipei-2008.webp'
+imageCredit: 'Tianmu peter / Wikimedia Commons'
+imageLicense: 'CC BY 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8D%97%E9%99%BD%E8%A1%97%5F20080223.jpg'
 readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣補習班文化.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:31c0d75fa23d229b'
-sourceBodyHash: 'sha256:2b22c43058efac00'
-translatedAt: '2026-08-09T12:06:28+08:00'
+sourceCommitSha: '54ede84f3f'
+sourceContentHash: 'sha256:e18106fa61e52a70'
+sourceBodyHash: 'sha256:31082ee65a7dbf8d'
+translatedAt: '2026-12-26T17:24:22.994826+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Tóm tắt 30 giây:** Đài Loan có hơn 18.000 trung tâm lớp học thêm, nhiều hơn toàn bộ cửa hàng tiện lợi cả nước. Cải cách giáo dục được thúc đẩy ba mươi năm, số lượng lớp học thêm lại tăng gấp ba lần. Cảnh tượng năm 1981 khi phố Nam Dương ở Đài Bắc tập trung mười vạn sinh viên tái thi đã qua, nhưng nhu cầu học thêm không biến mất, nó chỉ phân tán vào các con hẻm của mỗi khu phố, từ từng bước xâm chiếm học sinh trung học cho tới thấp hơn, xuống tới học sinh lớp năm tiểu học. Một gia đình ở Đài Loan nuôi con từ tiểu học tới đại học, bình quân chi khoảng 170 vạn đồng Đài Loan cho học thêm. Hoá đơn phía sau vấn đề này đã vượt ra ngoài giáo dục, tiết lộ một xã hội mà cách nhìn về "công bằng" bị khoá chặt trong điểm số thi cử.
 
 ---
 
-## Một con phố chứa mười vạn thanh xuân
+## Một con phố ôm trọn mười vạn thanh xuân
 
-Năm 1981, phố Nam Dương (Nam Duong) cạnh nhà ga Đài Bắc, trong một con phố không tới năm trăm mét dài đã chứa 48 trung tâm luyện thi tuyển sinh đại học. Tổng thư ký Hiệp hội dạy thêm thành phố Đài Bắc Trương Hạo Nhiên nhớ lại: "Lúc đó từ trung tâm này sang trung tâm khác, học sinh có thể so sánh."[^1]
+Năm 1981, trên phố Nanyang (Nam Dương) dài chưa đầy 500 mét nằm cạnh [Ga Đài Bắc](/vi/history/taipei-main-station/), có tới 48 lớp luyện thi đại học tập trung dày đặc. Ông Trương Hạo Nhiên (Chang Hao-ran), Tổng thư ký Hiệp hội Giáo dục Bổ túc Thành phố Đài Bắc, hồi tưởng: "Khi đó các lớp cứ nối tiếp nhau một dãy, học sinh cũng có thể so sánh giữa các bên."[^1]
 
-Số lượng học sinh vượt quá mười vạn. Với bối cảnh lúc đó tổng dân số Đài Loan chưa tới hai mươi triệu, điều này có nghĩa cứ hai trăm người Đài Loan thì có một người đang tái thi ở phố Nam Dương. Họ từ khắp nơi trên toàn đảo đi tàu lửa tới nhà ga Đài Bắc, ra khỏi nhà ga rẽ phải thẳng tới phố Nam Dương, tìm trung tâm luyện thi, thuê phòng trọ, mua sách tham khảo. Toàn con phố chứa đầy quán bento, tiệm cho thuê sách, cửa in, mọi hoạt động thương mại quay quanh một mục tiêu duy nhất: năm tới thi đỗ đại học tốt.
+Số lượng học sinh lên tới hơn 100.000 người. Trong bối cảnh dân số toàn Đài Loan lúc bấy giờ chưa đầy 20 triệu người, điều này đồng nghĩa với việc cứ 200 người Đài Loan thì có một người đang ôn thi lại tại phố Nanyang. Họ đi tàu hỏa từ khắp nơi trên toàn đảo đến Ga Đài Bắc, ra khỏi ga rẽ phải là lao thẳng đến phố Nanyang để tìm lớp học thêm, thuê phòng trọ và mua sách tham khảo. Cả con phố tràn ngập các tiệm cơm hộp, tiệm cho thuê sách và cửa hàng photocopy; mọi hoạt động thương mại đều xoay quanh một mục tiêu duy nhất: thi đỗ đại học danh tiếng vào năm sau.
 
-Tại sao là phố Nam Dương? Từ những năm 1960, các giáo viên nổi tiếng tập trung ở Đài Bắc, sinh viên từ miền Nam và Trung phải lên thủ đô. Phố Nam Dương gần nhà ga Đài Bắc, giá thuê rẻ hơn khu An Thái, trung tâm luyện thi có thể thuê cả tòa nhà chung cư cũ để cải tạo thành lớp học. Một lớp học chứa hàng trăm người, giáo viên nổi tiếng đứng trên bục giảng cầm loa, bụi phấn bay tới tảng cuối cùng. Hè không có điều hoà, cửa sổ toàn mở, tiếng lớp kế bên phối hợp với nhau.
+Tại sao lại là phố Nanyang? Vào những năm 1960, các giáo viên luyện thi nổi tiếng đều ở Đài Bắc, nên thí sinh từ miền Trung và miền Nam bắt buộc phải lên phía Bắc. Phố Nanyang nằm gần Ga Đài Bắc, giá thuê nhà rẻ hơn khu quận Đại An, giúp các trung tâm bổ túc có thể thuê nguyên cả tòa chung cư để cải tạo thành phòng học. Một phòng học nhồi nhét hàng trăm người, giáo viên nổi tiếng đứng trên bục giảng cầm micro, bụi phấn bay mù mịt đến tận hàng ghế cuối cùng. Vào những mùa hè không có máy lạnh, tất cả cửa sổ đều được mở toang, tiếng giảng bài của lớp bên cạnh hòa lẫn vào nhau.
 
-Đây đã vượt ra ngoài định nghĩa môi trường học tập, đây là chiến trường. Nhưng dưới chế độ thi tuyển tập trung, chiến trường này ít nhất vẫn có một quy tắc mà tất cả công nhận: điểm số quyết định mọi thứ.
+Đây đã vượt xa định nghĩa về một môi trường học tập; đây là một chiến trường. Nhưng dưới chế độ thi liên thông (Liên khảo), chiến trường này ít nhất có một quy tắc mà tất cả mọi người đều công nhận: điểm số quyết định tất cả.
 
-## Kỳ thi tuyển sinh mất rồi, nhưng lớp học thêm lại sống tốt hơn
+## Kỳ thi Liên khảo biến mất, nhưng các lớp học thêm lại sống tốt hơn
 
-Năm 2002, kỳ thi tuyển sinh đại học chính thức trở thành lịch sử, được thay thế bằng phương án tuyển sinh đa dạng. Ý định ban đầu của cải cách giáo dục là phá vỡ "một bài thi định đoạt số phận", giảm nhẹ áp lực học tập.
+Năm 2002, kỳ thi Liên khảo đại học (University Entrance Examination) chính thức đi vào lịch sử và được thay thế bằng phương án tuyển sinh đa dạng. Mục tiêu ban đầu của cải cách giáo dục là phá vỡ tư duy "một kỳ thi định đoạt cả đời" nhằm giảm bớt áp lực cho học sinh.
 
-Kết quả như sau: trước năm 2002, toàn Đài Loan có khoảng 6.000 trung tâm lớp học thêm. Tới năm 2017, con số này phồng lên tới 18.492 cơ sở, tăng gấp ba lần[^2]. Trong đó trung tâm học văn và lý có 11.045 cơ sở, tăng gấp 2,7 lần so với năm 2003. Toàn ngành công nghiệp dạy thêm có giá trị sản xuất hàng năm khoảng 1.500 tỷ đô Đài Loan[^3].
+![Biển hiệu màu vàng của Digital Academy trên bức tường ngoài tầng hai của một tòa nhà tại thành phố Cơ Long, trên cửa sổ dán quảng cáo các khóa học trung học phổ thông và TOEFL](/article-images/society/knowledge-bank-keelung-branch-2024.webp)
+_Cơ sở Keelung Digital Academy trên đường Nghĩa Nhất, thành phố Cơ Long, với biển hiệu ghi các chương trình nghiên cứu sinh, kỳ thi công chức và doanh nghiệp nhà nước; trên cửa sổ dán quảng cáo giáo trình kỹ thuật số cho học sinh trung học phổ thông, chụp ngày 18 tháng 5 năm 2024. Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Keelung%5FBranch,%5FTaiwan%5FKnowledge%5FBank%5F20240518.jpg), CC BY-SA 4.0_
 
-18.000 cơ sở là cái gì? Toàn cửa hàng tiện lợi cả nước cộng lại chỉ khoảng 12.000 cửa hàng. Trung tâm lớp học thêm nhiều hơn cửa hàng tiện lợi năm mươi phần trăm.
+Kết quả lại diễn ra như sau: Trước năm 2002, toàn Đài Loan có khoảng 6.000 trung tâm học thêm. Đến năm 2017, con số này đã bùng nổ lên tới 18.492 cơ sở, tăng gấp ba lần[^2]. Trong đó, các trung tâm dạy văn hóa và tự nhiên chiếm 11.045 cơ sở, tăng 2,7 lần so với năm 2003. Tổng giá trị sản lượng hàng năm của toàn ngành giáo dục bổ trợ đạt khoảng NT$150 tỷ[^3].
 
-Lần thứ bảy "Niên giám Giáo dục Trung Hoa Dân Quốc" trong bài viết "Giáo dục bổ túc" ghi lại sự phát triển chế độ dạy thêm và giáo dục tiếp tục, trình bày một cách nhìn chính thức về ngành công nghiệp khổng lồ này bên ngoài hệ thống giáo dục chính quy[^12]. Tại sao cải cách giáo dục lại tạo ra nhiều trung tâm lớp học thêm hơn? Vì quy tắc trở nên phức tạp hơn.
+Con số 18.000 cơ sở có ý nghĩa gì? Tổng số cửa hàng tiện lợi trên toàn Đài Loan chỉ vào khoảng 12.000. Số lượng trung tâm học thêm nhiều hơn các cửa hàng tiện lợi tới 50%.
 
-Thời kỳ kỳ thi tuyển sinh chỉ có một bộ quy tắc chơi: thi cao điểm. Cha mẹ biết phải học thêm cái gì, học bao lâu, học tới mức độ nào thì đủ. Sau khi có tuyển sinh đa dạng, có bài thi đánh giá năng lực, bài thi chỉ định, đặc cách khuyến khích sinh viên giỏi, tuyển sinh cá nhân, hồ sơ học tập, mỗi con đường có cách tính điểm khác nhau, chiến lược chuẩn bị khác nhau. Lo lắng của cha mẹ thay đổi hình thù: từ "sợ thi không được điểm cao" thành "sợ không hiểu quy tắc".
+Cuốn 《Niên giám Giáo dục Trung Hoa Dân Quốc (Đài Loan)》 lần thứ bảy, trong chương về "Giáo dục bổ trợ", đã ghi chép về quá trình phát triển hệ thống giáo dục bổ trợ và giáo dục nâng cao, phác họa diện mạo chính thức của ngành công nghiệp khổng lồ nằm ngoài hệ thống giáo dục chính quy này[^12]. Tại sao cải cách giáo dục lại vô tình thúc đẩy sự ra đời của nhiều trung tâm học thêm hơn? Đó là bởi vì các quy tắc đã trở nên phức tạp hơn.
 
-Khi không hiểu quy tắc, chi tiền để người khác giải thích, đó là logic kinh doanh của trung tâm lớp học thêm.
+Trong thời đại Liên khảo, chỉ có một bộ quy tắc trò chơi duy nhất: đạt điểm cao. Phụ huynh biết rõ cần phải học thêm gì, học trong bao lâu và học đến mức độ nào là đủ. Sau khi áp dụng tuyển sinh đa dạng, từ kỳ thi Học lực (GSAT), kỳ thi Chỉ khảo (AST), đến các chế độ như Tiến cử Sao sáng (Star Program), Đơn đăng ký cá nhân hay Hồ sơ quá trình học tập, mỗi kênh lại có phương thức tính điểm và chiến lược chuẩn bị khác nhau. Sự lo âu của phụ huynh đã thay đổi hình thái: từ "sợ thi không tốt" chuyển sang "sợ không hiểu rõ quy tắc".
+
+Khi không thể nắm bắt được các quy tắc, việc bỏ tiền ra để thuê người giúp mình hiểu rõ chính là logic kinh doanh tồn tại của các trung tâm học thêm.
 
 ## Bản đồ tầng lớp xã hội bên trong lớp học thêm
 
@@ -71,17 +79,17 @@ Sáu thành phố trực thuộc chiếm 75% tổng số trung tâm lớp học 
 
 Nghiên cứu của Viện Hàn lâm Trung Ương Đài Loan còn phát hiện một điều khó hiểu: học sinh có kết quả học tập kém nhất xuất hiện nhiều hơn ở các trường thành thị và vùng giữa, chứ không phải ngoại ô xa xôi[^5]. Nơi trung tâm lớp học thêm mọc lên rậm rạp, bất bình đẳng giáo dục không hề nhỏ đi.
 
-## Kinh tế học giáo viên nổi tiếng: Những người cầm phấn với lương năm trăm ngàn đô
+## Kinh tế học về danh sư: Những "người cầm phấn" với mức lương triệu đô mỗi năm
 
-Ngành công nghiệp dạy thêm ở Đài Loan từng tạo ra một loại nghề độc đáo: giáo viên nổi tiếng dạy thêm.
+Ngành giáo dục bồi dưỡng tại Đài Loan từng sản sinh ra một loại hình nghề nghiệp độc đáo: Danh sư luyện thi (補教名師).
 
-Năm 1996, phóng viên tạp chí Quang Hoa Đài Loan Trần Thục Mỹ viết một bài "Khi huê hoàng phai tàn — tiểu sử các giáo viên nổi tiếng dạy thêm", ghi lại sự vô lý và giá cả của nhóm người này. Một giáo viên toán nổi tiếng mới ra đời được hai năm có thu nhập gần ba triệu đô Đài Loan một năm; một giáo viên tiếng Anh nổi tiếng có thu nhập năm trăm ngàn đô Mỹ một năm. Họ mặc quần áo hiệu, ở nhà to, thu nhập ngang hàng với bác sĩ luật sư[^7].
+Năm 1996, phóng viên Trần Thục Mỹ (Chen Shu-mei) của tờ _Taiwan Guanghua Magazine_ đã viết bài 「Khi phồn hoa lụi tàn──Liệt truyện về các danh sư lớp học thêm」, ghi lại sự phi lý và cái giá phải trả của nhóm đối tượng này. Một danh sư toán học mới ra mắt được hai năm đã có thu nhập hàng năm gần NT$3 triệu; một danh sư tiếng Anh khác có thu nhập hàng năm lên tới 1 triệu đô la Mỹ. Họ mặc đồ hiệu, ở biệt thự sang trọng, với mức thu nhập ngang ngửa với bác sĩ hay luật sư[^7].
 
-Nhưng vị thế xã hội là vấn đề khác. Một chủ trung tâm dạy thêm lâu năm tự nhạo nhũng: "Vị thế xã hội rất có thể chỉ cao hơn cô gái bán hàng, hai bên cùng có đặc điểm: mọi người chỉ nghĩ tới khi cần." Có giáo viên nổi tiếng muốn mua văn phòng trong tòa nhà thương mại bị ban quản lý tòa nhà từ chối[^7].
+Tuy nhiên, địa vị xã hội lại là một chuyện khác. Một nhà kinh doanh giáo dục bồi dưỡng kỳ cựu đã tự giễu: "Địa vị xã hội có lẽ chỉ cao hơn gái mại dâm một chút, cả hai đều có cùng một đặc điểm: chỉ được người ta nhớ đến khi họ cần." Có danh sư muốn mua văn phòng tại một tòa nhà thương mại nhưng đã bị ban quản lý tòa nhà từ chối[^7].
 
-Giá cả là có thật. Giáo viên nổi tiếng dạy bốn mươi giờ một tuần, kỳ nghỉ hè và đông còn mỗi ngày từ sáu tới tám giờ lên lớp. Một giáo viên toán trẻ vì đứng quá lâu bị viêm nhiều chỗ, từ chối nằm bệnh để vội đi lên lớp. Một giáo viên toán nổi tiếng từ những năm 1970 bắt đầu dạy, ngang bằng ngành dạy thêm hai mươi năm, sau ngoại trừ đời sống, quyên tặng thu nhập, cuối cùng bị ho ra máu trên bục giảng, sống tới sáu mươi tuổi[^7].
+Cái giá phải trả cũng là có thật. Các danh sư phải lên lớp 40 giờ mỗi tuần, và trong kỳ nghỉ hè hay nghỉ đông, lịch trình của họ còn kín mít từ 6 đến 8 tiếng mỗi ngày. Một giáo viên toán trẻ tuổi vì đứng quá lâu đã mắc nhiều chứng viêm nhiễm, nhưng vẫn từ chối nhập viện điều trị để kịp đi dạy. Một danh sư toán học bắt đầu giảng dạy từ thập niên 1970, lừng lẫy trong giới giáo dục bồi dưỡng hơn hai mươi năm, đến trung niên thì quy y cửa Phật, ăn chay và quyên góp thu nhập, cuối cùng đã qua đời vì nôn ra máu ngay trên giảng đường ở tuổi 60[^7].
 
-Những năm 2010, giáo viên nổi tiếng dạy thêm bước xuống từ bục giảng vào màn hình truyền hình. Lữ Xích vì một đoạn clip nói chuyện về Thiên An Môn 1989 được đăng lên YouTube trở thành ngôi sao mạng, sau đó chuyển hướng thành người tạo nội dung kiến thức lịch sử[^8]. Cao Quốc Hoa và Trần Tử Duyên có chuyện ngoài luồng được đặc biệt báo đạo lớn, cư dân mạng đùa cợt gọi là "cuộc sống dạy thêm"[^9]. Tin đồn về đời tư giáo viên nổi tiếng dạy thêm thay thế phương pháp dạy học của họ, trở thành nội dung mà công chúng quan tâm nhiều hơn.
+Vào thập niên 2010, các danh sư luyện thi đã bước từ bục giảng lên màn ảnh truyền hình. [Lữ Tiệp](/vi/people/lu-chieh-history-teacher/) (Lu Jie) trở thành người nổi tiếng sau khi một đoạn video giảng dạy về sự kiện Thiên An Môn ngày 4 tháng 6 được tải lên YouTube, sau đó anh chuyển hướng thành nhà sáng tạo nội dung về kiến thức lịch sử[^8]. Cuộc ngoại tình giữa Cao Quốc Hoa (Gao Guohua) và Trần Tử Tuyền (Chen Zixuan) đã bị truyền thông đưa tin rầm rộ, khiến cư dân mạng gọi vui là "đời luyện thi" (補教人生)^[^9]. Những chuyện thị phi về các danh sư dần thay thế nội dung giảng dạy, trở thành thứ mà công chúng quan tâm hơn.
 
 ## Trách nhiệm chung Đông Á: Học thêm là kết cấu khu vực
 
@@ -95,17 +103,22 @@ Sự khác biệt nằm ở thái độ của chính phủ. Hàn Quốc từng c
 
 Cải cách giáo dục nói muốn giảm áp lực, nhưng không bao giờ trả lời một câu hỏi: nếu trường học thực sự tốt, tại sao cha mẹ vẫn còn chi tiền để gửi con vào dạy thêm?
 
-## Bài học cuối cùng của phố Nam Dương
+## Bài học cuối cùng của phố Nanyang
 
-Năm 2023, phố Nam Dương chỉ còn ba lớp học thêm tái thi đại học lớn, học sinh khoảng 2.500 người[^1]. Cửa hàng tầng một hầu như toàn trở thành quán nước trái cây mía tươi và quán ăn vặt, tầng hai là salon tóc.
+Vào năm 2023, phố Nanyang chỉ còn lại ba lớp luyện thi đại học, với khoảng 2.500 học sinh[^1]. Hầu hết các mặt bằng tầng một đã biến thành các cửa hàng trà sữa và quầy đồ ăn nhẹ, trong khi tầng hai là các tiệm làm tóc.
 
-Sinh viên tái thi biến mất lý do rất trực tiếp: tỉ lệ tuyển sinh đại học gần một trăm phần trăm, cộng với kênh đổi ngành, chuyển trường thông thoáng, không cần phải cắm tuổi thanh xuân vào tái thi. Và sự thay đổi pháp luật về xây dựng cũng làm cho những ngôi nhà cũ thời Nhật ở phố Nam Dương khó để được cấp phép thành trung tâm lớp học thêm nữa, một số người dạy thêm chuyển sang các phố gần đó[^1].
+![Cảnh phố Nanyang, thành phố Đài Bắc, bên trái đậu đầy xe máy, bên phải là tòa nhà treo biển hiệu dọc](/article-images/society/nanyang-street-north-view-2016.webp)
+_Nhìn về phía phố Nanyang từ ngã tư đường Xiangyang, chụp ngày 22 tháng 7 năm 2016. Photo: [玄史生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nanyang%5FStreet%5FNorth%5FView%5F20160722.jpg), CC0_
 
-Nhưng trung tâm lớp học thêm không biến mất. Nó từ chiến trường tập trung trên phố Nam Dương, rải rác ra toàn Đài Loan vào những con hẻm của mỗi khu phố. Từ 48 cơ sở trở thành 18.000 cơ sở. Từ chiến trường sinh viên tái thi trung học, trở thành cuộc sống hằng ngày của trẻ em lớp năm tiểu học.
+Nguyên nhân khiến những người thi lại biến mất rất trực tiếp: tỷ lệ trúng tuyển đại học gần như đạt 100%, cộng với các kênh chuyển khoa và chuyển trường thông suốt, khiến học sinh không còn cần phải đặt cược thanh xuân vào việc thi lại. Bên cạnh đó, sự thay đổi trong quy định xây dựng cũng khiến những ngôi nhà cũ từ thời Nhật thuộc trên phố Nanyang khó có thể đăng ký hoạt động dưới hình thức lớp dạy thêm, buộc một số đơn vị giáo dục tư nhân phải chuyển sang các khu vực lân cận[^1].
 
-Câu chuyện phố Nam Dương, bề ngoài là sự thăng trầm của một con phố. Dưới cơ là một hoá đơn ba mươi năm lo lắng của một xã hội về giáo dục, chỉ là cách trả tiền đã thay đổi từ "chèn chúc trên một con phố" thành "phân tán trong chi phí hàng tháng của mỗi gia đình".
+Tuy nhiên, các lớp dạy thêm không hề biến mất. Chúng đã chuyển dịch từ chiến trường tập trung tại phố Nanyang để phân tán vào từng ngõ ngách trong mọi cộng đồng trên khắp Đài Loan. Từ 48 cơ sở đã trở thành 18.000 cơ sở. Từ chiến trường của những học sinh thi lại cấp ba, chúng đã trở thành một phần đời thường của những đứa trẻ lớp năm tiểu học.
 
-Khảo sát xuyên quốc gia cho thấy, cha mẹ ở Đài Loan từ tiểu học cấp con tới đại học bình quân chi tiêu toàn bộ giáo dục có thể quan sát được, học thêm chiếm một tỉ lệ đáng kể[^2]. Số tiền này mua được, cuối cùng là tương lai con em, hay là tâm an của cha mẹ, ba mươi năm nay không ai có thể đưa ra câu trả lời chắc chắn.
+Câu chuyện về phố Nanyang, nhìn bề ngoài là sự hưng thịnh và suy tàn của một con phố. Nhưng ẩn sâu bên dưới là hóa đơn cho nỗi lo âu giáo dục của xã hội trong suốt ba mươi năm qua; chỉ có điều phương thức thanh toán đã thay đổi từ việc "tập trung trên một con phố" thành "phân tán vào chi phí hàng tháng của mỗi gia đình".
+
+Các cuộc khảo sát quốc tế cho thấy, tổng chi tiêu giáo dục trung bình của các bậc phụ huynh Đài Loan từ tiểu học đến đại học là rất đáng kể, trong đó học phí dạy thêm chiếm một tỷ trọng lớn[^2]. Số tiền này rốt cuộc mua được tương lai của con trẻ hay chỉ mua lấy sự an tâm của cha mẹ, suốt ba mươi năm qua vẫn chưa có ai đưa ra được câu trả lời chắc chắn.
+
+---
 
 ## Tài liệu tham khảo
 

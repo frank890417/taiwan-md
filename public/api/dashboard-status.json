@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:06:11.442Z",
+  "generated_at": "2026-12-26T22:07:12.905Z",
   "routines": {
-    "fetched_at": "2026-12-26T06:06:09+08:00",
+    "fetched_at": "2026-12-27T06:06:17+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -9,16 +9,12 @@
         "cron": "0 7 * * *",
         "cadence_human": "每天 07:00",
         "enabled": true,
-        "status": "degraded",
-        "last_fire": "2026-12-24T07:04:12+08:00",
+        "status": "operational",
+        "last_fire": "2026-12-26T07:03:40+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
-          {
             "date": "2026-12-14",
-            "state": "missed"
+            "state": "fired"
           },
           {
             "date": "2026-12-15",
@@ -66,6 +62,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -76,12 +76,8 @@
         "cadence_human": "每天 00:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-26T00:36:48+08:00",
+        "last_fire": "2026-12-27T00:37:03+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -100,7 +96,7 @@
           },
           {
             "date": "2026-12-18",
-            "state": "missed"
+            "state": "fired"
           },
           {
             "date": "2026-12-19",
@@ -132,6 +128,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "fired"
           }
         ]
@@ -142,12 +142,8 @@
         "cadence_human": "每天 06:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-25T06:02:00+08:00",
+        "last_fire": "2026-12-26T06:06:47+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -198,6 +194,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -208,12 +208,8 @@
         "cadence_human": "每週日 03:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T03:03:55+08:00",
+        "last_fire": "2026-12-27T03:06:59+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "idle"
@@ -265,6 +261,10 @@
           {
             "date": "2026-12-26",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
+            "state": "fired"
           }
         ]
       },
@@ -273,13 +273,9 @@
         "cron": "0 5 * * *",
         "cadence_human": "每天 05:00",
         "enabled": true,
-        "status": "down",
-        "last_fire": "2026-12-23T05:02:00+08:00",
+        "status": "operational",
+        "last_fire": "2026-12-26T06:15:00+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "missed"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -330,6 +326,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -340,12 +340,8 @@
         "cadence_human": "每週六 22:00",
         "enabled": false,
         "status": "disabled",
-        "last_fire": null,
+        "last_fire": "2026-07-12T23:54:15+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "idle"
-          },
           {
             "date": "2026-12-14",
             "state": "idle"
@@ -396,6 +392,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -406,12 +406,8 @@
         "cadence_human": "每天 08:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-25T09:18:48+08:00",
+        "last_fire": "2026-12-26T09:46:54+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -462,6 +458,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -472,12 +472,8 @@
         "cadence_human": "每週日 01:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T01:06:11+08:00",
+        "last_fire": "2026-12-27T01:06:07+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "idle"
@@ -529,6 +525,10 @@
           {
             "date": "2026-12-26",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
+            "state": "fired"
           }
         ]
       },
@@ -541,10 +541,6 @@
         "last_fire": "2026-07-18T19:09:26+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-14",
             "state": "missed"
           },
@@ -594,6 +590,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -607,10 +607,6 @@
         "last_fire": "2026-12-20T21:05:57+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
-          {
             "date": "2026-12-14",
             "state": "idle"
           },
@@ -660,6 +656,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -670,12 +670,8 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-26T05:39:15+08:00",
+        "last_fire": "2026-12-27T05:39:14+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -726,6 +722,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "fired"
           }
         ]
@@ -736,12 +736,8 @@
         "cadence_human": "每週日 04:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T04:29:02+08:00",
+        "last_fire": "2026-12-27T04:08:48+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "idle"
@@ -793,6 +789,10 @@
           {
             "date": "2026-12-26",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
+            "state": "fired"
           }
         ]
       },
@@ -802,12 +802,8 @@
         "cadence_human": "每天 06:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-25T06:43:25+08:00",
+        "last_fire": "2026-12-26T06:43:37+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "fired"
@@ -858,6 +854,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -871,10 +871,6 @@
         "last_fire": "2026-06-14T08:03:52+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-14",
             "state": "missed"
           },
@@ -924,6 +920,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -937,10 +937,6 @@
         "last_fire": "2026-06-14T17:40:39+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-14",
             "state": "missed"
           },
@@ -990,6 +986,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -1003,10 +1003,6 @@
         "last_fire": "2026-12-21T01:15:06+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-14",
             "state": "fired"
           },
@@ -1056,6 +1052,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -1069,10 +1069,6 @@
         "last_fire": "2026-12-05T10:53:13+08:00",
         "grid14": [
           {
-            "date": "2026-12-13",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-14",
             "state": "idle"
           },
@@ -1122,6 +1118,10 @@
           },
           {
             "date": "2026-12-26",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
             "state": "idle"
           }
         ]
@@ -1132,12 +1132,8 @@
         "cadence_human": "每週日 02:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-20T02:08:14+08:00",
+        "last_fire": "2026-12-27T02:06:03+08:00",
         "grid14": [
-          {
-            "date": "2026-12-13",
-            "state": "fired"
-          },
           {
             "date": "2026-12-14",
             "state": "idle"
@@ -1189,6 +1185,10 @@
           {
             "date": "2026-12-26",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-27",
+            "state": "fired"
           }
         ]
       }
@@ -1335,21 +1335,9 @@
   },
   "incidents": [
     {
-      "ts": "2026-12-25",
-      "level": "yellow",
-      "text": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-24T23:00 fire 後 23.1h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-26 07:00（台北），不到 1 小時後",
-      "source": "routine-live-state.json × git log"
-    },
-    {
-      "ts": "2026-12-22",
-      "level": "yellow",
-      "text": "MEMORY.md 索引 inline 119 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md"
-    },
-    {
       "ts": "2026-10-23",
       "level": "yellow",
-      "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 725 天）、rd-gdp（年資料，期間到 2024-12-31，已 725 天）、ghg-emissions（年資料，期間到 2024-12-31，已 725 天）、museums（年資料，期間到 2024-12-31，已 725 天）、isbn-titles（年資料，期間到 2024-12-31，已 725 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 726 天）、rd-gdp（年資料，期間到 2024-12-31，已 726 天）、ghg-emissions（年資料，期間到 2024-12-31，已 726 天）、museums（年資料，期間到 2024-12-31，已 726 天）、isbn-titles（年資料，期間到 2024-12-31，已 726 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json"
     },
     {
@@ -1361,29 +1349,29 @@
   ],
   "deploys": [
     {
-      "ts": "2026-12-25T22:03:06Z",
-      "conclusion": "in_progress",
-      "title": "Deploy to Cloudflare: Merge pull request #2760 from frank890417/dept/chief-1226-604"
-    },
-    {
-      "ts": "2026-12-25T21:54:40Z",
-      "conclusion": "success",
-      "title": "PR Submission Comment: PR Submission Comment"
-    },
-    {
-      "ts": "2026-12-25T21:54:20Z",
-      "conclusion": "success",
-      "title": "Sticky viewport gate: 🧬 [semiont] heal: 用語庫重翻放量第一段（九語長說明）"
-    },
-    {
-      "ts": "2026-12-25T21:54:20Z",
-      "conclusion": "success",
-      "title": "PR Submission Standard: 🧬 [semiont] heal: 用語庫重翻放量第一段（九語長說明）"
-    },
-    {
-      "ts": "2026-12-25T21:49:33Z",
-      "conclusion": "success",
+      "ts": "2026-12-26T21:47:52Z",
+      "conclusion": "failure",
       "title": "Incremental build shadow: Incremental build shadow"
+    },
+    {
+      "ts": "2026-12-26T21:40:24Z",
+      "conclusion": "failure",
+      "title": "Incremental build shadow: Incremental build shadow"
+    },
+    {
+      "ts": "2026-12-26T21:40:18Z",
+      "conclusion": "success",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=macm4max）"
+    },
+    {
+      "ts": "2026-12-26T21:40:18Z",
+      "conclusion": "failure",
+      "title": "Python tests: 🧬 [semiont] babel: ar 批次 3 篇（unified dispatcher, worker=macm4max）"
+    },
+    {
+      "ts": "2026-12-26T21:39:52Z",
+      "conclusion": "cancelled",
+      "title": "Deploy to Cloudflare: Merge branch 'main' of https://github.com/frank890417/taiwan-md"
     }
   ]
 }

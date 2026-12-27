@@ -40,7 +40,14 @@ DONE_MARKERS = re.compile(
 # canonical 的 vc（「節律脫鉤 verification_count 9」），greedy max 會把別人的 vc 當自己的
 #（2026-07-11 dna-checkup 實測：audit 報 vc=9/5/3 的三條，metadata 實際是 2/1/2）
 VC_LINE_RE = re.compile(r"^\s*-\s*\*\*verification_count\*\*[:：]\s*(\d+)")
-STRUCTURAL_RE = re.compile(r"severity.{0,15}structural")
+# structural 標記有三種寫法，只認一種就會印 0（2026-12-27 self-evolve：distill 前 11 條
+# structural 全寫在後兩種，audit 報 0 條，REFLEXES #16 拼法集）：
+#   severity: structural／- **verification_count**: 1（…structural）／- **structural**: true
+STRUCTURAL_RE = re.compile(
+    r"severity.{0,15}structural"
+    r"|^\s*-\s*\*\*verification_count\*\*[:：][^\n]*structural"
+    r"|^\s*-\s*\*\*structural\*\*[:：]\s*true"
+)
 
 
 def load(path):

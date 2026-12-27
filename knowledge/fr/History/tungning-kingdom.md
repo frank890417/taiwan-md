@@ -29,10 +29,10 @@ imageCredit: 'Nick-D / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Tainan_Confucius_Temple_in_November_2017.jpg'
 translatedFrom: 'History/東寧王國.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:1b5fb44c0c7cf6ec'
-sourceBodyHash: 'sha256:bccccfb9b28fc1c6'
-translatedAt: '2026-10-25T09:11:34+08:00'
+sourceCommitSha: 'c329256181'
+sourceContentHash: 'sha256:cf8c7237b9dcc33d'
+sourceBodyHash: 'sha256:774605b8563574f7'
+translatedAt: '2026-12-26T16:57:23.539556+00:00'
 ---
 
 # Royaume de Dongning : vingt et un ans d'une dynastie ayant inscrit Taïwan dans son nom officiel
@@ -101,7 +101,9 @@ L'insurrection des Trois Fiefs éclata en 1673, et Zheng Jing répondit à l'app
 
 Le 17 mars de l'année suivante, Zheng Jing décéda des suites d'une chute lors d'une partie de chasse, à l'âge de quarante ans. Avant de mourir, il confia la régence à Zheng Ke-zhen, mais les membres du clan Zheng, alliés à Feng Xi-fan et Liu Guo-xuan, déclenchèrent un coup d'État. Zheng Ke-zhen fut assassiné, et Zheng Ke-chang, âgé de seulement douze ans, fut porté au pouvoir. [^1]
 
-En juin 1683, Shi Lang, sur ordre de l'empereur Kangxi, envahit Taïwan. Le 10 juillet, il écrasa la flotte menée par Liu Guo-xuan dans les eaux de Penghu et occupa l'archipel le 16 juillet. [^1] En septembre, après consultation avec ses ministres, Zheng Ke-chang remit sa lettre de reddition ; le prince Zhu Shugui se suicida en portant des vêtements de la dynastie Ming. Le 8 octobre, Shi Lang entra sur l'île pour accepter la reddition, marquant la fin de Dongning. [^1]
+En juillet 1683, les forces Qing commandées par Shi Lang attaquèrent Penghu et subirent un revers lors du premier affrontement, le 10 juillet. Le 16 juillet, elles défirent la flotte commandée par Liu Guoxuan, puis prirent le contrôle de l’archipel[^3].
+
+En apprenant la chute de Penghu, Zhu Shugui, prince de Ningjing, se donna la mort. En septembre, Zheng Keshuang envoya des émissaires porter une demande de reddition. En octobre, Shi Lang arriva à Taïwan, puis reçut la reddition, ce qui mit un terme au régime de Tungning[^4].
 
 De la prise de Fort Zeelandia en février 1662 à la reddition de Zheng Ke-chang en octobre 1683, il s'écoula vingt et un ans — c'est d'ailleurs ainsi que le Musée national d'histoire de Taïwan calcule cette période. La dynastie Qing déplaça ensuite massivement les membres de la famille impériale Ming, le clan Zheng et leurs fonctionnaires vers la Chine continentale ; les tombeaux royaux de Koxinga et de Zheng Jing sur l'île furent également déplacés. [^1] Un régime nommé « Dongning » ne laissa finalement aucune sépulture sur l'île.
 
@@ -116,3 +118,7 @@ De la prise de Fort Zeelandia en février 1662 à la reddition de Zheng Ke-chang
 [^1]: [La période Ming-Zheng à Taïwan (Wikipédia)](https://zh.wikipedia.org/zh-tw/臺灣明鄭時期) — L'invasion de 1661 et le débarquement à Luerhmen, l'acte de reddition du 01-02-1662, la structure administrative (un _fu_, deux comtés / un _fu_, deux _zhou_ et trois _si_), la militarisation de l'agriculture et les conflits avec les autochtones, le territoire réellement contrôlé, les six ministères et le contrôle général de Dongning, le commerce avec le Japon et l'Angleterre, l'expédition vers l'ouest (1673–1680), le décès de Zheng Jing en 1681 et le coup d'État, la bataille navale de Penghu en 1683 et la reddition, les transferts de sépultures par la dynastie Qing ; l'article cite des sources historiques telles que le _Xianwang Shilu_, le _Haishang Jianwenlu_, le _Minhai Jiyao_ et le _Taiwan Waiji_.
 
 [^2]: [Chen Yong-hua (Ming Zheng) (Wikipédia)](<https://zh.wikipedia.org/zh-tw/陳永華_(明鄭)>) — Né en 1634, nom de courtoisie Fu-fu, père Chen Ding mort pour la cause, recommandé par Wang Zhong-xiao en 1656, soutien de Zheng Jing et conseiller militaire, gestion de l'État en 1664, politiques agricoles et sucrières/salines, construction du temple de Confucius et système d'examens en 1666, système _baojia_, contrôleur général de Dongning en 1674, démission suite à des pressions et décès en 1680, titre posthume _Wenzheng_.
+
+[^3]: [Étude sur la datation des combats de Penghu](https://penghu.info/08_PDF/20/07/7d092adfd927a602b2204cc2645a39cd.pdf#page=10) · [Portail pédagogique du ministère de l’Éducation — Issue de la bataille de Penghu](https://market.cloud.edu.tw/resources/web/1660498) — Les sources distinguent le premier affrontement du 10 juillet de la bataille décisive du 16 juillet, à la suite de laquelle les Qing prirent le contrôle de Penghu.
+
+[^4]: [Shi Lang — Chronique de la pacification des mers, second volume](https://www.shidianguji.com/zh/book/CADAL02080678/chapter/1l3j5zj3cs84a) · [Shi Wanshou — Étude sur le débat relatif au sort de Taïwan](https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401053407.pdf#page=3) — Les sources retracent la mort du prince après la chute de Penghu, la demande de reddition, l’arrivée de Shi Lang à Taïwan et la réception de la reddition.

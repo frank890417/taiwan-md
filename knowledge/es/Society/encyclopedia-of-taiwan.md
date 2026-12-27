@@ -86,9 +86,9 @@ El futuro de la soberanía del conocimiento de Taiwán quizás no resida en un "
 **Lecturas adicionales**:
 
 - Ministerio de Cultura — La agencia gubernamental que dirigió el proyecto
-- [Wikipedia](維基百科) — Paradigma de enciclopedia colaborativa Web 2.0 en la misma época
+- [Wikipedia](/es/technology/wikipedia-in-taiwan/) — Paradigma de enciclopedia colaborativa Web 2.0 en la misma época
 - [General Science](/es/society/pansci) — Caso de estudio de comunidades y plataformas de divulgación popular, mostrando cómo el conocimiento se transforma en la economía de las plataformas (desde artículos y cursos hasta servicios para creadores)
-- [Base de Datos Cultural Nacional](國家文化記憶庫) — La plataforma sucesora que recibió las entradas del proyecto
+- [Base de Datos Cultural Nacional](/es/technology/national-cultural-memory-bank/) — La plataforma sucesora que recibió las entradas del proyecto
 
 ---
 

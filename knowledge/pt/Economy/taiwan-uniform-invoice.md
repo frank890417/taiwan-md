@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '4329ed13f'
-sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceCommitSha: 'a3bb80ee5'
+sourceContentHash: 'sha256:24ac298c9eeee40c'
 sourceBodyHash: 'sha256:597ca1f126015d4d'
-translatedAt: '2026-12-25T06:01:29.938465+00:00'
+translatedAt: '2026-12-26T09:58:27.172987+00:00'
 ---
 
 # Fatura: aquele papel de 1951 que transformou toda a população em fiscais tributários
@@ -80,7 +80,7 @@ Fatura é boa e forte, patriótica e dá prêmio, se o patrão não emite, proce
 Letra da música promocional da Fatura Unificada | Canção de promoção do Ministério das Finanças, autoria e ano já difíceis de apurar
 ```
 
-Quatro versos, as duas caras do papel cantadas: de um lado o "patriótico e dá prêmio", do outro o "se o patrão não emite, processo na cara dura". E naquela época, aquele papel carregava mais que imposto. Abrindo os arquivos oficiais em inglês do Ministério das Finanças, vê-se que nas faturas dos anos 1950 frequentemente apareciam slogans como "Reconquistar o Continente, Exterminar os Bandidos Comunistas". Cada recibo de caixa vinha com uma mensagem ideológica do Estado. Desde o primeiro dia, foi ao mesmo tempo engenharia comportamental esperta e uma mão do Estado autoritário enfiada no cotidiano.
+Quatro versos, as duas caras do papel cantadas: de um lado o "patriótico e dá prêmio", do outro o "se o patrão não emite, processo na cara dura". E naquela época, aquele papel carregava mais que imposto. Abrindo os arquivos oficiais em inglês do Ministério das Finanças, vê-se que nas faturas dos anos 1950 frequentemente apareciam slogans como "Reconquistar o Continente, Exterminar os Bandidos Comunistas"[^4]. Cada recibo de caixa vinha com uma mensagem ideológica do Estado. Desde o primeiro dia, foi ao mesmo tempo engenharia comportamental esperta e uma mão do Estado autoritário enfiada no cotidiano.
 
 > 📝 **Nota do curador**
 >

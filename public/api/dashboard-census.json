@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "generator": "scripts/tools/article-census.py",
-  "head": "e732f227f",
+  "head": "51fa4d8f8",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1524,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-28",
-      "end": "2026-12-26",
+      "start": "2026-11-29",
+      "end": "2026-12-27",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,11 +38,11 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 12, "B": 34, "C": 723, "D": 160 },
+  "tier_counts": { "A": 12, "B": 35, "C": 722, "D": 159 },
   "curation_counts": { "none": 162, "incubating": 1359, "verified": 3 },
   "curation_reason_counts": { "none": 628, "unverified": 634, "thin": 97 },
-  "cover_counts": { "local": 801, "none": 723 },
-  "c_subtypes": { "C3": 605, "C2": 99, "C1": 19 },
+  "cover_counts": { "local": 802, "none": 722 },
+  "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
       "n": 1515,
@@ -50,12 +50,12 @@
         "p5": 1354,
         "p10": 1625,
         "p25": 2461,
-        "p33": 2943,
-        "p50": 4144,
-        "p75": 4887,
-        "p90": 5724,
+        "p33": 2945,
+        "p50": 4145,
+        "p75": 4890,
+        "p90": 5718,
         "n": 1515,
-        "mean": 3896.5
+        "mean": 3898.6
       },
       "fn_defs": {
         "p5": 0,
@@ -63,24 +63,24 @@
         "p25": 9,
         "p33": 11,
         "p50": 14,
-        "p75": 24,
+        "p75": 25,
         "p90": 47,
         "n": 1515,
-        "mean": 20.2
+        "mean": 20.3
       }
     },
     "walked_rewrite": {
-      "n": 524,
+      "n": 525,
       "cjk": {
         "p5": 1913,
         "p10": 2533,
         "p25": 4386,
         "p33": 4608,
         "p50": 4851,
-        "p75": 5563,
-        "p90": 7147,
-        "n": 524,
-        "mean": 4961.2
+        "p75": 5570,
+        "p90": 7243,
+        "n": 525,
+        "mean": 4962.3
       },
       "fn_defs": {
         "p5": 8,
@@ -90,22 +90,22 @@
         "p50": 33,
         "p75": 48,
         "p90": 64,
-        "n": 524,
-        "mean": 35.5
+        "n": 525,
+        "mean": 35.6
       }
     },
     "no_evidence": {
-      "n": 799,
+      "n": 798,
       "cjk": {
         "p5": 1276,
         "p10": 1484,
-        "p25": 2100,
+        "p25": 2098,
         "p33": 2574,
         "p50": 3491,
-        "p75": 4590,
+        "p75": 4593,
         "p90": 5104,
-        "n": 799,
-        "mean": 3429.1
+        "n": 798,
+        "mean": 3430.5
       },
       "fn_defs": {
         "p5": 0,
@@ -115,7 +115,7 @@
         "p50": 12,
         "p75": 16,
         "p90": 21,
-        "n": 799,
+        "n": 798,
         "mean": 12.8
       }
     },
@@ -126,11 +126,11 @@
         "p10": 1590,
         "p25": 2434,
         "p33": 2972,
-        "p50": 4214,
-        "p75": 4891,
-        "p90": 5724,
+        "p50": 4215,
+        "p75": 4898,
+        "p90": 5718,
         "n": 1359,
-        "mean": 3906.5
+        "mean": 3908.9
       },
       "fn_defs": {
         "p5": 0,
@@ -141,21 +141,21 @@
         "p75": 24,
         "p90": 45,
         "n": 1359,
-        "mean": 20.0
+        "mean": 20.1
       }
     },
     "recent_45d": {
-      "n": 352,
+      "n": 351,
       "cjk": {
-        "p5": 1694,
-        "p10": 2052,
-        "p25": 4048,
-        "p33": 4312,
+        "p5": 1712,
+        "p10": 2082,
+        "p25": 4076,
+        "p33": 4325,
         "p50": 4590,
         "p75": 4926,
         "p90": 5444,
-        "n": 352,
-        "mean": 4287.7
+        "n": 351,
+        "mean": 4296.3
       },
       "fn_defs": {
         "p5": 7,
@@ -165,8 +165,8 @@
         "p50": 15,
         "p75": 18,
         "p90": 32,
-        "n": 352,
-        "mean": 18.6
+        "n": 351,
+        "mean": 18.7
       }
     }
   },
@@ -213,7 +213,7 @@
         "curationReason": null,
         "reason": "A1 零查證證據：腳註 0 < 5",
         "cover": "local",
-        "cjk": 3311,
+        "cjk": 3321,
         "fn": 0
       },
       {
@@ -382,6 +382,17 @@
         "cover": "local",
         "cjk": 4608,
         "fn": 49
+      },
+      {
+        "path": "knowledge/Economy/台灣企業：華碩.md",
+        "title": "華碩電腦：四個宏碁工程師做主機板，做成全球第五大電腦品牌",
+        "category": "Economy",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-25、FACTCHECK 2026-12-25；腳註 42、字數 5048",
+        "cover": "local",
+        "cjk": 5048,
+        "fn": 42
       },
       {
         "path": "knowledge/Geography/西門町.md",
@@ -967,17 +978,6 @@
         "cover": "none",
         "cjk": 2476,
         "fn": 5
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：華碩.md",
-        "title": "華碩電腦：從台北一間公寓起家，做到主機板世界第一的台灣品牌",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 7、零媒體、段落 41 段／中位 49 字",
-        "cover": "none",
-        "cjk": 2673,
-        "fn": 7
       },
       {
         "path": "knowledge/Economy/台灣企業：長榮海運.md",
@@ -2694,7 +2694,6 @@
     "knowledge/Economy/台灣企業：玉山金控.md",
     "knowledge/Economy/台灣企業：研華科技.md",
     "knowledge/Economy/台灣企業：義美食品.md",
-    "knowledge/Economy/台灣企業：華碩.md",
     "knowledge/Economy/台灣企業：遠東集團.md",
     "knowledge/Economy/台灣企業：長榮海運.md",
     "knowledge/Economy/台灣加密貨幣與虛擬資產.md",
@@ -5801,10 +5800,10 @@
       "f": 0
     },
     "knowledge/Economy/台灣企業：華碩.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -7923,8 +7922,8 @@
     "knowledge/Geography/大稻埕.md": {
       "c": "local",
       "cr": true,
-      "i": 4,
-      "il": 4,
+      "i": 5,
+      "il": 5,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -8044,8 +8043,8 @@
       "c": "local",
       "cr": true,
       "i": 3,
-      "il": 1,
-      "ir": 2,
+      "il": 3,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0

@@ -19,15 +19,15 @@ lastVerified: 2026-04-06
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Food/台灣咖啡文化.md'
-sourceCommitSha: '2ce8b5e2a9'
-sourceContentHash: 'sha256:c85026e28d80cf65'
-sourceBodyHash: 'sha256:03d08a9a7732fc3b'
-translatedAt: '2026-12-15T04:14:23.012489+00:00'
+sourceCommitSha: '56d13e01c6'
+sourceContentHash: 'sha256:df87b4cacf4f7ac4'
+sourceBodyHash: 'sha256:6021f0199acc702c'
+translatedAt: '2026-12-26T16:46:09.426670+00:00'
 ---
 
 # Cultura do café em Taiwan: a ilha onde as lojas de conveniência vendem seiscentos milhões de xícaras por ano
 
-> **Resumo em 30 segundos:** os 7-ELEVEN de Taiwan vendem mais de 400 milhões de xícaras de café fresco por ano, somados aos mais de 200 milhões da FamilyMart, o café das lojas de conveniência ultrapassa 600 milhões de xícaras anuais. A Louisa Coffee tem cerca de 550 lojas em toda a ilha, quase empatada com as 570 da Starbucks. Os grãos de Alishan já obtiveram pontuações acima de 90 em provas internacionais de café de especialidade. A história do café nesta ilha tem apenas cem anos, mas a densidade e a diversidade já alcançaram países europeus que bebem café há trezentos. Do americano a 45 NT$ na loja de conveniência ao coado manual a 200 NT$ numa cafeteria independente, Taiwan usa a amplitude de faixas de preço para acomodar as necessidades de café de toda a gente.
+> **Resumo em 30 segundos:** os 7-ELEVEN de Taiwan vendem mais de 400 milhões de xícaras de café fresco por ano, somados aos mais de 200 milhões da FamilyMart, o café das lojas de conveniência ultrapassa 600 milhões de xícaras anuais. No final de 2023, a Louisa Coffee tinha 546 lojas em Taiwan, um número próximo das 564 da Starbucks[^8]. Os grãos de Alishan já obtiveram pontuações acima de 90 em provas internacionais de café de especialidade. A história do café nesta ilha tem apenas cem anos, mas a densidade e a diversidade já alcançaram países europeus que bebem café há trezentos. Do americano a 45 NT$ na loja de conveniência ao coado manual a 200 NT$ numa cafeteria independente, Taiwan usa a amplitude de faixas de preço para acomodar as necessidades de café de toda a gente.
 
 Em 1956, Tsao Chih-kuang (曹志光) abriu na Chengdu Road, em Ximending, Taipé, uma loja chamada «Fengda Coffee» (蜂大咖啡)[^1]. Naquele tempo, os taiwaneses bebiam chá preto e leite de soja; o café era bebida de militares americanos e diplomatas. A existência da Fengda Coffee era quase um anacronismo — uma loja a vender café numa cidade que ainda não tinha cultura de café.
 
