@@ -1,6 +1,6 @@
 ---
 title: 'Tianbu la: Nama yang dipinjam dari Tempura Jepang, namun isinya adalah pasta ikan goreng khas Taiwan'
-description: 'Stall nomor 16 di Keelung Miaokou awalnya menjual bakso ikan, sebelum akhirnya pemiliknya, Wang De-yuan, belajar teknik menggoreng pasta ikan dari koki restoran Jepang. Menggunakan bahan pasta ikan yang sama, di Keelung Miaokou ia digoreng langsung saat dipesan, sementara di tempat lain biasanya digoreng terlebih dahulu baru kemudian direbus dan disiram saus; di bagian selatan Taiwan, makanan ini disebut Heilun dengan berbagai metode penyajian seperti direbus, dipanggang, atau digoreng. Dari istilah Tempura dalam dialek Osaka hingga sisa ikan yang tidak terjual di toko ikan Hsinchu, tulisan ini menelusuri bagaimana tiga kata ini berkembang menjadi berbagai cara makan di Taiwan, dan mengapa di bagian selatan orang-orang menggunakan dialek Hokkien saat memesannya.'
+description: 'Stall nomor 16 di Keelung Miaokou awalnya menjual bakso ikan, sebelum akhirnya pemiliknya, Wang De, belajar teknik menggoreng pasta ikan dari koki restoran Jepang. Menggunakan bahan pasta ikan yang sama, di Keelung Miaokou ia digoreng langsung saat dipesan, sementara di tempat lain biasanya digoreng terlebih dahulu baru kemudian direbus dan disiram saus; di bagian selatan Taiwan, makanan ini disebut Heilun dengan berbagai metode penyajian seperti direbus, dipanggang, atau digoreng. Dari istilah Tempura dalam dialek Osaka hingga sisa ikan yang tidak terjual di toko ikan Hsinchu, tulisan ini menelusuri bagaimana tiga kata ini berkembang menjadi berbagai cara makan di Taiwan, dan mengapa di bagian selatan orang-orang menggunakan dialek Hokkien saat memesannya.'
 date: 2026-12-25
 image: '/article-images/food/tianbula-shilin-taipei-2008.webp'
 imageCredit: 'SuperMidget (English Wikivoyage) / Wikimedia Commons'
@@ -40,7 +40,7 @@ translatedBy: 'ollama:gemma4:26b'
 
 > **Ringkasan 30 Detik:** _Tianbulā_ (tempura) adalah sebutan orang Taiwan untuk pasta ikan goreng, yang merupakan transliterasi dari kata "Tenpura" dalam bahasa Jepang. Menurut penjelasan Kamus Kementerian Pendidikan, saat ini di Taiwan sebagian besar menyebut hidangan yang dibalut tepung dan digoreng sebagai _tenpura_, sedangkan yang terbuat dari pasta ikan disebut _tianbulā_.[^1] Namun, di area Kuil Keelung, _tenpura_ yang dijual di kedai-kedai adalah pasta ikan.[^2] _Tianbulā_ yang umum di Taiwan biasanya digoreng lalu direbus dan disiram saus, sementara di bagian selatan lebih sering disebut sebagai _heilun_, yang bisa disajikan dengan cara direbus, dipanggang, maupun digoreng.[^3][^4]
 
-Wang De-wen awalnya menjual bakso ikan, namun kemudian ia belajar membuat _tenpura_ dari "Master Hsu" di sebuah restoran masakan Jepang, lalu mulai menjual pasta ikan goreng di kedai nomor 16 di area Kuil Keelung.[^2] Hiu kecil dan belut laut digiling menjadi pasta, ditambahkan tepung tapioka dan miso, lalu disimpan dalam wadah es untuk menjaga kesegarannya, kemudian digoreng langsung saat dipesan. Arsip Memori Budaya Nasional mencatat waktu pendirian kedai ini pada tahun 1950-an atau 1960-an, sementara penulis Chiao Tung memberikan tahun 1956.[^2][^3]
+Wang De awalnya menjual bakso ikan, namun kemudian ia belajar membuat _tenpura_ dari "Master Hsu" di sebuah restoran masakan Jepang, lalu mulai menjual pasta ikan goreng di kedai nomor 16 di area Kuil Keelung.[^2] Hiu kecil dan belut laut digiling menjadi pasta, ditambahkan tepung tapioka dan miso, lalu disimpan dalam wadah es untuk menjaga kesegarannya, kemudian digoreng langsung saat dipesan. Arsip Memori Budaya Nasional mencatat waktu pendirian kedai ini pada tahun 1950-an atau 1960-an, sementara penulis Chiao Tung memberikan tahun 1956.[^2][^3]
 
 Bakso ikan dan _tenpura_ keduanya adalah pasta ikan; perbedaannya terletak pada satu jenis yang direbus dalam air, dan yang lainnya digoreng dalam minyak.[^5] Pada masa pemerintahan Dinasti Qing, imigran Han yang tinggal di tepi laut sudah mampu mengolah hasil tangkapan menjadi pasta ikan, namun sebagian besar menggunakan ikan daging putih untuk membuat bakso ikan; _tianbulā_ goreng baru muncul setelah masa penjajahan Jepang.[^6]
 
@@ -158,7 +158,7 @@ Saat Juli tiba, jurnalis Huang Shih-yuan memeriksa data registrasi dan menemukan
 
 Pada bulan November di tahun yang sama, cuaca mulai mendingin, dan beberapa warganet mengeluh tidak dapat menemukan oden di minimarket. _Liberty Times_ merangkum komentar-komentar tersebut, di mana orang-orang yang mengaku ahli mengatakan bahwa keuntungan dari oden tidaklah tinggi, ditambah lagi harus mencuci mesinnya. [^43] Ada juga yang mengatakan bahwa tingkat penyusutan bahan makanan cukup tinggi, sehingga pemilik toko biasanya tidak terlalu suka memajangnya. [^43]
 
-Lapakan nomor 16 di mulut kuil Keelung menjual jenis yang berbeda. Berdasarkan catatan dari Arsip Memori Budaya Nasional, _tenpura_ yang dipelajari Wang Te-tsung dari Master Hsu tetap mempertahankan metode tradisional di tangan generasi kedua: pembuatan adonan, pendinginan es, hingga digoreng segar untuk langsung dijual. [^2]
+Lapakan nomor 16 di mulut kuil Keelung menjual jenis yang berbeda. Berdasarkan catatan dari Arsip Memori Budaya Nasional, _tenpura_ yang dipelajari Wang De dari Master Hsu tetap mempertahankan metode tradisional di tangan generasi kedua: pembuatan adonan, pendinginan es, hingga digoreng segar untuk langsung dijual. [^2]
 
 ## Bacaan Lanjutan
 
@@ -172,7 +172,7 @@ Lapakan nomor 16 di mulut kuil Keelung menjual jenis yang berbeda. Berdasarkan c
 
 [^1]: [Kamus Ringkas Bahasa Mandarin Kementerian Pendidikan: Tempura](https://pedia.cloud.edu.tw/Entry/Detail/?title=%E5%A4%A9%E5%A9%A6%E7%BE%85) — Entri ensiklopedia pendidikan yang menjelaskan bagaimana Taiwan saat ini menggunakan dua nama berbeda untuk membedakan antara makanan berbahan adonan tepung dan produk pasta ikan.
 
-[^2]: [Arsip Memori Budaya Nasional: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Entri koleksi Kementerian Kebudayaan yang mencatat tahun pendirian kios nomor 16, masa magang Wang De-xiang di bawah bimbingan Master Xu, bahan-bahan, penggunaan wadah es, serta wawancara majalah JAL pada tahun 1995.
+[^2]: [Arsip Memori Budaya Nasional: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Entri koleksi Kementerian Kebudayaan yang mencatat tahun pendirian kios nomor 16, masa magang Wang De di bawah bimbingan Master Xu, bahan-bahan, penggunaan wadah es, serta wawancara majalah JAL pada tahun 1995.
 
 [^3]: [今周刊 (Current Weekly): Tempura, Tenpura, dan Heikun](https://www.businesstoday.com.tw/article/category/80730/post/200711080005/) — Kolom Jiao Tong pada November 2007 yang mencatat pembukaan kios di Keelung pada tahun 1956, sebutan di Kansai, metode pembuatan tenpura Taiwan yang digoreng sebelum direbus, serta heikun di Kaohsiung dan Donggang.
 
