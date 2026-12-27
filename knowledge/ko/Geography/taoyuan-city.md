@@ -121,7 +121,7 @@ _신우 범강조당. 사진: Wikimedia Commons 기여자, [CC BY-SA via Wikimed
 1964년 6월 14일, 부통령 천성(陳誠)이 스먼저수 완공식을 주관했다[^16]. **댐 높이는 133.1미터이고 총 저수량은 309,120,000 세제곱미터**였으며, 당시 "**극동 지역 최대의 저수지**"였다[^16]. 건설 비용은 "**약 32억 신타이완달러였고, 여기에는 미국의 원조 자금 19억 신타이완달러가 포함되어 있었다**"[^16]. 1954년부터 시작된 준비 기간과 8년 공사 기간 동안 7,500여 명이 동원되었다. 스먼저수는 타오위안시 용탄구와 다시, 푸싱구 경계에 위치한다. 스먼대천은 1964년 6월 완공되었고 22,000헥타르의 농경지를 관개했다.
 
 ![스먼저수. 타오위안시 용탄구와 다시, 푸싱구 경계에 위치. 1964/06/14 부통령 천성이 완공식을 주관했으며, 댐 높이는 133.1미터, 총 저수량은 3억 9백만 세제곱미터로 당시 극동 최대 저수지.](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_스먼저수. 사진: Wikimedia Commons 기여자, [CC BY-SA via Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_스먼저수. 사진: Wikimedia Commons 기여자, [CC BY-SA via Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 저수지가 건설되기 전, 타오위안 대지는 비당에 의존했다.
 

@@ -121,7 +121,7 @@ _新屋范姜祖堂。Photo: Wikimedia Commons contributor, [CC BY-SA via Wikime
 1964年6月14日、副大統領陳誠氏が石門水庫の竣工式を執り行いました[^16]。**ダムの高さは133.1メートル、総貯水量3億9120万立方メートル**であり、当時「**東アジア最大の水庫**」でした[^16]。建設費用は約新台幣32億元で、そのうちアメリカからの援助が19億元を占めていました[^16]。1954年から計画し8年間の工期を経て、7,500人以上が動員されました。石門水庫は桃園市龍潭区と大溪、復興区の境界に位置しています。石門大圳（シモン大沢）は1964年6月に完成し、2万2千ヘクタールの農地を灌漑しました。
 
 ![石門水庫，桃園市の龍潭区と大溪、復興区の境界にあります。1964/06/14に副大統領陳誠氏が竣工式を執り行い、ダム高は133.1メートル、総貯水量は3億9120万立方メートルで、当時東アジア最大の水庫でした。](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_石門水庫。Photo: Wikimedia Commons contributor, [CC BY-SA via Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_石門水庫。Photo: Wikimedia Commons contributor, [CC BY-SA via Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 水庫が建設される前、桃園台地は埤塘（水田池）に頼っていました。
 
