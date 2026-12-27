@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:58:38.180947+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Lễ hội Cuộc sống Phức tạp là buổi tụ tập thanh niên tổ chức từ năm 2016 đến 2020 ở Đài Trung trong năm lần, người sáng lập là hai đồng học của Trường Đại học Y dược Trung Quốc Đài Loan, hai người này lẽ ra phải trở thành bác sĩ: Hứa Hào Ninh từ khoa Y Đông, Hoàng Văn Lâm (tên mạng Hoàng Đậu Bùn) từ khoa Y Tây. Cái tên rất tinh nghịch đảo ngược "Lễ hội Cuộc sống Đơn giản" của thế hệ Lý Tông Tháng, đặt vị trí những người tham gia là những "người chưa thành công", mỗi lần hai ba trăm người, chỉ cho phép nói về "sự tăng trưởng" chứ không cho phép nói về "thành công"[^1]. Năm năm sau, người sáng lập Hứa Hào Ninh ở lại Đài Trung làm bác sĩ Y Đông, mở một cửa hàng sách, ứng cử thành viên hội đồng - và thua cuộc; trợ lý trực quan Hoàng Đậu Bùn bỏ ngành y để tham gia tiền mã hóa, năm 2025 trở thành học giả thăm viếng dân chủ tại Viện Kennedy của Harvard[^2]. Một diễn đàn từ chối "thành công", những người tổ chức nó và những người đến dự sau này mỗi người đã bước vào một loại thành công, và câu hỏi nhọn nhất của nó, được Hứa Hào Ninh hỏi trên sân khấu: "Bạn muốn chết với sự hối tiếc, hay sống và từ bỏ?"[^3]
@@ -281,7 +281,7 @@ Nguồn dữ liệu: Medium chính thức của Lễ hội Cuộc sống Phức 
 - [Phong trào Hoa Hướng Dương](/vi/society/sunflower-movement) — Bối cảnh thời đại của Lễ hội Cuộc sống Phức tạp: Sau khi cuộc vận động năm 2014 tan rã trên đường phố, nó đã phân tách thành các lối thoát thanh niên như Sức mạnh Thời đại (New Power Party), g0v, Trường học Tạp kỹ và Lễ hội Cuộc sống Phức tạp.
 - [Trường học Tạp kỹ](/vi/society/za-share) — Một nguồn năng lượng khác biệt sau làn sóng 318, nhưng đi theo con đường ngược lại: Phát triển thành lễ hội giáo dục lớn nhất châu Á, tạo nên sự đối lập về quy mô (scale) và sự thân mật (intimacy) với việc "cố ý duy trì quy mô nhỏ" của Lễ hội Cuộc sống Phức tạp.
 - [Thế hệ Slash tại Đài Loan](/vi/society/taiwan-slash-generation-multi-job-economy) — Bối cảnh cấu trúc khiến những người tham gia Lễ hội Cuộc sống Phức tạp tự nhận là "kẻ cuồng công việc": Mức lương trung vị và áp lực sinh tồn đã ép thế hệ này phải đảm đương nhiều vai trò cùng lúc.
-- [FAB DAO và Dự án Bách Nhạc](/art/FAB DAO與百岳計畫) — mashbean đã đi đâu sau khi từ bỏ ngành y: Tác phẩm tiếp theo mang tinh thần "Cryptopunk hòa quyện vào xã hội số Đài Loan".
+- [FAB DAO và Dự án Bách Nhạc](/vi/art/fab-dao/) — mashbean đã đi đâu sau khi từ bỏ ngành y: Tác phẩm tiếp theo mang tinh thần "Cryptopunk hòa quyện vào xã hội số Đài Loan".
 
 ## Hình ảnh
 

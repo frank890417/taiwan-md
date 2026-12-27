@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:54:07.440709+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **30-Second Overview:** The Complex Life Festival was a youth gathering held in Taichung for five editions from 2016 to 2020. The founders were two classmates from China Medical University who were supposed to become doctors: Hsu Hao-ning from the Traditional Chinese Medicine (TCM) department, and Huang Yen-lin (online alias Huang Tou-ni) from the Western Medicine department. The name playfully inverts the "Simple Life Festival" of the Jonathan Lee generation, positioning participants as "unsuccessful people," with two to three hundred attendees per edition, allowing only talk of "growth" and forbidding talk of "success" [^1]. Five years later, the main organizer Hsu Hao-ning stayed in Taichung as a TCM doctor, opened a bookstore, and lost his city councilor election; visual assistant Huang Tou-ni abandoned medicine for cryptocurrency and became a Democracy Visiting Scholar at the Harvard Kennedy School in 2025 [^2]. A forum that rejected "success" saw its organizers and attendees eventually walk into various forms of success, and its sharpest question was posed by Hsu Hao-ning on stage: "Do you want to die with regret, or live and give up?" [^3]
@@ -282,7 +282,7 @@ Data Source: Complex Life Festival official Medium, historical data from Simple 
 - [Sunflower Student Movement](/en/society/sunflower-movement) — The historical context of the Complex Life Festival: How that 2014 movement branched into various youth outlets like New Power Party, g0v, Zazhu School, and the Complex Life Festival after dispersing from the streets.
 - [Zazhu School](/en/society/za-share) — An alternative energy following the same 3/18 wave, but taking the opposite route: growing into Asia's largest educational carnival; a contrast in scale and intimacy to the Complex Life Festival's "deliberately kept small" approach.
 - [Taiwan's Slash Generation](/en/society/taiwan-slash-generation-multi-job-economy) — The structural background of why Complex Life Festival participants call themselves "workaholics": how median wages and survival pressure forced this generation into multi-hyphenate roles.
-- [FAB DAO and the Hundred Mountains Project](/art/FAB DAO與百岳計畫) — Where mashbean went after leaving medicine: the next work aimed at "integrating the cyberpunk spirit into Taiwan's digital society."
+- [FAB DAO and the Hundred Mountains Project](/en/art/fab-dao/) — Where mashbean went after leaving medicine: the next work aimed at "integrating the cyberpunk spirit into Taiwan's digital society."
 
 ## Image Sources
 
