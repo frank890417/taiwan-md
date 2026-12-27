@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Aerial_photographs_of_Dihu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/大稻埕.md'
-sourceCommitSha: '86ed7ea336'
-sourceContentHash: 'sha256:02c3e14d4762ceb1'
-sourceBodyHash: 'sha256:ae1820a217307ce4'
-translatedAt: '2026-12-26T15:08:07.192946+00:00'
+sourceCommitSha: 'f0c45a5998'
+sourceContentHash: 'sha256:144900cb6656b4fe'
+sourceBodyHash: 'sha256:a3093bc872a0feba'
+translatedAt: '2026-12-27T09:15:18+08:00'
 ---
 
 # Dadaocheng: 800 Meters, Three Centuries, from Formosa Tea to the First Shot of February 28
