@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T01:12:38+08:00",
-    "zhCommitHead": "e92d2d5671",
+    "lastUpdated": "2026-12-28T01:21:54+08:00",
+    "zhCommitHead": "d4c623c8ac",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1046,
+        "fresh": 1047,
         "stale": 248,
         "metadata_stale": 27,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "hi": {
@@ -84541,8 +84541,8 @@
           "sourceContentHash": "sha256:7b9ddc27e79cfff3",
           "sourceBodyHash": "sha256:c056dbb5b10849c1",
           "translatedAt": "2026-12-27T15:37:49.781690+00:00",
-          "translationLastCommit": "91be0636",
-          "translationLastModified": "2026-11-19T07:41:32+08:00",
+          "translationLastCommit": "5a4e3f99",
+          "translationLastModified": "2026-12-28T01:12:38+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 39118,
@@ -294593,7 +294593,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/taiwan-new-years-eve.md",
+          "translatedFrom": "Culture/台灣的跨年.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:579a4ee422f8d9d4",
+          "sourceBodyHash": "sha256:e6a057aaddadef6a",
+          "translatedAt": "2026-12-27T17:13:04.727635+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 50364,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
