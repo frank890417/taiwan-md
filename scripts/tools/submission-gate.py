@@ -59,6 +59,9 @@ RE_DEF = re.compile(r"^\[\^([^\]\s]+)\]:\s*(.*)$")
 RE_REF = re.compile(r"\[\^([^\]\s]+)\](?!:)")
 RE_URL = re.compile(r"\]\(<?(https?://(?:[^\s()<>]|\([^\s()]*\))+)>?\)")
 RE_REF_SECTION = re.compile(r"^#{2,3}\s*(?:參考資料|延伸閱讀|資料來源|圖片來源|參考文獻|相關主題)")
+RE_HEADING = re.compile(r"^(#{1,6})[ \t]+")
+# 同文章渲染器的粗體延伸閱讀標記，冒號與後續內容皆可省略。
+RE_BOLD_READING = re.compile(r"^\*\*延伸閱讀\*\*")
 RE_MD_IMG = re.compile(r"!\[[^\]]*\]\(\s*<?([^)\s>]+)>?[^)]*\)")
 RE_HTML_IMG = re.compile(r"<img\b[^>]*?\bsrc=[\"']([^\"']+)", re.I)
 RE_LICENSE = re.compile(
@@ -184,6 +187,24 @@ def main_lines(body):
             break
         out.append((n, s))
     return out
+
+
+def body_footnote_refs(body) -> set[str]:
+    """排除文末資料區塊，後續同級或更高級的正文標題可恢復計數。"""
+    refs = set()
+    appendix_level = 0
+    for _, line in body:
+        heading = RE_HEADING.match(line)
+        level = len(heading[1]) if heading else 0
+        if level and level <= appendix_level:
+            appendix_level = 0
+        if appendix_level:
+            continue
+        if RE_REF_SECTION.match(line) or RE_BOLD_READING.match(line):
+            appendix_level = level or 2
+            continue
+        refs.update(RE_REF.findall(line))
+    return refs
 
 
 def paragraphs(main) -> int:
@@ -365,8 +386,9 @@ def check_article(ref: str, path: str, network: bool):
         for k in RE_REF.findall(s):
             refs.setdefault(k, n)
     used = [k for k in refs if k in defs]
-    if len(used) < MIN_FOOTNOTES:
-        fail("腳註", f"正文實際引用的腳註 {len(used)} 個，至少要 {MIN_FOOTNOTES} 個（還差 {MIN_FOOTNOTES - len(used)}）。在數字、日期、引語、有爭議的說法後面加 `[^n]`，文末寫 `[^n]: [來源名稱](網址) — 這條來源說了什麼`。")
+    main_footnotes = len(body_footnote_refs(body) & defs.keys())
+    if main_footnotes < MIN_FOOTNOTES:
+        fail("腳註", f"正文實際引用的腳註 {main_footnotes} 個，至少要 {MIN_FOOTNOTES} 個（還差 {MIN_FOOTNOTES - main_footnotes}）。在數字、日期、引語、有爭議的說法後面加 `[^n]`，文末寫 `[^n]: [來源名稱](網址) — 這條來源說了什麼`。")
     for k, n in refs.items():
         if k not in defs:
             fail("腳註", f"第 {n} 行引用了 腳註 {safe("^" + k, 20)}，文末沒有這條定義。")
@@ -469,7 +491,7 @@ def check_article(ref: str, path: str, network: bool):
         check_sources(text, body, defs, fails, manual, notes)
     else:
         manual.append("這次沒有連網，連結、引語、數字都沒比對。")
-    stats = {"腳註": len(used), "來源網站": len(domains), "字": n_cjk, "小節": n_sec,
+    stats = {"腳註": main_footnotes, "來源網站": len(domains), "字": n_cjk, "小節": n_sec,
              "段": n_par, "圖": len(good), "AI腔分數": score}
     return fails, manual, notes, stats
 
