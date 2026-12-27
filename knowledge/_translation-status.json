@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T05:03:48+08:00",
-    "zhCommitHead": "693311b069",
+    "lastUpdated": "2026-12-28T05:14:07+08:00",
+    "zhCommitHead": "6bd8beb221",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1528,
-        "fresh": 1012,
+        "fresh": 1013,
         "stale": 283,
         "metadata_stale": 33,
-        "missing": 200,
+        "missing": 199,
         "orphan": 0
       },
       "ar": {
@@ -47648,7 +47648,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Art/cloud-gate-dance-theatre.md",
+          "translatedFrom": "Art/雲門舞集.md",
+          "sourceCommitSha": "da751a1f65",
+          "sourceContentHash": "sha256:9cffde5d8defb97f",
+          "sourceBodyHash": "sha256:77b00028fa0831ed",
+          "translatedAt": "2026-12-27T21:04:22.474118+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 101179,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -294792,8 +294806,8 @@
           "sourceContentHash": "sha256:579a4ee422f8d9d4",
           "sourceBodyHash": "sha256:e6a057aaddadef6a",
           "translatedAt": "2026-12-27T19:21:54.818199+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6bd8beb2",
+          "translationLastModified": "2026-12-28T05:03:49+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 104865,
