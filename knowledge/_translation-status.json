@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T19:54:55+08:00",
-    "zhCommitHead": "45aeb117fa",
+    "lastUpdated": "2026-12-27T20:25:29+08:00",
+    "zhCommitHead": "606798c752",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,34 +28,34 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1039,
+        "fresh": 1040,
         "stale": 252,
         "metadata_stale": 36,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1528,
-        "fresh": 1035,
-        "stale": 256,
+        "fresh": 1036,
+        "stale": 255,
         "metadata_stale": 31,
         "missing": 206,
         "orphan": 0
       },
       "es": {
         "total_zh": 1528,
-        "fresh": 1019,
+        "fresh": 1020,
         "stale": 273,
         "metadata_stale": 28,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1528,
-        "fresh": 1017,
+        "fresh": 1018,
         "stale": 275,
         "metadata_stale": 30,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "vi": {
@@ -51499,8 +51499,8 @@
           "sourceContentHash": "sha256:a529fc8daa273c29",
           "sourceBodyHash": "sha256:bf7ded4935416801",
           "translatedAt": "2026-12-27T10:55:23.999265+00:00",
-          "translationLastCommit": "21e15882",
-          "translationLastModified": "2026-11-18T14:06:19+08:00",
+          "translationLastCommit": "606798c7",
+          "translationLastModified": "2026-12-27T19:54:56+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 55938,
@@ -169509,16 +169509,58 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-27T11:55:16.890110+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 56563,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-27T12:05:55.016201+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 56667,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-27T12:15:24.717099+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 58133,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -270970,21 +271012,19 @@
         "ko": {
           "path": "ko/Culture/taiwan-indigo-dyeing.md",
           "translatedFrom": "Culture/藍染.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:1670373f1f6c3b4a",
-          "sourceBodyHash": "sha256:e04eb558f9b5295b",
-          "translatedAt": "2026-07-07T00:38:22+08:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:796071d658e54938",
+          "sourceBodyHash": "sha256:dc50ad2759951553",
+          "translatedAt": "2026-12-27T12:05:36.311261+00:00",
           "translationLastCommit": "0971d1a7",
           "translationLastModified": "2026-12-12T11:25:33+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 44276,
+          "bytes": 45186,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-indigo-dyeing.md",
@@ -284075,8 +284115,8 @@
           "sourceContentHash": "sha256:f040451fcb714a72",
           "sourceBodyHash": "sha256:4cd6dfa4158b98c9",
           "translatedAt": "2026-12-27T10:13:30.271663+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "606798c7",
+          "translationLastModified": "2026-12-27T19:54:56+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 53361,
