@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia : un fort aux quatre noms'
-description: "En 1624, les Néerlandais reconstruisent un fort à Tayouan (Tainan), d'abord nommé Fort Orange, puis rebaptisé Fort Zeelandia deux ans plus tard. En 1662, Koxinga assiège le fort pendant neuf mois ; le gouverneur néerlandais Coyett remet les clés, et le lieu devient la capitale du royaume de Tungning. Sous la dynastie Qing, les murailles sont démolies pour construire le Fort de l'Or Éternel ; à l'époque japonaise, le fort intérieur est rasé. En 2022, le ministère de la Culture fusionne les vestiges et les renomme « vestiges du Fort Zeelandia ». Quatre noms, quatre périodes de domination."
+description: "En 1624, les Néerlandais reconstruisent un fort à Tayouan (Tainan), d'abord nommé Fort Orange. Le siège de la compagnie ordonne de le rebaptiser Fort Zeelandia en 1626. L’avis parvient à Tayouan en 1627. En 1662, Koxinga assiège le fort pendant neuf mois ; le gouverneur néerlandais Coyett remet les clés, et le lieu devient la capitale du royaume de Tungning. Sous la dynastie Qing, les murailles sont démolies pour construire le Fort de l'Or Éternel ; à l'époque japonaise, le fort intérieur est rasé. En 2022, le ministère de la Culture fusionne les vestiges et les renomme « vestiges du Fort Zeelandia ». Quatre noms, quatre périodes de domination."
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-24T17:54:47.633803+00:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia : un château, quatre noms
 
-> **Aperçu en 30 secondes :** En août 1624, la Compagnie néerlandaise des Indes orientales reconstruisit un fort à Tayouan (Tainan), le nomma Fort Orange, puis le rebaptisa Fort Zeelandia en 1626. Le fort principal fut achevé en 1634 et devint le pivot central de la domination néerlandaise à Taïwan. En février 1662, après neuf mois de siège par Koxinga (Zheng Chenggong), le gouverneur néerlandais Coyett remit les clés ; le site devint alors la ville d'Anping et le château royal des Ming-Zheng. Sous la dynastie Qing, les murailles furent démolies pour construire le fort Eternal Golden Castle (Yizai Jincheng) ; à l'époque japonaise, le fort intérieur fut rasé ; en 2022, le ministère de la Culture fusionna les vestiges et les rebaptisa « vestiges du Fort Zeelandia » (熱蘭遮堡遺構).
+> **Aperçu en 30 secondes :** En août 1624, la Compagnie néerlandaise des Indes orientales reconstruisit un fort à Tayouan (Tainan), le nomma Fort Orange. En 1626, le siège de la compagnie ordonna de le rebaptiser Fort Zeelandia. L’avis parvint à Tayouan en 1627. Le fort principal fut achevé en 1634 et devint le pivot central de la domination néerlandaise à Taïwan. En février 1662, après neuf mois de siège par Koxinga (Zheng Chenggong), le gouverneur néerlandais Coyett remit les clés ; le site devint alors la ville d'Anping et le château royal des Ming-Zheng. Sous la dynastie Qing, les murailles furent démolies pour construire le fort Eternal Golden Castle (Yizai Jincheng) ; à l'époque japonaise, le fort intérieur fut rasé ; en 2022, le ministère de la Culture fusionna les vestiges et les rebaptisa « vestiges du Fort Zeelandia » (熱蘭遮堡遺構).
 
 ---
 
@@ -46,7 +46,7 @@ Un château a porté quatre noms différents dans l'histoire de Taïwan.
 
 En 1624, les Néerlandais érigèrent un fort sur la côte de Tayouan, le baptisant « Fort Oranje » (Fort Oranje), en hommage au prince d'Orange, meneur de la guerre d'indépendance néerlandaise.[^1]
 
-Le 29 septembre 1626, le Conseil des XVII de la Compagnie des Indes orientales ordonna de le renommer « Fort Zeelandia » (Fort Zeelandia), du nom de la province de Zélande, l'une des sept provinces des Pays-Bas. En juin 1627, le gouvernement général de Batavia fit transmettre l'ordre, enjoignant aux autorités de Tayouan de proclamer le changement de nom selon l'usage néerlandais, en saluant de coups de canon et en distribuant des chapeaux aux habitants.[^1]
+Le 29 septembre 1626, le Conseil des XVII de la Compagnie des Indes orientales ordonna de le renommer « Fort Zeelandia » (Fort Zeelandia), du nom de la province de Zélande, l'une des sept provinces des Pays-Bas. En juin 1627, les autorités de Tayouan reçurent par le gouvernement général de Batavia l’ordre de proclamer le changement de nom selon l'usage néerlandais, en saluant de coups de canon et en distribuant des chapeaux aux habitants.[^1][^2]
 
 En 1662, Koxinga (Zheng Chenggong) récupéra le fort et le rebaptisa Anping (安平鎮) ; les trois générations de souverains de la famille Zheng y résidèrent, et la population l'appelait « la ville du roi » (王城).[^1]
 
@@ -102,4 +102,6 @@ En 2022, les deux monuments nationaux ont été fusionnés et renommés « Vesti
 
 ## Références
 
-[^1]: [Fort d'Anping (Fort Zeelandia) (Wikipédia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — 1623-10-25 : construction d'un fortin simple et attaque par le feu l'année suivante ; 1624-08 : reconstruction du fort Orange sur le même site ; 1626-09-29 : renommé fort Zeelandia ; 1632 : fort principal supérieur et 1634 : achèvement ; 1637–1639 : fort extérieur ; 1639 : redoute d'Utrecht ; 1653 : fort Provintia ; 1660 : bastion nord-est ; 1661 : débarquement et 1662-01-25 : bombardement, 02-01 : lettre de reddition, 02-09 : remise des clés ; période Ming-Zheng : ville d'Anping et capitale ; époque Qing : abandon et 1868 : guerre du camphre ; 1874 : château d'or éternel (Yizai Jincheng) ; 1871 : photographies de Thomson ; période japonaise : 1897 : nivellement de la ville intérieure et 1933 : classement comme site historique ; 1983 et 2004 : deux sites historiques nationaux ; 2022 : fusion et renommage en vestiges du fort Zeelandia.
+[^1]: [Fort d'Anping (Fort Zeelandia) (Wikipédia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — 1623-10-25 : construction d'un fortin simple et attaque par le feu l'année suivante ; 1624-08 : reconstruction du fort Orange sur le même site ; 1626-09-29 : ordre de le renommer fort Zeelandia ; 1632 : fort principal supérieur et 1634 : achèvement ; 1637–1639 : fort extérieur ; 1639 : redoute d'Utrecht ; 1653 : fort Provintia ; 1660 : bastion nord-est ; 1661 : débarquement et 1662-01-25 : bombardement, 02-01 : lettre de reddition, 02-09 : remise des clés ; période Ming-Zheng : ville d'Anping et capitale ; époque Qing : abandon et 1868 : guerre du camphre ; 1874 : château d'or éternel (Yizai Jincheng) ; 1871 : photographies de Thomson ; période japonaise : 1897 : nivellement de la ville intérieure et 1933 : classement comme site historique ; 1983 et 2004 : deux sites historiques nationaux ; 2022 : fusion et renommage en vestiges du fort Zeelandia.
+
+[^2]: [Banque de la mémoire culturelle de Taïwan — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Étude historique sur le parc national de Taijiang](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — La première source date l’ordre du siège du 29 septembre 1626. La seconde indique que l’avis transmis par Batavia est parvenu à Tayouan en juin 1627.

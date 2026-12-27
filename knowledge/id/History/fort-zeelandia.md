@@ -1,6 +1,6 @@
 ---
 title: 'Fort Zeelandia: Empat Nama untuk Sebuah Benteng'
-description: 'Pada tahun 1624, orang Belanda membangun kembali sebuah benteng di Dawan, Tainan, yang awalnya bernama Fort Oranje, lalu berganti nama menjadi Fort Zeelandia dua tahun kemudian. Pada tahun 1662, Koxinga mengepung benteng tersebut selama sembilan bulan hingga Gubernur Coen menyerahkan kunci, menjadikannya kota kerajaan Ming Zheng. Pada masa Dinasti Qing, temboknya dibongkar untuk membangun Yizai Jincheng, dan pada era Jepang, bagian dalam benteng diratakan. Pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisa tersebut dan mengubah namanya menjadi "Situs Fort Zeelandia". Empat nama, empat periode pemerintahan.'
+description: 'Pada tahun 1624, orang Belanda membangun kembali sebuah benteng di Dawan, Tainan, yang awalnya bernama Fort Oranje. Kantor pusat perusahaan memerintahkan perubahan nama menjadi Fort Zeelandia pada 1626. Pemberitahuannya tiba di Dawan pada 1627. Pada tahun 1662, Koxinga mengepung benteng tersebut selama sembilan bulan hingga Gubernur Coen menyerahkan kunci, menjadikannya kota kerajaan Ming Zheng. Pada masa Dinasti Qing, temboknya dibongkar untuk membangun Yizai Jincheng, dan pada era Jepang, bagian dalam benteng diratakan. Pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisa tersebut dan mengubah namanya menjadi "Situs Fort Zeelandia". Empat nama, empat periode pemerintahan.'
 date: 2026-10-20
 category: 'History'
 tags:
@@ -28,15 +28,15 @@ imageCredit: 'Johannes Vingboons / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Zeelandia_from_Dutch.jpg'
 translatedFrom: 'History/熱蘭遮城.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:21bed584f71f5ada'
-sourceBodyHash: 'sha256:b49fb8120ec85e1b'
-translatedAt: '2026-10-25T01:38:03+08:00'
+sourceCommitSha: '17a4af0adc'
+sourceContentHash: 'sha256:2c1ef02ee6c8e620'
+sourceBodyHash: 'sha256:a1deeddfeb7cac2b'
+translatedAt: '2026-12-26T17:05:35.015229+00:00'
 ---
 
 # Fort Zeelandia: Empat Nama untuk Sebuah Benteng
 
-> **Ringkasan 30 Detik:** Pada Agustus 1624, Vereenigde Oostindische Compagnie (VOC) membangun kembali benteng di Dawan, Tainan, dan menamakannya Fort Oranje, yang kemudian berganti nama menjadi Fort Zeelandia pada tahun 1626. Benteng utama selesai dibangun pada tahun 1634, menjadi pusat kendali pemerintahan Belanda di Taiwan. Pada Februari 1662, setelah Koxinga mengepung benteng selama sembilan bulan, Gubernur Coen menyerahkan kunci, dan tempat ini menjadi Kota Anping serta kota kerajaan bagi Ming Zheng. Tembok benteng dibongkar pada masa Dinasti Qing untuk membangun Yizai Jincheng, bagian dalam benteng diratakan pada era Jepang, dan pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisanya dengan nama baru "Situs Fort Zeelandia".
+> **Ringkasan 30 Detik:** Pada Agustus 1624, Vereenigde Oostindische Compagnie (VOC) membangun kembali benteng di Dawan, Tainan, dan menamakannya Fort Oranje. Kantor pusat VOC memerintahkan perubahan nama menjadi Fort Zeelandia pada 1626. Pemberitahuannya tiba di Dawan pada 1627. Benteng utama selesai dibangun pada tahun 1634, menjadi pusat kendali pemerintahan Belanda di Taiwan. Pada Februari 1662, setelah Koxinga mengepung benteng selama sembilan bulan, Gubernur Coen menyerahkan kunci, dan tempat ini menjadi Kota Anping serta kota kerajaan bagi Ming Zheng. Tembok benteng dibongkar pada masa Dinasti Qing untuk membangun Yizai Jincheng, bagian dalam benteng diratakan pada era Jepang, dan pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisanya dengan nama baru "Situs Fort Zeelandia".
 
 ---
 
@@ -46,7 +46,7 @@ Sebuah benteng telah berganti empat nama dalam sejarah Taiwan.
 
 Pada tahun 1624, orang Belanda membangun benteng di pesisir Dawan dan menamakannya "Fort Oranje" (Benteng Oranje), untuk memperingati Pangeran Oranye yang memimpin perang kemerdekaan Belanda. [^1]
 
-Pada 29 September 1662, dewan direksi tujuh belas orang dari kantor pusat Amsterdam memerintahkan perubahan nama menjadi "Fort Zeelandia", mengambil nama Provinsi Zeeland, salah satu dari tujuh provinsi di Belanda. Pada Juni 1627, Gubernur Jenderal Batavia mengirimkan pemberitahuan yang meminta otoritas Dawan untuk mengumumkan perubahan nama tersebut dengan menembakkan meriam dan membagikan topi kepada warga sesuai tradisi Belanda. [^1]
+Pada 29 September 1626, dewan direksi tujuh belas orang dari kantor pusat Amsterdam memerintahkan perubahan nama menjadi "Fort Zeelandia", mengambil nama Provinsi Zeeland, salah satu dari tujuh provinsi di Belanda. Pada Juni 1627, otoritas Dawan menerima pemberitahuan melalui Gubernur Jenderal di Batavia yang meminta mereka mengumumkan perubahan nama tersebut dengan menembakkan meriam dan membagikan topi kepada warga sesuai tradisi Belanda. [^1][^2]
 
 Pada tahun 1662, Koxinga mengambil alih benteng tersebut dan mengubah namanya menjadi Kota Anping. Tiga generasi penguasa keluarga Zheng tinggal di sini, sehingga masyarakat menyebutnya sebagai "Kota Kerajaan". [^1]
 
@@ -102,4 +102,6 @@ Pada tahun 2022, kedua monumen bersejarah nasional tersebut digabungkan dan dina
 
 ## Referensi
 
-[^1]: [Benteng Anping (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Pembangunan benteng sederhana pada 25-10-1623 dan serangan api tahun berikutnya; pembangunan kembali Fort Oranje di lokasi asli pada Agustus 1624; perubahan nama menjadi Fort Zeelandia pada 29-09-1626; penyelesaian benteng utama tingkat atas pada 1632 dan tingkat bawah pada 1634; penyelesaian benteng luar tahun 1637–1639; Benteng Utrecht tahun 1639; Fort Provintia tahun 1653; bastion timur laut tahun 1660; pendaratan tahun 1661 dan pemboman pada 25-01-1662; penyerahan diri pada 01-02; penyerahan kunci pada 09-02; Kota Anping dan Kota Kerajaan masa Ming Zheng; pengabaian masa Dinasti Qing dan Perang Kamper 1868; Yizai Jincheng tahun 1874; fotografi Thomson tahun 1871; perataan tembok dalam oleh Jepang pada 1897 dan penetapan situs sejarah tahun 1933; dua monumen bersejarah nasional tahun 1983 dan 2004; penggabungan dan perubahan nama menjadi Situs Fort Zeelandia pada tahun 2022.
+[^1]: [Benteng Anping (Fort Zeelandia) (Wikipedia)](https://zh.wikipedia.org/zh-tw/熱蘭遮城) — Pembangunan benteng sederhana pada 25-10-1623 dan serangan api tahun berikutnya; pembangunan kembali Fort Oranje di lokasi asli pada Agustus 1624; perintah perubahan nama menjadi Fort Zeelandia pada 29-09-1626; penyelesaian benteng utama tingkat atas pada 1632 dan tingkat bawah pada 1634; penyelesaian benteng luar tahun 1637–1639; Benteng Utrecht tahun 1639; Fort Provintia tahun 1653; bastion timur laut tahun 1660; pendaratan tahun 1661 dan pemboman pada 25-01-1662; penyerahan diri pada 01-02; penyerahan kunci pada 09-02; Kota Anping dan Kota Kerajaan masa Ming Zheng; pengabaian masa Dinasti Qing dan Perang Kamper 1868; Yizai Jincheng tahun 1874; fotografi Thomson tahun 1871; perataan tembok dalam oleh Jepang pada 1897 dan penetapan situs sejarah tahun 1933; dua monumen bersejarah nasional tahun 1983 dan 2004; penggabungan dan perubahan nama menjadi Situs Fort Zeelandia pada tahun 2022.
+
+[^2]: [Bank Memori Budaya Taiwan — Fort Zeelandia](https://tcmb.culture.tw/zh-tw/detail?id=161884&indexCode=Culture_Place) · [Kajian sejarah Taman Nasional Taijiang](https://ws.moi.gov.tw/Download.ashx?icon=..pdf&n=MjAxMzExMjYxNTU3NDAxMTU0OTkucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9USk5QL0ZpbGVVcGxvYWRMaXN0LzIwMTMxMTI2MTU1NzQwMTE1NDk5LnBkZg%3D%3D#page=59) — Sumber pertama mencatat perintah kantor pusat pada 29 September 1626. Sumber kedua mencatat bahwa pemberitahuan tiba di Dawan melalui Batavia pada Juni 1627.
