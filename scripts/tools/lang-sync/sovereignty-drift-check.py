@@ -18,7 +18,7 @@
 
 用法：
   python3 scripts/tools/lang-sync/sovereignty-drift-check.py --since '7 days ago'
-  python3 scripts/tools/lang-sync/sovereignty-drift-check.py --commit dfa988cf3
+  python3 scripts/tools/lang-sync/sovereignty-drift-check.py --commit dfa988cf3 --show-skipped
   exit 0 = 量完（有沒有候選都是 0，這支不擋路）；exit 2 = 沒有東西可量或 git 讀取失敗
 """
 from __future__ import annotations
@@ -66,6 +66,7 @@ GROUPS: dict[str, tuple[re.Pattern, re.Pattern]] = {
 }
 SHA_RE = re.compile(r"^sourceCommitSha:\s*['\"]?([0-9a-f]{6,40})", re.M)
 FROM_RE = re.compile(r"^translatedFrom:\s*(['\"]?)(.+?)\1\s*$", re.M)
+EMPTY_FROM_RE = re.compile(r"""translatedFrom:[ \t]*(?:""|''|~|null)?[ \t]*(?:#[^\r\n]*)?(?=\r?\n|$)""")
 FN_DEF_RE = re.compile(r"^\[\^[^\]]+\]:.*$", re.M)
 URL_RE = re.compile(r"https?://\S+|\]\([^)]*\)")
 
@@ -173,11 +174,44 @@ def changes(since: str | None, commits: list[str]) -> list[tuple[str, str]]:
     return out
 
 
+def read_versions(blobs: Blobs, sha: str, path: str) -> tuple[str, str, str, str] | str:
+    """讀出比對用的四個版本，或回傳第一個使這筆無法比對的原因。"""
+    old_rev = f"{sha}^"
+    old, new = blobs.get(old_rev, path), blobs.get(sha, path)
+    if not old:
+        return f"讀不到舊譯文 {old_rev}:{path}" if old is None else f"舊譯文為空 {old_rev}:{path}"
+    if not new:
+        return f"讀不到新譯文 {sha}:{path}" if new is None else f"新譯文為空 {sha}:{path}"
+
+    src = FROM_RE.search(new)
+    s_old, s_new = SHA_RE.search(old), SHA_RE.search(new)
+    if not src:
+        return "新譯文缺 translatedFrom"
+    if not s_old:
+        return "舊譯文缺 sourceCommitSha 或格式無法辨識"
+    if not s_new:
+        return "新譯文缺 sourceCommitSha 或格式無法辨識"
+
+    zh = f"knowledge/{src.group(2)}"
+    old_src, new_src = s_old.group(1), s_new.group(1)
+    zh_old, zh_new = blobs.get(old_src, zh), blobs.get(new_src, zh)
+    # FROM_RE can cross an empty field into the next line. Keep the existing
+    # lookup, but explain the field when the comparison already has to skip.
+    if (zh_old is None or zh_new is None) and EMPTY_FROM_RE.match(new, src.start()):
+        return "新譯文的 translatedFrom 為空"
+    if zh_old is None:
+        return f"讀不到舊中文母稿 {old_src}:{zh}"
+    if zh_new is None:
+        return f"讀不到新中文母稿 {new_src}:{zh}"
+    return old, new, zh_old, zh_new
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--since", help="回頭量這段時間落地的重翻，例如 '7 days ago'")
     g.add_argument("--commit", action="append", default=[], help="只量這個 commit（可重複）")
+    ap.add_argument("--show-skipped", action="store_true", help="列出未能比對的譯文、提交與原因")
     args = ap.parse_args()
     todo = changes(args.since, args.commit)
     if not todo:
@@ -186,19 +220,14 @@ def main() -> int:
     blobs = Blobs()
     measured = skipped = hits = 0
     for sha, path in todo:
-        new, old = blobs.get(sha, path), blobs.get(f"{sha}^", path)
-        src = FROM_RE.search(new or "")
-        s_old, s_new = SHA_RE.search(old or ""), SHA_RE.search(new or "")
-        if not (new and old and src and s_old and s_new):
+        versions = read_versions(blobs, sha, path)
+        if isinstance(versions, str):
             skipped += 1
-            continue
-        zh = f"knowledge/{src.group(2)}"
-        zh_old, zh_new = blobs.get(s_old.group(1), zh), blobs.get(s_new.group(1), zh)
-        if zh_old is None or zh_new is None:
-            skipped += 1
+            if args.show_skipped:
+                print(f"略過 {path} @ {sha[:10]}：{versions}")
             continue
         measured += 1
-        notes = compare(old, new, zh_old, zh_new)
+        notes = compare(*versions)
         if notes:
             hits += 1
             print(f"🔎 {path} @ {sha[:10]}")
