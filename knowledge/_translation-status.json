@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T20:39:09+08:00",
-    "zhCommitHead": "97c729cc00",
+    "lastUpdated": "2026-12-27T20:50:50+08:00",
+    "zhCommitHead": "17ae7ffb10",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -68,16 +68,16 @@
       },
       "id": {
         "total_zh": 1528,
-        "fresh": 1023,
+        "fresh": 1024,
         "stale": 262,
         "metadata_stale": 37,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1043,
-        "stale": 251,
+        "fresh": 1044,
+        "stale": 250,
         "metadata_stale": 27,
         "missing": 207,
         "orphan": 0
@@ -131230,8 +131230,8 @@
           "sourceContentHash": "sha256:c94adb5a210b8508",
           "sourceBodyHash": "sha256:93d5963fc8000e94",
           "translatedAt": "2026-12-27T10:55:46.286073+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "17ae7ffb",
+          "translationLastModified": "2026-12-27T20:39:10+08:00",
           "inferred": false,
           "footnoteDefs": 109,
           "bytes": 119759,
@@ -138519,21 +138519,19 @@
         "pt": {
           "path": "pt/People/no-party-for-cao-dong.md",
           "translatedFrom": "People/草東沒有派對.md",
-          "sourceCommitSha": "5af60752ce",
-          "sourceContentHash": "sha256:62a474db99f7907b",
-          "sourceBodyHash": "sha256:df0b89348caf6487",
-          "translatedAt": "2026-11-29T03:26:45.349186+00:00",
+          "sourceCommitSha": "d2f1431f2b",
+          "sourceContentHash": "sha256:ea16dd3e72c97709",
+          "sourceBodyHash": "sha256:b7692f4874413c14",
+          "translatedAt": "2026-12-27T12:50:07.637177+00:00",
           "translationLastCommit": "636b173b",
           "translationLastModified": "2026-11-29T12:59:29+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 44832,
+          "bytes": 45127,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/no-party-for-cao-dong.md",
@@ -169580,7 +169578,21 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-27T12:39:33.395816+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 54493,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
