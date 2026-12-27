@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T12:35:44+08:00",
-    "zhCommitHead": "8d6bb79aa2",
+    "lastUpdated": "2026-12-27T12:52:23+08:00",
+    "zhCommitHead": "47ddd9381c",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1526,
-        "fresh": 1015,
+        "fresh": 1016,
         "stale": 274,
         "metadata_stale": 30,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 259,
         "metadata_stale": 25,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "id": {
@@ -155571,8 +155571,8 @@
           "sourceContentHash": "sha256:5a267f533bfab440",
           "sourceBodyHash": "sha256:7ffdd70e857a9801",
           "translatedAt": "2026-12-27T02:55:55.853103+00:00",
-          "translationLastCommit": "d683473e",
-          "translationLastModified": "2026-11-27T12:12:31+08:00",
+          "translationLastCommit": "47ddd938",
+          "translationLastModified": "2026-12-27T12:35:44+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 53513,
@@ -215246,10 +215246,38 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T04:36:06.813795+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 50149,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T04:43:57.349242+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 53707,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/tianbula-taiwanese-tempura.md",
@@ -270585,8 +270613,8 @@
           "sourceContentHash": "sha256:796071d658e54938",
           "sourceBodyHash": "sha256:dc50ad2759951553",
           "translatedAt": "2026-12-27T03:42:26.723672+00:00",
-          "translationLastCommit": "d7d7ac3d",
-          "translationLastModified": "2026-12-12T11:25:35+08:00",
+          "translationLastCommit": "47ddd938",
+          "translationLastModified": "2026-12-27T12:35:44+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 44241,
