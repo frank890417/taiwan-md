@@ -332,6 +332,36 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-27 twmd-maintainer-daily — distill-commits-past-the-load-surface-cap：週日蒸餾把四段寫回 canonical，讓甦醒載入面超出上限，main 的 pytest 紅了六小時
+
+- **pattern**: `distill-commits-past-the-load-surface-cap`
+- **原則**：會把文字寫進甦醒載入面的 routine，commit 前要先跑 `test_wake_context_tiers.py::test_static_load_surface_is_within_budget`。上限的閘門已經存在，缺的是寫入端在 commit 前問它。
+- **觸發**：12-27 03:08 distill-weekly 把 13 條分進 REFLEXES #38 與 MEMORY §神經迴路。之後 main 上 Python tests 與 Engineering contracts 兩條紅燈，原因都是 reflexes-top5 超 125 bytes、neural 超 996 bytes。本班蒸餾五條舊條目（原文指標留在 git `64508f2a61`）才回到上限內（`05047da4eb`）。紅燈期間任何投稿 PR 都會繼承它。
+- **instances**：
+- **可能層級**：操作規則（DISTILL SOP 的 commit 前一步）
+- **相關**：MEMORY §神經迴路「Pipeline 自身會 silent inflate」（差異：那條講的是 pipeline 檔案膨脹，本條講的是閘門存在而寫入端不問它）；REFLEXES #38
+- **verification_count**: 1
+
+### 2026-12-27 twmd-maintainer-daily — retranslation-revives-a-fix-still-in-review：投稿者修中文與 12 語的 PR 還開著，babel 從舊中文重譯印地語版，把錯的說法寫回去，PR 也因此衝突
+
+- **pattern**: `retranslation-revives-a-fix-still-in-review`
+- **原則**：派工端排重譯前，要看有沒有開著的 PR 正在改同一篇的中文母稿。母稿還沒合併，重譯只會把舊錯誤投射一次，還製造衝突。
+- **觸發**：#2813〈王連晟〉把「整點、合成人聲」改成「觀眾進場觸發、小學生的聲音」，zh 加 12 語一起改。12-27 02:51 babel `562808ee7c` 從舊中文重譯 hi，main 上的 hi 回到錯誤說法，PR 對 hi 衝突。本班在 main 合進 PR 分支、衝突檔採 PR 版（`6d7afba4ea`）才合得進去。同一班 #2822 英文人工校對版的 `sourceCommitSha` 指在修正前的中文，若不手動對齊也會被判 body-drift、排進機器重譯蓋掉。
+- **instances**：
+- **可能層級**：工具層（dispatcher 排程前查 `gh pr list --json files` 的中文母稿路徑）
+- **相關**：MEMORY §神經迴路「派工端不看開著的翻譯 PR」（差異：那條是投稿者在翻同一篇譯文；本條是投稿者在改母稿，重譯的是被改之前的版本）。神經迴路已貼著上限，所以放 inbox，不在原條目補驗證行
+- **verification_count**: 1
+
+### 2026-12-27 twmd-maintainer-daily — contributor-cites-own-site-again：同一位投稿者連兩天把自營網站放進腳註，兩班各自人工抓到
+
+- **pattern**: `contributor-cites-own-site-again`
+- **原則**：投稿者自己揭露經營的網站，第二次出現時就不該再靠審稿人逐條抓，要有閘門（submission-standard 對已知自營網域標示 soft 提示）。
+- **觸發**：12-26 維護班合併 hansai-art 的〈燈會〉時，拿掉商業彙整站腳註和它撐的句子（`86ed7ea336`）。12-27 同一位投稿者的 #2789 又新增 6 條 bid.aieo.tw 腳註，其中三句只靠它。投稿者有揭露，所以留言是請他協助改成一手來源，不是指責。
+- **instances**：
+- **可能層級**：操作規則＋工具層
+- **相關**：CITATION-GUIDE（目前沒有「投稿者自營網站」這一格）
+- **verification_count**: 2
+
 ### 2026-12-26 twmd-maintainer-daily — stale-index-copy-blocks-the-merge：工作樹跟 HEAD 一樣，擋住合併的是 index 裡一份舊的暫存版本
 
 - **pattern**: `stale-index-copy-blocks-the-merge`
