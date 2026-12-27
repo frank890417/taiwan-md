@@ -102,7 +102,7 @@ _Declaración de intereses: el autor presentó VoAI en su blog personal e incluy
 
 [^3]: [Ministerio de Educación: lanzamiento del sistema de consulta del corpus de taiwanés](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=2BF92E180FD68C1A) — Comunicado de 2024 que detalla el volumen del corpus disponible bajo solicitud, los objetivos de la ampliación y su fecha prevista de finalización.
 
-[^4]: [Universidad Nacional Yang Ming Chiao Tung: Breeze-ASR-26 y el reconocimiento de voz en taiwanés](https://iais.nycu.edu.tw/news_detail210.html) — Comunicado universitario fechado el 21 de agosto de 2026 y publicado el 7 de septiembre. Indica la colaboración con MediaTek Research, las descargas y los límites de la evaluación.
+[^4]: [Universidad Nacional Yang Ming Chiao Tung: Breeze-ASR-26 y el reconocimiento de voz en taiwanés](https://iais.nycu.edu.tw/news_detail210.html) — Comunicado universitario publicado el 7 de septiembre de 2026, con datos verificados al 21 de agosto. Indica la colaboración con MediaTek Research, las descargas y los límites de la evaluación.
 
 [^5]: [Breeze Taigi: Benchmarks and Models for Taiwanese Hokkien Speech Recognition and Synthesis](https://arxiv.org/pdf/2603.19259) — Estudio de la Universidad Nacional Yang Ming Chiao Tung y MediaTek Research presentado en arXiv en febrero de 2026. Describe de dónde salieron las muestras, el método de puntuación y los resultados de reconocimiento y síntesis.
 
