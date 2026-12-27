@@ -10,10 +10,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'People/陳玉勳.md'
-sourceCommitSha: 'd0a3d68bd'
-sourceContentHash: 'sha256:1991c8045c2f2c40'
-sourceBodyHash: 'sha256:ae4d7d2f8418495d'
-translatedAt: '2026-12-25T06:04:12.574440+00:00'
+sourceCommitSha: 'b0586c5b9'
+sourceContentHash: 'sha256:dc19bc289d6ab6a5'
+sourceBodyHash: 'sha256:a2d899f5ea9e337d'
+translatedAt: '2026-12-26T09:25:05.347684+00:00'
 ---
 
 # 천위쉰: 타이완 코미디 영화의 따뜻한 마술사
@@ -58,7 +58,7 @@ translatedAt: '2026-12-25T06:04:12.574440+00:00'
 
 《요리대전》의 성공은 타이완 전통 문화에 대한 깊이 있는 발굴에 있었다. 천위쉰은 코미디 형식을 통해 반저 문화의 정수를 선보임으로써 젊은 관객들이 전통 기술의 가치를 인식하게 했다.
 
-영화는 양요닝(楊祐寧), [린즈링](/ko/people/brigitte-lin-legendary-actress/) 등 스타급 출연진을 결집하여 상업성과 예술성 사이의 훌륭한 균형을 맞추었다. 《요리대전》은 흥행뿐만 아니라 평단의 인정도 받았다.
+양유닝(楊祐寧), 샤위차오(夏于喬), 린메이슈(林美秀)가 주연을 맡았다[^6]. 《요리대전》은 흥행뿐만 아니라 평단의 인정도 받았다.
 
 ## 마술적 사실주의: 《사라진 연인절》
 
@@ -135,3 +135,5 @@ translatedAt: '2026-12-25T06:04:12.574440+00:00'
 [^4]: 타이베이 금마영화제, 제32회 금마장 《열대어》 최우수 각본, https://www.goldenhorse.org.tw/
 
 [^5]: 국가 영화 및 시청 문화 중심, 타이완 코미디 영화 발전 맥락, https://www.tfai.org.tw/
+
+[^6]: [Busan International Film Festival — Zone Pro Site: The Moveable Feast (2013)](https://www.biff.kr/kor/html/archive/arc_history_view.asp?kind=search&m_idx=10885&pyear=2013) — 2013년 영화제 프로그램에 주연 배우 세 명이 나와 있다.
