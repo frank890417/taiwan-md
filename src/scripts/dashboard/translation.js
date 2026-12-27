@@ -35,18 +35,11 @@ function renderTranslations(data, vitals) {
         const s = data.summary[l];
         const isSsot = l === 'zh-TW';
         // freshPct = 真實健康度（只算 fresh，不含 stale）— 中央大字
-        // 舊 percentage = (fresh+stale)/total，仍保留作為 sub-label
+        // 舊快照無 freshPct 時，沿用 percentage。
         const freshPct = s.freshPct != null ? s.freshPct : s.percentage;
-        const stalePct =
-          s.stale != null && maxTotal > 0
-            ? parseFloat(((s.stale / maxTotal) * 100).toFixed(1))
-            : 0;
-        const missPct =
-          s.missing != null && maxTotal > 0
-            ? parseFloat(((s.missing / maxTotal) * 100).toFixed(1))
-            : 0;
-        const fresh = s.fresh != null ? s.fresh : s.total;
-        const stale = s.stale != null ? s.stale : 0;
+        const fresh = s.fresh ?? s.total;
+        // The three visible states group metadata-only and body lag together.
+        const stale = (s.stale ?? 0) + (s.metadataStale ?? 0);
         const miss = s.missing != null ? s.missing : 0;
         const deficit = s.deficit != null ? s.deficit : 0;
 
@@ -217,9 +210,9 @@ function renderTranslations(data, vitals) {
               if (!cell) {
                 return `<td class="matrix-cell cell-none">0</td>`;
               }
-              // cell shape: { count, fresh, stale, missing, deficit }
+              // Older snapshots omit metadataStale.
               const fresh = cell.fresh || 0;
-              const stale = cell.stale || 0;
+              const stale = (cell.stale ?? 0) + (cell.metadataStale ?? 0);
               const miss = cell.missing || 0;
               const deficit = cell.deficit || 0;
               const freshPct =

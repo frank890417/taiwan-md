@@ -200,6 +200,64 @@ export function buildTranslationSummary({
   return { summary, notInStatus };
 }
 
+/** Apply the same translation-state rules to each canonical category. */
+export function buildTranslationMatrix({
+  zhScope,
+  statusByArticle,
+  statusLangs,
+  langs,
+}) {
+  const categoryScopes = new Map();
+  for (const [source, translations] of zhScope) {
+    const category = source.split('/')[0].toLowerCase();
+    if (!categoryScopes.has(category)) categoryScopes.set(category, new Map());
+    categoryScopes.get(category).set(source, translations);
+  }
+
+  const matrix = {};
+  const holdSet = new Set();
+  for (const category of [...categoryScopes.keys()].sort()) {
+    const scope = categoryScopes.get(category);
+    const { summary } = buildTranslationSummary({
+      zhScope: scope,
+      statusByArticle: statusByArticle ?? {},
+      statusSummary: null,
+      holdSet,
+      langs: statusLangs,
+    });
+    const row = { 'zh-TW': scope.size };
+    const translated = [...scope.values()];
+    for (const lang of langs) {
+      const state = summary[lang];
+      if (state) {
+        const {
+          total: count,
+          fresh,
+          metadataStale,
+          stale,
+          missing,
+          deficit,
+        } = state;
+        row[lang] = { count, fresh, metadataStale, stale, missing, deficit };
+      } else {
+        // Match the summary's file-existence fallback for this language.
+        const count = translated.filter((entry) => entry[lang]).length;
+        const missing = scope.size - count;
+        row[lang] = {
+          count,
+          fresh: count,
+          metadataStale: 0,
+          stale: 0,
+          missing,
+          deficit: missing,
+        };
+      }
+    }
+    matrix[category] = row;
+  }
+  return matrix;
+}
+
 // 心臟「流量格」誠實化（reports/fortnight-deep-review-2026-09-05.md §2.5 / §4.2 E1）：
 // articlesLast7Days／30Days 量的是「進庫存量」，投稿 PR 併入跟 Taiwan.md 自己走完
 // REWRITE 產線寫完的文章不分。這支從 ARTICLE-DONE-LOG.md 的完成紀錄（Taiwan.md 自產
@@ -1123,13 +1181,13 @@ async function main() {
     if (statusLangSummary[lang]) {
       summary[lang] = statusLangSummary[lang];
     } else {
-      const total = languageCoverage[lang];
-      const fallbackMissing = Math.max(0, articles.length - total);
+      let total = 0;
       let fallbackOnHold = 0;
       for (const [zhPath, translations] of zhScope) {
-        if (holdSet.has(zhPath) && !translations[lang]) fallbackOnHold++;
+        if (translations[lang]) total++;
+        else if (holdSet.has(zhPath)) fallbackOnHold++;
       }
-      fallbackOnHold = Math.min(fallbackOnHold, fallbackMissing);
+      const fallbackMissing = zhScope.size - total;
       summary[lang] = {
         total,
         percentage:
@@ -1137,10 +1195,11 @@ async function main() {
             ? parseFloat(((total / articles.length) * 100).toFixed(1))
             : 0,
         fresh: total, // unknown breakdown → assume all fresh (pre-status.json behaviour)
+        metadataStale: 0,
         stale: 0,
-        missing: Math.max(0, articles.length - total),
+        missing: fallbackMissing,
         orphan: 0,
-        deficit: Math.max(0, articles.length - total),
+        deficit: fallbackMissing,
         freshPct:
           articles.length > 0
             ? parseFloat(((total / articles.length) * 100).toFixed(1))
@@ -1152,69 +1211,12 @@ async function main() {
     }
   }
 
-  // Matrix: category -> { lang: { fresh, stale, missing, count }, zh-TW: count }
-  const matrix = {};
-  const zhCategoryCounts = {};
-  for (const a of articles) {
-    zhCategoryCounts[a.category] = (zhCategoryCounts[a.category] || 0) + 1;
-  }
-  // Build per-category 3-state if statusByArticle available
-  // statusByArticle key shape: "Category/zh-filename.md"（PascalCase 來自 zh canonical 路徑）
-  const categoryStateBuckets = {}; // { catLower: { lang: { fresh, stale, missing } } }
-  if (statusByArticle) {
-    for (const [zhPath, entry] of Object.entries(statusByArticle)) {
-      const catRaw = zhPath.split('/')[0];
-      const catLower = catRaw.toLowerCase();
-      if (!categoryStateBuckets[catLower]) {
-        categoryStateBuckets[catLower] = {};
-      }
-      for (const lang of TRANSLATION_LANGS) {
-        const tdata = entry.translations?.[lang];
-        if (!tdata) continue;
-        const status = tdata.status || 'missing';
-        if (!categoryStateBuckets[catLower][lang]) {
-          categoryStateBuckets[catLower][lang] = {
-            fresh: 0,
-            stale: 0,
-            missing: 0,
-          };
-        }
-        if (status === 'fresh' || status === 'stale' || status === 'missing') {
-          categoryStateBuckets[catLower][lang][status]++;
-        }
-      }
-    }
-  }
-
-  for (const cat of Object.keys(zhCategoryCounts).sort()) {
-    const zhCount = zhCategoryCounts[cat];
-    matrix[cat] = { 'zh-TW': zhCount };
-    for (const lang of TRANSLATION_LANGS) {
-      const bucket = categoryStateBuckets[cat]?.[lang];
-      if (bucket) {
-        const fresh = bucket.fresh;
-        const stale = bucket.stale;
-        const miss = bucket.missing;
-        matrix[cat][lang] = {
-          count: fresh + stale, // backward-compat（template 舊版用）
-          fresh,
-          stale,
-          missing: miss,
-          deficit: Math.max(0, zhCount - fresh - stale),
-        };
-      } else {
-        // fallback: existence count only
-        const cnt = translationCategoryCounts[lang][cat] || 0;
-        matrix[cat][lang] = {
-          count: cnt,
-          fresh: cnt,
-          stale: 0,
-          missing: Math.max(0, zhCount - cnt),
-          deficit: Math.max(0, zhCount - cnt),
-        };
-      }
-    }
-  }
+  const matrix = buildTranslationMatrix({
+    zhScope,
+    statusByArticle,
+    statusLangs,
+    langs: TRANSLATION_LANGS,
+  });
 
   // Missing translations per language
   const missing = {};
