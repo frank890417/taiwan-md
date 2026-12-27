@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T09:45:57+08:00",
-    "zhCommitHead": "f29b830d04",
+    "lastUpdated": "2026-12-27T09:57:20+08:00",
+    "zhCommitHead": "69b9ad9b0b",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -52,16 +52,16 @@
       },
       "fr": {
         "total_zh": 1526,
-        "fresh": 1013,
-        "stale": 276,
+        "fresh": 1014,
+        "stale": 275,
         "metadata_stale": 30,
         "missing": 207,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1526,
-        "fresh": 1032,
-        "stale": 261,
+        "fresh": 1033,
+        "stale": 260,
         "metadata_stale": 25,
         "missing": 208,
         "orphan": 0
@@ -132129,8 +132129,8 @@
           "sourceContentHash": "sha256:16e768f76dd45c53",
           "sourceBodyHash": "sha256:e0d2b115d502814f",
           "translatedAt": "2026-12-27T00:03:03.423901+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "69b9ad9b",
+          "translationLastModified": "2026-12-27T09:45:58+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 54473,
@@ -155641,19 +155641,19 @@
         "vi": {
           "path": "vi/People/a-mei.md",
           "translatedFrom": "People/張惠妹.md",
-          "sourceCommitSha": "fc0798f30d",
-          "sourceContentHash": "sha256:aebfe56ef8181ee0",
-          "sourceBodyHash": "sha256:2548692a01191648",
-          "translatedAt": "2026-11-27T05:13:18.679560+00:00",
+          "sourceCommitSha": "29ae86a3a9",
+          "sourceContentHash": "sha256:5a267f533bfab440",
+          "sourceBodyHash": "sha256:7ffdd70e857a9801",
+          "translatedAt": "2026-12-27T01:47:20.438796+00:00",
           "translationLastCommit": "a6c1c088",
           "translationLastModified": "2026-11-27T14:22:16+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 13393,
+          "footnoteDefs": 57,
+          "bytes": 59484,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/a-mei.md",
@@ -270532,21 +270532,19 @@
         "fr": {
           "path": "fr/Culture/taiwan-indigo-dyeing.md",
           "translatedFrom": "Culture/藍染.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:1670373f1f6c3b4a",
-          "sourceBodyHash": "sha256:e04eb558f9b5295b",
-          "translatedAt": "2026-07-07T00:38:22+08:00",
+          "sourceCommitSha": "b353bb0d09",
+          "sourceContentHash": "sha256:796071d658e54938",
+          "sourceBodyHash": "sha256:dc50ad2759951553",
+          "translatedAt": "2026-12-27T01:46:58.477441+00:00",
           "translationLastCommit": "0fc56fec",
           "translationLastModified": "2026-12-12T11:25:37+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 49598,
+          "bytes": 50356,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-indigo-dyeing.md",
