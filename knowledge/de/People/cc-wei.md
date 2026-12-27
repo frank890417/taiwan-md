@@ -53,7 +53,7 @@ Er sagte über sich selbst, dass er nie jemand war, der sehr ernsthaft lernte, s
 
 Seine beiden Betreuer während seiner akademischen Laufbahn waren zufälligerweise mit derselben Person verbunden. Sein Doktorvater an der NCTU war Wu Ching-yuan, sein Betreuer an der Yale University war Ma Zoping; beide waren Kommilitonen von Hu Cheng-ming. Hu Cheng-ming wird als „Vater des dreidimensionalen Transistors“ bezeichnet. Wei hatte seinen Namen bereits während seiner Studienzeit gehört, erst als Hu als Chief Technology Officer zu TSMC kam, ergab sich die Gelegenheit, ihn persönlich kennenzulernen[^8].
 
-Wu Chung-yu, der ehemalige Präsident der NCTU, kennt C.C. Wei seit fast vierzig Jahren. Als das Magazin 《遠見》 (Vision) ihn 2013 nach diesem Mann fragte, lachte er erst eine Weile, bevor er sagte, dass C.C. Wei sehr humorvoll sei und anderen stets „positive Energie“ vermittle[^9].
+Wu Chung-yu, der ehemalige Präsident der NCTU, kennt C.C. Wei seit fast vierzig Jahren. Als das Magazin Global Views Monthly (《遠見》) ihn 2013 nach diesem Mann fragte, lachte er erst eine Weile, bevor er sagte, dass C.C. Wei sehr humorvoll sei und anderen stets „positive Energie“ vermittle[^9].
 
 Als er nach seiner Promotion auf Jobsuche ging, war der erste, der ihn interviewte, Chiang Shang-yi, der zufälligerweise ebenfalls ein Kommilitone von Hu Cheng-ming war[^8]. Er arbeitete nacheinander bei Texas Instruments, STMicroelectronics und dem singapurischen Unternehmen Chartered Semiconductor[^6]. Bei STMicroelectronics war er Senior Manager für die Entwicklung von Logik- und SRAM-Technologien, während er bei Chartered als Senior Vice President der Technik tätig war[^10]. Im Jahr 1998 trat er TSMC bei[^10].
 
@@ -77,7 +77,7 @@ Morris Chang lobte ihn später dafür, dass es ihm nichts ausmachte, wie viele M
 
 Unter den Vizepräsidenten von TSMC kursiert eine Geschichte: Einmal wurde C.C. Wei von Morris Chang „kritisiert“. Er antwortete darauf: „Herr Vorsitzender, Sie können meine Intelligenz infrage stellen, aber bitte stellen Sie nicht meine Loyalität gegenüber TSMC infrage.“[^9]
 
-Ein Journalist von 《遠見》 fragte ihn persönlich, ob er der Einzige sei, der es wagte, Morris Chang zu widersprechen. Zuerst lachte er laut auf und sagte, er erinnere sich nicht, fügte dann aber hinzu: „Damals hatte ich noch nicht gelernt, ‚zuzuhören‘; heute wage ich es nicht mehr!“[^9]. Hu Zheng-ming, der Vorsitzende von Duntai Electronics, der mit ihm zusammengearbeitet hat, sagte hingegen, dass C.C. Wei vor seinem Chef keineswegs ein „Yes Man“ sei[^9].
+Ein Journalist von 《遠見》 fragte ihn persönlich, ob er der Einzige sei, der es wagte, Morris Chang zu widersprechen. Zuerst lachte er laut auf und sagte, er erinnere sich nicht, fügte dann aber hinzu: „Damals hatte ich noch nicht gelernt, ‚zuzuhören‘; heute wage ich es nicht mehr!“[^9]. Genda Hu (胡正大), der Vorsitzende von Duntai Electronics, der mit ihm zusammengearbeitet hat, sagte hingegen, dass C.C. Wei vor seinem Chef keineswegs ein „Yes Man“ sei[^9].
 
 Das Wort „zuhören“ tauchte später erneut in seinen Reden auf. Bei seiner Verleihung eines Ehrendoktorats im Jahr 2024 sagte er, das, was er von Morris Chang gelernt habe, sei das „Listen“ (Zuhören) – auch wenn er selbst bis heute oft wie ein Kind dazwischenrede[^6]. Bei einer Ansprache vor Studenten der National Taiwan University im Jahr 2026 thematisierte er erneut den Unterschied zwischen „hear“ und „listen“: Ersteres bedeute, dass etwas durch das linke Ohr hinein- und durch das rechte wieder hinausgeht, während Letzteres bedeute, die Worte anderer wirklich aufzunehmen[^7].
 
@@ -196,7 +196,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^8]: [104 Career:魏哲家 über Hu Zheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — Das Vorwort, das魏哲家 für die Memoiren von Hu Zheng-ming schrieb und erklärt, dass Wu Ching-yuan, Ma Zuo-ping und Hu Zheng-ming Kommilitonen an der Universität waren.
 
-[^9]: [CommonWealth Magazine: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Mark Liu, Wu Chung-yu, Hu Zheng-da und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
+[^9]: [Global Views Monthly: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Mark Liu, Wu Chung-yu, Genda Hu und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
 
 [^10]: [ITRI:院士魏哲家](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Vorstellungsseite des ITRI-Fellows, die Titel bei STMicroelectronics und Atmel auflistet, seinen Eintritt bei TSMC im Jahr 1998 sowie Details zur 0,13-Mikrometer-Ausbeute und dem Upgrade der 8-Zoll-Fabriken nennt.
 
