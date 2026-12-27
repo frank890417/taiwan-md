@@ -340,3 +340,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-28 | 003837-twmd-babel-nightly | 翻譯夜班續命：dispatcher 健康不重啟；本機 gemma 撐住產線，雲端 nemotron 99 筆全失敗；codex 登入與付費餘額缺席 | 綠燈要拆 worker 才看得到產能 | [→](memory/2026-12-28-003837-twmd-babel-nightly.md) |
 | 2026-12-28 | 011408-twmd-supporters-weekly | 零封新贊助信，換條件再查也是零，no-op；SSOT 停在 24 筆、NT$11,700；Anton Lee 與匿名 NT$500 十二月續扣沒到 | 零封要對照扣款節律讀，月底的零才像安靜 | [→](memory/2026-12-28-011408-twmd-supporters-weekly.md) |
 | 2026-12-28 | 053837-twmd-routine-sync | 對賬零漂移；主工作樹落後 0，領先的十筆是翻譯在攢批；八條 launchd 維持原狀，等佇列 #179 | 領先是堵住還是攢批，要看推送 log | [→](memory/2026-12-28-053837-twmd-routine-sync.md) |
+| 2026-12-28 | 060626-twmd-data-refresh-am | 儀表板零過期、文章 1,526；CF 請求少三成、404 率 0.71%，是高流量那天滑出窗口；文章分享圖第九天缺同樣五個套件 | 比率動了，先看分母丟掉哪一天 | [→](memory/2026-12-28-060626-twmd-data-refresh-am.md) |

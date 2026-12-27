@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "generator": "scripts/tools/article-census.py",
-  "head": "51fa4d8f8",
+  "head": "70952707f",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1524,
+  "n": 1526,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-29",
-      "end": "2026-12-27",
+      "start": "2026-11-30",
+      "end": "2026-12-28",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -39,23 +39,23 @@
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
   "tier_counts": { "A": 12, "B": 35, "C": 722, "D": 159 },
-  "curation_counts": { "none": 162, "incubating": 1359, "verified": 3 },
-  "curation_reason_counts": { "none": 628, "unverified": 634, "thin": 97 },
-  "cover_counts": { "local": 802, "none": 722 },
+  "curation_counts": { "none": 162, "incubating": 1361, "verified": 3 },
+  "curation_reason_counts": { "none": 628, "unverified": 636, "thin": 97 },
+  "cover_counts": { "local": 804, "none": 722 },
   "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1515,
+      "n": 1517,
       "cjk": {
         "p5": 1354,
-        "p10": 1625,
-        "p25": 2461,
+        "p10": 1626,
+        "p25": 2465,
         "p33": 2945,
-        "p50": 4145,
-        "p75": 4890,
+        "p50": 4153,
+        "p75": 4891,
         "p90": 5718,
-        "n": 1515,
-        "mean": 3898.6
+        "n": 1517,
+        "mean": 3901.3
       },
       "fn_defs": {
         "p5": 0,
@@ -65,7 +65,7 @@
         "p50": 14,
         "p75": 25,
         "p90": 47,
-        "n": 1515,
+        "n": 1517,
         "mean": 20.3
       }
     },
@@ -75,12 +75,12 @@
         "p5": 1913,
         "p10": 2533,
         "p25": 4386,
-        "p33": 4608,
+        "p33": 4614,
         "p50": 4851,
         "p75": 5570,
         "p90": 7243,
         "n": 525,
-        "mean": 4962.3
+        "mean": 4962.9
       },
       "fn_defs": {
         "p5": 8,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 798,
+      "n": 800,
       "cjk": {
         "p5": 1276,
         "p10": 1484,
-        "p25": 2098,
+        "p25": 2100,
         "p33": 2574,
-        "p50": 3491,
+        "p50": 3497,
         "p75": 4593,
-        "p90": 5104,
-        "n": 798,
-        "mean": 3430.5
+        "p90": 5109,
+        "n": 800,
+        "mean": 3436.4
       },
       "fn_defs": {
         "p5": 0,
@@ -115,22 +115,22 @@
         "p50": 12,
         "p75": 16,
         "p90": 21,
-        "n": 798,
-        "mean": 12.8
+        "n": 800,
+        "mean": 12.9
       }
     },
     "incubating": {
-      "n": 1359,
+      "n": 1361,
       "cjk": {
-        "p5": 1331,
+        "p5": 1327,
         "p10": 1590,
         "p25": 2434,
-        "p33": 2972,
-        "p50": 4215,
-        "p75": 4898,
-        "p90": 5718,
-        "n": 1359,
-        "mean": 3908.9
+        "p33": 2989,
+        "p50": 4216,
+        "p75": 4899,
+        "p90": 5724,
+        "n": 1361,
+        "mean": 3911.9
       },
       "fn_defs": {
         "p5": 0,
@@ -139,23 +139,23 @@
         "p33": 11,
         "p50": 14,
         "p75": 24,
-        "p90": 45,
-        "n": 1359,
+        "p90": 46,
+        "n": 1361,
         "mean": 20.1
       }
     },
     "recent_45d": {
       "n": 351,
       "cjk": {
-        "p5": 1712,
-        "p10": 2082,
-        "p25": 4076,
-        "p33": 4325,
-        "p50": 4590,
-        "p75": 4926,
-        "p90": 5444,
+        "p5": 1730,
+        "p10": 2145,
+        "p25": 4103,
+        "p33": 4327,
+        "p50": 4622,
+        "p75": 4945,
+        "p90": 5456,
         "n": 351,
-        "mean": 4296.3
+        "mean": 4322.5
       },
       "fn_defs": {
         "p5": 7,
@@ -164,9 +164,9 @@
         "p33": 14,
         "p50": 15,
         "p75": 18,
-        "p90": 32,
+        "p90": 35,
         "n": 351,
-        "mean": 18.7
+        "mean": 18.9
       }
     }
   },
@@ -1211,6 +1211,17 @@
         "fn": 2
       },
       {
+        "path": "knowledge/History/東寧王國.md",
+        "title": "東寧王國：二十一年，一個把台灣寫進國號的王朝",
+        "category": "History",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1917、腳註 4、段落 27 段／中位 53 字",
+        "cover": "local",
+        "cjk": 1917,
+        "fn": 4
+      },
+      {
         "path": "knowledge/History/森山松之助與日治州廳建築.md",
         "title": "森山松之助：用三座州廳與一座法院，替台灣畫出官方的臉",
         "category": "History",
@@ -1253,17 +1264,6 @@
         "cover": "none",
         "cjk": 840,
         "fn": 0
-      },
-      {
-        "path": "knowledge/History/荷西明鄭時期.md",
-        "title": "荷西明鄭時期",
-        "category": "History",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 2474、腳註 7、零媒體",
-        "cover": "none",
-        "cjk": 2474,
-        "fn": 7
       },
       {
         "path": "knowledge/History/道明會在台灣.md",
@@ -1438,8 +1438,8 @@
         "curationReason": null,
         "reason": "3 軸弱：正文章節 2、零媒體、段落 39 段／中位 52 字",
         "cover": "none",
-        "cjk": 2793,
-        "fn": 25
+        "cjk": 2801,
+        "fn": 26
       },
       {
         "path": "knowledge/Nature/蘭嶼生態系.md",
@@ -2063,10 +2063,10 @@
         "category": "People",
         "curation": null,
         "curationReason": null,
-        "reason": "4 軸弱：字數 2296、腳註 5、零媒體、段落 40 段／中位 53 字",
+        "reason": "4 軸弱：字數 2280、腳註 6、零媒體、段落 40 段／中位 53 字",
         "cover": "none",
-        "cjk": 2296,
-        "fn": 5
+        "cjk": 2280,
+        "fn": 6
       },
       {
         "path": "knowledge/People/陽岱鋼.md",
@@ -2464,7 +2464,6 @@
     "knowledge/Society/為台灣而教TFT.md",
     "knowledge/Society/電網韌性.md",
     "knowledge/Technology/超級電腦.md",
-    "knowledge/History/台北車站.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
     "knowledge/Culture/原住民織布.md",
@@ -2509,6 +2508,7 @@
     "knowledge/History/中壢事件.md",
     "knowledge/History/亞泥新城山礦場事件.md",
     "knowledge/History/台中港.md",
+    "knowledge/History/台北車站.md",
     "knowledge/History/台灣漁業起源.md",
     "knowledge/History/台灣盜版史.md",
     "knowledge/History/嘉義農林.md",
@@ -2564,6 +2564,7 @@
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/許美華.md",
+    "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/People/林義雄.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
@@ -2646,7 +2647,6 @@
     "knowledge/Culture/泰雅族.md",
     "knowledge/Culture/滿月習俗.md",
     "knowledge/Culture/澎湖民俗文化.md",
-    "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/Culture/痞客邦.md",
     "knowledge/Culture/皮影戲.md",
     "knowledge/Culture/神豬.md",
@@ -4347,6 +4347,26 @@
       "ir": 0,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/Culture/台灣的聖誕節.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/台灣的跨年.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Culture/台灣綜藝.md": {

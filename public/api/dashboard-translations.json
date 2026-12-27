@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T22:05:24.912Z",
+  "lastUpdated": "2026-12-27T22:05:23.705Z",
   "languages": [
     "zh-TW",
     "en",
@@ -17,195 +17,195 @@
   ],
   "summary": {
     "zh-TW": {
-      "total": 1524,
+      "total": 1526,
       "percentage": 100,
-      "fresh": 1524,
+      "fresh": 1526,
       "stale": 0,
       "missing": 0,
       "deficit": 0,
       "onHold": 0,
       "missingActionable": 0,
-      "zhTotal": 1524
+      "zhTotal": 1526
     },
     "en": {
-      "total": 1315,
-      "percentage": 86.3,
-      "fresh": 1025,
-      "metadataStale": 31,
-      "stale": 259,
-      "missing": 209,
+      "total": 1325,
+      "percentage": 86.8,
+      "fresh": 1039,
+      "metadataStale": 30,
+      "stale": 256,
+      "missing": 201,
       "orphan": 0,
-      "deficit": 209,
-      "freshPct": 67.3,
-      "bodyFreshPct": 69.3,
+      "deficit": 201,
+      "freshPct": 68.1,
+      "bodyFreshPct": 70.1,
       "onHold": 145,
-      "missingActionable": 64,
-      "zhTotal": 1524
+      "missingActionable": 56,
+      "zhTotal": 1526
     },
     "ja": {
-      "total": 1316,
-      "percentage": 86.4,
-      "fresh": 1026,
+      "total": 1328,
+      "percentage": 87,
+      "fresh": 1044,
       "metadataStale": 36,
-      "stale": 254,
-      "missing": 208,
+      "stale": 248,
+      "missing": 198,
       "orphan": 0,
-      "deficit": 208,
-      "freshPct": 67.3,
-      "bodyFreshPct": 69.7,
+      "deficit": 198,
+      "freshPct": 68.4,
+      "bodyFreshPct": 70.8,
       "onHold": 145,
-      "missingActionable": 63,
-      "zhTotal": 1524
+      "missingActionable": 53,
+      "zhTotal": 1526
     },
     "ko": {
-      "total": 1317,
-      "percentage": 86.4,
-      "fresh": 1028,
-      "metadataStale": 31,
-      "stale": 258,
-      "missing": 207,
-      "orphan": 0,
-      "deficit": 207,
-      "freshPct": 67.5,
-      "bodyFreshPct": 69.5,
-      "onHold": 145,
-      "missingActionable": 62,
-      "zhTotal": 1524
-    },
-    "es": {
-      "total": 1315,
-      "percentage": 86.3,
-      "fresh": 1013,
-      "metadataStale": 28,
-      "stale": 274,
-      "missing": 209,
-      "orphan": 0,
-      "deficit": 209,
-      "freshPct": 66.5,
-      "bodyFreshPct": 68.3,
-      "onHold": 145,
-      "missingActionable": 64,
-      "zhTotal": 1524
-    },
-    "fr": {
-      "total": 1316,
-      "percentage": 86.4,
-      "fresh": 1010,
-      "metadataStale": 30,
-      "stale": 276,
-      "missing": 208,
-      "orphan": 0,
-      "deficit": 208,
-      "freshPct": 66.3,
-      "bodyFreshPct": 68.2,
-      "onHold": 145,
-      "missingActionable": 63,
-      "zhTotal": 1524
-    },
-    "vi": {
-      "total": 1315,
-      "percentage": 86.3,
-      "fresh": 1029,
-      "metadataStale": 25,
-      "stale": 261,
-      "missing": 209,
-      "orphan": 0,
-      "deficit": 209,
-      "freshPct": 67.5,
-      "bodyFreshPct": 69.2,
-      "onHold": 145,
-      "missingActionable": 64,
-      "zhTotal": 1524
-    },
-    "id": {
-      "total": 1317,
-      "percentage": 86.4,
-      "fresh": 1015,
-      "metadataStale": 38,
-      "stale": 264,
-      "missing": 207,
-      "orphan": 0,
-      "deficit": 207,
-      "freshPct": 66.6,
-      "bodyFreshPct": 69.1,
-      "onHold": 145,
-      "missingActionable": 62,
-      "zhTotal": 1524
-    },
-    "pt": {
-      "total": 1316,
-      "percentage": 86.4,
-      "fresh": 1034,
-      "metadataStale": 28,
-      "stale": 254,
-      "missing": 208,
-      "orphan": 0,
-      "deficit": 208,
-      "freshPct": 67.8,
-      "bodyFreshPct": 69.7,
-      "onHold": 145,
-      "missingActionable": 63,
-      "zhTotal": 1524
-    },
-    "hi": {
-      "total": 1321,
+      "total": 1323,
       "percentage": 86.7,
-      "fresh": 1003,
-      "metadataStale": 33,
-      "stale": 285,
+      "fresh": 1040,
+      "metadataStale": 31,
+      "stale": 252,
       "missing": 203,
       "orphan": 0,
       "deficit": 203,
-      "freshPct": 65.8,
-      "bodyFreshPct": 68,
+      "freshPct": 68.2,
+      "bodyFreshPct": 70.2,
       "onHold": 145,
       "missingActionable": 58,
-      "zhTotal": 1524
+      "zhTotal": 1526
     },
-    "ar": {
-      "total": 1316,
-      "percentage": 86.4,
-      "fresh": 998,
+    "es": {
+      "total": 1321,
+      "percentage": 86.6,
+      "fresh": 1023,
       "metadataStale": 28,
-      "stale": 290,
-      "missing": 208,
-      "orphan": 0,
-      "deficit": 208,
-      "freshPct": 65.5,
-      "bodyFreshPct": 67.3,
-      "onHold": 145,
-      "missingActionable": 63,
-      "zhTotal": 1524
-    },
-    "ru": {
-      "total": 1319,
-      "percentage": 86.5,
-      "fresh": 1020,
-      "metadataStale": 27,
-      "stale": 272,
+      "stale": 270,
       "missing": 205,
       "orphan": 0,
       "deficit": 205,
-      "freshPct": 66.9,
-      "bodyFreshPct": 68.7,
+      "freshPct": 67,
+      "bodyFreshPct": 68.9,
       "onHold": 145,
       "missingActionable": 60,
-      "zhTotal": 1524
+      "zhTotal": 1526
+    },
+    "fr": {
+      "total": 1322,
+      "percentage": 86.6,
+      "fresh": 1020,
+      "metadataStale": 30,
+      "stale": 272,
+      "missing": 204,
+      "orphan": 0,
+      "deficit": 204,
+      "freshPct": 66.8,
+      "bodyFreshPct": 68.8,
+      "onHold": 145,
+      "missingActionable": 59,
+      "zhTotal": 1526
+    },
+    "vi": {
+      "total": 1321,
+      "percentage": 86.6,
+      "fresh": 1040,
+      "metadataStale": 25,
+      "stale": 256,
+      "missing": 205,
+      "orphan": 0,
+      "deficit": 205,
+      "freshPct": 68.2,
+      "bodyFreshPct": 69.8,
+      "onHold": 145,
+      "missingActionable": 60,
+      "zhTotal": 1526
+    },
+    "id": {
+      "total": 1323,
+      "percentage": 86.7,
+      "fresh": 1027,
+      "metadataStale": 37,
+      "stale": 259,
+      "missing": 203,
+      "orphan": 0,
+      "deficit": 203,
+      "freshPct": 67.3,
+      "bodyFreshPct": 69.7,
+      "onHold": 145,
+      "missingActionable": 58,
+      "zhTotal": 1526
+    },
+    "pt": {
+      "total": 1321,
+      "percentage": 86.6,
+      "fresh": 1047,
+      "metadataStale": 27,
+      "stale": 247,
+      "missing": 205,
+      "orphan": 0,
+      "deficit": 205,
+      "freshPct": 68.6,
+      "bodyFreshPct": 70.4,
+      "onHold": 145,
+      "missingActionable": 60,
+      "zhTotal": 1526
+    },
+    "hi": {
+      "total": 1327,
+      "percentage": 87,
+      "fresh": 1011,
+      "metadataStale": 33,
+      "stale": 283,
+      "missing": 199,
+      "orphan": 0,
+      "deficit": 199,
+      "freshPct": 66.3,
+      "bodyFreshPct": 68.4,
+      "onHold": 145,
+      "missingActionable": 54,
+      "zhTotal": 1526
+    },
+    "ar": {
+      "total": 1326,
+      "percentage": 86.9,
+      "fresh": 1007,
+      "metadataStale": 28,
+      "stale": 291,
+      "missing": 200,
+      "orphan": 0,
+      "deficit": 200,
+      "freshPct": 66,
+      "bodyFreshPct": 67.8,
+      "onHold": 145,
+      "missingActionable": 55,
+      "zhTotal": 1526
+    },
+    "ru": {
+      "total": 1326,
+      "percentage": 86.9,
+      "fresh": 1028,
+      "metadataStale": 27,
+      "stale": 271,
+      "missing": 200,
+      "orphan": 0,
+      "deficit": 200,
+      "freshPct": 67.4,
+      "bodyFreshPct": 69.1,
+      "onHold": 145,
+      "missingActionable": 55,
+      "zhTotal": 1526
     },
     "de": {
-      "total": 1317,
-      "percentage": 86.4,
-      "fresh": 981,
+      "total": 1328,
+      "percentage": 87,
+      "fresh": 992,
       "metadataStale": 59,
       "stale": 277,
-      "missing": 207,
+      "missing": 198,
       "orphan": 0,
-      "deficit": 207,
-      "freshPct": 64.4,
-      "bodyFreshPct": 68.2,
+      "deficit": 198,
+      "freshPct": 65,
+      "bodyFreshPct": 68.9,
       "onHold": 144,
-      "missingActionable": 63,
-      "zhTotal": 1524
+      "missingActionable": 54,
+      "zhTotal": 1526
     }
   },
   "matrix": {
@@ -299,72 +299,72 @@
     "art": {
       "zh-TW": 56,
       "en": {
-        "count": 51,
-        "fresh": 39,
-        "stale": 12,
-        "missing": 4,
-        "deficit": 5
-      },
-      "ja": {
         "count": 52,
         "fresh": 40,
         "stale": 12,
-        "missing": 4,
+        "missing": 3,
         "deficit": 4
+      },
+      "ja": {
+        "count": 53,
+        "fresh": 42,
+        "stale": 11,
+        "missing": 3,
+        "deficit": 3
       },
       "ko": {
         "count": 52,
-        "fresh": 42,
-        "stale": 10,
+        "fresh": 44,
+        "stale": 8,
         "missing": 4,
         "deficit": 4
       },
       "es": {
-        "count": 52,
-        "fresh": 39,
-        "stale": 13,
-        "missing": 4,
-        "deficit": 4
+        "count": 53,
+        "fresh": 41,
+        "stale": 12,
+        "missing": 3,
+        "deficit": 3
       },
       "fr": {
         "count": 52,
-        "fresh": 38,
-        "stale": 14,
+        "fresh": 39,
+        "stale": 13,
         "missing": 4,
         "deficit": 4
       },
       "vi": {
         "count": 53,
-        "fresh": 40,
-        "stale": 13,
+        "fresh": 41,
+        "stale": 12,
         "missing": 3,
         "deficit": 3
       },
       "id": {
         "count": 52,
-        "fresh": 40,
-        "stale": 12,
+        "fresh": 41,
+        "stale": 11,
         "missing": 4,
         "deficit": 4
       },
       "pt": {
         "count": 52,
-        "fresh": 39,
-        "stale": 13,
+        "fresh": 41,
+        "stale": 11,
         "missing": 4,
         "deficit": 4
       },
       "hi": {
-        "count": 52,
+        "count": 53,
         "fresh": 39,
-        "stale": 13,
-        "missing": 3,
-        "deficit": 4
+        "stale": 14,
+        "missing": 2,
+        "deficit": 3
       },
       "ar": {
         "count": 52,
-        "fresh": 39,
-        "stale": 13,
+        "fresh": 38,
+        "stale": 14,
         "missing": 4,
         "deficit": 4
       },
@@ -376,88 +376,88 @@
         "deficit": 2
       },
       "de": {
-        "count": 52,
-        "fresh": 39,
+        "count": 53,
+        "fresh": 40,
         "stale": 13,
-        "missing": 4,
-        "deficit": 4
+        "missing": 3,
+        "deficit": 3
       }
     },
     "culture": {
-      "zh-TW": 150,
+      "zh-TW": 152,
       "en": {
-        "count": 130,
-        "fresh": 110,
-        "stale": 20,
-        "missing": 16,
-        "deficit": 20
-      },
-      "ja": {
-        "count": 130,
-        "fresh": 110,
-        "stale": 20,
-        "missing": 16,
-        "deficit": 20
-      },
-      "ko": {
-        "count": 129,
-        "fresh": 110,
+        "count": 131,
+        "fresh": 112,
         "stale": 19,
-        "missing": 16,
+        "missing": 17,
         "deficit": 21
       },
+      "ja": {
+        "count": 133,
+        "fresh": 114,
+        "stale": 19,
+        "missing": 15,
+        "deficit": 19
+      },
+      "ko": {
+        "count": 132,
+        "fresh": 114,
+        "stale": 18,
+        "missing": 15,
+        "deficit": 20
+      },
       "es": {
-        "count": 129,
-        "fresh": 108,
+        "count": 130,
+        "fresh": 110,
+        "stale": 20,
+        "missing": 17,
+        "deficit": 22
+      },
+      "fr": {
+        "count": 131,
+        "fresh": 110,
         "stale": 21,
         "missing": 16,
         "deficit": 21
       },
-      "fr": {
-        "count": 129,
-        "fresh": 107,
-        "stale": 22,
-        "missing": 16,
-        "deficit": 21
-      },
       "vi": {
-        "count": 130,
-        "fresh": 112,
+        "count": 133,
+        "fresh": 115,
         "stale": 18,
-        "missing": 16,
-        "deficit": 20
+        "missing": 15,
+        "deficit": 19
       },
       "id": {
-        "count": 127,
-        "fresh": 107,
+        "count": 129,
+        "fresh": 109,
         "stale": 20,
         "missing": 16,
         "deficit": 23
       },
       "pt": {
-        "count": 129,
-        "fresh": 112,
+        "count": 131,
+        "fresh": 114,
         "stale": 17,
         "missing": 16,
         "deficit": 21
       },
       "hi": {
-        "count": 130,
-        "fresh": 105,
+        "count": 131,
+        "fresh": 106,
         "stale": 25,
-        "missing": 16,
-        "deficit": 20
+        "missing": 17,
+        "deficit": 21
       },
       "ar": {
-        "count": 129,
-        "fresh": 103,
+        "count": 131,
+        "fresh": 105,
         "stale": 26,
         "missing": 16,
         "deficit": 21
       },
       "ru": {
-        "count": 130,
-        "fresh": 110,
+        "count": 132,
+        "fresh": 112,
         "stale": 20,
         "missing": 16,
         "deficit": 20
@@ -466,30 +466,30 @@
         "count": 129,
         "fresh": 108,
         "stale": 21,
-        "missing": 15,
-        "deficit": 21
+        "missing": 17,
+        "deficit": 23
       }
     },
     "economy": {
       "zh-TW": 108,
       "en": {
-        "count": 94,
-        "fresh": 71,
-        "stale": 23,
+        "count": 95,
+        "fresh": 73,
+        "stale": 22,
         "missing": 12,
-        "deficit": 14
+        "deficit": 13
       },
       "ja": {
-        "count": 94,
-        "fresh": 75,
-        "stale": 19,
-        "missing": 11,
-        "deficit": 14
+        "count": 96,
+        "fresh": 78,
+        "stale": 18,
+        "missing": 9,
+        "deficit": 12
       },
       "ko": {
         "count": 94,
-        "fresh": 73,
-        "stale": 21,
+        "fresh": 74,
+        "stale": 20,
         "missing": 11,
         "deficit": 14
       },
@@ -509,29 +509,29 @@
       },
       "vi": {
         "count": 94,
+        "fresh": 72,
+        "stale": 22,
+        "missing": 12,
+        "deficit": 14
+      },
+      "id": {
+        "count": 94,
         "fresh": 71,
         "stale": 23,
         "missing": 12,
         "deficit": 14
       },
-      "id": {
-        "count": 93,
-        "fresh": 69,
-        "stale": 24,
-        "missing": 12,
-        "deficit": 15
-      },
       "pt": {
-        "count": 94,
-        "fresh": 72,
-        "stale": 22,
+        "count": 95,
+        "fresh": 74,
+        "stale": 21,
         "missing": 11,
-        "deficit": 14
+        "deficit": 13
       },
       "hi": {
         "count": 97,
-        "fresh": 71,
-        "stale": 26,
+        "fresh": 72,
+        "stale": 25,
         "missing": 8,
         "deficit": 11
       },
@@ -560,175 +560,175 @@
     "food": {
       "zh-TW": 114,
       "en": {
-        "count": 91,
-        "fresh": 70,
+        "count": 93,
+        "fresh": 72,
         "stale": 21,
-        "missing": 22,
-        "deficit": 23
+        "missing": 20,
+        "deficit": 21
       },
       "ja": {
-        "count": 90,
-        "fresh": 68,
+        "count": 92,
+        "fresh": 70,
         "stale": 22,
-        "missing": 22,
-        "deficit": 24
+        "missing": 20,
+        "deficit": 22
       },
       "ko": {
-        "count": 91,
-        "fresh": 69,
-        "stale": 22,
-        "missing": 22,
-        "deficit": 23
+        "count": 92,
+        "fresh": 71,
+        "stale": 21,
+        "missing": 21,
+        "deficit": 22
       },
       "es": {
-        "count": 91,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 68,
         "stale": 24,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "fr": {
-        "count": 91,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 68,
         "stale": 24,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "vi": {
-        "count": 91,
-        "fresh": 69,
+        "count": 92,
+        "fresh": 70,
         "stale": 22,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "id": {
-        "count": 91,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 68,
         "stale": 24,
-        "missing": 21,
-        "deficit": 23
+        "missing": 20,
+        "deficit": 22
       },
       "pt": {
-        "count": 91,
-        "fresh": 69,
+        "count": 92,
+        "fresh": 70,
         "stale": 22,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "hi": {
-        "count": 91,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 68,
         "stale": 24,
-        "missing": 21,
-        "deficit": 23
+        "missing": 20,
+        "deficit": 22
       },
       "ar": {
-        "count": 91,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 68,
         "stale": 24,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "ru": {
-        "count": 91,
-        "fresh": 68,
+        "count": 92,
+        "fresh": 69,
         "stale": 23,
-        "missing": 22,
-        "deficit": 23
+        "missing": 21,
+        "deficit": 22
       },
       "de": {
-        "count": 90,
-        "fresh": 67,
+        "count": 92,
+        "fresh": 69,
         "stale": 23,
-        "missing": 22,
-        "deficit": 24
+        "missing": 20,
+        "deficit": 22
       }
     },
     "geography": {
       "zh-TW": 97,
       "en": {
-        "count": 92,
-        "fresh": 79,
+        "count": 94,
+        "fresh": 81,
         "stale": 13,
-        "missing": 4,
-        "deficit": 5
+        "missing": 2,
+        "deficit": 3
       },
       "ja": {
-        "count": 92,
-        "fresh": 78,
-        "stale": 14,
-        "missing": 4,
-        "deficit": 5
+        "count": 94,
+        "fresh": 79,
+        "stale": 15,
+        "missing": 2,
+        "deficit": 3
       },
       "ko": {
-        "count": 92,
-        "fresh": 78,
-        "stale": 14,
-        "missing": 4,
-        "deficit": 5
+        "count": 94,
+        "fresh": 79,
+        "stale": 15,
+        "missing": 2,
+        "deficit": 3
       },
       "es": {
-        "count": 92,
-        "fresh": 78,
-        "stale": 14,
-        "missing": 4,
-        "deficit": 5
+        "count": 94,
+        "fresh": 79,
+        "stale": 15,
+        "missing": 2,
+        "deficit": 3
       },
       "fr": {
-        "count": 92,
-        "fresh": 78,
-        "stale": 14,
-        "missing": 4,
-        "deficit": 5
+        "count": 94,
+        "fresh": 79,
+        "stale": 15,
+        "missing": 2,
+        "deficit": 3
       },
       "vi": {
-        "count": 91,
+        "count": 92,
         "fresh": 77,
-        "stale": 14,
-        "missing": 5,
-        "deficit": 6
+        "stale": 15,
+        "missing": 4,
+        "deficit": 5
       },
       "id": {
-        "count": 91,
-        "fresh": 76,
+        "count": 93,
+        "fresh": 78,
         "stale": 15,
-        "missing": 4,
-        "deficit": 6
+        "missing": 2,
+        "deficit": 4
       },
       "pt": {
-        "count": 92,
-        "fresh": 78,
-        "stale": 14,
-        "missing": 4,
-        "deficit": 5
+        "count": 94,
+        "fresh": 79,
+        "stale": 15,
+        "missing": 2,
+        "deficit": 3
       },
       "hi": {
-        "count": 92,
-        "fresh": 76,
+        "count": 94,
+        "fresh": 78,
         "stale": 16,
-        "missing": 4,
-        "deficit": 5
+        "missing": 2,
+        "deficit": 3
       },
       "ar": {
-        "count": 92,
-        "fresh": 77,
+        "count": 95,
+        "fresh": 80,
         "stale": 15,
-        "missing": 4,
-        "deficit": 5
+        "missing": 1,
+        "deficit": 2
       },
       "ru": {
-        "count": 92,
-        "fresh": 76,
+        "count": 94,
+        "fresh": 78,
         "stale": 16,
-        "missing": 4,
-        "deficit": 5
+        "missing": 2,
+        "deficit": 3
       },
       "de": {
-        "count": 92,
-        "fresh": 76,
+        "count": 95,
+        "fresh": 79,
         "stale": 16,
-        "missing": 4,
-        "deficit": 5
+        "missing": 1,
+        "deficit": 2
       }
     },
     "history": {
@@ -822,22 +822,22 @@
       "zh-TW": 62,
       "en": {
         "count": 61,
-        "fresh": 47,
-        "stale": 14,
+        "fresh": 46,
+        "stale": 15,
         "missing": 1,
         "deficit": 1
       },
       "ja": {
         "count": 61,
-        "fresh": 48,
-        "stale": 13,
+        "fresh": 47,
+        "stale": 14,
         "missing": 1,
         "deficit": 1
       },
       "ko": {
         "count": 61,
-        "fresh": 49,
-        "stale": 12,
+        "fresh": 48,
+        "stale": 13,
         "missing": 1,
         "deficit": 1
       },
@@ -864,8 +864,8 @@
       },
       "id": {
         "count": 60,
-        "fresh": 48,
-        "stale": 12,
+        "fresh": 47,
+        "stale": 13,
         "missing": 1,
         "deficit": 2
       },
@@ -878,22 +878,22 @@
       },
       "hi": {
         "count": 61,
-        "fresh": 49,
-        "stale": 12,
-        "missing": 1,
-        "deficit": 1
-      },
-      "ar": {
-        "count": 61,
         "fresh": 48,
         "stale": 13,
         "missing": 1,
         "deficit": 1
       },
-      "ru": {
+      "ar": {
         "count": 61,
         "fresh": 47,
         "stale": 14,
+        "missing": 1,
+        "deficit": 1
+      },
+      "ru": {
+        "count": 61,
+        "fresh": 46,
+        "stale": 15,
         "missing": 1,
         "deficit": 1
       },
@@ -996,17 +996,17 @@
       "zh-TW": 45,
       "en": {
         "count": 43,
-        "fresh": 32,
-        "stale": 11,
+        "fresh": 31,
+        "stale": 12,
         "missing": 1,
         "deficit": 2
       },
       "ja": {
-        "count": 43,
+        "count": 44,
         "fresh": 32,
-        "stale": 11,
-        "missing": 2,
-        "deficit": 2
+        "stale": 12,
+        "missing": 1,
+        "deficit": 1
       },
       "ko": {
         "count": 43,
@@ -1017,15 +1017,15 @@
       },
       "es": {
         "count": 43,
-        "fresh": 32,
-        "stale": 11,
+        "fresh": 31,
+        "stale": 12,
         "missing": 2,
         "deficit": 2
       },
       "fr": {
         "count": 43,
-        "fresh": 31,
-        "stale": 12,
+        "fresh": 30,
+        "stale": 13,
         "missing": 2,
         "deficit": 2
       },
@@ -1045,15 +1045,15 @@
       },
       "pt": {
         "count": 43,
-        "fresh": 32,
-        "stale": 11,
+        "fresh": 31,
+        "stale": 12,
         "missing": 2,
         "deficit": 2
       },
       "hi": {
         "count": 42,
-        "fresh": 30,
-        "stale": 12,
+        "fresh": 29,
+        "stale": 13,
         "missing": 2,
         "deficit": 3
       },
@@ -1072,98 +1072,98 @@
         "deficit": 2
       },
       "de": {
-        "count": 43,
+        "count": 44,
         "fresh": 32,
-        "stale": 11,
-        "missing": 1,
-        "deficit": 2
+        "stale": 12,
+        "missing": 0,
+        "deficit": 1
       }
     },
     "people": {
       "zh-TW": 394,
       "en": {
-        "count": 305,
-        "fresh": 233,
-        "stale": 72,
-        "missing": 75,
-        "deficit": 89
+        "count": 309,
+        "fresh": 239,
+        "stale": 70,
+        "missing": 71,
+        "deficit": 85
       },
       "ja": {
-        "count": 306,
-        "fresh": 237,
-        "stale": 69,
-        "missing": 74,
-        "deficit": 88
+        "count": 307,
+        "fresh": 242,
+        "stale": 65,
+        "missing": 73,
+        "deficit": 87
       },
       "ko": {
         "count": 309,
-        "fresh": 233,
-        "stale": 76,
+        "fresh": 235,
+        "stale": 74,
         "missing": 74,
         "deficit": 85
       },
       "es": {
-        "count": 309,
-        "fresh": 234,
-        "stale": 75,
-        "missing": 74,
-        "deficit": 85
+        "count": 310,
+        "fresh": 238,
+        "stale": 72,
+        "missing": 73,
+        "deficit": 84
       },
       "fr": {
-        "count": 309,
-        "fresh": 233,
-        "stale": 76,
-        "missing": 74,
-        "deficit": 85
+        "count": 310,
+        "fresh": 237,
+        "stale": 73,
+        "missing": 73,
+        "deficit": 84
       },
       "vi": {
-        "count": 309,
-        "fresh": 237,
-        "stale": 72,
-        "missing": 74,
-        "deficit": 85
+        "count": 310,
+        "fresh": 242,
+        "stale": 68,
+        "missing": 73,
+        "deficit": 84
       },
       "id": {
-        "count": 308,
-        "fresh": 237,
-        "stale": 71,
-        "missing": 74,
-        "deficit": 86
+        "count": 309,
+        "fresh": 241,
+        "stale": 68,
+        "missing": 73,
+        "deficit": 85
       },
       "pt": {
         "count": 308,
-        "fresh": 242,
-        "stale": 66,
+        "fresh": 246,
+        "stale": 62,
         "missing": 74,
         "deficit": 86
       },
       "hi": {
-        "count": 308,
-        "fresh": 234,
-        "stale": 74,
-        "missing": 74,
-        "deficit": 86
+        "count": 309,
+        "fresh": 237,
+        "stale": 72,
+        "missing": 73,
+        "deficit": 85
       },
       "ar": {
-        "count": 308,
-        "fresh": 230,
+        "count": 312,
+        "fresh": 234,
         "stale": 78,
-        "missing": 75,
-        "deficit": 86
+        "missing": 71,
+        "deficit": 82
       },
       "ru": {
-        "count": 307,
-        "fresh": 231,
-        "stale": 76,
-        "missing": 75,
-        "deficit": 87
+        "count": 309,
+        "fresh": 235,
+        "stale": 74,
+        "missing": 73,
+        "deficit": 85
       },
       "de": {
-        "count": 280,
-        "fresh": 195,
+        "count": 284,
+        "fresh": 199,
         "stale": 85,
-        "missing": 75,
-        "deficit": 114
+        "missing": 71,
+        "deficit": 110
       }
     },
     "politics": {
@@ -1257,36 +1257,36 @@
       "zh-TW": 146,
       "en": {
         "count": 136,
-        "fresh": 116,
-        "stale": 20,
+        "fresh": 117,
+        "stale": 19,
         "missing": 6,
         "deficit": 10
       },
       "ja": {
         "count": 136,
-        "fresh": 118,
-        "stale": 18,
+        "fresh": 120,
+        "stale": 16,
         "missing": 6,
         "deficit": 10
       },
       "ko": {
         "count": 136,
-        "fresh": 115,
-        "stale": 21,
+        "fresh": 116,
+        "stale": 20,
         "missing": 6,
         "deficit": 10
       },
       "es": {
         "count": 136,
-        "fresh": 116,
-        "stale": 20,
+        "fresh": 117,
+        "stale": 19,
         "missing": 6,
         "deficit": 10
       },
       "fr": {
         "count": 136,
-        "fresh": 116,
-        "stale": 20,
+        "fresh": 117,
+        "stale": 19,
         "missing": 6,
         "deficit": 10
       },
@@ -1299,29 +1299,29 @@
       },
       "id": {
         "count": 135,
-        "fresh": 115,
-        "stale": 20,
+        "fresh": 116,
+        "stale": 19,
         "missing": 6,
         "deficit": 11
       },
       "pt": {
         "count": 136,
-        "fresh": 114,
-        "stale": 22,
+        "fresh": 116,
+        "stale": 20,
         "missing": 6,
         "deficit": 10
       },
       "hi": {
         "count": 135,
-        "fresh": 112,
-        "stale": 23,
+        "fresh": 114,
+        "stale": 21,
         "missing": 6,
         "deficit": 11
       },
       "ar": {
         "count": 135,
-        "fresh": 114,
-        "stale": 21,
+        "fresh": 115,
+        "stale": 20,
         "missing": 6,
         "deficit": 11
       },
@@ -1334,8 +1334,8 @@
       },
       "de": {
         "count": 136,
-        "fresh": 116,
-        "stale": 20,
+        "fresh": 117,
+        "stale": 19,
         "missing": 6,
         "deficit": 10
       }
@@ -1430,23 +1430,15 @@
   },
   "missing": {
     "en": [
+      "Culture/台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場.md",
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
-      "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
-      "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
-      "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
-      "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
-      "People/楊英風：停下太魯閣山水系列，他說要當的是「環境藝術家」.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -1641,43 +1633,33 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "ja": [
+      "Culture/台灣的聖誕節：行憲紀念日的假，交換禮物的夜.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
-      "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
       "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
       "Technology/台灣各大技術Conference：辦完這一屆，誰來接下一屆.md",
       "Art/沉浸式展覽與大型投影：展期結束後，作品能不能去下一個城市.md",
-      "Culture/台灣燈會國際化：燈只亮兩週，怎麼讓外國人訂機票.md",
       "Economy/台灣中小企業導入 AI：一間瓦斯行，從理清資料開始.md",
-      "Economy/便利商店作業系統：加盟主分到多少，店員扛了什麼.md",
       "Economy/台灣動態設計產業：從東風衛視的頻道包裝，做到金曲獎與短影音.md",
       "Economy/台灣病：《經濟學人》說病在匯率，央行說不是.md",
       "Economy/台灣科技展覽版圖：三月談城市、六月談伺服器、九月談機台，五場展輪流用台北的館.md",
       "Economy/外貿協會 TAITRA：替工廠找買主的半官方組織，2004 年連自己的名字也改了.md",
       "Economy/紐澳旅客眼中的台灣：為風景而來，記得的是美食.md",
-      "Economy/台灣觀光行銷：口號換了三代，旅客最常從社群和搜尋認識台灣.md",
       "Food/北港麵線糊與滷蛋白：麵線煮到化成糊，配一碗油飯就是北港人的早餐.md",
       "Food/南北口味地圖：肉粽、肉圓和涼麵，台灣南部和北部差在哪裡.md",
-      "Food/珍珠奶茶全球化：招牌、粉圓與開店方法怎麼賣到國外.md",
       "History/臺北鐵道飯店：三十間房接待一個帝國，站前只剩下摩天樓的影子.md",
       "History/莎韻：十七歲少女墜溪失蹤，總督府把她的名字鑄成一口鐘.md",
       "Lifestyle/機車待轉區：先靠右等紅燈，才能左轉的國家.md",
-      "Nature/聖嬰與台灣的冬天：就算整季偏暖，寒流還是可能凍死魚塭裡的魚.md",
       "People/巴爾頓：把乾淨的水寫進殖民城市圖紙的蘇格蘭技師.md",
       "People/新井耕吉郎：戰後留台交接紅茶技術，42 歲病逝魚池.md",
       "People/施乾：從總督府技手到艋舺愛愛寮創辦人.md",
@@ -1854,14 +1836,10 @@
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
@@ -2060,22 +2038,18 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "es": [
+      "Culture/台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場.md",
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
-      "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
       "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -2271,22 +2245,18 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "fr": [
+      "Culture/台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
       "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -2483,20 +2453,16 @@
     "vi": [
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
       "Geography/綠島：柴魚、梅花鹿、觀光客，一座島換過好幾次飯碗.md",
       "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
       "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -2692,22 +2658,18 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "id": [
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
       "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -2901,17 +2863,14 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "pt": [
+      "Culture/台灣的聖誕節：行憲紀念日的假，交換禮物的夜.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
@@ -3111,20 +3070,16 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "hi": [
-      "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
-      "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
+      "Culture/台灣的聖誕節：行憲紀念日的假，交換禮物的夜.md",
       "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
+      "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
       "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
-      "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
       "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
@@ -3316,23 +3271,15 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "ar": [
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
-      "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
-      "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
-      "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
-      "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
-      "People/楊英風：停下太魯閣山水系列，他說要當的是「環境藝術家」.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -3526,20 +3473,15 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "ru": [
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
       "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
       "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
-      "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
-      "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
       "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
       "People/楊英風：停下太魯閣山水系列，他說要當的是「環境藝術家」.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
@@ -3733,23 +3675,15 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "de": [
+      "Culture/台灣的聖誕節：行憲紀念日的假，交換禮物的夜.md",
+      "Culture/台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場.md",
+      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
       "People/郭雪湖：十九歲入選台展的少年，晚年在舊金山把窗外青山看成觀音山.md",
       "Art/台灣戰後現代主義建築群像：官方愛蓋宮殿的年代，五位建築師怎麼蓋現代的房子.md",
-      "Art/雲門舞集：從麵店樓上十餘坪，跳到幾萬人席地而坐的廣場.md",
-      "Culture/台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友.md",
-      "Food/甜不辣：名字借自日文的天婦羅，碗裡裝的是台灣人炸過的魚漿.md",
-      "Food/薑母鴨與冬令進補：進城的人，把鄉下的補冬煮到橋下和騎樓.md",
       "Food/鐵窗牌美食：蛋黃酥先出獄，做餅的人還沒回來.md",
       "Geography/墾丁：國家公園禁獵四十年後，開課請獵人來抓鹿.md",
-      "Geography/太魯閣國家公園：擱置一項水力發電計畫之後，留下的峽谷和還沒談完的土地.md",
-      "Geography/蘭嶼：外人用蘭花命名的島，族人替九百多塊礁石和山坡取了名字.md",
-      "Geography/阿里山：平原上叫出來的名字，落在鄒族的獵場裡.md",
-      "People/余光中：〈鄉愁〉寫了二十分鐘，高雄住了三十二年.md",
       "People/張又升：領補助用本名，寫 NFT 叫張寶成，寫酒吧叫 Gakki.md",
       "People/末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作.md",
-      "People/朱銘：刻水牛一夕成名，隔年他帶著太極去了東京.md",
-      "People/楊牧：在期末考的講台上，寫完〈有人問我公理和正義的問題〉.md",
-      "People/楊英風：停下太魯閣山水系列，他說要當的是「環境藝術家」.md",
       "People/高木友枝：鼠疫把他請來台灣，醫學校與日月潭把他留了28年.md",
       "Society/科技監控與電子腳鐐：它說得出人在哪裡，攔不住人離開.md",
       "Technology/Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家.md",
@@ -3770,7 +3704,6 @@
       "History/臺北鐵道飯店：三十間房接待一個帝國，站前只剩下摩天樓的影子.md",
       "History/莎韻：十七歲少女墜溪失蹤，總督府把她的名字鑄成一口鐘.md",
       "Lifestyle/機車待轉區：先靠右等紅燈，才能左轉的國家.md",
-      "Nature/聖嬰與台灣的冬天：就算整季偏暖，寒流還是可能凍死魚塭裡的魚.md",
       "People/巴爾頓：把乾淨的水寫進殖民城市圖紙的蘇格蘭技師.md",
       "People/新井耕吉郎：戰後留台交接紅茶技術，42 歲病逝魚池.md",
       "People/施乾：從總督府技手到艋舺愛愛寮創辦人.md",
@@ -3958,9 +3891,9 @@
     "de": []
   },
   "scope": {
-    "zhTotal": 1524,
+    "zhTotal": 1526,
     "rule": "knowledge/ 底下 14 個分類資料夾（src/config/categories.mjs）的中文文章，跟 dashboard-vitals.json totalArticles 同口徑",
-    "statusFileTotalZh": 1526,
+    "statusFileTotalZh": 1528,
     "outOfScopeInStatusFile": [
       "resources/mini-taiwan-pulse.md",
       "resources/official-websites.md"

@@ -925,14 +925,36 @@
   },
   {
     "title": "台灣的尾牙：拜完土地公的那桌飯，坐過夥計、工程師，也坐過街友",
-    "lat": 24.45245,
-    "lng": 118.376552,
+    "lat": 25.055963,
+    "lng": 121.51706,
     "category": "culture",
-    "region": "islands",
+    "region": "north",
     "link": "/culture/%E5%8F%B0%E7%81%A3%E7%9A%84%E5%B0%BE%E7%89%99",
     "lang": "zh-TW",
     "desc": "農曆十二月十六日，商家拜完土地公，把祭過的肉端給夥計吃，這餐叫尾牙。清末臺南的店家讓雇工喝到醉，鴻海在大巨蛋抽出三億元獎金，賣刈包的廖榮吉替萬華街友擺到上千桌。這篇講做牙、刈包與潤餅、雞頭辭人的傳說、尾牙和春酒的差別，也講失業勞工、外送員和街友，怎麼在這桌年底的飯上找位子。",
-    "city": "金門"
+    "city": "台北"
+  },
+  {
+    "title": "台灣的聖誕節：行憲紀念日的假，交換禮物的夜",
+    "lat": 25.004858,
+    "lng": 121.462189,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/%E5%8F%B0%E7%81%A3%E7%9A%84%E8%81%96%E8%AA%95%E7%AF%80",
+    "lang": "zh-TW",
+    "desc": "台灣的聖誕節與行憲紀念日落在同一天。平安夜多半照常上班上課，晚上才交換禮物、聚餐、報佳音或參加子夜彌撒。從新北耶誕城的燈海、萬金聖母聖殿到羅娜部落的火把，十二月的台灣同時有商業慶典、教會禮儀與年終社交，農曆新年到來之前，人們先在這裡交換祝福。",
+    "city": "新北"
+  },
+  {
+    "title": "台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場",
+    "lat": 25.035729,
+    "lng": 121.569646,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/%E5%8F%B0%E7%81%A3%E7%9A%84%E8%B7%A8%E5%B9%B4",
+    "lang": "zh-TW",
+    "desc": "台灣的跨年從台北市府前廣場一路擴散到各縣市。101 在午夜施放煙火，捷運連續營運四十二小時，清潔隊在散場後接手街道。有人擠進晚會現場，有人在家圍著火鍋看轉播，也有人天未亮就去升旗或追第一道曙光。這一夜看似只為倒數十秒，背後其實是一座城市與許多工作者共同運轉一整夜的結果。",
+    "city": "台北"
   },
   {
     "title": "台灣老街文化與商業街區",
@@ -2944,7 +2966,7 @@
     "region": "central",
     "link": "/food/%E5%A4%AA%E9%99%BD%E9%A4%85",
     "lang": "zh-TW",
-    "desc": "1964年，台中自由路「太陽堂」餅店開幕，藝術家顏水龍創作的向日葵馬賽克壁畫竟因政治禁忌被封印25年。這塊起源於清末麥芽酥餅、由魏清海改良的圓形糕點，如何從鐵路便當的配角，變成台中最具代表性的文化符號？",
+    "desc": "1964年，台中自由路「太陽堂」餅店開幕，藝術家顏水龍創作的向日葵馬賽克壁畫竟因政治禁忌被封印25年。這塊起源於清末麥芽酥餅、由魏清海改良的圓形糕點，如何從隨車販售的點心，變成台中最具代表性的文化符號？",
     "city": "台中"
   },
   {
@@ -5705,7 +5727,7 @@
     "region": "south",
     "link": "/history/%E7%86%B1%E8%98%AD%E9%81%AE%E5%9F%8E",
     "lang": "zh-TW",
-    "desc": "1624 年，荷蘭人在台南大員重建一座堡壘，先叫奧蘭治城，兩年後改名熱蘭遮城。1662 年鄭成功圍城九個月，荷蘭長官揆一交出鑰匙，這裡變成明鄭的王城。清代城牆被拆去蓋億載金城，日本時代內城被剷平，2022 年文化部把殘蹟合併更名為「熱蘭遮堡遺構」。四個名字，四段統治。",
+    "desc": "1624 年，荷蘭人在台南大員重建一座堡壘，先叫奧蘭治城，1626 年總公司下令改名熱蘭遮城，1627 年大員收到通知。1662 年鄭成功圍城九個月，荷蘭長官揆一交出鑰匙，這裡變成明鄭的王城。清代城牆被拆去蓋億載金城，日本時代內城被剷平，2022 年文化部把殘蹟合併更名為「熱蘭遮堡遺構」。四個名字，四段統治。",
     "city": "台南"
   },
   {
@@ -5985,14 +6007,14 @@
   },
   {
     "title": "荷西明鄭時期",
-    "lat": 22.995931,
-    "lng": 120.220572,
+    "lat": 25.167514,
+    "lng": 121.437245,
     "category": "history",
-    "region": "south",
+    "region": "north",
     "link": "/history/%E8%8D%B7%E8%A5%BF%E6%98%8E%E9%84%AD%E6%99%82%E6%9C%9F",
     "lang": "zh-TW",
-    "desc": "1624 年荷蘭東印度公司在臺南大員築熱蘭遮城，1626 年西班牙人進入基隆、淡水，1642 年被荷蘭擊敗；1662 年鄭成功擊敗荷蘭長官揆一，建立東寧王國，歷經鄭成功、鄭經、鄭克塽三位領導者、統治 21 年，1683 年施琅攻下澎湖，鄭氏降清。六十年間四個政權輪替，漢人人口從荷蘭時期約 10 萬增至明鄭時期約 20 萬，台灣被捲入全球海上貿易網路。",
-    "city": "台南"
+    "desc": "1624 年荷蘭東印度公司在臺南大員築熱蘭遮城，1626 年西班牙人進入基隆，1628 年進入淡水，1642 年被荷蘭擊敗；1662 年鄭成功擊敗荷蘭長官揆一，建立東寧王國，歷經鄭成功、鄭經、鄭克塽三位領導者、統治 21 年，1683 年施琅攻下澎湖，鄭氏降清。六十年間四個政權輪替，漢人人口從荷蘭時期約 10 萬增至明鄭時期約 20 萬，台灣被捲入全球海上貿易網路。",
+    "city": "新北"
   },
   {
     "title": "莎韻：十七歲少女墜溪失蹤，總督府把她的名字鑄成一口鐘",
@@ -13024,6 +13046,17 @@
     "city": "高雄"
   },
   {
+    "title": "منتزه تاروكو الوطني: أودية متبقية وأراضٍ لم تُحسم بعد، عقب تجميد مشروع لتوليد الطاقة الكهرومائية",
+    "lat": 24.157555,
+    "lng": 121.6286,
+    "category": "geography",
+    "region": "east",
+    "link": "/geography/taroko-national-park",
+    "lang": "zh-TW",
+    "desc": "تأسس منتزه تاروكو الوطني في عام 1986، وكان أصله عبارة عن مفاضلة تتعلق بنهر ليمو: حيث تم تجميد مشروع شركة تايبيه للطاقة الكهرومائية، وتحولت طرق الإنشاء التي شملت سبعة عشر نفقاً لاحقاً إلى مسار بايبايانغ للمشي. في العام الذي رُسمت فيه الحدود، أُدرجت قبائل دادونغ ودالي أيضاً داخل منطقة المنتزه، وقد استمر السكان الأصليون في الاحتجاج من عام 1994 حتى جلسات الإحاطة في عام 2022، مطالبين بالأرض وسبل العيش. بعد زلزال هوالين عام 2024، لا تزال مناطق يانزيكو، وشاكا، وجيوكوشو مغلقة حتى الآن، وتقول إدارة المنتزه إن \"الاستعادة\" لا تعني بالضرورة العودة إلى ما كانت عليه في السابق.",
+    "city": "花蓮"
+  },
+  {
     "title": "شارع يونغكانغ: حيث سكن الأساتذة اليابانيون، ولجأ إليه الوافدون من البر الرئيسي، وهو الآن تايبيه السياح اليابانيين والكوريين",
     "lat": 25.025406,
     "lng": 121.561415,
@@ -13042,7 +13075,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "في عام 1624، أعاد الهولنديون بناء حصن في دايوان بمدينة تاي난، سُمي أولاً قلعة أورانج، ثم تغير اسمه إلى قلعة زيلانديا بعد عامين. في عام 1662، حاصر كوجينغ (Zheng Chenggong) القلعة لمدة تسعة أشهر حتى سلم الحاكم الهولندي كوي (Aguilar) المفاتيح، لتتحول إلى مدينة ملكية لمملكة تايوان (مينغ تشنغ). خلال عهد أسرة تشينغ، هُدمت الأسوار لبناء حصن إيتشاي جين تشنغ، وفي العصر الياباني سُوِّي الجزء الداخلي بالأرض، وفي عام 2022 دمجت وزارة الثقافة البقايا وأطلقت عليها اسم \"بقايا قلعة زيلانديا\". أربعة أسماء، لأربعة فترات حكم.",
+    "desc": "في عام 1624، أعاد الهولنديون بناء حصن في دايوان بمدينة تاي난، سُمي أولاً قلعة أورانج، وفي 1626 أمر مقر الشركة بتغيير اسمه إلى قلعة زيلانديا، وتلقت دايوان الإخطار في 1627. في عام 1662، حاصر كوجينغ (Zheng Chenggong) القلعة لمدة تسعة أشهر حتى سلم الحاكم الهولندي كوي (Aguilar) المفاتيح، لتتحول إلى مدينة ملكية لمملكة تايوان (مينغ تشنغ). خلال عهد أسرة تشينغ، هُدمت الأسوار لبناء حصن إيتشاي جين تشنغ، وفي العصر الياباني سُوِّي الجزء الداخلي بالأرض، وفي عام 2022 دمجت وزارة الثقافة البقايا وأطلقت عليها اسم \"بقايا قلعة زيلانديا\". أربعة أسماء، لأربعة فترات حكم.",
     "city": "台南"
   },
   {
@@ -13442,6 +13475,17 @@
     "city": "金門"
   },
   {
+    "title": "Alishan: Ein Name, der aus der Ebene gerufen wurde und in den Jagdgründen der Tsou liegt",
+    "lat": 23.509107,
+    "lng": 120.692759,
+    "category": "geography",
+    "region": "south",
+    "link": "/geography/alishan",
+    "lang": "zh-TW",
+    "desc": "Der Tsou-Gelehrte Pu Chung-cheng hat nachgewiesen, dass „Alishan“ ursprünglich die Bezeichnung der Han-Chinesen aus der Ebene von Chiayi für die östlichen Vorgebirge war. Mit der Erschließung des Landes verlagerte sich der Name tiefer in die Berge und blieb schließlich im Bereich der Forstwirtschaftszonen hängen. Die ortsansässigen Tsou nennen ihre Heimat psoseongana, was „Ort voller Kiefern“ bedeutet. Von der spirituellen Heimat des Tashan-Berges über die Jagdgründe und Flussabschnitte der Clans bis hin zu den zurückgewonnenen Taro-Feldern, dem Regen von Morakot und den Waldschutzgebieten mit zwei Namen – dieser Text beschreibt das Alishan jenseits der Aussichtsplattformen für Sonnenaufgänge.",
+    "city": "嘉義"
+  },
+  {
     "title": "Die Academia Sinica Sonderzone: Dreißig Jahre Stadtplanung und das Lebensexperiment der Universitätsstadt",
     "lat": 25.018504,
     "lng": 121.462506,
@@ -13614,7 +13658,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "1624 errichteten die Niederländer eine Festung in Dajuan, Tainan, die zunächst Fort Oranje hieß und zwei Jahre später in Fort Zeelandia umbenannt wurde. 1662 belagerte Koxinga die Festung neun Monate lang; nach der Kapitulation des niederländischen Gouverneurs Coen wurde sie zur königlichen Residenz der Ming-Zheng-Dynastie. Während der Qing-Zeit wurden die Mauern für den Bau der Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“. Vier Namen, vier Herrschaftsepochen.",
+    "desc": "1624 errichteten die Niederländer eine Festung in Dajuan, Tainan, die zunächst Fort Oranje hieß. Die Unternehmenszentrale ordnete 1626 die Umbenennung in Fort Zeelandia an. Die Mitteilung erreichte Dajuan 1627. 1662 belagerte Koxinga die Festung neun Monate lang; nach der Kapitulation des niederländischen Gouverneurs Coen wurde sie zur königlichen Residenz der Ming-Zheng-Dynastie. Während der Qing-Zeit wurden die Mauern für den Bau der Yizai Jin Cheng abgetragen, in der japanischen Ära wurde die Innenstadt eingeebnet, und 2022 vereinte das Kulturministerium die Überreste unter dem Namen „Relikte des Fort Zeelandia“. Vier Namen, vier Herrschaftsepochen.",
     "city": "台南"
   },
   {
@@ -14131,7 +14175,7 @@
     "region": "south",
     "link": "/en/history/fort-zeelandia",
     "lang": "en",
-    "desc": "In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje, then renaming it Fort Zeelandia two years later. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the \"Fort Zeelandia Remains.\" Four names, four regimes.",
+    "desc": "In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje. Company headquarters ordered the name changed to Fort Zeelandia in 1626. Dayuan received the notice in 1627. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the \"Fort Zeelandia Remains.\" Four names, four regimes.",
     "city": "台南"
   },
   {
@@ -14769,7 +14813,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "En 1624, los holandeses reconstruyeron un fuerte en Dawan, Tainan, llamado inicialmente Fort Oranje y renombrado Fort Zeelandia dos años después. En 1662, tras nueve meses de asedio por Koxinga, el gobernador holandés entregó las llaves, convirtiéndolo en la ciudad real del Reino de Tungning. Durante la dinastía Qing, sus muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia». Cuatro nombres, cuatro periodos de dominio.",
+    "desc": "En 1624, los holandeses reconstruyeron un fuerte en Dawan, Tainan, llamado inicialmente Fort Oranje. La sede de la compañía ordenó en 1626 que pasara a llamarse Fort Zeelandia. El aviso llegó a Dawan en 1627. En 1662, tras nueve meses de asedio por Koxinga, el gobernador holandés entregó las llaves, convirtiéndolo en la ciudad real del Reino de Tungning. Durante la dinastía Qing, sus muros fueron desmantelados para construir el Yizai Jin Cheng; en la era japonesa, la ciudad interior fue nivelada, y en 2022, el Ministerio de Cultura fusionó los restos bajo el nombre de «Restos del Fuerte Zeelandia». Cuatro nombres, cuatro periodos de dominio.",
     "city": "台南"
   },
   {
@@ -15396,7 +15440,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "En 1624, les Néerlandais reconstruisent un fort à Tayouan (Tainan), d'abord nommé Fort Orange, puis rebaptisé Fort Zeelandia deux ans plus tard. En 1662, Koxinga assiège le fort pendant neuf mois ; le gouverneur néerlandais Coyett remet les clés, et le lieu devient la capitale du royaume de Tungning. Sous la dynastie Qing, les murailles sont démolies pour construire le Fort de l'Or Éternel ; à l'époque japonaise, le fort intérieur est rasé. En 2022, le ministère de la Culture fusionne les vestiges et les renomme « vestiges du Fort Zeelandia ». Quatre noms, quatre périodes de domination.",
+    "desc": "En 1624, les Néerlandais reconstruisent un fort à Tayouan (Tainan), d'abord nommé Fort Orange. Le siège de la compagnie ordonne de le rebaptiser Fort Zeelandia en 1626. L’avis parvient à Tayouan en 1627. En 1662, Koxinga assiège le fort pendant neuf mois ; le gouverneur néerlandais Coyett remet les clés, et le lieu devient la capitale du royaume de Tungning. Sous la dynastie Qing, les murailles sont démolies pour construire le Fort de l'Or Éternel ; à l'époque japonaise, le fort intérieur est rasé. En 2022, le ministère de la Culture fusionne les vestiges et les renomme « vestiges du Fort Zeelandia ». Quatre noms, quatre périodes de domination.",
     "city": "台南"
   },
   {
@@ -15862,6 +15906,17 @@
     "city": "台南"
   },
   {
+    "title": "अलीशान: मैदानी इलाकों से पुकारा गया नाम, जो ज़ू (Tsou) जनजाति के शिकार स्थलों में बसा है",
+    "lat": 23.509561,
+    "lng": 120.695156,
+    "category": "geography",
+    "region": "south",
+    "link": "/geography/alishan",
+    "lang": "zh-TW",
+    "desc": "ज़ू जनजाति के विद्वान पु झोंगचेंग (Pu Zhongcheng) के शोध के अनुसार, 'अलीशान' मूल रूप से जियायी के मैदानों में रहने वाले हान लोगों द्वारा पूर्व की ओर स्थित पर्वतों के लिए इस्तेमाल किया जाने वाला नाम था, जो धीरे-धीरे खेती के विस्तार के साथ पहाड़ों की ओर बढ़ता गया और अंततः वन प्रबंधन क्षेत्र तक सीमित हो गया। स्थानीय ज़ू निवासी अपने निवास स्थान को 'psoseongana' कहते हैं, जिसका अर्थ है 'चीड़ के पेड़ों से भरा स्थान'। ताशान (Tashan) के आध्यात्मिक निवास, कबीलों के शिकार स्थलों और नदियों से लेकर, वापस लिए गए वासाबी खेतों, मोराक् (Morakot) की बारिश और दो नामों वाली सुरक्षा वन तक—यह लेख सूर्योदय देखने वाले प्लेटफार्मों से परे बसे अलीशान के बारे में है।",
+    "city": "嘉義"
+  },
+  {
     "title": "बन्नान लाइन: दो शहरों को भूमिगत जोड़ने वाले 26.5 किलोमीटर",
     "lat": 25.029831,
     "lng": 121.56911,
@@ -16078,7 +16133,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "1624 में, डच लोगों ने ताइनान के दयुआन (Dauuan) में एक किला बनाया, जिसे पहले ऑरेंज किला कहा गया और दो साल बाद इसका नाम बदलकर ज़ीलैंडिया किला कर दिया गया। 1662 में झेंग चेंग-गोंग (Zheng Chenggong) द्वारा नौ महीने तक घेराबंदी किए जाने के बाद, डच अधिकारी कॉइपर (Coijers) ने इसकी चाबियाँ सौंप दीं, जिससे यह मिंग-झेंग राजवंश का शाही शहर बन गया। किंग राजवंश के दौरान इसकी दीवारों को ईचीज़ाई स्वर्ण किले (Yizicai Golden Fort) के निर्माण के लिए हटा दिया गया, जापानी शासन के दौरान आंतरिक किले को समतल कर दिया गया, और 2022 में संस्कृति मंत्रालय ने इन अवशेषों को मिलाकर \"ज़ीलैंडिया किला अवशेष\" (Fort Zeelandia Relics) नाम दिया। चार नाम, चार शासन काल।",
+    "desc": "1624 में, डच लोगों ने ताइनान के दयुआन (Dauuan) में एक किला बनाया, जिसे पहले ऑरेंज किला कहा गया। कंपनी के मुख्यालय ने 1626 में इसका नाम बदलकर ज़ीलैंडिया किला रखने का आदेश दिया। इसकी सूचना 1627 में दयुआन पहुँची। 1662 में झेंग चेंग-गोंग (Zheng Chenggong) द्वारा नौ महीने तक घेराबंदी किए जाने के बाद, डच अधिकारी कॉइपर (Coijers) ने इसकी चाबियाँ सौंप दीं, जिससे यह मिंग-झेंग राजवंश का शाही शहर बन गया। किंग राजवंश के दौरान इसकी दीवारों को ईचीज़ाई स्वर्ण किले (Yizicai Golden Fort) के निर्माण के लिए हटा दिया गया, जापानी शासन के दौरान आंतरिक किले को समतल कर दिया गया, और 2022 में संस्कृति मंत्रालय ने इन अवशेषों को मिलाकर \"ज़ीलैंडिया किला अवशेष\" (Fort Zeelandia Relics) नाम दिया। चार नाम, चार शासन काल।",
     "city": "台南"
   },
   {
@@ -16782,7 +16837,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "Pada tahun 1624, orang Belanda membangun kembali sebuah benteng di Dawan, Tainan, yang awalnya bernama Fort Oranje, lalu berganti nama menjadi Fort Zeelandia dua tahun kemudian. Pada tahun 1662, Koxinga mengepung benteng tersebut selama sembilan bulan hingga Gubernur Coen menyerahkan kunci, menjadikannya kota kerajaan Ming Zheng. Pada masa Dinasti Qing, temboknya dibongkar untuk membangun Yizai Jincheng, dan pada era Jepang, bagian dalam benteng diratakan. Pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisa tersebut dan mengubah namanya menjadi \"Situs Fort Zeelandia\". Empat nama, empat periode pemerintahan.",
+    "desc": "Pada tahun 1624, orang Belanda membangun kembali sebuah benteng di Dawan, Tainan, yang awalnya bernama Fort Oranje. Kantor pusat perusahaan memerintahkan perubahan nama menjadi Fort Zeelandia pada 1626. Pemberitahuannya tiba di Dawan pada 1627. Pada tahun 1662, Koxinga mengepung benteng tersebut selama sembilan bulan hingga Gubernur Coen menyerahkan kunci, menjadikannya kota kerajaan Ming Zheng. Pada masa Dinasti Qing, temboknya dibongkar untuk membangun Yizai Jincheng, dan pada era Jepang, bagian dalam benteng diratakan. Pada tahun 2022, Kementerian Kebudayaan menggabungkan sisa-sisa tersebut dan mengubah namanya menjadi \"Situs Fort Zeelandia\". Empat nama, empat periode pemerintahan.",
     "city": "台南"
   },
   {
@@ -17149,15 +17204,15 @@
     "city": "高雄"
   },
   {
-    "title": "台湾水彩画の百年の変遷：石川欽一郎から簡忠威へと続く百年の蓄積",
-    "lat": 24.801762,
-    "lng": 120.963823,
+    "title": "台湾水彩画の百年の変遷：50年間教鞭を執り続けた李澤藩は、自らを画家とは呼ばない",
+    "lat": 25.028733,
+    "lng": 121.566712,
     "category": "art",
     "region": "north",
     "link": "/ja/art/century-of-taiwanese-watercolor-painting",
     "lang": "ja",
-    "desc": "1907年に石川欽一郎が台湾へ赴き教鞭を執ったことが、台湾における水彩画百年の礎となりました。教え子の藍蔭鼎は1929年に英国王立水彩協会に入会し、1934年には地元の画家たちが「台陽美術協会」を自ら結成しました。戦後は馬白水が水墨と水彩を融合させ、席德進が台湾の古建築を記録し、1990年代には三大協会が並立してIWS（国際水彩ネットワーク）へと繋がっていきました。今日では、簡忠威がAWSおよびNWSの両方の会員として国際的に名を馳せています。植民地時代の師範教育から国際コンテストの舞台へと至るこの百年の道のりは、写生伝統、師範体系、そして世界の水彩コミュニティを結びつけています。台湾の水彩画が持つ活力は、官営と民間、本土と海外、伝統とコンテストが並行して積み重ねられてきた張力そのものなのです。",
-    "city": "新竹"
+    "desc": "1924年、羅東公学校の美術教師であった藍蔭鼎は、訪ねてきた石川欽一郎に数枚の絵を見せました。その時から、台湾の水彩画はしばしば教育者たちによって支えられてきました。新竹で50年間教え続け、自らを教育者と称した李澤藩、学生たちの署名によって師範学院への招聘が実現した馬白水、そして竹東高校に27年間留まった蕭如松。水彩画は1973年に省展で独立した部門となりましたが、10年後に美術館時代が到来すると、今度は巨大な油彩画の影に追いやられてしまいました。この記事では、この100年間、教鞭を執りながら水彩画を描き続けてきた人々について綴ります。",
+    "city": "台北"
   },
   {
     "title": "紀柏豪（き・はくごう／ジー・ボーハオ）：経済学から声響の世界へ、アルゴリズムで問い続ける一つのこと——あなたは本当に聞き入れたか",
@@ -17400,6 +17455,17 @@
     "lang": "ja",
     "desc": "ビデオ実験からメタバースへと歩んできた台湾のニューメディア・アートは、40年間で独自の路線を築き上げてきました。黄心健は2017年に『Sand Room』でヴェネツィア国際映画祭の第1回VR部門最優秀体験賞を受賞し、袁廣鳴は2024年に『日常の戦争』でビエンナーレの台湾館に選出されました。また、「豪華朗機工」は697枚の機械の花びらを音と光に合わせて呼吸させ、黄翊による「黄翊とKUKA」の人機共演ツアーは20以上の都市を巡りました。コレクション市場の脆弱さや公的補助への依存といった課題はあるものの、人口2,300万人のこの島は、「機械に魂を宿らせる」という稀有な成果を成し遂げています。",
     "city": "台北"
+  },
+  {
+    "title": "台湾戦後モダニズム建築群像：公式建築が宮殿式を好んだ時代、5人の建築家はいかに現代建築をつくったか",
+    "lat": 24.141666,
+    "lng": 120.67784,
+    "category": "art",
+    "region": "central",
+    "link": "/ja/art/taiwan-postwar-modernist-architecture",
+    "lang": "ja",
+    "desc": "蔣介石は修沢蘭が日月潭のほとりに建てた現代的な会館を気に入りながら、その次に彼女へ設計を任せたのは宮殿式の中山楼だった。王大閎は自邸を実験場にし、陳其寛は東海大学に白い壁の宿舎を建て、漢宝徳は幾何学的な立方体から大衆へと向き合い、王秋華は図書館の屋根に6台の扇風機を据えた。戦後5人の建築家が手がけた現代建築の大半は、国家の威信を背負う必要のない場所に建っている。取り壊されたものもあれば、今も使われ続けているものもある。",
+    "city": "台中"
   },
   {
     "title": "台湾のパブリックアート：1パーセントの法条がもたらした5537件の作品",
@@ -18271,14 +18337,14 @@
     "city": "南投"
   },
   {
-    "title": "藍染：二百年後、同じ一株の馬藍を再び植える",
+    "title": "藍染：二百年後、再び同じマアランを植える",
     "lat": 25.026109,
     "lng": 121.563765,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/taiwan-indigo-dyeing",
     "lang": "ja",
-    "desc": "1999年8月、陳景林の指導により三峡染工坊で70年以上ぶりの青い布が染め上げられた。清代の主要輸出品から1940年には10戸にまで減少したこの、生きた菌を待つ手工芸は、現在、三峡・苗栗・太平・菁寮でそれぞれ異なる答えを生み出している。復興の目的は、生きた色を取り戻すことか、それとも販売できるブランドを見つけることか。",
+    "desc": "1999年8月、陳景林氏は三峡の染色工房で、70年以上ぶりに最初の一本の藍色の布を染め上げました。清代には主要な輸出品でしたが、1940年にはわずか10軒にまで減少した、微生物の力を待たなければならないこの伝統技術は、現在、三峡、苗栗、太平、菁寮でそれぞれ異なる答えを見出しています。復興の目的は、生きた色の入った甕を取り戻すことなのか、それとも売れるブランドを見つけることなのでしょうか。",
     "city": "台北"
   },
   {
@@ -18315,6 +18381,17 @@
     "city": "高雄"
   },
   {
+    "title": "台湾ランタンフェスティバルの国際化：明かりはわずか2週間、外国人に航空券を買わせるには",
+    "lat": 24.553512,
+    "lng": 120.823894,
+    "category": "culture",
+    "region": "central",
+    "link": "/ja/culture/taiwan-lantern-festival-goes-global",
+    "lang": "ja",
+    "desc": "2026年3月、嘉義県長がランタンを苗栗県長へ手渡し、13日間の台湾ランタンフェスティバルが閉幕した。中央はメインランタンと海外広報を担い、さらに3基の大型ランタンを米国ロサンゼルス郡へ送った。一方、開催県市は会場や交通、数億台湾ドルの経費を負担し、点灯前にシンガポールまでツアー商品を売り込みに行かなければならない。来場者数は1,000万人規模に達するが、同じ開催回でも2通りの数字が出ることが多く、外国人旅客が何人いたかは成績表に記されていない。苗栗が次に向き合う問いは、明かりが消えた後、なお誰が訪れるかである。",
+    "city": "苗栗"
+  },
+  {
     "title": "台湾灯会：移動する国家級フェスティバルの舞台",
     "lat": 25.035638,
     "lng": 121.563025,
@@ -18335,6 +18412,17 @@
     "lang": "ja",
     "desc": "1920年7月16日、東京の台湾人留学生が『台湾青年』を創刊し、陳炘（チェン・シン）が創刊号で文学と職務について論じた。1924年には張我軍（ジャン・ウォージェン）が『台湾民報』に二つの論文を連載し、新旧文学論争に火をつけた。1926年には頼和（ライ・ホー）が〈一桿稱仔〉を執筆。1930年には黄石輝（ファン・シーフイ）と郭秋生（グオ・チュウシェン）が台湾語による文学論争を再燃させ、1934年には台湾文芸聯盟が設立され、楊逵（ヤン・クイ）の〈送報伕〉が同年、東京の文壇に認められた。1937年に漢文欄が廃止されると、運動は日本語という「衣」を纏うことを余儀なくされ、言語はこの運動を通じて一貫して戦場となった。",
     "city": "彰化"
+  },
+  {
+    "title": "台湾のカウントダウン：101の打ち上げ花火、MRTの終夜運行、そして各地で開催されるカウントダウンイベント",
+    "lat": 25.038675,
+    "lng": 121.568098,
+    "category": "culture",
+    "region": "north",
+    "link": "/ja/culture/taiwan-new-years-eve",
+    "lang": "ja",
+    "desc": "台湾のカウントダウンは、台北市役所前の広場から各都市へと広がります。101では真夜中に花火が打ち上げられ、MRT（地下鉄）は42時間連続運行され、イベント終了後には清掃隊が街の整備を引き継ぎます。会場へ駆けつける人もいれば、家で鍋を囲みながら中継を見る人もいます。また、夜明け前に旗揚げ式に参加したり、初日の出を追い求めたりする人もいます。この一夜は、単なる10秒間のカウントダウンのように見えますが、その裏では都市全体と多くの労働者が一晩中共に動き続けているのです。",
+    "city": "台北"
   },
   {
     "title": "紙傘：雨具から芸術へ、台湾客家文化の百年の栄光を支える",
@@ -18445,6 +18533,17 @@
     "lang": "ja",
     "desc": "2017年にYahoo TVが「虎妮（Huni）」をリリースしました。4人組のチームが声優、技術、コミュニティ、企画を担当し、週に2〜3回のライブ配信を行いました。その8年後、2025年6月28日に新北Zeppで開催された「NEXUS 虚実の側」では、6人の演者がLEDウォールの背後に隠れ、光学式モーションキャプチャを用いて3Dライブを完遂し、1,500人以上の観客を動員しました。台湾では累計3,000人以上のVTuberがデビューしており、IP保護、教科書のキャラクター、公共メディアの金V賞といった独自の展開も見られます。しかし、基本的なVモデルの制作費はNT$1万からNT$8万かかり、収益はアルゴリズムによって変動するため、3,000人のデビューが3,000の安定した職業を意味するわけではありません。",
     "city": "高雄"
+  },
+  {
+    "title": "台湾の尾牙：土地公への祈祷を終えた後の宴、従業員やエンジニア、そしてホームレスの人々も共に囲む食卓",
+    "lat": 24.445935,
+    "lng": 118.380727,
+    "category": "culture",
+    "region": "islands",
+    "link": "/ja/culture/taiwan-weiya-year-end-banquet",
+    "lang": "ja",
+    "desc": "旧暦12月16日、商人が土地公への祭祀を終え、お供えした肉を従業員に振る舞うこの食事を「尾牙」と呼びます。清朝末期の台南では店主が雇い人を酔わせるまで飲ませ、鴻海（ホンハイ）は台北ドームでNT$3億のボーナスを抽出し、刈包（グアバオ）屋の廖栄吉氏は万華区のホームレスのために千食以上の食事を振る舞いました。この記事では、「做牙」、刈包と潤餅、鶏の頭を使って辞職を伝える伝説、尾牙と春酒の違いについて触れるとともに、失業労働者や配達員、ホームレスの人々が、この年末の食卓にどのように居場所を見出しているのかを描きます。",
+    "city": "金門"
   },
   {
     "title": "台湾人の子供の頃の英語名：メアリー、ケビンと学習塾の先生の命名権",
@@ -19228,6 +19327,17 @@
     "city": "高雄"
   },
   {
+    "title": "台湾の観光マーケティング：三代にわたるスローガン刷新と、旅客がSNS・検索から台湾を知るまで",
+    "lat": 25.038716,
+    "lng": 121.569518,
+    "category": "economy",
+    "region": "north",
+    "link": "/ja/economy/tourism-marketing-and-nation-branding",
+    "lang": "ja",
+    "desc": "2023年元日の未明、CNNは台北101の花火映像にバンコクの新年を祝うテロップを載せた。台湾の観光スローガンは「Touch Your Heart」「The Heart of Asia」を経て、2024年に「Waves of Wonder」へと切り替わり、広告はパリのシャンゼリゼ通りやニューヨークのタイムズスクエアでの展開が計画された。しかし交通部観光署の2025年旅客調査によると、宣伝を目にした観光客が最も強く影響を受けた経路はSNSと検索エンジンで、両者の合計は7割近くにのぼる一方、屋外看板はわずか0.31%だった。",
+    "city": "台北"
+  },
+  {
     "title": "台湾企業：TSMC（台湾積体電路製造）",
     "lat": 24.800544,
     "lng": 120.976561,
@@ -19369,6 +19479,17 @@
     "lang": "ja",
     "desc": "ストリートフードから国民食へと進化したルーローハンは、台湾庶民の食の記憶を象徴する存在です。北部では「ルーローハン」、南部では「肉燥飯（ロウツァオファン）」と呼ばれ、調理法や包丁さばき、味付けも異なります。その名称を巡る南北論争の背景には、料理技法の分化があります。2011年にミシュランガイド英語版で中国・山東省起源と誤記された際、台北市政府は名称の正当性を訴えました。",
     "city": "台北"
+  },
+  {
+    "title": "タピオカミルクティーのグローバル化：看板、パール、そして開業ノウハウはどう海外へ売られたか",
+    "lat": 22.631121,
+    "lng": 120.302256,
+    "category": "food",
+    "region": "south",
+    "link": "/ja/food/bubble-tea-goes-global",
+    "lang": "ja",
+    "desc": "2017年2月、マレーシアで160軒の日出茶太（Chatime）が看板を掛け替えた。店もタピオカも残ったが、フランチャイズオーナーは台湾本部のお茶を売るのをやめた。タピオカミルクティーに特許はなく、海外展開を支えるのはブランドライセンス、原材料、そして店舗開業の仕組み一式である。本稿では、日出茶太がいかにして63の国と地域に出店したか、タピオカパール工場や名間の茶農家がそこから何を得たか、そして高雄発の貢茶（ゴンチャ）が日本とアメリカの資本を経て2026年にベインキャピタルへの売却で合意するまでの経緯を追う。",
+    "city": "高雄"
   },
   {
     "title": "嘉義火雞肉飯：NT$30で手に入る街の身分証明書",
@@ -20075,6 +20196,17 @@
     "city": "桃園"
   },
   {
+    "title": "天ぷら：名前は日本語の「天婦羅」に由来、器に盛られているのは台湾人が揚げた魚肉練り製品",
+    "lat": 25.128391,
+    "lng": 121.735455,
+    "category": "food",
+    "region": "north",
+    "link": "/ja/food/tianbula-taiwanese-tempura",
+    "lang": "ja",
+    "desc": "基隆廟口16番の屋台を営む王徳氏は、もともと魚団子を売っていましたが、後に日本料理店の職人から魚肉練り製品の揚げ方を学びました。同じ魚肉練り製品でも、基隆廟口ではその場で揚げて提供されますが、他の場所では揚げた後に煮込み、タレをかけたものが一般的です。南部へ行くと「黒輪（ヘールン）」と呼ばれ、煮る、焼く、揚げるといった様々な食べ方があります。大阪の人々が口にする天ぷらから、新竹の魚屋で売れ残った魚の話、そして2026年に万華の老舗が下ろしたシャッターに至るまで、「甜不辣」という三文字がいかにして台湾で多様な食べ方へと発展し、なぜ南部では台湾語で注文することになるのかを綴ります。",
+    "city": "基隆"
+  },
+  {
     "title": "車輪餅（シャールンピン）：日治時代の「今川焼き」から万丹小豆まで、台湾アイデンティティの弧線",
     "lat": 22.684057,
     "lng": 120.477669,
@@ -20127,6 +20259,17 @@
     "link": "/ja/geography/alishan-forest-railway",
     "lang": "ja",
     "desc": "標高約30メートルの嘉義から2,216メートルの阿里山駅まで、この762ミリナローゲージ鉄道は、螺旋状の線路やZ字型の折り返しを利用して高低差を克服しています。1906年に高山の木材を運び出すために建設が始まり、嘉義もまた木材産業によって「木材の都」と呼ばれてきました。2009年のモラケ台風による421箇所の災害被害を受け、15年間にわたる運休を余儀なくされました。2019年には「阿里山林業および鉄道」が台湾初の国家級重要文化景観に登録され、2024年7月6日に全線で運転を再開しました。森林開発のために誕生した鉄道は今、森林の速度、勾配、そして不確実性を尊重することを学んでいます。",
+    "city": "嘉義"
+  },
+  {
+    "title": "阿里山：平原から呼ばれた名前、鄒族の狩猟場に宿るもの",
+    "lat": 23.505775,
+    "lng": 120.698414,
+    "category": "geography",
+    "region": "south",
+    "link": "/ja/geography/alishan",
+    "lang": "ja",
+    "desc": "鄒族の学者である浦忠成氏の研究によれば、「阿里山」とはもともと嘉義平原の漢人が東側の前山を呼んでいた名称でした。開拓が進み山へと移動するにつれ、その名は最終的に森林事業区の範囲に留まりました。現地に代々住む鄒族の人々は、自分たちの住む場所を「psoseongana」、つまり松の木が広がる場所と呼んでいます。塔山の魂の帰る場所、氏族の狩猟場と河川、そして取り戻した山葵田、モラクの雨、二つの名前を持つ保安林に至るまで、展望台の向こう側に広がる「阿里山」について綴ります。",
     "city": "嘉義"
   },
   {
@@ -20568,6 +20711,17 @@
     "lang": "ja",
     "desc": "世界中の約95%が集積する澎湖の石滬や、資源管理を内包する蘭嶼達悟族の飛魚季。台湾の離島が300年にわたる海洋生活を石、船、そしてタブーに刻んでいます。",
     "city": "澎湖"
+  },
+  {
+    "title": "蘭嶼：外人が蘭の花で名付けた島、先住民が900以上の岩礁や斜面に名前をつけた",
+    "lat": 22.026638,
+    "lng": 121.544563,
+    "category": "geography",
+    "region": "east",
+    "link": "/ja/geography/orchid-island",
+    "lang": "ja",
+    "desc": "「蘭嶼」という名は1947年になって初めて誕生しましたが、その理由の一つは島に咲く胡蝶蘭でした。蘭嶼部落文化基金会の前執行役長によれば、タガイ語で蘭の花は「ありふれた雑草」に近い意味を持つそうです。この45平方キロメートルの火山島には、研究者が記録した935カ所のタガイ語の地名があり、気象観測所、管理農場、566戸のコンクリート製公営住宅、そして核廃棄物貯蔵施設も残されています。本記事は地名の記述から始まり、タロイモ畑や地下屋、1904年の警察による島への侵攻を経て、台風後の家屋修復、そして2026年にバタン島へ渡るための大きな船へと辿ります。",
+    "city": "台東"
   },
   {
     "title": "澎湖県：二度のカジノ拒否、菊島が選んだのは貧しさではありません",
@@ -21358,7 +21512,7 @@
     "region": "north",
     "link": "/ja/history/dutch-spanish-and-koxinga-era",
     "lang": "ja",
-    "desc": "1624年にオランダ東インド会社が台南の大員にゼーランディア城を築き、1626年にスペイン人が基隆と淡水に入り、1642年にオランダに敗れました。1662年に鄭成功がオランダ総督コイエットを破り、東寧王国を建国し、鄭成功・鄭経・鄭克塽の3人の指導者を経て21年間統治しました。1683年に施琅が澎湖を攻略し、鄭氏が清に降伏しました。60年間で4つの政権が交代し、漢人の人口はオランダ時代の約10万から明鄭時代の約20万へ増加し、台湾は世界の海上貿易ネットワークに組み込まれました。",
+    "desc": "1624年にオランダ東インド会社が台南の大員にゼーランディア城を築き、1626年にスペイン人が基隆へ、1628年に淡水へ進出し、1642年にオランダに敗れました。1662年に鄭成功がオランダ総督コイエットを破り、東寧王国を建国し、鄭成功・鄭経・鄭克塽の3人の指導者を経て21年間統治しました。1683年に施琅が澎湖を攻略し、鄭氏が清に降伏しました。60年間で4つの政権が交代し、漢人の人口はオランダ時代の約10万から明鄭時代の約20万へ増加し、台湾は世界の海上貿易ネットワークに組み込まれました。",
     "city": "新北"
   },
   {
@@ -21391,7 +21545,7 @@
     "region": "south",
     "link": "/ja/history/fort-zeelandia",
     "lang": "ja",
-    "desc": "1624年、オランダ人が台南の大員に要塞を再建し、当初はオルラニエ城と名付けられたが、2年後にゼーランディア城へと改名された。1662年には鄭成功による9ヶ月間の包囲戦を経て、オランダ総督が鍵を引き渡し、明鄭の王城となった。清代には城壁が取り壊され億載金城の建設に用いられ、日本統治時代には内城が平らにならされた。2022年、文化部はこれらの遺構を統合し「ゼーランディア堡遺構」と改称した。四つの名前は、四つの統治時代を象徴している。",
+    "desc": "1624年、オランダ人が台南の大員に要塞を再建し、当初はオルラニエ城と名付けられた。本社は1626年にゼーランディア城への改名を命じ、その通知は1627年に大員へ届いた。1662年には鄭成功による9ヶ月間の包囲戦を経て、オランダ総督が鍵を引き渡し、明鄭の王城となった。清代には城壁が取り壊され億載金城の建設に用いられ、日本統治時代には内城が平らにならされた。2022年、文化部はこれらの遺構を統合し「ゼーランディア堡遺構」と改称した。四つの名前は、四つの統治時代を象徴している。",
     "city": "台南"
   },
   {
@@ -23045,6 +23199,17 @@
     "city": "苗栗"
   },
   {
+    "title": "エルニーニョと台湾の冬：季節全体が暖冬でも、寒波は養殖池の魚を凍死させ得る",
+    "lat": 25.040285,
+    "lng": 121.567708,
+    "category": "nature",
+    "region": "north",
+    "link": "/ja/nature/el-nino-and-taiwan-winter",
+    "lang": "ja",
+    "desc": "2026年12月の二十四節気「大雪」、台北で31.1℃が観測された。1951年以降の強いエルニーニョの冬は9回あるが、長期的な温暖化傾向を差し引くと平均で約0.3℃暖かいだけで、6回は暖冬、3回は寒冬だった。季節全体が暖かくても寒波は襲来する。2016年1月の4日間の冷え込みは南部の養殖池の魚を凍死させた。一方、ライチは1週間ほど連続して冷えなければ花を咲かせにくい。エルニーニョの強さだけを見ても、この二つの出来事が起きるかどうかは予測できない。",
+    "city": "台北"
+  },
+  {
     "title": "固有種：1984年に採集されたカエル、40年を経て台湾にのみ生息することが確認される",
     "lat": 23.743868,
     "lng": 120.689157,
@@ -23463,14 +23628,14 @@
     "city": "花蓮"
   },
   {
-    "title": "張惠妹：プユマ族の歌手、1996年『姊妹』から2024年台北ドーム5公演",
+    "title": "A-Mei（張惠妹）：お母様と一緒に「姊妹」を合唱、28年後に家族で台北大巨蛋へ新年のお祝いに",
     "lat": 25.038704,
     "lng": 121.570679,
     "category": "people",
     "region": "north",
     "link": "/ja/people/a-mei",
     "lang": "ja",
-    "desc": "プユマ族の歌手。1972年、台東県卑南郷の大巴六九部落に生まれる。少年時代に家族とともにレストランで定期的に歌って家計を助けた。1996年、張雨生がプロデュースしたデビューアルバム『姊妹』が台湾で121万枚を売り上げ、プユマ族の伝統的なボーカルを取り入れた。キャリア累計売上は5000万枚を超える。2000年、総統就任式で国歌を斉唱したことで中国から約4年間封殺された。2015年には『烏托邦』ツアーで台北アリーナ（小巨蛋）にて10公演連続を開催し、2024年には台北ドーム（大巨蛋）で5公演連続を行った。また、長年にわたり公にLGBT平権を支持している。",
+    "desc": "1996年、張雨生がA-Meiのお母様と姉妹を招き、ピナ族（卑南族）の歌謡を「姊妹」に取り入れました。この28年間、彼女は国歌を歌ったことで中国での放送停止や杭州での公演中止を経験しましたが、部族名であるAmit（アミット）の名で6つの金曲奨を受賞しました。また、ファンのジャンプが台北小巨蛋に「A-Mei条項」を生むきっかけにもなりました。2024年の最終日、88歳のお母様と家族は大巨蛋へ彼女のカウントダウンライブを聴きに行き、共に新年を祝いました。翌年の同じ夜、彼女は故郷の台東に戻り、地元の人のために歌います。",
     "city": "台北"
   },
   {
@@ -24057,15 +24222,15 @@
     "city": "台東"
   },
   {
-    "title": "康士坦の変化球：「バンドは忍耐じゃない、面白くなければ解散だ」の10年",
-    "lat": 23.514266,
-    "lng": 120.704367,
+    "title": "コンスタン・デ・バリエーション（KST）の変球：「バンドは執着で続くのではない、楽しくなければ解散だ」という10年",
+    "lat": 25.032875,
+    "lng": 121.566638,
     "category": "people",
-    "region": "south",
+    "region": "north",
     "link": "/ja/people/constant-and-change-band",
     "lang": "ja",
-    "desc": "2013年に台北で結成された4人組インディーバンド。バンド名はギリシャの哲学者ヘラクレイトスの「万物は流転する」と野球投手のチェンジアップを掛け合わせたもの。ボーカルのARNYはフィリピン生まれで、かつて滅火器のベースを務めた20年の音楽経験を持つベテラン。ドラマーの小米は関節リウマチを患い、現在も親指が曲がらない状態でドラムを叩き続けている。ベーシストの金毛は「バンドは忍耐じゃない、面白くなければ解散だ」と語る。2人の観客から始まったLegacyのステージから、2023年台北音楽センター（北流）の5,000人規模まで、ブレイクもヒット曲もなく——10年間の着実な進化だけがあった。",
-    "city": "嘉義"
+    "desc": "2013年に台北で結成された4人組インディーズバンド。名はギリシャ哲学者ヘラクレイトスの「万物は流転する」と野球の変球を掛け合わせたもの。ボーカルのARNYはフィリピン生まれ、元滅火器（Fire Extinguisher）のベーシストでもある20年のキャリアを持つ音楽家。ドラマーの小米（シャオミー）は関節リウマチにより親指が曲がらなくなっても叩き続ける。ベーシストの金毛（ジンマオ）は「バンドは執着で続くのではない、楽しくなければ解散だ」と語る。Legacyでの観客2人から、2023年の北流（台北流行音楽センター）5,000人規模へ。爆発的なヒット曲なしに、10年かけて着実に進化を遂げてきた。",
+    "city": "台北"
   },
   {
     "title": "盧廣仲：バスに轢かれた「三金」の王者",
@@ -25036,14 +25201,14 @@
     "city": "台北"
   },
   {
-    "title": "明華園：1929年台南で創立、陳家四代が築いた歌仔戯（台湾オペラ）帝国",
+    "title": "明華園：廟口で十数年舞台を築き、歌仔戯（台湾オペラ）を劇場へと戻した軌跡",
     "lat": 23.003972,
     "lng": 120.222217,
     "category": "people",
     "region": "south",
     "link": "/ja/people/ming-hua-yuan",
     "lang": "ja",
-    "desc": "台南の廟の前の広場から始まった歌仔戯劇団は、1929年に陳明吉によって創立され、1962年に屏東県潮州市へと移転しました。第二代の陳勝福は、テレビや映画の普及という逆風の中で、あえてライブパフォーマンスにこだわり、照明、舞台装置、空中ブランコ、水幕投影などを導入しました。これにより『済公活仏』シリーズで万人が熱狂する劇場規模を実現し、1982年には国父紀念館へ、1990年には国家劇院へと進出しました。傘下の天・地・玄・黄・日・月・星・辰の8つの子団は家族四代で共同経営しており、2024年には創立95周年を記念して『散戲』の4度目の巡回公演を行います。",
+    "desc": "1966年、明華園が屏東の満州劇場で最後の公演を終えた際、創設者の陳明吉は「いつか必ず舞台へ戻る」と語りました。1929年に台南で活動を開始したこの歌仔戯劇団は潮州へと拠点を移し、廟口（寺院の前）に舞台を設けるようになりました。1982年に獲得した総合優勝の称号は後に取り消されましたが、1983年には『済公活仏』を携えて国父紀念館へ進出し、その後は国家戯劇院での公演も実現しました。歌唱が少ないという批判に対し、団長は「戯曲には本来、唱・作・唸・打（歌・台詞・念唱・武術）の要素がある」と説いています。現在は家族経営の体制から8つの分団に分かれ、今もなお廟口での公演を続けています。",
     "city": "台南"
   },
   {
@@ -25793,6 +25958,17 @@
     "lang": "ja",
     "desc": "シアトルで7年間、潜水艦操縦プログラムの仕事を捨て、台湾に戻って映画撮影を学んだ楊徳昌は、わずか7本半の劇映画しか完成させなかった。『牯嶺街少年殺人事件』は製作に5年を要し、『一一』で彼はカンヌ国際映画祭最優秀監督賞を受賞した初の台湾人監督となったが、生前17年間、台湾の映画館で上映されることはなかった。彼は13、4歳の張震を暗室に閉じ込め、怯えた表情を引き出し、また高密度の共同生活を通じて陳湘琪、陳以文ら一世代の映画人を育てた。2007年に亡くなる直前、彼は筆を握り未完成のアニメーションのスケッチを描き続け、旧友に託してから昏睡状態に陥った。",
     "city": "台北"
+  },
+  {
+    "title": "楊牧：期末試験の教壇の上で、『公理と正義について問う者がいる』を書き終えて",
+    "lat": 23.985411,
+    "lng": 121.598218,
+    "category": "people",
+    "region": "east",
+    "link": "/ja/people/yang-mu",
+    "lang": "ja",
+    "desc": "楊牧は、詩とは強烈な刺激に対する反応であるとは信じていないと言いながらも、台湾大学の期末試験会場で「公理と正義について問う者がいる」を書き上げました。彼は15歳で「葉珊」という筆名で投稿し、32歳で改名しましたが、生涯詩社に所属することはありませんでした。花蓮の中学校の海辺から始まり、金門、バークレー、シアトル、そして東華大学へと続くこの文章を通して、彼がいかにして林宅血案や一座の山を詩の中に描き出したのかを辿ります。",
+    "city": "花蓮"
   },
   {
     "title": "楊維哲：数学教授がまず台湾語の授業を開講したことで、議論が巻き起こった",
@@ -26862,6 +27038,17 @@
     "city": "基隆"
   },
   {
+    "title": "台湾の政治環境と選挙制度：同日に選出される大統領と国会、膠着状態に陥りながらも再選挙に至らない理由",
+    "lat": 25.034812,
+    "lng": 121.562435,
+    "category": "society",
+    "region": "north",
+    "link": "/ja/society/taiwan-political-landscape-and-electoral-system",
+    "lang": "ja",
+    "desc": "2026年5月19日、立法院は頼清徳総統の弾劾案を採決しましたが、賛成56票、反対50票となり、門檻である76票には20票足りませんでした。1997年の憲法改正により大統領が行政院長を直接任命できるようになり、国会には内閣不信任案の提出権が与えられましたが、その代償として解散のリスクも伴うようになりました。3度の不信任案はすべて否決され、2024年からは再議決の失敗、憲法法廷の委員が8名のみとなる事態、行政院長による11回の副署拒否などが続いています。この記事では、票がどのように議席へと変わるのかを紐解きながら、大統領、行政院長、そして立法院が膠着状態に陥った際、それぞれがどのような手段を持っているのかを解説します。",
+    "city": "台北"
+  },
+  {
     "title": "台湾における省籍矛盾",
     "lat": 25.036191,
     "lng": 121.567541,
@@ -27709,6 +27896,17 @@
     "city": "新北"
   },
   {
+    "title": "대만의 크리스마스: 개헌 기념일의 휴일, 선물 교환의 밤",
+    "lat": 25.007907,
+    "lng": 121.472584,
+    "category": "culture",
+    "region": "north",
+    "link": "/ko/culture/taiwan-christmas",
+    "lang": "ko",
+    "desc": "대만의 크리스마스는 개헌 기념일과 같은 날입니다. 크리스마스 이브에는 대부분 정상적으로 출근하거나 등교하며, 저녁이 되어서야 선물을 교환하고, 식사를 하거나, 캐럴을 부르며 자정 미사에 참여합니다. 신베이 크리스마스 시티의 화려한 조명부터 완진 성모 성전, 로나 부족의 횃불까지, 12월의 대만은 상업적 축제와 교회의 의례, 그리고 연말 사교 모임이 동시에 펼쳐집니다. 음력 설이 오기 전, 사람들은 이곳에서 먼저 축복을 나눕니다.",
+    "city": "新北"
+  },
+  {
     "title": "대만 화전(花磚): 일본인은 욕실에 붙였고, 대만인은 지붕 위에 올렸다",
     "lat": 24.750435,
     "lng": 121.757678,
@@ -27885,6 +28083,17 @@
     "city": "桃園"
   },
   {
+    "title": "텐푸라: 이름은 일본어 '덴푸라'에서 유래했지만, 그릇에 담긴 것은 대만식으로 튀겨낸 어묵",
+    "lat": 24.807881,
+    "lng": 120.964215,
+    "category": "food",
+    "region": "north",
+    "link": "/ko/food/tianbula-taiwanese-tempura",
+    "lang": "ko",
+    "desc": "지룽 미아오커우(廟口) 16번 노점의 왕더위안은 원래 어묵을 팔았으나, 이후 일식 전문점 요리사에게 어묵 튀기는 법을 배웠습니다. 같은 어묵이라도 지룽 미아오커우에서는 즉석에서 튀겨 바로 판매하는 반면, 다른 곳에서는 미리 튀긴 후 삶아서 소스를 뿌려 먹는 방식이 흔합니다. 남부로 가면 '헤이룬(黑輪)'이라 불리며 삶거나 굽거나 튀기는 등 다양한 방식으로 즐깁니다. 오사카 사람이 말하는 덴푸라부터 신주쿠 어시장(新竹魚鋪)에서 팔다 남은 생선 이야기, 그리고 2026년 완화(萬華) 노포의 내려진 철문까지, 이 세 글자가 대만에서 어떻게 다양한 먹거리로 변모했는지, 그리고 왜 남부에서는 대만어 명칭을 사용하는지 살펴봅니다.",
+    "city": "新竹"
+  },
+  {
     "title": "차륜병(車輪餅) : 일제강점기 「이마가와야키(今川燒)」에서 만단(萬丹) 팥으로 이어진 대만 정체성의 궤적",
     "lat": 22.682771,
     "lng": 120.484488,
@@ -27894,6 +28103,17 @@
     "lang": "ko",
     "desc": "2026년 일어난 「홍두병(紅豆餅) 논쟁」이 언어 정체성 갈등을 촉발했다. 에도시대에 기원을 두고 일제강점기에 전래된 고급 간식이 1960년대 핑둥(屏東) 만단에서 팥 재배에 성공한 후, 「이마가와야키」에서 대만 거리에서 가장 서민적인 동전 간식으로 거듭나기까지의 여정을 조명한다.",
     "city": "屏東"
+  },
+  {
+    "title": "알리산: 평원에서 불리던 이름, 족의 사냥터에 내려앉다",
+    "lat": 23.503718,
+    "lng": 120.696028,
+    "category": "geography",
+    "region": "south",
+    "link": "/ko/geography/alishan",
+    "lang": "ko",
+    "desc": "tsou족 학자 푸중청(浦忠成)의 고증에 따르면, '알리산'은 본래 가이 평원의 한족들이 동쪽 앞산을 부르던 명칭이었으나, 개간이 진행됨에 따라 산속으로 이동하여 결국 임업 구역 범위에서 멈추게 되었다. 이곳에 대대로 거주해 온 tsou족 사람들은 자신들이 사는 곳을 소나무가 가득한 곳이라는 뜻의 'psoseongana'라고 불렀다. 타산(塔山)의 영혼이 머무는 곳, 씨족의 사냥터와 하천 구간부터 되찾은 산마늘 밭, 모라크의 비, 그리고 두 개의 이름을 가진 보안림에 이르기까지, 일출 전망대 너머에 존재하는 알리산의 이야기를 담았다.",
+    "city": "嘉義"
   },
   {
     "title": "망카: 청나라 시기 타이베이에서 가장 번화했던 곳, 현재는 타이베이 평균 연령이 가장 높은 구",
@@ -28072,6 +28292,17 @@
     "city": "新北"
   },
   {
+    "title": "란위: 외지인이 난초로 이름 붙인 섬, 부족민이 900여 개의 암초와 산비탈에 이름을 붙이다",
+    "lat": 22.040623,
+    "lng": 121.55067,
+    "category": "geography",
+    "region": "east",
+    "link": "/ko/geography/orchid-island",
+    "lang": "ko",
+    "desc": "「란위」라는 이름은 1947년에야 생겨났는데, 그 원인 중 하나는 섬의 호접란이다. 란위 부족문화재단 전 집행이사는 다오족 언어에서 난초라는 뜻이 '흔한 잡초'에 가깝다고 말했다. 이 45제곱킬로미터 규모의 화산섬에는 연구자들이 기록한 935개의 다오어 지명이 있으며, 기상 관측소, 관리 농장, 566호의 시멘트 국영 아파트와 핵폐기물 저장 시설도 남아 있다. 본문은 지명에서 시작하여 수이위(토란) 밭, 지하 가옥, 1904년 경찰의 섬 침공을 거쳐 태풍 후의 집 수리와 2026년 바단으로 건너가는 큰 배에 이르기까지를 다룬다.",
+    "city": "台東"
+  },
+  {
     "title": "타이중시: 1887년 수도가 될 뻔하다, 2010년에야 제2의 직할시로 격상되다",
     "lat": 24.155085,
     "lng": 120.672741,
@@ -28178,7 +28409,7 @@
     "region": "south",
     "link": "/ko/history/fort-zeelandia",
     "lang": "ko",
-    "desc": "1624년, 네덜란드인들이 타이난 대원에서 한 요새를 재건해 처음엔 오란치성, 2년 후 열란차성이라 불렀다. 1662년 정성공이 9개월간 포위한 끝에 네덜란드 장관 코이타가 열쇠를 넘기며 이곳은 명정의 왕성이 되었다. 청대에 성벽이 헐려 억재금성을 짓는 데 쓰였고, 일제강점기 내성이 깎여 평탄해졌으며, 2022년 문화부가 잔적을 합병해 '열란차보 유구'로 개명했다. 네 개의 이름, 네 시기의 통치.",
+    "desc": "1624년, 네덜란드인들이 타이난 대원에서 한 요새를 재건해 처음엔 오란치성이라 했다. 본사는 1626년에 열란차성으로 이름을 바꾸라고 지시했고, 1627년에 대원에 통지가 도착했다. 1662년 정성공이 9개월간 포위한 끝에 네덜란드 장관 코이타가 열쇠를 넘기며 이곳은 명정의 왕성이 되었다. 청대에 성벽이 헐려 억재금성을 짓는 데 쓰였고, 일제강점기 내성이 깎여 평탄해졌으며, 2022년 문화부가 잔적을 합병해 '열란차보 유구'로 개명했다. 네 개의 이름, 네 시기의 통치.",
     "city": "台南"
   },
   {
@@ -28864,17 +29095,6 @@
     "city": "花蓮"
   },
   {
-    "title": "AAMA Taipei Cradle Program: um grupo de pessoas que podiam ter-se reformado, a transmitir o ofício da forma mais lenta",
-    "lat": 25.030615,
-    "lng": 121.569904,
-    "category": "economy",
-    "region": "north",
-    "link": "/economy/aama-taipei-cradle-program",
-    "lang": "zh-TW",
-    "desc": "Em 2012, um grupo de pessoas que podiam ter-se reformado sentou-se numa pequena sala em Taipé, comprometendo-se a acompanhar um empreendedor durante dois anos: sem tomar participação, sem interferir no dia a dia, apenas transmitindo o ofício. Treze anos, quinze turmas, a lista inclui Appier, Social Enterprise Insights, Portaly; os fundadores ainda dizem que o caminho só vai a meio. A transmissão mais lenta está escrita no sistema, atalhos não se copiam — os nomes na parede, a maioria ainda está a caminho.",
-    "city": "台北"
-  },
-  {
     "title": "Zhongli: a outra cidade dentro de Taoyuan, por que dizem que Zhongli não é Taoyuan?",
     "lat": 24.990524,
     "lng": 121.302244,
@@ -29135,7 +29355,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "Em 1624, os holandeses reconstruíram uma fortaleza em Da-yuan, Tainan, chamando-a inicialmente de Fort Oranje; dois anos depois, mudou para Fort Zeelandia. Em 1662, após nove meses de cerco por Koxinga, o governador holandês entregou as chaves, e o local tornou-se a cidade real de Ming Zheng. Durante a dinastia Qing, as muralhas foram desmontadas para construir o Yizai Jincheng; na era japonesa, a parte interna foi nivelada; em 2022, o Ministério da Cultura unificou os vestígios sob o nome \"Estruturas do Forte Zeelandia\". Quatro nomes, quatro períodos de governo.",
+    "desc": "Em 1624, os holandeses reconstruíram uma fortaleza em Da-yuan, Tainan, chamando-a inicialmente de Fort Oranje. Em 1626, a sede da companhia ordenou a mudança de nome para Fort Zeelandia. O aviso chegou a Da-yuan em 1627. Em 1662, após nove meses de cerco por Koxinga, o governador holandês entregou as chaves, e o local tornou-se a cidade real de Ming Zheng. Durante a dinastia Qing, as muralhas foram desmontadas para construir o Yizai Jincheng; na era japonesa, a parte interna foi nivelada; em 2022, o Ministério da Cultura unificou os vestígios sob o nome \"Estruturas do Forte Zeelandia\". Quatro nomes, quatro períodos de governo.",
     "city": "台南"
   },
   {
@@ -29568,6 +29788,17 @@
     "city": "嘉義"
   },
   {
+    "title": "Алишань: имя, рожденное на равнине и осевшее в охотничьих угодьях народа цзу",
+    "lat": 23.512347,
+    "lng": 120.703488,
+    "category": "geography",
+    "region": "south",
+    "link": "/geography/alishan",
+    "lang": "zh-TW",
+    "desc": "Ученый из народа цзу Пу Чжунчэн провел исследование, установив, что «Алишань» изначально было названием, которое ханьцы равнин Цзяи давали восточным предгорьям. По мере освоения земель название продвигалось вглубь гор, пока не закрепилось за территорией лесного хозяйства. Коренные жители — народ цзу — называют место своего проживания psoseongana, что означает «место, усеянное соснами». От обители душ Ташаня, родовых охотничьих угодий и речных участков до возвращенных полей мальвы, дождей в Молаке и защитных лесов с двумя названиями — эта статья об Алишане, который находится за пределами смотровых площадок для наблюдения за восходом солнца.",
+    "city": "嘉義"
+  },
+  {
     "title": "Чаи: 490 тысяч жителей «одолжили» Алишану свое лицо, а что административный центр в Тайбао — никто не помнит",
     "lat": 23.476058,
     "lng": 120.44199,
@@ -29718,7 +29949,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "В 1624 году голландцы перестроили форт в Таюане (Тайнань), сначала назвали его Оранже-стад, через два года — Форт Зееландия. В 1662 году Чжэнь Чэньгун (Коксингга) осадил его девять месяцев, голландский губернатор Койт сдал ключи, и здесь возникло царство Минь Чжэнь. В эпоху Цин стены разобрали для строительства форта Ицзай цзиньчэнь, в японскую эпоху внутренний город выровняли, а в 2022 году Министерство культуры объединило руины и переименовало в «Руины форта Зееландия». Четыре названия — четыре эпохи правления.",
+    "desc": "В 1624 году голландцы перестроили форт в Таюане (Тайнань), сначала назвали его Оранже-стад. В 1626 году правление компании распорядилось назвать его Фортом Зееландия. Извещение дошло до Таюаня в 1627 году. В 1662 году Чжэнь Чэньгун (Коксингга) осадил его девять месяцев, голландский губернатор Койт сдал ключи, и здесь возникло царство Минь Чжэнь. В эпоху Цин стены разобрали для строительства форта Ицзай цзиньчэнь, в японскую эпоху внутренний город выровняли, а в 2022 году Министерство культуры объединило руины и переименовало в «Руины форта Зееландия». Четыре названия — четыре эпохи правления.",
     "city": "台南"
   },
   {
@@ -30323,7 +30554,7 @@
     "region": "south",
     "link": "/history/fort-zeelandia",
     "lang": "zh-TW",
-    "desc": "Năm 1624, người Hà Lan tái thiết một pháo đài tại Đại Viên, Đài Nam, ban đầu gọi là Fort Oranje, hai năm sau đổi tên thành Fort Zeelandia. Năm 1662, sau khi Trịnh Thành Công bao vây thành suốt chín tháng, thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; đến năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành \"Di tích pháo đài Zeelandia\". Bốn cái tên, bốn giai đoạn cai trị.",
+    "desc": "Năm 1624, người Hà Lan tái thiết một pháo đài tại Đại Viên, Đài Nam, ban đầu gọi là Fort Oranje. Năm 1626, trụ sở công ty ra lệnh đổi tên thành Fort Zeelandia. Thông báo đến Đại Viên vào năm 1627. Năm 1662, sau khi Trịnh Thành Công bao vây thành suốt chín tháng, thống đốc Hà Lan buộc phải bàn giao chìa khóa, nơi đây trở thành vương thành của nhà Minh Trịnh. Dưới thời nhà Thanh, tường thành bị dỡ bỏ để xây dựng Ức Tái Kim Thành; thời Nhật Bản, nội thành bị san phẳng; đến năm 2022, Bộ Văn hóa đã hợp nhất các di tích và đổi tên thành \"Di tích pháo đài Zeelandia\". Bốn cái tên, bốn giai đoạn cai trị.",
     "city": "台南"
   },
   {

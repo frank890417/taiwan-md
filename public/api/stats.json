@@ -1,12 +1,12 @@
 {
-  "totalArticles": 17350,
+  "totalArticles": 17443,
   "totalCategories": 15,
   "estimatedContributors": 89,
-  "totalTags": 9438,
+  "totalTags": 9448,
   "categories": [
     {
       "name": "people",
-      "count": 4230
+      "count": 4250
     },
     {
       "name": "society",
@@ -14,7 +14,7 @@
     },
     {
       "name": "culture",
-      "count": 1759
+      "count": 1783
     },
     {
       "name": "history",
@@ -22,15 +22,15 @@
     },
     {
       "name": "economy",
-      "count": 1271
-    },
-    {
-      "name": "food",
-      "count": 1220
+      "count": 1273
     },
     {
       "name": "geography",
-      "count": 1212
+      "count": 1237
+    },
+    {
+      "name": "food",
+      "count": 1235
     },
     {
       "name": "technology",
@@ -42,11 +42,11 @@
     },
     {
       "name": "art",
-      "count": 684
+      "count": 689
     },
     {
       "name": "nature",
-      "count": 565
+      "count": 567
     },
     {
       "name": "music",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1317,
-    "hi": 1323,
-    "ko": 1319,
-    "en": 1317,
-    "pt": 1318,
-    "ja": 1318,
-    "de": 1319,
-    "fr": 1318,
-    "ru": 1321,
-    "zh-TW": 1526,
-    "vi": 1317,
-    "id": 1319,
-    "ar": 1318
+    "es": 1323,
+    "hi": 1329,
+    "ko": 1325,
+    "en": 1327,
+    "pt": 1323,
+    "ja": 1330,
+    "de": 1330,
+    "fr": 1324,
+    "ru": 1328,
+    "zh-TW": 1528,
+    "vi": 1323,
+    "id": 1325,
+    "ar": 1328
   },
-  "lastUpdated": "2026-12-26T22:05:03.309Z",
-  "stars": 1311,
+  "lastUpdated": "2026-12-27T22:05:00.976Z",
+  "stars": 1312,
   "forks": 203,
-  "zhPages": 1524,
+  "zhPages": 1526,
   "languagePages": {
-    "zh-TW": 1524,
-    "en": 1317,
-    "ja": 1318,
-    "ko": 1319,
-    "es": 1317,
-    "fr": 1318,
-    "vi": 1317,
-    "id": 1319,
-    "pt": 1318,
-    "hi": 1323,
-    "ar": 1318,
-    "ru": 1321,
-    "de": 1319
+    "zh-TW": 1526,
+    "en": 1327,
+    "ja": 1330,
+    "ko": 1325,
+    "es": 1323,
+    "fr": 1324,
+    "vi": 1323,
+    "id": 1325,
+    "pt": 1323,
+    "hi": 1329,
+    "ar": 1328,
+    "ru": 1328,
+    "de": 1330
   },
-  "enPages": 1317,
-  "totalPages": 1524
+  "enPages": 1327,
+  "totalPages": 1526
 }
