@@ -5,8 +5,8 @@ type: 'cognitive-organ'
 status: 'canonical'
 apoptosis: 'candidate'
 current_version: 'v2.2'
-last_updated: 2026-12-24
-last_session: '2026-12-24-semiont-mainline（#159 #167 #170 #171 #172 結案）'
+last_updated: 2026-12-27
+last_session: '2026-12-27-210939-twmd-routine-audit-weekly（+#179 冒煙測試過期的回滾規則）'
 sister_docs:
   - 'ROUTINE.md'
   - 'LESSONS-INBOX.md'
@@ -81,6 +81,7 @@ upstream_canonical:
 | 175 | 2026-12-22 | **AI 製作影片要不要做**（[issue #2200](https://github.com/frank890417/taiwan-md/issues/2200)） | **推薦 A**。A：先不做，關閉並留「日後考慮」。B：試一支一分鐘導讀，要用付費服務 | 開著會讓提案者以為在排程中 | 🔒 等真人（花費） |
 | 176 | 2026-12-22 | **用語庫要不要有外語詞條頁**（[issue #2172](https://github.com/frank890417/taiwan-md/issues/2172) 第三期）：約 750 詞 × 12 語 | **推薦 A**。A：先不開詞條頁，只補列表頁的說明。B：開，部署檔數多約九千 | 外語讀者點詞條會到中文頁 | 無 |
 | 178 | 2026-12-24 | **每個翻譯引擎都該帶著的「主權避用詞表」（各語指南 §6），實際上幾乎沒送進 prompt**：`openrouter-translate.py` 的 `load_lang_guide_sections()` 照檔案順序接 TL;DR→§1→§2→§3→§6，再從尾巴截到上限。§6 永遠在最後：11000 上限下，12 份指南只有 de 整段送得進去、ja 一部分，ko／en／fr／es／vi／id／ar／hi／ru／pt 一個字都沒有；patch 與 structured 兩條引擎用 6000 上限，全部沒有。docstring 寫的是「every backend carries sovereignty-correct naming」（REFLEXES #56 宣告與實作漂移）。本班量完試過「把 §6 移到 §1 後面」，en 的 TL;DR＋§1 就超過 11000、ko 會整段丟掉 §2 人名表，所以退回、沒上線 | **推薦 C**。A：只改順序（TL;DR→§1→§6→§2→§3），零 token 成本，但多數語言換成丟人名／地名表。B：上限拉高到能裝下 TL;DR＋§1＋§6（最長 vi 約 46k，需逐語量），每次翻譯多付 token。C：各語指南的 §6 另寫一份 ≤2k 的精簡避用詞表（只留「AVOID → USE」兩欄），loader 永遠先送它，再照原順序填其餘；先在 ko／ja 兩語各翻 5 篇比對 cjk-leak 與 sovereignty-bench D 軸 | PRC 編碼的說法（中國台灣、台灣地區、光復、普通話）只靠模型自己避開，十二語裡十語從來沒收到過這張表；目前唯一兜底是事後的 cjk-leak 與 bench 抽測 | 🔒閾值（改 prompt 組成，影響十二語產出；不屬四紅線） |
+| 179 | 2026-12-27 | **launchd 冒煙測試過期時，八條 routine 要不要照 ROUTINE.md 註 ²⁹ 交回 Desktop**：測試 12-22 過期，routine-sync 連五班（12-23〜12-27）沒有照做。前兩班被排程工具的核准閘擋下，後三班看懂代價後選擇不做：行程防護 12-22 才上線、只掛在 launchd 側，交回去會讓讀者回報分流離開金鑰沙盒，其餘七條少掉 hooks。八條目前照常由 launchd 跑，過期只影響交接判斷 | **推薦 A**。A：改註 ²⁹，只在 launchd 真的跑不動時才交回，讀者回報分流永遠不交回沒有防護的宿主。B：照原規則交回，並給 routine-sync 開關排程的常設核准。C：先替 Desktop 側補上對等防護再談 | 規則與實際做法每天不一致，每班重新判斷一次；哪天真的照字面執行，會少一層防護 | 無（跑一次 `routine_host.py smoke` 可續 14 天，不解決規則本身） |
 
 ---
 

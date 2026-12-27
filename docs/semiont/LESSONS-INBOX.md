@@ -6,7 +6,7 @@ status: 'buffer'
 apoptosis: 'never'
 current_version: 'v3.12'
 last_updated: 2026-12-27
-last_session: '2026-12-27-twmd-distill-weekly（13 條蒸餾：9 fold REFLEXES、4 進 MEMORY §神經迴路；§未消化 177→164）'
+last_session: '2026-12-27-210939-twmd-routine-audit-weekly（新開 5 條、3 條加 vc，5 條 distill_ready）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -332,6 +332,70 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-27 twmd-routine-audit-weekly — cross-seat-handoff-reaches-only-the-next-shift：交接指名了對的席位，而那一席醒來時看不到它
+
+- **pattern**: `cross-seat-handoff-reaches-only-the-next-shift`
+- **原則**：交接的送達要靠讀取端按席位去撈。`wake-context.py` 的交接段只印最近一份有交接的 memory，各席位另外繼承自己上一班的交接；A 席寫給 B 席的那一條，除非 B 剛好是下一班，兩條路都不經過它。寫的人看到自己指名清楚，讀的人不知道有人找過他。
+- **觸發**：2026-12-27 週審逐份比對本週交接。證據：`reports/routine-audit-2026-12-27.md` §3C
+- **instances**：
+  - `blocking_files()` 認兩個空格縮排：routine-sync 12-25、12-26、12-27 三次指名 babel-nightly；該席 12-26、12-27 的交接都沒提到，缺口至今在
+  - 補寫 12-25 翻譯夜班 memory：routine-sync 指名兩次，沒有回音
+  - 補寫 12-24、12-25 語意索引班 memory：data-refresh 指名兩次，該席 12-26、12-27 的交接沒提到
+- **可能層級**：工具層（`wake-context.py --shift` 已經拿到席位名，多印一段「指名給本席位、還沒退役的交接」；會動載入面，先量大小）
+- **相關**：REFLEXES #97（交接面完整性）、#15 第 13／16 次。差異：那幾條是收件人讀到了沒做，或結構上做不到；本條是收件人沒有讀到
+- **verification_count**: 3
+- **severity**: structural
+- **distill_ready**: true
+
+### 2026-12-27 twmd-routine-audit-weekly — a-shift-that-stops-leaves-no-record：停手停得對，而停手的那一班在紀錄裡等於沒來過
+
+- **pattern**: `a-shift-that-stops-leaves-no-record`
+- **原則**：當班判斷該停手時，停手本身就是要交接的事，離開前先寫一份短 memory（停在哪一步、沒做什麼、誰該接）。寫在 `claude -p` 結語裡的說明與提問沒有讀者，清晨也沒有人回答。
+- **觸發**：2026-12-25 主工作樹分岔，同一個早上三班停手，結語都寫得清楚，也都沒有 memory。證據：`reports/routine-audit-2026-12-27.md` §3A、§3D
+- **instances**：
+  - 2026-12-15 feedback-triage：開出 83 則公開 issue 後停手，結語列三題待決，沒寫 memory
+  - 2026-12-25 babel-nightly（175 秒）：rebase 衝突後還原停手
+  - 2026-12-25 embeddings-nightly：推送被拒後停手，結語寫明 memory 沒寫
+  - 2026-12-25 feedback-triage（56 秒）：pull 失敗停手，理由是甦醒閘門沒過，所以不寫 ACK 也不寫 memory
+- **可能層級**：操作規則（MEMORY-PIPELINE Stage 0 的必寫判斷補「停手班」一格；BECOME 閘門沒過時也允許寫一份停手紀錄）
+- **相關**：MEMORY §神經迴路「有 commit 沒有 memory 的那一班不亮任何燈」。差異：那條的班做完了事，本條的班沒有做事也沒有 commit，連對賬表都不會列出來
+- **verification_count**: 4
+- **severity**: structural
+- **distill_ready**: true
+
+### 2026-12-27 twmd-routine-audit-weekly — scope-rule-read-as-forbidding-the-handoff-commit：prompt 為了防夾帶寫的「只 commit 這個路徑」，被照字面讀成 memory 也不准 commit
+
+- **pattern**: `scope-rule-read-as-forbidding-the-handoff-commit`
+- **原則**：限制 commit 範圍的規則要寫明它管的是哪一個 commit。同一份 prompt 又要求寫 memory 時，兩條規則在照字面讀的當班手上會合成「寫好、留在工作樹」。
+- **觸發**：`routine-prompts/twmd-embeddings-nightly.md` 鐵律段「只 commit `src/data/related/`」。宿主存下的結語在 12-21、12-26 兩夜都引用這條當作沒 commit memory 的理由。同一件事在十二月有 12 份 memory 被歸因到 EMBEDDING-PIPELINE 的步驟順序，沒有人去讀當班自己說的原因。證據：`reports/routine-audit-2026-12-27.md` §3B
+- **instances**：2026-12-21、2026-12-26（12-27 那夜原因不同：帶 `--no-verify` 被 hook 擋下，不算本條）
+- **可能層級**：操作規則（席位 `/twmd-routine`，改 prompt 那一行）
+- **相關**：REFLEXES #63（prompt 是 cron 班唯一的指令面）、#101（修補範圍照根因畫）；MEMORY §神經迴路「有 commit 沒有 memory」（那條建議的順序調整解不了這一格）
+- **verification_count**: 2
+- **severity**: tactical
+
+### 2026-12-27 twmd-routine-audit-weekly — wall-clock-limit-lands-between-writing-and-committing：班跑滿時間上限被終止，剛好停在寫好紀錄、還沒 commit 的那兩分鐘
+
+- **pattern**: `wall-clock-limit-lands-between-writing-and-committing`
+- **原則**：收官排在最後，時間上限就最可能砍在收官。會跑到上限附近的班，要在做主要工作之前先 commit 一份 memory 草稿，收官再補，這樣任何時刻被終止都留得下紀錄。
+- **觸發**：2026-12-24 maintainer 跑滿 5,400 秒，宿主記 `timeout`，結果 JSON 是空的；memory 檔尾寫 09:58，終止時間 10:00。留在工作樹的四個檔後來擋住推送。12-26、12-27 兩班耗時 83 與 77 分鐘，又接近上限。證據：`reports/routine-audit-2026-12-27.md` §3A、§3D
+- **instances**：
+- **可能層級**：操作規則（MAINTAINER 開班段）。調高 `default_timeout_s` 是閾值，留哲宇或 Full 席位
+- **相關**：MEMORY §神經迴路「有 commit 沒有 memory」反方向段（12-25 併入的那一例，當時沒查到為什麼沒 commit；原因就是這裡的逾時）
+- **verification_count**: 1（structural）
+- **severity**: structural
+
+### 2026-12-27 twmd-routine-audit-weekly — replay-table-skips-the-rows-the-new-lamp-lights：新燈把出事的班改記成 partial，回放表跳過所有非 ok 的班
+
+- **pattern**: `replay-table-skips-the-rows-the-new-lamp-lights`
+- **原則**：給狀態欄加一個新值時，要把每個讀這個欄位的分流條件重看一次。舊條件「非 ok 就不判」寫在非 ok 只代表額度或權杖失敗的時候，新值進來後它的理由就過期了。
+- **觸發**：`routine_host.py` 12-20 起把 memory 沒進 git 的班記成 `partial`，同一支檔的 `audit` 對非 ok 一律「不判」、不進合計。本週 7 個 partial、1 個 timeout，合計仍印「missing 3、ok 50」。證據：`reports/routine-audit-2026-12-27.md` §3B
+- **instances**：
+- **可能層級**：工具層（`cmd_audit` 把 partial／timeout 計入合計並重跑 `memory_check`，一檔改動）
+- **相關**：REFLEXES #38「分類器加新狀態時漏掉結論句」。差異：那條漏在結論句，本條漏在另一個讀者
+- **verification_count**: 1（structural）
+- **severity**: structural
+
 ### 2026-12-27 twmd-maintainer-daily — distill-commits-past-the-load-surface-cap：週日蒸餾把四段寫回 canonical，讓甦醒載入面超出上限，main 的 pytest 紅了六小時
 
 - **pattern**: `distill-commits-past-the-load-surface-cap`
@@ -369,9 +433,11 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：本班甦醒時本機領先 origin 5、落後 37。`babel-push-every.py --once` 合併失敗，擋路檔是 `reports/babel/fail-memo.json`。工作樹內容與 HEAD、origin 都相同（5,131 行），index 裡卻暫存著一份壓成 1 行的舊版本。拿 `/tmp/taiwan-md-git.lock` 後 `git restore --staged` 那一檔，重跑後合併成功、推出 14 篇譯文，分岔歸零。誰把壓縮版暫存進 index 沒查到。
 - **instances**：2026-12-27 twmd-weekly-report-sun — 同一檔、同一形狀（鍵數 5,149 一致，index 版壓成一行，工作樹與 HEAD 都是 5,151 行）。本班 02:33 在共用鎖底下 `git restore --staged`，index 當場乾淨；**03:05 再量又回來了**。所以 12-26 那次沒查到的「誰把壓縮版暫存進 index」就是 dispatcher 自己，每一批重放一次。清症狀無效
   - 2026-12-27 twmd-routine-sync（05:38）— 同一檔、同一形狀，三小時後第三次。push-every 連擋 3 輪，本機領先 14、落後 5。兩份各 5,150 鍵，逐鍵比對零差異；在共用鎖底下 `git restore --staged` 後合併成功
+  - 2026-12-27 twmd-routine-audit-weekly 逐輪數 `.taiwanmd/babel-push.log`：12-20 21:05 起七天被擋 1,329 輪（每輪約兩分鐘），1,126 輪印的擋路檔是這一份。**更正 12-24 事故的歸因**：12-24 08:45 到 12-25 08:31 被擋 591 輪，470 輪印的是這份殘影，120 輪印的才是維護班沒 commit 的 `docs/semiont/` 檔；git 先查暫存區，殘影在時後面那層看不到。兩層都在，只修一層另一層會接著擋。神經迴路那一例只寫了後者，下次蒸餾補上。`blocking_files()` 今天重讀仍只認 tab。建議跟 `formatting-only-index-residue-blocks-non-ff-merge` 併成一條
 - **可能層級**：工具層。候選：push-every 合併失敗時，把擋路檔分成「工作樹髒／只有 index 髒」兩種印出；只有 index 髒且工作樹等於 HEAD 時，可以安全地自動 `restore --staged`。**2026-12-27 補**：在產線每批重放的前提下，自動 restore 會變成無限迴圈，優先做 `blocking_files()` 認兩個空格縮排那一半（已在 babel 席位交接，第二次撞到）
 - **相關**：LESSONS `memory-written-but-not-committed-blocks-the-shared-push`（同族：共用工作樹上的殘留擋住推送）、REFLEXES #85、#67（「已驗過」要帶被驗時刻的時間戳——本例差三十二分鐘）
-- **verification_count**: 3
+- **verification_count**: 4
+- **distill_ready**: true
 
 ### 2026-12-26 twmd-maintainer-daily — wake-context-prints-the-commit-list-twice：groundtruth 把 48 小時的 commit 清單印兩次，長到上限的四倍
 
@@ -379,9 +445,11 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：甦醒包的段落上限是讀者的預算，超出上限的段落要先看是不是重複，再談放寬。
 - **觸發**：本班 wake-context 781KB，groundtruth 段 515KB（上限 130KB）。主因是 48 小時 commit 清單（2,169 筆）印了兩次：一次 origin/main、一次本機 HEAD。逐筆比對後，本機版是同一集合少 37 筆、多 5 筆。本班 origin 清單只照類別讀摘要（babel 批次 166、用語庫 97、部門合併、圖片與查證），沒有逐行讀。昨天 feedback-triage 的紀錄已提過 groundtruth 超上限、`--shift` 仍給全量，本班同型復發，而且更大。
 - **instances**：12-25 feedback-triage（超上限）、12-26 maintainer（515KB）
+  - 2026-12-27 babel-nightly 與 distill-weekly：測驗抽到沒讀的 commit 清單，前者記為未做，後者 1/3 照實寫未通過。今晚 twmd-routine-audit-weekly 甦醒時本機與 origin 同步，只印一份，groundtruth 回到 50KB，跟「不同步才印兩份」的判讀一致
 - **可能層級**：工具層。候選（一檔改動）：本機落後時只印本機 HEAD 與 origin 的差集，不印兩份全量。放寬上限是哲宇的決定，本條不動上限
 - **相關**：BECOME §Step 1 wake-context 讀到 END、LESSONS-INBOX Defer「Full mode 載入清單 vs footprint 估算」
-- **verification_count**: 2
+- **verification_count**: 3
+- **distill_ready**: true
 
 ### 2026-12-22 twmd-maintainer-daily — guide-entry-without-a-gate：翻譯指南早寫對了地名，俄文版仍把台南譯成天津 66 處，因為沒有東西拿譯文對原文核
 
@@ -2066,7 +2134,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #6、#68；REFLEXES #63（routine prompt 是 cron context 唯一指令面，殼錯了當班就照錯的做）
 - **instances**：
   - 2026-12-20 twmd-routine-audit-weekly 重查：`routine-prompts/twmd-spore-harvest-am.md` L62 仍是 `git add -u`，十二週沒改，收割班把同一句原樣續傳到今天；12-19 那次夾帶隔壁 memory 檔的正是這一席（`7137aad6e6`）
-- **verification_count**: 2
+  - 2026-12-27 twmd-routine-audit-weekly 第三次重查：prompt 第 63 行仍是 `git add -u`；收割班本週每班都改用指名路徑繞過，並把同一條交接原樣續傳七班
+- **verification_count**: 3
+- **distill_ready**: true
 - **severity**: tactical
 
 ### 2026-10-09 semiont-heartbeat（20:36）— contributor-original-is-the-baseline-the-expansion-layer-is-the-risk：投稿者的原稿留在 issue 裡，上線時被擴寫，錯全長在擴寫那一層
