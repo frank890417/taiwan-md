@@ -100,6 +100,74 @@ def test_extract_urls_ignores_italic_underscore_closer():
     assert VERIFY.extract_urls(tr) == ["https://commons.wikimedia.org/wiki/File:Port_of_Kaohsiung_map.svg"]
 
 
+def _verify_url_check(tmp_path, monkeypatch, capsys, zh_urls, translated_urls):
+    import json
+    import sys
+
+    knowledge = tmp_path / "knowledge"
+    mother = knowledge / "Food/example.md"
+    translation = knowledge / "en/Food/example.md"
+    mother.parent.mkdir(parents=True, exist_ok=True)
+    translation.parent.mkdir(parents=True, exist_ok=True)
+
+    def links(urls):
+        return "\n".join(f"[source]({url})" for url in urls)
+
+    mother.write_text(f"---\ntitle: '測試'\n---\n\n{links(zh_urls)}\n", encoding="utf-8")
+    translation.write_text(
+        "---\ntitle: 'Example'\ntranslatedFrom: Food/example.md\n"
+        "sourceCommitSha: pre-toolkit\nsourceContentHash: sha256:0123456789abcdef\n"
+        "translatedAt: 2026-01-01T00:00:00Z\n---\n\n"
+        f"{links(translated_urls)}\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(VERIFY, "REPO", tmp_path)
+    monkeypatch.setattr(VERIFY, "KN", knowledge)
+    monkeypatch.setattr(
+        sys, "argv", ["verify-translation.py", "Food/example.md", str(translation), "--json"]
+    )
+    status = VERIFY.main()
+    checks = json.loads(capsys.readouterr().out)["checks"]
+    return status, next(check for check in checks if check["name"] == "URL count")
+
+
+def test_url_count_mismatch_names_missing_and_extra_urls(tmp_path, monkeypatch, capsys):
+    long_path = "https://example.com/" + "x" * 120
+    missing = ["https://example.com/a"] * 2 + [long_path, "https://example.com/c", "https://example.com/d"]
+    status, check = _verify_url_check(
+        tmp_path, monkeypatch, capsys, missing, ["https://example.com/replacement"]
+    )
+
+    assert status == 1
+    assert check["level"] == "FAIL"
+    assert check["detail"] == (
+        "zh=5 vs en=1; "
+        f"missing/altered=https://example.com/a (×2), {long_path[:90]}…, "
+        "https://example.com/c, additional distinct URLs: 1; "
+        "extra/altered=https://example.com/replacement"
+    )
+
+
+def test_equal_count_still_distinguishes_rewritten_and_preserved_urls(tmp_path, monkeypatch, capsys):
+    original = ["https://example.com/a_b"]
+    status, check = _verify_url_check(
+        tmp_path, monkeypatch, capsys, original, ["https://example.com/a_c"]
+    )
+
+    assert status == 1
+    assert check["level"] == "FAIL"
+    assert check["detail"] == (
+        "missing/altered=https://example.com/a_b; extra/altered=https://example.com/a_c"
+    )
+
+    status, check = _verify_url_check(
+        tmp_path, monkeypatch, capsys, original, [r"https://example.com/a\_b"]
+    )
+    assert status == 2  # Only the fixture's existing metadata/ratio warnings remain.
+    assert check["level"] == "PASS"
+    assert check["detail"] == "exact multiset preserved (1)"
+
+
 # ── sourceCommitSha 對得上中文檔歷史（OBSERVER-QUEUE #65 (a)，2026-10-03）──
 
 import subprocess
