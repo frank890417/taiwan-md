@@ -141,8 +141,8 @@ Desde a cabana de madeira do período do governo japonês até a moderna e robus
 
 ## Leituras recomendadas
 
-- [Yu-Shan: da "Nova Montanha" ao ponto mais alto da alma de Taiwan](../Geography/玉山.md) — diálogo aprofundado sobre a ecologia natural, história sagrada indígena e ética de montanha contemporânea de Yu-Shan.
-- [Recursos oficiais de Taiwan](../About/台灣官方網站資源.md) — entenda os dados públicos e redes de observação meteorológica e geográfica de Taiwan.
+- [Yu-Shan: da "Nova Montanha" ao ponto mais alto da alma de Taiwan](/pt/geography/yushan-jade-mountain/) — diálogo aprofundado sobre a ecologia natural, história sagrada indígena e ética de montanha contemporânea de Yu-Shan.
+- [Recursos oficiais de Taiwan](/pt/about/taiwan-official-resources/) — entenda os dados públicos e redes de observação meteorológica e geográfica de Taiwan.
 
 ---
 
