@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T12:27:16+08:00",
-    "zhCommitHead": "b4f05f04a3",
+    "lastUpdated": "2026-12-27T12:35:44+08:00",
+    "zhCommitHead": "8d6bb79aa2",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1526,
-        "fresh": 1018,
+        "fresh": 1019,
         "stale": 272,
         "metadata_stale": 28,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "fr": {
@@ -215198,8 +215198,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T04:11:29.157122+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8d6bb79a",
+          "translationLastModified": "2026-12-27T12:27:16+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 42414,
@@ -215229,7 +215229,21 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Food/tianbula-taiwanese-tempura.md",
+          "translatedFrom": "Food/甜不辣.md",
+          "sourceCommitSha": "31c7198188",
+          "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
+          "sourceBodyHash": "sha256:89abff01a6ecfe5a",
+          "translatedAt": "2026-12-27T04:27:37.848046+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 48196,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -270554,8 +270568,8 @@
           "sourceContentHash": "sha256:796071d658e54938",
           "sourceBodyHash": "sha256:dc50ad2759951553",
           "translatedAt": "2026-12-27T02:55:34.878112+00:00",
-          "translationLastCommit": "083a3c9b",
-          "translationLastModified": "2026-12-12T11:25:38+08:00",
+          "translationLastCommit": "8d6bb79a",
+          "translationLastModified": "2026-12-27T12:27:16+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 43409,
