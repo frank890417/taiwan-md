@@ -74,35 +74,36 @@ sporeLinks:
     date: '2026-04-18'
     url: 'https://x.com/taiwandotmd/status/2045412116665172331'
 translatedFrom: 'People/草東沒有派對.md'
-sourceCommitSha: '5af60752ce'
-sourceContentHash: 'sha256:62a474db99f7907b'
-sourceBodyHash: 'sha256:df0b89348caf6487'
-translatedAt: '2026-11-29T03:26:16.759759+00:00'
+sourceCommitSha: 'd2f1431f2b'
+sourceContentHash: 'sha256:ea16dd3e72c97709'
+sourceBodyHash: 'sha256:b7692f4874413c14'
+translatedAt: '2026-12-27T14:01:22.309091+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tổng quan 30 giây:** Cao Đông Không Có Tiệc là ban nhạc độc lập bốn người được thành lập năm 2012 tại \"ngã tư đường Kiến Hiền và con phố Cao Đông\" trên Dương Minh Sơn, Đài Bắc. Năm 2016 họ tự chi phí sản xuất 2.000 đĩa CD thủ công bán hết trong ba ngày; năm 2017 tại Giải Âm Nhạc Kim Khúclần thứ 28 với phiếu bầu vòng một áp đảo 19, 19, 18 để giành ba giải Đội Nhạc xuất sắc (đánh bại Five May), Nghệ sĩ mới xuất sắc, Bài hát năm ([〈Đại Phong Xuy〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). Ngày 30 tháng 10 năm 2021, trống thủ Phàm Phàm (Thái Ức Phàm, 26 tuổi) qua đời tại khách sạn cách ly Đài Bắc, ban nhạc rơi vào im lặng gần hai năm. Ngày 20 tháng 5 năm 2023 họ phát hành album thứ hai Phá Ngói Hợp — \"Phá Ngói Hợp\" được tìm thấy trong Sử Ký, Danh nhân Liệt Truyện, ý nghĩa mở rộng \"Những mảnh ngói vỡ ghép lại, mặc dù gộp lại nhưng không đồng nhất\" có nguồn gốc từ chú giải của Yến Sư Cổ thời đại Đường đối với Hàn Thư, Danh sách Bốn gia đình. [^19] Năm 2024 với Phá Ngói Hợp họ giành ba giải tại Giải Âm Nhạc Kim Khúclần thứ 35 Album năm + Album Tiếng Hoa xuất sắc + Đội Nhạc xuất sắc; tối nhận giải ban nhạc vắng mặt, người quản lý đảm nhận lời: \"Cao Đông Không Có Tiệc không bao giờ chỉ là bốn người đứng trên sân khấu.\" Đây là câu chuyện mười hai năm, inti cốt lõi là **mất mát, im lặng, quay lại, rồi lại mất mát, lại im lặng, rồi lại quay lại**.
+> **Tóm tắt trong 30 giây:** No Party For Cao Dong là ban nhạc indie bốn thành viên được thành lập vào năm 2012 tại ngã tư đường Kiến Hiền và Cao Đông trên núi Dương Minh, Đài Bắc. Năm 2016, họ tự bỏ tiền túi ép 2.000 bản CD thủ công và bán hết sạch chỉ trong ba ngày; đến năm 2017, tại Giải Kim Khúc lần thứ 28, ban nhạc đã giành chiến thắng áp đảo với số phiếu ở vòng đầu tiên là 19, 19, 18 để đoạt ba giải: Ban nhạc xuất sắc nhất (vượt qua Mayday), Nghệ sĩ mới xuất sắc nhất và Bài hát của năm ([〈Đại Phong Xuy〉](https://www.youtube.com/watch?v=HqmpIQ9l-uA)). Ngày 30 tháng 10 năm 2021, tay trống Phàm Phàm (Thái Ức Phàm, 26 tuổi) qua đời tại một khách sạn cách ly ở Đài Bắc, khiến ban nhạc rơi vào sự im lặng kéo dài gần hai năm. Ngày 20 tháng 5 năm 2023, họ phát hành album thứ hai mang tên 《Ngõa Hợp》 — thuật ngữ "Ngõa Hợp" xuất hiện trong 《Sử Ký • Nho Lâm Liệt Truyện》, với nghĩa mở rộng là "những mảnh ngói vỡ ghép lại với nhau, tuy tụ họp nhưng không đồng nhất", bắt nguồn từ chú giải của Nhan Sư Cổ thời nhà Đường về 《Hán Thư • Lịch Lục Chu Lưu Thúc Tôn Truyện》. [^19] Năm 2024, họ tiếp tục giành "tam quán" tại Giải Kim Khúc lần thứ 35 với các giải: Album của năm + Album Hoa ngữ xuất sắc nhất + Ban nhạc xuất sắc nhất nhờ album 《Ngõa Hợp》. Đêm nhận giải, ban nhạc vắng mặt và người quản lý đã thay mặt họ lên nhận giải cùng lời tuyên bố: "No Party For Cao Dong chưa bao giờ chỉ có 4 người đứng trên sân khấu." Đây là một câu chuyện kéo dài mười hai năm, với cốt lõi là **mất mát, im lặng, trở lại, rồi lại mất mát, lại im lặng, và lại trở lại**.
 
-Tối ngày 29 tháng 6 năm 2024, Lễ trao giải Giải Âm Nhạc Kim Khúclần thứ 35. Cao Đông Không Có Tiệc nhận ba giải lớn: album năm, album Tiếng Hoa xuất sắc, đội nhạc xuất sắc. Nhưng không ai lên sân khấu. [^1]
+Tối ngày 29 tháng 6 năm 2024, tại lễ trao giải [Kim Khúc](/vi/music/pop-music-and-golden-melody-awards/) lần thứ 35. No Party For Cao Dong đã giành được ba giải thưởng lớn: Album của năm, Album Hoa ngữ xuất sắc nhất và Ban nhạc xuất sắc nhất. Thế nhưng, không có ai lên sân khấu cả. [^1]
 
-Ban nhạc đó tối hôm đó đang biểu diễn tại Lễ hội nhạc Bubble Island ở Quý Dương, Trung Quốc, không có mặt ở đó. Người quản lý đại diện lên sân khấu, nói một đoạn như thế này:
+Đêm đó ban nhạc đang biểu diễn tại lễ hội âm nhạc Bubble Island ở Quý Dương, Trung Quốc, nên không có mặt tại hiện trường. Người thay mặt họ lên sân khấu là người quản lý, và đã nói một đoạn như sau:
 
-> \"Trong trái tim chúng tôi, Cao Đông Không Có Tiệc không bao giờ chỉ là bốn người đứng trên sân khấu, mà là những người hồn nhiên tham gia vào mỗi từ trong sáu chữ này.\" [^1]
+> "Trong lòng chúng tôi, No Party For Cao Dong chưa bao giờ chỉ có 4 người đứng trên sân khấu, mà là tất cả mọi người đã đồng lòng tham gia vào 6 chữ này." [^1]
 
-Câu nói đó gây ra sự im lặng tại hiện trường. Mọi người hiểu câu chuyện của họ đều biết, câu \"không chỉ là bốn người\" đó không phải là lời cảm ơn kiểu sao mẫu, mà là thừa nhận trực tiếp của ban nhạc đối với một thành viên ban đó đã qua đời ba năm trước.
+Câu nói đó đã khiến cả khán phòng chìm vào tĩnh lặng. Bất cứ ai hiểu câu chuyện của họ đều biết rằng, câu "không chỉ là 4 người" không phải là lời cảm ơn xã giao thường thấy của nghệ sĩ, mà là sự thừa nhận trực tiếp của một ban nhạc dành cho một thành viên đã qua đời ba năm trước.
 
-Đây là cách vào thế giới Cao Đông Không Có Tiệc mười hai năm hay nhất: không phải tối hôm năm 2017 khi họ đánh bại Five May, mà là tối hôm năm 2024 khi chính họ không có mặt.
+Đây chính là điểm khởi đầu tốt nhất để thấu hiểu mười hai năm của No Party For Cao Dong: không phải là đêm năm 2017 khi họ đánh bại Mayday, mà là đêm năm 2024 khi chính họ không có mặt tại đó.
 
-📝 Ghi chú của Người Cải Tiến: Câu chuyện của Cao Đông không phải \"sự trỗi dậy, thành công, duy trì\" của lịch sử ban nhạc. Nó là câu chuyện \"phát nổ, biến mất, quay lại một lần, lại bị cái chết phá vỡ, rồi lại quay lại một lần nữa\". Hiểu được nhịp điệu này, bạn mới có thể hiểu tại sao họ lại là giọng nói quan trọng nhất của nhạc độc lập Tiếng Hoa thập kỷ này.
+📝 Ghi chú của biên tập viên: Câu chuyện của No Party For Cao Dong không phải là lịch sử của một ban nhạc theo kiểu "trỗi dậy, thành công, duy trì". Đó là câu chuyện về "bùng nổ, biến mất, trở lại một lần, rồi lại bị cái chết cắt ngang, và rồi lại trở lại một lần nữa". Chỉ khi hiểu được nhịp điệu này, ta mới có thể hiểu tại sao họ là âm thanh quan trọng nhất của dòng nhạc indie Hoa ngữ trong mười năm qua.
 
 ```tw-timeline
-Mười hai năm: Hai lần vô địch, giữa là một cái chết
-2012 | Cao Đông trên Dương Minh Sơn | Sinh viên Đại học Nghệ thuật Bắc Đài thành lập ban tại ngã tư đường, bắt đầu từ dance-punk
-2016 | 2.000 đĩa CD thủ công | Cẩu Nô Nhân bán hết trong ba ngày, Bộ Văn hóa hỗ trợ, không có công ty đĩa
-2017 | \"Mấy cái này là thiên tài\" | Giải Âm Nhạc Kim Khúc28, vòng một áp đảo ba giải, đánh bại Five May
-2021 | Khoai tây, 14 năm, 15 giờ | Trống thủ Phàm Phàm qua đời tại khách sạn cách ly, 26 tuổi, ban nhạc im lặng gần hai năm
-2023 | Bảy năm chờ đợi của 〈Giường〉 | Quay lại với bài hát cũ được diễn biểu hiện năm, Phá Ngói Hợp dành cho Phàm Phàm
-2024 | Không ai lên sân khấu | Giải Âm Nhạc Kim Khúc35 lại giành ba giải, ban nhạc ở Quý Dương, người quản lý đảm nhận lời
-Nguồn: Bài viết này được tổng hợp từ Wikipedia, Danh sách Giải Âm Nhạc Kim Khúcmỗi lần và các buổi phỏng vấn ban nhạc
+Mười hai năm: Giữa hai lần đoạt giải là một sự mất mát
+2012 | Đường Cao Đông trên núi Dương Minh | Sinh viên Đại học Nghệ thuật Quốc gia Đài Loan lập nhóm tại ngã tư đường Kiến Hiền, khởi đầu với dòng dance-punk
+2016 | 2.000 bản CD thủ công | Album 《Sử Nô Nhi》 bán hết trong ba ngày; nhận trợ cấp từ Bộ Văn hóa nhưng không có công ty thu âm
+2017 | "Những người này là thiên tài" | Thắng áp đảo ba giải tại vòng đầu Kim Khúc lần 28, vượt qua Mayday
+2021 | Khoai tây, 14 năm, 15 giờ | Tay trống Phàm Phàm qua đời tại khách sạn cách ly, 26 tuổi, ban nhạc im lặng gần hai năm
+2023 | Sự chờ đợi bảy năm của 〈Giường〉 | Trở lại với những bài hát cũ đã diễn suốt bảy năm; album 《Ngõa Hợp》 dành tặng Phàm Phàm
+2024 | Không có ai lên sân khấu | Tiếp tục giành ba giải tại Kim Khúc lần 35; ban nhạc đang ở Quý Dương, người quản lý nhận thay
+Nguồn: Bài viết tổng hợp từ Wikipedia, danh sách người đoạt giải các kỳ Kim Khúc và phỏng vấn ban nhạc
 ```
 
 ## Cao Đông trên Dương Minh Sơn - Những chàng trai đi xe máy lang thang
@@ -164,31 +165,31 @@ Sau này, nhà phê bình âm nhạc Mã Thế Phương đã xác định thế 
 
 Vị trí này trong mười năm tiếp theo trở thành sự thật: Đại học Khoa học và Công nghệ Đài Loan \"bài hát đại diện nhất cho thế hệ của tôi\" cuộc bình chọn liên tục sáu năm xếp 〈Đại Phong Xuy〉 ở vị trí hàng đầu; MC HotDog lấy mẫu bài hát này; Lý Minh Kính, trợ lý giáo sư Khoa Xã hội Đại học Đài Loan, mở lớp \"Xã hội học của những kẻ thất bại\" vào mùa thu năm 2017, hơn 600 sinh viên đông ghét lớp học. [^7] Một bài hát có thể làm được những điều này, không phải vì nó hay, mà vì nó **thay thế một cả thế hệ nói những gì chính họ không nói được**.
 
-## \"Mấy cái này là thiên tài\" tối hôm đó
+## Đêm của những "thiên tài"
 
-Ngày 24 tháng 6 năm 2017, Lễ trao giải Giải Âm Nhạc Kim Khúclần thứ 28. Cao Đông Không Có Tiệc được đề cử 6 hạng mục, giành được 3, và đó là sự thắng lợi áp đảo ở vòng một: Nghệ sĩ mới xuất sắc 19 phiếu, Ban nhạc xuất sắc 19 phiếu, Bài hát năm 〈Đại Phong Xuy〉 18 phiếu. [^6]
+Ngày 24 tháng 6 năm 2017, tại lễ trao giải Kim Khúc (Golden Melody Awards) lần thứ 28. No Party (草東沒有派對) được đề cử 6 hạng mục và đã giành chiến thắng ở 3 hạng mục, với sự áp đảo ngay từ vòng đầu tiên: Nghệ sĩ mới xuất sắc nhất với 19 phiếu, Ban nhạc xuất sắc nhất với 19 phiếu, và Bài hát của năm cho ca khúc 〈Đại Phong Xuy〉 (大風吹) với 18 phiếu. [^6]
 
 ```tw-stat
-Ba con số của một ban nhạc tự chi phí
-2.000 cái | Đĩa CD thủ công bán hết trong ba ngày | Cẩu Nô Nhân 2016, Bộ Văn hóa hỗ trợ, không có công ty đĩa
-3 giải | Giải Âm Nhạc Kim Khúc28 sự thắng lợi áp đảo ở vòng một | Nghệ sĩ mới / Ban nhạc xuất sắc / Bài hát năm, đánh bại Five May
-2 giải | Ban nhạc xuất sắc Giải Âm Nhạc Kim Khúc| 2017 và 2024, giữa là cái chết của Phàm Phàm và hai năm im lặng
-Nguồn: Danh sách Giải Âm Nhạc Kim Khúcmỗi lần
+Ba con số về một ban nhạc tự túc
+2.000 bản | CD thủ công bán hết sạch trong ba ngày | Album 《Sử Nô Nhi》 (醜奴兒) năm 2016, được Bộ Văn hóa trợ cấp, không có công ty thu âm
+3 danh hiệu | Áp đảo ngay vòng đầu tại Kim Khúc lần 28 | Nghệ sĩ mới xuất sắc nhất / Ban nhạc xuất sắc nhất / Bài hát của năm, đánh bại Mayday
+2 giải | Ban nhạc xuất sắc nhất Kim Khúc | Năm 2017 và 2024, ở giữa là sự ra đi của Phàm Phàm và hai năm im lặng
+Nguồn: Danh sách các giải thưởng Kim Khúc qua các năm
 ```
 
-Chủ tịch hội đồng bình chọn Hoàng Vận Linh mô tả ban nhạc này là \"**sự bùng nổ của thế hệ bị dìm nén**\": \"Mang lại tác động khổng lồ, phá vỡ nhận thức của mọi người về âm thanh.\" [^6]
+Chủ tịch hội đồng giám khảo Hoàng Vận Linh (Huang Yun-ling) mô tả ban nhạc này là "**sự bùng nổ của thế hệ u uất**": "Họ mang đến một cú sốc lớn, phá vỡ nhận thức của mọi người về âm thanh." [^6]
 
-Chi tiết có tính câu chuyện nhất tại thời điểm đó là phản ứng của Trương Tín từ Five May. Anh ta nghe những bài hát của Cao Đông rồi, nói với Mã Xả: \"Muốn qua biết một chút không, mấy cái này là thiên tài!\" [^8]
+Chi tiết mang tính câu chuyện nhất vào thời điểm đó là phản ứng của Ashin ([Mayday](/vi/music/mayday-band/)). Sau khi nghe nhạc của No Party, anh đã nói với Masa ở hậu trường rằng: "Hay là mình qua làm quen chút đi, mấy người này đúng là thiên tài!" [^8]
 
-Phương tiện truyền thông nhanh chóng đơn giản hóa câu chuyện thành \"sự thay thế thế hệ\": một ban nhạc độc lập tự chi phí sản xuất CD đánh bại tổ tiên của rock Tiếng Hoa. Nhưng chính Trương Tín không đồng ý với cách kể chuyện này: \"Không liên quan đến sự thay thế thế hệ. Luôn tích cực cũng rất mệt, thỉnh thoảng phát tán năng lượng khác cũng rất tốt.\" [^8]
+Truyền thông nhanh chóng đơn giản hóa câu chuyện thành "sự chuyển giao thế hệ": Một ban nhạc độc lập tự bỏ tiền túi in CD đã đánh bại gã khổng lồ của rock Hoa ngữ. Nhưng chính Ashin lại không chấp nhận cách diễn đạt này: "Chẳng liên quan gì đến sự chuyển giao thế hệ cả. Luôn tích cực và lạc quan mãi cũng mệt lắm, thỉnh thoảng có một nguồn năng lượng khác biệt để giải tỏa cũng rất tuyệt." [^8]
 
-Khi Võ Đổ lên sân khấu nhận giải, anh cũng từ chối kỹ sư quản lý kỳ diệu này. Anh nói khi nhận giải Ban nhạc xuất sắc: \"Giải này thuộc về mọi người.\" Khi Nghệ sĩ mới xuất sắc nhìn lệ: \"Thật may mắn khi luôn có một nhóm người, trong những vô ý này, cố gắng tìm kiếm giọng nói của riêng họ.\" Và đối với Five May:
+Khi lên sân khấu nhận giải, các thành viên No Party cũng từ chối cách diễn đạt đó. Khi nhận giải Ban nhạc xuất sắc nhất, họ nói: "Giải thưởng này thuộc về tất cả mọi người." Khi nhận giải Nghệ sĩ mới xuất sắc nhất, họ rưng rưng nước mắt chia sẻ: "Thật may mắn khi luôn có một nhóm người, giữa sự hư vô này, vẫn không ngừng nỗ lực tìm kiếm âm thanh của riêng mình." Và đối với Mayday, họ nói:
 
-> \"Không phải từ tâm lý cạnh tranh để nhìn nhận điều này, vị thế của Five May không thể thay thế được.\" [^8]
+> "Không phải nhìn nhận việc này dưới tâm thế cạnh tranh, vị thế của Mayday là không thể thay thế." [^8]
 
-Hai ban nhạc của hai thế hệ cùng tối hôm đó cho phép vị trí của nhau, điều này thực sự nên là điểm cao nhất của tối hôm. Nhưng phương tiện truyền thông bắt phải dòng đầu tiên \"đánh bại Five May\", không bắt phải khoảnh khắc **thừa nhận lẫn nhau** này.
+Hai ban nhạc thuộc hai thế hệ khác nhau đã nhường chỗ cho nhau trong cùng một đêm, lẽ ra đó phải là cao trào của cả buổi lễ. Thế nhưng truyền thông lại chỉ chộp lấy tiêu đề "đánh bại Mayday", mà bỏ lỡ khoảnh khắc **thừa nhận lẫn nhau** này.
 
-📝 Ghi chú của Người Cải Tiến: Cao Đông và Five May không bao giờ là đối thủ. Họ là hai câu trả lời khác nhau của hai thế hệ về \"rock có thể làm gì được\": Five May nói là ôm ấp công cộng, Cao Đông nói là đau khổ riêng tư. Cả hai câu trả lời đều đúng.
+📝 Ghi chú của giám tuyển: No Party và Mayday chưa bao giờ là đối thủ. Họ là hai câu trả lời khác nhau của hai thế hệ về việc "rock có thể làm được gì": Mayday nói đó là sự ôm ấp công cộng, còn No Party nói đó là nỗi đau riêng tư. Cả hai câu trả lời đều đúng.
 
 ## Khoai tây, 14 năm, 15 giờ
 
