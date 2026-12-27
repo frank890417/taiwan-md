@@ -196,7 +196,7 @@ O livro chama-se 《拿出辦法來》 (_Apresente uma solução_). Wei Zhe-jia 
 
 [^8]: [104 Workplace Power: C.C. Wei fala sobre Hu Zheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — Prefácio escrito por C.C. Wei para as memórias de Hu Zheng-ming, explicando que Wu Ching-yuan, Ma Zuo-ping e Hu Zheng-ming foram colegas de classe na universidade.
 
-[^9]: [Business Weekly: O lado de C.C. Wei que você não conhece](https://www.gvm.com.tw/article/18852) — Liu De-yan, Wu Chung-yu, Hu Zheng-da e outros falam sobre C.C. Wei, registrando também sua resposta à crítica de Morris Chang e o período de desenvolvimento de negócios.
+[^9]: [Global Views Monthly: O lado de C.C. Wei que você não conhece](https://www.gvm.com.tw/article/18852) — Liu De-yan, Wu Chung-yu, Hu Zheng-da e outros falam sobre C.C. Wei, registrando também sua resposta à crítica de Morris Chang e o período de desenvolvimento de negócios.
 
 [^10]: [ITRI: Acadêmico C.C. Wei](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Página de introdução de acadêmico do ITRI, listando cargos na STMicroelectronics e STMicroelectronics, sua entrada na TSMC em 1998, a taxa de rendimento de 0,13 mícron e a atualização das fábricas de 8 polegadas.
 
