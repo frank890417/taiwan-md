@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-27T12:52:23+08:00",
-    "zhCommitHead": "47ddd9381c",
+    "lastUpdated": "2026-12-27T13:21:50+08:00",
+    "zhCommitHead": "8c1a9c952d",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1526,
-        "fresh": 1020,
+        "fresh": 1021,
         "stale": 263,
         "metadata_stale": 38,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "pt": {
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 1008,
-        "stale": 283,
+        "fresh": 1009,
+        "stale": 282,
         "metadata_stale": 33,
         "missing": 202,
         "orphan": 0
@@ -155588,8 +155588,8 @@
           "sourceContentHash": "sha256:5a267f533bfab440",
           "sourceBodyHash": "sha256:7ffdd70e857a9801",
           "translatedAt": "2026-12-27T03:05:55.044508+00:00",
-          "translationLastCommit": "fe58b5db",
-          "translationLastModified": "2026-11-27T14:21:15+08:00",
+          "translationLastCommit": "8c1a9c95",
+          "translationLastModified": "2026-12-27T12:52:24+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 50116,
@@ -170320,19 +170320,19 @@
         "hi": {
           "path": "hi/People/ming-hua-yuan.md",
           "translatedFrom": "People/明華園.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:ebe4d277504f2738",
-          "sourceBodyHash": "sha256:ad65be5d0003de06",
-          "translatedAt": "2026-11-27T02:34:16.576984+00:00",
+          "sourceCommitSha": "f77bdba8dc",
+          "sourceContentHash": "sha256:96ba142abdfdf763",
+          "sourceBodyHash": "sha256:9f0548080856e8b0",
+          "translatedAt": "2026-12-27T05:01:36.461892+00:00",
           "translationLastCommit": "6d9868c8",
           "translationLastModified": "2026-12-25T07:50:35+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 25934,
+          "footnoteDefs": 40,
+          "bytes": 85530,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→5)"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ar": {
           "path": "ar/People/ming-hua-yuan.md",
@@ -215218,8 +215218,8 @@
           "sourceContentHash": "sha256:cbbfd5b9e2f3b898",
           "sourceBodyHash": "sha256:89abff01a6ecfe5a",
           "translatedAt": "2026-12-27T04:18:00.240944+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8c1a9c95",
+          "translationLastModified": "2026-12-27T12:52:24+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 44559,
@@ -245824,7 +245824,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Geography/orchid-island.md",
+          "translatedFrom": "Geography/蘭嶼.md",
+          "sourceCommitSha": "d10ba6263a",
+          "sourceContentHash": "sha256:8bac020341fbb0e6",
+          "sourceBodyHash": "sha256:2684dda5481de0f6",
+          "translatedAt": "2026-12-27T04:52:45.941130+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 46083,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
