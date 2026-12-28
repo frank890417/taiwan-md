@@ -1,25 +1,29 @@
 ---
-title: 'Las Dos Espadas de Softstar: Esa tarde en la ventana DOS en la que lloraste'
-description: 'En julio de 1995, un juego DOS con resolución de 320×200 hizo que millones de jugadores derramaran lágrimas por primera vez por un personaje virtual. Xian Jian Qi Zhuan y Xuan Yuan Jian, dos espadas forjadas en Neihu, Taipéi, definieron la imaginación de todo el mundo hispanohablante sobre "lo que puede ser un RPG".'
+title: 'Las dos espadas de Danzhu: Aquella tarde lloraste en una ventana de DOS'
+description: 'En julio de 1995, un juego de DOS con resolución de 320×200 hizo que millones de jugadores derramaran lágrimas por primera vez debido a personajes virtuales. Legend of Sword and Fairy y Xuan-Yuan Sword, dos espadas forjadas en Neihu, Taipéi, definieron la imaginación de todo el mundo de habla china sobre lo que un RPG puede llegar a ser.'
 date: 2026-04-23
-author: 'zaious'
 category: 'Technology'
-subcategory: '社群與數位文化'
 tags:
   [
-    '仙劍奇俠傳',
-    '軒轅劍',
-    '大宇資訊',
+    'Legend of Sword and Fairy',
+    'Xuan-Yuan Sword',
+    'Softstar Entertainment',
     'RPG',
-    '姚壯憲',
-    '蔡明宏',
+    'Yao Zhuangxian',
+    'Cai Minghong',
     'DOMO',
-    '台灣遊戲',
+    'Videojuegos de Taiwán',
   ]
-readingTime: 16
+subcategory: '社群與數位文化'
+author: 'zaious'
+featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
-featured: false
+readingTime: 16
+image: '/article-images/technology/guanghua-computer-market-2007.webp'
+imageCredit: 'pacificmorningpost (Flickr)'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
 sporeLinks:
   - id: 92
     platform: 'threads'
@@ -32,14 +36,11 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/大宇雙劍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:99d1ed1be7085b4c'
-sourceBodyHash: 'sha256:6aa8eb64a1458368'
-translatedAt: '2026-06-16T16:54:57Z'
-image: '/article-images/technology/guanghua-computer-market-2007.webp'
-imageCredit: 'pacificmorningpost (Flickr)'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
+sourceCommitSha: 'eaad962a87'
+sourceContentHash: 'sha256:9c8e98348d5660f5'
+sourceBodyHash: 'sha256:266fc36f9d419849'
+translatedAt: '2026-12-28T20:54:14.963323+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumen en 30 segundos:** En 1990, un grupo de universitarios se agachaba en Guang Hua Computer Market buscando manuales técnicos, compartiendo un solo ordenador, y creó el primer RPG de artes marciales en chino: _Xuan Yuan Jian_. Cinco años después, un joven de 26 años escribió el dolor de un amor no correspondido en el final de _Xian Jian Qi Zhuan_, y vendió diez mil copias el primer día. Ambos juegos pasaron a conocerse como las "Dos Espadas de Softstar", abarcando tres décadas, generando series de televisión y películas, con ventas acumuladas que superan el millón de copias. En septiembre de 2024, Softstar vendió la propiedad intelectual de ambas espadas por 500 millones de dólares taiwaneses; en junio de 2025, la IP de _Xuan Yuan Jian_ pasó de Huan Dong a Chengdu Xingyue Chenshi; el 3 de noviembre de 2025, Softstar cambió su nombre a "Star Fusion Group", con el 65% de su negocio en semiconductores. Pero para toda una generación de jugadores, aquella tarde en la que lloraron por primera vez frente a una ventana DOS, no se vende.
@@ -257,6 +258,20 @@ Esa ventana DOS se cerró hace treinta años. Pero aquella tarde sigue ahí.
 
 ---
 
+## Todavía se pueden jugar las "Dos Espadas" de aquellos años
+
+Ya no hace falta ir al mercado de segunda mano para probar suerte con aquel juego. En 2021, Softstar comenzó a trasladar uno a uno los antiguos títulos de DOS de las Dos Espadas a Steam, permitiendo que se puedan abrir en los ordenadores con Windows actuales.
+
+_Xuan Yuan Jian_ fue la primera en volver. El 3 de febrero de 2021, Softstar anunció que la trilogía de la era DOS llegaría a Steam el 8 de febrero: el _Xuan Yuan Jian_ de 1990, el _Xuan Yuan Jian Er_ de 1994 y el primer spin-off, _Xuan Yuan Jian Waizhuan: Feng Zhi Wu_; además, se incluyó una colección denominada _Xuan Yuan Jian Golden Memorial Edition_ que contenía los tres juegos junto con una selección musical. [^29] La primera entrega no se lanzó por separado, sino que se vendía incluida en _Xuan Yuan Jian Er_, y solo es compatible con chino tradicional. [^30]
+
+Dos meses después fue el turno de _Xian Jian_. En abril de 2021, se lanzaron conjuntamente la primera entrega de _Xian Jian Qi Zhuan_ junto con la segunda, la tercera y su spin-off. El paquete de la primera entrega incluía dos versiones: _Xian Jian Qi Zhuan DOS version_ y _Xian Jian Qi Zhuan 98 Rouqing Pian_; el usuario podía elegir antes de iniciar, pero las partidas guardadas de ambas no eran compatibles entre sí. [^31] Si quieres ver cómo era realmente aquella tarde de 1995, la opción correcta es la versión DOS. Los idiomas disponibles en la interfaz de la tienda son solo chino tradicional y chino simplificado. [^32]
+
+En agosto del mismo año, también llegó a Steam _Xuan Yuan Jian San Waizhuan: Tian Zhi Hen_, la entrega más valorada de la serie, que permite alternar el combate entre una interfaz gráfica y una tradicional. [^33] _Xuan Yuan Jian San: Yun He Shan De Bi Duan_, que narra el viaje de Seth desde Venecia hacia el este, se lanzó en Steam en julio de 2023 con una nueva versión que incluye soporte para inglés en la interfaz y los subtítulos, además de incorporar los capítulos de China que se habían añadido previamente en la versión para móviles. [^34] El 4 de diciembre de 2024, su versión para Nintendo Switch salió a la venta en Asia, ofreciendo una edición física conmemorativa que incluye un libro de ilustraciones y la banda sonora, además de la versión digital. [^35]
+
+Al abrir la versión DOS por primera vez, la pantalla es tal como se describió antes: 320×200 píxeles y 256 colores; al verla en una pantalla actual, cada píxel es perfectamente visible. Los cuadros de diálogo aparecen cuadro por cuadro, y hay que pulsar las teclas para seguir leyendo. En aquellos tiempos, era precisamente ese ritmo lo que te obligaba a detener el dedo.
+
+---
+
 ## Lecturas relacionadas
 
 - [Industria del videojuego taiwanesa y entretenimiento digital](/es/technology/taiwan-gaming-industry) — Panorama completo de la industria del videojuego taiwanesa, de la distribución a la creación original
@@ -334,3 +349,17 @@ Este artículo utiliza 1 imagen con licencia CC + 2 imágenes bajo fair use edit
 [^27]: [Wikipedia: New Xian Jian Qi Zhuan](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A0) — New Xian Jian Qi Zhuan de 2001 añadió un final oculto en respuesta a las protestas colectivas de los jugadores. Pero "sin importar qué final, Zhao Linger y Lin Yueru solo pueden vivir una".
 
 [^28]: [Baike en chino: Die Lian](https://www.newton.com.tw/wiki/%E8%9D%B6%E6%88%80) — Die Lian: letra de Xiao Peng (Zhang Jinxian), música de Lin Kunsin, interpretada por Candy (Zhou Lijing). La versión erróneamente atribuida a Liu Yifei que circuló en internet durante años fue aclarada conjuntamente por el autor de la letra Zhang Jinxian y los internautas. Escena de reproducción: la mariposa Caiyi sacrifica su vida para salvar a su esposo Liu Jinyuan.
+
+[^29]: [Bahamut GNN: La clásica trilogía de la versión DOS de «Xuan-Yuan Sword» llegará a Steam con el lanzamiento simultáneo de «Xuan-Yuan Sword Golden Memorial Edition»](https://gnn.gamer.com.tw/detail.php?sn=210279) — Según un informe del 3 de febrero de 2021, se anunció oficialmente que «Xuan-Yuan Sword» (incluido en «Xuan-Yuan Sword II»), «Xuan-Yuan Sword II» y «Xuan-Yuan Sword Side Story: Dance of Maple» llegarán a Steam el 8 de febrero, junto con la Golden Memorial Edition que incluye las tres obras y una colección de música seleccionada.
+
+[^30]: [Tienda Steam: Xuan-Yuan Sword II](https://store.steampowered.com/app/1508740/) — Desarrollado por Softstar Entertainment y DOMO Studio; la descripción del producto indica que «este juego incluye Xuan-Yuan Sword (solo compatible con chino tradicional)» e introduce la primera entrega como la obra inicial de la serie desarrollada por DOMO Studio en 1990.
+
+[^31]: [Bahamut GNN: La primera entrega de «Sword and Fairy», junto con la segunda, tercera y su historia secundaria, llegarán a Steam a mediados de abril](https://gnn.gamer.com.tw/detail.php?sn=213195) — Según un informe del 7 de abril de 2021, el lanzamiento de Softstar en Steam de la primera entrega incluye dos versiones: «Sword and Fairy 98: Romantic Edition» y la «versión DOS de Sword and Fairy», permitiendo elegir libremente antes de iniciar, aunque las partidas guardadas no son compatibles entre sí.
+
+[^32]: [Tienda Steam: Sword and Fairy](https://store.steampowered.com/app/1546570/) — Desarrollado y publicado por Softstar; la fecha de lanzamiento en la tienda es el 14 de abril de 2021, con interfaz compatible con chino tradicional y simplificado, y la nota de derechos de autor «© 1995 - 2021 SOFTSTAR ENTERTAINMENT INC.».
+
+[^33]: [Bahamut GNN: El RPG por turnos «Xuan-Yuan Sword III Side Story: The Scar of Sky» llega oficialmente a la plataforma Steam](https://gnn.gamer.com.tw/detail.php?sn=219692) — Según un informe del 19 de agosto de 2021, «The Scar of Sky», lanzado originalmente en diciembre de 2000, se incorporó el mismo día a Steam, ofreciendo dos tipos de interfaz de combate (gráfica y tradicional) y soporte para el sistema de logros.
+
+[^34]: [Tienda Steam: Xuan-Yuan Sword III: Mists Beyond the Mountains](https://store.steampowered.com/app/1638230/) — Desarrollado por DOMO Studio y Softstar, publicado por CubeGame y Gamirror Games; lanzado el 25 de julio de 2023, con interfaz y subtítulos en inglés, chino tradicional y chino simplificado. La sección de cambios indica: «China Episode, originally added in mobile version».
+
+[^35]: [T客邦 (T-Koba): 25º aniversario del lanzamiento de «Xuan-Yuan Sword III: Mists Beyond the Mountains», se confirma la edición física conmemorativa para Nintendo Switch a finales de este año](https://www.techbang.com/posts/117795-sword-25-nintendo-switch) — Según un informe del 26 de agosto de 2024, las versiones digital y física para Asia de Switch saldrán a la venta el 4 de diciembre de 2024; la edición física conmemorativa incluye un libro de arte coleccionable A4 de la versión restaurada, una guía digital y la banda sonora original.
