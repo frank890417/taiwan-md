@@ -54,6 +54,29 @@ def test_group_and_scope(tree):
     assert len(group["articles"]) == counts["covers"] == 2
 
 
+@pytest.mark.parametrize("canonical,alias", [
+    ("Public domain", "公有領域 (Public domain)"),
+    ("CC0 1.0", "CC0 1.0 Public Domain"),
+    ("CC0 1.0", "CC0 1.0 公有領域"),
+])
+def test_equivalent_labels_keep_original_text(tree, canonical, alias):
+    article(tree, imageLicense=canonical)
+    article(tree, "Art/b", imageLicense=alias)
+    [group], counts = run(tree)
+    assert group["status"] == "candidate" and not group["issues"]
+    assert {row["license"] for row in group["articles"]} == {canonical, alias}
+    assert counts["candidates"] == 1
+
+
+def test_public_domain_note_still_needs_review(tree):
+    article(tree, imageLicense="Public domain")
+    article(tree, "Art/b", imageLicense="Public domain (PD-Japan-oldphoto)")
+    [group], counts = run(tree)
+    assert group["status"] == "review"
+    assert set(group["issues"]) == {"license_conflict", "license_review"}
+    assert counts["candidates"] == 0
+
+
 @pytest.mark.parametrize("change,issue", [
     (dict(imageLicense="Public domain"), "license_conflict"),
     (dict(imageLicense="CC BY-NC 4.0"), "license_review"),
