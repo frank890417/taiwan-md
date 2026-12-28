@@ -281,7 +281,7 @@ On September 5, the Taiwan Pavilion opened at the Asia Culture Center in Gwangju
 
 [^56]: [PTS News: Saguly Case Finalized; National Arts Council Revokes Awardee Status (2026)](https://news.pts.org.tw/article/804244) — April 17, 2026 report stating that the Supreme Court upheld the original verdict, leading the National Arts Council to revoke Saguly's National Arts Award status, and including his response to the ruling.
 
-[^57]: [NOWnews: Saguly Released on Parole After Sentence Finalized (2026)](https://www.nownews.com/news/6810039) — April 22, 2026 report covering the Supreme Court's dismissal of the appeal on April 1, the prison terms from the first and second instances, and the National Arts Council's revocation of his award status.
+[^57]: [NOWnews: Saguly Sent to Prison After His Sentence Became Final (2026)](https://www.nownews.com/news/6810039) — April 22, 2026 report covering the Supreme Court's dismissal of the appeal on April 1, the prison terms from the first and second instances, and the National Arts Council's revocation of his award status.
 
 [^58]: [Taipei Fine Arts Museum: Impossible Pavilion](https://map.tfam.museum/content/MA0205_03) — Documents the name used for the 2003 exhibition and its inclusion in Extra 50.
 

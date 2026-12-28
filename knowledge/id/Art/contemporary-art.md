@@ -282,4 +282,4 @@ Pada 5 September, Paviliun Taiwan resmi dibuka di Asia Culture Center, Gwangju. 
 
 [^56]: [PTS News: Kasus Sa Gu-liu Telah Berkekuatan Hukum Tetap, Arts Council Mencabut Status Pemenang (2026)](https://news.pts.org.tw/article/804244) — Laporan 17 April 2026, menulis tentang Mahkamah Agung yang mempertahankan putusan sebelumnya, pencabutan status pemenang Penghargaan Seni Nasional oleh Arts Council terhadap Sa Gu-liu, serta tanggapannya terhadap putusan tersebut.
 
-[^57]: [NOWnews: Sa Gu-liu Diberikan Penangguhan Eksekusi Setelah Putusan Hukuman Berkekuatan Hukum Tetap (2026)](https://www.nownews.com/news/6810039) — Laporan 22 April 2026, menulis tentang Mahkamah Agung yang menolak banding pada 1 April, masa hukuman di tingkat pertama dan kedua, serta pencabutan kualifikasi pemenang penghargaan oleh Arts Council.
+[^57]: [NOWnews: Sa Gu-liu Mulai Menjalani Hukuman Penjara Setelah Putusan Berkekuatan Hukum Tetap (2026)](https://www.nownews.com/news/6810039) — Laporan 22 April 2026, menulis tentang Mahkamah Agung yang menolak banding pada 1 April, masa hukuman di tingkat pertama dan kedua, serta pencabutan kualifikasi pemenang penghargaan oleh Arts Council.
