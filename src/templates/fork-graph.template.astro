@@ -1,8 +1,10 @@
 ---
 import LocalizeSlot from '../components/LocalizeSlot.astro';
-import { tz, tzTree, localPath } from '../i18n/localize-html';
+import { tz } from '../i18n/localize-html';
 import { getLangFromUrl } from '../i18n/utils';
 import Layout from '../layouts/Layout.astro';
+import RegionIcon from '../components/terminology/RegionIcon.astro';
+import '../styles/terminology-tools.css';
 import forkGraph from '../data/fork-graph.json';
 
 const lang = getLangFromUrl(Astro.url);
@@ -25,120 +27,201 @@ const TYPE_COLORS: Record<string, string> = {
   E: '#f39c12',
   F: '#607d8b',
 };
-const TYPE_NAMES: Record<string, string> = {
-  A: '日語遺產',
-  B: '1949分流',
-  C: '網路時代',
-  D: '台客語底層',
-  E: '正在分歧',
-  F: '同詞不同語感',
-};
-
 const yearSpan = counts.yearSpan[1] - counts.yearSpan[0];
 const maxDecadeTotal = Math.max(...density.map((d: any) => d.total));
-const forkDataJSON = JSON.stringify(featured);
-// 給下面 d3 script 用的字：建置時先換成頁面語言
-const L = {
-  more: tz('查看詞條 →', lang),
-  origin: tz('詞源：', lang),
-  from: tz('起源：{y} 年代', lang),
-  fork: tz('分歧：約 {y} 年 · {t} 型', lang),
-};
+const en = lang === 'en';
+const prefix = en ? '/en' : '';
+const title = en ? 'Language Fork Tree' : tz('語言分支樹', lang);
+const fmt = new Intl.NumberFormat(en ? 'en' : lang);
+const ticks = [1890, 1920, 1950, 1980, 2010, 2030];
+const dateX = (year: number) =>
+  10 + (Math.max(1890, Math.min(2030, year)) - 1890) * 6;
 ---
 
-<!--
-  2026-08-04 進化（設計報告 reports/design-fork-graph-evolution-2026-08-04.md）：
-  - 修 P0：.fork-graph-wrap selector 斷裂（2026-04-10 Phase 6 遷移起圖全空白）
-    → wrapper 補回 id="fork-graph-wrap"，JS 改 query id
-  - 資料 hardcode 10 詞退場 → build-time 從詞庫 derive（41 精選 + 198 條密度層）
-  - 新增：分歧密度長條（語言滲透的時間形狀）、三波世代策展短文、
-    節點 click/tap pin tooltip + 連 per-term 頁、legend 動態計數
--->
-<Layout
-  lang={lang}
-  title={tz('🌿 語言分支樹 — Taiwan.md', lang)}
-  readerSettings={true}
->
+<Layout lang={lang} title={`${title} — Taiwan.md`} readerSettings={true}>
   <LocalizeSlot lang={lang}>
-    <main class="fork-graph-page flex min-h-screen flex-col bg-[#f8f8f8]">
-      <!-- ── Header ──────────────────────────────────────────────────── -->
-      <div
-        class="bg-[#1a1a2e] px-[var(--space-page-x,2rem)] pb-8 pt-10 text-white max-[640px]:px-4 max-[640px]:pb-5 max-[640px]:pt-6"
-      >
-        <div class="mx-auto max-w-[72rem]">
-          <div class="mb-4">
-            <a
-              href="/terminology"
-              class="text-[0.88rem] text-white/60 no-underline transition-colors duration-150 hover:text-white/90"
-              >← 返回用語保存計畫</a
-            >
-          </div>
-          <h1
-            class="m-0 mb-3 font-[var(--font-editorial,Georgia,serif)] text-[clamp(1.6rem,3.5vw,2.4rem)] font-extrabold leading-[1.2] -tracking-[0.01em]"
+    <div class="term-tool fork-graph-page">
+      <header class="term-tool-hero">
+        <div class="term-tool-wrap">
+          <a class="term-tool-back" href="/terminology/"
+            >← {en ? 'Terminology Preservation Project' : '用語保存計畫'}</a
           >
-            🌿 語言分支樹 <span
-              class="mt-[0.2em] block font-[var(--font-ui,system-ui,sans-serif)] text-[0.62em] font-normal tracking-[0.04em] opacity-[0.65]"
-              >Language Fork Tree</span
-            >
-          </h1>
-          <p
-            class="m-0 mb-5 max-w-[42rem] text-[clamp(0.9rem,1.8vw,1.05rem)] leading-[1.65] opacity-[0.82]"
-          >
-            一個詞如何走出兩條路——從共同詞源到台灣與中國的分歧，每條分支都是真實生活的選擇。點任何一個節點，走進那個詞的完整故事。
+          <h1>{title}</h1>
+          <p>
+            {
+              en
+                ? 'Follow a word from its shared roots to the expressions used in Taiwan and China today.'
+                : '沿著時間找出共同詞源，看同一個詞在台灣與中國如何走出兩條路。'
+            }
           </p>
-          <div
-            class="flex flex-wrap items-center gap-[0.6rem] text-[0.9rem] opacity-75 [&_strong]:text-[1.05em] [&_strong]:text-white [&_strong]:opacity-100"
-          >
-            <span><strong>{counts.featured}</strong> 個精選詞</span>
-            <span class="opacity-40">|</span>
-            <span>跨越 <strong>{yearSpan}</strong> 年</span>
-            <span class="opacity-40">|</span>
+          <div class="fg-stats">
             <span
-              >密度資料 <strong>{counts.densityTerms}</strong> 條，出自 <strong
-                >{counts.libraryTotal.toLocaleString()}</strong
-              > 條詞庫</span
+              >{
+                en
+                  ? `${fmt.format(counts.featured)} featured terms`
+                  : `${counts.featured} 個精選詞`
+              }</span
+            >
+            <span>{en ? `${yearSpan} years` : `跨越 ${yearSpan} 年`}</span>
+            <span
+              >{
+                en
+                  ? `${fmt.format(counts.densityTerms)} dated divergences`
+                  : `${counts.densityTerms} 條可定年的分歧`
+              }</span
             >
           </div>
         </div>
-      </div>
+      </header>
 
-      <!-- ── Fork Graph ──────────────────────────────────────────────── -->
       <section
-        class="mx-auto my-10 box-border w-full max-w-[var(--container-wide)] px-6 max-[640px]:my-6 max-[640px]:px-3"
-        aria-label="語言分支樹"
+        class="term-tool-wrap fg-explore"
+        aria-labelledby="fg-explore-title"
       >
-        <div
-          id="fork-graph-wrap"
-          class="relative w-full cursor-grab overflow-x-auto overflow-y-hidden rounded-xl border border-[#e8e8e8] bg-[#fafafa] [-webkit-overflow-scrolling:touch] active:cursor-grabbing"
-        >
-          <svg
-            id="fork-graph-svg"
-            class="block min-w-[900px]"
-            aria-label="語言分歧分支圖"></svg>
+        <div class="term-tool-card fg-selector">
+          <h2 id="fg-explore-title">
+            {en ? 'Explore the branches' : '探索詞語分支'}
+          </h2>
+          <p>
+            {
+              en
+                ? 'Select a term to see where its two forms diverged.'
+                : '選一個詞，看看兩種說法從何時分開。'
+            }
+          </p>
+          <label class="fg-select-label">
+            <span>{en ? 'Featured term' : '精選詞語'}</span>
+            <select id="fg-term">
+              {
+                featured.map((d, i) => (
+                  <option value={i} translate="no">
+                    {d.taiwan} · {d.forkYear}
+                  </option>
+                ))
+              }
+            </select>
+          </label>
           <div
-            id="fork-tooltip"
-            class="pointer-events-none fixed z-[9999] max-w-[280px] rounded-lg bg-[rgba(20,20,40,0.95)] px-[0.9rem] py-[0.65rem] text-[0.82rem] leading-[1.5] text-white opacity-0 transition-opacity duration-150 [&.visible]:opacity-100 [&.pinned]:pointer-events-auto [&_strong]:mb-1 [&_strong]:block [&_strong]:text-[0.95rem] [&_a]:mt-2 [&_a]:inline-block [&_a]:rounded [&_a]:bg-white/15 [&_a]:px-2 [&_a]:py-1 [&_a]:text-[0.78rem] [&_a]:font-semibold [&_a]:text-white [&_a]:no-underline hover:[&_a]:bg-white/25"
-            role="tooltip"
-            aria-hidden="true"
+            class="fg-list"
+            id="fg-list"
+            aria-label={en ? 'Featured terms' : '精選詞語'}
           >
+            {
+              featured.map((d, i) => (
+                <button
+                  type="button"
+                  data-fg-term={i}
+                  aria-pressed={i === 0 ? 'true' : 'false'}
+                >
+                  <span translate="no" lang="zh-TW">
+                    {d.taiwan}
+                  </span>
+                  <span>{d.forkYear}</span>
+                </button>
+              ))
+            }
           </div>
         </div>
-        <p class="mt-3 text-center text-[0.83rem] text-[#888]">
-          橫軸為時間，由上而下從最老的分歧排到正在發生的分歧。<span
-            class="font-semibold text-[#e74c3c]">■ 台灣用法</span
-          >
-          <span class="ml-2 font-semibold text-[#3498db]">■ 中國用法</span>
-          <span class="ml-2 text-[#888]">● 詞源</span>
-          — 點節點看故事、進詞條頁。
-        </p>
+        <div class="term-tool-card fg-branches" id="fork-graph-wrap">
+          {
+            featured.map((d, i) => {
+              const originX = dateX(d.originYear);
+              const forkX = dateX(d.forkYear);
+              const curveEnd = Math.min(forkX + 62, 850);
+              const path = (y: number) =>
+                `M${forkX},64 C${forkX + 10},64 ${curveEnd - 10},${y} ${curveEnd},${y} H850`;
+              return (
+                <article data-fg-branch={i} hidden={i !== 0}>
+                  <div class="fg-origin">
+                    <h2>{en ? 'Shared origin' : '共同詞源'}</h2>
+                    <p>
+                      <strong translate="no">{d.origin}</strong> ·{' '}
+                      {d.originYear}
+                    </p>
+                  </div>
+                  <div class="fg-pair">
+                    <div>
+                      <>
+                        <span>
+                          <RegionIcon region="tw" />
+                          {en ? 'Taiwan' : '台灣用法'}
+                        </span>
+                        <strong translate="no" lang="zh-TW">
+                          {d.taiwan}
+                        </strong>
+                      </>
+                    </div>
+                    <div>
+                      <>
+                        <span>
+                          <RegionIcon region="cn" />
+                          {en ? 'China' : '中國用法'}
+                        </span>
+                        <strong translate="no" lang="zh-Hant">
+                          {d.china}
+                        </strong>
+                      </>
+                    </div>
+                  </div>
+                  <figure class="fg-timeline">
+                    <figcaption>
+                      {en
+                        ? `Divergence · c. ${d.forkYear} · Type ${d.type}`
+                        : `約 ${d.forkYear} 年分歧 · ${d.type} 類`}
+                    </figcaption>
+                    <svg viewBox="0 0 860 128" aria-hidden="true">
+                      {ticks.map((year) => (
+                        <line
+                          class="fg-guide"
+                          x1={dateX(year)}
+                          x2={dateX(year)}
+                          y1="10"
+                          y2="116"
+                        />
+                      ))}
+                      <path class="fg-trunk" d={`M${originX},64 H${forkX}`} />
+                      <path class="fg-tw" d={path(29)} />
+                      <path class="fg-cn" d={path(99)} />
+                      <circle class="fg-root" cx={originX} cy="64" r="5" />
+                      <circle class="fg-trunk" cx={forkX} cy="64" r="7" />
+                      <circle class="fg-tw" cx="850" cy="29" r="5" />
+                      <circle class="fg-cn" cx="850" cy="99" r="5" />
+                    </svg>
+                    <div class="fg-ticks" aria-hidden="true">
+                      {ticks.map((year) => (
+                        <span
+                          style={`--tick-position: ${(dateX(year) / 860) * 100}%`}
+                        >
+                          {year}
+                        </span>
+                      ))}
+                    </div>
+                  </figure>
+                  <p
+                    class="fg-note"
+                    lang={/[\u3400-\u9fff]/.test(d.note) ? 'zh-TW' : undefined}
+                    translate="no"
+                  >
+                    {d.note}
+                  </p>
+                  {d.pageSlug && (
+                    <a
+                      class="fg-term-link"
+                      href={`${prefix}/terminology/${encodeURIComponent(d.pageSlug)}/`}
+                    >
+                      {en ? 'Read the term entry' : '查看詞條'} →
+                    </a>
+                  )}
+                </article>
+              );
+            })
+          }
+        </div>
       </section>
 
       <!-- ── 分歧密度（語言滲透的時間形狀）────────────────────────────── -->
-      <section
-        class="border-y border-[#eee] bg-white px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
-        aria-label="分歧密度"
-      >
-        <div class="mx-auto max-w-[72rem]">
+      <section class="term-tool-wrap fg-section" aria-label="分歧密度">
+        <div class="term-tool-card fg-section-card">
           <h2 class="m-0 mb-2 text-[1.2rem] font-bold text-[#1a1a2e]">
             語言滲透的時間形狀
           </h2>
@@ -148,18 +231,20 @@ const L = {
             詞庫裡 {counts.densityTerms} 條可定年的分歧，按年代堆疊。1940 年代的高峰是分治的痕跡，1990
             年代是網路時代的第二波，而右端 2020 年代的長條正在長高——這不是歷史圖，右端是現在進行式。點任何年代看那十年分歧了哪些詞。
           </p>
-          <div
-            class="flex items-end gap-[0.4rem] max-[640px]:gap-[0.2rem]"
-            role="list"
-          >
+          <div class="fg-decades">
             {
               density.map((cell: any) => (
                 <button
                   type="button"
-                  class="fg-decade group flex flex-1 cursor-pointer flex-col items-center gap-1 border-0 bg-transparent p-0"
+                  class="fg-decade"
                   data-decade={cell.decade}
                   aria-expanded="false"
-                  aria-label={`${cell.decade} 年代，${cell.total} 條分歧`}
+                  aria-controls={`fg-decade-${cell.decade}`}
+                  aria-label={
+                    en
+                      ? `${cell.decade}s, ${cell.total} divergences`
+                      : `${cell.decade} 年代，${cell.total} 條分歧`
+                  }
                 >
                   <span class="text-[0.72rem] font-semibold text-[#999] group-hover:text-[#1a1a2e]">
                     {cell.total}
@@ -188,6 +273,7 @@ const L = {
             density.map((cell: any) => (
               <div
                 class="fg-decade-terms mt-4 hidden rounded-lg border border-[#eee] bg-[#fafafa] p-4"
+                id={`fg-decade-${cell.decade}`}
                 data-decade-panel={cell.decade}
               >
                 <p class="m-0 mb-3 text-[0.85rem] font-semibold text-[#1a1a2e]">
@@ -239,11 +325,8 @@ const L = {
       </section>
 
       <!-- ── 三波世代策展 ────────────────────────────────────────────── -->
-      <section
-        class="px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
-        aria-label="三波世代"
-      >
-        <div class="mx-auto max-w-[72rem]">
+      <section class="term-tool-wrap fg-section" aria-label="三波世代">
+        <div class="term-tool-card fg-section-card">
           <h2 class="m-0 mb-6 text-[1.2rem] font-bold text-[#1a1a2e]">
             三個地層，三種抵達
           </h2>
@@ -265,10 +348,8 @@ const L = {
       </section>
 
       <!-- ── Legend ──────────────────────────────────────────────────── -->
-      <section
-        class="border-y border-[#eee] bg-white px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
-      >
-        <div class="mx-auto max-w-[72rem]">
+      <section class="term-tool-wrap fg-section">
+        <div class="term-tool-card fg-section-card">
           <h2 class="m-0 mb-6 text-[1.2rem] font-bold text-[#1a1a2e]">
             分歧類型說明
           </h2>
@@ -345,7 +426,7 @@ const L = {
 
       <!-- ── Footer ──────────────────────────────────────────────────── -->
       <div
-        class="mt-auto bg-[#1a1a2e] px-[var(--space-page-x,2rem)] py-8 text-white max-[640px]:px-4 max-[640px]:py-6"
+        class="mt-auto bg-[#1a3c34] px-[var(--space-page-x,2rem)] py-8 text-white max-[640px]:px-4 max-[640px]:py-6"
       >
         <div class="mx-auto flex max-w-[72rem] flex-col gap-3">
           <div
@@ -357,7 +438,7 @@ const L = {
               >← 瀏覽全部 {counts.libraryTotal.toLocaleString()} 條詞庫</a
             >
             <a
-              href="/terminology/converter"
+              href="/terminology/converter/"
               class="py-[0.3rem] text-[0.9rem] text-white/75 no-underline transition-colors duration-150 hover:text-white hover:underline"
               >🔄 用語轉換器</a
             >
@@ -372,339 +453,58 @@ const L = {
           </p>
         </div>
       </div>
-    </main>
+    </div>
   </LocalizeSlot>
 </Layout>
 
-<script define:vars={{ forkDataJSON, L }}>
-  // ── Fork Graph (D3.js) ────────────────────────────────────────────────────
-  (function () {
-    const forkData = JSON.parse(forkDataJSON);
+<script>
+  const picker = document.querySelector<HTMLSelectElement>('#fg-term');
+  const branches = Array.from(
+    document.querySelectorAll<HTMLElement>('[data-fg-branch]'),
+  );
+  const choices = Array.from(
+    document.querySelectorAll<HTMLButtonElement>('[data-fg-term]'),
+  );
 
-    function loadD3(callback) {
-      if (window.d3) {
-        callback();
-        return;
+  function selectTerm(index: string) {
+    if (
+      !picker ||
+      !branches.some((branch) => branch.dataset.fgBranch === index)
+    )
+      return;
+    picker.value = index;
+    for (const branch of branches)
+      branch.hidden = branch.dataset.fgBranch !== index;
+    for (const button of choices)
+      button.setAttribute(
+        'aria-pressed',
+        String(button.dataset.fgTerm === index),
+      );
+  }
+
+  if (picker) picker.addEventListener('change', () => selectTerm(picker.value));
+  for (const button of choices)
+    button.addEventListener('click', () =>
+      selectTerm(button.dataset.fgTerm ?? ''),
+    );
+
+  // ── 分歧密度：decade 展開 ──────────────────────────────────────────────
+  document.querySelectorAll('.fg-decade').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const dec = btn.getAttribute('data-decade');
+      const panel = document.querySelector(`[data-decade-panel="${dec}"]`);
+      if (!panel) return;
+      const isOpen = !panel.classList.contains('hidden');
+      document
+        .querySelectorAll('.fg-decade-terms')
+        .forEach((p) => p.classList.add('hidden'));
+      document
+        .querySelectorAll('.fg-decade')
+        .forEach((b) => b.setAttribute('aria-expanded', 'false'));
+      if (!isOpen) {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
       }
-      const s = document.createElement('script');
-      s.src = 'https://d3js.org/d3.v7.min.js';
-      s.onload = callback;
-      document.head.appendChild(s);
-    }
-
-    // tooltip pin 狀態（click/tap 固定，才能點「查看詞條」連結）
-    let pinned = false;
-
-    function drawGraph() {
-      const d3 = window.d3;
-      const wrap = document.getElementById('fork-graph-wrap');
-      const svg = d3.select('#fork-graph-svg');
-      if (!wrap || svg.empty()) return;
-
-      const ROW_H = 48;
-      const PAD_T = 30;
-      const PAD_B = 36;
-      const PAD_L = 20;
-      const PAD_R = 20;
-      const LABEL_W = 150; // origin label width
-      const RESULT_W = 110; // result label area
-
-      const totalW = Math.max(wrap.clientWidth, 680);
-      const graphW = totalW - PAD_L - PAD_R - LABEL_W - RESULT_W;
-      const totalH = forkData.length * ROW_H + PAD_T + PAD_B;
-
-      svg.attr('width', totalW).attr('height', totalH);
-
-      const minYear = 1890;
-      const maxYear = 2030;
-      const xScale = d3
-        .scaleLinear()
-        .domain([minYear, maxYear])
-        .range([LABEL_W + PAD_L, LABEL_W + PAD_L + graphW]);
-
-      const axisTicks = [1895, 1945, 1949, 1980, 2000, 2010, 2026];
-
-      svg.selectAll('*').remove();
-      const g = svg.append('g');
-
-      axisTicks.forEach((yr) => {
-        g.append('line')
-          .attr('x1', xScale(yr))
-          .attr('x2', xScale(yr))
-          .attr('y1', PAD_T)
-          .attr('y2', totalH - PAD_B)
-          .attr('stroke', '#e0e0e0')
-          .attr('stroke-width', 1)
-          .attr('stroke-dasharray', '4,3');
-      });
-
-      axisTicks.forEach((yr) => {
-        g.append('text')
-          .attr('x', xScale(yr))
-          .attr('y', totalH - PAD_B + 16)
-          .attr('text-anchor', 'middle')
-          .attr('font-size', 11)
-          .attr('fill', '#aaa')
-          .text(yr);
-      });
-
-      const tooltip = document.getElementById('fork-tooltip');
-
-      function showTip(html, event, pin) {
-        if (!tooltip) return;
-        tooltip.innerHTML = html;
-        tooltip.classList.add('visible');
-        if (pin) tooltip.classList.add('pinned');
-        tooltip.setAttribute('aria-hidden', 'false');
-        moveTip(event);
-      }
-      function moveTip(event) {
-        if (!tooltip || pinned) return;
-        const ttW = 290,
-          ttH = 110;
-        let x = event.clientX + 14;
-        let y = event.clientY - 14;
-        if (x + ttW > window.innerWidth) x = event.clientX - ttW - 14;
-        if (y + ttH > window.innerHeight) y = event.clientY - ttH;
-        tooltip.style.left = x + 'px';
-        tooltip.style.top = y + 'px';
-      }
-      function hideTip(force) {
-        if (!tooltip) return;
-        if (pinned && !force) return;
-        pinned = false;
-        tooltip.classList.remove('visible', 'pinned');
-        tooltip.setAttribute('aria-hidden', 'true');
-      }
-
-      // 點空白處關閉 pinned tooltip
-      document.addEventListener('click', (event) => {
-        if (!pinned) return;
-        if (tooltip.contains(event.target)) return;
-        if (event.target.tagName === 'circle') return;
-        hideTip(true);
-      });
-
-      forkData.forEach((d, i) => {
-        const cy = PAD_T + i * ROW_H + ROW_H / 2;
-        const forkX = xScale(d.forkYear);
-        const originX = xScale(d.originYear);
-        const endX = xScale(2027);
-
-        const twColor = '#e74c3c';
-        const cnColor = '#3498db';
-        const typeColor =
-          {
-            A: '#e74c3c',
-            B: '#3498db',
-            C: '#9b59b6',
-            D: '#27ae60',
-            E: '#f39c12',
-            F: '#607d8b',
-          }[d.type] || '#888';
-
-        const row = g.append('g').attr('class', 'fork-row');
-
-        row
-          .append('line')
-          .attr('x1', originX)
-          .attr('x2', forkX)
-          .attr('y1', cy)
-          .attr('y2', cy)
-          .attr('stroke', '#999')
-          .attr('stroke-width', 2);
-
-        const twY = cy - 12;
-        const twPath = `M${forkX},${cy} C${forkX + 28},${cy} ${forkX + 35},${twY} ${forkX + 50},${twY} L${endX},${twY}`;
-        row
-          .append('path')
-          .attr('d', twPath)
-          .attr('fill', 'none')
-          .attr('stroke', twColor)
-          .attr('stroke-width', 2)
-          .style('opacity', 0)
-          .transition()
-          .delay(i * 40)
-          .duration(500)
-          .ease(d3.easeCubicOut)
-          .style('opacity', 1);
-
-        const cnY = cy + 12;
-        const cnPath = `M${forkX},${cy} C${forkX + 28},${cy} ${forkX + 35},${cnY} ${forkX + 50},${cnY} L${endX},${cnY}`;
-        row
-          .append('path')
-          .attr('d', cnPath)
-          .attr('fill', 'none')
-          .attr('stroke', cnColor)
-          .attr('stroke-width', 2)
-          .style('opacity', 0)
-          .transition()
-          .delay(i * 40 + 80)
-          .duration(500)
-          .ease(d3.easeCubicOut)
-          .style('opacity', 1);
-
-        // type 色點：分歧點左側小標記
-        row
-          .append('circle')
-          .attr('cx', forkX)
-          .attr('cy', cy)
-          .attr('r', 7)
-          .attr('fill', '#fff')
-          .attr('stroke', typeColor)
-          .attr('stroke-width', 2.5)
-          .style('cursor', 'pointer')
-          .attr('data-term', d.id);
-
-        const originNode = row
-          .append('circle')
-          .attr('cx', originX)
-          .attr('cy', cy)
-          .attr('r', 5)
-          .attr('fill', '#888')
-          .attr('stroke', '#fff')
-          .attr('stroke-width', 1.5)
-          .style('cursor', 'pointer');
-
-        row
-          .append('circle')
-          .attr('cx', endX)
-          .attr('cy', twY)
-          .attr('r', 5)
-          .attr('fill', twColor)
-          .attr('stroke', '#fff')
-          .attr('stroke-width', 1.5)
-          .style('cursor', 'pointer')
-          .attr('data-term', d.id)
-          .style('opacity', 0)
-          .transition()
-          .delay(i * 40 + 500)
-          .duration(200)
-          .style('opacity', 1);
-
-        row
-          .append('circle')
-          .attr('cx', endX)
-          .attr('cy', cnY)
-          .attr('r', 5)
-          .attr('fill', cnColor)
-          .attr('stroke', '#fff')
-          .attr('stroke-width', 1.5)
-          .style('cursor', 'pointer')
-          .attr('data-term', d.id)
-          .style('opacity', 0)
-          .transition()
-          .delay(i * 40 + 580)
-          .duration(200)
-          .style('opacity', 1);
-
-        g.append('text')
-          .attr('x', PAD_L + 6)
-          .attr('y', cy + 4)
-          .attr('font-size', 11)
-          .attr('fill', '#999')
-          .attr('font-family', 'system-ui, sans-serif')
-          .text(d.origin.length > 12 ? d.origin.slice(0, 12) + '…' : d.origin);
-
-        g.append('text')
-          .attr('x', endX + 10)
-          .attr('y', twY + 4)
-          .attr('font-size', 12)
-          .attr('fill', twColor)
-          .attr('font-weight', '600')
-          .attr('font-family', 'system-ui, sans-serif')
-          .text(d.taiwan.length > 8 ? d.taiwan.slice(0, 8) + '…' : d.taiwan);
-
-        g.append('text')
-          .attr('x', endX + 10)
-          .attr('y', cnY + 4)
-          .attr('font-size', 12)
-          .attr('fill', cnColor)
-          .attr('font-weight', '600')
-          .attr('font-family', 'system-ui, sans-serif')
-          .text(d.china.length > 8 ? d.china.slice(0, 8) + '…' : d.china);
-
-        // d.id 是詞庫檔名，不是詞條頁的網址；頁面路由用 YAML 的 `id:` 欄位，
-        // 由 generator 解析成 pageSlug（沒有頁面時為空字串）。這條連結是
-        // runtime 產生的，靜態連結檢查看不到它——所以它壞掉時不會有東西叫。
-        const linkHtml = d.pageSlug
-          ? `<a href="/terminology/${encodeURIComponent(d.pageSlug)}">${L.more}</a>`
-          : '';
-        const originHtml = `<strong>${L.origin}${d.origin}</strong><span style="opacity:.7;font-size:.78rem">${L.from.replace('{y}', d.originYear)}</span>`;
-        const nodeHtml = `<strong>${d.taiwan} / ${d.china}</strong>${d.note}<br><span style="opacity:.7;font-size:.78rem">${L.fork.replace('{y}', d.forkYear).replace('{t}', d.type)}</span><br>${linkHtml}`;
-
-        // hover 預覽 + click/tap pin（pin 後可點連結）
-        row
-          .selectAll('circle[data-term]')
-          .on('mousemove', (event) => {
-            if (pinned) return;
-            showTip(nodeHtml, event, false);
-          })
-          .on('mouseleave', () => hideTip(false))
-          .on('click', (event) => {
-            event.stopPropagation();
-            pinned = false;
-            showTip(nodeHtml, event, true);
-            pinned = true;
-          });
-
-        originNode
-          .on('mousemove', (event) => {
-            if (pinned) return;
-            showTip(originHtml, event, false);
-          })
-          .on('mouseleave', () => hideTip(false));
-      });
-
-      svg.on('mousemove', (event) => {
-        if (pinned) return;
-        const target = event.target;
-        if (target.tagName === 'circle') moveTip(event);
-      });
-
-      forkData.forEach((d, i) => {
-        if (i === 0) return;
-        const lineY = PAD_T + i * ROW_H;
-        g.append('line')
-          .attr('x1', PAD_L)
-          .attr('x2', totalW - PAD_R)
-          .attr('y1', lineY)
-          .attr('y2', lineY)
-          .attr('stroke', '#f0f0f0')
-          .attr('stroke-width', 1);
-      });
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => loadD3(drawGraph));
-    } else {
-      loadD3(drawGraph);
-    }
-
-    let resizeTimer;
-    window.addEventListener('resize', () => {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(drawGraph, 200);
     });
-
-    // ── 分歧密度：decade 展開 ──────────────────────────────────────────────
-    document.querySelectorAll('.fg-decade').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const dec = btn.getAttribute('data-decade');
-        const panel = document.querySelector(`[data-decade-panel="${dec}"]`);
-        if (!panel) return;
-        const isOpen = !panel.classList.contains('hidden');
-        document
-          .querySelectorAll('.fg-decade-terms')
-          .forEach((p) => p.classList.add('hidden'));
-        document
-          .querySelectorAll('.fg-decade')
-          .forEach((b) => b.setAttribute('aria-expanded', 'false'));
-        if (!isOpen) {
-          panel.classList.remove('hidden');
-          btn.setAttribute('aria-expanded', 'true');
-        }
-      });
-    });
-  })();
+  });
 </script>

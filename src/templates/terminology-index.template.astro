@@ -426,13 +426,20 @@ const ui = {
   toSimplified,
 };
 
-const tools = isZh
-  ? [
-      { href: '/terminology/converter/', label: tt('hero.btn.converter') },
-      { href: '/terminology/quiz/', label: tt('hero.btn.quiz') },
-      { href: '/fork-graph/', label: tt('hero.btn.forkGraph') },
-    ]
-  : [];
+const toolPrefix = isZh ? '' : '/en';
+const tools =
+  isZh || lang === 'en'
+    ? [
+        {
+          href: `${toolPrefix}/terminology/converter/`,
+          label: tt('hero.btn.converter'),
+        },
+        ...(isZh
+          ? [{ href: '/terminology/quiz/', label: tt('hero.btn.quiz') }]
+          : []),
+        { href: `${toolPrefix}/fork-graph/`, label: tt('hero.btn.forkGraph') },
+      ]
+    : [];
 
 // 頁尾連結：外語版走該語言存在的頁面；文章沒有該語言譯本就不放（不送讀者去中文頁）。
 const contributeHref = isZh
@@ -1142,6 +1149,11 @@ const mandarinArticleHref = isZh
     --tp-chip: var(--id-paper);
     --tp-shadow: none;
   }
+  body:has(.ti-page) #main-header {
+    background: var(--id-paper);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
   .ti-page [hidden] {
     display: none !important;
   }
@@ -1177,9 +1189,9 @@ const mandarinArticleHref = isZh
   .ti-wrap {
     box-sizing: border-box;
     width: 100%;
-    max-width: 72rem;
+    max-width: 156rem;
     margin-inline: auto;
-    padding-inline: var(--space-page-x);
+    padding-inline: clamp(var(--space-page-x), 3vw, 4rem);
   }
   .ti-n {
     font-size: 0.85rem;
@@ -1702,24 +1714,24 @@ const mandarinArticleHref = isZh
   }
   .ti-page .ti-hit {
     position: relative;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between; /* 放不下時中國說法換到下一行、靠左 */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1.65rem;
+    align-content: start;
+    align-items: baseline;
     gap: 0.3rem 0.75rem;
     min-height: 3rem;
     margin-inline: -0.5rem;
     padding-block: 0.65rem;
-    padding-inline: 0.5rem 2.6rem; /* 行尾是分歧類型記號的位置（阿拉伯文在左） */
+    padding-inline: 0.5rem;
     border-radius: 0.5rem;
   }
   .ti-page :is(a, summary).ti-hit:hover {
     background: var(--id-brand-soft);
   }
   .ti-hit .ti-fork {
-    position: absolute;
-    inset-inline-end: 0.4rem;
-    top: 0.75rem;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
   }
   .ti-tw {
     font-family: var(--font-title);
@@ -1729,7 +1741,8 @@ const mandarinArticleHref = isZh
   }
   /* 對岸的說法收進一顆灰底標籤（帶旗子），跟台灣的詞一眼分開 */
   .ti-hit .ti-cn {
-    display: inline-block;
+    grid-column: 1 / -1;
+    justify-self: start;
     max-width: 100%;
     padding: 0.1rem 0.6rem;
     font-size: 0.9rem;
@@ -1744,7 +1757,7 @@ const mandarinArticleHref = isZh
     color: var(--id-ink-2);
   }
   .ti-hit .ti-gloss {
-    flex-basis: 100%;
+    grid-column: 1 / -1;
   }
   .ti-page :is(a, summary).ti-hit:hover .ti-tw {
     color: var(--id-brand-strong);
@@ -1849,6 +1862,7 @@ const mandarinArticleHref = isZh
     min-width: 0;
     padding: 0.85rem 1rem 0.75rem;
     background: var(--tp-card);
+    border: 1px solid var(--id-line);
     border-radius: 0.75rem;
   }
   .ti-batches .ti-more {
@@ -1913,8 +1927,8 @@ const mandarinArticleHref = isZh
     .ti-rows,
     .ti-results ul {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      column-gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+      column-gap: clamp(1rem, 2vw, 2rem);
     }
   }
   @media (min-width: 900px) {
@@ -1922,7 +1936,7 @@ const mandarinArticleHref = isZh
       padding-block: 3.25rem 1.5rem;
     }
     .ti-head-grid {
-      grid-template-columns: minmax(0, 1fr) 25rem;
+      grid-template-columns: minmax(0, 1fr) minmax(24rem, 38%);
       grid-template-rows: auto auto 1fr;
     }
     .ti-samples {
@@ -1942,6 +1956,9 @@ const mandarinArticleHref = isZh
     }
     .ti-from > span {
       white-space: nowrap;
+    }
+    .ti-manifesto {
+      max-width: 48rem;
     }
     .ti-meta {
       align-self: end;
@@ -1990,7 +2007,26 @@ const mandarinArticleHref = isZh
       padding: 1.25rem;
     }
     .ti-batches {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      align-items: start;
+    }
+  }
+  @media (min-width: 1100px) {
+    .ti-rows,
+    .ti-results ul {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 1650px) {
+    .ti-rows,
+    .ti-results ul {
       grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 2100px) {
+    .ti-rows,
+    .ti-results ul {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 </style>
