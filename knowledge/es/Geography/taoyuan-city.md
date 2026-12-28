@@ -121,7 +121,7 @@ El agua de la meseta de Taoyuan nunca fue uniforme.
 El 14 de junio de 1964, el vicepresidente Chen Cheng presidió la ceremonia de finalización del Embalse de Shimen[^16]. **Con una altura de presa de 133.1 metros y un volumen total de almacenamiento de 309,120,000 metros cúbicos**, fue «**el embalse más grande de la región de Extremo Oriente en ese momento**»[^16]. El costo de construcción fue «**aproximadamente NT$3.2 mil millones, incluidos NT$1.9 mil millones como ayuda estadounidense**»[^16]. Con una planificación desde 1954 y un período de construcción de 8 años, movilizó a más de 7,500 personas. El Embalse de Shimen se encuentra en la intersección de los distritos Longtan, Taoyuan, Daxi y Fuxing. El Gran Canal de Shimen fue completado el 14 de junio de 1964, irrigando 22,000 hectáreas de tierras agrícolas.
 
 ![Embalse de Shimen, ubicado en la intersección de los distritos Longtan, Taoyuan, Daxi y Fuxing. El vicepresidente Chen Cheng presidió la ceremonia de finalización el 14/06/1964; con una altura de presa de 133.1 metros y un volumen total de almacenamiento de 309.1 millones de metros cúbicos, fue el embalse más grande de la región de Extremo Oriente en ese momento.](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_Embalse de Shimen. Foto: Contribuyente de Wikimedia Commons, [CC BY-SA vía Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_Embalse de Shimen. Foto: Contribuyente de Wikimedia Commons, [CC BY-SA vía Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 Antes de construir el embalse, la meseta de Taoyuan dependía de los Pitiang (lagunas artificiales).
 
