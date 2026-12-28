@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T03:12:08+08:00",
-    "zhCommitHead": "f7622f5d80",
+    "lastUpdated": "2026-12-29T04:47:51+08:00",
+    "zhCommitHead": "108220258f",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -45,66 +45,66 @@
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1032,
+        "fresh": 1033,
         "stale": 273,
         "metadata_stale": 27,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1025,
+        "fresh": 1026,
         "stale": 277,
         "metadata_stale": 29,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 263,
         "metadata_stale": 24,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1033,
+        "fresh": 1034,
         "stale": 264,
         "metadata_stale": 36,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1545,
-        "fresh": 1054,
+        "fresh": 1055,
         "stale": 253,
         "metadata_stale": 26,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1016,
+        "fresh": 1017,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1012,
+        "fresh": 1013,
         "stale": 293,
         "metadata_stale": 26,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1030,
+        "fresh": 1031,
         "stale": 276,
         "metadata_stale": 25,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "de": {
@@ -14148,28 +14148,140 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:12:29.352223+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 59148,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:22:07.013127+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 60404,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:32:26.037977+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 68810,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:41:42.596399+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 54231,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:50:01.914641+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 55685,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T19:58:31.252527+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 119499,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T20:11:35.186833+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 78008,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/taiwan-design-expo.md",
+          "translatedFrom": "Economy/台灣設計展設計如何輪流改造一座城市.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:456b4dd1f2cee7c5",
+          "sourceBodyHash": "sha256:6ee96654fce388e0",
+          "translatedAt": "2026-12-28T20:22:53.149160+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 38,
+          "bytes": 90921,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -25664,8 +25776,8 @@
           "sourceContentHash": "sha256:237cd9564f84b62a",
           "sourceBodyHash": "sha256:0a0e056c22eaa8c2",
           "translatedAt": "2026-12-28T17:22:11.424554+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "10822025",
+          "translationLastModified": "2026-12-29T03:12:09+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 84747,
