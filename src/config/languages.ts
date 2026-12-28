@@ -149,9 +149,9 @@ export const LANGUAGES = [
     code: 'th',
     displayName: 'ไทย',
     hreflang: 'th',
-    enabled: false,
+    enabled: true,
     notes:
-      '2026-12-28 Thai contributor translations in preparation. See docs/pipelines/LANGUAGE-BIRTH-CHECKLIST.md.',
+      '2026-12-28 Thai beta with four contributor translations. See docs/community/LANGUAGE-STATUS.md.',
   },
 ] as const satisfies readonly LanguageEntry[];
 

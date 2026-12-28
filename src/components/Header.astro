@@ -25,7 +25,13 @@ const translatePath = useTranslatedPath(lang);
 // 2026-06-10 deploy-heal：nav / dropdown 一律用 existence-aware href。
 // translatePath 盲目加語言前綴，對該語言不存在的靜態頁（/semiont ja/ko/es/fr、
 // /bench es/fr…）每頁生死鏈；navHref 查 src/pages 樹，不存在就退回 zh 路徑。
-const navHref = (p: string) => resolveStaticHref(lang, p);
+// 靜態預覽遇到 /th 等無尾斜線的目錄會回傳中文首頁，仍回 200。
+// 泰文版導覽與進出泰文的語言選單直接連到目錄，包含缺譯時的中文頁。
+const directoryHref = (href: string, target: Lang = lang) =>
+  (lang === 'th' || target === 'th') && !href.endsWith('/')
+    ? href + '/'
+    : href;
+const navHref = (p: string) => directoryHref(resolveStaticHref(lang, p));
 // 介紹簡報有繁中、英文兩份（public/deck/、public/deck/en/，原始碼 deck/）：中文介面給繁中版，其他語言給英文版
 const deckHref = lang === DEFAULT_LANGUAGE.code ? '/deck/' : '/deck/en/';
 
@@ -789,7 +795,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
             {
               visibleLangOptions.map((opt) => (
                 <a
-                  href={opt.link}
+                  href={directoryHref(opt.link, opt.code)}
                   class:list={['lang-dropdown-item', { active: opt.isActive }]}
                   role="menuitem"
                   aria-current={opt.isActive ? 'page' : undefined}

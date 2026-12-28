@@ -146,6 +146,7 @@ src/content/hi/
 src/content/ar/
 src/content/ru/
 src/content/de/
+src/content/th/
 
 # Local batch scratch space and logs. Everything here is disposable/recoverable.
 /tmp/

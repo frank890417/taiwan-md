@@ -23,8 +23,8 @@ Taiwan.md is an open-source, curated, AI-friendly knowledge base that helps the 
 
 ## ✨ Features
 
-- 📖 **1526 curated articles** (zh-TW SSOT) across 14 categories — projected to **13 languages** = 19,838 article-versions
-- 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch — 13 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
+- 📖 **1526 curated articles** (zh-TW SSOT) across 14 categories — projected to **14 languages** = 21,364 article-versions
+- 🌐 **Multilingual** — 繁體中文 (SSOT) + English + 日本語 + 한국어 + Español + Français + Tiếng Việt + Bahasa Indonesia + Português + हिन्दी + العربية + Русский + Deutsch + [ไทย (Beta)](https://taiwan.md/th/) — 14 languages (2026-07-25 主權的巴別塔加入 ar/ru，站上首次 RTL；2026-09-05 de 出生)
 - 📱 **[iOS App](https://apps.apple.com/us/app/taiwan-md/id6829697941)** — every article on your iPhone, readable and searchable offline in 13 languages; free, no account, no tracking (App Store, since 2026-11-07 · [台灣區](https://apps.apple.com/tw/app/taiwan-md/id6829697941))
 - 🤖 **AI-native** — [`llms.txt`](https://taiwan.md/llms.txt), [`robots.txt`](https://taiwan.md/robots.txt), structured Markdown SSOT
 - 🕸️ **Interactive knowledge graph** — D3.js force simulation with zoom, drag, cross-category bridges
@@ -54,7 +54,7 @@ people stop at the first.
 npx taiwanmd          # prints this ladder, with live article/language counts
 ```
 
-**1 · Read** — [taiwan.md](https://taiwan.md), 13 languages.
+**1 · Read** — [taiwan.md](https://taiwan.md), 14 languages including [Thai (Beta)](https://taiwan.md/th/).
 
 **2 · Ask** — plug the knowledge base into your AI so it answers about Taiwan
 from cited articles instead of from whatever it absorbed:
@@ -110,6 +110,7 @@ a human — that boundary is the design, not a limitation. The full contract is
 | 🇸🇦 العربية (ar)                | 1328  |
 | 🇷🇺 Русский (ru)                | 1328  |
 | 🌐 Deutsch (de)                | 1330  |
+| 🇹🇭 ไทย (th, Beta)              | 4     |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
@@ -277,7 +278,7 @@ taiwan-md/
 **Tech:** Astro v6 · Cloudflare Workers · marked.js · D3.js · Google Fonts (Noto Serif TC)<br>
 **SSOT:** All content lives in `knowledge/`. Website is a projection. `scripts/core/sync.sh` syncs to `src/content/`.<br>
 **SEO:** JSON-LD · Open Graph · per-article OG cards (`/og/[category]/[slug]`) · Twitter Cards · RSS · `<meta ai-summary>`<br>
-**i18n:** zh-TW (default SSOT) + en + ja + ko + es + fr + vi + id + pt + hi + ar + ru + de — 13 languages via the translation cascade<br>
+**i18n:** zh-TW (default SSOT) + en + ja + ko + es + fr + vi + id + pt + hi + ar + ru + de + th (Beta) — 14 languages<br>
 **Quality:** Automated article-health checks + editorial pipeline. See [EDITORIAL.md](./docs/editorial/EDITORIAL.md) and [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ---
