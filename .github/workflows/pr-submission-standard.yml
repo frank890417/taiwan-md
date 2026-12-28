@@ -1,10 +1,12 @@
 name: PR Submission Standard
 
-# 投稿標準的紅綠燈（新文章與大改）。標準：docs/editorial/SUBMISSION-STANDARD.md
+# 新文章與大改的正文須引用至少 5 條有效腳註，涵蓋至少 5 個網站。
+# 字數、結構、圖片數和文風只提醒。來源及已用圖片仍須通過檢查。
+# 詳見 docs/editorial/SUBMISSION-STANDARD.md
 #
 # 安全：PR 內容是不可信輸入。
 #   - 用 pull_request（不是 pull_request_target）：拿不到任何金鑰，token 唯讀。
-#   - checkout 的是主線（base.sha），PR 的 commit 只 fetch 成 git 物件當資料讀，
+#   - checkout 的是主線（base.ref），PR 的 commit 只 fetch 成 git 物件當資料讀，
 #     從不 checkout、不執行。
 #   - 事件欄位一律走 env，不插進 shell。
 # 留言在另一支 pr-submission-comment.yml（本支對 fork PR 沒有寫入權限）。
@@ -44,7 +46,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: git fetch --no-tags --filter=blob:none origin "refs/pull/${PR_NUMBER}/head"
 
-      - name: Check submission standard
+      - name: Check submission standard (5 cited footnotes across 5 sites)
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}

@@ -60,26 +60,80 @@ def test_good_new_article_passes(repo):
     assert gate.check_article(head, PATH, False)[0] == {}
 
 
+def short_article(chars=2000, count=5):
+    refs = "".join(f"[^{i}]" for i in range(1, count + 1))
+    defs = "".join(f"[^{i}]: [來源](https://s{i}.example.tw/a) — 這條來源的說明\n" for i in range(1, count + 1))
+    return "---\ntitle: 測試\n---\n\n" + "字" * chars + refs + "\n\n" + defs
+
+
+@pytest.mark.parametrize("chars", [1999, 2000])
+def test_short_rewrite_without_images_passes(repo, chars):
+    base = repo({PATH: "原稿"})
+    head = repo({PATH: short_article(chars)})
+    fails, _, notes, stats = gate.check_article(head, PATH, False)
+    assert fails == {}
+    assert stats["字"] == chars and stats["腳註"] == stats["來源網站"] == 5
+    assert any("中文字數" in x for x in notes) == (chars < 2000)
+    for label in ("小節", "段落", "配圖"):
+        assert any(label in x for x in notes)
+    assert gate.main(["--base", base, "--head", head, "--no-network"]) == 0
+
+
+def test_four_sources_fail(repo):
+    head = repo({PATH: short_article(count=4)})
+    fails, _, _, stats = gate.check_article(head, PATH, False)
+    assert stats["腳註"] == stats["來源網站"] == 4
+    assert len(fails["腳註"]) == 2
+
+
+def test_appendix_cannot_supply_fifth_site(repo):
+    draft = short_article().replace("s5.example.tw", "www.s1.example.tw")
+    head = repo({PATH: draft + "\n## 延伸閱讀\n\n補充[^6]\n\n[^6]: [來源](https://s6.example.tw/a) — 這條來源的說明\n"})
+    fails, _, _, stats = gate.check_article(head, PATH, False)
+    assert stats["腳註"] == 5 and stats["來源網站"] == 4
+    assert "來源網站只有 4 個" in fails["腳註"][0]
+
+
+def test_style_only_warns(repo):
+    head = repo({PATH: short_article().replace("字", "不僅如此更是如此——如此；\n\n", 20)})
+    fails, _, notes, stats = gate.check_article(head, PATH, False)
+    assert not fails and stats["AI腔分數"] > 6
+    for label in ("AI 腔分數", "破折號", "全形分號"):
+        assert any(label in x for x in notes)
+
+
+@pytest.mark.parametrize("draft,reason", [
+    (article().replace("imageLicense: 'CC0'", ""), "imageLicense"),
+    (article().replace("imageSource: 'https://example.tw'", ""), "imageSource"),
+    (short_article() + "\n![圖](/article-images/x/1.webp)\n", "沒看到授權"),
+    (article().replace("x/1.webp", "x/missing.webp"), "圖檔不存在"),
+])
+def test_used_images_still_checked(repo, draft, reason):
+    head = repo({PATH: draft, **IMAGES})
+    fails = gate.check_article(head, PATH, False)[0]
+    assert any(reason in x for x in fails["配圖"])
+
+
 @pytest.mark.parametrize("keep_body_ref", [False, True])
 @pytest.mark.parametrize("source_heading", [
     "## 參考資料",
     "**延伸閱讀**",
     "**延伸閱讀**：",
     "**延伸閱讀**:",
-    "**延伸閱讀**：延伸線索[^30]。",
+    "**延伸閱讀**：延伸線索[^5]。",
 ])
 def test_source_section_references_do_not_raise_body_footnote_count(repo, keep_body_ref, source_heading):
-    draft = article().replace("## 參考資料\n\n", f"{source_heading}\n\n補充來源[^30]。\n\n")
+    draft = short_article() + f"\n{source_heading}\n\n補充來源[^5]。\n\n"
     if not keep_body_ref:
-        draft = draft.replace("[^30]\n\n", "\n\n", 1)
+        draft = draft.replace("[^5]\n\n", "\n\n", 1)
     head = repo({PATH: draft, **IMAGES})
     fails, _, _, stats = gate.check_article(head, PATH, False)
-    assert stats["腳註"] == (30 if keep_body_ref else 29)
+    assert stats["腳註"] == (5 if keep_body_ref else 4)
     if keep_body_ref:
         assert fails == {}
     else:
         assert set(fails) == {"腳註"}
-        assert any("正文實際引用的腳註 29 個" in message for message in fails["腳註"])
+        assert any("正文實際引用且附來源網址的腳註 4 個" in message for message in fails["腳註"])
 
 
 @pytest.mark.parametrize("source_heading,body_heading", [
@@ -97,11 +151,11 @@ def test_footnote_count_resumes_after_source_section(repo, source_heading, body_
     assert fails == {}
 
 
-def test_missing_images_and_footnotes_fail(repo):
+def test_insufficient_footnotes_fail(repo):
     base = repo({"a.txt": "1"})
     head = repo({PATH: "---\ntitle: 'x'\n---\n\n短文[^1]\n\n[^1]: [a](https://a.tw/) — 說明說明說明\n"})
     fails = gate.check_article(head, PATH, False)[0]
-    assert {"腳註", "配圖", "篇幅與結構"} <= set(fails)
+    assert set(fails) == {"腳註"}
     assert gate.main(["--base", base, "--head", head, "--no-network"]) == 1
 
 
