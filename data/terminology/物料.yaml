@@ -1,0 +1,30 @@
+id: 物料
+category: internet
+fork_type: semantic
+auto_convert: false
+display:
+  taiwan: 官方內容 / 花絮影片 / 宣傳素材（粉絲語境）；材料、原料（本義兩岸通用）
+  china: 物料（粉絲語境指偶像的舞台、採訪、花絮、vlog 等公開內容）
+etymology:
+  origin: 物料本義是材料、原料、物品，《紅樓夢》已有物料帳目的用例，台灣工廠與工程也講物料清單。中國粉絲圈把偶像所有公開內容統稱為物料，營業就是偶像主動發物料與粉絲互動。
+  taiwan_path: 台灣粉絲講同一件事會分開說，花絮就說花絮，採訪就說採訪，官方影片、宣傳素材、應援物各有名字。物料在台灣日常第一個想到的是工業材料。
+  china_path: 宣傳物料先在行銷與活動業指海報、展架等宣傳品，粉絲圈再把範圍擴大到一切可消費的偶像內容，連影片都算物料。
+  fork_point: '~2010s'
+  fork_cause: 中國粉絲平台與應援產業把宣傳品的詞擴大成內容總稱。
+usage:
+  example: 官方今天放了新的花絮影片和採訪。
+  note: 這一條只收粉絲語境的物料。物料清單、建築物料、生產物料是台灣本有用法，照用，不要取代。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12 支語海巡第四期回報。12 月 24 日 Facebook 轉貼討論內耗與物料，留言有人說物料取代素材讓人不舒服，也有人認為歷史用例存在就不該管。
+  辭典：教育部《重編國語辭典修訂本》收物料，釋義材料、原料、物品，引《喻世明言》與《紅樓夢》。《兩岸常用詞典》物料釋義是製造產品所用的物質材料，例句利用物料、物料充足，沒有粉絲義。
+  誠信標註：物料二字不是中國用語，粉絲義才是中國粉絲圈長出來的。把整詞標成支語是誤判，這一條用 auto_convert false 擋住盲目取代。
+sources:
+  - https://www.moedict.tw/uni/%E7%89%A9%E6%96%99（教育部辭典物料本義與古例）
+  - https://www.moedict.tw/c/%E7%89%A9%E6%96%99.json（《兩岸常用詞典》物料）
+  - https://www.xout.cn/jxzs/202612/749269.html（中國飯圈用語表，物料指偶像所有公開內容）
+  - https://www.facebook.com/grayhawklit/posts/pfbid02AL3aFhSWSUXWXcAT8giAvdJgdpXLkQhxy7FuJWE1vTBD7nXaRTQm3c3Dr121Rcudl（2026-12-24 台灣討論物料取代素材）
+added: '2026-12-28'
+updated: '2026-12-28'
