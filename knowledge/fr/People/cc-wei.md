@@ -48,7 +48,7 @@ La signification historique de cette trajectoire de leadership technologique est
 
 ## Nommé directeur général adjoint de TSMC conjointement avec Mark Liu
 
-En 2012, C.C. Wei et Mark Liu ont été conjointement promus directeurs généraux adjoints de TSMC, posant les bases d'un système de direction bicéphale.[^2]
+En 2012, C.C. Wei et Mark Liu ont été conjointement promus directeurs généraux adjoints de TSMC, posant les bases d'un système de direction bicéphale.[^2] Un entretien réalisé en 2013 par Global Views revient sur la nomination de C.C. Wei à la codirection générale et sur ses précédentes fonctions dans la fabrication et le développement commercial.[^5]
 
 **Lecture courante → Lecture plus précise :** Le « système bicéphale » de TSMC est souvent interprété comme une répartition du pouvoir ou un dispositif transitoire, mais les résultats montrent qu'il s'agissait d'un mécanisme de succession soigneusement conçu par Morris Chang : permettre à deux candidats de travailler ensemble dans un même cadre, de se compléter mutuellement, et laisser l'organisation déterminer qui était le plus apte à occuper la présidence du conseil d'administration.
 
@@ -62,7 +62,7 @@ Cette période de co-direction (2018–2024) constitue une épreuve décisive po
 
 Le 4 juin 2024, Mark Liu prend officiellement sa retraite et C.C. Wei accède à la présidence du conseil d'administration de TSMC, tout en conservant ses fonctions de directeur général ; il en est aujourd'hui le président et directeur général.[^3] C'est le poste auquel il accède après 26 ans de service chez TSMC, et ce au moment géopolitique le plus complexe — alors que les projets de construction d'usines aux États-Unis, au Japon et en Allemagne avancent simultanément.
 
-Après sa nomination à la présidence, C.C. Wei a souligné à plusieurs reprises en public l'avance technologique de TSMC ainsi que l'importance de maintenir la confiance des clients existants, prolongeant le cadre opérationnel « la technologie n'a pas de couleur politique » établi par son prédécesseur.[^5]
+Lors de la présentation des résultats de TSMC le 18 juillet 2024, C.C. Wei a insisté sur l'avance technologique et sur l'importance de préserver la confiance des clients.[^6]
 
 Après 2024, les projets de construction d'usines de TSMC en Arizona (États-Unis), à Kumamoto (Japon) et à Dresde (Allemagne) progressent en parallèle. Pour un dirigeant dont l'ADN est avant tout technologique, il s'agit d'un défi externe entièrement nouveau : gérer simultanément les attentes politiques locales et les normes d'exécution technique sur plusieurs sites constitue l'épreuve la plus immédiate à laquelle C.C. Wei est confronté depuis son accession à la présidence.
 
@@ -82,4 +82,6 @@ Du département de génie électronique de NCTU au doctorat de Yale, puis de l'e
 
 [^4]: [TSMC officiel : Direction](https://www.tsmc.com/english/aboutTSMC/executives) — Données officielles sur la direction actuelle de TSMC.
 
-[^5]: [Global Views Monthly : entretien approfondi avec C.C. Wei](https://www.gvm.com.tw/article/18852) — Philosophie personnelle de C.C. Wei et orientation du développement technologique de TSMC, incluant ses principales déclarations publiques après son accession à la présidence du conseil d'administration.
+[^5]: [Global Views Monthly : entretien approfondi avec C.C. Wei](https://www.gvm.com.tw/article/18852) — Reportage réalisé en 2013, publié dans le numéro de janvier 2014 et mis à jour en ligne le 26 décembre 2023. Il revient sur la nomination de C.C. Wei à la codirection générale et sur son parcours antérieur.
+
+[^6]: [TSMC : transcription de la présentation des résultats du deuxième trimestre 2024](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-08/5122725a56670882d777a8e8bfe0ed247cc55330/TSMC%202Q24%20Transcript.pdf#page=4) — Intervention de C.C. Wei du 18 juillet 2024 sur l'avance technologique et la confiance des clients.

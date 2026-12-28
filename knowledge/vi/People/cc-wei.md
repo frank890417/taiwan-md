@@ -48,7 +48,7 @@ Khi vào TSMC năm 1998, ông đảm nhận các vị trí liên quan đến ngh
 
 ## Cùng Mark Liu làm Giám đốc Vận hành TSMC
 
-Năm 2012, Ngụy Triết Gia cùng Mark Liu được bổ nhiệm làm Giám đốc Vận hành TSMC, tạo nên cơ sở hợp tác với mô hình "hai người đứng đầu". [^2]
+Năm 2012, Ngụy Triết Gia cùng Mark Liu được bổ nhiệm làm Giám đốc Vận hành TSMC, tạo nên cơ sở hợp tác với mô hình "hai người đứng đầu". [^2] Bài viết dựa trên cuộc phỏng vấn thực hiện năm 2013 ghi lại việc Ngụy Triết Gia được bổ nhiệm làm đồng tổng giám đốc và những vai trò trước đó trong sản xuất và phát triển kinh doanh. [^5]
 
 **Cách hiểu thông thường → Cách đọc chính xác hơn**: Mô hình "hai người đứng đầu" của TSMC thường bị diễn giải là sự phân quyền hoặc một sắp xếp tạm thời, nhưng xét về kết quả thì đây là cơ chế kế nhiệm được Trương Trung Mưu thiết kế tỉ mỉ: để hai ứng viên rèn luyện và bổ sung cho nhau trong cùng một khuôn khổ, và để tổ chức tự sàng lọc ai phù hợp hơn cho vị trí Chủ tịch.
 
@@ -62,7 +62,7 @@ Giai đoạn phân chia này (2018–2024) là một bài kiểm tra quan trọn
 
 Vào ngày 4 tháng 6 năm 2024, Mark Liu chính thức nghỉ hưu. Ngụy Triết Gia kế nhiệm Chủ tịch TSMC, đồng thời giữ lại chức vụ Tổng giám đốc, hiện là Chủ tịch kiêm Tổng giám đốc của TSMC. [^3] Đây là vị trí ông đạt được sau 26 năm phục vụ tại TSMC, và cũng là vào thời điểm địa chính trị phức tạp nhất, trong bối cảnh việc xây dựng nhà máy đồng bộ tại Mỹ, Nhật Bản và Đức của TSMC đang được đẩy mạnh.
 
-Sau khi nhậm chức Chủ tịch, Ngụy Triết Gia nhiều lần nhấn mạnh trước công chúng về lợi thế dẫn đầu công nghệ của TSMC, cũng như tầm quan trọng của việc duy trì lòng tin của khách hàng hiện tại, tiếp nối khuôn khổ vận hành "công nghệ không phân biệt lập trường" do người tiền nhiệm thiết lập. [^5]
+Trong buổi công bố kết quả kinh doanh của TSMC ngày 18 tháng 7 năm 2024, Ngụy Triết Gia nhấn mạnh vị thế dẫn đầu về công nghệ và tầm quan trọng của việc duy trì lòng tin của khách hàng. [^6]
 
 Sau năm 2024, kế hoạch xây dựng nhà máy của TSMC đồng bộ được triển khai tại Arizona (Mỹ), Kumamoto (Nhật Bản) và Dresden (Đức). Đối với một nhà lãnh đạo có nền tảng "văn hóa kỹ thuật", đây là một thách thức bên ngoài hoàn toàn mới: quản lý kỳ vọng chính trị đa quốc gia và các tiêu chuẩn thực thi kỹ thuật là bài kiểm tra cấp bách nhất sau khi Ngụy Triết Gia nhậm chức.
 
@@ -82,4 +82,6 @@ Từ khoa Kỹ thuật Điện tử Đại học Quốc gia đến Tiến sĩ Ya
 
 [^4]: [Trang chính thức của TSMC: Ban quản lý cấp cao](https://www.tsmc.com/english/aboutTSMC/executives) — Dữ liệu về ban quản lý cấp cao hiện tại của TSMC.
 
-[^5]: [Tạp chí Viễn Kiến: Phỏng vấn chuyên sâu Ngụy Triết Gia](https://www.gvm.com.tw/article/18852) — Quan điểm cá nhân và định hướng phát triển công nghệ của Ngụy Triết Gia, bao gồm các tuyên bố chính thức sau khi nhậm chức Chủ tịch.
+[^5]: [Tạp chí Viễn Kiến: Phỏng vấn chuyên sâu Ngụy Triết Gia](https://www.gvm.com.tw/article/18852) — Bài phỏng vấn thực hiện năm 2013, đăng trong số tháng 1 năm 2014 và cập nhật trực tuyến ngày 26 tháng 12 năm 2023. Bài viết đề cập đến việc Ngụy Triết Gia được bổ nhiệm làm đồng tổng giám đốc và quá trình công tác trước đó.
+
+[^6]: [TSMC: bản ghi buổi công bố kết quả kinh doanh quý II năm 2024](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2024-08/5122725a56670882d777a8e8bfe0ed247cc55330/TSMC%202Q24%20Transcript.pdf#page=4) — Phát biểu ngày 18 tháng 7 năm 2024 của Ngụy Triết Gia về vị thế dẫn đầu công nghệ và lòng tin của khách hàng.
