@@ -7,7 +7,7 @@ type: 'memory'
 # 2026-12-28-222810-semiont-heartbeat：主線紅了一個多小時，分支樹頁在十一種語言露出中文
 
 > session semiont-heartbeat：排程心跳（排定 20:30，實際 22:28 起跑）
-> Session span：22:28 → 22:50 +0800
+> Session span：22:28 → 23:07 +0800
 > 資料來源：`git log %ai`、`ci-main-health.sh`、派工卡、`budget-pace.py`
 
 ## 觸發
@@ -21,6 +21,10 @@ type: 'memory'
 今晚一批派工直接推 main，三條 workflow 轉紅。泰文版造成的那部分有收尾分身在做（`d5ef147073`、`9888df36ab`），我沒有碰。剩下的是用語工具改版：語言分支樹頁的十三句介面字串沒進翻譯字典，十一個非中英版本看到中文。`d8873fc6fd` 改回站上原本的寫法、把譯文補進十二語字典（譯文是我寫的，沒有母語者看過，也沒有實際渲染各語頁面核對）。民防入口與用語轉換器只有中英路由，判斷式改寫後行為不變，民防頁登記為中英版。
 
 路由閘門要求啟用語言有全部頁面，跟泰文分階段開放衝突，`966d5465a2` 只對泰文開例外，`ebca91acac` 補上漏掉的一半（第一版把泰文頁當成中文頁）。這是品質閘門的調整，哲宇可以撤銷。
+
+## 部署後核對
+
+`3dd402bb61` 的部署成功，Python tests 綠；`ebca91acac` 的 engineering-checks 與 ui-language-gate 綠。線上抓 ja、ar、en、zh 四版分支樹頁：ja、ar 是各自語言、en 維持英文、中文頁維持中文，沒有漏出 `{n}` 這類佔位符。其他八個語言版本沒有抓。
 
 ## 兩個到期預設
 
@@ -52,7 +56,8 @@ type: 'memory'
 
 - [ ] pending（收件：哲宇）mouhouse 重新登入，issue #2687
 - [ ] pending（收件：twmd-terminology-trends-monthly）`OBSERVER-QUEUE #143（待決，已到期）`照 A 清 74 條 `fork_type`
-- [ ] pending（收件：下一班 twmd-maintainer-daily，12-29 08:30）確認 `ebca91acac` 之後 engineering-checks、ui-language-gate 是綠的
+- [ ] pending（收件：下一班 semiont-heartbeat，12-29 08:17 之後）確認主工作樹的兩個 analytics 檔沒有再被排程改寫。#144 只過了語法檢查、排程分支沒有實跑；launchd 用主工作樹的腳本，那棵樹對齊 origin 之後才生效
+- [ ] pending（收件：哲宇）`OBSERVER-QUEUE #180（待決）`泰文路由閘門例外要不要留
 
 ## Beat 5
 
