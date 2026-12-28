@@ -138,7 +138,7 @@ Ela fala da essência do nagashi. Esta técnica nunca foi feita para o grande p�
 - [Jody Chiang](/people/江蕙): Como a menina que cantava aos dez anos e veio do nagashi de Beitou tornou-se uma "Rainha do Pop".
 - [Cultura KTV de Taiwan](/music/台灣KTV文化): Como o karaokê e o KTV assumiram o mercado deixado pelo acompanhamento ao vivo.
 - [Música Pop de Taiwan](/music/台灣流行音樂): Da ascensão e queda da indústria de discos à censura durante a Lei Marcial, vendo como a música pop de Taiwan chegou ao presente.
-- [Trilhas Sonoras de Cinema e TV de Taiwan](/music/台灣影視配rak): O exemplo contemporâneo de Lin Sheng-xiang trazendo a essência do nagashi para a trilha sonora de _The Great Buddha+_.
+- [Trilhas Sonoras de Cinema e TV de Taiwan](/pt/music/taiwan-screen-scoring-from-cinema-to-games/): O exemplo contemporâneo de Lin Sheng-xiang trazendo a essência do nagashi para a trilha sonora de _The Great Buddha+_.
 
 ## Referências
 
