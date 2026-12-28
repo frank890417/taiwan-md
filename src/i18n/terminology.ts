@@ -26,8 +26,7 @@ import type { Lang } from '../types';
 
 export const terminologyUI = {
   en: {
-    'meta.title':
-      'Terminology Preservation | Taiwan, China and Hong Kong',
+    'meta.title': 'Terminology Preservation | Taiwan, China and Hong Kong',
     'meta.description':
       'Explore {terms} entries comparing usage in Taiwan and China, with Hong Kong terms where available. Trace word origins across {sources} sources.',
     'hero.title': '📖 Terminology Preservation',
@@ -905,6 +904,7 @@ export const terminologyUI = {
     'hero.btn.converter': '🔄 用語轉換器 →',
     'hero.btn.forkGraph': '🌿 語言分支樹 →',
     'hero.btn.quiz': '🗺️ 日常用語測驗 →',
+    'hero.btn.extension': '瀏覽器插件',
     'filter.forkAria': '依分歧類型篩選',
     'filter.all': '全部',
     'filter.toggle': '篩選',

@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  width: 340px;
+  color: #1a3c34;
+  background: #fffdf6;
+  font:
+    14px/1.65 system-ui,
+    sans-serif;
+}
+header {
+  background: #1a3c34 url(tiles.webp) bottom center/auto 20px repeat-x;
+  color: white;
+  padding: 16px 20px 34px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+h1 {
+  font: 700 25px serif;
+  margin: 4px 0;
+}
+main {
+  padding: 18px 20px;
+}
+div {
+  display: flex;
+  gap: 6px;
+}
+button {
+  cursor: pointer;
+  border: 1px solid #9eafa7;
+  color: inherit;
+  background: transparent;
+  padding: 9px 0;
+  border-radius: 10px;
+  font-weight: bold;
+  flex: 1;
+}
+button:last-child {
+  flex: 2;
+}
+button[aria-pressed='true'] {
+  background: #1a3c34;
+  color: white;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+#summary {
+  font-weight: bold;
+}
+label {
+  display: block;
+  border-top: 1px solid #c9d6ce;
+  padding: 12px 0;
+}
+footer {
+  color: #53695f;
+  display: flex;
+  justify-content: space-between;
+}
+a {
+  color: #075942;
+  font-weight: bold;
+}
