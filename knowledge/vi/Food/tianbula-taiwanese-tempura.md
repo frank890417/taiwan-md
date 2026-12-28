@@ -1,6 +1,6 @@
 ---
 title: 'Tianbu la: Cái tên mượn từ Tempura tiếng Nhật, nhưng trong bát là chả cá chiên của người Đài Loan'
-description: 'Vương Đức Nguyên tại sạp số 16 ở Miếu Khẩu Keelung ban đầu bán cá viên, sau đó đã học kỹ thuật chiên chả cá từ một đầu bếp nhà hàng Nhật Bản. Cùng một loại chả cá, tại Miếu Khẩu Keelung là loại vừa chiên vừa bán, trong khi ở những nơi khác thường thấy kiểu chiên sẵn rồi mới nấu và rưới nước sốt; khi về đến miền Nam lại được gọi là Hei lun (Hắc Luân), với đủ các cách chế biến như nấu, nướng hoặc chiên. Từ món Tempura qua lời kể của người Osaka, đến những phần cá còn sót lại từ cửa hàng cá ở Tân Trúc, cho tới cánh cửa sắt hạ xuống của một tiệm lâu đời tại Wanhua vào năm 2026, hãy cùng xem ba chữ này đã phát triển thành nhiều cách ăn khác nhau tại Đài Loan như thế nào, và tại sao khi về đến miền Nam lại phải gọi bằng tiếng Đài Loan.'
+description: 'Vương Đức tại sạp số 16 ở Miếu Khẩu Keelung ban đầu bán cá viên, sau đó đã học kỹ thuật chiên chả cá từ một đầu bếp nhà hàng Nhật Bản. Cùng một loại chả cá, tại Miếu Khẩu Keelung là loại vừa chiên vừa bán, trong khi ở những nơi khác thường thấy kiểu chiên sẵn rồi mới nấu và rưới nước sốt; khi về đến miền Nam lại được gọi là Hei lun (Hắc Luân), với đủ các cách chế biến như nấu, nướng hoặc chiên. Từ món Tempura qua lời kể của người Osaka, đến những phần cá còn sót lại từ cửa hàng cá ở Tân Trúc, cho tới cánh cửa sắt hạ xuống của một tiệm lâu đời tại Wanhua vào năm 2026, hãy cùng xem ba chữ này đã phát triển thành nhiều cách ăn khác nhau tại Đài Loan như thế nào, và tại sao khi về đến miền Nam lại phải gọi bằng tiếng Đài Loan.'
 date: 2026-12-25
 image: '/article-images/food/tianbula-shilin-taipei-2008.webp'
 imageCredit: 'SuperMidget (English Wikivoyage) / Wikimedia Commons'
@@ -40,7 +40,7 @@ translatedBy: 'ollama:gemma4:26b'
 
 > **Tóm tắt trong 30 giây:** Tempura là cách gọi của người Đài Loan đối với các loại chả cá chiên, một từ phiên âm từ "Tenpura" trong tiếng Nhật. Theo giải thích từ từ điển của Bộ Giáo dục, ngày nay tại Đài Loan, hầu hết mọi người dùng từ "Tempura" để chỉ các món tẩm bột chiên ngập dầu, còn "Tempura" (甜不辣 - Tián bù là) dùng để chỉ các loại làm từ chả cá. [^1] Tuy nhiên, tại khu vực Miếu Khẩu ở Cơ Long, món Tempura được bán tại các sạp hàng thực chất chính là chả cá chiên. [^2] Loại Tempura phổ biến ở Đài Loan thường được chiên sau đó đem nấu và rưới nước sốt, trong khi ở miền Nam thường gọi là Heikun (黑輪), với các cách chế biến như nấu, nướng hoặc chiên. [^3][^4]
 
-Vương Đức Nguyên (Wang De-yuan) vốn là người bán cá viên, sau đó ông đã học cách làm Tempura từ "Bếp trưởng Hứa" của một nhà hàng Nhật Bản và bắt đầu bán chả cá chiên tại sạp số 16 ở khu vực Miếu Khẩu, Cơ Long. [^2] Các loại cá mập nhỏ và lươn biển được xay thành chả, trộn thêm bột năng và miso, sau đó được đặt trong thùng đá để giữ độ tươi và chiên bán ngay tại chỗ. Kho lưu trữ ký ức văn hóa quốc gia ghi nhận thời điểm thành lập sạp hàng này vào những năm 1950 hoặc 1960, trong khi nhà văn Tiêu Đồng (Jiao Tong) đưa ra mốc thời gian là năm 1956. [^2][^3]
+Vương Đức (Wang De) vốn là người bán cá viên, sau đó ông đã học cách làm Tempura từ "Bếp trưởng Hứa" của một nhà hàng Nhật Bản và bắt đầu bán chả cá chiên tại sạp số 16 ở khu vực Miếu Khẩu, Cơ Long. [^2] Các loại cá mập nhỏ và lươn biển được xay thành chả, trộn thêm bột năng và miso, sau đó được đặt trong thùng đá để giữ độ tươi và chiên bán ngay tại chỗ. Kho lưu trữ ký ức văn hóa quốc gia ghi nhận thời điểm thành lập sạp hàng này vào những năm 1950 hoặc 1960, trong khi nhà văn Tiêu Đồng (Jiao Tong) đưa ra mốc thời gian là năm 1956. [^2][^3]
 
 Cả cá viên và Tempura đều làm từ chả cá, điểm khác biệt duy nhất là một loại được đem nấu trong nước, còn một loại được cho vào chảo dầu. [^5] Từ thời kỳ nhà Thanh, những người di dân Hán ở vùng ven biển đã biết chế biến thủy sản thành chả cá, nhưng đa số sử dụng cá thịt trắng để làm cá viên; còn loại Tempura chiên ngập dầu chỉ xuất hiện sau thời kỳ Nhật thuộc. [^6]
 
@@ -158,7 +158,7 @@ Khi tháng 7 đến, phóng viên Hoàng Sĩ Nguyên (Huang Shiyuan) đã đi ki
 
 Tháng 11 cùng năm, khi thời tiết chuyển lạnh, có cư dân mạng phàn nàn về việc không tìm thấy Oden trong các cửa hàng tiện lợi. Tự do Thời báo (Liberty Times) đã tổng hợp các bình luận bên dưới, những người tự nhận là "người sành ăn" cho biết lợi nhuận của Oden không cao, lại còn phải rửa máy móc.[^43] Cũng có người nói rằng tỷ lệ hao hụt nguyên liệu cao nên các cửa hàng thường không thích bày bán quá nhiều.[^43]
 
-Sạp hàng số 16 tại cổng miếu ở Cơ Long lại bán một loại khác. Theo ghi chép từ Kho lưu trữ ký ức văn hóa quốc gia, món Tempura mà Vương Đức Tòng (Wang Decong) học được từ sư phụ Hứa, đến tay thế hệ thứ hai vẫn giữ nguyên phương pháp chế biến cổ truyền: đánh bột, làm lạnh và chiên nóng bán ngay tại chỗ.[^2]
+Sạp hàng số 16 tại cổng miếu ở Cơ Long lại bán một loại khác. Theo ghi chép từ Kho lưu trữ ký ức văn hóa quốc gia, món Tempura mà Vương Đức (Wang De) học được từ sư phụ Hứa, đến tay thế hệ thứ hai vẫn giữ nguyên phương pháp chế biến cổ truyền: đánh bột, làm lạnh và chiên nóng bán ngay tại chỗ.[^2]
 
 ## Đọc thêm
 
@@ -172,7 +172,7 @@ Sạp hàng số 16 tại cổng miếu ở Cơ Long lại bán một loại kh�
 
 [^1]: [Bộ Giáo dục 《Từ điển Quốc ngữ Bản rút gọn》: Tempura](https://pedia.cloud.edu.tw/Entry/Detail/?title=%E5%A4%A9%E5%A9%A6%E7%BE%85) — Mục từ được lưu trữ trong bách khoa toàn thư giáo dục, giải thích cách Đài Loan ngày nay sử dụng hai tên gọi khác nhau để phân biệt giữa thực phẩm tẩm bột chiên và chả cá chiên.
 
-[^2]: [Kho lưu trữ ký ức văn hóa quốc gia: Tempura Vương Ký](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Mục lưu trữ của Bộ Văn hóa, ghi lại năm thành lập sạp hàng số 16, việc Vương Đức Hướng theo học sư phụ Hứa, nguyên liệu, thùng đá và bài phỏng vấn trên tạp chí Japan Airlines năm 1995.
+[^2]: [Kho lưu trữ ký ức văn hóa quốc gia: Tempura Vương Ký](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Mục lưu trữ của Bộ Văn hóa, ghi lại năm thành lập sạp hàng số 16, việc Vương Đức theo học sư phụ Hứa, nguyên liệu, thùng đá và bài phỏng vấn trên tạp chí Japan Airlines năm 1995.
 
 [^3]: [Tạp chí Kinh Châu: Tempura, Tenpura và Heikun](https://www.businesstoday.com.tw/article/category/80730/post/200711080005/) — Chuyên mục tháng 11 năm 2007 của Tiêu Đồng, ghi chép về sạp hàng tại Cơ Long khai trương năm 1956, cách gọi ở Kansai, đặc điểm Tenpura Đài Loan là chiên trước rồi mới nấu, cùng với Heikun ở Cao Hùng và Đông Cảng.
 

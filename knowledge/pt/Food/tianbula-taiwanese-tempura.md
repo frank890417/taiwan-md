@@ -1,6 +1,6 @@
 ---
 title: 'Tianbu-la: Um nome emprestado do tempura japonês, mas o que está na tigela é a pasta de peixe frita dos taiwaneses'
-description: "O vendedor Wang De-yuan, da banca número 16 no Mercado de Templos de Keelung, vendia originalmente bolas de peixe antes de aprender a técnica de fritar pasta de peixe com um chef de culinária japonesa. Com a mesma base de pasta de peixe, em Keelung ela é frita na hora e vendida imediatamente; em outros lugares, é comum vê-la frita previamente para depois ser cozida e regada com molho; já no sul, passa a ser chamada de 'Heilun', podendo ser cozida, assada ou frita. De um tempura mencionado por um osakense até o peixe que sobrou das lojas de Hsinchu, passando pelas portas de ferro baixadas de uma loja tradicional em Wanhua em 2026, acompanhe como estas três palavras desenvolveram diversas formas de comer em Taiwan e por que, ao chegar ao sul, é necessário pedir usando o dialeto taiwanês."
+description: "O vendedor Wang De, da banca número 16 no Mercado de Templos de Keelung, vendia originalmente bolas de peixe antes de aprender a técnica de fritar pasta de peixe com um chef de culinária japonesa. Com a mesma base de pasta de peixe, em Keelung ela é frita na hora e vendida imediatamente; em outros lugares, é comum vê-la frita previamente para depois ser cozida e regada com molho; já no sul, passa a ser chamada de 'Heilun', podendo ser cozida, assada ou frita. De um tempura mencionado por um osakense até o peixe que sobrou das lojas de Hsinchu, passando pelas portas de ferro baixadas de uma loja tradicional em Wanhua em 2026, acompanhe como estas três palavras desenvolveram diversas formas de comer em Taiwan e por que, ao chegar ao sul, é necessário pedir usando o dialeto taiwanês."
 date: 2026-12-25
 image: '/article-images/food/tianbula-shilin-taipei-2008.webp'
 imageCredit: 'SuperMidget (English Wikivoyage) / Wikimedia Commons'
@@ -40,7 +40,7 @@ translatedBy: 'ollama:gemma4:26b'
 
 > **Resumo em 30 segundos:** _Tianbulā_ é como os taiwaneses chamam a pasta de peixe frita, um termo transliterado do japonês "Tempura". Segundo o dicionário do Ministério da Educação, hoje em Taiwan, o termo tempura é usado para alimentos cobertos com massa e fritos, enquanto _tianbulā_ refere-se à pasta de peixe. [^1] No entanto, nas barracas do Mercado Noturno Miaokou, em Keelung, a "tempura" vendida é, na verdade, pasta de peixe. [^2] O _tianbulā_ comum em Taiwan é frito e depois cozido com molho; no sul, é frequentemente chamado de _heilun_ (black wheel), podendo ser cozido, grelhado ou frito. [^3][^4]
 
-Wang De-yuan vendia originalmente bolinhos de peixe (_yuwan_), mas depois aprendeu a fazer tempura com o "Mestre Xu", de um restaurante japonês, e começou a vender pasta de peixe frita na barraca nº 16 do Mercado Noturno Miaokou, em Keelung. [^2] Pequenos tubarões e enguias marinhas são transformados em pasta, misturados com amido de tapioca e missô, mantidos frescos em baldes de gelo e fritos na hora para venda. O Arquivo de Memória Cultural Nacional registra a fundação desta barraca entre as décadas de 1950 e 1960, enquanto o escritor Chiao Tung indica o ano de 1956. [^2][^3]
+Wang De vendia originalmente bolinhos de peixe (_yuwan_), mas depois aprendeu a fazer tempura com o "Mestre Xu", de um restaurante japonês, e começou a vender pasta de peixe frita na barraca nº 16 do Mercado Noturno Miaokou, em Keelung. [^2] Pequenos tubarões e enguias marinhas são transformados em pasta, misturados com amido de tapioca e missô, mantidos frescos em baldes de gelo e fritos na hora para venda. O Arquivo de Memória Cultural Nacional registra a fundação desta barraca entre as décadas de 1950 e 1960, enquanto o escritor Chiao Tung indica o ano de 1956. [^2][^3]
 
 Tanto os bolinhos de peixe quanto a tempura são feitos de pasta de peixe; a diferença é que um é cozido em água e o outro é frito no óleo. [^5] Durante o período da dinastia Qing, os imigrantes Han que viviam no litoral já sabiam transformar as capturas em pasta de peixe, mas a maioria usava peixes de carne branca para fazer bolinhos; a _tianbulā_ frita só surgiu após o período do domínio japonês. [^6]
 
@@ -158,7 +158,7 @@ Julho chegou, e o repórter Huang Shih-yuan foi verificar os registros oficiais,
 
 Em novembro do mesmo ano, com o clima esfriando, internautas começaram a reclamar que não encontravam _oden_ (guandongzhu) nas lojas de conveniência. O _Liberty Times_ compilou os comentários abaixo, onde pessoas que se diziam especialistas afirmavam que o lucro do _oden_ é baixo e ainda exige a limpeza das máquinas. [^43] Outros mencionaram que a taxa de desperdício dos ingredientes é alta, por isso os estabelecimentos geralmente não gostam de deixá-los expostos. [^43]
 
-A barraca número 16 do Mercado Noturno Miaokou, em Keelung, vende algo diferente. De acordo com os registros do Arquivo de Memória Cultural Nacional, a tempura que Wang Te-tsung aprendeu com o Mestre Hsu manteve o método tradicional em mãos da segunda geração: preparar a massa, resfriar no gelo e fritar na hora para vender. [^2]
+A barraca número 16 do Mercado Noturno Miaokou, em Keelung, vende algo diferente. De acordo com os registros do Arquivo de Memória Cultural Nacional, a tempura que Wang De aprendeu com o Mestre Hsu manteve o método tradicional em mãos da segunda geração: preparar a massa, resfriar no gelo e fritar na hora para vender. [^2]
 
 ## Leitura adicional
 
@@ -172,7 +172,7 @@ A barraca número 16 do Mercado Noturno Miaokou, em Keelung, vende algo diferent
 
 [^1]: [Ministério da Educação, "Versão Compacta do Dicionário de Mandarim": Tempura](https://pedia.cloud.edu.tw/Entry/Detail/?title=%E5%A4%A9%E5%A9%A6%E7%BE%85) — Entrada de enciclopédia educacional que explica como Taiwan utiliza hoje dois nomes distintos para separar o alimento empanado e a pasta de peixe frita.
 
-[^2]: [Arquivo de Memória Cultural Nacional: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Item arquivado pelo Ministério da Cultura, registrando o ano de fundação da barraca nº 16, o aprendizado do mestre Xu por Wang De-xiang, os ingredientes, o balde de gelo e uma entrevista da revista Japan Airlines em 1995.
+[^2]: [Arquivo de Memória Cultural Nacional: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — Item arquivado pelo Ministério da Cultura, registrando o ano de fundação da barraca nº 16, o aprendizado de Wang De com o mestre Xu, os ingredientes, o balde de gelo e uma entrevista da revista Japan Airlines em 1995.
 
 [^3]: [今周刊 (Journal Today): Tempura, Tenpura e Konnyaku](https://www.businesstoday.com.tw/article/category/80730/post/200711080005/) — Coluna de Jiao Tong de novembro de 2007, registrando a abertura da barraca em Keelung em 1956, as denominações em Kansai, o fato de o tenpura taiwanese ser frito e depois cozido, e o konnyaku de Kaohsiung e Donggang.
 
