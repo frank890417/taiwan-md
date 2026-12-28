@@ -194,11 +194,11 @@ Trong chuyên mục cuối cùng của tập thơ «Chúng Ta Không Còn Nhìn 
 
 **Đọc Thêm**:
 
-- [Trần Ảnh Chân](/people/Trần Ảnh Chân) — Viết bài mở đầu dài cho tập thơ Monaneng năm 1989 «Nhà Thơ Thuộc Địa Trong Đất Nước Đài Loan», trung tâm vòng tròn văn học thống nhất cánh tả
-- [Lịch Sử Và Phong Trào Đòi Lại Danh Pháp Người Bản Địa Đài Loan](/history/Lịch Sử Và Phong Trào Đòi Lại Danh Pháp Người Bản Địa Đài Loan) — Lịch sử phong trào hoàn chỉnh từ Tập Đoàn Quyền Lợi Bản Địa năm 1984 đến đêm tại Quảng Trường Khải Đạo năm 2017, bao gồm bối cảnh phong trào đòi lại đất đai 1988
-- [Tiền Sử Và Người Bản Địa](/history/Tiền Sử Và Người Bản Địa) — Bối cảnh khoảng thời gian dài của người bản địa Đài Loan trên đảo này
-- [Sự Kiện 228](/history/Sự Kiện 228) — Nguồn gốc của tuyên bố độc lập-thống nhất đương đại Đài Loan, và bối cảnh lịch sử của lập trường thống nhất cánh tả của Monaneng
-- [Chuyển Đổi Dân Chủ Đài Loan](/history/Chuyển Đổi Dân Chủ Đài Loan) — Bối cảnh bãi bỏ thiết quân luật thập niên 1980, thời điểm chính trị mà tác phẩm thơ của Monaneng tồn tại
+- [Trần Ảnh Chân](/vi/people/chen-yingzhen/) — Viết bài mở đầu dài cho tập thơ Monaneng năm 1989 «Nhà Thơ Thuộc Địa Trong Đất Nước Đài Loan», trung tâm vòng tròn văn học thống nhất cánh tả
+- [Lịch Sử Và Phong Trào Đòi Lại Danh Pháp Người Bản Địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement/) — Lịch sử phong trào hoàn chỉnh từ Tập Đoàn Quyền Lợi Bản Địa năm 1984 đến đêm tại Quảng Trường Khải Đạo năm 2017, bao gồm bối cảnh phong trào đòi lại đất đai 1988
+- [Tiền Sử Và Người Bản Địa](/vi/history/prehistoric-era-and-indigenous-peoples/) — Bối cảnh khoảng thời gian dài của người bản địa Đài Loan trên đảo này
+- [Sự Kiện 228](/vi/history/228-incident/) — Nguồn gốc của tuyên bố độc lập-thống nhất đương đại Đài Loan, và bối cảnh lịch sử của lập trường thống nhất cánh tả của Monaneng
+- [Chuyển Đổi Dân Chủ Đài Loan](/vi/history/taiwan-democratization/) — Bối cảnh bãi bỏ thiết quân luật thập niên 1980, thời điểm chính trị mà tác phẩm thơ của Monaneng tồn tại
 
 ## Nguồn Cấp Ảnh
 
