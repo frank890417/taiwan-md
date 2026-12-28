@@ -130,3 +130,49 @@ test('產出的 dashboard-translations.json：每語言四態加總 = zhTotal = 
   }
   assert.equal(data.scope?.zhTotal, vitals.totalArticles);
 });
+
+test('下一步只推薦可翻譯的缺稿，文章連結指向中文母稿', async (t) => {
+  const grid = { innerHTML: '' };
+  t.mock.method(console, 'warn', () => {});
+  globalThis.document = {
+    documentElement: { getAttribute: () => 'en' },
+    getElementById: (id) => (id === 'nextsteps-grid' ? grid : null),
+  };
+  t.after(() => delete globalThis.document);
+  const { renderNextSteps } =
+    await import('../src/scripts/dashboard/next-steps.js');
+
+  const articles = [
+    {
+      category: 'people',
+      slug: '朴旻曙',
+      title: '朴旻曙',
+      date: '2026-05-13',
+      healthScore: 25,
+      translations: { en: true, ja: true },
+    },
+  ];
+  const held = 'People/暫緩.md';
+  const available = 'People/可翻.md';
+  const { summary } = buildTranslationSummary({
+    zhScope: new Map([
+      [held, { ja: true }],
+      [available, { es: true }],
+    ]),
+    statusByArticle: {},
+    statusSummary: {},
+    holdSet: new Set([held]),
+    langs: ['es', 'ja'],
+  });
+
+  renderNextSteps(articles, { summary });
+  assert.match(grid.innerHTML, /日本語/);
+  assert.match(grid.innerHTML, /1 article available to translate/);
+  assert.match(grid.innerHTML, /href="#translation"/);
+  assert.equal(grid.innerHTML.match(/href="\/people\/朴旻曙\/"/g)?.length, 2);
+
+  renderNextSteps(articles, { summary: { es: summary.es } });
+  assert.doesNotMatch(grid.innerHTML, /nextstep-action">Translate/);
+  renderNextSteps(articles);
+  assert.doesNotMatch(grid.innerHTML, /nextstep-action">Translate/);
+});
