@@ -3,7 +3,7 @@ import {
   ENABLED_LANGUAGE_CODES,
   DEFAULT_LANGUAGE,
 } from '../../config/languages.mjs';
-import { isEn, langPrefix } from './shared.js';
+import { isEn } from './shared.js';
 
 // ── Next Steps ──
 function renderNextSteps(articles, translations) {
@@ -14,37 +14,26 @@ function renderNextSteps(articles, translations) {
     (a, b) => (a.healthScore || 0) - (b.healthScore || 0),
   );
   const worst = sorted[0];
-  const worstUrl = worst
-    ? langPrefix + '/' + worst.category + '/' + worst.slug
-    : '#';
+  const worstUrl = worst ? `/${worst.category}/${worst.slug}/` : '#';
 
-  // Card 2: Language with most missing translations
-  // Derived from the registry, not written out: the 2026-07-18 de-hardcoding
-  // pass fixed the display-names line directly below and left this array at
-  // four languages, so seven later-born languages never showed up in the
-  // "most missing translations" card at all.
-  const langs = ENABLED_LANGUAGE_CODES.filter(
-    (c) => c !== DEFAULT_LANGUAGE.code,
-  );
-  const langNames = LANGUAGE_DISPLAY_NAMES; // SSOT: src/config/languages.mjs（2026-07-18 去硬編碼）
-  let maxMissing = 0,
-    maxMissingLang = 'en';
-  langs.forEach((l) => {
-    const missing = articles.filter((a) => !a.translations[l]).length;
-    if (missing > maxMissing) {
+  // Rank only missing translations that are open for contribution.
+  let maxMissing = 0;
+  let maxMissingLang;
+  for (const language of ENABLED_LANGUAGE_CODES) {
+    if (language === DEFAULT_LANGUAGE.code) continue;
+    const missing = translations?.summary?.[language]?.missingActionable;
+    if (Number.isInteger(missing) && missing > maxMissing) {
       maxMissing = missing;
-      maxMissingLang = l;
+      maxMissingLang = language;
     }
-  });
+  }
 
   // Card 3: Oldest unreviewed article
   const unreviewed = articles
     .filter((a) => !a.lastHumanReview && a.date)
     .sort((a, b) => (a.date || '').localeCompare(b.date || ''));
   const oldest = unreviewed[0];
-  const oldestUrl = oldest
-    ? langPrefix + '/' + oldest.category + '/' + oldest.slug
-    : '#';
+  const oldestUrl = oldest ? `/${oldest.category}/${oldest.slug}/` : '#';
   let daysSince = 0;
   if (oldest && oldest.date) {
     daysSince = Math.floor(
@@ -81,24 +70,24 @@ function renderNextSteps(articles, translations) {
     (isEn ? 'Contribute →' : '貢獻 →') +
     '</a>' +
     '</div>' +
-    '<div class="nextstep-card">' +
-    '<div class="nextstep-emoji">🌐</div>' +
-    '<div class="nextstep-action">' +
-    (isEn ? 'Translate' : '翻譯') +
-    '</div>' +
-    '<div class="nextstep-detail">' +
-    (langNames[maxMissingLang] || maxMissingLang) +
-    '</div>' +
-    '<div class="nextstep-meta">' +
-    maxMissing +
-    (isEn ? ' articles missing' : ' 篇文章缺少翻譯') +
-    '</div>' +
-    '<a href="' +
-    contributeUrl +
-    '" class="nextstep-link" target="_blank" rel="noopener">' +
-    (isEn ? 'Contribute →' : '貢獻 →') +
-    '</a>' +
-    '</div>' +
+    (maxMissingLang
+      ? '<div class="nextstep-card">' +
+        '<div class="nextstep-emoji">🌐</div>' +
+        '<div class="nextstep-action">' +
+        (isEn ? 'Translate' : '翻譯') +
+        '</div><div class="nextstep-detail">' +
+        LANGUAGE_DISPLAY_NAMES[maxMissingLang] +
+        '</div><div class="nextstep-meta">' +
+        maxMissing +
+        (isEn
+          ? maxMissing === 1
+            ? ' article available to translate'
+            : ' articles available to translate'
+          : ' 篇文章可翻譯') +
+        '</div><a href="#translation" class="nextstep-link">' +
+        (isEn ? 'See translation coverage →' : '查看翻譯覆蓋 →') +
+        '</a></div>'
+      : '') +
     '<div class="nextstep-card">' +
     '<div class="nextstep-emoji">📝</div>' +
     '<div class="nextstep-action">' +

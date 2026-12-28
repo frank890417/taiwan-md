@@ -43,7 +43,7 @@ C'était le dernier jour de l'année. Pas un choix au hasard — Fish Stick a vo
 
 Cette date est en soi une prise de position : pas de calcul de pic de trafic sur les plateformes, pas d'alignement sur un calendrier commercial, juste le 31 décembre.
 
-📝 Note du curateur : « Pas de morale, juste l'exposition la plus directe de ce qu'on a en tête. La valeur de l'existence, c'est la quête sans fin de la racine des choses. »[^1] — C'est la description officielle que Fish Stick donne de _Antidote_. Un groupe qui affirme « ne pas faire la morale » est précisément le type de groupe qui a le plus à dire dans la scène [[Musique indépendante taiwanaise]].
+📝 Note du curateur : « Pas de morale, juste l'exposition la plus directe de ce qu'on a en tête. La valeur de l'existence, c'est la quête sans fin de la racine des choses. »[^1] — C'est la description officielle que Fish Stick donne de _Antidote_. Un groupe qui affirme « ne pas faire la morale » est précisément le type de groupe qui a le plus à dire dans la scène [Musique indépendante taiwanaise](/fr/music/indie-music-scene/).
 
 ### Le carrefour du lycée Zhongzheng
 
@@ -101,7 +101,7 @@ Quatorze ans, trois personnes, du lycée Zhongzheng à aujourd'hui. Ils disent n
 
 **Pour aller plus loin** :
 
-- [Musique indépendante taiwanaise](/fr/music/indie-music/) — De Natural Q à No Party For Cao Dong en passant par le post-hardcore de Fish Stick, les évolutions de la musique indépendante taiwanaise
+- [Musique indépendante taiwanaise](/fr/music/indie-music-scene/) — De Natural Q à No Party For Cao Dong en passant par le post-hardcore de Fish Stick, les évolutions de la musique indépendante taiwanaise
 - [No Party For Cao Dong](/fr/people/no-party-for-cao-dong) — Autre groupe formé par des camarades de lycée à Taipei, deux fois meilleur groupe aux Golden Melody Awards, en post-rock
 - [?te](/fr/people/huai-te-indie-singer) — Autre figure de la musique indépendante taiwanaise de la même période, sur une trajectoire radicalement différente en R&B bedroom-pop
 - [Cosmos People](/fr/people/constant-and-change-band) — Scène rock indépendante de Taipei, une référence sur la voie narrative du chant

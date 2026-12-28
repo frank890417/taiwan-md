@@ -58,7 +58,7 @@ Vai trò Hiệu trưởng của Đại học Hồng Kông đã biến Chu Tĩnh 
 
 ## Tc=151K: Đột phá mới trên PNAS năm 2026
 
-Tháng 3 năm 2026, Chu Tĩnh Vũ đăng trên tạp chí PNAS (Proceedings of the National Academy of Sciences) một bài báo cáo đạt được nhiệt độ phản ứng Tc bằng 151K trong một vật liệu mới. 151K cao hơn nhiệt độ khí CO₂ lỏng (195K), nhưng vẫn cần làm lạnh để đạt được hiệu quả này. Bước đột phá này mở rộng thêm phạm vi nhiệt độ ứng dụng của vật liệu siêu dẫn.
+Tháng 3 năm 2026, Chu Tĩnh Vũ đăng trên tạp chí PNAS (Proceedings of the National Academy of Sciences) một bài báo cáo đạt được nhiệt độ tới hạn siêu dẫn Tc bằng 151K trong một vật liệu mới. 151 K thấp hơn nhiệt độ thăng hoa của đá khô (khoảng 195 K ở áp suất 1 atm), nhưng vẫn cần làm lạnh để đạt được hiệu quả này. Bước đột phá này mở rộng thêm phạm vi nhiệt độ ứng dụng của vật liệu siêu dẫn.
 
 Từ Tc 93K (năm 1987) đến 151K (năm 2026), sự tiến bộ trong 39 năm này cho thấy rằng nghiên cứu siêu dẫn cao nhiệt độ vẫn chưa kết thúc. Mỗi kỷ lục Tc mới đều mở ra lại câu hỏi "Liệu có thể đạt được siêu dẫn ở nhiệt độ phòng không?". Một khi siêu dẫn ở nhiệt độ phòng được thực hiện, nó sẽ thay đổi hoàn toàn nền tảng chi phí của nhiều lĩnh vực như truyền tải điện năng, giao thông từ trượt từ, tính toán lượt lượng tử.
 

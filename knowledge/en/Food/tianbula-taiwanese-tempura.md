@@ -1,6 +1,6 @@
 ---
 title: 'Tempura (Tianbulat): A name borrowed from Japanese Tempura, but the bowl contains Taiwanese fried fish paste'
-description: "Wang De-yuan, owner of stall number 16 at Keelung Miaokou, originally sold fish balls before learning how to fry fish paste from a Japanese cuisine chef. Using the same fish paste, Keelung Miaokou serves it freshly fried on the spot, whereas elsewhere it is commonly fried beforehand and then boiled or topped with sauce; in southern Taiwan, it is called 'Heilun' (black ring) and can be boiled, grilled, or fried. From the tempura mentioned by people from Osaka to unsold fish from Hsinchu fish shops, and up to the shuttered iron doors of an old shop in Wanhua in 2026, this explores how these three characters grew into several different ways of eating in Taiwan, and why they are ordered using Taiwanese Hokkien in the south."
+description: "Wang De, owner of stall number 16 at Keelung Miaokou, originally sold fish balls before learning how to fry fish paste from a Japanese cuisine chef. Using the same fish paste, Keelung Miaokou serves it freshly fried on the spot, whereas elsewhere it is commonly fried beforehand and then boiled or topped with sauce; in southern Taiwan, it is called 'Heilun' (black ring) and can be boiled, grilled, or fried. From the tempura mentioned by people from Osaka to unsold fish from Hsinchu fish shops, and up to the shuttered iron doors of an old shop in Wanhua in 2026, this explores how these three characters grew into several different ways of eating in Taiwan, and why they are ordered using Taiwanese Hokkien in the south."
 date: 2026-12-25
 image: '/article-images/food/tianbula-shilin-taipei-2008.webp'
 imageCredit: 'SuperMidget (English Wikivoyage) / Wikimedia Commons'
@@ -40,7 +40,7 @@ translatedBy: 'ollama:gemma4:26b'
 
 > **30-Second Overview:** _Tianbulā_ (tempura) is how Taiwanese people refer to fried fish paste, a transliteration of the Japanese word for "tempura." According to dictionaries from the Ministry of Education, in modern Taiwan, the term "tempura" mostly refers to batter-coated deep-fried foods, while "tianbulā" refers to those made from fish paste.[^1] However, at the Keelung Miaokou Night Market, the "tempura" sold at the stalls is actually fish paste.[^2] Common types of _tianbulā_ in Taiwan are deep-fried and then boiled or served with sauce; in southern Taiwan, they are often called _heilun_ (black fish balls), which can be boiled, grilled, or fried.[^3][^4]
 
-Wang Te-pen originally sold fish balls. Later, he learned how to make tempura from "Chef Hsu" at a Japanese restaurant and began selling fried fish paste at Stall No. 16 in the Keelung Miaokou Night Market.[^2] Small sharks and congers are minced into paste, mixed with potato starch and miso, kept fresh in ice buckets, and deep-fried to order. The National Digital Memory lists the founding of this stall in the 1950s or 1960s, while writer Chiao Tung provides the year 1956.[^2][^3]
+Wang De originally sold fish balls. Later, he learned how to make tempura from "Chef Hsu" at a Japanese restaurant and began selling fried fish paste at Stall No. 16 in the Keelung Miaokou Night Market.[^2] Small sharks and congers are minced into paste, mixed with potato starch and miso, kept fresh in ice buckets, and deep-fried to order. The National Digital Memory lists the founding of this stall in the 1950s or 1960s, while writer Chiao Tung provides the year 1956.[^2][^3]
 
 Both fish balls and tempura are made from fish paste; the difference is that one is boiled and the other is deep-fried.[^5] During the Qing Dynasty, Han Chinese immigrants living by the sea already knew how to turn their catch into fish paste, but they mostly used white-fleshed fish to make fish balls. Deep-fried _tianbulā_ did not appear until after the Japanese colonial period.[^6]
 
@@ -158,7 +158,7 @@ When July arrived, reporter Huang Shih-yuan checked the registration records and
 
 In November of the same year, as the weather turned cold, netizens complained about not being able to find _kanto oden_ in convenience stores. _Liberty Times_ compiled the comments below, where self-proclaimed experts noted that the profit margins for _kanto oden_ are low and require machine cleaning. [^43] Others mentioned that because the spoilage rate of ingredients is high, shopkeepers generally do not like to put them on display. [^43]
 
-The 16th stall at Keelung's temple entrance sells something different. According to records from the National Digital Memory, the _tenpura_ (tempura) learned by Wang Te-tsung from Master Hsu has maintained its traditional methods through the second generation: mixing the paste, ice-chilling, and deep-frying to order. [^2]
+The 16th stall at Keelung's temple entrance sells something different. According to records from the National Digital Memory, the _tenpura_ (tempura) learned by Wang De from Master Hsu has maintained its traditional methods through the second generation: mixing the paste, ice-chilling, and deep-frying to order. [^2]
 
 ## Further Reading
 
@@ -172,7 +172,7 @@ The 16th stall at Keelung's temple entrance sells something different. According
 
 [^1]: [Ministry of Education's "Concise Mandarin Dictionary": Tempura](https://pedia.cloud.edu.tw/Entry/Detail/?title=%E5%A4%A9%E5%A9%A6%E7%BE%85) — An encyclopedia entry explaining how today in Taiwan two different names are used to distinguish between battered food and fish paste products.
 
-[^2]: [National Digital Memory: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — A Ministry of Culture archival entry recording the founding year of stall No. 16, Wang De-xiang's apprenticeship under Master Hsu, ingredients, ice buckets, and a 1995 interview by Japan Airlines Magazine.
+[^2]: [National Digital Memory: Wang Ji Tempura](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Organization&id=258667) — A Ministry of Culture archival entry recording the founding year of stall No. 16, Wang De's apprenticeship under Master Hsu, ingredients, ice buckets, and a 1995 interview by Japan Airlines Magazine.
 
 [^3]: [Common Week: Tempura, Denpolla, and Heirlun](https://www.businesstoday.com.tw/article/category/80730/post/200711080005/) — A November 2007 column by Jiao Tong recording the opening of Keelung stalls in 1956, terminology used in Kansai, how Taiwanese denpolla is fried then boiled, and the heirlun found in Kaohsiung and Donggang.
 

@@ -191,37 +191,37 @@ Abschreibungen sind im Grunde das Geld für den Bau der „Zimmer“; nach der F
 
 [^3]: [CNA: Taiwans erste Waferfabrik – UMC führt weltweit bei Display-Treiber-ICs](https://www.cna.com.tw/news/afe/202005310092.aspx) — Ein Bericht zum 40-jährigen Jubiläum von UMC im Jahr 2020 über den Hintergrund der Gründung, den Börsengang und die Jahre der Transformation.
 
-[^4]: [Next Magazine: Ein Lächeln tilgt alte Feindschaften, Liebe bleibt im Herzen](https://www.businesstoday.com.tw/article/category/80392/post/200003160016/) — Ein Bericht von Du Chun-yuan aus dem Jahr 2000 über seine Ernennung durch das Wirtschaftsministerium zur Vorbereitung der UMC und seine Rolle als erster Generaldirektor.
+[^4]: [Business Today: Ein Lächeln tilgt alte Feindschaften, Liebe bleibt im Herzen](https://www.businesstoday.com.tw/article/category/80392/post/200003160016/) — Ein Bericht von Du Chun-yuan aus dem Jahr 2000 über seine Ernennung durch das Wirtschaftsministerium zur Vorbereitung der UMC und seine Rolle als erster Generaldirektor.
 
 [^5]: [Liberty Times Finance: 4 Schichten, 2 Schichten pro Tag – UMCs erster Mitarbeiter war ein Weltneuheit](https://ec.ltn.com.tw/article/paper/1630441) — Ein Interview mit Liu Ying-da aus dem Jahr 2024 über den Hintergrund der beschleunigten Produktion und die Entstehung des „Zwei Tage Arbeit, zwei Tage frei“-Systems.
 
 [^6]: [Digitimes: UMC an der Börse – Marktwert hat sich in 36 Jahren mehr als 700-fach erhöht](https://technews.tw/2022/02/06/umc-tsmc-taiwan-stocks/) — Ein Bericht aus dem Jahr 2022 über das Börsendatum, die Reihenfolge des Börsengangs und den ersten Handelstag aus den Erinnerungen von Hung Chia-tsung.
 
-[^7]: [Business Weekly: Dividenden und Aktienkapitalerhöhungen – Missbrauch ist das größte Risiko](https://www.gvm.com.tw/article/9789) — Ein Gespräch mit Robert T. Cao aus dem Jahr 2004 über das Startjahr der UMC-Aktienkapitalerhöhungen, die Verwässerungsrate und Probleme des Missbrauchs.
+[^7]: [Global Views Monthly: Dividenden und Aktienkapitalerhöhungen – Missbrauch ist das größte Risiko](https://www.gvm.com.tw/article/9789) — Ein Gespräch mit Robert T. Cao aus dem Jahr 2004 über das Startjahr der UMC-Aktienkapitalerhöhungen, die Verwässerungsrate und Probleme des Missbrauchs.
 
 [^8]: [ETtoday Finance: Die Hintergründe der Fehde zwischen Robert T. Cao und Morris Chang](https://finance.ettoday.net/news/2913275) — Ein zusammenfassender Bericht aus dem Jahr 2025 über Fang Hsien-chi, Morris Chang als aufeinanderfolgende Vorsitzende der UMC sowie die Veränderungen im Vorstand des Jahres 1991.
 
-[^9]: [Next Magazine: Morris Chang und Robert T. Cao – Ein Duell der Giganten über 20 Jahre](https://www.businesstoday.com.tw/article/category/183015/post/202012160025/) — Ein Rückblick aus dem Jahr 2020 (reprint von Feng Media) über das Unterordnungsverhältnis der beiden und den Aufstieg sowie Fall der 0,18- und 0,13-Mikrometer-Prozesse.
+[^9]: [Business Today: Morris Chang und Robert T. Cao – Ein Duell der Giganten über 20 Jahre](https://www.businesstoday.com.tw/article/category/183015/post/202012160025/) — Ein Rückblick aus dem Jahr 2020 (reprint von Feng Media) über das Unterordnungsverhältnis der beiden und den Aufstieg sowie Fall der 0,18- und 0,13-Mikrometer-Prozesse.
 
 [^10]: [The CPU Shack Museum: Intel vs. The World](https://www.cpushack.com/2012/09/06/intel-vs-the-world-the-338-patent/) — Eine Zusammenstellung der Intel 338-Patentklagen auf einer Prozessor-Sammlerwebsite, die den Verkauf des UMC 486, die Beklagten und die Entschädigung im Jahr 1996 dokumentiert.
 
-[^11]: [Business Weekly: Robert T. Cao erschließt eine neue Nische in der Wafer-Auftragsfertigung](https://www.gvm.com.tw/article/6124) — Die Januar-Ausgabe des Jahres 2000 über drei Joint-Venture-Fabriken, die innerhalb von vier Monaten im Jahr 1995 fertiggestellt wurden.
+[^11]: [Global Views Monthly: Robert T. Cao erschließt eine neue Nische in der Wafer-Auftragsfertigung](https://www.gvm.com.tw/article/6124) — Die Januar-Ausgabe des Jahres 2000 über drei Joint-Venture-Fabriken, die innerhalb von vier Monaten im Jahr 1995 fertiggestellt wurden.
 
 [^12]: [Huang Jih-tsan blickt auf M&A: Die glanzvolle M&A-Geschichte der UMC (21ic Reprint aus dem Economic Daily News)](https://www.21ic.com/article/569653.html) — Ein vereinfachter chinesischer Reprint einer Kolumne des Economic Daily News aus dem Jahr 2013, der Joint-Venture-Anteile, den Brand bei Lianrui und die Übernahme durch Nippon Steel zusammenfasst.
 
-[^13]: [Business Weekly: Die UMC IC-Design-Familie – Vom Verstoßenen zum Goldküken](https://www.gvm.com.tw/article/6089) — Berichte um das Jahr 2000 über die Gründung, die Abspaltung der IC-Design-Abteilung von UMC und das Gleichnis von Tsai Ming-chieh.
+[^13]: [Global Views Monthly: Die UMC IC-Design-Familie – Vom Verstoßenen zum Goldküken](https://www.gvm.com.tw/article/6089) — Berichte um das Jahr 2000 über die Gründung, die Abspaltung der IC-Design-Abteilung von UMC und das Gleichnis von Tsai Ming-chieh.
 
-[^14]: [Next Magazine (Januar 2000): Fünf Unternehmen der UMC fusionieren offiziell](https://www.businesstoday.com.tw/article/category/80394/post/200001270023/) — Ein Bericht vom 27. Januar 2000 über das Datum der offiziellen Fusion der fünf Unternehmen.
+[^14]: [Business Today (Januar 2000): Fünf Unternehmen der UMC fusionieren offiziell](https://www.businesstoday.com.tw/article/category/80394/post/200001270023/) — Ein Bericht vom 27. Januar 2000 über das Datum der offiziellen Fusion der fünf Unternehmen.
 
-[^15]: [Next Magazine (Dezember 1999): Der Fünf-in-Eins-Integrationsplan der UMC](https://www.businesstoday.com.tw/article/category/80392/post/199912090041/) — Ein Bericht vom Dezember 1999 über die Aktientauschverhältnisse der Fünf-in-Eins-Fusion und das eingezahlte Kapital nach der Fusion.
+[^15]: [Business Today (Dezember 1999): Der Fünf-in-Eins-Integrationsplan der UMC](https://www.businesstoday.com.tw/article/category/80392/post/199912090041/) — Ein Bericht vom Dezember 1999 über die Aktientauschverhältnisse der Fünf-in-Eins-Fusion und das eingezahlte Kapital nach der Fusion.
 
-[^16]: [Vision Magazine: Ein UMC entspricht 0,85 TSMC](https://www.gvm.com.tw/article/6109) — Ein Fünf-in-Eins-Bericht aus dem Jahr 2000, der Schätzungen anonymer Analysten zu den Marktanteilen beider Unternehmen zitiert.
+[^16]: [Global Views Monthly: Ein UMC entspricht 0,85 TSMC](https://www.gvm.com.tw/article/6109) — Ein Fünf-in-Eins-Bericht aus dem Jahr 2000, der Schätzungen anonymer Analysten zu den Marktanteilen beider Unternehmen zitiert.
 
 [^17]: [Commercial Times: Warum die Kluft zwischen TSMC und UMC immer größer wird](https://www.ctee.com.tw/news/20230713700817-431001) — Ein Auszug aus einem Buch von 2023 aus Lin Hongwens „Glanz auf der Chip-Insel“, der den 0,13-Mikrometer-Kupferprozess behandelt.
 
 [^18]: [Taipei Times (29. November 2000)](https://www.taipeitimes.com/News/twbiz/archives/2000/11/29/0000063495) — Bericht zum Zeitpunkt der gemeinsamen Bekanntgabe von UMC, IBM und Infineon über den Produktionsbeginn des 0,13-Mikrometer-Prozesses.
 
-[^19]: [Next Magazine (Juni 2009): Interview mit Morris Chang](https://www.businesstoday.com.tw/article/category/80392/post/200906180004/) — Ein Interview nach der Genehmigung der Fusion mit Hefei Jihua durch die UMC-Hauptversammlung, das über die Kluft zwischen UMC und TSMC sowie die Einstellung der Kunden thematisiert.
+[^19]: [Business Today (Juni 2009): Interview mit Morris Chang](https://www.businesstoday.com.tw/article/category/80392/post/200906180004/) — Ein Interview nach der Genehmigung der Fusion mit Hefei Jihua durch die UMC-Hauptversammlung, das über die Kluft zwischen UMC und TSMC sowie die Einstellung der Kunden thematisiert.
 
 [^20]: [Liberty Times Finance: Der Verlauf des Hefei Jihua-Rechtsstreits](https://ec.ltn.com.tw/article/paper/486811) — Ein Nachrichtenlexikon aus dem Jahr 2011, das chronologisch die Ermittlungen, die Anklageerhebung, drei Freisprüche und den Verzicht der Staatsanwaltschaft auf Berufung auflistet.
 
@@ -229,7 +229,7 @@ Abschreibungen sind im Grunde das Geld für den Bau der „Zimmer“; nach der F
 
 [^22]: [Commercial Times: UMC-Geldstrafe von 5 Millionen NT$ rechtskräftig](https://www.ctee.com.tw/news/20111216700025-439901) — Bericht vom Dezember 2011 über das Urteil des Obersten Verwaltungsgerichts und die Begründung, dass „spezialisierte Technologie“ als Investition gilt.
 
-[^23]: [Next Magazine (Mai 2009): UMC fusioniert mit Hefei Jihua](https://www.businesstoday.com.tw/article/category/80392/post/200905070035/) — Bericht aus dem Jahr 2009 über den Übernahmepreis und die Beteiligungsverhältnisse von UMC bei Hefei Jihua.
+[^23]: [Business Today (Mai 2009): UMC fusioniert mit Hefei Jihua](https://www.businesstoday.com.tw/article/category/80392/post/200905070035/) — Bericht aus dem Jahr 2009 über den Übernahmepreis und die Beteiligungsverhältnisse von UMC bei Hefei Jihua.
 
 [^24]: [Justizministerium: Pressemitteilung des Bezirksgerichts Taichung, Fall IP-Streit Nr. 11 aus dem Jahr 106 (2017)](https://www.judicial.gov.tw/tw/cp-1888-230692-b054f-1.html) — Pressemitteilung der ersten Instanz vom 12. Juni 2020, die den Urteilstext, den Zeitpunkt der Vertragsunterzeichnung mit Jinhua und das Bußgeld für UMC enthält.
 

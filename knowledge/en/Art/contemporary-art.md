@@ -33,10 +33,10 @@ rationale:
   where_it_hedges: '西門町行動當下與事後的警方反應，多半出自陳界仁本人的回憶；伊通公園的開銷與經營是創辦人與策展人的說法。'
   whos_pushing_back: '主張以作品形式或美學流派為主線的寫法，會認為本文太偏重展場與名稱。'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: '1cc65997b3'
-sourceContentHash: 'sha256:3b7a012ba4ddcf56'
-sourceBodyHash: 'sha256:69b5674d9e77a7ad'
-translatedAt: '2026-12-25T07:47:42.361518+00:00'
+sourceCommitSha: 'f3ceafc731'
+sourceContentHash: 'sha256:c6b038b94f43a0ed'
+sourceBodyHash: 'sha256:f3fb337ef82d491e'
+translatedAt: '2026-12-27T13:26:22+00:00'
 ---
 
 # Taiwan Contemporary Art
@@ -96,9 +96,9 @@ The Taipei Biennial continues to be held every two years. The upcoming edition, 
 
 In 1995, Taiwan participated in the Venice Biennale for the first time under the name "Taiwan Pavilion," with the exhibition venue located at the Palazzo Querini near the Bridge of Sighs[^18]. It was a 17th-century prison[^19]. Wu Ma-li was also among the participating artists. She fed over four hundred volumes of classic literature into a paper shredder, then placed the scraps back into book boxes labeled with their original titles, arranging them box by box on shelves in a work titled _Library_[^8].
 
-The status of a national pavilion was maintained for four editions. However, by 2003, after China exerted continuous pressure on the Italian organizers, Taiwan was excluded from the official list of national pavilions and could only apply as a "parallel exhibition"[^18]. That same year, China's own attempt to establish its first national pavilion was canceled due to SARS[^20]. Stefano Pelaggi, a researcher at Sapienza University of Rome, traces this timeline further back: he wrote that Beijing formally protested in 1999 on the grounds of "One China," after which the Biennale began removing Taiwan's name from its official promotional materials[^21].
+The status of a national pavilion was maintained for four editions. However, by 2003, after China exerted continuous pressure on the Italian organizers, Taiwan was excluded from the official list of national pavilions[^18]. That edition listed the exhibition in its "Extra 50" program under the name Taipei Fine Arts Museum of Taiwan[^58]. The Biennale began calling exhibitions in this category "Collateral Events" in 2005[^59]. In 2003, China's own attempt to establish its first national pavilion was canceled due to SARS[^20]. Stefano Pelaggi, a researcher at Sapienza University of Rome, traces this timeline further back: he wrote that Beijing formally protested in 1999 on the grounds of "One China," after which the Biennale began removing Taiwan's name from its official promotional materials[^21].
 
-Currently, the name registered for Taiwan in the official assembly list is "Taipei Fine Arts Museum of Taiwan." Pelaggi notes that this phrasing describes an institution rather than a nation, employing the same kind of compromised syntax used for "Chinese Taipei"[^21]. The 2005 Taiwan Pavilion featured artists Kao Chung-li, Tsui Kwang-yu, Lin Hsin-yi, and Kuo Yi-chen. According to reports by the _Taipei Times_ at the time, the Biennale's printed materials listed the pavilions of Taiwan and Hong Kong under "related activities"[^22]. An entry from the Taiwan Contemporary Art Archive (TCAA) notes that various circles still habitually refer to it as the "Taiwan Pavilion"[^23].
+Currently, the name registered for Taiwan in the official assembly list is "Taipei Fine Arts Museum of Taiwan." Pelaggi notes that this phrasing describes an institution rather than a nation, a naming compromise he compares to the one used for Taiwan's Olympic team[^21]. The 2005 Taiwan Pavilion featured artists Kao Chung-li, Tsui Kwang-yu, Lin Hsin-yi, and Kuo Yi-chen. According to reports by the _Taipei Times_ at the time, the Biennale's printed materials listed the pavilions of Taiwan and Hong Kong under "related activities"[^22]. An entry from the Taiwan Contemporary Art Archive (TCAA) notes that various circles still habitually refer to it as the "Taiwan Pavilion"[^23].
 
 ![An exhibition sign in red and black, reading Taipei Fine Arts Museum of Taiwan and the exhibition title The Spectre of Freedom](/article-images/art/contemporary-art-taiwan-pavilion-sign-2005.webp)
 _September 2005, Venice, an exhibition sign for the Taiwan Pavilion. Photo: [Lin Kao-chih / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%A8%81%E5%B0%BC%E6%96%AF111.jpg), CC BY-SA 4.0_
@@ -282,3 +282,7 @@ On September 5, the Taiwan Pavilion opened at the Asia Culture Center in Gwangju
 [^56]: [PTS News: Saguly Case Finalized; National Arts Council Revokes Awardee Status (2026)](https://news.pts.org.tw/article/804244) — April 17, 2026 report stating that the Supreme Court upheld the original verdict, leading the National Arts Council to revoke Saguly's National Arts Award status, and including his response to the ruling.
 
 [^57]: [NOWnews: Saguly Released on Parole After Sentence Finalized (2026)](https://www.nownews.com/news/6810039) — April 22, 2026 report covering the Supreme Court's dismissal of the appeal on April 1, the prison terms from the first and second instances, and the National Arts Council's revocation of his award status.
+
+[^58]: [Taipei Fine Arts Museum: Impossible Pavilion](https://map.tfam.museum/content/MA0205_03) — Documents the name used for the 2003 exhibition and its inclusion in Extra 50.
+
+[^59]: [Taipei Fine Arts Museum: Taiwan at the Venice Biennale, Chronology](https://www.taiwaninvenice.org/2022/chronology) — Records the change in terminology from Extra 50 to Collateral Events in 2005.

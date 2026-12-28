@@ -58,7 +58,7 @@ Peran rektor HKUST mengubah Chu Ching-wu dari seorang peneliti menjadi pembangun
 
 ## Tc=151 K: Terobosan Baru di PNAS 2026
 
-Maret 2026, Chu Ching-wu menerbitkan makalah di _Proceedings of the National Academy of Sciences_ (PNAS), melaporkan pencapaian suhu kritis superkonduktivitas Tc=151 K pada material baru.[^4] 151 K lebih tinggi dari suhu es kering (195 K), di atasnya tetap memerlukan pendinginan, namun terobosan ini lebih lanjut memperluas rentang suhu aplikasi material superkonduktor.
+Maret 2026, Chu Ching-wu menerbitkan makalah di _Proceedings of the National Academy of Sciences_ (PNAS), melaporkan pencapaian suhu kritis superkonduktivitas Tc=151 K pada material baru.[^4] 151 K lebih rendah daripada suhu sublimasi es kering (sekitar 195 K pada tekanan satu atmosfer), sehingga pendinginan tetap diperlukan, namun terobosan ini lebih lanjut memperluas rentang suhu aplikasi material superkonduktor.
 
 Tc dari 93 K (1987) ke 151 K (2026), kemajuan 39 tahun ini menunjukkan penelitian superkonduktivitas suhu tinggi belum mencapai ujungnya. Setiap rekor Tc baru membuka kembali pertanyaan: "Apakah superkonduktor suhu ruang mungkin?" Begitu superkonduktor suhu ruang terealisasi, akan mengubah biaya infrastruktur di banyak bidang secara fundamental: transmisi daya, transportasi magnetik melayang, komputasi kuantum, dan lain-lain.
 

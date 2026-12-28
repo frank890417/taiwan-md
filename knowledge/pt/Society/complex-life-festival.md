@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:59:36.071853+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **Resumo em 30 segundos:** O Festival Vida Complexa foi um encontro de jovens realizado em cinco edições entre 2016 e 2020 em Taichung, organizado por dois colegas da China Medical University que deveriam ter se tornado médicos: Hsu Hao-ning, da medicina tradicional chinesa, e Huang Yen-lin (conhecido online como Huang Dou-ni), da medicina ocidental. O nome brinca ironicamente com o Festival Vida Simples da geração de Jonathan Lee, posicionando os participantes como "não-bem-sucedidos"; cada edição reunia duzentas a trezentas pessoas, onde só se podia falar de "crescimento", nunca de "sucesso"[^1]. Cinco anos depois, o organizador principal Hsu Hao-ning permaneceu em Taichung como médico de medicina tradicional chinesa, abriu uma livraria e perdeu a eleição para vereador; a assistente visual Huang Dou-ni deixou a medicina para trabalhar com criptomoedas e, em 2025, tornou-se visiting scholar em democracia na Harvard Kennedy School[^2]. Um fórum que recusava o "sucesso", cujos organizadores e participantes acabaram cada um encontrando seu próprio tipo de sucesso, e cuja pergunta mais aguda foi a que Hsu Hao-ning fez no palco: "Você quer morrer com arrependimento ou viver desistindo?"[^3]
@@ -282,7 +282,7 @@ Fonte: Medium oficial do Festival Vida Complexa, dados históricos do Festival V
 - [Movimento Estudantil Girassol](/pt/society/sunflower-movement) — Contexto de época do Festival Vida Complexa: como aquele movimento de 2014, depois de dispersar nas ruas, se dividiu em saídas juvenis como Novo Poder, g0v, Escola Misc e Festival Vida Complexa
 - [Escola Misc](/pt/society/za-share) — Outra energia alternativa da mesma onda pós-318, mas foi na rota oposta: cresceu até virar o maior festival educacional da Ásia, contrastando com o «mantido pequeno de propósito» do Festival Vida Complexa como oposição entre scale e intimacy
 - [A Geração Slash de Taiwan](/pt/society/taiwan-slash-generation-multi-job-economy) — Contexto estrutural dos participantes do Festival Vida Complexa se autodenominarem «workaholics»: salário mediano e pressão de sobrevivência, como empurraram essa geração para múltiplos empregos
-- [FAB DAO e o Projeto Cem Picos](/art/FAB DAO與百岳計畫) — Para onde Huang Dou-ni foi depois de largar a medicina: o próximo obra de «fundir espírito cypherpunk na sociedade digital de Taiwan»
+- [FAB DAO e o Projeto Cem Picos](/pt/art/fab-dao/) — Para onde Huang Dou-ni foi depois de largar a medicina: o próximo obra de «fundir espírito cypherpunk na sociedade digital de Taiwan»
 
 ## Fontes das imagens
 

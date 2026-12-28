@@ -130,8 +130,8 @@ Damit meint sie das Wesen des Nakashi. Diese Kunst war nie dazu gedacht, für ei
 - [Entwicklung der taiwanischen Lieder](/music/taiwanese-hokkien-song-evolution/): Die bestehende Erzählung über Nakashi als Nährboden für taiwanische Lieder, von der Straßenmusik bis zur zeitgenössischen Musik.
 - [Jody Chiang](/de/people/jody-chiang/): Wie die mit zehn Jahren als Straßenmusikerin in Beitou begann, zur „Millionen-Diva“ wurde.
 - [Taiwanische KTV-Kultur](/de/music/ktv-culture/): Wie Karaoke und KTV den Markt übernommen haben, den die Live-Begleitung hinterlassen hat.
-- [Taiwanische Popmusik](/music/taiwanese-pop-music/): Vom Aufstieg und Fall der Plattenindustrie bis hin zu den Verboten während der Kriegszeit.
-- [Taiwanische Film- und Fernsehmusik](/music/taiwanese-film-and-tv-soundtracks/): Ein zeitgenössisches Beispiel, wie Lin Sheng-xiang die Atmosphäre des Nakashi in den Soundtrack von „A Sun“ einbrachte.
+- [Taiwanische Popmusik](/de/music/golden-melodies-legacy-taiwan-pop-music/): Vom Aufstieg und Fall der Plattenindustrie bis hin zu der Zensur unter dem Kriegsrecht.
+- [Taiwanische Film- und Fernsehmusik](/de/music/taiwan-screen-scoring-from-cinema-to-games/): Ein zeitgenössisches Beispiel, wie Lin Sheng-xiang die Atmosphäre des Nakashi in den Soundtrack von „The Great Buddha +“ einbrachte.
 
 ## Referenzen
 

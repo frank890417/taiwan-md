@@ -130,8 +130,8 @@ She is describing the essence of _nagashi_. This skill was never meant for a mas
 - [Evolution of Taiwanese Hokkien Songs](/en/music/taiwanese-hokkien-song-evolution/): The existing narrative of _nagashi_ as a breeding ground for Taiwanese songs, from street performing culture to contemporary music.
 - [Jody Chiang](/en/people/jody-chiang/): How starting as a ten-year-old street performer in Beitou _nagashi_ led to the position of a million-selling diva.
 - [Taiwanese KTV Culture](/en/music/ktv-culture/): How karaoke and KTV took over the market left behind by live accompaniment.
-- [Taiwan Pop Music](/en/music/taiwanese-pop-music/): From the rise and fall of the record industry to martial law bans, seeing how Taiwan's pop music outside the private rooms reached today.
-- [Taiwanese Film and TV Scores](/en/music/taiwanese-film-tv-scores/): A contemporary example of Lin Sheng-hsiang bringing the scent of _nagashi_ into the score for _The Great Buddha+_.
+- [Taiwan Pop Music](/en/music/golden-melodies-legacy-taiwan-pop-music/): From the rise and fall of the record industry to martial law bans, seeing how Taiwan's pop music outside the private rooms reached today.
+- [Taiwanese Film and TV Scores](/en/music/taiwan-screen-scoring-from-cinema-to-games/): A contemporary example of Lin Sheng-hsiang bringing the scent of _nagashi_ into the score for _The Great Buddha+_.
 
 ## References
 

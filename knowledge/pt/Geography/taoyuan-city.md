@@ -121,7 +121,7 @@ A água da planície de Taoyuan nunca foi distribuída uniformemente.
 Em 14 de junho de 1964, o vice-presidente Chen Cheng presidiu a cerimônia de conclusão do Reservatório Shimen [^16]. Com uma altura de barragem de **133,1 metros e um volume total de armazenamento de 309 milhões de metros cúbicos**, era "o maior reservatório da região do Extremo Oriente" na época [^16]. O custo da construção foi "**cerca de 3,2 bilhões de dólares new taiwanês, incluindo 1,9 bilhão de dólares em ajuda dos EUA**" [^16]. Com um período de planejamento a partir de 1954 e uma construção de 8 anos, mais de 7.500 pessoas foram mobilizadas. O Reservatório Shimen está localizado na fronteira entre os distritos de Longtan, Taoyuan, e Daxi e Fuxing. O Grande Canal de Shimen foi concluído em junho de 1964, irrigando 22.000 hectares de terras agrícolas.
 
 ![Reservatório Shimen, localizado na fronteira entre os distritos de Longtan, Taoyuan, Daxi e Fuxing. O vice-presidente Chen Cheng presidiu a cerimônia de conclusão em 14/06/1964; com uma altura de barragem de 133,1 metros e um volume total de armazenamento de 309 milhões de metros cúbicos, era o maior reservatório da região do Extremo Oriente.](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Shihmen_Reservoir_%280275%29.JPG/1280px-Shihmen_Reservoir_%280275%29.JPG)
-_Reservatório Shimen. Foto: contribuinte do Wikimedia Commons, [CC BY-SA via Wikimedia](https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).\_
+_Reservatório Shimen. Foto: contribuinte do Wikimedia Commons, [CC BY-SA via Wikimedia](<https://commons.wikimedia.org/wiki/File:Shihmen_Reservoir_(0275).JPG>)._
 
 Antes da construção do reservatório, a planície de Taoyuan dependia dos pântanos (pântanos).
 

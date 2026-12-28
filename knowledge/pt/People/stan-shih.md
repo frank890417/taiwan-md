@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T11:03:31.039995+00:00'
 ---
 
@@ -169,7 +169,7 @@ Outro invisível é a cultura. Este homem dos computadores, na fase final, mergu
 
 E a falar de "valor implícito", não se pode contornar a relação dele com a TSMC. Em 2000, Morris Chang convidou Stan Shih para administrador independente da TSMC; ficou 21 anos, até 2021, tendo presidido ao comité de remunerações[^58]. Aquele lote impressionante de acções da TSMC que tem na mão, a maior parte veio da troca de acções quando vendeu a TI-Acer à TSMC[^59]. Início de 2026, num evento público, perguntaram-lhe quantas acções da TSMC tinha; a resposta teve a sua marca: «Tantas que eu próprio não sei quantas.»[^60]
 
-Mas nunca tratou essas acções como ativo para especular. Disse: «Considero as acções como imóvel; não compro nem vendo acções, fico com os dividendos, mantenho a longo prazo.»[^61] Não é conversa. Em 2021 doou 500 acções da TSMC — os dividendos em dinheiro por cinco anos — à Universidade Nacional Yang Ming Chiao Tung, deixando explícito que doava só os dividendos, sem mexer no principal das acções, nas palavras dele «não tocar no "capital-mãe"»[^62]. Até a doar dinheiro, pratica a lógica de "pegar no implícito, guardar o longo prazo".
+Mas nunca tratou essas acções como ativo para especular. Disse: «Considero as acções como imóvel; não compro nem vendo acções, fico com os dividendos, mantenho a longo prazo.»[^61] Não é conversa. Em 2021, assinou uma carta de intenção na qual se comprometeu a doar os dividendos em dinheiro de 500 mil acções da TSMC durante cinco anos, em apoio à Universidade Nacional Yang Ming Chiao Tung. Esclareceu que continuaria a deter as acções. Nas suas palavras, não tocaria no «capital-mãe»[^62]. Até a doar dinheiro, pratica a lógica de "pegar no implícito, guardar o longo prazo".
 
 > 💡 **Sabia que?** Stan Shih, que uma vida lutou por marca, tem a Acer com capitalização de mercado nunca muito topo. A 6 de Julho de 2026, no mesmo dia de negociação, a TSMC valia cerca de 64,44 biliões de novos dólares taiwaneses, a Acer cerca de 99,97 mil milhões — diferença de mais de 600 vezes[^63]. Curiosamente, Stan Shih nunca foge a esta distância. Disse ele próprio em inglês: «If we are talking about making money, we are not good as TSMC.» (Se é para falar de ganhar dinheiro, não somos bons como a TSMC.) Mas emendou logo a segunda metade: se for pela contribuição e influência na indústria de alta tecnologia, ele acha que a Acer teve papel muito importante[^64]. Ele já usou o seu quadro "explícito vs implícito" para resolver esta distância: ganhar dinheiro é explícito; talento e influência são implícitos; e a vida dele apostou sempre no segundo.
 
@@ -326,7 +326,7 @@ A criança que cresceu em Lukang vendo a mãe vender ovos de pato acabou, no fim
 
 [^61]: [China Times: Stan Shih fala de posições na TSMC](https://www.chinatimes.com/realtimenews/20260224002810-260404) — _China Times_ transcreve textualmente Stan Shih «Considero as acções como imóvel, não compro nem vendo acções, fico com os dividendos, mantenho a longo prazo».
 
-[^62]: [Liberty Finance: Stan Shih doa 500 acções TSMC 5 anos dividendos à Yang Ming Chiao Tung](https://ec.ltn.com.tw/article/breakingnews/3625184) — _Liberty Finance_ (2021-08-02) transcreve textualmente doação de «500 acções da TSMC de dividendos em dinheiro, por 5 anos», explicitamente «não tocar no "capital-mãe" (refere-se às acções da TSMC)», só doa dividendos, não mexe no principal.
+[^62]: [Liberty Finance: Stan Shih compromete-se a doar cinco anos de dividendos em dinheiro de 500 mil acções da TSMC](https://ec.ltn.com.tw/article/breakingnews/3625184) — A Liberty Finance noticiou em 02-08-2021 que Stan Shih assinou uma carta de intenção para doar, durante cinco anos, os dividendos em dinheiro de 500 mil acções da TSMC em apoio à Universidade Nacional Yang Ming Chiao Tung. As acções continuariam na sua posse.
 
 [^63]: [Yahoo Finance: Capitalização TSMC, Acer (2026-07-06)](https://tw.stock.yahoo.com/quote/2330.TW) — Com base no preço de 6 Julho 2026 e acções emitidas: TSMC (2330) capitalização cerca de 64,44 biliões de novos dólares taiwaneses, Acer (2353) cerca de 99,97 mil milhões, diferença cerca de 644,6 vezes. Números financeiros variam com cotação; este é instantâneo desse dia.
 

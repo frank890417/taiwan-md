@@ -59,7 +59,7 @@ O papel de reitor transformou Chu de pesquisador em construtor institucional. Em
 
 ## Tc=151K: o novo avanço na PNAS 2026
 
-Em março de 2026, Chu publicou nos _Anais da Academia Nacional de Ciências dos EUA_ (PNAS) um artigo relatando a realização de temperatura crítica supercondutora de 151K em novo material. [^4] 151K ainda está acima da temperatura do gelo seco (195K) e requer resfriamento, mas o avanço amplia ainda mais a faixa de temperatura de aplicação dos materiais supercondutores.
+Em março de 2026, Chu publicou nos _Anais da Academia Nacional de Ciências dos EUA_ (PNAS) um artigo relatando a realização de temperatura crítica supercondutora de 151K em novo material. [^4] 151 K ainda está abaixo da temperatura de sublimação do gelo seco (cerca de 195 K à pressão de uma atmosfera) e requer resfriamento, mas o avanço amplia ainda mais a faixa de temperatura de aplicação dos materiais supercondutores.
 
 O Tc subiu de 93K (1987) para 151K (2026); esses 39 anos de progresso mostram que a pesquisa em supercondutividade de alta temperatura ainda não chegou ao fim. Cada novo recorde de Tc reabre a pergunta: "A supercondutividade em temperatura ambiente é possível?" Uma vez alcançada, transformará radicalmente a infraestrutura de custos em transmissão de energia, transporte por levitação magnética, computação quântica e outros campos.
 

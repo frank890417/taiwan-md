@@ -53,7 +53,7 @@ Er sagte über sich selbst, dass er nie jemand war, der sehr ernsthaft lernte, s
 
 Seine beiden Betreuer während seiner akademischen Laufbahn waren zufälligerweise mit derselben Person verbunden. Sein Doktorvater an der NCTU war Wu Ching-yuan, sein Betreuer an der Yale University war Ma Zoping; beide waren Kommilitonen von Hu Cheng-ming. Hu Cheng-ming wird als „Vater des dreidimensionalen Transistors“ bezeichnet. Wei hatte seinen Namen bereits während seiner Studienzeit gehört, erst als Hu als Chief Technology Officer zu TSMC kam, ergab sich die Gelegenheit, ihn persönlich kennenzulernen[^8].
 
-Wu Chung-yu, der ehemalige Präsident der NCTU, kennt C.C. Wei seit fast vierzig Jahren. Als das Magazin 《遠見》 (Vision) ihn 2013 nach diesem Mann fragte, lachte er erst eine Weile, bevor er sagte, dass C.C. Wei sehr humorvoll sei und anderen stets „positive Energie“ vermittle[^9].
+Wu Chung-yu, der ehemalige Präsident der NCTU, kennt C.C. Wei seit fast vierzig Jahren. Als das Magazin Global Views Monthly (《遠見》) ihn 2013 nach diesem Mann fragte, lachte er erst eine Weile, bevor er sagte, dass C.C. Wei sehr humorvoll sei und anderen stets „positive Energie“ vermittle[^9].
 
 Als er nach seiner Promotion auf Jobsuche ging, war der erste, der ihn interviewte, Chiang Shang-yi, der zufälligerweise ebenfalls ein Kommilitone von Hu Cheng-ming war[^8]. Er arbeitete nacheinander bei Texas Instruments, STMicroelectronics und dem singapurischen Unternehmen Chartered Semiconductor[^6]. Bei STMicroelectronics war er Senior Manager für die Entwicklung von Logik- und SRAM-Technologien, während er bei Chartered als Senior Vice President der Technik tätig war[^10]. Im Jahr 1998 trat er TSMC bei[^10].
 
@@ -77,7 +77,7 @@ Morris Chang lobte ihn später dafür, dass es ihm nichts ausmachte, wie viele M
 
 Unter den Vizepräsidenten von TSMC kursiert eine Geschichte: Einmal wurde C.C. Wei von Morris Chang „kritisiert“. Er antwortete darauf: „Herr Vorsitzender, Sie können meine Intelligenz infrage stellen, aber bitte stellen Sie nicht meine Loyalität gegenüber TSMC infrage.“[^9]
 
-Ein Journalist von 《遠見》 fragte ihn persönlich, ob er der Einzige sei, der es wagte, Morris Chang zu widersprechen. Zuerst lachte er laut auf und sagte, er erinnere sich nicht, fügte dann aber hinzu: „Damals hatte ich noch nicht gelernt, ‚zuzuhören‘; heute wage ich es nicht mehr!“[^9]. Hu Zheng-ming, der Vorsitzende von Duntai Electronics, der mit ihm zusammengearbeitet hat, sagte hingegen, dass C.C. Wei vor seinem Chef keineswegs ein „Yes Man“ sei[^9].
+Ein Journalist von 《遠見》 fragte ihn persönlich, ob er der Einzige sei, der es wagte, Morris Chang zu widersprechen. Zuerst lachte er laut auf und sagte, er erinnere sich nicht, fügte dann aber hinzu: „Damals hatte ich noch nicht gelernt, ‚zuzuhören‘; heute wage ich es nicht mehr!“[^9]. Genda Hu (胡正大), der Vorsitzende von Duntai Electronics, der mit ihm zusammengearbeitet hat, sagte hingegen, dass C.C. Wei vor seinem Chef keineswegs ein „Yes Man“ sei[^9].
 
 Das Wort „zuhören“ tauchte später erneut in seinen Reden auf. Bei seiner Verleihung eines Ehrendoktorats im Jahr 2024 sagte er, das, was er von Morris Chang gelernt habe, sei das „Listen“ (Zuhören) – auch wenn er selbst bis heute oft wie ein Kind dazwischenrede[^6]. Bei einer Ansprache vor Studenten der National Taiwan University im Jahr 2026 thematisierte er erneut den Unterschied zwischen „hear“ und „listen“: Ersteres bedeute, dass etwas durch das linke Ohr hinein- und durch das rechte wieder hinausgeht, während Letzteres bedeute, die Worte anderer wirklich aufzunehmen[^7].
 
@@ -196,11 +196,11 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^8]: [104 Career:魏哲家 über Hu Zheng-ming](https://blog.104.com.tw/cc-wei-chenming-hu-finfet-bsim/) — Das Vorwort, das魏哲家 für die Memoiren von Hu Zheng-ming schrieb und erklärt, dass Wu Ching-yuan, Ma Zuo-ping und Hu Zheng-ming Kommilitonen an der Universität waren.
 
-[^9]: [CommonWealth Magazine: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Mark Liu, Wu Chung-yu, Hu Zheng-da und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
+[^9]: [Global Views Monthly: Die unbekannte Seite von魏哲家](https://www.gvm.com.tw/article/18852) — Mark Liu, Wu Chung-yu, Genda Hu und andere sprechen über魏哲家 und dokumentieren seine Reaktion auf Morris Changs Kritik sowie seine Zeit in der Geschäftsentwicklung.
 
 [^10]: [ITRI:院士魏哲家](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Vorstellungsseite des ITRI-Fellows, die Titel bei STMicroelectronics und Atmel auflistet, seinen Eintritt bei TSMC im Jahr 1998 sowie Details zur 0,13-Mikrometer-Ausbeute und dem Upgrade der 8-Zoll-Fabriken nennt.
 
-[^11]: [Inside Weekly: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Mark Liu und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
+[^11]: [Business Today: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Mark Liu und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
 
 [^12]: [Digital Age: Morris Chang übergibt CEO-Posten](https://www.bnext.com.tw/article/30018/BN-ARTICLE-30018) — Personalbericht nach der Vorstandssitzung 2013, wonach Mark Liu und魏哲家 zu General Managern und Co-CEOs befördert wurden.
 
@@ -246,7 +246,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^33]: [Focus Taiwan: Trump walks back chip remarks](https://focustaiwan.tw/politics/202612240005) — Bericht vom 24. Dezember 2026, einschließlich der Auflistung der Investitionssummen von TSMC in Arizona und Brazos County, Texas.
 
-[^34]: [Common Week: TSMC Earnings Call im Januar 2026](https://www.businesstoday.com.tw/article/category/183008/post/202601150037/) — Enthält Originalzitate von C.C. Wei über die angespannte Lage sowie die Überprüfung der Nachfrage und der finanziellen Leistungsfähigkeit der Kunden bei Cloud-Service-Anbietern.
+[^34]: [Business Today: TSMC Earnings Call im Januar 2026](https://www.businesstoday.com.tw/article/category/183008/post/202601150037/) — Enthält Originalzitate von C.C. Wei über die angespannte Lage sowie die Überprüfung der Nachfrage und der finanziellen Leistungsfähigkeit der Kunden bei Cloud-Service-Anbietern.
 
 [^35]: [Digital Age: Highlights der TSMC Earnings Call für das vierte Quartal 2025](https://www.bnext.com.tw/article/89789/tsmc-2025-q4) — Zusammenfassung der Schätzungen für die Investitionsausgaben von 52 bis 56 Milliarden US-Dollar im Jahr 2026 sowie C.C. Weis Antworten zur KI-Nachfrage.
 
@@ -258,7 +258,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^39]: [UDN: C.C. Wei kündigt zusätzliche Investitionen in Höhe von 100 Milliarden US-Dollar in Arizona an](https://udn.com/news/story/7252/9631844) — Bericht zur Earnings Call im Juli 2026, der die Zusatzinvestitionen in Arizona sowie den Bau von 13 fortschrittlichen Packaging-Werken in Taiwan umfasst.
 
-[^40]: [Common Week: TSMC Earnings Call für das dritte Quartal 2026](https://www.businesstoday.com.tw/article/category/183008/post/202610150017/) — Bericht vom 15. Oktober 2026, in dem CFO Huang Jen-chao die jährlichen Investitionsausgaben auf 60 bis 64 Milliarden US-Dollar schätzt und C.C. Wei über die 20 im Bau befindlichen Fabriken sowie Terafab spricht.
+[^40]: [Business Today: TSMC Earnings Call für das dritte Quartal 2026](https://www.businesstoday.com.tw/article/category/183008/post/202610150017/) — Bericht vom 15. Oktober 2026, in dem CFO Huang Jen-chao die jährlichen Investitionsausgaben auf 60 bis 64 Milliarden US-Dollar schätzt und C.C. Wei über die 20 im Bau befindlichen Fabriken sowie Terafab spricht.
 
 [^41]: [PTS News: Einige TSMC-Mitarbeiter unzufrieden mit Anpassung der Boni](https://news.pts.org.tw/article/810336) — Bericht vom Mai 2026 über den Widerstand gegen die Anpassung der Bonusquote und die Erklärungen von C.C. Wei.
 

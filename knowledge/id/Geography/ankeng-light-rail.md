@@ -149,7 +149,7 @@ Jadi, pemandangan LRT Ankeng paling layak diinget, mungkin bukan potong pita upa
 
 [^3]: [Biro Teknik MRT Pemerintah Kota New Taipei: LRT Ankeng](https://www.dorts.ntpc.gov.tw/about/route/jW0OdPGn2nbJ) — Halaman proyek rute resmi, catet 7,5 km, 9 stasiun, rute K1 sampai K9, transit Shisizhang, serta inspeksi, izin operasional dan waktu buka 2023.
 
-[^4]: [Biro Teknik MRT Pemerintah Kota New Taipei: Penjelasan Soal LRT Ankeng Dapat Forward-looking 3,4 Miliar Penumpang Tidak Sebagus Estimasi](https://www.dorts.ntpc.gov.tw/news/factcheckerInfo/7PVdqnY9ZGLb?page=1) — Penjelasan resmi 2023, uraikan biaya disetujui, target penumpang tahun target, pandemi dan perubahan perilaku komuter, kepemilikan motor, kelahiran rendah dan pengembangan sepanjang rute dll faktor.
+[^4]: [Biro Teknik MRT Pemerintah Kota New Taipei: Penjelasan Soal LRT Ankeng Mendapat Subsidi Sekitar NT$3,4 Miliar dari Program Infrastruktur Berwawasan ke Depan, tetapi Jumlah Penumpang di Bawah Perkiraan](https://www.dorts.ntpc.gov.tw/news/factcheckerInfo/7PVdqnY9ZGLb?page=1) — Penjelasan resmi 2023, uraikan biaya disetujui, target penumpang tahun target, pandemi dan perubahan perilaku komuter, kepemilikan motor, kelahiran rendah dan pengembangan sepanjang rute dll faktor.
 
 [^5]: [Web Pariwisata Kota New Taipei: Kenal Sistem LRT Ankeng, Nikmati Pemandangan Sepanjang Jalan](https://newtaipei.travel/zh-tw/column/757) — Info pariwisata resmi, kasih kapasitas kereta, low-floor dan kecepatan maks, tiket dan operasi pintu, headway sibuk/sepi, lima jalur feeder, YouBike dan info wisata sepanjang rute.
 

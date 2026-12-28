@@ -20,6 +20,14 @@ from lib.categories import CONTENT_CATEGORY_FOLDERS
 
 LICENSE = re.compile(r"CC BY(?:-SA)? (?:1\.0|2\.0|2\.5|3\.0|4\.0)|CC0(?: 1\.0)?|Public [Dd]omain")
 
+# Treat only equivalent labels as aliases. Keep the displayed article metadata
+# and send jurisdiction-qualified labels to manual review.
+LICENSE_ALIASES = {
+    "公有領域 (Public domain)": "Public domain",
+    "CC0 1.0 Public Domain": "CC0 1.0",
+    "CC0 1.0 公有領域": "CC0 1.0",
+}
+
 
 class HeaderLoader(yaml.SafeLoader):
     def compose_node(self, parent, index):
@@ -79,7 +87,7 @@ def issues_for(base, articles):
     issues = set()
     licenses = set()
     for row in articles:
-        license_name = row["license"]
+        license_name = LICENSE_ALIASES.get(row["license"], row["license"])
         if license_name:
             licenses.add(license_name.lower())
         if not LICENSE.fullmatch(license_name):

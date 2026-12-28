@@ -386,7 +386,7 @@ Dieser Artikel verwendet 9 gemeinfreie / CC-lizenzierte Bilder, die alle im Verz
 
 [^38]: [Tatler Asia — Nationaler Bubble-Tea-Tag](https://www.tatlerasia.com/dining/drinks/national-bubble-tea-day-zh-hant) — Tatler Asia dokumentiert die Geschichte des Internationalen Bubble-Tea-Tags am 30. April, der 2018 von der US-Marke Kung Fu Tea ins Leben gerufen wurde, und dass Kung Fu Tea 2010 von drei taiwanesischen Unternehmern in New York gegründet wurde.
 
-[^39]: [CommonWealth Magazine — Eine Tasse Bubble Tea schüttelt Taiwans neues Wirtschaftswunder hervor](https://event.gvm.com.tw/201811_bubble-tea/) — CommonWealth Magazine-Spezial zur Bubble-Tea-Wirtschaft, mit Marktdaten: jährlicher Absatz in Taiwan 1,02 Milliarden Becher, 44 Becher pro Kopf, Umsatz 50 Milliarden NT-Dollar, globale Bubble-Tea-Industrie bis 2027 voraussichtlich 43 Milliarden US-Dollar (129 Milliarden NT-Dollar).
+[^39]: [Global Views Monthly — Eine Tasse Bubble Tea schüttelt Taiwans neues Wirtschaftswunder hervor](https://event.gvm.com.tw/201811_bubble-tea/) — Global Views Monthly-Spezial zur Bubble-Tea-Wirtschaft, mit Marktdaten: jährlicher Absatz in Taiwan 1,02 Milliarden Becher, 44 Becher pro Kopf, Umsatz 50 Milliarden NT-Dollar, globale Bubble-Tea-Industrie bis 2027 voraussichtlich 43 Milliarden US-Dollar (129 Milliarden NT-Dollar).
 
 [^40]: [Außenministerium NSPP — Die Kunst eines Getränks: Taiwans Handgeschüttelte Getränke erobern die Welt](https://nspp.mofa.gov.tw/nspp/news.php?unit=406&post=234079) — Offizielle Aufzeichnung der Plattform für die Neue-Südwärts-Politik des Außenministeriums zur globalen Expansion taiwanesischer Handgeschüttelter Getränke: präsent in über 40 Ländern, 300 Städten; konkreter Expansionszeitstrahl von 50 Lan, Gong Cha, Chun Shui Tang etc.
 

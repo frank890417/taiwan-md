@@ -27,9 +27,9 @@ relatedDiary: ['2026-07-06-133221-施振榮-rewrite']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/施振榮.md'
-sourceCommitSha: '8b1c9d0b01'
-sourceContentHash: 'sha256:c0c68a7d30d1ac37'
-sourceBodyHash: 'sha256:ff65be9cb90549d3'
+sourceCommitSha: '73b6583aa'
+sourceContentHash: 'sha256:215a55ae511690fa'
+sourceBodyHash: 'sha256:d7e43bab4d55a273'
 translatedAt: '2026-12-02T11:01:24.487460+00:00'
 ---
 
@@ -175,7 +175,7 @@ Un autre domaine invisible, c'est la culture et les arts. Cet homme qui a fait c
 
 Et lorsqu'on parle de « valeur invisible », on ne peut pas passer sous silence sa relation avec TSMC. En 2000, Morris Chang l'a invité à devenir administrateur indépendant de TSMC, poste qu'il a occupé pendant 21 ans, jusqu'en 2021, en présidant également le comité de rémunération de TSMC[^58]. L'impressionnant paquet d'actions TSMC qu'il détient provient pour l'essentiel de l'échange d'actions lors de la vente de TiTech à TSMC[^59]. Au début de 2026, lors d'une apparition publique, on lui a demandé combien d'actions TSMC il possédait exactement ; sa réponse était à son image : « Tellement que je ne sais même pas moi-même combien j'en ai. »[^60]
 
-Mais il n'a jamais considéré ces actions comme des actifs à spéculer. Il dit : « Je considère les actions comme de l'immobilier ; je n'achète ni ne vends d'actions, je touche les dividendes et je les conserve à long terme. »[^61] Ce ne sont pas de vains mots. En 2021, il a fait don de 500 actions TSMC et de leurs dividendes en numéraire sur cinq ans à l'Université nationale Yang Ming Chiao Tung, en précisant explicitement qu'il ne donnait que les dividendes sans toucher au capital-actions, ce qu'il appelle « ne pas toucher au "capital-mère" »[^62]. Même dans ses dons, il met en pratique cette logique de « prendre l'implicite, garder le long terme ».
+Mais il n'a jamais considéré ces actions comme des actifs à spéculer. Il dit : « Je considère les actions comme de l'immobilier ; je n'achète ni ne vends d'actions, je touche les dividendes et je les conserve à long terme. »[^61] Ce ne sont pas de vains mots. En 2021, il a signé une lettre d’intention dans laquelle il s’engageait à verser pendant cinq ans les dividendes en numéraire de 500 000 actions TSMC pour soutenir l’Université nationale Yang Ming Chiao Tung. Il a précisé qu’il conserverait les actions elles-mêmes, ce qu’il appelle « ne pas toucher au capital-mère »[^62]. Même dans ses dons, il met en pratique cette logique de « prendre l'implicite, garder le long terme ».
 
 > 💡 **Saviez-vous que ?** Malgré une vie consacrée à bâtir une marque, la capitalisation boursière d'Acer n'a jamais été des plus élevées. En prenant la même journée de cotation, le 6 juillet 2026, la capitalisation de TSMC s'élevait à environ 64 440 milliards de NT$, celle d'Acer à environ 999,7 milliards de NT$ — un écart de plus de 600 fois[^63]. Ce qui est intéressant, c'est que Stan Shih n'a jamais fui cet écart. Il l'a dit lui-même en anglais : « If we are talking about making money, we are not good as TSMC. » (Pour parler de gagner de l'argent, nous ne valons pas TSMC.) Mais il a immédiatement ajouté l'autre moitié de la phrase : s'il s'agit de la contribution et de l'influence sur l'industrie de haute technologie, il estime qu'Acer a joué un rôle très important[^64]. Depuis longtemps, il a utilisé son propre cadre « explicite vs implicite » pour trouver la réponse à cet écart : gagner de l'argent est explicite, les talents et l'influence sont implicites, et c'est sur ce second terme qu'il a parié toute sa vie.
 
@@ -332,7 +332,7 @@ L'enfant qui a grandi à Lukang en regardant sa mère vendre des œufs de cane e
 
 [^61]: [China Times : Stan Shih évoque sa détention d'actions TSMC](https://www.chinatimes.com/realtimenews/20260224002810-260404) — China Times reproduit textuellement les propos de Stan Shih : « Je considère que les actions sont toutes de l'immobilier, je n'achète ni ne vends d'actions, je ne touche que les dividendes, je les conserve à long terme. »
 
-[^62]: [Liberty Finance : Stan Shih fait don des dividendes de 500 actions TSMC pendant 5 ans à l'Université Yang Ming Chiao Tung](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Finance (2021-08-02) reproduit textuellement que Stan Shih fait don des « dividendes en espèces de 500 actions TSMC, pour une durée de 5 ans », précisant explicitement « ne pas toucher au "capital de base" (désignant les actions TSMC) », ne donnant que les dividendes sans toucher au principal.
+[^62]: [Liberty Finance : Stan Shih s’engage à verser cinq ans de dividendes en numéraire de 500 000 actions TSMC](https://ec.ltn.com.tw/article/breakingnews/3625184) — Liberty Finance a rapporté le 02-08-2021 que Stan Shih avait signé une lettre d’intention pour verser pendant cinq ans les dividendes en numéraire de 500 000 actions TSMC au bénéfice de l’Université nationale Yang Ming Chiao Tung. Il conserverait les actions elles-mêmes.
 
 [^63]: [Yahoo Finance : Capitalisation boursière de TSMC et d'Acer (2026-07-06)](https://tw.stock.yahoo.com/quote/2330.TW) — Sur la base du cours de bourse et du nombre d'actions émises au 6 juillet 2026 : TSMC (2330) capitalisation d'environ NT$ 64,44 billions, Acer (2353) d'environ NT$ 99,97 milliards, soit un ratio d'environ 644,6 fois. Les chiffres financiers varient selon le cours de bourse, ceci est une estimation à une date précise.
 

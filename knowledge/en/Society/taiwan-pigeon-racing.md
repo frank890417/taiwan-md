@@ -21,10 +21,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Society/賽鴿.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:f56149ea65f8ae88'
-sourceBodyHash: 'sha256:03d653f96edfb95d'
-translatedAt: '2026-11-28T21:00:12.868082+00:00'
+sourceCommitSha: '24cb17fb46'
+sourceContentHash: 'sha256:7933f71d23ada24e'
+sourceBodyHash: 'sha256:9b915f2b52c83aa8'
+translatedAt: '2026-12-27T13:57:13+00:00'
 ---
 
 # Taiwan's Pigeon Racing: Letting Young Birds Fly Into a Wind Without Referees
@@ -135,11 +135,11 @@ Even harder to distinguish is the phenomenon of "running pigeons" (pigeons that 
 
 This statement reveals another side of the system. When the official referee only acknowledges whether the pigeon returned to the loft within the time limit, offshore residents, pigeon captors, and pigeon owners develop their own "homecoming" transactions outside the formal rules. It does not fit the imagination of fair competition, but it may be viewed by participants as a rescue in reality.
 
-## The Referendum Did Not End the Problem
+## The Ban Proposal Never Reached a Vote
 
-In 2024, animal protection groups proposed a referendum to ban sea pigeon racing. After the first phase of signature collection was submitted, it was rejected by the Central Election Commission at the end of the year. [^1] The Society for the Protection of Life subsequently explained that the referendum should be viewed as an animal protection advocacy to bring sea pigeon racing into public discussion, and argued for reviewing the racing system, gambling, and government supervision. This is the stance of the advocacy group and should be read separately from the Control Yuan's investigation conclusions. [^8]
+On July 19, 2024, animal protection groups submitted a national referendum proposal to the Central Election Commission to ban sea pigeon racing. The commission held a hearing and asked the proponents to revise the proposal. On December 20, 2024, it reviewed the revised proposal and found that it still did not meet the legal requirements. The commission notified the lead proposer of the rejection by letter in January 2025. The proposal never reached a vote. [^9] The Society for the Protection of Life subsequently explained that the referendum should be viewed as an animal protection advocacy to bring sea pigeon racing into public discussion, and argued for reviewing the racing system, gambling, and government supervision. This is the stance of the advocacy group and should be read separately from the Control Yuan's investigation conclusions. [^8]
 
-The referendum did not make pigeon racing disappear immediately, nor did it render judgment on all controversies. The questions it left behind are actually clearer: If the competition can continue, who must publicly disclose the return rate every season, who must track missing pigeons, who is responsible for post-race abandonment, and who can make pigeon fanciers understand that "fairness" is not only established during the draw?
+The proposal brought questions about how to oversee pigeon racing into public discussion: If the competition can continue, who must publicly disclose the return rate every season, who must track missing pigeons, who is responsible for post-race abandonment, and who can make pigeon fanciers understand that "fairness" is not only established during the draw?
 
 Pigeon racing deserves to be understood, but that does not mean all racing systems deserve to be preserved. The care technology of pigeon fanciers, the local memories of lofts, and the social networks of the underground economy are all part of Taiwan's life. Questions about animal welfare are also part of Taiwan's life and cannot be brushed aside with "everyone plays like this."
 
@@ -197,3 +197,5 @@ Pigeon racing does not leave behind a black-and-white choice question. It is mor
 [^7]: [Fu-nian Tsao, Hsiao-wei Chen, Fu-nian Tsao, "Another Chapter of Pigeon Racing: Kidnappers, Running Pigeon Alliances, and the Special Ecology of 'Bird Wealth' Falling from the Sky on Offshore Islands", The Reporter, 2025-01-06](https://www.twreporter.org/a/racing-pigeon-catcher-on-liuqiu-island) — See original link for supplementary content data
 
 [^8]: [Zong-xun Ho, "[2024 AVOT] Why Launch a Referendum Against Sea Pigeon Racing", Society for the Protection of Life, 2025-02-12](https://www.lca.org.tw/article/21064) — See original link for supplementary content data
+
+[^9]: [Central Election Commission: Proceedings on the Proposal to Ban Sea Pigeon Racing](https://web.cec.gov.tw/referendum/article/43420) — Records the proposal, hearing, revisions, rejection and associated notices.

@@ -58,7 +58,7 @@ The role of HKUST president shifted Chu from researcher to institution builder. 
 
 ## Tc=151K: A New PNAS Breakthrough in 2026
 
-In March 2026, Chu published a paper in the _Proceedings of the National Academy of Sciences_ (PNAS), reporting a superconducting critical temperature of Tc=151K in a new material.[^4] Although 151K is above the temperature of dry ice (195K) and still requires cooling, this breakthrough further expands the usable temperature range of superconducting materials.
+In March 2026, Chu published a paper in the _Proceedings of the National Academy of Sciences_ (PNAS), reporting a superconducting critical temperature of Tc=151K in a new material.[^4] Although 151 K is below the sublimation temperature of dry ice (about 195 K at one atmosphere) and still requires cooling, this breakthrough further expands the usable temperature range of superconducting materials.
 
 The movement from Tc=93K in 1987 to 151K in 2026 shows that high-temperature superconductivity research has not yet reached its endpoint after 39 years. Every new Tc record reopens the question: "Is room-temperature superconductivity possible?" If room-temperature superconductors are realized, they will fundamentally change the infrastructure costs of power transmission, maglev transportation, quantum computing, and many other fields.
 

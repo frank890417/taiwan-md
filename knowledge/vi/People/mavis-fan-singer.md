@@ -116,11 +116,11 @@ Lần "biến mất" tiếp theo của cô có thể cũng không phải một l
 
 **Đọc thêm**:
 
-- [Dương Thừa Lâm](/people/dương-thừa-lâm) — Một nữ ca sĩ Đài Loan khác từ con đường thần tượng sang quay xoay khác, trong 25 năm giành lại "bị ai định nghĩa" từng inch một, cho đến khi viết tên mình vào cột nhà sản xuất
-- [Ngụy Như Hiên](/people/ngụy-như-hiên) — Quỹ đạo tương tự trong nửa sau những năm 2000 từ dòng chảy chính luồng truyền thông rút vào âm nhạc độc lập, để tiếng hát hơn khuôn mặt hơn
-- [Trần Kiến Kỳ](/people/trần-kiến-kỳ) — Nhà sản xuất hoạt động cùng thời kỳ với Xưởng làm việc Lâm Vĩ Triết, bối cảnh liên quan trong thời kỳ "Còn có cách nào khác không?"
-- [Trịnh Nghi Nông](/people/trịnh-nghi-nông) — Cũng là một nhà sáng tác công khai viết sự sụp đổ của chính mình, rồi dùng tác phẩm quay lại chăm sóc những người khác cũng đang sụp đổ
-- [Khả Trí Thường](/people/khả-trí-thường) — Một ca sĩ sáng tác khác lâu năm nằm ở ranh giới giữa chính luồng và âm nhạc độc lập, làm việc theo tốc độ của chính mình
+- [Dương Thừa Lâm](/vi/people/rainie-yang/) — Một nữ ca sĩ Đài Loan khác từ con đường thần tượng sang quay xoay khác, trong 25 năm giành lại "bị ai định nghĩa" từng inch một, cho đến khi viết tên mình vào cột nhà sản xuất
+- [Ngụy Như Hiên](/vi/people/waa-wei-singer/) — Quỹ đạo tương tự trong nửa sau những năm 2000 từ dòng chảy chính luồng truyền thông rút vào âm nhạc độc lập, để tiếng hát hơn khuôn mặt hơn
+- [Trần Kiến Kỳ](/vi/people/chen-chien-chi-music-producer/) — Nhà sản xuất hoạt động cùng thời kỳ với Xưởng làm việc Lâm Vĩ Triết, bối cảnh liên quan trong thời kỳ "Còn có cách nào khác không?"
+- [Trịnh Nghi Nông](/vi/people/cheng-i-nung/) — Cũng là một nhà sáng tác công khai viết sự sụp đổ của chính mình, rồi dùng tác phẩm quay lại chăm sóc những người khác cũng đang sụp đổ
+- [Khả Trí Thường](/vi/people/ke-zhi-tang-musician/) — Một ca sĩ sáng tác khác lâu năm nằm ở ranh giới giữa chính luồng và âm nhạc độc lập, làm việc theo tốc độ của chính mình
 
 ## Tài liệu tham khảo
 
