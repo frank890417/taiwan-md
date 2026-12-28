@@ -8,6 +8,9 @@
  * 文案：src/i18n/income/tool-tax.ts。外框、標題、免責與來源由外層 ToolFrame 給。
  */
 import '../../../styles/income-tool.css';
+import IncomeHelp from '../IncomeHelp.astro';
+import { useTopicsT } from '../../../i18n/topics';
+import IncomeNumberField from '../IncomeNumberField.astro';
 import type { Lang } from '../../../config/languages';
 import { useIncomeT, incomeLocale } from '../../../i18n/income';
 import {
@@ -26,6 +29,7 @@ export interface Props {
 const { lang, variant = 'inline' } = Astro.props;
 const t = useIncomeT(lang);
 const loc = incomeLocale(lang);
+const reading = useTopicsT(lang)('tool.section.reading');
 const K = (k: string) => `income.tax.${k}`;
 
 const ALL = { '114': tax114, '115': tax115 } as unknown as Record<
@@ -116,11 +120,9 @@ const kvRows: [string, string, boolean?][] = [
         </label>
       </div>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t(K('field.salary'))}</span>
-          <input {...money('salary')} />
-          <span class="inc-hint">{t(K('field.salary.hint'))}</span>
-        </label>
+        <IncomeNumberField label={t(K('field.salary'))} {...money('salary')}>
+          {t(K('field.salary.hint'))}
+        </IncomeNumberField>
         <label class="inc-field" data-show="spouse" hidden={!show.spouse}>
           <span>{t(K('field.spouseSalary'))}</span>
           <input {...money('spouseSalary')} />
@@ -131,27 +133,27 @@ const kvRows: [string, string, boolean?][] = [
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t(K('legend.family'))}</legend>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t(K('field.general'))}</span>
-          <input {...counts('general')} />
-          <span class="inc-hint">{t(K('field.general.hint'))}</span>
-        </label>
+        <IncomeNumberField label={t(K('field.general'))} {...counts('general')}>
+          {t(K('field.general.hint'))}
+        </IncomeNumberField>
         <label class="inc-field">
           <span>{t(K('field.elderly70'))}</span>
           <input {...counts('elderly70')} />
         </label>
       </div>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t(K('field.minorChildren'))}</span>
-          <input {...counts('minorChildren')} />
-          <span class="inc-hint">{t(K('field.minorChildren.hint'))}</span>
-        </label>
-        <label class="inc-field">
-          <span>{t(K('field.preschool'))}</span>
-          <input {...counts('preschool')} />
-          <span class="inc-hint">{t(K('field.preschool.hint'))}</span>
-        </label>
+        <IncomeNumberField
+          label={t(K('field.minorChildren'))}
+          {...counts('minorChildren')}
+        >
+          {t(K('field.minorChildren.hint'))}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t(K('field.preschool'))}
+          {...counts('preschool')}
+        >
+          {t(K('field.preschool.hint'))}
+        </IncomeNumberField>
       </div>
       <p class="inc-hint inc-clamp" data-show="clamp" hidden={!show.clamp}>
         <span data-out="clamp">{o.clamp}</span>
@@ -192,11 +194,12 @@ const kvRows: [string, string, boolean?][] = [
           </label>
         </div>
         <div class="inc-row">
-          <label class="inc-field">
-            <span>{t(K('field.college'))}</span>
-            <input {...counts('college')} />
-            <span class="inc-hint">{t(K('field.college.hint'))}</span>
-          </label>
+          <IncomeNumberField
+            label={t(K('field.college'))}
+            {...counts('college')}
+          >
+            {t(K('field.college.hint'))}
+          </IncomeNumberField>
           <label class="inc-field">
             <span>{t(K('field.disabled'))}</span>
             <input {...counts('disabled')} />
@@ -224,16 +227,15 @@ const kvRows: [string, string, boolean?][] = [
           </label>
         </fieldset>
         <div class="inc-row">
-          <label class="inc-field">
-            <span>{t(K('field.rent'))}</span>
-            <input {...money('rent')} />
-            <span class="inc-hint">{t(K('field.rent.hint'))}</span>
-          </label>
-          <label class="inc-field">
-            <span>{t(K('field.withheld'))}</span>
-            <input {...money('withheld')} />
-            <span class="inc-hint">{t(K('field.withheld.hint'))}</span>
-          </label>
+          <IncomeNumberField label={t(K('field.rent'))} {...money('rent')}>
+            {t(K('field.rent.hint'))}
+          </IncomeNumberField>
+          <IncomeNumberField
+            label={t(K('field.withheld'))}
+            {...money('withheld')}
+          >
+            {t(K('field.withheld.hint'))}
+          </IncomeNumberField>
         </div>
       </div>
     </details>
@@ -241,7 +243,14 @@ const kvRows: [string, string, boolean?][] = [
 
   <div class="inc-result" aria-live="polite">
     <div class="inc-headline">
-      <span class="inc-headline-k">{t(K('result.total'))}</span>
+      <div class="inc-help-heading">
+        <span class="inc-headline-k">{t(K('result.total'))}</span><IncomeHelp
+          label={reading}
+        >
+          <p class="inc-note" data-out="yearNote">{o.yearNote}</p>
+          <p class="inc-note">{t(K('kv.note'))}</p>
+        </IncomeHelp>
+      </div>
       <span class="inc-headline-v" data-out="totalDue">{o.totalDue}</span>
       <span class="inc-headline-sub">
         {t(K('result.eff'))}
@@ -251,7 +260,6 @@ const kvRows: [string, string, boolean?][] = [
         <strong data-out="topRate">{o.topRate}</strong>
       </span>
     </div>
-    <p class="inc-note" data-out="yearNote">{o.yearNote}</p>
 
     <p class="inc-note inc-best" data-show="best" hidden={!show.best}>
       <strong data-out="best">{o.best}</strong>
@@ -286,7 +294,6 @@ const kvRows: [string, string, boolean?][] = [
         <dd data-out="balance">{o.balance}</dd>
       </div>
     </dl>
-    <p class="inc-note">{t(K('kv.note'))}</p>
 
     <p class="inc-warn" data-show="wBasic" hidden={!show.wBasic}>
       <span data-out="wBasic">{o.wBasic}</span>
@@ -302,12 +309,16 @@ const kvRows: [string, string, boolean?][] = [
     </p>
 
     <div class="inc-chart">
-      <p class="inc-chart-title">{t(K('chart.title'))}</p>
+      <div class="inc-help-heading">
+        <p class="inc-chart-title">{t(K('chart.title'))}</p>
+        <IncomeHelp label={reading}>
+          <p class="inc-note">{t(K('chart.note'))}</p>
+          <p class="inc-note" data-show="sepNote" hidden={!show.sepNote}>
+            {t(K('sepNote'))}
+          </p>
+        </IncomeHelp>
+      </div>
       <div data-chart set:html={view.svg} />
-      <p class="inc-note">{t(K('chart.note'))}</p>
-      <p class="inc-note" data-show="sepNote" hidden={!show.sepNote}>
-        {t(K('sepNote'))}
-      </p>
     </div>
   </div>
 </div>

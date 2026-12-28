@@ -71,6 +71,10 @@ export interface PensionView {
   show: Record<string, boolean>;
   svg: string;
   balSvg: string;
+  bars: Record<
+    'insuranceLow' | 'pensionLow' | 'insuranceRet' | 'pensionRet',
+    number
+  >;
 }
 
 /* ── 小工具 ───────────────────────────────────────────────────────── */
@@ -193,7 +197,7 @@ export function curveSvg(points: CurvePoint[], o: CurveOpts): string {
   // 每個可請領年齡一個點
   for (const p of ok) {
     parts.push(
-      `<circle class="pen-pt" cx="${f1(X(p.age))}" cy="${f1(Y(p.monthly))}" r="3"/>`,
+      `<circle class="pen-pt" cx="${f1(X(p.age))}" cy="${f1(Y(p.monthly))}" r="3"><title>${p.age} · ${esc(fmt(p.monthly))}</title></circle>`,
     );
   }
 
@@ -519,6 +523,7 @@ export function buildPensionView(
   ];
   const showBal = lpEligible && yearsLeft >= 1;
   show.balChart = showBal;
+  show.charts = hasCurve || showBal;
   let balSvg = '';
   if (showBal) {
     const unit = loc === 'zh-TW' ? 1e4 : 1e6;
@@ -547,7 +552,24 @@ export function buildPensionView(
     });
   }
 
-  return { out, show, svg, balSvg };
+  out.chartValues = curve
+    .filter((point) => point.eligible)
+    .map(
+      (point) => `${m('age', { n: point.age })} · ${money(point.monthly, loc)}`,
+    )
+    .join('\n');
+
+  // 共用同一個橫軸，兩條的總長度才能直接比較。
+  const maxTotal = Math.max(lbMonthly + lpLow, lbMonthly + lpRet);
+  const barWidth = (amount: number) =>
+    maxTotal > 0 && Number.isFinite(maxTotal) ? (amount / maxTotal) * 100 : 0;
+  const bars = {
+    insuranceLow: barWidth(lbMonthly),
+    pensionLow: barWidth(lpLow),
+    insuranceRet: barWidth(lbMonthly),
+    pensionRet: barWidth(lpRet),
+  };
+  return { out, show, svg, balSvg, bars };
 }
 
 /** 公式說明用的係數文字（0.00775 → "0.775"），元件和測試共用。 */

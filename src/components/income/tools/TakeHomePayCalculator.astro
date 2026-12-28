@@ -9,6 +9,9 @@
  * /health/nhi-premium-calculator/。
  */
 import '../../../styles/income-tool.css';
+import IncomeHelp from '../IncomeHelp.astro';
+import { useTopicsT } from '../../../i18n/topics';
+import IncomeNumberField from '../IncomeNumberField.astro';
 import type { Lang } from '../../../config/languages';
 import { useIncomeT, incomeLocale } from '../../../i18n/income';
 import { localizePath } from '../../../utils/topics/registry-core';
@@ -29,6 +32,7 @@ export interface Props {
 const { lang, variant = 'inline' } = Astro.props;
 const t = useIncomeT(lang);
 const loc = incomeLocale(lang);
+const reading = useTopicsT(lang)('tool.section.reading');
 
 const params = {
   labor: {
@@ -119,112 +123,108 @@ const gradeNote = t('income.takehome.gradeNote', {
   <form class="inc-form" onsubmit="return false">
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t('income.takehome.group.worker')}</legend>
-      <label class="inc-field">
-        <span>{t('income.takehome.field.wage')}</span>
-        <input
-          type="number"
-          name="wage"
-          inputmode="numeric"
-          min="0"
-          step="1000"
-          value={defaults.wage}
-        />
-        <span class="inc-hint">{t('income.takehome.field.wage.hint')}</span>
-      </label>
+      <IncomeNumberField
+        label={t('income.takehome.field.wage')}
+        name="wage"
+        inputmode="numeric"
+        min="0"
+        step="1000"
+        value={defaults.wage}
+      >
+        {t('income.takehome.field.wage.hint')}
+      </IncomeNumberField>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.takehome.field.bonus')}</span>
-          <input
-            type="number"
-            name="bonus"
-            inputmode="decimal"
-            min="0"
-            max="24"
-            step="0.5"
-            value={defaults.bonus}
-          />
-        </label>
-        <label class="inc-field">
-          <span>{t('income.takehome.field.selfRate')}</span>
-          <input
-            type="number"
-            name="selfRate"
-            inputmode="decimal"
-            min="0"
-            max="6"
-            step="0.5"
-            value={defaults.selfRate}
-          />
-        </label>
-      </div>
-      <p class="inc-hint">{t('income.takehome.field.bonus.hint')}</p>
-      <p class="inc-hint">{t('income.takehome.field.selfRate.hint')}</p>
-      <label class="inc-field">
-        <span>{t('income.takehome.field.nhi')}</span>
-        <input
-          type="number"
-          name="nhi"
-          inputmode="numeric"
+        <IncomeNumberField
+          label={t('income.takehome.field.bonus')}
+          name="bonus"
+          inputmode="decimal"
           min="0"
-          step="100"
-        />
-        <span class="inc-hint">{t('income.takehome.field.nhi.hint')}</span>
-      </label>
-      <p class="inc-hint">
-        {t('income.takehome.nhi.note')}
-        <a href={nhiHref}>{t('income.takehome.nhi.link')}</a>
-      </p>
+          max="24"
+          step="0.5"
+          value={defaults.bonus}
+        >
+          {t('income.takehome.field.bonus.hint')}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.takehome.field.selfRate')}
+          name="selfRate"
+          inputmode="decimal"
+          min="0"
+          max="6"
+          step="0.5"
+          value={defaults.selfRate}
+        >
+          {t('income.takehome.field.selfRate.hint')}
+        </IncomeNumberField>
+      </div>
+      <IncomeNumberField
+        label={t('income.takehome.field.nhi')}
+        name="nhi"
+        inputmode="numeric"
+        min="0"
+        step="100"
+      >
+        <p class="inc-hint">{t('income.takehome.field.nhi.hint')}</p>
+        <p class="inc-hint">
+          {t('income.takehome.nhi.note')}
+          <a href={nhiHref}>{t('income.takehome.nhi.link')}</a>
+        </p>
+      </IncomeNumberField>
     </fieldset>
 
     <details class="inc-more">
       <summary>{t('income.takehome.more.summary')}</summary>
       <div class="inc-fieldset">
-        <label class="inc-check">
-          <input type="checkbox" name="withTax" checked />
-          <span>{t('income.takehome.field.withTax')}</span>
-        </label>
-        <p class="inc-hint">{t('income.takehome.field.withTax.hint')}</p>
-        <label class="inc-field">
-          <span>{t('income.takehome.field.dependents')}</span>
-          <input
-            type="number"
-            name="dependents"
-            inputmode="numeric"
-            min="0"
-            max="30"
-            step="1"
-            value={defaults.dependents}
-          />
-          <span class="inc-hint"
-            >{t('income.takehome.field.dependents.hint')}</span
-          >
-        </label>
-        <label class="inc-field">
-          <span>{t('income.takehome.field.occRate')}</span>
-          <input
-            type="number"
-            name="occRate"
-            inputmode="decimal"
-            min="0"
-            max="1"
-            step="0.01"
-            value={defOcc}
-          />
-          <span class="inc-hint">{t('income.takehome.field.occRate.hint')}</span
-          >
-        </label>
+        <div class="inc-help-heading">
+          <label class="inc-check">
+            <input type="checkbox" name="withTax" checked />
+            <span>{t('income.takehome.field.withTax')}</span>
+          </label>
+          <IncomeHelp label={t('income.takehome.field.withTax')}>
+            {t('income.takehome.field.withTax.hint')}
+          </IncomeHelp>
+        </div>
+        <IncomeNumberField
+          label={t('income.takehome.field.dependents')}
+          name="dependents"
+          inputmode="numeric"
+          min="0"
+          max="30"
+          step="1"
+          value={defaults.dependents}
+        >
+          {t('income.takehome.field.dependents.hint')}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.takehome.field.occRate')}
+          name="occRate"
+          inputmode="decimal"
+          min="0"
+          max="1"
+          step="0.01"
+          value={defOcc}
+        >
+          {t('income.takehome.field.occRate.hint')}
+        </IncomeNumberField>
       </div>
     </details>
   </form>
 
   <div class="inc-result" aria-live="polite">
     <div class="inc-headline">
-      <span class="inc-headline-k" data-show="noNhi"
-        >{t('income.takehome.result.take.k.noNhi')}</span
-      >
-      <span class="inc-headline-k" data-show="hasNhi" hidden
-        >{t('income.takehome.result.take.k')}</span
-      >
+      <div class="inc-help-heading">
+        <div>
+          <span class="inc-headline-k" data-show="noNhi"
+            >{t('income.takehome.result.take.k.noNhi')}</span
+          >
+          <span class="inc-headline-k" data-show="hasNhi" hidden
+            >{t('income.takehome.result.take.k')}</span
+          >
+        </div><IncomeHelp label={reading}>
+          <p class="inc-note" set:html={gradeNote} />
+          <p class="inc-note">{t('income.takehome.taxNote')}</p>
+        </IncomeHelp>
+      </div>
       <span class="inc-headline-v" data-out="take">{outs.take}</span>
       <span class="inc-headline-sub" data-out="takeSub"
         >{t('income.takehome.result.take.sub', { pct: outs.takePct })}</span
@@ -278,7 +278,13 @@ const gradeNote = t('income.takehome.gradeNote', {
       </div>
     </dl>
 
-    <h4 class="inc-subhead">{t('income.takehome.group.employer')}</h4>
+    <div class="inc-help-heading">
+      <h4 class="inc-subhead">
+        {t('income.takehome.group.employer')}
+      </h4><IncomeHelp label={reading}>
+        <p class="inc-note">{t('income.takehome.employer.note')}</p>
+      </IncomeHelp>
+    </div>
     <dl class="inc-kv">
       {
         rows2.map(([k, key]) => (
@@ -297,7 +303,6 @@ const gradeNote = t('income.takehome.gradeNote', {
         <dd data-out="eCost">{outs.eCost}</dd>
       </div>
     </dl>
-    <p class="inc-note">{t('income.takehome.employer.note')}</p>
 
     <div class="inc-chart">
       <p class="inc-note inc-chart-title">
@@ -334,9 +339,6 @@ const gradeNote = t('income.takehome.gradeNote', {
         <dd data-out="annualTake">{outs.annualTake}</dd>
       </div>
     </dl>
-
-    <p class="inc-note" set:html={gradeNote} />
-    <p class="inc-note">{t('income.takehome.taxNote')}</p>
   </div>
 </div>
 
