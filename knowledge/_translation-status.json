@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T08:44:17+08:00",
-    "zhCommitHead": "c94eb5aa75",
+    "lastUpdated": "2026-12-28T08:55:59+08:00",
+    "zhCommitHead": "c02d661173",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1528,
-        "fresh": 1052,
+        "fresh": 1053,
         "stale": 245,
         "metadata_stale": 27,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "hi": {
@@ -131379,7 +131379,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/ju-ming.md",
+          "translatedFrom": "People/朱銘.md",
+          "sourceCommitSha": "1c0c39c167",
+          "sourceContentHash": "sha256:c94adb5a210b8508",
+          "sourceBodyHash": "sha256:93d5963fc8000e94",
+          "translatedAt": "2026-12-28T00:44:44.657261+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 109,
+          "bytes": 62892,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/ju-ming.md",
@@ -209310,8 +209324,8 @@
           "sourceContentHash": "sha256:1705624c32a08ac3",
           "sourceBodyHash": "sha256:79100dc2e3bd0a8a",
           "translatedAt": "2026-12-27T18:35:25+08:00",
-          "translationLastCommit": "931de18d",
-          "translationLastModified": "2026-11-05T13:11:10+08:00",
+          "translationLastCommit": "c02d6611",
+          "translationLastModified": "2026-12-28T08:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 16794,
