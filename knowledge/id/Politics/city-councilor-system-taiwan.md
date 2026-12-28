@@ -25,25 +25,25 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-19T03:33:46.748386+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-28T04:13:16+00:00'
 ---
 
 # Sistem Anggota Dewan: Apa Perbedaannya dengan Legislator, Mengapa Pemilihan Lokal Masih Menggunakan Sistem Lama SNTV?
 
-> **Ringkasan 30 Detik:** Pada 12 Januari 2008, Pemilihan Anggota Legislatif Ketujuh di Taiwan untuk pertama kalinya menerapkan "sistem dua suara dalam satu daerah pemilihan tunggal"—satu suara untuk kandidat, satu suara untuk partai. Jumlah kursi legislator dipangkas dari 225 menjadi 113, dan metode pemilihan ditulis ulang secara total. Namun, pada Pemilihan Anggota Dewan Kabupaten dan Kota ke-16 yang berlangsung sebelum Desember tahun yang sama, sistem "Single Non-Transferable Vote" (SNTV) yang diwarisi sejak era 1980-an masih tetap digunakan—di mana satu daerah pemilihan menghasilkan lima hingga sepuluh kursi, pemilih hanya boleh mencoblos satu orang, dan suara berlebih tidak dapat dialihkan ke anggota partai yang sama. Dalam tahun yang sama, bagi kelompok pemilih yang sama, dan pada lembar informasi pemilu yang sama, terdapat dua jabatan yang menjalankan dua set aturan permainan yang sepenuhnya berbeda. Ini bukanlah sebuah kesalahan teknis (_bug_), melainkan hasil dari reformasi sistem yang sengaja terhenti di tengah jalan. Di baliknya terdapat keterikatan faksi lokal dan dua partai besar terhadap struktur SNTV, tingginya biaya reformasi pendukung, serta sulitnya mencapai konsensus lintas partai—yang juga merupakan salah satu tugas belum terselesaikan yang paling diremehkan dalam perjalanan pendalaman demokrasi Taiwan selama 30 tahun terakhir.
+> **Ringkasan 30 Detik:** Pada 12 Januari 2008, pemilihan ketujuh Yuan Legislatif Taiwan untuk pertama kalinya menggunakan satu suara bagi calon di daerah pemilihan berwakil tunggal dan satu suara lagi bagi partai. Jumlah kursinya berkurang dari 225 menjadi 113. Pemilihan rutin anggota dewan kabupaten dan kota ke-17 pada 5 Desember 2009 tetap memakai sistem suara tunggal tak teralihkan (SNTV). Di baliknya terdapat keterikatan faksi lokal dan dua partai besar terhadap struktur SNTV, tingginya biaya reformasi pendukung, serta sulitnya mencapai konsensus lintas partai—yang juga merupakan salah satu tugas belum terselesaikan yang paling diremehkan dalam perjalanan pendalaman demokrasi Taiwan selama 30 tahun terakhir.
 
 ---
 
-## Tahun yang Sama, Dua Sistem Berbeda
+## Reformasi pemilu legislatif dan sistem pemilihan dewan lokal
 
 Pada 12 Januari 2008, penghitungan suara Pemilihan Anggota Legislatif Ketujuh dilakukan. Ini merupakan pertama kalinya dalam sejarah pemilihan legislatif Taiwan menggunakan "sistem dua suara di distrik tunggal" (single-member district two-vote system)—seluruh negeri dibagi menjadi 73 distrik pemilihan, dengan hanya satu orang yang terpilih dari setiap distrik; selain itu, terdapat 34 kursi non-distrik yang dialokasikan melalui suara partai; serta 6 kursi anggota legislatif penduduk asli yang dibagi masing-masing 3 kursi untuk wilayah dataran dan wilayah pegunungan[^1]. Jumlah kursi legislatif dipangkas dari 225 kursi pada periode sebelumnya menjadi 113 kursi, yang secara populer disebut sebagai "pengurangan setengah jumlah legislator"[^2].
 
-Pada 13 Desember di tahun yang sama, kota-kota dan kabupaten selain Yunlin dan Chiayi mengadakan pemilihan anggota dewan kota dan kabupaten (Yunlin dan Chiayi memiliki jadwal berbeda karena adanya pemilu susulan pada tahun 2005)[^3]. Surat suara anggota dewan yang diterima oleh kelompok pemilih yang sama masih menggunakan sistem dari era pemilihan majelis lokal tahun 1980-an—satu distrik memilih lima hingga sepuluh kursi, di mana pemilih hanya boleh mencentang satu orang, dan semua kandidat tanpa memandang afiliasi partai akan diurutkan berdasarkan jumlah suara tertinggi, lalu beberapa peringkat teratas dinyatakan terpilih[^4].
+Pemilihan rutin anggota dewan kabupaten dan kota ke-16 berlangsung pada 3 Desember 2005. Setelah reformasi pemilu legislatif berlaku, pemilihan rutin ke-17 untuk dewan-dewan tersebut berlangsung pada 5 Desember 2009[^3]. Sistem suara tunggal tak teralihkan (SNTV) tetap berlaku. Di daerah pemilihan dengan beberapa kursi, setiap pemilih hanya memberikan satu suara yang tidak dialihkan kepada calon lain[^4].
 
-Dua jabatan, tahun yang sama, kelompok pemilih yang sama. Anggota legislatif menggunakan "sistem dua suara di distrik tunggal" (_Mixed-Member Majoritarian_, MMM), sedangkan anggota dewan menggunakan "sistem _Single Non-Transferable Vote_ (SNTV) di distrik multi-anggota". Dalam buku teks perbandingan sistem, kedua istilah ini berada dalam bab yang berbeda—satu adalah sistem campuran yang diadopsi secara bertahap oleh negara-negara OECD setelah tahun 1990-an, dan satu lagi adalah sistem lama yang pernah digunakan Jepang pada periode 1947-1994, yang kemudian dinilai secara luas oleh akademisi sebagai sistem yang "mendorong politik faksi dan tidak menguntungkan integrasi partai"[^5].
+Kedua jabatan itu dipilih dengan aturan yang berbeda. Anggota legislatif menggunakan "sistem dua suara di distrik tunggal" (_Mixed-Member Majoritarian_, MMM), sedangkan anggota dewan menggunakan "sistem _Single Non-Transferable Vote_ (SNTV) di distrik multi-anggota". Dalam buku teks perbandingan sistem, kedua istilah ini berada dalam bab yang berbeda—satu adalah sistem campuran yang diadopsi secara bertahap oleh negara-negara OECD setelah tahun 1990-an, dan satu lagi adalah sistem lama yang pernah digunakan Jepang pada periode 1947-1994, yang kemudian dinilai secara luas oleh akademisi sebagai sistem yang "mendorong politik faksi dan tidak menguntungkan integrasi partai"[^5].
 
 Di sisi legislatif, perubahan telah dilakukan. Di sisi dewan lokal, tidak ada perubahan.
 
@@ -216,11 +216,11 @@ Diskusi sistem secara mendetail dapat dilihat di: [Hub Politik](/politics) · [P
 
 ---
 
-[^1]: [Gambaran Umum Pemilihan Anggota Legislatif Ketujuh — Komisi Pemilihan Umum Pusat](https://www.cec.gov.tw/) — Pemungutan suara pada 12-01-2008, dibagi menjadi 73 daerah pemilihan di seluruh negeri, 34 kursi untuk daftar proporsional, dan 6 kursi untuk penduduk asli (masing-masing 3 kursi untuk dataran rendah dan pegunungan).
+[^1]: [Gambaran Umum Pemilihan Anggota Legislatif Ketujuh — Komisi Pemilihan Umum Pusat](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Pemungutan suara pada 12-01-2008, dibagi menjadi 73 daerah pemilihan di seluruh negeri, 34 kursi untuk daftar proporsional, dan 6 kursi untuk penduduk asli (masing-masing 3 kursi untuk dataran rendah dan pegunungan).
 
 [^2]: [Desain Sistem Pengurangan Separuh Kursi Legislatif — Legislatif Yuan](https://www.ly.gov.tw/) — Amandemen konstitusi ketujuh pada tahun 2005 mengurangi jumlah anggota legislatif dari 225 menjadi 113, dan mengubah masa jabatan dari 3 tahun menjadi 4 tahun.
 
-[^3]: [Data Pemilihan Anggota Dewan Perwakilan Kabupaten Yunlin — Komisi Pemilihan Umum Pusat](https://www.cec.gov.tw/) — Kabupaten Yunlin dan Chiayi memiliki jadwal pemilihan yang berbeda dari kota/kabupaten lainnya karena pemilihan ulang akibat kasus suap ketua dewan pada tahun 2005.
+[^3]: [Riwayat pemilihan dewan kabupaten dan kota](https://web.cec.gov.tw/central/article/18789) — Pemilihan rutin anggota dewan kabupaten dan kota ke-16 berlangsung pada 3 Desember 2005. Setelah reformasi pemilu legislatif berlaku, pemilihan rutin ke-17 untuk dewan-dewan tersebut berlangsung pada 5 Desember 2009.
 
 [^4]: [Sistem Single Non-Transferable Vote di Distrik Multi-Member — Wikipedia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — Tinjauan mengenai aturan sistem, negara yang pernah menggunakannya secara historis, dan evaluasi akademis.
 

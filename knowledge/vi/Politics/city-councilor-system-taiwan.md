@@ -25,25 +25,25 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f04522'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-20T03:30:12.519203+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-28T04:13:16+00:00'
 ---
 
 # Chế độ Nghị sĩ: Khác gì với Ủy viên Lập pháp, và tại sao bầu cử địa phương vẫn dùng chế độ SNTV cũ
 
-> **Tóm tắt trong 30 giây:** Vào ngày 12 tháng 1 năm 2008, cuộc bầu cử Ủy viên Lập pháp Đài Loan lần thứ 7 đã lần đầu tiên áp dụng "chế độ đơn nhất khu vực bầu cử hai lá phiếu" — một lá phiếu cho ứng cử viên, một lá phiếu cho đảng, khiến số ghế Ủy viên Lập pháp bị cắt giảm từ 225 xuống còn 113, viết lại hoàn toàn phương thức bầu cử. Tuy nhiên, cuộc bầu cử Nghị sĩ Hội đồng huyện/thành phố khóa 16 diễn ra trước tháng 12 cùng năm đó vẫn tiếp tục duy trì "chế độ bỏ phiếu đơn không chuyển nhượng tại khu vực bầu cử đa số" (SNTV) vốn được kế thừa từ những năm 1980 — một chế độ mà mỗi khu vực bầu cử sẽ bầu ra từ năm đến mười ghế, cử tri chỉ có thể chọn một người và số phiếu dư thừa không thể chuyển nhượng cho thành viên cùng đảng. Cùng một năm, cùng một nhóm cử tri, nhưng hai chức danh trên cùng một tờ cáo thị bầu cử lại vận hành theo hai bộ quy tắc trò chơi hoàn toàn khác biệt. Đây không phải là một lỗi kỹ thuật (bug), mà là kết quả của việc cải cách thể chế đã bị cố tình dừng lại giữa chừng. Đằng sau đó là sự ràng buộc của các phe phái địa phương và hai đảng lớn vào cấu trúc SNTV, chi phí cao cho các cải cách đi kèm, cùng sự khó khăn trong việc đạt được đồng thuận liên đảng — đây cũng là một trong những việc chưa hoàn tất bị đánh giá thấp nhất trên con đường làm sâu sắc thêm nền dân chủ suốt 30 năm qua của Đài Loan.
+> **Tóm tắt trong 30 giây:** Ngày 12 tháng 1 năm 2008, cuộc bầu cử Viện Lập pháp Đài Loan khóa 7 lần đầu áp dụng hai lá phiếu: một cho ứng cử viên ở đơn vị bầu một đại biểu và một cho đảng. Số ghế giảm từ 225 xuống 113. Cuộc bầu cử định kỳ hội đồng huyện và thành phố khóa 17 ngày 5 tháng 12 năm 2009 vẫn dùng thể thức một phiếu không chuyển nhượng (SNTV). Đằng sau đó là sự ràng buộc của các phe phái địa phương và hai đảng lớn vào cấu trúc SNTV, chi phí cao cho các cải cách đi kèm, cùng sự khó khăn trong việc đạt được đồng thuận liên đảng — đây cũng là một trong những việc chưa hoàn tất bị đánh giá thấp nhất trên con đường làm sâu sắc thêm nền dân chủ suốt 30 năm qua của Đài Loan.
 
 ---
 
-## Cùng một năm, hai chế độ
+## Cải cách bầu cử Viện Lập pháp và thể thức bầu hội đồng địa phương
 
 Ngày 12 tháng 1 năm 2008, cuộc bầu cử Ủy viên Lập pháp屆 thứ 7 khai phiếu. Đây là lần đầu tiên trong lịch sử bầu cử Ủy viên Lập pháp Đài Loan áp dụng "chế độ đơn nhất khu vực bầu cử hai phiếu" — toàn quốc được chia thành 73 khu vực bầu cử, mỗi khu chỉ chọn 1 người; thêm 34 ghế không phân khu do phiếu đảng phân bổ; 6 ghế Ủy viên Lập pháp nguyên dân chia bằng nhau 3 ghế cho nguyên dân bình nguyên và 3 ghế cho nguyên dân núi[^1]. Số ghế Ủy viên Lập pháp từ届 trước 225 ghế cắt giảm xuống 113 ghế, thường gọi là "giảm một nửa số ghế Ủy viên Lập pháp"[^2].
 
-Cùng năm đó, ngày 13 tháng 12, các tỉnh thành trừ Vân Lâm, Gia Nghĩa tổ chức bầu cử Nghị sĩ Hội đồng tỉnh/thành (Vân Gia vì năm 2005 bầu bổ sung lệch thời trình)[^3]. Cùng một nhóm cử tri cầm phiếu bầu Nghị sĩ, vẫn áp dụng bộ quy tắc từ thập niên 1980 cho bầu cử Hội đồng địa phương — một khu vực bầu cử chọn năm đến mười ghế, cử tri chỉ được tích một người, tất cả ứng cử viên không phân đảng phái xếp theo số phiếu cao thấp, những người đứng đầu trúng cử[^4].
+Cuộc bầu cử định kỳ hội đồng huyện và thành phố khóa 16 diễn ra ngày 3 tháng 12 năm 2005. Sau khi cải cách bầu cử Viện Lập pháp có hiệu lực, cuộc bầu cử định kỳ các hội đồng này khóa 17 diễn ra ngày 5 tháng 12 năm 2009[^3]. Thể thức một phiếu không chuyển nhượng (SNTV) vẫn được giữ nguyên. Ở đơn vị bầu nhiều đại biểu, mỗi cử tri chỉ bỏ một phiếu và phiếu không được chuyển cho ứng cử viên khác[^4].
 
-Hai chức vụ, cùng một năm, cùng một nhóm cử tri. Ủy viên Lập pháp áp dụng "chế độ đơn nhất khu vực bầu cử hai phiếu" (Mixed-Member Majoritarian, MMM), Nghị sĩ áp dụng "chế độ bỏ phiếu đơn không chuyển nhượng tại khu vực bầu cử đa số" (Single Non-Transferable Vote, SNTV). Hai thuật ngữ này trong sách so sánh thể chế thuộc các chương khác nhau — một là chế độ hỗn hợp các quốc gia OECD dần áp dụng sau thập niên 1990, một là chế độ cũ Nhật Bản dùng năm 1947-1994, sau bị học giới đánh giá chung là "khuyến khích chính trị phe phái, không lợi cho sự củng cố đảng phái"[^5].
+Hai chức vụ được bầu theo những quy tắc khác nhau. Ủy viên Lập pháp áp dụng "chế độ đơn nhất khu vực bầu cử hai phiếu" (Mixed-Member Majoritarian, MMM), Nghị sĩ áp dụng "chế độ bỏ phiếu đơn không chuyển nhượng tại khu vực bầu cử đa số" (Single Non-Transferable Vote, SNTV). Hai thuật ngữ này trong sách so sánh thể chế thuộc các chương khác nhau — một là chế độ hỗn hợp các quốc gia OECD dần áp dụng sau thập niên 1990, một là chế độ cũ Nhật Bản dùng năm 1947-1994, sau bị học giới đánh giá chung là "khuyến khích chính trị phe phái, không lợi cho sự củng cố đảng phái"[^5].
 
 Phía Ủy viên Lập pháp đã cải cách. Phía Nghị sĩ thì chưa.
 
@@ -218,11 +218,11 @@ Thảo luận chi tiết về thể chế xem: [Trung tâm Chính trị](/politi
 - Công báo Viện Lập pháp tháng 8 năm 2004 — Bản ghi chép đọc lần 3 án sửa đổi Hiến pháp, quá trình協商朝野
 - Bản ghi chép hội nghị Quốc hội đại biểu nhiệm vụ tháng 6 năm 2005 — Văn bản nghị quyết cuối cùng giảm một nửa Nghị sĩ Lập pháp, cải cách đơn nhất khu vực bầu cử
 
-[^1]: [Tổng quan bầu cử Ủy viên Lập pháp屆 thứ 7 — Ủy ban Trung ương Bầu cử](https://www.cec.gov.tw/) — Bầu cử ngày 12-01-2008, toàn quốc chia 73 khu vực bầu cử vùng, 34 ghế không phân khu, 6 ghế người bản địa (bình nguyên và núi rừng mỗi bên 3 ghế).
+[^1]: [Tổng quan bầu cử Ủy viên Lập pháp屆 thứ 7 — Ủy ban Trung ương Bầu cử](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Bầu cử ngày 12-01-2008, toàn quốc chia 73 khu vực bầu cử vùng, 34 ghế không phân khu, 6 ghế người bản địa (bình nguyên và núi rừng mỗi bên 3 ghế).
 
 [^2]: [Thiết kế thể chế giảm một nửa số ghế Ủy viên Lập pháp — Viện Lập pháp](https://www.ly.gov.tw/) — Lần sửa đổi Hiến pháp thứ 7 năm 2005 giảm số ghế Ủy viên Lập pháp từ 225 xuống 113, nhiệm kỳ từ 3 năm đổi thành 4 năm.
 
-[^3]: [Tài liệu bầu cử Nghị sĩ Hội đồng huyện Vân Lâm — Ủy ban Bầu cử Trung ương](https://www.cec.gov.tw/) — Vân Lâm, huyện Gia Nghĩa do vụ hối lộ bầu Chủ tịch Hội đồng năm 2005 dẫn đến bầu lại khiến lịch bầu cử lệch pha, khác thời gian với các tỉnh/thành khác.
+[^3]: [Lịch sử bầu cử hội đồng huyện và thành phố](https://web.cec.gov.tw/central/article/18789) — Cuộc bầu cử định kỳ hội đồng huyện và thành phố khóa 16 diễn ra ngày 3 tháng 12 năm 2005. Sau khi cải cách bầu cử Viện Lập pháp có hiệu lực, cuộc bầu cử định kỳ các hội đồng này khóa 17 diễn ra ngày 5 tháng 12 năm 2009.
 
 [^4]: [Chế độ bỏ phiếu đơn không chuyển nhượng tại khu vực bầu cử đa số — Wikipedia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — Quy tắc thể chế, quốc gia sử dụng trong lịch sử, tổng quan đánh giá học thuật.
 

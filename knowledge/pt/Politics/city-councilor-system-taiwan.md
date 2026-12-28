@@ -25,25 +25,25 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-19T05:46:31.296294+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-28T04:13:16+00:00'
 ---
 
 # Sistema de Vereadores: qual a diferença para os Legisladores e por que as eleições locais ainda usam o antigo sistema SNTV?
 
-> **Resumo em 30 segundos:** Em 12 de janeiro de 2008, a 7ª eleição para membros do Legislativo adotou pela primeira vez o "sistema de dois votos em distritos uninominais" — um voto para o candidato e outro para o partido. O número de assentos legislativos foi reduzido de 225 para 113, reescrevendo completamente a forma de eleição. No entanto, na 16ª eleição para vereadores municipais e de condados, realizada em dezembro do mesmo ano, ainda era utilizado o "sistema de voto único não transferível em distritos plurinominais" (SNTV), herdado da década de 1980 — um sistema onde cinco a dez assentos eram escolhidos por distrito, o eleitor só podia marcar uma pessoa e os votos excedentes não podiam ser transferidos para outros membros do mesmo partido. No mesmo ano, para o mesmo grupo de eleitores e no mesmo boletim eleitoral, dois cargos operavam sob duas regras de jogo totalmente diferentes. Isso não foi um erro técnico, mas o resultado de uma reforma institucional que foi deliberadamente interrompida no meio do caminho. Por trás disso estão as facções locais e os dois grandes partidos presos à estrutura do SNTV, o alto custo das reformas complementares e a dificuldade em alcançar um consenso interpartidário — sendo também uma das tarefas inacabadas mais subestimadas no caminho de 30 anos de aprofundamento democrático de Taiwan.
+> **Resumo em 30 segundos:** Em 12 de janeiro de 2008, a sétima eleição para o Yuan Legislativo de Taiwan estreou o sistema de dois votos em distritos uninominais: um voto para um candidato e outro para um partido. O número de cadeiras caiu de 225 para 113. As 17.as eleições regulares para os conselhos de condados e cidades, em 5 de dezembro de 2009, mantiveram o voto único não transferível (SNTV). Por trás disso estão as facções locais e os dois grandes partidos presos à estrutura do SNTV, o alto custo das reformas complementares e a dificuldade em alcançar um consenso interpartidário — sendo também uma das tarefas inacabadas mais subestimadas no caminho de 30 anos de aprofundamento democrático de Taiwan.
 
 ---
 
-## No mesmo ano, dois sistemas diferentes
+## A reforma legislativa e a continuidade do sistema eleitoral local
 
 Em 12 de janeiro de 2008, ocorreu a apuração da 7ª eleição para membros do Legislativo. Esta foi a primeira vez na história das eleições legislativas de Taiwan que se utilizou o "sistema de dois votos em distritos uninominais" — o país foi dividido em 73 distritos eleitorais, com apenas um representante eleito por distrito; além disso, houve 34 assentos de lista partidária distribuídos por meio do voto de partido; e 6 assentos para legisladores indígenas, sendo 3 para as áreas de planície e 3 para as áreas montanhosas[^1]. O número de assentos legislativos foi reduzido de 225 na legislatura anterior para 113, o que ficou conhecido popularmente como a "redução pela metade dos legisladores"[^2].
 
-Em 13 de dezembro do mesmo ano, foram realizadas as eleições para vereadores nos condados e cidades, exceto em Yunlin e Chiayi (que tiveram um cronograma diferente devido a uma eleição suplementar em 2005)[^3]. O boletim de voto para vereadores recebido pelo mesmo grupo de eleitores ainda seguia o modelo das eleições para conselhos locais da década de 1980 — um distrito elegia de cinco a dez representantes, mas o eleitor só podia marcar apenas uma pessoa; todos os candidatos, independentemente do partido, eram classificados pela ordem decrescente de votos, e os primeiros colocados eram eleitos[^4].
+As 16.as eleições regulares para os conselhos de condados e cidades ocorreram em 3 de dezembro de 2005. Depois que a reforma eleitoral legislativa entrou em vigor, as 17.as eleições regulares para esses conselhos ocorreram em 5 de dezembro de 2009[^3]. Manteve-se o voto único não transferível (SNTV). Em um distrito com várias cadeiras, cada eleitor dá um único voto, que não é transferido a outro candidato[^4].
 
-Dois cargos, no mesmo ano, para o mesmo grupo de eleitores. Para os legisladores, utilizou-se o "sistema de dois votos em distritos uninominais" (Mixed-Member Majoritarian, MMM); para os vereadores, o "sistema de voto único não transferível em distritos plurinominais" (Single Non-Transferable Vote, SNTV). Em um livro didático de comparação de sistemas, esses dois termos pertenceriam a capítulos diferentes — um é o sistema misto adotado gradualmente pelos países da OCDE após a década de 1990, e o outro é o antigo sistema utilizado no Japão entre 1947 e 1994, que posteriormente foi amplamente avaliado pela academia como um modelo que "incentiva a política de facções e prejudica a integração partidária"[^5].
+As duas funções eram preenchidas por regras eleitorais diferentes. Para os legisladores, utilizou-se o "sistema de dois votos em distritos uninominais" (Mixed-Member Majoritarian, MMM); para os vereadores, o "sistema de voto único não transferível em distritos plurinominais" (Single Non-Transferable Vote, SNTV). Em um livro didático de comparação de sistemas, esses dois termos pertenceriam a capítulos diferentes — um é o sistema misto adotado gradualmente pelos países da OCDE após a década de 1990, e o outro é o antigo sistema utilizado no Japão entre 1947 e 1994, que posteriormente foi amplamente avaliado pela academia como um modelo que "incentiva a política de facções e prejudica a integração partidária"[^5].
 
 O lado dos legisladores mudou. O lado dos vereadores não mudou.
 
@@ -216,11 +216,11 @@ Para discussões detalhadas sobre o sistema, veja: [Hub Político](/politics) ·
 
 ---
 
-[^1]: [Visão Geral da 7ª Eleição para Membros do Legislativo — Comissão Eleitoral Central](https://www.cec.gov.tw/) — Votação realizada em 12/01/2008, com o país dividido em 73 distritos eleitorais, 34 assentos para listas proporcionais e 6 assentos para povos indígenas (3 para áreas de planície e 3 para áreas montanhosas).
+[^1]: [Visão Geral da 7ª Eleição para Membros do Legislativo — Comissão Eleitoral Central](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Votação realizada em 12/01/2008, com o país dividido em 73 distritos eleitorais, 34 assentos para listas proporcionais e 6 assentos para povos indígenas (3 para áreas de planície e 3 para áreas montanhosas).
 
 [^2]: [Design do Sistema para a Redução de Assentos Legislativos — Yuan Legislativo](https://www.ly.gov.tw/) — A sétima reforma constitucional em 2005 reduziu o número de membros do legislativo de 225 para 113 e alterou o mandato de 3 para 4 anos.
 
-[^3]: [Dados da Eleição para Membros da Assembleia do Condado de Yunlin — Comissão Eleitoral Central](https://www.cec.gov.tw/) — Os cronogramas eleitorais de Yunlin e Chiayi foram deslocados em relação a outros condados e cidades devido à reeleição causada pelo caso de suborno do presidente da assembleia em 2005.
+[^3]: [Histórico das eleições para os conselhos de condados e cidades](https://web.cec.gov.tw/central/article/18789) — As 16.as eleições regulares para os conselhos de condados e cidades ocorreram em 3 de dezembro de 2005. Depois que a reforma eleitoral legislativa entrou em vigor, as 17.as eleições regulares para esses conselhos ocorreram em 5 de dezembro de 2009.
 
 [^4]: [Sistema de Voto Único Não Transferível em Distritos Plurinominais — Wikipédia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — Visão geral das regras do sistema, países que o utilizaram historicamente e avaliações acadêmicas.
 

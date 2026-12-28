@@ -25,23 +25,23 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-19T03:32:29.353197+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-28T04:13:16+00:00'
 ---
 
 # Sistema de concejales: ¿en qué se diferencia del de los legisladores y por qué las elecciones locales aún usan el antiguo sistema SNTV
 
-> **Resumen en 30 segundos:** El 12 de enero de 2008, la séptima elección de los miembros del Legislativo de Taiwán adoptó por primera vez el «sistema de distrito uninominal con dos votos» — un voto para la persona, otro para el partido; los escaños de legisladores se redujeron de 225 a 113, y el método electoral se reescribió por completo. En la decimosexta elección de concejales de condados y ciudades de diciembre de ese mismo año, se mantuvo el «sistema de voto único no transferible en distritos plurinominales» (SNTV) heredado de la década de 1980 — cada distrito elige de cinco a diez escaños, los votantes solo pueden marcar a una persona, y los votos excedentes no pueden transferirse a compañeros de partido. En el mismo año, con los mismos votantes y en el mismo boletín electoral para dos cargos, regían dos conjuntos de reglas de juego completamente distintos. Esto no es un fallo técnico, es el resultado de una reforma institucional que se detuvo deliberadamente a medio camino. Detrás están la vinculación de las facciones locales y los dos grandes partidos a la estructura del SNTV, el alto costo de las reformas complementarias, la dificultad de alcanzar consensos interpartidistas — y también uno de los asuntos pendientes más subestimados en los 30 años de profundización democrática de Taiwán.
+> **Resumen en 30 segundos:** El 12 de enero de 2008, la séptima elección al Yuan Legislativo de Taiwán estrenó el sistema de distrito uninominal con dos votos: uno para un candidato y otro para un partido. Los escaños pasaron de 225 a 113. La 17.ª elección ordinaria de concejales de condados y ciudades del 5 de diciembre de 2009 mantuvo el voto único no transferible (SNTV). Detrás están la vinculación de las facciones locales y los dos grandes partidos a la estructura del SNTV, el alto costo de las reformas complementarias, la dificultad de alcanzar consensos interpartidistas — y también uno de los asuntos pendientes más subestimados en los 30 años de profundización democrática de Taiwán.
 
-## El mismo año, dos sistemas distintos
+## La reforma parlamentaria y la continuidad del sistema local
 
 El 12 de enero de 2008 se llevó a cabo el escrutinio de la séptima elección de los miembros del Legislativo. Esta fue la primera vez en la historia de las elecciones legislativas de Taiwán que se utilizó el «sistema de dos votos en distritos uninominales»: el país se dividió en 73 distritos electorales, con un solo representante elegido por cada distrito; además, hubo 34 escaños asignados mediante votos de partido para listas no circunscritas, y 6 escaños para legisladores indígenas (3 para las zonas de llanura y 3 para las zonas montañosas) [^1]. El número de escaños legislativos se redujo de los 225 de la legislatura anterior a 113, lo que popularmente se conoció como la «reducción a la mitad del Legislativo» [^2].
 
-El 13 de diciembre de ese mismo año, se celebraron las elecciones de concejales en todos los condados y ciudades, excepto en Yunlin y Chiayi (ya que estas dos regiones habían tenido sus elecciones complementarias en una fecha distinta debido a un error en el calendario en 2005) [^3]. El mismo grupo de votantes recibió para las elecciones de concejales el sistema que se venía utilizando desde las elecciones de los consejos locales de la década de 1980: un distrito elegía entre cinco y diez escaños, pero el votante solo podía marcar a una persona; todos los candidatos, independientemente de su partido, se ordenaban según el número de votos obtenidos y los primeros en la lista eran electos [^4].
+La 16.ª elección ordinaria de concejales de condados y ciudades se celebró el 3 de diciembre de 2005. Tras entrar en vigor la reforma legislativa, la 17.ª elección ordinaria de esos concejales se celebró el 5 de diciembre de 2009[^3]. Se mantuvo el voto único no transferible (SNTV). En un distrito plurinominal, cada elector emite un solo voto y este no se transfiere a otros candidatos[^4].
 
-Dos cargos distintos, el mismo año y para el mismo grupo de votantes. Para los legisladores se aplicó el «sistema de dos votos en distritos uninominales» (Mixed-Member Majoritarian, MMM), mientras que para los concejales se utilizó el «sistema de voto único no transferible en distritos plurinominales» (Single Non-Transferable Vote, SNTV). En un libro de texto sobre comparación de sistemas, estos dos términos pertenecerían a capítulos diferentes: uno es el sistema mixto adoptado gradualmente por los países de la OCDE después de la década de 1990, y el otro es el antiguo sistema que Japón utilizó entre 1947 y 1994 y que la academia ha calificado generalmente como un modelo que «fomenta la política de facciones y perjudica la integración de los partidos» [^5].
+Los dos cargos se eligieron con reglas distintas. Para los legisladores se aplicó el «sistema de dos votos en distritos uninominales» (Mixed-Member Majoritarian, MMM), mientras que para los concejales se utilizó el «sistema de voto único no transferible en distritos plurinominales» (Single Non-Transferable Vote, SNTV). En un libro de texto sobre comparación de sistemas, estos dos términos pertenecerían a capítulos diferentes: uno es el sistema mixto adoptado gradualmente por los países de la OCDE después de la década de 1990, y el otro es el antiguo sistema que Japón utilizó entre 1947 y 1994 y que la academia ha calificado generalmente como un modelo que «fomenta la política de facciones y perjudica la integración de los partidos» [^5].
 
 En el caso de los legisladores, hubo cambios. En el de los concejales, no.
 
@@ -216,11 +216,11 @@ Para debates detallados sobre el sistema, consulta: [Hub Político](/politics) �
 
 ---
 
-[^1]: [Panorama de la séptima elección de los miembros del Legislativo — Comisión Central de Elecciones](https://www.cec.gov.tw/) — Votación el 12-01-2008; se dividió el país en 73 distritos electorales, con 34 escaños de lista proporcional y 6 escaños para indígenas (3 para zonas de llanura y 3 para zonas montañosas).
+[^1]: [Panorama de la séptima elección de los miembros del Legislativo — Comisión Central de Elecciones](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Votación el 12-01-2008; se dividió el país en 73 distritos electorales, con 34 escaños de lista proporcional y 6 escaños para indígenas (3 para zonas de llanura y 3 para zonas montañosas).
 
 [^2]: [Diseño institucional para la reducción a la mitad de los escaños del Legislativo — Yuan Legislativo](https://www.ly.gov.tw/) — La séptima enmienda constitucional en 2005 redujo el número de legisladores de 225 a 113 y cambió el mandato de 3 a 4 años.
 
-[^3]: [Datos de las elecciones de los concejales del Consejo de la Comarca de Yunlin — Comisión Central de Elecciones](https://www.cec.gov.tw/) — Debido a una reelección causada por un caso de compra de votos para el cargo de presidente del consejo en 2005, los cronogramas electorales de Yunlin y Chiayi se desfasaron respecto al de otras ciudades y condados.
+[^3]: [Historia de las elecciones de concejales de condados y ciudades](https://web.cec.gov.tw/central/article/18789) — La 16.ª elección ordinaria de concejales de condados y ciudades se celebró el 3 de diciembre de 2005. Tras entrar en vigor la reforma legislativa, la 17.ª elección ordinaria de esos concejales se celebró el 5 de diciembre de 2009.
 
 [^4]: [Sistema de voto único no transferible en distritos plurinominales — Wikipedia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — Resumen de las reglas del sistema, países donde se ha utilizado históricamente y evaluaciones académicas.
 
