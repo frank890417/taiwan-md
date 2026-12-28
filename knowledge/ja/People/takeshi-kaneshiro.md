@@ -164,7 +164,7 @@ _2017年5月27日、木の横で記念撮影を待つ観光客の列。Photo: �
 
 ## 画像出典
 
-- [Takeshi Kaneshiro and Tang Wei at BIFF Square, 2011](https://commons.wikimedia.org/wiki/File:Takeshi_Kaneshiro_and_Tang_Wei_at_BIFF_Square,_2011.jpg) — メイン画像。2011年10月9日、釜山国際映画祭（BIFF）の広場にて。左から陳可辛（チェン・カシン／チェン・コーシン）、湯唯（タン・ウェイ／トゥアン・ウェイ）、金城武（かねしろ・たけし／ツァイ・インウェン）が映画《武俠》を宣伝している様子。トリミング済み。Photo: Jens-Olaf Walter，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+- [Takeshi Kaneshiro and Tang Wei at BIFF Square, 2011](https://commons.wikimedia.org/wiki/File:Takeshi_Kaneshiro_and_Tang_Wei_at_BIFF_Square,_2011.jpg) — メイン画像。2011年10月9日、釜山国際映画祭（BIFF）の広場にて。左から陳可辛（チェン・カシン／チェン・コーシン）、湯唯（タン・ウェイ／トゥアン・ウェイ）、金城武（かねしろ・たけし）が映画《武俠》を宣伝している様子。トリミング済み。Photo: Jens-Olaf Walter，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
 - [The Warlords Actors and Director](<https://commons.wikimedia.org/wiki/File:The_Warlords_Actors_and_Director_(cropped).JPG>) — 2007年12月9日、バンコク。Photo: Sry85，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [Golden paddy field with people relaxing under the Takeshi Kaneshiro Tree](https://commons.wikimedia.org/wiki/File:Golden_paddy_field_with_people_relaxing_under_the_Takeshi_Kaneshiro_Tree.jpg) — 2014年6月23日、池上。Photo: JianEn Yu，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - [Takeshi Kaneshiro Tree at Chihshang, Taitung, Taiwan](https://commons.wikimedia.org/wiki/File:Takeshi_Kaneshiro_Tree_at_Chihshang,_Taitung,_Taiwan.JPG) — 2014年10月11日、池上。Photo: SSR2000，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
