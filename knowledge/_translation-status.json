@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T08:57:33+08:00",
-    "zhCommitHead": "4290b82f65",
+    "lastUpdated": "2026-12-28T09:29:01+08:00",
+    "zhCommitHead": "de27151506",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1528,
-        "fresh": 1015,
+        "fresh": 1016,
         "stale": 282,
         "metadata_stale": 33,
-        "missing": 198,
+        "missing": 197,
         "orphan": 0
       },
       "ar": {
@@ -206592,7 +206592,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Food/prison-made-food-brands.md",
+          "translatedFrom": "Food/鐵窗牌美食.md",
+          "sourceCommitSha": "3150d7a537",
+          "sourceContentHash": "sha256:9a057f61f6b3e775",
+          "sourceBodyHash": "sha256:aae78407911cd5c9",
+          "translatedAt": "2026-12-28T00:58:01.100871+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 50,
+          "bytes": 142971,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -209290,8 +209304,8 @@
           "sourceContentHash": "sha256:1705624c32a08ac3",
           "sourceBodyHash": "sha256:79100dc2e3bd0a8a",
           "translatedAt": "2026-12-27T18:35:22+08:00",
-          "translationLastCommit": "b4716de9",
-          "translationLastModified": "2026-11-05T08:56:15+08:00",
+          "translationLastCommit": "de271515",
+          "translationLastModified": "2026-12-28T08:57:34+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 22930,
