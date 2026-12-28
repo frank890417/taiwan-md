@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T22:18:11+08:00",
-    "zhCommitHead": "3a5fb24a85",
+    "lastUpdated": "2026-12-28T22:28:59+08:00",
+    "zhCommitHead": "4412392ca0",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1031,
-        "stale": 274,
+        "fresh": 1032,
+        "stale": 273,
         "metadata_stale": 27,
         "missing": 213,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1024,
+        "fresh": 1025,
         "stale": 277,
         "metadata_stale": 29,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "vi": {
@@ -18466,7 +18466,21 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/taiwan-international-balloon-festival.md",
+          "translatedFrom": "Economy/臺灣國際熱氣球嘉年華鹿野高台的四十一天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:7a005f56c5c001ff",
+          "sourceBodyHash": "sha256:f852a45c8e466619",
+          "translatedAt": "2026-12-28T14:18:33.697254+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 62096,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -197841,8 +197855,8 @@
           "sourceContentHash": "sha256:fe5807d6f1632b74",
           "sourceBodyHash": "sha256:cad56094d9437abb",
           "translatedAt": "2026-12-28T13:14:45.604500+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4412392c",
+          "translationLastModified": "2026-12-28T22:18:11+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 46828,
@@ -206323,8 +206337,8 @@
           "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
           "translatedAt": "2026-12-28T13:33:14.473086+00:00",
-          "translationLastCommit": "34420090",
-          "translationLastModified": "2026-11-19T02:18:31+08:00",
+          "translationLastCommit": "4412392c",
+          "translationLastModified": "2026-12-28T22:18:11+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 36681,
@@ -211329,21 +211343,19 @@
         "es": {
           "path": "es/Food/taiwan-hotpot-culture.md",
           "translatedFrom": "Food/台灣火鍋.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:94b3cc7ad435a8c7",
-          "sourceBodyHash": "sha256:e301e6416dd3bfb4",
-          "translatedAt": "2026-12-16T11:43:23.324465+00:00",
+          "sourceCommitSha": "33750c149b",
+          "sourceContentHash": "sha256:78066737739b9706",
+          "sourceBodyHash": "sha256:37c0f652426e7017",
+          "translatedAt": "2026-12-28T07:22:02+08:00",
           "translationLastCommit": "f847de22",
           "translationLastModified": "2026-12-16T19:44:06+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 12774,
+          "bytes": 11761,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/taiwan-hotpot-culture.md",
@@ -255873,8 +255885,8 @@
           "sourceContentHash": "sha256:8ebacbb01d3ffb63",
           "sourceBodyHash": "sha256:13902db3f781a162",
           "translatedAt": "2026-12-28T12:31:20.160455+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4412392c",
+          "translationLastModified": "2026-12-28T22:18:11+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 49468,
