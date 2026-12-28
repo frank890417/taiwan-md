@@ -177,7 +177,7 @@ TCO는 독일, 프랑스, 미국 순회공연을 한 바 있다[^37]. 국제 음
 - [대만 악기 제조](/ko/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories) -- 허우리(后里) 색소폰에서 궈웨(國樂) 악기까지, 대만이 '사용자'에서 '제조자'로 바뀐 과정
 - [대만 민가운동(民歌運動)](/ko/music/taiwan-campus-folk-song-movement) -- 1970년대 '자기 노래를 부르자' 운동, 궈웨(國樂) 본토화와 같은 시대정신을 공유
 - [대만 사운드스케이프](/ko/music/taiwan-soundscape) -- 섬의 소리 환경이 어떻게 작곡가의 귀에 스며들었는가
-- [대만 민요와 가요](/ko/music/Taiwan Folk Music and Songs) -- 난관(南管), 베이관(北管), 대만어 가요, 궈웨(國樂)가 바다를 건너기 전 섬에 이미 있던 소리 전통
+- [대만 민요와 가요](/ko/music/taiwan-folk-music-and-songs/) -- 난관(南管), 베이관(北管), 대만어 가요, 궈웨(國樂)가 바다를 건너기 전 섬에 이미 있던 소리 전통
 
 ## 참고자료
 
