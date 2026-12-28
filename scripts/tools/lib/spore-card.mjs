@@ -4,10 +4,10 @@ import { fill, sameText, titleParts, wrap, wrapClauses } from './card-text.mjs';
 
 const W = 1080;
 const H = 1080;
-const M = 72;
+const M = 96;
 const COL = W - M * 2;
 const FOOT = 64; // 標誌高：手冊規定分享圖的磚 64 px 以上
-const FOOT_B = 40;
+const FOOT_B = 72;
 const BASE = H - FOOT_B - FOOT; // 內文不能低於這條線
 const SERIF = `'rixingsong-semibold','Noto Serif TC',serif`;
 const SANS = `'Noto Sans TC',sans-serif`;
