@@ -1,14 +1,14 @@
 ---
-title: 'Taiwans Drohnenindustrie: Von Taichunger Spielzeugflugzeugen zur Blue List – eine Eintrittskarte für Thunder Tiger'
-description: 'Am 21. September 2025 erhielt Thunder Tigers Overkill FPV-Selbstmorddrohne die Zertifizierung der US-Verteidigungsministeriums Blue UAS Cleared List – das erste taiwanesische Unternehmen und bislang das einzige. Von 39 Plattformen und 165 Komponenten auf der Liste entfällt nur ein Platz auf Taiwan. Im April 2026 legten vier parteiübergreifende US-Senatoren den „Blue Skies for Taiwan Act“ vor, der einen beschleunigten Zugang für taiwanesische Hersteller fordert; die Existenz des Gesetzes offenbart: Taiwan kommt zu langsam voran, sodass die USA selbst gesetzlich Hürden abbauen müssen. Ein Unternehmen, das 46 Jahre lang in Taichung ferngesteuerte Modellflugzeuge baute, plant nun ein zweites Werk in Ohio.'
+title: 'Taiwans Drohnenindustrie: Von Spielzeugflugzeugen aus Taichung zur Blue UAS-Liste – ein Ticket für Leitai'
+description: 'Am 19. September 2025 wurde die Overkill FPV Kamikaze-Drohne von Leitai Technology in die Blue UAS Cleared List des US-Verteidigungsministeriums aufgenommen – das erste und bisher einzige Unternehmen aus Taiwan. Von den insgesamt 39 Drohnenplattformen und 165 Komponenten auf der Liste entfällt nur ein einziger Platz auf Taiwan. Im April 2026 schlugen vier US-Senatoren über Parteigrenzen hinweg den „Blue Skies for Taiwan Act“ vor, um einen Fast-Track für taiwanische Hersteller zu schaffen. Die Existenz dieses Gesetzesentwurfs offenbart eines: Taiwan ist zu langsam beim Markteintritt, sodass die USA selbst gesetzliche Maßnahmen ergreifen müssen, um die Hürden zu senken. Ein Unternehmen, das seit 46 Jahren ferngesteuerte Spielzeugflugzeuge in Taichung herstellt, plant nun den Bau einer zweiten Fabrik in Ohio.'
 date: 2026-04-08
 category: 'Technology'
 tags:
   [
     'Drohnen',
     'Verteidigung',
-    'Thunder Tiger',
-    'Non-Red Supply Chain',
+    'Leitai Technology',
+    'Non-China Supply Chain',
     'Rüstungsindustrie',
     'KI',
     'Blue UAS',
@@ -31,20 +31,21 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣無人機產業.md'
-sourceCommitSha: 'ee3d32420c'
-sourceContentHash: 'sha256:010590ee74615f9e'
-sourceBodyHash: 'sha256:5305a5360e454941'
-translatedAt: '2026-12-04T05:07:01+08:00'
+sourceCommitSha: 'bfd1de2710'
+sourceContentHash: 'sha256:532fa287027e1b5a'
+sourceBodyHash: 'sha256:1a678895646f1031'
+translatedAt: '2026-12-28T07:51:14.810986+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
-> **30-Sekunden-Überblick:** Taiwans Drohnenindustrie erlebt einen von der Geopolitik getriebenen Aufschwung. Das Verteidigungsministerium plant 50 Mrd. NT$ für die Beschaffung von fast 50.000 Militärdrohnen, im 1,25 Billionen NT$ schweren Sonderbudget der Exekutive sind Drohnen ein Kernposten. Thunder Tiger wurde zum ersten taiwanesischen Unternehmen, das die US-amerikanische Blue-UAS-Zertifizierung bestand. Vom Pflanzenschutz in der Landwirtschaft bis zur Schlachtfeldaufklärung wandelt sich Taiwans Drohnenindustrie vom „Auftragsfertiger“ zur „verteidigungspolitischen Autonomie“ und strebt an, nach der Halbleiterindustrie die nächste strategische Branche zu werden.
+> **30-Sekunden-Überblick:** Taiwans Drohnenindustrie erlebt gerade einen geopolitisch getriebenen Boom. Das Verteidigungsministerium plant die Beschaffung von fast 50.000 militärischen Drohnen mit einem Budget von NT$50 Milliarden, und im Sonderbudget des Exekutiv-Yuans in Höhe von 1,25 Billionen NT$ sind Drohnen eines der Kernprojekte. Thunder Tiger wurde als erstes taiwanisches Unternehmen durch die US-amerikanische „Blue UAS“-Liste zertifiziert. Vom Sprühen auf Feldern bis zur Aufklärung auf dem Schlachtfeld bewegt sich Taiwans Drohnenindustrie von der reinen Auftragsfertigung hin zur „autonomen Verteidigung“ und versucht, nach den Halbleitern die nächste strategische Schlüsselindustrie zu werden.
 
-1979 wurde Thunder Tiger in Taichung gegründet und fertigte ferngesteuerte Modellflugzeuge. 46 Jahre lang stellte das Unternehmen Spielzeug, Flugmodelle und sogar zahnmedizinische Geräte her. Niemand ahnte, dass am 21. September 2025 eine FPV-Selbstmorddrohne von Thunder Tiger namens „Overkill“ das erste taiwanesische Produkt sein würde, das die Zertifizierung der „Blue UAS Cleared List“ des US-Verteidigungsministeriums bestand[^1].
+1979 wurde Thunder Tiger in Taichung gegründet, um ferngesteuerte Modellflugzeuge herzustellen. In den letzten 46 Jahren fertigte das Unternehmen Spielzeug, Flugmodelle und sogar zahnmedizinische Geräte. Niemand hätte erwartet, dass am 19. September 2025 eine FPV-Kamikaze-Drohne von Thunder Tiger namens „Overkill“ das erste taiwanische Produkt sein würde, das die Zertifizierung der US-amerikanischen „Blue UAS Cleared List“ des Verteidigungsministeriums erhält[^1][^29].
 
-Die Blue List ist die Zertifizierung des Pentagon für „ausreichend sicher, um von US-Regierungsbehörden genutzt zu werden“. Zuvor standen auf dieser Liste fast ausschließlich US-amerikanische und verbündete Hersteller. Thunder Tiger erhielt nicht nur ein Zertifikat, sondern eine Eintrittskarte in den US-Regierungsbeschaffungsmarkt für Drohnen: einen Markt, der im Volumen auf hunderte Milliarden US-Dollar geschätzt wird.
+Die Blue UAS Liste ist eine Zertifizierung des Pentagon für Drohnen, die als „sicher genug sind, um von US-Regierungsbehörden verwendet zu werden“. Zuvor bestand diese Liste fast ausschließlich aus Herstellern aus den USA und deren Verbündeten. Thunder Tiger hat damit nicht nur ein Zertifikat erhalten, sondern das Ticket zum Zugang zum Beschaffungsmarkt der US-Regierung für Drohnen – einem Markt mit einem Volumen von schätzungsweise über 10 Milliarden US-Dollar.
 
-> **📝 Kuratorische Anmerkung**
-> Der Aufschwung von Taiwans Drohnenindustrie weist eine strukturelle Ähnlichkeit mit dem Aufstieg der Halbleiterindustrie auf: In beiden Fällen schuf die Geopolitik den Markt. Halbleiter, weil die Welt eine nicht von China kontrollierte Chipfertigungsbasis brauchte; Drohnen, weil die USA eine Lieferkette ohne chinesische Komponenten benötigen. Taiwan stand beide Male am richtigen Ort.
+> **📝 Kuratorische Notiz**
+> Der Aufstieg der taiwanischen Drohnenindustrie weist eine strukturelle Ähnlichkeit mit dem Aufstieg der taiwanischen Halbleiterindustrie auf: In beiden Fällen hat die Geopolitik den Markt geschaffen. Bei den Halbleitern, weil die Welt eine Chip-Produktionsbasis benötigt, die nicht unter chinesischer Kontrolle steht; bei den Drohnen, weil die USA eine Lieferkette für Drohnen benötigen, die chinesische Komponenten ausschließt. Taiwan hat in beiden Fällen die richtige Position besetzt.
 
 ## Vom Ackerfeld zum Schlachtfeld
 
@@ -178,60 +179,62 @@ Dieser Artikel verwendet 2 Public-Domain-/CC-lizenzierte Bilder, alle gecacht in
 - **Hero**: [Chung Shyang II UAV](https://commons.wikimedia.org/wiki/File:Chung_Shyang_II_UAV.jpg) — Foto: Kliu1, 11.10.2007 NCSIST Chung Shyang II (NCSIST Albatross Serie) bei der Nationalfeier der Republik China. Public Domain via Wikimedia Commons.
 - **Inline**: [UAV 9717 Display at No.11 Pier](https://commons.wikimedia.org/wiki/File:UAV_9717_Display_at_No.11_Pier_Left_Rear_View_20130504.jpg) — Foto: 玄史生, 04.05.2013 NCSIST Albatross Drohne Nr. 9717 bei der Hafenöffnung des Kaohsiunger Chung-Cheng-Militärhafens Pier Nr. 11. CC BY-SA 3.0 via Wikimedia Commons.
 
-## Quellen
+## Referenzen
 
-[^1]: [Aviation Week: Taiwan's Thunder Tiger Eyes U.S. Army's Drone Dominance Program](https://aviationweek.com/defense/aircraft-propulsion/taiwans-thunder-tiger-eyes-us-armys-drone-dominance-program) — Bericht über Thunder Tigers „Overkill“ FPV-Drohne als erste taiwanesische Drohne mit Blue-UAS-Zertifizierung.
+[^1]: [Aviation Week: Taiwan's Thunder Tiger Eyes U.S. Army's Drone Dominance Program](https://aviationweek.com/defense/aircraft-propulsion/taiwans-thunder-tiger-eyes-us-armys-drone-dominance-program) — Ein Bericht vom 8. Dezember 2025 besagt, dass Thunder Tiger der einzige taiwanische Hersteller auf der Blue List des Pentagon ist.
 
-[^2]: [AgriMedia: Intelligente Aufrüstung von Pflanzenschutzdrohnen](https://www.agriharvest.tw/archives/77140/) — Agrardrohnen-Sprühwirkung 6-fach gegenüber Manpower, Pestizideinsatz auf ein Viertel bis ein Zwanzigstel reduziert.
+[^2]: [Nongchanmei: Intelligente Aufrüstung von Agrar-Drohnen](https://www.agriharvest.tw/archives/77140/) — Die Effizienz beim Sprühen mit landwirtschaftlichen Drohnen ist sechsmal höher als bei herkömmlicher manueller Arbeit, wobei der Pestizidverbrauch auf ein Viertel bis zu einem Zwanzigstel reduziert wird.
 
-[^3]: [The Critical Review Network: Verteidigungsministerium schreibt erstmals „militärisch-zivile Standarddrohnen“ an Zivilindustrie aus – sechs Kernpunkte](https://www.thenewslens.com/article/243406) — Analyse des militärisch-zivilen Konzepts, Ausschreibungsspezifikationen und Wettbewerbslage der Zivilhersteller.
+[^3]: [Critical Watch: Verteidigungsministerium schreibt erstmals „militärische kommerzielle Standard“-Drohnen an die Zivilwirtschaft aus – Die sechs wichtigsten Punkte im Überblick](https://www.thenewslens.com/article/243406) — Analyse der Herkunft des Konzepts „militärische kommerzielle Standards“, der Ausschreibungsspezifikationen und der Wettbewerbssituation für private Anbieter.
 
-[^4]: [Economic Daily News: 50 Mrd. Drohnenbeschaffung – Thunder Tiger, CIRC, AIDC u. a. profitieren](https://money.udn.com/money/story/5612/8892339) — Verteidigungsministerium 2026–2027: 50 Mrd. NT$ für fast 50.000 Drohnen, fünf Kategorien.
+[^4]: [Economic Daily: 50-Milliarden-Drohnenbeschaffung – Thunder Tiger, Chung Guang Electric, AIDC und andere erwarten Geschäftsmöglichkeiten](https://money.udn.com/money/story/5612/8892339) — Das Verteidigungsministerium plant für die Jahre 2026–2027 die Beschaffung von fast 50.000 Drohnen im Wert von NT$50 Milliarden, die fünf verschiedene Flugzeugtypen abdecken.
 
-[^5]: [TechNews: Verteidigungsministerium 1,25 Billionen Budget fixiert 200.000 Drohnen](https://finance.technews.tw/2026/01/26/non-red-supply-chain/) — Sonderbudget sieben Hauptprojekte, Drohnen Kernprojekt, 200.000 Drohnen verschiedener Typen und 1.000+ unbemannte Boote geplant.
+[^5]: [TechNews: Verteidigungsbudget von 1,25 Billionen Taiwan-Dollar festigt Plan für 200.000 Drohnen](https://finance.technews.tw/2026/01/26/non-red-supply-chain/) — Drohnen sind das Kernstück der sieben Projekte des Sonderbudgets; geplant sind 200.000 Drohnen verschiedener Typen sowie über tausend unbemannte Boote.
 
-[^6]: [Vision Times: Taiwan Drones Gain Strategic Access to US and Global Democratic Markets](https://www.visiontimes.com/2026/02/08/taiwan-drones-gain-strategic-access-to-us-and-global-democratic-markets.html) — Analyse, wie Taiwans Drohnen nach DJI-Verbot strategischen Zugang zu USA und Verbündetenmärkten erhalten.
+[^6]: [Vision Times: Taiwan Drones Gain Strategic Access to US and Global Democratic Markets](https://www.visiontimes.com/2026/02/08/taiwan-drones-gain-strategic-access-to-us-and-global-democratic-markets.html) — Analyse, wie taiwanische Drohnen nach dem Verbot von DJI strategische Chancen erhalten haben, in den US-Markt und die Märkte der Verbündeten einzudringen.
 
-[^7]: [Fengyun Academy: Regierungs 50-Mrd.-Militärdrohnen-Auftrag](https://www.sinotrade.com.tw/richclub/hotstock/%E6%94%BF%E5%BA%9C500%E5%84%84%E5%85%83%E8%BB%8D%E7%94%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%A8%99%E6%A1%88-%E9%9B%B7%E8%99%8E-%E4%B8%AD%E5%85%89%E9%9B%BB%E7%AD%89%E6%A6%82%E5%BF%B5%E8%82%A1%E8%82%A1%E5%83%B9%E7%88%86%E7%99%BC-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ad60bce9d82a5e8ee2dc97) — Erste Tranche 3.600 Stück, Zuschlagempfänger (CIRC, Evergreen, Geosat, Syntronic) und Lieferzeitplan.
+[^7]: [Fengyun Xuetang: Staatliches Ausschreibungsverfahren für militärische Drohnen im Wert von 50 Milliarden NT$](https://www.sinotrade.com.tw/richclub/hotstock/%E6%94%BF%E5%BA%9C500%E5%84%84%E5%85%83%E8%BB%8D%E7%94%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%A8%99%E6%A1%88-%E9%9B%B7%E8%99%8E-%E4%B8%AD%E5%85%89%E9%9B%BB%E7%AD%89%E6%A6%82%E5%BF%B5%E8%82%A1%E8%82%A1%E5%83%B9%E7%88%86%E7%99%BC-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ad60bce9d82a5e8ee2dc97) — Die erste Welle der Zuschläge für 3.600 Einheiten (Chung Guang Electric, Evergreen Aerospace, ZhiFei, Sinotech) und die Lieferzeitpläne.
 
-[^8]: [Global Views Monthly: Taiwan Drohnen-Konzeptaktien – nicht nur Thunder Tiger und Geosat, noch diese vier](https://www.gvm.com.tw/article/119019) — Übersicht der taiwanesischen Drohnen-Lieferkette up-/mid-/downstream.
+[^8]: [Far Insight Magazine: Taiwan Drohnen-Aktien – Nicht nur Thunder Tiger und Jingwei Aerospace, sondern auch diese vier Unternehmen](https://www.gvm.com.tw/article/119019) — Übersicht über die Verteilung der Upstream- und Downstream-Anbieter in der taiwanischen Drohnen-Lieferkette.
 
-[^9]: [ASPI Strategist: Taiwan's drone program is far too small](https://www.aspistrategist.org.au/taiwans-drone-program-is-far-too-small/) — Australian Strategic Policy Institute: Taiwans Drohnenprogramm zu klein für realen Kriegsverbrauch.
+[^9]: [ASPI Strategist: Taiwan's drone program is far too small](https://www.aspistrategist.org.au/taiwans-drone-program-is-far-too-small/) — Das Australian Strategic Policy Institute analysiert, dass das Umfang des taiwanischen Drohnenprogramms nicht ausreicht, um die Verbrauchsraten in echten Gefechten zu bewältigen.
 
-[^10]: [Global Taiwan Institute: Taiwan's Emerging Indigenous Drone Industry — An Overview](https://globaltaiwan.org/2026/02/tw-drone-production/) — Global Taiwan Institute: Vollständige Analyse von Taiwans Drohnenindustrie, Herausforderungen und internationaler Kooperationsperspektive.
+[^10]: [Global Taiwan Institute: Taiwan's Emerging Indigenous Drone Industry — An Overview](https://globaltaiwan.org/2026/02/tw-drone-production/) — Das Global Taiwan Institute bietet eine umfassende Analyse des aktuellen Stands der taiwanischen Drohnenindustrie, der Herausforderungen und der Aussichten auf internationale Zusammenarbeit.
 
-[^11]: [CNA: Thunder Tiger Selbstmorddrohne erhält US Blue UAS Zertifizierung, greift In- und Auslandaufträge an](https://www.cna.com.tw/news/afe/202509220039.aspx) — 22.09.2025: Taiwans erstes Unternehmen mit Blue UAS, stand Anfang 2026 immer noch allein.
+[^11]: [CNA: Thunder Tiger Kamikaze-Drohne erhält US Blue UAS Zertifizierung und strebt nationale sowie internationale Ausschreibungen an](https://www.cna.com.tw/news/afe/202509220039.aspx) — Ein Bericht vom 22.09.2025 besagt, dass das Unternehmen das erste in Taiwan ist, das die Blue UAS-Zertifizierung erhalten hat, und bis Anfang 2026 das einzige bleibt.
 
-[^12]: [DCMA: US-X launches Blue List UAS website](https://www.dcma.mil/News/Article-View/Article/4346752/us-x-launches-blue-list-uas-website/) — 03.12.2025: DIU offiziell an DCMA übergeben + neues Portal `bluelist.dcma.mil` online, offizielle Mitteilung.
+[^12]: [DCMA: US-X launches Blue List UAS website](https://www.dcma.mil/News/Article-View/Article/4346752/us-x-launches-blue-list-uas-website/) — Offizielle Bekanntmachung vom 03.12.2025 über die formelle Übergabe durch das DIU an die DCMA und den Start des neuen Portals `bluelist.dcma.mil`.
 
-[^13]: [DIU Blue UAS Policy: FY20 NDAA Sec 848 Component Definition Guidance](https://www.diu.mil/blue-uas-policy) — NDAA Section 848 Volltext und covered components Liste, 2022 Erweiterung auf Russland/Iran/Nordkorea.
+[^13]: [DIU Blue UAS Policy: FY20 NDAA Sec 848 Component Definition Guidance](https://www.diu.mil/blue-uas-policy) — Details zu Abschnitt 848 der NDAA und die vollständige Liste der abgedeckten Komponenten; im Jahr 2022 auf Russland, Iran und Nordkorea ausgeweitet.
 
-[^14]: [Inside: US-Taiwan Verteidigungsindustri Forum – Forderung nach Taiwans Beitritt zu Blue UAS](https://www.inside.com.tw/article/38700-taiwan-us-defense-industry-forum-advocates-taiwan-drones-for-blue-uas-procurement-standards) — US- und Taiwan-Industrievertreter geben öffentlich zu: Entchinesisierung der Lieferkette bei Kleindrohnen praktisch sehr schwierig.
+[^14]: [Inside: Taiwan-US Defense Industry Forum findet statt; Forderung nach Aufnahme taiwanischer Drohnen in Blue UAS](https://www.inside.com.tw/article/38700-taiwan-us-defense-industry-forum-advocates-taiwan-drones-for-blue-uas-procurement-standards) — Taiwanische und US-amerikanische Unternehmen geben offen die praktischen Schwierigkeiten bei der Dekopplung der Lieferkette von China zu.
 
-[^15]: [Auterion: Auterion and Taiwan's NCSIST Announce Strategic Partnership](https://auterion.com/auterion-and-taiwans-ncsist-announce-strategic-partnership-to-power-next-generation-defense-drones/) — 17.06.2025: NCSIST erstmals strategisches Partnerschaftsabkommen mit ausländischem Verteidigungstechnologieunternehmen.
+[^15]: [Auterion: Auterion and Taiwan's NCSIST Announce Strategic Partnership](https://auterion.com/auterion-and-taiwans-ncsist-announce-strategic-partnership-to-power-next-generation-defense-drones/) — Am 17.06.2025 schloss das NCSIST erstmals eine strategische Partnerschaft mit einem ausländischen Verteidigungstechnologieunternehmen ab.
 
-[^16]: [Taiwan News: Taiwan's Thunder Tiger to join US military drone procurement bid](https://www.taiwannews.com.tw/news/6260242) — 08.12.2025: Thunder Tiger kündigt Teilnahme an Drone Dominance Program an + Ohio-Werk Q1 2026 geplant.
+[^16]: [Taiwan News: Taiwan's Thunder Tiger to join US military drone procurement bid](https://www.taiwannews.com.tw/news/6260242) — Am 08.12.2025 gab Thunder Tiger die Teilnahme an der Ausschreibung des Drone Dominance Program sowie Pläne für ein Werk in Ohio im ersten Quartal 2026 bekannt.
 
-[^17]: [Taipei Times: US senators introduce bill to boost Taiwan drone cooperation](https://www.taipeitimes.com/News/taiwan/archives/2026/04/03/2003854975) — 02.04.2026: Blue Skies for Taiwan Act of 2026 (S.4259), vier parteiübergreifende Senatoren, Gesetzesinhalt.
+[^17]: [Taipei Times: US senators introduce bill to boost Taiwan drone cooperation](https://www.taipeitimes.com/News/taiwan/archives/2026/04/03/2003854975) — Inhalt des Vorschlags von vier parteiübergreifenden US-Senatoren vom 02.04.2026 zum „Blue Skies for Taiwan Act of 2026 (S.4259)“.
 
-[^18]: [DefenseScoop: Pentagon's growing list of 'made in America' drones has a loophole for certain parts made in China](https://defensescoop.com/2025/11/20/dod-drones-blue-uas-list-chinese-parts-motors/) — Analyse des NDAA-848-Lochs bei Nicht-Datenkomponenten (Motoren etc.).
+[^18]: [DefenseScoop: Pentagon's growing list of 'made in America' drones has a loophole for certain parts made in China](https://defensescoop.com/2025/11/20/dod-drones-blue-uas-list-chinese-parts-motors/) — Analyse einer politischen Lücke in Abschnitt 848 der NDAA bezüglich nicht-datengestützter Komponenten (wie Motoren und mechanischen Teilen).
 
-[^22]: [Liberty Military Channel: Stärkung MIT-Drohnen – NCSIST gibt Teng Yun, Hong Que III Technologie weiter](https://def.ltn.com.tw/article/breakingnews/4982215) — NCSIST 2025 Ankündigung: Teng Yun II, Rui Yuan II, Hong Que III Fertigung, Systemintegration, Technologielizenz an Zivilhersteller – erste Runde „staatliche Technologie an Zivilindustrie zur Serienfertigung“.
+[^22]: [Liberty Military Channel: Stärkung der MIT-Drohnen – NCSIST wird Technologien der Tengyun- und Hongque-III-Drohnen freigeben](https://def.ltn.com.tw/article/breakingnews/4982215) — Das NCSIST kündigte 2025 an, die Produktion, Systemintegration und Technologielizenzierung für die Typen Tengyun-II, Ruiyuan-II und Hongque-III an private Unternehmen zu übertragen, um die heimische Technologie für die Massenproduktion in den privaten Sektor zu verlagern.
 
-[^23]: [Liberty Military Channel: Erstes Vorserienmodell „Rui Yuan II“ übergeben – nachfolgende Serienfertigung rollierend nach Mission angepasst](https://def.ltn.com.tw/article/breakingnews/4782743) — Rui Yuan II schiffsgestützter Seeaufklärer, Spannweite 12 m, Steuerreichweite 300 km, Maximalreichweite 2.000 km, Serienfertigung ab 2025.
+[^23]: [Liberty Military Channel: Erste Auslieferung der führenden „Ruiyuan-II“-Drohne; Massenproduktion erfolgt nach Bedarf angepasst](https://def.ltn.com.tw/article/breakingnews/4782743) — Die Ruiyuan-II ist eine marinestützte Aufklärungsdrohne mit einer Spannweite von 12 Metern, einer Steuerungsreichweite von 300 km und einer maximalen Reichweite von 2.000 km; die Massenproduktion beginnt ab 2025.
 
-[^24]: [Wikipedia: Chien Hsiang Drohne](https://zh.wikipedia.org/zh-tw/%E5%8A%8D%E7%BF%94%E7%84%A1%E4%BA%BA%E6%A9%9F) — NCSIST Anti-Radiation-Loitering-Munition, seit 2019 Serienfertigung, 6-Jahres-Plan 104 Stück, integriert in Luftverteidigungs- und Raketenkommando der Luftwaffe.
+[^24]: [Wikipedia: Jianxiang-Drohne](https://zh.wikipedia.org/zh-tw/%E5%8A%8D%E7%BF%94%E7%84%A1%E4%BA%BA%E6%A9%9F) — Eine vom NCSIST entwickelte Anti-Radar-Loitering-Munition, deren Lieferung innerhalb von 6 Jahren ab 2019 auf 104 Einheiten geplant ist; sie wurde bereits in die Standardausrüstung des Luftwaffen-Luftverteidigungs- und Raketenkommandos aufgenommen.
 
-[^25]: [TechNews: Militärisch-zivile Standarddrohnen zweite Tranche – vier Hersteller erhalten erneut 6,951 Mrd. NT$ Verteidigungsministeriumsauftrag](https://technews.tw/2025/08/28/second-round-of-taiwan-army-drone-contract-annouced/) — CIRC, Geosat, Evergreen, Smart UAV, Syntronic zwei Tranchen militärisch-ziviler Standardaufträge, 2024 6,887 Mrd. NT$ + 2025 6,951 Mrd. NT$.
+[^25]: [TechNews: Zweite Welle der „militärischen kommerziellen Standards“ – Vier Unternehmen erhalten erneut Verträge vom Verteidigungsministerium im Wert von NT$6,951 Milliarden](https://technews.tw/2025/08/28/second-round-of-taiwan-army-drone-contract-annouced/) — Zwei Wellen von Ausschreibungen für militärisch-kommerzielle Standards an vier Unternehmen (Chung Guang Electric, Jingwei Aerospace, Evergreen Aerospace, ZhiFei Technology und Sinotech Information): NT$6,887 Milliarden im Jahr 2024 + NT$6,951 Milliarden im Jahr 2025.
 
-[^26]: [Cnyes: CIRC stürmt Drohnen – nächstes Jahr Auslieferung vervielfacht auf 10.000](https://news.cnyes.com/news/id/5247788) — + [Economic Daily News: CIRC Auslieferungen vervielfachen](https://money.udn.com/money/story/5612/8955008) — CIRC 2025 Drohnenauslieferungen über 3.000, Taiwans Nummer 1; Hauptkunde Teledyne FLIR, EU/AU/JP-Zertifizierung bestanden
+[^26]: [鉅亨網: Chung Guang Electric drängt auf Drohnenmarkt; Auslieferungen sollen sich nächstes Jahr vervielfachen auf zehntausende Einheiten](https://news.cnyes.com/news/id/5247788) — [Economic Daily: Chung Guang Electric Auslieferungsvolumen wächst exponentiell](https://money.udn.com/money/story/5612/8955008) — CIRC wird 2025 mit über 3.000 ausgelieferten Drohnen zum größten Hersteller Taiwans aufsteigen; Hauptkunde ist Teledyne FLIR, Zertifizierungen für Europa, Australien und Japan wurden bereits bestanden.
 
-[^27]: [China Times: NCSIST entwickelt „Drohnenabwehrsystem“ – zeigt autonome Verteidigungsfähigkeit](https://www.chinatimes.com/realtimenews/20251107000094-260417) — NCSIST Project Lei Hu Hochenergielaser-Counter-UAS, operativer Test 2025 erfolgreich scharfe Ziele abgeschossen.
+[^27]: [China Times: NCSIST entwickelt „Drohnen-Abwehrsystem“ zur Demonstration autonomer Verteidigungsfähigkeit](https://www.chinatimes.com/realtimenews/20251107000094-260417) — Das Hochleistungslaser-Anti-Drohnen-System des NCSIST-Projekts „Lei Hu“ bestand 2025 erfolgreich die operative Leistungsprüfung durch das Abschießen eines realen Ziels.
 
-[^28]: [CNA: Luftwaffe: NCSIST Drohnenabwehrsystem bestand Erprobung funktionsfähig](https://www.cna.com.tw/news/aipl/202405080232.aspx) — 5 km Erkennungsreichweite, für US-Spec Group 1-2 UAS (≤25 kg, ≤3.500 ft, ≤466 km/h), Soft Kill + Hard Kill dual.
+[^28]: [CNA: Luftwaffe: NCSIST Drohnen-Abwehrsystem erreicht nach Tests die gewünschte Funktionalität](https://www.cna.com.tw/news/aipl/202405080232.aspx) — Erkennungsreichweite von 5 km, ausgelegt auf UAS der US-Militärspezifikation Stufe 1–2 (unter 25 kg, unter 3.500 Fuß, unter 466 km/h), mit Soft-Kill- und Hard-Kill-Modi.
 
-[^19]: [TechNews: Entwicklung von Drohnenabwehr – Thunder Tiger: DJI langfristiges Forschungsobjekt der Branche](https://technews.tw/2025/12/01/thunder-tiger-dji/) — Thunder Tigers Strategie: vom Angriffs- zum Abwehrende ableiten.
+[^19]: [TechNews: Entwicklung von Drohnen-Abwehrmethoden; Thunder Tiger: DJI ist ein langfristiges Forschungsobjekt der Branche](https://technews.tw/2025/12/01/thunder-tiger-dji/) — Die strategische Logik von Thunder Tiger, von der Angriffsseite zur Abwehrseite voranzuschreiten.
 
-[^20]: [TechNews: Verteidigungsministerium 1,25 Billionen Sonderbudget Details veröffentlicht](https://technews.tw/2026/01/20/taiwan-mnd-unveiled-1250-billion-twd-budget-details/) — + [CNA: 1,25 Billionen Sonderbudget – Verteidigungsministerium veröffentlicht 7 Waffenkategorien Mengen](https://www.cna.com.tw/news/aipl/202601190177.aspx) — 2026–2033 8 Jahre gesamt 1,25 Billionen NT$, sieben Hauptprojekte; Unbemannte Fahrzeuge & Abwehr 335 Mrd. NT$ / 210.000+ Drohnen / 1.000 Boote
+[^20]: [TechNews: Details zum 1,25 Billionen Taiwan-Dollar Sonderbudget des Verteidigungsministeriums veröffentlicht](https://technews.tw/2026/01/20/taiwan-mnd-unveiled-1250-billion-twd-budget-details/) — [CNA: 1,25 Billionen NT$ Sonderbudget – Verteidigungsministerium veröffentlicht Mengen für 7 Waffenkategorien](https://www.cna.com.tw/news/aipl/202601190177.aspx) — Über 8 Jahre (2026–2033) insgesamt NT$1,25 Billionen für sieben Hauptprojekte; unbemannte Träger und Abwehrsysteme um NT$335 Milliarden / über 210.000 Einheiten / tausende unbemannte Boote.
 
-[^21]: [The Reporter: Inside Ukraine's Drone Production Lines (1): From nobody making to 4.5M/year](https://www.twreporter.org/a/ukraine-drone-wartime-supplychain) — + [TechNews: Frontlinie und Hersteller direkt vernetzt – Ukrainische Drohnenindustrie explodiert](https://technews.tw/2025/04/30/the-ukrainians-drone-boom-during-the-war/) — Ukraine 2023 ca. 300.000 → 2024 2 Mio.+ → 2025 4,5 Mio., Monatsproduktion 200.000–400.000, Kurve ist aus Frontverbrauch rückgerechnete Nachfragefunktion
+[^21]: [Reporter: Ein Blick in die ukrainische Drohnenproduktion (Teil 1): Von Null auf 4,5 Millionen Stück pro Jahr](https://www.twreporter.org/a/ukraine-drone-wartime-supplychain) — [TechNews: Direkte Kommunikation mit der Front und Herstellern führt zu einem Boom der ukrainischen Drohnenindustrie](https://technews.tw/2025/04/30/the-ukrainians-drone-boom-during-the-war/) — Die Steigerung der Ukraine von fast 300.000 Einheiten im Jahr 2023 auf über 2 Millionen im Jahr 2024 und 4,5 Millionen im Jahr 2025 resultiert aus einer Bedarfsfunktion, die durch den Verbrauch an der Front bestimmt wird.
+
+[^29]: [FlightBrief: Zusammenfassung der Blue UAS Liste](https://flightbrief.news/topics/blue-uas/) — Gemäß der Liste des Defense Contract Management Agency (DCMA) wurde Overkill FPV ab dem 19. September 2025 aufgenommen. Informationen zum ersten Unternehmen finden sich unter [CNA: Thunder Tiger erhält US-Militärzertifizierung; Experten: Taiwan steigt zum regionalen Verteidigungstechnologie-Hub auf](https://www.cna.com.tw/news/aipl/202509230025.aspx) (23. September 2025).

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T15:29:09+08:00",
-    "zhCommitHead": "590e48d6c6",
+    "lastUpdated": "2026-12-28T15:51:58+08:00",
+    "zhCommitHead": "e0128d499f",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -84,32 +84,32 @@
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1012,
-        "stale": 287,
+        "fresh": 1013,
+        "stale": 286,
         "metadata_stale": 33,
         "missing": 213,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1006,
+        "fresh": 1007,
         "stale": 296,
-        "metadata_stale": 28,
+        "metadata_stale": 27,
         "missing": 215,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1025,
+        "fresh": 1026,
         "stale": 277,
         "metadata_stale": 27,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "de": {
         "total_zh": 1545,
-        "fresh": 991,
-        "stale": 282,
+        "fresh": 992,
+        "stale": 281,
         "metadata_stale": 58,
         "missing": 214,
         "orphan": 0
@@ -1158,19 +1158,19 @@
         "hi": {
           "path": "hi/Music/labor-exchange-band.md",
           "translatedFrom": "Music/交工樂隊.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:c3347c2a085cddc9",
-          "sourceBodyHash": "sha256:8f0c4cf2e72a96b9",
-          "translatedAt": "2026-11-19T00:09:47+08:00",
+          "sourceCommitSha": "4eac2ea151",
+          "sourceContentHash": "sha256:afcc2fe32f5019be",
+          "sourceBodyHash": "sha256:839de4b8b2f2e92d",
+          "translatedAt": "2026-12-28T07:29:35.580208+00:00",
           "translationLastCommit": "82144616",
           "translationLastModified": "2026-11-19T01:03:32+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 26184,
+          "footnoteDefs": 67,
+          "bytes": 102211,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (67→8)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Music/labor-exchange-band.md",
@@ -31651,19 +31651,19 @@
         "de": {
           "path": "de/Technology/taiwan-drone-industry.md",
           "translatedFrom": "Technology/台灣無人機產業.md",
-          "sourceCommitSha": "ee3d32420c",
-          "sourceContentHash": "sha256:010590ee74615f9e",
-          "sourceBodyHash": "sha256:5305a5360e454941",
-          "translatedAt": "2026-12-04T05:07:01+08:00",
+          "sourceCommitSha": "bfd1de2710",
+          "sourceContentHash": "sha256:532fa287027e1b5a",
+          "sourceBodyHash": "sha256:1a678895646f1031",
+          "translatedAt": "2026-12-28T07:51:14.810986+00:00",
           "translationLastCommit": "c61665c7",
           "translationLastModified": "2026-12-04T06:20:01+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 33664,
+          "footnoteDefs": 29,
+          "bytes": 36504,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (29→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -206145,21 +206145,19 @@
         "ar": {
           "path": "ar/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T23:48:40+08:00",
+          "translatedAt": "2026-12-28T07:39:43.690087+00:00",
           "translationLastCommit": "bbf10ffa",
           "translationLastModified": "2026-11-19T00:54:37+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 49014,
+          "bytes": 49512,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Food/gua-bao.md",
@@ -253748,7 +253746,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-28T07:40:07.114702+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 78389,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/taroko-national-park.md",
@@ -255523,8 +255535,8 @@
           "sourceContentHash": "sha256:8ebacbb01d3ffb63",
           "sourceBodyHash": "sha256:13902db3f781a162",
           "translatedAt": "2026-12-28T05:47:59.788800+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e0128d49",
+          "translationLastModified": "2026-12-28T15:29:10+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 67815,
