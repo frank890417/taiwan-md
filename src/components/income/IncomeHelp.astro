@@ -24,7 +24,7 @@ const { label, id } = Astro.props;
     cursor: pointer;
     list-style: none;
     border-radius: 50%;
-    color: var(--inc-accent);
+    color: var(--inc-accent, var(--color-accent));
   }
   .inc-help summary::-webkit-details-marker {
     display: none;
@@ -40,7 +40,11 @@ const { label, id } = Astro.props;
   }
   .inc-help summary:hover,
   .inc-help[open] summary {
-    background: color-mix(in srgb, var(--inc-accent) 12%, transparent);
+    background: color-mix(
+      in srgb,
+      var(--inc-accent, var(--color-accent)) 12%,
+      transparent
+    );
   }
   .inc-help-panel {
     position: absolute;

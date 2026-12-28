@@ -826,3 +826,75 @@
     font-size: 0.95rem;
   }
 }
+
+/* ── 試算器改版（chief-1228-1068，照勞保勞退試算頁的標準）────────────────
+ * 欄位說明與結果備註收進 ⓘ（IncomeHelp），ⓘ 疊在欄位或結果卡右上角；
+ * 短欄位兩兩並排（手機也是）；以工具寬度決定版面，單獨頁拉寬時表單固定寬、結果用滿。 */
+.health-page.hea-tool {
+  container: hea / inline-size;
+}
+.health-page .hea-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 0.75rem;
+  align-items: end;
+}
+.health-page .hea-form > * {
+  grid-column: 1 / -1;
+}
+.health-page .hea-form > .hea-field.is-half {
+  grid-column: auto;
+}
+.health-page .hea-field,
+.health-page .hea-result {
+  position: relative;
+}
+.health-page .hea-field > label,
+.health-page .hea-field > legend,
+.health-page .hea-result > h3 {
+  padding-inline-end: 2.1rem;
+}
+.health-page .hea-tip {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.health-page .hea-tip .inc-help summary {
+  position: absolute;
+  inset-block-start: -0.3rem;
+  inset-inline-end: -0.25rem;
+  pointer-events: auto;
+}
+/* fieldset 的定位框從 legend 下方開始，ⓘ 要往上拉回 legend 那一行 */
+.health-page fieldset.hea-field > .hea-tip .inc-help summary {
+  inset-block-start: calc(-0.35rem - 1.75em);
+}
+.health-page fieldset.hea-field > .hea-tip .inc-help-panel {
+  inset-block-start: 0.2rem;
+}
+.health-page .hea-result > .hea-tip .inc-help summary {
+  inset-block-start: 0.75rem;
+  inset-inline-end: 0.7rem;
+}
+.health-page .hea-tip .inc-help-panel {
+  inset-block-start: 1.9rem;
+  pointer-events: auto;
+}
+.health-page .hea-result > .hea-tip .inc-help-panel {
+  inset-block-start: 2.9rem;
+  inset-inline: 0.7rem;
+}
+.health-page .hea-tip .hea-hint,
+.health-page .hea-tip .hea-msg {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+  color: inherit;
+}
+@container hea (min-width: 900px) {
+  .health-page .hea-calc {
+    grid-template-columns: minmax(20rem, 26rem) minmax(0, 1fr);
+  }
+}

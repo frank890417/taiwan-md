@@ -9,6 +9,7 @@
  */
 import '../../../styles/budget.css';
 import '../../../styles/health.css';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 import rules from '../../../data/health/nhi-rules.json';
 import {
   calcPremium,
@@ -82,9 +83,13 @@ const S = rules.sources;
         <select id={`${uid}-cat`} name="cat">
           {cats.map((c) => <option value={c}>{t(`nhi.cat.${c}`)}</option>)}
         </select>
-        <p class="hea-hint" data-out="cat.hint" hidden></p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('nhi.cat')}>
+            <p class="hea-hint" data-out="cat.hint" hidden></p>
+          </IncomeHelp>
+        </div>
       </div>
-      <div class="hea-field" data-field="salary">
+      <div class="hea-field is-half" data-field="salary">
         <label for={`${uid}-salary`}>{t('nhi.salary')}</label>
         <input
           id={`${uid}-salary`}
@@ -95,16 +100,24 @@ const S = rules.sources;
           step="100"
           value="45800"
         />
-        <p class="hea-hint">
-          {t('nhi.salary.hint', { max: nf(R.grades[R.grades.length - 1]) })}
-        </p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('nhi.salary')}>
+            <p class="hea-hint">
+              {t('nhi.salary.hint', { max: nf(R.grades[R.grades.length - 1]) })}
+            </p>
+          </IncomeHelp>
+        </div>
       </div>
-      <div class="hea-field">
+      <div class="hea-field is-half">
         <label for={`${uid}-deps`}>{t('nhi.deps')}</label>
         <select id={`${uid}-deps`} name="deps">
           {[0, 1, 2, 3, 4, 5].map((n) => <option value={n}>{n}</option>)}
         </select>
-        <p class="hea-hint">{t('nhi.deps.hint', { n: R.maxDependents })}</p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('nhi.deps')}>
+            <p class="hea-hint">{t('nhi.deps.hint', { n: R.maxDependents })}</p>
+          </IncomeHelp>
+        </div>
       </div>
     </form>
 
@@ -184,9 +197,13 @@ const S = rules.sources;
           </tr>
         </tbody>
       </table>
-      <p class="hea-msg">
-        {t('nhi.note.avg', { avg: R.avgDependents })}
-      </p>
+      <div class="hea-tip">
+        <IncomeHelp label={t('nhi.result')}>
+          <p class="hea-msg">
+            {t('nhi.note.avg', { avg: R.avgDependents })}
+          </p>
+        </IncomeHelp>
+      </div>
     </div>
   </div>
 
@@ -204,7 +221,7 @@ const S = rules.sources;
           {kinds.map((k) => <option value={k}>{t(`nhi.k.${k}`)}</option>)}
         </select>
       </div>
-      <div class="hea-field">
+      <div class="hea-field is-half">
         <label
           for={`${uid}-sa`}
           data-label-default={t('nhi.supp.amount')}
@@ -221,7 +238,7 @@ const S = rules.sources;
           value="50000"
         />
       </div>
-      <div class="hea-field" data-field="si" hidden>
+      <div class="hea-field is-half" data-field="si" hidden>
         <label for={`${uid}-si`}>{t('nhi.supp.insured')}</label>
         <input
           id={`${uid}-si`}
@@ -253,7 +270,11 @@ const S = rules.sources;
           })
         }
       </p>
-      <p class="hea-msg">{t('nhi.supp.note')}</p>
+      <div class="hea-tip">
+        <IncomeHelp label={t('nhi.supp.out')}>
+          <p class="hea-msg">{t('nhi.supp.note')}</p>
+        </IncomeHelp>
+      </div>
     </div>
   </div>
   <p class="hea-msg is-warn">{t('nhi.pending')}</p>
@@ -322,6 +343,8 @@ const S = rules.sources;
       const hint = root.querySelector<HTMLElement>('[data-out="cat.hint"]')!;
       hint.hidden = !hints[c];
       hint.textContent = hints[c] || '';
+      const tip = hint.closest<HTMLElement>('.hea-tip');
+      if (tip) tip.hidden = !hints[c];
       const r = calcPremium(R, {
         category: c,
         salary: +salary.value || 0,

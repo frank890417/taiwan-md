@@ -54,6 +54,7 @@ const ssrRows = SYSTEMS.map((sys) => {
   const parts = ssrZy.map((z) => romanizeSyllable(z)![sys]);
   return { sys, text: `${parts[0]}, ${parts.slice(1).join('-')}` };
 });
+import IncomeHelp from '../../income/IncomeHelp.astro';
 ---
 
 <div
@@ -76,7 +77,12 @@ const ssrRows = SYSTEMS.map((sys) => {
   }
 
   <div data-pane="fwd">
-    <label class="np-lab" for={`${uid}-in`}>{s.inputLabel}</label>
+    <div class="np-lab-row">
+      <label class="np-lab" for={`${uid}-in`}>{s.inputLabel}</label>
+      <IncomeHelp label={s.inputLabel}>
+        <p>{s.privacy}</p>
+      </IncomeHelp>
+    </div>
     <div class="np-tool-row">
       <input
         class="np-input"
@@ -138,7 +144,9 @@ const ssrRows = SYSTEMS.map((sys) => {
     <ul class="np-warns" data-warns></ul>
     <div class="np-share" data-share hidden>
       <button type="button" class="np-btn" data-share-btn>{s.share}</button>
-      <span>{s.shareNote}</span>
+      <IncomeHelp label={s.share}>
+        <p>{s.shareNote}</p>
+      </IncomeHelp>
     </div>
     <noscript><p class="np-tool-foot">{s.noscript}</p></noscript>
   </div>
@@ -146,9 +154,15 @@ const ssrRows = SYSTEMS.map((sys) => {
   {
     full && (
       <div data-pane="rev" hidden>
-        <label class="np-lab" for={`${uid}-rev`}>
-          {s.revLabel}
-        </label>
+        <div class="np-lab-row">
+          <label class="np-lab" for={`${uid}-rev`}>
+            {s.revLabel}
+          </label>
+          <IncomeHelp label={s.revLabel}>
+            <p>{s.revFoot}</p>
+            <p>{s.privacy}</p>
+          </IncomeHelp>
+        </div>
         <div class="np-tool-row">
           <input
             class="np-input"
@@ -164,11 +178,9 @@ const ssrRows = SYSTEMS.map((sys) => {
           />
         </div>
         <div class="np-rev" dir="ltr" data-rev aria-live="polite" />
-        <p class="np-tool-foot">{s.revFoot}</p>
       </div>
     )
   }
-  <p class="np-tool-foot">{s.privacy}</p>
 </div>
 
 <script>
