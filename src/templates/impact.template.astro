@@ -71,7 +71,12 @@ const status = coverage.partialYear
 
 <Layout title={heading} lang={lang} description={example[lang]}>
   {showReview && <Review en={en} />}
-  <article class="impact">
+  <article class="impact" id={showReview ? 'figures' : undefined}>
+    {
+      showReview && (
+        <strong>{t('附錄 · 年度數據', 'Appendix · Annual figures')}</strong>
+      )
+    }
     <nav class="path">
       <a href={root}>{title}</a><a
         data-switch
@@ -124,7 +129,7 @@ const status = coverage.partialYear
         >
       </aside>
     </header>
-    <div class="highlights" id="figures">
+    <div class="highlights" id={showReview ? undefined : 'figures'}>
       {
         highlights.map((id) => (
           <a href={(archive ? root + year + '/' : '') + '#' + id}>
