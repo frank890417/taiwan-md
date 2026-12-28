@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T14:47:04+08:00",
-    "zhCommitHead": "9f18f066b9",
+    "lastUpdated": "2026-12-28T14:59:39+08:00",
+    "zhCommitHead": "9e81d9fa16",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1027,
-        "stale": 274,
+        "fresh": 1028,
+        "stale": 273,
         "metadata_stale": 28,
         "missing": 216,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1019,
+        "fresh": 1020,
         "stale": 277,
         "metadata_stale": 30,
-        "missing": 219,
+        "missing": 218,
         "orphan": 0
       },
       "vi": {
@@ -35327,19 +35327,19 @@
         "es": {
           "path": "es/Technology/taiwan-ai-academy.md",
           "translatedFrom": "Technology/台灣人工智慧學校.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:1921113ac2ad17ec",
-          "sourceBodyHash": "sha256:bdeff04caa42531e",
-          "translatedAt": "2026-12-12T14:25:42.224447+00:00",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:b6f26bac64779f26",
+          "sourceBodyHash": "sha256:67f72d10d39bdd7a",
+          "translatedAt": "2026-12-28T06:50:09.058055+00:00",
           "translationLastCommit": "a64f2c39",
           "translationLastModified": "2026-12-12T23:56:33+08:00",
           "inferred": false,
-          "footnoteDefs": 38,
-          "bytes": 46950,
+          "footnoteDefs": 39,
+          "bytes": 48549,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→38)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/taiwan-ai-academy.md",
@@ -92793,8 +92793,8 @@
           "sourceContentHash": "sha256:b5b4168f37c3cede",
           "sourceBodyHash": "sha256:fa81c9c50df8140a",
           "translatedAt": "2026-12-28T05:06:06.215521+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "9e81d9fa",
+          "translationLastModified": "2026-12-28T14:47:05+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 67302,
@@ -253660,7 +253660,21 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-28T06:50:31.141945+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 52681,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
