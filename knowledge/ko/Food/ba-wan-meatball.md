@@ -90,4 +90,4 @@ featured: false
 
 [^8]: [국립도서관: 타이완 석박사 학위 논문 지식 부가 시스템](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22109NKNU5038015%22.&searchmode=basic) — '바완'을 통해 본 타이완 간식의 정교화 요소 연구.
 
-[^9]: [객가 텔레비전](https://www.hakkatv.org.tw/news-detail/1764412233110268) — 핑둥시 찜 바완 홍보, 핑동 바완 문화제 개최.
+[^9]: [객가 텔레비전](https://www.hakkatv.org.tw/news-detail/1764412233110268) — 핑둥시 찜 바완 홍보, 핑둥 바완 문화제 개최.

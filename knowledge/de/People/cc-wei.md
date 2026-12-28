@@ -200,7 +200,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^10]: [ITRI:院士魏哲家](https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036234671167627651&MGID=1073257104073776770) — Vorstellungsseite des ITRI-Fellows, die Titel bei STMicroelectronics und Atmel auflistet, seinen Eintritt bei TSMC im Jahr 1998 sowie Details zur 0,13-Mikrometer-Ausbeute und dem Upgrade der 8-Zoll-Fabriken nennt.
 
-[^11]: [Inside Weekly: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Mark Liu und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
+[^11]: [Business Today: Die zwei Säulen von TSMC](https://www.businesstoday.com.tw/article/category/183015/post/200905140004/) — Bericht vom Mai 2009, der beschreibt, wie Mark Liu und魏哲家 während der Finanzkrise die Geschäftsbereiche für fortschrittliche und Mainstream-Technologien leiteten, einschließlich der Gewinne des ersten Quartals.
 
 [^12]: [Digital Age: Morris Chang übergibt CEO-Posten](https://www.bnext.com.tw/article/30018/BN-ARTICLE-30018) — Personalbericht nach der Vorstandssitzung 2013, wonach Mark Liu und魏哲家 zu General Managern und Co-CEOs befördert wurden.
 
@@ -246,7 +246,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^33]: [Focus Taiwan: Trump walks back chip remarks](https://focustaiwan.tw/politics/202612240005) — Bericht vom 24. Dezember 2026, einschließlich der Auflistung der Investitionssummen von TSMC in Arizona und Brazos County, Texas.
 
-[^34]: [Common Week: TSMC Earnings Call im Januar 2026](https://www.businesstoday.com.tw/article/category/183008/post/202601150037/) — Enthält Originalzitate von C.C. Wei über die angespannte Lage sowie die Überprüfung der Nachfrage und der finanziellen Leistungsfähigkeit der Kunden bei Cloud-Service-Anbietern.
+[^34]: [Business Today: TSMC Earnings Call im Januar 2026](https://www.businesstoday.com.tw/article/category/183008/post/202601150037/) — Enthält Originalzitate von C.C. Wei über die angespannte Lage sowie die Überprüfung der Nachfrage und der finanziellen Leistungsfähigkeit der Kunden bei Cloud-Service-Anbietern.
 
 [^35]: [Digital Age: Highlights der TSMC Earnings Call für das vierte Quartal 2025](https://www.bnext.com.tw/article/89789/tsmc-2025-q4) — Zusammenfassung der Schätzungen für die Investitionsausgaben von 52 bis 56 Milliarden US-Dollar im Jahr 2026 sowie C.C. Weis Antworten zur KI-Nachfrage.
 
@@ -258,7 +258,7 @@ Das Buch trägt den Titel 《拿出辦法來》 (Liefern Sie Lösungen). C.C. We
 
 [^39]: [UDN: C.C. Wei kündigt zusätzliche Investitionen in Höhe von 100 Milliarden US-Dollar in Arizona an](https://udn.com/news/story/7252/9631844) — Bericht zur Earnings Call im Juli 2026, der die Zusatzinvestitionen in Arizona sowie den Bau von 13 fortschrittlichen Packaging-Werken in Taiwan umfasst.
 
-[^40]: [Common Week: TSMC Earnings Call für das dritte Quartal 2026](https://www.businesstoday.com.tw/article/category/183008/post/202610150017/) — Bericht vom 15. Oktober 2026, in dem CFO Huang Jen-chao die jährlichen Investitionsausgaben auf 60 bis 64 Milliarden US-Dollar schätzt und C.C. Wei über die 20 im Bau befindlichen Fabriken sowie Terafab spricht.
+[^40]: [Business Today: TSMC Earnings Call für das dritte Quartal 2026](https://www.businesstoday.com.tw/article/category/183008/post/202610150017/) — Bericht vom 15. Oktober 2026, in dem CFO Huang Jen-chao die jährlichen Investitionsausgaben auf 60 bis 64 Milliarden US-Dollar schätzt und C.C. Wei über die 20 im Bau befindlichen Fabriken sowie Terafab spricht.
 
 [^41]: [PTS News: Einige TSMC-Mitarbeiter unzufrieden mit Anpassung der Boni](https://news.pts.org.tw/article/810336) — Bericht vom Mai 2026 über den Widerstand gegen die Anpassung der Bonusquote und die Erklärungen von C.C. Wei.
 

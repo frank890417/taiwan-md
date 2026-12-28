@@ -191,7 +191,7 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^1]: [Global Views Monthly: Realtek will become Taiwan's No. 1](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, Li Zhimin spricht über koreanische Piraterie-Netzwerkkarten, Chen Jinxing spricht über den Marktanteil von Ethernet-Karten von 1997 bis 2001
 
-[^2]: [Common Week: Neue Akademiker des ITRI bekannt gegeben](https://www.businesstoday.com.tw/article/category/183015/post/202609070029/) — Am 7. September 2026 erklärte Chiu Shun-chien, dass die jährliche IC-Auslieferung 2,5 Milliarden Stück erreichte, wobei die Produkte WLAN, Audio, Video und Automotive abdecken
+[^2]: [Business Today: Neue Akademiker des ITRI bekannt gegeben](https://www.businesstoday.com.tw/article/category/183015/post/202609070029/) — Am 7. September 2026 erklärte Chiu Shun-chien, dass die jährliche IC-Auslieferung 2,5 Milliarden Stück erreichte, wobei die Produkte WLAN, Audio, Video und Automotive abdecken
 
 [^3]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000 sprach Chen Jinxing über den Verwendungszweck, Designfehler und die Verkaufszahlen von 100.000 Stück des ersten Produkts 'Baby Finder"
 
@@ -207,7 +207,7 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^9]: [Global Views Monthly: Realtek will Taiwan's No. 1 werden](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, über Plug-and-Play-Steuer-ICs, die gleichzeitige Einführung eines Single-Chip-Produkts mit Intel im Jahr 1997 sowie Chiu Shun-chiens Fachwissen im Netzwerkbereich
 
-[^10]: [Common Week: Realtek steht vor einem Generationenwechsel](https://www.businesstoday.com.tw/article/category/183015/post/202108100040/) — Im August 2021, berichtet darüber, dass Realtek Intel bei der Entwicklung des 3-in-1-Chips überholt hat, und stellt Chiu Shun-chiens akademischen und beruflichen Werdegang vor
+[^10]: [Business Today: Realtek steht vor einem Generationenwechsel](https://www.businesstoday.com.tw/article/category/183015/post/202108100040/) — Im August 2021, berichtet darüber, dass Realtek Intel bei der Entwicklung des 3-in-1-Chips überholt hat, und stellt Chiu Shun-chiens akademischen und beruflichen Werdegang vor
 
 [^11]: [Digital Age: Realtek zu kaufen bedeutet, in die große Zukunft des Internets zu investieren](https://www.bnext.com.tw/article/7308/BN-ARTICLE-7308) — Im Mai 2002, Taiwan hielt 67 % des weltweiten Netzwerkkartenmarktes, wobei der Großteil der Steuerchips von Realtek stammte
 
@@ -239,7 +239,7 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^25]: [Digital Age: Realtek dringt in das Design von Automotive Ethernet ICs vor](https://www.bnext.com.tw/article/62026/realtek) — Am 15. April 2021: Bezeichnet Realtek als einen der weltweit fünf größten Hersteller von Automotive-Ethernet-Chips und als den einzigen aus Taiwan.
 
-[^26]: [今周刊 (Weekly Magazine): Realteks „Zehn Jahre Arbeit für ein Schwert“](https://www.businesstoday.com.tw/article/category/183015/post/202606040010/) — Am 4. Juni 2026: Die Herkunft des SSD-Controller-Chip-Teams, der Einzug in die Lieferkette von NVIDIA und die Strategie im Bereich humanoider Roboter.
+[^26]: [Business Today: Realteks „Zehn Jahre Arbeit für ein Schwert“](https://www.businesstoday.com.tw/article/category/183015/post/202606040010/) — Am 4. Juni 2026: Die Herkunft des SSD-Controller-Chip-Teams, der Einzug in die Lieferkette von NVIDIA und die Strategie im Bereich humanoider Roboter.
 
 [^27]: [Simpson Thacher: Bekanntmachung über den Sieg von 3Com](https://www.stblaw.com/about-us/news/view/2008/04/11/stb-wins-$45-million-patent-infringement-jury-verdict-for-3com) — Im April 2008: Die von der Anwaltskanzlei beauftragte 3Com erläutert die Feststellung der Jury bezüglich vorsätzlicher Patentverletzung und die Höhe des Schadensersatzes.
 

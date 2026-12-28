@@ -91,7 +91,7 @@ En 2016, le rappeur Yan Guanxi (JY) a échantillonné cette chanson pour créer 
 
 En 2001, le documentaire _Tête de merde_ (_Lan Tou Ke_) est achevé, documentant l’année la plus tourmentée de Loh Tsui Kang Commune.[^8] Ce film est devenu depuis l’un des documents importants de l’histoire de la musique underground taïwanaise.
 
-Durant les années 2000 et 2010, Loh Tsui Kang Commune est un habitué des salles underground de Taïpei. Underworld est un nœud central de la scène de [[musique indépendante taïwanaise]] depuis trente ans ; en 2013, face à la menace de fermeture, des musiciens indépendants comme [[Fire EX.]], Mayday et 1976 se mobilisent en sa faveur — cet épisode fait prendre conscience à toute une génération de musiciens la fragilité des espaces de concert underground.
+Durant les années 2000 et 2010, Loh Tsui Kang Commune est un habitué des salles underground de Taïpei. Underworld est un nœud central de la scène de [musique indépendante taïwanaise](/fr/music/indie-music-scene/) depuis trente ans ; en 2013, face à la menace de fermeture, des musiciens indépendants comme [Fire EX.](/fr/music/fire-ex/), Mayday et 1976 se mobilisent en sa faveur — cet épisode fait prendre conscience à toute une génération de musiciens la fragilité des espaces de concert underground.
 
 📝 **Note du commissaire :** Comment un groupe jamais apparu dans les médias dominants se transmet-il ? Par des gens qui portent la musique dans chaque manifestation, chaque concert underground, chaque partage privé. Cette diffusion n’a pas d’algorithme, seulement des êtres humains.
 

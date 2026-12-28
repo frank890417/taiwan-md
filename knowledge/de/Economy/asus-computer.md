@@ -218,11 +218,11 @@ In den ersten 11 Monaten des Jahres 2026 belief sich der Konzernumsatz bereits a
 
 [^11]: [ASUS: About ASUS Leadership](https://www.asus.com/about-asus-leadership/) — Die offizielle Seite des Managementteams von ASUS; dokumentiert den Beginn der Amtszeit von Shih Chong-tang als Chairman und die der beiden Co-CEOs.
 
-[^12]: [Next Magazine: 8 Jahre Schweigen – Shih Chong-tang enthüllt Details zur Abspaltung bei ASUS](https://www.businesstoday.com.tw/article/category/183015/post/201504160036/) — April 2015; Shih Chong-tang spricht über Talente, die Verteilung des Nettovermögens und die Umstellung des Smartphone-Teams auf Tablets.
+[^12]: [Business Today: 8 Jahre Schweigen – Shih Chong-tang enthüllt Details zur Abspaltung bei ASUS](https://www.businesstoday.com.tw/article/category/183015/post/201504160036/) — April 2015; Shih Chong-tang spricht über Talente, die Verteilung des Nettovermögens und die Umstellung des Smartphone-Teams auf Tablets.
 
-[^13]: [Next Magazine: Die Lektion der Trennung zwischen Shih Chong-tang und Tung Tzu-hsien](https://www.businesstoday.com.tw/article/category/183015/post/201504160040/) — Bericht aus demselben Zeitraum im April 2015, der die Reaktionen von Shih Chong-tang und Tung Tzu-hsien auf die Abspaltung gegenüberstellt.
+[^13]: [Business Today: Die Lektion der Trennung zwischen Shih Chong-tang und Tung Tzu-hsien](https://www.businesstoday.com.tw/article/category/183015/post/201504160040/) — Bericht aus demselben Zeitraum im April 2015, der die Reaktionen von Shih Chong-tang und Tung Tzu-hsien auf die Abspaltung gegenüberstellt.
 
-[^14]: [Next Magazine: Der Rachefeldzug von Pegatron-Chairman Tung Tzu-hsien](https://www.businesstoday.com.tw/article/category/183015/post/200912170022/) — Dezember 2009; berichtet über eine Kapitalminderung um 85 %, den Verlust von Aufträgen bei Pegatron und die Kritik ausländischer Investoren.
+[^14]: [Business Today: Der Rachefeldzug von Pegatron-Chairman Tung Tzu-hsien](https://www.businesstoday.com.tw/article/category/183015/post/200912170022/) — Dezember 2009; berichtet über eine Kapitalminderung um 85 %, den Verlust von Aufträgen bei Pegatron und die Kritik ausländischer Investoren.
 
 [^15]: [Digital Age: 【News-Schlagwort】Die Trennung der zwei 'Shuos'](https://www.bnext.com.tw/article/14042/BN-ARTICLE-14042) — Februar 2010; erläutert, wie die Beteiligung von ASUS an Pegatron von 100 % auf 25 % sank.
 
