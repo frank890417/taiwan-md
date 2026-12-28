@@ -9,7 +9,7 @@ try {
   await page.route('**/*', (r) =>
     r.request().url().startsWith(base) ? r.continue() : r.abort(),
   );
-  for (const width of [390, 1440])
+  for (const width of [390, 1440, 1920])
     for (const prefix of ['/', '/en/'])
       for (const year of ['', '2026/']) {
         await page.setViewportSize({ width, height: 900 });
@@ -31,8 +31,45 @@ try {
         });
         if (year) {
           assert(await page.locator('.count').first().isVisible());
+          // 語言名不可從字中間斷行，也不可超出自己的欄
+          const broken = await page.evaluate(() =>
+            [...document.querySelectorAll('[data-language] > span')]
+              .filter(
+                (s) =>
+                  s.getClientRects().length > 1 ||
+                  s.getBoundingClientRect().height >
+                    parseFloat(getComputedStyle(s).lineHeight) * 1.5 ||
+                  s.scrollWidth > s.clientWidth + 1,
+              )
+              .map((s) => s.textContent),
+          );
+          assert.deepEqual(broken, [], 'language names wrap');
           await page.locator('.toggle input').check();
           assert(await page.locator('.ratio').first().isVisible());
+          const help = page.locator('#search_impressions .inc-help');
+          const panel = help.locator('.inc-help-panel');
+          assert(!(await panel.isVisible()));
+          await help.locator('summary').click();
+          assert(await panel.isVisible());
+          const box = await panel.boundingBox();
+          assert(box.x >= 0 && box.x + box.width <= width, 'ⓘ panel inside');
+          await page.screenshot({
+            path:
+              process.env.TMPDIR +
+              '/impact-shots/' +
+              width +
+              path.replaceAll('/', '-') +
+              'help.png',
+          });
+          await page.locator('.impact h1').click();
+          assert(!(await panel.isVisible()));
+          const cols = await page.evaluate(
+            () =>
+              getComputedStyle(
+                document.querySelector('#reach .metrics'),
+              ).gridTemplateColumns.split(' ').length,
+          );
+          assert.equal(cols, width < 1200 ? 2 : 4, 'reach columns');
           await page.locator('a[href="#reach"]').click();
           assert(page.url().endsWith('#reach'));
         }

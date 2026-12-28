@@ -96,6 +96,15 @@ for (const prefix of ['/', '/en/'])
         fmt(m.value),
       );
       assert(text(tag(card, 'small')[0]).includes(cutoff(m)), m.id);
+      const [help] = all(card, (n) => attr(n, 'class')?.includes('inc-help'));
+      assert(help && text(tag(help, 'p')[0]).length > 10, m.id + ' ⓘ');
+      if (prefix === '/')
+        // 網站把 🧬 換成圖示，比對時略過表情符號與空白
+        assert.equal(
+          text(tag(help, 'p')[0]).replace(/\s+/g, ''),
+          m.definition.replace(/🧬|\s+/gu, ''),
+          m.id,
+        );
       const [a] = tag(card, 'a');
       assert.equal(text(a), sources[m.id]);
       const href = attr(a, 'href');
