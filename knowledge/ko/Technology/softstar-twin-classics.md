@@ -2,9 +2,7 @@
 title: '대우쌍검: 그 오후 당신은 DOS 창에서 울었다'
 description: '1995년 7월, 320×200 해상도의 DOS 게임 하나가 수백만 명의 플레이어로 하여금 처음으로 가상의 인물 때문에 눈물을 흘리게 했다. 선협기전과 현원검, 타이베이 네이후에서 벼려 나온 두 자루의 검은 중문권 세계에 대해 "RPG가 무엇이 될 수 있는가"에 대한 상상 자체를 정의했다.'
 date: 2026-04-23
-author: 'zaious'
 category: 'Technology'
-subcategory: '社群與數位文化'
 tags:
   [
     '선협기전',
@@ -16,10 +14,16 @@ tags:
     'DOMO',
     '대만게임',
   ]
-readingTime: 16
+subcategory: '社群與數位文化'
+author: 'zaious'
+featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
-featured: false
+readingTime: 16
+image: '/article-images/technology/guanghua-computer-market-2007.webp'
+imageCredit: 'pacificmorningpost (Flickr)'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
 sporeLinks:
   - id: 92
     platform: 'threads'
@@ -32,14 +36,11 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/大宇雙劍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:99d1ed1be7085b4c'
-sourceBodyHash: 'sha256:6aa8eb64a1458368'
-translatedAt: '2026-06-16T16:55:29Z'
-image: '/article-images/technology/guanghua-computer-market-2007.webp'
-imageCredit: 'pacificmorningpost (Flickr)'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
+sourceCommitSha: 'eaad962a87'
+sourceContentHash: 'sha256:9c8e98348d5660f5'
+sourceBodyHash: 'sha256:266fc36f9d419849'
+translatedAt: '2026-12-28T20:51:52.024006+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30초 개요:** 1990년, 대학생 한 무리가 광화(光華) 컴퓨터 상가에서 기술 매뉴얼을 뒤지며, 컴퓨터 한 대를 돌려가며 사용해 최초의 중문 무협 RPG 《현원검》을 만들었다. 5년 후, 스물여섯 살의 청년이 이별의 아픔을 《선협기전》의 결말에 담았고, 발매 첫날 만 장이 팔려나갔다. 이 두 게임은 이후 "대우쌍검"이라 불리며 30년에 걸쳐 드라마와 영화로 파생되고 누적 판매량 100만 장을 넘겼다. 2024년 9월, 대우는 5억 대만달러에 쌍검 IP를 매각했다. 2025년 6월 현원검 IP는 환동(歡動)에서 청두 성열진석(成都星閱辰石)으로 이전되었다. 2025년 11월 3일, 대우 본체는 "광집정전연합(光聚晶電聯合)"으로 사명을 변경했으며, 반도체 비중이 65%를 차지한다. 하지만 한 세대 전체의 플레이어에게 있어, DOS 창 앞에서 처음으로 울음을 터뜨렸던 그 오후는 팔리지 않는다.
@@ -257,6 +258,18 @@ _선협기전 1(1995) 원작 사운드트랙 〈접련〉, 린쿤신 작곡. MID
 
 ---
 
+## 지금도 즐길 수 있는 당시의 쌍검(雙劍) 시리즈
+
+당시 그 게임 패키지를 구하기 위해 중고 시장에서 운을 시험할 필요는 없다. 2021년, 대우는 《두 자루의 검(兩把劍)》 DOS 고전작들을 하나씩 Steam으로 옮겨와 오늘날의 Windows 컴퓨터에서도 실행할 수 있게 했다.
+
+먼저 《현원검》 시리즈가 돌아왔다. 2021년 2월 3일, 대우는 DOS 시대의 3부작이 2월 8일에 Steam에 출시된다고 발표했다. 1990년작 《현원검》, 1994년작 《현원검貳》, 그리고 첫 번째 외전인 《현원검외전: 풍지무(楓之舞)》가 포함되었으며, 세 가지 게임과 엄선된 음악집이 수록된 《현원검 황금기념판》도 함께 출시되었다.[^29] 1세대 작품은 단독으로 판매되지 않고 《현원검貳》에 포함되어 판매되었으며, 번체 중문만을 지원한다.[^30]
+
+두 달 뒤에는 《선검》 시리즈 차례였다. 2021년 4월, 1세대 《선검기협전》과 2, 3세대 및 3세대 외전이 함께 출시되었다. 1세대 상품에는 《선검기협전 Dos 버전》과 《선검기협전 98 유정편(柔情篇)》 두 가지 버전이 들어있어 실행 전 직접 선택해야 하며, 두 버전의 세이브 파일은 공유되지 않는다.[^31] 1995년 그 오후의 원래 모습을 보고 싶다면 Dos 버전을 선택하면 된다. 상점 페이지의 인터페이스 언어는 번체와 간체 중문뿐이다.[^32]
+
+같은 해 8월에는 시리즈 중 가장 높은 평가를 받는 《현원검삼 외전: 천지흔(天之痕)》도 Steam에 출시되었으며, 전투 시 그래픽 모드와 전통 모드 사이를 전환할 수 있다.[^33] 세트가 베네치아에서 동쪽으로 여행하는 내용을 담은 《현원검삼: 구름과 산의 저쪽 끝》은 2023년 7월 새로운 버전으로 Steam에 출시되었다. 인터페이스와 자막에서 영어를 지원하며, 이전에 모바일 버전에 추가되었던 중국 편장도 포함되었다.[^34] 2024년 12월 4일에는 Nintendo Switch 버전이 아시아에서 발매되었으며, 디지털 버전 외에도 화보집과 사운드트랙이 포함된 실물 기념판이 출시되었다.[^35]
+
+Dos 버전을 처음 실행하면 앞서 언급한 320×200 해상도와 256색 화면이 나타나는데, 오늘날의 모니터로 보면 픽셀 하나하나가 다 보일 정도다. 대화창은 한 칸씩 끊어져 나타나며, 키를 직접 눌러야 다음 내용을 읽을 수 있다. 당시 사람들의 손가락을 멈추게 했던 것은 바로 이 리듬이었다.
+
 ## 더 읽기
 
 - [대만 게임 산업과 디지털 엔터테인먼트](/ko/technology/taiwan-gaming-industry) — 대리 유통에서 오리지널 개발로, 대만 게임 산업의 전경
@@ -334,3 +347,17 @@ _선협기전 1(1995) 원작 사운드트랙 〈접련〉, 린쿤신 작곡. MID
 [^27]: [위키백과: 신선협기전](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A0) — 2001년 신선협기전에 히든 엔딩 추가, 플레이어 집단 항의에 대한 응답. 그러나 "어느 결말이든 조영아와 임월여 중 살아남는 사람은 오직 한 명뿐이다".
 
 [^28]: [중문백과: 접련](https://www.newton.com.tw/wiki/%E8%9D%B6%E6%88%80) — 접련 작사 소팽(張金鵬), 작곡 린쿤신, 노래 Candy(주리징), 온라인에서 오랫동안 와전된 "유亦菲 버전"은 작사가 장금팽과 네티즌이 함께 해명. 재생 장면은 호접충 채의가 남편 유진원을 구하기 위해 희생하는 장면.
+
+[^29]: [Bahamut GNN: 《轩원검(Xuan-Yuan Sword)》 DOS 버전 클래식 3부작 Steam 출시 예정, 《轩원검 황금 기념판》 동시 출시](https://gnn.gamer.com.tw/detail.php?sn=210279) — 2021년 2월 3일 보도에 따르면, 공식 발표를 통해 《轩원검》(《轩원검 2》 포함), 《轩원검 2》, 《轩원검 외전: 단풍의 춤》이 2월 8일 Steam에 출시될 예정이며, 세 작품과 엄선된 음악집이 수록된 황금 기념판도 함께 출시된다고 밝혔다.
+
+[^30]: [Steam 상점: 《轩원검 2》](https://store.steampowered.com/app/1508740/) — 대우(SOFTSTAR ENTERTAINMENT)와 DOMO 스튜디오가 공동 개발하였으며, 상품 설명에 "본 게임에는 《轩원검》(번체 중국어만 지원)이 포함되어 있습니다"라고 명시되어 있다. 또한 1세대 작품은 DOMO 스튜디오가 1990년에 개발한 시리즈의 시작점이라고 소개하고 있다.
+
+[^31]: [Bahamut GNN: 《선검기협전(Sword and Fairy)》 1편 및 2, 3편과 3편 외전 4월 중순 Steam 출시](https://gnn.gamer.com.tw/detail.php?sn=213195) — 2021년 4월 7일 보도에 따르면, 대우가 Steam에 출시한 1편은 《선검기협전 98 유정편》과 《선검기협전 DOS 버전》 두 가지 버전을 포함하고 있으며, 실행 전 자유롭게 선택할 수 있으나 세이브 파일은 공유되지 않는다.
+
+[^32]: [Steam 상점: 《선검기협전(Sword and Fairy)》](https://store.steampowered.com/app/1546570/) — 대우 자체 개발 및 배급 제품으로, 상점 페이지의 출시일은 2021년 4월 14일이다. 인터페이스는 번체 및 간체 중국어를 지원하며, 저작권 표시는 "© 1995 - 2021 SOFTSTAR ENTERTAINMENT INC."로 되어 있다.
+
+[^33]: [Bahamut GNN: 턴제 RPG 《轩원검 3 외전: 천지흔(Scarlet Book)》 Steam 플랫폼 정식 출시](https://gnn.gamer.com.tw/detail.php?sn=219692) — 2021년 8월 19일 보도에 따르면, 2000년 12월 출시된 《천지흔》이 당일 Steam에 입점하였으며, 그래픽 모드와 전통 모드의 두 가지 전투 인터페이스를 제공하고 도전 과제 시스템을 지원한다.
+
+[^34]: [Steam 상점: 《轩원검 3: 구름과 산의 저편(Xuan-Yuan Sword: Mists Beyond the Mountains)》](https://store.steampowered.com/app/1638230/) — DOMO 스튜디오와 대우가 개발하고 CubeGame 및 Gamirror Games가 배급하였으며, 2023년 7월 25일에 출시되었다. 인터페이스와 자막은 영어 및 번체/간체 중국어를 지원하며, 변경 사항 설명에는 "China Episode, originally added in mobile version"이라고 기재되어 있다.
+
+[^35]: [T 客邦: 《轩원검 3: 구름과 산의 저편》 발매 25주년, 올해 말 Nintendo Switch 실물 기념판 출시 확정](https://www.techbang.com/posts/117795-sword-25-nintendo-switch) — 2024년 8월 26일 보도에 따르면, Switch 아시아 디지털 버전과 실물 버전은 2024년 12월 4일에 발매되며, 실물 기념판에는 복원판 A4 컬렉션 화보집, 디지털 공략집 및 사운드트랙이 포함된다.
