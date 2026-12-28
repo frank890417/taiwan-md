@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T19:05:44+08:00",
-    "zhCommitHead": "a59c4e9d3d",
+    "lastUpdated": "2026-12-28T19:24:05+08:00",
+    "zhCommitHead": "7aed4d0eff",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 274,
         "metadata_stale": 28,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1021,
+        "fresh": 1022,
         "stale": 278,
         "metadata_stale": 30,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "vi": {
@@ -197681,10 +197681,38 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Food/ginger-duck.md",
+          "translatedFrom": "Food/薑母鴨與冬令進補.md",
+          "sourceCommitSha": "2379d5f295",
+          "sourceContentHash": "sha256:fe5807d6f1632b74",
+          "sourceBodyHash": "sha256:cad56094d9437abb",
+          "translatedAt": "2026-12-28T11:06:06.615789+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 47952,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Food/ginger-duck.md",
+          "translatedFrom": "Food/薑母鴨與冬令進補.md",
+          "sourceCommitSha": "2379d5f295",
+          "sourceContentHash": "sha256:fe5807d6f1632b74",
+          "sourceBodyHash": "sha256:cad56094d9437abb",
+          "translatedAt": "2026-12-28T11:14:18.868772+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 50821,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -206030,8 +206058,8 @@
           "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
           "translatedAt": "2026-12-28T10:44:37.182894+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "7aed4d0e",
+          "translationLastModified": "2026-12-28T19:05:44+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 38066,
@@ -255640,8 +255668,8 @@
           "sourceContentHash": "sha256:8ebacbb01d3ffb63",
           "sourceBodyHash": "sha256:13902db3f781a162",
           "translatedAt": "2026-12-28T09:21:28.330458+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7aed4d0e",
+          "translationLastModified": "2026-12-28T19:05:44+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 44736,
