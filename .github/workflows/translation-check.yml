@@ -15,6 +15,7 @@ on:
       - 'knowledge/ar/**'
       - 'knowledge/ru/**'
       - 'knowledge/de/**'
+      - 'knowledge/th/**'
       - '.github/workflows/translation-check.yml'
       - 'scripts/tools/pr-changed-files.mjs'
 

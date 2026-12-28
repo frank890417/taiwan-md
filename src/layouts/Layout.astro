@@ -214,6 +214,7 @@ const skipLinkLabels: Record<string, string> = {
   hi: 'मुख्य सामग्री पर जाएँ',
   ar: 'الانتقال إلى المحتوى الرئيسي',
   ru: 'Перейти к основному содержимому',
+  th: 'ข้ามไปยังเนื้อหาหลัก',
   de: 'Zum Hauptinhalt springen',
 };
 const skipLinkLabel = skipLinkLabels[lang] ?? skipLinkLabels['zh-TW'];
@@ -764,6 +765,7 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
         // 範圍必須跟 scripts/core/build-search-index.mjs 的 isCJK 同步 —
         // 2026-06-13 Phase 0 補假名 + 諺文（query 端打不中 index 端的洞）
         return (
+          (cp >= 0x0e01 && cp <= 0x0e4e) || // Thai: include vowels and tone marks in adjacent pairs
           (cp >= 0x4e00 && cp <= 0x9fff) ||
           (cp >= 0x3400 && cp <= 0x4dbf) ||
           (cp >= 0x3040 && cp <= 0x30ff) ||
@@ -1421,6 +1423,11 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
         }
       }
 
+      if (target.startsWith('/src/pages/th/')) {
+        target = /^\/th\/halls\/\d+/.test(pathname)
+          ? '/src/pages/th/halls/[hall].astro'
+          : '/src/pages/th/[...page].astro';
+      }
       btn.href = ghBase + target;
 
       // Hash-based active state can only be detected client-side

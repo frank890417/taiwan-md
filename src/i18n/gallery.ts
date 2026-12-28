@@ -3,6 +3,21 @@
  * {n} 是圖片張數。頁面大標直接用 nav.gallery。
  */
 export const galleryUI = {
+  th: {
+    'nav.gallery': 'คลังภาพ',
+    'gallery.meta.title': 'คลังภาพไต้หวัน',
+    'gallery.meta.description':
+      'ภาพไต้หวันแบบเปิด {n} ภาพจากบทความของ Taiwan.md จัดตามหัวข้อ พร้อมชื่อผู้สร้างและใบอนุญาต',
+    'gallery.subtitle':
+      'ภาพจากบทความของเรา {n} ภาพ จัดตามหัวข้อ เลือกภาพเพื่ออ่านบทความ',
+    'gallery.note':
+      'ภาพทั้งหมดใช้สัญญาอนุญาต Creative Commons เป็นสาธารณสมบัติ หรือเป็นข้อมูลเปิดภาครัฐ ก่อนนำไปใช้ โปรดตรวจสอบแหล่งที่มาและทำตามเงื่อนไข',
+    'gallery.topicsLabel': 'หัวข้อในคลังภาพ',
+    'gallery.count': 'จำนวนภาพ {n}',
+    'gallery.license.pd': 'สาธารณสมบัติ',
+    'gallery.license.gov': 'ข้อมูลเปิดภาครัฐ',
+    'gallery.creditPrefix': 'ภาพโดย ',
+  },
   en: {
     'nav.gallery': 'Gallery',
     'gallery.meta.title': 'Taiwan image gallery',

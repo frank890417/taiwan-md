@@ -12,6 +12,61 @@
  * via fetch-search-events.py without touching this file's structure.
  */
 export const exploreUI = {
+  th: {
+    'explore.meta.title': 'สำรวจคลังความรู้เปิด Taiwan.md',
+    'explore.meta.description':
+      'ค้นหาและสำรวจบทความคัดสรรเกี่ยวกับไต้หวัน ทั้งประวัติศาสตร์ ภูมิศาสตร์ วัฒนธรรม อาหาร ศิลปะ ดนตรี เทคโนโลยี ธรรมชาติ บุคคล สังคม เศรษฐกิจ และวิถีชีวิต',
+    'explore.hero.eyebrow': 'ศูนย์รวมความรู้',
+    'explore.hero.title': 'สำรวจ Taiwan.md',
+    'explore.hero.subtitle':
+      'ค้นหาเรื่องเล่าเชิงลึกเกี่ยวกับไต้หวัน หรือเลือกอ่านตามหมวดหมู่',
+    'explore.search.heading': 'ค้นหาในฐานข้อมูล',
+    'explore.search.placeholder':
+      'ค้นหาเรื่องราวของไต้หวัน ทั้งบุคคล สถานที่ เหตุการณ์…',
+    'explore.search.button': 'ค้นหา',
+    'explore.search.random': 'สุ่มสำรวจ',
+    'explore.search.randomSubtitle':
+      'ทอยลูกเต๋าแล้วพบเรื่องที่คุณไม่เคยคิดจะค้นหา',
+    'explore.hotSearches.label': 'กำลังเป็นที่นิยม',
+    'explore.hotSearches.term1': 'เซมิคอนดักเตอร์',
+    'explore.hotSearches.term2': 'ตลาดกลางคืน',
+    'explore.hotSearches.term3': 'ชนพื้นเมือง',
+    'explore.hotSearches.term4': 'เหตุการณ์ 28 กุมภาพันธ์',
+    'explore.hotSearches.term5': 'TSMC',
+    'explore.hotSearches.term6': 'ชานมไข่มุก',
+    'explore.stats.articles': 'บทความ',
+    'explore.stats.contributors': 'ผู้ร่วมเขียน',
+    'explore.stats.languages': 'ภาษา',
+    'explore.stats.last30d': 'ครั้งใน 30 วัน',
+    'explore.categories.heading': 'เลือกตามหมวดหมู่',
+    'explore.categories.subtitle':
+      'สิบสองหมวด แต่ละหมวดนำเสนอไต้หวันจากมุมมองเฉพาะ',
+    'explore.featured.heading': 'บทความเชิงลึกแนะนำ',
+    'explore.featured.subtitle':
+      'บทความเกรด A พร้อมแหล่งอ้างอิงและลิงก์ที่เกี่ยวข้องมากมาย',
+    'explore.featured.viewAll': 'ดูเรื่องแนะนำทั้งหมด →',
+    'explore.featured.citations': 'แหล่งอ้างอิง',
+    'explore.featured.minRead': 'นาทีในการอ่าน',
+    'explore.popular.heading': 'ยอดนิยมตอนนี้',
+    'explore.popular.subtitle': 'บทความที่มีผู้อ่านมากที่สุดในรอบ 7 วัน',
+    'explore.popular.views': 'ครั้ง',
+    'explore.more.heading': 'วิธีสำรวจเพิ่มเติม',
+    'explore.more.graph.title': 'กราฟความรู้',
+    'explore.more.graph.desc':
+      'ดูความเชื่อมโยงระหว่างบทความผ่านกราฟที่จัดวางด้วยแรงจำลอง',
+    'explore.more.graph.cta': 'เปิดกราฟ →',
+    'explore.more.map.title': 'แผนที่ภูมิศาสตร์',
+    'explore.more.map.desc': 'ค้นหาบทความตามสถานที่ในไต้หวัน',
+    'explore.more.map.cta': 'เปิดแผนที่ →',
+    'explore.more.terminology.title': 'คลังคำศัพท์',
+    'explore.more.terminology.desc': 'ค้นความหมายของคำที่ใช้ในคลังความรู้',
+    'explore.more.terminology.cta': 'เปิดคลังคำศัพท์ →',
+    'explore.cta.heading': 'ยังหาเรื่องที่ต้องการไม่เจอหรือ',
+    'explore.cta.body':
+      'Taiwan.md เป็นโอเพนซอร์ส ทุกคนร่วมเขียนบทความ แก้ไขข้อเท็จจริง หรือแปลเนื้อหาได้',
+    'explore.cta.contribute': 'ร่วมเขียนบทความ',
+    'explore.cta.github': 'ดูบน GitHub',
+  },
   en: {
     // Meta
     'explore.meta.title': 'Explore Taiwan.md — Browse the open knowledge base',

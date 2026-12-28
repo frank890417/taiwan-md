@@ -1,13 +1,14 @@
 import { hasTx, tx } from './overlay.ts';
 import { ui, defaultLang, showDefaultLang } from './ui';
 import type { Lang } from '../types';
-import { ALL_LANGUAGE_CODES } from '../config/languages';
+import { hasThaiPage } from '../config/thai-pages';
+import { ENABLED_LANGUAGE_CODES } from '../config/languages';
 
 // 2026-04-25 β7 Phase 1：fix B5（i18n-evolution-roadmap audit）
 // 之前用 `lang in ui` 檢查，ui object 只 import 4 個 i18n module（en/ja/ko/zh-TW）
 // → fr/es 頁面被 getLangFromUrl 偵測為 zh-TW（i18n module 缺 keys 但 LANGUAGE 是合法）
-// 改用 LANGUAGES_REGISTRY 的 ALL_LANGUAGE_CODES 檢查，與 routing 對齊
-const _validLangCodes = new Set<string>(ALL_LANGUAGE_CODES);
+// 改用 LANGUAGES_REGISTRY 的 ENABLED_LANGUAGE_CODES 檢查，與 routing 對齊
+const _validLangCodes = new Set<string>(ENABLED_LANGUAGE_CODES);
 
 export function getLangFromUrl(url: URL): Lang {
   const [, lang] = url.pathname.split('/');
@@ -39,6 +40,7 @@ const FALLBACK_CHAIN: Record<string, readonly Lang[]> = {
   ru: ['ru', 'en', 'zh-TW'] as Lang[],
   // 2026-09-05 出生：de 拉丁字母讀者缺 key 時英文比中文可讀，同 vi/id/hi 慣例。
   de: ['de', 'en', 'zh-TW'] as Lang[],
+  th: ['th', 'en', 'zh-TW'],
   'zh-TW': ['zh-TW'] as Lang[],
 };
 
@@ -81,6 +83,7 @@ export function useTranslations(lang: Lang) {
 
 export function useTranslatedPath(lang: Lang) {
   return function translatePath(path: string, l: string = lang) {
+    if (l === 'th' && !hasThaiPage(path.split(/[?#]/)[0])) return path;
     return !showDefaultLang && l === defaultLang ? path : `/${l}${path}`;
   };
 }

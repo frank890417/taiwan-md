@@ -13,6 +13,7 @@
  * 用法見 src/components/LocalizeSlot.astro。單一字串（標題、描述、傳給 script 的字）用 tz()。
  * 只在建置時用。
  */
+import { hasThaiPage } from '../config/thai-pages.ts';
 import { parseFragment } from 'parse5';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -65,9 +66,10 @@ export function tzTree<T>(v: T, lang: string): T {
   return v;
 }
 
-const PREFIXES = LANGUAGES.map((l) => l.code).filter((c) => c !== 'zh-TW');
+const PREFIXES = LANGUAGES.filter((l) => l.enabled).map((l) => l.code).filter((c) => c !== 'zh-TW');
 const pagesRoot = join(process.cwd(), 'src/pages');
 const pageExists = (lang: string, path: string) => {
+  if (lang === 'th') return hasThaiPage(path);
   const p = path.replace(/^\/|\/$/g, '');
   const base = join(pagesRoot, lang, p);
   return (

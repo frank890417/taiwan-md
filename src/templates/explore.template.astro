@@ -1,4 +1,5 @@
 ---
+import { resolveStaticHref } from '../utils/staticRoutes';
 /**
  * /explore — database front-page (issue #615 child).
  *
@@ -521,7 +522,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         class="grid grid-cols-3 gap-5 max-[900px]:grid-cols-1 max-[900px]:gap-4"
       >
         <a
-          href={`${langUrlPrefix}/graph`}
+          href={resolveStaticHref(lang, '/graph')}
           class="group flex items-start gap-4 rounded-2xl border border-[#e2e8f0] bg-white p-6 no-underline transition-all hover:-translate-y-1 hover:border-[#7c3aed] hover:shadow-[0_12px_32px_rgba(124,58,237,0.12)]"
         >
           <span class="flex-shrink-0 text-[2rem]">🕸️</span>
@@ -541,7 +542,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           </div>
         </a>
         <a
-          href={`${langUrlPrefix}/map`}
+          href={resolveStaticHref(lang, '/map')}
           class="group flex items-start gap-4 rounded-2xl border border-[#e2e8f0] bg-white p-6 no-underline transition-all hover:-translate-y-1 hover:border-[#10b981] hover:shadow-[0_12px_32px_rgba(16,185,129,0.12)]"
         >
           <span class="flex-shrink-0 text-[2rem]">🗺️</span>
@@ -561,7 +562,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           </div>
         </a>
         <a
-          href={`${langUrlPrefix}/terminology`}
+          href={resolveStaticHref(lang, '/terminology')}
           class="group flex items-start gap-4 rounded-2xl border border-[#e2e8f0] bg-white p-6 no-underline transition-all hover:-translate-y-1 hover:border-[#f59e0b] hover:shadow-[0_12px_32px_rgba(245,158,11,0.12)]"
         >
           <span class="flex-shrink-0 text-[2rem]">📖</span>
@@ -601,7 +602,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
         class="flex flex-wrap justify-center gap-3 max-[480px]:flex-col max-[480px]:items-stretch"
       >
         <a
-          href={`${langUrlPrefix}/contribute`}
+          href={resolveStaticHref(lang, '/contribute')}
           class="rounded-full bg-[#065f46] px-6 py-3 text-[0.95rem] font-semibold text-white no-underline transition-all hover:-translate-y-px hover:bg-[#047857] hover:shadow-[0_6px_18px_rgba(6,95,70,0.3)]"
         >
           {t('explore.cta.contribute')}

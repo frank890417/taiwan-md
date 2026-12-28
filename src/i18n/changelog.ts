@@ -1,4 +1,21 @@
 export const changelogUI = {
+  th: {
+    'changelog.meta.title': 'ประวัติการอัปเดต',
+    'changelog.meta.description':
+      'ติดตามเนื้อหาใหม่และการปรับปรุงเว็บไซต์ Taiwan.md แบบเรียลไทม์',
+    'changelog.header.title': 'ประวัติการอัปเดต',
+    'changelog.header.subtitle':
+      'ติดตามเนื้อหาใหม่และการปรับปรุงเว็บไซต์ Taiwan.md',
+    'changelog.header.meta.updates': 'รายการ',
+    'changelog.header.meta.synced': 'ซิงก์อัตโนมัติจาก',
+    'changelog.day.updates': 'รายการ',
+    'changelog.load-earlier': 'โหลดรายการก่อนหน้า',
+    'changelog.locale': 'th-TH',
+    'changelog.time.just-now': 'เมื่อสักครู่',
+    'changelog.time.minutes-ago': 'นาทีที่แล้ว',
+    'changelog.time.hours-ago': 'ชั่วโมงที่แล้ว',
+    'changelog.time.days-ago': 'วันที่แล้ว',
+  },
   en: {
     // Meta
     'changelog.meta.title': 'Update History',
