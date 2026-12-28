@@ -1,0 +1,539 @@
+/**
+ * term-page.css — 單一詞條頁的版面（/terminology/{id} 與 /en/terminology/{id} 共用）。
+ *
+ * 層次由外到內：深綠頁首（跟總覽同一組綠）→ 壓在交界上的兩岸港對照卡 →
+ * 淺灰底上一段一張白卡。顏色只讀 tokens.css，深淺兩色共用一套規則。
+ * 全部收在 .term-detail-page 底下；不進 @layer，蓋得過 global.css 的 main a 預設樣式。
+ */
+.term-detail-page {
+  --tp-canvas: var(--id-paper-3);
+  --tp-card: var(--id-paper);
+  --tp-shadow:
+    0 1px 2px rgb(19 34 42 / 5%), 0 10px 28px -12px rgb(19 34 42 / 16%);
+  padding-bottom: 6rem; /* 讓開右下、左下的浮動鈕 */
+  line-height: 1.8;
+  color: var(--id-ink-1);
+  background: var(--tp-canvas);
+  overflow-wrap: anywhere;
+  text-spacing-trim: trim-start; /* 行首「不留半格空白，跟標題對齊 */
+}
+:root[data-theme='dark'] .term-detail-page {
+  --tp-canvas: var(--id-paper);
+  --tp-card: var(--id-paper-2);
+  --tp-shadow: none;
+}
+.term-detail-page .td-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: var(--space-page-x);
+}
+.term-detail-page a {
+  border-bottom: 0;
+  padding-bottom: 0;
+  color: inherit;
+  transition: color 0.15s; /* 只動顏色；全站預設 all 會讓鍵盤外框慢半拍 */
+}
+.term-detail-page :is(a, button, summary):focus-visible {
+  outline: 2px solid var(--id-brand);
+  outline-offset: 2px;
+}
+.term-detail-page .td-head :focus-visible {
+  outline-color: var(--id-night-brand-strong);
+}
+
+/* ── 頁首 ── */
+.term-detail-page .td-head {
+  padding-block: 1.25rem 4.5rem;
+  color: #fff;
+  background: linear-gradient(160deg, #0e2018 10%, #1a3c34 70%, #1f4b40);
+}
+.term-detail-page .td-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  font-size: 0.85rem;
+  color: rgb(255 255 255 / 75%);
+}
+.term-detail-page .td-crumb a {
+  padding-block: 0.5rem;
+}
+.term-detail-page .td-crumb a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.term-detail-page .td-crumb .td-lang {
+  margin-inline-start: auto;
+  padding: 0.15rem 0.9rem;
+  border: 1px solid rgb(255 255 255 / 30%);
+  border-radius: 2rem;
+}
+.term-detail-page .td-crumb .td-lang:hover {
+  border-color: #fff;
+  text-decoration: none;
+}
+.term-detail-page .td-title {
+  margin: 1.75rem 0 0;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+.term-detail-page .td-ask {
+  display: block;
+  font-family: var(--font-interface);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgb(255 255 255 / 80%);
+  text-wrap: pretty;
+}
+.term-detail-page .td-word {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 900;
+  line-height: 1.15;
+  color: #fff;
+  text-wrap: balance;
+}
+.term-detail-page .td-word small {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: max(0.36em, 1.1rem);
+  font-weight: 700;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 82%);
+}
+.term-detail-page .td-word[data-size='lg'] {
+  font-size: clamp(2.8rem, 15vw, 5rem);
+}
+.term-detail-page .td-word[data-size='md'] {
+  font-size: clamp(2.1rem, 9.5vw, 3.6rem);
+}
+.term-detail-page .td-word[data-size='sm'] {
+  font-size: clamp(1.6rem, 6.5vw, 2.5rem);
+  line-height: 1.3;
+}
+.term-detail-page .td-meaning {
+  margin: 0.75rem 0 0;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: var(--id-night-brand-strong);
+}
+.term-detail-page .td-also {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.1rem 0 0;
+}
+.term-detail-page .td-alt {
+  padding: 0.1rem 0.9rem;
+  font-family: var(--font-title);
+  font-size: 1.15rem;
+  font-weight: 700;
+  background: rgb(255 255 255 / 10%);
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: 0.5rem;
+}
+.term-detail-page .td-tag {
+  font-size: 0.85rem;
+  color: rgb(255 255 255 / 70%);
+}
+
+/* ── 對照卡：壓在頁首交界上 ── */
+.term-detail-page .td-compare {
+  position: relative;
+  margin-top: -2.75rem;
+}
+
+/* ── 正文與側欄 ── */
+/* 手機只有一欄：欄寬鎖在容器內（minmax(0, 1fr)）。原本的隱含 auto 欄會被
+   側欄的最小寬度撐開，WebKit 的搜尋框自帶約 395px 寬，整欄被撐到 440px，
+   360–430 寬的手機右側文字被切掉（2026-12-28 耳返回報）。 */
+.term-detail-page .td-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+  padding-top: 1.25rem;
+}
+.term-detail-page .td-main,
+.term-detail-page .td-side {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  min-width: 0;
+}
+.term-detail-page .td-card {
+  min-width: 0;
+  padding: 1.25rem;
+  background: var(--tp-card);
+  border: 1px solid var(--id-line);
+  border-radius: 1rem;
+  box-shadow: var(--tp-shadow);
+}
+.term-detail-page .td-main p,
+.term-detail-page .td-main dd,
+.term-detail-page .td-meta-line {
+  margin: 0;
+}
+.term-detail-page .td-main p + p {
+  margin-top: 0.9em;
+}
+.term-detail-page h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.9rem;
+  font-size: 1.25rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+/* 每一段的標題前面一條臺灣青，掃一眼就知道段落從哪裡開始 */
+.term-detail-page h2::before {
+  content: '';
+  flex: none;
+  width: 4px;
+  height: 1.1em;
+  background: var(--id-brand);
+  border-radius: 2px;
+}
+/* 標題已經帶旗子的，不再疊一條色棒 */
+.term-detail-page h2:has(img)::before {
+  display: none;
+}
+.term-detail-page .td-lead {
+  font-size: 1.12rem;
+  line-height: 1.9;
+}
+.term-detail-page .td-main .td-fork {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--id-ink-2);
+  background: color-mix(in srgb, var(--fork) 9%, var(--tp-card));
+  border-radius: 0.75rem;
+}
+.term-detail-page .td-fork-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--id-ink-1);
+}
+.term-detail-page .td-letter {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  background: var(--tp-card);
+  border: 2px solid var(--fork);
+  border-radius: 50%;
+}
+.term-detail-page .td-note {
+  border-inline-start: 4px solid var(--id-warn);
+  background: color-mix(in srgb, var(--id-warn) 7%, var(--tp-card));
+}
+.term-detail-page .td-note h2 {
+  color: var(--id-warn);
+}
+.term-detail-page .td-note h2::before {
+  display: none;
+}
+.term-detail-page .td-example {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  font-family: var(--font-quote);
+  font-size: 1.3rem;
+  line-height: 1.75;
+  background: var(--id-paper-2);
+  border: 0;
+  border-radius: 0.75rem;
+}
+:root[data-theme='dark'] .term-detail-page :is(.td-example, .td-path) {
+  background: var(--id-paper);
+}
+.term-detail-page .td-paths {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.term-detail-page .td-path {
+  padding: 1rem 1.1rem;
+  background: var(--id-paper-2);
+  border-top: 3px solid var(--id-line-strong);
+  border-radius: 0.6rem;
+}
+.term-detail-page .td-path-tw {
+  border-color: var(--id-brand);
+}
+.term-detail-page .td-path h3,
+.term-detail-page .td-facts dt {
+  margin: 0 0 0.35rem;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--id-ink-2);
+}
+.term-detail-page .td-path-tw h3 {
+  color: var(--id-brand);
+}
+.term-detail-page .td-path p,
+.term-detail-page .td-facts dd {
+  font-size: 0.98rem;
+}
+.term-detail-page .td-facts {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0 0;
+}
+.term-detail-page .td-facts > div {
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--id-line);
+}
+
+/* ── 收合 ── */
+.term-detail-page .td-faq {
+  padding-block: 0.25rem;
+}
+.term-detail-page .td-more {
+  border-top: 1px solid var(--id-line);
+}
+.term-detail-page .td-faq .td-more:first-child {
+  border-top: 0;
+}
+.term-detail-page .td-sec > p + .td-more {
+  margin-top: 1rem;
+}
+.term-detail-page .td-more summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.term-detail-page .td-more summary::-webkit-details-marker {
+  display: none;
+}
+.term-detail-page .td-more summary:hover {
+  color: var(--id-brand);
+}
+.term-detail-page .td-more[open] summary svg {
+  transform: rotate(180deg);
+}
+.term-detail-page .td-more > p {
+  padding-bottom: 1rem;
+  color: var(--id-ink-2);
+}
+.term-detail-page .td-more > p + p {
+  margin-top: 0;
+}
+.term-detail-page .td-main p a {
+  color: var(--id-brand);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* ── 來源、分享 ── */
+.term-detail-page .td-src {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--id-ink-2);
+}
+.term-detail-page .td-src li {
+  padding-block: 0.7rem;
+}
+.term-detail-page .td-src li + li {
+  border-top: 1px solid var(--id-line);
+}
+.term-detail-page .td-src a:hover,
+.term-detail-page .td-link:hover {
+  color: var(--id-brand-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.term-detail-page .td-host {
+  font-weight: 700;
+  color: var(--id-brand);
+}
+.term-detail-page .td-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+.term-detail-page .td-actions > .share-links {
+  flex-basis: 100%;
+}
+.term-detail-page .td-link {
+  display: inline-block;
+  padding-block: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--id-brand);
+}
+.term-detail-page .td-date {
+  font-size: 0.85rem;
+  color: var(--id-ink-3);
+}
+
+/* ── 相關詞、查詞、上一個下一個 ── */
+.term-detail-page .td-rel {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.term-detail-page .td-rel li + li {
+  border-top: 1px solid var(--id-line);
+}
+.term-detail-page .td-rel a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  margin-inline: -0.6rem;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+}
+.term-detail-page .td-rel a:hover {
+  background: var(--id-brand-soft);
+}
+.term-detail-page .td-rel-tw {
+  font-family: var(--font-title);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.term-detail-page .td-rel-cn {
+  font-size: 0.85rem;
+  color: var(--id-ink-2);
+}
+.term-detail-page .td-find label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.term-detail-page .td-find > div {
+  display: flex;
+  background: var(--id-paper-2);
+  border: 1px solid var(--id-line-strong);
+  border-radius: 0.6rem;
+}
+.term-detail-page .td-find > div:focus-within {
+  outline: 2px solid var(--id-brand);
+  outline-offset: 1px;
+}
+.term-detail-page .td-find input {
+  flex: 1;
+  width: 0; /* 不用瀏覽器給搜尋框的預設寬度，寬度全由 flex 分配 */
+  min-width: 0;
+  height: 2.75rem;
+  padding-inline: 0.8rem;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 1rem;
+  color: inherit;
+  background: none;
+}
+.term-detail-page .td-find button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  border: 0;
+  color: var(--id-brand);
+  background: none;
+  cursor: pointer;
+}
+.term-detail-page .td-find + .td-link,
+.term-detail-page .td-find .td-link {
+  margin-top: 0.6rem;
+}
+.term-detail-page .td-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.term-detail-page .td-pager a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 1rem 1.25rem;
+  background: var(--tp-card);
+  border: 1px solid var(--id-line);
+  border-radius: 1rem;
+  box-shadow: var(--tp-shadow);
+}
+.term-detail-page .td-pager a:hover {
+  border-color: var(--id-brand);
+}
+.term-detail-page .td-pager a:hover .td-rel-tw {
+  color: var(--id-brand);
+}
+.term-detail-page .td-next {
+  grid-column: 2;
+}
+.term-detail-page .td-pager .td-next {
+  align-items: flex-end;
+  text-align: end;
+}
+.term-detail-page .td-dir {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--id-ink-2);
+}
+
+@media (min-width: 640px) {
+  .term-detail-page .td-card {
+    padding: 1.75rem 2rem;
+  }
+  .term-detail-page .td-side .td-card {
+    padding: 1.25rem 1.5rem;
+  }
+  .term-detail-page .td-faq {
+    padding-block: 0.25rem;
+  }
+  .term-detail-page .td-paths {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 960px) {
+  .term-detail-page .td-head {
+    padding-block: 1.75rem 6rem;
+  }
+  .term-detail-page .td-compare {
+    margin-top: -3.5rem;
+  }
+  .term-detail-page .td-grid {
+    grid-template-columns: minmax(0, 1fr) 19rem;
+  }
+  .term-detail-page .td-side {
+    position: sticky;
+    top: calc(var(--header-h, 57px) + 1rem);
+  }
+}

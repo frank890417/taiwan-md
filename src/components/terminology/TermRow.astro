@@ -3,9 +3,10 @@
  * TermRow.astro — 用語庫總覽頁的一列（主題清單與「最新入庫」共用）。
  *
  * 中文版：有詞條頁的整列是連結。沒有詞條頁的（中國沒有對應說法，或兩邊同詞）說明就地展開。
- * 外語版：詞條頁只有中文，所以一律就地展開；還沒有譯文的說明標「中文原文」。
+ * 英文版同中文，其餘語言就地展開；還沒有譯文的說明標「中文原文」。
  * 樣式在 src/templates/terminology-index.template.astro（.ti-*，不用 scoped：一頁兩千多列）。
  */
+import RegionIcon from './RegionIcon.astro';
 import {
   termSourceLabel,
   termSourceLink,
@@ -16,9 +17,11 @@ export interface TermDetail {
   text: string;
   /** 外語版還沒有譯文，照中文顯示 */
   zh: boolean;
+  region?: 'hk';
 }
 export interface TermRowData {
   slug: string;
+  href: string;
   taiwan: string;
   china: string;
   hongkong: string;
@@ -78,15 +81,14 @@ const Wrap = expandable ? 'details' : Fragment;
 
 <li class="ti-row" {...attrs}>
   <Wrap
-    ><Tag
-      class="ti-hit"
-      href={c.slug ? `/terminology/${encodeURIComponent(c.slug)}/` : undefined}
+    ><Tag class="ti-hit" href={c.href || undefined}
       ><span class="ti-tw" lang={isZh ? undefined : 'zh-Hant-TW'}
         >{c.taiwan}</span
       >{
         c.china && (
           <span class="ti-cn">
             {[
+              <RegionIcon region="cn" />,
               chinaPrefix,
               <span class="ti-cw" lang={isZh ? undefined : 'zh-Hant'}>
                 {c.china}
@@ -112,6 +114,7 @@ const Wrap = expandable ? 'details' : Fragment;
             <div>
               {(d.label || d.zh) && (
                 <dt>
+                  <RegionIcon region={d.region} />
                   {d.label} {d.zh && <span class="ti-zh">{zhOriginal}</span>}
                 </dt>
               )}

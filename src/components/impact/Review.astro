@@ -1,0 +1,711 @@
+---
+import {
+  annual,
+  cards as originals,
+  ordered as cards,
+  themes as order,
+  timeline,
+  sourceHref,
+  palette,
+  tone,
+} from '../../utils/impact/review.mjs';
+import Scene from './Scene.astro';
+interface Props {
+  en: boolean;
+  cardId?: string;
+}
+const { en, cardId } = Astro.props;
+const t = (zh: string, english: string) => (en ? english : zh);
+const lang = en ? 'en' : 'zh';
+const home = annual(en);
+const title = t('我的 2026 年度回顧', 'My 2026 in review');
+const chapters = new Map([
+  ['timeline', t('時間軸', 'Timeline')],
+  ['echo', t('影響與影子', 'Impact and echoes')],
+  ['helpers', t('幫助我們的人', 'People who helped us')],
+  ['dreams', t('期望與夢想', 'Hopes and dreams')],
+  ['organism', t('生命體在運轉', 'A living system at work')],
+]);
+// Seal numerals for the part openers, a small nod to the red chop on a page.
+const seals = ['壹', '貳', '參', '肆', '伍'];
+// The cover and the closing card frame the whole story, so they never open
+// or join a chapter even when the copy desk gives them a theme.
+const chapterOf = (c: any) =>
+  c && c.kind !== 'opening' && c.kind !== 'summary' && chapters.has(c.theme)
+    ? (c.theme as string)
+    : undefined;
+const openerOf = (th: string) => cards.find((c) => chapterOf(c) === th);
+// Chapters that actually appear, so numbering stays continuous even when the
+// copy desk has not tagged every theme yet.
+const parts = order.filter((th) => openerOf(th));
+const timelineEnd = cards.findLastIndex((c) => chapterOf(c) === 'timeline');
+const segmenter = new Intl.Segmenter('zh-TW', { granularity: 'word' });
+function words(title: string) {
+  const parts: string[] = [];
+  for (const { segment } of segmenter.segment(title)) {
+    if (
+      parts.length &&
+      (/^[，。？！、」』：]/u.test(segment) ||
+        /[「『]$/u.test(parts.at(-1)!) ||
+        [
+          '健檢',
+          '第一座',
+          '同一個',
+          '一小時',
+          '第十天',
+          '指不出來',
+          '量出了',
+          '给到',
+        ].includes(parts.at(-1)! + segment))
+    )
+      parts[parts.length - 1] += segment;
+    else parts.push(segment);
+  }
+  return parts;
+}
+const pad = (n: number) => String(n).padStart(2, '0');
+const date = (iso: string) =>
+  en
+    ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+      })
+    : Number(iso.slice(5, 7)) + ' 月 ' + Number(iso.slice(8, 10)) + ' 日';
+---
+
+<div class="review">
+  {
+    cards.map((card: any, i: number) => {
+      const { id } = card;
+      if (cardId && id !== cardId) return null;
+      const copy = card[lang];
+      const focus: string = card.focus[lang];
+      const { bg, fg } = palette[tone(card, originals.indexOf(card))];
+      const anchor = '#story-' + id;
+      const next = cards[i + 1];
+      const theme = chapterOf(card);
+      const chapter = theme && chapters.get(theme);
+      const Heading = cardId || i === 0 ? 'h1' : chapter ? 'h3' : 'h2';
+      const part =
+        theme && !cardId && openerOf(theme) === card
+          ? parts.indexOf(theme)
+          : -1;
+      const opensPart = (c: any) =>
+        !cardId && !!chapterOf(c) && openerOf(chapterOf(c)!) === c;
+      const visual = cardId ? undefined : card.visual;
+      const accent = bg === '#f5dfad' ? '#a93824' : '#ffcf75';
+      const story = (
+        <section
+          data-story={id}
+          data-visual={visual}
+          data-theme-name={theme}
+          data-kind={card.kind}
+          id={'story-' + id}
+          tabindex="-1"
+          aria-labelledby={'title-' + id}
+          style={'--bg:' + bg + ';--fg:' + fg + ';--accent:' + accent}
+        >
+          <div class="paper">
+            <div class="top">
+              <span>Taiwan.md　/　{title}</span>
+              <a
+                lang={t('en', 'zh-TW')}
+                hreflang={t('en', 'zh-TW')}
+                href={annual(!en) + (cardId ? id + '/' : anchor)}
+              >
+                {t('English', '繁中')}
+              </a>
+            </div>
+            <div class="body">
+              <div class="text">
+                <div class="line">
+                  <span class="index">
+                    {pad(i + 1)}　/　{pad(cards.length)}
+                  </span>
+                  {chapter && !cardId && <span class="chapter">{chapter}</span>}
+                </div>
+                <p class="kicker">{copy.kicker}</p>
+                <Heading class="headline" id={'title-' + id}>
+                  {en
+                    ? copy.title
+                    : words(copy.title).map((part) => <span>{part}</span>)}
+                </Heading>
+                <p>{copy.body}</p>
+                <details class="sources">
+                  <summary>
+                    {t('出處', 'Sources')}（{card.sources.length}）
+                  </summary>
+                  <ul>
+                    {card.sources.map((s: any) => (
+                      <li>
+                        <a href={sourceHref(card, s, en)}>{s[lang]}</a>
+                        {/* locators are written in Chinese for checking against the source */}
+                        {!en && s.locator && <small>{s.locator}</small>}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </div>
+              <div class="answer">
+                {visual && <Scene visual={visual} en={en} />}
+                <strong
+                  class:list={{
+                    word: [...focus].length > 5,
+                    long: [...focus].length > 10,
+                  }}
+                >
+                  {focus}
+                </strong>
+              </div>
+            </div>
+            <div class="foot">
+              {cardId ? (
+                <a href={home + anchor}>
+                  ← {t('回到回顧這一張', 'Back to this story')}
+                </a>
+              ) : (
+                <a data-share href={home + id + '/'}>
+                  {t('分享這張', 'Share this card')} ↗
+                </a>
+              )}
+              <a
+                class="next"
+                href={
+                  (cardId ? home : '') +
+                  (!next
+                    ? '#figures'
+                    : opensPart(next)
+                      ? '#part-' + next.theme
+                      : '#story-' + next.id)
+                }
+              >
+                {next
+                  ? t('下一張', 'Next')
+                  : t('看年度數據', 'Explore the data')}{' '}
+                ↓
+              </a>
+            </div>
+          </div>
+        </section>
+      );
+      const opener = part >= 0 && (
+        <header
+          class="part"
+          id={'part-' + theme}
+          data-part={theme}
+          tabindex="-1"
+          style={'--bg:' + bg + ';--fg:' + fg + ';--accent:' + accent}
+        >
+          <div>
+            <span class="seal" aria-hidden="true">
+              {seals[part]}
+            </span>
+            <span class="part-no">
+              {t('第 ' + (part + 1) + ' 段', 'Part ' + (part + 1))}　/　
+              {pad(parts.length)}
+            </span>
+            <h2>
+              {en ? chapter : words(chapter!).map((w) => <span>{w}</span>)}
+            </h2>
+            <i aria-hidden="true" />
+          </div>
+        </header>
+      );
+      const after = timelineEnd >= 0;
+      if (
+        cardId ||
+        !timeline.length ||
+        (after ? i !== timelineEnd : card.kind !== 'summary')
+      )
+        return opener ? (
+          <>
+            {opener}
+            {story}
+          </>
+        ) : (
+          story
+        );
+      return (
+        <>
+          {opener}
+          {after && story}
+          <details class="timeline" id="timeline" open={after}>
+            <summary>
+              {t(
+                '這一年還有這些事（' + timeline.length + ' 件）',
+                'More from the year (' + timeline.length + ')',
+              )}
+            </summary>
+            <ol>
+              {timeline.map((item: any) => (
+                <li>
+                  <time datetime={item.date}>{date(item.date)}</time>
+                  <span>
+                    {!en && item.kind && <b>{item.kind}</b>}
+                    {item[lang]}
+                    {item[en ? 'meaningEn' : 'meaningZh'] && (
+                      <em>{item[en ? 'meaningEn' : 'meaningZh']}</em>
+                    )}{' '}
+                    <a href={item.url}>{t('出處', 'Source')} ↗</a>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </details>
+          {!after && story}
+        </>
+      );
+    })
+  }
+</div>
+<style>
+  .review {
+    color: #f8f5e8;
+    font-family: system-ui, sans-serif;
+  }
+  section {
+    background: var(--bg);
+    color: var(--fg);
+    /* html already reserves the header height via scroll-padding-top */
+    padding: clamp(1rem, 3.5vh, 3rem) clamp(1rem, 5vw, 5rem);
+    display: grid;
+    min-height: calc(100svh - var(--header-h, 110px));
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+  }
+  .paper {
+    width: min(100%, 72rem);
+    min-width: 0;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    gap: clamp(1rem, 3vh, 2.5rem);
+  }
+  .top,
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    font-weight: 650;
+  }
+  .top {
+    border-bottom: 1px solid;
+    padding-bottom: 0.75rem;
+    font-size: 0.9rem;
+  }
+  .foot {
+    border-top: 1px solid;
+    padding-top: 0.75rem;
+  }
+  .body {
+    display: grid;
+    align-items: center;
+    gap: 2rem;
+  }
+  .index {
+    font: 600 1rem monospace;
+    letter-spacing: 0.1em;
+  }
+  h1,
+  h2,
+  h3,
+  p,
+  strong,
+  a {
+    color: inherit;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .headline {
+    font-size: clamp(1.8rem, 4.25vw, 4rem);
+    line-height: 1.2;
+    margin-top: 1rem;
+    text-wrap: balance;
+  }
+  strong {
+    display: block;
+    line-height: 1;
+    letter-spacing: -0.055em;
+  }
+  .kicker {
+    font-size: 1rem;
+    font-weight: 650;
+    margin: 1rem 0 0;
+    opacity: 0.85;
+  }
+  .sources summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    cursor: pointer;
+    font-weight: 650;
+  }
+  .sources summary:focus-visible {
+    outline: 3px solid;
+    outline-offset: 3px;
+  }
+  .sources ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+  }
+  .sources a {
+    min-height: 0;
+    display: inline;
+    line-height: 1.5;
+  }
+  .sources small {
+    display: block;
+    opacity: 0.8;
+    line-height: 1.5;
+  }
+  .timeline b {
+    font-weight: 700;
+    margin-right: 0.5em;
+  }
+  .timeline {
+    background: #f8f5e8;
+    color: #22302d;
+    padding: clamp(1rem, 5vw, 5rem);
+  }
+  .timeline summary {
+    width: min(100%, 72rem);
+    margin: auto;
+    min-height: 44px;
+    cursor: pointer;
+    font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+    font-weight: 700;
+  }
+  .timeline ol {
+    width: min(100%, 72rem);
+    margin: 1.5rem auto 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0;
+  }
+  .timeline li {
+    display: grid;
+    gap: 0.25rem 1.5rem;
+    border-top: 1px solid #c9c2ad;
+    padding-block: 1rem;
+    line-height: 1.6;
+  }
+  .timeline time {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .timeline summary:focus-visible {
+    outline: 3px solid;
+    outline-offset: 3px;
+  }
+  p {
+    font-size: clamp(1.04rem, 1.34vw, 1.28rem);
+    line-height: 1.65;
+    margin: 1.25rem 0;
+    max-width: 34em;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  a:focus-visible {
+    outline: 3px solid;
+    outline-offset: 3px;
+  }
+  .next {
+    border: 1px solid;
+    border-radius: 2em;
+    padding: 0 1em;
+    text-decoration: none;
+  }
+  @media (min-width: 56rem) {
+    .body {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 5vw;
+    }
+    .timeline li {
+      grid-template-columns: 9rem 1fr;
+    }
+  }
+
+  .line {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .chapter {
+    color: var(--accent);
+    font-size: 1.12rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    line-height: 1.4;
+  }
+  .headline span {
+    display: inline-block;
+    max-width: 100%;
+    white-space: pre-wrap;
+  }
+  .text,
+  .answer {
+    min-width: 0;
+  }
+  .answer {
+    text-align: center;
+    position: relative;
+  }
+  .answer strong {
+    font-size: clamp(3.4rem, 9vw, 8rem);
+    font-variant-numeric: tabular-nums;
+  }
+  .answer .word {
+    font-size: clamp(2rem, 5.5vw, 4rem);
+  }
+  .answer .long {
+    font-size: clamp(1.35rem, 3.6vw, 2.75rem);
+    line-height: 1.25;
+    letter-spacing: normal;
+  }
+  [data-visual] strong {
+    margin-top: 0.35em;
+  }
+  :is([data-visual='quote'], [data-visual='counter-pulse']) .answer {
+    display: grid;
+    place-items: center;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  :is([data-visual='quote'], [data-visual='counter-pulse'])
+    .answer
+    > :global(*) {
+    grid-area: 1/1;
+  }
+  :is([data-visual='quote'], [data-visual='counter-pulse']) strong {
+    position: relative;
+    margin: 0;
+    width: 78%;
+    text-wrap: balance;
+    line-height: 1.16;
+  }
+  [data-visual='counter-pulse'] .answer strong {
+    background: var(--bg);
+    width: fit-content;
+    max-width: 100%;
+    padding: 0.06em;
+  }
+  [data-visual='quote'] strong {
+    font-family: Georgia, 'Songti TC', serif;
+  }
+  .timeline em {
+    display: block;
+    font-style: normal;
+    font-weight: 650;
+    color: #064d45;
+  }
+  .timeline li {
+    position: relative;
+    padding-left: 1.25rem;
+    border-left: 2px solid #9b382c;
+  }
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: -0.4rem;
+    top: 1.5rem;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+    background: #9b382c;
+  }
+  @media (max-width: 55.99rem) {
+    .body {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+    }
+    .answer {
+      grid-row: 1;
+      width: min(100%, 22rem);
+      margin: auto;
+    }
+    .headline {
+      font-size: clamp(1.75rem, 8vw, 2.75rem);
+    }
+    .kicker,
+    .headline,
+    p {
+      margin: 0.65rem 0 0;
+    }
+    .top {
+      font-size: 0.8rem;
+      padding: 0;
+    }
+    .foot {
+      padding-top: 0.5rem;
+    }
+  }
+  /* Part openers: one per theme, a red chop and the chapter name. */
+  .part {
+    background: var(--bg);
+    color: var(--fg);
+    min-height: 62svh;
+    display: grid;
+    place-items: center;
+    padding: clamp(3rem, 10vh, 7rem) clamp(1rem, 5vw, 5rem);
+    border-top: 1px solid color-mix(in srgb, var(--fg) 22%, transparent);
+  }
+  .part:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -6px;
+  }
+  .part > div {
+    width: min(100%, 72rem);
+    min-width: 0;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(1rem, 3vw, 2.5rem);
+  }
+  .seal {
+    grid-row: span 2;
+    width: clamp(4.25rem, 9vw, 7rem);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    background: #a93824;
+    color: #f8f5e8;
+    font:
+      700 clamp(2.4rem, 5.5vw, 4.25rem) / 1 'Songti TC',
+      'Noto Serif TC',
+      serif;
+    border-radius: 0.35rem;
+    box-shadow:
+      inset 0 0 0 0.3rem #a93824,
+      inset 0 0 0 0.4rem #f8f5e8;
+    transform: rotate(-4deg);
+  }
+  .part-no {
+    align-self: end;
+    color: var(--accent);
+    font: 600 1rem monospace;
+    letter-spacing: 0.1em;
+  }
+  .part h2 {
+    align-self: start;
+    font-size: clamp(2.6rem, 8vw, 6.5rem);
+    line-height: 1.1;
+    margin-top: 0.15em;
+    text-wrap: balance;
+  }
+  .part h2 span {
+    display: inline-block;
+    max-width: 100%;
+  }
+  .part i {
+    grid-column: 1 / -1;
+    display: block;
+    height: 2px;
+    margin-top: clamp(1.5rem, 5vh, 3.5rem);
+    background: var(--accent);
+    transform-origin: left;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Only sections the script is watching start hidden; without JS, or
+       with reduced motion, nothing is ever hidden. */
+    [data-pending] :is(.kicker, .headline, .answer, .seal, .part-no, h2, i) {
+      opacity: 0;
+    }
+    [data-entered] .answer strong {
+      animation: appear 0.8s ease-out backwards;
+    }
+    [data-entered] .kicker {
+      animation: appear 0.6s ease-out backwards;
+    }
+    [data-entered] .headline {
+      animation: appear 0.7s 0.12s ease-out backwards;
+    }
+    [data-entered] .seal {
+      animation: stamp 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+    }
+    [data-entered] .part-no {
+      animation: appear 0.6s 0.2s ease-out backwards;
+    }
+    [data-entered] h2 {
+      animation: appear 0.8s 0.3s ease-out backwards;
+    }
+    [data-entered] .part i {
+      animation: rule 1.2s 0.45s ease-out backwards;
+    }
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(0.8rem);
+      }
+    }
+    @keyframes stamp {
+      from {
+        opacity: 0;
+        transform: rotate(-14deg) scale(1.6);
+      }
+    }
+    @keyframes rule {
+      from {
+        transform: scaleX(0);
+      }
+    }
+  }
+  @media print {
+    [data-pending] * {
+      opacity: 1 !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html:has(.review)) {
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
+
+<script>
+  function animateReview() {
+    if (
+      !('IntersectionObserver' in window) ||
+      matchMedia('(prefers-reduced-motion: reduce)').matches
+    )
+      return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { isIntersecting, target } of entries) {
+          if (!isIntersecting) continue;
+          target.removeAttribute('data-pending');
+          target.setAttribute('data-entered', '');
+          observer.unobserve(target);
+        }
+      },
+      { rootMargin: '0px 0px -12% 0px' },
+    );
+    document
+      .querySelectorAll(
+        '.review [data-story]:has([data-share]), .review [data-part]',
+      )
+      .forEach((section) => {
+        section.setAttribute('data-pending', '');
+        observer.observe(section);
+      });
+    document.addEventListener(
+      'astro:before-swap',
+      () => observer.disconnect(),
+      { once: true },
+    );
+  }
+  animateReview();
+</script>

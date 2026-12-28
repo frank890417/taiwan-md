@@ -6,6 +6,7 @@
  */
 import ToolShell from './ToolShell.astro';
 import Field from './Field.astro';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 import { labelsFor } from './labels';
 import { useTranslations } from '../../../i18n/utils';
 import type { TranslationKey } from '../../../i18n/utils';
@@ -120,6 +121,11 @@ const sources = [
       </fieldset>
       <fieldset class="hst-group">
         <legend>{L('rentbuy.group.assume')}</legend>
+        <div class="hst-group-help">
+          <IncomeHelp label={L('rentbuy.group.assume')}>
+            <p class="hst-help">{L('rentbuy.defaultNote')}</p>
+          </IncomeHelp>
+        </div>
         <Field
           {...f('horizon', L('rentbuy.f.horizon'), {
             step: '1',
@@ -129,7 +135,6 @@ const sources = [
         />
         <Field {...f('growth', L('rentbuy.f.growth'), { step: '0.1' })} />
         <Field {...f('invest', L('rentbuy.f.invest'), { step: '0.1' })} />
-        <p class="hst-help">{L('rentbuy.defaultNote')}</p>
       </fieldset>
       <button type="button" class="hst-btn" data-hs-reset>
         {L('common.reset')}

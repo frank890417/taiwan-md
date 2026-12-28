@@ -41,4 +41,4 @@ Closes #
 
 <!-- 可選：貼上前後對比截圖 -->
 
-> 新文章或大幅改寫請先看 [投稿標準](../blob/main/docs/editorial/SUBMISSION-STANDARD.md)（腳註 30、配圖 3 等），PR 會自動檢查並留言。
+> 新文章或大幅改寫請先看 [投稿標準](../blob/main/docs/editorial/SUBMISSION-STANDARD.md)。正文須引用至少 5 條有效腳註，涵蓋至少 5 個不同網站。2,000 個中文字、6 節、20 段、含封面 1 張圖與文風分數只作提醒。無圖可投，有圖請附圖檔、出處與授權。

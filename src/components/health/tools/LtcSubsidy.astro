@@ -10,6 +10,7 @@
  */
 import '../../../styles/budget.css';
 import '../../../styles/health.css';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 import rules from '../../../data/health/ltc-rules.json';
 import {
   calcLtc,
@@ -51,7 +52,7 @@ const rows = [
   <div class="hea-calc">
     <form class="hea-form" onsubmit="return false" aria-label={t('ltc.form')}>
       <h3>{t('ltc.form')}</h3>
-      <div class="hea-field">
+      <div class="hea-field is-half">
         <label for={`${uid}-level`}>{t('ltc.level')}</label>
         <select id={`${uid}-level`} name="level">
           {
@@ -62,7 +63,11 @@ const rows = [
             ))
           }
         </select>
-        <p class="hea-hint">{t('ltc.level.hint')}</p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('ltc.level')}>
+            <p class="hea-hint">{t('ltc.level.hint')}</p>
+          </IncomeHelp>
+        </div>
       </div>
       <fieldset class="hea-field">
         <legend>{t('ltc.cls')}</legend>
@@ -82,9 +87,13 @@ const rows = [
             ))
           }
         </div>
-        <p class="hea-hint">{t('ltc.cls.hint')}</p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('ltc.cls')}>
+            <p class="hea-hint">{t('ltc.cls.hint')}</p>
+          </IncomeHelp>
+        </div>
       </fieldset>
-      <div class="hea-field">
+      <div class="hea-field is-half">
         <label for={`${uid}-county`}>{t('ltc.county')}</label>
         <select id={`${uid}-county`} name="county">
           {
@@ -100,7 +109,11 @@ const rows = [
           aria-label={t('ltc.town')}
           hidden
           style="margin-top:0.4rem"></select>
-        <p class="hea-hint">{t('ltc.county.hint')}</p>
+        <div class="hea-tip">
+          <IncomeHelp label={t('ltc.county')}>
+            <p class="hea-hint">{t('ltc.county.hint')}</p>
+          </IncomeHelp>
+        </div>
       </div>
       <label class="hea-check">
         <input type="checkbox" name="mc" />
@@ -200,7 +213,11 @@ const rows = [
         >
       </p>
       <p class="hea-msg is-warn" data-msg="mc" hidden>{t('ltc.msg.mc')}</p>
-      <p class="hea-msg">{t('ltc.msg.cap')}</p>
+      <div class="hea-tip">
+        <IncomeHelp label={t('ltc.result')}>
+          <p class="hea-msg">{t('ltc.msg.cap')}</p>
+        </IncomeHelp>
+      </div>
     </div>
   </div>
   <p class="hea-toolsrc">

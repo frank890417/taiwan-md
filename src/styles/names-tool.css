@@ -289,3 +289,41 @@
     font-size: 1.1rem;
   }
 }
+
+/* ── 改版（chief-1228-1068，照勞保勞退試算頁的標準）──────────────────────
+ * 說明收進 ⓘ；工具夠寬時（單獨頁拉寬）輸入與逐字讀音在左、四套拼法在右。 */
+.np-tool {
+  container: np / inline-size;
+}
+.np-tool .np-lab-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.3rem;
+}
+.np-tool .np-lab-row label.np-lab {
+  margin-bottom: 0;
+}
+.np-tool .np-share {
+  position: relative;
+}
+.np-tool .inc-help-panel p {
+  margin: 0;
+}
+@container np (min-width: 960px) {
+  .np-tool [data-pane='fwd'] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    column-gap: 2rem;
+    align-items: start;
+  }
+  .np-tool [data-pane='fwd'] > * {
+    grid-column: 1;
+  }
+  .np-tool [data-pane='fwd'] > .np-out {
+    grid-column: 2;
+    grid-row: 1 / span 8;
+    margin-top: 0;
+  }
+}

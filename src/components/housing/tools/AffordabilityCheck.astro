@@ -6,6 +6,7 @@
  */
 import ToolShell from './ToolShell.astro';
 import Field from './Field.astro';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 import { labelsFor } from './labels';
 import { useTranslations } from '../../../i18n/utils';
 import type { TranslationKey } from '../../../i18n/utils';
@@ -96,6 +97,24 @@ const counties = fx.officialAffordability.rows.filter((r) => r.name !== '全國'
     <form class="hst-form" autocomplete="off" onsubmit="return false">
       <fieldset class="hst-group">
         <legend>{L('afford.f.mode')}</legend>
+        <div class="hst-group-help">
+          <IncomeHelp label={L('afford.f.mode')}>
+            <p
+              class="hst-help"
+              data-hs-when="mode=official"
+              hidden={hid('mode=official')}
+            >
+              {view.text.officialNote}
+            </p>
+            <p
+              class="hst-help"
+              data-hs-when="mode=mine"
+              hidden={hid('mode=mine')}
+            >
+              {L('afford.mineNote')}
+            </p>
+          </IncomeHelp>
+        </div>
         <Field
           {...f('mode', L('afford.f.mode'), {
             kind: 'select',
@@ -105,16 +124,6 @@ const counties = fx.officialAffordability.rows.filter((r) => r.name !== '全國'
             ],
           })}
         />
-        <p
-          class="hst-help"
-          data-hs-when="mode=official"
-          hidden={hid('mode=official')}
-        >
-          {view.text.officialNote}
-        </p>
-        <p class="hst-help" data-hs-when="mode=mine" hidden={hid('mode=mine')}>
-          {L('afford.mineNote')}
-        </p>
       </fieldset>
       <fieldset class="hst-group">
         <legend>{L('afford.group.inputs')}</legend>
