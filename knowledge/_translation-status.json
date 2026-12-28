@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T16:31:30+08:00",
-    "zhCommitHead": "a92f95ca5f",
+    "lastUpdated": "2026-12-28T16:45:27+08:00",
+    "zhCommitHead": "fa4d9c35a5",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 264,
         "metadata_stale": 37,
-        "missing": 217,
+        "missing": 216,
         "orphan": 0
       },
       "pt": {
@@ -35331,8 +35331,8 @@
           "sourceContentHash": "sha256:b6f26bac64779f26",
           "sourceBodyHash": "sha256:67f72d10d39bdd7a",
           "translatedAt": "2026-12-28T06:50:09.058055+00:00",
-          "translationLastCommit": "a64f2c39",
-          "translationLastModified": "2026-12-12T23:56:33+08:00",
+          "translationLastCommit": "fa4d9c35",
+          "translationLastModified": "2026-12-28T16:31:30+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 48549,
@@ -48112,7 +48112,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Art/cloud-gate-dance-theatre.md",
+          "translatedFrom": "Art/雲門舞集.md",
+          "sourceCommitSha": "da751a1f65",
+          "sourceContentHash": "sha256:9cffde5d8defb97f",
+          "sourceBodyHash": "sha256:77b00028fa0831ed",
+          "translatedAt": "2026-12-28T08:34:56.104105+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 48573,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -253715,8 +253729,8 @@
           "sourceContentHash": "sha256:08f1f6242cd80443",
           "sourceBodyHash": "sha256:6606950c4362a2da",
           "translatedAt": "2026-12-28T08:11:28.118975+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fa4d9c35",
+          "translationLastModified": "2026-12-28T16:31:30+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 51879,
