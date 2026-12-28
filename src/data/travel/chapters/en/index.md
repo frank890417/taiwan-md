@@ -19,10 +19,6 @@ The Central Mountain Range runs the length of Taiwan and cuts it in two.
 
 Yushan stands 3,952 m. The Bunun call it Tongku Saveq, “the shelter”.
 
-There is one convenience store for every 1,659 people.
-
-Breakfast shops outnumber them: 18,919 as of July 2023.
-
 </div>
 
 <details class="tv-more"><summary>Where these lines come from</summary>
@@ -294,29 +290,6 @@ Food/台灣鐵路便當
 
 ## Money and phone {#money-and-phone photo=raohe-night-market tile=cat-economy}
 
-### How do I get a tax refund?
-
-```tw-steps
-step | money-and-phone.tax-refund.threshold
-step | money-and-phone.tax-refund.deadline
-step | money-and-phone.tax-refund.airport-procedure
-side | money-and-phone.tax-refund.on-the-spot-cap | The other route
-```
-
-<details class="tv-more"><summary>Other conditions and exceptions</summary>
-
-```tw-fact
-money-and-phone.tax-refund.eligibility
-money-and-phone.tax-refund.on-the-spot-lifetime
-money-and-phone.tax-refund.city-refund
-money-and-phone.tax-refund.fee
-money-and-phone.tax-refund.hotline
-```
-
-The rules are on the [Laws and Regulations Database](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023) (in Chinese).
-
-</details>
-
 <div class="tv-grid">
 
 <div class="tv-span-4">
@@ -358,6 +331,29 @@ money-and-phone.wifi.itaiwan
 </div>
 
 </div>
+
+### How do I get a tax refund?
+
+```tw-steps
+step | money-and-phone.tax-refund.threshold
+step | money-and-phone.tax-refund.deadline
+step | money-and-phone.tax-refund.airport-procedure
+side | money-and-phone.tax-refund.on-the-spot-cap | The other route
+```
+
+<details class="tv-more"><summary>Other conditions and exceptions</summary>
+
+```tw-fact
+money-and-phone.tax-refund.eligibility
+money-and-phone.tax-refund.on-the-spot-lifetime
+money-and-phone.tax-refund.city-refund
+money-and-phone.tax-refund.fee
+money-and-phone.tax-refund.hotline
+```
+
+The rules are on the [Laws and Regulations Database](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110023) (in Chinese).
+
+</details>
 
 ```tw-articles
 list
