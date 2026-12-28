@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T22:07:54+08:00",
-    "zhCommitHead": "5f893aacd5",
+    "lastUpdated": "2026-12-28T22:18:11+08:00",
+    "zhCommitHead": "3a5fb24a85",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -45,9 +45,9 @@
       "es": {
         "total_zh": 1545,
         "fresh": 1031,
-        "stale": 273,
+        "stale": 274,
         "metadata_stale": 27,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "fr": {
@@ -18449,7 +18449,21 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-international-balloon-festival.md",
+          "translatedFrom": "Economy/臺灣國際熱氣球嘉年華鹿野高台的四十一天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:7a005f56c5c001ff",
+          "sourceBodyHash": "sha256:f852a45c8e466619",
+          "translatedAt": "2026-12-28T14:08:19.892706+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 60260,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -38166,8 +38180,8 @@
           "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
           "translatedAt": "2026-12-28T12:30:59.084423+00:00",
-          "translationLastCommit": "7476a330",
-          "translationLastModified": "2026-12-13T01:15:44+08:00",
+          "translationLastCommit": "3a5fb24a",
+          "translationLastModified": "2026-12-28T22:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 18792,
@@ -211315,19 +211329,21 @@
         "es": {
           "path": "es/Food/taiwan-hotpot-culture.md",
           "translatedFrom": "Food/台灣火鍋.md",
-          "sourceCommitSha": "33750c149b",
-          "sourceContentHash": "sha256:78066737739b9706",
-          "sourceBodyHash": "sha256:37c0f652426e7017",
-          "translatedAt": "2026-12-28T07:22:02+08:00",
+          "sourceCommitSha": "994ab45f81",
+          "sourceContentHash": "sha256:94b3cc7ad435a8c7",
+          "sourceBodyHash": "sha256:e301e6416dd3bfb4",
+          "translatedAt": "2026-12-16T11:43:23.324465+00:00",
           "translationLastCommit": "f847de22",
           "translationLastModified": "2026-12-16T19:44:06+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 11761,
+          "bytes": 12774,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+4 -0"
         },
         "fr": {
           "path": "fr/Food/taiwan-hotpot-culture.md",
@@ -211370,8 +211386,8 @@
           "sourceContentHash": "sha256:78066737739b9706",
           "sourceBodyHash": "sha256:37c0f652426e7017",
           "translatedAt": "2026-12-28T07:22:08+08:00",
-          "translationLastCommit": "8747d2b0",
-          "translationLastModified": "2026-12-16T17:44:07+08:00",
+          "translationLastCommit": "3a5fb24a",
+          "translationLastModified": "2026-12-28T22:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 11245,

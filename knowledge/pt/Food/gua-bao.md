@@ -24,10 +24,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T16:55:35.090486+00:00'
+translatedAt: '2026-12-28T13:33:14.473086+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Gua bao da Yuan Fang na Huaxi Street, pão dobrado em meia-lua recheado com barriga de porco cozida, vegetais em conserva, pó de amendoim e coentro, um dos gua bao tradicionais mais representativos de Taipé](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -150,11 +151,12 @@ Comer um gua bao é comer quatrocentos anos de rota marítima de imigração de 
 
 ## Leitura complementar
 
-- [Petiscos de Taiwan](/pt/food/taiwanese-street-food) — Ecologia geral dos petiscos de rua; o gua bao é uma veia-chave
-- [Cultura de mercado noturno](/pt/food/night-market-culture) — História do gua bao saindo do cenário do weiya para o mercado noturno
-- [Cultura de banquetes de Taiwan](/pt/food/taiwan-banquet-culture) — Lógica ritual do weiya e dos banquetes, cabeça do frango e hǔ yǎo zhū
-- [Cultura de arroz e massas de Taiwan](/pt/food/taiwan-rice-cuisine-culture) — Veia de massas do gua bao e estrutura dual arroz-massa da alimentação taiwanesa
-- [Frango frito crocante de Taiwan](/pt/food/taiwanese-popcorn-chicken-redux) — Outro petisco popular de Taiwan que alcançou a visibilidade internacional da CNN
+- [Petiscos de Taiwan](/pt/food/taiwanese-street-food) — O ecossistema geral da comida de rua, sendo o gua bao um dos seus elementos fundamentais.
+- [Cultura dos mercados noturnos](/pt/food/night-market-culture) — A história do gua bao saindo dos banquetes de _weiya_ para os mercados noturnos.
+- [Cultura de _banzhuo_ em Taiwan](/pt/food/taiwan-banquet-culture) — A lógica ritualística entre o _weiya_ e o _banzhuo_, a direção da cabeça do frango e o prato _hǔ yǎo zhū_.
+- [O _weiya_ em Taiwan](/pt/culture/taiwan-weiya-year-end-banquet) — As tradições de _zuò yá_, as lendas sobre a cabeça do frango e os banquetes para pessoas humildes, e a mesa onde o gua bao surgiu.
+- [Cultura do arroz em Taiwan](/pt/food/taiwan-rice-cuisine-culture) — O contexto de massas do gua bao e a estrutura alimentar dual de arroz e trigo em Taiwan.
+- [Yan su ji de Taiwan](/pt/food/taiwanese-popcorn-chicken-redux) — Outro petisco popular que saiu de Taiwan para ganhar visibilidade internacional na CNN.
 
 ## Fontes das imagens
 
