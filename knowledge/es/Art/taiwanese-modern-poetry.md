@@ -103,7 +103,7 @@ _Lo Fu, del grupo poético 《創世紀》, fotografiado en 2012. Foto: [目宿�
 
 A partir de su undécima edición en abril de 1959, 《創世紀》 comenzó a promover el surrealismo[^43]. Ese mismo año se publicó el poema extenso de Lo Fu, 《石室之死亡》, sobre cuya creación afirmó que «se completó entre el silbido de los proyectiles en Kinmen»[^44]. El poema consta de 64 estrofas de 10 versos cada una; el editor Hou Chi-liang marcó su periodo de creación entre 1959 y 1963[^45].
 
-Cuando 《石室之死亡》 se publicó por primera vez, incluía una nota introductoria que sugería, en esencia, que la poesía no necesita título, y que este es como una fila de botones en el lado izquierdo de un abrigo: meramente decorativo. Sin embargo, en 1995, Lo Fu escribió una carta al crítico Hou Zuozhen [sic]\* indicando que el título era sumamente importante y servía como la llave de todo el poema[^46]. [瘂弦](/es/people/ya-hsien-poet/) también fue uno de los fundadores de 《創世紀》[^20], y su historia cuenta con un artículo dedicado.
+Cuando 《石室之死亡》 se publicó por primera vez, incluía una nota introductoria que sugería, en esencia, que la poesía no necesita título, y que este es como una fila de botones en el lado izquierdo de un abrigo: meramente decorativo. Sin embargo, en 1995, Lo Fu escribió una carta al crítico Hou Zuozhen [sic]\* indicando que el título era sumamente importante y servía como la llave de todo el poema[^46]. [Ya Hsien (瘂弦)](/es/people/ya-hsien-poet/) también fue uno de los fundadores de 《創世紀》[^20], y su historia cuenta con un artículo dedicado.
 
 También en 1959, Chou Meng-die, tras obtener su licencia comercial, comenzó a vender libros bajo el porche del Café Star en la calle Wuchang de Taipéi; ese mismo año se publicó su poemario 《孤獨國》, lo que llevó a Cheng Chou-yu a bromear llamándolo el «padre fundador del País de la Soledad»[^47].
 
@@ -190,7 +190,7 @@ En 2020, Hsia Yu publicó 《脊椎之軸》 (El eje de la columna vertebral), u
 
 - [Lashishi](/es/art/li-poetry-society): Cómo una generación que trascendió el idioma pasó del japonés al chino y mantuvo una revista poética durante 60 años.
 - [La controversia de la literatura local](/es/history/nativist-literature-debate): El origen y desarrollo de aquella batalla literaria de 1977.
-- [Yuxian](/es/people/ya-hsien-poet): Fundador de _Chuangshiji_ y también editor de suplementos literarios.
+- [Ya Hsien](/es/people/ya-hsien-poet): Fundador de _Chuangshiji_ y también editor de suplementos literarios.
 - [Cheng Chou-yu](/es/people/cheng-chou-yu-poet): Uno de los preparadores del movimiento modernista y autor de 〈Error〉.
 - [Lin Tsung-yuan](/people/林宗源): Fundador del grupo poético Fanshu y su poesía en taiwanés.
 - [Mo Na-neng](/es/people/monaneng): La historia del autor de 《Espigas hermosas》.

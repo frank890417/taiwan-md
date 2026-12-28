@@ -118,7 +118,7 @@ El 20 de agosto de 1977, Yu Kwang-chung publicó 〈El lobo viene〉 en el _Unit
 
 Xu Fu-kuan calificó este artículo como un «Gotita de sangre» (_Xuedizi_), refiriéndose a que introducía fuerzas políticas para coaccionar a otros.[^39] A partir de finales de 1977, Chen Ku-ying escribió tres artículos consecutivos criticando la poesía de Yu Kwang-chung, acusándola de estar llena de «conciencia decadente», «erotismo», «mentalidad de exilio» e «ideología de adoración a lo extranjero y desprecio por China».[^40] También afirmó que Yu Kwang-chung «nunca consideró a Taiwán como su segunda patria».[^41]
 
-Otro punto de discordia fue una carta. Chen Fang-ming escribió más tarde en su libro que, en aquel año, recibió una larga misiva enviada por Yu Kwang-chung desde Hong Kong, la cual incluía artículos de Chen Ying-zhen y traducciones al inglés de textos de Marx; Yu Kwang-chung «añadió notas marginales con bolígrafo rojo» para verificar las citas de Marx realizadas por Chen Ying-zhen.[^42] En el año 2000, Chen Ying-zhen declaró en _United Literature_ que Yu Kwang-chung entregó los artículos y sus notas de investigación al general Wang Sheng, denunciándolo por tener una ideología «inclinada hacia el comunismo». Yu Kwang-chung negó haber realizado denuncias ante la Oficina de Seguridad de la Policía (Gendarmery) y enfatizó que no actuaba bajo las instrucciones del Kuomintang.[^43]
+Otro punto de discordia fue una carta. Chen Fang-ming escribió más tarde en su libro que, en aquel año, recibió una larga misiva enviada por Yu Kwang-chung desde Hong Kong, la cual incluía artículos de Chen Yingzhen y traducciones al inglés de textos de Marx; Yu Kwang-chung «añadió notas marginales con bolígrafo rojo» para verificar las citas de Marx realizadas por Chen Yingzhen.[^42] En el año 2000, Chen Yingzhen declaró en _United Literature_ que Yu Kwang-chung entregó los artículos y sus notas de investigación al general Wang Sheng, denunciándolo por tener una ideología «inclinada hacia el comunismo». Yu Kwang-chung negó haber realizado denuncias ante la Oficina de Seguridad de la Policía (Gendarmery) y enfatizó que no actuaba bajo las instrucciones del Kuomintang.[^43]
 
 En 2004, publicó 〈¿Confesar ante la historia?〉, en el que admitió que en aquel entonces «perdió el control de sus emociones, no solo por un lenguaje tosco, sino también por un tono agresivo que no correspondía a la formación de un escritor liberal», y que sus analogías políticas fueron «excesivas».[^44] Según informó _The New News_, él también negó que aquella larga carta fuera enviada a Wang Sheng.[^38]
 
@@ -175,9 +175,9 @@ En cuanto a la calle que inspiró 〈Nostalgia〉, volvió a escribir sobre ella
 **Lecturas adicionales**:
 
 - [La polémica de la literatura local](/es/history/nativist-literature-debate): El proceso completo de una disputa de más de nueve meses, desde el álbum 《Cactus》 hasta los encuentros literarios del ejército nacional.
-- [Chen Ying-chen](/es/people/chen-yingzhen): Escritora representante del bando de la literatura local en la polémica, y también protagonista de la controversia de la larga carta.
+- [Chen Yingzhen](/es/people/chen-yingzhen): Escritor representante del bando de la literatura local en la polémica, y también protagonista de la controversia de la larga carta.
 - [El movimiento de la canción folk en Taiwán](/es/music/taiwan-campus-folk-song-movement): Cómo los jóvenes empezaron a cantar sus propias canciones después de que Yang Hsien interpretara la poesía de Yu Kwang-chung.
-- [Yen Hsien](/es/people/ya-hsien-poet): Poeta de su misma generación que dejó de escribir tras publicar un poemario, siguiendo un camino opuesto al de Yu Kwang-chung, quien escribió hasta su vejez.
+- [Ya Hsien](/es/people/ya-hsien-poet): Poeta de su misma generación que dejó de escribir tras publicar un poemario, siguiendo un camino opuesto al de Yu Kwang-chung, quien escribió hasta su vejez.
 - [Poesía moderna en Taiwán](/es/art/taiwanese-modern-poetry): El panorama completo de la disputa entre tres grupos poéticos: Blue Star, Modernistas y Genesis.
 - [Lishi Society](/es/art/li-poetry-society): La revista literaria que criticó 《Asociaciones del loto》 y que siguió un camino local distinto.
 
@@ -267,7 +267,7 @@ En cuanto a la calle que inspiró 〈Nostalgia〉, volvió a escribir sobre ella
 
 [^42]: [Newtalk: Columna de Kuan Jen-chien (15-03-2018)](https://newtalk.tw/news/view/2018-03-15/117444) — Cita a Chen Fang-ming en 《La isla herida por el látigo》 al hablar sobre la larga carta enviada por Yu Kwang-chung desde Hong Kong.
 
-[^43]: [ETtoday: La controversia entre Yu Kwang-chung y Chen Ying-zhen](https://www.ettoday.net/news/20171215/1072857.htm) — Registra las acusaciones de Chen Ying-zhen en el año 2000 y la negación de Yu Kwang-chung.
+[^43]: [ETtoday: La controversia entre Yu Kwang-chung y Chen Yingzhen](https://www.ettoday.net/news/20171215/1072857.htm) — Registra las acusaciones de Chen Yingzhen en el año 2000 y la negación de Yu Kwang-chung.
 
 [^44]: [Boletín de Literatura China de la NTU: Liu Zheng-zhong 〈Temas líricos en la poesía de Yu Kwang-chung〉](https://www.cl.ntu.edu.tw/uploads/root/%E8%87%BA%E5%A4%A7%E4%B8%AD%E6%96%87%E5%AD%B8%E5%A0%B1/%E7%AC%AC%E4%BA%94%E5%8D%81%E5%9B%9B%E6%9C%9F/%E4%BD%99%E5%85%89%E4%B8%AD%E8%A9%A9%E7%9A%84%E6%8A%92%E6%83%85%E8%AD%B0%E9%A1%8C.pdf) — Cita la confesión de Yu Kwang-chung en su obra de 2004 〈¿Confesarse ante la historia?〉.
 
