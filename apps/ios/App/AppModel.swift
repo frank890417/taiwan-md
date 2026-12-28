@@ -2,7 +2,7 @@ import SwiftUI
 import Observation
 import WidgetKit
 
-enum AppTab: String, Hashable, CaseIterable { case today, explore, search, library, settings }
+enum AppTab: String, Hashable, CaseIterable { case today, explore, search, library, terminology }
 
 enum Appearance: String, CaseIterable, Identifiable {
     case system, light, dark
@@ -22,6 +22,7 @@ enum Route: Hashable {
     case article(ArticleRef)
     case category(ArticleCategory)
     case timeline
+    case settings
     case era(String)
 }
 
@@ -31,6 +32,14 @@ final class AppModel {
     let packs = PackStore()
     let library = Library()
     @ObservationIgnored lazy var updater = PackUpdater(store: packs)
+
+    var offlinePreview: Bool {
+        #if DEBUG
+        UserDefaults.standard.bool(forKey: "TWOffline")
+        #else
+        false
+        #endif
+    }
 
     var tab: AppTab = .today
     var paths: [AppTab: [Route]] = [:]
@@ -58,7 +67,7 @@ final class AppModel {
 
         // 截圖與自動化測試用的啟動參數
         if let l = d.string(forKey: "TWLang"), let lang = ContentLanguage(rawValue: l) { contentLang = lang }
-        if let t = d.string(forKey: "TWTab"), let tab = AppTab(rawValue: t) { self.tab = tab }
+        if let t = d.string(forKey: "TWTab") { openTab(t) }
     }
 
     /// 首次啟動：確保目前內容語言可讀。內容語言不在內建三包時先墊英文（中文介面則墊中文），
@@ -77,6 +86,7 @@ final class AppModel {
             else if o.hasPrefix("category:"), let c = ArticleCategory(rawValue: String(o.dropFirst(9))) { push(.category(c)) }
         }
         refreshWidget()
+        guard !offlinePreview else { return }
         await updater.checkIfDue(wifiOnly: wifiOnly)
         if !packs.isInstalled(contentLang), !(wifiOnly && updater.isExpensiveNetwork) {
             await updater.download(contentLang)
@@ -101,6 +111,15 @@ final class AppModel {
 
     // MARK: 導覽
 
+    private func openTab(_ name: String) {
+        if name == "settings" {
+            tab = .today
+            paths[.today] = [.settings]
+        } else if let target = AppTab(rawValue: name) {
+            tab = target
+        }
+    }
+
     func push(_ r: Route) {
         paths[tab, default: []].append(r)
     }
@@ -120,7 +139,7 @@ final class AppModel {
                 tab = .today
                 paths[.today] = [.article(ArticleRef(lang: useLang, key: parts[1]))]
             case "tab":
-                if let t = AppTab(rawValue: parts.first ?? "") { tab = t }
+                if let target = parts.first { openTab(target) }
             default: break
             }
             return

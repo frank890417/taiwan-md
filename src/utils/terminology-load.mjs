@@ -63,6 +63,30 @@ const blocks = (s) =>
     .filter(Boolean);
 const str = (s) => (s == null ? '' : String(s)).trim();
 
+/** 總覽收錄每個有台灣說法的詞檔，包含沒有獨立頁與 id 相同的列。 */
+export async function loadTerminologyOverview(termDir) {
+  const files = (await readdir(termDir)).sort();
+  const entries = [];
+  for (const file of files) {
+    if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
+    let d = null;
+    try {
+      d = parseYaml(await readFile(join(termDir, file), 'utf-8'));
+    } catch {
+      continue; // 壞掉的 YAML 跳過
+    }
+    if (!d) continue;
+
+    const taiwan = flat(d.display?.taiwan ?? d.taiwan);
+    if (!taiwan) continue;
+    const china = flat(d.display?.china ?? d.china);
+    // 不 trim：連到詞條頁時沿用原始 slug。
+    const id = String(d.id || file.replace(/\.yaml$/, ''));
+    entries.push({ file, id, taiwan, china, data: d });
+  }
+  return entries;
+}
+
 /**
  * @param {string} termDir data/terminology 的絕對路徑
  * @returns {Promise<Array<{
@@ -74,19 +98,9 @@ const str = (s) => (s == null ? '' : String(s)).trim();
  * }>>}
  */
 export async function loadTerminology(termDir) {
-  const files = (await readdir(termDir)).sort();
   const entries = [];
   const seen = new Set();
-  for (const file of files) {
-    if (!file.endsWith('.yaml') || file.startsWith('_')) continue;
-    let d = null;
-    try {
-      d = parseYaml(await readFile(join(termDir, file), 'utf-8'));
-    } catch {
-      continue; // 壞掉的 YAML 跳過
-    }
-    if (!d) continue;
-
+  for (const { file, data: d, id } of await loadTerminologyOverview(termDir)) {
     const taiwan = str(d.display?.taiwan ?? d.taiwan);
     const chinaRaw = str(d.display?.china ?? d.china);
     if (!taiwan || !chinaRaw || chinaRaw === taiwan) continue;
@@ -94,8 +108,6 @@ export async function loadTerminology(termDir) {
     if (!chinaClean || chinaClean === taiwan) continue;
     if (chinaClean.startsWith('N/A') || chinaClean.startsWith('（無')) continue;
 
-    // 不 trim：跟詞條頁原本的 slug 規則逐字一致（轉換器的 📖 連結依賴它）
-    const id = String(d.id || file.replace(/\.yaml$/, ''));
     if (RESERVED_TERM_IDS.has(id) || seen.has(id)) continue;
     seen.add(id);
 

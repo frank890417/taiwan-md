@@ -25,6 +25,8 @@ targets:
     platform: iOS
     sources:
       - path: App
+      - path: ../../public/images/footer-tiles.webp
+        buildPhase: resources
       - path: Shared
     info:
       path: Config/App-Info.plist
