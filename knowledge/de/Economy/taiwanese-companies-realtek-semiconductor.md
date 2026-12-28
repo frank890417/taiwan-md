@@ -189,23 +189,23 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 ## Referenzen
 
-[^1]: [Business Weekly: Realtek will become Taiwan's No. 1](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, Li Zhimin spricht über koreanische Piraterie-Netzwerkkarten, Chen Jinxing spricht über den Marktanteil von Ethernet-Karten von 1997 bis 2001
+[^1]: [Global Views Monthly: Realtek will become Taiwan's No. 1](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, Li Zhimin spricht über koreanische Piraterie-Netzwerkkarten, Chen Jinxing spricht über den Marktanteil von Ethernet-Karten von 1997 bis 2001
 
 [^2]: [Common Week: Neue Akademiker des ITRI bekannt gegeben](https://www.businesstoday.com.tw/article/category/183015/post/202609070029/) — Am 7. September 2026 erklärte Chiu Shun-chien, dass die jährliche IC-Auslieferung 2,5 Milliarden Stück erreichte, wobei die Produkte WLAN, Audio, Video und Automotive abdecken
 
-[^3]: [Business Weekly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000 sprach Chen Jinxing über den Verwendungszweck, Designfehler und die Verkaufszahlen von 100.000 Stück des ersten Produkts 'Baby Finder"
+[^3]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000 sprach Chen Jinxing über den Verwendungszweck, Designfehler und die Verkaufszahlen von 100.000 Stück des ersten Produkts 'Baby Finder"
 
 [^4]: [MoneyLink: Realtek Basisdaten](https://ww2.money-link.com.tw/TWStock/StockBasic.aspx?SymId=2379) — Listet das Gründungsdatum am 21. Oktober 1987, das Börsendatum am 26. Oktober 1998 sowie den derzeitigen Vorstandsvorsitzenden und General Manager auf
 
 [^5]: [104 Career: Realtek Mitarbeiter erhalten großzügige Boni](https://blog.104.com.tw/realtek-year-end-bonuses/) — Reprint aus dem Economic Daily News, berichtet über sieben Ingenieure, die mit NT$5 Millionen starteten; zu den Gründern gehören die drei Brüder der Familie Yeh
 
-[^6]: [Business Weekly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über die Herkunft des englischen Namens, dass es anfangs nur eine Abteilung für Consumer-ICs gab, und wie das analoge Designteam von zwei auf fünfzehn Personen anwuchs
+[^6]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über die Herkunft des englischen Namens, dass es anfangs nur eine Abteilung für Consumer-ICs gab, und wie das analoge Designteam von zwei auf fünfzehn Personen anwuchs
 
 [^7]: [Yahoo News: Realtek, einer der zehn größten weltweiten IC-Hersteller, spricht über KI](https://tw.news.yahoo.com/%E5%85%A8%E7%90%83%E5%89%8D%E5%8D%81%E5%A4%A7ic-%E5%BB%A0%E7%91%9E%E6%98%B1%E8%AB%87ai-%E9%A6%96%E5%BA%A6%E6%8E%A5%E7%A7%98%E7%82%BA%E4%BD%95%E6%A8%99%E8%AA%8C%E6%98%AF%E8%9E%83%E8%9F%B9-%E6%9C%89-%E9%9A%BB%E5%B0%B1%E6%9C%89-085413350.html) — Am 12. Oktober 2023 sprach Vizepräsidentin Huang Yi-wei auf dem Forum der Innovation Technology Expo über die Bedeutung des Krabben-Logos
 
-[^8]: [Business Weekly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über die Zusammensetzung des 3-in-1-Netzwerkchips, das Ausstellen mit einem Stand von TSMC und zwei Auszeichnungen auf der Taipei International Computer Show 1997
+[^8]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über die Zusammensetzung des 3-in-1-Netzwerkchips, das Ausstellen mit einem Stand von TSMC und zwei Auszeichnungen auf der Taipei International Computer Show 1997
 
-[^9]: [Business Weekly: Realtek will Taiwan's No. 1 werden](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, über Plug-and-Play-Steuer-ICs, die gleichzeitige Einführung eines Single-Chip-Produkts mit Intel im Jahr 1997 sowie Chiu Shun-chiens Fachwissen im Netzwerkbereich
+[^9]: [Global Views Monthly: Realtek will Taiwan's No. 1 werden](https://www.gvm.com.tw/article/7621) — Ausgabe Juli 2002, über Plug-and-Play-Steuer-ICs, die gleichzeitige Einführung eines Single-Chip-Produkts mit Intel im Jahr 1997 sowie Chiu Shun-chiens Fachwissen im Netzwerkbereich
 
 [^10]: [Common Week: Realtek steht vor einem Generationenwechsel](https://www.businesstoday.com.tw/article/category/183015/post/202108100040/) — Im August 2021, berichtet darüber, dass Realtek Intel bei der Entwicklung des 3-in-1-Chips überholt hat, und stellt Chiu Shun-chiens akademischen und beruflichen Werdegang vor
 
@@ -213,7 +213,7 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^12]: [Liberty Times: Die Familie Yeh ist nicht mehr als Vorstandsvorsitzende von Realtek im Amt](https://ec.ltn.com.tw/article/breakingnews/3632961) — Am 9. August 2021, Yeh Nan-hung trat zurück und wurde durch Chiu Shun-chien als Vorstandsvorsitzender ersetzt; Yan Guang-yu übernahm das Amt des General Managers, während Yeh Bo-jen und Yeh Nan-hung als Vertreter des Vorstands verbleiben
 
-[^13]: [Business Weekly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über Chen Jinxings 'Zweitplatzierungs-Philosophie' und Li Zhimins Ausführungen zum Verhältnis von Preis zu Systempersonal
+[^13]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000, über Chen Jinxings 'Zweitplatzierungs-Philosophie' und Li Zhimins Ausführungen zum Verhältnis von Preis zu Systempersonal
 
 [^14]: [Digital Age: Realtek entkommt dem Schicksal eines kurzlebigen IC-Design-Champions](https://www.bnext.com.tw/article/60293/realtek-semiconductor) — Im Dezember 2020, Yan Guang-yu spricht über die Wahl von Märkten mit hohem Volumen; der Bericht erwähnt zudem die Schwierigkeiten im Jahr 2015, den Wendepunkt durch Bluetooth-Headsets und die Auslieferungsvolumina von 2019
 
@@ -227,11 +227,11 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^19]: [Digital Age: MediaTek und Realtek machen aus Feinden Freunde](https://www.bnext.com.tw/article/4484/BN-ARTICLE-4484) — Im Juni 2005 senkten beide Unternehmen die Preise so weit, dass der Gewinn pro Stück nur noch NT$1 betrug, sowie die Bedingungen für das Bündnis durch eine Beteiligung im Jahr 2004.
 
-[^20]: [Vision Magazine: Realtek will die Nummer 1 in Taiwan werden](https://www.gvm.com.tw/article/7621) — Aus der Juli-Ausgabe 2002: Das Rating von Morgan Stanley, Chen Chin-hsing's Pläne für WLAN, der Fortschritt bei der Prototypenfertigung von 802.11b und die Fluktuation der Ingenieure.
+[^20]: [Global Views Monthly: Realtek will die Nummer 1 in Taiwan werden](https://www.gvm.com.tw/article/7621) — Aus der Juli-Ausgabe 2002: Das Rating von Morgan Stanley, Chen Chin-hsing's Pläne für WLAN, der Fortschritt bei der Prototypenfertigung von 802.11b und die Fluktuation der Ingenieure.
 
 [^21]: [Gu-Gan: Realtek, der größte heimische Anbieter von WLAN-Chips](https://www.stockfeel.com.tw/%E7%91%9E%E6%98%B1-2379-wifi-%E6%99%B6%E7%89%87-%E4%BE%9B%E6%87%89%E5%95%86/) — Beschreibt den Einstieg in den WLAN-Chipmarkt im Jahr 2004, der später zum umsatzstärksten Produkt wurde.
 
-[^22]: [Vision Magazine: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000: Die Lehren aus den Verzögerungen bei Realteks Switch-Chips und die Entwicklung von Acht-Port-Switch-Chips.
+[^22]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000: Die Lehren aus den Verzögerungen bei Realteks Switch-Chips und die Entwicklung von Acht-Port-Switch-Chips.
 
 [^23]: [Fugo: Realtek Analystenkonferenz für das vierte Quartal 2025](https://blog.fugle.tw/post/earnings-call-2379-2026-03-10) — Zusammenfassung des Umsatzes im vierten Quartal sowie der Anteile von PC- und Non-PC-Produkten.
 
@@ -261,7 +261,7 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^36]: [Digitimes: Neues zum Rechtsstreit zwischen Realtek und MediaTek](https://finance.technews.tw/2026/03/04/realtek-mediatek-ipvalue/) — Am 4. März 2026 weist das Gericht den Antrag von MediaTek auf ein summarisches Urteil zurück, inklusive der Erklärung von Realtek.
 
-[^37]: [CommonWealth Magazine: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000 wird der Anteil der Mitarbeiterboni am Gewinn sowie die Philosophie der Führungskräfte, nicht mit den Mitarbeitern um Boni zu konkurrieren, thematisiert.
+[^37]: [Global Views Monthly: Mit dem Krabben-Geist in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — Im August 2000 wird der Anteil der Mitarbeiterboni am Gewinn sowie die Philosophie der Führungskräfte, nicht mit den Mitarbeitern um Boni zu konkurrieren, thematisiert.
 
 [^38]: [Digitimes: MediaTek führt fünf Jahre in Folge bei Durchschnittsgehalt für Nicht-Manager](https://finance.technews.tw/2026/06/30/mediatek-tops-non-executive-average-pay-for-fifth-straight-year/) — Am 30. Juni 2026 werden die von der Börse veröffentlichten Durchschnittswerte und Mediane der Gehälter für Nicht-Manager börsennotierter Unternehmen für das Jahr 2025 bekannt gegeben.
 
@@ -283,4 +283,4 @@ Blickt man 26 Jahre zurück, fragte ein Journalist des Magazins 《遠見》 im 
 
 [^47]: [Economic Daily News: Chiu Shun-chien über die Zusammenarbeit mit Nvidia und ASIC](https://money.udn.com/money/story/5710/9740110?from=edn_next_story) — 8. September 2026, Chiu Shun-chien spricht über die Förderung der Demokratisierung von Hochtechnologie sowie über einen 3-nm-ASIC-Auftrag
 
-[^48]: [Vista Magazine: Mit dem Geist der Krabbe in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — August 2000, am Ende des Artikels beantwortet Chen Chin-hsing die Frage, was das Krabben-Logo heute bedeutet
+[^48]: [Global Views Monthly: Mit dem Geist der Krabbe in schwierigen Märkten glänzen](https://www.gvm.com.tw/article/8218) — August 2000, am Ende des Artikels beantwortet Chen Chin-hsing die Frage, was das Krabben-Logo heute bedeutet

@@ -197,7 +197,7 @@ Abschreibungen sind im Grunde das Geld für den Bau der „Zimmer“; nach der F
 
 [^6]: [Digitimes: UMC an der Börse – Marktwert hat sich in 36 Jahren mehr als 700-fach erhöht](https://technews.tw/2022/02/06/umc-tsmc-taiwan-stocks/) — Ein Bericht aus dem Jahr 2022 über das Börsendatum, die Reihenfolge des Börsengangs und den ersten Handelstag aus den Erinnerungen von Hung Chia-tsung.
 
-[^7]: [Business Weekly: Dividenden und Aktienkapitalerhöhungen – Missbrauch ist das größte Risiko](https://www.gvm.com.tw/article/9789) — Ein Gespräch mit Robert T. Cao aus dem Jahr 2004 über das Startjahr der UMC-Aktienkapitalerhöhungen, die Verwässerungsrate und Probleme des Missbrauchs.
+[^7]: [Global Views Monthly: Dividenden und Aktienkapitalerhöhungen – Missbrauch ist das größte Risiko](https://www.gvm.com.tw/article/9789) — Ein Gespräch mit Robert T. Cao aus dem Jahr 2004 über das Startjahr der UMC-Aktienkapitalerhöhungen, die Verwässerungsrate und Probleme des Missbrauchs.
 
 [^8]: [ETtoday Finance: Die Hintergründe der Fehde zwischen Robert T. Cao und Morris Chang](https://finance.ettoday.net/news/2913275) — Ein zusammenfassender Bericht aus dem Jahr 2025 über Fang Hsien-chi, Morris Chang als aufeinanderfolgende Vorsitzende der UMC sowie die Veränderungen im Vorstand des Jahres 1991.
 
@@ -205,17 +205,17 @@ Abschreibungen sind im Grunde das Geld für den Bau der „Zimmer“; nach der F
 
 [^10]: [The CPU Shack Museum: Intel vs. The World](https://www.cpushack.com/2012/09/06/intel-vs-the-world-the-338-patent/) — Eine Zusammenstellung der Intel 338-Patentklagen auf einer Prozessor-Sammlerwebsite, die den Verkauf des UMC 486, die Beklagten und die Entschädigung im Jahr 1996 dokumentiert.
 
-[^11]: [Business Weekly: Robert T. Cao erschließt eine neue Nische in der Wafer-Auftragsfertigung](https://www.gvm.com.tw/article/6124) — Die Januar-Ausgabe des Jahres 2000 über drei Joint-Venture-Fabriken, die innerhalb von vier Monaten im Jahr 1995 fertiggestellt wurden.
+[^11]: [Global Views Monthly: Robert T. Cao erschließt eine neue Nische in der Wafer-Auftragsfertigung](https://www.gvm.com.tw/article/6124) — Die Januar-Ausgabe des Jahres 2000 über drei Joint-Venture-Fabriken, die innerhalb von vier Monaten im Jahr 1995 fertiggestellt wurden.
 
 [^12]: [Huang Jih-tsan blickt auf M&A: Die glanzvolle M&A-Geschichte der UMC (21ic Reprint aus dem Economic Daily News)](https://www.21ic.com/article/569653.html) — Ein vereinfachter chinesischer Reprint einer Kolumne des Economic Daily News aus dem Jahr 2013, der Joint-Venture-Anteile, den Brand bei Lianrui und die Übernahme durch Nippon Steel zusammenfasst.
 
-[^13]: [Business Weekly: Die UMC IC-Design-Familie – Vom Verstoßenen zum Goldküken](https://www.gvm.com.tw/article/6089) — Berichte um das Jahr 2000 über die Gründung, die Abspaltung der IC-Design-Abteilung von UMC und das Gleichnis von Tsai Ming-chieh.
+[^13]: [Global Views Monthly: Die UMC IC-Design-Familie – Vom Verstoßenen zum Goldküken](https://www.gvm.com.tw/article/6089) — Berichte um das Jahr 2000 über die Gründung, die Abspaltung der IC-Design-Abteilung von UMC und das Gleichnis von Tsai Ming-chieh.
 
 [^14]: [Next Magazine (Januar 2000): Fünf Unternehmen der UMC fusionieren offiziell](https://www.businesstoday.com.tw/article/category/80394/post/200001270023/) — Ein Bericht vom 27. Januar 2000 über das Datum der offiziellen Fusion der fünf Unternehmen.
 
 [^15]: [Next Magazine (Dezember 1999): Der Fünf-in-Eins-Integrationsplan der UMC](https://www.businesstoday.com.tw/article/category/80392/post/199912090041/) — Ein Bericht vom Dezember 1999 über die Aktientauschverhältnisse der Fünf-in-Eins-Fusion und das eingezahlte Kapital nach der Fusion.
 
-[^16]: [Vision Magazine: Ein UMC entspricht 0,85 TSMC](https://www.gvm.com.tw/article/6109) — Ein Fünf-in-Eins-Bericht aus dem Jahr 2000, der Schätzungen anonymer Analysten zu den Marktanteilen beider Unternehmen zitiert.
+[^16]: [Global Views Monthly: Ein UMC entspricht 0,85 TSMC](https://www.gvm.com.tw/article/6109) — Ein Fünf-in-Eins-Bericht aus dem Jahr 2000, der Schätzungen anonymer Analysten zu den Marktanteilen beider Unternehmen zitiert.
 
 [^17]: [Commercial Times: Warum die Kluft zwischen TSMC und UMC immer größer wird](https://www.ctee.com.tw/news/20230713700817-431001) — Ein Auszug aus einem Buch von 2023 aus Lin Hongwens „Glanz auf der Chip-Insel“, der den 0,13-Mikrometer-Kupferprozess behandelt.
 
