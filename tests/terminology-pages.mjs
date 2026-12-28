@@ -9,7 +9,7 @@ await mkdir(dir, { recursive: true });
 const engine = process.env.ENGINE || 'chromium';
 const browser = await createRequire(import.meta.url)(
   process.env.PW_CORE || 'playwright',
-)[engine].launch();
+)[engine].launch(process.env.CHANNEL ? { channel: process.env.CHANNEL } : {});
 try {
   for (const [width, height] of [
     [390, 844],

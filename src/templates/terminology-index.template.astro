@@ -1124,9 +1124,21 @@ const mandarinArticleHref = isZh
     padding-bottom: 6rem; /* 讓開右下、左下的浮動鈕 */
     line-height: 1.7;
     color: var(--id-ink-1);
-    background: var(--id-paper);
+    background: var(--tp-canvas);
     overflow-wrap: anywhere;
     text-spacing-trim: trim-start;
+    /* 層次：淺灰底 → 白卡；深色反過來由 paper-2 墊高一階 */
+    --tp-canvas: var(--id-paper-3);
+    --tp-card: var(--id-paper);
+    --tp-chip: var(--id-paper-2);
+    --tp-shadow:
+      0 1px 2px rgb(19 34 42 / 5%), 0 10px 28px -12px rgb(19 34 42 / 16%);
+  }
+  :root[data-theme='dark'] .ti-page {
+    --tp-canvas: var(--id-paper);
+    --tp-card: var(--id-paper-2);
+    --tp-chip: var(--id-paper);
+    --tp-shadow: none;
   }
   .ti-page [hidden] {
     display: none !important;
@@ -1296,47 +1308,116 @@ const mandarinArticleHref = isZh
     filter: brightness(0.82);
   }
 
-  /* ── 從哪裡來、什麼時候分開 ── */
+  /* ── 從哪裡來、什麼時候分開：一個問題一張卡 ── */
   .ti-roots {
     display: grid;
-    gap: 2rem 4.5rem;
-    padding-block: 2.5rem 1rem;
+    gap: 1.25rem;
+    padding-top: 2rem;
+  }
+  .ti-layers,
+  .ti-side,
+  .ti-recent,
+  .ti-list .ti-sec,
+  .ti-results,
+  .ti-none {
+    box-sizing: border-box;
+    min-width: 0;
+    background: var(--tp-card);
+    border: 1px solid var(--id-line);
+    border-radius: 1rem;
+    box-shadow: var(--tp-shadow);
+  }
+  .ti-layers {
+    padding: 1.25rem 1.25rem 0.5rem;
+  }
+  /* 每個段落標題前面一條臺灣青 */
+  .ti-page h2::before {
+    content: '';
+    flex: none;
+    align-self: center;
+    width: 4px;
+    height: 1.1em;
+    background: var(--id-brand);
+    border-radius: 2px;
   }
   .ti-layers li {
     display: grid;
-    grid-template-columns: 8.5rem minmax(0, 1fr);
+    grid-template-columns: var(--tp-label, 8.75rem) minmax(0, 1fr);
     gap: 0 1rem;
-    align-items: baseline;
-    border-bottom: 1px solid var(--id-line);
+    align-items: center;
+    padding-block: 0.3rem;
+  }
+  .ti-layers li + li {
+    border-top: 1px solid var(--id-line);
   }
   .ti-layers li > :first-child {
     display: flex;
-    align-items: baseline;
-    justify-content: space-between;
+    align-items: center;
     gap: 0.5rem;
-    padding: 0.6rem 0;
     font-weight: 700;
     line-height: 1.4;
     word-break: keep-all;
+    /* .ti-page 全域是 anywhere；標籤裡的單字只有真的放不下才拆 */
+    overflow-wrap: break-word;
   }
+  /* 德法俄的語言名比欄寬長，拆行時加連字號 */
+  .ti-layers li > :first-child:is(:lang(de), :lang(fr), :lang(ru)) {
+    hyphens: auto;
+  }
+  /* 中日韓標籤短，欄收窄讓例詞寬一點 */
+  :root:is([lang^='zh'], [lang='ja'], [lang='ko']) .ti-page {
+    --tp-label: 7.5rem;
+  }
+  /* 可以按的來歷做成藥丸，跟旁邊的例詞分得開 */
   .ti-page .ti-layers button {
-    color: var(--id-brand);
+    display: inline-block; /* flex 會讓長單字撐破欄寬 */
+    max-width: 100%;
+    text-align: start;
+    justify-self: start;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.95rem;
+    color: var(--id-brand-strong);
+    background: var(--id-brand-soft);
+    border: 1px solid transparent;
+    border-radius: 2rem;
   }
-  .ti-page .ti-layers button:hover bdi,
-  .ti-layers button[aria-pressed='true'] bdi {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.25em;
+  .ti-page .ti-layers button:hover {
+    border-color: var(--id-brand);
+  }
+  .ti-page .ti-layers button[aria-pressed='true'] {
+    color: var(--id-on-brand);
+    background: var(--id-brand);
+  }
+  .ti-layers button .ti-n {
+    margin-inline-start: 0.45rem;
+  }
+  .ti-layers button[aria-pressed='true'] .ti-n {
+    color: inherit;
   }
   .ti-layers li > :last-child {
     display: flex;
     flex-wrap: wrap;
-    gap: 0 1rem;
+    gap: 0 1.1rem;
+  }
+  .ti-from > span,
+  .ti-layers li > :last-child a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+  /* 窄螢幕：詞本身不拆字，旁邊的原文放不下就換到下一行 */
+  .ti-layers li > :last-child a {
+    flex-wrap: wrap;
+    row-gap: 0;
+  }
+  .ti-layers li > :last-child a > span {
+    word-break: keep-all;
   }
   .ti-layers li > :last-child a {
     padding-block: 0.45rem;
     font-family: var(--font-title);
     font-size: 1.1rem;
+    font-weight: 700;
   }
   .ti-layers a:hover {
     color: var(--id-brand);
@@ -1344,6 +1425,7 @@ const mandarinArticleHref = isZh
   .ti-layers a bdi {
     font-family: var(--font-body, inherit);
     font-size: 0.85rem;
+    font-weight: 400;
     color: var(--id-ink-3);
   }
   .ti-page .ti-layers .ti-add {
@@ -1352,6 +1434,7 @@ const mandarinArticleHref = isZh
     color: var(--id-brand);
   }
   .ti-page .ti-roots-note {
+    margin-bottom: 0.5rem;
     font-size: 0.9rem;
     color: var(--id-ink-2);
   }
@@ -1382,7 +1465,7 @@ const mandarinArticleHref = isZh
   }
   .ti-field > .twmd-icon-wrap {
     position: absolute;
-    inset-inline-start: 0.9rem;
+    inset-inline-start: 1rem;
     top: 50%;
     display: grid;
     color: var(--id-brand);
@@ -1393,30 +1476,31 @@ const mandarinArticleHref = isZh
     box-sizing: border-box;
     width: 100%;
     height: 3.1rem;
-    padding-inline: 2.8rem 0.9rem;
+    padding-inline: 2.9rem 0.9rem;
     font: inherit;
     font-size: 1.1rem;
     color: var(--id-ink-1);
     background: var(--id-paper);
     border: 1px solid var(--id-line-strong);
-    border-radius: 0.6rem;
+    border-radius: 0.8rem;
   }
   .ti-field input::placeholder {
     color: var(--id-ink-3);
     opacity: 1;
   }
   .ti-field input:focus {
-    outline: 2px solid var(--id-brand);
+    outline: 2px solid var(--id-night-brand-strong);
     outline-offset: 1px;
   }
   .ti-page .ti-toggle {
     flex: none;
-    padding-inline: 1rem;
+    height: 3.1rem;
+    padding-inline: 1.1rem;
     font-weight: 700;
     color: var(--id-brand);
     background: var(--id-paper);
     border: 1px solid var(--id-line-strong);
-    border-radius: 0.6rem;
+    border-radius: 0.8rem;
   }
   .ti-page .ti-toggle[aria-expanded='true'] {
     color: var(--id-on-brand);
@@ -1426,69 +1510,50 @@ const mandarinArticleHref = isZh
 
   /* ── 主題與分歧類型 ── */
   .ti-grid {
-    grid-template-columns: minmax(0, 1fr);
     display: grid;
-    padding-top: 1.75rem;
-  }
-  .ti-side,
-  .ti-recent {
-    background: var(--id-paper-2);
-    padding: 0.85rem;
-    border: 1px solid var(--id-line);
-    border-radius: 0.8rem;
-  }
-  .ti-page .ti-recent {
-    border-top: 4px solid var(--id-brand);
-    padding: clamp(1rem, 2vw, 1.5rem);
-  }
-  .ti-page .ti-sec > h2 {
-    padding-block: 0.6rem;
-    border-bottom: 2px solid var(--id-ink-1);
-  }
-  .ti-page .ti-opt[aria-pressed='true']::before {
-    content: '✓';
-  }
-  .ti-page .ti-row:focus-within,
-  .ti-page .ti-row:hover {
-    background: var(--id-brand-soft);
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 1.25rem;
   }
   .ti-side {
-    margin-bottom: 2rem;
+    margin-bottom: 1.25rem;
+    padding: 0.6rem;
   }
   .ti-js .ti-side:not(.is-open) {
     display: none;
   }
   .ti-side > div + div {
     border-top: 1px solid var(--id-line);
-    padding-top: 1rem;
-    margin-top: 1.25rem;
+    padding-top: 0.85rem;
+    margin-top: 0.85rem;
   }
   .ti-page .ti-side-h {
     margin-bottom: 0.25rem;
     padding-inline: 0.75rem;
-    font-size: 0.9rem;
-    color: var(--id-ink-2);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--id-ink-3);
   }
   .ti-page .ti-opt {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.55rem;
     width: 100%;
     min-height: 2.75rem;
     padding: 0.2rem 0.75rem;
     line-height: 1.4;
-    border-radius: 0.45rem;
+    border-radius: 0.55rem;
   }
   .ti-opt .ti-n {
     margin-inline-start: auto;
   }
   .ti-page .ti-opt:hover {
-    background: var(--id-paper-2);
+    background: var(--id-brand-soft);
   }
   .ti-page .ti-opt[aria-pressed='true'] {
     font-weight: 700;
-    color: var(--id-brand-strong);
-    background: var(--id-brand-soft);
+    color: var(--id-on-brand);
+    background: var(--id-brand);
   }
   .ti-opt[aria-pressed='true'] .ti-n {
     color: inherit;
@@ -1499,14 +1564,15 @@ const mandarinArticleHref = isZh
     flex: none;
     display: inline-grid;
     place-items: center;
-    width: 1.65rem;
-    height: 1.65rem;
-    font-size: 1rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    font-size: 0.85rem;
     font-weight: 700;
     line-height: 1;
-    border: 1.5px solid var(--fork);
+    background: color-mix(in srgb, var(--fork) 16%, var(--tp-card));
+    border: 1.5px solid color-mix(in srgb, var(--fork) 75%, var(--tp-card));
     border-radius: 50%;
-    color: var(--id-ink-2);
+    color: var(--id-ink-1);
   }
   .ti-fork::before {
     content: attr(data-fork);
@@ -1532,6 +1598,10 @@ const mandarinArticleHref = isZh
 
   /* ── 清單 ── */
   .ti-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 1.25rem;
     min-width: 0;
   }
   .ti-status {
@@ -1540,9 +1610,11 @@ const mandarinArticleHref = isZh
     align-items: center;
     gap: 0.5rem 1rem;
   }
+  [data-view='home'] .ti-status {
+    display: none;
+  }
   [data-view='list'] .ti-status {
     min-height: 2.75rem;
-    margin-bottom: 0.75rem;
   }
   #result-count {
     font-weight: 700;
@@ -1556,7 +1628,8 @@ const mandarinArticleHref = isZh
     min-height: 2.4rem;
     padding: 0.2rem 0.9rem;
     font-size: 0.95rem;
-    border: 1px solid var(--id-line-strong);
+    background: var(--tp-card);
+    border: 1px solid var(--id-line);
     border-radius: 2rem;
   }
   .ti-page .ti-chip:hover {
@@ -1573,29 +1646,50 @@ const mandarinArticleHref = isZh
   }
   .ti-page .ti-fork-desc {
     display: none;
-    max-width: 38rem;
-    margin-bottom: 1.5rem;
+    padding: 0.85rem 1.1rem;
     color: var(--id-ink-2);
+    background: var(--id-brand-soft);
+    border-radius: 0.75rem;
   }
   .ti-page .ti-fork-desc.is-on {
     display: block;
-  }
-  .ti-list section {
-    margin-bottom: 2.75rem;
   }
   .ti-page h2 {
     display: flex;
     align-items: baseline;
     gap: 0.6rem;
-    margin: 0 0 0.5rem;
-    font-size: 1.45rem;
+    margin: 0 0 0.6rem;
+    font-size: 1.4rem;
     font-weight: 900;
     line-height: 1.4;
     letter-spacing: 0;
   }
+  .ti-list .ti-sec,
+  .ti-results {
+    padding: 0 1rem 0.75rem;
+  }
+  .ti-results {
+    padding-top: 0.25rem;
+  }
+  /* 主題卡的標頭自成一條色帶，往下捲看得出換了一類 */
+  .ti-page .ti-sec > h2 {
+    align-items: center;
+    margin: 0 -1rem 0.25rem;
+    padding: 0.85rem 1rem;
+    background: var(--id-brand-soft);
+    border-radius: 0.95rem 0.95rem 0 0;
+  }
+  .ti-page .ti-sec > h2 .ti-n {
+    margin-inline-start: auto;
+    padding: 0.1rem 0.7rem;
+    font-family: var(--font-interface);
+    color: var(--id-ink-2);
+    background: var(--tp-card);
+    border-radius: 2rem;
+  }
   .ti-subs {
     display: none;
-    margin-block: 0.75rem 1rem;
+    margin-block: 0.75rem 0.5rem;
   }
   .is-picked .ti-subs {
     display: flex;
@@ -1608,27 +1702,39 @@ const mandarinArticleHref = isZh
     position: relative;
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     justify-content: space-between; /* 放不下時中國說法換到下一行、靠左 */
-    gap: 0.2rem 0.75rem;
-    min-height: 2.75rem;
-    padding-block: 0.6rem;
-    padding-inline-end: 2.2rem; /* 分歧類型記號的位置 */
+    gap: 0.3rem 0.75rem;
+    min-height: 3rem;
+    margin-inline: -0.5rem;
+    padding-block: 0.65rem;
+    padding-inline: 0.5rem 2.6rem; /* 行尾是分歧類型記號的位置（阿拉伯文在左） */
+    border-radius: 0.5rem;
+  }
+  .ti-page :is(a, summary).ti-hit:hover {
+    background: var(--id-brand-soft);
   }
   .ti-hit .ti-fork {
     position: absolute;
-    inset-inline-end: 0;
+    inset-inline-end: 0.4rem;
     top: 0.75rem;
   }
   .ti-tw {
     font-family: var(--font-title);
-    font-size: 1.15rem;
+    font-size: 1.18rem;
     font-weight: 700;
-    line-height: 1.6;
+    line-height: 1.55;
   }
+  /* 對岸的說法收進一顆灰底標籤（帶旗子），跟台灣的詞一眼分開 */
   .ti-hit .ti-cn {
-    font-size: 0.92rem;
+    display: inline-block;
+    max-width: 100%;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
     color: var(--id-ink-2);
+    background: var(--tp-chip);
+    border-radius: 0.5rem;
   }
   .ti-gloss {
     font-size: 0.92rem;
@@ -1639,7 +1745,7 @@ const mandarinArticleHref = isZh
     flex-basis: 100%;
   }
   .ti-page :is(a, summary).ti-hit:hover .ti-tw {
-    color: var(--id-brand);
+    color: var(--id-brand-strong);
   }
   .ti-page summary.ti-hit {
     list-style: none;
@@ -1667,8 +1773,11 @@ const mandarinArticleHref = isZh
   .ti-body {
     display: grid;
     gap: 0.75rem;
-    padding-bottom: 1.1rem !important;
+    margin: 0.25rem 0 0.85rem !important;
+    padding: 0.85rem 1rem !important;
     font-size: 0.95rem;
+    background: var(--tp-chip);
+    border-radius: 0.6rem;
   }
   .ti-body dt {
     font-size: 0.85rem;
@@ -1689,34 +1798,71 @@ const mandarinArticleHref = isZh
     display: none;
   }
   .ti-page .ti-more {
+    justify-self: start;
     min-height: 2.75rem;
-    margin-top: 0.4rem;
+    margin-top: 0.75rem;
+    padding: 0.35rem 1.2rem;
     font-weight: 700;
-    color: var(--id-brand);
+    color: var(--id-brand-strong);
+    background: var(--tp-card);
+    border: 1px solid var(--id-line-strong);
+    border-radius: 2rem;
   }
   .ti-page .ti-more:hover {
-    text-decoration: underline;
-    text-underline-offset: 0.25em;
+    color: var(--id-on-brand);
+    background: var(--id-brand);
+    border-color: var(--id-brand);
+  }
+  .ti-page :is(.ti-sec, .ti-results) > .ti-more {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+  .ti-page :is(.ti-sec, .ti-results) > .ti-more[hidden] {
+    display: none;
   }
   /* 篩選後標題旁的主題總數會跟結果數打架，收起來 */
-  [data-view='list'] :is(.ti-open, .ti-recent, h2 > .ti-n),
+  .ti-page[data-view='list'] :is(.ti-open, .ti-recent),
+  .ti-page[data-view='list'] .ti-sec > h2 > .ti-n,
   .ti-page:not(.ti-js) :is(.ti-more, .ti-toggle) {
     display: none;
   }
 
-  /* ── 最新入庫 ── */
+  /* ── 最新入庫：整塊染色，一天一張白卡 ── */
+  .ti-recent {
+    padding: 1rem;
+  }
+  .ti-page .ti-recent {
+    background: var(--id-brand-soft);
+    border-color: color-mix(in srgb, var(--id-brand) 25%, var(--id-line));
+  }
   .ti-batches {
-    grid-template-columns: minmax(0, 1fr);
     display: grid;
-    gap: 1.5rem 2.5rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+  .ti-batches > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 0.85rem 1rem 0.75rem;
+    background: var(--tp-card);
+    border-radius: 0.75rem;
+  }
+  .ti-batches .ti-more {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+  .ti-batches .ti-row:last-child {
+    border-bottom: 0;
   }
   .ti-page h3 {
-    margin: 0;
+    margin: 0 0 0.25rem;
     font-family: inherit;
-    font-size: 0.95rem;
-    font-weight: 400;
-    letter-spacing: 0;
-    color: var(--id-ink-2);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--id-brand);
   }
 
   /* ── 查不到、頁尾 ── */
@@ -1724,7 +1870,7 @@ const mandarinArticleHref = isZh
     display: grid;
     justify-items: start;
     gap: 0.25rem;
-    padding-block: 1rem 3rem;
+    padding: 1.5rem;
   }
   .ti-page .ti-link {
     display: inline-block;
@@ -1732,6 +1878,9 @@ const mandarinArticleHref = isZh
     margin-inline-end: 1.5rem;
     font-weight: 700;
     color: var(--id-brand);
+  }
+  .ti-foot {
+    padding-top: 2.5rem;
   }
   .ti-foot p {
     max-width: 44rem;
@@ -1750,11 +1899,20 @@ const mandarinArticleHref = isZh
     }
   }
   @media (min-width: 640px) {
+    .ti-list .ti-sec,
+    .ti-results {
+      padding-inline: 1.5rem;
+      padding-bottom: 1.25rem;
+    }
+    .ti-page .ti-sec > h2 {
+      margin-inline: -1.5rem;
+      padding-inline: 1.5rem;
+    }
     .ti-rows,
     .ti-results ul {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      column-gap: 2.5rem;
+      column-gap: 2rem;
     }
   }
   @media (min-width: 900px) {
@@ -1762,7 +1920,7 @@ const mandarinArticleHref = isZh
       padding-block: 3.25rem 1.5rem;
     }
     .ti-head-grid {
-      grid-template-columns: minmax(0, 1fr) 23rem;
+      grid-template-columns: minmax(0, 1fr) 25rem;
       grid-template-rows: auto auto 1fr;
     }
     .ti-samples {
@@ -1794,22 +1952,24 @@ const mandarinArticleHref = isZh
     }
     .ti-roots {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      grid-template-rows: auto auto 1fr;
-      padding-top: 3.5rem;
+      grid-template-rows: auto 1fr;
+      padding-top: 2.5rem;
     }
-    .ti-layers:first-child {
-      grid-row: span 3;
+    .ti-layers {
+      padding: 1.5rem 1.5rem 0.75rem;
     }
     .ti-layers li {
-      grid-template-columns: 11rem minmax(0, 1fr);
+      grid-template-columns: 12rem minmax(0, 1fr);
+    }
+    .ti-layers:first-child {
+      grid-row: span 2;
     }
     .ti-page .ti-toggle {
       display: none;
     }
     .ti-grid {
-      grid-template-columns: 14.5rem minmax(0, 1fr);
-      gap: 3.5rem;
-      padding-top: 2rem;
+      grid-template-columns: 15rem minmax(0, 1fr);
+      gap: 1.25rem;
     }
     .ti-side,
     .ti-js .ti-side:not(.is-open) {
@@ -1818,12 +1978,14 @@ const mandarinArticleHref = isZh
       top: calc(var(--header-h, 57px) + 6rem);
       align-self: start;
       max-height: calc(100vh - var(--header-h, 57px) - 7rem);
-      margin: 0 0 0 -0.75rem;
-      margin-inline: -0.75rem 0;
+      margin: 0;
       overflow-y: auto;
     }
     .ti-page .ti-opt {
       min-height: 2.25rem;
+    }
+    .ti-recent {
+      padding: 1.25rem;
     }
     .ti-batches {
       grid-template-columns: repeat(3, minmax(0, 1fr));
