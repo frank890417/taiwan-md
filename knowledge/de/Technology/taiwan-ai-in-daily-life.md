@@ -21,10 +21,11 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: '072283df36'
-sourceContentHash: 'sha256:0afec5a8b27c65c2'
+sourceCommitSha: '10179c6a3a'
+sourceContentHash: 'sha256:ac160182f97bb92b'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-12T16:10:55.776888+00:00'
+translatedAt: '2026-12-28T12:06:56.456886+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > In der Internistenpraxis an deiner Gassenecke braucht der Arzt 25 Sekunden für eine Diabetes-Risikoeinschätzung, die früher 20 Minuten dauerte. Ein FamilyMart-Mitarbeiter erledigt die Frischwarenbestellung in drei Minuten, wofür er früher 15 Minuten brauchte. Der Kundendienst, den du auf LINE fragst, antwortet dir nicht von einem Menschen. Taiwaner interagieren täglich ein Dutzend Mal mit KI, aber kaum jemand ist sich dessen bewusst.
@@ -155,7 +156,7 @@ KI ist in Taiwan kein Technologie-Nachrichtenthema mehr. Sie ist Teil der Alltag
 
 ## Weiterführende Literatur
 
-- [Taiwans KI-Entwicklung und zukünftige Strategie: Von den Doppel-Nobelpreisen 2024 zum Ningxia-Nachtmarkt](/de/technology/artificial-intelligence-development-strategy) — Führt die szenenhaften Beobachtungen des KI-Alltags zurück auf das Gesamtbrett: die strukturelle Spannung, dass Hardware 90 % ausmacht, die Software-Ebene aber keinen einzigen taiwanischen Namen in die Nobelpreise 2024 brachte.
-- [KI-Industrie](/de/technology/artificial-intelligence-industry) — Die Unternehmensseite: Wie Branchen wie Gesundheitswesen, Fertigung, Finanzen KI in der Praxis einsetzen.
-- [Der Aufstieg der KI-Inselnation: Taiwans politischer Rahmen für künstliche Intelligenz](/de/technology/ai-development-in-taiwan) — Die Regierungsseite: Vom „KI-Kleines-Land-Große-Strategie“ 2017 über zwei KI-Aktionspläne bis zum Grundgesetz für künstliche Intelligenz.
-- [Taiwans KI-Schule](/de/technology/taiwan-ai-academy) — Wie über 8000 Ingenieure in den KI-Alltag eintraten: Von der Eröffnung 2018 bis zur Ausbildungsgeschichte, die 2024 über 10 000 Alumni hervorbrachte.
+- [Taiwans KI-Entwicklung und zukünftige Strategien: Von den zwei Nobelpreisen 2024 bis zum Ningxia Nachtmarkt](/de/technology/artificial-intelligence-development-strategy) — Bringt die alltäglichen Beobachtungen der KI zurück auf das große Spielfeld: Die strukturelle Spannung zwischen einer Hardware-Dominanz von 90 % und dem Fehlen jeglicher taiwanischer Namen auf der Software-Ebene bei den Nobelpreisen 2024.
+- [Die KI-Industrie](/de/technology/artificial-intelligence-industry) — Die Unternehmensseite: Wie Branchen wie Medizin, Fertigung und Finanzen KI in die Praxis integrieren.
+- [Taiwans KI-Politik: Erst die Instrumente, das Gesetz folgt erst acht Jahre später](/de/technology/ai-development-in-taiwan) — Die Regierungsseite: Von der „KI-Kleinland-Großstrategie“ im Jahr 2017 über zwei Phasen von KI-Aktionsplänen bis hin zum Basisgesetz für Künstliche Intelligenz.
+- [Taiwans KI-Schulen](/de/technology/taiwan-ai-academy) — Wie mehr als 8.000 Ingenieure Teil des KI-Alltags wurden: Die Entwicklungsgeschichte vom Schulstart 2018 bis zu über 10.000 Alumni im Jahr 2024.
