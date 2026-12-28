@@ -1,38 +1,11 @@
 #!/usr/bin/env node
 // 用語頁分享預覽圖（og:image）產生器（2026-12-14）
 //
-// 為什麼有這支：
-//   用語保存計畫約 2,300 個逐詞頁（/terminology/{id}/），分享出去的預覽卡原本全部是同一張
-//   全站花磚預設圖，詞本身只出現在標題文字裡。讀者轉貼「這是支語嗎」時看不到詞。
-//   研究與版面拍板：reports/research/2026-12/term-og-image.md（哲宇 12-14 逐題定案）。
-//
-// 這支做的事：
-//   每個詞條畫一張 1200×630 的深色對照卡：頂端「用語保存計畫 ・ 台灣與中國用語對照」，
-//   中間左中國說法、右台灣說法，底部花磚標誌＋Taiwan.md 標準字。輸出 8-bit 調色盤 PNG
-//   （實測 15–24 KB，比 JPG、WebP、字轉路徑的 SVG 都小，且三大平台的官方格式清單都有 PNG）。
-//   排版用 satori（版面→SVG），resvg 畫成點陣，sharp 壓成調色盤 PNG。不需要瀏覽器。
-//
-//   圖上說法跟頁首同一套分類（src/utils/terminology-wording.ts 的 bucket）：
-//     有佐證 / 正在分歧 / 同詞不同語感 / 未查證。未查證的在中國說法下方加「有人回報・待查證」，
-//     不佔版面。圖上不寫「兩岸」（哲宇 12-14：用「台灣與中國」）。
-//
-//   字只用 OFL（識別手冊：對外流出的圖不用 justfont）：台灣說法思源宋體 Black，
-//   其餘思源黑體 Medium，簡體字由思源黑體 SC 補。字檔從 jsDelivr 抓 notofonts/noto-cjk 的
-//   固定版本，驗 sha256 後快取在 .cache/term-og-fonts/，每次只取要畫的字做子集。
-//
-// 兩道閘門：
-//   1. 缺字：畫之前用字形表查每個字有沒有在字型堆疊裡。缺字的詞條不畫（頁面退回預設圖），
-//      列出來、結束碼 1。satori 遇到缺字會畫成方塊，截圖看起來不會壞，所以要擋在前面。
-//   2. 增量：每條的「要畫的字串＋版面版本＋字型雜湊」算指紋，記在 public/og-term/manifest.json。
-//      指紋沒變就不重畫；詞條刪掉了就刪圖。同一輸入兩次輸出逐位元相同（12-14 實測）。
-//
-// 用法：
-//   node scripts/core/generate-term-og.mjs              有變的才畫
-//   node scripts/core/generate-term-og.mjs --force      全部重畫
-//   node scripts/core/generate-term-og.mjs --only=辦公大樓,awsl   只畫這幾條（不刪舊圖）
-//   輸出：public/og-term/{id}.png ＋ manifest.json（gitignore，CI 用 actions/cache 保存）
-//   誰讀它：src/pages/terminology/[id].astro（existsSync，有圖才發 og:image，沒圖退回預設）
-//   誰跑它：.github/workflows/deploy.yml「Generate terminology OG images」
+// 中英總覽和逐詞頁共用思源字體、花磚與頁面的小旗。總覽示例也從詞庫讀取。
+// node scripts/core/generate-term-og.mjs [--force | --only=server,串流]
+// 建置前由 deploy.yml 執行。public/og-term/manifest.json 的每個鍵對應一張 PNG。
+// 字型取自 OFL 授權的 noto-cjk，驗 SHA-256 後快取。缺字會回報並以非零碼結束。
+import { termOgKey } from '../../src/utils/term-og.mjs';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -56,20 +29,16 @@ const FONT_DIR = path.join(ROOT, '.cache', 'term-og-fonts');
 const BRAND = path.join(ROOT, 'public', 'brand');
 
 // 版面一改就把這個字串換掉，全部重畫（它進每一條的指紋）
-export const TEMPLATE_VERSION = 'term-og-r10-2026-12-14';
+export const TEMPLATE_VERSION = 'term-og-r11-2026-12-28';
 
 const W = 1200;
 const H = 630;
 
-// 識別系統 v2 dark tokens（docs/brand/tokens.json）；中國說法與小字照 12-14 定案提亮一階
 const C = {
-  bg: '#0f1b1f',
-  ink1: '#e9f0ee',
-  ink2: '#d3ddda',
-  ink3: '#b9c6c5',
+  ink1: '#ffffff',
   brand: '#45c2ab',
-  arrow: '#8d9d9e',
-  warn: '#e2a64b',
+  ink: '#13222a',
+  green: '#007864',
 };
 
 const NOTO = 'https://cdn.jsdelivr.net/gh/notofonts/noto-cjk@';
@@ -99,40 +68,50 @@ export const FONTS = [
 // 台灣說法用宋體，缺字退黑體、再退簡體黑體；其餘一律黑體＋簡體黑體
 const STACK = { serif: ['Serif', 'Sans', 'SC'], sans: ['Sans', 'SC'] };
 
-export const HEADER = '用語保存計畫 ・ 台灣與中國用語對照';
-// 各分類的標籤。分類本身由 terminology-wording.ts 判（跟頁首同一套）；這裡只管圖上的字。
-export const OG_LABELS = {
-  evidenced: { a: '中國用語', b: '台灣用語', hedge: '' },
-  diverging: { a: '中國用語', b: '台灣多半說', hedge: '' },
-  'same-word': { a: '台灣與中國都用', b: '台灣比較常說', hedge: '' },
-  unverified: { a: '中國用語', b: '台灣用語', hedge: '有人回報・待查證' },
-};
-
 /** 視覺寬度：全形字算 1、半形算 0.55（Adidas 不該因為 6 個字母被當成長詞）。 */
 export const visualLen = (s) =>
   [...s].reduce((n, c) => n + (c.charCodeAt(0) < 0x2e80 ? 0.55 : 1), 0);
-/** 任一邊比 5 個全形字長，就從左右並排改成上下堆疊。 */
-export const isLongPair = (china, taiwan) =>
-  visualLen(taiwan) > 5 || visualLen(china) > 5;
-
 /** 台灣說法取第一個（「影片 / 影音」→「影片」），拿掉括號註記（「社畜（日源）」→「社畜」）。 */
 export function taiwanForImage(taiwan) {
   const first = String(taiwan || '').split(/\s*\/\s*/)[0];
   return first.replace(/（[^）]*）|\([^)]*\)/g, '').trim() || first;
 }
 
-/** 一個詞條要畫的全部字串。 */
-export function termOgStrings({ china, taiwan, bucket }) {
-  const L = OG_LABELS[bucket] || OG_LABELS.unverified;
+export function termOgStrings(
+  { china, taiwan, hongkong, bucket },
+  lang = 'zh-TW',
+  overview = false,
+) {
+  const en = lang === 'en';
+  const project = en ? 'Terminology Preservation' : '用語保存計畫';
+  const primary = taiwanForImage(taiwan);
+  const rows = [
+    ['tw', en ? 'Taiwan' : '台灣', primary],
+    ['cn', en ? 'China' : '中國', china],
+    ['hk', en ? 'Hong Kong' : '香港', hongkong],
+  ].filter(([, , value]) => value && !/^(?:—|–|-|N\/A)$/i.test(value.trim()));
   return {
-    header: HEADER,
-    labelA: L.a,
-    labelB: L.b,
-    hedge: L.hedge,
-    china,
-    taiwan: taiwanForImage(taiwan),
+    header: overview
+      ? en
+        ? 'One meaning, different words'
+        : '同一個意思，各地怎麼說？'
+      : project,
+    title: overview ? project : primary,
+    rows,
+    hedge: ['evidenced', 'diverging', 'same-word'].includes(bucket)
+      ? ''
+      : en
+        ? 'Reported usage · Unverified'
+        : '有人回報・待查證',
   };
 }
+
+const sansText = (s) =>
+  [
+    s.header,
+    s.hedge,
+    ...s.rows.flatMap(([, label, value]) => [label, value]),
+  ].join('');
 
 const fontHash = FONTS.map((f) => f.sha256.slice(0, 12)).join('.');
 export const fingerprint = (strings) =>
@@ -153,7 +132,8 @@ async function loadEntries() {
     path.join(ROOT, 'src/utils/terminology-wording.ts'),
   );
   const entries = await loadTerminology(path.join(ROOT, 'data/terminology'));
-  return entries.map((e) => {
+  const jobs = [];
+  for (const e of entries) {
     const s = W8.scrubTermField;
     const evidenced = W8.hasTermEvidence({
       origin: s(e.origin),
@@ -165,13 +145,28 @@ async function loadEntries() {
       usageNote: s(e.usageNote),
     });
     const bucket = W8.termWordingBucket(e.forkKey, evidenced);
-    const strings = termOgStrings({
+    const input = {
       china: e.chinaClean,
       taiwan: e.taiwan,
+      hongkong: e.hongkong,
       bucket,
-    });
-    return { id: e.id, bucket, strings, hash: fingerprint(strings) };
-  });
+    };
+    for (const lang of ['zh-TW', 'en']) {
+      const add = (overview) => {
+        const strings = termOgStrings(input, lang, overview);
+        const id = termOgKey(lang, overview ? undefined : e.id);
+        jobs.push({ id, term: e.id, strings, hash: fingerprint(strings) });
+      };
+      add(false);
+      if (e.id === 'bento') add(true);
+    }
+  }
+  if (
+    jobs.length !== entries.length * 2 + 2 ||
+    new Set(jobs.map((j) => j.id)).size !== jobs.length
+  )
+    throw new Error('總覽示例缺漏或分享圖檔名重複');
+  return jobs;
 }
 
 /* ── 字型 ───────────────────────────────────────────────────────────── */
@@ -207,9 +202,8 @@ async function subsetFonts(full, jobs) {
   const charsFor = { serif: new Set(), sans: new Set() };
   for (const j of jobs) {
     const s = j.strings;
-    for (const c of s.taiwan) charsFor.serif.add(c);
-    for (const c of [s.header, s.labelA, s.labelB, s.hedge, s.china].join(''))
-      charsFor.sans.add(c);
+    for (const c of s.title) charsFor.serif.add(c);
+    for (const c of sansText(s)) charsFor.sans.add(c);
   }
   const all = new Set([...charsFor.serif, ...charsFor.sans]);
   const text = [...all].join('');
@@ -228,9 +222,8 @@ async function subsetFonts(full, jobs) {
   const missingOf = (j) => {
     const s = j.strings;
     const miss = new Set();
-    for (const c of s.taiwan) if (!covered(c, 'serif')) miss.add(c);
-    for (const c of [s.header, s.labelA, s.labelB, s.hedge, s.china].join(''))
-      if (!covered(c, 'sans')) miss.add(c);
+    for (const c of s.title) if (!covered(c, 'serif')) miss.add(c);
+    for (const c of sansText(s)) if (!covered(c, 'sans')) miss.add(c);
     return [...miss];
   };
   return { fonts, missingOf };
@@ -258,158 +251,113 @@ function brandAssets() {
         'utf8',
       ),
     ),
-    arrow: svgUri(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="24" viewBox="0 0 64 24"><path d="M2 12H60M48 2l12 10-12 10" fill="none" stroke="${C.arrow}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-    ),
-    arrowDown: svgUri(
-      `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="40" viewBox="0 0 24 40"><path d="M12 2V36M3 26l9 10 9-10" fill="none" stroke="${C.arrow}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+    flags: Object.fromEntries(
+      ['tw', 'cn', 'hk'].map((key) => [
+        key,
+        svgUri(
+          fs.readFileSync(
+            path.join(ROOT, 'public', 'icons', 'term-' + key + '.svg'),
+          ),
+        ),
+      ]),
     ),
   };
 }
 
+// 寬字母保守計算，中央 600px 保留給方形裁切。
 const fit = (s, max, width) =>
-  Math.min(max, Math.floor(width / Math.max(visualLen(s), 1)));
+  Math.min(
+    max,
+    Math.floor(
+      width /
+        Math.max(
+          1,
+          [...s].reduce(
+            (n, c) => n + (/[A-Zmw]/.test(c) ? 0.94 : visualLen(c)),
+            0,
+          ),
+        ),
+    ),
+  );
 
 export function layout(s, A) {
   const d = (style, children) => ({
     type: 'div',
-    props: { style: { display: 'flex', ...style }, children },
+    props: {
+      style: { display: 'flex', alignItems: 'center', ...style },
+      children,
+    },
   });
-  const img = (src, w, h, style = {}) => ({
+  const img = (src, width, height, style = {}) => ({
     type: 'img',
-    props: { src, width: w, height: h, style },
+    props: { src, width, height, style },
   });
-  const label = (t, color, size = 32) =>
-    d(
-      {
-        fontFamily: 'Sans, SC',
-        fontWeight: 500,
-        fontSize: size,
-        letterSpacing: '0.14em',
-        color,
-      },
-      t,
-    );
-  const word = (t, serif, size, color, extra = {}) =>
-    d(
-      {
-        fontFamily: serif ? 'Serif, Sans, SC' : 'Sans, SC',
-        fontWeight: serif ? 900 : 500,
-        fontSize: size,
-        color,
-        lineHeight: 1.05,
-        ...extra,
-      },
-      t,
-    );
-
-  let body;
-  if (isLongPair(s.china, s.taiwan)) {
-    // 上下堆疊：中國說法（待查證小字掛在右側，不佔版面）→ 朝下箭頭 → 台灣說法
-    body = d({ flexDirection: 'column', alignItems: 'center' }, [
-      label(s.labelA, C.ink3, 28),
-      d(
-        { position: 'relative', marginTop: 4 },
-        [
-          word(s.china, false, fit(s.china, 58, 900), C.ink3, {
-            lineHeight: 1.15,
-          }),
-          s.hedge
-            ? d(
-                {
-                  position: 'absolute',
-                  left: '100%',
-                  top: 0,
-                  bottom: 0,
-                  marginLeft: 18,
-                  alignItems: 'center',
-                  width: 300,
-                },
-                [label(s.hedge, C.warn, 26)],
-              )
-            : null,
-        ].filter(Boolean),
+  const line = (text, size, color, style = {}) =>
+    d({ fontSize: size, color, whiteSpace: 'nowrap', ...style }, text);
+  const center = { justifyContent: 'center', width: W };
+  const rowHeight = s.rows.length === 3 ? 84 : 104;
+  return d(
+    {
+      width: W,
+      height: H,
+      flexDirection: 'column',
+      fontFamily: 'Sans, SC',
+      fontWeight: 500,
+      backgroundImage: 'linear-gradient(155deg, #0e2018, #1f4b40)',
+    },
+    [
+      ...[0, 1].map((i) =>
+        img(A.tile, 630, 630, {
+          position: 'absolute',
+          left: i ? 955 : -385,
+          top: 0,
+          opacity: 0.14,
+        }),
       ),
-      img(A.arrowDown, 18, 30, { margin: '8px 0 6px' }),
-      label(s.labelB, C.brand, 28),
-      word(s.taiwan, true, fit(s.taiwan, 86, 1000), C.ink1, {
-        marginTop: 6,
-        lineHeight: 1.1,
+      d({ ...center, height: 85, paddingTop: 24 }, [
+        img(A.tile, 42, 42, { marginRight: 12 }),
+        img(A.wordmark, Math.round(35 * A.wordmarkRatio), 35),
+      ]),
+      line(s.header, 30, '#a7e6d5', { height: 62 }),
+      line(s.title, fit(s.title, 106, 565), C.ink1, {
+        fontFamily: 'Serif, Sans, SC',
+        fontWeight: 900,
+        height: 133,
+        paddingBottom: 18,
       }),
-    ]);
-  } else {
-    // 左右並排，以垂直置中為基準：每欄＝標籤＋詞＋跟標籤等高的墊片，詞落在欄的正中，
-    // 兩個詞的中線與箭頭在同一條線上；待查證小字放在中國說法下方那塊墊片裡。
-    const tsz = fit(s.taiwan, 132, 480);
-    const csz = Math.round(Math.min(tsz * 0.72, fit(s.china, 92, 360)));
-    const LAB_H = 44;
-    const col = (lab, w, extra) =>
-      d({ flexDirection: 'column', alignItems: 'center' }, [
-        d({ height: LAB_H, alignItems: 'flex-end' }, [lab]),
-        d({ marginTop: 6, marginBottom: 6 }, [w]),
-        d(
-          { height: LAB_H, position: 'relative', width: 10 },
-          extra ? [extra] : '',
+      d(
+        {
+          width: 618,
+          height: 258,
+          justifyContent: 'center',
+          flexDirection: 'column',
+        },
+        s.rows.map(([key, label, value], i) =>
+          d(
+            {
+              width: 618,
+              height: rowHeight,
+              backgroundColor: i ? '#ffffff' : '#dcf5ed',
+              borderTop: i ? '2px solid #dbe7e4' : '0px solid transparent',
+              borderTopLeftRadius: i ? 0 : 22,
+              borderTopRightRadius: i ? 0 : 22,
+              borderBottomLeftRadius: i === s.rows.length - 1 ? 22 : 0,
+              borderBottomRightRadius: i === s.rows.length - 1 ? 22 : 0,
+              padding: '0 34px',
+            },
+            [
+              img(A.flags[key], 45, 30, { marginRight: 16 }),
+              line(label, 26, i ? C.ink : C.green, { width: 155 }),
+              line(value, fit(value, 46, 326), i ? C.ink : C.green, {
+                marginLeft: 'auto',
+              }),
+            ],
+          ),
         ),
-      ]);
-    const hedge = s.hedge
-      ? d(
-          {
-            position: 'absolute',
-            top: 0,
-            left: -220,
-            right: -220,
-            justifyContent: 'center',
-          },
-          [label(s.hedge, C.warn, 28)],
-        )
-      : null;
-    body = d({ alignItems: 'center', gap: 56 }, [
-      col(label(s.labelA, C.ink3), word(s.china, false, csz, C.ink3), hedge),
-      img(A.arrow, 56, 22),
-      col(label(s.labelB, C.brand), word(s.taiwan, true, tsz, C.ink1)),
-    ]);
-  }
-  const wmH = 42;
-  return d({ width: W, height: H, background: C.bg }, [
-    d(
-      {
-        position: 'absolute',
-        top: 52,
-        left: 0,
-        width: W,
-        justifyContent: 'center',
-      },
-      [label(s.header, C.ink2, 34)],
-    ),
-    d(
-      {
-        position: 'absolute',
-        top: 120,
-        left: 0,
-        width: W,
-        height: H - 120 - 110,
-        alignItems: 'center',
-        justifyContent: 'center',
-      },
-      [body],
-    ),
-    d(
-      {
-        position: 'absolute',
-        top: H - 104,
-        left: 0,
-        width: W,
-        justifyContent: 'center',
-        alignItems: 'center',
-        gap: 14,
-      },
-      [
-        img(A.tile, 48, 48, { borderRadius: 5 }),
-        img(A.wordmark, Math.round(wmH * A.wordmarkRatio), wmH),
-      ],
-    ),
-  ]);
+      ),
+      ...(s.hedge ? [line(s.hedge, 26, '#ffd18b', { height: 66 })] : []),
+    ],
+  );
 }
 
 /* ── 渲染 ───────────────────────────────────────────────────────────── */
@@ -483,7 +431,7 @@ async function main() {
       prev.entries?.[e.id] !== e.hash ||
       !fs.existsSync(path.join(OUT_DIR, `${e.id}.png`)),
   );
-  if (only.length) jobs = entries.filter((e) => only.includes(e.id));
+  if (only.length) jobs = entries.filter((e) => only.includes(e.term));
 
   // 詞條刪掉了就刪圖（--only 時不動）
   let removed = 0;

@@ -25,6 +25,7 @@ import { readdir, readFile } from 'fs/promises';
 import { existsSync } from 'fs';
 import { resolve, join } from 'path';
 import { parse as parseYaml } from 'yaml';
+import { termImage } from '../utils/term-share';
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
 import RegionIcon from '../components/terminology/RegionIcon.astro';
@@ -446,6 +447,7 @@ const mandarinArticleHref = isZh
 <Layout
   lang={lang}
   title={tt('meta.title')}
+  image={termImage(lang)}
   description={metaDescription}
   readerSettings={true}
 >

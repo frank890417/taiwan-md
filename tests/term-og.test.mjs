@@ -12,23 +12,67 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import {
-  HEADER,
-  OG_LABELS,
+  layout,
   fingerprint,
-  isLongPair,
   taiwanForImage,
   termOgStrings,
   visualLen,
 } from '../scripts/core/generate-term-og.mjs';
 import { termWording } from '../src/utils/terminology-wording.ts';
 
-test('圖上的固定文字與四類標籤都不寫「兩岸」', () => {
-  assert.ok(!HEADER.includes('兩岸'), HEADER);
-  assert.ok(HEADER.includes('台灣與中國'));
-  for (const [bucket, L] of Object.entries(OG_LABELS)) {
-    for (const s of [L.a, L.b, L.hedge]) {
-      assert.ok(!s.includes('兩岸'), `${bucket}: ${s}`);
-    }
+const server = {
+  taiwan: '伺服器',
+  china: '服務器',
+  hongkong: '伺服器',
+  bucket: 'evidenced',
+};
+test('中英總覽、單篇的圖名與指紋獨立，旗幟依台灣、中國、香港排列', () => {
+  const cards = ['zh-TW', 'en'].flatMap((lang) =>
+    [true, false].map((overview) => termOgStrings(server, lang, overview)),
+  );
+  assert.equal(new Set(cards.map(fingerprint)).size, 4);
+  for (const card of cards) {
+    assert.doesNotMatch(JSON.stringify(card), /兩岸/);
+    assert.deepEqual(
+      card.rows.map(([key, , word]) => [key, word]),
+      [
+        ['tw', '伺服器'],
+        ['cn', '服務器'],
+        ['hk', '伺服器'],
+      ],
+    );
+  }
+  assert.equal(cards[0].title, '用語保存計畫');
+  assert.equal(cards[2].title, 'Terminology Preservation');
+  assert.equal(cards[3].title, '伺服器');
+  assert.deepEqual(
+    cards[3].rows.map((r) => r[1]),
+    ['Taiwan', 'China', 'Hong Kong'],
+  );
+  assert.notEqual(
+    fingerprint(cards[3]),
+    fingerprint(termOgStrings({ ...server, hongkong: '其他' }, 'en')),
+  );
+});
+
+test('缺香港說法就省略，長詞完整縮排，待查證提示保留', () => {
+  for (const hongkong of [undefined, '', '—', '–', '-', 'N/A']) {
+    const taiwan = '波士尼亞赫塞哥維納';
+    const card = termOgStrings(
+      { taiwan, china: '波斯尼亚黑塞哥维那', hongkong, bucket: 'unverified' },
+      'en',
+    );
+    assert.deepEqual(
+      card.rows.map((r) => r[0]),
+      ['tw', 'cn'],
+    );
+    assert.match(card.hedge, /Unverified/);
+    const tree = layout(card, {
+      flags: { tw: 'tw', cn: 'cn' },
+      wordmarkRatio: 3,
+    });
+    const title = tree.props.children.find((n) => n.props.children === taiwan);
+    assert.ok(title.props.style.fontSize * taiwan.length <= 565);
   }
 });
 
@@ -55,9 +99,6 @@ test('台灣說法取第一個、拿掉括號註記', () => {
 test('長短詞看視覺寬度：英文字母算半格', () => {
   assert.equal(visualLen('辦公大樓'), 4);
   assert.ok(visualLen('Adidas') < 5);
-  assert.equal(isLongPair('阿迪达斯', 'Adidas'), false);
-  assert.equal(isLongPair('賽博對賬', '網路上核對彼此的生活經驗'), true);
-  assert.equal(isLongPair('道·瓊斯指數', '道瓊指數'), true);
 });
 
 test('指紋：同一輸入同一指紋，字一改就變', () => {
