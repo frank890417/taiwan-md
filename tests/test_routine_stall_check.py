@@ -419,6 +419,20 @@ def test_rule2_covered_run_is_ok_not_warn(repo):
     assert checked[0]["status"] == "ok"
 
 
+def test_rule2_memory_without_twmd_prefix_still_covers(repo):
+    # 2026-12-27 實例：探測器準時跑完，memory 檔名寫成 news-lens-weekly
+    now = MODULE.parse_now("2026-08-25T12:00:00+08:00")
+    commit_at(repo, "🧬 [routine] memory: keep-rule1-quiet", "2026-08-25T00:00:00+08:00")
+
+    write_routine_md(repo, [routine_row("twmd-news-lens-weekly", "0 21 * * 0")])
+    write_memory_files(repo, ["2026-08-23-211907-news-lens-weekly.md"])
+    write_live_state(repo, {"twmd-news-lens-weekly": True})
+
+    result = MODULE.build_result(now, since_days=14)
+
+    assert result["rule2_weekly_schedule_miss"]["checked"][0]["status"] == "ok"
+
+
 def test_rule2_within_grace_window_is_not_a_miss(repo):
     """due 之後不到 30 小時，還不能判定為 miss（空場 vs 死掉分不出來）。"""
     now = MODULE.parse_now("2026-08-24T10:00:00+08:00")  # due 08-23 21:00，只過了 13h
