@@ -100,8 +100,15 @@ fi
 echo ""
 
 # 3b. 365 天逐日歷史 → public/api/dashboard-analytics-history.json（非致命；簡報折線圖用）
+# 每天 08:17 的 launchd 排程只更新 cache，不改寫受版控的 public/api 兩檔
+# （沒人提交，主工作樹會因此落後；OBSERVER-QUEUE #144 預設 A）。
+SCHEDULED_SENSE=0
+[[ "${XPC_SERVICE_NAME:-}" == "md.taiwan.sense-fetch" ]] && SCHEDULED_SENSE=1
+
 echo -e "${BLU}[3b]${RST} GA4 + SC daily history (365d)..."
-if python3 scripts/tools/fetch-analytics-history.py > /tmp/analytics-history.log 2>&1; then
+if [[ "$SCHEDULED_SENSE" == 1 ]]; then
+  echo "   排程執行：略過（public/api 由早晚兩班資料刷新更新）"
+elif python3 scripts/tools/fetch-analytics-history.py > /tmp/analytics-history.log 2>&1; then
   echo -e "   ${GRN}✅ success${RST}"
   grep -E '^✅' /tmp/analytics-history.log | sed 's/^/   /'
 else
@@ -135,7 +142,9 @@ echo ""
 # 為什麼：讓 launchd cron 每天 08:17 跑完也自動刷新 dashboard 顯示的數據，
 # 不然 dashboard 只會停在手動最後一次跑 generate 的時間點。
 echo -e "${BLU}[4/4]${RST} Generate dashboard-analytics.json..."
-if python3 scripts/tools/generate-dashboard-analytics.py > /tmp/dash-gen.log 2>&1; then
+if [[ "$SCHEDULED_SENSE" == 1 ]]; then
+  echo "   排程執行：略過"
+elif python3 scripts/tools/generate-dashboard-analytics.py > /tmp/dash-gen.log 2>&1; then
   echo -e "   ${GRN}✅ success${RST}"
   grep -E '^✅' /tmp/dash-gen.log | sed 's/^/   /'
 else

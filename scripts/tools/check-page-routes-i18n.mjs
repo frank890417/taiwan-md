@@ -22,9 +22,12 @@ const ROOT = path.resolve(
   '../..',
 );
 const PAGES = path.join(ROOT, 'src/pages');
-const LANGS = LANGUAGES.filter((l) => l.enabled && l.code !== 'zh-TW').map(
-  (l) => l.code,
-);
+// 分階段開放中的語言：只開部分頁面（泰文清單在 src/config/thai-pages.ts），
+// 2026-12-28 放行 Beta。頁面補齊後把它從這裡拿掉。
+const PARTIAL = new Set(['th']);
+const LANGS = LANGUAGES.filter(
+  (l) => l.enabled && l.code !== 'zh-TW' && !PARTIAL.has(l.code),
+).map((l) => l.code);
 
 /** 前綴（以 / 結尾）或整個檔名 → 為什麼只有中文。 */
 const ZH_ONLY = {
