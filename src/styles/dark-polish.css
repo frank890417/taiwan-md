@@ -1277,11 +1277,30 @@
   color: var(--color-ink-soft);
 }
 /* Sponsors tier cards (white bg / #e2e8f0 border / #334155 / #64748b).
- * tier-name accent colors kept (semantic). */
+ * tier-name keeps its accent hue, lifted toward ink: the light-mode hex
+ * measured 2.47–3.69:1 on the dark page (dark-contrast-scan, 2026-12-28). */
 :root[data-theme='dark'] .about-page .tier,
 :root[data-theme='dark'] .about-page .sponsor-cta {
   background: color-mix(in srgb, var(--color-ink) 6%, transparent);
   border-color: var(--color-border);
+}
+:root[data-theme='dark'] .about-page .tier-name.curation {
+  color: color-mix(in srgb, #7c3aed 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.gold,
+:root[data-theme='dark'] .about-page .tier-name.core {
+  color: color-mix(in srgb, #b45309 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.silver,
+:root[data-theme='dark'] .about-page .tier-name.professional {
+  color: color-mix(in srgb, #64748b 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.bronze,
+:root[data-theme='dark'] .about-page .tier-name.community-tier {
+  color: color-mix(in srgb, #92400e 45%, var(--color-ink));
+}
+:root[data-theme='dark'] .about-page .tier-name.community {
+  color: color-mix(in srgb, #15803d 45%, var(--color-ink));
 }
 :root[data-theme='dark'] .about-page .sponsors-desc,
 :root[data-theme='dark'] .about-page .tier-desc,

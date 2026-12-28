@@ -28,14 +28,29 @@ console.log(
   await p.evaluate(() => document.documentElement.dataset.theme),
 );
 const res = await p.evaluate(() => {
+  // 讓瀏覽器自己把任何色彩語法換成 sRGB：color-mix() 算出來的值會是
+  // color(srgb …) 或 oklab(…)，只認 rgb()/rgba() 的舊寫法會把這類背景當成
+  // 「沒有」，往上找到頁面底色，量出 1.00 的假警報（2026-12-28 /about/ 三顆
+  // 按鈕實測 9:1，被報成 1.00）。
+  const cv = document.createElement('canvas');
+  cv.width = cv.height = 1;
+  const cx = cv.getContext('2d', { willReadFrequently: true });
   const parse = (c) => {
-    const m = c.match(/rgba?\(([^)]+)\)/);
-    if (!m) return null;
-    const v = m[1]
-      .split(/[ ,/]+/)
-      .filter(Boolean)
-      .map(Number);
-    return { r: v[0], g: v[1], b: v[2], a: v.length > 3 ? v[3] : 1 };
+    if (!c || c === 'transparent') return null;
+    const m = c.match(/^rgba?\(([^)]+)\)$/);
+    if (m) {
+      const v = m[1]
+        .split(/[ ,/]+/)
+        .filter(Boolean)
+        .map(Number);
+      return { r: v[0], g: v[1], b: v[2], a: v.length > 3 ? v[3] : 1 };
+    }
+    cx.clearRect(0, 0, 1, 1);
+    cx.fillStyle = '#000';
+    cx.fillStyle = c;
+    cx.fillRect(0, 0, 1, 1);
+    const [r, g, b, a] = cx.getImageData(0, 0, 1, 1).data;
+    return { r, g, b, a: a / 255 };
   };
   const lum = ({ r, g, b }) => {
     const f = (x) => {
