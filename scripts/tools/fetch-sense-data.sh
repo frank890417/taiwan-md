@@ -122,8 +122,14 @@ echo ""
 #     日帳 ~/.config/taiwan-md/cache/sc-pages/daily/（本地，只收結算完的日子）
 #     月彙總 data/search-console/pages-YYYY-MM.json（git，按文章歸戶）
 #     增量：補齊近 35 個結算日缺的、重抓最後 2 天。查一篇：sc-query.py --article <標題>
+#     排程執行時月彙總改寫到 cache，受版控的那份由資料刷新班更新並提交（同 #144）。
 echo -e "${BLU}[3c]${RST} SC per-page ledger + monthly rollup..."
-if python3 scripts/tools/fetch-sc-pages.py > /tmp/sc-pages.log 2>&1; then
+SC_PAGES_ARGS=()
+if [[ "$SCHEDULED_SENSE" == 1 ]]; then
+  SC_PAGES_ARGS=(--out-dir "$HOME/.config/taiwan-md/cache/sc-pages/scheduled-rollup")
+fi
+# ${arr[@]+…}：macOS 內建 bash 3.2 展開空陣列在 set -u 下會報錯
+if python3 scripts/tools/fetch-sc-pages.py ${SC_PAGES_ARGS[@]+"${SC_PAGES_ARGS[@]}"} > /tmp/sc-pages.log 2>&1; then
   echo -e "   ${GRN}✅ success${RST}"
   grep -E '^✅' /tmp/sc-pages.log | sed 's/^/   /'
 else
