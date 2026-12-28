@@ -1,6 +1,6 @@
 ---
-title: "La fondue taïwanaise : l'évolution des saveurs de l'île dans un seul pot"
-description: "Un plat national incontournable dont la valeur annuelle de production atteint des dizaines de milliards. En 1926, Yu Shuicheng d'Okayama vendait du mouton à l'aide d'une civière, ouvrant ainsi l'un des plus anciens restaurants de fondue taïwanaise, le Da Xin Mutton Hot Pot. À l'époque coloniale japonaise, le style 'sukiyaki' était très en vogue et considéré comme une « cuisine civilisée ». Après 1949, les immigrés de diverses provinces ont introduit la fondue épicée (mala) et le 'dabianlu', tandis que la sauce satay Teochew est devenue l'assaisonnement emblématique après avoir été « localisée ». En 1979, Jiang Luning, cuisinier personnel de Chiang Kai-shek, a ouvert le premier restaurant de fondue mala de Taïwan, « Ning Ji », et en 1981, Tianxi Mini Hot Pot a inauguré l'ère de la fondue individuelle. L'évolution de la fondue est un microcosme des changements sociaux et de la fusion ethnique de l'île."
+title: "La fondue taïwanaise : une épopée culinaire au cœur des saveurs de l'île"
+description: "Un plat national dont la valeur annuelle atteint des dizaines de milliards de NT$. De l'influence japonaise à l'apport des migrants d'après-guerre, découvrez comment la fondue est devenue le symbole de l'intégration culturelle à Taïwan."
 date: 2026-04-18
 category: 'Food'
 tags: ['fondue', 'gastronomie taïwanaise', 'sauce satay', 'culture culinaire']
@@ -13,72 +13,77 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:94b3cc7ad435a8c7'
-sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-12-16T11:18:05.190832+00:00'
+sourceCommitSha: '33750c149b'
+sourceContentHash: 'sha256:78066737739b9706'
+sourceBodyHash: 'sha256:37c0f652426e7017'
+translatedAt: '2026-12-28T07:22:04+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **En 30 secondes :** Le marché de la fondue taïwanaise représente un chiffre d'affaires annuel de plusieurs dizaines de milliards de dollars. Bien plus qu'un plat national réchauffant en hiver, c'est une culture culinaire appréciée toute l'année. Du _sukiyaki_ de la période coloniale japonaise aux foyers diversifiés apportés par les immigrants d'après-guerre, en passant par les mini-fondues individuelles et les fondues haut de gamme d'aujourd'hui, l'histoire de la fondue taïwanaise reflète les mutations sociales et la fusion des communautés de cette île, pour finalement mijoter une saveur unique : le « goût taïwanais ».
+> **Aperçu en 30 secondes :** Le marché de la fondue à Taïwan génère une valeur annuelle de plusieurs dizaines de milliards de NT$. Bien plus qu'un simple plat réconfortant pour l'hiver, c'est une véritable culture culinaire pratiquée toute l'année. De l'influence du _sukiyaki_ de l'époque coloniale japonaise aux divers types de bouillons apportés par les migrants des provinces chinoises après la guerre, jusqu'aux mini-fondues individuelles d'aujourd'hui, l'évolution de la fondue reflète les mutations sociales et la fusion des ethnies de cette île, finissant par mijoter un goût unique : le « goût taïwanais ».
 
-En 1926, Yu Shui-sheng, originaire de Gangshan à Kaohsiens, vendait des plats à base d'agneau en les transportant sur un bâton de portage, inaugurant ainsi la légende centenaire du « Da Xin Mutton Hot Pot » [^1]. Il s'agit non seulement de l'un des plus anciens restaurants de fondue de style taïwanais encore existants, mais aussi du point de départ d'une longue et riche évolution de la culture de la fondue à Taïwan. Comment ce plat fumant, né de saveurs étrangères, s'est-il progressivement transformé en un incontournable des tables taïwanaises ?
+En 1926, à Gangshan (Kaohsiung), Yu Shui-sheng vendait des plats à base d'agneau à l'aide d'une civière traditionnelle, lançant ainsi la légende centenaire de la « Da Xin Yangrou Lu » [^1]. Ce restaurant est non seulement l'un des plus anciens établissements de fondue taïwanaise encore en activité, mais il marque aussi le point de départ d'une évolution longue et riche. Comment ce délice fumant, autrefois saveur d'ailleurs, est-il devenu un incontournable des tables taïwanaises ?
 
-### La « nourriture civilisée » de l'époque coloniale et la « mémoire du bouillon » des immigrants d'après-guerre
+### La « nourriture civilisée » de l'époque coloniale et les « souvenirs de bouillon » des migrants d'après-guerre
 
-L'histoire de la fondue taïwanaise ne s'est pas faite du jour au lendemain ; elle s'est façonnée progressivement à travers les conceptions alimentaires, les migrations communautaires et les transformations sociales de différentes époques. Durant la période coloniale japonaise, sous l'influence de l'idéal japonais de « civilisation et d'éclaircissement » (_bunmei kaika_), le _sukiyaki_ — un plat à base de bœuf — est devenu une tendance parmi les intellectuels taïwanais, s'imposant comme un mets de choix lors des banquets [^2]. À cette époque, la fondue était considérée comme une « nourriture civilisée », symbole d'occidentalisation et de progrès.
+L'histoire de la fondue à Taïwan ne s'est pas faite en un jour ; elle s'est façonnée progressivement à travers les conceptions alimentaires, les migrations et les changements sociaux de chaque époque. Durant la période de la domination japonaise, influencés par le concept de « civilisation et éveil » (_bunmei kaika_), les intellectuels taïwanais ont adopté le _sukiyaki_ (鋤燒), une préparation à base de bœuf, qui est devenue un plat de prestige lors des banquets [^2]. À cette époque, la fondue était perçue comme une « nourriture civilisée », symbole d'occidentalisation et de progrès.
 
-Après 1949, avec le transfert du gouvernement nationaliste à Taïwan, un grand nombre d'immigrants ont introduit les fondues de différentes provinces chinoises, telles que la fondue épicée du Sichuan, la fondue aigre du Yunnan, les plats en marmite du Jiangnan-Zhejiang et le _da bin luo_ cantonais, qui ont pris racine à Taïwan [^3]. Ces fondues n'étaient pas seulement un moyen de se réchauffer et un réconfort contre la nostalgie, mais aussi une projection de l'identité communautaire. Parmi elles, la culture du « saté » apportée par les immigrants du Chaoshan a eu une influence profonde sur la fondue taïwanaise.
+Après 1949, avec l'arrivée du gouvernement nationaliste à Taïwan, une vague massive de migrants a introduit les spécialités de bouillons de leurs provinces d'origine, telles que la fondue épicée (_málà guō_) du Sichuan, le bouillon acide du Yunnan, les plats en pot de la région du Jiangsu/Zhejiang ou encore le _dǎbiānlú_ (打邊爐) de Canton, qui ont pris racine sur l'île [^3]. Ces plats n'étaient pas seulement une réponse à la faim et un remède à la nostalgie, ils étaient aussi le reflet des identités ethniques. Parmi eux, la culture du _shāchá_ (沙茶), apportée par les migrants de Chaoshan, a exercé une influence profonde sur la fondue taïwanaise.
 
-📝 Note du commissaire : La fondue n'est pas qu'un aliment ; c'est un récipient qui porte l'histoire et la mémoire. Chaque bouillon raconte potentiellement une histoire de migration et de fusion.
+📝 Note du conservateur : La fondue n'est pas seulement de la nourriture, c'est un réceptacle d'histoire et de mémoire. Chaque bouillon peut raconter une histoire de migration et de fusion.
 
-### La sauce saté : du satay d'Asie du Sud-Est à la sauce trempette nationale — une « re-localisation »
+### Sauce shāchá : de la satay d'Asie du Sud-Est à la sauce nationale par « relocalisation »
 
-Lorsqu'on parle de fondue taïwanaise, on ne peut ignorer sa culture unique des sauces trempettes, en particulier la « sauce saté ». L'ancêtre de la sauce saté est le _satay_ d'Asie du Sud-Est, qui a été modifié dans la région du Chaoshan avant d'arriver à Taïwan avec les immigrants chaochinois d'après-guerre [^4]. À Taïwan, la sauce saté a subi un processus de « re-localisation », développant progressivement une saveur riche aux arômes d'arachide, d'ail et de crevettes séchées, devenant ainsi la sauce trempette indispensable de la fondue taïwanaise [^5].
+Lorsqu'on parle de fondue taïwanaise, il est impossible de ne pas mentionner sa culture unique des sauces d'accompagnement, et plus particulièrement la sauce _shāchá_. L'ancêtre de cette sauce est la _satay_ d'Asie du Sud-Est qui, après avoir été adaptée dans la région de Chaoshan, est arrivée à Taïwan avec les migrants d'après-guerre [^4]. À Taïwan, la sauce _shāchá_ a suivi un processus de « relocalisation » (_re-localization_), développant progressivement un arôme riche mêlant cacahuète, ail et crevettes séchées, devenant ainsi l'âme indispensable de la fondue taïwanaise [^5].
 
-En 1973, le _Zili Evening Post_ rapportait que les restaurants de fondue saté étaient omniprésents dans le centre-ville, témoignant de leur popularité [^3]. La diffusion des « quatre grands rois » de l'électroménager — réfrigérateur, trancheuse à viande, cuisinière à gaz et climatisation — a permis à la fondue de se libérer des contraintes saisonnières, fonctionnant toute l'année, ce qui a favorisé l'émergence de restaurants spécialisés en fondue comme des champignons après la pluie.
+En 1973, le journal _Zili Wanbao_ rapportait que les restaurants de fondue au _shāchá_ étaient omniprésents en ville, témoignant de leur popularité [^3]. À l'époque, la généralisation des « quatre grands équipements » — réfrigérateur, trancheuse à viande, cuisinière à gaz et climatisation — a permis à la fondue de s'affranchir des contraintes saisonnières, permettant aux restaurants spécialisés d'apparaître comme des champignons après la pluie.
 
-### La fondue en pierre : l'explosion de saveurs d'une passion taïwanaise
+### Fondue de pierre : l'explosion de la passion taïwanaise
 
-Dans les années 1960, la fondue en pierre a commencé à se populariser à Taïwan. En 1962, Jian Ji-tian a fondé le « Di Yi Saté Hot Pot » dans le quartier de Yuanhuan à Taipei, puis a appris les techniques de cuisson de la fondue en pierre auprès du propriétaire du restaurant coréen « Arirang » à Ximending, avant de fonder en 1976 le très populaire « Di Yi Hot Pot » [^3] [^6]. L'essence de la fondue en pierre réside dans le « sauté aromatique » — oignon, ail, sauce saté et tranches de viande sont sautés dans une marmite en pierre, libérant un arôme intense avant d'ajouter le bouillon. Ce mode de consommation, empreint de rituel et de parfums, a rapidement conquis le cœur des Taïwanais.
+Dans les années 1960, la fondue de pierre (_shítou huǒguō_) a commencé à se populariser. En 1962, Chien Chih-shih a fondé la « Première Fondue Shāchá » dans le quartier du Cercle (Yuánhuán) à Taipei. Plus tard, après avoir appris les techniques de cuisson auprès du propriétaire du restaurant coréen « Arirang » à Ximending, il a créé en 1976 l'emblématique « Di Yi Huǒguō » [^3] [^6]. L'essence de la fondue de pierre réside dans le « _bàoxiāng_ » (爆香) : faire sauter des oignons, de l'ail, du _shāchá_ et des tranches de viande dans une marmite en pierre pour libérer les arômes avant d'y verser le bouillon. Cette méthode de repas, empreinte de rituel et de parfum, a rapidement conquis le cœur des Taïwanais.
 
-« À cette époque, tout le quartier de Yuanhuan embaumait le bœuf saté, » se souvient un gastronome, « dès qu'on faisait sauter la fondue en pierre, toute la rue pouvait sentir l'odeur. » (Propos recueillis lors d'un entretien avec _Or Voyage_) [^6]
+« À l'époque, toute la zone du Cercle sentait le bœuf au _shāchá_ », se souvient un gourmet, « dès qu'on lançait la cuisson dans la fondue de pierre, toute la rue en était imprégnée. » (Extrait d'un entretien avec _Lǚdú_) [^6]
 
-### La fondue épicée : du plat personnel d'un chef impérial à une fièvre nationale
+### Fondue épicée : des plats privés du chef impérial à la ferveur populaire
 
-En 1979, le premier restaurant de fondue épicée de Taïwan, « Ning Ji », a ouvert ses portes dans une ruelle entre Anhe Road et Tonghua Street à Taipei [^7]. Son fondeur, Jiang Lu-ning, était à l'origine le « chef impérial » de Chiang Kai-shek ; originaire du Sichuan, il vendait d'abord du bœuf braisé en nouilles et préparait en parallèle une fondue épicée au goût de son pays pour recevoir ses amis et sa famille. Le succès fut tel qu'il déclencha la vague de la fondue épicée à Taïwan [^8].
+En 1979, le premier restaurant de fondue épicée de Taïwan, « Ning Ji », a ouvert ses portes dans les ruelles d'Anhe Road et de Tonghua Street à Taipei [^7]. Son fondateur, Chiang Lu-ning, était l'ancien chef cuisinier impérial de Tchang Kaï-chek. Originaire du Sichuan, il vendait initialement des nouilles au bœuf braisé, mais préparait occasionnellement une fondue épicée de sa région natale pour ses proches. Le succès fut tel qu'il lança la mode de la fondue _málà_ à Taïwan [^8].
 
-Le succès de Ning Ji a entraîné l'émergence d'autres restaurants de fondue épicée comme « Lan Ji », transformant ce plat autrefois réservé à quelques-uns en un courant dominant du marché de la fondue taïwanaise aujourd'hui.
+Le succès de Ning Ji a favorisé l'émergence d'autres établissements comme « Lan Ji », transformant la fondue épicée, autrefois saveur régionale pour quelques initiés, en un pilier du marché de la fondue à Taïwan.
 
-📝 Note du commissaire : Du plat personnel d'un chef impérial aux chaînes de restaurants de quartier, la popularisation de la fondue épicée illustre la vitalité remarquable de la culture culinaire taïwanaise.
+📝 Note du conservateur : Des plats privés d'un chef impérial aux chaînes de restaurants dans chaque ruelle, la démocratisation de la fondue épicée témoigne de la force vitale de la culture culinaire taïwanaise.
 
-### De la « veillée autour du feu » à « un chaudron par personne » : la transformation sociale de la fondue
+### Du « rassemblement autour du foyer » à la « fondue individuelle » : mutation sociale
 
-Traditionnellement, la « veillée autour du feu » (_wei lu_) à Taïwan désignait le fait de se réchauffer autour d'un foyer, et non spécifiquement la fondue [^3]. Cependant, avec l'évolution de la culture de la fondue, partager une fondue lors du repas du Nouvel An lunaire est devenu un rituel commun pour les familles taïwanaises. Le caractère social de la fondue est également passé progressivement d'un grand chaudron partagé à une expérience individualisée.
+Traditionnellement, le terme taïwanais _wéilú_ (圍爐) désignait l'action de se rassembler autour d'un foyer pour se réchauffer, et non spécifiquement la fondue [^3]. Cependant, avec l'évolution de la culture de la fondue, manger une fondue lors du dîner de réunion du Nouvel An lunaire est devenu une tradition familiale tacite. La dimension sociale de la fondue est également passée d'un grand pot partagé à un format plus individuel.
 
-En 1981, le « Tian Xi Mini Hot Pot », situé près du marché nocturne de Ningxia à Taipei, se présentait comme le premier mini-fondue de Taïwan, réduisant le modèle traditionnel de chaudron partagé à une taille individuelle, avec des ustensiles personnels et un choix de bouillons [^9]. Cela répondait non seulement aux différences de goûts et aux exigences d'hygiène des consommateurs, mais aussi à l'essor du marché de la restauration extérieure pour les employés urbains et les femmes, ouvrant la voie aux nombreuses marques de mini-fondue taïwanaises et inaugurant l'ère de la fondue individualisée. En 1998, l'apparition de « San Ma Chou Chou Guo » a porté la mini-fondue bon marché à son apogée, transformant la nature sociale de la fondue et faisant de « manger son propre chaudron » un symbole important de la culture de la restauration extérieure taïwanaise [^9].
+En 1981, « Tianxi Mini Hotpot », situé près du marché de nuit de Ningxia à Taipei, s'est présenté comme la première mini-fondue de Taïwan. Ce concept a réduit le modèle traditionnel de partage à une portion individuelle, offrant des pots et des choix de bouillons personnalisés [^9]. Cela répondait non seulement aux différences de goûts et aux besoins d'hygiène, mais aussi à l'essor des travailleurs urbains et du marché de la restauration pour femmes. Ce modèle a ouvert la voie à de nombreuses marques de mini-fondues et a marqué le début de l'ère de la fondue individuelle. En 1998, l'apparition de « Sanma Chou Chou Guo » a porté la mini-fondue abordable à son apogée, modifiant l'aspect social de la fondue : manger « son propre pot » est devenu un symbole important de la culture de la restauration à Taïwan [^9].
 
-### Conclusion : Un chaudron qui touche l'âme — le reflet du goût taïwanais
+### Conclusion : une immersion totale dans le goût taïwanais
 
-La culture de la fondue taïwanaise est une épopée tissée par l'histoire, les communautés, la société et les papilles gustatives. Elle ne se limite pas à une méthode de cuisson ; elle fait partie de la vie des Taïwanais, portant les moments chaleureux des réunions familiales et des retrouvailles entre amis. D'un bol fumant de fondue d'agneau à un chaudron épicé et savoureux de fondue du Sichuan, chaque type de fondue raconte une histoire propre à Taïwan et reflète l'esprit d'ouverture et d'innovation constante de cette île.
+La culture de la fondue à Taïwan est une épopée tissée par l'histoire, les ethnies, la société et les papilles. Plus qu'une simple méthode de cuisson, elle fait partie intégrante de la vie des Taïwanais, portant en elle les moments chaleureux des réunions familiales et des retrouvailles entre amis. De la marmite fumante d'agneau à la fondue épicée intense, chaque type de fondue raconte une histoire unique de Taïwan et reflète l'esprit d'inclusion et d'innovation constante de cette île.
 
 ---
+
+**Lecture complémentaire :**
+
+- [Le canard au gingembre et la nutrition hivernale](/fr/food/ginger-duck) — Comment le vieux gingembre, le canard et le vin de riz sont passés d'un remède maison à un plat d'hiver vendu sous les arcades.
 
 ## Références
 
-[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). « Guide classique des collations nocturnes | L'évolution centenaire de la fondue taïwanaise »
+[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Atlas des snacks classiques | L'évolution centenaire de la fondue taïwanaise》
 
-[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). « Comment cette fondue est-elle devenue "taïwanaise" ? Le parcours lent de l'île de la fondue »
+[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). 《Comment ce plat est-il devenu « taïwanais » ? Le cheminement lent de l'île de la fondue》
 
-[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). « Yu Fu : Parlons de fondue autour du feu ! »
+[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). 《Yufu : Venez discuter autour d'une fondue !》
 
-[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — Ming Ren Tang. (2020). « La sauce saté était à l'origine un "produit importé" ? L'histoire passée et présente de la sauce saté taïwanaise »
+[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — Mingren Tang. (2020). 《La sauce shāchá était-elle à l'origine un produit importé ? Passé et présent de la sauce shāchá taïwanaise》
 
-[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — Taiwan Panorama. (date inconnue). « La sauce saté taïwanaise — Les saveurs variées qui retracent les traces de l'immigration »
+[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — Taiwan Panorama. (Inconnu). 《La sauce shāchá de Taïwan enregistre les traces migratoires à travers ses saveurs variées》
 
-[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — Up Media. (2021). « Le "Di Yi Hot Pot", en activité depuis plus d'un demi-siècle, appartient désormais à l'histoire ! »
+[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — Up Media. (2021). 《« Di Yi Hotpot », exploitée depuis plus d'un demi-siècle, entre dans l'histoire !》
 
-[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (date inconnue). « En 1979, le premier restaurant de fondue épicée de Taipei : "Ning Ji" »
+[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (Inconnu). 《En l'an 68 de la République, le premier restaurant de fondue épicée de Taipei : « Ning Ji »》
 
-[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — Yang Tao Food Network. (date inconnue). « La fondue épicée, un produit populaire originaire du Sichuan »
+[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — Yangtao Food Network. (Inconnu). 《La fondue épicée, spécialité populaire venue du Sichuan》
 
-[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). « Guide classique des collations nocturnes | L'évolution centenaire de la fondue taïwanaise »
+[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Atlas des snacks classiques | L'évolution centenaire de la fondue taïwanaise》

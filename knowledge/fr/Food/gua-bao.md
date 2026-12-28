@@ -24,10 +24,11 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Gua-bao_by_the_Yuan_Fang_G
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/刈包.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:6fe952ad9ad0a5fa'
+sourceCommitSha: 'dd0d184273'
+sourceContentHash: 'sha256:d12f413eb4566914'
 sourceBodyHash: 'sha256:6b2255cbc29cf54c'
-translatedAt: '2026-11-18T16:55:23.935933+00:00'
+translatedAt: '2026-12-28T12:30:04.878346+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Gua bao de Yuanfang Gua Bao, rue Huaxi : une pâte semi-circulaire repliée qui enveloppe poitrine de porc braisée, chou fermenté, poudre de cacahuète et coriandre, l’un des gua bao traditionnels les plus représentatifs de Taipei](/article-images/food/gua-bao-yuanfang-2023.webp)
@@ -148,13 +149,14 @@ En 2023, BAO revient pour la première fois en Asie avec un pop-up organisé à 
 
 Manger un gua bao, c’est avaler quatre siècles de routes migratoires fuzhouiennes par la mer, un siècle de rituels patronaux-salariaux et vingt ans de symbolisation mondiale. La prochaine fois que quelqu’un fera la queue rue Huaxi, à Gongguan ou sur Lexington Street, à Londres, la pâte repliée qu’il tiendra en main sera le même aliment que le « tigre mord le porc » noté dans le journal de Huang Wangcheng en 1927.
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [En-cas taïwanais](/fr/food/taiwanese-street-food) — l’écosystème d’ensemble de la cuisine de rue, dont le gua bao constitue une lignée essentielle
-- [Culture des marchés de nuit](/fr/food/night-market-culture) — l’histoire de l’entrée du gua bao dans les marchés de nuit après sa sortie du contexte du weiya
-- [Culture taïwanaise du banquet de rue](/fr/food/taiwan-banquet-culture) — la logique rituelle du weiya et des banquets, de l’orientation de la tête du poulet au « tigre mord le porc »
-- [Culture taïwanaise du riz](/fr/food/taiwan-rice-cuisine-culture) — le contexte des pâtes du gua bao et la double structure riz-pâtes de l’alimentation taïwanaise
-- [Poulet frit salé taïwanais](/fr/food/taiwanese-popcorn-chicken-redux) — un autre en-cas populaire passé de Taïwan au champ de vision international de CNN
+- [La cuisine de rue taïwanaise](/fr/food/taiwanese-street-food) — L'écosystème global de la street food, dont le _guabao_ constitue un élément clé.
+- [La culture des marchés de nuit](/fr/food/night-market-culture) — L'histoire du passage du _guabao_ des banquets de _yuèyá_ vers les marchés de nuit.
+- [La culture du _bànzhuō_ à Taïwan](/fr/food/taiwan-banquet-culture) — La logique rituelle entre le _yuèyá_ et le _bànzhuō_, l'orientation de la tête du poulet et le « tigre mord le porc ».
+- [Le _yuèyá_ à Taïwan](/fr/culture/taiwan-weiya-year-end-banquet) — Les traditions du _zuòyá_, les légendes sur la tête du poulet, le _hánshì yuèyá_ et la table où le _guabao_ fait son apparition.
+- [La culture du riz à Taïwan](/fr/food/taiwan-rice-cuisine-culture) — Le contexte des produits céréaliers du _guabao_ et la structure alimentaire duale entre riz et farine à Taïwan.
+- [Le poulet frit taïwanais (_yánsūjī_)](/fr/food/taiwanese-popcorn-chicken-redux) — Un autre snack populaire qui est passé de Taïwan au rayonnement international de CNN.
 
 ## Sources des images
 
