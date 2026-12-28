@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T12:27:12+08:00",
-    "zhCommitHead": "0fa61571a6",
+    "lastUpdated": "2026-12-28T12:35:57+08:00",
+    "zhCommitHead": "1723881af4",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1528,
-        "fresh": 1041,
-        "stale": 256,
+        "fresh": 1042,
+        "stale": 255,
         "metadata_stale": 30,
         "missing": 201,
         "orphan": 0
@@ -169782,8 +169782,8 @@
           "sourceContentHash": "sha256:f569d10c8abdd985",
           "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
           "translatedAt": "2026-12-28T02:40:51.993575+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1723881a",
+          "translationLastModified": "2026-12-28T12:27:13+08:00",
           "inferred": false,
           "footnoteDefs": 87,
           "bytes": 52797,
@@ -182132,19 +182132,19 @@
         "en": {
           "path": "en/People/gwei-lun-mei-versatile-taiwanese-actress.md",
           "translatedFrom": "People/桂綸鎂.md",
-          "sourceCommitSha": "1553701c77",
-          "sourceContentHash": "sha256:e251e2c4f0adef8b",
-          "sourceBodyHash": "sha256:5d6fb52db605d429",
-          "translatedAt": "2026-12-16T12:00:54.932895+00:00",
+          "sourceCommitSha": "736c98299a",
+          "sourceContentHash": "sha256:620db74dcb26dd29",
+          "sourceBodyHash": "sha256:341919c3a14f58f4",
+          "translatedAt": "2026-12-28T04:27:35.478976+00:00",
           "translationLastCommit": "ec65c8dc",
           "translationLastModified": "2026-12-16T20:06:35+08:00",
           "inferred": false,
-          "footnoteDefs": 1,
-          "bytes": 6557,
+          "footnoteDefs": 59,
+          "bytes": 45215,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (59→1)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/gwei-lun-mei-versatile-taiwanese-actress.md",
