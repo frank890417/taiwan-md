@@ -34,6 +34,7 @@ IMAGE_SOURCE_H2 = {
     "de": "## Bildquellen", "pt": "## Fontes das imagens", "id": "## Sumber gambar",
     "vi": "## Nguồn hình ảnh", "ru": "## Источники изображений",
     "ar": "## مصادر الصور", "hi": "## छवि स्रोत",
+    "th": "## แหล่งที่มาของภาพ",
 }
 
 

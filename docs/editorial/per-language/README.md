@@ -35,6 +35,7 @@ audience: 'translator (human + AI) / maintainer'
 | `hi`     | [TRANSLATION-hi.md](TRANSLATION-hi.md) | 翻譯 zh → हिन्दी           | 活語言（2026-07-19 出生）                         |
 | `ar`     | [TRANSLATION-ar.md](TRANSLATION-ar.md) | 翻譯 zh → العربية (MSA)    | Pre-birth（registry `enabled: false`，Stage 1-2） |
 | `ru`     | [TRANSLATION-ru.md](TRANSLATION-ru.md) | 翻譯 zh → русский          | Pre-birth（registry `enabled: false`，Stage 1-2） |
+| `th`     | [TRANSLATION-th.md](TRANSLATION-th.md) | 翻譯 zh → ไทย              | Pre-birth（2026-12-28 v0.1，未經母語校對）        |
 
 ## 何時載入
 

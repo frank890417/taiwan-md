@@ -67,6 +67,7 @@ SCRIPT_RANGES = {
     "hi": r"[ऀ-ॿ]",       # Devanagari
     "ko": r"[가-힯]",       # Hangul syllables
     "ja": r"[぀-ゟ゠-ヿ]",  # Hiragana + Katakana（漢字不算，會跟 zh 撞）
+    "th": r"[\u0E00-\u0E7F]",  # Thai
 }
 
 # 拉丁語言：功能詞。刻意只收冠詞/介系詞/連接詞/助動詞，不收內容詞。
@@ -171,6 +172,7 @@ FOREIGN_SCRIPTS = {
     "ru": ("西里爾字母", re.compile(SCRIPT_RANGES["ru"])),
     "hi": ("天城文", re.compile(SCRIPT_RANGES["hi"])),
     "ar": ("阿拉伯文", re.compile(SCRIPT_RANGES["ar"])),
+    "th": ("泰文", re.compile(SCRIPT_RANGES["th"])),
 }
 LATIN_LETTERS = r"[a-zA-Z\u00C0-\u024F\u1E00-\u1EFF]"
 OWN_SCRIPT = {
@@ -178,6 +180,7 @@ OWN_SCRIPT = {
     "ar": SCRIPT_RANGES["ar"],
     "hi": SCRIPT_RANGES["hi"],
     "ko": SCRIPT_RANGES["ko"],
+    "th": SCRIPT_RANGES["th"],
     "ja": r"[぀-ゟ゠-ヿ一-鿿]",  # ja 的「自己的字」含漢字，外來文字行才會是少數
 }
 FOREIGN_MIN_CHARS = 4      # 一行至少幾個外來字才算數（低於這個是單字融合殘留，另一把尺）
