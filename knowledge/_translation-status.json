@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T05:16:54+08:00",
-    "zhCommitHead": "850a936a6b",
+    "lastUpdated": "2026-12-29T05:27:29+08:00",
+    "zhCommitHead": "136445619c",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -77,18 +77,18 @@
       },
       "pt": {
         "total_zh": 1545,
-        "fresh": 1055,
-        "stale": 253,
+        "fresh": 1056,
+        "stale": 252,
         "metadata_stale": 26,
         "missing": 211,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1017,
+        "fresh": 1018,
         "stale": 285,
         "metadata_stale": 33,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "ar": {
@@ -14188,8 +14188,8 @@
           "sourceContentHash": "sha256:456b4dd1f2cee7c5",
           "sourceBodyHash": "sha256:6ee96654fce388e0",
           "translatedAt": "2026-12-28T19:32:26.037977+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "13644561",
+          "translationLastModified": "2026-12-29T05:16:55+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 68810,
@@ -32770,7 +32770,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Technology/ic-substrates-and-passive-components.md",
+          "translatedFrom": "Technology/載板與被動元件晶片背後的隱形冠軍.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:a1c39e0e556f1367",
+          "sourceBodyHash": "sha256:6e0b218678e38174",
+          "translatedAt": "2026-12-28T21:18:17.842572+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 108212,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -47343,8 +47357,8 @@
           "sourceContentHash": "sha256:9c8e98348d5660f5",
           "sourceBodyHash": "sha256:266fc36f9d419849",
           "translatedAt": "2026-12-28T20:57:50.808029+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "13644561",
+          "translationLastModified": "2026-12-29T05:16:55+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 56831,
@@ -47373,19 +47387,19 @@
         "pt": {
           "path": "pt/Technology/softstar-twin-classics.md",
           "translatedFrom": "Technology/大宇雙劍.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:99d1ed1be7085b4c",
-          "sourceBodyHash": "sha256:6aa8eb64a1458368",
-          "translatedAt": "2026-07-29T01:32:44+08:00",
+          "sourceCommitSha": "eaad962a87",
+          "sourceContentHash": "sha256:9c8e98348d5660f5",
+          "sourceBodyHash": "sha256:266fc36f9d419849",
+          "translatedAt": "2026-12-28T21:18:02.188344+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 36040,
+          "footnoteDefs": 35,
+          "bytes": 41724,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (35→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/softstar-twin-classics.md",
