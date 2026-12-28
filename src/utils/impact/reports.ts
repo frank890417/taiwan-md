@@ -1,3 +1,4 @@
+import { cards, preview } from './review.mjs';
 import firstReport from '../../../data/impact/2026.json';
 
 // The annual export stays immutable. Editorial context and snapshot times
@@ -26,6 +27,16 @@ export function paths() {
       params: { year: undefined },
       props: { edition: editions[0], archive: true },
     },
+    ...(preview
+      ? cards.map(({ id }) => ({
+          params: { year: '2026/' + id },
+          props: {
+            edition: editions.find((e) => e.data.year === 2026)!,
+            archive: false,
+            cardId: id,
+          },
+        }))
+      : []),
     ...editions.map((edition) => ({
       params: { year: String(edition.data.year) },
       props: { edition, archive: false },

@@ -101,7 +101,7 @@ for (const prefix of ['/', '/en/'])
       if (prefix === '/')
         // 網站把 🧬 換成圖示，比對時略過表情符號與空白
         assert.equal(
-          text(tag(help, 'p')[0]).replace(/\s+/g, ''),
+          text(tag(help, 'p')[0]).replace(/🧬|\s+/gu, ''),
           m.definition.replace(/🧬|\s+/gu, ''),
           m.id,
         );

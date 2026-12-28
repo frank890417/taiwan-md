@@ -2,7 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import IncomeHelp from '../components/income/IncomeHelp.astro';
 import { editions, metricsFor, type Edition } from '../utils/impact/reports';
+import Review from '../components/impact/Review.astro';
+import { cards, imagePath, preview } from '../utils/impact/review.mjs';
 interface Props {
+  cardId?: string;
   edition: Edition;
   archive: boolean;
 }
@@ -13,6 +16,9 @@ const en = Astro.url.pathname.startsWith('/en/');
 const lang = en ? 'en' : 'zh-TW';
 const t = (zh: string, english: string) => (en ? english : zh);
 const root = en ? '/en/impact/' : '/impact/';
+const showReview = preview && !archive && year === 2026;
+const shared = cards.find(c => c.id === Astro.props.cardId);
+const copy = shared?.[en ? 'en' : 'zh'];
 const title = t('影響力報告', 'Impact reports');
 const heading = archive
   ? title
@@ -65,7 +71,14 @@ const status = coverage.partialYear
   : t('封存版', 'Final');
 ---
 
-<Layout title={heading} lang={lang} description={example[lang]}>
+<Layout
+  title={shared && copy ? copy[0] + ' · ' + shared.focus : heading}
+  lang={lang}
+  description={copy?.[1] ?? example[lang]}
+  image={shared ? imagePath(shared.id, en) : undefined}
+>
+  {showReview && <Review en={en} cardId={shared?.id} />}
+  {!shared && (
   <article class="impact">
     <nav class="path">
       <a href={root}>{title}</a><a
@@ -78,7 +91,7 @@ const status = coverage.partialYear
     <header>
       <div>
         <small>Taiwan.md　/　{status} · {updated}</small>
-        <h1>{heading}</h1>
+        {showReview ? <h2>{heading}</h2> : <h1>{heading}</h1>}
         <p>
           {
             t(
@@ -119,7 +132,7 @@ const status = coverage.partialYear
         >
       </aside>
     </header>
-    <div class="highlights">
+    <div class="highlights" id="figures">
       {
         highlights.map((id) => (
           <a href={(archive ? root + year + '/' : '') + '#' + id}>
@@ -383,7 +396,7 @@ const status = coverage.partialYear
         >{t('參與翻譯', 'Help translate')} →</a
       >
     </section>
-  </article>
+  </article>)}
 </Layout>
 <style>
   .impact {
