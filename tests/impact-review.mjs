@@ -61,7 +61,11 @@ for (const en of [false, true]) {
     assert.deepEqual([width, height], [1200, 630]);
     images.add(bytes.toString('base64'));
   }
-  const missing = await fetch(base + home + 'no-such-card/');
+  // Vite rewrites unknown HTML requests to the site homepage. Probe the
+  // static resource directly without opting into its SPA fallback.
+  const missing = await fetch(base + home + 'no-such-card/index.html', {
+    headers: { Accept: 'application/octet-stream' },
+  });
   assert.equal(missing.status, 404);
   console.log(home, 'raw HTML + OG OK');
 }
@@ -88,8 +92,9 @@ try {
     for (const en of [false, true]) {
       const home = annual(en);
       await page.goto(base + home);
-      const sections = page.locator('[data-story]');
-      assert.equal(await sections.count(), cards.length);
+      const sections = page.locator('[data-scene]');
+      assert.equal(await sections.count(), 9);
+      assert.equal(await page.locator('[data-share]').count(), cards.length);
       // every in-page link in the cards lands on an element that exists
       const dangling = await page.evaluate(() =>
         [...document.querySelectorAll('.review a[href*="#"]')]
@@ -106,7 +111,7 @@ try {
       if (width === 390)
         assert.equal(
           await page
-            .locator('.answer > strong')
+            .locator('.batch')
             .first()
             .evaluate((n) => getComputedStyle(n).animationName),
           'none',
@@ -115,7 +120,7 @@ try {
         path: out + '/' + width + '-' + (en ? 'en' : 'zh') + '.png',
       });
       if (width === 390 && timeline.length) {
-        const details = page.locator('#timeline');
+        const details = page.locator('#timeline details').first();
         await details.locator('summary').focus();
         if (await details.evaluate((n) => n.open)) {
           await page.keyboard.press('Enter');
@@ -123,12 +128,15 @@ try {
         }
         await page.keyboard.press('Enter');
         assert(await details.evaluate((n) => n.open));
-        assert.equal(await details.locator('li').count(), timeline.length);
+        assert.equal(
+          await page.locator('#timeline li').count(),
+          timeline.length,
+        );
       }
       if (width === 390)
         for (const { id } of cards) {
           const section = page.locator('#story-' + id);
-          const link = section.locator('[data-share]');
+          const link = page.locator('[data-share="' + id + '"]');
           await link.focus();
           await page.keyboard.press('Enter');
           await page.waitForURL(base + home + id + '/');
@@ -137,8 +145,12 @@ try {
           await page.waitForURL(base + annual(!en) + id + '/');
           await page.locator('.review .foot a').first().click();
           await page.waitForURL(base + annual(!en) + '#story-' + id);
-          await section.locator('.top a').click();
-          await page.waitForURL(base + home + '#story-' + id);
+          const toggle = section
+            .locator('xpath=ancestor-or-self::section')
+            .locator('.top a');
+          const target = await toggle.getAttribute('href');
+          await toggle.click();
+          await page.waitForURL(base + target);
           assert(
             // lands just below the sticky site header, not hidden under it
             await section.evaluate((n) => {
