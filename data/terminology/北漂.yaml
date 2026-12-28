@@ -1,0 +1,31 @@
+id: 北漂
+category: daily
+fork_type: semantic
+auto_convert: false
+display:
+  taiwan: 北上打拼 / 到台北工作的人（台灣借用北漂時指北上台北）
+  china: 北漂（到北京謀生、沒有北京戶籍的人）
+english: Beijing drifter
+etymology:
+  origin: 中國的北漂指離開家鄉到北京工作生活、沒有北京戶籍、住所與身分都不安定的人，北指北京，漂指漂泊。戶籍制度是這個詞的重量來源。
+  taiwan_path: 台灣本來講北上打拼、到台北工作、離鄉背井。近年北漂被借來指南部或中部青年北上台北工作，政治與房市討論還衍生出反北漂。台灣沒有北京戶籍那一層，距離與制度成本也完全不同。
+  china_path: 改革開放後大量人口進北京求學求職，沒有當地戶籍的人被稱為北漂，後來又長出滬漂、深漂等同類詞。
+  fork_point: '~2010s'
+  fork_cause: 中國社會現象詞被台灣借用後縮小成北上台北，制度背景沒有一起過來。
+usage:
+  example: 他畢業後北上打拼，在台北租房子工作。
+  note: 講中國現象時北漂是準確的專名。講台灣青年北上台北，寫北上打拼比較不會把北京戶籍的處境誤植過來。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  觀察詞：2026-12 支語海巡第四期回報。小公視《反正你也不睡覺》12 月下旬討論中國用語時拿北漂當例子，節目片段在 Facebook 與 Instagram 合計上萬個讚，留言正反兩邊都有。
+  辭典：《兩岸常用詞典》把北漂標為陸用語，釋義是在北京謀生卻沒有當地戶籍，也指這樣的人。教育部《重編國語辭典修訂本》查不到北漂詞目。
+  誠信標註：台灣借用義已經很常見，選舉與房市文章都看得到。這一條不是說台灣人沒在用，而是把中國原義與台灣借用義分開寫。
+sources:
+  - https://www.moedict.tw/c/%E5%8C%97%E6%BC%82.json（《兩岸常用詞典》北漂，標陸用語）
+  - https://www.taipeitimes.com/News/editorials/archives/2018/11/06/2003703668（Taipei Times 說明北漂源自中國、後在台灣政壇流行）
+  - https://www.facebook.com/reel/2423124168510844/（2026-12 小公視節目片段討論北漂）
+  - https://www.instagram.com/reel/DhQHFr3hBCl/（同集節目片段，留言正反意見）
+added: '2026-12-28'
+updated: '2026-12-28'

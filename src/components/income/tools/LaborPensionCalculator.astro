@@ -5,6 +5,9 @@
  * 結果文字與曲線圖由 src/utils/income/pensionView.ts 產生（伺服端與瀏覽器端共用）。
  * 年度參數來自 src/data/income/labor-2026.json，整理後放進 data-params。
  */
+import IncomeHelp from '../IncomeHelp.astro';
+import { useTopicsT } from '../../../i18n/topics';
+import IncomeNumberField from '../IncomeNumberField.astro';
 import type { Lang } from '../../../config/languages';
 import { useIncomeT, incomeLocale } from '../../../i18n/income';
 import { toolPension } from '../../../i18n/income/tool-pension';
@@ -27,6 +30,7 @@ export interface Props {
 const { lang, variant = 'inline' } = Astro.props;
 const t = useIncomeT(lang);
 const loc = incomeLocale(lang);
+const reading = useTopicsT(lang)('tool.section.reading');
 
 const li = labor.laborInsurance;
 const lp = labor.laborPension;
@@ -83,10 +87,29 @@ const view = buildPensionView(defaults, params, messages, loc);
 const ft = formulaTexts(params);
 const tag = t('income.pension.result.nominalTag');
 const prefix = variant === 'inline' ? 'pen.' : '';
+const scenarios = [
+  {
+    label: 'lowLabel',
+    total: 'totalLow',
+    insurance: 'insuranceLow',
+    pension: 'pensionLow',
+    monthly: 'lpMonthlyLow',
+  },
+  {
+    label: 'retLabel',
+    total: 'totalRet',
+    insurance: 'insuranceRet',
+    pension: 'pensionRet',
+    monthly: 'lpMonthly',
+  },
+] as const;
 ---
 
 <div
-  class="inc-tool inc-pension is-split"
+  class:list={[
+    'inc-tool inc-pension is-split',
+    { 'inc-pension-page': variant === 'page' },
+  ]}
   data-inc-tool="pension"
   data-loc={loc}
   data-prefix={prefix}
@@ -97,248 +120,199 @@ const prefix = variant === 'inline' ? 'pen.' : '';
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t('income.pension.legend.li')}</legend>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.pension.field.birthYear')}</span>
-          <input
-            type="number"
-            name="birthYear"
-            inputmode="numeric"
-            min="1"
-            max="120"
-            step="1"
-            value={defaults.birthYear}
-          />
-          <span class="inc-hint"
-            >{t('income.pension.field.birthYear.hint')}</span
-          >
-        </label>
-        <label class="inc-field">
-          <span>{t('income.pension.field.claimAge')}</span>
-          <input
-            type="number"
-            name="claimAge"
-            inputmode="numeric"
-            min="55"
-            max="70"
-            step="1"
-            value={defaults.claimAge}
-          />
-          <span class="inc-hint">{t('income.pension.field.claimAge.hint')}</span
-          >
-        </label>
+        <IncomeNumberField
+          label={t('income.pension.field.birthYear')}
+          name="birthYear"
+          inputmode="numeric"
+          min="1"
+          max="120"
+          step="1"
+          value={defaults.birthYear}
+        >
+          {t('income.pension.field.birthYear.hint')}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.pension.field.claimAge')}
+          name="claimAge"
+          inputmode="numeric"
+          min="55"
+          max="70"
+          step="1"
+          value={defaults.claimAge}
+        >
+          {t('income.pension.field.claimAge.hint')}
+        </IncomeNumberField>
       </div>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.pension.field.years')}</span>
-          <input
-            type="number"
-            name="years"
-            inputmode="numeric"
-            min="0"
-            max="60"
-            step="1"
-            value={defaults.years}
-          />
-          <span class="inc-hint">{t('income.pension.field.years.hint')}</span>
-        </label>
-        <label class="inc-field">
-          <span>{t('income.pension.field.months')}</span>
-          <input
-            type="number"
-            name="months"
-            inputmode="numeric"
-            min="0"
-            max="11"
-            step="1"
-            value={defaults.months}
-          />
-          <span class="inc-hint">{t('income.pension.field.months.hint')}</span>
-        </label>
-      </div>
-      <label class="inc-field">
-        <span>{t('income.pension.field.avgSalary')}</span>
-        <input
-          type="number"
-          name="avgSalary"
+        <IncomeNumberField
+          label={t('income.pension.field.years')}
+          name="years"
           inputmode="numeric"
           min="0"
-          max={gradeMax}
-          step="100"
-          value={defaults.avgSalary}
-        />
-        <span class="inc-hint">
-          {
-            t('income.pension.field.avgSalary.hint', {
-              max: fmtInt(gradeMax),
-              year,
-            })
-          }
-        </span>
-      </label>
+          max="60"
+          step="1"
+          value={defaults.years}
+        >
+          {t('income.pension.field.years.hint')}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.pension.field.months')}
+          name="months"
+          inputmode="numeric"
+          min="0"
+          max="11"
+          step="1"
+          value={defaults.months}
+        >
+          {t('income.pension.field.months.hint')}
+        </IncomeNumberField>
+      </div>
+      <IncomeNumberField
+        label={t('income.pension.field.avgSalary')}
+        name="avgSalary"
+        inputmode="numeric"
+        min="0"
+        max={gradeMax}
+        step="100"
+        value={defaults.avgSalary}
+      >
+        {
+          t('income.pension.field.avgSalary.hint', {
+            max: fmtInt(gradeMax),
+            year,
+          })
+        }
+      </IncomeNumberField>
     </fieldset>
 
     <fieldset class="inc-fieldset">
       <legend class="inc-legend">{t('income.pension.legend.lp')}</legend>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.pension.field.wage')}</span>
-          <input
-            type="number"
-            name="wage"
-            inputmode="numeric"
-            min="0"
-            step="1000"
-            value={defaults.wage}
-          />
-          <span class="inc-hint"
-            >{t('income.pension.field.wage.hint', { year })}</span
-          >
-        </label>
-        <label class="inc-field">
-          <span>{t('income.pension.field.balance')}</span>
-          <input
-            type="number"
-            name="balance"
-            inputmode="numeric"
-            min="0"
-            step="10000"
-            value={defaults.balance}
-          />
-          <span class="inc-hint">{t('income.pension.field.balance.hint')}</span>
-        </label>
+        <IncomeNumberField
+          label={t('income.pension.field.wage')}
+          name="wage"
+          inputmode="numeric"
+          min="0"
+          step="1000"
+          value={defaults.wage}
+        >
+          {t('income.pension.field.wage.hint', { year })}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.pension.field.balance')}
+          name="balance"
+          inputmode="numeric"
+          min="0"
+          step="10000"
+          value={defaults.balance}
+        >
+          {t('income.pension.field.balance.hint')}
+        </IncomeNumberField>
       </div>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.pension.field.yearsLeft')}</span>
-          <input
-            type="number"
-            name="yearsLeft"
-            inputmode="numeric"
-            min="0"
-            max="60"
-            step="1"
-            value={defaults.yearsLeft}
-          />
-          <span class="inc-hint"
-            >{t('income.pension.field.yearsLeft.hint')}</span
-          >
-        </label>
-        <label class="inc-field">
-          <span>{t('income.pension.field.paidYears')}</span>
-          <input
-            type="number"
-            name="paidYears"
-            inputmode="numeric"
-            min="0"
-            max="60"
-            step="1"
-            value={defaults.paidYears}
-          />
-          <span class="inc-hint"
-            >{t('income.pension.field.paidYears.hint')}</span
-          >
-        </label>
+        <IncomeNumberField
+          label={t('income.pension.field.yearsLeft')}
+          name="yearsLeft"
+          inputmode="numeric"
+          min="0"
+          max="60"
+          step="1"
+          value={defaults.yearsLeft}
+        >
+          {t('income.pension.field.yearsLeft.hint')}
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.pension.field.paidYears')}
+          name="paidYears"
+          inputmode="numeric"
+          min="0"
+          max="60"
+          step="1"
+          value={defaults.paidYears}
+        >
+          {t('income.pension.field.paidYears.hint')}
+        </IncomeNumberField>
       </div>
       <div class="inc-row">
-        <label class="inc-field">
-          <span>{t('income.pension.field.employerRate')}</span>
-          <input
-            type="number"
-            name="employerRate"
-            inputmode="decimal"
-            min={pct(lp.employerMinRate)}
-            max="30"
-            step="0.5"
-            value={defaults.employerRate}
-          />
-          <span class="inc-hint">
-            {
-              t('income.pension.field.employerRate.hint', {
-                min: pct(lp.employerMinRate),
-              })
-            }
-          </span>
-        </label>
-        <label class="inc-field">
-          <span>{t('income.pension.field.selfRate')}</span>
-          <input
-            type="number"
-            name="selfRate"
-            inputmode="decimal"
-            min="0"
-            max={pct(lp.selfMaxRate)}
-            step="1"
-            value={defaults.selfRate}
-          />
-          <span class="inc-hint">
-            {
-              t('income.pension.field.selfRate.hint', {
-                max: pct(lp.selfMaxRate),
-              })
-            }
-          </span>
-        </label>
+        <IncomeNumberField
+          label={t('income.pension.field.employerRate')}
+          name="employerRate"
+          inputmode="decimal"
+          min={pct(lp.employerMinRate)}
+          max="30"
+          step="0.5"
+          value={defaults.employerRate}
+        >
+          {
+            t('income.pension.field.employerRate.hint', {
+              min: pct(lp.employerMinRate),
+            })
+          }
+        </IncomeNumberField>
+        <IncomeNumberField
+          label={t('income.pension.field.selfRate')}
+          name="selfRate"
+          inputmode="decimal"
+          min="0"
+          max={pct(lp.selfMaxRate)}
+          step="1"
+          value={defaults.selfRate}
+        >
+          {
+            t('income.pension.field.selfRate.hint', {
+              max: pct(lp.selfMaxRate),
+            })
+          }
+        </IncomeNumberField>
       </div>
       <details class="inc-more">
         <summary>{t('income.pension.more')}</summary>
         <div class="inc-stack-fields">
-          <label class="inc-field">
-            <span>{t('income.pension.field.ret')}</span>
-            <input
-              type="number"
-              name="ret"
+          <IncomeNumberField
+            label={t('income.pension.field.ret')}
+            name="ret"
+            inputmode="decimal"
+            min="-20"
+            max="30"
+            step="0.1"
+            value={defaults.ret}
+          >
+            {
+              t('income.pension.field.ret.hint', {
+                def: pct(dflt.annualReturn),
+                asOf: dflt.asOf,
+                guarantee: pct(lp.guaranteedReturn.rate),
+                guaranteeDate: lp.guaranteedReturn.announced,
+              })
+            }
+          </IncomeNumberField>
+          <div class="inc-row">
+            <IncomeNumberField
+              label={t('income.pension.field.growth')}
+              name="growth"
               inputmode="decimal"
-              min="-20"
-              max="30"
+              min="-10"
+              max="20"
               step="0.1"
-              value={defaults.ret}
-            />
-            <span class="inc-hint">
+              value={defaults.growth}
+            >
               {
-                t('income.pension.field.ret.hint', {
-                  def: pct(dflt.annualReturn),
-                  asOf: dflt.asOf,
-                  guarantee: pct(lp.guaranteedReturn.rate),
-                  guaranteeDate: lp.guaranteedReturn.announced,
+                t('income.pension.field.growth.hint', {
+                  def: pct(dflt.wageGrowth),
                 })
               }
-            </span>
-          </label>
-          <div class="inc-row">
-            <label class="inc-field">
-              <span>{t('income.pension.field.growth')}</span>
-              <input
-                type="number"
-                name="growth"
-                inputmode="decimal"
-                min="-10"
-                max="20"
-                step="0.1"
-                value={defaults.growth}
-              />
-              <span class="inc-hint">
-                {
-                  t('income.pension.field.growth.hint', {
-                    def: pct(dflt.wageGrowth),
-                  })
-                }
-              </span>
-            </label>
-            <label class="inc-field">
-              <span>{t('income.pension.field.pensionAge')}</span>
-              <input
-                type="number"
-                name="pensionAge"
-                inputmode="numeric"
-                min={lp.claimAge}
-                max="75"
-                step="1"
-                value={defaults.pensionAge}
-              />
-              <span class="inc-hint"
-                >{t('income.pension.field.pensionAge.hint')}</span
-              >
-            </label>
+            </IncomeNumberField>
+            <IncomeNumberField
+              label={t('income.pension.field.pensionAge')}
+              name="pensionAge"
+              inputmode="numeric"
+              min={lp.claimAge}
+              max="75"
+              step="1"
+              value={defaults.pensionAge}
+            >
+              {t('income.pension.field.pensionAge.hint')}
+            </IncomeNumberField>
           </div>
         </div>
       </details>
@@ -347,160 +321,227 @@ const prefix = variant === 'inline' ? 'pen.' : '';
 
   <div class="inc-result" aria-live="polite">
     <div class="pen-heads">
-      <span class="inc-headline-k">{t('income.pension.result.total')}</span>
-      <div class="pen-scn-grid">
-        <div class="inc-headline">
-          <span class="inc-headline-k" data-out="lowLabel"
-            >{view.out.lowLabel}</span
-          >
-          <span class="inc-headline-v" data-out="totalLow"
-            >{view.out.totalLow}</span
-          >
-          <span class="inc-headline-sub" data-out="ratioLow"
-            >{view.out.ratioLow}</span
-          >
-        </div>
-        <div class="inc-headline">
-          <span class="inc-headline-k" data-out="retLabel"
-            >{view.out.retLabel}</span
-          >
-          <span class="inc-headline-v" data-out="totalRet"
-            >{view.out.totalRet}</span
-          >
-        </div>
+      <div class="inc-help-heading">
+        <h2 class="pen-total">{t('income.pension.result.total')}</h2>
+        <IncomeHelp label={reading}>
+          <p class="inc-note">{tag}</p>
+          <p class="inc-note" data-out="ratioNote">{view.out.ratioNote}</p>
+          <p class="inc-note">{messages.mixNote}</p>
+          <p class="inc-note">{t('income.pension.result.returnNote')}</p>
+          <p class="inc-note">
+            {t('income.pension.result.note2027', { year })}
+          </p>
+        </IncomeHelp>
       </div>
-      <span class="inc-headline-sub">{tag}</span>
-      <span class="inc-headline-sub" data-out="ratioNote"
-        >{view.out.ratioNote}</span
-      >
+      <div class="pen-scn-grid">
+        {
+          scenarios.map((scenario) => (
+            <div class="inc-headline pen-scenario">
+              <span class="inc-headline-k" data-out={scenario.label}>
+                {view.out[scenario.label]}
+              </span>
+              <strong class="inc-headline-v" data-out={scenario.total}>
+                {view.out[scenario.total]}
+              </strong>
+              <div class="inc-stack pen-stack" aria-hidden="true">
+                <span
+                  class="inc-c0"
+                  data-bar={scenario.insurance}
+                  style={`--inc-w: ${view.bars[scenario.insurance]}%`}
+                />
+                <span
+                  class="inc-c2"
+                  data-bar={scenario.pension}
+                  style={`--inc-w: ${view.bars[scenario.pension]}%`}
+                />
+              </div>
+              <ul class="inc-legend-list pen-composition">
+                <li>
+                  <span class="inc-swatch inc-c0" aria-hidden="true" />
+                  {t('income.pension.result.li')}
+                  <strong data-out="lbMonthly">{view.out.lbMonthly}</strong>
+                </li>
+                <li>
+                  <span class="inc-swatch inc-c2" aria-hidden="true" />
+                  {t('income.pension.result.lp')}
+                  <strong data-out={scenario.monthly}>
+                    {view.out[scenario.monthly]}
+                  </strong>
+                </li>
+              </ul>
+              {scenario.label === 'lowLabel' && (
+                <span class="inc-headline-sub" data-out="ratioLow">
+                  {view.out.ratioLow}
+                </span>
+              )}
+            </div>
+          ))
+        }
+      </div>
     </div>
 
-    <section class="pen-block">
-      <h4 class="pen-sub">{t('income.pension.result.li')}</h4>
-      <dl class="inc-kv" data-show="lbOk" hidden={!view.show.lbOk}>
-        <div class="is-total">
-          <dt>{t('income.pension.result.lb.monthly')}</dt>
-          <dd data-out="lbMonthly">{view.out.lbMonthly}</dd>
-        </div>
-        <div>
-          <dt>{t('income.pension.result.lb.formula')}</dt>
-          <dd data-out="lbFormula">{view.out.lbFormula}</dd>
-        </div>
-        <div>
-          <dt>{t('income.pension.result.lb.statAge')}</dt>
-          <dd data-out="lbStatAge">{view.out.lbStatAge}</dd>
-        </div>
-        <div>
-          <dt>{t('income.pension.result.lb.adj')}</dt>
-          <dd data-out="lbAdj">{view.out.lbAdj}</dd>
-        </div>
-        <div>
-          <dt>{t('income.pension.result.lb.seniority')}</dt>
-          <dd data-out="lbSeniority">{view.out.lbSeniority}</dd>
-        </div>
-      </dl>
-      <p
-        class="inc-warn"
-        data-show="lbNo"
-        data-out="lbReason"
-        hidden={!view.show.lbNo}
+    <div class="pen-charts" data-show="charts" hidden={!view.show.charts}>
+      <figure class="pen-chart" data-show="chart" hidden={!view.show.chart}>
+        <figcaption class="inc-help-heading pen-sub">
+          {t('income.pension.result.chartTitle')}
+          <IncomeHelp label={reading}>
+            <p class="inc-note" data-out="chartAria">{view.out.chartAria}</p>
+            <p class="inc-note pen-age-values" data-out="chartValues">
+              {view.out.chartValues}
+            </p>
+          </IncomeHelp>
+        </figcaption>
+        <div data-svg="curve" set:html={view.svg} />
+      </figure>
+      <figure
+        class="pen-chart"
+        data-show="balChart"
+        hidden={!view.show.balChart}
       >
-        {view.out.lbReason}
-      </p>
-      <p class="inc-note">{t('income.pension.result.formulaNote', ft)}</p>
-    </section>
+        <figcaption class="inc-help-heading pen-sub">
+          {t('income.pension.result.balChartTitle')}
+          <IncomeHelp label={reading}>
+            <p class="inc-note">{tag}</p>
+          </IncomeHelp>
+        </figcaption>
+        <div data-svg="bal" set:html={view.balSvg} />
+        <ul class="inc-legend-list">
+          <li>
+            <span class="inc-swatch inc-c0"></span><span data-out="lowLabel"
+              >{view.out.lowLabel}</span
+            >
+          </li>
+          <li>
+            <span class="inc-swatch inc-c1"></span><span data-out="retLabel"
+              >{view.out.retLabel}</span
+            >
+          </li>
+        </ul>
+      </figure>
+    </div>
 
-    <figure class="pen-chart" data-show="chart" hidden={!view.show.chart}>
-      <figcaption class="pen-sub">
-        {t('income.pension.result.chartTitle')}
-      </figcaption>
-      <div data-svg="curve" set:html={view.svg} />
-      <p class="inc-note" data-out="chartAria" aria-hidden="true">
-        {view.out.chartAria}
-      </p>
-    </figure>
-
-    <section class="pen-block">
-      <h4 class="pen-sub">{t('income.pension.result.lp')}</h4>
-      <div data-show="lpOk" hidden={!view.show.lpOk}>
-        <dl class="inc-kv">
-          <div>
-            <dt>{t('income.pension.result.lp.age')}</dt>
-            <dd data-out="lpAge">{view.out.lpAge}</dd>
+    <div class="pen-details">
+      <section class="pen-block">
+        <div class="inc-help-heading">
+          <h3 class="pen-sub">{t('income.pension.result.li')}</h3>
+          <IncomeHelp label={t('income.pension.result.lb.formula')}>
+            <p class="inc-note">{t('income.pension.result.formulaNote', ft)}</p>
+          </IncomeHelp>
+        </div>
+        <dl class="inc-kv" data-show="lbOk" hidden={!view.show.lbOk}>
+          <div class="is-total">
+            <dt>{t('income.pension.result.lb.monthly')}</dt>
+            <dd data-out="lbMonthly">{view.out.lbMonthly}</dd>
           </div>
           <div>
-            <dt>{t('income.pension.result.lp.life')}</dt>
-            <dd data-out="lpLife">{view.out.lpLife}</dd>
+            <dt>{t('income.pension.result.lb.formula')}</dt>
+            <dd data-out="lbFormula">{view.out.lbFormula}</dd>
+          </div>
+          <div>
+            <dt>{t('income.pension.result.lb.statAge')}</dt>
+            <dd data-out="lbStatAge">{view.out.lbStatAge}</dd>
+          </div>
+          <div>
+            <dt>{t('income.pension.result.lb.adj')}</dt>
+            <dd data-out="lbAdj">{view.out.lbAdj}</dd>
+          </div>
+          <div>
+            <dt>{t('income.pension.result.lb.seniority')}</dt>
+            <dd data-out="lbSeniority">{view.out.lbSeniority}</dd>
           </div>
         </dl>
-        <table class="pen-tbl">
-          <thead>
-            <tr>
-              <th scope="col">{t('income.pension.result.lp.scenario')}</th>
-              <th scope="col" data-out="lowLabel">{view.out.lowLabel}</th>
-              <th scope="col" data-out="retLabel">{view.out.retLabel}</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">
-                {t('income.pension.result.lp.balance')}
-                <small class="pen-tag">{tag}</small>
-              </th>
-              <td data-out="lpBalanceLow">{view.out.lpBalanceLow}</td>
-              <td data-out="lpBalance">{view.out.lpBalance}</td>
-            </tr>
-            <tr class="is-total">
-              <th scope="row">
-                {t('income.pension.result.lp.monthly')}
-                <small class="pen-tag">{tag}</small>
-              </th>
-              <td data-out="lpMonthlyLow">{view.out.lpMonthlyLow}</td>
-              <td data-out="lpMonthly">{view.out.lpMonthly}</td>
-            </tr>
-          </tbody>
-        </table>
-        <figure
-          class="pen-chart"
-          data-show="balChart"
-          hidden={!view.show.balChart}
+        <p
+          class="inc-warn"
+          data-show="lbNo"
+          data-out="lbReason"
+          hidden={!view.show.lbNo}
         >
-          <figcaption class="pen-sub">
-            {t('income.pension.result.balChartTitle')}
-          </figcaption>
-          <div data-svg="bal" set:html={view.balSvg} />
-          <ul class="inc-legend-list">
-            <li>
-              <span class="inc-swatch inc-c0"></span><span data-out="lowLabel"
-                >{view.out.lowLabel}</span
-              >
-            </li>
-            <li>
-              <span class="inc-swatch inc-c1"></span><span data-out="retLabel"
-                >{view.out.retLabel}</span
-              >
-            </li>
-          </ul>
-          <p class="inc-note">{tag}</p>
-        </figure>
-      </div>
-      <p
-        class="inc-warn"
-        data-show="lpNo"
-        data-out="lpReason"
-        hidden={!view.show.lpNo}
-      >
-        {view.out.lpReason}
-      </p>
-    </section>
+          {view.out.lbReason}
+        </p>
+      </section>
 
-    <p class="inc-note">{messages.mixNote}</p>
-    <p class="inc-note">{t('income.pension.result.returnNote')}</p>
-    <p class="inc-note">{t('income.pension.result.note2027', { year })}</p>
+      <section class="pen-block">
+        <h3 class="pen-sub">{t('income.pension.result.lp')}</h3>
+        <div data-show="lpOk" hidden={!view.show.lpOk}>
+          <dl class="inc-kv">
+            <div>
+              <dt>{t('income.pension.result.lp.age')}</dt>
+              <dd data-out="lpAge">{view.out.lpAge}</dd>
+            </div>
+            <div>
+              <dt>{t('income.pension.result.lp.life')}</dt>
+              <dd data-out="lpLife">{view.out.lpLife}</dd>
+            </div>
+          </dl>
+          <table class="pen-tbl">
+            <thead>
+              <tr>
+                <th scope="col">{t('income.pension.result.lp.scenario')}</th>
+                <th scope="col" data-out="lowLabel">{view.out.lowLabel}</th>
+                <th scope="col" data-out="retLabel">{view.out.retLabel}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  {t('income.pension.result.lp.balance')}
+                  <small class="pen-tag">{tag}</small>
+                </th>
+                <td data-out="lpBalanceLow">{view.out.lpBalanceLow}</td>
+                <td data-out="lpBalance">{view.out.lpBalance}</td>
+              </tr>
+              <tr class="is-total">
+                <th scope="row">
+                  {t('income.pension.result.lp.monthly')}
+                  <small class="pen-tag">{tag}</small>
+                </th>
+                <td data-out="lpMonthlyLow">{view.out.lpMonthlyLow}</td>
+                <td data-out="lpMonthly">{view.out.lpMonthly}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p
+          class="inc-warn"
+          data-show="lpNo"
+          data-out="lpReason"
+          hidden={!view.show.lpNo}
+        >
+          {view.out.lpReason}
+        </p>
+      </section>
+    </div>
   </div>
 </div>
 
 <style>
+  .inc-tool.inc-pension {
+    align-items: start;
+  }
+  @media (min-width: 860px) {
+    .inc-tool.inc-pension.inc-pension-page {
+      grid-template-columns: minmax(18rem, 1fr) minmax(0, 2.15fr);
+    }
+  }
+  .inc-tool.inc-pension .inc-fieldset {
+    padding: 0.55rem 0.75rem 0.75rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    background: var(--color-bg-soft);
+  }
+  /* 手機寬（390）欄位維持兩欄：外框加了內距後 9rem 放不下兩欄，會掉成一欄、整頁變很長 */
+  .inc-tool.inc-pension .inc-row {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+  }
+  .inc-tool.inc-pension .inc-legend {
+    padding-inline: 0.4rem;
+    color: var(--color-ink);
+    font-size: 0.92rem;
+  }
+  .inc-tool.inc-pension .inc-result {
+    padding: 0;
+    background: transparent;
+  }
   .inc-tool.inc-pension .inc-stack-fields {
     display: grid;
     gap: 0.7rem;
@@ -508,6 +549,8 @@ const prefix = variant === 'inline' ? 'pen.' : '';
   .inc-tool.inc-pension .pen-block {
     display: grid;
     gap: 0.5rem;
+    align-content: start;
+    min-width: 0;
   }
   .inc-tool.inc-pension .pen-sub {
     margin: 0;
@@ -517,12 +560,69 @@ const prefix = variant === 'inline' ? 'pen.' : '';
   }
   .inc-tool.inc-pension .pen-heads {
     display: grid;
-    gap: 0.5rem;
+    gap: 0.65rem;
+    padding: 0.8rem;
+    border-radius: 0.95rem;
+    background: var(--color-bg-soft);
+  }
+  .inc-tool.inc-pension .pen-total {
+    margin: 0;
+    color: var(--color-ink);
+    font-size: 1.08rem;
   }
   .inc-tool.inc-pension .pen-scn-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
-    gap: 0.9rem 1.2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 0.75rem;
+  }
+  .inc-tool.inc-pension .pen-scenario {
+    align-content: start;
+    gap: 0.35rem;
+    padding: 0.75rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    min-width: 0;
+  }
+  .inc-tool.inc-pension .pen-scn-grid .inc-headline-k {
+    overflow-wrap: anywhere;
+  }
+  .inc-tool.inc-pension .pen-stack {
+    height: 0.65rem;
+    margin-block: 0.25rem 0.15rem;
+  }
+  .inc-tool.inc-pension .pen-composition li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .inc-tool.inc-pension .pen-composition strong {
+    font-variant-numeric: tabular-nums;
+    color: var(--color-ink);
+    text-align: end;
+    max-inline-size: 10ch;
+  }
+  .inc-tool.inc-pension .pen-charts,
+  .inc-tool.inc-pension .pen-details {
+    display: grid;
+    gap: 0.85rem;
+  }
+  @container (min-width: 66rem) {
+    .inc-tool.inc-pension .pen-charts,
+    .inc-tool.inc-pension .pen-details {
+      grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    }
+  }
+  .inc-tool.inc-pension .pen-chart,
+  .inc-tool.inc-pension .pen-block {
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+  }
+  .inc-tool.inc-pension .pen-age-values {
+    white-space: pre-line;
+    columns: 2 8rem;
   }
   .inc-tool.inc-pension .pen-tbl {
     width: 100%;
@@ -561,7 +661,14 @@ const prefix = variant === 'inline' ? 'pen.' : '';
   .inc-tool.inc-pension .pen-chart {
     margin: 0;
     display: grid;
+    align-content: start;
     gap: 0.4rem;
+    min-width: 0;
+  }
+  .inc-tool.inc-pension .pen-chart [data-svg] {
+    width: 100%;
+    max-width: 34rem;
+    margin-inline: auto;
   }
   .inc-tool.inc-pension .inc-kv dd {
     white-space: normal;
@@ -588,6 +695,11 @@ const prefix = variant === 'inline' ? 'pen.' : '';
   }
   .inc-tool.inc-pension :global(.pen-sel-label) {
     fill: var(--inc-warm);
+    /* 終點標籤會壓到另一條線：描一圈底色，字才讀得清楚 */
+    paint-order: stroke;
+    stroke: var(--color-surface, #fff);
+    stroke-width: 4px;
+    stroke-linejoin: round;
   }
   .inc-tool.inc-pension :global(.inc-svg text) {
     font-size: 13.5px;
@@ -599,6 +711,7 @@ const prefix = variant === 'inline' ? 'pen.' : '';
     bindTool,
     setOut,
     setShow,
+    setBar,
     messages,
     params,
   } from '../../../utils/income/toolDom';
@@ -616,6 +729,7 @@ const prefix = variant === 'inline' ? 'pen.' : '';
       const v = buildPensionView(s as unknown as PensionState, P, M, loc);
       for (const [k, text] of Object.entries(v.out)) setOut(root, k, text);
       for (const [k, on] of Object.entries(v.show)) setShow(root, k, on);
+      for (const [k, width] of Object.entries(v.bars)) setBar(root, k, width);
       root
         .querySelectorAll<HTMLElement>('[data-svg="curve"]')
         .forEach((el) => (el.innerHTML = v.svg));

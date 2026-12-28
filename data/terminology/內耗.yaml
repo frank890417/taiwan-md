@@ -1,13 +1,35 @@
 id: 內耗
 category: slang
-fork_type: E
+fork_type: semantic
+auto_convert: false
 display:
-  taiwan: 內心戲太多 / 自我消耗
+  taiwan: 內心戲太多 / 自我消耗 / 想太多（個人心理義）；內耗（組織內鬥消耗，台灣本有）
   china: 內耗（精神內耗）
 etymology:
   origin: 「精神內耗」是 2020 年代中國心理學自媒體熱詞，2022 年 B 站影片《回村三天，二舅治好了我的精神內耗》爆紅後成為年度流行語，指反覆自我懷疑、想太多而耗盡心力。台灣傳統會說「內心戲太多」「自己嚇自己」「想太多」。台灣讀者近年在 Google 大量搜尋此詞（本站 Search Console 單月 233 次曝光居缺口詞之首），顯示需求真實存在。
-notes: 「內耗」二字台灣原用於組織管理語境（企業內耗）；「精神內耗」的個人心理用法是中國網路輸入。
+  taiwan_path: 內耗二字台灣早就用在組織與政治語境。2004 年民進黨網站記錄李遠哲呼籲停止政黨內耗，2014 年 PTT 也有公司內鬥內耗的討論。《兩岸常用詞典》收內耗兩個義項，機器本身消耗能量，以及比喻團體內部因矛盾造成不必要的消耗，沒有標陸用語。
+  china_path: 中國把組織的內耗轉到個人身上，精神內耗指自己跟自己打架、反覆想而耗盡心力，2020 年代經自媒體與短影音擴散進台灣。
+  fork_point: '~2020s'
+  fork_cause: 同詞分義。組織義兩岸共有，個人心理義是中國網路新長出來的。
+usage:
+  example: 他不是做不到，是內心戲太多，自己把自己耗光了。
+  note: 政黨內耗、公司內耗是台灣本有用法，照用。講個人心理狀態，台灣說內心戲太多、想太多、自我消耗比較貼。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  2026-12-22 小公視《反正你也不睡覺》以「有必要對中國用語那麼敏感嗎」為題，主持人吳曉樂說第一季曾因內耗一詞自掏腰包付急件費重剪。新聞與社群隨即吵開，Cheap 轉貼該新聞的貼文有 7,400 個讚、980 則留言。
+  正方說法：精神內耗是中國 2020 年代流行語，台灣原本說內心戲太多，公視節目對青少年有示範責任。
+  反方說法：內耗台灣 2004 年就用在政黨語境，蔡英文與賴清德也用過，把整詞打成支語是過度敏感。吳曉樂本人也澄清不是要求每個人都守這個標準。
+  誠信標註：兩邊說的其實是兩個義項。組織義台灣本有，個人心理義來自中國。只寫內耗是支語會誤傷台灣自己的詞，所以這一條加 auto_convert false，轉換器不要盲目取代。
+  支語海巡第四期（2026-12-28）補這段爭議與分義證據。
 sources:
   - https://zh.wikipedia.org/zh-tw/回村三天，二舅治好了我的精神内耗
+  - https://www.moedict.tw/c/%E5%85%A7%E8%80%97.json（《兩岸常用詞典》內耗，未標陸用語）
+  - https://news.tvbs.com.tw/entertainment/variety/4069062（TVBS 2026-12-22 吳曉樂重剪報導）
+  - https://www.nownews.com/news/6902794（NOWnews 2026-12-22 節目三人立場）
+  - https://www.chinatimes.com/realtimenews/20261224002395-260404（中時 2026-12-24 吳曉樂澄清）
+  - https://www.threads.com/@g6m3kimo2/post/DhT3cupCKAS（2026-12-24 台灣網友舉 2004 年民進黨網站與 2014 年 PTT 用例反駁）
+  - https://www.facebook.com/cheapAOE/posts/pfbid0r1KdcmkiKHVTYWwaQoCVJLso2SuFar8JpXgFcvThVd6Eb5hr1m8TaJkX2EuNbcXhl（2026-12-23 社群熱度與正反留言）
 added: '2026-08-04'
-updated: '2026-08-04'
+updated: '2026-12-28'

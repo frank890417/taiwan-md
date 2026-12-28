@@ -118,6 +118,25 @@ test('合計 = 勞保 + 勞退', () => {
   assert.equal(n(v.out.totalLow), n(v.out.lbMonthly) + n(v.out.lpMonthlyLow));
 });
 
+test('兩個情境的組成圖用相同尺度，零元時沒有色塊', () => {
+  const view = buildPensionView(DEFAULT, P, msgs('zh-TW'), 'zh-TW');
+  const { insuranceLow, pensionLow, insuranceRet, pensionRet } = view.bars;
+  assert.equal(insuranceLow, insuranceRet);
+  assert.ok(insuranceLow + pensionLow < insuranceRet + pensionRet);
+  assert.ok(Math.abs(insuranceRet + pensionRet - 100) < 1e-9);
+  assert.equal(view.out.chartValues.split('\n').length, 11);
+  assert.match(view.out.chartValues, /65 歲 · 21,297 元/);
+
+  const empty = buildPensionView(
+    { ...DEFAULT, years: 0, wage: 0, balance: 0, yearsLeft: 0 },
+    P,
+    msgs('zh-TW'),
+    'zh-TW',
+  );
+  assert.ok(Object.values(empty.bars).every((width) => width === 0));
+  assert.equal(empty.show.charts, false);
+});
+
 test('提前 3 年與延後 3 年的增減', () => {
   const early = buildPensionView(
     { ...DEFAULT, claimAge: 62 },

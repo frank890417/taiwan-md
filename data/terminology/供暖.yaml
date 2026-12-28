@@ -1,0 +1,29 @@
+id: 供暖
+category: daily
+fork_type: B
+display:
+  taiwan: 開暖氣 / 暖房（冷暖氣機、電暖器）
+  china: 供暖（集中供暖）
+english: central heating supply
+etymology:
+  origin: 供暖是用人工方法向室內供應暖氣，中國北方城市有集中供暖系統，熱源廠把熱水送進整片社區的管線，冬天固定日期開始、春天固定日期停止。
+  taiwan_path: 台灣沒有都市集中供暖管線，冬天冷了是開冷暖氣機的暖房功能，或開電暖器。台灣人說開暖氣、暖氣開幾度，指的是自己家裡那台機器。
+  china_path: 秦嶺淮河線以北的城市供暖是公共基礎設施，供暖季、試供暖、提前供暖都是行政與新聞詞彙，居民說來暖氣了、暖氣不熱。
+  fork_point: '~1950s'
+  fork_cause: 氣候與基礎設施不同，中國北方長出集中供暖制度，台灣沒有對應制度。
+usage:
+  example: 寒流來了，回家先開暖氣。
+  note: 講中國北方冬天時，供暖與集中供暖是準確的制度名詞。講台灣家裡取暖，寫開暖氣或暖房，不要寫家裡開始供暖。
+  taiwan_formal: false
+  taiwan_casual: false
+status: stable
+notes: |
+  觀察詞：2026-12 支語海巡第四期回報。12 月下旬 Facebook 有貼文專門問供暖是不是支語，結論是氣候與基礎設施差異，台灣說開暖氣或暖房。該文熱度不高，收錄理由是辭典證據清楚。
+  辭典：《兩岸常用詞典》把供暖標為陸用語，釋義包括局部供暖和集中供暖。教育部《重編國語辭典修訂本》查不到供暖詞目，暖氣則有收，釋義暖和的氣體與能產生暖氣的設備。
+sources:
+  - https://www.moedict.tw/c/%E4%BE%9B%E6%9A%96.json（《兩岸常用詞典》供暖，標陸用語）
+  - https://www.moedict.tw/uni/%E6%9A%96%E6%B0%A3（教育部辭典暖氣）
+  - https://www.1chinese.com/ala/4281/（中國集中供暖制度與台灣冷暖氣機、電暖器的對照）
+  - https://www.facebook.com/kuanrong.lin/posts/pfbid0n64KBCMDaXPXWgiqdGuknS2AxWn7QdVC8tUVNH2mucB8maW8ARhjeEobsnoHVXdHl（2026-12 台灣討論供暖是不是支語）
+added: '2026-12-28'
+updated: '2026-12-28'

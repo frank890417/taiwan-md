@@ -944,6 +944,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
 
 <script>
   const header = document.getElementById('main-header');
+  const headerContainer = document.getElementById('header-container');
   if (header) {
     // Block transitions on initial load to prevent flash
     header.style.transition = 'none';
@@ -984,7 +985,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     const publishHeaderHeight = () => {
       const covered = Math.max(
         0,
-        Math.round(header.getBoundingClientRect().bottom),
+        Math.ceil(header.getBoundingClientRect().bottom),
+        Math.ceil(headerContainer?.getBoundingClientRect().bottom ?? 0),
       );
       if (covered > 0) {
         document.documentElement.style.setProperty(
@@ -995,7 +997,9 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     };
     publishHeaderHeight();
     if (typeof ResizeObserver !== 'undefined') {
-      new ResizeObserver(publishHeaderHeight).observe(header);
+      const observer = new ResizeObserver(publishHeaderHeight);
+      observer.observe(header);
+      if (headerContainer) observer.observe(headerContainer);
     }
     window.addEventListener('resize', publishHeaderHeight, { passive: true });
   }

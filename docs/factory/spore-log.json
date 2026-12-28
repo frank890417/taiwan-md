@@ -1978,6 +1978,28 @@
       "template": "B 冷知識型",
       "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
       "highlight": "第一則用 Threads 官方 API 發出的孢子：單圖，連結放第一則自回覆"
+    },
+    {
+      "id": 188,
+      "date": "2026-12-28",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "台灣的跨年",
+      "category": "culture",
+      "template": "輕量日常貼文（Meta Muse 線代發，方圖 v3 改版）",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
+      "highlight": "這個國家的人同時做同一件事，連結自回覆 s188"
+    },
+    {
+      "id": 189,
+      "date": "2026-12-28",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "台灣的跨年",
+      "category": "culture",
+      "template": "輕量日常貼文（與 Threads s188 同文，方圖 v3 改版）",
+      "url": "https://x.com/taiwandotmd/status/2137416014073921918",
+      "highlight": "與 Threads 同文＋同一張方圖，連結用百分比編碼的中文網址（UTM s189）；Chrome 裡的 X 預設登在個人帳號，發文前先切到 @taiwandotmd"
     }
   ]
 }

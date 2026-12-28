@@ -42,25 +42,25 @@ upstream_canonical:
 
 | TaskId                            | Title                                | Cron (local +0800) | Skill                      | Model     | Cadence                             |
 | --------------------------------- | ------------------------------------ | ------------------ | -------------------------- | --------- | ----------------------------------- |
-| `twmd-rewrite-daily`              | TWMD rewrite (daily) ¹⁰ ⏸️           | `0 19 * * *`       | `/twmd-rewrite`            | Opus      | ⏸️ 兩台皆停（註 ²¹）                |
+| `twmd-rewrite-daily`              | TWMD rewrite (daily) ¹⁰ ⏸️           | `0 19 * * *`       | `/twmd-rewrite`            | claude-opus-5-5 | ⏸️ 兩台皆停（註 ²¹）                |
 | `twmd-news-lens-weekly`           | TWMD news lens (weekly) ⁶ ²⁶         | `0 1 * * 0`        | `/twmd-evolve`             | Sonnet    | 週日 01:00                          |
-| `twmd-weekly-report-sun`          | TWMD weekly 體檢 (sun) ¹⁵            | `0 2 * * 0`        | `/twmd-weekly-report`      | Opus      | 週日 02:00                          |
-| `twmd-distill-weekly`             | TWMD distill (weekly) ⁷              | `0 3 * * 0`        | `/twmd-distill`            | Opus      | 週日 03:00                          |
-| `twmd-self-evolve-weekly`         | TWMD self-evolve (weekly)            | `0 4 * * 0`        | `/twmd-self-evolve`        | Opus      | 週日 04:00                          |
+| `twmd-weekly-report-sun`          | TWMD weekly 體檢 (sun) ¹⁵            | `0 2 * * 0`        | `/twmd-weekly-report`      | claude-opus-5-5 | 週日 02:00                          |
+| `twmd-distill-weekly`             | TWMD distill (weekly) ⁷              | `0 3 * * 0`        | `/twmd-distill`            | claude-opus-5-5 | 週日 03:00                          |
+| `twmd-self-evolve-weekly`         | TWMD self-evolve (weekly)            | `0 4 * * 0`        | `/twmd-self-evolve`        | claude-opus-5-5 | 週日 04:00                          |
 | `twmd-babel-nightly`              | TWMD babel (nightly) ³               | `30 0 * * *`       | `/twmd-babel`              | Sonnet ¹¹ | 每天 00:30                          |
 | `twmd-embeddings-nightly`         | TWMD embeddings (nightly) ¹² ²⁸      | `0 5 * * *`        | `/twmd-embeddings`         | Haiku ²⁸  | 每天 05:00                          |
 | `twmd-routine-sync`               | TWMD routine sync ¹⁸                 | `30 5 * * *`       | `/twmd-routine-sync`       | Sonnet    | 每天 05:30（晨鏈之前）              |
 | `twmd-data-refresh-am`            | TWMD data refresh ²²                 | `0 6 * * *`        | `/twmd-refresh`            | Sonnet    | 每天 06:00（唯一一班）              |
-| `twmd-spore-harvest-am`           | TWMD spore harvest (am) ²            | `30 6 * * *`       | `/twmd-spore-harvest`      | Opus      | 每天早上 06:30                      |
+| `twmd-spore-harvest-am`           | TWMD spore harvest (am) ²            | `30 6 * * *`       | `/twmd-spore-harvest`      | claude-opus-5-5 | 每天早上 06:30                      |
 | `twmd-feedback-triage`            | TWMD feedback triage ⁹               | `0 7 * * *`        | `/twmd-feedback-triage`    | Sonnet    | 每天早上 07:00                      |
-| `twmd-maintainer-daily`           | TWMD maintainer ¹                    | `30 8 * * *`       | `/twmd-maintainer`         | Opus      | 每天 08:30（唯一一班）              |
+| `twmd-maintainer-daily`           | TWMD maintainer ¹                    | `30 8 * * *`       | `/twmd-maintainer`         | claude-opus-5-5 | 每天 08:30（唯一一班）              |
 | `twmd-spore-pick-daily`           | TWMD spore pick (daily) ⁶ 🧪⏸️       | `0 8 * * *`        | `/twmd-spore-pick`         | Sonnet    | ⏸️ live disabled（6/14 起）¹³       |
-| `twmd-spore-publish-daily`        | TWMD spore publish (daily) ⁸ 🧪⏸️    | `30 17 * * *`      | `/twmd-spore-publish`      | Opus      | ⏸️ live disabled（6/14 起）¹³       |
-| `twmd-routine-audit-weekly`       | TWMD routine audit (sun) ⁴           | `0 21 * * 0`       | `/twmd-routine-audit`      | Opus      | 週日 21:00                          |
+| `twmd-spore-publish-daily`        | TWMD spore publish (daily) ⁸ 🧪⏸️    | `30 17 * * *`      | `/twmd-spore-publish`      | claude-opus-5-5 | ⏸️ live disabled（6/14 起）¹³       |
+| `twmd-routine-audit-weekly`       | TWMD routine audit (sun) ⁴           | `0 21 * * 0`       | `/twmd-routine-audit`      | claude-opus-5-5 | 週日 21:00                          |
 | `twmd-supporters-weekly`          | TWMD supporters sync (mon) ¹⁶        | `0 1 * * 1`        | `/twmd-supporters`         | Sonnet    | 週一 01:00                          |
-| `twmd-founder-lens-weekly`        | TWMD founder lens (sat) ¹⁷ ⏸️        | `0 22 * * 6`       | `/twmd-founder-lens`       | Opus      | 週六 22:00                          |
+| `twmd-founder-lens-weekly`        | TWMD founder lens (sat) ¹⁷ ⏸️        | `0 22 * * 6`       | `/twmd-founder-lens`       | claude-opus-5-5 | 週六 22:00                          |
 | `twmd-flywheel-watch`             | TWMD flywheel watch ²⁰ ⏸️            | `30 9 * * *`       | `/twmd-flywheel-watch`     | Sonnet    | ⏸️ 停用（註 ²⁵）🖥️commander-macbook |
-| `twmd-terminology-trends-monthly` | TWMD terminology trends (monthly) ²⁴ | `30 10 5 * *`      | `/twmd-terminology-trends` | Opus      | 每月 5 日 10:30                     |
+| `twmd-terminology-trends-monthly` | TWMD terminology trends (monthly) ²⁴ | `30 10 5 * *`      | `/twmd-terminology-trends` | claude-opus-5-5 | 每月 5 日 10:30                     |
 | `twmd-review-stock`               | TWMD review stock (wed) ²⁷           | `0 22 * * 3`       | `/twmd-review-stock`       | Sonnet    | 週三 22:00                          |
 
 **⏸️ PAUSED**：暫停中的一律在上方排程表該列標 ⏸️（不另立表，避免同一條在兩處各說各話）。目前 5 條：`twmd-spore-pick-daily` / `twmd-spore-publish-daily`（註 ¹³）、`twmd-rewrite-daily`（註 ²¹）、`twmd-founder-lens-weekly`（註 ²³）、`twmd-flywheel-watch`（註 ²⁵）。
@@ -267,7 +267,7 @@ escalation:
 ```yaml
 taskId: twmd-spore-harvest-am
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus
+model: claude-opus-5-5
 skill: /twmd-spore-harvest
 canonical: docs/factory/SPORE-HARVEST-PIPELINE.md
 prompt: |
@@ -341,7 +341,7 @@ escalation:
 ```yaml
 taskId: twmd-spore-publish-daily
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus # 涉及 prose 寫作 + 對外 ship + 4 hard gate 判斷 + 復盤 — Sonnet 不夠
+model: claude-opus-5-5 # 涉及 prose 寫作 + 對外 ship + 4 hard gate 判斷 + 復盤 — Sonnet 不夠
 skill: /twmd-spore-publish
 canonical:
   - docs/factory/SPORE-PUBLISH-PIPELINE.md # 5-stage SOP (本 routine canonical)
@@ -390,7 +390,7 @@ taskIds:
   - twmd-maintainer-daily # AM slot @ 08:30（v2.7 from 09:00 — 避開哲宇 9am-5pm 工作時段，legacy taskId 保留，語意 am）
   - twmd-maintainer-pm # PM slot @ 22:00（v2.3 swap：原 05:00 → 22:00 夜間 chain 第一棒，先收 PR backlog 再讓 babel 跑同步）
 crons: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus
+model: claude-opus-5-5
 skill: /twmd-maintainer
 canonical:
   - docs/pipelines/MAINTAINER-PIPELINE.md # 整體 SOP
@@ -423,7 +423,7 @@ escalation:
 ```yaml
 taskId: twmd-babel-nightly
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus
+model: claude-opus-5-5
 skill: /twmd-babel
 canonical: docs/pipelines/SQUEEZE-MODELS-MAX-PIPELINE.md
 prompt: |
@@ -457,7 +457,7 @@ escalation:
 ```yaml
 taskId: twmd-rewrite-daily
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus
+model: claude-opus-5-5
 skill: /twmd-rewrite
 env:
   SPORE_ROUTINE_MODE: 1 # 觸發 SPORE-PIPELINE §Routine context auto-decisions
@@ -552,7 +552,7 @@ escalation:
 ```yaml
 taskId: twmd-weekly-report-sun
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus # 核心動作是「親手寫紀實散文反芻」，需思考品質
+model: claude-opus-5-5 # 核心動作是「親手寫紀實散文反芻」，需思考品質
 skill: /twmd-weekly-report
 canonical: docs/pipelines/WEEKLY-REPORT-PIPELINE.md
 prompt: |
@@ -586,7 +586,7 @@ escalation: # 對應 pipeline §Stage 5 失敗處置
 ```yaml
 taskId: twmd-distill-weekly
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus # 升 canonical (MANIFESTO/DNA/MEMORY) 需要思考品質
+model: claude-opus-5-5 # 升 canonical (MANIFESTO/DNA/MEMORY) 需要思考品質
 skill: /twmd-distill
 canonical: docs/semiont/LESSONS-INBOX.md#distill-sop消化
 prompt: |
@@ -628,7 +628,7 @@ escalation:
 ```yaml
 taskId: twmd-self-evolve-weekly
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus # LONGINGS-driven evolution + propose canonical SOP upgrades 是創造性思考工作
+model: claude-opus-5-5 # LONGINGS-driven evolution + propose canonical SOP upgrades 是創造性思考工作
 skill: /twmd-self-evolve
 canonical:
   - .claude/skills/twmd-self-evolve/SKILL.md
@@ -663,7 +663,7 @@ escalation:
 ```yaml
 taskId: twmd-routine-audit-weekly
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus
+model: claude-opus-5-5
 skill: /twmd-routine-audit
 canonical: docs/pipelines/ROUTINE-AUDIT-PIPELINE.md
 prompt: |
@@ -738,7 +738,7 @@ escalation:
 ```yaml
 taskId: twmd-founder-lens-weekly
 cron: → §排程表（v2.9 起 cron 數值單一出現點，yaml 不複寫）
-model: opus # 品味 + reframe + 意義 gate + 綜合判斷 = 創造性判斷（同 weekly-report / self-evolve / routine-audit 定調）
+model: claude-opus-5-5 # 品味 + reframe + 意義 gate + 綜合判斷 = 創造性判斷（同 weekly-report / self-evolve / routine-audit 定調）
 skill: /twmd-founder-lens
 canonical: docs/pipelines/FOUNDER-LENS-PIPELINE.md
 prompt: |
