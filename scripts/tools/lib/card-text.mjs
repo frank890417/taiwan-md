@@ -130,7 +130,7 @@ export function titleParts(title) {
   const cut = t.length - b.length;
   return {
     parts: [t.slice(0, cut).trimEnd(), b],
-    hook: [...a].length > [...b].length ? 0 : 1,
+    hook: 0, // 主題是大標、鉤子是副標（哲宇 2026-12-28：主題縮小反而看不清楚）
   };
 }
 
