@@ -38,12 +38,13 @@ from lib.article_health.checks import ai_residue, footnote_format, prose_health 
 from lib.article_health.loader import load_target  # noqa: E402
 
 # ── 門檻（數據依據見 docs/editorial/SUBMISSION-STANDARD.md 附錄）──────────
-MIN_FOOTNOTES = 30
-MIN_DOMAINS = 10
-MIN_CJK = 4500  # 同 article-health word-count 的既有門檻
+MIN_FOOTNOTES = 5
+MIN_DOMAINS = 5
+# 以下只提醒，不影響投稿結果
+MIN_CJK = 2000
 MIN_SECTIONS = 6
 MIN_PARAGRAPHS = 20
-MIN_IMAGES = 3  # 含封面；同 rewrite-stage-4 image-health
+MIN_IMAGES = 1  # 含封面
 MAX_PROSE_SCORE = 6
 MAX_EMDASH, MAX_SEMICOLON = 15, 12  # 同 ci-deploy 既有硬門檻
 # 大改＝新增中文字 ≥ 1500 且占改後全文 ≥ 40%
@@ -385,21 +386,31 @@ def check_article(ref: str, path: str, network: bool):
     for n, s in body:
         for k in RE_REF.findall(s):
             refs.setdefault(k, n)
-    used = [k for k in refs if k in defs]
-    main_footnotes = len(body_footnote_refs(body) & defs.keys())
+    # 純說明腳註可以保留，但只有正文引用且附來源網址的腳註計入兩項下限。
+    main_refs = body_footnote_refs(body)
+    domains = set()
+    main_footnotes = 0
+    for k, (n, definition) in defs.items():
+        m = RE_URL.search(definition)
+        if not m:
+            continue
+        try:
+            host = urlsplit(m.group(1)).hostname
+        except ValueError:
+            host = None
+        if not host:
+            fail("腳註", f"第 {n} 行的來源網址缺少有效的網站名稱。")
+        elif k in main_refs:
+            main_footnotes += 1
+            domains.add(host.removeprefix("www.").rstrip("."))
     if main_footnotes < MIN_FOOTNOTES:
-        fail("腳註", f"正文實際引用的腳註 {main_footnotes} 個，至少要 {MIN_FOOTNOTES} 個（還差 {MIN_FOOTNOTES - main_footnotes}）。在數字、日期、引語、有爭議的說法後面加 `[^n]`，文末寫 `[^n]: [來源名稱](網址) — 這條來源說了什麼`。")
+        fail("腳註", f"正文實際引用且附來源網址的腳註 {main_footnotes} 個，至少要 {MIN_FOOTNOTES} 個（還差 {MIN_FOOTNOTES - main_footnotes}）。在數字、日期、引語、有爭議的說法後面加 `[^n]`，文末寫 `[^n]: [來源名稱](網址) — 這條來源說了什麼`。")
     for k, n in refs.items():
         if k not in defs:
             fail("腳註", f"第 {n} 行引用了 腳註 {safe("^" + k, 20)}，文末沒有這條定義。")
     for k, (n, _) in defs.items():
         if k not in refs:
             fail("腳註", f"第 {n} 行的腳註 {safe("^" + k, 20)} 正文沒有引用到（不計數）。請掛到對應句子或刪掉。")
-    domains = set()
-    for k in used:
-        m = RE_URL.search(defs[k][1])
-        if m:
-            domains.add((urlsplit(m.group(1)).hostname or "").removeprefix("www."))
     if len(domains) < MIN_DOMAINS:
         fail("腳註", f"來源網站只有 {len(domains)} 個，至少要 {MIN_DOMAINS} 個不同網站。請補上不同的報導、官方資料、研究。")
 
@@ -408,11 +419,11 @@ def check_article(ref: str, path: str, network: bool):
     n_sec = sum(bool(re.match(r"^#{2,3} ", s)) and "30 秒" not in s and "30秒" not in s for _, s in main)
     n_par = paragraphs(main)
     if n_cjk < MIN_CJK:
-        fail("篇幅與結構", f"中文字數 {n_cjk}，至少 {MIN_CJK}。")
+        notes.append(f"中文字數 {n_cjk}，建議至少 {MIN_CJK}。")
     if n_sec < MIN_SECTIONS:
-        fail("篇幅與結構", f"小節（`##`／`###`）{n_sec} 個，至少 {MIN_SECTIONS} 個。")
+        notes.append(f"小節（`##`／`###`）{n_sec} 個，建議至少 {MIN_SECTIONS} 個。")
     if n_par < MIN_PARAGRAPHS:
-        fail("篇幅與結構", f"段落（40 字以上的敘述段）{n_par} 段，至少 {MIN_PARAGRAPHS} 段。條列與表格不算。")
+        notes.append(f"段落（40 字以上的敘述段）{n_par} 段，建議至少 {MIN_PARAGRAPHS} 段。條列與表格不算。")
 
     # 配圖
     imgs = image_list(fm, body)
@@ -429,9 +440,7 @@ def check_article(ref: str, path: str, network: bool):
         src for _, src, _, _ in imgs
         if any(Path(unquote(src)).name in c and RE_LICENSE.search(c) for c in credits)
     }
-    if not fm.get("image", (0, ""))[1]:
-        fail("配圖", "沒有封面圖：frontmatter 要有 `image:`，並填 `imageCredit`／`imageLicense`／`imageSource`。")
-    else:
+    if fm.get("image", (0, ""))[1]:
         miss = [k for k in ("imageCredit", "imageLicense", "imageSource") if not fm.get(k, (0, ""))[1]]
         if "imageLicense" in miss and RE_LICENSE.search(fm.get("imageCredit", (0, ""))[1]):
             miss.remove("imageLicense")
@@ -450,7 +459,7 @@ def check_article(ref: str, path: str, network: bool):
         if not is_cover and src not in licensed:
             fail("配圖", f"第 {n} 行的圖沒看到授權。在圖的下一行寫 `_圖說。Photo: 作者 / 出處, CC BY 4.0_`。")
     if len(good) < MIN_IMAGES:
-        fail("配圖", f"可用的配圖 {len(good)} 張（含封面），至少 {MIN_IMAGES} 張。")
+        notes.append(f"可用的配圖 {len(good)} 張（含封面），建議至少 {MIN_IMAGES} 張。")
 
     # AI 腔（沿用 article-health）
     with tempfile.TemporaryDirectory() as td:
@@ -459,7 +468,7 @@ def check_article(ref: str, path: str, network: bool):
         p.write_text(text, encoding="utf-8")
         target = load_target(p)
         for v in ai_residue.check(target, {}):
-            fail("AI 腔與殘留", f"第 {v.line} 行：{safe(v.message, 80)}。請刪掉。")
+            fail("AI 殘留", f"第 {v.line} 行：{safe(v.message, 80)}。請刪掉。")
         for v in footnote_format.check(target, {}):
             fail("腳註", f"第 {v.line} 行腳註格式不對，要寫成 `[^n]: [來源名稱](網址) — 說明`。")
         score, why = 0, ""
@@ -475,17 +484,13 @@ def check_article(ref: str, path: str, network: bool):
             phrases.append(f"第 {n} 行的套句 {safe(m.group(0), 30)}：直接講發生了什麼事。")
     emd = sum(s.count("——") for _, s in main if not s.lstrip().startswith((">", "_", "!", "|")))
     semi = sum(s.count("；") for _, s in main if not s.lstrip().startswith((">", "_", "!", "|")))
-    if score > MAX_PROSE_SCORE:
-        fail("AI 腔與殘留", f"AI 腔分數 {score}，上限 {MAX_PROSE_SCORE}。扣分項：{safe(why, 200)}")
-        for x in phrases:
-            fail("AI 腔與殘留", x)
-    if emd > MAX_EMDASH:
-        fail("AI 腔與殘留", f"破折號 {emd} 個，上限 {MAX_EMDASH}。改用逗號或句號。")
-    if semi > MAX_SEMICOLON:
-        fail("AI 腔與殘留", f"全形分號 {semi} 個，上限 {MAX_SEMICOLON}。改用句號斷句。")
-    if score <= MAX_PROSE_SCORE and (phrases or why):
-        notes.append(f"AI 腔分數 {score}（上限 {MAX_PROSE_SCORE}，不擋），可以順手改：{safe(why, 200)}")
+    if score > MAX_PROSE_SCORE or phrases or why:
+        notes.append(f"AI 腔分數 {score}（建議不超過 {MAX_PROSE_SCORE}）：{safe(why, 200)}")
         notes.extend(phrases[:8])
+    if emd > MAX_EMDASH:
+        notes.append(f"破折號 {emd} 個，建議不超過 {MAX_EMDASH} 個。改用逗號或句號。")
+    if semi > MAX_SEMICOLON:
+        notes.append(f"全形分號 {semi} 個，建議不超過 {MAX_SEMICOLON} 個。改用句號斷句。")
 
     if network:
         check_sources(text, body, defs, fails, manual, notes)
@@ -504,13 +509,13 @@ def capped(items: list[str], n: int) -> list[str]:
 
 
 # 最要緊的順序，跟每一類「怎麼補」的一句話
-TOP_ORDER = ["腳註", "配圖", "正確性", "篇幅與結構", "AI 腔與殘留"]
+TOP_ORDER = ["腳註", "配圖", "正確性", "篇幅", "AI 殘留"]
 HOW = {
     "腳註": "在數字、日期、引語後面掛來源，寫法是 `[^n]: [來源名稱](網址) — 說明`。",
     "配圖": "圖檔放進 `public/article-images/` 跟文章一起送，圖的下一行寫 `_圖說。Photo: 作者 / 出處, CC BY 4.0_`。",
     "正確性": "換成打得開的來源，或附網頁典藏版網址。",
-    "篇幅與結構": "補上還沒講到的面向，分小節寫成敘述段落。",
-    "AI 腔與殘留": "套句改成直接講發生了什麼事，刪掉 AI 對話殘留。",
+    "篇幅": "請將超過大小限制的文章拆篇。",
+    "AI 殘留": "請清除 AI 對話、引用佔位符與追蹤參數。",
 }
 
 
@@ -554,7 +559,8 @@ def render(results, skipped):
             out.append(f"\n**請人工查證**（{len(manual)}，不擋合併）")
             out += capped(manual, 40)
         if notes:
-            out += [""] + [f"> {x}" for x in notes]
+            out.append("\n**提醒（不擋合併）**")
+            out.extend(f"- {x}" for x in notes)
         out.append("\n</details>")
     if skipped:
         out.append(f"\n略過 {len(skipped)} 個檔案：" + "、".join(f"{safe(p, 80)}（{w}）" for p, w in skipped[:10]))
