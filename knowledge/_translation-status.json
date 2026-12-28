@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T17:48:16+08:00",
-    "zhCommitHead": "0d2a17ee4a",
+    "lastUpdated": "2026-12-28T18:54:02+08:00",
+    "zhCommitHead": "01c7552340",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1545,
-        "fresh": 1045,
+        "fresh": 1046,
         "stale": 254,
-        "metadata_stale": 30,
+        "metadata_stale": 29,
         "missing": 216,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1545,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 253,
         "metadata_stale": 36,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ko": {
@@ -52,64 +52,64 @@
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1021,
+        "fresh": 1022,
         "stale": 277,
         "metadata_stale": 30,
-        "missing": 217,
+        "missing": 216,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1037,
+        "fresh": 1038,
         "stale": 263,
         "metadata_stale": 25,
-        "missing": 220,
+        "missing": 219,
         "orphan": 0
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 264,
         "metadata_stale": 37,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1545,
-        "fresh": 1048,
+        "fresh": 1049,
         "stale": 252,
         "metadata_stale": 27,
-        "missing": 218,
+        "missing": 217,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1013,
+        "fresh": 1014,
         "stale": 286,
         "metadata_stale": 33,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1008,
+        "fresh": 1009,
         "stale": 295,
-        "metadata_stale": 27,
+        "metadata_stale": 26,
         "missing": 215,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 277,
-        "metadata_stale": 27,
+        "metadata_stale": 26,
         "missing": 214,
         "orphan": 0
       },
       "de": {
         "total_zh": 1545,
-        "fresh": 993,
-        "stale": 280,
+        "fresh": 994,
+        "stale": 279,
         "metadata_stale": 58,
         "missing": 214,
         "orphan": 0
@@ -38181,21 +38181,19 @@
         "ar": {
           "path": "ar/Technology/taiwan-ai-in-daily-life.md",
           "translatedFrom": "Technology/台灣AI日常.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:0afec5a8b27c65c2",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
-          "translatedAt": "2026-12-12T16:08:58.133093+00:00",
+          "translatedAt": "2026-12-28T10:42:31.288936+00:00",
           "translationLastCommit": "17caedb3",
           "translationLastModified": "2026-12-13T01:52:10+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 30868,
+          "bytes": 30941,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/taiwan-ai-in-daily-life.md",
@@ -48075,8 +48073,8 @@
           "sourceContentHash": "sha256:9cffde5d8defb97f",
           "sourceBodyHash": "sha256:77b00028fa0831ed",
           "translatedAt": "2026-12-28T09:28:51.075556+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "01c75523",
+          "translationLastModified": "2026-12-28T17:48:16+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 51851,
@@ -206014,21 +206012,19 @@
         "en": {
           "path": "en/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T17:12:25.075802+00:00",
+          "translatedAt": "2026-12-28T10:44:37.182894+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 37847,
+          "bytes": 38066,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/gua-bao.md",
@@ -206202,21 +206198,19 @@
         "ru": {
           "path": "ru/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T16:21:48.812441+00:00",
+          "translatedAt": "2026-12-28T10:43:01.605777+00:00",
           "translationLastCommit": "891afb3c",
           "translationLastModified": "2026-11-19T00:35:02+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 55904,
+          "bytes": 56430,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Food/gua-bao.md",
@@ -253723,8 +253717,8 @@
           "sourceContentHash": "sha256:08f1f6242cd80443",
           "sourceBodyHash": "sha256:6606950c4362a2da",
           "translatedAt": "2026-12-28T08:00:36.709920+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "01c75523",
+          "translationLastModified": "2026-12-28T17:48:16+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 49835,
@@ -253819,10 +253813,38 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-28T10:24:30.839440+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 49068,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-28T10:33:21.050809+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 101448,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Geography/taroko-national-park.md",
@@ -255615,7 +255637,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T10:45:00.252538+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 49361,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -255624,13 +255660,55 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T09:57:34.619080+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 51975,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T10:06:30.373443+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 58138,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T10:15:51.829769+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 48335,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -294089,21 +294167,19 @@
         "de": {
           "path": "de/Culture/taiwan-variety-shows.md",
           "translatedFrom": "Culture/台灣綜藝.md",
-          "sourceCommitSha": "6b09bda3b",
-          "sourceContentHash": "sha256:2f942e5ae555f89d",
-          "sourceBodyHash": "sha256:e10637f3a982deb1",
-          "translatedAt": "2026-09-19T11:59:12+08:00",
+          "sourceCommitSha": "7a00685657",
+          "sourceContentHash": "sha256:f802ed527ed13b20",
+          "sourceBodyHash": "sha256:598097e97e8a55c6",
+          "translatedAt": "2026-12-28T10:44:12.195798+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 20077,
+          "bytes": 22538,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+10 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },

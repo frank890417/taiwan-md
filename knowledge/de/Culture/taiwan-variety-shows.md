@@ -2,6 +2,10 @@
 title: 'Taiwanesische Varieté-Shows: Von „Stars Gathering“ bis „Kangsi Coming“ – eine soziale Bühne'
 description: '1962 brachte „Stars Gathering“ das Nachtclub-Entertainment ins Wohnzimmer, und taiwanesische Varieté-Shows wurden nicht nur zur Unterhaltung, sondern auch zu Sternenfabriken und Schöpfern von Schlagworten, die dem Familienwohnzimmer gemeinsame Gesprächsthemen lieferten. In der Kabel-TV-Ära blühten sie zum Vorbild der chinesischsprachigen Welt auf, wurden aber im Streaming- und Kurzvideo-Zeitalter gezwungen, sich vom Studio-Format zu einer neuen Sprache auf Nischenplattformen neu zu erfinden.'
 date: 2026-04-19
+image: '/article-images/culture/taiwan-variety-1960s-living-room-tv-exhibit.webp'
+imageCredit: 'Solomon203 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:The_Corner_of_1960s~70s_Taiwanese_Living_Room_in_GBA_50th_Anniversary_Exhibition_20150926.jpg'
 category: 'Culture'
 tags:
   [
@@ -18,10 +22,11 @@ lastVerified: 2026-04-19
 lastHumanReview: true
 readingTime: 9
 translatedFrom: 'Culture/台灣綜藝.md'
-sourceCommitSha: '6b09bda3b'
-sourceContentHash: 'sha256:2f942e5ae555f89d'
-sourceBodyHash: 'sha256:e10637f3a982deb1'
-translatedAt: '2026-09-19T11:59:12+08:00'
+sourceCommitSha: '7a00685657'
+sourceContentHash: 'sha256:f802ed527ed13b20'
+sourceBodyHash: 'sha256:598097e97e8a55c6'
+translatedAt: '2026-12-28T10:44:12.195798+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ## Taiwanesische Varieté-Shows: Von „Stars Gathering“ bis „Kangsi Coming“ – eine soziale Bühne
@@ -49,13 +54,16 @@ Forschungen, die den frühen Kontext ergänzen, weisen ebenfalls darauf hin, das
 
 > **📝 Kuratorennotiz:** Das Faszinierendste an Taiwans Varieté ist, dass es nie eine Kunstfertigkeit bis zum Äussersten trieb, sondern viele Darstellungsformen zusammenwarf – so lange, bis das Publikum fand: „Das ist heute Abend der lebendigste Ort.“
 
-## Ab „Stars Gathering“ lernte Varieté zuerst nicht Witze machen, sondern Stars machen
+## Mit „Stars Gathering“: Varieté lernte zuerst nicht das Komödiantische, sondern die Starbildung
 
-TTVs Beschreibung von „Stars Gathering“ ist aufschlussreich. Man sagt, in der Ära vor den Golden Melody Awards sei ein Auftritt bei „Stars Gathering“ wie eine „Vergoldung“ gewesen; die Sendung lief fünfzehn Jahre lang durchgehend live, ohne Playback-Bänder, und Lipsync war unmöglich. Dieser Text verrät zwei Dinge: Erstens war Varieté von Anfang an ein Sternen-Zertifizierungsmechanismus; zweitens war Live-Varieté stark auf die echte Improvisationsfähigkeit der Darsteller angewiesen.[^1]
+Die Beschreibung von TTV zu „Stars Gathering“ (群星會) ist äußerst interessant. Es heißt, in einer Ära vor den Golden Bell Awards sei ein Auftritt bei „Stars Gathering“ so etwas wie eine „Vergoldung“ gewesen; die Sendung lief fünfzehn Jahre lang ausschließlich live – es gab keine Karaoke-Bänder, und Lippensynchronisation war unmöglich. Dieser Satz offenbart zwei Ebenen: Erstens waren Varieté-Programme von Beginn an ein Mechanismus zur Zertifizierung von Stars; zweitens war das Varieté im Zeitalter der Live-Übertragungen stark auf die tatsächliche Improvisationsfähigkeit der Performer angewiesen. [^1]
 
-Deshalb war taiwanesisches Varieté früh nicht nur Content-Industrie, sondern zugleich eine Maschine, die Menschen nach vorne bringt. Wer gesehen wird, wer sich Fehler leisten darf, wer die Live-Situation rettet – das entschied direkt darüber, ob jemand vom Sänger, Schauspieler, Showbühnen-Figur zum echten TV-Star wurde. Diese Sternemach-Kraft zog sich später durch Castingshows, Moderation, Talkshows und Reality-Formate und bildet fast die Basisl ogik der gesamten taiwanesischen Unterhaltungsindustrie.[^1][^6]
+![Die aufgeschlagene, vergilbte Erstausgabe der „Television Weekly“ mit vertikalem Druck der Rubrik „Programm dieser Woche“ und den täglichen Sendezeiten ab dem 10. Oktober](/article-images/culture/ttv-first-week-program-guide-1962.webp)
+_Der Programmplan der ersten Woche nach dem Start von TTV (10. bis 14. Oktober 1962), veröffentlicht in der Gründerausgabe der „Television Weekly“; in der Spalte für den 10. Oktober findet sich bereits der Eintrag „Mandarin-Lieder – Gesang durch Stars“. Foto aufgenommen 2022 während der 60-Jahr-Ausstellung von TTV. Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TTV%5F1st%5Fweek%5Fprogram%5Fguide%5Fon%5FTTV%5FWeekly%5F20220428.jpg), CC BY-SA 4.0_
 
-Interessant ist, dass frühes Varieté nicht völlig frei war. In TTVs Rückblick auf die 1960er wird eigens erwähnt: In der Zeit des **Kriegsrechts** durfte man nicht beliebig singen, nicht beliebig sprechen, der Sender musste sogar vorgeschriebene Lieder einstreuen. Heisst: Taiwans Varieté lebte von Geburt an in einem widersprüchlichen Umfeld: Es war Ventil für Volksunterhaltung, stand aber unter hoher Disziplinierung. Dass Zuschauer Varieté später oft gerade dann am besten fanden, wenn es in den Beschränkungen noch etwas Lebendigkeit einschmuggelte, liegt genau daran.[^1]
+Aus diesem Grund war das taiwanesische Varieté schon sehr früh nicht nur ein reiner Inhaltssektor, sondern gleichzeitig eine Maschine, die Menschen in den Rampenlicht drängte. Wer gesehen wurde, wer sich Fehler traute und wer in der Lage war, die Live-Situation zu meistern, entschied direkt darüber, ob man vom Sänger, Schauspieler oder Show-Performer zu einem echten Fernsehstar aufsteigen konnte. Diese Fähigkeit zur Starbildung erstreckte sich später auf Casting-Shows, Moderationen, Talkshows und Reality-TV – sie bildet fast die zugrunde liegende Logik der gesamten taiwanesischen Unterhaltungsindustrie. [^1][^6]
+
+Interessanterweise war das frühe Varieté nicht völlig frei und ungebunden. In einem Rückblick auf die 1960er Jahre erwähnte TTV explizit, dass während der Ära des „Weißen Terrors“ Lieder nicht wahllos gesungen und Worte nicht unbedacht gesagt werden durften; die Fernsehsender mussten sogar vorgeschriebene Lieder gemäß den Vorschriften einbauen. Das bedeutet, dass das taiwanesische Varieté von seiner Geburtsstunde an in einem sehr widersprüchlichen Umfeld existierte: Es war ein Ventil für die Unterhaltung des einfachen Volkes, unterlag aber gleichzeitig einer strengen Disziplinierung. Später empfanden die Zuschauer das Varieté oft deshalb als am unterhaltsamsten, nicht weil es völlig frei war, sondern weil es es verstand, innerhalb der Beschränkungen immer wieder ein Stück Lebendigkeit einzuschmuggeln. [^1]
 
 ## Das goldene Zeitalter ab 1993: Taiwans Varieté holte die ganze Gesellschaft ins Studio
 
@@ -93,11 +101,14 @@ Lü Chieh sagte in jener PTS-Pressemitteilung sehr direkt: „Taiwans parteipoli
 
 Diese Cross-Platform-Entwicklung ist kein Zufall. Die Erhebungsplattform der NCC führt heute „Fernseh-Sehverhalten und -Empfinden“, „Online-Streaming-Sehverhalten“, „Empfangsquellen und Sehgeräte am Wohnort“ als ein und denselben Beobachtungsrahmen. Diese offizielle Klassifikation verrät die Realität: Das Publikum lebt längst nicht mehr nur vor einem Fernseher, und Varieté-Sendungen können sich nicht mehr über einen einzigen Ausstrahlungskanal definieren.[^5]
 
-## Vom Golden Bell Award gesehen: Varieté war immer Teil des Systems
+## Die Golden Bell Awards zeigen: Varieté war schon immer Teil des Systems
 
-Varieté wird oft als nicht genug „hochkulturell“ abgetan, aber in Taiwan war es nie Randware. Die englischen Unterlagen des Bureau of Audiovisual and Music Industry Development des Kulturministeriums zeigen: Der Golden Bell Award wurde 1965 gegründet, zunächst für Radio, ab 1970 wurden TV-Werke einbezogen. Heisst: Taiwan stellte früh die Audio- und Video-Inhalte, die den Alltag der Massen prägten, in ein formales Kultur-Bewertungssystem.[^2]
+Varieté-Sendungen werden oft als „nicht anspruchsvoll genug“ abgetan, doch in Taiwan waren sie nie bloßes Beiwerk. Englische Unterlagen des Bureau of Audiovisual and Music Industry Development (Kulturministerium) belegen, dass die Golden Bell Awards im Jahr 1965 gegründet wurden; ursprünglich lag der Fokus auf dem Radio, doch nach 1970 wurden auch Fernsehproduktionen in die Berücksichtigung einbezogen. Das bedeutet, dass Taiwan schon sehr früh jene Audio- und Videoinhalte, die den Alltag der Massen prägten, in ein formelles kulturelles Bewertungssystem integriert hat. [^2]
 
-Das ist erwähnenswert, weil es erinnert: Varieté ist nicht der Unterhaltungs-Abfall ausserhalb der Kultur, es ist selbst ein wichtiger Teil der taiwanesischen Fernsehkultur-Geschichtsschreibung. Es machte Stars, tröstete, spöttelte, half dem Publikum, in Peinlichkeit zu sprechen, und bewahrte für eine Insel ihre ungeschütztesten mündlichen Ausdrucksformen. Varieté nur als Quoten-Wettbewerb zu sehen, unterschätzt seinen Platz im kollektiven Gedächtnis Taiwans.[^2][^4]
+![Eine goldene Glockentrophäe in einer Vitrine, dahinter eine Nominierungsurkunde mit der Aufschrift „Award for Variety Show Host“](/article-images/culture/golden-bell-variety-host-award-zhu-ge-club.webp)
+_Die Trophäe für den Preis als Varieté-Show-Moderator, den „Zhu Ge Hui She“ bei den 45. Golden Bell Awards (TV) gewann, neben der Nominierungsurkunde. Foto im Jahr 2017 in der Ausstellung „Zhu Ge Liang Eternal Era“. Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Golden%5FBell%5FAward%5Fof%5FZhu%5FGe%5FClub%5F20171216a.jpg), CC BY-SA 4.0_
+
+Dies ist ein bemerkenswerter Punkt, denn er erinnert uns daran: Varieté ist nicht bloß der kulturelle Restbestand an Unterhaltung, sondern selbst ein wesentlicher Bestandteil der offiziellen Fernsehgeschichte Taiwans. Es hat einst Stars erschaffen, es hat beruhigt, es hat verspottet und es hat dem Publikum geholfen zu üben, wie man in peinlichen Situationen spricht – und es hat einer Insel ihre ungeschütztesten sprachlichen Ausdrucksformen hinterlassen. Varieté lediglich als einen Wettbewerb um Einschaltquoten zu betrachten, würde seine Bedeutung im kollektiven Gedächtnis Taiwans unterschätzen. [^2][^4]
 
 ## Brauchen wir heute noch taiwanesisches Varieté?
 
