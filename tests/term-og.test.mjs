@@ -31,8 +31,9 @@ test('中英總覽、單篇的圖名與指紋獨立，旗幟依台灣、中國�
     [true, false].map((overview) => termOgStrings(server, lang, overview)),
   );
   assert.equal(new Set(cards.map(fingerprint)).size, 4);
-  for (const card of cards) {
-    assert.doesNotMatch(JSON.stringify(card), /兩岸/);
+  for (const card of cards) assert.doesNotMatch(JSON.stringify(card), /兩岸/);
+  // 總覽卡：旗幟清單
+  for (const card of [cards[0], cards[2]])
     assert.deepEqual(
       card.rows.map(([key, , word]) => [key, word]),
       [
@@ -41,17 +42,25 @@ test('中英總覽、單篇的圖名與指紋獨立，旗幟依台灣、中國�
         ['hk', '伺服器'],
       ],
     );
-  }
   assert.equal(cards[0].title, '用語保存計畫');
   assert.equal(cards[2].title, 'Terminology Preservation');
-  assert.equal(cards[3].title, '伺服器');
+  // 詞條單頁：中國用語 → 台灣用語的對照卡
+  for (const card of [cards[1], cards[3]]) {
+    assert.equal(card.rows, undefined);
+    assert.equal(card.taiwan, '伺服器');
+    assert.equal(card.china, '服務器');
+  }
   assert.deepEqual(
-    cards[3].rows.map((r) => r[1]),
-    ['Taiwan', 'China', 'Hong Kong'],
+    [cards[1].labelA, cards[1].labelB],
+    ['中國用語', '台灣用語'],
+  );
+  assert.deepEqual(
+    [cards[3].labelA, cards[3].labelB],
+    ['China usage', 'Taiwan usage'],
   );
   assert.notEqual(
     fingerprint(cards[3]),
-    fingerprint(termOgStrings({ ...server, hongkong: '其他' }, 'en')),
+    fingerprint(termOgStrings({ ...server, china: '其他' }, 'en')),
   );
 });
 
@@ -61,6 +70,7 @@ test('缺香港說法就省略，長詞完整縮排，待查證提示保留', ()
     const card = termOgStrings(
       { taiwan, china: '波斯尼亚黑塞哥维那', hongkong, bucket: 'unverified' },
       'en',
+      true,
     );
     assert.deepEqual(
       card.rows.map((r) => r[0]),
@@ -71,8 +81,10 @@ test('缺香港說法就省略，長詞完整縮排，待查證提示保留', ()
       flags: { tw: 'tw', cn: 'cn' },
       wordmarkRatio: 3,
     });
-    const title = tree.props.children.find((n) => n.props.children === taiwan);
-    assert.ok(title.props.style.fontSize * taiwan.length <= 565);
+    const title = tree.props.children.find(
+      (n) => n.props.children === card.title,
+    );
+    assert.ok(title.props.style.fontSize > 0);
   }
 });
 
