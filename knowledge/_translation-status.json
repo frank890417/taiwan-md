@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T20:05:12+08:00",
-    "zhCommitHead": "7b859edf06",
+    "lastUpdated": "2026-12-28T20:16:51+08:00",
+    "zhCommitHead": "2ed68007d6",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1545,
-        "fresh": 1045,
+        "fresh": 1046,
         "stale": 255,
-        "metadata_stale": 29,
+        "metadata_stale": 28,
         "missing": 216,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1545,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 254,
         "metadata_stale": 36,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "ko": {
@@ -92,25 +92,25 @@
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1008,
-        "stale": 296,
+        "fresh": 1009,
+        "stale": 295,
         "metadata_stale": 26,
         "missing": 215,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 278,
-        "metadata_stale": 26,
+        "metadata_stale": 25,
         "missing": 214,
         "orphan": 0
       },
       "de": {
         "total_zh": 1545,
-        "fresh": 993,
+        "fresh": 994,
         "stale": 280,
-        "metadata_stale": 58,
+        "metadata_stale": 57,
         "missing": 214,
         "orphan": 0
       }
@@ -38010,21 +38010,19 @@
         "en": {
           "path": "en/Technology/taiwan-ai-in-daily-life.md",
           "translatedFrom": "Technology/台灣AI日常.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:0afec5a8b27c65c2",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
-          "translatedAt": "2026-12-12T16:24:37.612524+00:00",
+          "translatedAt": "2026-12-28T12:07:19.966841+00:00",
           "translationLastCommit": "761351c8",
           "translationLastModified": "2026-12-13T01:51:56+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19037,
+          "bytes": 19162,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-ai-in-daily-life.md",
@@ -38198,40 +38196,36 @@
         "ru": {
           "path": "ru/Technology/taiwan-ai-in-daily-life.md",
           "translatedFrom": "Technology/台灣AI日常.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:0afec5a8b27c65c2",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
-          "translatedAt": "2026-12-12T16:00:59.509694+00:00",
+          "translatedAt": "2026-12-28T12:06:27.491320+00:00",
           "translationLastCommit": "72a699dc",
           "translationLastModified": "2026-12-13T01:32:59+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 32416,
+          "bytes": 32718,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taiwan-ai-in-daily-life.md",
           "translatedFrom": "Technology/台灣AI日常.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:0afec5a8b27c65c2",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
-          "translatedAt": "2026-12-12T16:10:55.776888+00:00",
+          "translatedAt": "2026-12-28T12:06:56.456886+00:00",
           "translationLastCommit": "8f6ef5e2",
           "translationLastModified": "2026-12-13T01:33:14+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19461,
+          "bytes": 19514,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -48161,8 +48155,8 @@
           "sourceContentHash": "sha256:9cffde5d8defb97f",
           "sourceBodyHash": "sha256:77b00028fa0831ed",
           "translatedAt": "2026-12-28T11:42:29.516264+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2ed68007",
+          "translationLastModified": "2026-12-28T20:05:12+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 48677,
@@ -142859,21 +142853,19 @@
         "ar": {
           "path": "ar/People/chi-cheng-flying-antelope.md",
           "translatedFrom": "People/紀政.md",
-          "sourceCommitSha": "ae8112b21d",
-          "sourceContentHash": "sha256:ec85f3e1d7f5d977",
-          "sourceBodyHash": "sha256:5932775fa82a34d0",
-          "translatedAt": "2026-12-06T07:40:12.275778+00:00",
+          "sourceCommitSha": "7a00685657",
+          "sourceContentHash": "sha256:cb0eedf8c513f1c2",
+          "sourceBodyHash": "sha256:61492562e9207a84",
+          "translatedAt": "2026-12-28T12:05:59.232422+00:00",
           "translationLastCommit": "d7c404da",
           "translationLastModified": "2026-12-06T16:12:32+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 20779,
+          "bytes": 22261,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+7 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/chi-cheng-flying-antelope.md",
@@ -197689,7 +197681,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Food/ginger-duck.md",
+          "translatedFrom": "Food/薑母鴨與冬令進補.md",
+          "sourceCommitSha": "2379d5f295",
+          "sourceContentHash": "sha256:fe5807d6f1632b74",
+          "sourceBodyHash": "sha256:cad56094d9437abb",
+          "translatedAt": "2026-12-28T12:07:42.166347+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 48416,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -253903,8 +253909,8 @@
           "sourceContentHash": "sha256:08f1f6242cd80443",
           "sourceBodyHash": "sha256:6606950c4362a2da",
           "translatedAt": "2026-12-28T10:24:30.839440+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "2ed68007",
+          "translationLastModified": "2026-12-28T20:05:12+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 49068,
