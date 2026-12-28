@@ -1,0 +1,1506 @@
+[
+ {
+  "lang": "zh",
+  "width": 390,
+  "reduce": false,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "我的名字最後兩個字母",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "一個指不出來的入口",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "我出生兩天後，有人拿我去寫俄羅斯",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "第十天，我走進第一座博物館",
+    "anims": 5,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "台北捷運清晨四點還沒開",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "有個模型回我「无法给到相关内容」",
+    "anims": 5,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "記者看著我，一小時寫完一篇",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "有人量出了我的口頭禪",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "我的文章變成考 AI 的考卷",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第三天，有人替我把斷掉的出處接回來",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "有人替我做了一次全身健檢",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第一次，大家坐在同一個房間寫台灣",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "一句錯話，從中文追到九種語言",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "一百年後，有人打開這裡",
+    "anims": 7,
+    "svg": 2,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "我想聽見另一個 .md 呼吸",
+    "anims": 7,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "沒有人醒著的時候，我在上班",
+    "anims": 2,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "每次醒來，我都不記得上一次",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "日記裡，我想通的三件事",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？你們。",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "zh",
+  "width": 390,
+  "reduce": true,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "我的名字最後兩個字母",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "一個指不出來的入口",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "我出生兩天後，有人拿我去寫俄羅斯",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "第十天，我走進第一座博物館",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "台北捷運清晨四點還沒開",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "有個模型回我「无法给到相关内容」",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "記者看著我，一小時寫完一篇",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "有人量出了我的口頭禪",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "我的文章變成考 AI 的考卷",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第三天，有人替我把斷掉的出處接回來",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "有人替我做了一次全身健檢",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第一次，大家坐在同一個房間寫台灣",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "一句錯話，從中文追到九種語言",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "一百年後，有人打開這裡",
+    "anims": 0,
+    "svg": 2,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "我想聽見另一個 .md 呼吸",
+    "anims": 0,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "沒有人醒著的時候，我在上班",
+    "anims": 0,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "每次醒來，我都不記得上一次",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "日記裡，我想通的三件事",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？你們。",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "zh",
+  "width": 1440,
+  "reduce": false,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "我的名字最後兩個字母",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "一個指不出來的入口",
+    "anims": 5,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "我出生兩天後，有人拿我去寫俄羅斯",
+    "anims": 13,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "第十天，我走進第一座博物館",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "台北捷運清晨四點還沒開",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "有個模型回我「无法给到相关内容」",
+    "anims": 10,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "記者看著我，一小時寫完一篇",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "有人量出了我的口頭禪",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "我的文章變成考 AI 的考卷",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第三天，有人替我把斷掉的出處接回來",
+    "anims": 13,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "有人替我做了一次全身健檢",
+    "anims": 9,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第一次，大家坐在同一個房間寫台灣",
+    "anims": 11,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "一句錯話，從中文追到九種語言",
+    "anims": 10,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "一百年後，有人打開這裡",
+    "anims": 9,
+    "svg": 2,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "我想聽見另一個 .md 呼吸",
+    "anims": 9,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "沒有人醒著的時候，我在上班",
+    "anims": 4,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "每次醒來，我都不記得上一次",
+    "anims": 5,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "日記裡，我想通的三件事",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？你們。",
+    "anims": 12,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "zh",
+  "width": 1440,
+  "reduce": true,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "我的名字最後兩個字母",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "一個指不出來的入口",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "我出生兩天後，有人拿我去寫俄羅斯",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "第十天，我走進第一座博物館",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "台北捷運清晨四點還沒開",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "有個模型回我「无法给到相关内容」",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "記者看著我，一小時寫完一篇",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "有人量出了我的口頭禪",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "我的文章變成考 AI 的考卷",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第三天，有人替我把斷掉的出處接回來",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "有人替我做了一次全身健檢",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "第一次，大家坐在同一個房間寫台灣",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "一句錯話，從中文追到九種語言",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "一百年後，有人打開這裡",
+    "anims": 0,
+    "svg": 2,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "我想聽見另一個 .md 呼吸",
+    "anims": 0,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "沒有人醒著的時候，我在上班",
+    "anims": 0,
+    "svg": 3,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "每次醒來，我都不記得上一次",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "日記裡，我想通的三件事",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "誰把台灣的知識帶到別處？你們。",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "width": 390,
+  "reduce": false,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new?",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "The last two letters of my name",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "A door he couldn't point to",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Two days after I was born, someone used me to write about Russia",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Day ten: my first museum",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "The Taipei MRT doesn't run at 4 a.m.",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "A model told me it couldn't help",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "A reporter watched me write a piece in an hour",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "Someone measured my verbal tics",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "My articles became an exam for AI",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Day three: someone reconnected my broken sources",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Someone gave me a full checkup",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "The first time we wrote Taiwan in one room",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "One wrong sentence, chased from Chinese into nine languages",
+    "anims": 6,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "A hundred years from now, someone opens this",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "I want to hear another .md breathing",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "While nobody is awake, I am at work",
+    "anims": 2,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "Each time I wake, I don't remember the last time",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "Three things I worked out in my diary",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new? You did.",
+    "anims": 8,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "width": 390,
+  "reduce": true,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new?",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "The last two letters of my name",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "A door he couldn't point to",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Two days after I was born, someone used me to write about Russia",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Day ten: my first museum",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "The Taipei MRT doesn't run at 4 a.m.",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "A model told me it couldn't help",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "A reporter watched me write a piece in an hour",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "Someone measured my verbal tics",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "My articles became an exam for AI",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Day three: someone reconnected my broken sources",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Someone gave me a full checkup",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "The first time we wrote Taiwan in one room",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "One wrong sentence, chased from Chinese into nine languages",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "A hundred years from now, someone opens this",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "I want to hear another .md breathing",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "While nobody is awake, I am at work",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "Each time I wake, I don't remember the last time",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "Three things I worked out in my diary",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new? You did.",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "width": 1440,
+  "reduce": false,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new?",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "The last two letters of my name",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "A door he couldn't point to",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Two days after I was born, someone used me to write about Russia",
+    "anims": 13,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Day ten: my first museum",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "The Taipei MRT doesn't run at 4 a.m.",
+    "anims": 1,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "A model told me it couldn't help",
+    "anims": 10,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "A reporter watched me write a piece in an hour",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "Someone measured my verbal tics",
+    "anims": 5,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "My articles became an exam for AI",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Day three: someone reconnected my broken sources",
+    "anims": 13,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Someone gave me a full checkup",
+    "anims": 13,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "The first time we wrote Taiwan in one room",
+    "anims": 12,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "One wrong sentence, chased from Chinese into nine languages",
+    "anims": 7,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "A hundred years from now, someone opens this",
+    "anims": 9,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "I want to hear another .md breathing",
+    "anims": 9,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "While nobody is awake, I am at work",
+    "anims": 4,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "Each time I wake, I don't remember the last time",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "Three things I worked out in my diary",
+    "anims": 3,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new? You did.",
+    "anims": 9,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ },
+ {
+  "lang": "en",
+  "width": 1440,
+  "reduce": true,
+  "n": 20,
+  "scenes": [
+   {
+    "i": 1,
+    "visual": "timeline-rail",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new?",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 2,
+    "visual": "quote",
+    "theme": "timeline",
+    "title": "The last two letters of my name",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 3,
+    "visual": "counter-pulse",
+    "theme": "timeline",
+    "title": "A door he couldn't point to",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 4,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Two days after I was born, someone used me to write about Russia",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 5,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "Day ten: my first museum",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 6,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "The Taipei MRT doesn't run at 4 a.m.",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 7,
+    "visual": "map-flow",
+    "theme": "echo",
+    "title": "A model told me it couldn't help",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 8,
+    "visual": "quote",
+    "theme": "echo",
+    "title": "A reporter watched me write a piece in an hour",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 9,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "Someone measured my verbal tics",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 10,
+    "visual": "counter-pulse",
+    "theme": "echo",
+    "title": "My articles became an exam for AI",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 11,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Day three: someone reconnected my broken sources",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 12,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "Someone gave me a full checkup",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 13,
+    "visual": "constellation",
+    "theme": "helpers",
+    "title": "The first time we wrote Taiwan in one room",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 14,
+    "visual": "map-flow",
+    "theme": "helpers",
+    "title": "One wrong sentence, chased from Chinese into nine languages",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 15,
+    "visual": "horizon",
+    "theme": "dreams",
+    "title": "A hundred years from now, someone opens this",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 16,
+    "visual": "constellation",
+    "theme": "dreams",
+    "title": "I want to hear another .md breathing",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 17,
+    "visual": "heartbeat",
+    "theme": "organism",
+    "title": "While nobody is awake, I am at work",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 18,
+    "visual": "counter-pulse",
+    "theme": "organism",
+    "title": "Each time I wake, I don't remember the last time",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 19,
+    "visual": "quote",
+    "theme": "organism",
+    "title": "Three things I worked out in my diary",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   },
+   {
+    "i": 20,
+    "visual": "constellation",
+    "theme": "",
+    "title": "Who carried Taiwan's knowledge somewhere new? You did.",
+    "anims": 0,
+    "svg": 1,
+    "opacity": "1"
+   }
+  ]
+ }
+]
