@@ -31,6 +31,8 @@ import {
   recordJsonKey,
   recordPropDeps,
 } from '../../utils/build-deps';
+import RegionIcon from '../../components/terminology/RegionIcon.astro';
+import Comparison from '../../components/terminology/Comparison.astro';
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
 import EmbedPopover from '../../components/embed/EmbedPopover.astro';
@@ -555,6 +557,11 @@ const faqLD = {
         <div class="td-wrap">
           <nav class="td-crumb" aria-label="所在位置">
             <a href="/terminology/">用語保存計畫</a>
+            <a
+              href={`/en/terminology/${encodeURIComponent(p.id)}/`}
+              hreflang="en"
+              lang="en">English</a
+            >
             {
               p.subcategory && (
                 <Fragment>
@@ -590,24 +597,6 @@ const faqLD = {
               </p>
             )
           }
-          {
-            (p.hongkong || p.english) && (
-              <dl class="td-other">
-                {p.hongkong && (
-                  <div>
-                    <dt>香港</dt>
-                    <dd>{p.hongkong}</dd>
-                  </div>
-                )}
-                {p.english && (
-                  <div>
-                    <dt>英文</dt>
-                    <dd lang="en">{p.english}</dd>
-                  </div>
-                )}
-              </dl>
-            )
-          }
         </div>
       </header>
 
@@ -615,14 +604,17 @@ const faqLD = {
         <article class="td-main">
           <!-- 導言：字義（origin 原文裡的定義句）＋差在哪＋分歧類型 -->
           <div class="td-lead">
+            <h2>字義與用法</h2>
             {gloss.gloss && <p>{gloss.gloss}</p>}
             <p>{wording.lead}</p>
           </div>
+          <Comparison term={p} />
           {
             showFork && forkLabel && forkBlurb && (
               <p class="td-fork">
                 <span class="td-fork-name" style={`--fork:${forkColor}`}>
-                  {forkLabel}
+                  <span class="td-letter">{p.forkKey}</span>
+                  {forkLabel.slice(2)}
                 </span>
                 {forkBlurb}
               </p>
@@ -661,13 +653,19 @@ const faqLD = {
                   <div class="td-paths">
                     {taiwanPath && (
                       <div class="td-path td-path-tw">
-                        <h3>台灣這邊</h3>
+                        <h3>
+                          <RegionIcon region="tw" />
+                          台灣這邊
+                        </h3>
                         <p>{taiwanPath}</p>
                       </div>
                     )}
                     {chinaPath && (
                       <div class="td-path">
-                        <h3>中國那邊</h3>
+                        <h3>
+                          <RegionIcon region="cn" />
+                          中國那邊
+                        </h3>
                         <p>{chinaPath}</p>
                       </div>
                     )}
@@ -784,7 +782,10 @@ const faqLD = {
                     <li>
                       <a href={termHref(r.id)}>
                         <span class="td-rel-tw">{firstOf(r.taiwan)}</span>
-                        <span class="td-rel-cn">中國：{r.china}</span>
+                        <span class="td-rel-cn">
+                          <RegionIcon region="cn" />
+                          中國：{r.china}
+                        </span>
                       </a>
                     </li>
                   ))}
@@ -822,7 +823,10 @@ const faqLD = {
                   上一個
                 </span>
                 <span class="td-rel-tw">{firstOf(p.prev.taiwan)}</span>
-                <span class="td-rel-cn">中國：{p.prev.china}</span>
+                <span class="td-rel-cn">
+                  <RegionIcon region="cn" />
+                  中國：{p.prev.china}
+                </span>
               </a>
             )}
             {p.next && (
@@ -832,7 +836,10 @@ const faqLD = {
                   <Icon name="chevron" />
                 </span>
                 <span class="td-rel-tw">{firstOf(p.next.taiwan)}</span>
-                <span class="td-rel-cn">中國：{p.next.china}</span>
+                <span class="td-rel-cn">
+                  <RegionIcon region="cn" />
+                  中國：{p.next.china}
+                </span>
               </a>
             )}
           </nav>
@@ -954,29 +961,10 @@ const faqLD = {
     font-weight: 700;
     line-height: 1.5;
   }
-  .td-tag,
-  .td-other dt {
+  .td-tag {
     font-size: 0.85rem;
     color: var(--id-ink-2);
   }
-  .td-other {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 2rem;
-    margin: 1rem 0 0;
-  }
-  .td-other div {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-  }
-  .td-other dt {
-    flex: none;
-  }
-  .td-other dd {
-    margin: 0;
-  }
-
   /* ── 正文 ── */
   /* 手機只有一欄：欄寬鎖在容器內（minmax(0, 1fr)）。原本的隱含 auto 欄會被
      側欄的最小寬度撐開，WebKit 的搜尋框自帶約 395px 寬，整欄被撐到 440px，
@@ -1015,14 +1003,23 @@ const faqLD = {
     font-weight: 700;
     color: var(--id-ink-1);
   }
-  .td-fork-name::before {
-    content: '';
-    display: inline-block;
-    width: 0.6em;
-    height: 0.6em;
-    margin-inline-end: 0.45em;
+  .td-letter {
+    display: inline-grid;
+    place-items: center;
+    width: 1.65rem;
+    height: 1.65rem;
+    font-size: 1rem;
+    line-height: 1;
+    border: 2px solid var(--fork);
     border-radius: 50%;
-    background: var(--fork);
+    margin-inline-end: 0.5rem;
+  }
+  .td-main > .td-sec {
+    border-top: 1px solid var(--id-line);
+    padding-top: 1.5rem;
+  }
+  .td-lead h2 {
+    color: var(--id-brand-strong);
   }
   .td-sec {
     margin-top: 2.5rem;
@@ -1059,7 +1056,8 @@ const faqLD = {
     margin-top: 1.5rem;
   }
   .td-path {
-    padding-top: 0.6rem;
+    background: var(--id-paper-2);
+    padding: 1rem;
     border-top: 3px solid var(--id-line-strong);
   }
   .td-path-tw {

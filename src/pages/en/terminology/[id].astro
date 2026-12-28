@@ -1,0 +1,234 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Comparison from '../../../components/terminology/Comparison.astro';
+import RegionIcon from '../../../components/terminology/RegionIcon.astro';
+import { useTerminologyT } from '../../../i18n/terminology';
+import {
+  depsProp,
+  recordPropDeps,
+  recordJsonKey,
+} from '../../../utils/build-deps';
+import {
+  hasTermEtymology,
+  hasTermEvidence,
+  scrubTermField,
+  scrubTermNotes,
+  termSourceLink,
+  termSourceLabel,
+} from '../../../utils/terminology-wording';
+
+export async function getStaticPaths() {
+  const { loadTerminology } =
+    await import('../../../utils/terminology-load.mjs');
+  const { readFile } = await import('node:fs/promises');
+  const { resolve } = await import('node:path');
+  const dir = resolve('data/terminology');
+  const translations = JSON.parse(
+    await readFile(resolve(dir, '_i18n/en.json'), 'utf8'),
+  );
+  const entries = await loadTerminology(dir);
+  return entries.map((term) => ({
+    params: { id: term.id },
+    props: {
+      term,
+      tr: translations[term.id] || {},
+      ...depsProp(`data/terminology/${term.file}`, '@dir:data/terminology'),
+    },
+  }));
+}
+const { term: p, tr } = Astro.props;
+recordPropDeps(Astro.props);
+recordJsonKey('data/terminology/_i18n/en.json', p.id);
+const tt = useTerminologyT('en');
+const translated = (key: string) =>
+  String(tr[key] ?? '')
+    .trim()
+    .replace(/\$\\rightarrow\$/g, '→');
+const meaning = translated('gloss') || p.english;
+const fields = {
+  origin: scrubTermField(p.origin),
+  taiwanPath: scrubTermField(p.taiwanPath),
+  chinaPath: scrubTermField(p.chinaPath),
+  forkPoint: scrubTermField(p.forkPoint),
+  forkCause: scrubTermField(p.forkCause),
+  usageNote: scrubTermField(p.usageNote),
+  usageExample: scrubTermField(p.usageExample),
+};
+const showFork =
+  p.forkKey && (hasTermEtymology(fields) || ['E', 'F'].includes(p.forkKey));
+const sections = [
+  [tt('expand.origin'), translated('origin'), fields.origin],
+  [tt('expand.taiwanPath'), translated('taiwan_path'), fields.taiwanPath, 'tw'],
+  [tt('expand.chinaPath'), translated('china_path'), fields.chinaPath, 'cn'],
+  [tt('popup.forkPoint'), '', fields.forkPoint],
+  [tt('expand.forkCause'), translated('fork_cause'), fields.forkCause],
+  ['Usage', translated('exceptions'), fields.usageNote],
+  ['Example', '', fields.usageExample],
+  ['Notes', scrubTermNotes(translated('notes')), scrubTermNotes(p.notes)],
+] as const;
+const original = tt('card.zhOriginal');
+---
+
+<Layout
+  title={`${p.taiwan} · ${meaning || p.chinaRaw} | Taiwan.md`}
+  description={meaning ||
+    `Compare usage in Taiwan (${p.taiwan}) and China (${p.chinaRaw}).`}
+  readerSettings={true}
+>
+  <main class="en-term">
+    <header>
+      <div class="wrap">
+        <nav>
+          <a href="/en/terminology/">Terminology</a><a
+            href={`/terminology/${encodeURIComponent(p.id)}/`}
+            hreflang="zh-TW">{original}</a>
+        </nav>
+        <h1 lang="zh-Hant-TW">{p.taiwan}</h1>
+        {meaning && <p class="meaning">{meaning}</p>}
+      </div>
+    </header>
+    <article class="wrap">
+      <h2>Regional usage</h2>
+      <Comparison term={p} en />
+      {
+        !hasTermEvidence(fields) && (
+          <p>This reported difference has not yet been verified.</p>
+        )
+      }
+      {
+        showFork && (
+          <p>
+            <strong>
+              <span class="badge">{p.forkKey}</span>
+              {tt(`fork.${p.forkKey}`).replace(/^[A-F]\s*/, '')}
+            </strong>{' '}
+            · {tt(`fork.${p.forkKey}.desc`)}
+          </p>
+        )
+      }
+      {
+        sections.map(([label, en, zh, region]) => {
+          const text = en || zh;
+          const fallback = !en && /[\u3400-\u9fff]/.test(text);
+          return (
+            text && (
+              <section>
+                <h2>
+                  <RegionIcon region={region} />
+                  {label} {fallback && <small>{original}</small>}
+                </h2>
+                <p lang={fallback ? 'zh-Hant' : undefined}>{text}</p>
+              </section>
+            )
+          );
+        })
+      }
+      {
+        p.sources.length > 0 && (
+          <section>
+            <>
+              <h2>{tt('expand.sources')}</h2>
+              <ul>
+                {p.sources.map((raw: string) => {
+                  const link = termSourceLink(raw);
+                  const tail = link ? link.label.slice(link.href.length) : raw;
+                  const source = link && termSourceLabel(link.href);
+                  return (
+                    <li>
+                      {link && source && (
+                        <a href={link.href}>{source.host + source.path}</a>
+                      )}
+                      {tail &&
+                        (/[㐀-鿿]/.test(tail) ? (
+                          <Fragment>
+                            {' '}
+                            <small>{original}</small>{' '}
+                            <span lang="zh-Hant">{tail}</span>
+                          </Fragment>
+                        ) : (
+                          tail
+                        ))}
+                    </li>
+                  );
+                })}
+              </ul>
+            </>
+          </section>
+        )
+      }
+    </article>
+  </main>
+</Layout>
+<style>
+  .en-term {
+    background: var(--id-paper);
+    color: var(--id-ink-1);
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    padding-bottom: 6rem;
+  }
+  .wrap {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 52rem;
+    padding-inline: var(--space-page-x);
+    margin: auto;
+  }
+  header {
+    background: var(--id-brand-soft);
+    padding-block: 1.5rem 2.4rem;
+    border-bottom: 1px solid var(--id-line);
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.95rem;
+  }
+  a {
+    color: var(--id-brand-strong);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  h1 {
+    font: 900 clamp(2rem, 6vw, 4rem)/1.3 var(--font-title);
+    margin: 1.5rem 0 0.5rem;
+  }
+  .meaning {
+    font-size: 1.3rem;
+    margin: 0;
+  }
+  h2 {
+    font: 700 1.4rem/1.5 var(--font-title);
+    margin: 0 0 0.6rem;
+  }
+  article,
+  section {
+    padding-top: 1.5rem;
+  }
+  section {
+    margin-top: 2rem;
+    border-top: 1px solid var(--id-line);
+  }
+  small {
+    display: inline-block;
+    font: 600 0.85rem/1.6 var(--font-body, sans-serif);
+    color: var(--id-ink-2);
+    background: var(--id-paper-2);
+    padding: 0.1em 0.5em;
+    border-radius: 0.25rem;
+  }
+  .badge {
+    display: inline-grid;
+    place-items: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border: 2px solid var(--id-brand);
+    border-radius: 50%;
+    margin-right: 0.5rem;
+  }
+  li {
+    margin-block: 0.75rem;
+  }
+</style>
