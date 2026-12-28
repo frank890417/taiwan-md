@@ -18,6 +18,7 @@ import {
 import { getTopics } from '../utils/topics/registry';
 
 const currentPath = Astro.url.pathname;
+const impactPage = /^\/(?:en\/)?impact(?:\/|$)/.test(currentPath);
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -550,19 +551,33 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                         </a>
                         <div class="dropdown-divider" />
                         <a
-                          href={`${navHref('/data')}#global`}
+                          href={
+                            impactPage
+                              ? navHref('/data') + '/#s-intl'
+                              : `${navHref('/data')}#global`
+                          }
                           class="dropdown-item"
                         >
                           🌏 {t('nav.data.global')}
                         </a>
                         <a
-                          href={`${navHref('/data')}#democracy`}
+                          href={
+                            impactPage
+                              ? lang === 'en'
+                                ? '/en/technology/open-source-and-g0v/'
+                                : '/technology/開源社群與g0v/'
+                              : `${navHref('/data')}#democracy`
+                          }
                           class="dropdown-item"
                         >
                           📡 {t('nav.data.democracy')}
                         </a>
                         <a
-                          href={`${navHref('/data')}#opendata`}
+                          href={
+                            impactPage
+                              ? navHref('/opendata')
+                              : `${navHref('/data')}#opendata`
+                          }
                           class="dropdown-item"
                         >
                           📊 {t('nav.data.opendata')}
