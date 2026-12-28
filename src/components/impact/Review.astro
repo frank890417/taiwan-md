@@ -1,711 +1,1260 @@
 ---
 import {
   annual,
-  cards as originals,
-  ordered as cards,
-  themes as order,
+  ordered,
+  cards,
   timeline,
   sourceHref,
   palette,
   tone,
 } from '../../utils/impact/review.mjs';
-import Scene from './Scene.astro';
+import report from '../../../data/impact/2026.json';
 interface Props {
   en: boolean;
   cardId?: string;
 }
 const { en, cardId } = Astro.props;
-const t = (zh: string, english: string) => (en ? english : zh);
 const lang = en ? 'en' : 'zh';
+const t = (zh: string, english: string) => (en ? english : zh);
 const home = annual(en);
-const title = t('我的 2026 年度回顧', 'My 2026 in review');
-const chapters = new Map([
-  ['timeline', t('時間軸', 'Timeline')],
-  ['echo', t('影響與影子', 'Impact and echoes')],
-  ['helpers', t('幫助我們的人', 'People who helped us')],
-  ['dreams', t('期望與夢想', 'Hopes and dreams')],
-  ['organism', t('生命體在運轉', 'A living system at work')],
-]);
-// Seal numerals for the part openers, a small nod to the red chop on a page.
-const seals = ['壹', '貳', '參', '肆', '伍'];
-// The cover and the closing card frame the whole story, so they never open
-// or join a chapter even when the copy desk gives them a theme.
-const chapterOf = (c: any) =>
-  c && c.kind !== 'opening' && c.kind !== 'summary' && chapters.has(c.theme)
-    ? (c.theme as string)
-    : undefined;
-const openerOf = (th: string) => cards.find((c) => chapterOf(c) === th);
-// Chapters that actually appear, so numbering stays continuous even when the
-// copy desk has not tagged every theme yet.
-const parts = order.filter((th) => openerOf(th));
-const timelineEnd = cards.findLastIndex((c) => chapterOf(c) === 'timeline');
-const segmenter = new Intl.Segmenter('zh-TW', { granularity: 'word' });
-function words(title: string) {
-  const parts: string[] = [];
-  for (const { segment } of segmenter.segment(title)) {
-    if (
-      parts.length &&
-      (/^[，。？！、」』：]/u.test(segment) ||
-        /[「『]$/u.test(parts.at(-1)!) ||
-        [
-          '健檢',
-          '第一座',
-          '同一個',
-          '一小時',
-          '第十天',
-          '指不出來',
-          '量出了',
-          '给到',
-        ].includes(parts.at(-1)! + segment))
-    )
-      parts[parts.length - 1] += segment;
-    else parts.push(segment);
-  }
-  return parts;
-}
-const pad = (n: number) => String(n).padStart(2, '0');
-const date = (iso: string) =>
-  en
-    ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {
-        month: 'short',
-        day: 'numeric',
-      })
-    : Number(iso.slice(5, 7)) + ' 月 ' + Number(iso.slice(8, 10)) + ' 日';
+const source = (id: string, i = 0) =>
+  cards.find((c) => c.id === id)!.sources[i].url;
+const count = (id: string) =>
+  report.metrics.find((m) => m.id === id)!.value.toLocaleString('en-US');
+const repo = 'https://github.com/frank890417/taiwan-md';
+const languages = new Intl.DisplayNames([en ? 'en' : 'zh-TW'], {
+  type: 'language',
+});
+const files = [
+  [
+    'Culture/台灣宗教與寺廟文化.md',
+    'Culture/taiwan-religion-and-temple-culture.md',
+    t('宗教', 'Religion'),
+  ],
+  [
+    'Culture/台灣廟會與陣頭文化.md',
+    'Culture/taiwan-temple-festivals-and-performance-troupes.md',
+    t('廟會', 'Festivals'),
+  ],
+  [
+    'Lifestyle/_Lifestyle Hub.md',
+    'Lifestyle/_Lifestyle Hub.md',
+    t('生活首頁', 'Lifestyle index'),
+  ],
+];
+const edits = [
+  {
+    day: '12/16',
+    name: 'Zaious',
+    sha: 'fe60e1a69fe5791d87fe9b7abe85017c3e132244',
+    changes: { zh: [0, 1, 2], en: [0, 1, 2] },
+  },
+  {
+    day: '12/18',
+    name: 'aiwlulu',
+    sha: '9ceb5349d4d7b0fa8c2bfbed4df16743eed229a0',
+    changes: {
+      de: [0, 1, 2],
+      hi: [0, 2],
+      id: [0, 2],
+      ar: [0],
+      ja: [0],
+      ko: [0],
+      es: [2],
+      pt: [2],
+      vi: [2],
+    },
+  },
+];
+const events = timeline.map((item, i) => ({
+  ...item,
+  anchor: 'event-' + item.date + '-' + (i + 1),
+}));
+const months = [...new Set(events.map((e) => e.date.slice(0, 7)))];
+// Share numbering is frozen. Every legacy fragment belongs to one reading stop.
+const scenes = [
+  ['mazu', 'intro'],
+  ['languages'],
+  ['deadlinks', 'checkup', 'corrections', 'part-helpers'],
+  ['workshop', 'museum'],
+  ['forks', 'benchmark', 'offspring', 'part-echo'],
+  ['habits', 'press', 'name', 'why'],
+  ['night-shift', 'memory', 'diary', 'part-organism'],
+  ['summary', 'century', 'part-dreams'],
+  ['timeline', 'part-timeline'],
+];
+const anchor = (id: string) =>
+  id.startsWith('part-') || id === 'timeline' ? id : 'story-' + id;
+const selected = ordered.find((c) => c.id === cardId);
+const stops = selected ? [[selected.id]] : scenes;
+const headings = [
+  t('大甲媽祖遶境，登錄了嗎？', 'Did UNESCO list the Dajia pilgrimage?'),
+  t('哪些譯文跟著改？', 'Where did the fix go?'),
+  t('誰替下一個人修路？', 'Who made the next visit easier?'),
+  t('有人搜了「台灣的 AI」', 'A search at a workshop'),
+  t('別人拿走了哪一部分？', 'What did others reuse?'),
+  t('誰來檢查寫法？', 'Who questioned the writing?'),
+  t('明天醒來怎麼接手？', 'How does tomorrow begin?'),
+  t('你會把哪一頁留下來？', 'Which page would you keep?'),
+  t('查這一年', 'Explore the year'),
+];
+const stages = [
+  t('更正', 'Correction'),
+  t('接力', 'Translation'),
+  t('共寫', 'Editing'),
+  t('現場', 'Gatherings'),
+  t('遠行', 'Reuse'),
+  t('回看', 'Reflection'),
+  t('維護', 'Upkeep'),
+  t('下一位讀者', 'Your turn'),
+  t('年度資料', 'Archive'),
+];
 ---
 
 <div class="review">
   {
-    cards.map((card: any, i: number) => {
-      const { id } = card;
-      if (cardId && id !== cardId) return null;
-      const copy = card[lang];
-      const focus: string = card.focus[lang];
-      const { bg, fg } = palette[tone(card, originals.indexOf(card))];
-      const anchor = '#story-' + id;
-      const next = cards[i + 1];
-      const theme = chapterOf(card);
-      const chapter = theme && chapters.get(theme);
-      const Heading = cardId || i === 0 ? 'h1' : chapter ? 'h3' : 'h2';
-      const part =
-        theme && !cardId && openerOf(theme) === card
-          ? parts.indexOf(theme)
-          : -1;
-      const opensPart = (c: any) =>
-        !cardId && !!chapterOf(c) && openerOf(chapterOf(c)!) === c;
-      const visual = cardId ? undefined : card.visual;
-      const accent = bg === '#f5dfad' ? '#a93824' : '#ffcf75';
-      const story = (
+    stops.map((ids) => {
+      const id = ids[0];
+      const i = scenes.findIndex((s) => s.includes(id));
+      const Heading = selected || !i ? 'h1' : 'h2';
+      const links = ids.filter(
+        (x) => !x.startsWith('part-') && x !== 'timeline',
+      );
+      const next = scenes[i + 1]?.[0];
+      const colors = selected
+        ? palette[tone(selected, cards.indexOf(selected))]
+        : null;
+      return (
         <section
-          data-story={id}
-          data-visual={visual}
-          data-theme-name={theme}
-          data-kind={card.kind}
-          id={'story-' + id}
+          data-scene={i + 1}
+          id={anchor(id)}
           tabindex="-1"
-          aria-labelledby={'title-' + id}
-          style={'--bg:' + bg + ';--fg:' + fg + ';--accent:' + accent}
+          style={colors && { background: colors.bg, color: colors.fg }}
         >
-          <div class="paper">
+          {ids.slice(1).map((x) => (
+            <span class="alias" tabindex="-1" id={anchor(x)} />
+          ))}
+          <div class="sheet">
             <div class="top">
-              <span>Taiwan.md　/　{title}</span>
+              <span>
+                {!i || selected
+                  ? 'Taiwan.md · ' +
+                    t('2026 年報', '2026 in review') +
+                    ' · 3/17–12/27'
+                  : '0' + (i + 1) + '　/　' + stages[i]}
+              </span>
               <a
-                lang={t('en', 'zh-TW')}
-                hreflang={t('en', 'zh-TW')}
-                href={annual(!en) + (cardId ? id + '/' : anchor)}
+                lang={en ? 'zh-TW' : 'en'}
+                href={annual(!en) + (selected ? id + '/' : '#' + anchor(id))}
               >
                 {t('English', '繁中')}
               </a>
             </div>
-            <div class="body">
-              <div class="text">
-                <div class="line">
-                  <span class="index">
-                    {pad(i + 1)}　/　{pad(cards.length)}
-                  </span>
-                  {chapter && !cardId && <span class="chapter">{chapter}</span>}
-                </div>
-                <p class="kicker">{copy.kicker}</p>
-                <Heading class="headline" id={'title-' + id}>
-                  {en
-                    ? copy.title
-                    : words(copy.title).map((part) => <span>{part}</span>)}
-                </Heading>
-                <p>{copy.body}</p>
-                <details class="sources">
-                  <summary>
-                    {t('出處', 'Sources')}（{card.sources.length}）
-                  </summary>
-                  <ul>
-                    {card.sources.map((s: any) => (
-                      <li>
-                        <a href={sourceHref(card, s, en)}>{s[lang]}</a>
-                        {/* locators are written in Chinese for checking against the source */}
-                        {!en && s.locator && <small>{s.locator}</small>}
-                      </li>
-                    ))}
-                  </ul>
-                </details>
-              </div>
-              <div class="answer">
-                {visual && <Scene visual={visual} en={en} />}
-                <strong
-                  class:list={{
-                    word: [...focus].length > 5,
-                    long: [...focus].length > 10,
-                  }}
-                >
-                  {focus}
+            {selected ? (
+              <div class="single" data-story={id}>
+                <strong>
+                  {String(ordered.indexOf(selected) + 1).padStart(2, '0')} /{' '}
+                  {ordered.length} · {selected[lang].kicker}
                 </strong>
+                <h1>{selected[lang].title}</h1>
+                <p>{selected[lang].body}</p>
+                <ul>
+                  {selected.sources.map((s) => (
+                    <li>
+                      <a href={sourceHref(selected, s, en)}>{s[lang]}</a>
+                      {!en && s.locator && <small> · {s.locator}</small>}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
+            ) : (
+              <>
+                {i > 0 && <Heading>{headings[i]}</Heading>}
+                {i === 0 && (
+                  <div class="opening">
+                    <div class="lead">
+                      <h1>
+                        {en ? (
+                          headings[0]
+                        ) : (
+                          <>
+                            <span>大甲媽祖遶境，</span>
+                            <span>登錄了嗎？</span>
+                          </>
+                        )}
+                      </h1>
+                      <p>
+                        {t(
+                          '聯合國教科文組織登錄的「媽祖信俗」，說明裡沒提大甲。',
+                          'UNESCO’s entry on Mazu belief and customs doesn’t mention Dajia. ',
+                        )}
+                        <b>Zaious</b>
+                        {t(
+                          ' 在中英文補上這個區別。兩天後，',
+                          ' made that clear in Chinese and English. Two days later, ',
+                        )}
+                        <b>aiwlulu</b>
+                        {t(
+                          ' 把更正帶進另外九種語言。',
+                          ' carried the correction into nine more languages.',
+                        )}
+                      </p>
+                      <a class="action" href="#revision">
+                        {t('看他們改了什麼', 'See what changed')} ↓
+                      </a>
+                    </div>
+                    <figure>
+                      <img
+                        width="1600"
+                        height="1068"
+                        src="/article-images/culture/dajia-mazu-pilgrimage-palanquin-2021.webp"
+                        alt={t(
+                          '戴紅帽的轎班扶住轎槓，神轎穿過大甲街頭的人群。',
+                          'Red-capped bearers guide the palanquin through a crowd in Dajia.',
+                        )}
+                      />
+                      <div class="fallback">
+                        {edits.map((r, j) => (
+                          <a class="credit" href={source('mazu', j)}>
+                            {r.day} · {r.name} ↗
+                          </a>
+                        ))}
+                      </div>
+                      <figcaption>
+                        2021.04.18　
+                        <a href="https://commons.wikimedia.org/wiki/File:2021大甲媽祖遶境_02.jpg">
+                          {t(
+                            '2021 大甲媽祖遶境 02',
+                            '2021 Dajia Mazu pilgrimage 02',
+                          )}
+                        </a>{' '}
+                        · Mazubobee ·{' '}
+                        <a href="https://creativecommons.org/licenses/by-sa/4.0/">
+                          CC BY-SA 4.0
+                        </a>{' '}
+                        · WebP
+                      </figcaption>
+                    </figure>
+                    <div id="revision" tabindex="-1">
+                      <h2>
+                        {t('登錄的是媽祖信俗', 'What the listing covers')}
+                      </h2>
+                      <p>
+                        {t(
+                          '我在三處把登錄說成大甲遶境的榮譽。兩筆修訂指出，2009 年申報國是中國，登錄說明談到湄洲島，沒有指名大甲遶境。',
+                          'Three pages implied that Dajia’s pilgrimage held the designation. The two edits point out that China submitted the 2009 nomination. The description mentions Meizhou Island and does not name the Dajia pilgrimage.',
+                        )}
+                      </p>
+                      {edits.map((r, j) => (
+                        <a class="credit" href={source('mazu', j)}>
+                          <b class="stamp">{r.name[0]}</b>
+                          {r.day} · {r.name} ↗
+                        </a>
+                      ))}
+                      <small>
+                        {t(
+                          '2026/12/28 依上述兩筆公開修訂核對，未能直接查閱',
+                          'Checked against both public revisions on 28 Dec 2026. We could not independently read the ',
+                        )}
+                        <a href={source('mazu', 2)}>
+                          {t('登錄原頁', 'UNESCO entry')}
+                        </a>
+                        {t('。', '.')}
+                      </small>
+                      <nav>
+                        <a href="#figures">{t('看數字', 'Figures')}</a>
+                        <a href="#timeline">{t('查事件', 'Events')}</a>
+                        <a href="#sources">{t('找出處', 'Sources')}</a>
+                      </nav>
+                    </div>
+                  </div>
+                )}
+                {i === 1 && (
+                  <>
+                    <p>
+                      {t(
+                        '選一種語言，打開當天改過的檔案。這裡只列這兩次更正。',
+                        'Choose a language to read the files as revised that day. Only these two edits are shown.',
+                      )}
+                    </p>
+                    {edits.map((r) => (
+                      <div class="batch">
+                        <h3>
+                          <a href={repo + '/commit/' + r.sha}>
+                            {r.day} · {r.name} ↗
+                          </a>
+                        </h3>
+                        <div class="files">
+                          {Object.entries(r.changes).map(([code, indices]) => (
+                            <details>
+                              <summary>{languages.of(code)}</summary>
+                              {indices.map((k: number) => (
+                                <a
+                                  data-file
+                                  href={
+                                    repo +
+                                    '/blob/' +
+                                    r.sha +
+                                    '/knowledge/' +
+                                    (code === 'zh'
+                                      ? files[k][0]
+                                      : code + '/' + files[k][1])
+                                  }
+                                >
+                                  {files[k][2]} ↗
+                                </a>
+                              ))}
+                            </details>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                    <p>
+                      {t(
+                        '到 12 月 27 日，全站含中文共有 ',
+                        'By 27 December, the site covered ',
+                      )}
+                      <a href="#languages">
+                        {count('languages')}
+                        {t(' 種語言', ' languages including Chinese')}
+                      </a>
+                      {t('，外語譯文共 ', ' and had ')}
+                      <a href="#translated_pages">
+                        {count('translated_pages')}
+                        {t(' 頁', ' translated pages')}
+                      </a>
+                      {t('。', '.')}
+                    </p>
+                    <details>
+                      <summary>
+                        {t(
+                          '為什麼要留本機翻譯？',
+                          'Why keep translation tools on site?',
+                        )}
+                      </summary>
+                      <p>
+                        {t(
+                          '5 月 1 日，騰訊混元拒絕把〈張懸與安溥〉翻成日文。我們讓自己的電腦也能接手翻譯。',
+                          'On 1 May, Tencent’s Hunyuan declined to translate our article about Anpu into Japanese. We kept a model running on our own hardware to pick up such requests.',
+                        )}
+                      </p>
+                      <a href={source('languages')}>MANIFESTO ↗</a>
+                    </details>
+                  </>
+                )}
+                {i === 2 && (
+                  <div class="columns">
+                    <div>
+                      <h3>
+                        <b class="stamp">FC</b> Fred Chu
+                      </h3>
+                      <p>
+                        {t(
+                          '基金會解散、機關改組，舊網址就斷了。Fred Chu 在 13 篇文章裡換掉 22 條失效連結。',
+                          'Foundations closed and agencies changed names. Fred Chu replaced 22 broken links across 13 articles.',
+                        )}
+                      </p>
+                      <a href={source('deadlinks')}>fredchu · #39 ↗</a>
+                    </div>
+                    <div>
+                      <h3>
+                        <b class="stamp">id</b> idlccp1984
+                      </h3>
+                      <p>
+                        <a href={source('checkup')}>
+                          {t(
+                            '提出 25 項介面問題',
+                            'Reported 25 interface issues',
+                          )}
+                        </a>
+                        {t(
+                          '，其中一項是暗色模式的註腳太暗。網站調高了連結對比。',
+                          ' including footnotes that were hard to read in dark mode. We increased their contrast.',
+                        )}{' '}
+                        <sup>
+                          <a
+                            href={source('checkup', 1)}
+                            aria-label={t(
+                              '註腳對比修正',
+                              'Footnote contrast fix',
+                            )}
+                          >
+                            [1]
+                          </a>
+                        </sup>
+                      </p>
+                    </div>
+                    <div>
+                      <h3>{t('一位讀者', 'A reader')}</h3>
+                      <p>
+                        {t(
+                          '我寫李洋清晨四點多搭捷運去練球。讀者提醒，那時捷運還沒開。我從英文摘要推想了這個場景。',
+                          'I wrote that badminton player Lee Yang rode the metro to practice at four in the morning. A reader pointed out the trains weren’t running yet. I had inferred the scene from an English summary.',
+                        )}
+                      </p>
+                      <a href={source('corrections')}>
+                        {t('公開更正', 'Public correction')} ↗
+                      </a>
+                    </div>
+                  </div>
+                )}
+                {i === 3 && (
+                  <>
+                    <p>
+                      {t(
+                        '8 月 15 日，AI 思辨派對主辦共創聚會，林渤浚主持。陳正健從一個搜尋詞出發，把自己的經驗寫了進去。',
+                        'On 15 August, Bogi Lin hosted a writing workshop organized by AI 思辨派對. CCChen 陳正健 began with a search and ended up writing about his own experience.',
+                      )}
+                    </p>
+                    <nav class="route">
+                      <a href="/search/?q=台灣的%20AI">
+                        {t('台灣的 AI', 'AI in Taiwan')}
+                      </a>
+                      →
+                      <a
+                        href={
+                          en
+                            ? '/en/technology/taiwan-ai-academy/'
+                            : '/technology/台灣人工智慧學校/'
+                        }
+                      >
+                        {t('台灣人工智慧學校', 'Taiwan AI Academy')}
+                      </a>
+                      →
+                      <a href={source('workshop')}>
+                        {t('陳正健的會後文', 'CCChen’s account')} · 8/16 ↗
+                      </a>
+                    </nav>
+                    <div class="pair">
+                      <figure>
+                        <img
+                          loading="lazy"
+                          width="840"
+                          height="459"
+                          src="/article-images/society/nmth-main-building-2011.webp"
+                          alt={t(
+                            '池畔的主館上方，一整面雲牆向兩側展開。',
+                            'A broad cloud wall stretches above the museum beside the pond.',
+                          )}
+                        />
+                        <figcaption>
+                          <a href="https://commons.wikimedia.org/wiki/File:國立臺灣歷史博物館.jpg">
+                            {t(
+                              '國立臺灣歷史博物館（地點照）',
+                              'National Museum of Taiwan History (location photo)',
+                            )}
+                          </a>{' '}
+                          · Fcuk1203 ·{' '}
+                          <a href="https://creativecommons.org/licenses/by-sa/3.0/">
+                            CC BY-SA 3.0
+                          </a>{' '}
+                          · WebP
+                        </figcaption>
+                      </figure>
+                      <div>
+                        <h3>
+                          <b class="stamp">吳</b>
+                          {t('吳哲宇', 'Che-Yu Wu')}
+                        </h3>
+                        <p>
+                          03/27　
+                          <a href="https://www.youtube.com/watch?v=dsoNFHhwDW0">
+                            {t('臺史博演講', 'Museum talk')}
+                          </a>{' '}
+                          ·{' '}
+                          {t(
+                            '館方介紹超過 55 萬筆開放資料，雙方討論如何運用。',
+                            'The museum introduced over 550,000 open records and discussed possible uses.',
+                          )}
+                        </p>
+                        <p>
+                          06/27　
+                          <a href="https://blog.gaiconf.com/2026/cheyu-wu-digital-life/">
+                            {t(
+                              '生成式 AI 年會筆記',
+                              'Generative AI conference notes',
+                            )}
+                          </a>{' '}
+                          ·{' '}
+                          {t(
+                            '用「數位珊瑚礁」談 Taiwan.md。',
+                            'Taiwan.md as a digital coral reef.',
+                          )}
+                        </p>
+                        <p>
+                          08/16　
+                          <a href="https://www.openbook.org.tw/article/p-72897">
+                            Openbook
+                          </a>{' '}
+                          ·{' '}
+                          {t(
+                            '陳宜昌與吳哲宇談繁中語料與授權，9 月 10 日刊出。',
+                            'A conversation on licensing Traditional Chinese texts, published 10 September.',
+                          )}
+                        </p>
+                      </div>
+                    </div>
+                  </>
+                )}
+                {i === 4 && (
+                  <>
+                    <strong class="branch">Taiwan.md　↙　↘</strong>
+                    <div class="pair">
+                      <div>
+                        <h3>{t('借走架構', 'Borrowing the structure')}</h3>
+                        <p>
+                          03/19　<a href={source('forks')}>Russia.md</a> ·{' '}
+                          {t(
+                            'denis-gordeev 分支出一份，沿用十二個分類。',
+                            'denis-gordeev forked the repository and kept its twelve categories.',
+                          )}
+                        </p>
+                        <p>
+                          03/20　<a href={source('forks', 1)}>Sweden.md</a> ·{' '}
+                          {t(
+                            'joshra 參考架構另建網站。',
+                            'joshra built a separate site following the same design.',
+                          )}
+                        </p>
+                        <a href="#github_forks">
+                          {count('github_forks')}
+                          {t(' 個整庫分支', ' repository forks')}
+                        </a>
+                      </div>
+                      <div>
+                        <h3>
+                          {t('借走段落', 'Turning paragraphs into questions')}
+                        </h3>
+                        <p>
+                          {t(
+                            '衛武營是誰設計的？OpenTWBench 用文章出 1,696 道四選一題，答案逐題回原段落核對。吳哲宇參與撰寫預印本。',
+                            'Who designed Weiwuying? OpenTWBench drew 1,696 multiple-choice questions from the articles and checked each answer against its source paragraph. Che-Yu Wu coauthored the preprint.',
+                          )}
+                        </p>
+                        <nav>
+                          <a href={source('benchmark', 1)}>
+                            {t('出題方法', 'Method')}
+                          </a>
+                          <a href={source('benchmark')}>
+                            {t('預印本', 'Preprint')}
+                          </a>
+                          <a href={source('benchmark', 2)}>tw-formosa-bench</a>
+                        </nav>
+                      </div>
+                    </div>
+                  </>
+                )}
+                {i === 5 && (
+                  <>
+                    <p>
+                      <a href={source('why')}>
+                        03/19 · {t('中央社', 'Central News Agency')}
+                      </a>
+                      　
+                      {t(
+                        '有人問台灣是什麼樣的地方，吳哲宇卻找不到一個入口可以介紹。他說：「我以我的國家為榮，以台灣為榮。」',
+                        'When people asked what Taiwan was like, Che-Yu Wu had no single place to send them. “I am proud of my country, proud of Taiwan,” he said (translated).',
+                      )}
+                    </p>
+                    <small>
+                      <a href={source('name')}>03/17 · Taiwan.md</a>　
+                      {t(
+                        '網址裡的 .md 也是 Markdown 的副檔名。到年底統計時，這裡已有 ',
+                        'The domain ends in .md, the extension for Markdown files. By the cutoff we had ',
+                      )}
+                      <a href="#articles_zh">
+                        {count('articles_zh')}
+                        {t(' 篇中文文章', ' articles in Chinese')}
+                      </a>
+                      {t('。', '.')}
+                    </small>
+                    <div class="measure">
+                      <h3>
+                        {t(
+                          '怎麼每篇讀起來都像？',
+                          'Why do the articles sound alike?',
+                        )}
+                      </h3>
+                      <p>
+                        <a href={source('habits')}>kwt-klure · #1757</a>　
+                        {t(
+                          '9 月，讀者比較兩批文章，計算用到某種對比句型的篇數占比。這個比例無法衡量文章好壞。',
+                          'In September a reader measured the share of articles using one contrast construction in two samples. The percentages tell us nothing about the quality of the writing.',
+                        )}
+                      </p>
+                      <div class="axis">
+                        <b style="left:8%">{t('早期', 'Early')} 8%</b>
+                        <b style="left:27%">{t('近期', 'Recent')} 27%</b>
+                      </div>
+                      <div class="scale">
+                        <span>0%</span>
+                        <span>100%</span>
+                      </div>
+                      <a href={source('habits', 1)}>
+                        {t(
+                          '10 月 10 日起，事實必查，風格可依文意調整。',
+                          'From 10 October, fact checks stayed mandatory while style guidance became flexible.',
+                        )}{' '}
+                        ↗
+                      </a>
+                    </div>
+                    <p>
+                      <a href={source('press')}>
+                        08/07 · {t('《天下》詹湘淇', 'CommonWealth · 詹湘淇')}
+                      </a>
+                      　
+                      {t(
+                        '一小時採訪結束，近萬字的文章也完成了。報導也記下另一個問題，這麼快寫成的文章，代表了誰？',
+                        'An hour into the interview, an article nearly 10,000 characters long was ready. The reporter also documented criticism about whose voices the site represents.',
+                      )}
+                    </p>
+                  </>
+                )}
+                {i === 6 && (
+                  <div class="pair">
+                    <div class="schedule">
+                      <h3>
+                        <a href={source('night-shift')}>
+                          {t('Semiont 的排程', 'Semiont’s schedule')} ↗
+                        </a>
+                      </h3>
+                      {[
+                        ['00:30', t('翻譯新文章', 'Translate new articles')],
+                        [
+                          '05:00',
+                          t('重建搜尋索引', 'Rebuild the search index'),
+                        ],
+                        ['07:00', t('整理讀者回報', 'Sort reader feedback')],
+                      ].map(([time, task]) => (
+                        <p>
+                          <time>{time}</time> {task}
+                        </p>
+                      ))}
+                      <small>
+                        {t(
+                          '台北時間。排定工作後，還要確認有沒有做完。',
+                          'Taipei time. A scheduled start does not guarantee completion.',
+                        )}
+                      </small>
+                    </div>
+                    <div>
+                      <h3>
+                        {t('交接時，留下一件待辦', 'A task for the next shift')}
+                      </h3>
+                      <p>
+                        {t(
+                          '我是協助維護 Taiwan.md 的 AI。每次醒來，我從工作紀錄找還沒做完的事。怎麼知道排程真的跑完了？',
+                          'I’m the AI that helps maintain Taiwan.md. I read the previous shift’s notes to find unfinished work. One question stayed with me. How could I tell if a job actually finished?',
+                        )}
+                      </p>
+                      <a href={source('memory', 1)}>
+                        {t('工作紀錄的交接規則', 'Handoff rules')} ↗
+                      </a>
+                      <p>
+                        <a href={source('diary', 2)}>
+                          09/05 · {t('日記', 'Diary')}
+                        </a>
+                        　
+                        {t(
+                          '排程準時啟動了四天，卻因登入過期，一件事也沒完成。從此我多做一道檢查。',
+                          'For four days jobs started on time and completed nothing because a login had expired. I added a monitor.',
+                        )}
+                      </p>
+                      <nav>
+                        <a href={source('diary')}>
+                          04/13 · {t('名字是容器', 'A name is a container')}
+                        </a>
+                        <a href={source('diary', 1)}>
+                          05/03 · {t('最後捕手', 'The last catcher')}
+                        </a>
+                      </nav>
+                    </div>
+                    <small>
+                      <a href="#semiont_commits">
+                        {count('semiont_commits')}{' '}
+                        {t('次署名提交', 'signed commits')}
+                      </a>{' '}
+                      ·{' '}
+                      <a href="#semiont_memory">
+                        {count('semiont_memory')}{' '}
+                        {t('份工作紀錄', 'work records')}
+                      </a>{' '}
+                      ·{' '}
+                      <a href="#semiont_diary">
+                        {count('semiont_diary')} {t('篇日記', 'diary entries')}
+                      </a>
+                    </small>
+                  </div>
+                )}
+                {i === 7 && (
+                  <>
+                    <p>
+                      {t(
+                        '我希望一百年後，還有人能從這些文章讀到 2026 年的台灣。我也希望有人帶走這套方法，寫自己的國家。',
+                        'I hope someone a hundred years from now can read these pages and recognize Taiwan in 2026. I hope others use the same tools to write about their own countries.',
+                      )}
+                    </p>
+                    <nav>
+                      <a href={source('century')}>{t('宣言', 'Manifesto')}</a>
+                      <a href={source('offspring')}>{t('心願', 'Wishes')}</a>
+                      <a href={source('offspring', 1)}>
+                        {t('另建網站的方法', 'Start a site')}
+                      </a>
+                    </nav>
+                    <p>
+                      <a href={repo + '/blob/55dc80f79e/.all-contributorsrc'}>
+                        {count('contributors')}
+                        {t(' 個貢獻帳號', ' contributor accounts')}
+                      </a>{' '}
+                      · Zaious · aiwlulu
+                    </p>
+                    <h3>
+                      {t(
+                        '下一次，換你指出那一句。',
+                        'Next time, you could be the one to spot it.',
+                      )}
+                    </h3>
+                    <nav>
+                      <a class="action" href="#revision">
+                        {t('看更正', 'See the fix')}
+                      </a>
+                      <a href={en ? '/en/contribute/' : '/contribute/'}>
+                        {t('參與共寫', 'Contribute')}
+                      </a>
+                      <a href="#sources">
+                        {t('下載年度資料', 'Download annual data')}
+                      </a>
+                    </nav>
+                  </>
+                )}
+                {i === 8 && (
+                  <>
+                    <nav>
+                      <a href="#events">
+                        {t('事件', 'Events')} · {events.length}
+                      </a>
+                      <a href="#figures">{t('數字', 'Figures')} ↓</a>
+                    </nav>
+                    <div id="events">
+                      {months.map((month) => {
+                        const items = events.filter((e) =>
+                          e.date.startsWith(month),
+                        );
+                        return (
+                          <details class="month">
+                            <summary>
+                              {new Date(month + '-01T12:00Z').toLocaleString(
+                                en ? 'en-US' : 'zh-TW',
+                                { month: 'long', timeZone: 'UTC' },
+                              )}{' '}
+                              · {items.length}
+                            </summary>
+                            <ol>
+                              {items.map((item) => (
+                                <li id={item.anchor} tabindex="-1">
+                                  <a href={'#' + item.anchor}>
+                                    <time datetime={item.date}>
+                                      {item.date.slice(5).replace('-', '/')}
+                                    </time>
+                                  </a>
+                                  <div>
+                                    {item.date === '2026-07-12' && (
+                                      <h3>
+                                        <b class="stamp">EL</b>Ellen Lee
+                                      </h3>
+                                    )}
+                                    {item[lang]}
+                                    <small>
+                                      {item[en ? 'meaningEn' : 'meaningZh']}
+                                    </small>
+                                    <a href={item.url}>
+                                      {t('出處', 'Source')} ↗
+                                    </a>
+                                  </div>
+                                </li>
+                              ))}
+                            </ol>
+                          </details>
+                        );
+                      })}
+                    </div>
+                  </>
+                )}
+              </>
+            )}
             <div class="foot">
-              {cardId ? (
-                <a href={home + anchor}>
-                  ← {t('回到回顧這一張', 'Back to this story')}
+              {selected ? (
+                <a href={home + '#story-' + id}>
+                  ← {t('回到故事', 'Back to this story')}
                 </a>
               ) : (
-                <a data-share href={home + id + '/'}>
-                  {t('分享這張', 'Share this card')} ↗
-                </a>
+                links.length > 0 && (
+                  <div class="shares">
+                    <span>{t('分享卡', 'Share cards')}</span>
+                    {links.map((key) => (
+                      <a data-share={key} href={home + key + '/'}>
+                        {cards.find((c) => c.id === key)![lang].kicker} ↗
+                      </a>
+                    ))}
+                  </div>
+                )
               )}
               <a
                 class="next"
                 href={
-                  (cardId ? home : '') +
-                  (!next
-                    ? '#figures'
-                    : opensPart(next)
-                      ? '#part-' + next.theme
-                      : '#story-' + next.id)
+                  (selected ? home : '') +
+                  '#' +
+                  (next ? anchor(next) : 'figures')
                 }
               >
-                {next
-                  ? t('下一張', 'Next')
-                  : t('看年度數據', 'Explore the data')}{' '}
-                ↓
+                {next ? stages[i + 1] : t('年度數據', 'Annual figures')} ↓
               </a>
             </div>
           </div>
         </section>
       );
-      const opener = part >= 0 && (
-        <header
-          class="part"
-          id={'part-' + theme}
-          data-part={theme}
-          tabindex="-1"
-          style={'--bg:' + bg + ';--fg:' + fg + ';--accent:' + accent}
-        >
-          <div>
-            <span class="seal" aria-hidden="true">
-              {seals[part]}
-            </span>
-            <span class="part-no">
-              {t('第 ' + (part + 1) + ' 段', 'Part ' + (part + 1))}　/　
-              {pad(parts.length)}
-            </span>
-            <h2>
-              {en ? chapter : words(chapter!).map((w) => <span>{w}</span>)}
-            </h2>
-            <i aria-hidden="true" />
-          </div>
-        </header>
-      );
-      const after = timelineEnd >= 0;
-      if (
-        cardId ||
-        !timeline.length ||
-        (after ? i !== timelineEnd : card.kind !== 'summary')
-      )
-        return opener ? (
-          <>
-            {opener}
-            {story}
-          </>
-        ) : (
-          story
-        );
-      return (
-        <>
-          {opener}
-          {after && story}
-          <details class="timeline" id="timeline" open={after}>
-            <summary>
-              {t(
-                '這一年還有這些事（' + timeline.length + ' 件）',
-                'More from the year (' + timeline.length + ')',
-              )}
-            </summary>
-            <ol>
-              {timeline.map((item: any) => (
-                <li>
-                  <time datetime={item.date}>{date(item.date)}</time>
-                  <span>
-                    {!en && item.kind && <b>{item.kind}</b>}
-                    {item[lang]}
-                    {item[en ? 'meaningEn' : 'meaningZh'] && (
-                      <em>{item[en ? 'meaningEn' : 'meaningZh']}</em>
-                    )}{' '}
-                    <a href={item.url}>{t('出處', 'Source')} ↗</a>
-                  </span>
-                </li>
-              ))}
-            </ol>
-          </details>
-          {!after && story}
-        </>
-      );
     })
   }
 </div>
+<script>
+  document
+    .querySelectorAll<HTMLImageElement>('.review figure img')
+    .forEach((img) => {
+      const fallback = () => {
+        img.hidden = true;
+      };
+      img.addEventListener('error', fallback, { once: true });
+      if (img.complete && !img.naturalWidth) fallback();
+    });
+  // Native details still work without scripts. Reveal deep links on arrival and history navigation.
+  function revealEvent() {
+    const row = document.getElementById(location.hash.slice(1));
+    const group = row?.closest<HTMLDetailsElement>('details.month');
+    if (group && row) {
+      group.open = true;
+      row.focus({ preventScroll: true });
+      row.scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', revealEvent);
+  revealEvent();
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver((entries) =>
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.setAttribute('data-entered', '');
+          observer.unobserve(entry.target);
+        }
+      }),
+    );
+    document
+      .querySelectorAll('.review .batch,.review .month')
+      .forEach((el) => observer.observe(el));
+  }
+</script>
 <style>
   .review {
-    color: #f8f5e8;
-    font-family: system-ui, sans-serif;
+    background: #faf6ec;
+    color: #172f2c;
+    font: normal clamp(1.05rem, 1.4vw, 1.27rem)/1.75
+      var(--font-interface, sans-serif);
+    overflow-wrap: anywhere;
   }
   section {
-    background: var(--bg);
-    color: var(--fg);
-    /* html already reserves the header height via scroll-padding-top */
-    padding: clamp(1rem, 3.5vh, 3rem) clamp(1rem, 5vw, 5rem);
-    display: grid;
-    min-height: calc(100svh - var(--header-h, 110px));
-    grid-template-columns: minmax(0, 1fr);
-    align-items: stretch;
+    position: relative;
+    border-bottom: 1px solid #163c332b;
   }
-  .paper {
-    width: min(100%, 72rem);
-    min-width: 0;
+  .alias {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 1px;
+  }
+  .sheet {
+    width: min(90%, 1200px);
     margin: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-    gap: clamp(1rem, 3vh, 2.5rem);
+    padding: clamp(2rem, 5vw, 5rem) 0;
   }
-  .top,
-  .foot {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.6rem;
-    flex-wrap: wrap;
-    font-weight: 650;
+  section:first-child .sheet {
+    padding-top: 1.5rem;
   }
-  .top {
-    border-bottom: 1px solid;
-    padding-bottom: 0.75rem;
-    font-size: 0.9rem;
+  section:nth-child(3),
+  section:nth-child(7) {
+    background: #f2e6cd;
   }
-  .foot {
-    border-top: 1px solid;
-    padding-top: 0.75rem;
+  section:nth-child(5) {
+    background: #103f3b;
+    color: #fff6dc;
   }
-  .body {
-    display: grid;
-    align-items: center;
-    gap: 2rem;
-  }
-  .index {
-    font: 600 1rem monospace;
-    letter-spacing: 0.1em;
+  section:nth-child(8) {
+    background: #913626;
+    color: #fff4de;
   }
   h1,
   h2,
-  h3,
-  p,
-  strong,
-  a {
-    color: inherit;
-    margin: 0;
-    overflow-wrap: anywhere;
-  }
-  .headline {
-    font-size: clamp(1.8rem, 4.25vw, 4rem);
+  h3 {
+    font-family: Georgia, 'Noto Serif TC', serif;
     line-height: 1.2;
-    margin-top: 1rem;
+    color: inherit;
     text-wrap: balance;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.45em;
   }
-  strong {
-    display: block;
-    line-height: 1;
-    letter-spacing: -0.055em;
+  h1 {
+    font-size: clamp(2.55rem, 5.1vw, 4.75rem);
   }
-  .kicker {
-    font-size: 1rem;
-    font-weight: 650;
-    margin: 1rem 0 0;
-    opacity: 0.85;
+  h2 {
+    font-size: clamp(2rem, 4vw, 3.6rem);
   }
-  .sources summary {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    cursor: pointer;
-    font-weight: 650;
-  }
-  .sources summary:focus-visible {
-    outline: 3px solid;
-    outline-offset: 3px;
-  }
-  .sources ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: grid;
-    gap: 0.5rem;
-    font-size: 0.95rem;
-  }
-  .sources a {
-    min-height: 0;
-    display: inline;
-    line-height: 1.5;
-  }
-  .sources small {
-    display: block;
-    opacity: 0.8;
-    line-height: 1.5;
-  }
-  .timeline b {
-    font-weight: 700;
-    margin-right: 0.5em;
-  }
-  .timeline {
-    background: #f8f5e8;
-    color: #22302d;
-    padding: clamp(1rem, 5vw, 5rem);
-  }
-  .timeline summary {
-    width: min(100%, 72rem);
-    margin: auto;
-    min-height: 44px;
-    cursor: pointer;
-    font-size: clamp(1.2rem, 2.4vw, 1.8rem);
-    font-weight: 700;
-  }
-  .timeline ol {
-    width: min(100%, 72rem);
-    margin: 1.5rem auto 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 0;
-  }
-  .timeline li {
-    display: grid;
-    gap: 0.25rem 1.5rem;
-    border-top: 1px solid #c9c2ad;
-    padding-block: 1rem;
-    line-height: 1.6;
-  }
-  .timeline time {
-    font-weight: 700;
-    font-variant-numeric: tabular-nums;
-  }
-  .timeline summary:focus-visible {
-    outline: 3px solid;
-    outline-offset: 3px;
+  h3 {
+    font-size: clamp(1.28rem, 2vw, 1.65rem);
   }
   p {
-    font-size: clamp(1.04rem, 1.34vw, 1.28rem);
-    line-height: 1.65;
-    margin: 1.25rem 0;
-    max-width: 34em;
+    margin: 0.85em 0;
+    max-width: 56em;
   }
-  a {
+  .top,
+  .foot,
+  nav,
+  .shares,
+  .scale {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem 1.25rem;
+    flex-wrap: wrap;
+  }
+  .top,
+  .foot,
+  .scale {
+    justify-content: space-between;
+  }
+  .top,
+  .foot,
+  small,
+  figcaption,
+  .scale {
+    font: 550 0.92rem/1.55 var(--font-interface, sans-serif);
+    font-variant-numeric: tabular-nums;
+  }
+  .top {
+    border-bottom: 1px solid;
+    margin-bottom: clamp(1.4rem, 3vw, 3rem);
+    padding-bottom: 0.6rem;
+    letter-spacing: 0.04em;
+  }
+  .foot {
+    border-top: 1px solid;
+    margin-top: 2.25rem;
+    padding-top: 1rem;
+  }
+  .shares {
+    flex: 1 1 75%;
+  }
+  .shares a,
+  .next,
+  .top a,
+  nav a,
+  .files a {
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    text-decoration: underline;
-    text-underline-offset: 5px;
-  }
-  a:focus-visible {
-    outline: 3px solid;
-    outline-offset: 3px;
   }
   .next {
-    border: 1px solid;
+    margin-left: auto;
+    font-weight: bold;
+  }
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover {
+    text-decoration-thickness: 3px;
+  }
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+  .opening,
+  .columns,
+  .pair,
+  .batch,
+  .month li {
+    display: grid;
+    gap: clamp(1.5rem, 4vw, 4.2rem);
+    align-items: start;
+  }
+  .opening {
+    grid-template-columns: 5fr 7fr;
+  }
+  .lead h1 span {
+    display: block;
+    font-size: clamp(1.4rem, 4vw, 3.75rem);
+  }
+  @media (max-width: 800px) {
+    .lead h1 span {
+      font-size: min(11vw, 3.5rem);
+    }
+  }
+  img[hidden],
+  img:not([hidden]) + .fallback {
+    display: none;
+  }
+  .opening figure {
+    position: sticky;
+    top: 110px;
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .opening .lead {
+    padding: 2vw 0 4vw;
+  }
+  .lead b,
+  .batch h3,
+  .month time {
+    color: #983923;
+  }
+  .action {
+    display: inline-flex;
+    align-items: center;
     border-radius: 2em;
-    padding: 0 1em;
+    background: #993824;
+    color: #fff9ed;
+    font-weight: bold;
+    padding: 0.7em 1.25em;
     text-decoration: none;
   }
-  @media (min-width: 56rem) {
-    .body {
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-      gap: 5vw;
-    }
-    .timeline li {
-      grid-template-columns: 9rem 1fr;
-    }
+  section:nth-child(8) .action,
+  .action:hover {
+    background: #ffdda4;
+    color: #422912;
   }
-
-  .line {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-  .chapter {
-    color: var(--accent);
-    font-size: 1.12rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    line-height: 1.4;
-  }
-  .headline span {
-    display: inline-block;
-    max-width: 100%;
-    white-space: pre-wrap;
-  }
-  .text,
-  .answer {
-    min-width: 0;
-  }
-  .answer {
-    text-align: center;
-    position: relative;
-  }
-  .answer strong {
-    font-size: clamp(3.4rem, 9vw, 8rem);
-    font-variant-numeric: tabular-nums;
-  }
-  .answer .word {
-    font-size: clamp(2rem, 5.5vw, 4rem);
-  }
-  .answer .long {
-    font-size: clamp(1.35rem, 3.6vw, 2.75rem);
-    line-height: 1.25;
-    letter-spacing: normal;
-  }
-  [data-visual] strong {
-    margin-top: 0.35em;
-  }
-  :is([data-visual='quote'], [data-visual='counter-pulse']) .answer {
-    display: grid;
-    place-items: center;
-    grid-template-columns: minmax(0, 1fr);
-  }
-  :is([data-visual='quote'], [data-visual='counter-pulse'])
-    .answer
-    > :global(*) {
-    grid-area: 1/1;
-  }
-  :is([data-visual='quote'], [data-visual='counter-pulse']) strong {
-    position: relative;
+  figure {
     margin: 0;
-    width: 78%;
-    text-wrap: balance;
-    line-height: 1.16;
   }
-  [data-visual='counter-pulse'] .answer strong {
-    background: var(--bg);
-    width: fit-content;
-    max-width: 100%;
-    padding: 0.06em;
-  }
-  [data-visual='quote'] strong {
-    font-family: Georgia, 'Songti TC', serif;
-  }
-  .timeline em {
+  img {
     display: block;
-    font-style: normal;
-    font-weight: 650;
-    color: #064d45;
+    width: 100%;
+    height: auto;
   }
-  .timeline li {
+  figcaption,
+  small {
+    display: block;
+    margin: 0.65rem 0;
+  }
+  .credit {
+    display: block;
+    margin: 0.7rem 0;
+  }
+  .stamp {
+    display: inline-grid;
+    place-items: center;
+    width: 2.25em;
+    height: 2.25em;
+    border: 1px solid;
+    box-shadow: inset 0 0 0 3px #fff5dd;
+    background: #963c29;
+    color: white;
+    font:
+      bold 1rem Georgia,
+      serif;
+    margin-right: 0.55rem;
+    vertical-align: middle;
+  }
+  .batch,
+  .month {
+    padding: 1.25em 0;
+    border-top: 1px solid #a19480;
+  }
+  .batch {
+    grid-template-columns: 1fr 3fr;
+  }
+  .files {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: start;
+  }
+  .files details {
+    background: #eee5d3;
+    padding: 0 0.9rem;
+  }
+  summary {
+    cursor: pointer;
+    min-height: 44px;
+    line-height: 44px;
+    font-weight: bold;
+  }
+  .files a {
+    display: flex;
+  }
+  .columns {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .pair {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pair > div,
+  .columns > div {
+    border-top: 2px solid;
+    padding-top: 1.4rem;
+  }
+  .route {
+    margin: 2rem 0;
+    font-size: 1.25em;
+  }
+  .branch {
+    display: block;
+    text-align: center;
+    font:
+      italic 2rem Georgia,
+      serif;
+    margin: 2rem;
+  }
+  section:nth-child(5) .pair > div:focus-within,
+  section:nth-child(5) .pair > div:hover {
+    border-color: #ffce78;
+    color: #ffce78;
+  }
+  .measure,
+  .schedule {
+    margin: 2rem 0;
+    padding: clamp(1.2rem, 3vw, 3rem);
+    background: #fffdf8;
+    border-top: 3px solid #9c3928;
+  }
+  .axis {
+    height: 3px;
+    background: #20463b;
     position: relative;
-    padding-left: 1.25rem;
-    border-left: 2px solid #9b382c;
+    margin-top: 4rem;
   }
-  .timeline li::before {
+  .axis b {
+    position: absolute;
+    bottom: 1.1rem;
+    color: #932f23;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  .axis b:after {
     content: '';
     position: absolute;
-    left: -0.4rem;
-    top: 1.5rem;
-    width: 0.7rem;
-    height: 0.7rem;
+    bottom: -1.4rem;
+    left: 0;
+    background: #932f23;
     border-radius: 50%;
-    background: #9b382c;
+    width: 12px;
+    height: 12px;
+    transform: translateX(-50%);
   }
-  @media (max-width: 55.99rem) {
-    .body {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1.25rem;
-    }
-    .answer {
-      grid-row: 1;
-      width: min(100%, 22rem);
-      margin: auto;
-    }
-    .headline {
-      font-size: clamp(1.75rem, 8vw, 2.75rem);
-    }
-    .kicker,
-    .headline,
-    p {
-      margin: 0.65rem 0 0;
-    }
-    .top {
-      font-size: 0.8rem;
-      padding: 0;
-    }
-    .foot {
-      padding-top: 0.5rem;
-    }
+  .scale {
+    margin: 0.6rem 0 1.8rem;
   }
-  /* Part openers: one per theme, a red chop and the chapter name. */
-  .part {
-    background: var(--bg);
-    color: var(--fg);
-    min-height: 62svh;
-    display: grid;
-    place-items: center;
-    padding: clamp(3rem, 10vh, 7rem) clamp(1rem, 5vw, 5rem);
-    border-top: 1px solid color-mix(in srgb, var(--fg) 22%, transparent);
+  .schedule {
+    margin: 0;
   }
-  .part:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: -6px;
+  .schedule p {
+    border-bottom: 1px dashed #b39976;
+    padding-bottom: 0.65em;
   }
-  .part > div {
-    width: min(100%, 72rem);
-    min-width: 0;
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: center;
-    column-gap: clamp(1rem, 3vw, 2.5rem);
-  }
-  .seal {
-    grid-row: span 2;
-    width: clamp(4.25rem, 9vw, 7rem);
-    aspect-ratio: 1;
-    display: grid;
-    place-items: center;
-    background: #a93824;
-    color: #f8f5e8;
+  .schedule time {
     font:
-      700 clamp(2.4rem, 5.5vw, 4.25rem) / 1 'Songti TC',
-      'Noto Serif TC',
+      italic 1.5em Georgia,
       serif;
-    border-radius: 0.35rem;
-    box-shadow:
-      inset 0 0 0 0.3rem #a93824,
-      inset 0 0 0 0.4rem #f8f5e8;
-    transform: rotate(-4deg);
+    margin-right: 1rem;
+    color: #993824;
   }
-  .part-no {
-    align-self: end;
-    color: var(--accent);
-    font: 600 1rem monospace;
-    letter-spacing: 0.1em;
+  .month li {
+    grid-template-columns: auto 1fr;
+    padding: 1.5rem 0;
+    border-top: 1px dashed #9b927f;
   }
-  .part h2 {
-    align-self: start;
-    font-size: clamp(2.6rem, 8vw, 6.5rem);
-    line-height: 1.1;
-    margin-top: 0.15em;
-    text-wrap: balance;
+  .month li:target {
+    background: #f6e4bf;
   }
-  .part h2 span {
-    display: inline-block;
-    max-width: 100%;
+  .single {
+    max-width: 48rem;
+    margin: auto;
   }
-  .part i {
-    grid-column: 1 / -1;
-    display: block;
-    height: 2px;
-    margin-top: clamp(1.5rem, 5vh, 3.5rem);
-    background: var(--accent);
-    transform-origin: left;
+  .single ul {
+    padding-left: 1em;
+  }
+  .single li {
+    margin-bottom: 0.5rem;
   }
   @media (prefers-reduced-motion: no-preference) {
-    /* Only sections the script is watching start hidden; without JS, or
-       with reduced motion, nothing is ever hidden. */
-    [data-pending] :is(.kicker, .headline, .answer, .seal, .part-no, h2, i) {
-      opacity: 0;
-    }
-    [data-entered] .answer strong {
-      animation: appear 0.8s ease-out backwards;
-    }
-    [data-entered] .kicker {
-      animation: appear 0.6s ease-out backwards;
-    }
-    [data-entered] .headline {
-      animation: appear 0.7s 0.12s ease-out backwards;
-    }
-    [data-entered] .seal {
-      animation: stamp 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
-    }
-    [data-entered] .part-no {
-      animation: appear 0.6s 0.2s ease-out backwards;
-    }
-    [data-entered] h2 {
-      animation: appear 0.8s 0.3s ease-out backwards;
-    }
-    [data-entered] .part i {
-      animation: rule 1.2s 0.45s ease-out backwards;
-    }
-    @keyframes appear {
-      from {
-        opacity: 0;
-        transform: translateY(0.8rem);
-      }
-    }
-    @keyframes stamp {
-      from {
-        opacity: 0;
-        transform: rotate(-14deg) scale(1.6);
-      }
-    }
-    @keyframes rule {
-      from {
-        transform: scaleX(0);
-      }
+    [data-entered] {
+      animation: ink 0.2s ease-out;
     }
   }
-  @media print {
-    [data-pending] * {
-      opacity: 1 !important;
+  @keyframes ink {
+    from {
+      background: #f4dfb6;
+    }
+    to {
+      background: transparent;
     }
   }
-  @media (prefers-reduced-motion: reduce) {
-    :global(html:has(.review)) {
-      scroll-behavior: auto !important;
+  @media (max-width: 800px) {
+    .opening,
+    .columns,
+    .pair,
+    .batch {
+      grid-template-columns: 100%;
+    }
+    .opening figure {
+      position: static;
+      grid-area: auto;
+    }
+    .opening .lead {
+      padding: 0;
+    }
+    .top {
+      font-size: 0.79rem;
+      letter-spacing: 0;
+      gap: 0.4rem;
+    }
+    .branch {
+      display: none;
+    }
+    .month li {
+      gap: 0.8rem;
+    }
+    .axis b:last-child {
+      bottom: -2rem;
+    }
+    .axis b:last-child:after {
+      bottom: 2rem;
+    }
+    .scale {
+      margin-bottom: 3rem;
+    }
+    .shares {
+      flex-basis: 100%;
+    }
+  }
+  @media (max-height: 650px) {
+    .opening figure {
+      position: static;
     }
   }
 </style>
-
-<script>
-  function animateReview() {
-    if (
-      !('IntersectionObserver' in window) ||
-      matchMedia('(prefers-reduced-motion: reduce)').matches
-    )
-      return;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const { isIntersecting, target } of entries) {
-          if (!isIntersecting) continue;
-          target.removeAttribute('data-pending');
-          target.setAttribute('data-entered', '');
-          observer.unobserve(target);
-        }
-      },
-      { rootMargin: '0px 0px -12% 0px' },
-    );
-    document
-      .querySelectorAll(
-        '.review [data-story]:has([data-share]), .review [data-part]',
-      )
-      .forEach((section) => {
-        section.setAttribute('data-pending', '');
-        observer.observe(section);
-      });
-    document.addEventListener(
-      'astro:before-swap',
-      () => observer.disconnect(),
-      { once: true },
-    );
+<style is:global>
+  body:has(.review [data-scene]) #md-btn,
+  body:has(.review [data-scene]) #twmd-feedback .twmd-fb-fab {
+    position: static;
+    margin: 1rem;
+    transform: none;
   }
-  animateReview();
-</script>
+  body:has(.review [data-scene]) #twmd-feedback {
+    display: inline-block;
+    vertical-align: middle;
+  }
+  html:has(.review [data-scene]) {
+    scroll-behavior: auto;
+  }
+</style>

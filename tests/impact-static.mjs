@@ -1,3 +1,8 @@
+import {
+  cards as shareCards,
+  timeline,
+  themes,
+} from '../src/utils/impact/review.mjs';
 import { parse } from 'parse5';
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
@@ -59,7 +64,12 @@ for (const prefix of ['/', '/en/'])
     );
     for (const link of links) {
       const href = attr(link, 'href');
-      if (href.startsWith('#')) assert(ids.includes(href.slice(1)), href);
+      if (href.startsWith('#'))
+        assert.equal(
+          all(doc, (n) => attr(n, 'id') === href.slice(1)).length,
+          1,
+          href,
+        );
     }
     assert(text(article).includes(data.coverage.searchConsoleEnd));
     const stats = tag(
@@ -80,6 +90,52 @@ for (const prefix of ['/', '/en/'])
       console.log(path, '3 highlights, annual link and language switch OK');
       continue;
     }
+    const [review] = all(doc, (n) => attr(n, 'class') === 'review');
+    const fragments = all(review, (n) => attr(n, 'id')).map((n) =>
+      attr(n, 'id'),
+    );
+    assert.equal(new Set(fragments).size, fragments.length);
+    for (const fragment of [
+      ...themes.map((t) => 'part-' + t),
+      ...shareCards.map((c) => 'story-' + c.id),
+      'timeline',
+      'revision',
+    ])
+      assert(fragments.includes(fragment), fragment);
+    const shareLinks = tag(review, 'a').filter(
+      (n) => attr(n, 'data-share') !== undefined,
+    );
+    assert.deepEqual(
+      shareLinks.map((n) => attr(n, 'href')).sort(),
+      shareCards.map((c) => path + c.id + '/').sort(),
+    );
+    const eventRows = tag(review, 'li');
+    assert.deepEqual(
+      eventRows.map((n) => attr(tag(n, 'a').at(-1), 'href')),
+      timeline.map((e) => e.url),
+    );
+    const edits = tag(review, 'a')
+      .filter((n) => attr(n, 'data-file') !== undefined)
+      .map((n) => decodeURI(attr(n, 'href')));
+    assert.equal(new Set(edits).size, 19);
+    for (const [sha, count] of [
+      ['fe60e1a69f', 6],
+      ['9ceb5349d4', 13],
+    ])
+      assert.equal(
+        edits.filter((h) => h.includes('/blob/' + sha)).length,
+        count,
+      );
+    assert.equal(tag(review, 'img').length, 2);
+    for (const img of tag(review, 'img'))
+      assert(
+        attr(img, 'alt') && attr(img, 'src').startsWith('/article-images/'),
+      );
+    const tables = tag(article, 'table');
+    assert.deepEqual(
+      tag(tables[1], 'tr').map((n) => text(tag(n, 'td').at(-1))),
+      Object.values(data.monthly).map((m) => fmt(m.searchClicks)),
+    );
     const cards = all(article, (n) => attr(n, 'data-metric'));
     assert.deepEqual(
       cards.map((n) => attr(n, 'id')).sort(),

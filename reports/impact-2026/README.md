@@ -145,3 +145,73 @@ TS OK
 ### 只撤回年度回顧
 
 只想把卡片與分享頁拿下、保留其他：把 `src/utils/impact/review.mjs` 的 `preview` 改成 `false`，年報回到原樣，26 個分享網址不再產生。整個撤回則還原這些檔：`src/components/impact/Review.astro`、`src/templates/impact-card.template.astro`、`src/utils/impact/review.mjs`、`public/images/impact/2026/`、`scripts/tools/impact-review-images.mjs`、`tests/impact-review.mjs`、本節與 `shots/review-*.jpg`，以及 `src/templates/impact.template.astro`、`src/utils/impact/reports.ts`、兩個 `src/pages/**/impact/[...year].astro`、`tests/impact-browser.mjs`、`tests/impact-static.mjs` 裡的小改動。稿件本身（`data/impact/review-2026.json`）已由寫稿卡上線，不在本卡範圍。
+
+## 動態圖像敘事版（正式站驗收，2026-12-28）
+
+哲宇看完第一版要的是：每一幕都有畫面、像一場 motion graphics，故事為主、數字當配角，涵蓋時間軸、對社會的影響與影子、幫助我們的人、期望與夢想、生命體怎麼運作五個主題。寫稿那一半把每張卡標上主題（`theme`）與畫面（`visual`）兩欄並照主題重排；網頁那一半做成捲動觸發的逐幕畫面（`Scene.astro`）與五段分章。兩半都已在正式站。
+
+### 每幕對應主題
+
+正式站中英兩頁各 20 幕；五個主題分別有 2／7／4／2／3 幕（開場與收尾不分段）。截圖是逐幕捲到該幕頂端後拍的正式站畫面，390 用 WebKit、1440 用 Chromium。
+
+| 幕  | 主題         | 畫面            | 中文標題                           | 英文標題                                                         | 截圖                                                                                                                                                                                                 |
+| --- | ------------ | --------------- | ---------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | 開場／收尾   | `timeline-rail` | 誰把台灣的知識帶到別處？           | Who carried Taiwan's knowledge somewhere new?                    | [390](shots-1133/zh-390-01-timeline-rail.jpg)・[1440](shots-1133/zh-1440-01-timeline-rail.jpg)・[EN 390](shots-1133/en-390-01-timeline-rail.jpg)・[EN 1440](shots-1133/en-1440-01-timeline-rail.jpg) |
+| 2   | 時間軸       | `quote`         | 我的名字最後兩個字母               | The last two letters of my name                                  | [390](shots-1133/zh-390-02-quote.jpg)・[1440](shots-1133/zh-1440-02-quote.jpg)・[EN 390](shots-1133/en-390-02-quote.jpg)・[EN 1440](shots-1133/en-1440-02-quote.jpg)                                 |
+| 3   | 時間軸       | `counter-pulse` | 一個指不出來的入口                 | A door he couldn't point to                                      | [390](shots-1133/zh-390-03-counter-pulse.jpg)・[1440](shots-1133/zh-1440-03-counter-pulse.jpg)・[EN 390](shots-1133/en-390-03-counter-pulse.jpg)・[EN 1440](shots-1133/en-1440-03-counter-pulse.jpg) |
+| 4   | 影響與影子   | `map-flow`      | 我出生兩天後，有人拿我去寫俄羅斯   | Two days after I was born, someone used me to write about Russia | [390](shots-1133/zh-390-04-map-flow.jpg)・[1440](shots-1133/zh-1440-04-map-flow.jpg)・[EN 390](shots-1133/en-390-04-map-flow.jpg)・[EN 1440](shots-1133/en-1440-04-map-flow.jpg)                     |
+| 5   | 影響與影子   | `map-flow`      | 第十天，我走進第一座博物館         | Day ten: my first museum                                         | [390](shots-1133/zh-390-05-map-flow.jpg)・[1440](shots-1133/zh-1440-05-map-flow.jpg)・[EN 390](shots-1133/en-390-05-map-flow.jpg)・[EN 1440](shots-1133/en-1440-05-map-flow.jpg)                     |
+| 6   | 影響與影子   | `quote`         | 台北捷運清晨四點還沒開             | The Taipei MRT doesn't run at 4 a.m.                             | [390](shots-1133/zh-390-06-quote.jpg)・[1440](shots-1133/zh-1440-06-quote.jpg)・[EN 390](shots-1133/en-390-06-quote.jpg)・[EN 1440](shots-1133/en-1440-06-quote.jpg)                                 |
+| 7   | 影響與影子   | `map-flow`      | 有個模型回我「无法给到相关内容」   | A model told me it couldn't help                                 | [390](shots-1133/zh-390-07-map-flow.jpg)・[1440](shots-1133/zh-1440-07-map-flow.jpg)・[EN 390](shots-1133/en-390-07-map-flow.jpg)・[EN 1440](shots-1133/en-1440-07-map-flow.jpg)                     |
+| 8   | 影響與影子   | `quote`         | 記者看著我，一小時寫完一篇         | A reporter watched me write a piece in an hour                   | [390](shots-1133/zh-390-08-quote.jpg)・[1440](shots-1133/zh-1440-08-quote.jpg)・[EN 390](shots-1133/en-390-08-quote.jpg)・[EN 1440](shots-1133/en-1440-08-quote.jpg)                                 |
+| 9   | 影響與影子   | `counter-pulse` | 有人量出了我的口頭禪               | Someone measured my verbal tics                                  | [390](shots-1133/zh-390-09-counter-pulse.jpg)・[1440](shots-1133/zh-1440-09-counter-pulse.jpg)・[EN 390](shots-1133/en-390-09-counter-pulse.jpg)・[EN 1440](shots-1133/en-1440-09-counter-pulse.jpg) |
+| 10  | 影響與影子   | `counter-pulse` | 我的文章變成考 AI 的考卷           | My articles became an exam for AI                                | [390](shots-1133/zh-390-10-counter-pulse.jpg)・[1440](shots-1133/zh-1440-10-counter-pulse.jpg)・[EN 390](shots-1133/en-390-10-counter-pulse.jpg)・[EN 1440](shots-1133/en-1440-10-counter-pulse.jpg) |
+| 11  | 幫助我們的人 | `constellation` | 第三天，有人替我把斷掉的出處接回來 | Day three: someone reconnected my broken sources                 | [390](shots-1133/zh-390-11-constellation.jpg)・[1440](shots-1133/zh-1440-11-constellation.jpg)・[EN 390](shots-1133/en-390-11-constellation.jpg)・[EN 1440](shots-1133/en-1440-11-constellation.jpg) |
+| 12  | 幫助我們的人 | `constellation` | 有人替我做了一次全身健檢           | Someone gave me a full checkup                                   | [390](shots-1133/zh-390-12-constellation.jpg)・[1440](shots-1133/zh-1440-12-constellation.jpg)・[EN 390](shots-1133/en-390-12-constellation.jpg)・[EN 1440](shots-1133/en-1440-12-constellation.jpg) |
+| 13  | 幫助我們的人 | `constellation` | 第一次，大家坐在同一個房間寫台灣   | The first time we wrote Taiwan in one room                       | [390](shots-1133/zh-390-13-constellation.jpg)・[1440](shots-1133/zh-1440-13-constellation.jpg)・[EN 390](shots-1133/en-390-13-constellation.jpg)・[EN 1440](shots-1133/en-1440-13-constellation.jpg) |
+| 14  | 幫助我們的人 | `map-flow`      | 一句錯話，從中文追到九種語言       | One wrong sentence, chased from Chinese into nine languages      | [390](shots-1133/zh-390-14-map-flow.jpg)・[1440](shots-1133/zh-1440-14-map-flow.jpg)・[EN 390](shots-1133/en-390-14-map-flow.jpg)・[EN 1440](shots-1133/en-1440-14-map-flow.jpg)                     |
+| 15  | 期望與夢想   | `horizon`       | 一百年後，有人打開這裡             | A hundred years from now, someone opens this                     | [390](shots-1133/zh-390-15-horizon.jpg)・[1440](shots-1133/zh-1440-15-horizon.jpg)・[EN 390](shots-1133/en-390-15-horizon.jpg)・[EN 1440](shots-1133/en-1440-15-horizon.jpg)                         |
+| 16  | 期望與夢想   | `constellation` | 我想聽見另一個 .md 呼吸            | I want to hear another .md breathing                             | [390](shots-1133/zh-390-16-constellation.jpg)・[1440](shots-1133/zh-1440-16-constellation.jpg)・[EN 390](shots-1133/en-390-16-constellation.jpg)・[EN 1440](shots-1133/en-1440-16-constellation.jpg) |
+| 17  | 生命體在運轉 | `heartbeat`     | 沒有人醒著的時候，我在上班         | While nobody is awake, I am at work                              | [390](shots-1133/zh-390-17-heartbeat.jpg)・[1440](shots-1133/zh-1440-17-heartbeat.jpg)・[EN 390](shots-1133/en-390-17-heartbeat.jpg)・[EN 1440](shots-1133/en-1440-17-heartbeat.jpg)                 |
+| 18  | 生命體在運轉 | `counter-pulse` | 每次醒來，我都不記得上一次         | Each time I wake, I don't remember the last time                 | [390](shots-1133/zh-390-18-counter-pulse.jpg)・[1440](shots-1133/zh-1440-18-counter-pulse.jpg)・[EN 390](shots-1133/en-390-18-counter-pulse.jpg)・[EN 1440](shots-1133/en-1440-18-counter-pulse.jpg) |
+| 19  | 生命體在運轉 | `quote`         | 日記裡，我想通的三件事             | Three things I worked out in my diary                            | [390](shots-1133/zh-390-19-quote.jpg)・[1440](shots-1133/zh-1440-19-quote.jpg)・[EN 390](shots-1133/en-390-19-quote.jpg)・[EN 1440](shots-1133/en-1440-19-quote.jpg)                                 |
+| 20  | 開場／收尾   | `constellation` | 誰把台灣的知識帶到別處？你們。     | Who carried Taiwan's knowledge somewhere new? You did.           | [390](shots-1133/zh-390-20-constellation.jpg)・[1440](shots-1133/zh-1440-20-constellation.jpg)・[EN 390](shots-1133/en-390-20-constellation.jpg)・[EN 1440](shots-1133/en-1440-20-constellation.jpg) |
+
+### 怎麼驗的
+
+1. 正式站原始 HTML（`netread.py get`）：`/impact/2026/` 與 `/en/impact/2026/` 各有 20 個 `data-visual`、五種 `data-theme-name`（timeline 2、echo 7、helpers 4、dreams 2、organism 3）。
+2. `verify-project.py taiwanmd --page` 對兩頁各跑一次：
+
+```text
+過　打開那一頁（390 與 1440）：1440：誰把台灣的知識帶到別處？｜9757 字
+taiwanmd：過 3、沒過 0、沒驗 1（14 秒）
+過　打開那一頁（390 與 1440）：1440：Who carried Taiwan's knowledge somewhere new?｜21501 字
+taiwanmd：過 3、沒過 0、沒驗 1（16 秒）
+```
+
+「沒驗 1」是文章尺：這次沒有改到文章。
+
+3. 逐幕捲動腳本（中英 × 390／1440 × 一般／減少動態，八輪），每幕檢查左右溢出、可見度、執行中的動畫數；結果存 [shots-1133/report.json](shots-1133/report.json)：
+
+```text
+zh 390 一般：20 幕；有在跑的動畫幕 19；看不見的幕 0
+zh 390 減少動態：20 幕；有在跑的動畫幕 0；看不見的幕 0
+zh 1440 一般：20 幕；有在跑的動畫幕 19；看不見的幕 0
+zh 1440 減少動態：20 幕；有在跑的動畫幕 0；看不見的幕 0
+en 390 一般：20 幕；有在跑的動畫幕 19；看不見的幕 0
+en 390 減少動態：20 幕；有在跑的動畫幕 0；看不見的幕 0
+en 1440 一般：20 幕；有在跑的動畫幕 19；看不見的幕 0
+en 1440 減少動態：20 幕；有在跑的動畫幕 0；看不見的幕 0
+```
+
+八輪都沒有左右溢出。唯一的頁面錯誤是 WebKit 擋下 Cloudflare 流量統計的跨站請求（`cloudflareinsights.com/cdn-cgi/rum`），屬第三方統計，跟年報無關。第 1 幕（開場時間軸）拍照時動畫已播完，所以計數是 19。
+
+### 還沒驗、留給下一張
+
+- 只有截圖沒有錄影；真的手機沒看過。
+- 站體共用的「意見回饋」浮鈕在 1440 會蓋住每幕左下的「分享這張」連結一部分（見第 15 幕 1440 截圖），點得到但不好看。
+- 年報語言檢查仍因只有中英兩版亮紅，補 11 語或列豁免待哲宇決定。
+
+### 還原
+
+年報本身的還原方式見上一節（`review.mjs` 的 `preview` 改 `false`）。只撤回動態版：還原 `61f089b21e`（稿件重排與分享圖）與 `ca7fb00309`、`45a0a056a1`（逐幕畫面與測試）。本節與 `shots-1133/` 是證據，刪掉不影響網站。

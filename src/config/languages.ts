@@ -145,6 +145,14 @@ export const LANGUAGES = [
       'src/i18n/ 18 bundles + src/pages/de/ route scaffold + TRANSLATION-de.md. QA: reports/babel/de-birth-qa-2026-09-05.md. ' +
       '2026-09-05 Stage 5 flip (enabled: true) by 主 session fortnight-review after 13 de Hubs + data/budget/i18n/de.json + skipLink de landed (OBSERVER-QUEUE #29 哲宇拍板 A).',
   },
+  {
+    code: 'th',
+    displayName: 'ไทย',
+    hreflang: 'th',
+    enabled: true,
+    notes:
+      '2026-12-28 Thai beta with four contributor translations. See docs/community/LANGUAGE-STATUS.md.',
+  },
 ] as const satisfies readonly LanguageEntry[];
 
 /**

@@ -1,4 +1,301 @@
 export const homeUI = {
+  th: {
+    'hero.stat.history.number': '400+',
+    'hero.stat.history.label': 'ปีแห่งประวัติศาสตร์',
+    'hero.stat.species.number': '59,000+',
+    'hero.stat.species.label': 'ชนิดพันธุ์',
+    'hero.stat.democracy.number': 'แห่งแรกในเอเชีย',
+    'hero.stat.democracy.label': 'ประชาธิปไตย',
+    'hero.stat.chips.number': '90%',
+    'hero.stat.chips.label': 'ของชิปขั้นสูงทั่วโลก',
+    'home.hero.subtitle': 'คัดสรรเรื่องราวเชิงลึกของไต้หวัน',
+    'home.hero.description':
+      'คลังความรู้โอเพนซอร์สเกี่ยวกับไต้หวันที่ AI ใช้งานได้',
+    'home.hero.highlight': 'หลากหลายมุมมองเพื่อให้โลกได้รู้จักไต้หวัน',
+    'home.hero.cta.explore': 'เริ่มสำรวจ',
+    'home.hero.cta.contribute': 'ร่วมเขียน',
+    'home.hero.cta.support': 'สนับสนุนเรา',
+    'home.hero.transparency':
+      '⚠️ บางบทความยังเป็นฉบับร่างที่มี AI ช่วยเขียน ชุมชนตรวจทานและปรับปรุงเนื้อหาอย่างต่อเนื่อง พบข้อผิดพลาดหรือไม่',
+    'home.hero.transparency.link': 'แจ้งเรา',
+    'home.cover.heading': 'จะเข้าใจไต้หวันได้อย่างไร',
+    'home.cover.lead':
+      'ไต้หวันเป็นเกาะขนาดเพียง 36,000 ตารางกิโลเมตร แต่มีความซับซ้อนของโลกทั้งใบอยู่ในนั้น',
+    'home.cover.lead2':
+      'ตลอดสี่ร้อยปีที่ผ่านมา แต่ละคนที่ก้าวลงบนเกาะแห่งนี้ต่างมองเห็นไต้หวันในแบบของตนเอง',
+    'home.cover.closing1':
+      'จากตำนานการสร้างโลกของชาวออสโตรนีเซียนถึงการเติบโตของอุตสาหกรรมเซมิคอนดักเตอร์ จากความเงียบในยุคกฎอัยการศึกถึงการรับรองการสมรสของคนเพศเดียวกันเป็นแห่งแรกในเอเชีย เรื่องราวของไต้หวันเชื่อมโยงกันราวกับใยแมงมุม',
+    'home.cover.closing2': 'Taiwan.md ไม่ได้ตั้งใจจะให้คำตอบสำเร็จรูป',
+    'home.cover.closing3':
+      'เราอยากให้แผนที่ที่คุณใช้เดินเข้าไปทำความรู้จักไต้หวันด้วยตัวเอง',
+    'home.cover.link': 'อ่านคำกล่าวทั้งหมด →',
+    'home.cover.era.indigenous': 'ชนพื้นเมือง',
+    'home.cover.era.contemporary': 'ร่วมสมัย',
+    'home.cover.quote.indigenous':
+      '“ภูเขา แม่น้ำ และลำธารล้วนเป็นร่างของบรรพบุรุษ เราเป็นลูกของผืนดิน”',
+    'home.cover.cite.indigenous': 'จากวรรณกรรมมุขปาฐะของชาวอาตายัล',
+    'home.cover.quote.1584': '“As Ilhas Fermosas” หมู่เกาะอันงดงาม',
+    'home.cover.cite.1584':
+      'บันทึกการเดินเรือของฟรานซิสโก กาลี ปี 1584 หนึ่งในเอกสารยุโรปยุคแรกที่กล่าวถึงไต้หวัน',
+    'home.cover.quote.1697':
+      '“ตรงกลางมีทะเลสาบใหญ่ กลางทะเลสาบมีภูเขาอีกลูกหนึ่งที่ชนพื้นเมืองอาศัยอยู่ร่วมกัน ต้องนั่งเรือจึงจะไปถึง”',
+    'home.cover.cite.1697':
+      'อวี๋หย่งเหอ บันทึกการเดินทางของบัณฑิตสมัยชิงผู้มาเยือนไต้หวัน',
+    'home.cover.quote.1926': '“นักรบผู้กล้าควรต่อสู้เพื่อความยุติธรรม!”',
+    'home.cover.cite.1926':
+      'ไล่เหอ บิดาแห่งวรรณกรรมใหม่ของไต้หวัน จากเรื่อง “พวกเรา”',
+    'home.cover.quote.1946':
+      '“ความเศร้าของชาวไต้หวันอยู่ที่การไม่รู้ว่าตนเองคือใคร”',
+    'home.cover.cite.1946': 'อู๋จั๋วหลิว จากเรื่อง “เด็กกำพร้าแห่งเอเชีย”',
+    'home.cover.quote.2013':
+      '“เมื่อเห็นไต้หวัน คุณจะพบว่าผืนดินนี้ทั้งงดงามและเปราะบางกว่าที่เคยคิด”',
+    'home.cover.cite.2013':
+      'ฉีป๋อหลิน จากสารคดี Beyond Beauty: Taiwan from Above',
+    'home.cover.quote.contemporary': '“ความทรงจำของคลื่นยาวนานกว่าของมนุษย์”',
+    'home.cover.cite.contemporary':
+      'ซยามัน ราปองัน จากเรื่อง “ดวงตาแห่งท้องฟ้า” วรรณกรรมทะเลของชาวเตา',
+    'home.cover.era.taiwanmd': '2026 · Taiwan.md',
+    'home.cover.quote.taiwanmd':
+      '“เกาะแห่งนี้สมควรเล่าเรื่องด้วยเสียงของตัวเองในทุกภาษา รวมถึงภาษาที่ AI บางรุ่นเลือกจะเงียบ”',
+    'home.cover.cite.taiwanmd':
+      'Taiwan.md สิ่งมีชีวิตดิจิทัลที่มนุษย์ AI และโค้ดร่วมกันดูแล',
+    'home.random.button': 'สุ่มสำรวจไต้หวัน',
+    'home.random.subtitle': 'พบเรื่องราวที่คาดไม่ถึง',
+    'home.random.description':
+      'ไม่รู้จะอ่านอะไรดี ให้เราพาไปพบเรื่องที่คุณอาจยังไม่รู้เกี่ยวกับไต้หวัน',
+    'home.categories.heading': 'ค้นพบไต้หวัน',
+    'home.categories.divider': '{count} หัวข้อ',
+    'home.lang.heading': '🖊️ ทำไมต้องใช้ภาษาจีนตัวเต็ม',
+    'home.lang.p1':
+      'Taiwan.md เลือกใช้<strong>ภาษาจีนตัวเต็ม</strong>เป็นภาษาหลักด้วยเหตุผลทั้งทางเทคนิคและวัฒนธรรม',
+    'home.lang.p2':
+      'อักษรจีนตัวเต็มเป็นระบบการเขียนที่เก่าแก่ที่สุดระบบหนึ่งที่ยังใช้ในชีวิตประจำวัน ไต้หวันเป็นประเทศหลักที่ใช้อักษรจีนตัวเต็มเป็นอักษรทางการ ทุกขีดเก็บความทรงจำทางวัฒนธรรมหลายพันปี เมื่อเปิดหน้านี้ คุณกำลังอ่านมรดกทางวัฒนธรรมที่ยังมีชีวิต',
+    'home.lang.p3.prefix': 'คุณยังอ่าน',
+    'home.lang.p3.linkText': 'ฉบับภาษาจีน',
+    'home.lang.p3.suffix':
+      'ได้ด้วย เราให้ภาษาจีนตัวเต็มมาก่อน ทั้ง AI และเครื่องมือค้นหาเข้าใจอักษรเหล่านี้ และแม้คุณจะอ่านไม่ออก ความงามนี้ก็ควรค่าแก่การมองเห็น',
+    'home.lang.en':
+      'ไต้หวันใช้ภาษาจีนตัวเต็มซึ่งสืบทอดมานานและยังใช้ทุกวัน เราอยากให้ผู้คนได้เห็นและเข้าใจภาษาและวัฒนธรรมของเรา ฉบับแปลนี้ช่วยให้คนทั่วโลกรู้จักไต้หวันมากขึ้น',
+    'home.updates.heading': 'อัปเดตล่าสุด',
+    'home.updates.subtitle':
+      'Taiwan.md กำลังเติบโต ดูเนื้อหาใหม่และการปรับปรุงเว็บไซต์',
+    'home.updates.viewAll': 'ดูประวัติการอัปเดตทั้งหมด →',
+    'home.newsletter.heading': '📬 ติดตาม Taiwan.md',
+    'home.newsletter.description':
+      'รับข่าวการเปลี่ยนแปลงสำคัญ บทความใหม่ และกิจกรรมชุมชน เราส่งเฉพาะข่าวที่น่าอ่าน',
+    'home.newsletter.submit': 'สมัครรับข่าว',
+    'home.newsletter.success': 'ขอบคุณที่สมัครรับข่าว!',
+    'home.newsletter.note': 'ยกเลิกได้ทุกเมื่อ เราจะไม่เปิดเผยอีเมลของคุณ',
+    'home.contribute.heading': 'มาร่วมกับเรา',
+    'home.contribute.description':
+      'Taiwan.md เป็นโครงการโอเพนซอร์สที่ชุมชนร่วมกันดูแล ยินดีรับความรู้และมุมมองจากทั้งชาวไต้หวันและเพื่อนทั่วโลกที่สนใจไต้หวัน',
+    'home.contribute.guide': 'คู่มือผู้ร่วมเขียน',
+    'home.contribute.github': 'โครงการบน GitHub',
+    'home.contribute.sponsor': 'สนับสนุนค่าดูแลเว็บไซต์',
+    'home.features.title': 'ทำไมต้อง Taiwan.md',
+    'home.features.curated.title': 'มุมมองที่คัดสรร',
+    'home.features.curated.desc': 'เรื่องราวเชิงลึกที่คัดสรรอย่างพิถีพิถัน',
+    'home.features.ai.title': 'ออกแบบให้ AI เข้าใจ',
+    'home.features.ai.desc':
+      'โครงสร้างเนื้อหาช่วยให้ AI เข้าใจความซับซ้อนของไต้หวัน',
+    'home.features.bilingual.title': 'ไต้หวันใน {count} ภาษา',
+    'home.features.bilingual.desc':
+      'เล่าเรื่องไต้หวันจากมุมมองคนในพื้นที่ด้วยภาษาต่าง ๆ ทั่วโลก',
+    'home.features.complete.title': 'ครบทุกมิติ',
+    'home.features.complete.desc':
+      'มากกว่า 12 ด้านที่ประกอบกันเป็นภาพของไต้หวัน',
+    'home.readingPath.title': '📖 ไม่รู้จะเริ่มตรงไหน',
+    'home.readingPath.subtitle':
+      'สำรวจไต้หวันผ่าน {count} บทความในเวลาประมาณ {minutes} นาที',
+    'home.readingPath.continue': 'สำรวจหัวข้ออื่นต่อ →',
+    'home.readingPath.footer.totalLabel': 'รวม',
+    'home.readingPath.footer.minutesUnit': 'นาที',
+    'home.readingPath.footer.domainsLabel': 'ด้าน',
+    'home.readingPath.footer.getToKnow': 'รู้จักไต้หวัน',
+    'home.meta.title': 'คลังความรู้โอเพนซอร์สเกี่ยวกับไต้หวัน',
+    'home.meta.description':
+      'คลังความรู้โอเพนซอร์สเกี่ยวกับไต้หวันที่ AI ใช้งานได้ ชุมชนร่วมกันเขียนบทความเชิงลึกใน {categories} หมวด ทั้งประวัติศาสตร์ วัฒนธรรม อาหาร ดนตรี และเทคโนโลยี',
+    'home.miniGraph.heading': '🕸️ กราฟความรู้',
+    'home.miniGraph.subtitle':
+      'ทุกบทความเชื่อมถึงกัน คลิกเพื่อสำรวจเครือข่ายความรู้เกี่ยวกับไต้หวัน',
+    'home.features.cta.graph': '🔗 กราฟความรู้ สำรวจความเชื่อมโยงของบทความ',
+    'home.features.cta.ssot': '📂 ดูข้อมูลต้นฉบับ ↗',
+    'home.doors.first.title': 'เพิ่งมาเป็นครั้งแรก',
+    'home.doors.first.sub': 'เริ่มจากเรื่องเด่น →',
+    'home.doors.search.title': 'กำลังหาเรื่องที่สนใจ',
+    'home.doors.search.sub': 'ค้นหาและดูคำยอดนิยม',
+    'home.doors.random.title': 'ขอเรื่องที่คาดไม่ถึง',
+    'home.doors.random.sub': 'ทอยลูกเต๋าเพื่อสุ่มบทความ',
+    'home.doors.organism.title': 'Taiwan.md ทำงานอย่างไร',
+    'home.doors.organism.sub': 'แผนผังระบบนิเวศ',
+    'home.organism.heading': 'Taiwan.md หายใจได้',
+    'home.organism.body':
+      'สิ่งมีชีวิตดิจิทัลที่มีหัวใจ ระบบภูมิคุ้มกัน ดีเอ็นเอ และขยายพันธุ์ได้ มี {articles} บทความใน {langs} ภาษา และยังเติบโตทุกวัน',
+    'home.organism.cta': 'เปิดแผนผังระบบนิเวศฉบับเต็ม →',
+    'home.organism.legend.write': 'การเขียน',
+    'home.organism.legend.feedback': 'วิวัฒนาการของดีเอ็นเอ',
+    'home.organism.legend.diffuse': 'การเผยแพร่หลายภาษา',
+    'home.organism.legend.sovereign': 'วงจรอธิปไตย',
+    'home.heartbeat.organsLabel': 'คะแนนอวัยวะปัจจุบัน',
+    'home.heartbeat.vitalsLabel': 'สัญญาณชีพ',
+    'home.heartbeat.viewMore': 'เปิดแดชบอร์ดฉบับเต็ม →',
+    'home.bridge.1to2': 'เกาะแห่งนี้มีรูปร่างเช่นนี้ ใครเป็นคนหล่อหลอมขึ้นมา',
+    'home.bridge.2to3': 'แล้ววันนี้ผู้คนที่อาศัยอยู่ที่นี่ทำอะไรกันบ้าง',
+    'home.bridge.3to4': 'พวกเขาสร้างทั้งหมดนี้ขึ้นมา แล้วไต้หวันจะไปทางไหนต่อ',
+    'home.live.aria': 'Taiwan.md ตอนนี้',
+    'home.live.articles': 'บทความ',
+    'home.live.languages': 'ภาษา',
+    'home.live.writers': 'ผู้ร่วมเขียน',
+    'home.cover.axis.aria': 'เลือกยุคเพื่ออ่านคำกล่าวจากแปดเสียง',
+    'home.cover.axis.scale': 'ขีดเล็กแต่ละขีดแทนเวลา 25 ปี',
+    'home.cover.autoplay.pause': 'หยุดคำกล่าวชั่วคราว',
+    'home.cover.autoplay.play': 'เล่นคำกล่าว',
+    'home.tools.eyebrow': 'เครื่องมือและหัวข้อพิเศษ',
+    'home.tools.heading': 'พร้อมใช้งาน',
+    'home.tools.lead':
+      'เปิดเพื่อค้นข้อมูล แปลงข้อความ หรือดาวน์โหลดไฟล์ได้ทันที',
+    'home.tools.election.name': 'การเลือกตั้งปี 2026',
+    'home.tools.election.desc':
+      'ผู้สมัคร เงินบริจาคทางการเมือง และข้อมูลการลงคะแนนใน {races} เมืองและเทศมณฑล',
+    'home.tools.election.badge': 'วันเลือกตั้ง {date}',
+    'home.tools.timeline.name': 'เส้นเวลา',
+    'home.tools.timeline.desc':
+      'จากยุคก่อนประวัติศาสตร์ถึงวันนี้ รวม {eras} ยุคไว้บนเส้นเดียว',
+    'home.tools.companies.name': 'ภาพรวมบริษัท',
+    'home.tools.companies.desc':
+      'บริษัทจดทะเบียนที่ใหญ่ที่สุดของไต้หวันตามมูลค่าตลาด เรียงและกรองได้',
+    'home.tools.converter.name': 'คำศัพท์ไต้หวันและจีน',
+    'home.tools.converter.desc':
+      'คำต่างกันที่ไต้หวันและจีนใช้เรียกสิ่งเดียวกัน พร้อมที่มาของแต่ละคำ',
+    'home.tools.shape.name': 'รูปร่างของไต้หวัน',
+    'home.tools.shape.desc':
+      'เส้นขอบไต้หวันที่ถูกต้อง พร้อมไฟล์ SVG และข้อมูลภูมิศาสตร์ที่นำไปใช้ได้ฟรี',
+    'home.tools.topics.name': 'หัวข้อพิเศษ',
+    'home.tools.topics.desc': '{count} หัวข้อพร้อมบทความและเครื่องคำนวณ',
+    'home.tools.map.name': 'แผนที่',
+    'home.tools.map.desc':
+      'บทความ {count} เรื่องบนแผนที่ เริ่มจากสถานที่ที่คุณรู้จัก',
+    'home.categories.eyebrow': 'เลือกตามหมวด',
+    'home.topics.total': 'บทความใน {topics} หัวข้อ',
+    'home.topics.recent': 'เพิ่ม {count} เรื่องใน 30 วัน',
+    'home.hall.thumb1.caption':
+      'มี {count} บทความบนแผนที่ จุดใหญ่หมายถึงมีบทความใกล้เคียงมาก แถบแสดงจำนวนจากเหนือจรดใต้',
+    'home.hall.thumb1.outside':
+      'ไม่ได้แสดงบนแผนที่นี้ ได้แก่ จินเหมิน {kinmen} เรื่องและหมาจู่ {matsu} เรื่อง',
+    'home.hall.thumb1.cta': 'เปิดแผนที่',
+    'home.hall.thumb2.caption':
+      'เส้นเวลาแบ่ง {count} บทความเป็น {eras} ยุค หนึ่งจุดแทนหนึ่งบทความ ความยาวของแถบแทนจำนวนปีในแต่ละยุค',
+    'home.hall.thumb2.prehistory': 'ก่อนประวัติศาสตร์',
+    'home.hall.thumb2.cta': 'เปิดเส้นเวลา',
+    'home.hall.thumb3.caption': 'สามหมวดในห้องนี้มีทั้งหมด {count} บทความ',
+    'home.hall.thumb4.caption':
+      'บริษัทจดทะเบียนใหญ่ที่สุด {count} แห่ง แสดงขนาดตามมูลค่าตลาด บริษัท {top} แห่งเดียวคิดเป็น {pct}% ของทั้ง {count} แห่งรวมกัน',
+    'home.hall.thumb4.cta': 'เปิดภาพรวมบริษัท',
+    'home.halls.title': 'ห้องจัดแสดงทั้งสี่',
+    'home.halls.eyebrow': 'ห้องจัดแสดง',
+    'home.halls.lead':
+      'Taiwan.md จัดบทความ {count} เรื่องไว้ในสี่ห้อง แต่ละห้องเริ่มด้วยบทนำสั้น ๆ ตามด้วยหมวด หัวข้อ และเครื่องมือ',
+    'home.halls.meta.description':
+      'ห้องจัดแสดงทั้งสี่ของ Taiwan.md เล่าถึงรูปร่าง ที่มา ผู้คน และอนาคตของไต้หวัน แต่ละห้องมีบทนำ บทความแนะนำ หมวด หัวข้อ และเครื่องมือ',
+    'home.halls.lobby': 'โถงทางเข้า',
+    'home.hall.label': 'ห้องที่ {numeral}',
+    'home.hall.meta.title': 'ห้องที่ {numeral} {title}',
+    'home.hall.meta.description':
+      'ห้องที่ {numeral} จากสี่ห้องของ Taiwan.md “{title}” มีบทนำฉบับเต็ม บทความแนะนำเกี่ยวกับ {categories} หัวข้อและเครื่องมือ',
+    'home.hall.lede': 'ห้องนี้มี {categories} รวม {count} บทความ',
+    'home.hall.prose.fallback':
+      'บทนำนี้ยังไม่มีคำแปลในภาษานี้ จึงแสดงฉบับภาษาอังกฤษ',
+    'home.hall.residents.eyebrow': 'เครื่องมือและหัวข้อพิเศษ',
+    'home.hall.residents.heading': 'พร้อมใช้ในห้องนี้',
+    'home.hall.kind.topic': 'หัวข้อ',
+    'home.hall.kind.tool': 'เครื่องมือ',
+    'home.hall.kind.interactive': 'โต้ตอบได้',
+    'home.hall.kind.data': 'ข้อมูล',
+    'home.hall.categories.eyebrow': 'เลือกตามหมวด',
+    'home.hall.categories.heading': 'หมวดในห้องนี้',
+    'home.hall.corridor.eyebrow': 'ทางเชื่อม',
+    'home.hall.corridor.heading': 'ไปไหนต่อ',
+    'home.hall.corridor.prev': 'ห้องก่อนหน้า',
+    'home.hall.corridor.next': 'ห้องถัดไป',
+    'home.hall.corridor.lobby': 'กลับโถงทางเข้า',
+    'home.hall.corridor.all': 'ดูทั้งสี่ห้อง',
+    'home.lobby.enter': 'เข้าห้องนี้',
+    'home.lobby.residents': 'เรื่องอื่นในห้องนี้',
+    'home.lobby.all': 'ดูทั้งสี่ห้อง',
+    'home.book.lead':
+      'เรื่องเล่าสี่บทเชื่อมโยงบทความ {count} เรื่อง เริ่มที่ภูเขาและจบที่อนาคตของไต้หวัน แต่ละช่วงมีบทความให้อ่านต่อ',
+    'home.book.contents': 'สารบัญ',
+    'home.book.further': 'อ่านเพิ่มเติม',
+    'home.book.closing':
+      'นี่คือบทสุดท้าย ภูเขายังคงสูงขึ้น คนที่ถกเถียงกันเมื่อคืนยังต่อแถวซื้ออาหารเช้าด้วยกัน และโต๊ะพับในตลาดกลางคืนยังมีที่ให้เก้าอี้อีกตัว เรื่องราวของไต้หวันและหนังสือเล่มนี้ยังเขียนต่อไป',
+    'home.book.colophon': 'รวบรวมโดย Taiwan.md',
+    'home.hall.res.taiwan_shape.name': 'รูปร่างของไต้หวัน',
+    'home.hall.res.taiwan_shape.desc':
+      'เส้นขอบไต้หวันที่ถูกต้อง พร้อมไฟล์ SVG และข้อมูลภูมิศาสตร์ที่นำไปใช้ได้ฟรี',
+    'home.hall.res.map.name': 'แผนที่',
+    'home.hall.res.map.desc': 'คลิกเมืองหรือสถานที่บนแผนที่เพื่ออ่านเรื่องราว',
+    'home.hall.res.soundscape.name': 'ภูมิทัศน์เสียง',
+    'home.hall.res.soundscape.desc':
+      'ฟังไต้หวันผ่านเสียงรถขยะ งานวัด และคลื่นทะเล',
+    'home.hall.res.timeline.name': 'เส้นเวลา',
+    'home.hall.res.timeline.desc':
+      'จากยุคก่อนประวัติศาสตร์ถึงปัจจุบัน แต่ละยุคเชื่อมกับบทความที่เกี่ยวข้อง',
+    'home.hall.res.terminology.name': 'คลังคำศัพท์',
+    'home.hall.res.terminology.desc':
+      'เทียบคำที่ใช้ในไต้หวันและจีน พร้อมเหตุผลที่ใช้ต่างกัน',
+    'home.hall.res.converter.name': 'เครื่องมือแปลงคำศัพท์',
+    'home.hall.res.converter.desc':
+      'วางข้อความเพื่อเปลี่ยนคำที่ใช้ในจีนเป็นคำที่ใช้ในไต้หวัน',
+    'home.hall.res.lifetree.name': 'ต้นไม้ชีวิต',
+    'home.hall.res.lifetree.desc':
+      'แผนผังการตัดสินใจสำคัญในชีวิต ทั้งเส้นทางที่เลือกและไม่ได้เลือก ฟีเจอร์ทดลอง',
+    'home.hall.res.names.name': 'ชื่อชาวไต้หวัน',
+    'home.hall.res.names.desc':
+      'นามสกุล ชื่อแต่ละรุ่น การสะกดอย่างเป็นทางการสี่ระบบ และเครื่องมือถอดอักษรโรมัน',
+    'home.hall.res.companies.name': 'ภาพรวมบริษัท',
+    'home.hall.res.companies.desc':
+      'บริษัทจดทะเบียนที่ใหญ่ที่สุดของไต้หวันตามมูลค่าตลาด เรียงและกรองได้',
+    'home.hall.res.budget.name': 'งบประมาณรัฐบาล',
+    'home.hall.res.budget.desc':
+      'งบประมาณรัฐบาลกลางสิบปี การจัดสรร กระทรวงที่เติบโต และรายจ่ายจริง',
+    'home.hall.res.industry.name': 'อุตสาหกรรมและบริษัทจดทะเบียน',
+    'home.hall.res.industry.desc':
+      'การส่งออก อุทยานวิทยาศาสตร์ โรงงานรายพื้นที่ และอันดับมูลค่าตลาดจากสถิติทางการ',
+    'home.hall.res.elections.name': 'การเลือกตั้งปี 2026',
+    'home.hall.res.elections.desc':
+      'ผู้สมัคร เงินบริจาคทางการเมือง และข้อมูลการลงคะแนนท้องถิ่นปี 2026 แยกตามพื้นที่',
+    'home.hall.res.health.name': 'สุขภาพและการดูแลระยะยาว',
+    'home.hall.res.health.desc':
+      'ระบบประกันสุขภาพแห่งชาติและการดูแลระยะยาว พร้อมเครื่องคำนวณเงินอุดหนุนและเบี้ยประกัน',
+    'home.hall.res.income.name': 'เงินเดือน ภาษี และเกษียณ',
+    'home.hall.res.income.desc':
+      'ค่าจ้าง ภาษีเงินได้ ประกันแรงงาน และบำนาญ พร้อมเครื่องคำนวณสี่แบบ',
+    'home.hall.res.housing.name': 'ที่อยู่อาศัย',
+    'home.hall.res.housing.desc':
+      'อัตราส่วนราคาบ้านต่อรายได้ สินเชื่อบ้าน และสินเชื่อชิงอัน พร้อมเครื่องคำนวณและประเมินกำลังซื้อ',
+    'home.hall.res.data.name': 'ข้อมูลไต้หวัน',
+    'home.hall.res.data.desc':
+      'อ่านเรื่องราวของไต้หวันผ่านตัวเลขที่เชื่อมถึงแหล่งข้อมูลทางการ',
+    'home.hall.thumb1.tropic': 'เส้นทรอปิกออฟแคนเซอร์',
+    'home.hall.pick.sources': '{n} แหล่งอ้างอิง',
+    'home.start.eyebrow': 'เริ่มที่นี่',
+    'home.people.eyebrow': 'ผู้คน',
+    'home.people.heading': 'คนเขียนและคนอ่าน',
+    'home.people.lead':
+      'ผู้ร่วมเขียน {writers} คนสร้างเนื้อหาที่คุณอ่าน ผู้อ่านส่งทั้งกำลังใจและคำแก้ไขกลับมา',
+    'home.people.voices.heading': 'เสียงจากชุมชน',
+    'home.people.voices.sub': 'สิ่งที่ผู้อ่านบอกเรา',
+    'home.people.voices.all': 'อ่านทั้งหมด {count} รายการ',
+    'home.people.voices.pause': 'หยุดเลื่อนความคิดเห็นชั่วคราว',
+    'home.people.voices.play': 'เลื่อนความคิดเห็นต่อ',
+    'home.people.writers.heading': 'ผู้ร่วมเขียน',
+    'home.people.writers.all': 'ดูผู้ร่วมเขียนทุกคนบน GitHub',
+    'home.recent.eyebrow': 'ช่วงนี้',
+    'home.recent.heading': 'บทความใหม่',
+    'home.organism.eyebrow': 'วิธีทำงาน',
+    'home.join.eyebrow': 'ร่วมเป็นส่วนหนึ่ง',
+    'home.join.app.alt': 'ดาวน์โหลด Taiwan.md บน App Store',
+  },
   en: {
     'hero.stat.history.number': '400+',
     'hero.stat.history.label': 'years of history',

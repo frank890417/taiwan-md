@@ -27,9 +27,9 @@ import type { Lang } from '../types';
 export const terminologyUI = {
   en: {
     'meta.title':
-      'Taiwan and China terminology: different words for the same thing',
+      'Terminology Preservation | Taiwan, China and Hong Kong',
     'meta.description':
-      '{terms} pairs of words that Taiwan and China use differently: the Taiwan usage, the China usage, where each came from and why they split. Compiled from {sources} sources.',
+      'Explore {terms} entries comparing usage in Taiwan and China, with Hong Kong terms where available. Trace word origins across {sources} sources.',
     'hero.title': '📖 Terminology Preservation',
     'hero.titleSub': 'How Taiwan and China say the same thing',
     'hero.intro1':
@@ -886,10 +886,10 @@ export const terminologyUI = {
     'popup.forkPoint': 'Trennungspunkt',
   },
   'zh-TW': {
-    'meta.title': '用語保存計畫：台灣與中國用語對照',
+    'meta.title': '用語保存計畫｜台灣、中國與香港的說法',
     // 2026-11-04 evolve：數字跟 hero 的「N 個詞條／N 個來源」同一個來源
     'meta.description':
-      '收錄 {terms} 組台灣與中國用語對照：中國說法、台灣說法、詞源與分歧原因，引用 {sources} 個來源。查一個詞算不算中國用語、台灣怎麼說，也能用轉換器整段改寫。',
+      '便當、盒飯、飯盒，各地怎麼說？查閱 {terms} 組台灣與中國用語對照，部分詞條也收錄香港說法。從 {sources} 個來源追溯詞語的來歷與分歧。',
     'hero.title': '📖 用語保存計畫',
     // 宣言（titleSub、intro1、intro2）是哲宇的字，2026-12-26 他要求放回開場，不改寫
     'hero.titleSub': 'Terminology Preservation',

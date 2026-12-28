@@ -30,7 +30,7 @@ const L = (v: unknown): string => {
   if (typeof v === 'string') return v;
   if (v && typeof v === 'object') {
     const o = v as Record<string, string>;
-    return o[lang] ?? o['zh-TW'] ?? '';
+    return o[lang] ?? (lang === 'th' ? o.en : undefined) ?? o['zh-TW'] ?? '';
   }
   return '';
 };

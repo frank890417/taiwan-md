@@ -8,6 +8,47 @@
  * Design: reports/timeline-page-design-2026-07-16.md.
  */
 export const timelineUI = {
+  th: {
+    'timeline.figures': 'บุคคลแห่งยุค',
+    'timeline.prologueSource':
+      'การแบ่งยุคนี้อิงแนวคิดประวัติศาสตร์เกาะไต้หวันที่นักประวัติศาสตร์เฉาหย่งเหอเสนอในปี 1990',
+    'timeline.prologueSourceCta': 'อ่านบทความ',
+    'timeline.outroMap': 'ไต้หวันในมิติพื้นที่บนแผนที่',
+    'timeline.statEras': 'ยุค',
+    'timeline.statEvents': 'เหตุการณ์สำคัญ',
+    'timeline.statArticles': 'บทความที่เกี่ยวข้อง',
+    'timeline.outroLinked': 'บทความที่เชื่อมไว้บนเส้นเวลา',
+    'nav.timeline': 'เส้นเวลา',
+    'nav.timeline.subtitle': 'ไต้หวันในแต่ละยุค',
+    'timeline.meta.title':
+      'เส้นเวลาประวัติศาสตร์ไต้หวัน ตั้งแต่ยุคก่อนประวัติศาสตร์ ยุคดัตช์ ราชวงศ์ชิง ยุคญี่ปุ่น จนถึงปัจจุบัน',
+    'timeline.meta.description':
+      'ไล่ดูประวัติศาสตร์ไต้หวันตั้งแต่ต้นกำเนิดชาวออสโตรนีเซียน ยุคดัตช์และสเปน ราชวงศ์เจิ้ง ราชวงศ์ชิง ยุคญี่ปุ่น กฎอัยการศึก การเปลี่ยนผ่านสู่ประชาธิปไตย จนถึงวันนี้ พร้อมบทความเชิงลึก',
+    'timeline.eyebrow': 'จากยุคก่อนประวัติศาสตร์ถึงปัจจุบัน',
+    'timeline.title': 'เส้นเวลาไต้หวัน',
+    'timeline.subtitle':
+      'แผนที่แสดงไต้หวันในมิติพื้นที่ หน้านี้แสดงมิติเวลา เลื่อนดูแต่ละยุคตั้งแต่ก่อนประวัติศาสตร์ถึงปัจจุบัน พร้อมบทความและงานวิจัยที่เกี่ยวข้อง',
+    'timeline.heroNote':
+      'เกาะคือเวที ผู้คนคือตัวเอก ส่วนระบอบการปกครองผลัดกันเข้ามาและจากไป',
+    'timeline.jumpLabel': 'ข้ามไปยังยุค',
+    'timeline.events': 'เหตุการณ์สำคัญ',
+    'timeline.anchorsLabel': 'เริ่มที่นี่',
+    'timeline.articlesLabel': 'บทความจากยุคนี้',
+    'timeline.desertTitle': 'บทนี้ยังมีเนื้อหาน้อย',
+    'timeline.desertCta': 'ช่วยเขียนเพิ่มเติม',
+    'timeline.outroTitle': 'คุณก็เขียนประวัติศาสตร์ได้',
+    'timeline.outroBody':
+      'เส้นเวลานี้ร้อยเรียงจากบทความบนเว็บไซต์ บางยุคยังแทบว่างเปล่า Taiwan.md เป็นคลังความรู้โอเพนซอร์ส ทุกช่องว่างคือคำเชิญให้ร่วมเขียน',
+    'timeline.outroContribute': 'ร่วมเขียนบทความ',
+    'timeline.outroHistory': 'ดูหมวดประวัติศาสตร์',
+    'timeline.overviewLabel': 'แปดยุค',
+    'timeline.overviewTitle':
+      'นับจากปี 1624 ยุคราชวงศ์ชิงกินเวลามากกว่าครึ่งของสี่ศตวรรษ',
+    'timeline.overviewNote': 'ความยาวแถบแสดงจำนวนปี ยกเว้นยุคก่อนประวัติศาสตร์',
+    'timeline.durationYears': '{n} ปี',
+    'timeline.tocLabel': 'ยุค',
+    'timeline.homeCta': 'เริ่มจากบทที่หนึ่ง',
+  },
   en: {
     'timeline.figures': 'Faces of this era',
     'timeline.prologueSource':

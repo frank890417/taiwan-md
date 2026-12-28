@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-28 semiont-heartbeat — dispatch-ships-to-main-without-reading-ci：派工上線只量「推上去了」，主線紅了一個多小時
+
+- **pattern**: `dispatch-ships-to-main-without-reading-ci`
+- **原則**：直接推 main 的上線步驟要讀推完那一版的 CI 結論；「已推送」不能當完成。
+- **觸發**：12-28 21:13 起多張派工卡以「代存」commit 直推 main，卡片結果欄寫「結果待確認（派工器沒查）」。engineering-checks、python-tests、ui-language-gate 從 21:13～21:41 起陸續轉紅，沒有人收；語言分支樹頁在 11 個語言版本顯示中文介面。泰文那半由收尾分身補，其餘由本班收（`d8873fc6f`、`966d5465a`）。→ memory/2026-12-28-222810-semiont-heartbeat.md
+- **instances**：
+- **可能層級**：操作規則（派工器在 muse-bot，不在本 repo）
+- **相關**：REFLEXES #82（拿推送成功代替上線成功）、#104（紅燈後面的步驟沒跑過）
+- **verification_count**: 1
+
 ### 2026-12-27 twmd-routine-audit-weekly — cross-seat-handoff-reaches-only-the-next-shift：交接指名了對的席位，而那一席醒來時看不到它
 
 - **pattern**: `cross-seat-handoff-reaches-only-the-next-shift`

@@ -3,7 +3,7 @@
  * travel.template.astro — /travel/「台灣旅遊手冊」單頁（13 語薄殼共用）。
  * 2026-12 第二次改版：四章併成一頁。T1 立骨架（封面、外框、側邊目錄、段落容器），T5 接手內容。
  *
- * 版面：封面 TravelCover（花磚牆＋素面板，牆下開場句與查證戳記）→ 外框 1,200 px
+ * 中英版使用 TravelFront 及自適應欄寬；其餘語言沿用 TravelCover（花磚牆＋素面板，牆下開場句與查證戳記）→ 外框 1,200 px
  * （桌機左 200 側邊目錄 TravelToc＋40 間距＋右 960 內容；<1024 目錄變成封面下一排 sticky 錨點鈕）
  * → 九個段落 → 怎麼查的 → 其他專題。
  * 樣式：travel.css（共用）、styles/travel/layout.css（外框、目錄、段首、12 欄格線）、styles/travel/cover.css。
@@ -61,6 +61,7 @@ import '../styles/topics-foundation.css';
 // 每個 widget 的樣式在 src/styles/travel/<widget>.css，一次全載入（layout.css、cover.css 也在這裡）
 import.meta.glob('../styles/travel/*.css', { eager: true });
 import Layout from '../layouts/Layout.astro';
+import TravelFront from '../components/travel/TravelFront.astro';
 import TravelCover from '../components/travel/TravelCover.astro';
 import TravelOpener from '../components/travel/TravelOpener.astro';
 import TravelToc from '../components/travel/TravelToc.astro';
@@ -170,6 +171,46 @@ const sections = parts.flatMap((p) => {
 
 // 章首跨頁左右交錯：依出現順序，單數照片在後、雙數照片在前
 const openers = sections.filter((s) => s.photo).map((s) => s.id);
+const guide = zhPage || lang === 'en';
+const notes: Record<string, [string, string]> = {
+  taiwan: [
+    '先找中央山脈，再把地圖放大到你住的街角。明早想去哪家早餐店？',
+    'Find the Central Mountain Range, then zoom in on your street. Where would you go for breakfast?',
+  ],
+  scenes: [
+    '從早餐的蛋餅到宵夜的鹽酥雞，看看一路上會遇到誰。',
+    'From breakfast to a late-night bag of fried chicken, meet the people along the way.',
+  ],
+  voices: [
+    '在市場賣菜、在飯店接待旅客、在家等颱風過去。三個人，各說一段自己的台灣。',
+    'A market stall, a hotel lobby and a bowl of noodles on a typhoon day. Three voices from Taiwan.',
+  ],
+  ten: [
+    '先看前四項，再把行李箱拉上。點開每一項，可以讀到完整規定。',
+    'Read the first four before you zip up your suitcase. Open any row for details.',
+  ],
+  entry: [
+    '先查護照，再看入國登記表。帶了吃的，記得看行李那一欄。',
+    'Check your passport first, then the arrival card. Packing snacks? Read the food rules below.',
+  ],
+  'getting-around': [
+    '在桃園落地，先找自己的航廈，再沿著線讀到台北車站。',
+    'Find your terminal at Taoyuan and trace the line to Taipei Main Station.',
+  ],
+  'money-and-phone': [
+    '剛下飛機要換錢、買網卡？先看這裡。退稅的步驟接在後面。',
+    'Start here for cash, sockets and a local SIM. Come back for the tax refund steps before you fly home.',
+  ],
+  'when-to-go': [
+    '挑好月份，往下展開其他城市，看看行李裡該多放哪件衣服。',
+    'Pick a month, then open the city comparison below to decide what to pack.',
+  ],
+  help: [
+    '在手機上可以直接撥號。也可以先把速查卡截圖，留在相簿裡。',
+    'Tap a number to call, or take a screenshot of the reference card to keep on your phone.',
+  ],
+};
+const note = (id: string) => (guide ? notes[id]?.[zhPage ? 0 : 1] : undefined);
 const openerSub = (id: string) => {
   const k = `hero.${id}.sub`;
   const v = t(k);
@@ -226,37 +267,52 @@ const jsonld = {
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400..600&display=swap"
   />
   <main
-    class={`budget-page travel-page tv-home tf-surface min-h-screen ${getChapterMeta('index').color}`}
+    class={`budget-page travel-page tv-home ${guide ? 'tv-guide' : ''} tf-surface min-h-screen ${getChapterMeta('index').color}`}
     lang={fbLang}
   >
-    <TravelCover
-      title={t('hero.index.title')}
-      sub={t('hero.index.sub')}
-      items={allItems}
-      tocLabel={t('toc.label')}
-      tocAria={t('toc.cover.aria')}
-      cellLabel={t('cover.cell')}
-      dir={fbDir}
-      lang={fbLang}
-    >
-      {
-        lede ? (
-          <div class="tv-cover-lede" set:html={lede} />
-        ) : (
-          <p class="tv-cover-lede">{t('home.subtitle')}</p>
-        )
-      }
-      {
-        stampText && (
-          <TravelStamp
-            text={stampText}
-            date={oldest ?? undefined}
-            how={t('stamp.how')}
-            staleMsg={t('stale.msg')}
-          />
-        )
-      }
-    </TravelCover>
+    {
+      guide ? (
+        <TravelFront
+          zh={zhPage}
+          title={t('hero.index.title')}
+          label={t('toc.cover.aria')}
+        >
+          {stampText && (
+            <TravelStamp
+              text={stampText}
+              date={oldest ?? undefined}
+              how={t('stamp.how')}
+              staleMsg={t('stale.msg')}
+            />
+          )}
+        </TravelFront>
+      ) : (
+        <TravelCover
+          title={t('hero.index.title')}
+          sub={t('hero.index.sub')}
+          items={allItems}
+          tocLabel={t('toc.label')}
+          tocAria={t('toc.cover.aria')}
+          cellLabel={t('cover.cell')}
+          dir={fbDir}
+          lang={fbLang}
+        >
+          {lede ? (
+            <div class="tv-cover-lede" set:html={lede} />
+          ) : (
+            <p class="tv-cover-lede">{t('home.subtitle')}</p>
+          )}
+          {stampText && (
+            <TravelStamp
+              text={stampText}
+              date={oldest ?? undefined}
+              how={t('stamp.how')}
+              staleMsg={t('stale.msg')}
+            />
+          )}
+        </TravelCover>
+      )
+    }
 
     <div class="tv-shell">
       {
@@ -287,7 +343,7 @@ const jsonld = {
                     <TravelOpener
                       id={s.id}
                       title={s.title}
-                      sub={openerSub(s.id)}
+                      sub={note(s.id) ?? openerSub(s.id)}
                       tile={s.tile}
                       photo={s.photo}
                       flip={openers.indexOf(s.id) % 2 === 1}
@@ -310,10 +366,14 @@ const jsonld = {
                       <h2 class="tv-sec-title" id={`tv-sec-${s.id}-h`}>
                         {s.title}
                       </h2>
+                      {note(s.id) && <p class="tv-open-sub">{note(s.id)}</p>}
                     </header>
                   )}
                   {s.html ? (
                     <div class="tv-sec-body tv-prose">
+                      {guide && s.id === 'taiwan' && (
+                        <div class="tv-first" set:html={lede} />
+                      )}
                       <TravelProse html={s.html} lang={lang} />
                     </div>
                   ) : (

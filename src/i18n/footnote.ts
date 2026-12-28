@@ -17,6 +17,14 @@
  * throwing; add its block here when the language is switched on.
  */
 export const footnoteUI = {
+  th: {
+    'footnote.card.source': 'ที่มา',
+    'footnote.card.note': 'หมายเหตุ',
+    'footnote.card.open': 'เปิดแหล่งข้อมูล',
+    'footnote.card.jump': 'ดูเชิงอรรถฉบับเต็ม',
+    'footnote.card.close': 'ปิด',
+    'footnote.card.aria': 'เชิงอรรถ {n}',
+  },
   en: {
     'footnote.card.source': 'Source',
     'footnote.card.note': 'Note',

@@ -362,7 +362,12 @@ function scanFile(file) {
 
     // 4. zh-TW 用了中國用語（字形對、詞彙錯 — #1322）
     if (lang === 'zh-TW') {
-      for (const [bad, good] of prcTerms(entry.value)) {
+      // 用語頁開頭逐字並列各地說法。只略過這句，後文仍要檢查。
+      const prose =
+        rel === 'src/i18n/terminology.ts' && entry.key === 'meta.description'
+          ? entry.value.replace(/^便當、盒飯、飯盒，各地怎麼說？/, '')
+          : entry.value;
+      for (const [bad, good] of prcTerms(prose)) {
         findings.push({ kind: 'PRC_TERM', ...base, chars: `${bad} → ${good}` });
       }
     }

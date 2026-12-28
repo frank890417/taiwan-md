@@ -72,11 +72,6 @@ const status = coverage.partialYear
 <Layout title={heading} lang={lang} description={example[lang]}>
   {showReview && <Review en={en} />}
   <article class="impact" id={showReview ? 'figures' : undefined}>
-    {
-      showReview && (
-        <strong>{t('附錄 · 年度數據', 'Appendix · Annual figures')}</strong>
-      )
-    }
     <nav class="path">
       <a href={root}>{title}</a><a
         data-switch
@@ -85,50 +80,60 @@ const status = coverage.partialYear
         lang={en ? 'zh-TW' : 'en'}>{en ? '繁體中文' : 'English'} ↗</a
       >
     </nav>
-    <header>
-      <div>
-        <small>Taiwan.md　/　{status} · {updated}</small>
-        {showReview ? <h2>{heading}</h2> : <h1>{heading}</h1>}
-        <p>
-          {
-            t(
-              '把台灣的知識整理成人人能讀、能改、能再用的開放資料。',
-              'We organize knowledge about Taiwan so anyone can read, edit and reuse it.',
-            )
-          }
-        </p>
-        <p class="note">
-          {period} · {
-            t('台北時間，搜尋統計至', 'Taipei time. Search data through')
-          }
-          {coverage.searchConsoleEnd}
-        </p>
-        {
-          archive ? (
-            <a class="button" href={root + year + '/'}>
-              {t('讀 ' + year + ' 年報', 'Read the ' + year + ' report')} →
+    {
+      showReview ? (
+        <header class="compact">
+          <h2>{t('附錄 · 年度數據', 'Appendix · Annual figures')}</h2>
+          <p>
+            {period} ·{' '}
+            {t('台北時間，搜尋統計至', 'Taipei time. Search through')}{' '}
+            {coverage.searchConsoleEnd}
+          </p>
+        </header>
+      ) : (
+        <header>
+          <div>
+            <small>
+              Taiwan.md　/　{status} · {updated}
+            </small>
+            {showReview ? <h2>{heading}</h2> : <h1>{heading}</h1>}
+            <p>
+              {t(
+                '把台灣的知識整理成人人能讀、能改、能再用的開放資料。',
+                'We organize knowledge about Taiwan so anyone can read, edit and reuse it.',
+              )}
+            </p>
+            <p class="note">
+              {period} ·{' '}
+              {t('台北時間，搜尋統計至', 'Taipei time. Search data through')}
+              {coverage.searchConsoleEnd}
+            </p>
+            {archive ? (
+              <a class="button" href={root + year + '/'}>
+                {t('讀 ' + year + ' 年報', 'Read the ' + year + ' report')} →
+              </a>
+            ) : (
+              <a href="#sources">{t('核對資料來源', 'Check the sources')} ↓</a>
+            )}
+          </div>
+          <aside>
+            <small>
+              {t('外部採用', 'Reuse')}　/　{example.title}
+            </small>
+            <h2>
+              {t(
+                '誰把台灣的知識帶到別處？',
+                'How did a map of Taiwan’s knowledge travel?',
+              )}
+            </h2>
+            <p>{example[lang]}</p>
+            <a href={example.url}>
+              {t('閱讀專案原文', 'Read the project description')} ↗
             </a>
-          ) : (
-            <a href="#sources">{t('核對資料來源', 'Check the sources')} ↓</a>
-          )
-        }
-      </div>
-      <aside>
-        <small>{t('外部採用', 'Reuse')}　/　{example.title}</small>
-        <h2>
-          {
-            t(
-              '誰把台灣的知識帶到別處？',
-              'How did a map of Taiwan’s knowledge travel?',
-            )
-          }
-        </h2>
-        <p>{example[lang]}</p>
-        <a href={example.url}
-          >{t('閱讀專案原文', 'Read the project description')} ↗</a
-        >
-      </aside>
-    </header>
+          </aside>
+        </header>
+      )
+    }
     <div class="highlights" id={showReview ? undefined : 'figures'}>
       {
         highlights.map((id) => (
@@ -235,6 +240,41 @@ const status = coverage.partialYear
                       )}
                     </small>
                   </figure>
+                  {showReview && (
+                    <figure>
+                      <figcaption>
+                        {t('每月搜尋點擊', 'Monthly search clicks')} · Search
+                        Console · {coverage.start} – {coverage.searchConsoleEnd}
+                      </figcaption>
+                      <table>
+                        <tbody>
+                          {months.map(([month, row]) => (
+                            <tr>
+                              <th scope="row">{month}</th>
+                              <td class="plot" aria-hidden="true">
+                                <div
+                                  style={{
+                                    width:
+                                      (100 * row.searchClicks) /
+                                        Math.max(
+                                          1,
+                                          ...months.map(
+                                            ([, r]) => r.searchClicks,
+                                          ),
+                                        ) +
+                                      '%',
+                                  }}
+                                >
+                                  <i style="width:100%" />
+                                </div>
+                              </td>
+                              <td>{fmt(row.searchClicks)}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </figure>
+                  )}
                 </>
               )}
               {id === 'translations' && (
@@ -344,6 +384,21 @@ const status = coverage.partialYear
                   );
                 })}
               </div>
+              {showReview && (
+                <a
+                  href={
+                    '#story-' +
+                    {
+                      reach: 'summary',
+                      translations: 'languages',
+                      community: 'deadlinks',
+                      semiont: 'night-shift',
+                    }[id]
+                  }
+                >
+                  ↑ {t('回到故事', 'Back to the story')}
+                </a>
+              )}
             </section>
           ))}
           <section id="sources">
@@ -426,6 +481,10 @@ const status = coverage.partialYear
     flex-wrap: wrap;
     padding: 1rem 0;
     border-bottom: 1px solid var(--line);
+  }
+  header.compact {
+    display: block;
+    padding: 1rem 0;
   }
   header,
   .highlights,

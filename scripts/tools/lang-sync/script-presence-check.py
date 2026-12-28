@@ -41,6 +41,7 @@ KNOWLEDGE = REPO / "knowledge"
 NATIVE_SCRIPT = {
     "ja": re.compile(r"[ぁ-んァ-ヶ]"),  # hiragana + katakana（漢字單獨不夠——en/zh 混排也有漢字）
     "ko": re.compile(r"[가-힣]"),
+    "th": re.compile(r"[ก-ฮ]"),
     "hi": re.compile(r"[अ-ह]"),
     # ar/ru 2026-07-25 birth: both are distinct-script (non-Latin) languages like
     # ja/ko/hi, so they get the strongest signal (0 native-script chars in a

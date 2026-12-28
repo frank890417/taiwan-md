@@ -29,13 +29,14 @@ FIGURES = [
     # TRANSLATION-ru.md §2 (both cross-verified against ≥1 real source this
     # session). 蔣經國/蔣介石 is the exact confusion-family trap flagged by both
     # guides — kept as separate FIGURES rows below per the existing pattern.
-    ("蔡英文", r"Tsai Ing-wen|Thái Anh Văn|त्साई इंग-वेन|تساي إنغ ون|Цай Инвэнь"),
-    ("陳水扁", r"Chen Shui-bian|Trần Thủy Biển|चेन शुई-बियान|تشن شوي بيان|Чэнь Шуйбянь"),
-    ("馬英九", r"Ma Ying-jeou|Mã Anh Cửu|मा यिंग-जेउ|ما يينغ جيو|Ма Инцзю"),
-    ("李登輝", r"Lee Teng-hui|Lý Đăng Huy|ली तेंग-हुई|لي تنغ هوي|Ли Дэнхуэй"),
-    ("蔣經國", r"Chiang Ching-kuo|Tưởng Kinh Quốc|चियांग चिंग-कुओ|تشيانغ تشينغ كو|Цзян Цзинго"),
-    ("蔣介石", r"Chiang Kai-shek|Tưởng Giới Thạch|चियांग काई-शेक|تشيانغ كاي شيك|Чан Кайши"),
-    ("賴清德", r"Lai Ching-te|Lại Thanh Đức|William Lai|लाई चिंग-ते|لاي تشينغ تي|Лай Циндэ"),
+    # th 2026-12-28 pre-birth：泰文寫法取自 Thai Wikipedia 條目標題（en→th langlinks 實查），見 TRANSLATION-th.md §2。
+    ("蔡英文", r"Tsai Ing-wen|Thái Anh Văn|त्साई इंग-वेन|تساي إنغ ون|Цай Инвэнь|ไช่ ?อิงเหวิน"),
+    ("陳水扁", r"Chen Shui-bian|Trần Thủy Biển|चेन शुई-बियान|تشن شوي بيان|Чэнь Шуйбянь|เฉิน ?ฉุยเปี่ยน|เฉิน ?สุยเปี่ยน"),
+    ("馬英九", r"Ma Ying-jeou|Mã Anh Cửu|मा यिंग-जेउ|ما يينغ جيو|Ма Инцзю|หม่า ?อิงจิ่ว"),
+    ("李登輝", r"Lee Teng-hui|Lý Đăng Huy|ली तेंग-हुई|لي تنغ هوي|Ли Дэнхуэй|หลี่ ?เติงฮุย"),
+    ("蔣經國", r"Chiang Ching-kuo|Tưởng Kinh Quốc|चियांग चिंग-कुओ|تشيانغ تشينغ كو|Цзян Цзинго|เจี่ยง ?จิงกั๋ว"),
+    ("蔣介石", r"Chiang Kai-shek|Tưởng Giới Thạch|चियांग काई-शेक|تشيانغ كاي شيك|Чан Кайши|เจียง ?ไคเชก"),
+    ("賴清德", r"Lai Ching-te|Lại Thanh Đức|William Lai|लाई चिंग-ते|لاي تشينغ تي|Лай Циндэ|ไล่ ?ชิงเต๋อ"),
     ("馬英九", r"Ma Ying-jeou"),
 ]
 
@@ -67,7 +68,8 @@ def check_file(trans_path: Path):
     # Memorial，zh 源用「中正」不含「蔣介石」，會誤報）
     LANDMARK = re.compile(
         r"memorial|mausol|monument|tưởng niệm|aula|balai|स्मारक|"
-        r"airport|sân bay|bandara|हवाई अड्डा|統一大道|avenida|jalan|đường",
+        r"airport|sân bay|bandara|हवाई अड्डा|統一大道|avenida|jalan|đường|"
+        r"อนุสรณ์|สนามบิน|ถนน",
         re.I,
     )
     # 同人異名變體：蔣介石=蔣中正（官章名）、兩蔣（父子合稱，譯文合理展開成兩全名）

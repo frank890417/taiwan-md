@@ -22,15 +22,20 @@ const ROOT = path.resolve(
   '../..',
 );
 const PAGES = path.join(ROOT, 'src/pages');
-const LANGS = LANGUAGES.filter((l) => l.enabled && l.code !== 'zh-TW').map(
-  (l) => l.code,
-);
+// 分階段開放中的語言：只開部分頁面（泰文清單在 src/config/thai-pages.ts），
+// 2026-12-28 放行 Beta。頁面補齊後把它從這裡拿掉。
+const PARTIAL = new Set(['th']);
+const LANGS = LANGUAGES.filter(
+  (l) => l.enabled && l.code !== 'zh-TW' && !PARTIAL.has(l.code),
+).map((l) => l.code);
 
 /** 前綴（以 / 結尾）或整個檔名 → 為什麼只有中文。 */
 const ZH_ONLY = {
   '404.astro': '主機只認根目錄的 404.html；頁面在瀏覽器裡依網址換語言',
   'feedback-uxtest.astro': '測試用頁面，不對外',
   'impact/': '年度影響力報告只出中英版，包含歷年報告與分享卡頁',
+  'civil-defense.astro':
+    '民防頁目前只出中英版（選單與資源頁入口也只給中英讀者）；開其他語言時拿掉本條',
   'embed/card.astro': '嵌入卡外框，內容依嵌入參數的語言載入',
   'embed/stat.astro': '嵌入卡外框，網址參數決定中文或英文',
   'embed/term.astro': '台灣用語卡，內容就是華語用語',
@@ -74,7 +79,10 @@ const have = Object.fromEntries(
     ),
   ]),
 );
-const zh = files.filter((f) => !LANGS.includes(f.split('/')[0]));
+const zh = files.filter((f) => {
+  const top = f.split('/')[0];
+  return !LANGS.includes(top) && !PARTIAL.has(top);
+});
 
 const used = new Set();
 const exempt = (f) => {

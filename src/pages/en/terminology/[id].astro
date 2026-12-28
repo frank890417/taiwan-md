@@ -1,4 +1,5 @@
 ---
+import { termImage } from '../../../utils/term-share';
 import Layout from '../../../layouts/Layout.astro';
 import Icon from '../../../components/Icon.astro';
 import '../../../styles/term-page.css';
@@ -15,6 +16,7 @@ import {
   hasTermEvidence,
   scrubTermField,
   scrubTermNotes,
+  termWordingBucket,
   termSourceLink,
   termSourceLabel,
 } from '../../../utils/terminology-wording';
@@ -56,6 +58,18 @@ const fields = {
   usageNote: scrubTermField(p.usageNote),
   usageExample: scrubTermField(p.usageExample),
 };
+const unverified =
+  termWordingBucket(p.forkKey, hasTermEvidence(fields)) === 'unverified';
+const description = [
+  unverified && 'Reported usage, pending verification.',
+  `Taiwan: ${p.taiwan}. China: ${p.chinaClean}.`,
+  p.hongkong &&
+    !/^(?:—|–|-|N\/A)$/.test(p.hongkong) &&
+    `Hong Kong: ${p.hongkong}.`,
+  translated('origin').split(/(?<=\.)\s+/)[0] || meaning,
+]
+  .filter(Boolean)
+  .join(' ');
 const showFork =
   p.forkKey && (hasTermEtymology(fields) || ['E', 'F'].includes(p.forkKey));
 const sections = [
@@ -84,9 +98,9 @@ const wordSize =
 
 <Layout
   lang="en"
-  title={`${p.taiwan} · ${meaning || p.chinaRaw} | Taiwan.md`}
-  description={meaning ||
-    `Compare usage in Taiwan (${p.taiwan}) and China (${p.chinaRaw}).`}
+  title={`${p.taiwan} · ${meaning || p.chinaRaw} | Terminology Preservation`}
+  image={termImage('en', p.id)}
+  description={description}
   readerSettings={true}
 >
   <main class="term-detail-page en-term">
