@@ -16,7 +16,7 @@
  *     來源語言是逐條讀過的名單（src/data/terminology-roots.ts），數字少就照實少，客語是 0。
  *
  * 外語版（2026-12-05 #2172，reports/design-terminology-i18n-2026-12-05.md）：
- *   - 詞條頁只有中文，外語列不連過去，說明就地展開（<details>）；
+ *   - 中英文連到各自的詞條頁，其餘語言，說明就地展開（<details>）；
  *   - 詞義：有 data/terminology/_i18n/{lang}.json 的 gloss 用它，否則用 yaml 的 english；
  *   - 說明逐欄覆蓋：有譯文用譯文，沒有照中文並標「中文原文」。fork_point 與 sources 照原文；
  *   - 不放轉換器、測驗與語言分支樹（三頁都只有中文），子分類沒有譯名也不出。
@@ -27,6 +27,7 @@ import { resolve, join } from 'path';
 import { parse as parseYaml } from 'yaml';
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
+import RegionIcon from '../components/terminology/RegionIcon.astro';
 import TermRow from '../components/terminology/TermRow.astro';
 import type {
   TermDetail,
@@ -144,7 +145,7 @@ for (const file of (await readdir(termDir)).sort()) {
     chinaClean !== taiwan &&
     !/^(?:N\/A|（無)/.test(chinaClean) &&
     !RESERVED_TERM_IDS.has(id);
-  const slug = isZh && hasPage ? id : '';
+  const slug = (isZh || lang === 'en') && hasPage ? id : '';
 
   const sources: string[] = (d.sources || []).filter(Boolean).map(String);
   for (const s of sources) seenSources.add(s.trim());
@@ -172,7 +173,7 @@ for (const file of (await readdir(termDir)).sort()) {
 
   const tr = translations[id] || {};
   const details: TermDetail[] = [];
-  if (!slug) {
+  if (!slug || lang === 'en') {
     const push = (label: string, zhValue: string, translated: string) => {
       const text = translated || zhValue;
       if (text)
@@ -189,7 +190,13 @@ for (const file of (await readdir(termDir)).sort()) {
       push(label, zhText[k], trFlat(tr[k]));
     push(tt('expand.exceptions'), exceptions, trFlat(tr.exceptions));
     const hk = flat(d.display?.hongkong);
-    if (hk) details.push({ label: tt('card.hkLabel'), text: hk, zh: false });
+    if (hk)
+      details.push({
+        label: tt('card.hkLabel'),
+        text: hk,
+        zh: false,
+        region: 'hk',
+      });
   }
 
   const stem = file.replace(/\.yaml$/, '');
@@ -198,6 +205,9 @@ for (const file of (await readdir(termDir)).sort()) {
 
   terms.push({
     slug,
+    href: slug
+      ? `${isZh ? '' : '/en'}/terminology/${encodeURIComponent(slug)}/`
+      : '',
     file: stem,
     southeastAsia,
     from: (rootsOf.get(stem) || []).join(' '),
@@ -213,7 +223,7 @@ for (const file of (await readdir(termDir)).sort()) {
     added: termAdded(d.added, today),
     details,
     // 中文版說明在詞條頁；帶一份給搜尋（詞本身查不到時才翻說明）
-    notes: slug ? notes : '',
+    notes: slug ? (isZh ? notes : details.map((d) => d.text).join(' ')) : '',
     sources: slug ? [] : sources,
     topic: termTopic(flat(d.category), flat(d.subcategory)),
     rich: Boolean(notes || exceptions || Object.values(zhText).some(Boolean)),
@@ -346,9 +356,7 @@ const layerGroups = [
   { title: tt('roots.elsewhere'), note: '', layers: placeLayers },
 ];
 const termHref = (x: Term) =>
-  x.slug
-    ? `/terminology/${encodeURIComponent(x.slug)}/`
-    : `?q=${encodeURIComponent(short(x.taiwan))}`;
+  x.href || `?q=${encodeURIComponent(short(x.taiwan))}`;
 
 // ── 開場的例子：一個詞一種來歷，沒有對到來源語言的才列別的地方怎麼說 ─────────
 const samples = pick([
@@ -362,6 +370,7 @@ const samples = pick([
 ]).map(({ term }) => {
   const roots = ROOT_LANGS.filter((k) => term.from.split(' ').includes(k));
   const notes = roots.map((k) => ({
+    region: undefined,
     label: rootName(k),
     word: new Map(TERM_ROOTS[k]).get(term.file) || '',
   }));
@@ -373,8 +382,16 @@ const samples = pick([
     notes: notes.length
       ? notes
       : [
-          { label: tt('card.hkLabel'), word: short(term.hongkong) },
-          { label: tt('card.chinaLabel'), word: short(term.china) },
+          {
+            region: 'hk' as const,
+            label: tt('card.hkLabel'),
+            word: short(term.hongkong),
+          },
+          {
+            region: 'cn' as const,
+            label: tt('card.chinaLabel'),
+            word: short(term.china),
+          },
         ].filter((x) => x.word),
   };
 });
@@ -462,6 +479,7 @@ const mandarinArticleHref = isZh
                   <span class="ti-from">
                     {notes.map((n) => (
                       <span>
+                        <RegionIcon region={n.region} />
                         {n.label} {n.word && <bdi>{n.word}</bdi>}
                       </span>
                     ))}
@@ -534,7 +552,12 @@ const mandarinArticleHref = isZh
                       aria-pressed="false"
                       {...{ [`data-${x.attr}`]: x.key }}
                     >
-                      <bdi>{x.label}</bdi>{' '}
+                      <bdi>
+                        {x.attr === 'also' && x.key === 'hk' && (
+                          <RegionIcon region="hk" />
+                        )}
+                        {x.label}
+                      </bdi>{' '}
                       <span class="ti-n">{fmt(x.count)}</span>
                     </button>
                   ) : (
@@ -927,7 +950,8 @@ const mandarinArticleHref = isZh
         b.className = 'ti-chip';
         b.dataset.drop = k;
         b.setAttribute('aria-pressed', 'true');
-        b.textContent = optionText(k, state[k]) || state[k];
+        const label = optionText(k, state[k]) || state[k];
+        b.textContent = k === 'type' ? `${state[k]} · ${label}` : label;
         const x = document.createElement('span');
         x.setAttribute('aria-hidden', 'true');
         x.textContent = ' ✕';
@@ -1343,9 +1367,11 @@ const mandarinArticleHref = isZh
     top: var(--header-h, 57px);
     z-index: 10;
     padding-block: 0.75rem;
+    border-block: 1px solid #ffffff38;
     background: #1a3c34;
   }
   .ti-search {
+    align-items: center;
     display: flex;
     gap: 0.6rem;
   }
@@ -1400,8 +1426,31 @@ const mandarinArticleHref = isZh
 
   /* ── 主題與分歧類型 ── */
   .ti-grid {
+    grid-template-columns: minmax(0, 1fr);
     display: grid;
     padding-top: 1.75rem;
+  }
+  .ti-side,
+  .ti-recent {
+    background: var(--id-paper-2);
+    padding: 0.85rem;
+    border: 1px solid var(--id-line);
+    border-radius: 0.8rem;
+  }
+  .ti-page .ti-recent {
+    border-top: 4px solid var(--id-brand);
+    padding: clamp(1rem, 2vw, 1.5rem);
+  }
+  .ti-page .ti-sec > h2 {
+    padding-block: 0.6rem;
+    border-bottom: 2px solid var(--id-ink-1);
+  }
+  .ti-page .ti-opt[aria-pressed='true']::before {
+    content: '✓';
+  }
+  .ti-page .ti-row:focus-within,
+  .ti-page .ti-row:hover {
+    background: var(--id-brand-soft);
   }
   .ti-side {
     margin-bottom: 2rem;
@@ -1410,6 +1459,8 @@ const mandarinArticleHref = isZh
     display: none;
   }
   .ti-side > div + div {
+    border-top: 1px solid var(--id-line);
+    padding-top: 1rem;
     margin-top: 1.25rem;
   }
   .ti-page .ti-side-h {
@@ -1448,9 +1499,9 @@ const mandarinArticleHref = isZh
     flex: none;
     display: inline-grid;
     place-items: center;
-    width: 1.3rem;
-    height: 1.3rem;
-    font-size: 0.75rem;
+    width: 1.65rem;
+    height: 1.65rem;
+    font-size: 1rem;
     font-weight: 700;
     line-height: 1;
     border: 1.5px solid var(--fork);
@@ -1559,10 +1610,10 @@ const mandarinArticleHref = isZh
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: space-between; /* 放不下時中國說法換到下一行、靠左 */
-    gap: 0 0.75rem;
-    min-height: 1.9rem;
+    gap: 0.2rem 0.75rem;
+    min-height: 2.75rem;
     padding-block: 0.6rem;
-    padding-inline-end: 1.9rem; /* 分歧類型記號的位置 */
+    padding-inline-end: 2.2rem; /* 分歧類型記號的位置 */
   }
   .ti-hit .ti-fork {
     position: absolute;
@@ -1655,6 +1706,7 @@ const mandarinArticleHref = isZh
 
   /* ── 最新入庫 ── */
   .ti-batches {
+    grid-template-columns: minmax(0, 1fr);
     display: grid;
     gap: 1.5rem 2.5rem;
   }
