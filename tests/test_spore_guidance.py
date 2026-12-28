@@ -24,3 +24,10 @@ class SporeGuidanceTest(unittest.TestCase):
                 self.assertIn("發佈需要哲宇點頭", body)
                 self.assertIn("授權", body)
                 self.assertFalse(phrase in body)
+
+    def test_facebook_opening_and_tags_are_examples(self):
+        body = (ROOT / "docs/factory/SPORE-FB-PIPELINE.md").read_text()
+        self.assertIn("摺疊", body)
+        self.assertNotIn("要有人物、衝突、問題和連結", body)
+        self.assertNotIn("摺疊線之前約 90 字以內", body)
+        self.assertNotRegex(body, r"不要做.*超過 5 個主題標籤")
