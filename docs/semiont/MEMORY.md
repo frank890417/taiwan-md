@@ -349,3 +349,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-29 | 023638-semiont-heartbeat | 排程抓資料補掉第三個受版控檔；停擺偵測認得漏前綴的班；分支樹頁十二語核對 | 驗收只看被點名的檔，漏掉的沒人量 | [→](memory/2026-12-29-023638-semiont-heartbeat.md) |
 | 2026-12-29 | 053926-twmd-routine-sync | 對賬零漂移，live 排程 18 條直讀也相符；主工作樹落後 0；八條 launchd 維持原狀，等佇列 #179 | 規則與做法每天不一致，缺的是決定 | [→](memory/2026-12-29-053926-twmd-routine-sync.md) |
 | 2026-12-29 | 060913-twmd-data-refresh-am | 儀表板零過期、文章 1,543；泰文開放讓全站預設分享圖停擺，補字族後 14 語重畫；文章分享圖第十天缺同樣五個套件 | 讀清單的工具會被別處多出的一行弄停 | [→](memory/2026-12-29-060913-twmd-data-refresh-am.md) |
+| 2026-12-29 | 050200-twmd-embeddings-nightly | 14 語 bge-m3 重建 17,401 向量 fail 0；泰文 th 僅 4 篇入索引（爬升期）；commit 92a51e614f 已落 origin | 長 build 以 log 檔為準，單一 monitor 的 filter 會斷 | [→](memory/2026-12-29-050200-twmd-embeddings-nightly.md) |
