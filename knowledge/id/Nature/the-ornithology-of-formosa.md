@@ -163,11 +163,11 @@ Burung-burung ini hidup di Formosa ribuan tahun. 1863 adalah tahun pertama kali 
 
 ## Bacaan Lanjutan
 
-- **→ [Swinhoe](/zh-tw/people/史溫侯)** — Entri tokoh utama artikel ini, mencakup seluruh karir diplomatnya dan penelitian Taiwan non-ornitologi.
-- **→ [Sejarah Alam Kepulauan Taiwan](/zh-tw/nature/台灣島嶼博物學)** — Kerangka sejarah alam yang lebih luas: Garis Wallace, migrasi Austronesia, perspektif lintas disiplin DNA pohon Ficus.
-- **→ [Perang Qing-Prancis](/zh-tw/history/清法戰爭)** — Sejarah lain pada masa yang sama tentang pertemuan Formosa dengan Barat, terpisah 22 tahun.
-- **→ [Charles Le Gendre](/zh-tw/people/李仙得)** — Tokoh Barat lain pada era yang sama yang mengubah narasi Formosa, menangani insiden Rover 1867.
-- **→ [_Gorsachius melanolophus_](/zh-tw/nature/黑冠麻鷺)** — Museum Nasional Ilmu Pengetahuan Alam mencatat bahwa spesimen yang ditemukan di Kaohsiung pada Juni 1865 menjadi dasar catatan pertama burung ini di Taiwan. Swinhoe menerbitkan catatan itu dalam jurnal _Ibis_ pada 1866[^26]. Burung yang saat itu dianggap langka ini kini lazim terlihat di taman dan kampus di Taipei.
+- **→ [Swinhoe](/id/people/robert-swinhoe-naturalist/)** — Entri tokoh utama artikel ini, mencakup seluruh karir diplomatnya dan penelitian Taiwan non-ornitologi.
+- **→ [Sejarah Alam Kepulauan Taiwan](/id/nature/taiwan-island-natural-history/)** — Kerangka sejarah alam yang lebih luas: Garis Wallace, migrasi Austronesia, perspektif lintas disiplin DNA pohon Ficus.
+- **→ [Perang Qing-Prancis](/id/history/sino-french-war-in-taiwan/)** — Sejarah lain pada masa yang sama tentang pertemuan Formosa dengan Barat, terpisah 22 tahun.
+- **→ [Charles Le Gendre](/id/people/charles-le-gendre/)** — Tokoh Barat lain pada era yang sama yang mengubah narasi Formosa, menangani insiden Rover 1867.
+- **→ [_Gorsachius melanolophus_](/id/nature/malayan-night-heron/)** — Museum Nasional Ilmu Pengetahuan Alam mencatat bahwa spesimen yang ditemukan di Kaohsiung pada Juni 1865 menjadi dasar catatan pertama burung ini di Taiwan. Swinhoe menerbitkan catatan itu dalam jurnal _Ibis_ pada 1866[^26]. Burung yang saat itu dianggap langka ini kini lazim terlihat di taman dan kampus di Taipei.
 - **→ [Beluk Ketupa](/id/nature/tawny-fish-owl)** — Salah satu spesies yang tidak tertulis Swinhoe di nama 1863; burung hantu terbesar Taiwan baru dicatat pertama kali oleh Nagamichi Kuroda 1916, adalah perwakilan burung tinggal yang "ditemukan" sejarah alam hanya di akhir masa kolonial Jepang.
 
 ---

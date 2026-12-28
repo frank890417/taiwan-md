@@ -161,11 +161,11 @@ Diese Vögel lebten tausende Jahre in Formosa. 1863 war das erste Jahr, in dem s
 
 ## Weiter lesen
 
-- **→ [Robert Swinhoe](/zh-tw/people/史溫侯)** — Biografie des Hauptdarstellers, einschließlich seiner gesamten diplomatischen Karriere und anderen naturwissenschaftlichen Forschungen in Taiwan.
-- **→ [Insel Taiwans Naturkunde](/zh-tw/nature/台灣島嶼博物學)** — Ein weiterer, breiterer Rahmen: Wallace Linie, südliche Migrationsroute, baumgestrukturierte DNA-Interdisziplinäre Perspektiven.
-- **→ [Krieg des Opium-Krieg](/zh-tw/history/清法戰爭)** — Eine andere Begegnung Formosa mit dem Westen zur gleichen Zeit, 22 Jahre getrennt.
-- **→ [Li Xianti](/zh-tw/people/李仙得)** — Ein anderer Westler, der die Geschichte Formosa veränderte, 1867 in der Behandlung des Lu-Fa-Schiffes.
-- **→ [_Gorsachius melanolophus_](/zh-tw/nature/黑冠麻鷺)** — Das Nationale Museum für Naturwissenschaften führt den Erstnachweis in Taiwan auf ein im Juni 1865 in Kaohsiung gefundenes Exemplar zurück. Swinhoe veröffentlichte den Nachweis 1866 in der Zeitschrift _Ibis_[^26]. Der damals als selten geltende Vogel ist heute in Taipehs Parks und auf dem Campusgelände häufig anzutreffen.
+- **→ [Robert Swinhoe](/de/people/robert-swinhoe-naturalist/)** — Biografie des Hauptdarstellers, einschließlich seiner gesamten diplomatischen Karriere und anderen naturwissenschaftlichen Forschungen in Taiwan.
+- **→ [Insel Taiwans Naturkunde](/de/nature/taiwan-island-natural-history/)** — Ein weiterer, breiterer Rahmen: Wallace Linie, südliche Migrationsroute, baumgestrukturierte DNA-Interdisziplinäre Perspektiven.
+- **→ [Chinesisch-Französischer Krieg](/de/history/sino-french-war-in-taiwan/)** — Eine andere Begegnung Formosa mit dem Westen zur gleichen Zeit, 22 Jahre getrennt.
+- **→ [Li Xianti](/de/people/charles-le-gendre/)** — Ein anderer Westler, der die Geschichte Formosa veränderte, 1867 in der Behandlung des Lu-Fa-Schiffes.
+- **→ [_Gorsachius melanolophus_](/de/nature/malayan-night-heron/)** — Das Nationale Museum für Naturwissenschaften führt den Erstnachweis in Taiwan auf ein im Juni 1865 in Kaohsiung gefundenes Exemplar zurück. Swinhoe veröffentlichte den Nachweis 1866 in der Zeitschrift _Ibis_[^26]. Der damals als selten geltende Vogel ist heute in Taipehs Parks und auf dem Campusgelände häufig anzutreffen.
 - **→ [Schwalbenschwalbe](/de/nature/tawny-fish-owl)** — Eine Art, die Swinhoe 1863 in seiner Liste nicht erwähnte; Taiwans größter Uhu wurde erst 1916 von Hattori Takayuki entdeckt — ein Vertreter der Arten, die erst spät in die Wissenschaft aufgenommen wurden.
 
 ---

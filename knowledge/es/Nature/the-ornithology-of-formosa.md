@@ -161,11 +161,11 @@ Estas aves llevaban miles de años en Formosa. 1863 fue el año en que fueron **
 
 ## Lecturas complementarias
 
-- **→ [史溫侯](/zh-tw/people/史溫侯)** — Entrada biográfica del protagonista de este artículo, que abarca toda su carrera diplomática y sus investigaciones sobre Taiwán más allá de la ornitología.
-- **→ [台灣島嶼博物學](/zh-tw/nature/台灣島嶼博物學)** — Un marco de historia natural más amplio: la línea de Wallace, las migraciones austronesias y la perspectiva interdisciplinar del ADN del árbol de la corteza.
-- **→ [清法戰爭](/zh-tw/history/清法戰爭)** — Otro episodio del encuentro de Formosa con Occidente en el mismo periodo, separado por 22 años.
-- **→ [李仙得](/zh-tw/people/李仙得)** — Otro occidental que transformó la narrativa de Formosa en la misma época, que en 1867 gestionó el incidente del _Rover_.
-- **→ [黑冠麻鷺](/zh-tw/nature/黑冠麻鷺)** — El Museo Nacional de Ciencias Naturales sitúa el primer registro de esta ave en Taiwán en junio de 1865, a partir de un ejemplar hallado en Kaohsiung. Swinhoe publicó el registro en la revista _Ibis_ en 1866[^26]. El ave, considerada rara entonces, hoy es habitual en los parques y campus de Taipéi.
+- **→ [史溫侯](/es/people/robert-swinhoe-naturalist/)** — Entrada biográfica del protagonista de este artículo, que abarca toda su carrera diplomática y sus investigaciones sobre Taiwán más allá de la ornitología.
+- **→ [台灣島嶼博物學](/es/nature/taiwan-island-natural-history/)** — Un marco de historia natural más amplio: la línea de Wallace, las migraciones austronesias y la perspectiva interdisciplinar del ADN del árbol de la corteza.
+- **→ [清法戰爭](/es/history/sino-french-war-in-taiwan/)** — Otro episodio del encuentro de Formosa con Occidente en el mismo periodo, separado por 22 años.
+- **→ [李仙得](/es/people/charles-le-gendre/)** — Otro occidental que transformó la narrativa de Formosa en la misma época, que en 1867 gestionó el incidente del _Rover_.
+- **→ [黑冠麻鷺](/es/nature/malayan-night-heron/)** — El Museo Nacional de Ciencias Naturales sitúa el primer registro de esta ave en Taiwán en junio de 1865, a partir de un ejemplar hallado en Kaohsiung. Swinhoe publicó el registro en la revista _Ibis_ en 1866[^26]. El ave, considerada rara entonces, hoy es habitual en los parques y campus de Taipéi.
 
 ---
 

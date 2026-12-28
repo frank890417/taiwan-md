@@ -161,11 +161,11 @@ Estas aves vivem em Formosa há milénios. 1863 foi o primeiro ano em que **fora
 
 ## Leitura complementar
 
-- **→ [Swinhoe](/zh-tw/people/史溫侯)** — Ficha da personagem principal, abrange toda a sua carreira diplomática e investigação não-ornitológica sobre Taiwan.
-- **→ [História natural das ilhas de Taiwan](/zh-tw/nature/台灣島嶼博物學)** — Quadro mais amplo de história natural: linha de Wallace, migração austronésia, visão interdisciplinar do DNA de _Ficus_.
-- **→ [Guerra Franco-Chinesa](/zh-tw/history/清法戰爭)** — Outro encontro de Formosa com o Ocidente no mesmo período, 22 anos depois.
-- **→ [Charles Le Gendre](/zh-tw/people/李仙得)** — Outro ocidental contemporâneo que mudou a narrativa de Formosa, tratou do incidente do Rover em 1867.
-- **→ [_Gorsachius melanolophus_](/zh-tw/nature/黑冠麻鷺)** — O Museu Nacional de Ciências Naturais faz remontar o primeiro registo desta ave em Taiwan a um espécime encontrado em Kaohsiung em junho de 1865. Swinhoe publicou o registo na revista _Ibis_ em 1866[^26]. Na época, a ave era considerada rara. Hoje, é comum em parques e campi de Taipé.
+- **→ [Swinhoe](/pt/people/robert-swinhoe-naturalist/)** — Ficha da personagem principal, abrange toda a sua carreira diplomática e investigação não-ornitológica sobre Taiwan.
+- **→ [História natural das ilhas de Taiwan](/pt/nature/taiwan-island-natural-history/)** — Quadro mais amplo de história natural: linha de Wallace, migração austronésia, visão interdisciplinar do DNA de _Ficus_.
+- **→ [Guerra Franco-Chinesa](/pt/history/sino-french-war-in-taiwan/)** — Outro encontro de Formosa com o Ocidente no mesmo período, 22 anos depois.
+- **→ [Charles Le Gendre](/pt/people/charles-le-gendre/)** — Outro ocidental contemporâneo que mudou a narrativa de Formosa, tratou do incidente do Rover em 1867.
+- **→ [_Gorsachius melanolophus_](/pt/nature/malayan-night-heron/)** — O Museu Nacional de Ciências Naturais faz remontar o primeiro registo desta ave em Taiwan a um espécime encontrado em Kaohsiung em junho de 1865. Swinhoe publicou o registo na revista _Ibis_ em 1866[^26]. Na época, a ave era considerada rara. Hoje, é comum em parques e campi de Taipé.
 - **→ [Coruja-pescadora-de-Taiwan](/pt/nature/tawny-fish-owl)** — Uma das espécies que Swinhoe não incluiu no catálogo de 1863; a maior coruja de Taiwan só foi registada pela primeira vez em 1916 por Nagamichi Kuroda, ave residente representativa "encontrada" pela história natural já no final do período japonês.
 
 ---
