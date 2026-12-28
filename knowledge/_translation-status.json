@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T10:30:07+08:00",
-    "zhCommitHead": "66e903169d",
+    "lastUpdated": "2026-12-28T10:51:23+08:00",
+    "zhCommitHead": "db4e11a5e4",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1040,
-        "stale": 254,
+        "fresh": 1041,
+        "stale": 253,
         "metadata_stale": 36,
         "missing": 198,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1528,
-        "fresh": 1036,
+        "fresh": 1037,
         "stale": 259,
         "metadata_stale": 31,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "es": {
@@ -51063,19 +51063,19 @@
         "ja": {
           "path": "ja/Art/taiwanese-modern-poetry.md",
           "translatedFrom": "Art/台灣現代詩.md",
-          "sourceCommitSha": "86c13b3fa6",
-          "sourceContentHash": "sha256:76772688d61c205f",
-          "sourceBodyHash": "sha256:444e69e75502ca5e",
-          "translatedAt": "2026-12-04T21:24:17.393155+00:00",
+          "sourceCommitSha": "8e7a15a46a",
+          "sourceContentHash": "sha256:bdbd3b4bd7b92f6f",
+          "sourceBodyHash": "sha256:73677097e994ebdd",
+          "translatedAt": "2026-12-28T02:30:31.140410+00:00",
           "translationLastCommit": "ef1088be",
           "translationLastModified": "2026-12-05T06:56:50+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 11934,
+          "footnoteDefs": 89,
+          "bytes": 58348,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (89→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/taiwanese-modern-poetry.md",
@@ -131463,8 +131463,8 @@
           "sourceContentHash": "sha256:c94adb5a210b8508",
           "sourceBodyHash": "sha256:93d5963fc8000e94",
           "translatedAt": "2026-12-28T00:44:44.657261+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "db4e11a5",
+          "translationLastModified": "2026-12-28T10:30:08+08:00",
           "inferred": false,
           "footnoteDefs": 109,
           "bytes": 62892,
@@ -169762,7 +169762,21 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/yang-mu.md",
+          "translatedFrom": "People/楊牧.md",
+          "sourceCommitSha": "abdeac5d8e",
+          "sourceContentHash": "sha256:f569d10c8abdd985",
+          "sourceBodyHash": "sha256:4c9dd9b6053efd2e",
+          "translatedAt": "2026-12-28T02:40:51.993575+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 87,
+          "bytes": 52797,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/yang-mu.md",
