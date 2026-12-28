@@ -77,6 +77,7 @@ export interface Props {
   image?: string;
   /** 內嵌 iframe 的初始高度（px），預設 640。 */
   embedHeight?: number;
+  wideTool?: boolean;
   /** 覆寫各區塊的 H2（預設是完整問句，見 src/i18n/topics.ts）。 */
   headings?: {
     reading?: string;
@@ -107,6 +108,7 @@ const {
   embedPath,
   image,
   embedHeight,
+  wideTool = false,
   headings = {},
   translatedLangs,
 } = Astro.props;
@@ -180,7 +182,8 @@ const breadcrumbTrail = [
       <ol>
         <li>
           <a href={homeHref} dir={ui.dir} lang={ui.lang}
-            >{t('tool.breadcrumb.home')}</a>
+            >{t('tool.breadcrumb.home')}</a
+          >
         </li>
         <li><a href={topicHref}>{topicTitle}</a></li>
         <li aria-current="page">{toolTitle}</li>
@@ -195,7 +198,7 @@ const breadcrumbTrail = [
       containerWidth="default"
     />
 
-    <div class="tf-wrap">
+    <div class:list={['tf-wrap', { 'tf-workspace-wide': wideTool }]}>
       {
         updated && (
           <p class="tf-updated" dir={ui.dir} lang={ui.lang}>
@@ -209,7 +212,9 @@ const breadcrumbTrail = [
       <div class="tf-tool">
         <slot />
       </div>
+    </div>
 
+    <div class="tf-wrap">
       {
         hasReading && (
           <section class="tf-section">
@@ -348,8 +353,14 @@ const breadcrumbTrail = [
 </Layout>
 
 <style>
+  :global(body.page-default > #main-content:has(> [data-tf-page])) {
+    padding-block-start: max(3.5rem, var(--header-h, 0px));
+  }
+  .tf-workspace-wide {
+    max-width: 108rem;
+  }
   .tf-crumbs {
-    padding-top: 1.25rem;
+    padding-block-start: 1rem;
     font-family: var(--font-interface);
     font-size: 0.8rem;
     color: var(--color-ink-soft);
