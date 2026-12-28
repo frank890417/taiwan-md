@@ -1,16 +1,20 @@
 ---
-title: 'Bánh Mặt Trời: Từ “Cây Đường Hạt” Bị Cấm Vào Thời Kỳ Giáp Hạn, Đến Tranh Cãi Tại Đường Tự Do Thành Khu Vực Các Tiệt Bánh Ở Taichung'
-description: 'Vào năm 1964, tiệm bánh “Thánh Đường” trên Đường Tự Do, Taichung, đã ra đời. Bức tranh mozaics “Cây Đường Hạt” do nghệ sĩ Thân Tường Thạch thiết kế lại, bị kinh tịch trùng dùng bị kinh hoạ 25 năm vì nghi ngờ “phát xuất cho phản quốc”. Bánh này, có nguồn gốc từ “bánh mì sô cô la cuối chín” của thời phong kiến, được chế tạo bằng công thức của Văn Tinh Hải, làm sao từ phần phụ trợ trong hộp đồ ăn của tàu điện ngày nay trở thành biểu tượng văn hóa độc đáo nhất của Taichung?'
+title: 'Bánh Mặt Trời: Từ điều cấm kỵ "Hoa Hướng Dương" thời kỳ thiết quân luật đến sự bùng nổ của các thương hiệu tại đường Tự Do, Đài Trung'
+description: 'Năm 1964, tiệm bánh "Thái Dương Đường" khai trương tại đường Tự Do, Đài Trung; bức tranh khảm hoa hướng dương của nghệ sĩ Nhan Thủy Long (Yen Shui-long) đã bị phong tỏa suốt 25 năm vì lý do chính trị. Từ loại bánh mạch nha thời cuối nhà Thanh được Ngụy Thanh Hải cải tiến, làm thế nào món ăn này trở thành biểu tượng văn hóa đặc trưng nhất của Đài Trung?'
 date: 2026-04-26
+image: '/article-images/food/suncake-bought-in-taiwan-2022.webp'
+imageCredit: 'Meguromaguro / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Suncake.jpg'
 category: 'Food'
 tags:
   [
     'Bánh Mặt Trời',
-    'Ẩm Thực Taichung',
-    'Văn Tinh Hải',
-    'Thân Tường Thạch',
-    'Thánh Đường',
-    'Đường Malt',
+    'ẩm thực Đài Trung',
+    'Ngụy Thanh Hải',
+    'Nhan Thủy Long',
+    'Thái Dương Đường',
+    'mạch nha',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md'
@@ -21,66 +25,71 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/太陽餅.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:9280fef1e637d1d1'
-sourceBodyHash: 'sha256:4b1b088d8a0fbe11'
-translatedAt: '2026-11-05T04:27:53.562876+00:00'
+sourceCommitSha: '8fc77748cb'
+sourceContentHash: 'sha256:1705624c32a08ac3'
+sourceBodyHash: 'sha256:79100dc2e3bd0a8a'
+translatedAt: '2026-12-27T18:35:16+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **30 giây tóm tắt:** Bánh Mặt Trời không phải là tên gọi ban đầu của nó. Nó xuất phát từ “bánh mì sô cô la” thời cuối chín, đầu thế kỷ, và chỉ khi Văn Tinh Hải (nhân dân thường gọi là “ông A Minh”) cải tiến mới thành dạng bánh mỏng, ngọt lành ngày nay. Vào năm 1964, bức tranh mozaics “Cây Đường Hạt” do nghệ sĩ Thân Tường Thạch dựng cho “Thánh Đường”, dùng hàng chục tháng hoạt họa, gốc gác niềm vui và sức sống. Tuy nhiên, trong thời kỳ Giáp Hạn huyền bí, cây đường hạt rực rỡ ấy lại bị cơ quan điều tra tâm lý phát hiện ra, cho rằng “trái tim hướng về Mặt Trời (Mao Tệ Đông)”, nghi ngờ phát xuất cho phản quốc. Để tránh thù hại, chủ quán Lâm Tào Tông không còn lựa chọn khác, ép ép dùng tấm gỗ che kín bức tranh đó, và chân tay đóng lại cả 25 năm.[^1]
+> **Tóm tắt trong 30 giây:** Bánh Mặt Trời (Thái Dương bính) vốn không mang tên này ngay từ đầu. Nó có nguồn gốc từ loại "bánh mạch nha giòn" phổ biến vào cuối thời nhà Thanh và đầu thời Dân quốc, sau đó được nghệ nhân Ngụy Thanh Hải tại Bắc Đồn, Đài Trung cải tiến để có lớp vỏ mỏng và hương vị thơm giòn như ngày nay. Năm 1964, bức tranh khảm hoa hướng dương do nghệ sĩ Nhan Thủy Long (Yen Shui-long) thiết kế cho tiệm "Thái Dương Đường" từng bị phong tỏa suốt 25 năm vì nghi vấn "tuyên truyền cho phiến quân". Sự cố chính trị này vô tình đã tạo nên màu sắc huyền thoại cho món bánh này.
 
-Năm 1964, tiệm bánh “Thánh Đường” trên số 23 Đường Tự Do phần 2, Taichung, hào hứng ra đời. Trong tiệm, một bức tranh mozaics “Cây Đường Hạt” do nghệ sĩ Thân Tường Thạch tạo ra, tốn kém vài tháng hoạt họa, gốc gác niềm vui và sức sống. Tuy nhiên, trong thời kỳ Giáp Hạn huyền bí, cây đường hạt rực rỡ ấy lại bị cơ quan điều tra tâm lý phát hiện ra, cho rằng “trái tim hướng về Mao Tệ Đông”, nghi ngờ phát xuất cho phản quốc. Để tránh thù hại, chủ quán Lâm Tào Tông không còn lựa chọn khác, ép ép dùng tấm gỗ che kín bức tranh đó, và chân tay đóng lại cả 25 năm.[^1]
+Năm 1964, tiệm bánh "Thái Dương Đường" (Taiyang Tang) tại số 23, đoạn 2 đường Tự Do, Đài Trung khai trương trong không khí náo nhiệt. Trên tường tiệm là bức tranh khảm hoa hướng dương do nghệ sĩ Nhan Thủy Long dành nhiều tháng để thực hiện, với mục đích tôn vinh ánh sáng và sức sống. Tuy nhiên, trong thời kỳ thiết quân luật đầy rẫy những sai sót nhỏ cũng có thể bị trừng phạt, đóa hướng dương rực rỡ này đã lọt vào tầm ngắm của các đơn vị tình báo chính trị. Họ nghi ngờ hoa hướng dương mang hàm ý "hướng về mặt trời (Mao Trạch Đông)", là hành vi tuyên truyền cho phiến quân. Để tránh họa, chủ tiệm Lâm Thiệu Tùng (Lin Shao-song) đã phải bất đắc dĩ dùng ván gỗ che kín bức tranh. Sự phong tỏa này kéo dài suốt 25 năm. [^1]
 
-Sự kiện “không thấy bạn bình minh” này, chẳng mấy chất, lại hấp thu gọn gàng mối quan hệ sâuắt giữa bánh Mặt Trời và phát triển thành phố Taichung: nó không chỉ là một miếng bánh, mà còn là phản ánh cuộc biến đổi xã hội của Đài Loan.
+Quá khứ "không thấy ánh mặt trời" này là một sự ẩn dụ đầy mỉa mai cho mối quan hệ mật thiết giữa bánh Mặt Trời và sự phát triển của thành phố Đài Trung: Nó không chỉ là một chiếc bánh, mà còn là hình ảnh thu nhỏ của những biến động xã hội tại Đài Loan.
 
-## Từ bánh mì sô cô la đến Bánh Mặt Trời: “Cuộc Cách Mạnh Vòng Tròn” của Văn Tinh Hải
+## Từ bánh mạch nha đến bánh Mặt Trời: "Cuộc cách mạng hình tròn" của Ngụy Thanh Hải
 
-Bản thân bánh Mặt Trời không phải là phát minh hoàn toàn mới, nguồn gốc của nó có thể dấn thân về thời cuối chín, đầu thế kỷ tại khu vực Shen Guo, Tan Zi thành phố Taichung, nơi phổ biến “bánh mì sô cô la”.[^2] Thời đó, bánh này có kích thước lớn, dày đặc, chủ yếu dùng làm đồ ăn nhỏ hoặc dùng năng lượng khi công nhân làm việc vất vả.
+Nguyên mẫu của bánh Mặt Trời không hoàn toàn là một phát minh hiện đại; nguồn gốc của nó có thể truy nguyên từ loại "bánh mạch nha giòn" (mạch nha tô bính) thịnh hành tại khu vực Thần Cương và Đàm Tử, Đài Trung vào cuối thời nhà Thanh và đầu thời Dân quốc. [^2] Vào thời điểm đó, loại bánh này có kích thước lớn và dày, chủ yếu đóng vai trò là món ăn nhẹ địa phương hoặc thực phẩm bổ sung năng lượng cho nông dân trong mùa vụ.
 
-Người thực sự mang lại linh hồn hiện đại cho bánh Mặt Trời chính là Văn Tinh Hải (người dân thường gọi là “ông A Minh”), người sinh ra tại phố Bắc Taichung. Vào năm 1949, Văn Tinh Hải và Guō Dīng thành lập “Cửa Hàng Nguyên Minh” tại phố Bắc Taichung, ông đã cải tiến bánh sô cô la thô sơ thành dạng bánh vỏ mỏng, ngọt ngào, nội nguyên dẻo không dính răng.[^3] Loại bánh được cải tiến này nhờ hình dạng tròn trịn, màu vàng óng, cũng giống với mặt trời đỏ trên quốc kỳ Nhật Bản, và do đó bắt đầu được gọi là “bánh Mặt Trời” trong thời kỳ còn tồn tại ảnh hưởng của Nhật Bản trước khi tan biến.[^4]
+![Mặt cắt của bánh Mặt Trời, có thể thấy rõ các lớp vỏ bánh và nhân đường màu nâu](/article-images/food/taiwanese-suncake-taichung-2013.webp)
+_Mặt cắt của bánh Mặt Trời vị đường đen, với các lớp vỏ bánh kẹp nhân đường, chụp năm 2013. Ảnh: [Connie Ma / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taiwanese%5FSuncake%5F(flickr11069409046).jpg>), CC BY-SA 2.0_
 
-📝 Ghi chú của nhà xuất bản: Sự sinh ra của bánh Mặt Trời không phải là một phát minh đột phá, mà là một quá trình cải tiến “tinh refinement” nhằm biến món ăn vặt nông nghiệp thành quà tặng tinh tế cho thành thị.
+Người thực sự thổi hồn hiện đại vào bánh Mặt Trời là nghệ nhân Ngụy Thanh Hải (Wei Qing-hai, thường gọi là "A Minh sư"), xuất thân từ Bắc Đồn, Đài Trung. Năm 1949, Ngụy Thanh Hải cùng Quách Đinh (Guo Ding) thành lập "Cửa hàng Nguyên Minh" tại Bắc Đồn. Ông đã cải tiến loại bánh giòn thô sơ trước đó để tạo ra loại bánh hình tròn với lớp vỏ mỏng, giòn tan và nhân mạch nha thơm mềm, không dính răng. [^3] Do có hình dáng tròn trịa và màu vàng kim rực rỡ, trông giống như mặt trời đỏ trên quốc kỳ Nhật Bản, nên trong thời kỳ dư âm của chế độ Nhật thuộc vẫn còn đó, loại bánh này bắt đầu được gọi là "bánh Mặt Trời". [^4]
 
-## Số 23 Đường Tự Do: “Bánh Chính Xác” Đã Mất và Tranh Cãi Giữa Các Tiệt Bánh
+📝 Ghi chú của giám tuyển: Sự ra đời của bánh Mặt Trời không phải là một sự đổi mới tức thời, mà là một cuộc vận động cải tiến hướng tới sự "tinh tế", biến món ăn lấp đầy dạ dày của vùng nông thôn thành một món quà tinh xảo của đô thị.
 
-Khi nói đến bánh Mặt Trời, người ta thường nhớ đến “số 23 Đường Tự Do phần 2” ở Taichung như một điểm định danh duy nhất. Tiệm bánh này do Lâm Tào Tông và vợ Ngư Thư Hương thành lập năm 1954, và thuê Văn Tinh Hải làm bánh sư. Tiệm “Thánh Đường” nổi tiếng không chỉ nhờ tay nghề của Văn Tinh Hải mà còn nhờ tình cảm sâu sắc giữa gia đình Lâm và nghệ sĩ Thân Tường Thạch. Thân Tường Thạch không chỉ tạo ra bức tranh nổi tiếng, mà còn thiết kế bao bì, nhãn hiệu, và thậm chí nội thất cho tiệm, trong khoảng thời gian đó đây là một khái niệm “thiết kế thương hiệu” rất tiên phong.[^6]
+## Số 23 đường Tự Do: Sự biến mất của cái tên "Chính tông" và sự bùng nổ của các thương hiệu
 
-Tuy nhiên, vào ngày 13 tháng 5 năm 2012, tiệm “cổ kính” đã kinh doanh hơn một thế kỷ đã đột nhiên tuyên bố đóng cửa, do chủ quản Lâm Nhĩ Bảo tự nhận “cơ hộc không còn, không có người kế thừa”. Điều này khiến cả thành phố rung chuyển, đồng thời mở ra một chương mới về tranh cãi “tính xác xuất” của bánh Mặt Trời. Do “bánh Mặt Trời” là tên gọi chung, không thể đăng ký nhãn hiệu, nên trong một thời gian, hơn 200 tiệm bánh ở Thành phố Taichung tự gọi là “địa phương chính xác” của mình.[^8]
+Khi nhắc đến bánh Mặt Trời, tọa độ duy nhất trong lòng người dân Đài Trung lâu năm thường là tiệm Thái Dương Đường tại số 23, đoạn 2 đường Tự Do. Trước đó, Lâm Thiệu Tùng đã mở cửa hàng tại phố Kế Quang, Đài Trung vào năm 1954 [^9]. Tiệm Thái Dương Đường tại số 23 đường Tự Do khai trương vào năm 1964 [^1]. Việc cải tiến bánh Mặt Trời có liên quan đến nghệ nhân Ngụy Thanh Hải [^5][^9]. Hình ảnh thương hiệu của Thái Dương Đường đến từ thiết kế của nghệ sĩ Nhan Thủy Long. Ông không chỉ sáng tác bức tranh khảm nổi tiếng mà còn thiết kế bao bì, logo và thậm chí cả nội thất cho tiệm, một khái niệm "thiết kế thương hiệu" cực kỳ tiên phong vào thời điểm đó. [^6]
 
-## Nhà Kẹo Trên Đường Sắt: Tại sao Bánh Mặt Trời Là Biểu Tượng Của Taichung?
+Tuy nhiên, vào ngày 13 tháng 5 năm 2012, "cửa hàng lâu đời" đã hoạt động nửa thế kỷ này bất ngờ thông báo đóng cửa. Người điều hành Lâm Nghĩa Bác (Lin Yi-bo) đã kéo cửa sắt xuống với lý do "sức khỏe yếu và không có người kế nghiệp". [^7] Sự việc này đã gây chấn động toàn Đài Loan, đồng thời mở màn cho cuộc tranh chấp về danh xưng "chính tông" trên thị trường bánh Mặt Trời kéo dài từ lâu. "Bánh Mặt Trời" là tên gọi của loại bánh, còn tên tiệm "Thái Dương Đường" từng được đăng ký nhãn hiệu số 46909. Theo phân tích được đăng tải bởi Thư viện Đại học Phùng Giáp (Feng Chia University), cửa hàng sáng lập tại số 23 đường Tự Do đã nộp đơn đăng ký vào ngày 9 tháng 10 năm 1970, nhưng sau đó không tích cực duy trì quyền nhãn hiệu, dẫn đến việc trên thị trường vẫn xuất hiện không ít cửa hàng treo biển "Thái Dương Đường". [^8]
 
-Bánh Mặt Trời trở thành biểu tượng của Taichung không chỉ nhờ hương vị và thương hiệu, mà còn nhờ tuổi thọ của ngành vận tải đường sắt. Trong thập kỷ 1960-1970, khi đường cao tốc chưa được xây dựng, ga tàu Taichung là trạm trung gian quan trọng giữa bắc và nam. Khi đó, các chiếc hộp đồ ăn của tàu điên ngày nay thường kèm theo một miếng bánh Mặt Trời như một món tráng miệng; hành khách cũng có thể nghe tiếng người bán bánh trên sân ga.
+## Từ đường bộ đến đường sắt: Bánh Mặt Trời đã vươn xa khỏi Đài Trung như thế nào?
 
-Mô hình “quà lưu đượm bằng đường sắt” này khiến bánh Mặt Trời lan truyền khắp cả nước. Với người lớn tuổi, hương vị của bánh Mặt Trời thường gắn liền với tiếng còi của tàu và nhớ nhung về sân ga ga tàu Taichung.
+Ngoài việc bán tại cửa hàng, bánh Mặt Trời còn theo các tuyến xe khách đường bộ và đường sắt truyền đi khắp nơi. Theo tổng hợp từ tờ _Liberty Times_, vào năm 1959 với hãng xe Kim Mã (Jinma), năm 1961 với tàu du lịch của Đài 철 (TRA) và năm 1966 với tàu Quang Hoa, các nữ tiếp viên trên xe đã liên tục quảng bá bánh Mặt Trời, giúp hành khách khắp nơi có cơ hội thưởng thức món ăn này. [^9]
 
-## Hương Vị Ngọt Ngào Đằng Sau Nỗi Buồn: Thừa Hưởng Và Sụp Đổ Của Thương Hiệu
+## Vị ngọt đằng sau sự cay đắng: Sự kế thừa và lụi tàn của thương hiệu
 
-Lịch sử bánh Mặt Trời không chỉ đầy hương vị ngọt ngào, mà còn che chở những nỗi buồn về quá trình chuyển giao và sụp đổ của doanh nghiệp gia đình. Người thứ ba thứ ba của Văn Tinh Hải, Văn Nhĩ Chi (người dân gọi là “ông A Chi”), từng rất mong muốn phát triển danh tiếng của ông nội, nhưng vào năm 2013, do gánh nặng áp lực cạnh tranh và nợ nần, ông đã quyết định kết thúc cuộc đời. Nỗi thảm họa này nhắc nhở lại thế giới rằng, dưới vỏ bọc của “tiệm cổ” là thách thức khó khăn để giữ gìn nghề thủ công trong bối cảnh kinh tế hiện đại.
+Lịch sử của bánh Mặt Trời không chỉ có vị ngọt ngào của mạch nha, mà còn ẩn chứa nỗi buồn về sự chuyển mình đầy khó khăn của các doanh nghiệp gia đình truyền thống. Người kế thừa đời thứ ba của Ngụy Thanh Hải là Ngụy Úc Kỳ (Wei Yu-chi, hay "A Kỳ sư"), từng dốc lòng muốn phát huy danh tiếng của ông nội, nhưng vào năm 2013, do gánh chịu áp lực cạnh tranh thương hiệu và nợ nần chồng chất, ông đã chọn cách kết thúc cuộc đời mình. [^10] Bi kịch này một lần nữa nhắc nhở thế giới rằng: dưới ánh hào quang của những "cửa hàng lâu đời", việc làm thế nào để các nghề thủ công truyền thống tồn tại trong logic kinh doanh hiện đại là một bài toán vô cùng nan giải.
 
-Ngày nay, ở Taichung, bánh Mặt Trời vẫn còn phổ biến, từ công thức truyền thống dùng mỡ heo đến phiên bản sửa đổi bằng kem sữa, thậm chí có cả các hương vị đa dạng như mật ong, đường nâu. Dù bức tranh mozaics trên số 23 Đường Tự Do đã được phô trưng lại sau khi thành lập bảo tồn lịch sử, nhưng kỷ niệm 25 năm bị kín đêm của cây đường hạt vẫn nhắc nhở chúng ta: dưới lớp vỏ bánh mỏng là một câu chuyện về chính trị, nghệ thuật và sự sống sót của Đài Loan.
+![Mặt tiền gạch đỏ của tiệm Toàn An Đường tại Đài Trung, chính giữa treo biển hiệu Toàn An Đường](/article-images/food/taiwan-sun-cake-museum-2017.webp)
+_Mặt tiền gạch đỏ của Bảo tàng Bánh Mặt Trời Đài Loan thuộc tiệm Toàn An Đường, Đài Trung, chụp năm 2017. Ảnh: [Alexander Synaptic / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2017%5FTaiwan%5FSun%5FCake%5FMuseum.jpg), CC BY-SA 2.0_
+
+Tại Đài Trung ngày nay, bánh Mặt Trời vẫn có thể tìm thấy ở khắp mọi nơi, từ công thức truyền thống dùng mỡ lợn đến các phiên bản cải tiến dùng bơ hiện đại, thậm chí xuất hiện cả các hương vị đa dạng như mật ong, đường đen. [^11] Bức tranh khảm tại số 23 đường Tự Do đã được tái xuất hiện vào năm 1989 [^1]. Ký ức về đóa hoa hướng dương bị phong tỏa suốt 25 năm ấy vẫn luôn nhắc nhở chúng ta rằng: dưới mỗi lớp vỏ giòn của chiếc bánh Mặt Trời đều gói trọn một câu chuyện về chính trị, nghệ thuật và sự sinh tồn của Đài Loan.
 
 ---
 
-### Các nguồn tham khảo
+### Nguồn tham khảo
 
-[^1]: [Lịch sử hôm nay: Ngày sinh của Thân Tường Thạch](https://www.twpeace.org.tw/wordpress/?p=2803) — Mô tả bức tranh “Cây Đường Hạt” do Thân Tường Thạch tạo ra và cách nó bị kinh hoạ 25 năm vì lý do chính trị.
+[^1]: [Ngày này trong lịch sử: Ngày sinh của Nhan Thủy Long](https://www.twpeace.org.tw/wordpress/?p=2803) — Ghi chép về việc Thái Dương Đường tại đường Tự Do khai trương năm 1964, cũng như quá trình bức tranh khảm của Nhan Thủy Long bị che phủ và được tái xuất hiện vào năm 1989.
 
-[^2]: [Taichung cũng không biết: 7 điều nhỏ về bánh Mặt Trời](https://www.dcard.tw/@taiwansociology/post/260882174) — Nêu bật bản gốc của bánh Mặt Trời là bánh mì sô cô la thời cuối chín.
+[^2]: [Người Đài Trung cũng chưa chắc đã biết: 7 kiến thức thú vị về bánh Mặt Trời](https://www.dcard.tw/@taiwansociology/post/260882174) — Đề cập đến nguyên mẫu của bánh Mặt Trời là bánh mạch nha giòn thời nhà Thanh.
 
-[^3]: [Giới thiệu lịch sử bánh Mặt Trời ~ Nguồn gốc lịch sử](https://forum.babyhome.com.tw/topic/3197158) — Ghi lại quá trình Văn Tinh Hải thành lập Cửa Hàng Nguyên Minh vào năm 1949.
+[^3]: [Giới thiệu lịch sử bánh Mặt Trời ~ Nguồn gốc lịch sử bánh Mặt Trời](https://forum.babyhome.com.tw/topic/3197158) — Ghi lại quá trình Ngụy Thanh Hải thành lập cửa hàng Nguyên Minh vào năm 1949.
 
-[^4]: [Người kế thừa của Mặt Trời Vol. 1 — Ai là cha đẻ của bánh Mặt Trời?](https://medium.com/@tctimewalk/%E5%A4%AA%E9%99%BD%E7%9A%84%E7%B9%BC%E6%89%BF%E8%80%85%E5%80%91-vol-1-%E5%85%A8%E5%AE%89%E5%A0%82%E5%A4%AA%E9%99%BD%E9%A4%85%E5%8D%9A%E7%89%A9%E9%A4%A8-%E4%B8%8A-f4d63a1327fa) — Phân tích nguyên nhân đặt tên “Mặt Trời” và mối liên hệ với quốc kỳ Nhật Bản.
+[^4]: [Những người kế thừa mặt trời Vol . 1 — Ai là người sáng lập bánh Mặt Trời](https://medium.com/@tctimewalk/%E5%A4%AA%E9%99%BD%E7%9A%84%E7%B9%BC%E6%89%BF%E8%80%85%E5%80%91-vol-1-%E5%85%A8%E5%AE%89%E5%A0%82%E5%A4%AA%E9%99%BD%E9%A4%85%E5%8D%9A%E7%89%A9%E9%A4%A8-%E4%B8%8A-f4d63a1327fa) — Thảo luận về nguồn gốc tên gọi bánh Mặt Trời và mối liên hệ với quốc kỳ Nhật Bản.
 
-[^5]: [Không có Mặt Trời nữa, bánh Mặt Trời sao không có?](https://curation.culture.tw/curation/public?id=1758) — Hồ sơ lịch sử từ Bảo tồn Văn hóa Quốc gia về cải tiến bánh mì sô cô la của Văn Tinh Hải và thành lập Thánh Đường.
+[^5]: [Bánh Mặt Trời không có mặt trời](https://curation.culture.tw/curation/public?id=1758) — Hồ sơ trong Kho lưu trữ Ký ức Văn hóa Quốc gia về việc Ngụy Thanh Hải cải tiến bánh giòn.
 
-[^6]: [Thân Tường Thạch và Cây Đường Hạt](https://sites.google.com/mezzoart.net/vip/%E5%B0%88%E6%96%87-article/%E9%A1%8F%E6%B0%B4%E9%BE%8D%E8%88%87%E5%90%91%E6%97%A5%E8%91%B5) — Mô tả sự hợp tác đa dạng giữa Thân Tường Thạch và Thánh Đường trong thiết kế bao bì và không gian cửa hàng.
+[^6]: [Nhan Thủy Long và hoa hướng dương](https://sites.google.com/mezzoart.net/vip/%E5%B0%88%E6%96%87-article/%E9%A1%8F%E6%B0%B4%E9%BE%8D%E8%88%87%E5%90%91%E6%97%A5%E8%91%B5) — Mô tả sự hợp tác liên ngành của Nhan Thủy Long khi thiết kế bao bì và nghệ thuật cửa hàng cho Thái Dương Đường.
 
-[^7]: [Tiệm bánh cổ Thánh Đường ở Taichung đột nhiên đóng cửa, ngân hàng tài chính bị chỉ trích vì không hành động](https://www.epochtimes.com/b5/12/5/16/n3590462.htm) — Ghi lại sự kiện tiệm bánh Thánh Đường trên đường Tự Do số 23 đóng cửa bất ngờ vào năm 2012.
+[^7]: [Tiệm lâu đời Thái Dương Đường tại Đài Trung đột ngột đóng cửa, chính quyền thành phố bị chỉ trích vì thiếu hành động](https://www.epochtimes.com/b5/12/5/16/n3590462.htm) — Ghi chép tin tức về việc Thái Dương Đường tại số 23 đường Tự Do đóng cửa không báo trước vào năm 2012.
 
-[^8]: [“Thánh Đường” — Có chỉ có một Mặt Trời?](https://blogcastle.lib.fcu.edu.tw/archives/2306) — Phân tích hiện tượng bánh Mặt Trời không thể đăng ký nhãn hiệu dẫn đến nhiều tiệm tự xưng là “địa phương chính xác”.
+[^8]: ["Thái Dương Đường" — Mặt trời chỉ có một?](https://blogcastle.lib.fcu.edu.tw/archives/2306) — Ghi lại việc cửa hàng sáng lập tại số 23 đường Tự Do đăng ký và đạt được nhãn hiệu "Thái Dương Đường", cũng như tình trạng chủ tiệm không tích cực duy trì quyền nhãn hiệu.
 
-[^9]: [Khi nói đến Taichung, người ta nhớ đến bánh Mặt Trời? Lý do tại sao nó nổi tiếng thực sự là…](https://food.ltn.com.tw/article/725) — Miêu tả cách bánh Mặt Trời lan truyền khắp cả nước thông qua hộp đồ ăn của tàu điên và bán hàng trên sân ga.
+[^9]: [Nhắc đến Đài Trung là nghĩ ngay đến bánh Mặt Trời? Lý do nó trở nên cực kỳ nổi tiếng thực ra là...](https://food.ltn.com.tw/article/725) — Mô tả việc Lâm Thiệu Tùng mở cửa hàng tại phố Kế Quang năm 1954, và quá trình các nữ tiếp viên bán bánh Mặt Trời trên các chuyến xe Kim Mã, tàu du lịch và tàu Quang Hoa.
 
-[^10]: [Cái chết của một bánh Mặt Trời: Sản phẩm của bạn có giá trị “thật” trong mắt người tiêu dùng không?](https://www.thenewslens.com/article/1600) — Bình luận về cái chết của Văn Nhĩ Chi, người thứ ba thứ ba của Văn Tinh Hải, và áp lực cạnh tranh trên thị trường.
+[^10]: [Cái chết của một nghệ nhân bánh Mặt Trời: Sản phẩm của bạn có "giá trị" trong mắt người tiêu dùng không?](https://www.thenewslens.com/article/1600) — Bình luận về cái chết của người kế thừa Ngụy Thanh Hải là Ngụy Úc Kỳ và sự tàn khốc của cạnh tranh thương hiệu.
 
-[^11]: [Malt là gì? Cách làm đường malt cho bánh Mặt Trời!](https://www.suncakelei.com.tw/ko/blogs/news/142440) — Giới thiệu quy trình chế tạo đường malt – nguyên liệu chính của bánh Mặt Trời và sự thay đổi hương vị.
+[^11]: [Mạch nha từ đâu đến? Cách làm mạch nha thực ra là thế này!](https://www.suncakelei.com.tw/ko/blogs/news/142440) — Giới thiệu quy trình chế biến nguyên liệu cốt lõi của bánh Mặt Trời là mạch nha và sự tiến hóa của hương vị.
