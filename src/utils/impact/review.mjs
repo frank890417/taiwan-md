@@ -63,6 +63,16 @@ if (problems.length)
   throw new Error('data/impact/review-2026.json: ' + problems.join('; '));
 
 export const cards = review.cards;
+// Reading order on the page and the "03 / 13" on share images: cover first,
+// closing last, the rest grouped by the five themes (source order within a
+// theme). If the copy desk reorders themes, regenerate the share images.
+const rank = (c) =>
+  c.kind === 'opening'
+    ? -1
+    : c.kind === 'summary'
+      ? themes.length
+      : Math.max(0, themes.indexOf(c.theme));
+export const ordered = [...cards].sort((a, b) => rank(a) - rank(b));
 export const timeline = review.timeline;
 export const annual = (en) => (en ? '/en' : '') + '/impact/2026/';
 export const imagePath = (id, en) =>
