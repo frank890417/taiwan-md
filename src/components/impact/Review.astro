@@ -93,6 +93,11 @@ const date = (iso: string) =>
       const opensPart = (c: any) =>
         !cardId && !!chapterOf(c) && openerOf(chapterOf(c)!) === c;
       const visual = cardId ? undefined : card.visual;
+      // The year's list sits right after this card, so "next" goes to it.
+      const listNext =
+        !cardId &&
+        timeline.length > 0 &&
+        (timelineEnd >= 0 ? i === timelineEnd : next?.kind === 'summary');
       const accent = bg === '#f5dfad' ? '#a93824' : '#ffcf75';
       const story = (
         <section
@@ -172,11 +177,13 @@ const date = (iso: string) =>
                 class="next"
                 href={
                   (cardId ? home : '') +
-                  (!next
-                    ? '#figures'
-                    : opensPart(next)
-                      ? '#part-' + next.theme
-                      : '#story-' + next.id)
+                  (listNext
+                    ? '#timeline'
+                    : !next
+                      ? '#figures'
+                      : opensPart(next)
+                        ? '#part-' + next.theme
+                        : '#story-' + next.id)
                 }
               >
                 {next
@@ -268,6 +275,9 @@ const date = (iso: string) =>
     color: var(--fg);
     /* html already reserves the header height via scroll-padding-top */
     padding: clamp(1rem, 3.5vh, 3rem) clamp(1rem, 5vw, 5rem);
+    /* the site's feedback and .md buttons float over the bottom corners;
+       keep this card's own buttons above them */
+    padding-bottom: calc(5.75rem + env(safe-area-inset-bottom));
     display: grid;
     min-height: calc(100svh - var(--header-h, 110px));
     grid-template-columns: minmax(0, 1fr);
@@ -515,7 +525,17 @@ const date = (iso: string) =>
   .timeline li {
     position: relative;
     padding-left: 1.25rem;
-    border-left: 2px solid #9b382c;
+  }
+  /* the line is its own box so it can be drawn downward */
+  .timeline li::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #9b382c;
+    transform-origin: top;
   }
   .timeline li::before {
     content: '';
@@ -531,6 +551,15 @@ const date = (iso: string) =>
     .body {
       grid-template-columns: minmax(0, 1fr);
       gap: 1.25rem;
+    }
+    /* phone buttons sit lower, and the card gives up spacing so it still
+       fits one screen */
+    section {
+      padding-top: 1rem;
+      padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
+    }
+    .paper {
+      gap: 1rem;
     }
     .answer {
       grid-row: 1;
@@ -624,6 +653,27 @@ const date = (iso: string) =>
     [data-pending] :is(.kicker, .headline, .answer, .seal, .part-no, h2, i) {
       opacity: 0;
     }
+    .timeline li[data-pending] > * {
+      opacity: 0;
+    }
+    .timeline li[data-pending]::before {
+      transform: scale(0);
+    }
+    .timeline li[data-pending]::after {
+      transform: scaleY(0);
+    }
+    .timeline li[data-entered]::after {
+      animation: grow 0.6s ease-out backwards;
+    }
+    .timeline li[data-entered]::before {
+      animation: pop 0.5s 0.15s cubic-bezier(0.3, 1.6, 0.5, 1) backwards;
+    }
+    .timeline li[data-entered] > time {
+      animation: slide 0.5s 0.2s ease-out backwards;
+    }
+    .timeline li[data-entered] > span {
+      animation: slide 0.6s 0.32s ease-out backwards;
+    }
     [data-entered] .answer strong {
       animation: appear 0.8s ease-out backwards;
     }
@@ -655,6 +705,26 @@ const date = (iso: string) =>
       from {
         opacity: 0;
         transform: rotate(-14deg) scale(1.6);
+      }
+    }
+    @keyframes grow {
+      from {
+        transform: scaleY(0);
+      }
+    }
+    @keyframes pop {
+      from {
+        transform: scale(0);
+        box-shadow: 0 0 0 0 #9b382c;
+      }
+      60% {
+        box-shadow: 0 0 0 0.6rem #9b382c33;
+      }
+    }
+    @keyframes slide {
+      from {
+        opacity: 0;
+        transform: translateX(1.5rem);
       }
     }
     @keyframes rule {
@@ -695,7 +765,7 @@ const date = (iso: string) =>
     );
     document
       .querySelectorAll(
-        '.review [data-story]:has([data-share]), .review [data-part]',
+        '.review [data-story]:has([data-share]), .review [data-part], .review .timeline li',
       )
       .forEach((section) => {
         section.setAttribute('data-pending', '');

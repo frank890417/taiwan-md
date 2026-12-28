@@ -35,6 +35,13 @@ const splitWords = (scope) =>
       .filter((s) => s.getClientRects().length > 1)
       .map((s) => s.textContent),
   );
+async function expectEntered(page, locator) {
+  await page.waitForFunction(
+    (n) => n.hasAttribute('data-entered'),
+    await locator.elementHandle(),
+    { timeout: 60000 },
+  );
+}
 for (const width of [390, 1440]) {
   const browser =
     width === 390
@@ -155,6 +162,69 @@ for (const width of [390, 1440]) {
         }
         if (mode === 'scroll')
           await writeFile(SHOTS + '/' + lang + '.md', rows.join('\n') + '\n');
+        // "Next" goes to the very next stop on the page: no card, chapter
+        // opener or the year's list may be jumped over.
+        assert.deepEqual(
+          await page.evaluate(() => {
+            const stops = [
+              ...document.querySelectorAll(
+                '.review [data-story], .review [data-part], #timeline, #figures',
+              ),
+            ];
+            return stops.flatMap((stop, i) => {
+              const href = stop.querySelector('.next')?.getAttribute('href');
+              return href && href !== '#' + stops[i + 1]?.id
+                ? [stop.id + ' -> ' + href]
+                : [];
+            });
+          }),
+          [],
+        );
+        // After landing on a card, nothing floating may sit on its buttons.
+        if (mode === 'reduce')
+          assert.deepEqual(
+            await page.evaluate(async () => {
+              const covered = [];
+              for (const s of document.querySelectorAll(
+                '.review [data-story]',
+              )) {
+                s.scrollIntoView({ behavior: 'instant' });
+                await new Promise((r) => setTimeout(r, 50));
+                // A card taller than the screen scrolls on; only a card that
+                // fits one screen is stuck with where its buttons land.
+                if (
+                  s.offsetHeight +
+                    document.querySelector('header').offsetHeight >
+                  innerHeight + 1
+                )
+                  continue;
+                for (const a of s.querySelectorAll('.foot a')) {
+                  const b = a.getBoundingClientRect();
+                  if (b.top < 0 || b.bottom > innerHeight) continue;
+                  const free = [0.15, 0.5, 0.85].every((x) =>
+                    a.contains(
+                      document.elementFromPoint(
+                        b.left + b.width * x,
+                        b.top + b.height / 2,
+                      ),
+                    ),
+                  );
+                  if (!free) covered.push(s.id + ' ' + a.textContent.trim());
+                }
+              }
+              return covered;
+            }),
+            [],
+          );
+        // Each entry of the year's list arrives as it is scrolled to.
+        if (mode === 'scroll') {
+          const entries = page.locator('#timeline li');
+          for (const entry of await entries.all()) {
+            await entry.scrollIntoViewIfNeeded();
+            await entry.evaluate((n) => n.scrollIntoView({ block: 'center' }));
+            await expectEntered(page, entry);
+          }
+        }
         for (const item of timeline) {
           const meaning = item[en ? 'meaningEn' : 'meaningZh'];
           if (meaning)
