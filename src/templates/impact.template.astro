@@ -1,0 +1,627 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { editions, metricsFor, type Edition } from '../utils/impact/reports';
+interface Props {
+  edition: Edition;
+  archive: boolean;
+}
+const { edition, archive } = Astro.props;
+const { data, example, updated, queryStart, posts } = edition;
+const { coverage, year, monthly } = data;
+const en = Astro.url.pathname.startsWith('/en/');
+const lang = en ? 'en' : 'zh-TW';
+const t = (zh: string, english: string) => (en ? english : zh);
+const root = en ? '/en/impact/' : '/impact/';
+const title = t('影響力報告', 'Impact reports');
+const heading = archive
+  ? title
+  : t(year + ' 年影響力報告', year + ' impact report');
+const m = metricsFor(edition, lang);
+const fmt = (v: number) => v.toLocaleString('en-US');
+const months = Object.entries(monthly);
+const max = Math.max(1, ...months.map(([, row]) => row.pageViews));
+const languages = new Intl.DisplayNames([lang], { type: 'language' });
+const translations = Object.entries(m.translated_pages.breakdown!).sort(
+  (a, b) => Number(a[1]) - Number(b[1]),
+);
+const sections = [
+  [
+    'reach',
+    t('閱讀與搜尋', 'Reading and search'),
+    ['ga_users', 'ga_pageviews', 'search_clicks', 'search_impressions'],
+  ],
+  [
+    'translations',
+    t('哪些語言還缺文章？', 'Where are the translation gaps?'),
+    ['articles_zh', 'languages', 'translated_pages'],
+  ],
+  [
+    'community',
+    t('誰一起編寫？', 'Who contributed?'),
+    [
+      'contributors',
+      'pr_authors_community',
+      'prs_merged',
+      'prs_merged_community',
+      'commits',
+      'github_stars',
+      'github_forks',
+    ],
+  ],
+  [
+    'semiont',
+    t('Semiont 做了什麼？', 'What did Semiont do?'),
+    ['semiont_commits', 'semiont_memory', 'semiont_diary', 'spores'],
+  ],
+] as const;
+const highlights = ['articles_zh', 'ga_pageviews', 'contributors'];
+const download =
+  'data:application/json;charset=utf-8,' +
+  encodeURIComponent(JSON.stringify(data, null, 2));
+const period = coverage.start + ' – ' + coverage.end;
+const status = coverage.partialYear
+  ? t('階段版', 'Interim')
+  : t('封存版', 'Final');
+---
+
+<Layout title={heading} lang={lang} description={example[lang]}>
+  <article class="impact">
+    <nav class="path">
+      <a href={root}>{title}</a><a
+        data-switch
+        href={(en ? '/impact/' : '/en/impact/') + (archive ? '' : year + '/')}
+        hreflang={en ? 'zh-TW' : 'en'}
+        lang={en ? 'zh-TW' : 'en'}>{en ? '繁體中文' : 'English'} ↗</a
+      >
+    </nav>
+    <header>
+      <div>
+        <small>Taiwan.md　/　{status} · {updated}</small>
+        <h1>{heading}</h1>
+        <p>
+          {
+            t(
+              '把台灣的知識整理成人人能讀、能改、能再用的開放資料。',
+              'We organize knowledge about Taiwan so anyone can read, edit and reuse it.',
+            )
+          }
+        </p>
+        <p class="note">
+          {period} · {
+            t('台北時間，搜尋統計至', 'Taipei time. Search data through')
+          }
+          {coverage.searchConsoleEnd}
+        </p>
+        {
+          archive ? (
+            <a class="button" href={root + year + '/'}>
+              {t('讀 ' + year + ' 年報', 'Read the ' + year + ' report')} →
+            </a>
+          ) : (
+            <a href="#sources">{t('核對資料來源', 'Check the sources')} ↓</a>
+          )
+        }
+      </div>
+      <aside>
+        <small>{t('外部採用', 'Reuse')}　/　{example.title}</small>
+        <h2>
+          {
+            t(
+              '誰把台灣的知識帶到別處？',
+              'How did a map of Taiwan’s knowledge travel?',
+            )
+          }
+        </h2>
+        <p>{example[lang]}</p>
+        <a href={example.url}
+          >{t('閱讀專案原文', 'Read the project description')} ↗</a
+        >
+      </aside>
+    </header>
+    <div class="highlights">
+      {
+        highlights.map((id) => (
+          <a href={(archive ? root + year + '/' : '') + '#' + id}>
+            <span>{m[id].name}</span>
+            <strong>
+              {fmt(m[id].value)}
+              <em>
+                {id === 'contributors' ? t(' 個帳號', ' accounts') : m[id].unit}
+              </em>
+            </strong>
+            <small>
+              {m[id].source} · {m[id].date}
+            </small>
+          </a>
+        ))
+      }
+    </div>
+    {
+      archive ? (
+        <section>
+          <h2>{t('歷年報告', 'Annual reports')}</h2>
+          {editions.map(({ data: d }) => (
+            <a class="edition" href={root + d.year + '/'}>
+              <b>
+                {d.year}　
+                {d.coverage.partialYear
+                  ? t('階段版', 'Interim')
+                  : t('封存版', 'Final')}
+              </b>
+              <span>
+                {d.coverage.start} – {d.coverage.end}　→
+              </span>
+            </a>
+          ))}
+        </section>
+      ) : (
+        <>
+          <nav class="chapters">
+            {sections.map(([id, name]) => (
+              <a href={'#' + id}>{name}</a>
+            ))}
+            <a href="#sources">{t('資料與更正', 'Sources and corrections')}</a>
+          </nav>
+          {sections.map(([id, name, ids]) => (
+            <section id={id}>
+              <h2>{name}</h2>
+              {id === 'reach' && (
+                <>
+                  <p>
+                    {t(
+                      '從搜尋結果點進網站的人，也可能出現在瀏覽統計裡。兩者分開計算。下表把疑似自動流量保留在原始值，讓讀者比較篩選前後的差距。',
+                      'Search clicks and site views can overlap. We report them separately and show how filtering suspected automation affects the monthly counts.',
+                    )}
+                  </p>
+                  <figure>
+                    <figcaption>
+                      {t('每月瀏覽次數', 'Monthly page views')} · GA4　{period}
+                    </figcaption>
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>{t('月份', 'Month')}</th>
+                          <th class="plot" aria-hidden="true" />
+                          <th>{t('原始', 'Raw')}</th>
+                          <th>{t('篩選後', 'Filtered')}</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {months.map(([month, row]) => (
+                          <tr data-month={month}>
+                            <th scope="row">{month}</th>
+                            <td class="plot" aria-hidden="true">
+                              <div
+                                style={
+                                  'width:' + (row.pageViews / max) * 100 + '%'
+                                }
+                              >
+                                <i
+                                  style={
+                                    'width:' +
+                                    (row.pageViews
+                                      ? (row.pageViewsExclAutomation /
+                                          row.pageViews) *
+                                        100
+                                      : 0) +
+                                    '%'
+                                  }
+                                />
+                              </div>
+                            </td>
+                            <td>{fmt(row.pageViews)}</td>
+                            <td>{fmt(row.pageViewsExclAutomation)}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                    <small>
+                      {t(
+                        '深色為篩選後的瀏覽量，淺色為排除量。首尾月份依上方起訖日計算。',
+                        'Dark bars show filtered views. Pale segments show excluded views. The dates above bound the first and last months.',
+                      )}
+                    </small>
+                  </figure>
+                </>
+              )}
+              {id === 'translations' && (
+                <>
+                  <p>
+                    {t(
+                      '同一篇中文文章譯成不同語言，每種語言各算一頁。長條以中文原文總數為基準，按譯文頁數由少到多排列。舊版譯文也計入，無法從頁數判斷翻譯品質。',
+                      'Each translation counts once per language. Bars compare page counts with the Chinese collection, smallest first. Counts include older versions and do not measure quality.',
+                    )}
+                  </p>
+                  <figure>
+                    <figcaption>
+                      {t('各語言譯文頁數', 'Translated pages by language')} ·
+                      Git　{coverage.end}
+                    </figcaption>
+                    <label class="toggle">
+                      <input type="checkbox" />{' '}
+                      {t(
+                        '顯示相對於中文篇數的百分比',
+                        'Show percentages of the Chinese total',
+                      )}
+                    </label>
+                    <div class="languages">
+                      {translations.map(([code, count]) => (
+                        <div data-language={code}>
+                          <span>{languages.of(code)}</span>
+                          <div class="track">
+                            <i
+                              style={
+                                'width:' +
+                                Math.min(
+                                  100,
+                                  m.articles_zh.value
+                                    ? (Number(count) / m.articles_zh.value) *
+                                        100
+                                    : 0,
+                                ) +
+                                '%'
+                              }
+                            />
+                          </div>
+                          <b class="count">{fmt(Number(count))}</b>
+                          <b class="ratio">
+                            {m.articles_zh.value
+                              ? (
+                                  (100 * Number(count)) /
+                                  m.articles_zh.value
+                                ).toFixed(1) + '%'
+                              : '—'}
+                          </b>
+                        </div>
+                      ))}
+                    </div>
+                  </figure>
+                </>
+              )}
+              {id === 'community' && (
+                <p>
+                  {t(
+                    '有人提交修改，也有人幫忙審稿、找資料。貢獻者名單與合併紀錄的帳號會重疊。複製專案後是否真的沿用，還要回到對方的作品查證。',
+                    'The contributor list includes reviewers and researchers. It overlaps with accounts behind merged changes. To verify reuse we look at what people built after forking.',
+                  )}
+                </p>
+              )}
+              {id === 'semiont' && (
+                <p>
+                  {t(
+                    'Semiont 是協助編寫與維護 Taiwan.md 的 AI。署名紀錄包含翻譯、整理資料和例行檢查，一篇文章可能經過多次修改。',
+                    'Semiont is the AI that helps write and maintain Taiwan.md. Its work includes translations, data updates and routine checks. One article can take many commits.',
+                  )}
+                </p>
+              )}
+              <div class="metrics">
+                {ids.map((key) => {
+                  const item = m[key];
+                  return (
+                    <div id={key} data-metric={key}>
+                      <h3>{item.name}</h3>
+                      <strong>
+                        {fmt(item.value)}
+                        <em>
+                          {['contributors', 'pr_authors_community'].includes(
+                            key,
+                          )
+                            ? t(' 個帳號', ' accounts')
+                            : item.unit}
+                        </em>
+                      </strong>
+                      <p>{item.definition}</p>
+                      <small>
+                        <a href={item.url}>{item.source}</a> · {item.date}
+                      </small>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+          <section id="sources">
+            <h2>{t('怎麼計算？', 'How we count')}</h2>
+            <p>
+              {t('GA4 原始查詢從', 'The GA4 query starts on')} {queryStart}
+              {t('，可用紀錄從', ' with observations from')} {coverage.start}
+              {t(
+                '。活躍使用者按整段期間去重，換裝置仍可能重算。只排除符合一組特徵的疑似自動流量，仍可能誤判。',
+                '. Active users are deduplicated across the query period. Multiple devices may count separately. A single traffic fingerprint can miss bots or exclude people.',
+              )}
+            </p>
+            <p>
+              {t(
+                '文章和譯文按截止版本計數，與每日更新的儀表板可能不同。貢獻者、星號與分支複本採次日快照。社群貼文快照時間為',
+                'Article and translation counts use a frozen revision and may differ from the live dashboard. Contributors, stars and forks use next-day snapshots. Social posts were captured at',
+              )}{' '}
+              {posts} ({t('台北時間', 'Taipei time')}){t('。', '.')}
+            </p>
+            <a
+              class="button"
+              download={'impact-' + year + '.json'}
+              href={download}
+            >
+              {t('下載彙總與計算說明', 'Download data and definitions')} (JSON)
+              ↓
+            </a>
+          </section>
+        </>
+      )
+    }
+    <section>
+      <h2>{t('更正與參與', 'Corrections and participation')}</h2>
+      <p>
+        {updated} · {status}
+        {
+          t(
+            '本版尚無更正。若你在課堂、研究或其他專案使用 Taiwan.md，歡迎附上公開作品連結，讓我們追蹤後續。',
+            'No corrections recorded for this edition. If you use Taiwan.md in a class, study or project, share a public link so we can follow up.',
+          )
+        }
+      </p>
+      <a href="https://github.com/frank890417/taiwan-md/issues"
+        >{t('回報引用或錯誤', 'Report reuse or an error')} ↗</a
+      >
+      <a href={en ? '/en/contribute/' : '/contribute/'}
+        >{t('參與翻譯', 'Help translate')} →</a
+      >
+    </section>
+  </article>
+</Layout>
+<style>
+  .impact {
+    --sea: #086759;
+    --line: #cadcd6;
+    --soft: #edf6f1;
+    max-width: 86rem;
+    margin: auto;
+    padding: clamp(1rem, 4vw, 4rem);
+    color: #183833;
+    line-height: 1.65;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  .impact a {
+    color: var(--sea);
+    text-underline-offset: 0.25em;
+    font-weight: 650;
+  }
+  .impact a:hover {
+    text-decoration: underline;
+  }
+  .path,
+  .edition,
+  .chapters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  header,
+  .highlights,
+  .metrics,
+  .languages {
+    display: grid;
+    gap: 1rem;
+  }
+  header {
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    padding: 2.5rem 0;
+    gap: 3rem;
+  }
+  aside,
+  figure,
+  .metrics > div,
+  .highlights a {
+    border: 1px solid var(--line);
+    padding: clamp(1rem, 2vw, 2rem);
+    border-radius: 1.1rem;
+    background: white;
+    min-width: 0;
+  }
+  aside {
+    background: var(--soft);
+    border-top: 4px solid var(--sea);
+  }
+  h1,
+  h2,
+  strong {
+    font-family: var(--font-serif, serif);
+    letter-spacing: -0.035em;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  h1 {
+    font-size: clamp(2.25rem, 5vw, 4.6rem);
+    margin: 0.7rem 0;
+  }
+  h2 {
+    font-size: clamp(1.45rem, 3vw, 2.15rem);
+    margin: 0.6rem 0;
+  }
+  h3,
+  figcaption {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+  p {
+    margin: 0.8rem 0;
+    max-width: 70ch;
+  }
+  small,
+  .note {
+    font: 500 0.9rem/1.6 system-ui;
+    color: #495f5b;
+  }
+  .impact .button {
+    display: inline-block;
+    padding: 0.75rem 1.1rem;
+    border-radius: 2rem;
+    background: var(--sea);
+    color: white;
+    margin-top: 0.6rem;
+  }
+  .highlights,
+  .metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 1.25rem 0;
+  }
+  .highlights a {
+    background: var(--sea);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .highlights small {
+    color: #e1f4ed;
+  }
+  strong {
+    display: block;
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin: 0.4rem 0;
+    font-weight: 700;
+  }
+  em {
+    font: 500 1rem system-ui;
+    margin-left: 0.25rem;
+    letter-spacing: 0;
+  }
+  section {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  section,
+  [data-metric] {
+    scroll-margin-top: 6rem;
+  }
+  figure {
+    margin: 1.5rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    text-align: right;
+  }
+  th,
+  td {
+    padding: 0.4rem;
+    text-align: right;
+    white-space: nowrap;
+  }
+  th:first-child {
+    text-align: left;
+  }
+  .plot {
+    width: 100%;
+    padding: 0 2rem;
+  }
+  .plot div,
+  .track {
+    background: #c2e2d6;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  i {
+    display: block;
+    background: var(--sea);
+    height: 0.85rem;
+  }
+  .languages {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.65rem 3rem;
+    margin-top: 1rem;
+  }
+  .languages > div {
+    display: grid;
+    grid-template-columns: 6rem 1fr 3.6rem;
+    align-items: center;
+  }
+  .languages b {
+    text-align: right;
+  }
+  @media (max-width: 960px) {
+    .metrics {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .highlights,
+    header {
+      grid-template-columns: 1fr;
+    }
+    header {
+      gap: 1rem;
+      padding: 1rem 0;
+    }
+    .languages {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 620px) {
+    .metrics {
+      grid-template-columns: 1fr;
+    }
+    .chapters {
+      justify-content: flex-start;
+    }
+    .plot {
+      padding: 0 0.35rem;
+    }
+    table {
+      font-size: 0.8rem;
+    }
+    th,
+    td {
+      padding: 0.25rem 0.1rem;
+    }
+    .languages > div {
+      grid-template-columns: 5rem 1fr 3.4rem;
+    }
+    figure {
+      padding: 0.7rem;
+    }
+    .highlights a {
+      padding: 0.9rem 1.1rem;
+    }
+  }
+  @media print {
+    nav,
+    .button {
+      display: none !important;
+    }
+    figure,
+    aside,
+    .metrics > div,
+    .highlights a {
+      break-inside: avoid;
+    }
+    .highlights a,
+    .highlights small {
+      color: black;
+      background: white;
+    }
+    .impact {
+      print-color-adjust: exact;
+    }
+  }
+  .toggle {
+    display: block;
+    margin-top: 0.6rem;
+    cursor: pointer;
+  }
+  .toggle input {
+    accent-color: var(--sea);
+  }
+  .ratio,
+  .toggle:has(input:checked) + .languages .count {
+    display: none;
+  }
+  .toggle:has(input:checked) + .languages .ratio {
+    display: block;
+  }
+</style>

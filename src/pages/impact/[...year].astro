@@ -1,0 +1,9 @@
+---
+import Report from '../../templates/impact.template.astro';
+import { paths } from '../../utils/impact/reports';
+export function getStaticPaths() {
+  return paths();
+}
+---
+
+<Report {...Astro.props} />
