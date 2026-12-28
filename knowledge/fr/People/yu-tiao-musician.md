@@ -101,7 +101,7 @@ Quatorze ans, trois personnes, du lycée Zhongzheng à aujourd'hui. Ils disent n
 
 **Pour aller plus loin** :
 
-- [Musique indépendante taiwanaise](/fr/music/indie-music/) — De Natural Q à No Party For Cao Dong en passant par le post-hardcore de Fish Stick, les évolutions de la musique indépendante taiwanaise
+- [Musique indépendante taiwanaise](/fr/music/indie-music-scene/) — De Natural Q à No Party For Cao Dong en passant par le post-hardcore de Fish Stick, les évolutions de la musique indépendante taiwanaise
 - [No Party For Cao Dong](/fr/people/no-party-for-cao-dong) — Autre groupe formé par des camarades de lycée à Taipei, deux fois meilleur groupe aux Golden Melody Awards, en post-rock
 - [?te](/fr/people/huai-te-indie-singer) — Autre figure de la musique indépendante taiwanaise de la même période, sur une trajectoire radicalement différente en R&B bedroom-pop
 - [Cosmos People](/fr/people/constant-and-change-band) — Scène rock indépendante de Taipei, une référence sur la voie narrative du chant
