@@ -280,7 +280,7 @@ VERIFY 全過 → 進 WRITE。
 
 ### 寫 prose
 
-**先答完 [SPORE-WRITING §以終為始](SPORE-WRITING.md) 的兩題再動筆**：像不像在說故事、會不會讓人好奇？人們的共鳴點是什麼？答案寫進 blueprint，定稿後用同樣兩題驗收。
+參考 [SPORE-WRITING §以終為始](SPORE-WRITING.md)，看看故事哪裡讓人好奇、哪些細節會引起共鳴。
 
 按選定模板的結構寫，遵循 **[SPORE-WRITING.md](SPORE-WRITING.md)** 通用寫作規則 + 進階寫作技術：
 
