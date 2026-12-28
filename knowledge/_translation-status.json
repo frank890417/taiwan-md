@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T17:12:19+08:00",
-    "zhCommitHead": "b280a881c8",
+    "lastUpdated": "2026-12-28T17:21:03+08:00",
+    "zhCommitHead": "96176a0482",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1545,
-        "fresh": 992,
-        "stale": 281,
+        "fresh": 993,
+        "stale": 280,
         "metadata_stale": 58,
         "missing": 214,
         "orphan": 0
@@ -206175,8 +206175,8 @@
           "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
           "translatedAt": "2026-12-28T07:39:43.690087+00:00",
-          "translationLastCommit": "bbf10ffa",
-          "translationLastModified": "2026-11-19T00:54:37+08:00",
+          "translationLastCommit": "96176a04",
+          "translationLastModified": "2026-12-28T17:12:19+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 49512,
@@ -285953,8 +285953,8 @@
           "sourceContentHash": "sha256:318fb94bfff44c6d",
           "sourceBodyHash": "sha256:4b8683d7b6b66383",
           "translatedAt": "2026-12-28T09:00:16.708279+00:00",
-          "translationLastCommit": "5b0f4129",
-          "translationLastModified": "2026-10-10T23:03:20+08:00",
+          "translationLastCommit": "96176a04",
+          "translationLastModified": "2026-12-28T17:12:19+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 36250,
@@ -285985,21 +285985,19 @@
         "de": {
           "path": "de/Culture/amis-age-set-system.md",
           "translatedFrom": "Culture/阿美族年齡階級.md",
-          "sourceCommitSha": "f89314e27",
-          "sourceContentHash": "sha256:ed1755ea004ce07b",
-          "sourceBodyHash": "sha256:5143620e3afad434",
-          "translatedAt": "2026-09-13T00:44:08+08:00",
+          "sourceCommitSha": "7a00685657",
+          "sourceContentHash": "sha256:318fb94bfff44c6d",
+          "sourceBodyHash": "sha256:4b8683d7b6b66383",
+          "translatedAt": "2026-12-28T07:22:18+08:00",
           "translationLastCommit": "f4892bab",
           "translationLastModified": "2026-09-19T11:51:58+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 25258,
+          "bytes": 29214,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
