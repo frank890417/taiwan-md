@@ -1565,3 +1565,175 @@ table.tw-sr-only {
   font-size: 0.9em;
   text-decoration: none;
 }
+
+/* ── tw-map：外部互動地圖（2026-12-02）──────────────────────────────────────
+ * 預設態是一塊「海報」：小標、目前視角、載入按鈕、外部網站提醒。按下前零外部請求，
+ * 由 ArticleProse.astro 的 script 換成 iframe。視角清單永遠在 DOM（AI 可讀層）。
+ * 色彩全走 tokens，深色模式自動；海報底用兩層漸層暗示地圖，不放圖片（零請求）。 */
+.tw-map {
+  margin: var(--space-5) 0;
+  font-family: var(--font-interface);
+  color: var(--color-ink);
+}
+.tw-map-stage {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--color-border);
+  border-radius: var(--tw-mod-radius);
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse 38% 52% at 62% 50%,
+      color-mix(in srgb, var(--tw-cool) 22%, transparent),
+      transparent 70%
+    ),
+    linear-gradient(
+      160deg,
+      color-mix(in srgb, var(--tw-cool) 10%, var(--color-bg-soft)),
+      var(--color-bg-soft)
+    );
+}
+.tw-map-poster {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  padding: 1.25em;
+  text-align: center;
+}
+.tw-map-kicker {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+}
+.tw-map-current {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  max-width: 28em;
+}
+.tw-map-load {
+  margin-top: 0.3em;
+  padding: 0.65em 1.3em;
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--tw-cool);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.tw-map-load:hover {
+  filter: brightness(1.08);
+}
+.tw-map-load:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.tw-map-load[hidden] {
+  display: none;
+}
+.tw-map-note {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  max-width: 30em;
+}
+.tw-map-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.tw-map.is-loaded .tw-map-poster {
+  display: none;
+}
+.tw-map-views {
+  list-style: none;
+  margin: 0.6em 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 0.5em;
+}
+.tw-map-view {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45em;
+  padding: 0.35em 0.75em;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: var(--color-bg-soft);
+}
+.tw-map-view a {
+  color: var(--color-ink);
+  text-decoration: none;
+  font-weight: 600;
+}
+.tw-map-view a:hover {
+  text-decoration: underline;
+}
+.tw-map-view.is-active {
+  border-color: var(--tw-cool);
+  box-shadow: inset 0 0 0 1px var(--tw-cool);
+}
+.tw-map-meta {
+  font-size: 0.75rem;
+  color: var(--color-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.tw-map-cam {
+  margin: 0.45em 0 0;
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.tw-map-cam[hidden] {
+  display: none;
+}
+.tw-map-open {
+  color: var(--color-accent);
+}
+@media (max-width: 640px) {
+  .tw-map-stage {
+    aspect-ratio: 4 / 5;
+  }
+  .tw-map-current {
+    font-size: 1.05rem;
+  }
+}
+/* prose 的 ol／li／a 規則（scoped，帶 cid 屬性選擇器）特異度高於上面的 class，
+ * 會把視角清單畫成 1. 2. 編號＋左內距、連結變藍底線。跟 tw-article 同一招：
+ * 加 .prose 前綴把模組自己的規則拉回來。 */
+.prose figure.tw-map ol.tw-map-views {
+  list-style: none;
+  margin: 0.6em 0 0;
+  padding: 0;
+}
+.prose figure.tw-map li.tw-map-view {
+  margin: 0;
+  padding: 0.35em 0.75em;
+  line-height: 1.4;
+}
+.prose figure.tw-map li.tw-map-view::marker {
+  content: none;
+}
+.prose figure.tw-map .tw-map-view a {
+  color: var(--color-ink);
+  text-decoration: none;
+  border: 0;
+}
+.prose figure.tw-map .tw-map-view a:hover {
+  text-decoration: underline;
+}
+.prose figure.tw-map .tw-map-poster > span {
+  margin: 0;
+}
