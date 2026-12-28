@@ -1,4 +1,4 @@
-import { t, langPrefix } from './shared.js';
+import { t } from './shared.js';
 
 // ── Activity Feed ──
 function renderActivityFeed(articles) {
@@ -17,7 +17,8 @@ function renderActivityFeed(articles) {
   feed.innerHTML = recent
     .map((a) => {
       const emoji = (a.revision || 0) > 1 ? '✏️' : '📄';
-      const articleUrl = langPrefix + '/' + a.category + '/' + a.slug;
+      // a.slug 是中文母稿的 slug，加上語言前綴會連到不存在的頁（同 #2864）。
+      const articleUrl = `/${a.category}/${a.slug}/`;
       const dateStr = a.lastModified || a.date || '';
       const subject = a.commitSubject || '';
       // Extract short action label from commit subject (e.g. "rewrite:", "fix:", "translate:")
