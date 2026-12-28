@@ -1,9 +1,9 @@
 ---
-title: 'Hot Pot Taiwan: Sejarah Evolusi Cita Rasa Pulau dalam Satu Panci'
-description: "Kuliner nasional yang menyatukan rasa dalam satu panci, dengan nilai produksi tahunan mencapai puluhan miliar NT$. Pada tahun 1926, Yu Shuishèng dari Gangshan mulai menjajakan daging kambing dengan pikulan, membuka salah satu kedai hot pot gaya Taiwan tertua yang masih ada, Daxin Lamb Hot Pot. Selama masa penjajahan Jepang, metode memasak 'chushao' menjadi tren dan dianggap sebagai 'makanan beradab'. Setelah tahun 1949, imigran dari berbagai provinsi membawa masuk hot pot mala dan dabianlu, sementara saus satay Teochew mengalami 'lokalisasi ulang' hingga menjadi saus cocolan yang ikonik. Pada tahun 1979, Jiang Luning, koki pribadi Chiang Kai-shek, membuka kedai hot pot mala pertama di Taiwan bernama 'Ning Ji', dan pada tahun 1981, Tianxi Mini Hot Pot memulai era satu orang satu panci. Evolusi hot pot merupakan mikrokosmos dari perubahan sosial dan asimilasi etnis di pulau ini."
+title: 'Hot Pot Taiwan: Sejarah Evolusi Rasa Pulau yang Menyatukan Jiwa dalam Satu Panci'
+description: 'Kuliner nasional yang menyatukan jiwa dengan nilai produksi tahunan mencapai puluhan miliar NT$. Dimulai dari Yu Shui-sheng di Gangshan pada 1926, hingga tren "makanan peradaban" Sukiyaki masa penjajahan Jepang dan pengaruh migran pasca-perang.'
 date: 2026-04-18
 category: 'Food'
-tags: ['Hot Pot', 'Kuliner Taiwan', 'Saus Satay', 'Budaya Makan']
+tags: ['Hot Pot', 'Kuliner Taiwan', 'Saus Satay (Shacha)', 'Budaya Makan']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,72 +13,77 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '994ab45f81'
-sourceContentHash: 'sha256:94b3cc7ad435a8c7'
-sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-12-16T09:43:35.570879+00:00'
+sourceCommitSha: '33750c149b'
+sourceContentHash: 'sha256:78066737739b9706'
+sourceBodyHash: 'sha256:37c0f652426e7017'
+translatedAt: '2026-12-28T07:22:08+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Ringkasan 30 Detik:** Pasar hotpot Taiwan bernilai puluhan miliar per tahun, bukan hanya makanan nasional yang menghangatkan badan di musim dingin, melainkan budaya kuliner yang cocok untuk empat musim. Mulai dari "chúshāo" (sukiyaki) era pendudukan Jepang hingga beragam hotpot yang dibawa pengungsi pasca-perang, sampai hotpot personal dan hotpot premium masa kini, sejarah evolusi hotpot Taiwan memantulkan perubahan sosial dan perpaduan etnis pulau ini, akhirnya menghasilkan "rasa Taiwan" yang unik.
+> **Ringkasan 30 Detik:** Pasar hot pot di Taiwan memiliki nilai produksi tahunan mencapai puluhan miliar NT$. Ini bukan sekadar makanan nasional untuk menghangatkan tubuh di musim dingin, melainkan budaya makan yang cocok sepanjang tahun. Dari "Sukiyaki" (chúshāo) pada masa penjajahan Jepang hingga beragam jenis panci yang dibawa oleh para migran dari berbagai provinsi pasca-perang, serta hot pot personal dan premium saat ini, sejarah evolusi hot pot Taiwan mencerminkan perubahan sosial dan integrasi etnis di pulau ini, yang akhirnya menyajikan "rasa Taiwan" yang unik.
 
-1926, Yu Shui-sheng di Gangshan, Kaohsiung, menjual masakan daging kambing dengan pikulan di bahu, memulai legenda berabad-abad "Da Xin Yang Rou Lu" [^1]. Ini bukan hanya salah satu toko hotpot bergaya Taiwan tertua yang masih ada, tetapi juga menandai titik awal evolusi panjang dan kaya budaya hotpot Taiwan. Bagaimana panci mendidih penuh kelezatan ini, dari rasa tanah asing, perlahan-lahan dimasak hingga menjadi pemandangan tak tergantikan di meja makan orang Taiwan?
+Pada tahun 1926, Yu Shui-sheng (余水勝) dari Gangshan, Kaohsiung, menjajakan hidangan daging kambing dengan menggunakan pikulan, yang mengawali legenda seratus tahun "Daxin Lamb Hot Pot" (大新羊肉爐) [^1]. Ini bukan hanya salah satu kedai hot pot gaya Taiwan tertua yang masih ada, tetapi juga menandai titik awal evolusi budaya hot pot Taiwan yang panjang dan kaya. Bagaimana kelezatan yang mengepul ini berubah dari rasa asing menjadi pemandangan yang tak terpisahkan di meja makan orang Taiwan?
 
-### "Makanan Peradaban" Masa Kolonial dan "Kenangan Kuah" Pengungsi Pasca-Perang
+### "Makanan Peradaban" Masa Kolonial dan "Memori Dasar Kuah" Migran Pasca-Perang
 
-Sejarah hotpot Taiwan tidak terbentuk sekaligus, melainkan terbentuk bertahap di tengah konsep kuliner, migrasi etnis, dan perubahan sosial di era yang berbeda. Masa pendudukan Jepang, terpengaruh ide "Bunmei Kaika" (Peradaban dan Pembukaan) Jepang, hidangan "chúshāo" (Sukiyaki) yang mencicipi daging sapi menjadi tren di kalangan intelektual Taiwan, menjadikannya hidangan mewah di pesta saat itu [^2]. Periode ini, hotpot dipandang sebagai "makanan peradaban", melambangkan pembaratan dan kemajuan.
+Sejarah hot pot Taiwan tidak terbentuk dalam semalam, melainkan dibentuk secara bertahap melalui konsep makanan, migrasi etnis, dan perubahan sosial di berbagai era. Pada masa penjajahan Jepang, dipengaruhi oleh konsep "peradaban dan pencerahan" (bunmei kaika) dari Jepang, hidangan menyantap daging sapi yang disebut "Sukiyaki" (鋤燒) menjadi tren di kalangan intelektual Taiwan dan menjadi hidangan kelas atas dalam perjamuan pada masa itu [^2]. Pada periode ini, hot pot dipandang sebagai "makanan peradaban" yang melambangkan westernisasi dan kemajuan.
 
-Pasca-1949, Pemerintah Nasionalis pindah ke Taiwan, sejumlah besar pengungsi membawa masakan hotpot dari berbagai provinsi Tiongkok ke Taiwan, seperti hotpot mala Sichuan, hotpot kuah asam Yunnan, masakan periuk tanah liat Jiang-Zhe, dan da bin lou (打邊爐) Guangdong, semuanya berakar di Taiwan [^3]. Hotpot-hotpot ini bukan hanya penopang kelaparan dan kerinduan, tetapi juga proyeksi identitas etnis. Di antaranya, budaya "sa-cha" yang dibawa pengungsi Teochew, justru berdampak mendalam pada hotpot Taiwan.
+Setelah tahun 1949, seiring dengan perpindahan Pemerintah Nasional ke Taiwan, sejumlah besar migran membawa berbagai hidangan panci dari provinsi-provinsi di Tiongkok ke Taiwan, seperti hot pot pedas (mala) Sichuan, sup asam Yunnan, masakan periuk tanah Jiangzhe, dan "da bian lu" Guangdong, yang semuanya berakar kuat di Taiwan [^3]. Panci-panci ini bukan hanya sarana untuk mengenyangkan perut dan pelipur rindu kampung halaman, tetapi juga menjadi proyeksi identitas etnis. Di antaranya, budaya "shacha" (沙茶) yang dibawa oleh migran Teochew (潮汕) memberikan pengaruh yang sangat mendalam terhadap hot pot Taiwan.
 
-📝 **Catatan Kurator:** Hotpot bukan sekadar makanan, melainkan wadah yang memuat sejarah dan kenangan. Setiap panci kuah, mungkin bercerita tentang perjalanan migrasi dan perpaduan.
+📝 Catatan Kurator: Hot pot bukan sekadar makanan, melainkan wadah yang membawa sejarah dan memori. Setiap panci kuah mungkin menceritakan kisah migrasi dan integrasi.
 
-### Saus Sa-cha: Dari Sate Nusantara ke Saus Celup Nasional "Relokalisasi" Kembali
+### Saus Shacha: Dari Satay Nanyang Menjadi Saus Nasional melalui "Relokalisasi"
 
-Membicarakan hotpot Taiwan, tidak bisa lepas dari budaya saus celupnya yang unik, terutama "saus sa-cha". Asal saus sa-cha adalah "sate" (Satay) Asia Tenggara, dimodifikasi di wilayah Teochew, lalu dibawa ke Taiwan oleh pengungsi Teochew pasca-perang [^4]. Di Taiwan, saus sa-cha melalui proses "relokalisasi" (re-localization), secara bertahap mengembangkan rasa kaya beraroma kacang tanah, bawang putih, dan udang kering, menjadi saus celup jiwa hotpot Taiwan yang tak tergantikan [^5].
+Berbicara tentang hot pot Taiwan, tidak lengkap tanpa menyebut budaya saus celupnya yang unik, terutama "saus shacha" (沙茶醬). Cikal bakal saus shacha adalah "satay" dari Asia Tenggara, yang kemudian dimodifikasi oleh masyarakat Teochew dan dibawa ke Taiwan bersama para migran pasca-perang [^4]. Di Taiwan, saus shacha melalui proses "relokalisasi" (re-localization), secara bertahap mengembangkan rasa yang kaya dengan aroma kacang tanah, bawang putih, dan udang kering, menjadikannya saus celup jiwa yang tak tergantikan bagi hot pot Taiwan [^5].
 
-1973, _Zi Li Wan Bao_ melaporkan, toko hotpot sa-cha di area perkotaan hampir terlihat di mana-mana, menunjukkan tingkat popularitasnya [^3]. Saat itu, "Empat Peralatan Emas" rumah tangga — kulkas, mesin potong daging, kompor gas, dan AC — yang merakyat, justru melepaskan hotpot dari keterbatasan musiman, memungkinkan usaha sepanjang tahun, mendorong toko spesialis hotpot tumbuh seperti jamur setelah hujan.
+Pada tahun 1973, laporan dari _Liberty Times_ (_Zili Wanbao_) menunjukkan bahwa kedai hot pot shacha dapat ditemukan hampir di mana-mana di area perkotaan, menunjukkan tingkat popularitasnya [^3]. Popularitas "empat perangkat elektronik utama"—kulkas, mesin pemotong daging, kompor gas, dan AC—pada masa itu membuat hot pot tidak lagi terbatas oleh musim, sehingga kedai khusus hot pot bermunculan seperti jamur setelah hujan.
 
-### Hotpot Batu: Aroma Meledak-Keluarkan Semangat Bergaya Taiwan
+### Hot Pot Batu: Menghasilkan Semangat Gaya Taiwan melalui Aroma yang Meledak
 
-1960-an, hotpot batu mulai populer di Taiwan. 1962, Chien Chi-tian mendirikan "Di Yi Sa-cha Hotpot" di dekat Bundaran Chenggong, Taipei, kemudian belajar teknik memasak hotpot batu dari pemilik restoran Korea "Arirang" di Ximending, dan pada 1976 mendirikan "Di Yi Hotpot" yang mengguncang masyarakat [^3] [^6]. Inti hotpot batu terletak pada "meledakkan aroma" (爆香) — memanfaatkan bawang bombai, bawang putih, sa-cha, dan irisan daging ditumis di panci batu, memicu aroma kaya baru menuangkan kaldu kental, cara makan penuh upacara dan aroma ini, dengan cepat merebut hati orang Taiwan.
+Pada tahun 1960-an, hot pot batu mulai populer di Taiwan. Pada tahun 1962, Chien Chih-pin (簡吉田) mendirikan "First Shacha Hot Pot" (第一沙茶火鍋) di area Circular Yuenghuan, Taipei. Belakiah kemudian mempelajari teknik memasak hot pot batu dari pemilik restoran masakan Korea "Arirang" di Ximending, dan pada tahun 1976 mendirikan "Di Yi Hot Pot" (帝一火鍋) yang sangat fenomenal [^3] [^6]. Inti dari hot pot batu terletak pada proses "menumis aroma" (_baoxiang_)—menggunakan bawang bombay, bawang putih, shacha, dan irisan daging yang ditumis di dalam panci batu untuk membangkitkan aroma kuat sebelum menuangkan kaldu. Cara makan yang penuh ritual dan aroma ini dengan cepat memikat hati orang Taiwan.
 
-"Saat itu area Bundaran semuanya berbau sa-cha daging sapi," seorang penggemar kuliner kenang, "hotpot batu sekali menumis, seluruh jalan bisa dicium aromanya." (Kutipan wawancara _Travel Read_) [^6]
+"Saat itu, seluruh area Yuenghuan dipenuhi aroma daging sapi shacha," kenang seorang penikmat kuliner, "Begitu hot pot batu ditumis, seluruh jalan bisa mencium aromanya." (Dikutip dari catatan wawancara _Lvdú_) [^6]
 
-### Hotpot Mala: Dari Masakan Rahasia Koki Istana ke Kegilaan Seluruh Rakyat
+### Hot Pot Mala: Dari Masakan Pribadi Koki Istana hingga Kegilaan Massal
 
-1979, toko hotpot mala pertama Taiwan "Ning Ji" buka di lorong jalan Anhe dan Tonghua, Taipei [^7]. Pendiri Chiang Lu-ning asalnya "Koki Istana" Chiang Kai-shek, berasal dari Sichuan, awalnya hanya menjual mie daging sapi merah masak, waktu senggang memasak hotpot mala khas kampung halaman untuk menghiburan kerabat, tak terduga mendapat sambutan meriah, sehingga membuka trend hotpot mala di Taiwan [^8].
+Pada tahun 1979, kedai hot pot mala pertama di Taiwan, "Ning Ji" (寧記), dibuka di gang-gang antara Jalan Anhe dan Jalan Tonghua di Taipei [^7]. Pendirinya, Chiang Lu-ning (蔣陸寧), awalnya adalah koki pribadi (_yuchu_) untuk Chiang Kai-shek. Berasal dari Sichuan, ia awalnya hanya menjual mi daging sapi merah (_hongshao niuroumian_). Di waktu luang, ia memasak hot pot mala khas kampung halamannya untuk menjamu teman dan kerabat, yang ternyata sangat populer dan kemudian memicu tren hot pot mala di Taiwan [^8].
 
-Keberhasilan Ning Ji mendorong kemunculan "Lan Ji" dan toko hotpot mala lainnya, juga membuat hotpot mala dari makanan khas segelintir orang, berevolusi menjadi arus utama pasar hotpot Taiwan hari ini.
+Keberhasilan Ning Ji mendorong kebangkitan kedai hot pot mala lainnya seperti "Lan Ji" (藍記), dan mengubah hot pot mala dari sekadar rasa kampung halaman bagi segelintir orang menjadi arus utama dalam pasar hot pot Taiwan saat ini.
 
-📝 **Catatan Kurator:** Dari masakan rahasia koki istana ke toko rantai di lorong kota, popularisasi hotpot mala justru membuktikan daya hidup budaya kuliner Taiwan yang kuat.
+📝 Catatan Kurator: Dari masakan pribadi koki istana hingga kedai waralaba di gang-gang jalanan, popularitas hot pot mala adalah perwujudan dari vitalitas budaya makan Taiwan yang kuat.
 
-### Dari "Wei-lu" ke "Satu Orang Satu Panci": Reformasi Sosial Hotpot
+### Dari "Wei Lu" ke "Satu Orang Satu Panci": Transformasi Sosial Hot Pot
 
-Secara tradisional, orang Taiwan "wei-lu" (圍爐) merujuk pada mengelilingi tungku untuk menghangatkan badan, bukan khusus hotpot [^3]. Namun, seiring evolusi budaya hotpot, makan hotpot di malam Tahun Baru sudah menjadi kesepakatan bersama keluarga Taiwan. Sifat sosial hotpot, juga dari berbagi panci besar awal, perlahan bergerak menuju personalisasi.
+Secara tradisional, istilah "wei lu" (圍爐) bagi orang Taiwan merujuk pada berkumpul di sekitar tungku untuk menghangatkan diri, bukan secara khusus merujuk pada hot pot [^3]. Namun, seiring evolusi budaya hot pot, makan hot pot saat makan malam reuni Tahun Baru Imlek telah menjadi tradisi keluarga di Taiwan. Sifat sosial hot pot juga bergeser dari penggunaan panci besar bersama menuju personalisasi.
 
-1981, "Tian Xi Mini Hotpot" dekat Pasar Malam Ningxia, Taipei, diklaim toko hotpot mini pertama se-Taiwan, mempersempit mode berbagi panci tradisional ke ukuran personal, menyediakan peralatan panci pribadi dan pilihan kuah [^9]. Ini tidak hanya memuaskan perbedaan selera dan kebutuhan higiene konsumen, juga menjawab bangkitnya pasar makan luar karyawan perkotaan dan perempuan saat itu, menata jalan bagi banyak brand hotpot mini Taiwan kemudian, membuka era hotpot personalisasi. 1998, kemunculan "San Ma Chou Chou Guo" (三媽臭臭鍋), lebih mendorong hotpot mini terjangkau ke puncak, mengubah atribut sosial hotpot, menjadikan "makan satu panci sendiri" simbol penting budaya makan luar Taiwan.
+Pada tahun 1981, "Tian Xi Mini Hot Pot" (天喜迷你火鍋) yang terletak dekat Pasar Malam Ningxia di Taipei diklaim sebagai kedai hot pot kecil pertama di Taiwan. Mereka mengubah model berbagi panci tradisional menjadi ukuran personal, menyediakan peralatan masak dan pilihan kuah khusus untuk setiap individu [^9]. Hal ini tidak hanya memenuhi perbedaan selera konsumen dan kebutuhan higienitas, tetapi juga merespons kebangkitan pekerja kantoran perkotaan dan pasar makan di luar bagi perempuan, membuka jalan bagi banyak merek hot pot kecil di Taiwan dan memulai era hot pot personal. Pada tahun 1998, kemunculan "San Ma Chou Chou Guo" (三媽臭臭鍋) membawa hot pot personal harga terjangkau ke puncaknya, mengubah atribut sosial hot pot dan menjadikan konsep "makan satu panci sendiri" sebagai simbol penting dalam budaya makan di luar di Taiwan [^9].
 
-### Penutup: Satu Panci Menyentuh Jiwa, Cerminan Rasa Taiwan
+### Kesimpulan: Menyatukan Jiwa dalam Satu Panci, Mikrokosmos Rasa Taiwan
 
-Budaya hotpot Taiwan, adalah sejarah epik yang dikarang bersama oleh sejarah, etnis, masyarakat, dan selera. Ia bukan sekadar cara memasak, melainkan bagian dari kehidupan orang Taiwan, memuat momen hangat berkumpul keluarga dan berkumpul teman. Dari sepiring sup daging kambing mendidih, ke se panci hotpot mala harum pedas, setiap hotpot bercerita kisah unik Taiwan, juga memantulkan semangat pulau ini yang inklusif dan terus berinovasi.
+Budaya hot pot Taiwan adalah sebuah epik yang ditenun bersama oleh sejarah, etnis, masyarakat, dan indra perasa. Ini bukan sekadar metode memasak, melainkan bagian dari kehidupan orang Taiwan, membawa momen hangat reuni keluarga dan berkumpulnya teman-teman. Dari semangkuk lamb hot pot yang mengepul hingga sepanci hot pot mala yang pedas dan menggugah selera, setiap jenis hot pot menceritakan kisah unik Taiwan dan mencerminkan semangat inklusivitas serta inovasi berkelanjutan dari pulau ini.
 
 ---
+
+**Bacaan Lanjutan**:
+
+- [Ja Mong Duck dan Nutrisi Musim Dingin](/id/food/ginger-duck) — Bagaimana jahe tua, bebek, dan arak beras berubah dari sekadar nutrisi musim dingin di rumah menjadi hidangan satu panci yang hanya ada di musim dingin di bawah emperan toko.
 
 ## Referensi
 
-[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《經典宵夜圖鑑｜台灣百年火鍋演變》
+[^1]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Katalog Camilan Malam Klasik | Evolusi Seratus Tahun Hot Pot Taiwan》
 
-[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). 《這一鍋是怎麼成為「台式」的？火鍋之島的慢熬路徑》
+[^2]: [https://orstyle.net/article-c0192/](https://orstyle.net/article-c0192/) — orstyle.net. (2025). 《Bagaimana Panci Ini Menjadi "Gaya Taiwan"? Perjalanan Lambat di Pulau Hot Pot》
 
-[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). 《魚夫：來圍爐說火鍋哦！》
+[^3]: [https://www.verse.com.tw/article/hotpot-yufu](https://www.verse.com.tw/article/hotpot-yufu) — VERSE. (2022). 《Yu Fu: Ayo Berkumpul dan Bicara tentang Hot Pot!》
 
-[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — 鳴人堂. (2020). 《沙茶醬原是「舶來品」？台灣沙茶醬的前世今生》
+[^4]: [https://opinion.udn.com/opinion/story/11664/5121026](https://opinion.udn.com/opinion/story/11664/5121026) — Mingren Tang. (2020). 《Apakah Saus Shacha Aslinya adalah "Barang Impor"? Masa Lalu dan Masa Kini Saus Shacha Taiwan》
 
-[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — 台灣光華雜誌. (未知). 《台灣沙茶記錄移民軌跡的紛呈滋味》
+[^5]: [https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2](https://www.taiwan-panorama.com/Articles/Details?Guid=ca6f0a3d-08d7-4b1a-b293-0bc23dee7fb6&CatId=10&postname=%E5%8F%B0%E7%81%A3%E6%B2%99%E8%8C%B6%20%20%20%20-%E8%A8%98%E9%8C%84%E7%A7%BB%E6%B0%91%E8%BB%8C%E8%B7%A1%E7%9A%84%E7%B4%9B%E5%B1%95%E6%BB%8B%E5%91%B3&srsltid=AfmBOopBWGroW8_qKDKkfT4bjJMQE_DsHaYnnZz_Kn_eQF45p3nV6wu2) — Taiwan Panorama. (Tidak diketahui). 《Catatan Shacha Taiwan: Jejak Migrasi dalam Berbagai Rasa》
 
-[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — 上報 Up Media. (2021). 《經營超過半世紀的「帝一火鍋」走入歷史！》
+[^6]: [https://www.upmedia.mg/tw/lifestyle/information/106834](https://www.upmedia.mg/tw/lifestyle/information/106834) — Up Media. (2021). 《"Di Yi Hot Pot" yang Telah Beroperasi Lebih dari Setengah Abad Masuk ke Dalam Sejarah!》
 
-[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (未知). 《民國68年，台北第一家麻辣鍋店「寧記」》
+[^7]: [https://www.facebook.com/everylittled/posts/1278393264306029/](https://www.facebook.com/everylittled/posts/1278393264306029/) — Every Little D. (Tidak diketahui). 《Tahun 79 Minguo, Kedai Hot Pot Mala Pertama di Taipei "Ning Ji"》
 
-[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — 楊桃美食網. (未知). 《來自四川的平民特產─麻辣鍋》
+[^8]: [https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl](https://www.ytower.com.tw/prj/prj_260/p1.asp?srsltid=AfmBOoq0DSLuj4U0PCPtdSXD55XfN2NSXfn-qf6sBqpVXG9Ey2Ex-3Hl) — Yangtao Food Network. (Tidak diketahui). 《Produk Rakyat dari Sichuan — Hot Pot Mala》
 
-[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《經典宵夜圖鑑｜台灣百年火鍋演變》
+[^9]: [https://cparty.com.tw/archives/85863](https://cparty.com.tw/archives/85863) — CParty. (2025). 《Katalog Camilan Malam Klasik | Evolusi Seratus Tahun Hot Pot Taiwan》
