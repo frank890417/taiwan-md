@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T14:36:07+08:00",
-    "zhCommitHead": "3c862a4afc",
-    "totalZh": 1528,
+    "lastUpdated": "2026-12-28T14:46:18+08:00",
+    "zhCommitHead": "d4f86a2e59",
+    "totalZh": 1545,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1528,
+        "total_zh": 1545,
         "fresh": 1043,
         "stale": 254,
         "metadata_stale": 30,
-        "missing": 201,
+        "missing": 218,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1528,
-        "fresh": 1042,
-        "stale": 252,
+        "total_zh": 1545,
+        "fresh": 1041,
+        "stale": 253,
         "metadata_stale": 36,
-        "missing": 198,
+        "missing": 215,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1528,
+        "total_zh": 1545,
         "fresh": 1038,
         "stale": 259,
         "metadata_stale": 31,
-        "missing": 200,
+        "missing": 217,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1528,
+        "total_zh": 1545,
         "fresh": 1027,
         "stale": 274,
         "metadata_stale": 28,
-        "missing": 199,
+        "missing": 216,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1528,
+        "total_zh": 1545,
         "fresh": 1019,
         "stale": 277,
         "metadata_stale": 30,
-        "missing": 202,
+        "missing": 219,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1528,
-        "fresh": 1037,
-        "stale": 262,
+        "total_zh": 1545,
+        "fresh": 1036,
+        "stale": 263,
         "metadata_stale": 25,
-        "missing": 204,
+        "missing": 221,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1528,
-        "fresh": 1027,
-        "stale": 263,
+        "total_zh": 1545,
+        "fresh": 1026,
+        "stale": 264,
         "metadata_stale": 37,
-        "missing": 201,
+        "missing": 218,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1528,
-        "fresh": 1047,
-        "stale": 252,
+        "total_zh": 1545,
+        "fresh": 1046,
+        "stale": 253,
         "metadata_stale": 27,
-        "missing": 202,
+        "missing": 219,
         "orphan": 0
       },
       "hi": {
-        "total_zh": 1528,
-        "fresh": 1013,
-        "stale": 286,
+        "total_zh": 1545,
+        "fresh": 1012,
+        "stale": 287,
         "metadata_stale": 33,
-        "missing": 196,
+        "missing": 213,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1528,
-        "fresh": 1007,
-        "stale": 295,
+        "total_zh": 1545,
+        "fresh": 1006,
+        "stale": 296,
         "metadata_stale": 28,
-        "missing": 198,
+        "missing": 215,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1528,
-        "fresh": 1026,
-        "stale": 276,
+        "total_zh": 1545,
+        "fresh": 1025,
+        "stale": 277,
         "metadata_stale": 27,
-        "missing": 199,
+        "missing": 216,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1528,
+        "total_zh": 1545,
         "fresh": 991,
         "stale": 282,
         "metadata_stale": 58,
-        "missing": 197,
+        "missing": 214,
         "orphan": 0
       }
     },
@@ -3257,11 +3257,11 @@
           "sourceContentHash": "sha256:3b3422dc3e5660c1",
           "sourceBodyHash": "sha256:c40d04f82db2ee2c",
           "translatedAt": "2026-11-19T15:21:24.930201+00:00",
-          "translationLastCommit": "d7c88e36",
-          "translationLastModified": "2026-11-20T00:05:13+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 32059,
+          "bytes": 31969,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -12911,6 +12911,98 @@
         }
       }
     },
+    "Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:d49dfe1314824bf6",
+        "bodyHash": "sha256:bbc230ed140057d6"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "Economy/月子中心產後照護的產業化.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:476588b3e5bd5a76",
+        "bodyHash": "sha256:abddf131702d5cf9"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Economy/造紙.md": {
       "zh": {
         "lastCommit": "bbd36e92",
@@ -13764,6 +13856,98 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Economy/遊艇王國高雄如何造出全球富豪的船.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:9dfee08c330b6d30",
+        "bodyHash": "sha256:10bb61400fb1d421"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
+    "Economy/台灣設計展設計如何輪流改造一座城市.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:456b4dd1f2cee7c5",
+        "bodyHash": "sha256:6ee96654fce388e0"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -16943,11 +17127,11 @@
           "sourceContentHash": "sha256:c96d861b28621fd7",
           "sourceBodyHash": "sha256:2386fbe1cd54e9dd",
           "translatedAt": "2026-08-04T14:12:35+08:00",
-          "translationLastCommit": "25ec53e7",
-          "translationLastModified": "2026-10-10T23:45:03+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 10343,
+          "bytes": 10313,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -18202,6 +18386,52 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "footnote-loss (50→5)"
+        }
+      }
+    },
+    "Economy/臺灣國際熱氣球嘉年華鹿野高台的四十一天.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:7a005f56c5c001ff",
+        "bodyHash": "sha256:f852a45c8e466619"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -23053,6 +23283,52 @@
         }
       }
     },
+    "Economy/芒果外交水果如何變成國際籌碼.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:6facdb720ca0280c",
+        "bodyHash": "sha256:daf945d3f5a06544"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Economy/台灣企業：國泰金控.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -24762,6 +25038,52 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Economy/文博會文化內容如何變成產業.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:237cd9564f84b62a",
+        "bodyHash": "sha256:0a0e056c22eaa8c2"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -26996,6 +27318,52 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "footnote-loss (52→5)"
+        }
+      }
+    },
+    "Economy/工具機聚落大肚山精密機械王國.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:47e02ec7da68b3aa",
+        "bodyHash": "sha256:66a6bf3ce4f65b35"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -31534,6 +31902,52 @@
           "reason": "body-drift",
           "commitsBehind": 7,
           "diffSummary": "+128 -503"
+        }
+      }
+    },
+    "Technology/載板與被動元件晶片背後的隱形冠軍.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:a1c39e0e556f1367",
+        "bodyHash": "sha256:6e0b218678e38174"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -46293,11 +46707,11 @@
           "sourceContentHash": "sha256:7d9e3ed7bc5b3423",
           "sourceBodyHash": "sha256:6adfd64fad6e1f30",
           "translatedAt": "2026-12-16T19:55:26.597069+00:00",
-          "translationLastCommit": "c238bf7a",
-          "translationLastModified": "2026-12-17T05:28:13+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 24727,
+          "bytes": 24721,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -53030,11 +53444,11 @@
           "sourceContentHash": "sha256:c6b038b94f43a0ed",
           "sourceBodyHash": "sha256:f3fb337ef82d491e",
           "translatedAt": "2026-12-27T13:26:22+00:00",
-          "translationLastCommit": "3778964f",
-          "translationLastModified": "2026-12-27T21:30:59+08:00",
+          "translationLastCommit": "ac0f9191",
+          "translationLastModified": "2026-12-28T11:55:55+08:00",
           "inferred": false,
           "footnoteDefs": 59,
-          "bytes": 46344,
+          "bytes": 46347,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -53064,8 +53478,8 @@
           "sourceContentHash": "sha256:3b7a012ba4ddcf56",
           "sourceBodyHash": "sha256:69b5674d9e77a7ad",
           "translatedAt": "2026-12-25T06:27:57.821274+00:00",
-          "translationLastCommit": "d017e3df",
-          "translationLastModified": "2026-12-25T15:15:37+08:00",
+          "translationLastCommit": "ac0f9191",
+          "translationLastModified": "2026-12-28T11:55:55+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 48493,
@@ -53132,11 +53546,11 @@
           "sourceContentHash": "sha256:3b7a012ba4ddcf56",
           "sourceBodyHash": "sha256:69b5674d9e77a7ad",
           "translatedAt": "2026-12-26T06:05:02.542695+00:00",
-          "translationLastCommit": "4041b735",
-          "translationLastModified": "2026-12-26T15:05:17+08:00",
+          "translationLastCommit": "38319b25",
+          "translationLastModified": "2026-12-28T12:08:57+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 48499,
+          "bytes": 48510,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -80151,6 +80565,52 @@
         }
       }
     },
+    "Society/外籍看護誰在照顧台灣的老人.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:4ae7aec74da1f5e8",
+        "bodyHash": "sha256:463b772efcabffe0"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Society/想想論壇.md": {
       "zh": {
         "lastCommit": "be13f045",
@@ -83428,6 +83888,52 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/2025雙北世界壯年運動會第二次上場.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:e8d5f646fb909f30",
+        "bodyHash": "sha256:b737fefdd71774ab"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -92232,19 +92738,19 @@
         "ko": {
           "path": "ko/Society/taiwan-political-landscape-and-electoral-system.md",
           "translatedFrom": "Society/台灣政治環境與選舉制度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:1b46bb67f21432e0",
-          "sourceBodyHash": "sha256:688a69633785627a",
-          "translatedAt": "2026-09-26T10:22:48+08:00",
+          "sourceCommitSha": "ce31105dcc",
+          "sourceContentHash": "sha256:b5b4168f37c3cede",
+          "sourceBodyHash": "sha256:fa81c9c50df8140a",
+          "translatedAt": "2026-12-28T06:36:32.834430+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 13536,
+          "footnoteDefs": 56,
+          "bytes": 51411,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwan-political-landscape-and-electoral-system.md",
@@ -125153,8 +125659,8 @@
           "sourceContentHash": "sha256:0f94fabffc81dcbe",
           "sourceBodyHash": "sha256:98c1d70964e724cd",
           "translatedAt": "2026-12-28T04:47:47.437889+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d7fa2918",
+          "translationLastModified": "2026-12-28T14:36:07+08:00",
           "inferred": false,
           "footnoteDefs": 73,
           "bytes": 56033,
@@ -132435,11 +132941,11 @@
           "sourceContentHash": "sha256:988940bbd49c885d",
           "sourceBodyHash": "sha256:5b25bf3684001b40",
           "translatedAt": "2026-09-24T23:52:33.484038+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 51,
-          "bytes": 54863,
+          "bytes": 54673,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -136241,11 +136747,11 @@
           "sourceContentHash": "sha256:2eeeb0933210fbb4",
           "sourceBodyHash": "sha256:65ef52147b5ae3a9",
           "translatedAt": "2026-12-23T21:25:17.111918+00:00",
-          "translationLastCommit": "6b62866d",
-          "translationLastModified": "2026-12-24T07:15:15+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 47,
-          "bytes": 51558,
+          "bytes": 51528,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -136669,11 +137175,11 @@
           "sourceContentHash": "sha256:c2aa8f15ab2b1700",
           "sourceBodyHash": "sha256:7119ad62eb825546",
           "translatedAt": "2026-12-06T10:02:17.534602+00:00",
-          "translationLastCommit": "67928e8d",
-          "translationLastModified": "2026-12-06T19:42:50+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 92,
-          "bytes": 83142,
+          "bytes": 83124,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -155983,11 +156489,11 @@
           "sourceContentHash": "sha256:5a267f533bfab440",
           "sourceBodyHash": "sha256:7ffdd70e857a9801",
           "translatedAt": "2026-12-27T02:55:55.853103+00:00",
-          "translationLastCommit": "47ddd938",
-          "translationLastModified": "2026-12-27T12:35:44+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 53513,
+          "bytes": 53374,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -178683,11 +179189,11 @@
           "sourceContentHash": "sha256:834d66de28d359a5",
           "sourceBodyHash": "sha256:45ab5eeee03419d3",
           "translatedAt": "2026-09-22T17:40:42+08:00",
-          "translationLastCommit": "4f5728f9",
-          "translationLastModified": "2026-09-22T21:18:35+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 30473,
+          "bytes": 30470,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -208299,6 +208805,52 @@
         }
       }
     },
+    "Food/台灣的草莓季.md": {
+      "zh": {
+        "lastCommit": "f0f0d9d4",
+        "lastModified": "2026-12-28T12:17:53+08:00",
+        "contentHash": "sha256:fa1ff7fef3f6bc04",
+        "bodyHash": "sha256:53116de9cf8881a7"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Food/台南中西區美食小吃文化.md": {
       "zh": {
         "lastCommit": "caf94320",
@@ -220647,11 +221199,11 @@
           "sourceContentHash": "sha256:1300273702db0652",
           "sourceBodyHash": "sha256:242bdd18cceb41e6",
           "translatedAt": "2026-12-14T09:24:02+08:00",
-          "translationLastCommit": "239ad787",
-          "translationLastModified": "2026-12-15T01:58:52+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 37944,
+          "bytes": 37914,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -223941,11 +224493,11 @@
           "sourceContentHash": "sha256:d8b88408a353bacc",
           "sourceBodyHash": "sha256:6772a9de43938945",
           "translatedAt": "2026-11-28T22:39:22.599256+00:00",
-          "translationLastCommit": "6060c2a9",
-          "translationLastModified": "2026-12-27T19:12:21+08:00",
+          "translationLastCommit": "bce18933",
+          "translationLastModified": "2026-12-28T11:55:55+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 32352,
+          "bytes": 32340,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -257977,11 +258529,11 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-25T13:10:48+08:00",
-          "translationLastCommit": "6d9868c8",
-          "translationLastModified": "2026-12-25T07:50:35+08:00",
+          "translationLastCommit": "2a76d002",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 61124,
+          "bytes": 61048,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -268055,6 +268607,52 @@
         }
       }
     },
+    "Culture/2023世界客家博覽會客家如何辦一場世界展.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:103f96e9d1af8dbe",
+        "bodyHash": "sha256:7537784e75bd23ea"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/鹽水蜂炮.md": {
       "zh": {
         "lastCommit": "e70aa70f",
@@ -271970,6 +272568,52 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Culture/東海岸大地藝術節太平洋邊的駐地創作.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:459b4fe08c02fae4",
+        "bodyHash": "sha256:2845b2bc0a40da0e"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -280899,6 +281543,52 @@
         }
       }
     },
+    "Culture/宜蘭國際童玩藝術節冬山河的夏天.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:2e9689eb7f1d9224",
+        "bodyHash": "sha256:2f93121cad145421"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/台灣傳統工藝與無形文化資產.md": {
       "zh": {
         "lastCommit": "e0e53c90",
@@ -287137,6 +287827,52 @@
         }
       }
     },
+    "Culture/義民祭客家信仰如何動員一座城.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:e76245cd29f29e63",
+        "bodyHash": "sha256:e7324a0e98d85835"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/台灣乖乖文化.md": {
       "zh": {
         "lastCommit": "c9470e04",
@@ -291375,6 +292111,52 @@
         }
       }
     },
+    "Culture/月津港燈節鹽水小鎮的夜間美術館.md": {
+      "zh": {
+        "lastCommit": "160fabca",
+        "lastModified": "2026-12-28T14:11:37+08:00",
+        "contentHash": "sha256:b9c45774948fb8fd",
+        "bodyHash": "sha256:f3ea4fcafff26de7"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        }
+      }
+    },
     "Culture/魯凱族百合花.md": {
       "zh": {
         "lastCommit": "27cda7cd",
@@ -295135,10 +295917,10 @@
     },
     "Culture/台灣的跨年.md": {
       "zh": {
-        "lastCommit": "329452aa",
-        "lastModified": "2026-12-27T09:14:38+08:00",
-        "contentHash": "sha256:579a4ee422f8d9d4",
-        "bodyHash": "sha256:e6a057aaddadef6a"
+        "lastCommit": "f0f0d9d4",
+        "lastModified": "2026-12-28T12:17:53+08:00",
+        "contentHash": "sha256:e6c49e1ba112c338",
+        "bodyHash": "sha256:0feea8ed40ab0001"
       },
       "translations": {
         "en": {
@@ -295158,8 +295940,8 @@
           "bytes": 51321,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "ko": {
           "path": "ko/Culture/taiwan-new-years-eve.md",
@@ -295175,8 +295957,8 @@
           "bytes": 47915,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "es": {
           "status": "missing"
@@ -295198,8 +295980,8 @@
           "bytes": 61712,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "id": {
           "path": "id/Culture/taiwan-new-years-eve.md",
@@ -295215,8 +295997,8 @@
           "bytes": 50501,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "pt": {
           "path": "pt/Culture/taiwan-new-years-eve.md",
@@ -295232,8 +296014,8 @@
           "bytes": 50364,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "hi": {
           "path": "hi/Culture/taiwan-new-years-eve.md",
@@ -295249,8 +296031,8 @@
           "bytes": 104865,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "ar": {
           "path": "ar/Culture/taiwan-new-years-eve.md",
@@ -295266,8 +296048,8 @@
           "bytes": 71674,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "ru": {
           "path": "ru/Culture/taiwan-new-years-eve.md",
@@ -295283,8 +296065,8 @@
           "bytes": 81459,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (49→46)"
         },
         "de": {
           "status": "missing"
