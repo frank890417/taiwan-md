@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-13T02:39:51.955966+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Arus Laut (洋流, _Yangliu_) adalah merek kampanye yang digunakan oleh para pendukung kandidat DPP Shen Bo-yang dalam pemilihan walikota Taipei tahun 2026. Saat Shen Bo-yang mendapatkan mandat dari DPP pada bulan Mei, angka jajak pendapatnya tertinggal jauh. Namun, setelah melakukan kunjungan ke Pasar Malam Ningxia pada bulan Agustus dan Pasar Malam Gongguan pada bulan September, "Arus Laut" menjadi sangat populer di Threads; para pendukung menyebut diri mereka sebagai "tetesan air kecil", sementara pita, pernak-pernik, dan sapu mobil kampanye menjadi tren di media sosial hingga turun ke jalan. Pada 28 November, ia memperoleh 664.586 suara (45,69%), yang merupakan jumlah suara tertinggi kedua dalam sejarah pemilihan walikota Taipei oleh DPP, namun tetap kalah dengan selisih 117.079 suara dari Chiang Wan-an yang terpilih kembali. Masalah yang ditinggalkan oleh fenomena Arus Laut adalah: bagaimana cara mengonversi antara popularitas di internet, kebijakan, dan perolehan suara.
 
 Pada malam 18 Agustus 2026, Shen Bo-yang melakukan kunjungan ke Pasar Malam Ningxia untuk berkampanye, di mana para pendukung mengangkat tinggi materi propaganda buatan sendiri bertema "Arus Laut". Gambar tersebut muncul di berbagai media, dan momen ini secara umum dianggap sebagai titik awal ledakan popularitas istilah tersebut. [^5] Berdasarkan data QSearch yang dikutip oleh Central Radio, volume unggahan yang menyebutkan Arus Laut di Threads tumbuh sekitar 60 kali lipat setelah itu. Sebulan kemudian, saat kunjungan ke Pasar Malam Gongguan, volumenya tumbuh lagi sekitar 6 kali lipat. [^1]
 
-Artikel ini membahas fenomena Arus Laut: bagaimana pendukung, platform, tim kampanye, dan lawan politik bersama-sama membentuknya, serta mengapa fenomena ini mampu mendongkrak popularitas namun gagal memenangkan pemilihan. Untuk penelitian kriminologi Shen Bo-yang sendiri, Black Bear Academy (黑熊學院), dan penyelidikan yang ditetapkan oleh Tiongkok, lihat artikel profil [Shen Bo-yang](/id/people/puma-shen) di situs ini; untuk angka penghitungan suara dan analisis wilayah administratif, lihat [Pemilihan Walikota Taipei 2026](/politics/2026 台北市長選舉).
+Artikel ini membahas fenomena Arus Laut: bagaimana pendukung, platform, tim kampanye, dan lawan politik bersama-sama membentuknya, serta mengapa fenomena ini mampu mendongkrak popularitas namun gagal memenangkan pemilihan. Untuk penelitian kriminologi Shen Bo-yang sendiri, Black Bear Academy (黑熊學院), dan penyelidikan yang ditetapkan oleh Tiongkok, lihat artikel profil [Shen Bo-yang](/id/people/puma-shen) di situs ini; untuk angka penghitungan suara dan analisis wilayah administratif, lihat [Pemilihan Walikota Taipei 2026](/id/politics/2026-taipei-mayoral-election/).
 
 ## Sebuah Pencalonan yang Diragukan, Awalnya Disebut sebagai "Arus Laut"
 
@@ -162,7 +162,7 @@ Seorang kandidat yang sempat dipandang sebelah mata, melalui pasar malam, pita d
 
 - [Shen Bo-yang](/id/people/puma-shen) — Profil tokoh: kriminologi, Black Bear Academy, penyelidikan oleh Tiongkok, dan pencalonan tahun 2026
 - [Chiang Wan-an](/id/people/chiang-wan-an) — Walikota Taipei yang terpilih kembali pada tahun 2026
-- [Pemilihan Walikota Taipei 2026](/politics/2026 台北市長選舉) — Data penghitungan suara dari Komisi Pemilihan Umum, distrik administratif, dan tingkat partisipasi pemilih
+- [Pemilihan Walikota Taipei 2026](/id/politics/2026-taipei-mayoral-election/) — Data penghitungan suara dari Komisi Pemilihan Umum, distrik administratif, dan tingkat partisipasi pemilih
 - [Pemilihan Lokal Sembilan-dalam-Satu 2026](/id/politics/2026-local-elections-taiwan) — Peta nasional untuk pemilihan yang diadakan pada hari yang sama
 - [Hallyu](/politics/韓流) — Gelombang politik yang dibentuk oleh para pendukung Han Kuo-yu pada tahun 2018
 - [Kampanye Pemilihan](/id/politics/taiwan-campaign-rallies) — Budaya kampanye dalam pemilihan di Taiwan

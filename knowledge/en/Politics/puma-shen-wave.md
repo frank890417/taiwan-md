@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-13T01:26:41.193545+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **30-Second Overview:** "Ocean Currents" (_yangliu_) was the self-proclaimed identity and campaign brand used by supporters of the Democratic Progressive Party (DPP) candidate Shen Po-yang during the 2026 Taipei mayoral election. When Shen was recruited by the DPP in May, his polling numbers lagged significantly behind. However, after street campaigning at Ningxia Night Market in August and Gongguan Night Market in September, "Ocean Currents" went viral on Threads. Supporters referred to themselves as "Little Water Drops," and the online popularity of ribbons, small merchandise, and car brooms spilled onto the streets. On November 28, he secured 664,586 votes (45.69%), marking the second-highest vote count for a DPP candidate in a Taipei mayoral election, yet he still lost to the incumbent Chiang Wan-an by 117,079 votes. The question left behind by "Ocean Currents" is how to convert online engagement, policy, and actual votes.
 
 On the evening of August 18, 2026, Shen Po-yang visited Ningxia Night Market to campaign. Supporters were seen holding up self-made "Ocean Currents" promotional materials, an image that made the media headlines; this moment is widely considered the starting point of the term's true viral explosion.[^5] According to QSearch data cited by Central Radio, the volume of Threads posts mentioning "Ocean Currents" grew approximately 60-fold after that. A month later, following street campaigning at Gongguan Night Market, the volume grew by another factor of six.[^1]
 
-This article examines the phenomenon of "Ocean Currents": how supporters, platforms, campaign teams, and opponents collectively shaped it, and why it succeeded in driving massive online engagement but failed to win the election. For Shen Po-yang's own research in criminology, Black Bear Academy, and his investigation by China, see the [Shen Po-yang](/en/people/puma-shen) profile; for vote counts and district analysis, see the [2026 Taipei Mayoral Election](/politics/2026 台北市長選舉).
+This article examines the phenomenon of "Ocean Currents": how supporters, platforms, campaign teams, and opponents collectively shaped it, and why it succeeded in driving massive online engagement but failed to win the election. For Shen Po-yang's own research in criminology, Black Bear Academy, and his investigation by China, see the [Shen Po-yang](/en/people/puma-shen) profile; for vote counts and district analysis, see the [2026 Taipei Mayoral Election](/en/politics/2026-taipei-mayoral-election/).
 
 ## An Underdog Nomination, First Dubbed the "Ocean Current"
 
@@ -162,7 +162,7 @@ A candidate who was written off relied on night markets, ribbons, Threads, and c
 
 - [Shen Po-yang](/en/people/puma-shen) — Profile: Criminology, Black Bear Academy, investigation by China, and the 2026 candidacy
 - [Chiang Wan-an](/en/people/chiang-wan-an) — Re-elected Taipei Mayor in 2026
-- [2026 Taipei Mayoral Election](/politics/2026 台北市長選舉) — Central Election Commission vote counting data, administrative districts, and voter turnout
+- [2026 Taipei Mayoral Election](/en/politics/2026-taipei-mayoral-election/) — Central Election Commission vote counting data, administrative districts, and voter turnout
 - [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan) — The national landscape of the elections held on the same day
 - [Han Stream](/politics/韓流) — The political wave formed by Han Kuo-yu's supporters in 2018
 - [Election Rallies](/en/politics/taiwan-campaign-rallies) — Taiwan's election rally culture

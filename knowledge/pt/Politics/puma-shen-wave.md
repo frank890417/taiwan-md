@@ -23,17 +23,17 @@ curation: 'incubating'
 lastVerified: 2026-12-13
 lastHumanReview: false
 translatedFrom: 'Politics/洋流.md'
-sourceCommitSha: '3b4352ab85'
-sourceContentHash: 'sha256:33da7345fe861dcc'
-sourceBodyHash: 'sha256:dfe49c6553080825'
-translatedAt: '2026-12-13T02:50:26.123603+00:00'
+sourceCommitSha: '98c236336e'
+sourceContentHash: 'sha256:807175f209ad4178'
+sourceBodyHash: 'sha256:c6e143892d440427'
+translatedAt: '2026-12-27T14:00:21+00:00'
 ---
 
 > **Resumo em 30 segundos:** "Corrente Oceânica" (洋流, _Yángliú_) foi o nome adotado pelos apoiadores de Shen Po-yang, candidato do DPP nas eleições para a prefeitura de Taipei em 2026, como uma marca de campanha. Quando Shen foi convocado pelo DPP em maio, suas pesquisas estavam muito atrás; porém, após passar pelo mercado noturno de Ningxia em agosto e pelo mercado noturno de Gongguan em setembro, o termo "Corrente Oceânica" tornou-se viral no Threads. Os apoiadores autodenominavam-se "pequenas gotas d'água", e a popularidade online de fitas, brindes e vassouras de carro levou o movimento para as ruas. Em 28 de novembro, ele obteve 664.586 votos (45,69%), a segunda maior votação na história do DPP para a prefeitura de Taipei, mas ainda perdeu para o reeleito Chiang Wan-an por uma diferença de 117.079 votos. O problema deixado pela "Corrente Oceânica" é: como converter engajamento digital, políticas e votos.
 
 Na noite de 18 de agosto de 2026, Shen Po-yang visitou o mercado noturno de Ningxia para pedir votos, onde apoiadores ergueram materiais de propaganda feitos à mão com o tema "Corrente Oceânica". As imagens ganharam as manchetes da mídia, e esse momento é amplamente considerado o ponto de partida para a explosão de popularidade do termo. [^5] De acordo com dados da QSearch citados pela Rádio Central, o volume de postagens mencionando a "Corrente Oceânica" no Threads cresceu cerca de 60 vezes após esse evento. Um mês depois, durante sua visita ao mercado noturno de Gongguan, o engajamento cresceu mais 6 vezes. [^1]
 
-Este artigo analisa o fenômeno da "Corrente Oceânica": como apoiadores, plataformas, equipes de campanha e adversários moldaram esse movimento juntos, e por que ele conseguiu elevar tanto o engajamento digital, mas não venceu a eleição. Para informações sobre as pesquisas de criminologia de Shen Po-yang, sua participação na Black Bear Academy e as investigações abertas pela China continental, veja o perfil de [Shen Po-yang](/pt/people/puma-shen); para os números da apuração e análise por distrito, veja [Eleições para a prefeitura de Taipei 2026](/politics/2026 台北市長選舉).
+Este artigo analisa o fenômeno da "Corrente Oceânica": como apoiadores, plataformas, equipes de campanha e adversários moldaram esse movimento juntos, e por que ele conseguiu elevar tanto o engajamento digital, mas não venceu a eleição. Para informações sobre as pesquisas de criminologia de Shen Po-yang, sua participação na Black Bear Academy e as investigações abertas pela China continental, veja o perfil de [Shen Po-yang](/pt/people/puma-shen); para os números da apuração e análise por distrito, veja [Eleições para a prefeitura de Taipei 2026](/pt/politics/2026-taipei-mayoral-election/).
 
 ## Uma indicação desacreditada, inicialmente chamada de "Corrente Oceânica"
 
@@ -162,7 +162,7 @@ Um candidato que era considerado sem chances conseguiu, por meio de mercados not
 
 - [Shen Boyang](/pt/people/puma-shen) — Perfil: Criminologia, Black Bear Academy, investigação aberta pela China e a candidatura de 2026
 - [Chiang Wan-an](/pt/people/chiang-wan-an) — Prefeito de Taipé reeleito em 2026
-- [Eleição para Prefeito de Taipé de 2026](/politics/2026 台北市長選舉) — Dados de apuração da Comissão Eleitoral, distritos administrativos e taxas de participação
+- [Eleição para Prefeito de Taipé de 2026](/pt/politics/2026-taipei-mayoral-election/) — Dados de apuração da Comissão Eleitoral, distritos administrativos e taxas de participação
 - [Eleições Locais Unificadas de 2026](/pt/politics/2026-local-elections-taiwan) — O panorama nacional das eleições no mesmo dia
 - [Hallyu](/politics/韓流) — A onda política formada pelos apoiadores de Han Kuo-yu em 2018
 - [Comícios Eleitorais](/pt/politics/taiwan-campaign-rallies) — A cultura de comícios eleitorais em Taiwan
