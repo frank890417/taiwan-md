@@ -60,6 +60,43 @@ def test_good_new_article_passes(repo):
     assert gate.check_article(head, PATH, False)[0] == {}
 
 
+@pytest.mark.parametrize("keep_body_ref", [False, True])
+@pytest.mark.parametrize("source_heading", [
+    "## 參考資料",
+    "**延伸閱讀**",
+    "**延伸閱讀**：",
+    "**延伸閱讀**:",
+    "**延伸閱讀**：延伸線索[^30]。",
+])
+def test_source_section_references_do_not_raise_body_footnote_count(repo, keep_body_ref, source_heading):
+    draft = article().replace("## 參考資料\n\n", f"{source_heading}\n\n補充來源[^30]。\n\n")
+    if not keep_body_ref:
+        draft = draft.replace("[^30]\n\n", "\n\n", 1)
+    head = repo({PATH: draft, **IMAGES})
+    fails, _, _, stats = gate.check_article(head, PATH, False)
+    assert stats["腳註"] == (30 if keep_body_ref else 29)
+    if keep_body_ref:
+        assert fails == {}
+    else:
+        assert set(fails) == {"腳註"}
+        assert any("正文實際引用的腳註 29 個" in message for message in fails["腳註"])
+
+
+@pytest.mark.parametrize("source_heading,body_heading", [
+    ("## 延伸閱讀", "## 後續說明"),
+    ("### 延伸閱讀", "### 後續說明"),
+    ("**延伸閱讀**：", "## 後續說明"),
+])
+def test_footnote_count_resumes_after_source_section(repo, source_heading, body_heading):
+    draft = article().replace("[^30]\n\n", "\n\n", 1)
+    extra = f"{source_heading}\n\n補充來源。\n\n{body_heading}\n\n正文補充[^30]。"
+    draft = draft.replace("## 參考資料", f"{extra}\n\n## 參考資料")
+    head = repo({PATH: draft, **IMAGES})
+    fails, _, _, stats = gate.check_article(head, PATH, False)
+    assert stats["腳註"] == 30
+    assert fails == {}
+
+
 def test_missing_images_and_footnotes_fail(repo):
     base = repo({"a.txt": "1"})
     head = repo({PATH: "---\ntitle: 'x'\n---\n\n短文[^1]\n\n[^1]: [a](https://a.tw/) — 說明說明說明\n"})
