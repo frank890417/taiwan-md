@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T01:11:24+08:00",
-    "zhCommitHead": "a9a0c0e70f",
+    "lastUpdated": "2026-12-29T01:49:33+08:00",
+    "zhCommitHead": "24b3d25281",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -93,10 +93,10 @@
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1011,
+        "fresh": 1012,
         "stale": 293,
         "metadata_stale": 26,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "ru": {
@@ -18829,8 +18829,8 @@
           "sourceContentHash": "sha256:7a005f56c5c001ff",
           "sourceBodyHash": "sha256:f852a45c8e466619",
           "translatedAt": "2026-12-28T15:24:18.709251+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "24b3d252",
+          "translationLastModified": "2026-12-29T01:11:25+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 59796,
@@ -25644,7 +25644,21 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/creative-expo-taiwan.md",
+          "translatedFrom": "Economy/文博會文化內容如何變成產業.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:237cd9564f84b62a",
+          "sourceBodyHash": "sha256:0a0e056c22eaa8c2",
+          "translatedAt": "2026-12-28T17:22:11.424554+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 36,
+          "bytes": 84747,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
