@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T10:51:40+08:00'
 ---
@@ -106,7 +106,7 @@ L'histoire de Books.com.tw est presque un microcosme du développement de l'Inte
 
 - **[Entreprises taïwanaises : Uni-President Enterprises](/fr/economy/taiwan-enterprise-uni-president)** — La stratégie d'intégration du paysage de la vente au détail à Taïwan par le groupe Uni-President.
 - **[PX Mart (P'an-liên)](/fr/economy/pxmart-supermarket)** — La compétition entre les canaux, de la coopérative au roi de la vente au détail.
-- **[Shopping Design](/culture/Shopping Design)** — Un média qui transforme le design en consommation quotidienne et style de vie.
+- **[Shopping Design](/fr/culture/shopping-design/)** — Un média qui transforme le design en consommation quotidienne et style de vie.
 
 ## Références
 

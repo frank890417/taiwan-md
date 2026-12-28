@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T10:51:39+08:00'
 ---
@@ -106,7 +106,7 @@ The history of Books.com.tw is almost a microcosm of Taiwan’s internet and dig
 
 - **[Taiwan Enterprise: Uni-President Enterprises](/en/economy/taiwan-enterprise-uni-president)** — The strategic layout of the Uni-President Group integrating Taiwan’s retail landscape
 - **[PCCW Wellness Center](/en/economy/pxmart-supermarket)** — The channel competition from welfare office to retail king
-- **[Shopping Design](/culture/Shopping Design)** — The media practice of turning design into daily consumption and lifestyle
+- **[Shopping Design](/en/culture/shopping-design/)** — The media practice of turning design into daily consumption and lifestyle
 
 ## References
 

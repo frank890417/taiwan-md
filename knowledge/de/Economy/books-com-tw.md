@@ -21,8 +21,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-09-12T19:24:15+08:00'
 ---
@@ -105,7 +105,7 @@ Die Geschichte von Books.com.tw ist nahezu eine Mikrokosmos der Entwicklung des 
 
 - **[Taiwanisches Unternehmen: Uni Corporation](/de/economy/taiwan-enterprise-uni-president)** — Die strategische Anordnung des Uni-Konzerns zur Konsolidierung des gesamten taiwanesischen Einzelhandelsspektrums
 - **[FamilyMart Welfare Center (全聯福利中心)](/de/economy/pxmart-supermarket)** — Der Wettbewerb um die Königin des Einzelhandels, vom Wohlfahrtsgeschäft zum Retailer
-- **[Shopping Design](/culture/Shopping Design)** — Medienpraxis, bei der Design zu Konsum und Lebensstil wird
+- **[Shopping Design](/de/culture/shopping-design/)** — Medienpraxis, bei der Design zu Konsum und Lebensstil wird
 
 ## Quellenangaben
 

@@ -106,7 +106,7 @@ translatedAt: '2026-08-10T02:07:09.674130+00:00'
 
 - **[台湾企業：統一企業](/ja/economy/taiwan-enterprise-uni-president)** — 統一グループが台湾全土の小売版図を統合する戦略的布局
 - **[全聯福利中心](/ja/economy/pxmart-supermarket)** — 福利社から小売の王者へ、チャネル競争の行方
-- **[Shopping Design](/culture/Shopping Design)** — デザインを日常消費とライフスタイルのメディア実践へ
+- **[Shopping Design](/ja/culture/shopping-design/)** — デザインを日常消費とライフスタイルのメディア実践へ
 
 ## 参考文献
 

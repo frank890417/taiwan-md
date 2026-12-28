@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T15:02:45+08:00'
 ---
@@ -106,7 +106,7 @@ translatedAt: '2026-08-09T15:02:45+08:00'
 
 - **[Тайваньские предприятия: Uni-President Enterprises](/ru/economy/taiwan-enterprise-uni-president)** — Стратегическая раскладка группы Uni-President по интеграции ритейл-ландшафта всего Тайваня
 - **[PX Mart (全聯福利中心)](/ru/economy/pxmart-supermarket)** — От кооперативного магазина до короля ритейла: битва каналов
-- **[Shopping Design](/culture/Shopping Design)** — Превращение дизайна в медиа-практику повседневного потребления и стиля жизни
+- **[Shopping Design](/ru/culture/shopping-design/)** — Превращение дизайна в медиа-практику повседневного потребления и стиля жизни
 
 ## Ссылки
 

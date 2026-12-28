@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T08:07:25+08:00'
 ---
@@ -106,7 +106,7 @@ Lịch sử của Books.com.tw hầu như là một thu nhỏ của lịch sử 
 
 - **[Các doanh nghiệp Đài Loan: Tập đoàn Unify](/vi/economy/taiwan-enterprise-uni-president)** — Bố cục chiến lược của tập đoàn Unify để sáp nhập toàn bộ bản đồ bán lẻ Đài Loan
 - **[Trung tâm Phúc lợi Quán Liên](/vi/economy/pxmart-supermarket)** — Từ xã hội phúc lợi đến nhà vua bán lẻ trong cạnh tranh kênh
-- **[Thiết kế mua sắm](/culture/Shopping Design)** — Những thực tiễn truyền thông biến thiết kế thành tiêu dùng hàng ngày và phong cách cuộc sống
+- **[Thiết kế mua sắm](/vi/culture/shopping-design/)** — Những thực tiễn truyền thông biến thiết kế thành tiêu dùng hàng ngày và phong cách cuộc sống
 
 ## Tài liệu tham khảo
 
