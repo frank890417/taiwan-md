@@ -2,9 +2,9 @@
 // 用語頁分享預覽圖（og:image）產生器（2026-12-14）
 //
 // 兩種版型（2026-12-28 定案）：
-//   總覽頁＝花磚底＋三地小旗的清單卡（示例也從詞庫讀取）。
-//   詞條單頁＝深色「中國用語 → 台灣用語」對照卡（2026-12-14 版型），只改單頁不動總覽。
-// node scripts/core/generate-term-og.mjs [--force | --only=server,串流]
+//   總覽頁＝深綠花磚書封，收錄數來自有獨立頁面的詞條。
+//   詞條單頁＝深色「中國用語 → 台灣用語」對照卡（2026-12-14 版型），使用獨立的版面版本。
+// node scripts/core/generate-term-og.mjs [--force | --only=_overview,server]
 // 建置前由 deploy.yml 執行。public/og-term/manifest.json 的每個鍵對應一張 PNG。
 // 字型取自 OFL 授權的 noto-cjk，驗 SHA-256 後快取。缺字會回報並以非零碼結束。
 import { termOgKey } from '../../src/utils/term-og.mjs';
@@ -30,8 +30,9 @@ const MANIFEST = path.join(OUT_DIR, 'manifest.json');
 const FONT_DIR = path.join(ROOT, '.cache', 'term-og-fonts');
 const BRAND = path.join(ROOT, 'public', 'brand');
 
-// 版面一改就把這個字串換掉，全部重畫（它進每一條的指紋）
-export const TEMPLATE_VERSION = 'term-og-r11-2026-12-28';
+// 總覽更新採自己的版本，單頁保留原有的指紋前綴。
+const OVERVIEW_VERSION = 'overview-r12-2026-12-28';
+const PAIR_FINGERPRINT_PREFIX = 'term-og-r11-2026-12-28';
 // 詞條單頁對照卡的版本；改單頁版面只換這個，總覽圖不會跟著重畫。
 export const PAIR_VERSION = 'pair-r12-2026-12-28';
 
@@ -41,8 +42,6 @@ const H = 630;
 const C = {
   ink1: '#ffffff',
   brand: '#45c2ab',
-  ink: '#13222a',
-  green: '#007864',
 };
 
 // 詞條單頁對照卡的深色（識別系統 v2 dark tokens）
@@ -116,60 +115,45 @@ export function taiwanForImage(taiwan) {
   return first.replace(/（[^）]*）|\([^)]*\)/g, '').trim() || first;
 }
 
-export function termOgStrings(
-  { china, taiwan, hongkong, bucket },
-  lang = 'zh-TW',
-  overview = false,
-) {
-  if (!overview) {
-    const T = OG_LABELS[lang === 'en' ? 'en' : 'zh-TW'];
-    const L = T[bucket] || T.unverified;
-    return {
-      version: PAIR_VERSION,
-      header: T.header,
-      labelA: L.a,
-      labelB: L.b,
-      hedge: L.hedge,
-      china,
-      taiwan: taiwanForImage(taiwan),
-    };
-  }
-  const en = lang === 'en';
-  const project = en ? 'Terminology Preservation' : '用語保存計畫';
-  const primary = taiwanForImage(taiwan);
-  const rows = [
-    ['tw', en ? 'Taiwan' : '台灣', primary],
-    ['cn', en ? 'China' : '中國', china],
-    ['hk', en ? 'Hong Kong' : '香港', hongkong],
-  ].filter(([, , value]) => value && !/^(?:—|–|-|N\/A)$/i.test(value.trim()));
+export function termOgStrings({ china, taiwan, bucket }, lang = 'zh-TW') {
+  const T = OG_LABELS[lang === 'en' ? 'en' : 'zh-TW'];
+  const L = T[bucket] || T.unverified;
   return {
-    header: en ? 'One meaning, different words' : '同一個意思，各地怎麼說？',
-    title: project,
-    rows,
-    hedge: ['evidenced', 'diverging', 'same-word'].includes(bucket)
-      ? ''
-      : en
-        ? 'Reported usage · Unverified'
-        : '有人回報・待查證',
+    version: PAIR_VERSION,
+    header: T.header,
+    labelA: L.a,
+    labelB: L.b,
+    hedge: L.hedge,
+    china,
+    taiwan: taiwanForImage(taiwan),
   };
 }
 
-// 總覽卡有 rows，單頁對照卡沒有；宋體只用在大字那一個詞。
-const serifText = (s) => (s.rows ? s.title : s.taiwan);
+export function termOgOverviewStrings(lang, count) {
+  const en = lang === 'en';
+  return {
+    titles: en ? ['Terminology', 'Preservation'] : ['用語保存計畫'],
+    subtitle: en
+      ? 'Tracing the histories of words used in Taiwan'
+      : '從日常用語，追索台灣的語言來路',
+    count: count.toLocaleString('en-US'),
+    countLabel: en ? 'dedicated term pages' : '則詞條有獨立頁面',
+  };
+}
+
+const serifText = (s) => (s.titles ? s.titles.join('') + s.count : s.taiwan);
 const sansText = (s) =>
-  (s.rows
-    ? [
-        s.header,
-        s.hedge,
-        ...s.rows.flatMap(([, label, value]) => [label, value]),
-      ]
+  (s.titles
+    ? [s.subtitle, s.countLabel]
     : [s.header, s.labelA, s.labelB, s.hedge, s.china]
   ).join('');
 
 const fontHash = FONTS.map((f) => f.sha256.slice(0, 12)).join('.');
 export const fingerprint = (strings) =>
   createHash('sha1')
-    .update(`${TEMPLATE_VERSION}|${fontHash}|${JSON.stringify(strings)}`)
+    .update(
+      `${strings.titles ? OVERVIEW_VERSION : PAIR_FINGERPRINT_PREFIX}|${fontHash}|${JSON.stringify(strings)}`,
+    )
     .digest('hex')
     .slice(0, 16);
 
@@ -186,6 +170,15 @@ async function loadEntries() {
   );
   const entries = await loadTerminology(path.join(ROOT, 'data/terminology'));
   const jobs = [];
+  const add = (lang, term, strings) => {
+    const id = termOgKey(lang, term);
+    jobs.push({
+      id,
+      term: term ?? '_overview',
+      strings,
+      hash: fingerprint(strings),
+    });
+  };
   for (const e of entries) {
     const s = W8.scrubTermField;
     const evidenced = W8.hasTermEvidence({
@@ -198,27 +191,19 @@ async function loadEntries() {
       usageNote: s(e.usageNote),
     });
     const bucket = W8.termWordingBucket(e.forkKey, evidenced);
-    const input = {
-      china: e.chinaClean,
-      taiwan: e.taiwan,
-      hongkong: e.hongkong,
-      bucket,
-    };
     for (const lang of ['zh-TW', 'en']) {
-      const add = (overview) => {
-        const strings = termOgStrings(input, lang, overview);
-        const id = termOgKey(lang, overview ? undefined : e.id);
-        jobs.push({ id, term: e.id, strings, hash: fingerprint(strings) });
-      };
-      add(false);
-      if (e.id === 'bento') add(true);
+      add(
+        lang,
+        e.id,
+        termOgStrings({ china: e.chinaClean, taiwan: e.taiwan, bucket }, lang),
+      );
     }
   }
-  if (
-    jobs.length !== entries.length * 2 + 2 ||
-    new Set(jobs.map((j) => j.id)).size !== jobs.length
-  )
-    throw new Error('總覽示例缺漏或分享圖檔名重複');
+  for (const lang of ['zh-TW', 'en']) {
+    add(lang, undefined, termOgOverviewStrings(lang, entries.length));
+  }
+  if (new Set(jobs.map((j) => j.id)).size !== jobs.length)
+    throw new Error('分享圖檔名重複');
   return jobs;
 }
 
@@ -305,7 +290,6 @@ function brandAssets() {
     ),
     arrow: arrow(64, 24, 'M2 12H60M48 2l12 10-12 10'),
     arrowDown: arrow(24, 40, 'M12 2V36M3 26l9 10 9-10'),
-    wordmark: svgUri(wm),
     wordmarkRatio: vb[2] / vb[3],
     tile: svgUri(
       fs.readFileSync(
@@ -313,112 +297,90 @@ function brandAssets() {
         'utf8',
       ),
     ),
-    flags: Object.fromEntries(
-      ['tw', 'cn', 'hk'].map((key) => [
-        key,
-        svgUri(
-          fs.readFileSync(
-            path.join(ROOT, 'public', 'icons', 'term-' + key + '.svg'),
-          ),
-        ),
-      ]),
-    ),
   };
 }
 
-// 寬字母保守計算，中央 600px 保留給方形裁切。
-const fit = (s, max, width) =>
-  Math.min(
-    max,
-    Math.floor(
-      width /
-        Math.max(
-          1,
-          [...s].reduce(
-            (n, c) => n + (/[A-Zmw]/.test(c) ? 0.94 : visualLen(c)),
-            0,
-          ),
-        ),
-    ),
-  );
-
 export function layout(s, A) {
-  if (!s.rows) return pairLayout(s, A);
+  if (!s.titles) return pairLayout(s, A);
   const d = (style, children) => ({
     type: 'div',
-    props: {
-      style: { display: 'flex', alignItems: 'center', ...style },
-      children,
-    },
+    props: { style: { display: 'flex', ...style }, children },
   });
   const img = (src, width, height, style = {}) => ({
     type: 'img',
     props: { src, width, height, style },
   });
-  const line = (text, size, color, style = {}) =>
-    d({ fontSize: size, color, whiteSpace: 'nowrap', ...style }, text);
-  const center = { justifyContent: 'center', width: W };
-  const rowHeight = s.rows.length === 3 ? 84 : 104;
+  const serif = { fontFamily: 'Serif, Sans, SC', fontWeight: 900 };
+  const text = (value, style) => d({ whiteSpace: 'nowrap', ...style }, value);
+  const english = s.titles.length > 1;
+  const foreground = '#fff3dc';
+  const muted = '#e3d6b8';
+
   return d(
     {
       width: W,
       height: H,
       flexDirection: 'column',
+      alignItems: 'center',
       fontFamily: 'Sans, SC',
       fontWeight: 500,
-      backgroundImage: 'linear-gradient(155deg, #0e2018, #1f4b40)',
+      backgroundImage: 'linear-gradient(155deg, #10231c, #183c32)',
     },
     [
-      ...[0, 1].map((i) =>
-        img(A.tile, 630, 630, {
-          position: 'absolute',
-          left: i ? 955 : -385,
-          top: 0,
-          opacity: 0.14,
-        }),
-      ),
-      d({ ...center, height: 85, paddingTop: 24 }, [
-        img(A.tile, 42, 42, { marginRight: 12 }),
-        img(A.wordmark, Math.round(35 * A.wordmarkRatio), 35),
-      ]),
-      line(s.header, 30, '#a7e6d5', { height: 62 }),
-      line(s.title, fit(s.title, 106, 565), C.ink1, {
-        fontFamily: 'Serif, Sans, SC',
-        fontWeight: 900,
-        height: 133,
-        paddingBottom: 18,
+      img(A.wall, W, 555, {
+        position: 'absolute',
+        bottom: 0,
+        left: 0,
+        opacity: 0.78,
       }),
       d(
         {
-          width: 618,
-          height: 258,
-          justifyContent: 'center',
           flexDirection: 'column',
+          alignItems: 'center',
+          marginTop: 63,
+          width: 594,
         },
-        s.rows.map(([key, label, value], i) =>
+        [
+          img(A.lockup, 198, 58),
           d(
             {
-              width: 618,
-              height: rowHeight,
-              backgroundColor: i ? '#ffffff' : '#dcf5ed',
-              borderTop: i ? '2px solid #dbe7e4' : '0px solid transparent',
-              borderTopLeftRadius: i ? 0 : 22,
-              borderTopRightRadius: i ? 0 : 22,
-              borderBottomLeftRadius: i === s.rows.length - 1 ? 22 : 0,
-              borderBottomRightRadius: i === s.rows.length - 1 ? 22 : 0,
-              padding: '0 34px',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              marginTop: 36,
+              height: 152,
+            },
+            s.titles.map((title) =>
+              text(title, {
+                ...serif,
+                fontSize: english ? 70 : 90,
+                lineHeight: 1.04,
+                color: foreground,
+              }),
+            ),
+          ),
+          text(s.subtitle, {
+            fontSize: english ? 25 : 28,
+            color: muted,
+            marginTop: 15,
+          }),
+          d(
+            {
+              marginTop: 32,
+              width: 344,
+              borderTop: '1px solid #806c4c',
+              alignItems: 'baseline',
+              justifyContent: 'center',
+              gap: 14,
+              paddingTop: 18,
             },
             [
-              img(A.flags[key], 45, 30, { marginRight: 16 }),
-              line(label, 26, i ? C.ink : C.green, { width: 155 }),
-              line(value, fit(value, 46, 326), i ? C.ink : C.green, {
-                marginLeft: 'auto',
-              }),
+              text(s.count, { ...serif, fontSize: 50, color: '#dfbd82' }),
+              text(s.countLabel, { fontSize: 22, color: muted }),
             ],
           ),
-        ),
+        ],
       ),
-      ...(s.hedge ? [line(s.hedge, 26, '#ffd18b', { height: 66 })] : []),
     ],
   );
 }
@@ -582,6 +544,20 @@ async function makeRenderer(fonts) {
   const { default: sharp } = await import('sharp');
   const A = brandAssets();
   return async (strings) => {
+    if (strings.titles && !A.wall) {
+      const wall = await sharp(
+        path.join(BRAND, 'tile', 'render', 'hero-wall.webp'),
+      )
+        .resize(W)
+        .png()
+        .toBuffer();
+      A.wall = 'data:image/png;base64,' + wall.toString('base64');
+      const lockup = fs.readFileSync(
+        path.join(BRAND, 'taiwanmd-lockup-dark.svg'),
+        'utf8',
+      );
+      A.lockup = svgUri(lockup.replace(/<rect[^>]+fill="#0f1b1f"\s*\/>/, ''));
+    }
     const svg = await satori(layout(strings, A), {
       width: W,
       height: H,
@@ -634,7 +610,7 @@ async function main() {
     ? JSON.parse(fs.readFileSync(MANIFEST, 'utf8'))
     : { entries: {} };
   const manifest = {
-    version: TEMPLATE_VERSION,
+    version: OVERVIEW_VERSION,
     entries: { ...(prev.entries || {}) },
     missingGlyphs: {},
   };

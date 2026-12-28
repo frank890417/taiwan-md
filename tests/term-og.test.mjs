@@ -15,77 +15,55 @@ import {
   layout,
   fingerprint,
   taiwanForImage,
+  termOgOverviewStrings,
   termOgStrings,
   visualLen,
 } from '../scripts/core/generate-term-og.mjs';
+import { termOgKey } from '../src/utils/term-og.mjs';
 import { termWording } from '../src/utils/terminology-wording.ts';
 
 const server = {
   taiwan: '伺服器',
   china: '服務器',
-  hongkong: '伺服器',
   bucket: 'evidenced',
 };
-test('中英總覽、單篇的圖名與指紋獨立，旗幟依台灣、中國、香港排列', () => {
-  const cards = ['zh-TW', 'en'].flatMap((lang) =>
-    [true, false].map((overview) => termOgStrings(server, lang, overview)),
-  );
-  assert.equal(new Set(cards.map(fingerprint)).size, 4);
-  for (const card of cards) assert.doesNotMatch(JSON.stringify(card), /兩岸/);
-  // 總覽卡：旗幟清單
-  for (const card of [cards[0], cards[2]])
-    assert.deepEqual(
-      card.rows.map(([key, , word]) => [key, word]),
-      [
-        ['tw', '伺服器'],
-        ['cn', '服務器'],
-        ['hk', '伺服器'],
-      ],
-    );
-  assert.equal(cards[0].title, '用語保存計畫');
-  assert.equal(cards[2].title, 'Terminology Preservation');
-  // 詞條單頁：中國用語 → 台灣用語的對照卡
-  for (const card of [cards[1], cards[3]]) {
-    assert.equal(card.rows, undefined);
-    assert.equal(card.taiwan, '伺服器');
-    assert.equal(card.china, '服務器');
-  }
-  assert.deepEqual(
-    [cards[1].labelA, cards[1].labelB],
-    ['中國用語', '台灣用語'],
-  );
-  assert.deepEqual(
-    [cards[3].labelA, cards[3].labelB],
-    ['China usage', 'Taiwan usage'],
-  );
+test('中英總覽各有標題、收錄數與獨立圖檔版本', () => {
+  const zh = termOgOverviewStrings('zh-TW', 2339);
+  const en = termOgOverviewStrings('en', 2339);
+  assert.deepEqual(zh.titles, ['用語保存計畫']);
+  assert.equal(en.titles.join(' '), 'Terminology Preservation');
+  assert.equal(zh.count, '2,339');
+  assert.equal(en.count, '2,339');
+  assert.equal(termOgKey('zh-TW'), '_overview');
+  assert.equal(termOgKey('en'), 'en--_overview');
+  assert.notEqual(fingerprint(zh), '38c5b7962454a5e4');
+  assert.notEqual(fingerprint(en), '61fbd261d4cefe7a');
+  assert.notEqual(fingerprint(zh), fingerprint(en));
   assert.notEqual(
-    fingerprint(cards[3]),
-    fingerprint(termOgStrings({ ...server, china: '其他' }, 'en')),
+    fingerprint(zh),
+    fingerprint(termOgOverviewStrings('zh-TW', 2340)),
   );
+  for (const card of [zh, en]) {
+    assert.doesNotMatch(JSON.stringify(card), /兩岸/);
+    const { props } = layout(card, {});
+    assert.equal(props.style.width, 1200);
+    assert.equal(props.style.height, 630);
+  }
 });
 
-test('缺香港說法就省略，長詞完整縮排，待查證提示保留', () => {
-  for (const hongkong of [undefined, '', '—', '–', '-', 'N/A']) {
-    const taiwan = '波士尼亞赫塞哥維納';
-    const card = termOgStrings(
-      { taiwan, china: '波斯尼亚黑塞哥维那', hongkong, bucket: 'unverified' },
-      'en',
-      true,
-    );
-    assert.deepEqual(
-      card.rows.map((r) => r[0]),
-      ['tw', 'cn'],
-    );
-    assert.match(card.hedge, /Unverified/);
-    const tree = layout(card, {
-      flags: { tw: 'tw', cn: 'cn' },
-      wordmarkRatio: 3,
-    });
-    const title = tree.props.children.find(
-      (n) => n.props.children === card.title,
-    );
-    assert.ok(title.props.style.fontSize > 0);
-  }
+test('改總覽圖時，單篇的字串、對照標籤與快取指紋維持原樣', () => {
+  const zh = termOgStrings(server, 'zh-TW');
+  const en = termOgStrings(server, 'en');
+  assert.deepEqual(
+    [zh.china, zh.taiwan, zh.labelA, zh.labelB],
+    ['服務器', '伺服器', '中國用語', '台灣用語'],
+  );
+  assert.deepEqual(
+    [en.china, en.taiwan, en.labelA, en.labelB],
+    ['服務器', '伺服器', 'China usage', 'Taiwan usage'],
+  );
+  assert.equal(fingerprint(zh), '9a078b21d22728b4');
+  assert.equal(fingerprint(en), 'a3a3b32a8ec071fa');
 });
 
 test('未查證的詞條帶待查證小字，其他三類不帶', () => {
