@@ -1,6 +1,6 @@
 ---
 // DashboardQuickNav — left-side quick-nav (.dashboard-toc) listing all dashboard
-// sections, plus the IntersectionObserver script that toggles .active on
+// sections, plus the scroll tracking script that toggles .active on
 // .dashboard-toc-link. Classes/data-toc-id are a contract with src/styles/dashboard/
 // and the script below; the id list must mirror the <section id> order in the template.
 import { getLangFromUrl, useTranslations } from '../../i18n/utils';
@@ -74,37 +74,58 @@ const tocSections = [
   </ul>
 </nav>
 
-<!-- Quick-nav active-section highlight — same IntersectionObserver pattern as
-     TableOfContents.astro, kept as its own tiny script (not folded into the
-     2,729-line dashboard-client.js) since it only touches nav link classes. -->
 <script>
-  (function () {
-    const links = document.querySelectorAll<HTMLAnchorElement>(
-      '.dashboard-toc-link',
-    );
-    if (!links.length) return;
+  const links = document.querySelectorAll<HTMLAnchorElement>(
+    '.dashboard-toc-link',
+  );
+  const entries = Array.from(links).flatMap((link) => {
+    const section = document.getElementById(link.dataset.tocId ?? '');
+    return section ? [{ link, section }] : [];
+  });
+  const sections = document.querySelector('.dashboard-sections');
 
-    const sectionEls = Array.from(links)
-      .map((l) => document.getElementById(l.dataset.tocId!))
-      .filter((el): el is HTMLElement => Boolean(el));
-    if (!sectionEls.length) return;
+  if (entries.length && sections) {
+    let active: HTMLAnchorElement | undefined;
+    let frame = 0;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.id;
-            links.forEach((l) => {
-              l.classList.toggle('active', l.dataset.tocId === id);
-            });
-          }
-        });
-      },
-      { rootMargin: '-15% 0px -70% 0px', threshold: 0 },
-    );
+    function update() {
+      frame = 0;
+      const root = document.documentElement;
+      // Match the native hash destination below the fixed header.
+      const offset = parseFloat(getComputedStyle(root).scrollPaddingTop) || 0;
+      const atBottom =
+        window.scrollY > 0 &&
+        window.scrollY + root.clientHeight >= root.scrollHeight - 1;
 
-    sectionEls.forEach((el) => observer.observe(el));
-  })();
+      let current: HTMLAnchorElement | undefined;
+      if (atBottom) {
+        // A short last section may never reach the header before scrolling ends.
+        current = entries.at(-1)?.link;
+      } else {
+        for (const entry of entries) {
+          if (entry.section.getBoundingClientRect().top > offset + 1) break;
+          current = entry.link;
+        }
+      }
+
+      if (current === active) return;
+      active?.classList.remove('active');
+      active?.removeAttribute('aria-current');
+      current?.classList.add('active');
+      current?.setAttribute('aria-current', 'location');
+      active = current;
+    }
+
+    function scheduleUpdate() {
+      if (!frame) frame = requestAnimationFrame(update);
+    }
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
+    window.addEventListener('hashchange', scheduleUpdate);
+    new ResizeObserver(scheduleUpdate).observe(sections);
+    scheduleUpdate();
+  }
 </script>
 
 <style>
