@@ -590,16 +590,22 @@ def main():
     en_url_values = _urls(en_body)
     zh_urls = len(zh_url_values)
     en_urls = len(en_url_values)
-    missing_urls = list((Counter(zh_url_values) - Counter(en_url_values)).elements())
-    extra_urls = list((Counter(en_url_values) - Counter(zh_url_values)).elements())
-    if zh_urls != en_urls:
-        add("URL count", "FAIL", f"zh={zh_urls} vs en={en_urls}")
-    elif missing_urls or extra_urls:
+    missing_urls = Counter(zh_url_values) - Counter(en_url_values)
+    extra_urls = Counter(en_url_values) - Counter(zh_url_values)
+    if missing_urls or extra_urls:
         detail = []
-        if missing_urls:
-            detail.append(f"missing/altered={missing_urls[0][:90]}")
-        if extra_urls:
-            detail.append(f"extra/altered={extra_urls[0][:90]}")
+        if zh_urls != en_urls:
+            detail.append(f"zh={zh_urls} vs en={en_urls}")
+        for label, differences in (("missing/altered", missing_urls), ("extra/altered", extra_urls)):
+            if not differences:
+                continue
+            examples = []
+            for url, count in list(differences.items())[:3]:
+                example = url if len(url) <= 90 else f"{url[:90]}…"
+                examples.append(f"{example} (×{count})" if count > 1 else example)
+            if len(differences) > len(examples):
+                examples.append(f"additional distinct URLs: {len(differences) - len(examples)}")
+            detail.append(f"{label}={', '.join(examples)}")
         add("URL count", "FAIL", "; ".join(detail))
     else:
         add("URL count", "PASS", f"exact multiset preserved ({zh_urls})")
