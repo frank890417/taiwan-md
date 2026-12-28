@@ -91,6 +91,13 @@
       "calibrated": "2026-07-25",
       "note": "Stage 3 首批定案（字元比實測 2.31-3.74 中位 2.93，n=29；俄語詞長，上限最高）。⚠️ 本表單位是「字元比」不是 bytes 比——首次定案時用 bytes 算差了 1.5 倍（西里爾 2 bytes/char vs 中文 3），band 訂太緊而把健康譯文全報 LONG。新語言定 band 一律用本工具自己的輸出，不另外算。"
     },
+    "th": {
+      "truncated_below": 1.5,
+      "healthy_min": 1.9,
+      "healthy_max": 3.5,
+      "calibrated": "2026-12-28",
+      "note": "暫定，未達 Stage 2 的 ≥10 篇門檻：只有首批四篇校準稿（字元比 2.22／2.55／2.83／2.90，中位 2.69，n=4，translation-ratio-check.sh 實測）。泰文母音與聲調符號各算一個字元，所以字元比落在 vi／ar 同一區。上下界取四篇外推並對齊 vi／ar；首批滿 10 篇後用本工具輸出重定。"
+    },
     "zh-TW": {
       "truncated_below": 0.95,
       "healthy_min": 1.0,

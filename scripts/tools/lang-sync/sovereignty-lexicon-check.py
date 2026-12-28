@@ -76,7 +76,7 @@ REPO = Path(__file__).resolve().parent.parent.parent.parent
 GUIDE_DIR = REPO / "docs/editorial/per-language"
 KNOWLEDGE = REPO / "knowledge"
 
-LANGS = ["en", "ja", "ko", "es", "fr", "pt", "id", "vi", "ru", "ar", "hi", "de"]
+LANGS = ["en", "ja", "ko", "es", "fr", "pt", "id", "vi", "ru", "ar", "hi", "de", "th"]
 
 # 表格第一欄裡把「詞」包起來的標記：反引號優先，其次粗體。
 _TICK = re.compile(r"`([^`]+)`")

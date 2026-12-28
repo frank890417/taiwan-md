@@ -56,11 +56,13 @@ CURRENCY = {
     "id": r"yuan", "es": r"yuan(?:es)?", "fr": r"yuans?", "pt": r"yuan(?:es)?",
     "en": r"yuan", "de": r"Yuan", "ru": r"юан\w*", "ar": r"يوان",
     "hi": r"युआन", "vi": r"nhân dân tệ",
+    # th：泰文量級詞直接黏在幣別前（ล้านหยวน），不經過共用 MAG 的「量級＋空白」寫法
+    "th": r"(?:(?:พัน|หมื่น|แสน|ล้าน)+\s?)?หยวน",
 }
 
 # 有這些限定詞在附近就不是「裸幣別」
 QUALIFIER = re.compile(
-    r"(Taiwan|Tai[wv]an|TWD|NT\$|Тайв|تايوان|ताइवान|Đài Loan|baru|Baru)", re.I)
+    r"(Taiwan|Tai[wv]an|TWD|NT\$|Тайв|تايوان|ताइवान|Đài Loan|ไต้หวัน|baru|Baru)", re.I)
 # 幣別詞後面接大寫開頭的字＝專有名詞（Yuan Ze University、Yuan Goang-Ming）
 PROPER_NOUN = re.compile(r"^\s*[A-ZА-Я][a-zа-я-]")
 
@@ -78,6 +80,8 @@ LOCAL_CURRENCY = {
     # 「đồng bạc hoa xòe」（花邊銀元）。1859 年的銀元不可能寫成 NT$，排除不會漏掉真錯。
     "vi": r"đồng(?!\s+(?:thời|ý|bộ|nghĩa|loạt|đều|hành|bằng|minh|tâm|chí|nhất|hương|nghiệp|thuận|dạng|đẳng|cảm|lòng|hồ|bạc)\b)",
     "ar": r"ريال|درهم|دينار",
+    # th：บาท 只在數字後才算（บทบาท「角色」、บาทหลวง「神父」都含這兩個字）
+    "th": r"(?:(?:พัน|หมื่น|แสน|ล้าน)+\s?)?บาท(?!หลวง)",
 }
 # 越南文的 đồng 是「貨幣單位」的通稱不是專有名詞，`đồng Đài Loan` 正是台幣的標準
 # 講法；rupiah／рубль／ريال 則是國家專屬詞，後面接 Taiwan 也救不回來（`rupiah
@@ -97,6 +101,7 @@ LOCAL_OK = {
     "id": r"Indonesia|Jakarta", "hi": r"भारत|दिल्ली|मुंबई",
     "ru": r"Росси|Москв|рубл[её]в\w* курс", "vi": r"Việt Nam|Hà Nội",
     "ar": r"السعودي|الإمارات|قطر|الأردن|مصر",
+    "th": r"ไทย|กรุงเทพ",
 }
 
 SUGGEST = {
@@ -104,6 +109,7 @@ SUGGEST = {
     "pt": "NT$ / dólares taiwaneses", "en": "NT$ / New Taiwan dollars", "de": "NT$ / Neue Taiwan-Dollar",
     "ru": "NT$ / новых тайваньских долларов", "ar": "NT$ / دولار تايواني جديد",
     "hi": "NT$ / नए ताइवानी डॉलर", "vi": "NT$ / Đài tệ",
+    "th": "NT$ / ดอลลาร์ไต้หวันใหม่",
 }
 
 
