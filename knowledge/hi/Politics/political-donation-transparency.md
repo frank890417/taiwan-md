@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-28T08:53:32+08:00'
 ---
@@ -283,7 +283,7 @@ g0v समुदाय ने कभी "राजनीतिक चंदा �
 
 - [खुला स्रोत समुदाय और g0v](/hi/technology/open-source-and-g0v) — नागरिक हैकर समुदाय कैसे काम करता है, ताइवान में यह पारिस्थितिकी तंत्र क्यों है
 - [राजनीति हब](/politics) — लोकतांत्रिक बुनियादी ढांचे का पूर्ण परिप्रेक्ष्य
-- [2026 नौ-इन-वन चुनाव](/politics/2026 九合一選舉) — 2026 चुनाव की प्रणाली और समयसारिणी संकलन
+- [2026 नौ-इन-वन चुनाव](/hi/politics/2026-local-elections-taiwan/) — 2026 चुनाव की प्रणाली और समयसारिणी संकलन
 - [केंद्रीय चुनाव आयोग प्रणाली](/hi/politics/central-election-commission) — केंद्रीय चुनाव आयोग का डिज़ाइन और संचालन
 - [नौ-इन-वन चुनाव क्या है](/hi/politics/nine-in-one-elections-explained) — नौ पद, नौ इतिहास
 

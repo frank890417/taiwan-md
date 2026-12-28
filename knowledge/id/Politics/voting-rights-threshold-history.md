@@ -20,8 +20,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-07-24T15:52:20+08:00'
 ---
@@ -197,7 +197,7 @@ Skala waktu sistem demokrasi lebih panjang daripada satu generasi. Usia 20 tahun
 ## Bacaan Lanjutan
 
 - [Apa itu Pemilihan Sembilan dalam Satu](/id/politics/nine-in-one-elections-explained): Asal mula sistem pemilihan lima jabatan lokal yang akan diadakan pada November 2026.
-- [Pemilihan Sembilan dalam Satu 2026](/politics/2026 九合一選舉): Jadwal, nominasi, dan pelacakan isu untuk pemilu kali ini.
+- [Pemilihan Sembilan dalam Satu 2026](/id/politics/2026-local-elections-taiwan/): Jadwal, nominasi, dan pelacakan isu untuk pemilu kali ini.
 - [Gerakan Mahasiswa Sunflower](/history/太陽花學運): Peristiwa simbolis kebangkitan kesadaran politik generasi muda pada tahun 2014.
 - [Demokratisasi](/id/history/taiwan-democratization-history): Struktur jangka panjang demokratisasi Taiwan pasca-perang.
 - [Transformasi Demokrasi Taiwan](/id/history/taiwan-democratization): Transisi sistem dari otoriter ke demokrasi.

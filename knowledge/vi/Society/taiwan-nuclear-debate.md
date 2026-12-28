@@ -234,7 +234,7 @@ Cũng tại buổi họp giải thích đó, ông Hứa Vĩnh Huy (Hsu Yung-hui)
 - [Chất thải hạt nhân tại Lanyu](/vi/history/orchid-island-nuclear-waste) — Chất thải phóng xạ thấp được đưa vào quê hương người dân tộc Tao năm 1982, và bốn mươi năm sau một lời hứa di dời
 - [Khủng hoảng khí hậu và chuyển đổi ròng bằng không tại Đài Loan](/vi/nature/taiwan-climate-change-net-zero-transition) — Các lộ trình giảm phát thải carbon ngoài năng lượng hạt nhân và giới hạn vật lý của điện năng; bài viết này chỉ tập trung vào việc quyết định vấn đề năng lượng hạt nhân như thế nào
 - [Khả năng phục hồi lưới điện](/vi/society/taiwan-grid-resilience) — Cấu trúc lưới điện đằng sau các tín hiệu dự phòng, ai sẽ là người được khôi phục trước sau khi mất điện
-- [Bầu cử cử tri địa phương 2026](/politics/2026 九合一選舉) — Vào ngày bỏ phiếu cho phương án thứ 22, cũng là ngày bầu cử chín chức danh công vụ địa phương khác
+- [Bầu cử cử tri địa phương 2026](/vi/politics/2026-local-elections-taiwan/) — Vào ngày bỏ phiếu cho phương án thứ 22, cũng là ngày bầu cử chín chức danh công vụ địa phương khác
 
 ## Dữ liệu công khai
 

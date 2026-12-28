@@ -246,7 +246,7 @@ In derselben Informationsveranstaltung sagte Xu Yong-hui, dass ein Kernkraftwerk
 - [Atommüll auf Lanyu](/de/history/orchid-island-nuclear-waste) — Die seit 1982 in das Heimatland der Tao gebrachte schwachradioaktive Abfallentsorgung und vier Jahrzehnte nach einem Versprechen zur Umsiedlung
 - [Taiwans Klimakrise und die Netto-Null-Transformation](/de/nature/taiwan-climate-change-net-zero-transition) — Dekarbonisierungspfade jenseits der Kernenergie und die physikalischen Grenzen der Stromversorgung; dieser Artikel konzentriert sich nur auf die Entscheidung über das Thema Kernenergie
 - [Resilienz des Stromnetzes](/de/society/taiwan-grid-resilience) — Die Netzstruktur hinter den Reservekapazitäten: Wer kann nach einem Stromausfall zuerst wieder versorgt werden?
-- [Die Kommunalwahlen 2026](/politics/2026 九合一選舉) — Am Tag der Abstimmung über Fall Nr. 22 stehen gleichzeitig neun lokale Ämter zur Wahl
+- [Die Kommunalwahlen 2026](/de/politics/2026-local-elections-taiwan/) — Am Tag der Abstimmung über Fall Nr. 22 stehen gleichzeitig neun lokale Ämter zur Wahl
 
 ## Öffentliche Daten
 

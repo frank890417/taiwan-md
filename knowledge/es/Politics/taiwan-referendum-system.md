@@ -113,7 +113,7 @@ Ninguna de estas tres es nunca un problema puramente técnico; cada vez se recal
 
 - [Sistema de la CEC](/es/politics/central-election-commission) — El organismo que recorre el camino del referéndum desde la propuesta, la recogida de firmas hasta la votación
 - [Historia de los umbrales del derecho a voto](/es/politics/voting-rights-threshold-history) — La línea que decide quién puede entrar al colegio electoral también se ha ido reformando
-- [Elecciones unificadas 2026](/politics/2026 九合一選舉) — La otra mitad de la papeleta del 28 de noviembre
+- [Elecciones unificadas 2026](/es/politics/2026-local-elections-taiwan/) — La otra mitad de la papeleta del 28 de noviembre
 - [El debate de Taiwán sobre la energía nuclear](/es/society/taiwan-nuclear-debate) — El fondo del caso n.º 22: el cierre de la tercera nuclear se somete a revisión, y la condición de «consenso social» se coloca en la papeleta del mismo día
 
 ## Referencias

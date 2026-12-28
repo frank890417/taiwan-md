@@ -109,7 +109,7 @@ Lưu ý thứ ba là tỷ lệ cử tri đi bỏ phiếu. Mức 72,14% là mức
 - [Tưởng Vạn An](/vi/people/chiang-wan-an) — Thị trưởng tái đắc cử, cùng danh sách các công việc hành chính của ông trong bốn năm qua
 - [Thẩm Bá Dương](/vi/people/puma-shen) — Học giả nghiên cứu về chiến tranh nhận thức của Trung Quốc, với 45,69% phiếu bầu trong kỳ bầu cử địa phương đầu tiên
 - [Dòng hải lưu](/politics/洋流) — Hiện tượng vận động tranh cử của những người ủng hộ Thẩm Bá Dương: Từ sự chế giễu trở thành một thương hiệu, cùng khoảng cách giữa sức ảnh hưởng và số phiếu bầu
-- [Bầu cử Cửu hợp nhất 2026](/politics/2026 九合一選舉) — Toàn cảnh cuộc bầu cử địa phương này
+- [Bầu cử Cửu hợp nhất 2026](/vi/politics/2026-local-elections-taiwan/) — Toàn cảnh cuộc bầu cử địa phương này
 
 ## Tài liệu tham khảo
 

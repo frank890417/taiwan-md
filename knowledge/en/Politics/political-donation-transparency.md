@@ -14,8 +14,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-11T00:35:00+08:00'
 ---
@@ -275,7 +275,7 @@ Twenty-two years, and an invisible money flow became traceable.
 
 - [Open Source Community and g0v](/en/technology/open-source-and-g0v) — How the civic hacker community operates and why Taiwan has this ecosystem
 - [Politics Hub](/politics) — A panoramic view of democratic infrastructure
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — Institutional framework and timeline of the 2026 elections
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — Institutional framework and timeline of the 2026 elections
 - [CEC System](/en/politics/central-election-commission) — Design and operation of the Central Election Commission
 - [What Are the Nine-in-One Elections](/en/politics/nine-in-one-elections-explained) — Nine positions, nine histories
 

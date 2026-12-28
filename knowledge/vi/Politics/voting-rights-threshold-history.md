@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-22T14:22:25+08:00'
 ---
@@ -199,7 +199,7 @@ Quy mô thời gian của hệ thống dân chủ dài hơn cả một thế h�
 ## Đọc thêm
 
 - [九合一選舉是什麼](/vi/politics/nine-in-one-elections-explained): Nguồn gốc hệ thống bầu cử chín vị trí sẽ được tổ chức vào tháng 11 năm 2026
-- [2026 九合一選舉](/politics/2026 九合一選舉): Lịch trình bầu cử, đề cử, theo dõi vấn đề của lần này
+- [2026 九合一選舉](/vi/politics/2026-local-elections-taiwan/): Lịch trình bầu cử, đề cử, theo dõi vấn đề của lần này
 - [太陽花學運](/vi/society/sunflower-movement): Sự kiện tiêu biểu của sự tỉnh nguyện chính trị của thế hệ trẻ vào năm 2014
 - [民主化](/vi/history/taiwan-democratization-history): Cấu trúc lâu dài của quá trình dân chủ hóa sau chiến tranh của Đài Loan
 - [台灣民主轉型](/vi/history/taiwan-democratization): Thay đổi cơ cấu từ chế quyền lực sang dân chủ

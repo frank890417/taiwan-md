@@ -246,7 +246,7 @@ Dalam pertemuan penjelasan yang sama, Hsu Yung-hui mengatakan bahwa pembangkit l
 - [Limbah Nuklir di Lanyu](/id/history/orchid-island-nuclear-waste) — Limbah radioaktif tingkat rendah yang dikirim ke tanah air suku Tao pada tahun 1982, dan empat puluh tahun setelah janji relokasi
 - [Krisis Iklim Taiwan dan Transformasi Net Zero](/id/nature/taiwan-climate-change-net-zero-transition) — Jalur pengurangan karbon di luar energi nuklir dan batas fisik listrik; artikel ini hanya membahas bagaimana keputusan mengenai isu energi nuklir dibuat
 - [Resiliensi Jaringan Listrik](/id/society/taiwan-grid-resilience) — Struktur jaringan listrik di balik lampu cadangan, siapa yang dapat pulih lebih dulu setelah pemadaman listrik
-- [Pemilihan Tingkat Kota/Desa 2026](/politics/2026 九合一選舉) — Pada hari pemungutan suara kasus ke-22, ada sembilan jabatan publik daerah lainnya yang juga akan dipilih pada hari yang sama
+- [Pemilihan Tingkat Kota/Desa 2026](/id/politics/2026-local-elections-taiwan/) — Pada hari pemungutan suara kasus ke-22, ada sembilan jabatan publik daerah lainnya yang juga akan dipilih pada hari yang sama
 
 ## Data Terbuka
 

@@ -109,7 +109,7 @@ O terceiro lembrete é a taxa de comparecimento. Os 72,14% são os mais altos da
 - [Chiang Wan-an](/pt/people/chiang-wan-an) — O prefeito reeleito, e sua lista de gestão municipal de quatro anos
 - [Shen Po-yang](/pt/people/puma-shen) — Acadêmico que estuda a guerra cognitiva da China, com 45,69% em sua primeira eleição local
 - [Ondas (Yangliu)](/pt/politics/puma-shen-wave) — O fenômeno eleitoral dos apoiadores de Shen Po-yang: de deboche a marca, e o descompasso entre engajamento digital e votos
-- [Eleições de 2026 para cargos públicos locais](/politics/2026 九合一選舉) — O panorama completo destas eleições locais
+- [Eleições de 2026 para cargos públicos locais](/pt/politics/2026-local-elections-taiwan/) — O panorama completo destas eleições locais
 
 ## Referências
 

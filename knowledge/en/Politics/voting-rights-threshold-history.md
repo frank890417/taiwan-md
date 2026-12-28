@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-19T01:37:15+08:00'
 ---
@@ -199,7 +199,7 @@ The timeline of democratic institutions is longer than a single generation. The 
 ## Further Reading
 
 - [九合一選舉是什麼](/en/politics/nine-in-one-elections-explained): The institutional origins of the nine types of local elections to be held in November 2026
-- [2026 九合一選舉](/politics/2026 九合一選舉): This election's schedule, nominations, and issue tracking
+- [2026 九合一選舉](/en/politics/2026-local-elections-taiwan/): This election's schedule, nominations, and issue tracking
 - [太陽花學運](/en/society/sunflower-movement): The landmark event of youth political awakening in 2014
 - [民主化](/en/history/taiwan-democratization-history): The long-term structure of Taiwan's post-war democratization
 - [台灣民主轉型](/en/history/taiwan-democratization): Institutional changes from authoritarianism to democracy

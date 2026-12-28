@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-29T03:36:25+08:00'
 ---
@@ -285,7 +285,7 @@ g0v هي مجتمع القراصنة المدنيين في تايوان[^11]. ا
 
 - [المجتمع مفتوح المصدر وg0v](/ar/technology/open-source-and-g0v) — كيف يعمل مجتمع القراصنة المدنيين، ولماذا لدى تايوان هذا النظام البيئي
 - [مركز السياسة](/politics) — منظور بانورامي للبنية التحتية الديمقراطية
-- [انتخابات التسعة في واحد 2026](/politics/2026 九合一選舉) — 정리 نظام انتخابات 2026 وجدولها الزمني
+- [انتخابات التسعة في واحد 2026](/ar/politics/2026-local-elections-taiwan/) — 정리 نظام انتخابات 2026 وجدولها الزمني
 - [نظام اللجنة المركزية للانتخابات](/ar/politics/central-election-commission) — تصميم وتشغيل اللجنة المركزية للانتخابات
 - [ما هي انتخابات التسعة في واحد](/ar/politics/nine-in-one-elections-explained) — تسعة مناصب، تسعة تواريخ
 

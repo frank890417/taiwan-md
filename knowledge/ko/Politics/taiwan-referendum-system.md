@@ -113,7 +113,7 @@ translatedAt: '2026-12-16T04:43:56.763543+00:00'
 
 - [중앙선거관리위원회 제도](/ko/politics/central-election-commission) — 국민투표 안건의 제안부터 연서, 투표까지 전 과정을 관리하는 기관
 - [투표권 문턱의 역사](/ko/politics/voting-rights-threshold-history) — 누가 투표소에 들어갈 자격이 있는지에 대한 기준 또한 계속해서 개정되어 왔다
-- [2026 지방선거](/politics/2026 九合一選舉) — 11월 28일 투표의 또 다른 절반
+- [2026 지방선거](/ko/politics/2026-local-elections-taiwan/) — 11월 28일 투표의 또 다른 절반
 - [타이완과 원자력 논의](/ko/society/taiwan-nuclear-debate) — 제22호 안건 그 자체: 원전 3호기 문제는 단계별로 심사 중이며, '사회적 합의'라는 조건이 같은 날의 국민투표에 포함되었다
 
 ## 참고 자료

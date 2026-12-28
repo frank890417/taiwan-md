@@ -22,8 +22,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-11T00:35:00+08:00'
 ---
@@ -283,7 +283,7 @@ g0vコミュニティは「政治献金 × 選挙費用クロスチェック」�
 
 - [オープンソースコミュニティとg0v](/ja/technology/open-source-and-g0v) —— 市民ハッカーのコミュニティがどのように機能し、なぜ台湾にこのエコシステムがあるのか
 - [政治ハブ](/politics) —— 民主主義インフラの全体像
-- [2026年九合一選挙](/politics/2026 九合一選舉) —— 2026年選挙の制度とスケジュールの整理
+- [2026年九合一選挙](/ja/politics/2026-local-elections-taiwan/) —— 2026年選挙の制度とスケジュールの整理
 - [中央選挙管理委員会制度](/politics/中選会制度) —— 中央選挙管理委員会の設計と運用
 - [九合一選挙とは](/ja/politics/nine-in-one-elections-explained) —— 九種類の職、九つの歴史
 

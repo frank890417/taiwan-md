@@ -234,7 +234,7 @@ During the same information session, Hsu Yung-hui said that nuclear power plants
 - [Nuclear Waste in Lanyu](/en/history/orchid-island-nuclear-waste) — Low-level radioactive waste sent to the Tao homeland in 1982, and the forty years following a promise to relocate it.
 - [Taiwan's Climate Crisis and Net-Zero Transition](/en/nature/taiwan-climate-change-net-zero-transition) — Decarbonization paths beyond nuclear energy and the physical limits of electricity; this article only discusses how the question of nuclear energy is decided.
 - [Grid Resilience](/en/society/taiwan-grid-resilience) — The grid structure behind reserve capacity and who recovers first after a blackout.
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — On the day Case No. 22 is voted on, there are also nine types of local offices to be elected.
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — On the day Case No. 22 is voted on, there are also nine types of local offices to be elected.
 
 ## Open Data
 

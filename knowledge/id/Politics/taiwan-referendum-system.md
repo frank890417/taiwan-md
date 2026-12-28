@@ -113,7 +113,7 @@ Ketiga hal ini tidak pernah murni menjadi masalah teknis; setiap kali terjadi, s
 
 - [Sistem CEC](/id/politics/central-election-commission) — Lembaga yang menjalankan seluruh proses proposal referendum, mulai dari pengajuan, tanda tangan, hingga pemungutan suara.
 - [Sejarah Ambang Batas Hak Pilih](/id/politics/voting-rights-threshold-history) — Garis tentang siapa yang berhak melangkah ke TPS, yang juga terus mengalami amandemen.
-- [Pemilihan Lokal 2026](/politics/2026 九合一選舉) — Bagian lain dari surat suara pada 28 November ini.
+- [Pemilihan Lokal 2026](/id/politics/2026-local-elections-taiwan/) — Bagian lain dari surat suara pada 28 November ini.
 - [Diskusi Taiwan dan Energi Nuklir](/id/society/taiwan-nuclear-debate) — Mengenai isu Proposal ke-22 itu sendiri: masalah Nuklir Ketiga yang diuji tahap demi tahap, di mana syarat "konsensus sosial" dimasukkan ke dalam pemungutan suara pada hari yang sama.
 
 ## Referensi
