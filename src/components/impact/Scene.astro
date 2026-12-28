@@ -1,0 +1,234 @@
+---
+import report from '../../../data/impact/2026.json';
+
+const { visual, en } = Astro.props;
+const stars = [
+  [40, 157],
+  [94, 78],
+  [173, 110],
+  [228, 39],
+  [283, 98],
+  [368, 57],
+  [432, 116],
+  [376, 187],
+  [298, 159],
+  [225, 210],
+  [125, 187],
+];
+const stops = [
+  [36, 191],
+  [111, 147],
+  [196, 158],
+  [277, 89],
+  [367, 100],
+  [444, 48],
+];
+const island =
+  'M276 29l8 10 14 4-10 14-3 40-10 28-14 27-14 17-12 30-2 20-10-10-5-22-21-17-9-26 7-27 20-31 17-13 17-26 18-9Z';
+const activity = ['semiont_commits', 'semiont_diary'].map(
+  (id) => report.metrics.find((m) => m.id === id)!.label[en ? 'en' : 'zh-TW'],
+);
+---
+
+<svg
+  viewBox="0 0 480 248"
+  aria-hidden="true"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linejoin="round"
+  stroke-linecap="round"
+>
+  {
+    visual === 'timeline-rail' && (
+      <>
+        {stops.map(([x, y]) => (
+          <path d={`M${x} ${y}V226`} opacity=".25" stroke-dasharray="2 6" />
+        ))}
+        <polyline points={stops.join(' ')} class="draw" />
+        {stops.map(([cx, cy], i) => (
+          <g class="ignite" style={`--delay:${i * 180}ms`}>
+            <circle cx={cx} cy={cy} r="17" stroke="var(--accent)" />
+            <circle cx={cx} cy={cy} r="8" class="ink" />
+          </g>
+        ))}
+      </>
+    )
+  }
+  {
+    visual === 'map-flow' && (
+      <>
+        {[58, 90, 122].map((r) => (
+          <ellipse cx="240" cy="124" rx={r * 1.8} ry={r} opacity=".23" />
+        ))}
+        <path
+          d={island}
+          fill="var(--bg)"
+          stroke="var(--accent)"
+          stroke-width="4"
+        />
+        <path d="M174 115l-4 7m-7-12 1 2m112 83 3 4" />
+        {[
+          [36, 133],
+          [104, 50],
+          [383, 44],
+          [448, 161],
+          [369, 202],
+        ].map(([x, y], i) => (
+          <g style={`--delay:${i * 130}ms`}>
+            <path
+              class="draw"
+              d={`M244 113 Q${(244 + x) / 2} ${y - 68} ${x} ${y}`}
+            />
+            <circle class="ignite ink" cx={x} cy={y} r="6" />
+          </g>
+        ))}
+        <circle class="ink" cx="244" cy="113" r="10" />
+      </>
+    )
+  }
+  {
+    visual === 'constellation' && (
+      <>
+        <polyline class="draw" points={stars.join(' ') + ' 40,157'} />
+        <path
+          class="draw"
+          d="M125 187L173 110 298 159 283 98 376 187M173 110L225 210"
+          opacity=".55"
+        />
+        {stars.map(([x, y], i) => (
+          <g transform={`translate(${x} ${y})`}>
+            <path
+              class="ignite ink"
+              style={`--delay:${i * 90}ms`}
+              d="M0-16Q1 0 14 0Q0 1 0 16Q-1 0-14 0Q0-1 0-16"
+            />
+          </g>
+        ))}
+      </>
+    )
+  }
+  {
+    visual === 'counter-pulse' &&
+      [79, 98, 117].map((r, i) => (
+        <circle
+          class="pulse"
+          style={`--delay:${i * 170}ms`}
+          cx="240"
+          cy="124"
+          r={r}
+          opacity={1 - i * 0.3}
+          stroke="var(--accent)"
+        />
+      ))
+  }
+  {
+    visual === 'quote' && (
+      <path
+        class="draw"
+        d="M20 99V28H91M389 220H460V149"
+        stroke-width="12"
+        stroke="var(--accent)"
+      />
+    )
+  }
+  {
+    visual === 'heartbeat' &&
+      activity.map((label, i) => (
+        <g transform={`translate(0 ${i * 120})`} style={`--delay:${i * 450}ms`}>
+          <text x="12" y="23" font-size="19" fill="currentColor" stroke="none">
+            {label}
+          </text>
+          <path opacity=".3" d="M12 77H468" stroke-dasharray="2 7" />
+          <path
+            stroke="var(--accent)"
+            stroke-width="4"
+            class="draw"
+            d={
+              i
+                ? 'M12 77H108l14-10 12 10 12-47 13 77 12-30H330l14-10 12 10 12-47 13 77 12-30H468'
+                : 'M12 77H50l9-9 9 9 9-45 10 75 10-30H152l9-9 9 9 9-45 10 75 10-30H254l9-9 9 9 9-45 10 75 10-30H356l9-9 9 9 9-45 10 75 10-30H468'
+            }
+          />
+        </g>
+      ))
+  }
+  {
+    visual === 'horizon' && (
+      <>
+        <circle class="sun ink" cx="309" cy="94" r="64" />
+        <path
+          fill="var(--bg)"
+          d="M8 167L86 105 107 111 166 51 177 68 193 63 247 126 266 112 307 146 359 99 387 115 410 105 472 167Z"
+        />
+        <path
+          class="draw"
+          d="M8 167L117 138 166 51M133 167L202 119 247 126M251 167L307 146 382 167H8"
+        />
+        {[0, 1, 2, 3, 4].map((i) => (
+          <path
+            class="draw"
+            style={`--delay:${i * 110}ms`}
+            d={`M${28 + i * 39} ${182 + i * 13}h${424 - i * 78}`}
+            opacity={1 - i * 0.15}
+          />
+        ))}
+      </>
+    )
+  }
+</svg>
+<style>
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .ink {
+    fill: var(--accent);
+    stroke: none;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global([data-entered]) .draw {
+      stroke-dasharray: 1200;
+      animation: trace 1.65s ease-out var(--delay, 0s) backwards;
+    }
+    :global([data-entered]) .ignite {
+      animation: light 0.55s ease-out var(--delay, 0s) backwards;
+    }
+    :global([data-entered]) .pulse {
+      transform-origin: center;
+      animation: beat 1.25s ease-out var(--delay) backwards;
+    }
+    :global([data-entered]) .sun {
+      animation: rise 1.5s ease-out backwards;
+    }
+  }
+  @keyframes trace {
+    from {
+      stroke-dashoffset: 1200;
+    }
+  }
+  @keyframes light {
+    from {
+      opacity: 0;
+    }
+    60% {
+      filter: drop-shadow(0 0 6px var(--accent));
+    }
+  }
+  @keyframes beat {
+    from {
+      transform: scale(0.58);
+      opacity: 0;
+    }
+    60% {
+      transform: scale(1.04);
+    }
+  }
+  @keyframes rise {
+    from {
+      transform: translateY(110px);
+      opacity: 0;
+    }
+  }
+</style>

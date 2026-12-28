@@ -117,6 +117,10 @@ try {
       if (width === 390 && timeline.length) {
         const details = page.locator('#timeline');
         await details.locator('summary').focus();
+        if (await details.evaluate((n) => n.open)) {
+          await page.keyboard.press('Enter');
+          assert(!(await details.evaluate((n) => n.open)));
+        }
         await page.keyboard.press('Enter');
         assert(await details.evaluate((n) => n.open));
         assert.equal(await details.locator('li').count(), timeline.length);
