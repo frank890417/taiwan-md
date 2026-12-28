@@ -1,0 +1,46 @@
+# Taiwan.md 用語保存計畫｜瀏覽器版
+
+讀到「服務器」時，保留原句，在字下畫線。滑過或用 Tab 移入，就能看到「伺服器」、用法與詞條連結。確定想換再從工具列選「換成台灣用語」。回到「原文」可解除標示與替換。工具列也能開啟網站的投稿頁回報新詞。
+
+## 第一版取捨
+
+- Chrome、Edge 與 Firefox 桌面版共用 Manifest V3。只在 HTTP(S) 頂層網頁執行，預設標示。模式限當頁，重新載入回到標示。勾選「這個網站永遠顯示原文」才記住完整主機名，取消就恢復標示。跳過表單、可編輯區、程式碼和引文。同一段分散在不同標籤、封閉元件、圖片、PDF 和內嵌框架的字不保證能辨認。沒有整頁簡繁轉換。
+- 詞條頁的收錄、清洗及去重交給 [共用讀取器](../../src/utils/terminology-load.mjs)。再依[詞庫規範](../../data/terminology/README.md)挑出有 detection 的詞。A、B 是編輯判斷，沒有機率分數。逐處比對 false_positives，例如「電視頻道」不標，同句另一個「視頻」仍可標。只有 A 級、未禁換、單一明確譯法才可換。多義、同形多解與需判斷的詞只提示，優先顯示語境說明。即使如此，專名和斷詞仍可能判錯，引用原文前請先還原。
+- 本機比對，不記錄瀏覽紀錄、頁面文字或命中。自動標示需要讀寫一般網頁的權限，storage.local 只記停用的主機名。停用時不掃內文。無背景服務、遙測、雲端詞庫或遠端程式。只有讀者主動點連結才前往 Taiwan.md，連結不附來源頁、選字或其他內容。頁面本身的程式可以觀察到文字或標記改變，敏感網站建議限制擴充功能的網站存取權。
+- 沿用總覽的深綠、花磚和中文標題。實線代表可換，虛線代表看語境，並用文字重述，避免只靠顏色辨識。後續先收誤判例句，在詞檔補例外並跑回歸測試，再擴大自動替換範圍。
+
+## 同類開源工具
+
+[新同文堂](https://github.com/tongwentang/tongwentang-extension/blob/master/docs/preferences/preferences_zh-tw.md)提供繁簡轉換、動態頁面和網址規則。這裡把閱讀時看見兩地用法與出處放在前面。[zhtw-mcp](https://github.com/sysprog21/zhtw-mcp)在 AI 助手裡校對文字，[twlinter](https://github.com/TakalaWang/twlinter)也能檢查用語與語境。這兩者都符合部分描述，沒有原始連結，無法認定讀者看到哪一套。瀏覽器版直接處理讀者眼前的文章，不需要 AI。上述工具只用於比較。
+
+## 造詞
+
+同時產生 macOS 文字替代 plist 與 UTF-8 TSV，僅匯出可換且無例外規則的詞。捷徑加上「tw」前綴，例如 tw服務器，避免寫到原詞就被改掉。先核對 TSV，依 [Apple 的備份與分享說明](https://support.apple.com/zh-tw/guide/mac-help/mchl2a7bd795/mac)備份後再將 plist 拖入 Mac 的文字替代清單。iPhone、iPad 可透過已設定的 iCloud 同步。Windows 注音需要可靠的讀音，Gboard 的匯入格式與語系也要實機驗證，這兩者先提供 TSV 供人工選用。匯出不會修改系統詞典。
+
+## 安裝與還原
+
+1. Chrome 或 Edge 解開 [chromium.zip](packages/chromium.zip)，在 `chrome://extensions` 或 `edge://extensions` 的開發人員模式選「載入未封裝項目」，選取含 manifest.json 的資料夾。
+2. Firefox 解開 [firefox.zip](packages/firefox.zip)，在 `about:debugging#/runtime/this-firefox` 選「載入暫時附加元件」，選取 manifest.json。這是未簽署的測試包，重開瀏覽器後需重新載入。
+3. 已開的網頁請重新整理，從工具列開啟[面板](shots/popup.png)。要恢復頁面可選「原文」，或停用擴充功能後重新整理。鍵盤進入標示後按 Enter 移到詞條連結，再按 Enter 開啟，Esc 關閉提示。
+4. 造詞另附 [Mac 文字替代](packages/Text%20Substitutions.plist)和[對照表](packages/phrases.tsv)，不需安裝插件。
+
+## 建置和測試
+
+在有專案依賴、Node.js 和 Python 3 的專案根目錄執行。
+
+```sh
+node apps/terminology-extension/build.mjs
+node --test apps/terminology-extension/engine.test.mjs
+```
+
+建置會更新本目錄的 packages 和未封裝的 build/{chromium,firefox}。第一版從 2,339 筆詞條取得 42 個主動偵測詞，其中 21 個可替換。其餘詞條可在[用語總覽](https://taiwan.md/terminology/)查詢。「內存」可能跨詞，「地鐵站」與「煤氣」涉及實際交通或燃料差異，這三個詞額外降為提示。停用網站以主機名為準，子網域分開處理。
+
+瀏覽器回歸測試使用以下三頁的原始 HTML，依序存為 `服务器.html`、`软件.html`、`数据库.html`，在本機 HTTP 站根目錄提供。將 BASE 設為該站的 http://127.0.0.1 加埠號，CHROMIUM 可指定支援載入未封裝插件的 Chromium 執行檔，再執行 `node apps/terminology-extension/browser.mjs`。測試禁止外部資源及頁面腳本，套用閱讀版樣式，透過真正的插件面板操作。計數含隱藏版面裡的文字，與畫面可見數量會有差異。
+
+| 實測截圖                      | 原文與作者紀錄                                                |
+| ----------------------------- | ------------------------------------------------------------- |
+| [原文標示](shots/mark.png)    | [維基百科〈服務器〉](https://zh.wikipedia.org/zh-hant/服务器) |
+| [滑過解說](shots/hover.png)   | [維基百科〈軟件〉](https://zh.wikipedia.org/zh-hant/软件)     |
+| [替換結果](shots/replace.png) | [維基百科〈數據庫〉](https://zh.wikipedia.org/zh-hant/数据库) |
+
+原文由各頁維基百科貢獻者撰寫，作者見各頁歷史。截圖含版面重排、標示及部分文字替換，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享。第一版已在 Chromium 回放，尚未在正式 Chrome、Edge、Firefox 和系統輸入法實測。
