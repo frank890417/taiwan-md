@@ -1,25 +1,29 @@
 ---
-title: 'Les Deux Épées de Softstar : cet après-midi où tu as pleuré dans une fenêtre DOS'
-description: "En juillet 1995, un jeu DOS en résolution 320×200 a fait pleurer pour la première fois des millions de joueurs pour des personnages virtuels. The Legend of Sword and Fairy et Xuan-Yuan Sword, deux épées forgées à Neihu, Taipei, ont défini l'imagination de l'ensemble du monde sinophone quant à ce qu'un RPG peut être."
+title: 'Le Double Sabre de Danway : cet après-midi où vous avez pleuré devant une fenêtre DOS'
+description: "En juillet 1995, un jeu DOS en résolution 320×200 a fait verser des larmes à des millions de joueurs pour la première fois à cause de personnages virtuels. Legend of Sword and Fairy et Xuan-Yuan Sword, deux sabres forgés à Neihu, Taipei, ont défini l'imaginaire du monde chinois sur ce que peut être un RPG."
 date: 2026-04-23
-author: 'zaious'
 category: 'Technology'
-subcategory: '社群與數位文化'
 tags:
   [
-    '仙劍奇俠傳',
-    '軒轅劍',
-    '大宇資訊',
+    'Legend of Sword and Fairy',
+    'Xuan-Yuan Sword',
+    'Danway Soft',
     'RPG',
-    '姚壯憲',
-    '蔡明宏',
+    'Yao Zhuangxian',
+    'Cai Minghong',
     'DOMO',
-    '台灣遊戲',
+    'Jeux vidéo taïwanais',
   ]
-readingTime: 16
+subcategory: '社群與數位文化'
+author: 'zaious'
+featured: false
 lastVerified: 2026-04-23
 lastHumanReview: false
-featured: false
+readingTime: 16
+image: '/article-images/technology/guanghua-computer-market-2007.webp'
+imageCredit: 'pacificmorningpost (Flickr)'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
 sporeLinks:
   - id: 92
     platform: 'threads'
@@ -32,14 +36,11 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/大宇雙劍.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:99d1ed1be7085b4c'
-sourceBodyHash: 'sha256:6aa8eb64a1458368'
-translatedAt: '2026-06-16T16:54:51Z'
-image: '/article-images/technology/guanghua-computer-market-2007.webp'
-imageCredit: 'pacificmorningpost (Flickr)'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:2007-10-15_Guanhua_Computer_Market_Shop.jpg'
+sourceCommitSha: 'eaad962a87'
+sourceContentHash: 'sha256:9c8e98348d5660f5'
+sourceBodyHash: 'sha256:266fc36f9d419849'
+translatedAt: '2026-12-28T20:55:41.659406+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **En 30 secondes :** En 1990, des étudiants se penchaient sur des manuels techniques au Guanghua Computer Market, partageant un seul ordinateur à tour de rôle, pour créer le premier RPG d'arts martiaux en chinois, Xuan-Yuan Sword. Cinq ans plus tard, un jeune homme de 26 ans a inscrit sa peine de cœur dans la fin de The Legend of Sword and Fairy, et dix mille exemplaires se sont vendus le premier jour. Ces deux jeux ont fini par être appelés les « Deux Épées de Softstar », traversant trente ans, engendrant séries télévisées et films, avec des ventes cumulées dépassant un million d'exemplaires. En septembre 2024, Softstar a vendu la propriété intellectuelle des deux épées pour 500 millions de dollars taïwanais ; en juin 2025, la PI de Xuan-Yuan Sword a été revendue par HuanDong à Chengdu Xingyue Chenshi ; le 3 novembre 2025, Softstar a été renommée « Star Fusion Group », les semi-conducteurs représentant 65 % de son activité. Mais pour toute une génération de joueurs, cet après-midi où tu as pleuré pour la première fois devant une fenêtre DOS, ça ne se vend pas.
@@ -257,6 +258,18 @@ Cette fenêtre DOS s'est fermée il y a trente ans. Mais cet après-midi est tou
 
 ---
 
+## Jouer encore aujourd'hui aux « Deux Épées » de l'époque
+
+Plus besoin de compter sur la chance dans les marchés de l'occasion pour retrouver ces boîtes de jeux d'autrefois. En 2021, Softstar a porté un par un les anciens titres DOS des « Deux Épées » sur Steam, permettant de les lancer sur les ordinateurs Windows actuels.
+
+La série _Xuan-Yuan Sword_ est arrivée la première. Le 3 février 2021, Softstar a annoncé que la trilogie de l'ère DOS serait disponible sur Steam dès le 8 février : le _Xuan-Yuan Sword_ de 1990, _Xuan-Yuan Sword II_ de 1994, ainsi que le premier spin-off, _Xuan-Yuan Sword Gaiden: Feng Zhi Wu_. Un ensemble intitulé _Xuan-Yuan Sword Golden Memorial Edition_, comprenant les trois jeux et une sélection musicale, a également été proposé. [^29] Le premier opus n'a pas été commercialisé séparément mais est inclus dans l'édition de _Xuan-Yuan Sword II_, et ne prend en charge que le chinois traditionnel. [^30]
+
+Deux mois plus tard, ce fut au tour de _The Legend of Sword and Fairy_. En avril 2021, le premier volet de _The Legend of Sword and Fairy_ ainsi que les deuxième, troisième et le spin-off du troisième ont été mis en ligne. Le pack du premier opus contient deux versions : la « version DOS de _The Legend of Sword and Fairy_ » et « _The Legend of Sword and Fairy 98 Rouqing Pian_ » ; vous choisissez votre version avant le lancement, mais les sauvegardes des deux ne sont pas compatibles. [^31] Pour retrouver l'atmosphère exacte de cet après-midi de 1995, il suffit de choisir la version DOS. Les langues disponibles sur la page de la boutique se limitent au chinois traditionnel et simplifié. [^32]
+
+En août de la même année, le titre le plus acclamé de la série, _Xuan-Yuan Sword III Gaiden: Tian Zhi Hen_, est également arrivé sur Steam, permettant de basculer entre une interface graphique et une interface traditionnelle pour les combats. [^33] Quant à _Xuan-Yuan Sword III: Beyond the Clouds and the Mountains_, qui suit le voyage de Seth de Venise vers l'Orient, il a été lancé sur Steam en juillet 2023 avec une nouvelle version incluant l'anglais pour l'interface et les sous-titres, ainsi que les chapitres chinois précédemment ajoutés à la version mobile. [^34] Le 4 décembre 2024, sa version Nintendo Switch est sortie en Asie, proposant en plus de la version numérique une édition commémorative physique accompagnée d'un livret d'illustrations et de la bande originale. [^35]
+
+Lors du premier lancement de la version DOS, l'image s'affiche en 320×200 pixels avec 256 couleurs comme mentionné précédemment ; sur un écran moderne, chaque pixel est visible. Les boîtes de dialogue apparaissent case par case, et il faut appuyer sur une touche pour continuer la lecture. C'est précisément ce rythme qui, à l'époque, obligeait les joueurs à suspendre le mouvement de leurs doigts.
+
 ## Pour aller plus loin
 
 - [Industrie du jeu vidéo taïwanais et divertissement numérique](/fr/technology/taiwan-gaming-industry) — De l'agence à la création originale, panorama de l'industrie du jeu vidéo taïwanaise
@@ -334,3 +347,17 @@ Cet article utilise 1 image sous licence CC + 2 images en fair use editorial com
 [^27]: [Wikipédia : The Legend of Sword and Fairy : Special Edition](https://zh.wikipedia.org/zh-tw/%E6%96%B0%E4%BB%99%E5%89%91%E5%A5%87%E4%BE%A0%E4%BC%A0) — The Legend of Sword and Fairy : Special Edition (2001) ajoute une fin cachée en réponse aux protestations collectives des joueurs. Mais « quelle que soit la fin, Zhao Ling'er et Lin Yerru ne peuvent toujours vivre que l'une des deux ».
 
 [^28]: [Encyclopédie chinoise : Butterfly Love](https://www.newton.com.tw/wiki/%E8%9D%B6%E6%88%80) — Paroles de Xiao Peng (Zhang Jinpeng), musique de Lin Kunsix, interprétée par Candy (Zhou Lijing). La rumeur persistante d'une « version Liu Yifei » a été clarifiée par l'auteur des paroles Zhang Jinpeng et des internautes. Scène de jeu : le papillon Caiyi se sacrifie pour sauver son mari Liu Jinyuan.
+
+[^29]: [Bahamut GNN : La trilogie classique de la version DOS de « Xuan-Yuan Sword » arrivera sur Steam avec l'édition commémorative dorée](https://gnn.gamer.com.tw/detail.php?sn=210279) — Selon un rapport du 3 février 2021, il a été annoncé officiellement que « Xuan-Yuan Sword » (incluant « Xuan-Yuan Sword II »), « Xuan-Yuan Sword II » et « Xuan-Yuan Sword Gaiden: Dance of Maple » arriveraient sur Steam le 8 février, avec le lancement de l'édition commémorative dorée regroupant les trois œuvres ainsi qu'une collection de musiques sélectionnées.
+
+[^30]: [Steam Store : Xuan-Yuan Sword II](https://store.steampowered.com/app/1508740/) — Développé par Softstar Entertainment et le studio DOMO, la description du produit indique que « ce jeu inclut Xuan-Yuan Sword (support uniquement en chinois traditionnel) », présentant le premier opus comme l'œuvre fondatrice de la série développée par le studio DOMO en 1990.
+
+[^31]: [Bahamut GNN : Le premier, le deuxième et le troisième volet de « Legend of Sword and Fairy », ainsi que l'épisode spécial du troisième, arriveront sur Steam à la mi-avril](https://gnn.gamer.com.tw/detail.php?sn=213195) — Selon un rapport du 7 avril 2021, la version initiale lancée par Softstar sur Steam comprend deux versions : « Legend of Sword and Fairy 98 Rouqing » et la « version DOS de Legend of Sword and Fairy », au choix avant le lancement, les sauvegardes n'étant pas interchangeables.
+
+[^32]: [Steam Store : Legend of Sword and Fairy (Sword and Fairy)](https://store.steampowered.com/app/1546570/) — Développé et édité par Softstar, la date de sortie sur la page du magasin est le 14 avril 2021. L'interface supporte le chinois traditionnel et simplifié, avec la mention de copyright « © 1995 - 2021 SOFTSTAR ENTERTAINMENT INC. ».
+
+[^33]: [Bahamut GNN : Le RPG au tour par tour « Xuan-Yuan Sword III Gaiden: Sky Scar of Legend » arrive officiellement sur la plateforme Steam](https://gnn.gamer.com.tw/detail.php?sn=219692) — Selon un rapport du 19 août 2021, le jeu Sky Scar of Legend, commercialisé initialement en décembre 2000, est arrivé sur Steam le jour même, proposant deux types d'interfaces de combat (graphique et traditionnelle) et prenant en charge le système de succès.
+
+[^34]: [Steam Store : Xuan-Yuan Sword III: Mists Beyond the Mountains](https://store.steampowered.com/app/1638230/) — Développé par le studio DOMO et Softstar, édité par CubeGame et Gamirror Games, sorti le 25 juillet 2023. L'interface et les sous-titres supportent l'anglais ainsi que le chinois traditionnel et simplifié. Les notes de mise à jour mentionnent : « China Episode, originally added in mobile version ».
+
+[^35]: [T客邦 (T-Koban) : 25e anniversaire de la sortie de « Xuan-Yuan Sword III: Mists Beyond the Mountains », une édition commémorative physique pour Nintendo Switch confirmée pour la fin de cette année](https://www.techbang.com/posts/117795-sword-25-nintendo-switch) — Selon un rapport du 26 août 2024, les versions numérique et physique pour l'Asie sur Switch sortiront le 4 décembre 2024. L'édition commémorative physique comprendra un livre d'art de collection A4 restauré, un guide numérique et la bande originale.
