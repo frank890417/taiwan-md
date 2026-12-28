@@ -22,6 +22,7 @@
 | 🇮🇳 हिन्दी           | `hi`    | ✅ Active         | /hi/ | 2026-07-19 啟用；全球第三大語言、未覆蓋中人口最大                                 |
 | 🇸🇦 العربية          | `ar`    | ✅ Active         | /ar/ | 2026-07-25 啟用；首個 RTL 語言                                                    |
 | 🇷🇺 Русский          | `ru`    | ✅ Active         | /ru/ | 2026-07-25 啟用                                                                   |
+| 🇹🇭 ไทย              | `th`    | 🌱 接受投稿       | —    | [泰文指南](../editorial/per-language/TRANSLATION-th.md) · [首批選文](../../reports/babel/th-p0-batch-2026-12-28.txt) |
 
 [evolve-report]: ../../reports/evolve-2026-07-18-language-branches.md
 [birth-report]: ../../reports/language-birth-2026-07-18.md
@@ -74,7 +75,13 @@ The `translatedFrom` field is the **most important** addition — it lets the sy
 
 ---
 
-## 🌱 我想加一個全新語言（th / de / bn / ...）
+## 🌱 ไทย（th）正在準備中
+
+Thai translations and native-speaker reviews are welcome. The Thai site is still in preparation.
+
+[泰文譯稿](../../knowledge/th/)已收錄四篇校準用文章。主要介面與子分類已有泰文，部分頁面文字、分類導讀與首批文章還待補齊。網站選單尚未開放泰文。參與方式見[貢獻指南](../../CONTRIBUTING.md)與[校準報告](../../reports/babel/th-calibration-2026-12-28.md)。
+
+## 🌱 我想加一個全新語言（例如 bn）
 
 **Contributor 可以做的**：
 
@@ -83,15 +90,15 @@ The `translatedFrom` field is the **most important** addition — it lets the sy
 
    ```typescript
    {
-     code: 'th',
-     displayName: 'ไทย',
-     hreflang: 'th',
+     code: 'bn',
+     displayName: 'বাংলা',
+     hreflang: 'bn',
      enabled: false, // scaffold：接受翻譯，尚無路由
      notes: 'YYYY-MM-DD scaffolded. ...',
    }
    ```
 
-3. 開始送文章翻譯 PR 進 `knowledge/th/`（記得 `translatedFrom`）
+3. 開始送文章翻譯 PR 進 `knowledge/bn/`（記得 `translatedFrom`）
 
 **啟用（`enabled: true`）是 maintainer 的責任**，要走完 [`LANGUAGE-BIRTH-CHECKLIST.md`](../pipelines/LANGUAGE-BIRTH-CHECKLIST.md) 的模型校準（refusal 前測 + ratio band）、UI 字串（`src/i18n/` 各 bundle）、路由與四層完整度驗證。過去加一個語言要改 15 個檔案，LANGUAGES_REGISTRY 重構（2026-04-14）後註冊只需 2 處；hreflang / sitemap / 搜尋 / 語意索引 / dashboard 都從註冊表自動 derive。
 

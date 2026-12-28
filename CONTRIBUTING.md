@@ -281,6 +281,12 @@ _本文採用三層閱讀深度設計，適合不同需求的讀者。歡迎貢�
 > 📋 **完整翻譯任務看板**：[TRANSLATION-BOARD.md](docs/community/TRANSLATION-BOARD.md)
 > 🤖 **AI 翻譯 Prompt**：[TRANSLATE_PROMPT.md](docs/prompts/TRANSLATE_PROMPT.md)
 
+#### 參與泰文翻譯（ไทย）
+
+泰文目前接受投稿，網站尚未開放泰文頁面。請先讀[泰文翻譯指南](docs/editorial/per-language/TRANSLATION-th.md)。熟悉泰文的讀者可以從第 15 節的校對問題著手，也可以從[首批選文](reports/babel/th-p0-batch-2026-12-28.txt)挑一篇，先到 [#2593](https://github.com/frank890417/taiwan-md/issues/2593) 確認有沒有人在翻。
+
+譯稿放在 `knowledge/th/分類/英文短檔名.md`。請沿用英文版檔名，在檔頭用 `translatedFrom` 標明中文原文相對於 `knowledge/` 的路徑，並用 `sourceCommitSha` 記下核對的中文版本。可參考[泰文 LINE 條目](knowledge/th/Lifestyle/line-app-in-taiwan.md)。
+
 #### 最簡單的翻譯流程
 
 1. 看 [TRANSLATION-BOARD.md](docs/community/TRANSLATION-BOARD.md) 挑一篇你有興趣的文章
