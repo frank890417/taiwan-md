@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T16:59:11+08:00",
-    "zhCommitHead": "a9e559fb9b",
+    "lastUpdated": "2026-12-28T17:11:33+08:00",
+    "zhCommitHead": "10c37c4249",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -92,18 +92,18 @@
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1007,
-        "stale": 296,
+        "fresh": 1008,
+        "stale": 295,
         "metadata_stale": 27,
         "missing": 215,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 277,
         "metadata_stale": 27,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "de": {
@@ -92855,8 +92855,8 @@
           "sourceContentHash": "sha256:b5b4168f37c3cede",
           "sourceBodyHash": "sha256:fa81c9c50df8140a",
           "translatedAt": "2026-12-28T08:45:55.108112+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "10c37c42",
+          "translationLastModified": "2026-12-28T16:59:11+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 56179,
@@ -125741,8 +125741,8 @@
           "sourceContentHash": "sha256:0f94fabffc81dcbe",
           "sourceBodyHash": "sha256:98c1d70964e724cd",
           "translatedAt": "2026-12-28T07:19:26.019136+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "10c37c42",
+          "translationLastModified": "2026-12-28T16:59:11+08:00",
           "inferred": false,
           "footnoteDefs": 73,
           "bytes": 54617,
@@ -255614,7 +255614,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T09:00:41.041110+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 79060,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/kenting.md",
@@ -285935,21 +285949,19 @@
         "ar": {
           "path": "ar/Culture/amis-age-set-system.md",
           "translatedFrom": "Culture/阿美族年齡階級.md",
-          "sourceCommitSha": "f89314e27",
-          "sourceContentHash": "sha256:ed1755ea004ce07b",
-          "sourceBodyHash": "sha256:5143620e3afad434",
-          "translatedAt": "2026-09-10T20:25:01+08:00",
+          "sourceCommitSha": "7a00685657",
+          "sourceContentHash": "sha256:318fb94bfff44c6d",
+          "sourceBodyHash": "sha256:4b8683d7b6b66383",
+          "translatedAt": "2026-12-28T09:00:16.708279+00:00",
           "translationLastCommit": "5b0f4129",
           "translationLastModified": "2026-10-10T23:03:20+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 34283,
+          "bytes": 36250,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/amis-age-set-system.md",
