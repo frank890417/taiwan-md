@@ -92,6 +92,24 @@ const en: Record<EmbedKey, string> = {
 
 // 文章卡十三語：只有 card.* 與 link.embedArticle。
 const cardOnly: Record<string, Record<CardKey, string>> = {
+  th: {
+    'card.readFull': 'อ่านบทความฉบับเต็ม →',
+    'card.notFound': 'ไม่พบบทความ อาจย้ายไปแล้วหรือยังไม่มีฉบับภาษานี้',
+    'card.today': 'ไต้หวันวันนี้',
+    'link.embedArticle': 'ฝังบทความนี้',
+    'center.name': 'ฝังเนื้อหา',
+    'pop.title': 'ฝังในเว็บไซต์ของคุณ',
+    'pop.preview': 'ตัวอย่าง',
+    'pop.more': 'รูปแบบและตัวเลือกเพิ่มเติม →',
+    'pop.close': 'ปิด',
+    'pop.size': 'ขนาด',
+    'pop.vertical': 'แนวตั้ง ภาพอยู่ด้านบน (บทความ)',
+    'pop.theme': 'ธีม',
+    'theme.auto': 'อัตโนมัติ',
+    'theme.light': 'สว่าง',
+    'theme.dark': 'มืด',
+    'self.embed': 'ฝังในเว็บไซต์ของคุณ',
+  },
   ja: {
     'card.readFull': '全文を読む →',
     'card.notFound':

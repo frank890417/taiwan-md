@@ -1,0 +1,39 @@
+---
+import Home from '../../templates/home.template.astro';
+import Search from '../../templates/search.template.astro';
+import Explore from '../../templates/explore.template.astro';
+import Latest from '../../templates/latest.template.astro';
+import Gallery from '../../templates/gallery.template.astro';
+import Timeline from '../../templates/timeline.template.astro';
+import Changelog from '../../templates/changelog.template.astro';
+import Halls from '../../templates/halls-index.template.astro';
+import Category from '../../templates/category-hub.template.astro';
+import { getCategoryHubStaticPaths } from '../../utils/category-static-paths';
+import { hasThaiPage, thaiPages } from '../../config/thai-pages';
+
+export async function getStaticPaths() {
+  if (!hasThaiPage('/')) return [];
+  const hubs = await getCategoryHubStaticPaths('th');
+  return [
+    ...thaiPages.map((page) => ({ params: { page: page || undefined } })),
+    ...hubs.map(({ params, props }) => ({
+      params: { page: params.category },
+      props: { ...props, category: params.category },
+    })),
+  ];
+}
+
+const pages = {
+  '': Home,
+  search: Search,
+  explore: Explore,
+  latest: Latest,
+  gallery: Gallery,
+  timeline: Timeline,
+  changelog: Changelog,
+  halls: Halls,
+} satisfies Record<(typeof thaiPages)[number], unknown>;
+const Page = pages[(Astro.params.page ?? '') as keyof typeof pages];
+---
+
+{Page ? <Page /> : <Category {...Astro.props} />}

@@ -102,6 +102,7 @@ const CATEGORY_MAP = categoryFoldersInOrder([
 // ── CJK bigram tokenizer ──
 
 const isCJK = (cp) =>
+  (cp >= 0x0e01 && cp <= 0x0e4e) || // Thai: include vowels and tone marks in adjacent pairs
   (cp >= 0x4e00 && cp <= 0x9fff) ||
   (cp >= 0x3400 && cp <= 0x4dbf) ||
   (cp >= 0xf900 && cp <= 0xfaff) ||

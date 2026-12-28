@@ -1,4 +1,5 @@
 ---
+import { resolveStaticHref } from '../utils/staticRoutes';
 /**
  * category-hub.template.astro — 統一 [category]/index.astro template (6 langs 共用)
  *
@@ -622,7 +623,7 @@ const otherCategories = categories
                 </span>
                 {otherCategories.map((cat) => (
                   <a
-                    href={`${langUrlPrefix}/${cat.key}`}
+                    href={resolveStaticHref(lang, `/${cat.key}`)}
                     class="othercat-link flex items-center justify-between rounded px-2 py-[0.35rem] text-[0.78rem] text-[var(--color-ink-soft)] no-underline opacity-75 transition-all duration-150 hover:bg-[rgba(45,80,22,0.06)] hover:text-[var(--categoryColor,#2d5016)] hover:opacity-100"
                   >
                     <span>
@@ -904,7 +905,7 @@ const otherCategories = categories
                 <div class="othercats-chips">
                   {otherCategories.map((cat) => (
                     <a
-                      href={`${langUrlPrefix}/${cat.key}`}
+                      href={resolveStaticHref(lang, `/${cat.key}`)}
                       class="othercat-chip"
                     >
                       <span>{cat.icon}</span> {cat.name}

@@ -11,6 +11,7 @@
  * 範圍：只管「靜態頁」（src/pages 下的 .astro 檔）。文章路由（content
  * collection 動態頁）由 getLangSwitchPath 的 _translations.json registry 管。
  */
+import { hasThaiPage } from '../config/thai-pages';
 import { readdirSync, statSync } from 'fs';
 import { resolve, join } from 'path';
 import type { Lang } from '../config/languages';
@@ -190,6 +191,7 @@ export function staticPageExists(
   lang: Lang | 'zh-TW',
   basePath: string,
 ): boolean {
+  if (lang === 'th') return hasThaiPage(basePath);
   let node = getRoot();
   // zh 樹上同一位置的節點：用來分辨「這段是靜態頁名」還是「動態參數」
   let zhNode: PageNode | undefined = node;

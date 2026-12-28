@@ -13,6 +13,39 @@
  * 照既有 curation.stage.* 字串的用詞補譯，待母語者校（reports/article-health-census-2026-11-04.md §十）。
  */
 export const latestUI = {
+  th: {
+    'nav.latest': 'ล่าสุด',
+    'latest.meta.title': 'บทความล่าสุด',
+    'latest.meta.description': 'ผลงานของ AI และผู้ร่วมเขียน เรียงจากใหม่ไปเก่า',
+    'latest.eyebrow': 'ล่าสุด',
+    'latest.title': 'บทความล่าสุด',
+    'latest.subtitle': 'ผลงานของ AI และผู้ร่วมเขียน เรียงจากใหม่ไปเก่า',
+    'latest.filterAll': 'ทั้งหมด',
+    'latest.empty': 'ยังไม่มีเนื้อหา',
+    'latest.changelogCta': 'ดูการอัปเดตทั้งหมดของ AI → ประวัติการเปลี่ยนแปลง',
+    'latest.railHeading': 'ล่าสุดบนเว็บไซต์',
+    'latest.railViewAll': 'ดูรายการล่าสุดทั้งหมด',
+    'latest.exploreSub': 'เผยแพร่ไม่นานนี้',
+    'latest.exploreSeeAll': 'ดูทั้งหมด →',
+    'latest.minRead': 'นาที',
+    'latest.dayCount': 'บทความ',
+    'latest.today': 'วันนี้',
+    'curation.stage.incubating': 'กำลังพัฒนา',
+    'curation.stage.verified': 'บทความเชิงลึก',
+    'curation.stage.standard': 'บทความทั่วไป',
+    'curation.stage.incubating.unverified': 'กำลังพัฒนา · รอตรวจสอบข้อเท็จจริง',
+    'curation.stage.incubating.thin': 'กำลังพัฒนา · รอเพิ่มเติมเนื้อหา',
+    'curation.notice.unverified.before':
+      'Taiwan.md ยังตรวจสอบบทความนี้ไม่ครบทุกบรรทัด โดยรวมอ่านได้แล้ว แต่คำพูดอ้างอิง วันที่ และตัวเลขบางส่วนอาจยังไม่ได้รับการตรวจสอบ หากพบข้อผิดพลาด ',
+    'curation.notice.thin.before':
+      'บทความนี้ยังเป็นฉบับร่างและรอการเรียบเรียงเชิงลึก หากคุณมีข้อมูล แหล่งอ้างอิง หรือภาพถ่ายเพิ่มเติม ',
+    'curation.notice.cta': 'บอกเราได้เลย',
+    'curation.notice.after': ' ',
+    'curation.badge.verified':
+      'ตรวจสอบเชิงลึกแล้ว · Taiwan.md ค้นคว้าและตรวจสอบข้อเท็จจริงของบทความนี้ทีละประเด็น',
+    'latest.stageFilterLabel': 'ขั้นตอน',
+    'latest.stageAll': 'ทุกขั้นตอน',
+  },
   en: {
     'nav.latest': 'Latest',
     'latest.meta.title': 'Latest articles',

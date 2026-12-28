@@ -1483,6 +1483,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
        of staying pinned to the physical right — 2026-07-25 RTL audit. */
     inset-inline-end: 0;
     min-width: 11rem;
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
     background: var(--card-bg, #fff);
     border: 1px solid var(--lang-border);
     border-radius: 10px;

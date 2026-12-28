@@ -29,6 +29,7 @@ const STOREFRONT: Record<Lang, string> = {
   vi: 'vn',
   id: 'id',
   hi: 'in',
+  th: 'th',
   ar: 'sa',
   ru: 'ru',
 };
@@ -65,6 +66,7 @@ const BADGE_LOCALE: Record<Lang, string> = {
   vi: 'vi-vn',
   id: 'id-id',
   hi: 'en-us',
+  th: 'en-us',
   ar: 'ar-ar',
   ru: 'ru-ru',
 };

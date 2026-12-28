@@ -1,4 +1,5 @@
 ---
+import { resolveStaticHref } from '../utils/staticRoutes';
 /**
  * article.template.astro — 統一 article page template (6 langs 共用)
  *
@@ -109,6 +110,7 @@ const langUrlPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
 // — restored 2026-05-04 after Tailwind migration silently flipped it to
 // Noto Serif TC. en/es/fr use Inter; ja/ko use Noto Serif JP/KR.
 const proseFontMap: Record<string, string> = {
+  th: "'Noto Sans Thai','Thonburi','Leelawadee UI',system-ui,sans-serif",
   'zh-TW': "'jf-jinxuanlatte','Noto Sans TC','Source Han Sans TC',sans-serif",
   en: "'Inter',system-ui,sans-serif",
   ja: "'Noto Serif JP',serif",
@@ -685,7 +687,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               <span>{embedLabel}</span>
             </a>
             <a
-              href={lang === 'zh-TW' ? '/contribute' : `/${lang}/contribute`}
+              href={resolveStaticHref(lang, '/contribute')}
               data-ga-section="article_signature"
               data-ga-label="contribute"
               class="inline-flex items-center gap-[0.4rem] rounded-full border border-[rgba(26,60,52,0.2)] bg-transparent px-[0.9rem] py-[0.45rem] font-['Inter',system-ui,sans-serif] text-[0.8rem] font-medium text-[#1a3c34] no-underline transition-all duration-200 hover:bg-[rgba(26,60,52,0.06)]"

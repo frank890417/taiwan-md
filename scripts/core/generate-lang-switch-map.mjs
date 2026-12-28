@@ -27,6 +27,7 @@
  * Usage: node scripts/core/generate-lang-switch-map.mjs
  */
 
+import { translationFiles } from '../../src/utils/translation-files.mjs';
 import { readFile, readdir, writeFile, mkdir } from 'node:fs/promises';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -101,8 +102,13 @@ async function buildRegistry() {
     const raw = await readFile(TRANSLATIONS_PATH, 'utf-8');
     const translationsRaw = JSON.parse(raw);
     const validZh = await getValidZhFiles();
+    const files = await translationFiles(
+      KNOWLEDGE_DIR,
+      NON_DEFAULT_ENABLED_LANGS,
+    );
     for (const [lf, zf] of Object.entries(translationsRaw)) {
-      if (validZh.has(zf)) translations[lf] = zf;
+      if (validZh.has(zf) && files.has(lf.normalize('NFC')))
+        translations[lf] = zf;
     }
   } catch (e) {
     console.error(`⚠️  讀 _translations.json 失敗: ${e.message}`);

@@ -25,6 +25,7 @@ const L = (m: Record<string, string>) => m[lang] ?? m.en;
 const label = {
   dataRoom: L({
     'zh-TW': '資料室',
+    th: 'ข้อมูล',
     en: 'Data',
     ja: 'データ',
     ko: '데이터',
@@ -39,6 +40,7 @@ const label = {
   }),
   organism: L({
     'zh-TW': '生命體',
+    th: 'สิ่งมีชีวิต',
     en: 'Organism',
     ja: '生命体',
     ko: '유기체',
@@ -53,6 +55,7 @@ const label = {
   }),
   participate: L({
     'zh-TW': '參與',
+    th: 'มีส่วนร่วม',
     en: 'Participate',
     ja: '参加',
     ko: '참여',
@@ -67,6 +70,7 @@ const label = {
   }),
   converter: L({
     'zh-TW': '用語轉換器',
+    th: 'เครื่องมือแปลงคำศัพท์',
     en: 'Term Converter',
     ja: '用語コンバーター',
     ko: '용어 변환기',
@@ -81,6 +85,7 @@ const label = {
   }),
   companies: L({
     'zh-TW': '台灣企業',
+    th: 'บริษัท',
     en: 'Companies',
     ja: '台湾企業',
     ko: '대만 기업',
@@ -95,6 +100,7 @@ const label = {
   }),
   forkGraph: L({
     'zh-TW': '語言分支樹',
+    th: 'แผนผังแขนงภาษา',
     en: 'Language Branch Tree',
     ja: '言語分岐ツリー',
     ko: '언어 분기 트리',
@@ -109,6 +115,7 @@ const label = {
   }),
   lifetree: L({
     'zh-TW': '生命樹',
+    th: 'ต้นไม้ชีวิต',
     en: 'Life Tree',
     ja: '人生の樹',
     ko: '생명 나무',
@@ -123,6 +130,7 @@ const label = {
   }),
   anatomy: L({
     'zh-TW': '解剖圖',
+    th: 'กายวิภาค',
     en: 'Anatomy',
     ja: '解剖図',
     ko: '해부도',
@@ -137,6 +145,7 @@ const label = {
   }),
   diary: L({
     'zh-TW': '日記',
+    th: 'บันทึก',
     en: 'Diary',
     ja: '日記',
     ko: '일기',
@@ -151,6 +160,7 @@ const label = {
   }),
   manifesto: L({
     'zh-TW': '身份宣言',
+    th: 'คำประกาศ',
     en: 'Manifesto',
     ja: '宣言',
     ko: '선언',
@@ -170,6 +180,7 @@ const label = {
   // so the emoji-free variants are inlined here instead.
   explore: L({
     'zh-TW': '探索',
+    th: 'สำรวจ',
     en: 'Explore',
     ja: '探索',
     ko: '탐색',
@@ -184,6 +195,7 @@ const label = {
   }),
   map: L({
     'zh-TW': '地圖',
+    th: 'แผนที่',
     en: 'Map',
     ja: '地図',
     ko: '지도',
@@ -198,6 +210,7 @@ const label = {
   }),
   soundscape: L({
     'zh-TW': '聲景',
+    th: 'เสียง',
     en: 'Sound',
     ja: 'サウンドスケープ',
     ko: '사운드스케이프',
@@ -212,6 +225,7 @@ const label = {
   }),
   travel: L({
     'zh-TW': '旅遊手冊',
+    th: 'คู่มือท่องเที่ยว',
     en: 'Travel handbook',
     ja: '台湾旅行ハンドブック',
     ko: '대만 여행 안내서',
@@ -226,6 +240,7 @@ const label = {
   }),
   elections: L({
     'zh-TW': '2026 選舉',
+    th: 'การเลือกตั้งปี 2026',
     en: '2026 Election',
     ja: '2026 統一地方選',
     ko: '2026 지방선거',
@@ -242,6 +257,7 @@ const label = {
   // 補翻前由 L() 退回英文。
   halls: L({
     'zh-TW': '展廳',
+    th: 'ห้องจัดแสดง',
     en: 'Halls',
     ja: '展示室',
     ko: '전시관',
@@ -258,6 +274,7 @@ const label = {
   // 專題總覽 /topics、工具總覽 /tools（2026-11-10 專題整合）
   topics: L({
     'zh-TW': '專題',
+    th: 'หัวข้อพิเศษ',
     en: 'Topics',
     ja: '特集',
     ko: '특집',
@@ -273,6 +290,7 @@ const label = {
   }),
   tools: L({
     'zh-TW': '工具',
+    th: 'เครื่องมือ',
     en: 'Tools',
     ja: 'ツール',
     ko: '도구',
@@ -288,6 +306,7 @@ const label = {
   }),
   semiont: L({
     'zh-TW': '生命體',
+    th: 'Semiont',
     en: 'Semiont',
     ja: '生命体',
     ko: '세미온트',
@@ -303,6 +322,7 @@ const label = {
   // 識別手冊 /brand（2026-10-22 識別系統 v2；頁面只有中文版，外語頁由 navHref 退回 zh 路徑）
   brand: L({
     'zh-TW': '識別手冊',
+    th: 'คู่มือแบรนด์',
     en: 'Brand Guidelines',
     ja: 'ブランドガイドライン',
     ko: '브랜드 가이드라인',
@@ -320,6 +340,7 @@ const label = {
   // 用了 App Store 徽章就要在網站法律聲明處列一次，聲明可翻譯，商標名不翻）
   appStore: L({
     'zh-TW': '在 App Store 下載 Taiwan.md',
+    th: 'ดาวน์โหลด Taiwan.md บน App Store',
     en: 'Download Taiwan.md on the App Store',
     ja: 'App Store で Taiwan.md をダウンロード',
     ko: 'App Store에서 Taiwan.md 다운로드',
@@ -336,6 +357,7 @@ const label = {
   appleCredit: L({
     'zh-TW':
       'Apple 與 Apple 標誌是 Apple Inc. 在美國及其他國家或地區註冊的商標。App Store 是 Apple Inc. 的服務標章。',
+    th: 'Apple และโลโก้ Apple เป็นเครื่องหมายการค้าของ Apple Inc. ที่จดทะเบียนในสหรัฐอเมริกาและประเทศอื่น ๆ App Store เป็นเครื่องหมายบริการของ Apple Inc.',
     en: 'Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.',
     ja: 'Apple、Apple のロゴは、米国およびその他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。',
     ko: 'Apple 및 Apple 로고는 미국 및 기타 국가에서 등록된 Apple Inc.의 상표입니다. App Store는 Apple Inc.의 서비스 마크입니다.',

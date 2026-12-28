@@ -1,0 +1,39 @@
+---
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import matter from 'gray-matter';
+import Article from '../../../templates/article.template.astro';
+import { translationFiles } from '../../../utils/translation-files.mjs';
+import { FOLDER_TO_CATEGORY } from '../../../config/categories.mjs';
+import { getLanguage } from '../../../config/languages';
+
+export async function getStaticPaths() {
+  if (!getLanguage('th')?.enabled) return [];
+  const paths = [];
+  for (const path of await translationFiles('knowledge', ['th'])) {
+    const [, folder, file] = path.split('/');
+    const category = FOLDER_TO_CATEGORY[folder];
+    const slug = file.slice(0, -3);
+    const { data, content } = matter(
+      await readFile(join('knowledge', path), 'utf8'),
+    );
+    paths.push({
+      params: { category, slug },
+      props: {
+        category,
+        slug,
+        lang: 'th' as const,
+        content,
+        frontmatter: data,
+        title: data.title || slug,
+        description: data.description || '',
+      },
+    });
+  }
+  if (!paths.length)
+    throw new Error('No Thai articles found for enabled locale');
+  return paths;
+}
+---
+
+<Article {...Astro.props} />
