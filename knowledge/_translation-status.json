@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T13:15:50+08:00",
-    "zhCommitHead": "4d2287adcb",
+    "lastUpdated": "2026-12-28T13:25:36+08:00",
+    "zhCommitHead": "7c886a4493",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1528,
-        "fresh": 1026,
-        "stale": 264,
+        "fresh": 1027,
+        "stale": 263,
         "metadata_stale": 37,
         "missing": 201,
         "orphan": 0
@@ -92300,19 +92300,19 @@
         "id": {
           "path": "id/Society/taiwan-political-landscape-and-electoral-system.md",
           "translatedFrom": "Society/台灣政治環境與選舉制度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:1b46bb67f21432e0",
-          "sourceBodyHash": "sha256:688a69633785627a",
-          "translatedAt": "2026-09-26T19:13:16+08:00",
+          "sourceCommitSha": "ce31105dcc",
+          "sourceContentHash": "sha256:b5b4168f37c3cede",
+          "sourceBodyHash": "sha256:fa81c9c50df8140a",
+          "translatedAt": "2026-12-28T05:16:15.796867+00:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 14673,
+          "footnoteDefs": 56,
+          "bytes": 56045,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (56→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/taiwan-political-landscape-and-electoral-system.md",
@@ -125190,8 +125190,8 @@
           "sourceContentHash": "sha256:0f94fabffc81dcbe",
           "sourceBodyHash": "sha256:98c1d70964e724cd",
           "translatedAt": "2026-12-28T03:28:20.306957+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7c886a44",
+          "translationLastModified": "2026-12-28T13:15:51+08:00",
           "inferred": false,
           "footnoteDefs": 73,
           "bytes": 54902,
