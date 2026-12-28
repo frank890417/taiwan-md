@@ -61,7 +61,8 @@ try {
               path.replaceAll('/', '-') +
               'help.png',
           });
-          await page.locator('.impact h1').click();
+          // the 2026 page opens with the review, so the report title is an h2 there
+          await page.locator('.impact header :is(h1, h2)').first().click();
           assert(!(await panel.isVisible()));
           const cols = await page.evaluate(
             () =>
