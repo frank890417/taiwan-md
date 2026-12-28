@@ -2,6 +2,8 @@
 import {
   annual,
   cards as originals,
+  ordered as cards,
+  themes as order,
   timeline,
   sourceHref,
   palette,
@@ -24,19 +26,19 @@ const chapters = new Map([
   ['dreams', t('期望與夢想', 'Hopes and dreams')],
   ['organism', t('生命體在運轉', 'A living system at work')],
 ]);
-const order = [...chapters.keys()];
-// Keep the cover and closing outside the chapter sort. Share image colours
-// follow the source order used by the PNG generator.
-const rank = (c: any) =>
-  c.kind === 'opening'
-    ? -1
-    : c.kind === 'summary'
-      ? order.length
-      : Math.max(0, order.indexOf(c.theme));
-const cards = [...originals].sort((a, b) => rank(a) - rank(b));
-const timelineEnd = cards.findLastIndex(
-  (c) => c.theme === 'timeline' && c.kind !== 'summary',
-);
+// Seal numerals for the part openers, a small nod to the red chop on a page.
+const seals = ['壹', '貳', '參', '肆', '伍'];
+// The cover and the closing card frame the whole story, so they never open
+// or join a chapter even when the copy desk gives them a theme.
+const chapterOf = (c: any) =>
+  c && c.kind !== 'opening' && c.kind !== 'summary' && chapters.has(c.theme)
+    ? (c.theme as string)
+    : undefined;
+const openerOf = (th: string) => cards.find((c) => chapterOf(c) === th);
+// Chapters that actually appear, so numbering stays continuous even when the
+// copy desk has not tagged every theme yet.
+const parts = order.filter((th) => openerOf(th));
+const timelineEnd = cards.findLastIndex((c) => chapterOf(c) === 'timeline');
 const segmenter = new Intl.Segmenter('zh-TW', { granularity: 'word' });
 function words(title: string) {
   const parts: string[] = [];
@@ -81,17 +83,22 @@ const date = (iso: string) =>
       const { bg, fg } = palette[tone(card, originals.indexOf(card))];
       const anchor = '#story-' + id;
       const next = cards[i + 1];
-      const chapter = chapters.get(card.theme);
+      const theme = chapterOf(card);
+      const chapter = theme && chapters.get(theme);
       const Heading = cardId || i === 0 ? 'h1' : chapter ? 'h3' : 'h2';
-      const first =
-        chapter && cards.find((c) => c.theme === card.theme) === card;
+      const part =
+        theme && !cardId && openerOf(theme) === card
+          ? parts.indexOf(theme)
+          : -1;
+      const opensPart = (c: any) =>
+        !cardId && !!chapterOf(c) && openerOf(chapterOf(c)!) === c;
       const visual = cardId ? undefined : card.visual;
       const accent = bg === '#f5dfad' ? '#a93824' : '#ffcf75';
       const story = (
         <section
           data-story={id}
           data-visual={visual}
-          data-theme-name={card.theme}
+          data-theme-name={theme}
           data-kind={card.kind}
           id={'story-' + id}
           tabindex="-1"
@@ -115,13 +122,7 @@ const date = (iso: string) =>
                   <span class="index">
                     {pad(i + 1)}　/　{pad(cards.length)}
                   </span>
-                  {chapter &&
-                    !cardId &&
-                    (first ? (
-                      <h2 class="chapter">{chapter}</h2>
-                    ) : (
-                      <span class="chapter">{chapter}</span>
-                    ))}
+                  {chapter && !cardId && <span class="chapter">{chapter}</span>}
                 </div>
                 <p class="kicker">{copy.kicker}</p>
                 <Heading class="headline" id={'title-' + id}>
@@ -171,7 +172,11 @@ const date = (iso: string) =>
                 class="next"
                 href={
                   (cardId ? home : '') +
-                  (next ? '#story-' + next.id : '#figures')
+                  (!next
+                    ? '#figures'
+                    : opensPart(next)
+                      ? '#part-' + next.theme
+                      : '#story-' + next.id)
                 }
               >
                 {next
@@ -183,15 +188,46 @@ const date = (iso: string) =>
           </div>
         </section>
       );
+      const opener = part >= 0 && (
+        <header
+          class="part"
+          id={'part-' + theme}
+          data-part={theme}
+          tabindex="-1"
+          style={'--bg:' + bg + ';--fg:' + fg + ';--accent:' + accent}
+        >
+          <div>
+            <span class="seal" aria-hidden="true">
+              {seals[part]}
+            </span>
+            <span class="part-no">
+              {t('第 ' + (part + 1) + ' 段', 'Part ' + (part + 1))}　/　
+              {pad(parts.length)}
+            </span>
+            <h2>
+              {en ? chapter : words(chapter!).map((w) => <span>{w}</span>)}
+            </h2>
+            <i aria-hidden="true" />
+          </div>
+        </header>
+      );
       const after = timelineEnd >= 0;
       if (
         cardId ||
         !timeline.length ||
         (after ? i !== timelineEnd : card.kind !== 'summary')
       )
-        return story;
+        return opener ? (
+          <>
+            {opener}
+            {story}
+          </>
+        ) : (
+          story
+        );
       return (
         <>
+          {opener}
           {after && story}
           <details class="timeline" id="timeline" open={after}>
             <summary>
@@ -517,18 +553,119 @@ const date = (iso: string) =>
       padding-top: 0.5rem;
     }
   }
+  /* Part openers: one per theme, a red chop and the chapter name. */
+  .part {
+    background: var(--bg);
+    color: var(--fg);
+    min-height: 62svh;
+    display: grid;
+    place-items: center;
+    padding: clamp(3rem, 10vh, 7rem) clamp(1rem, 5vw, 5rem);
+    border-top: 1px solid color-mix(in srgb, var(--fg) 22%, transparent);
+  }
+  .part:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: -6px;
+  }
+  .part > div {
+    width: min(100%, 72rem);
+    min-width: 0;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(1rem, 3vw, 2.5rem);
+  }
+  .seal {
+    grid-row: span 2;
+    width: clamp(4.25rem, 9vw, 7rem);
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    background: #a93824;
+    color: #f8f5e8;
+    font:
+      700 clamp(2.4rem, 5.5vw, 4.25rem) / 1 'Songti TC',
+      'Noto Serif TC',
+      serif;
+    border-radius: 0.35rem;
+    box-shadow:
+      inset 0 0 0 0.3rem #a93824,
+      inset 0 0 0 0.4rem #f8f5e8;
+    transform: rotate(-4deg);
+  }
+  .part-no {
+    align-self: end;
+    color: var(--accent);
+    font: 600 1rem monospace;
+    letter-spacing: 0.1em;
+  }
+  .part h2 {
+    align-self: start;
+    font-size: clamp(2.6rem, 8vw, 6.5rem);
+    line-height: 1.1;
+    margin-top: 0.15em;
+    text-wrap: balance;
+  }
+  .part h2 span {
+    display: inline-block;
+    max-width: 100%;
+  }
+  .part i {
+    grid-column: 1 / -1;
+    display: block;
+    height: 2px;
+    margin-top: clamp(1.5rem, 5vh, 3.5rem);
+    background: var(--accent);
+    transform-origin: left;
+  }
   @media (prefers-reduced-motion: no-preference) {
+    /* Only sections the script is watching start hidden; without JS, or
+       with reduced motion, nothing is ever hidden. */
+    [data-pending] :is(.kicker, .headline, .answer, .seal, .part-no, h2, i) {
+      opacity: 0;
+    }
     [data-entered] .answer strong {
       animation: appear 0.8s ease-out backwards;
+    }
+    [data-entered] .kicker {
+      animation: appear 0.6s ease-out backwards;
     }
     [data-entered] .headline {
       animation: appear 0.7s 0.12s ease-out backwards;
     }
+    [data-entered] .seal {
+      animation: stamp 0.5s cubic-bezier(0.3, 1.4, 0.5, 1) backwards;
+    }
+    [data-entered] .part-no {
+      animation: appear 0.6s 0.2s ease-out backwards;
+    }
+    [data-entered] h2 {
+      animation: appear 0.8s 0.3s ease-out backwards;
+    }
+    [data-entered] .part i {
+      animation: rule 1.2s 0.45s ease-out backwards;
+    }
     @keyframes appear {
       from {
-        opacity: 0.2;
-        transform: translateY(0.6rem);
+        opacity: 0;
+        transform: translateY(0.8rem);
       }
+    }
+    @keyframes stamp {
+      from {
+        opacity: 0;
+        transform: rotate(-14deg) scale(1.6);
+      }
+    }
+    @keyframes rule {
+      from {
+        transform: scaleX(0);
+      }
+    }
+  }
+  @media print {
+    [data-pending] * {
+      opacity: 1 !important;
     }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -549,6 +686,7 @@ const date = (iso: string) =>
       (entries) => {
         for (const { isIntersecting, target } of entries) {
           if (!isIntersecting) continue;
+          target.removeAttribute('data-pending');
           target.setAttribute('data-entered', '');
           observer.unobserve(target);
         }
@@ -556,8 +694,13 @@ const date = (iso: string) =>
       { rootMargin: '0px 0px -12% 0px' },
     );
     document
-      .querySelectorAll('.review [data-story]:has([data-share])')
-      .forEach((section) => observer.observe(section));
+      .querySelectorAll(
+        '.review [data-story]:has([data-share]), .review [data-part]',
+      )
+      .forEach((section) => {
+        section.setAttribute('data-pending', '');
+        observer.observe(section);
+      });
     document.addEventListener(
       'astro:before-swap',
       () => observer.disconnect(),

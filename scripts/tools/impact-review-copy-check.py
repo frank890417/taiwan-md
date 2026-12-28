@@ -3,7 +3,8 @@
 
 對每張卡確認：中英文欄位齊全、至少一個 https 來源、引用的指標存在於
 data/impact/2026.json，而且指標數字原樣出現在中英文正文裡；正文裡帶千分位的
-數字都要是年度指標或已登記的來源數字；分享短句不超長；時間線照日期排、每件有網址。
+數字都要是年度指標或已登記的來源數字；分享短句不超長；每張卡有 theme（五主題）
+與 visual（七種畫面），五個主題都至少一張；時間線照日期排、每件有網址與中英「意義」。
 
 用法：python3 scripts/tools/impact-review-copy-check.py [review.json] [metrics.json]
 """
@@ -28,6 +29,9 @@ SOURCED_NUMBERS = {
 FIELDS = ('kicker', 'title', 'body', 'share')
 SHARE_MAX = {'zh': 50, 'en': 140}
 BANNED = ('捐款', '財務', '身價', 'NFT', '以太幣')
+# 網頁照這兩欄排章節與畫面（src/components/impact/），兩邊要同一份清單
+THEMES = ('timeline', 'echo', 'helpers', 'dreams', 'organism')
+VISUALS = ('timeline-rail', 'map-flow', 'constellation', 'counter-pulse', 'quote', 'heartbeat', 'horizon')
 
 errors = []
 fmt = lambda v: f'{v:,}'
@@ -42,6 +46,10 @@ if cards[0]['kind'] != 'opening' or cards[-1]['kind'] != 'summary':
 
 for c in cards:
     cid = c['id']
+    if c.get('theme') not in THEMES:
+        errors.append(f'{cid}: theme {c.get("theme")!r} 不在 {"｜".join(THEMES)}')
+    if c.get('visual') not in VISUALS:
+        errors.append(f'{cid}: visual {c.get("visual")!r} 不在 {"｜".join(VISUALS)}')
     for lang in ('zh', 'en'):
         for f in FIELDS:
             if not c.get(lang, {}).get(f, '').strip():
@@ -78,14 +86,22 @@ for c in cards:
             elif SOURCED_NUMBERS.get(n) != cid:
                 errors.append(f'{cid}: {lang} 數字 {n} 不是年度指標，也沒登記來源')
 
+for theme in THEMES:
+    if not any(c.get('theme') == theme for c in cards):
+        errors.append(f'主題 {theme} 一張卡都沒有')
+
 dates = [t['date'] for t in review['timeline']]
 if dates != sorted(dates):
     errors.append('時間線沒有照日期排')
 for t in review['timeline']:
     if not t.get('url', '').startswith('https://') or not t.get('zh') or not t.get('en'):
         errors.append(f'時間線 {t["date"]} 缺網址或中英文')
+    for key in ('meaningZh', 'meaningEn'):
+        if not t.get(key, '').strip():
+            errors.append(f'時間線 {t["date"]} 缺 {key}')
 
 if errors:
     print('\n'.join('FAIL ' + e for e in errors))
     sys.exit(1)
-print(f'{len(cards)} cards zh/en aligned, sources and metrics OK; {len(dates)} timeline items OK')
+print(f'{len(cards)} cards zh/en aligned, sources and metrics OK; '
+      f'{len(THEMES)} themes covered, visuals OK; {len(dates)} timeline items with meaning OK')

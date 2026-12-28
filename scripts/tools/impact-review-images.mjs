@@ -3,6 +3,7 @@
 //   node scripts/tools/impact-review-images.mjs
 import {
   cards,
+  ordered,
   imagePath,
   palette,
   tone,
@@ -65,7 +66,7 @@ for (const en of [false, true])
     <rect width="1200" height="630" fill="${bg}"/>
     <g font-family="sans-serif" font-weight="bold" fill="${fg}">
     <text x="70" y="92" font-size="34">Taiwan.md　/　2026 ${en ? 'IN REVIEW' : '年度回顧'}</text>
-    <text x="1120" y="92" text-anchor="end" font-size="34">${pad(i + 1)} / ${pad(cards.length)}</text>
+    <text x="1120" y="92" text-anchor="end" font-size="34">${pad(ordered.indexOf(card) + 1)} / ${pad(cards.length)}</text>
     <rect x="70" y="132" width="1060" height="2"/>
     ${title.lines.map((l, n) => `<text x="70" y="${236 + n * title.size * 1.25}" font-size="${title.size}">${escape(l)}</text>`).join('')}
     <text x="60" y="${baseline}" font-size="${focusSize}">${escape(card.focus[lang])}</text>

@@ -15,14 +15,10 @@ const stars = [
   [225, 210],
   [125, 187],
 ];
-const stops = [
-  [36, 191],
-  [111, 147],
-  [196, 158],
-  [277, 89],
-  [367, 100],
-  [444, 48],
-];
+// A level track with stations, read left to right like a railway line.
+const rail = 124;
+const stops = [44, 122, 200, 278, 356, 434];
+const sleepers = Array.from({ length: 21 }, (_, i) => 20 + i * 22);
 const island =
   'M276 29l8 10 14 4-10 14-3 40-10 28-14 27-14 17-12 30-2 20-10-10-5-22-21-17-9-26 7-27 20-31 17-13 17-26 18-9Z';
 const activity = ['semiont_commits', 'semiont_diary'].map(
@@ -42,16 +38,32 @@ const activity = ['semiont_commits', 'semiont_diary'].map(
   {
     visual === 'timeline-rail' && (
       <>
-        {stops.map(([x, y]) => (
-          <path d={`M${x} ${y}V226`} opacity=".25" stroke-dasharray="2 6" />
+        {sleepers.map((x) => (
+          <path d={`M${x} ${rail - 7}v14`} opacity=".28" />
         ))}
-        <polyline points={stops.join(' ')} class="draw" />
-        {stops.map(([cx, cy], i) => (
-          <g class="ignite" style={`--delay:${i * 180}ms`}>
-            <circle cx={cx} cy={cy} r="17" stroke="var(--accent)" />
-            <circle cx={cx} cy={cy} r="8" class="ink" />
-          </g>
-        ))}
+        <path class="draw" d={`M14 ${rail - 4}H466M14 ${rail + 4}H466`} />
+        {stops.map((x, i) => {
+          const up = i % 2 === 0;
+          const end = up ? rail - 78 : rail + 78;
+          return (
+            <g class="ignite" style={`--delay:${300 + i * 200}ms`}>
+              <path d={`M${x} ${rail}V${end}`} stroke-dasharray="2 6" />
+              <path
+                d={`M${x - 22} ${end}h44`}
+                stroke="var(--accent)"
+                stroke-width="3"
+              />
+              <circle
+                cx={x}
+                cy={rail}
+                r="15"
+                stroke="var(--accent)"
+                fill="var(--bg)"
+              />
+              <circle cx={x} cy={rail} r="7" class="ink" />
+            </g>
+          );
+        })}
       </>
     )
   }
