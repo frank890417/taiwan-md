@@ -79,7 +79,10 @@ const have = Object.fromEntries(
     ),
   ]),
 );
-const zh = files.filter((f) => !LANGS.includes(f.split('/')[0]));
+const zh = files.filter((f) => {
+  const top = f.split('/')[0];
+  return !LANGS.includes(top) && !PARTIAL.has(top);
+});
 
 const used = new Set();
 const exempt = (f) => {
