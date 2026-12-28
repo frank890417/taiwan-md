@@ -29,6 +29,7 @@ body:
         - 🇸🇦 العربية (ar)
         - 🇷🇺 Русский (ru)
         - 🇩🇪 Deutsch (de)
+        - 🇹🇭 ไทย (th)
         - Other（請在下方說明）
     validations:
       required: true

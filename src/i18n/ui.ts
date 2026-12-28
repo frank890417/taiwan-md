@@ -34,6 +34,7 @@ export const showDefaultLang = false;
 
 export const ui = {
   th: {
+    ...dashboardUI.th,
     ...homeUI.th,
     ...searchUI.th,
     ...footnoteUI.th,

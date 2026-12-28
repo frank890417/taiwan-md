@@ -29,6 +29,7 @@ on:
       - 'src/pages/ar/**'
       - 'src/pages/ru/**'
       - 'src/pages/de/**'
+      - 'src/pages/th/**'
       - 'src/pages/404.astro'
       - 'scripts/tools/check-hardcoded-langs.sh'
       - 'scripts/tools/check-language-registry-sync.sh'

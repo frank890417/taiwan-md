@@ -31,7 +31,9 @@ export async function getStaticPaths() {
     });
   }
   if (!paths.length)
-    throw new Error('No Thai articles found for enabled locale');
+    throw new Error(
+      '[th getStaticPaths] No Thai articles found for enabled locale',
+    );
   return paths;
 }
 ---

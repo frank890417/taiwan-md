@@ -172,13 +172,14 @@ FALLBACK_DESC_BY_LANG: dict[str, str] = {
     "ar": "انظر المصدر الأصلي في الرابط",
     "ru": "Подробности см. в первоисточнике по ссылке",
     "de": "Details in der verlinkten Originalquelle",
+    "th": "ดูรายละเอียดจากแหล่งข้อมูลต้นฉบับตามลิงก์",
 }
 # 多連結腳註摺進描述時的連接詞與標點：中文、日文用全形，其他語言用半形。
 SEE_ALSO_BY_LANG: dict[str, str] = {
     "zh-TW": "並見", "ja": "併せて参照：", "ko": "함께 보기: ", "en": "see also ",
     "es": "véase también ", "fr": "voir aussi ", "vi": "xem thêm ", "id": "lihat juga ",
     "pt": "ver também ", "hi": "यह भी देखें: ", "ar": "انظر أيضًا ", "ru": "см. также ",
-    "de": "siehe auch ",
+    "de": "siehe auch ", "th": "ดูเพิ่มเติม ",
 }
 
 
