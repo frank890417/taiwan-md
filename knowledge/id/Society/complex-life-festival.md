@@ -33,10 +33,10 @@ relatedDiary: ['2026-06-07-153821-複雜生活節']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/複雜生活節.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:a80f1c8939a4c258'
-sourceBodyHash: 'sha256:94ee6147a8f08b1e'
-translatedAt: '2026-10-13T00:59:38.521112+00:00'
+sourceCommitSha: '26d15dc492'
+sourceContentHash: 'sha256:8463b4d5ab14a7f3'
+sourceBodyHash: 'sha256:c3e2406b3ce2c7f3'
+translatedAt: '2026-12-27T14:04:01+00:00'
 ---
 
 > **Ikhtisar 30 Detik:** Festival Kehidupan Kompleks adalah pertemuan pemuda yang diadakan lima kali di Taichung dari tahun 2016 hingga 2020, diprakarsai oleh dua mahasiswa Universitas Kedokteran Tiongkok (Zhongguo Medical University) yang seharusnya menjadi dokter: Hsu Hao-ning dari departemen pengobatan tradisional Tiongkok dan Huang Yanlin (nama samaran Huang Doudi) dari departemen kedokteran Barat[^1]. Nama tersebut secara nakal membalikkan "Festival Kehidupan Sederhana" milik generasi Li Zongsheng, menempatkan para peserta sebagai "mereka yang belum berhasil," dengan sekitar dua hingga tiga ratus orang per acara, dan hanya diizinkan membicarakan "pertumbuhan" tetapi tidak boleh membicarakan "kesuksesan"[^1]. Lima tahun kemudian, penyelenggara utama Hsu Hao-ning tetap tinggal di Taichung sebagai dokter Tiongkok dan pemilik toko buku, dan gagal dalam pemilihan anggota dewan; asisten visual Huang Doudi meninggalkan kedokteran untuk menjadi kripto, dan pada tahun 2025 menjadi peneliti tamu di Harvard Kennedy School[^2]. Forum yang menolak "kesuksesan" ini justru membuat penyelenggara dan para peserta akhirnya mencapai semacam kesuksesan masing-masing, dan pertanyaan paling tajamnya adalah: "Apakah Anda ingin mati dengan penyesalan, atau hidup dengan menyerah?" yang diajukan Hsu Hao-ning di atas panggung[^3].
@@ -282,7 +282,7 @@ Sumber data: Medium resmi Complex Life Festival, data tahunan Simple Life Festiv
 - [Gerakan Bunga Matahari](/id/society/sunflower-movement) — Latar belakang era _Complex Life Festival_: Bagaimana gerakan tahun 2014 tersebut, setelah bubar di jalanan, terpecah menjadi beberapa saluran bagi pemuda seperti New Power Party, g0v, sekolah alternatif (Zazhu School), dan _Complex Life Festival_.
 - [Zazhu School](/id/society/za-share) — Energi alternatif dari gelombang 318 yang sama, namun mengambil jalur yang berlawanan: tumbuh menjadi karnaval pendidikan terbesar di Asia, yang menjadi kontras antara _scale_ (skala) dan _intimacy_ (keintiman) terhadap kebijakan "sengaja menjaga skala kecil" milik _Complex Life Festival_.
 - [Generasi Slash di Taiwan](/id/society/taiwan-slash-generation-multi-job-economy) — Latar belakang struktural mengapa peserta _Complex Life Festival_ menyebut diri mereka sebagai "workaholic": bagaimana median gaji dan tekanan bertahan hidup memaksa generasi ini menjadi pekerja dengan banyak profesi.
-- [FAB DAO dan Proyek Baiyue](/art/FAB DAO與百岳計畫) — Ke mana Huang Dou Ni pergi setelah meninggalkan kedokteran: karya berikutnya yang "mengintegrasikan semangat cyberpunk ke dalam masyarakat digital Taiwan".
+- [FAB DAO dan Proyek Baiyue](/id/art/fab-dao/) — Ke mana Huang Dou Ni pergi setelah meninggalkan kedokteran: karya berikutnya yang "mengintegrasikan semangat cyberpunk ke dalam masyarakat digital Taiwan".
 
 ## Sumber Gambar
 
