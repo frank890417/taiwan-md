@@ -7,6 +7,17 @@ import review from '../../../data/impact/review-2026.json' with { type: 'json' }
 export const preview = true;
 
 const annualUrl = 'https://taiwan.md/impact/2026/';
+// Chapter and scene for each card; keep in step with impact-review-copy-check.py.
+export const themes = ['timeline', 'echo', 'helpers', 'dreams', 'organism'];
+export const visuals = [
+  'timeline-rail',
+  'map-flow',
+  'constellation',
+  'counter-pulse',
+  'quote',
+  'heartbeat',
+  'horizon',
+];
 export function check({ cards, timeline }) {
   const problems = [];
   const ids = cards.map((c) => c.id);
@@ -15,6 +26,10 @@ export function check({ cards, timeline }) {
     problems.push('last card must be summary');
   for (const card of cards) {
     if (!/^[a-z0-9-]+$/.test(card.id)) problems.push('bad id ' + card.id);
+    if (!themes.includes(card.theme))
+      problems.push(card.id + ': theme ' + card.theme);
+    if (!visuals.includes(card.visual))
+      problems.push(card.id + ': visual ' + card.visual);
     if (!card.sources?.length) problems.push(card.id + ': sources');
     for (const s of card.sources ?? [])
       if (!s.url?.startsWith('https://')) problems.push(card.id + ': ' + s.url);
@@ -28,11 +43,16 @@ export function check({ cards, timeline }) {
         if (!s[lang]?.trim()) problems.push(card.id + ' source label ' + lang);
     }
   }
+  for (const theme of themes)
+    if (!cards.some((c) => c.theme === theme))
+      problems.push('no card for theme ' + theme);
   for (const item of timeline)
     if (
       !item.date ||
       !item.zh?.trim() ||
       !item.en?.trim() ||
+      !item.meaningZh?.trim() ||
+      !item.meaningEn?.trim() ||
       !item.url?.startsWith('https://')
     )
       problems.push('timeline ' + item.date);
