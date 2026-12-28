@@ -224,6 +224,6 @@ Wie wird die nächste Version aussehen? Braucht Taiwans Einigungs-Unabhängigkei
 - [Tsai Ing-wen](/de/people/tsai-ing-wen/) — Vorschlägerin des „Republik China Taiwan“-Working Concept, Repräsentantin des Hua-Du-Subspektrums ROC-Taiwan
 - [Lai Ching-te](/de/people/lai-ching-te/) — Ausführender des zeitgenössischen Hua-Du-Diskurses „Cross-Strait nicht untergeordnet“, Protagonist der 20.-Mai-Drei-Namen-Äußerung
 - [Taiwans Wahlen und Parteipolitik](/de/history/taiwan-elections-and-party-politics/) — Größerer Kontext, wie das Einigungs-Unabhängigkeits-Spektrum durch Wahlen Blau-Grüne Linien neu formt
-- [Taiwans demokratischer Übergang](/de/history/taiwan-democratic-transition/) — Historischer Hintergrund der Entstehung des Einigungs-Unabhängigkeits-Spektrums: von Einparteienherrschaft zu wettbewerbsfähigen Wahlen
-- [Taiwanstraßen-Krisen und Cross-Strait-Entwicklung](/de/history/taiwan-strait-crises-and-cross-strait-development/) — Langfristige Trajektorie, in der das Einigungs-Unabhängigkeits-Spektrum unter externem Druck steht
-- [Das unsichtbare Land](/de/art/the-invisible-country/) — Kontext, in dem Tsai Ing-wen in diesem Dokumentarfilm „Taiwan ist von Natur aus ein unabhängiges Land“ sagt
+- [Taiwans demokratischer Übergang](/de/history/taiwan-democratization/) — Historischer Hintergrund der Entstehung des Einigungs-Unabhängigkeits-Spektrums: von Einparteienherrschaft zu wettbewerbsfähigen Wahlen
+- [Taiwanstraßen-Krisen und Cross-Strait-Entwicklung](/de/history/taiwan-strait-crises-and-cross-strait-relations/) — Langfristige Trajektorie, in der das Einigungs-Unabhängigkeits-Spektrum unter externem Druck steht
+- [Das unsichtbare Land](/de/art/invisible-nation/) — Kontext, in dem Tsai Ing-wen in diesem Dokumentarfilm „Taiwan ist von Natur aus ein unabhängiges Land“ sagt
