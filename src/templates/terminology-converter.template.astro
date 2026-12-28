@@ -273,7 +273,8 @@ reverseRules.sort((a, b) => b.source.length - a.source.length);
 const rulesJSON = JSON.stringify(rules);
 const reverseRulesJSON = JSON.stringify(reverseRules);
 const lang = getLangFromUrl(Astro.url);
-const en = lang === 'en';
+// 這頁只有 zh-TW 與 en 兩個路由；中文只給中文頁
+const en = lang !== 'zh-TW';
 const prefix = en ? '/en' : '';
 const title = en ? 'Taiwan Terminology Converter' : '台灣用語轉換器';
 const description = en

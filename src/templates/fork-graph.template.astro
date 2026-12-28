@@ -31,7 +31,7 @@ const yearSpan = counts.yearSpan[1] - counts.yearSpan[0];
 const maxDecadeTotal = Math.max(...density.map((d: any) => d.total));
 const en = lang === 'en';
 const prefix = en ? '/en' : '';
-const title = en ? 'Language Fork Tree' : tz('語言分支樹', lang);
+const title = tz('語言分支樹', lang);
 const fmt = new Intl.NumberFormat(en ? 'en' : lang);
 const ticks = [1890, 1920, 1950, 1980, 2010, 2030];
 const dateX = (year: number) =>
@@ -44,30 +44,35 @@ const dateX = (year: number) =>
       <header class="term-tool-hero">
         <div class="term-tool-wrap">
           <a class="term-tool-back" href="/terminology/"
-            >← {en ? 'Terminology Preservation Project' : '用語保存計畫'}</a
+            >← {tz('用語保存計畫', lang)}</a
           >
           <h1>{title}</h1>
           <p>
             {
-              en
-                ? 'Follow a word from its shared roots to the expressions used in Taiwan and China today.'
-                : '沿著時間找出共同詞源，看同一個詞在台灣與中國如何走出兩條路。'
+              tz(
+                '沿著時間找出共同詞源，看同一個詞在台灣與中國如何走出兩條路。',
+                lang,
+              )
             }
           </p>
           <div class="fg-stats">
             <span
               >{
-                en
-                  ? `${fmt.format(counts.featured)} featured terms`
-                  : `${counts.featured} 個精選詞`
+                tz('{n} 個精選詞', lang).replace(
+                  '{n}',
+                  fmt.format(counts.featured),
+                )
               }</span
             >
-            <span>{en ? `${yearSpan} years` : `跨越 ${yearSpan} 年`}</span>
+            <span
+              >{tz('跨越 {n} 年', lang).replace('{n}', String(yearSpan))}</span
+            >
             <span
               >{
-                en
-                  ? `${fmt.format(counts.densityTerms)} dated divergences`
-                  : `${counts.densityTerms} 條可定年的分歧`
+                tz('{n} 條可定年的分歧', lang).replace(
+                  '{n}',
+                  fmt.format(counts.densityTerms),
+                )
               }</span
             >
           </div>
@@ -80,17 +85,13 @@ const dateX = (year: number) =>
       >
         <div class="term-tool-card fg-selector">
           <h2 id="fg-explore-title">
-            {en ? 'Explore the branches' : '探索詞語分支'}
+            {tz('探索詞語分支', lang)}
           </h2>
           <p>
-            {
-              en
-                ? 'Select a term to see where its two forms diverged.'
-                : '選一個詞，看看兩種說法從何時分開。'
-            }
+            {tz('選一個詞，看看兩種說法從何時分開。', lang)}
           </p>
           <label class="fg-select-label">
-            <span>{en ? 'Featured term' : '精選詞語'}</span>
+            <span>{tz('精選詞語', lang)}</span>
             <select id="fg-term">
               {
                 featured.map((d, i) => (
@@ -101,11 +102,7 @@ const dateX = (year: number) =>
               }
             </select>
           </label>
-          <div
-            class="fg-list"
-            id="fg-list"
-            aria-label={en ? 'Featured terms' : '精選詞語'}
-          >
+          <div class="fg-list" id="fg-list" aria-label={tz('精選詞語', lang)}>
             {
               featured.map((d, i) => (
                 <button
@@ -133,7 +130,7 @@ const dateX = (year: number) =>
               return (
                 <article data-fg-branch={i} hidden={i !== 0}>
                   <div class="fg-origin">
-                    <h2>{en ? 'Shared origin' : '共同詞源'}</h2>
+                    <h2>{tz('共同詞源', lang)}</h2>
                     <p>
                       <strong translate="no">{d.origin}</strong> ·{' '}
                       {d.originYear}
@@ -144,7 +141,7 @@ const dateX = (year: number) =>
                       <>
                         <span>
                           <RegionIcon region="tw" />
-                          {en ? 'Taiwan' : '台灣用法'}
+                          {tz('台灣用法', lang)}
                         </span>
                         <strong translate="no" lang="zh-TW">
                           {d.taiwan}
@@ -155,7 +152,7 @@ const dateX = (year: number) =>
                       <>
                         <span>
                           <RegionIcon region="cn" />
-                          {en ? 'China' : '中國用法'}
+                          {tz('中國用法', lang)}
                         </span>
                         <strong translate="no" lang="zh-Hant">
                           {d.china}
@@ -165,9 +162,9 @@ const dateX = (year: number) =>
                   </div>
                   <figure class="fg-timeline">
                     <figcaption>
-                      {en
-                        ? `Divergence · c. ${d.forkYear} · Type ${d.type}`
-                        : `約 ${d.forkYear} 年分歧 · ${d.type} 類`}
+                      {tz('約 {y} 年分歧 · {t} 類', lang)
+                        .replace('{y}', String(d.forkYear))
+                        .replace('{t}', d.type)}
                     </figcaption>
                     <svg viewBox="0 0 860 128" aria-hidden="true">
                       {ticks.map((year) => (
@@ -209,7 +206,7 @@ const dateX = (year: number) =>
                       class="fg-term-link"
                       href={`${prefix}/terminology/${encodeURIComponent(d.pageSlug)}/`}
                     >
-                      {en ? 'Read the term entry' : '查看詞條'} →
+                      {tz('查看詞條', lang)} →
                     </a>
                   )}
                 </article>
@@ -240,11 +237,9 @@ const dateX = (year: number) =>
                   data-decade={cell.decade}
                   aria-expanded="false"
                   aria-controls={`fg-decade-${cell.decade}`}
-                  aria-label={
-                    en
-                      ? `${cell.decade}s, ${cell.total} divergences`
-                      : `${cell.decade} 年代，${cell.total} 條分歧`
-                  }
+                  aria-label={tz('{y} 年代，{n} 條分歧', lang)
+                    .replace('{y}', String(cell.decade))
+                    .replace('{n}', String(cell.total))}
                 >
                   <span class="text-[0.72rem] font-semibold text-[#999] group-hover:text-[#1a1a2e]">
                     {cell.total}
