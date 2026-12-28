@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T22:05:58.887712Z",
+  "lastUpdated": "2026-12-28T22:45:58.511877Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 179,
@@ -35,10 +35,10 @@
       "url": "https://x.com/taiwandotmd/status/2137416014073921918",
       "highlight": "與 Threads 同文＋同一張方圖，連結用百分比編碼的中文網址（UTM s189）；Chrome 裡的 X 預設登在個人帳號，發文前先切到 @taiwandotmd",
       "views_7d": null,
-      "views_latest": null,
+      "views_latest": 417,
       "engagements_7d": null,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 188,
@@ -51,10 +51,10 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
       "highlight": "這個國家的人同時做同一件事，連結自回覆 s188",
       "views_7d": null,
-      "views_latest": null,
+      "views_latest": 271,
       "engagements_7d": null,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 187,
@@ -67,7 +67,7 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
       "highlight": "第一則用 Threads 官方 API 發出的孢子：單圖，連結放第一則自回覆",
       "views_7d": null,
-      "views_latest": 225,
+      "views_latest": 261,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -405,7 +405,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 8321
+      "avgViews": 8323
     },
     {
       "week": "2026-W50",
@@ -422,12 +422,12 @@
     {
       "week": "2026-W52",
       "published": 5,
-      "avgViews": 326
+      "avgViews": 345
     },
     {
       "week": "2026-W53",
       "published": 2,
-      "avgViews": 0
+      "avgViews": 344
     }
   ],
   "harvestStatus": [
@@ -2098,8 +2098,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 27,
       "withinHarvestWindow": false,
-      "harvestCount": 12,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 13,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 178,
@@ -2118,8 +2118,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 25,
       "withinHarvestWindow": false,
-      "harvestCount": 14,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 15,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 180,
@@ -2158,8 +2158,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 6,
       "withinHarvestWindow": true,
-      "harvestCount": 6,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 7,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 184,
@@ -2168,8 +2168,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 6,
       "withinHarvestWindow": true,
-      "harvestCount": 5,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 6,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 185,
@@ -2178,8 +2178,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 6,
       "withinHarvestWindow": true,
-      "harvestCount": 5,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 6,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 186,
@@ -2198,8 +2198,8 @@
       "publishDate": "2026-12-24",
       "daysSincePublish": 5,
       "withinHarvestWindow": true,
-      "harvestCount": 4,
-      "lastHarvest": "2026-12-28 06:42"
+      "harvestCount": 5,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 188,
@@ -2208,8 +2208,8 @@
       "publishDate": "2026-12-28",
       "daysSincePublish": 1,
       "withinHarvestWindow": true,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-29 06:44"
     },
     {
       "n": 189,
@@ -2218,8 +2218,8 @@
       "publishDate": "2026-12-28",
       "daysSincePublish": 1,
       "withinHarvestWindow": true,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-29 06:44"
     }
   ]
 }
