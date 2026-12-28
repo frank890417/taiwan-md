@@ -28,12 +28,12 @@ allowed-tools:
 
    觸發背景：2026-05-17 215434-manual session #74 陳建年 v1 只 grep 片段就寫 blueprint，跳 VERIFY 7 階段 5 條被哲宇 callout「你太過分，是不是完全沒有讀取 spore-pipeline 亂做？？？」。本 hard gate 即為儀器化教訓。
 
-3. **🎯 以終為始：兩條目標準則**（2026-12-23 哲宇 directive）。動筆前先答，定稿後再驗，任一題不過就重寫：
+3. **🎯 以終為始：兩條目標準則**（2026-12-23 哲宇 directive）。定稿時看看哪裡還能寫得更好。
    - **像在說故事，讓人好奇接下來發生什麼。** 反面原話：「描述看不太懂而且不像在想故事 沒能引起好奇心」。圖卡上的說明欄也算。
    - **找到人們的共鳴點。** 原話：「貼文裡可以提到糖漿 大家會很有共鳴🤣」。哏的由來要有明文出處，查不到就不寫由來。
 
-   做法與改寫對照在 `SPORE-WRITING.md` §以終為始。要出 IG 圖文時加讀 `docs/factory/SPORE-IG-PIPELINE.md` 全檔。
-   要發 Facebook 粉專時加讀 `docs/factory/SPORE-FB-PIPELINE.md` 全檔。
+   做法與改寫對照在 `SPORE-WRITING.md` §以終為始。IG 圖文參照 `docs/factory/SPORE-IG-PIPELINE.md` 對應步驟。
+   Facebook 粉專參照 `docs/factory/SPORE-FB-PIPELINE.md` 對應步驟。
 
 4. 嚴格按 5 stage 跑：**PICK → VERIFY → WRITE → SHIP → HARVEST**
    - 每階段每 step 從 canonical 拿不從本 skill 拿

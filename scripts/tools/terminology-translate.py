@@ -25,7 +25,7 @@ china_path, fork_cause, exceptions, glossHash, textHash, model}}。中文一改�
 
 不經模型端點、由雲端訂閱的 session 自己翻時：
   python3 scripts/tools/terminology-translate.py --lang en,ja --export-pending > pending.json
-  python3 scripts/tools/terminology-translate.py --import-json done.json --import-model claude-opus-5-6
+  python3 scripts/tools/terminology-translate.py --import-json done.json --import-model claude-opus-5-5
 匯入走同一套 gate_strict，沒過的不寫入、列出原因，結束碼 1。
 
 長跑可以切段：--max-seconds 到時就存檔收工，下次從沒翻的接著跑。
