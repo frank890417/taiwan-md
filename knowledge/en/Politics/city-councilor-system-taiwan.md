@@ -25,23 +25,23 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-05T22:54:33.869561+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-27T13:40:49+00:00'
 ---
 
 # Councilor System: How It Differs from Legislators, and Why Local Elections Still Use the Old SNTV System
 
-> **30-Second Overview:** On January 12, 2008, Taiwan's 7th Legislative Yuan election adopted the "single-member district two-vote system" for the first time — one ballot for the candidate, one for the party. Legislative seats were slashed from 225 to 113, and the electoral method was completely rewritten. Yet the 16th County and City Councilor elections held before December of that same year still used the "Single Non-Transferable Vote in Multi-member Districts" (SNTV) that had been carried over from the 1980s — each district elects five to ten seats, voters can only select one person, and surplus votes cannot be transferred to same-party candidates. In the same year, with the same voters, and two positions on the same election gazette, two completely different sets of game rules were running. This is not a technical bug; it is the result of systemic reform deliberately stopping halfway. Behind it lie the binding of local factions and the two major parties to the SNTV structure, the high cost of complementary reforms, the failure to forge cross-party consensus — and it remains one of the most underestimated pieces of unfinished business on Taiwan's 30-year path of democratic deepening.
+> **30-Second Overview:** On January 12, 2008, Taiwan's 7th Legislative Yuan election adopted the "single-member district two-vote system" for the first time — one ballot for the candidate, one for the party. Legislative seats were slashed from 225 to 113, and the electoral method was completely rewritten. The 17th regular county and city council elections on December 5, 2009, still used the single non-transferable vote (SNTV). In districts electing several councilors, each voter could still vote for just one candidate, and votes did not transfer to other candidates from the same party. The rules for electing legislators changed while the local system stayed in place. Behind the difference lie the binding of local factions and the two major parties to the SNTV structure, the high cost of complementary reforms, the failure to forge cross-party consensus — and it remains one of the most underestimated pieces of unfinished business on Taiwan's 30-year path of democratic deepening.
 
-## Same Year, Two Systems
+## Legislative Reform and the Unchanged Council System
 
 On January 12, 2008, vote counting for the 7th Legislative Yuan election took place. This was the first time in Taiwan's legislative election history that the "single-member district two-vote system" was used — the nation was divided into 73 district seats, each electing 1 person; additionally, 34 at-large seats were allocated by party vote; 6 indigenous legislative seats were split equally between lowland and highland indigenous peoples, 3 each[^1]. Legislative seats were cut from 225 in the previous term to 113, commonly called "legislative halving"[^2].
 
-On December 13 of the same year, county and city councilor elections were held in all counties and cities except Yunlin and Chiayi (Yunlin and Chiayi had staggered schedules due to 2005 by-elections)[^3]. The same voters received councilor ballots that still used the 1980s local council election system — one district electing 5 to 10 seats, voters could only vote for one person, all candidates ranked by vote count regardless of party affiliation, top vote-getters won[^4].
+The 16th regular county and city council elections took place on December 3, 2005. After the legislative reform took effect, the 17th regular county and city council elections followed on December 5, 2009[^3]. They kept the existing single non-transferable vote system. In a multi-member district, voters still cast one vote each, and their votes did not transfer to other candidates[^4].
 
-Two positions, same year, same group of voters. Legislators used the "single-member district two-vote system" (Mixed-Member Majoritarian, MMM), while councilors used the "multi-member district single non-transferable vote" (Single Non-Transferable Vote, SNTV). These two terms belong to different chapters in electoral system comparative textbooks — one is a mixed system gradually adopted by OECD countries after the 1990s, the other is an old system used in Japan from 1947–1994 that academia later generally assessed as "encouraging factional politics, unfavorable to party consolidation"[^5].
+The two offices were elected under different rules. Legislative elections adopted the "single-member district two-vote system" (Mixed-Member Majoritarian, MMM), while councilors used the "multi-member district single non-transferable vote" (Single Non-Transferable Vote, SNTV). These two terms belong to different chapters in electoral system comparative textbooks — one is a mixed system gradually adopted by OECD countries after the 1990s, the other is an old system used in Japan from 1947–1994 that academia later generally assessed as "encouraging factional politics, unfavorable to party consolidation"[^5].
 
 The legislator side changed. The councilor side didn't.
 
@@ -222,11 +222,11 @@ For detailed system discussion see: [Politics Hub](/politics) · [2026 Nine-in-O
 
 ---
 
-[^1]: [Overview of the 7th Legislative Yuan Election — Central Election Commission](https://www.cec.gov.tw/) — Voting on 2008-01-12, nationwide divided into 73 regional constituencies, 34 party-list seats, 6 indigenous seats (3 plains, 3 mountain).
+[^1]: [Notice of the 7th Legislative Yuan Election — Central Election Commission](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Voting on 2008-01-12, nationwide divided into 73 regional constituencies, 34 party-list seats, 6 indigenous seats (3 plains, 3 mountain).
 
 [^2]: [System Design for Halving Legislative Yuan Seats — Legislative Yuan](https://www.ly.gov.tw/) — The 7th constitutional amendment in 2005 reduced legislative seats from 225 to 113 and extended terms from 3 to 4 years.
 
-[^3]: [Yunlin County Council Election Data — Central Election Commission](https://www.cec.gov.tw/) — Yunlin and Chiayi counties had staggered election schedules due to 2005 speaker vote-buying re-elections, differing from other counties/cities.
+[^3]: [History of County and City Council Elections — Central Election Commission](https://web.cec.gov.tw/central/article/18789) — Records December 3, 2005 as the polling date of the 16th elections and December 5, 2009 as the date of the 17th.
 
 [^4]: [Single Non-Transferable Vote in Multi-Member Districts — Wikipedia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — System rules, historical adopting countries, and academic evaluation overview.
 
