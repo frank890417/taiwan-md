@@ -380,7 +380,7 @@ This article uses 9 public domain / CC-licensed images, all cached at `public/ar
 
 [^38]: [Tatler Asia — National Bubble Tea Day](https://www.tatlerasia.com/dining/drinks/national-bubble-tea-day-zh-hant) — Tatler Asia's record regarding International Bubble Tea Day on April 30 being initiated by the US brand Kung Fu Tea in 2018, and the history of Kung Fu Tea being founded in New York in 2010 by three Taiwanese entrepreneurs.
 
-[^39]: [Business Weekly — A Cup of Bubble Tea Shakes Up Taiwan's New Economic Miracle](https://event.gvm.com.tw/201811_bubble-tea/) — A Business Weekly special feature on the bubble tea economy, including market data such as Taiwan's annual sales of 1.02 billion cups, 44 cups per capita, NT$50 billion in revenue, and the global bubble tea industry expected to reach US$4.3 billion (NT$130 billion) by 2027.
+[^39]: [Global Views Monthly — A Cup of Bubble Tea Shakes Up Taiwan's New Economic Miracle](https://event.gvm.com.tw/201811_bubble-tea/) — A Global Views Monthly special feature on the bubble tea economy, including market data such as Taiwan's annual sales of 1.02 billion cups, 44 cups per capita, NT$50 billion in revenue, and the global bubble tea industry expected to reach US$4.3 billion (NT$130 billion) by 2027.
 
 [^40]: [Ministry of Foreign Affairs NSPP — The Artistry of a Drink: Taiwan's Hand-Shaken Drinks Enthrall the World](https://nspp.mofa.gov.tw/nspp/news.php?unit=406&post=234079) — Official records from the Ministry of Foreign Affairs New Southbound Policy Platform regarding the global expansion of Taiwan's hand-shaken drinks: spanning over 40 countries and 300 cities; including specific expansion timelines for brands like 50 Lan, Gong Cha, and Chun Shui Tang.
 

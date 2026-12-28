@@ -179,7 +179,7 @@ Sự bối rối của vị giáo sư người Đức, thực chất chính là 
 
 - [Đậu phụ thối: Hương thơm kỳ lạ của Trung Quốc](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — Tạp chí Guanghua Đài Loan, 1993
 - [Văn hóa chợ đêm Đài Loan: Không phải truyền thuyết lãng mạn](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — Tạp chí Guanghua Đài Loan
-- [Một ly trà sữa tạo nên kỳ tích kinh tế mới của Đài Loan](https://event.gvm.com.tw/201811_bubble-tea/) — Tạp chí Far Eastern Economic Review (Viễn Kiến)
+- [Một ly trà sữa tạo nên kỳ tích kinh tế mới của Đài Loan](https://event.gvm.com.tw/201811_bubble-tea/) — Tạp chí Global Views Monthly
 - [Ẩm thực đường phố Đài Loan](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — Wikipedia
 - [Bánh xèo ốc là phát minh của Trịnh Thành Công? Nó có liên quan đến một trận chiến ba trăm năm trước không?](https://today.line.me/tw/v2/article/YaYa5DQ) — Tạp chí Du Lữ, 2024
 - [Báo cáo thống kê tiểu thương](https://www.moea.gov.tw/) — Văn phòng Trung tâm Bộ Kinh tế, 2023
