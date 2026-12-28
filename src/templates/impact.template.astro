@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import IncomeHelp from '../components/income/IncomeHelp.astro';
 import { editions, metricsFor, type Edition } from '../utils/impact/reports';
 interface Props {
   edition: Edition;
@@ -175,7 +176,9 @@ const status = coverage.partialYear
                   </p>
                   <figure>
                     <figcaption>
-                      {t('每月瀏覽次數', 'Monthly page views')} · GA4　{period}
+                      {t('每月瀏覽次數', 'Monthly page views')} · GA4　
+                      <span class="when">{coverage.start}</span> –{' '}
+                      <span class="when">{coverage.end}</span>
                     </figcaption>
                     <table>
                       <thead>
@@ -235,7 +238,7 @@ const status = coverage.partialYear
                   <figure>
                     <figcaption>
                       {t('各語言譯文頁數', 'Translated pages by language')} ·
-                      Git　{coverage.end}
+                      Git　<span class="when">{coverage.end}</span>
                     </figcaption>
                     <label class="toggle">
                       <input type="checkbox" />{' '}
@@ -294,12 +297,21 @@ const status = coverage.partialYear
                   )}
                 </p>
               )}
-              <div class="metrics">
+              <div class="metrics" data-count={ids.length}>
                 {ids.map((key) => {
                   const item = m[key];
                   return (
                     <div id={key} data-metric={key}>
-                      <h3>{item.name}</h3>
+                      <div class="label">
+                        <h3>{item.name}</h3>
+                        <IncomeHelp
+                          label={
+                            t('怎麼算：', 'How it is counted: ') + item.name
+                          }
+                        >
+                          <p>{item.definition}</p>
+                        </IncomeHelp>
+                      </div>
                       <strong>
                         {fmt(item.value)}
                         <em>
@@ -310,9 +322,13 @@ const status = coverage.partialYear
                             : item.unit}
                         </em>
                       </strong>
-                      <p>{item.definition}</p>
                       <small>
-                        <a href={item.url}>{item.source}</a> · {item.date}
+                        <a href={item.url}>{item.source}</a> ·{' '}
+                        {item.date
+                          .split(/(\d{4}-\d{2}-\d{2})/)
+                          .map((part, i) =>
+                            i % 2 ? <span class="when">{part}</span> : part,
+                          )}
                       </small>
                     </div>
                   );
@@ -374,7 +390,7 @@ const status = coverage.partialYear
     --sea: #086759;
     --line: #cadcd6;
     --soft: #edf6f1;
-    max-width: 86rem;
+    max-width: 104rem;
     margin: auto;
     padding: clamp(1rem, 4vw, 4rem);
     color: #183833;
@@ -487,6 +503,30 @@ const status = coverage.partialYear
     margin: 0.4rem 0;
     font-weight: 700;
   }
+  .metrics > div {
+    position: relative;
+  }
+  .label {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  h3 {
+    margin: 0.2rem 0 0;
+  }
+  .metrics small {
+    display: block;
+  }
+  .when {
+    white-space: nowrap;
+  }
+  @media (min-width: 1200px) {
+    .metrics[data-count='4'],
+    .metrics[data-count='7'] {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
   em {
     font: 500 1rem system-ui;
     margin-left: 0.25rem;
@@ -540,8 +580,11 @@ const status = coverage.partialYear
   }
   .languages > div {
     display: grid;
-    grid-template-columns: 6rem 1fr 3.6rem;
+    grid-template-columns: 7rem 1fr 3.6rem;
     align-items: center;
+  }
+  .languages span {
+    overflow-wrap: normal;
   }
   .languages b {
     text-align: right;
@@ -564,7 +607,27 @@ const status = coverage.partialYear
   }
   @media (max-width: 620px) {
     .metrics {
-      grid-template-columns: 1fr;
+      gap: 0.6rem;
+    }
+    .metrics > div {
+      padding: 0.8rem 0.75rem;
+      border-radius: 0.8rem;
+    }
+    .metrics h3 {
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+    .metrics strong {
+      font-size: clamp(1.15rem, 5.6vw, 1.6rem);
+      white-space: nowrap;
+    }
+    .metrics em {
+      display: block;
+      margin: 0.15rem 0 0;
+      font-size: 0.82rem;
+    }
+    .metrics small {
+      font-size: 0.78rem;
     }
     .chapters {
       justify-content: flex-start;
@@ -580,7 +643,8 @@ const status = coverage.partialYear
       padding: 0.25rem 0.1rem;
     }
     .languages > div {
-      grid-template-columns: 5rem 1fr 3.4rem;
+      grid-template-columns: 6.6rem 1fr 3.4rem;
+      font-size: 0.92rem;
     }
     figure {
       padding: 0.7rem;

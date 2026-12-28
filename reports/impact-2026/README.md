@@ -31,7 +31,32 @@
 
 ## 實際驗收
 
-只建置四個報告網址，沿用網站 Layout，未複製全站靜態資產。靜態檢查可用 `node tests/impact-static.mjs dist` 重現。
+靜態檢查逐張卡片比對數字、單位、來源連結、截止日與 ⓘ 內的定義，另核對十個月瀏覽量加總等於年度頁面瀏覽、十二種語言加總等於譯文頁數、下載的 JSON 與年度資料完全相同。瀏覽器檢查在 390、1440、1920 三種寬度各開四頁，確認 HTTP 200、無橫向捲動、雙向語言切換、章節跳轉、百分比切換、ⓘ 點開與點外面關閉、ⓘ 說明框不超出畫面、閱讀數字區手機兩欄與寬螢幕四欄、語言名不從字中間斷行。
+
+2026-12-28 在本機開發站重跑（`astro dev --ignore-lock`，再把四頁 HTML 存下給靜態檢查）：
+
+```text
+/impact/ 3 highlights, annual link and language switch OK
+/impact/2026/ 18 metrics, sources, dates, 10 months, 12 languages, JSON and anchors OK
+/en/impact/ 3 highlights, annual link and language switch OK
+/en/impact/2026/ 18 metrics, sources, dates, 10 months, 12 languages, JSON and anchors OK
+390 /impact/ OK
+390 /impact/2026/ OK
+390 /en/impact/ OK
+390 /en/impact/2026/ OK
+1440 /impact/ OK
+1440 /impact/2026/ OK
+1440 /en/impact/ OK
+1440 /en/impact/2026/ OK
+1920 /impact/ OK
+1920 /impact/2026/ OK
+1920 /en/impact/ OK
+1920 /en/impact/2026/ OK
+```
+
+型別檢查 `npx astro check`：`Result (2118 files): 0 errors, 0 warnings`。
+
+前一輪另以只含四個報告網址的正式建置跑過同一支靜態檢查，輸出如下：
 
 ```text
 15:21:11 [build] 4 page(s) built in 772ms
@@ -43,18 +68,24 @@ Annual export identical
 TS OK
 ```
 
-## 畫面與正式站待驗
+重現方式：建好的網站用 `node tests/impact-static.mjs dist`；瀏覽器檢查以 BASE 指定站址、TMPDIR 指定暫存目錄後執行 `node tests/impact-browser.mjs`，截圖寫進 `$TMPDIR/impact-shots`。
 
-預覽工具在選取本機連接埠時中止，尚無截圖。
+## 畫面
 
-```text
-s.bind(('127.0.0.1', 0))
-PermissionError: [Errno 1] Operation not permitted
-```
+照勞保試算頁的做法：每張數字卡的定義收進 ⓘ（沿用 `IncomeHelp` 元件），卡面只留名稱、數字、來源與日期；手機數字卡兩兩並排；1200 像素以上，四項與七項的區塊改四欄，避免最後一列落單；版面最寬放到 104rem，1920 寬時不再只用中間一窄條。截圖已縮成 960 像素寬的 JPEG，畫面右下的工具列是開發站才有的，正式站不會出現。
 
-在可開本機預覽的環境以 BASE 指定本機站址、TMPDIR 指定暫存目錄，執行 `node tests/impact-browser.mjs`。檢查 390 與 1440 像素寬度、雙向切換、章節跳轉與百分比切換，逐張核對 impact-shots 內的畫面後在此補圖。
+| 畫面                      | 檔案                                                                                                                         |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 手機中文年報              | [390-impact-2026.jpg](shots/390-impact-2026.jpg)                                                                             |
+| 手機英文年報              | [390-en-impact-2026.jpg](shots/390-en-impact-2026.jpg)                                                                       |
+| 手機 ⓘ 點開（中文、英文） | [390-impact-2026-help.jpg](shots/390-impact-2026-help.jpg)、[390-en-impact-2026-help.jpg](shots/390-en-impact-2026-help.jpg) |
+| 桌面中文總覽              | [1440-impact.jpg](shots/1440-impact.jpg)                                                                                     |
+| 桌面中文年報              | [1440-impact-2026.jpg](shots/1440-impact-2026.jpg)                                                                           |
+| 寬螢幕中文、英文年報      | [1920-impact-2026.jpg](shots/1920-impact-2026.jpg)、[1920-en-impact-2026.jpg](shots/1920-en-impact-2026.jpg)                 |
 
-以下為預定網址，尚未驗證正式站 HTTP 狀態。
+## 正式站待驗
+
+以下為預定網址，上線後要補驗四頁 HTTP 200，並在此記下結果。
 
 - [中文總覽](https://taiwan.md/impact/)
 - [中文年報](https://taiwan.md/impact/2026/)
