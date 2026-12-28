@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T18:54:02+08:00",
-    "zhCommitHead": "01c7552340",
+    "lastUpdated": "2026-12-28T19:05:44+08:00",
+    "zhCommitHead": "a59c4e9d3d",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1545,
-        "fresh": 1046,
-        "stale": 254,
+        "fresh": 1045,
+        "stale": 255,
         "metadata_stale": 29,
         "missing": 216,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1545,
-        "fresh": 1044,
-        "stale": 253,
+        "fresh": 1043,
+        "stale": 254,
         "metadata_stale": 36,
         "missing": 212,
         "orphan": 0
@@ -37,79 +37,79 @@
       "ko": {
         "total_zh": 1545,
         "fresh": 1040,
-        "stale": 258,
+        "stale": 259,
         "metadata_stale": 31,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1029,
-        "stale": 273,
+        "fresh": 1028,
+        "stale": 274,
         "metadata_stale": 28,
         "missing": 215,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1022,
-        "stale": 277,
+        "fresh": 1021,
+        "stale": 278,
         "metadata_stale": 30,
         "missing": 216,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1038,
-        "stale": 263,
+        "fresh": 1037,
+        "stale": 264,
         "metadata_stale": 25,
         "missing": 219,
         "orphan": 0
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1029,
-        "stale": 264,
+        "fresh": 1028,
+        "stale": 265,
         "metadata_stale": 37,
         "missing": 215,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1545,
-        "fresh": 1049,
-        "stale": 252,
+        "fresh": 1048,
+        "stale": 253,
         "metadata_stale": 27,
         "missing": 217,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1014,
-        "stale": 286,
+        "fresh": 1013,
+        "stale": 287,
         "metadata_stale": 33,
         "missing": 212,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1545,
-        "fresh": 1009,
-        "stale": 295,
+        "fresh": 1008,
+        "stale": 296,
         "metadata_stale": 26,
         "missing": 215,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1545,
-        "fresh": 1028,
-        "stale": 277,
+        "fresh": 1027,
+        "stale": 278,
         "metadata_stale": 26,
         "missing": 214,
         "orphan": 0
       },
       "de": {
         "total_zh": 1545,
-        "fresh": 994,
-        "stale": 279,
+        "fresh": 993,
+        "stale": 280,
         "metadata_stale": 58,
         "missing": 214,
         "orphan": 0
@@ -46201,10 +46201,10 @@
     },
     "Technology/大宇雙劍.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:99d1ed1be7085b4c",
-        "bodyHash": "sha256:6aa8eb64a1458368"
+        "lastCommit": "eaad962a",
+        "lastModified": "2026-12-28T16:02:18+08:00",
+        "contentHash": "sha256:9c8e98348d5660f5",
+        "bodyHash": "sha256:266fc36f9d419849"
       },
       "translations": {
         "en": {
@@ -46221,8 +46221,8 @@
           "bytes": 35688,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "ja": {
           "path": "ja/Technology/softstar-twin-classics.md",
@@ -46238,8 +46238,8 @@
           "bytes": 37393,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "ko": {
           "path": "ko/Technology/softstar-twin-classics.md",
@@ -46255,8 +46255,8 @@
           "bytes": 36216,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "es": {
           "path": "es/Technology/softstar-twin-classics.md",
@@ -46272,8 +46272,8 @@
           "bytes": 39193,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "fr": {
           "path": "fr/Technology/softstar-twin-classics.md",
@@ -46289,8 +46289,8 @@
           "bytes": 40321,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "vi": {
           "path": "vi/Technology/softstar-twin-classics.md",
@@ -46306,8 +46306,8 @@
           "bytes": 43192,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "id": {
           "path": "id/Technology/softstar-twin-classics.md",
@@ -46323,8 +46323,8 @@
           "bytes": 36531,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "pt": {
           "path": "pt/Technology/softstar-twin-classics.md",
@@ -46340,8 +46340,8 @@
           "bytes": 36040,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "hi": {
           "path": "hi/Technology/softstar-twin-classics.md",
@@ -46357,8 +46357,8 @@
           "bytes": 73597,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "ar": {
           "path": "ar/Technology/softstar-twin-classics.md",
@@ -46374,8 +46374,8 @@
           "bytes": 49566,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "ru": {
           "path": "ru/Technology/softstar-twin-classics.md",
@@ -46391,8 +46391,8 @@
           "bytes": 55486,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         },
         "de": {
           "path": "de/Technology/softstar-twin-classics.md",
@@ -46408,8 +46408,8 @@
           "bytes": 37206,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→28)"
         }
       }
     },
@@ -48084,7 +48084,21 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Art/cloud-gate-dance-theatre.md",
+          "translatedFrom": "Art/雲門舞集.md",
+          "sourceCommitSha": "da751a1f65",
+          "sourceContentHash": "sha256:9cffde5d8defb97f",
+          "sourceBodyHash": "sha256:77b00028fa0831ed",
+          "translatedAt": "2026-12-28T10:55:40.889525+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 52,
+          "bytes": 47038,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Art/cloud-gate-dance-theatre.md",
@@ -286109,8 +286123,8 @@
           "sourceContentHash": "sha256:318fb94bfff44c6d",
           "sourceBodyHash": "sha256:4b8683d7b6b66383",
           "translatedAt": "2026-12-28T07:22:18+08:00",
-          "translationLastCommit": "f4892bab",
-          "translationLastModified": "2026-09-19T11:51:58+08:00",
+          "translationLastCommit": "b9a0258e",
+          "translationLastModified": "2026-12-28T18:54:02+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 29214,
@@ -294171,8 +294185,8 @@
           "sourceContentHash": "sha256:f802ed527ed13b20",
           "sourceBodyHash": "sha256:598097e97e8a55c6",
           "translatedAt": "2026-12-28T10:44:12.195798+00:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "b9a0258e",
+          "translationLastModified": "2026-12-28T18:54:02+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 22538,
