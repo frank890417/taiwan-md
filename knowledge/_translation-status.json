@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T20:29:07+08:00",
-    "zhCommitHead": "6b62dcbeec",
+    "lastUpdated": "2026-12-28T20:49:40+08:00",
+    "zhCommitHead": "514d5e3d50",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -44,50 +44,50 @@
       },
       "es": {
         "total_zh": 1545,
-        "fresh": 1029,
+        "fresh": 1030,
         "stale": 274,
-        "metadata_stale": 28,
+        "metadata_stale": 27,
         "missing": 214,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1545,
-        "fresh": 1022,
+        "fresh": 1023,
         "stale": 278,
-        "metadata_stale": 30,
+        "metadata_stale": 29,
         "missing": 215,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1038,
+        "fresh": 1039,
         "stale": 264,
-        "metadata_stale": 25,
+        "metadata_stale": 24,
         "missing": 218,
         "orphan": 0
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1029,
+        "fresh": 1030,
         "stale": 265,
-        "metadata_stale": 37,
+        "metadata_stale": 36,
         "missing": 214,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1545,
-        "fresh": 1049,
+        "fresh": 1050,
         "stale": 253,
         "metadata_stale": 27,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1545,
-        "fresh": 1013,
+        "fresh": 1014,
         "stale": 287,
         "metadata_stale": 33,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "ar": {
@@ -38122,21 +38122,19 @@
         "id": {
           "path": "id/Technology/taiwan-ai-in-daily-life.md",
           "translatedFrom": "Technology/台灣AI日常.md",
-          "sourceCommitSha": "072283df36",
-          "sourceContentHash": "sha256:0afec5a8b27c65c2",
+          "sourceCommitSha": "10179c6a3a",
+          "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
-          "translatedAt": "2026-12-12T15:57:02.156371+00:00",
+          "translatedAt": "2026-12-28T12:30:59.084423+00:00",
           "translationLastCommit": "7476a330",
           "translationLastModified": "2026-12-13T01:15:44+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 18748,
+          "bytes": 18792,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/taiwan-ai-in-daily-life.md",
@@ -197687,8 +197685,8 @@
           "sourceContentHash": "sha256:fe5807d6f1632b74",
           "sourceBodyHash": "sha256:cad56094d9437abb",
           "translatedAt": "2026-12-28T12:07:42.166347+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "514d5e3d",
+          "translationLastModified": "2026-12-28T20:29:08+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 48416,
@@ -197772,7 +197770,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Food/ginger-duck.md",
+          "translatedFrom": "Food/薑母鴨與冬令進補.md",
+          "sourceCommitSha": "2379d5f295",
+          "sourceContentHash": "sha256:fe5807d6f1632b74",
+          "sourceBodyHash": "sha256:cad56094d9437abb",
+          "translatedAt": "2026-12-28T12:40:09.933263+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 95267,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Food/ginger-duck.md",
@@ -206157,59 +206169,53 @@
         "es": {
           "path": "es/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T16:23:52.188768+00:00",
+          "translatedAt": "2026-12-28T12:29:35.778023+00:00",
           "translationLastCommit": "7105b066",
           "translationLastModified": "2026-11-19T01:55:53+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 40659,
+          "bytes": 40971,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T16:55:23.935933+00:00",
+          "translatedAt": "2026-12-28T12:30:04.878346+00:00",
           "translationLastCommit": "71410254",
           "translationLastModified": "2026-11-19T01:42:38+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 41577,
+          "bytes": 41855,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-18T15:04:48.554038+00:00",
+          "translatedAt": "2026-12-28T12:30:31.763895+00:00",
           "translationLastCommit": "fb926536",
           "translationLastModified": "2026-11-18T23:52:50+08:00",
           "inferred": false,
           "footnoteDefs": 28,
-          "bytes": 43779,
+          "bytes": 44214,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/gua-bao.md",
@@ -255733,8 +255739,8 @@
           "sourceContentHash": "sha256:8ebacbb01d3ffb63",
           "sourceBodyHash": "sha256:13902db3f781a162",
           "translatedAt": "2026-12-28T10:45:00.252538+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "514d5e3d",
+          "translationLastModified": "2026-12-28T20:29:08+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 49361,
@@ -255801,7 +255807,21 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Geography/kenting.md",
+          "translatedFrom": "Geography/墾丁.md",
+          "sourceCommitSha": "1fdb5f3075",
+          "sourceContentHash": "sha256:8ebacbb01d3ffb63",
+          "sourceBodyHash": "sha256:13902db3f781a162",
+          "translatedAt": "2026-12-28T12:31:20.160455+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 49468,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
