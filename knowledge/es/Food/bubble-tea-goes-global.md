@@ -88,7 +88,7 @@ En abril de ese mismo año, usuarios tailandeses y chinos discutieron en Twitter
 - [Té de burbujas](/es/food/bubble-tea/): las versiones de Chun Shui Tang y Hanlin Tea Room, y cómo un cuenco de perlas de tapioca acabó en el té con leche.
 - [Cultura de las bebidas agitadas a mano en Taiwán](/es/food/hand-shaken-drink-culture/): el nivel de dulzor, el hielo y la intensa competencia entre los locales de barrio que define el mercado taiwanés.
 - [El té Puchung de Mingjian](/es/food/mingjian-puchung-tea/): de dónde viene el té Sijichun que se sirve en estos locales.
-- [Promoción turística y marca país](/economy/觀光行銷與國家品牌/) (en chino): qué quiere Taiwán que recuerden los visitantes internacionales y qué ha intentado más allá del té de burbujas.
+- [Promoción turística y marca país](/es/economy/tourism-marketing-and-nation-branding/): qué quiere Taiwán que recuerden los visitantes internacionales y qué ha intentado más allá del té de burbujas.
 
 ## Referencias
 
