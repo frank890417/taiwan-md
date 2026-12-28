@@ -978,10 +978,17 @@ const faqLD = {
   }
 
   /* ── 正文 ── */
+  /* 手機只有一欄：欄寬鎖在容器內（minmax(0, 1fr)）。原本的隱含 auto 欄會被
+     側欄的最小寬度撐開，WebKit 的搜尋框自帶約 395px 寬，整欄被撐到 440px，
+     360–430 寬的手機右側文字被切掉（2026-12-28 耳返回報）。 */
   .td-grid {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 3rem;
     padding-top: 2.25rem;
+  }
+  .td-side {
+    min-width: 0;
   }
   .td-main {
     min-width: 0;
@@ -1210,6 +1217,7 @@ const faqLD = {
   }
   .td-find input {
     flex: 1;
+    width: 0; /* 不用瀏覽器給搜尋框的預設寬度，寬度全由 flex 分配 */
     min-width: 0;
     height: 2.75rem;
     padding-inline: 0.8rem;
