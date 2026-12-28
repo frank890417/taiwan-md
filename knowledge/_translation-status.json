@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T06:03:09+08:00",
-    "zhCommitHead": "5f2637ae38",
+    "lastUpdated": "2026-12-29T06:21:13+08:00",
+    "zhCommitHead": "92a51e614f",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -29,18 +29,18 @@
       },
       "ja": {
         "total_zh": 1545,
-        "fresh": 1048,
+        "fresh": 1049,
         "stale": 252,
         "metadata_stale": 35,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1545,
-        "fresh": 1046,
+        "fresh": 1047,
         "stale": 257,
         "metadata_stale": 31,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "es": {
@@ -14273,8 +14273,8 @@
           "sourceContentHash": "sha256:456b4dd1f2cee7c5",
           "sourceBodyHash": "sha256:6ee96654fce388e0",
           "translatedAt": "2026-12-28T20:22:53.149160+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bd6e4954",
+          "translationLastModified": "2026-12-29T06:03:09+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 90921,
@@ -32749,10 +32749,38 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Technology/ic-substrates-and-passive-components.md",
+          "translatedFrom": "Technology/載板與被動元件晶片背後的隱形冠軍.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:a1c39e0e556f1367",
+          "sourceBodyHash": "sha256:6e0b218678e38174",
+          "translatedAt": "2026-12-28T22:03:26.982201+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 53964,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Technology/ic-substrates-and-passive-components.md",
+          "translatedFrom": "Technology/載板與被動元件晶片背後的隱形冠軍.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:a1c39e0e556f1367",
+          "sourceBodyHash": "sha256:6e0b218678e38174",
+          "translatedAt": "2026-12-28T22:12:01.979498+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 48903,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -47456,8 +47484,8 @@
           "sourceContentHash": "sha256:9c8e98348d5660f5",
           "sourceBodyHash": "sha256:266fc36f9d419849",
           "translatedAt": "2026-12-28T21:39:50.936474+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "bd6e4954",
+          "translationLastModified": "2026-12-29T06:03:09+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 64327,
@@ -301317,10 +301345,10 @@
     },
     "Culture/台灣的跨年.md": {
       "zh": {
-        "lastCommit": "f0f0d9d4",
-        "lastModified": "2026-12-28T12:17:53+08:00",
-        "contentHash": "sha256:e6c49e1ba112c338",
-        "bodyHash": "sha256:0feea8ed40ab0001"
+        "lastCommit": "ee10655e",
+        "lastModified": "2026-12-29T06:11:42+08:00",
+        "contentHash": "sha256:de9e5c7ff172894f",
+        "bodyHash": "sha256:ee1008fe3a30f4ca"
       },
       "translations": {
         "en": {
