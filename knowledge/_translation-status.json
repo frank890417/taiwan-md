@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T20:18:13+08:00",
-    "zhCommitHead": "3129a28822",
+    "lastUpdated": "2026-12-28T20:29:07+08:00",
+    "zhCommitHead": "6b62dcbeec",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1545,
-        "fresh": 1040,
-        "stale": 259,
+        "fresh": 1041,
+        "stale": 258,
         "metadata_stale": 31,
         "missing": 215,
         "orphan": 0
@@ -38200,8 +38200,8 @@
           "sourceContentHash": "sha256:ac160182f97bb92b",
           "sourceBodyHash": "sha256:4be23294d5e61459",
           "translatedAt": "2026-12-28T12:06:27.491320+00:00",
-          "translationLastCommit": "72a699dc",
-          "translationLastModified": "2026-12-13T01:32:59+08:00",
+          "translationLastCommit": "6b62dcbe",
+          "translationLastModified": "2026-12-28T20:18:13+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 32718,
@@ -171320,19 +171320,19 @@
         "ko": {
           "path": "ko/People/ming-hua-yuan.md",
           "translatedFrom": "People/明華園.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:ebe4d277504f2738",
-          "sourceBodyHash": "sha256:ad65be5d0003de06",
-          "translatedAt": "2026-11-27T02:24:24.854027+00:00",
+          "sourceCommitSha": "f77bdba8dc",
+          "sourceContentHash": "sha256:96ba142abdfdf763",
+          "sourceBodyHash": "sha256:9f0548080856e8b0",
+          "translatedAt": "2026-12-28T12:18:37.902581+00:00",
           "translationLastCommit": "758c2605",
           "translationLastModified": "2026-12-25T08:21:20+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 12022,
+          "footnoteDefs": 40,
+          "bytes": 45409,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (40→5)"
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "es": {
           "path": "es/People/ming-hua-yuan.md",
@@ -206292,8 +206292,8 @@
           "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
           "translatedAt": "2026-12-28T10:43:01.605777+00:00",
-          "translationLastCommit": "891afb3c",
-          "translationLastModified": "2026-11-19T00:35:02+08:00",
+          "translationLastCommit": "6b62dcbe",
+          "translationLastModified": "2026-12-28T20:18:13+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 56430,
