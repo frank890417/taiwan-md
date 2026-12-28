@@ -1,5 +1,20 @@
 export const contributeUI = {
   en: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'I Want to Contribute — Taiwan.md',
     'contribute.meta.description':
@@ -608,6 +623,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Discussion',
   },
   ja: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': '貢献したい — Taiwan.md',
     'contribute.meta.description':
@@ -1213,6 +1243,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'ディスカッション',
   },
   ko: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': '기여하기 — Taiwan.md',
     'contribute.meta.description':
@@ -1819,6 +1864,21 @@ export const contributeUI = {
     'contribute.cli.discussion': '토론',
   },
   vi: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'Tôi muốn đóng góp — Taiwan.md',
     'contribute.meta.description':
@@ -2441,6 +2501,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Thảo luận',
   },
   id: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'Saya Ingin Berkontribusi — Taiwan.md',
     'contribute.meta.description':
@@ -3065,6 +3140,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Diskusi',
   },
   pt: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'Quero contribuir — Taiwan.md',
     'contribute.meta.description':
@@ -3693,6 +3783,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Discussão',
   },
   hi: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'मैं योगदान देना चाहता/चाहती हूँ — Taiwan.md',
     'contribute.meta.description':
@@ -4315,6 +4420,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'चर्चा',
   },
   ar: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'أريد المساهمة — Taiwan.md',
     'contribute.meta.description':
@@ -4923,6 +5043,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'نقاش',
   },
   ru: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'Я хочу внести вклад — Taiwan.md',
     'contribute.meta.description':
@@ -5543,6 +5678,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Обсуждение',
   },
   de: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     // Meta
     'contribute.meta.title': 'Ich möchte mitwirken — Taiwan.md',
     'contribute.meta.description':
@@ -6744,6 +6894,21 @@ export const contributeUI = {
     'contribute.cli.discussion': '討論',
   },
   es: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     'contribute.meta.title': 'Quiero Contribuir — Taiwan.md',
     'contribute.meta.description':
       'No se necesitan conocimientos de programación. Puedes ayudar al mundo a comprender Taiwán.',
@@ -7303,6 +7468,21 @@ export const contributeUI = {
     'contribute.cli.discussion': 'Discusión',
   },
   fr: {
+    // AI Assistant Participation
+    'contribute.aiassistant.title': '🤖 Participate with your AI assistant',
+    'contribute.aiassistant.desc': 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.',
+    'contribute.aiassistant.light.title': 'Light: patrol and suggest',
+    'contribute.aiassistant.light1': 'Daily patrol of social mentions, new posts only, always with original links',
+    'contribute.aiassistant.light2': 'One verified article topic a day, with angle and sources',
+    'contribute.aiassistant.light3': 'Terminology watch: Taiwan vs. mainland wording, both sides verified',
+    'contribute.aiassistant.light4': 'Morning briefing: unreplied messages and opportunities',
+    'contribute.aiassistant.adv.title': 'Advanced: write and open PRs',
+    'contribute.aiassistant.adv1': 'Draft one light social post a day; you decide whether to post, then it records the URL back',
+    'contribute.aiassistant.adv2': 'With your authorization, write verified articles or term entries and open PRs',
+    'contribute.aiassistant.adv3': 'Track PR status and CI, fix mechanical issues, surface decisions to you',
+    'contribute.aiassistant.adv4': 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only',
+    'contribute.aiassistant.start': 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.',
+
     'contribute.meta.title': 'Je veux contribuer — Taiwan.md',
     'contribute.meta.description':
       'Aucune compétence en programmation requise. Vous pouvez aider le monde à comprendre Taïwan.',
