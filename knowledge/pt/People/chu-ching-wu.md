@@ -1,6 +1,6 @@
 ---
 title: 'Chu Kinh-wu: Co-descobridor da supercondutividade de alta temperatura (Tc=93K) que rompeu a barreira do nitrogênio líquido em 1987'
-description: 'Co-descobridor na área de supercondutividade de alta temperatura. Nascido em Hunan e criado em Taiwan, graduou-se em Física pela Universidade Nacional Sun Yat-sen e obteve seu doutorado nos Estados Unidos. Desde 1979, lidera uma equipe de pesquisa em supercondutividade na Universidade de Houston. Em janeiro de 1987, descobriu o óxido de ítrio, bário e cobre com temperatura crítica de 93K, rompendo pela primeira vez a barreira da temperatura do nitrogênio líquido e permitindo que a supercondutividade de alta temperatura passasse dos laboratórios de ponta para a viabilidade industrial. Foi reitor da Universidade de Ciência e Tecnologia de Hong Kong entre 2001 e 2009. Aos 85 anos, em 2026, publicou um novo avanço de Tc=151K no Proceedings of the National Academy of Sciences dos EUA, sem nunca abandonar a busca pela curva ascendente da temperatura.'
+description: 'Co-descobridor na área de supercondutividade de alta temperatura. Nascido em Hunan e criado em Taiwan, graduou-se em Física pela Universidade Nacional Sun Yat-sen e obteve seu doutorado nos Estados Unidos. Desde 1979, lidera uma equipe de pesquisa em supercondutividade na Universidade de Houston. Em janeiro de 1987, descobriu o óxido de ítrio, bário e cobre com temperatura crítica de 93K, rompendo pela primeira vez a barreira da temperatura do nitrogênio líquido e permitindo que a supercondutividade de alta temperatura passasse dos laboratórios de ponta para a viabilidade industrial. Foi reitor da Universidade de Ciência e Tecnologia de Hong Kong entre 2001 e 2009. Em março de 2026, aos 84 anos, publicou um novo avanço de Tc=151K no Proceedings of the National Academy of Sciences dos EUA, sem nunca abandonar a busca pela curva ascendente da temperatura.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -29,7 +29,7 @@ patchedBy: 'ollama:gemma4:26b'
 
 # Paul Chu (朱經武): 1987, ruptura da barreira do nitrogênio líquido, co-descobridor da supercondutividade de alta temperatura Tc=93K
 
-> **Visão geral em 30 segundos:** Paul Chu nasceu em 1941 em Hunan, formou-se no Departamento de Física da Universidade Nacional Cheng Kung e foi para os EUA, onde obteve o doutorado em Física pela Universidade da Califórnia em San Diego. [^1] Em janeiro de 1987, sua equipe na Universidade de Houston, em conjunto com Wu Mao-kun (Universidade do Alabama), descobriu que o óxido de ítrio-bário-cobre (YBCO) atingia Tc=93K, superando pela primeira vez a temperatura do nitrogênio líquido (77K) e abrindo a era da supercondutividade de alta temperatura. [^2] De julho de 2001 a 2009, foi reitor da Universidade de Ciência e Tecnologia de Hong Kong. [^3] Em março de 2026, publicou na PNAS um novo avanço com Tc=151K, [^4] aos 85 anos ainda ativo na pesquisa.
+> **Visão geral em 30 segundos:** Paul Chu nasceu em 1941 em Hunan, formou-se no Departamento de Física da Universidade Nacional Cheng Kung e foi para os EUA, onde obteve o doutorado em Física pela Universidade da Califórnia em San Diego. [^1] Em janeiro de 1987, sua equipe na Universidade de Houston, em conjunto com Wu Mao-kun (Universidade do Alabama), descobriu que o óxido de ítrio-bário-cobre (YBCO) atingia Tc=93K, superando pela primeira vez a temperatura do nitrogênio líquido (77K) e abrindo a era da supercondutividade de alta temperatura. [^2] De julho de 2001 a 2009, foi reitor da Universidade de Ciência e Tecnologia de Hong Kong. [^3] Em março de 2026, publicou na PNAS um novo avanço com Tc=151K, [^4] quando ainda pesquisava aos 84 anos.
 
 ## 1941, de Hunan a Taiwan
 
@@ -53,17 +53,17 @@ A ruptura de 1987 desencadeou uma onda de "febre supercondutora": o _New York Ti
 
 ## Reitor da Universidade de Ciência e Tecnologia de Hong Kong: julho de 2001 a 2009
 
-Em 1º de julho de 2001, Chu assumiu como terceiro reitor da Universidade de Ciência e Tecnologia de Hong Kong, cargo que ocupou até 2009. [^3] Durante o mandato, impulsionou o desenvolvimento na área de ciências físicas e elevou a posição internacional da universidade. Após deixar o cargo, retornou à Universidade de Houston para continuar sua pesquisa.
+Em 1º de julho de 2001, Chu assumiu como segundo reitor da Universidade de Ciência e Tecnologia de Hong Kong, cargo que ocupou até 2009. [^3] Durante o mandato, impulsionou o desenvolvimento na área de ciências físicas e elevou a posição internacional da universidade. Após deixar o cargo, retornou à Universidade de Houston para continuar sua pesquisa.
 
 O papel de reitor transformou Chu de pesquisador em construtor institucional. Em sua gestão, manteve o fortalecimento do perfil de universidade de pesquisa, com avanços em física, engenharia e negócios. Essa travessia — de medir temperaturas críticas no laboratório a planejar a estratégia universitária no gabinete administrativo — é a transição mais incomum de sua carreira, e demonstra que sua capacidade não se limitava ao desenho experimental.
 
 ## Tc=151K: o novo avanço na PNAS 2026
 
-Em março de 2026, Chu publicou nos _Anais da Academia Nacional de Ciências dos EUA_ (PNAS) um artigo relatando a realização de temperatura crítica supercondutora de 151K em novo material. [^4] 151 K ainda está abaixo da temperatura de sublimação do gelo seco (cerca de 195 K à pressão de uma atmosfera) e requer resfriamento, mas o avanço amplia ainda mais a faixa de temperatura de aplicação dos materiais supercondutores.
+Em março de 2026, Chu e seus coautores publicaram nos _Anais da Academia Nacional de Ciências dos EUA_ (PNAS) um estudo sobre o cuprato supercondutor já conhecido HgBa₂Ca₂Cu₃O₈₊δ (Hg1223). Após pressurizar a amostra e aliviar rapidamente a pressão a baixa temperatura, obtiveram uma temperatura de transição supercondutora de até 151 K à pressão ambiente. [^4] Essa temperatura ainda é inferior à de sublimação do gelo seco (cerca de 195 K a uma atmosfera), de modo que a amostra precisa ser resfriada a uma temperatura mais baixa.
 
 O Tc subiu de 93K (1987) para 151K (2026); esses 39 anos de progresso mostram que a pesquisa em supercondutividade de alta temperatura ainda não chegou ao fim. Cada novo recorde de Tc reabre a pergunta: "A supercondutividade em temperatura ambiente é possível?" Uma vez alcançada, transformará radicalmente a infraestrutura de custos em transmissão de energia, transporte por levitação magnética, computação quântica e outros campos.
 
-Quando o resultado foi publicado, Chu tinha 85 anos e ainda chefiava seu laboratório na Universidade de Houston.
+Quando o resultado foi publicado, Chu tinha 84 anos e ainda chefiava seu laboratório na Universidade de Houston.
 
 ## Identidade Acadêmica e Honrarias
 
@@ -81,7 +81,7 @@ Suas honrarias acadêmicas incluem: Acadêmico da Academia Sinica (1994), membro
 >
 > O mandato de Chu Jing-wu como reitor da Universidade de Ciência e Tecnologia de Hong Kong (2001–2009) deu a ele, além de sua identidade como físico de origem taiwanesa, o papel de construtor de instituições de ensino superior na Ásia. A coexistência dessas duas identidades representa uma trajetória típica da mobilidade global de talentos técnicos de Taiwan entre as décadas de 1970 e 2000: formação básica em Taiwan, pesquisa nos EUA e construção de sistemas em outras regiões da Ásia.
 >
-> O fato de ele ainda publicar artigos na PNAS aos 85 anos, em 2026, é por si só uma declaração sobre a vitalidade científica: a pesquisa em supercondutividade não terminou, e ele também não.
+> O fato de ele ter publicado um artigo na PNAS aos 84 anos, em março de 2026, é por si só uma declaração sobre a vitalidade científica: a pesquisa em supercondutividade não terminou, e ele também não.
 >
 > Da física na Universidade Nacional Cheng Kung à Universidade da Califórnia, San Diego; da Universidade de Houston à Universidade de Ciência e Tecnologia de Hong Kong; a trajetória de Chu Jing-wu é um modelo padrão da mobilidade global de talentos técnicos taiwaneses, ao mesmo tempo em que se torna uma exceção não padronizada devido àqueles 93K de 1987. Sua história demonstra que caminhos padronizados podem levar a resultados não padronizados, desde que se invista tempo suficiente no problema correto.
 
@@ -93,12 +93,12 @@ Entre a descoberta de 1987 e o artigo na PNAS de 2026, passaram-se 39 anos. Ness
 
 ## Referências
 
-[^1]: [Wikipédia: Paul Chu](https://zh.wikipedia.org/wiki/朱經武) — Confirma nascimento em 1941, graduação em Física na Universidade Nacional Cheng Kung, doutorado na Universidade da Califórnia em San Diego, professor na Universidade de Houston, acadêmico da Academia Sinica (1994).
+[^1]: [Wikipédia: Paul Chu](https://zh.wikipedia.org/wiki/朱經武) — Confirma nascimento em 1941, graduação em Física na Universidade Nacional Cheng Kung, doutorado na Universidade da Califórnia em San Diego, professor na Universidade de Houston, acadêmico da Academia Sinica (1994). · [Anuário de 2016 da TWAS: Paul Chu](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
 
 [^2]: [ETHW: Marcos da supercondutividade de alta temperatura (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Confirma ruptura do YBCO Tc=93K em janeiro de 1987, Chu (Universidade de Houston) e Wu Mao-kun (Universidade do Alabama) como co-descobridores, publicação no _Physical Review Letters_.
 
-[^3]: [Universidade de Ciência e Tecnologia de Hong Kong: Reitores anteriores](https://www.ust.hk/) — Confirma posse de Chu como reitor em 1º de julho de 2001, mandato até 2009.
+[^3]: [HKUST: Posse do segundo reitor](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Documenta a posse de Chu como segundo presidente em 1º de julho de 2001. · [Universidade de Houston: Retorno de Chu em 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
 
-[^4]: [China Times: Chu atinge Tc=151K na PNAS 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408) — Contém artigo da PNAS de março de 2026 e reportagem do novo recorde Tc=151K.
+[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Relata uma temperatura de transição de até 151 K à pressão ambiente após a descompressão rápida. · [China Times: Chu atinge Tc=151K na PNAS 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
 
 [^5]: [Academia Sinica: Dados do acadêmico Paul Chu](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Confirma condição de acadêmico e registro de contribuições acadêmicas.

@@ -1,6 +1,6 @@
 ---
 title: 'Chu Ching-wu: Co-descubridor de la superconductividad de alta temperatura con Tc=93K que superó la temperatura del nitrógeno líquido en 1987'
-description: 'Co-descubridor en el campo de la superconductividad de alta temperatura. Nacido en Hunan y criado en Taiwán, se graduó en Física por la Universidad Nacional Sun Yat-sen antes de obtener su doctorado en Estados Unidos. Desde 1979, lideró un equipo de investigación en superconductividad en la Universidad de Houston. En enero de 1987, descubrió el óxido de itrio, bario y cobre con una temperatura crítica de 93K, superando por primera vez el umbral de la temperatura del nitrógeno líquido y permitiendo que la superconductividad de alta temperatura pasara de los laboratorios de élite a la viabilidad industrial. Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong entre 2001 y 2009. A los 85 años, en marzo de 2026, publicó un nuevo avance de Tc=151K en el PNAS, sin haber abandonado nunca esa curva de temperaturas en constante ascenso.'
+description: 'Co-descubridor en el campo de la superconductividad de alta temperatura. Nacido en Hunan y criado en Taiwán, se graduó en Física por la Universidad Nacional Sun Yat-sen antes de obtener su doctorado en Estados Unidos. Desde 1979, lideró un equipo de investigación en superconductividad en la Universidad de Houston. En enero de 1987, descubrió el óxido de itrio, bario y cobre con una temperatura crítica de 93K, superando por primera vez el umbral de la temperatura del nitrógeno líquido y permitiendo que la superconductividad de alta temperatura pasara de los laboratorios de élite a la viabilidad industrial. Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong entre 2001 y 2009. A los 84 años, en marzo de 2026, publicó un nuevo avance de Tc=151K en el PNAS, sin haber abandonado nunca esa curva de temperaturas en constante ascenso.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,7 +28,7 @@ translatedAt: '2026-11-27T02:22:17.299803+00:00'
 
 # Chu Ching-wu: co-descubridor de superconductividad a alta temperatura con Tc=93K, superando el umbral del nitrógeno líquido en 1987
 
-> **Resumen en 30 segundos:** Chu Ching-wu nació en Hunan en 1941, se graduó en la carrera de Física de la Universidad Nacional de Cheng Kung (NCKU) y viajó a Estados Unidos, donde obtuvo el doctorado en Física por la Universidad de California en San Diego.[^1] En enero de 1987, su equipo en la Universidad de Houston y el equipo de Wu Maw-kun (Universidad de Alabama) descubrieron de forma independiente que el óxido de itrio-bario-cobre (YBCO) alcanzaba una temperatura crítica de 93K, superando por primera vez el punto de ebullición del nitrógeno líquido (77K) e inaugurando la era de la superconductividad a alta temperatura.[^2] Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong desde julio de 2001 hasta 2009.[^3] En marzo de 2026 publicó en PNAS un nuevo hito con Tc=151K,[^4] manteniéndose activo en investigación a los 85 años.
+> **Resumen en 30 segundos:** Chu Ching-wu nació en Hunan en 1941, se graduó en la carrera de Física de la Universidad Nacional de Cheng Kung (NCKU) y viajó a Estados Unidos, donde obtuvo el doctorado en Física por la Universidad de California en San Diego.[^1] En enero de 1987, su equipo en la Universidad de Houston y el equipo de Wu Maw-kun (Universidad de Alabama) descubrieron de forma independiente que el óxido de itrio-bario-cobre (YBCO) alcanzaba una temperatura crítica de 93K, superando por primera vez el punto de ebullición del nitrógeno líquido (77K) e inaugurando la era de la superconductividad a alta temperatura.[^2] Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong desde julio de 2001 hasta 2009.[^3] En marzo de 2026 publicó en PNAS un nuevo hito con Tc=151K,[^4] cuando tenía 84 años y aún se dedicaba a la investigación.
 
 ## 1941: de Hunan a Taiwán
 
@@ -52,17 +52,17 @@ El avance superconductor de 1987 generó una ola de entusiasmo: _The New York Ti
 
 ## Rector de la Universidad de Ciencia y Tecnología de Hong Kong: julio de 2001 a 2009
 
-El 1 de julio de 2001, Chu Ching-wu asumió el cargo de tercer rector de la Universidad de Ciencia y Tecnología de Hong Kong (HKUST), desempeñándose hasta 2009.[^3] Durante su mandato impulsó el desarrollo en el área de ciencias físicas y elevó el perfil internacional de la universidad. Tras concluir su rectorado, regresó a la Universidad de Houston para continuar su labor investigadora.
+El 1 de julio de 2001, Chu Ching-wu asumió el cargo de segundo rector de la Universidad de Ciencia y Tecnología de Hong Kong (HKUST), desempeñándose hasta 2009.[^3] Durante su mandato impulsó el desarrollo en el área de ciencias físicas y elevó el perfil internacional de la universidad. Tras concluir su rectorado, regresó a la Universidad de Houston para continuar su labor investigadora.
 
 El cargo de rector de HKUST transformó a Chu Ching-wu de investigador en constructor institucional. Durante su gestión continuó fortaleciendo la vocación de investigación de la universidad, con avances en física, ingeniería y negocios. Esa transición —de medir temperaturas críticas en el laboratorio a planificar la estrategia universitaria desde una oficina administrativa— fue la transformación más inusual de su carrera, y evidenció que sus capacidades iban más allá del diseño experimental.
 
 ## Tc=151K: el nuevo hito en PNAS de 2026
 
-En marzo de 2026, Chu Ching-wu publicó un artículo en las _Actas de la Academia Nacional de Ciencias de Estados Unidos_ (PNAS) reportando una temperatura crítica superconductora de Tc=151K en un nuevo material.[^4] Los 151K aún requieren enfriamiento (la temperatura del hielo seco es 195K), pero este hallazgo amplía aún más el rango de temperaturas de aplicación de los materiales superconductores.
+En marzo de 2026, Chu Ching-wu y sus colaboradores publicaron en las _Actas de la Academia Nacional de Ciencias de Estados Unidos_ (PNAS) un estudio sobre el cuprato superconductor ya conocido HgBa₂Ca₂Cu₃O₈₊δ (Hg1223). Tras someter el material a presión y reducirla rápidamente a baja temperatura, lograron que su temperatura de transición superconductora alcanzara hasta 151 K a presión ambiente.[^4] Esta temperatura está por debajo de la temperatura de sublimación del hielo seco (unos 195 K a una atmósfera), por lo que aún se requiere enfriar el material a una temperatura menor.
 
 El avance de Tc desde 93K (1987) hasta 151K (2026) a lo largo de 39 años demuestra que la investigación en superconductividad a alta temperatura aún no ha llegado a su fin. Cada nuevo récord de Tc reabre la pregunta: "¿es posible la superconductividad a temperatura ambiente?" Un superconductor a temperatura ambiente, si se lograra, transformaría radicalmente los costos de infraestructura en transmisión de energía eléctrica, transporte por levitación magnética, computación cuántica y otros campos.
 
-Cuando se publicó este resultado, Chu Ching-wu tenía 85 años y seguía dirigiendo su laboratorio en la Universidad de Houston.
+Cuando se publicó este resultado, Chu Ching-wu tenía 84 años y seguía dirigiendo su laboratorio en la Universidad de Houston.
 
 ## Identidad académica y honores
 
@@ -80,7 +80,7 @@ El año de recepción de la Medalla Nacional de Ciencias de Estados Unidos requi
 >
 > El rectorado de Chu Ching-wu en HKUST (2001-2009) añadió, a su identidad de físico taiwanés, el rol de constructor de educación superior en Asia. La coexistencia de ambas identidades en una misma persona representa una trayectoria típica de la circulación global de talento científico y tecnológico taiwanés entre las décadas de 1970 y 2000: formación básica en Taiwán, investigación en Estados Unidos, construcción institucional en otras partes de Asia.
 >
-> Que en 2026, a los 85 años, siguiera publicando artículos en PNAS es en sí mismo un enunciado sobre la vitalidad científica: la investigación en superconductividad no ha terminado, y él tampoco.
+> Que publicara un artículo en PNAS en marzo de 2026, a los 84 años, es en sí mismo un enunciado sobre la vitalidad científica: la investigación en superconductividad no ha terminado, y él tampoco.
 >
 > De la carrera de Física en NCKU a la Universidad de California en San Diego, de la Universidad de Houston a HKUST: la trayectoria de Chu Ching-wu es un modelo estándar de la circulación global del talento científico taiwanés, y al mismo tiempo, por aquel 93K de 1987, se convierte en un caso atípico. Su historia demuestra que un camino estándar puede conducir a un resultado no estándar, siempre que se invierta suficiente tiempo en la pregunta correcta.
 
@@ -92,12 +92,12 @@ Entre el hito de 1987 y el artículo de PNAS de 2026 median 39 años. En ese per
 
 ## Referencias
 
-[^1]: [Wikipedia: Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Confirma nacimiento en 1941, carrera de Física en NCKU, doctorado en UC San Diego, profesor en la Universidad de Houston, académico de la Academia Sinica (1994).
+[^1]: [Wikipedia: Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Confirma nacimiento en 1941, carrera de Física en NCKU, doctorado en UC San Diego, profesor en la Universidad de Houston, académico de la Academia Sinica (1994). · [Anuario 2016 de la TWAS: Chu Ching-wu](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
 
 [^2]: [ETHW: Hito de la superconductividad a alta temperatura (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Confirma el hito de YBCO con Tc=93K en enero de 1987, descubrimiento conjunto de Chu Ching-wu (Universidad de Houston) y Wu Maw-kun (Universidad de Alabama), publicado en _Physical Review Letters_.
 
-[^3]: [Universidad de Ciencia y Tecnología de Hong Kong: Rectores anteriores](https://www.ust.hk/) — Confirma que Chu Ching-wu asumió como rector de HKUST el 1 de julio de 2001, con mandato hasta 2009.
+[^3]: [HKUST: Toma de posesión del segundo rector](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Documenta la toma de posesión de Chu como segundo presidente el 1 de julio de 2001. · [Universidad de Houston: Regreso de Chu en 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
 
-[^4]: [Chinatimes: Hito de Tc=151K de Chu Ching-wu en PNAS 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408) — Incluye cobertura del artículo de PNAS de marzo de 2026 y del nuevo récord de Tc=151K.
+[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Describe una temperatura de transición de hasta 151 K a presión ambiente tras la descompresión rápida. · [Chinatimes: Hito de Tc=151K de Chu Ching-wu en PNAS 2026](https://www.chinatimes.com/realtimenews/20260330004531-260408)
 
 [^5]: [Academia Sinica: Datos del académico Chu Ching-wu](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Confirmación de la identidad como académico y registro de contribuciones científicas.
