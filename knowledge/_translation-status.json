@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T22:31:04+08:00",
-    "zhCommitHead": "4cd35e2706",
+    "lastUpdated": "2026-12-28T22:42:05+08:00",
+    "zhCommitHead": "d604668cad",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1040,
+        "fresh": 1041,
         "stale": 263,
         "metadata_stale": 24,
-        "missing": 218,
+        "missing": 217,
         "orphan": 0
       },
       "id": {
@@ -18421,8 +18421,8 @@
           "sourceContentHash": "sha256:7a005f56c5c001ff",
           "sourceBodyHash": "sha256:f852a45c8e466619",
           "translatedAt": "2026-12-28T13:45:51.235439+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d604668c",
+          "translationLastModified": "2026-12-28T22:31:05+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 59536,
@@ -18483,7 +18483,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/taiwan-international-balloon-festival.md",
+          "translatedFrom": "Economy/臺灣國際熱氣球嘉年華鹿野高台的四十一天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:7a005f56c5c001ff",
+          "sourceBodyHash": "sha256:f852a45c8e466619",
+          "translatedAt": "2026-12-28T14:31:28.599129+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 71130,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -206231,8 +206245,8 @@
           "sourceContentHash": "sha256:d12f413eb4566914",
           "sourceBodyHash": "sha256:6b2255cbc29cf54c",
           "translatedAt": "2026-12-28T12:57:58.343552+00:00",
-          "translationLastCommit": "971dfb4c",
-          "translationLastModified": "2026-11-19T00:41:15+08:00",
+          "translationLastCommit": "d604668c",
+          "translationLastModified": "2026-12-28T22:31:05+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 40964,
@@ -211311,8 +211325,8 @@
           "sourceContentHash": "sha256:78066737739b9706",
           "sourceBodyHash": "sha256:37c0f652426e7017",
           "translatedAt": "2026-12-28T07:21:58+08:00",
-          "translationLastCommit": "2e7d0402",
-          "translationLastModified": "2026-12-16T17:51:48+08:00",
+          "translationLastCommit": "d604668c",
+          "translationLastModified": "2026-12-28T22:31:05+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 11734,
