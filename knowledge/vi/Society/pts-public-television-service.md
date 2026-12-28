@@ -177,13 +177,13 @@ Có lẽ 28 năm kế tiếp, sẽ cho ra câu trả lời. Có lẽ không. Nh�
 
 **Đọc thêm**:
 
-- [Phương tiện truyền thông Đài Loan và tự do báo chí](/society/phương-tiện-truyền-thông-đài-loan-và-tự-do-báo-chí) — Đài Loan Công cộng như một khâu của sinh thái phương tiện truyền thông, tương tác với môi trường tự do báo chí toàn bộ
-- [Tạp chí Thiên Hạ](/society/tạp-chí-thiên-hạ) — phương tiện thương mại tài chính như thế nào xử lý «phương tiện nên chịu trách nhiệm đối với ai» cùng một bài toán, dựa trên độc giả có trả tiền và sinh thái doanh nghiệp sống sót, và đối lập với con đường ngân sách công cộng của Đài Loan Công cộng
-- [Đài Loan Tổng hợp](/culture/đài-loan-tổng-hợp) — đối lập với chương trình tổng hợp kênh truyền hình thương mại, lý do Đài Loan Công cộng chọn làm phim truyền hình và phim tài liệu logic khác biệt
-- [Sáng tác phim ảnh truyền hình Đài Loan](/music/sáng-tác-phim-ảnh-truyền-hình-đài-loan) — vị trí phim ấn tượng Đài Loan Công cộng sáng tác trong ngành công nghiệp âm nhạc Đài Loan
-- [Dùng ngoài phim hoạt hình Đài Loan](/economy/dùng-ngoài-phim-hoạt-hình-đài-loan) — đối lập với ngành công nghiệp IP thương mại, logic lựa chọn chủ đề phim hoạt hình của Đài Loan Công cộng khác biệt
-- [Tiết mục truyền thống và lễ kỷ niệm](/culture/tiết-mục-truyền-thống-và-lễ-kỷ-niệm) — đóng góp dài hạn của phim tài liệu Đài Loan Công cộng «Quan điểm Tư liệu» bảo toàn ký ức văn hoá Đài Loan
-- [Viện Thiết kế Đài Loan](/society/viện-thiết-kế-đài-loan) — tổ chức công lập tài trợ khác trong «được nhìn thấy» và tính công cộng giữa bước đi dây kéo giữa, biến thiết kế thành phương pháp chính phủ phục vụ người dân
+- [Phương tiện truyền thông Đài Loan và tự do báo chí](/vi/society/media-and-press-freedom-in-taiwan/) — Đài Loan Công cộng như một khâu của sinh thái phương tiện truyền thông, tương tác với môi trường tự do báo chí toàn bộ
+- [Tạp chí Thiên Hạ](/vi/society/commonwealth-magazine/) — phương tiện thương mại tài chính như thế nào xử lý «phương tiện nên chịu trách nhiệm đối với ai» cùng một bài toán, dựa trên độc giả có trả tiền và sinh thái doanh nghiệp sống sót, và đối lập với con đường ngân sách công cộng của Đài Loan Công cộng
+- [Đài Loan Tổng hợp](/vi/culture/taiwan-variety-shows/) — đối lập với chương trình tổng hợp kênh truyền hình thương mại, lý do Đài Loan Công cộng chọn làm phim truyền hình và phim tài liệu logic khác biệt
+- [Sáng tác phim ảnh truyền hình Đài Loan](/vi/music/taiwan-screen-scoring-from-cinema-to-games/) — vị trí phim ấn tượng Đài Loan Công cộng sáng tác trong ngành công nghiệp âm nhạc Đài Loan
+- [Dùng ngoài phim hoạt hình Đài Loan](/vi/economy/taiwan-creator-economy/) — đối lập với ngành công nghiệp IP thương mại, logic lựa chọn chủ đề phim hoạt hình của Đài Loan Công cộng khác biệt
+- [Tiết mục truyền thống và lễ kỷ niệm](/vi/culture/traditional-festivals-and-celebrations/) — đóng góp dài hạn của phim tài liệu Đài Loan Công cộng «Quan điểm Tư liệu» bảo toàn ký ức văn hoá Đài Loan
+- [Viện Thiết kế Đài Loan](/vi/society/taiwan-design-research-institute/) — tổ chức công lập tài trợ khác trong «được nhìn thấy» và tính công cộng giữa bước đi dây kéo giữa, biến thiết kế thành phương pháp chính phủ phục vụ người dân
 
 ## Nguồn hình ảnh
 
