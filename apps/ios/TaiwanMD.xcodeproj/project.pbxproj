@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BC452FF9926F13A820000003 /* footer-tiles.webp in Resources */ = {isa = PBXBuildFile; fileRef = BC452FF9926F13A810000003 /* footer-tiles.webp */; };
+		BC452FF9926F13A820000002 /* terminology.json in Resources */ = {isa = PBXBuildFile; fileRef = BC452FF9926F13A810000002 /* terminology.json */; };
+		BC452FF9926F13A820000001 /* TerminologyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC452FF9926F13A810000001 /* TerminologyView.swift */; };
+		BC452FF9926F13A820000000 /* Terminology.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC452FF9926F13A810000000 /* Terminology.swift */; };
 		023EB5C1B322C4B6860D0537 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25E7F0B6B25FD181CA42EAC4 /* TimelineView.swift */; };
 		04758ED36BAA4C978FE5CBB9 /* PackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8864D752BDFC34542FCD60C /* PackStore.swift */; };
 		0A3CBFBCB6123246B62EB749 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 31D5840C7C7C73E250BA26C1 /* Assets.xcassets */; };
@@ -85,6 +89,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		BC452FF9926F13A810000003 /* footer-tiles.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; name = "footer-tiles.webp"; path = "../../public/images/footer-tiles.webp"; sourceTree = "SOURCE_ROOT"; };
+		BC452FF9926F13A810000002 /* terminology.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "terminology.json"; path = "terminology.json"; sourceTree = "<group>"; };
+		BC452FF9926F13A810000001 /* TerminologyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TerminologyView.swift"; path = "Terminology/TerminologyView.swift"; sourceTree = "<group>"; };
+		BC452FF9926F13A810000000 /* Terminology.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Terminology.swift"; path = "Terminology.swift"; sourceTree = "<group>"; };
 		0350F65CFF6D46E35F41BD75 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
 		0F7E9EDEB91CAE49481BE970 /* TaiwanMD.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TaiwanMD.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0F9B828EDF3D7A997EB8667A /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
@@ -159,6 +167,7 @@
 				3A7D3EEC67D69237D38C631E /* PackUpdater.swift */,
 				F94E000DE9394FD2016E5405 /* SearchEngine.swift */,
 				FAFC6148B9CE26AED1EE1172 /* SQLiteDB.swift */,
+				BC452FF9926F13A810000000 /* Terminology.swift */,
 				9E3AFFBF58A0CB185E044E4B /* TextNormalizer.swift */,
 			);
 			path = Data;
@@ -168,6 +177,7 @@
 			isa = PBXGroup;
 			children = (
 				135CF3B1370750A5E0932C7C /* timeline-eras.json */,
+				BC452FF9926F13A810000002 /* terminology.json */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -202,6 +212,7 @@
 				A18837B75E423AAE8A78B355 /* Settings */,
 				5048177F5BF1D4BDD3EB90D3 /* Timeline */,
 				5D079833DEC2FBB9C734EB6B /* Today */,
+				BC452FF9926F13A810000001 /* TerminologyView.swift */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -261,6 +272,7 @@
 			children = (
 				31D5840C7C7C73E250BA26C1 /* Assets.xcassets */,
 				F2E49CB6D7DCB219961D7308 /* PrivacyInfo.xcprivacy */,
+				BC452FF9926F13A810000003 /* footer-tiles.webp */,
 				309013EAC1BDC92A67EEAC6D /* Data */,
 				60B68AB7C55C0BC71F342E91 /* InfoPlist.strings */,
 				FDE0273F00CE4BE5E08DA202 /* Packs */,
@@ -452,6 +464,7 @@
 				0A3CBFBCB6123246B62EB749 /* Assets.xcassets in Resources */,
 				60D8D66D7B8D403CD35B6B30 /* InfoPlist.strings in Resources */,
 				FE97105AA09AE4ED0A8E0FA6 /* PrivacyInfo.xcprivacy in Resources */,
+				BC452FF9926F13A820000003 /* footer-tiles.webp in Resources */,
 				EB54AD02F7E840FFA90B163E /* article-modules.css in Resources */,
 				3ABB3646EBE993B567543BCE /* pack-en.sqlite.lzma in Resources */,
 				82D77E5303926D83C318B71A /* pack-ja.sqlite.lzma in Resources */,
@@ -460,6 +473,7 @@
 				1F1BF759A580BD699FE2CF89 /* reader.css in Resources */,
 				BFE3E85ACF00BBDB69C802C2 /* reader.js in Resources */,
 				13714C06BB3AC4EE4DEB96F6 /* timeline-eras.json in Resources */,
+				BC452FF9926F13A820000002 /* terminology.json in Resources */,
 				AD8C162312D447E03E12587D /* tokens.css in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -522,8 +536,10 @@
 				64513F30421C1DA8564D637A /* ReaderView.swift in Sources */,
 				47E7E7555E869EF2CC972452 /* RootView.swift in Sources */,
 				EB960FA7180ED948256085CF /* SQLiteDB.swift in Sources */,
+				BC452FF9926F13A820000000 /* Terminology.swift in Sources */,
 				E9FFA511AEA586984D8D6E0D /* SearchEngine.swift in Sources */,
 				8D2A4AB601173252D4206F41 /* SearchView.swift in Sources */,
+				BC452FF9926F13A820000001 /* TerminologyView.swift in Sources */,
 				897E64E320028E26E0EC3BBB /* SettingsView.swift in Sources */,
 				A7B092681D69716128DB70CA /* TaiwanMDApp.swift in Sources */,
 				76E63CBF78BDFFC4262BD1F5 /* TextNormalizer.swift in Sources */,

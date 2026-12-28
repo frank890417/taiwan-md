@@ -21,3 +21,6 @@ idx['packs'] = {k: v for k, v in idx['packs'].items() if k in ('zh-TW', 'en', 'j
 json.dump(idx, open(sys.argv[2], 'w'), ensure_ascii=False, indent=2)
 PY
 ls -la "$DEST" | awk 'NR>1 {print $5, $9}'
+
+# 同步內建用語庫。資料來自網站總覽，查詢時不下載。
+node --experimental-strip-types tools/seed-terminology.mjs

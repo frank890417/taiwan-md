@@ -17,8 +17,8 @@ struct RootView: View {
                     Tab(L.t("收藏", "Library", "ライブラリ"), systemImage: "bookmark", value: AppTab.library) {
                         stack(.library) { LibraryView() }
                     }
-                    Tab(L.t("設定", "Settings", "設定"), systemImage: "gearshape", value: AppTab.settings) {
-                        stack(.settings) { SettingsView() }
+                    Tab(TerminologyView.title, systemImage: "character.book.closed", value: AppTab.terminology) {
+                        stack(.terminology) { TerminologyView() }
                     }
                     Tab(value: AppTab.search, role: .search) {
                         stack(.search) { SearchView() }
@@ -39,6 +39,7 @@ struct RootView: View {
                     case .article(let ref): ReaderView(ref: ref)
                     case .category(let c): CategoryView(category: c)
                     case .timeline: TimelineView()
+                    case .settings: SettingsView()
                     case .era(let id): EraView(eraID: id)
                     }
                 }
