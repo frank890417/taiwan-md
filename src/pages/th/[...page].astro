@@ -10,6 +10,7 @@ import Halls from '../../templates/halls-index.template.astro';
 import Category from '../../templates/category-hub.template.astro';
 import { getCategoryHubStaticPaths } from '../../utils/category-static-paths';
 import { hasThaiPage, thaiPages } from '../../config/thai-pages';
+import type { ComponentProps } from 'astro/types';
 
 export async function getStaticPaths() {
   if (!hasThaiPage('/')) return [];
@@ -36,4 +37,10 @@ const pages = {
 const Page = pages[(Astro.params.page ?? '') as keyof typeof pages];
 ---
 
-{Page ? <Page /> : <Category {...Astro.props} />}
+{
+  Page ? (
+    <Page />
+  ) : (
+    <Category {...(Astro.props as ComponentProps<typeof Category>)} />
+  )
+}
