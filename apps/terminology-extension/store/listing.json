@@ -1,0 +1,12 @@
+{
+  "zh_TW": {
+    "name": "Taiwan.md 用語保存計畫",
+    "summary": "在網頁上對照台灣用語，滑過看語境，需要時替換並隨時還原。文字比對在你的瀏覽器內完成。",
+    "description": "讀到「服務器」時，想知道台灣常用哪個說法？Taiwan.md 用語保存計畫在你正在讀的網頁上標出選錄的詞，保留原句。滑鼠移到標示上，或用 Tab 移入，就能看到「伺服器」、語境提示，以及可查閱來源的詞條。\n\n從工具列打開面板，可選擇顯示原文、保留標示，或將符合規則的詞換成台灣常用說法。需要看語境的詞只提示。替換只影響當前頁面的顯示，隨時可切回原文。若想讓某個網站一律顯示原文，可以在面板勾選，由瀏覽器記住該主機名稱。\n\n詞庫隨擴充功能安裝，文字比對在瀏覽器內完成。擴充功能不會收集、記錄或傳送頁面內容、瀏覽紀錄、命中詞或替換結果。初版面板與詞條提示使用繁體中文，適用於桌面瀏覽器的一般網頁。表單、程式碼及引文會略過，圖片、PDF 和內嵌框架不在處理範圍。這套工具處理的是詞彙差異，沒有全文翻譯或整頁簡繁轉換。"
+  },
+  "en": {
+    "name": "Taiwan.md Terminology",
+    "summary": "See Taiwan Mandarin terms in context as you read. Highlight, replace or restore wording locally in your browser.",
+    "description": "See how Taiwan Mandarin uses words such as 伺服器 (server) while reading Chinese-language pages. Taiwan.md Terminology underlines selected terms in the original text. Hover or press Tab to see the Taiwan usage, a context note, and a link to the dictionary entry and its sources.\n\nOpen the toolbar panel to show the original text, highlight terms, or replace eligible words. Terms that depend on context stay highlighted for you to review. Replacement affects only your current view, and you can restore the original at any time. You can also tell the extension to always show the original on a particular site. That hostname is stored in your browser.\n\nThe dictionary is bundled and matching takes place on your device. The extension does not collect, log, or transmit page content, browsing history, matches, or replacements. The interface and usage notes are in Traditional Chinese. This first desktop release runs on regular web pages and skips forms, code and quotations. It does not process images, PDFs or embedded frames, provide full translation, or convert an entire page between Chinese scripts."
+  }
+}

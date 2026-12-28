@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dictionary } from './dictionary.mjs';
+import { storeArtwork } from './store-artwork.mjs';
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)));
 const { total, rules } = await dictionary();
@@ -27,12 +28,19 @@ with open('packages/Text Substitutions.plist','wb') as f:
   ],
   { input: JSON.stringify(phrases) },
 );
+const listing = JSON.parse(await readFile('store/listing.json', 'utf8'));
+const icons = await storeArtwork();
 const manifest = {
   manifest_version: 3,
-  name: 'Taiwan.md 用語保存計畫',
+  name: '__MSG_extensionName__',
   version: '1.0.0',
-  description: '在網頁上對照台灣用語，滑過看說明，一鍵切回原文。',
+  description: '__MSG_extensionDescription__',
+  default_locale: 'zh_TW',
+  homepage_url: 'https://taiwan.md/terminology/extension/',
   permissions: ['storage'],
+  icons: Object.fromEntries(
+    [16, 32, 48, 128].map((size) => [size, `icons/${size}.png`]),
+  ),
   action: { default_popup: 'popup.html' },
   content_scripts: [
     {
@@ -41,20 +49,41 @@ const manifest = {
     },
   ],
 };
-for (const target of ['chromium', 'firefox']) {
-  if (target === 'firefox')
-    manifest.browser_specific_settings = {
-      gecko: {
-        id: 'terminology@taiwan.md',
-        data_collection_permissions: { required: ['none'] },
+const locales = Object.fromEntries(
+  Object.entries(listing).map(([locale, { name, summary }]) => [
+    `_locales/${locale}/messages.json`,
+    JSON.stringify(
+      {
+        extensionName: { message: name },
+        extensionDescription: { message: summary },
       },
-    };
+      null,
+      2,
+    ),
+  ]),
+);
+
+for (const target of ['chromium', 'edge', 'firefox']) {
+  const targetManifest =
+    target === 'firefox'
+      ? {
+          ...manifest,
+          browser_specific_settings: {
+            gecko: {
+              id: 'terminology@taiwan.md',
+              strict_min_version: '140.0',
+              data_collection_permissions: { required: ['none'] },
+            },
+          },
+        }
+      : manifest;
   const out = 'build/' + target;
-  await mkdir(out, { recursive: true });
   const files = {
-    'manifest.json': JSON.stringify(manifest, null, 2),
+    'manifest.json': JSON.stringify(targetManifest, null, 2),
     'rules.js': 'const terminologyRules = ' + JSON.stringify(rules) + ';',
     'tiles.webp': await readFile('../../public/images/footer-tiles.webp'),
+    ...locales,
+    ...icons,
   };
   for (const name of [
     'engine.js',
@@ -64,8 +93,11 @@ for (const target of ['chromium', 'firefox']) {
     'popup.js',
   ])
     files[name] = await readFile(name);
-  for (const [name, data] of Object.entries(files))
-    await writeFile(out + '/' + name, data);
+  for (const [name, data] of Object.entries(files)) {
+    const path = out + '/' + name;
+    await mkdir(path.slice(0, path.lastIndexOf('/')), { recursive: true });
+    await writeFile(path, data);
+  }
   execFileSync(
     'python3',
     [

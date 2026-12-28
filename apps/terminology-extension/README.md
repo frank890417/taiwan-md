@@ -19,8 +19,8 @@
 
 ## 安裝與還原
 
-1. Chrome 或 Edge 解開 [chromium.zip](packages/chromium.zip)，在 `chrome://extensions` 或 `edge://extensions` 的開發人員模式選「載入未封裝項目」，選取含 manifest.json 的資料夾。
-2. Firefox 解開 [firefox.zip](packages/firefox.zip)，在 `about:debugging#/runtime/this-firefox` 選「載入暫時附加元件」，選取 manifest.json。這是未簽署的測試包，重開瀏覽器後需重新載入。
+1. Chrome 解開 [chromium.zip](packages/chromium.zip)，Edge 解開 [edge.zip](packages/edge.zip)，在 `chrome://extensions` 或 `edge://extensions` 的開發人員模式選「載入未封裝項目」，選取含 manifest.json 的資料夾。
+2. Firefox 140 以上解開 [firefox.zip](packages/firefox.zip)，在 `about:debugging#/runtime/this-firefox` 選「載入暫時附加元件」，選取 manifest.json。這是未簽署的測試包，重開瀏覽器後需重新載入。
 3. 已開的網頁請重新整理，從工具列開啟[面板](shots/popup.png)。要恢復頁面可選「原文」，或停用擴充功能後重新整理。鍵盤進入標示後按 Enter 移到詞條連結，再按 Enter 開啟，Esc 關閉提示。
 4. 造詞另附 [Mac 文字替代](packages/Text%20Substitutions.plist)和[對照表](packages/phrases.tsv)，不需安裝插件。
 
@@ -33,7 +33,7 @@ node apps/terminology-extension/build.mjs
 node --test apps/terminology-extension/engine.test.mjs
 ```
 
-建置會更新本目錄的 packages 和未封裝的 build/{chromium,firefox}。第一版從 2,339 筆詞條取得 42 個主動偵測詞，其中 21 個可替換。其餘詞條可在[用語總覽](https://taiwan.md/terminology/)查詢。「內存」可能跨詞，「地鐵站」與「煤氣」涉及實際交通或燃料差異，這三個詞額外降為提示。停用網站以主機名為準，子網域分開處理。
+建置會更新本目錄的 packages 和未封裝的 build/{chromium,edge,firefox}。第一版從 2,339 筆詞條取得 42 個主動偵測詞，其中 21 個可替換。其餘詞條可在[用語總覽](https://taiwan.md/terminology/)查詢。「內存」可能跨詞，「地鐵站」與「煤氣」涉及實際交通或燃料差異，這三個詞額外降為提示。停用網站以主機名為準，子網域分開處理。
 
 瀏覽器回歸測試使用以下三頁的原始 HTML，依序存為 `服务器.html`、`软件.html`、`数据库.html`，在本機 HTTP 站根目錄提供。將 BASE 設為該站的 http://127.0.0.1 加埠號，CHROMIUM 可指定支援載入未封裝插件的 Chromium 執行檔，再執行 `node apps/terminology-extension/browser.mjs`。測試禁止外部資源及頁面腳本，套用閱讀版樣式，透過真正的插件面板操作。計數含隱藏版面裡的文字，與畫面可見數量會有差異。
 
@@ -43,4 +43,8 @@ node --test apps/terminology-extension/engine.test.mjs
 | [滑過解說](shots/hover.png)   | [維基百科〈軟件〉](https://zh.wikipedia.org/zh-hant/软件)     |
 | [替換結果](shots/replace.png) | [維基百科〈數據庫〉](https://zh.wikipedia.org/zh-hant/数据库) |
 
-原文由各頁維基百科貢獻者撰寫，作者見各頁歷史。截圖含版面重排、標示及部分文字替換，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享。第一版已在 Chromium 回放，尚未在正式 Chrome、Edge、Firefox 和系統輸入法實測。
+原文由各頁維基百科貢獻者撰寫，作者見各頁歷史。截圖含版面重排、標示及部分文字替換，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享。此表是首版 Chromium 回放。商店版素材、測試畫面與各家送審欄位見[送出清單](store/SUBMISSION.md)。
+
+Firefox 審查用原始碼 ZIP 可執行 `node apps/terminology-extension/store/source.mjs` 重建。
+
+商店截圖使用 [原創示範頁](store/demo.html)。以只綁定本機的 HTTP 伺服器提供 `store/`，把網址設為 `BASE`。已建置包後，執行 `node apps/terminology-extension/store/capture.mjs chromium` 或以 `edge` 跑已安裝的 Edge。Firefox 使用 `python3 apps/terminology-extension/store/capture-firefox.py`，以 `FIREFOX` 指定已安裝的 Firefox 執行檔。若 Edge 版本未接受啟動參數，可用開發人員模式載入解開的 ZIP，再從同一頁截圖。

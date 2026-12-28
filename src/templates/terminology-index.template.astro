@@ -428,7 +428,13 @@ const tools =
           label: tt('hero.btn.converter'),
         },
         ...(isZh
-          ? [{ href: '/terminology/quiz/', label: tt('hero.btn.quiz') }]
+          ? [
+              { href: '/terminology/quiz/', label: tt('hero.btn.quiz') },
+              {
+                href: '/terminology/extension/',
+                label: tt('hero.btn.extension'),
+              },
+            ]
           : []),
         { href: `${toolPrefix}/fork-graph/`, label: tt('hero.btn.forkGraph') },
       ]
