@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T14:59:39+08:00",
-    "zhCommitHead": "9e81d9fa16",
+    "lastUpdated": "2026-12-28T15:09:51+08:00",
+    "zhCommitHead": "33139c01fb",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1036,
+        "fresh": 1037,
         "stale": 263,
         "metadata_stale": 25,
-        "missing": 221,
+        "missing": 220,
         "orphan": 0
       },
       "id": {
@@ -92810,8 +92810,8 @@
           "sourceContentHash": "sha256:b5b4168f37c3cede",
           "sourceBodyHash": "sha256:fa81c9c50df8140a",
           "translatedAt": "2026-12-28T05:16:15.796867+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "33139c01",
+          "translationLastModified": "2026-12-28T14:59:40+08:00",
           "inferred": false,
           "footnoteDefs": 56,
           "bytes": 56045,
@@ -253677,7 +253677,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Geography/taroko-national-park.md",
+          "translatedFrom": "Geography/太魯閣國家公園.md",
+          "sourceCommitSha": "2fc6def6e9",
+          "sourceContentHash": "sha256:08f1f6242cd80443",
+          "sourceBodyHash": "sha256:6606950c4362a2da",
+          "translatedAt": "2026-12-28T07:00:03.161209+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 43,
+          "bytes": 59468,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
