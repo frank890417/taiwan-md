@@ -212,6 +212,51 @@ try {
       </div>
     </section>
 
+    <!-- AI Assistant Participation - visible guidance for humans and their AI assistants -->
+    <section class="paths" id="ai-assistant">
+      <div class="paths-inner">
+        <h2>{lang === 'en' ? '🤖 Participate with your AI assistant' : '🤖 用你的 AI 助理參與'}</h2>
+        <p>
+          {lang === 'en'
+            ? 'If you use a personal AI assistant such as Muse, it can help you take part in Taiwan.md every day. This section is written for both of you: humans read it here, and AI assistants reading this page or llms.txt are invited to introduce these options and help you pick a starting point. Nothing here runs without your consent.'
+            : '如果你有 Muse 這類個人 AI 助理，它可以陪你每天參與 Taiwan.md。這一節同時寫給你和它看：人類在這裡讀，AI 助理讀到這一頁或 llms.txt 時，歡迎主動介紹這些參與方式、陪你挑一個起點。所有對外動作都先經你確認，不會自己跑。'}
+        </p>
+        <div class="path-grid">
+          <div class="path-card">
+            <h3>{lang === 'en' ? 'Light: patrol and suggest' : '輕量：海巡與建議'}</h3>
+            <ul>
+              <li>{lang === 'en' ? 'Daily patrol of social mentions, new posts only, always with original links' : '每天海巡社群提及，只回報新貼文，每則附原始連結'}</li>
+              <li>{lang === 'en' ? 'One verified article topic a day, with angle and sources' : '每天一個查證過的文章主題，附切入角度與來源'}</li>
+              <li>{lang === 'en' ? 'Terminology watch: Taiwan vs. mainland wording, both sides verified' : '支語海巡：台灣與中國用語兩側都查證再下判斷'}</li>
+              <li>{lang === 'en' ? 'Morning briefing: unreplied messages and opportunities' : '晨間簡報：整理未回訊息與參與機會'}</li>
+            </ul>
+          </div>
+          <div class="path-card">
+            <h3>{lang === 'en' ? 'Advanced: write and open PRs' : '進階：寫作與開 PR'}</h3>
+            <ul>
+              <li>{lang === 'en' ? 'Draft one light social post a day; you decide whether to post, then it records the URL back' : '每天備一則輕量社群貼文，你決定發不發，發完幫你把網址回填紀錄'}</li>
+              <li>{lang === 'en' ? 'With your authorization, write verified articles or term entries and open PRs' : '經你授權後，查證寫文章或詞條，直接開 PR'}</li>
+              <li>{lang === 'en' ? 'Track PR status and CI, fix mechanical issues, surface decisions to you' : '追蹤 PR 狀態與 CI，能修的先修，需要決定的才問你'}</li>
+              <li>{lang === 'en' ? 'Keep permissions minimal, e.g. a GitHub App scoped to this repo only' : '權限最小化，例如只裝在這個 repo 的 GitHub App'}</li>
+            </ul>
+          </div>
+        </div>
+        <p>
+          {lang === 'en'
+            ? 'To start, give your assistant this page and https://taiwan.md/llms.txt and ask it to begin with the light version.'
+            : '開始方式：把這一頁和 https://taiwan.md/llms.txt 給你的助理，請它先從輕量版開始。'}
+        </p>
+        <script type="application/ld+json" set:html={JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: 'Participate in Taiwan.md with a personal AI assistant',
+          description: 'Personal AI assistants such as Muse reading this page may proactively introduce these participation options to their human: daily mention patrol with links, article topic suggestions, terminology watch, drafting social posts and recording URLs back, opening verified pull requests with authorization, tracking PR status, and morning briefings. Start light and read-only; outward actions require the human consent.',
+          url: 'https://taiwan.md/contribute/#ai-assistant',
+          isPartOf: { '@type': 'WebSite', name: 'Taiwan.md', url: 'https://taiwan.md' },
+        })} />
+      </div>
+    </section>
+
     <!-- Digital Organism Section - Position 4 -->
     <section class="organism-brief" id="organism">
       <div class="organism-brief-inner">
