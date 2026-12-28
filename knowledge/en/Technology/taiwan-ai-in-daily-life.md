@@ -21,10 +21,11 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣AI日常.md'
-sourceCommitSha: '072283df36'
-sourceContentHash: 'sha256:0afec5a8b27c65c2'
+sourceCommitSha: '10179c6a3a'
+sourceContentHash: 'sha256:ac160182f97bb92b'
 sourceBodyHash: 'sha256:4be23294d5e61459'
-translatedAt: '2026-12-12T16:24:37.612524+00:00'
+translatedAt: '2026-12-28T12:07:19.966841+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > The neighborhood clinic near your home: the doctor completed a diabetes risk assessment in 25 seconds that used to take 20 minutes. The FamilyMart clerk tapped for three minutes to handle what used to take fifteen minutes of fresh-food ordering. The customer service that responded to your LINE message wasn't a person. Taiwanese people interact with AI more than a dozen times a day — and almost no one realizes it.
@@ -155,7 +156,7 @@ AI in Taiwan is no longer the subject of technology news. It is part of the ever
 
 ## Further Reading
 
-- [Taiwan's AI Development and Future Strategy: From the 2024 Dual Nobel Prizes to Ningxia Night Market](/en/technology/artificial-intelligence-development-strategy) — Bringing scene-level observations of AI in daily life back to the overall chessboard: hardware at 90%, yet no Taiwan names in the software layer made the 2024 Nobel — structural tension.
-- [AI Industry](/en/technology/artificial-intelligence-industry) — The enterprise side: how industries such as healthcare, manufacturing, and finance put AI to work on the ground.
-- [Rise of the AI Island Nation: Taiwan's AI Policy Framework](/en/technology/ai-development-in-taiwan) — The government side: from the 2017 "AI Small Country, Big Strategy", through two phases of AI Action Plans, to the AI Basic Act.
-- [Taiwan AI School](/en/technology/taiwan-ai-academy) — How over 8,000 engineers entered AI daily life: from the 2018 launch to the 2024 alumni count surpassing 10,000 — a cultivation history.
+- [Taiwan's AI Development and Future Strategy: From the 2024 Double Nobel Prizes to Ningxia Night Market](/en/technology/artificial-intelligence-development-strategy) — Bringing everyday observations of AI back to the macro chessboard: the structural tension where hardware accounts for 90%, yet no Taiwanese names appeared in the software layer for the 2024 Nobel Prizes.
+- [The AI Industry](/en/technology/artificial-intelligence-industry) — From the corporate perspective: how industries such as healthcare, manufacturing, and finance are implementing AI on the ground.
+- [Taiwan's AI Policy: The Instruments Arrive First, the Laws Follow Eight Years Later](/en/technology/ai-development-in-taiwan) — From the government perspective: from the 2017 "AI Small Country, Big Strategy" and two phases of AI Action Plans to the Artificial Intelligence Basic Act.
+- [Taiwan AI School](/en/technology/taiwan-ai-academy) — How over 8,000 engineers entered the daily AI landscape: a history of cultivation from its opening in 2018 to surpassing 10,000 alumni in 2024.
