@@ -95,3 +95,53 @@ TS OK
 ## 還原
 
 施工基準為 `55dc80f79eef401697411a83c64c1c03a8fdbbb7`。發布時另記合併前版本。撤回網站變更時只回退報告路由、模板、年度讀取程式、測試與本驗收文件。年度資料若已由資料來源變更併入，保留共用檔。
+
+## 年度回顧卡片與分享頁（2026-12-28）
+
+2026 年報網址（`/impact/2026/`、`/en/impact/2026/`）最上面加了 13 張回顧卡，往下捲是原本的年報總覽、數字卡與資料下載，都沒有拿掉。稿件是寫稿卡交的 [review-2026.json](../../data/impact/review-2026.json)，頁面只負責排版，改字只改這份稿，再跑稿件檢查與分享圖產生器。
+
+- 每張卡一個重點：序號、小標、標題、大字、正文，出處收在可展開的「出處」裡。英文頁不顯示中文寫的核對位置。
+- 揭曉節奏用捲動驅動的淡入，文字最淡也保留 45% 不透明度；系統設成減少動態時完全不動。不攔捲動，鍵盤 Tab 可走完每張卡的連結。
+- 總結卡前面有一條可展開的時間線，收稿件裡其餘 18 件活動。
+- 每張卡都有自己的分享網址：`/impact/2026/<卡片代號>/` 與 `/en/impact/2026/<卡片代號>/`，共 26 頁。原始 HTML 帶該卡該語言的分享圖（1200×630）與分享短句。分享頁有「回到回顧這一張」連回原卡，右上角切語言會到另一語言的同一張卡。
+- 分享圖用 `node scripts/tools/impact-review-images.mjs` 從稿件產生，標題過長會平均斷成兩行、大字會縮到放得下，放不下就報錯。
+- 稿件欄位不齊、卡片代號不合格、出處不是 https、最後一張不是總結卡，建置時直接報錯（`src/utils/impact/review.mjs` 的 `check`）。
+
+### 驗收
+
+本機開發站（`astro dev --ignore-lock`）跑 `node tests/impact-review.mjs`，檢查四件事。
+
+1. 26 個分享頁的原始 HTML：og:image、og:url、og:description 對到該卡，分享圖可讀，26 張各不相同。不存在的卡片網址回 404。
+2. 320、390、1440 三種寬度：沒有橫向捲動，卡片數對，卡內跳到年報的連結目標都存在。
+3. 390 寬度開減少動態：動畫不播。
+4. 390 寬度用鍵盤逐張走「分享這張 → 切語言 → 回到原卡 → 切回」，落點在網站頁首正下方。
+
+原本的 `tests/impact-browser.mjs` 與 `tests/impact-static.mjs` 照跑。
+
+```text
+13 cards zh/en aligned, sources and metrics OK; 18 timeline items OK
+/impact/2026/ raw HTML + OG OK
+/en/impact/2026/ raw HTML + OG OK
+/impact/2026/ 18 metrics, sources, dates, 10 months, 12 languages, JSON and anchors OK
+/en/impact/2026/ 18 metrics, sources, dates, 10 months, 12 languages, JSON and anchors OK
+320 /impact/2026/ OK
+390 /impact/2026/ OK
+1440 /impact/2026/ OK
+1920 /en/impact/2026/ OK
+```
+
+型別檢查 `npx astro check` 本卡改到的檔 0 錯誤；全站剩 1 個錯誤在 `fork-graph.template.astro`，原因是本機沒跑建置前置步驟，缺 `src/data/fork-graph.json`，跟本卡無關。
+
+還沒驗：正式建置產出的分享頁（本機排隊工具不讓這次跑建置，交給合併關卡與覆核卡）、真的手機、英文母語者校讀。
+
+| 畫面                     | 檔案                                                           |
+| ------------------------ | -------------------------------------------------------------- |
+| 手機中文卡片（出處展開） | [review-390-zh-card.jpg](shots/review-390-zh-card.jpg)         |
+| 手機英文卡片             | [review-390-en-card.jpg](shots/review-390-en-card.jpg)         |
+| 手機中文時間線           | [review-390-zh-timeline.jpg](shots/review-390-zh-timeline.jpg) |
+| 桌面中文分享頁           | [review-1440-zh-share.jpg](shots/review-1440-zh-share.jpg)     |
+| 分享圖八張縮圖           | [review-og-images.jpg](shots/review-og-images.jpg)             |
+
+### 只撤回年度回顧
+
+只想把卡片與分享頁拿下、保留其他：把 `src/utils/impact/review.mjs` 的 `preview` 改成 `false`，年報回到原樣，26 個分享網址不再產生。整個撤回則還原這些檔：`src/components/impact/Review.astro`、`src/templates/impact-card.template.astro`、`src/utils/impact/review.mjs`、`public/images/impact/2026/`、`scripts/tools/impact-review-images.mjs`、`tests/impact-review.mjs`、本節與 `shots/review-*.jpg`，以及 `src/templates/impact.template.astro`、`src/utils/impact/reports.ts`、兩個 `src/pages/**/impact/[...year].astro`、`tests/impact-browser.mjs`、`tests/impact-static.mjs` 裡的小改動。稿件本身（`data/impact/review-2026.json`）已由寫稿卡上線，不在本卡範圍。

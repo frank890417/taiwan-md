@@ -1,9 +1,20 @@
 ---
 import Report from '../../../templates/impact.template.astro';
-import { paths } from '../../../utils/impact/reports';
+import Card from '../../../templates/impact-card.template.astro';
+import { paths, type Edition } from '../../../utils/impact/reports';
 export function getStaticPaths() {
   return paths();
 }
+// Report pages get { edition, archive }; card share pages get { cardId }.
+const props = Astro.props as
+  | { edition: Edition; archive: boolean }
+  | { cardId: string };
 ---
 
-<Report {...Astro.props} />
+{
+  'edition' in props ? (
+    <Report edition={props.edition} archive={props.archive} />
+  ) : (
+    <Card cardId={props.cardId} />
+  )
+}

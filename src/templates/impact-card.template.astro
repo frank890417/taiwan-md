@@ -1,0 +1,22 @@
+---
+// Share page for one year-in-review card: /impact/2026/<id>/ and
+// /en/impact/2026/<id>/. The raw HTML carries that card's OG image.
+import Layout from '../layouts/Layout.astro';
+import Review from '../components/impact/Review.astro';
+import { cards, imagePath } from '../utils/impact/review.mjs';
+interface Props {
+  cardId: string;
+}
+const en = Astro.url.pathname.startsWith('/en/');
+const card = cards.find((c) => c.id === Astro.props.cardId)!;
+const copy = card[en ? 'en' : 'zh'];
+---
+
+<Layout
+  title={copy.title}
+  lang={en ? 'en' : 'zh-TW'}
+  description={copy.share}
+  image={imagePath(card.id, en)}
+>
+  <Review en={en} cardId={card.id} />
+</Layout>

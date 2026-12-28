@@ -30,11 +30,8 @@ export function paths() {
     ...(preview
       ? cards.map(({ id }) => ({
           params: { year: '2026/' + id },
-          props: {
-            edition: editions.find((e) => e.data.year === 2026)!,
-            archive: false,
-            cardId: id,
-          },
+          // share page for one year-in-review card
+          props: { cardId: id },
         }))
       : []),
     ...editions.map((edition) => ({

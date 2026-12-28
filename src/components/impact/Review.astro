@@ -1,35 +1,56 @@
 ---
-import { annual, cards } from '../../utils/impact/review.mjs';
+import {
+  annual,
+  cards,
+  timeline,
+  sourceHref,
+  palette,
+  tone,
+} from '../../utils/impact/review.mjs';
 interface Props {
   en: boolean;
   cardId?: string;
 }
 const { en, cardId } = Astro.props;
 const t = (zh: string, english: string) => (en ? english : zh);
+const lang = en ? 'en' : 'zh';
 const home = annual(en);
 const title = t('我的 2026 年度回顧', 'My 2026 in review');
+const pad = (n: number) => String(n).padStart(2, '0');
+const date = (iso: string) =>
+  en
+    ? new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+      })
+    : Number(iso.slice(5, 7)) + ' 月 ' + Number(iso.slice(8, 10)) + ' 日';
 ---
 
 <div class="review">
   {
-    cards.map(({ id, focus, source, zh, en: english }, i) => {
+    cards.map((card: any, i: number) => {
+      const { id } = card;
       if (cardId && id !== cardId) return null;
-      const [headline, story] = en ? english : zh;
+      const copy = card[lang];
+      const focus: string = card.focus[lang];
+      const { bg, fg } = palette[tone(card, i)];
       const anchor = '#story-' + id;
       const next = cards[i + 1];
       const Heading = cardId || i === 0 ? 'h1' : 'h2';
-      return (
+      const story = (
         <section
           data-story={id}
           id={'story-' + id}
           tabindex="-1"
           aria-labelledby={'title-' + id}
+          style={'--bg:' + bg + ';--fg:' + fg}
         >
           <div class="paper">
             <div class="top">
               <span>Taiwan.md　/　{title}</span>
               <a
                 lang={t('en', 'zh-TW')}
+                hreflang={t('en', 'zh-TW')}
                 href={annual(!en) + (cardId ? id + '/' : anchor)}
               >
                 {t('English', '繁中')}
@@ -38,20 +59,30 @@ const title = t('我的 2026 年度回顧', 'My 2026 in review');
             <div class="body">
               <div>
                 <span class="index">
-                  0{i + 1}　/　0{cards.length}
+                  {pad(i + 1)}　/　{pad(cards.length)}
                 </span>
-                <Heading id={'title-' + id}>{headline}</Heading>
+                <p class="kicker">{copy.kicker}</p>
+                <Heading id={'title-' + id}>{copy.title}</Heading>
               </div>
               <div class="answer">
-                <strong class:list={{ word: focus.length > 5 }}>{focus}</strong>
-                <p>{story}</p>
-                <a
-                  href={
-                    source.startsWith('https:') ? source : home + '#' + source
-                  }
-                >
-                  {t('查看出處', 'Source')} ↗
-                </a>
+                <strong class:list={{ word: [...focus].length > 5 }}>
+                  {focus}
+                </strong>
+                <p>{copy.body}</p>
+                <details class="sources">
+                  <summary>
+                    {t('出處', 'Sources')}（{card.sources.length}）
+                  </summary>
+                  <ul>
+                    {card.sources.map((s: any) => (
+                      <li>
+                        <a href={sourceHref(card, s, en)}>{s[lang]}</a>
+                        {/* locators are written in Chinese for checking against the source */}
+                        {!en && s.locator && <small>{s.locator}</small>}
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               </div>
             </div>
             <div class="foot">
@@ -80,6 +111,31 @@ const title = t('我的 2026 年度回顧', 'My 2026 in review');
           </div>
         </section>
       );
+      if (cardId || card.kind !== 'summary' || !timeline.length) return story;
+      return (
+        <>
+          <details class="timeline" id="timeline">
+            <summary>
+              {t(
+                '這一年還有這些事（' + timeline.length + ' 件）',
+                'More from the year (' + timeline.length + ')',
+              )}
+            </summary>
+            <ol>
+              {timeline.map((item: any) => (
+                <li>
+                  <time datetime={item.date}>{date(item.date)}</time>
+                  <span>
+                    {!en && item.kind && <b>{item.kind}</b>}
+                    {item[lang]} <a href={item.url}>{t('出處', 'Source')} ↗</a>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          </details>
+          {story}
+        </>
+      );
     })
   }
 </div>
@@ -89,22 +145,13 @@ const title = t('我的 2026 年度回顧', 'My 2026 in review');
     font-family: system-ui, sans-serif;
   }
   section {
-    background: #064d45;
-    scroll-margin-top: 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    /* html already reserves the header height via scroll-padding-top */
     padding: clamp(1rem, 5vw, 5rem);
     display: grid;
     min-height: 88svh;
     align-items: stretch;
-  }
-  [data-story='voices'] {
-    background: #f5dfad;
-    color: #442921;
-  }
-  [data-story='reuse'] {
-    background: #19395c;
-  }
-  [data-story='summary'] {
-    background: #9b382c;
   }
   .paper {
     width: min(100%, 72rem);
@@ -165,6 +212,81 @@ const title = t('我的 2026 年度回顧', 'My 2026 in review');
     line-height: 1;
     letter-spacing: -0.055em;
   }
+  .kicker {
+    font-size: 1rem;
+    font-weight: 650;
+    margin: 1rem 0 0;
+    opacity: 0.85;
+  }
+  .sources summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    cursor: pointer;
+    font-weight: 650;
+  }
+  .sources summary:focus-visible {
+    outline: 3px solid;
+    outline-offset: 3px;
+  }
+  .sources ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+  }
+  .sources a {
+    min-height: 0;
+    display: inline;
+    line-height: 1.5;
+  }
+  .sources small {
+    display: block;
+    opacity: 0.8;
+    line-height: 1.5;
+  }
+  .timeline b {
+    font-weight: 700;
+    margin-right: 0.5em;
+  }
+  .timeline {
+    background: #f8f5e8;
+    color: #22302d;
+    padding: clamp(1rem, 5vw, 5rem);
+  }
+  .timeline summary {
+    width: min(100%, 72rem);
+    margin: auto;
+    min-height: 44px;
+    cursor: pointer;
+    font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+    font-weight: 700;
+  }
+  .timeline ol {
+    width: min(100%, 72rem);
+    margin: 1.5rem auto 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+  }
+  .timeline li {
+    display: grid;
+    gap: 0.25rem 1.5rem;
+    border-top: 1px solid #c9c2ad;
+    padding-top: 1rem;
+    line-height: 1.6;
+  }
+  .timeline time {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .timeline summary:focus-visible {
+    outline: 3px solid;
+    outline-offset: 3px;
+  }
   .word {
     font-size: clamp(2rem, 15vw, 6rem);
   }
@@ -199,13 +321,22 @@ const title = t('我的 2026 年度回顧', 'My 2026 in review');
     .word {
       font-size: min(8vw, 6rem);
     }
+    .timeline li {
+      grid-template-columns: 9rem 1fr;
+    }
   }
   @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: view()) {
-      .answer {
+      .answer > * {
         animation: reveal linear both;
         animation-timeline: view();
-        animation-range: entry 0% entry 75%;
+        animation-range: entry 10% entry 70%;
+      }
+      .answer > p {
+        animation-range: entry 25% entry 85%;
+      }
+      .answer > .sources {
+        animation-range: entry 35% entry 95%;
       }
       @keyframes reveal {
         from {
