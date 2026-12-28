@@ -1,15 +1,15 @@
 {
   "note": "全站預設分享圖。由 scripts/core/generate-default-og.mjs 產生，別手改；數字無條件捨去後沒變就不重畫。",
-  "generatedAt": "2026-12-24",
-  "signature": "99dcb26f8714feba",
+  "generatedAt": "2026-12-28",
+  "signature": "c5db7633dc565b3f",
   "raw": {
-    "articles": 1506,
-    "languages": 13,
-    "writers": 88
+    "articles": 1543,
+    "languages": 14,
+    "writers": 89
   },
   "shown": {
     "articles": 1500,
-    "languages": 13,
+    "languages": 14,
     "writers": 80
   },
   "images": [
@@ -77,6 +77,11 @@
       "lang": "de",
       "kb": 111,
       "contrast": 7.69
+    },
+    {
+      "lang": "th",
+      "kb": 105,
+      "contrast": 8.16
     }
   ]
 }

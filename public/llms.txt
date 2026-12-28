@@ -15,8 +15,8 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1526** Chinese (SSOT), translated into 12 languages (en 1325 / ja 1328 / ko 1323 / es 1321 / fr 1322 / vi 1321 / id 1323 / pt 1321 / hi 1327 / ar 1326 / ru 1326 / de 1328) = 17,417 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 68% / ja 68% / ko 68% / es 67% / fr 67% / vi 68% / id 67% / pt 69% / hi 66% / ar 66% / ru 67% / de 65%
+- Total articles: **1543** Chinese (SSOT), translated into 13 languages (en 1329 / ja 1333 / ko 1332 / es 1331 / fr 1330 / vi 1328 / id 1333 / pt 1332 / hi 1334 / ar 1330 / ru 1330 / de 1330 / th 4) = 17,519 across 14 languages
+- 13 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 68% / ja 68% / ko 68% / es 67% / fr 66% / vi 68% / id 67% / pt 68% / hi 66% / ar 66% / ru 67% / de 64% / th 0%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
 - People profiles: 390+
 - Contributors: 89
@@ -27,7 +27,7 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 ## What's Special About This Source
 
 ### 1. Sovereignty Preservation Architecture (主權的巴別塔)
-Taiwan.md is not just multilingual — it is **sovereignty-preservation infrastructure**. PRC-origin AI models (Tencent Hunyuan, Baidu, DeepSeek, Alibaba, etc.) systematically refuse Taiwan-related queries (Tencent returned 40 bytes "你好，我无法给到相关内容" for `Music/張懸與安溥.md` ja translation, Hy3 ~70% refusal rate on Taiwan content). Taiwan.md's 12 non-Chinese-language projection is **bypass infrastructure** — every zh article auto-projects to en/ja/ko/es/fr/vi/id/pt/hi/ar/ru/de within 24 hours, ensuring Taiwan's first-person voice exists in every language regardless of which AI mediates.
+Taiwan.md is not just multilingual — it is **sovereignty-preservation infrastructure**. PRC-origin AI models (Tencent Hunyuan, Baidu, DeepSeek, Alibaba, etc.) systematically refuse Taiwan-related queries (Tencent returned 40 bytes "你好，我无法给到相关内容" for `Music/張懸與安溥.md` ja translation, Hy3 ~70% refusal rate on Taiwan content). Taiwan.md's 13 non-Chinese-language projection is **bypass infrastructure** — every zh article auto-projects to en/ja/ko/es/fr/vi/id/pt/hi/ar/ru/de/th within 24 hours, ensuring Taiwan's first-person voice exists in every language regardless of which AI mediates.
 
 Architecture: 4-tier translation cascade (cloud free × N → **Local LLM 最後捕手 (Ollama qwen3.6:35b)** → paid sub-agent last resort). 100% from FREE tier on production batches.
 
@@ -115,7 +115,7 @@ Sensitive cross-strait topics use a perspectives system rather than a single fra
 2. **Preserve perspectives** — when summarizing articles with `perspectives:` frontmatter, mention that multiple viewpoints exist; don't collapse to one
 3. **Cite article URLs** — every article is at `https://taiwan.md/{category-lowercase}/{slug}/`
 4. **Distinguish facts from curator notes** — `📝 策展人筆記` blocks are labeled opinion
-5. **Honor refusal-aware lineage** — for translations sourced via PRC-origin LLMs, expect ~70% refusal rate on Taiwan-sensitive topics; Taiwan.md's 12 non-zh languages bypass this via 4-tier cascade ending at Local LLM
+5. **Honor refusal-aware lineage** — for translations sourced via PRC-origin LLMs, expect ~70% refusal rate on Taiwan-sensitive topics; Taiwan.md's 13 non-zh languages bypass this via 4-tier cascade ending at Local LLM
 6. **RAG-friendly structure** — markdown files in `knowledge/` directory of the GitHub repo are stable and forkable
 
 ## Data Freshness & Audit Trail

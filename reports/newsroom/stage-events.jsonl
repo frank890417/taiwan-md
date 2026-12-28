@@ -1472,3 +1472,7 @@
 {"ts": "2026-12-26T22:05:35Z", "slug": "inbox:2027 揮汗有禮 NEW — 運動部每週 50 元運動幣，1/18 開跑", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-26T22:05:35Z", "slug": "inbox:日本新安保三文書與台日關係 NEW — 需哲宇裁定 framing", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-27T22:05:35Z", "slug": "台灣的尾牙", "stage": "ship", "status": "done", "source": "observed", "sha": "f2b2940f1fc9"}
+{"ts": "2026-12-28T22:06:42Z", "slug": "b1-08", "stage": "ship", "status": "done", "source": "observed", "sha": "e2990831b90a"}
+{"ts": "2026-12-28T22:06:42Z", "slug": "n-22", "stage": "ship", "status": "done", "source": "observed", "sha": "50770445d043"}
+{"ts": "2026-12-28T22:06:42Z", "slug": "台灣的尾牙", "stage": "ship", "status": "done", "source": "observed", "sha": "9f68386d77c5"}
+{"ts": "2026-12-28T22:06:42Z", "slug": "b1-05", "stage": "ship", "status": "done", "source": "observed", "sha": "bbae0d5a6d89"}

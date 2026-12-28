@@ -140,6 +140,7 @@ upstream_canonical:
 - [ ] 跑 [SQUEEZE §驗證 SOP](SQUEEZE-MODELS-MAX-PIPELINE.md) 的 4 篇校準集（中性技術 / 政治人物 / 文化宗教 / sovereignty），對 cascade 現役 Tier 1-2 model + 本地捕手各測一輪，score ≥ 7 才進 production cascade；refusal pattern 記進 `_refusal-cache.json`
 - [ ] 從 ≥10 篇樣本校準 zh→{lang} ratio band（防摘要式翻譯；參考值：zh→en 0.80-1.30 / zh→ja 0.70-1.10 / zh→es·fr 2.0-4.0，新語言實測定案），寫進 `translation-ratio-check.sh` 與 lang-sync 狀態機
 - [ ] 非拉丁書寫系統（如 hi 天城文）加渲染驗證：字型 fallback、行高、`viz-shot.mjs` 抽 3 頁截圖人眼看
+- [ ] 全站預設分享圖：非拉丁書寫系統先在 `scripts/core/generate-default-og.mjs` 的 `SERIF`／`SANS`／`FAMILY_QUERY` 補該語言的 Noto 字族，跑一次確認 `public/images/og/{lang}.jpg` 產出並打開看。缺字族時字體閘門會讓整支停下，該語言分享出去是英文圖（th 開放隔天早班才發現）
 
 ## Stage 3 — P0 內容批
 

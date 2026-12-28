@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "generator": "scripts/tools/article-census.py",
-  "head": "70952707f",
+  "head": "bd6e49548",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1526,
+  "n": 1543,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-30",
-      "end": "2026-12-28",
+      "start": "2026-12-01",
+      "end": "2026-12-29",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -39,34 +39,34 @@
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
   "tier_counts": { "A": 12, "B": 35, "C": 722, "D": 159 },
-  "curation_counts": { "none": 162, "incubating": 1361, "verified": 3 },
-  "curation_reason_counts": { "none": 628, "unverified": 636, "thin": 97 },
-  "cover_counts": { "local": 804, "none": 722 },
+  "curation_counts": { "none": 162, "incubating": 1378, "verified": 3 },
+  "curation_reason_counts": { "none": 644, "unverified": 637, "thin": 97 },
+  "cover_counts": { "local": 821, "none": 722 },
   "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1517,
+      "n": 1534,
       "cjk": {
-        "p5": 1354,
-        "p10": 1626,
-        "p25": 2465,
-        "p33": 2945,
-        "p50": 4153,
-        "p75": 4891,
-        "p90": 5718,
-        "n": 1517,
-        "mean": 3901.3
+        "p5": 1357,
+        "p10": 1629,
+        "p25": 2476,
+        "p33": 2959,
+        "p50": 4203,
+        "p75": 4909,
+        "p90": 5807,
+        "n": 1534,
+        "mean": 3932.8
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 3,
+        "p10": 4,
         "p25": 9,
         "p33": 11,
         "p50": 14,
-        "p75": 25,
+        "p75": 26,
         "p90": 47,
-        "n": 1517,
-        "mean": 20.3
+        "n": 1534,
+        "mean": 20.5
       }
     },
     "walked_rewrite": {
@@ -76,11 +76,11 @@
         "p10": 2533,
         "p25": 4386,
         "p33": 4614,
-        "p50": 4851,
+        "p50": 4852,
         "p75": 5570,
         "p90": 7243,
         "n": 525,
-        "mean": 4962.9
+        "mean": 4963.9
       },
       "fn_defs": {
         "p5": 8,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 800,
+      "n": 817,
       "cjk": {
-        "p5": 1276,
-        "p10": 1484,
-        "p25": 2100,
-        "p33": 2574,
-        "p50": 3497,
-        "p75": 4593,
-        "p90": 5109,
-        "n": 800,
-        "mean": 3436.4
+        "p5": 1279,
+        "p10": 1510,
+        "p25": 2128,
+        "p33": 2626,
+        "p50": 3537,
+        "p75": 4649,
+        "p90": 5234,
+        "n": 817,
+        "mean": 3504.6
       },
       "fn_defs": {
         "p5": 0,
@@ -114,23 +114,23 @@
         "p33": 10,
         "p50": 12,
         "p75": 16,
-        "p90": 21,
-        "n": 800,
-        "mean": 12.9
+        "p90": 22,
+        "n": 817,
+        "mean": 13.4
       }
     },
     "incubating": {
-      "n": 1361,
+      "n": 1378,
       "cjk": {
-        "p5": 1327,
-        "p10": 1590,
-        "p25": 2434,
-        "p33": 2989,
-        "p50": 4216,
-        "p75": 4899,
-        "p90": 5724,
-        "n": 1361,
-        "mean": 3911.9
+        "p5": 1331,
+        "p10": 1601,
+        "p25": 2461,
+        "p33": 3007,
+        "p50": 4250,
+        "p75": 4926,
+        "p90": 5869,
+        "n": 1378,
+        "mean": 3946.8
       },
       "fn_defs": {
         "p5": 0,
@@ -138,35 +138,35 @@
         "p25": 10,
         "p33": 11,
         "p50": 14,
-        "p75": 24,
+        "p75": 25,
         "p90": 46,
-        "n": 1361,
-        "mean": 20.1
+        "n": 1378,
+        "mean": 20.3
       }
     },
     "recent_45d": {
-      "n": 351,
+      "n": 367,
       "cjk": {
-        "p5": 1730,
-        "p10": 2145,
-        "p25": 4103,
-        "p33": 4327,
-        "p50": 4622,
-        "p75": 4945,
-        "p90": 5456,
-        "n": 351,
-        "mean": 4322.5
+        "p5": 1738,
+        "p10": 2256,
+        "p25": 4192,
+        "p33": 4347,
+        "p50": 4652,
+        "p75": 5013,
+        "p90": 5646,
+        "n": 367,
+        "mean": 4441.4
       },
       "fn_defs": {
         "p5": 7,
-        "p10": 10,
+        "p10": 11,
         "p25": 13,
         "p33": 14,
-        "p50": 15,
-        "p75": 18,
-        "p90": 35,
-        "n": 351,
-        "mean": 18.9
+        "p50": 16,
+        "p75": 20,
+        "p90": 38,
+        "n": 367,
+        "mean": 19.8
       }
     }
   },
@@ -1590,9 +1590,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1963、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1981、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1963,
+        "cjk": 1981,
         "fn": 5
       },
       {
@@ -1601,10 +1601,10 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "5 軸弱：字數 511、腳註 1、正文章節 2、零媒體、段落 6 段／中位 78 字",
+        "reason": "5 軸弱：字數 280、腳註 4、正文章節 2、零媒體、段落 3 段／中位 82 字",
         "cover": "none",
-        "cjk": 511,
-        "fn": 1
+        "cjk": 280,
+        "fn": 4
       },
       {
         "path": "knowledge/People/朴星垠.md",
@@ -2565,7 +2565,9 @@
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/許美華.md",
     "knowledge/Culture/生活詞彙地圖.md",
+    "knowledge/Food/會客菜.md",
     "knowledge/People/林義雄.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
     "knowledge/About/看見台灣引言集.md",
@@ -2752,7 +2754,6 @@
     "knowledge/Food/彈珠汽水.md",
     "knowledge/Food/彰化爌肉飯.md",
     "knowledge/Food/新港飴.md",
-    "knowledge/Food/會客菜.md",
     "knowledge/Food/東泉辣椒醬.md",
     "knowledge/Food/棺材板.md",
     "knowledge/Food/水潤餅.md",
@@ -3054,7 +3055,6 @@
     "knowledge/Politics/洋流.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
-    "knowledge/Politics/議員制度.md",
     "knowledge/Politics/選舉公報.md",
     "knowledge/Politics/選舉補助款.md",
     "knowledge/Politics/選舉過程.md",
@@ -3819,6 +3819,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/2023世界客家博覽會客家如何辦一場世界展.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Culture/Dcard.md": {
       "c": "none",
       "cr": false,
@@ -4362,12 +4372,12 @@
     "knowledge/Culture/台灣的跨年.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 2,
+      "i": 8,
+      "il": 8,
       "ir": 0,
       "m": 0,
       "d": 0,
-      "f": 0
+      "f": 2
     },
     "knowledge/Culture/台灣綜藝.md": {
       "c": "local",
@@ -4629,6 +4639,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/宜蘭國際童玩藝術節冬山河的夏天.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Culture/客家文化與語言.md": {
       "c": "none",
       "cr": false,
@@ -4794,6 +4814,26 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/月津港燈節鹽水小鎮的夜間美術館.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/東海岸大地藝術節太平洋邊的駐地創作.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -5004,6 +5044,16 @@
       "cr": true,
       "i": 2,
       "il": 2,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/義民祭客家信仰如何動員一座城.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6059,6 +6109,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Economy/台灣設計展設計如何輪流改造一座城市.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Economy/台灣農業現代化發展.md": {
       "c": "local",
       "cr": true,
@@ -6199,6 +6259,16 @@
       "d": 1,
       "f": 0
     },
+    "knowledge/Economy/工具機聚落大肚山精密機械王國.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Economy/戰後初期的經濟危機.md": {
       "c": "local",
       "cr": true,
@@ -6227,6 +6297,16 @@
       "ir": 0,
       "m": 4,
       "d": 3,
+      "f": 0
+    },
+    "knowledge/Economy/文博會文化內容如何變成產業.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
       "f": 0
     },
     "knowledge/Economy/新創生態系.md": {
@@ -6269,6 +6349,16 @@
       "d": 1,
       "f": 0
     },
+    "knowledge/Economy/月子中心產後照護的產業化.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Economy/照護連續性.md": {
       "c": "none",
       "cr": false,
@@ -6298,6 +6388,16 @@
       "m": 4,
       "d": 3,
       "f": 1
+    },
+    "knowledge/Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
     },
     "knowledge/Economy/稅收結構.md": {
       "c": "none",
@@ -6344,6 +6444,26 @@
       "cr": false,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/臺灣國際熱氣球嘉年華鹿野高台的四十一天.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/芒果外交水果如何變成國際籌碼.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6405,6 +6525,16 @@
       "i": 1,
       "il": 0,
       "ir": 1,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/遊艇王國高雄如何造出全球富豪的船.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
       "m": 0,
       "d": 0,
       "f": 0
@@ -6654,6 +6784,16 @@
       "cr": true,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Food/台灣的草莓季.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -16119,6 +16259,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/2025雙北世界壯年運動會第二次上場.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Society/2026年分科爭議.md": {
       "c": "local",
       "cr": true,
@@ -16964,6 +17114,16 @@
       "cr": true,
       "i": 0,
       "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/外籍看護誰在照顧台灣的老人.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -18344,6 +18504,16 @@
       "cr": false,
       "i": 1,
       "il": 1,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Technology/載板與被動元件晶片背後的隱形冠軍.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
       "m": 0,
       "d": 0,

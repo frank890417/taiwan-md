@@ -517,6 +517,17 @@
     "city": "新北"
   },
   {
+    "title": "2023 世界客家博覽會：客家如何辦一場世界展",
+    "lat": 24.994,
+    "lng": 121.301,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/2023%E4%B8%96%E7%95%8C%E5%AE%A2%E5%AE%B6%E5%8D%9A%E8%A6%BD%E6%9C%83%E5%AE%A2%E5%AE%B6%E5%A6%82%E4%BD%95%E8%BE%A6%E4%B8%80%E5%A0%B4%E4%B8%96%E7%95%8C%E5%B1%95",
+    "lang": "zh-TW",
+    "desc": "2023 年 8 月 11 日至 10 月 15 日，桃園青埔舉辦全球首次以客家文化為主題的大型博覽會，66 天累計逾 1,100 萬參觀人次，展區包含世界館與臺灣館 2 大主展館、8 個副展館與 17 個衛星展區。本文談這場展會的籌備經費、策展方法、縣市合作、展演與市集、成效數字，以及展後場館去向和學界檢討。",
+    "city": "桃園"
+  },
+  {
     "title": "東森幼幼台：台灣第一個兒童頻道，一隻蝸牛陪孩子長大二十八年",
     "lat": 22.993733,
     "lng": 120.234823,
@@ -606,8 +617,8 @@
   },
   {
     "title": "人間雜誌",
-    "lat": 24.994,
-    "lng": 121.301,
+    "lat": 24.99994,
+    "lng": 121.303541,
     "category": "culture",
     "region": "north",
     "link": "/culture/%E4%BA%BA%E9%96%93%E9%9B%9C%E8%AA%8C",
@@ -1144,6 +1155,17 @@
     "city": "花蓮"
   },
   {
+    "title": "宜蘭國際童玩藝術節：冬山河的夏天",
+    "lat": 24.755945,
+    "lng": 121.751128,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/%E5%AE%9C%E8%98%AD%E5%9C%8B%E9%9A%9B%E7%AB%A5%E7%8E%A9%E8%97%9D%E8%A1%93%E7%AF%80%E5%86%AC%E5%B1%B1%E6%B2%B3%E7%9A%84%E5%A4%8F%E5%A4%A9",
+    "lang": "zh-TW",
+    "desc": "1996 年開辦的宜蘭國際童玩藝術節，每年暑假在冬山河親水公園舉辦約 44 天，把戲水、民俗樂舞、展覽與交流放在同一座園區。它曾在 2007 年因虧損宣布停辦，2010 年復辦並獲國際民俗藝術節協會認證，2025 年累計迎來第 100 個參與國家，2026 年第 31 年以「森歷其境」為主題。本文談它的創辦、停辦與復辦、四個主軸如何運作，以及人潮、財政與安全留下的課題。",
+    "city": "宜蘭"
+  },
+  {
     "title": "客家文化與語言",
     "lat": 22.674127,
     "lng": 120.491744,
@@ -1296,6 +1318,28 @@
     "lang": "zh-TW",
     "desc": "台灣族群關係，「四大族群」不是自然形成，而是 1993 年提出的政治敘事框架，將人群分為原住民、閩南、客家與外省。1994 年「山胞」正名為「原住民」，2016 年總統代表政府向原住民族道歉；1988 年逾萬人參與客家還我母語運動，2024 年新住民已達 57 萬人。分類提供共同的自我描述語言，也遺漏平埔族等群體；當語言持續流失、通婚與多重認同改寫邊界，誰算「我們」仍是每一代都要重談的問題。",
     "city": "台北"
+  },
+  {
+    "title": "月津港燈節：鹽水小鎮的夜間美術館",
+    "lat": 23.003804,
+    "lng": 120.232078,
+    "category": "culture",
+    "region": "south",
+    "link": "/culture/%E6%9C%88%E6%B4%A5%E6%B8%AF%E7%87%88%E7%AF%80%E9%B9%BD%E6%B0%B4%E5%B0%8F%E9%8E%AE%E7%9A%84%E5%A4%9C%E9%96%93%E7%BE%8E%E8%A1%93%E9%A4%A8",
+    "lang": "zh-TW",
+    "desc": "台南鹽水的月津港燈節從整治完成後的河港出發，十六年來把水面、橋梁、老街巷弄與船屋編成一座夜間展場。它與輪流在各縣市舉辦的台灣燈會不同，場地固定在鹽水，作品逐年回應同一條彎月形水道與同一座小鎮的歷史。本文談鹽水港的興衰、燈節的策展制度、月之美術館如何把節慶延伸進日常，以及人潮、生態與地方生活之間的取捨。",
+    "city": "台南"
+  },
+  {
+    "title": "東海岸大地藝術節：太平洋邊的駐地創作",
+    "lat": 22.658532,
+    "lng": 121.502789,
+    "category": "culture",
+    "region": "east",
+    "link": "/culture/%E6%9D%B1%E6%B5%B7%E5%B2%B8%E5%A4%A7%E5%9C%B0%E8%97%9D%E8%A1%93%E7%AF%80%E5%A4%AA%E5%B9%B3%E6%B4%8B%E9%82%8A%E7%9A%84%E9%A7%90%E5%9C%B0%E5%89%B5%E4%BD%9C",
+    "lang": "zh-TW",
+    "desc": "東海岸大地藝術節由東部海岸國家風景區管理處於 2015 年創辦，沿花蓮與臺東海岸、台 11 線與綠島展開。藝術家駐地創作、月光．海音樂會與藝文平台構成三大主軸，作品留在部落、海濱公園與遊客中心草坪，陪地方走過颱風、海鹽與日曬。2026 年第 12 年以《身即海洋》為題，8 場月光．海音樂會累計超過 3 萬人次。本文談它的制度、歷屆主題、四件新作與長期維護課題。",
+    "city": "台東"
   },
   {
     "title": "東港迎王平安祭典：一艘不下水的船，如何載走地方的記憶",
@@ -1472,6 +1516,17 @@
     "lang": "zh-TW",
     "desc": "把台灣地圖往南旋轉 30 度，看見的是另一張地圖：台灣是馬來世界 Nusantara 的東北端、南島語族四億人的語言原鄉、太平洋擴散的起點。3500 年前花蓮豐田的玉玦已出現在菲律賓、越南、泰國的考古遺址；語言學家 Blust 推算南島十大支系九個在台灣；蘭嶼達悟語與巴丹 Ivatan 語有六成相通。這篇文章把這張被遺漏的地圖補回來。",
     "city": "台東"
+  },
+  {
+    "title": "義民祭：客家信仰如何動員一座城",
+    "lat": 24.804707,
+    "lng": 120.973352,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/%E7%BE%A9%E6%B0%91%E7%A5%AD%E5%AE%A2%E5%AE%B6%E4%BF%A1%E4%BB%B0%E5%A6%82%E4%BD%95%E5%8B%95%E5%93%A1%E4%B8%80%E5%BA%A7%E5%9F%8E",
+    "lang": "zh-TW",
+    "desc": "每年農曆七月，桃園、新竹縣、新竹市三縣市二十個鄉鎮市區組成的十五大庄輪流主辦新埔褒忠亭義民節祭典，一個庄十五年才輪到一次。這場祭典拜的不是單一神明，而是兩百多年前在動亂中犧牲、合葬於義民塚的客家義民。本文談義民信仰的歷史、輪值與神豬的運作、它如何成為客家認同的動員機制，以及神豬爭議與祭典轉型的當代課題。",
+    "city": "新竹"
   },
   {
     "title": "臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔",
@@ -2255,6 +2310,17 @@
     "city": "台南"
   },
   {
+    "title": "台灣設計展：設計如何輪流改造一座城市",
+    "lat": 24.084812,
+    "lng": 120.53756,
+    "category": "economy",
+    "region": "central",
+    "link": "/economy/%E5%8F%B0%E7%81%A3%E8%A8%AD%E8%A8%88%E5%B1%95%E8%A8%AD%E8%A8%88%E5%A6%82%E4%BD%95%E8%BC%AA%E6%B5%81%E6%94%B9%E9%80%A0%E4%B8%80%E5%BA%A7%E5%9F%8E%E5%B8%82",
+    "lang": "zh-TW",
+    "desc": "台灣設計展自 2003 年起每年徵選一個縣市共同主辦，近年把籌備期提前到兩年，讓設計在開展前先進場改造人行道、車站、商圈與老建築。2025 年彰化 17 天 783.9 萬人次，2026 年桃園 18 天 756 萬人次。本文拆解縣市輪辦機制、主視覺如何替城市自我介紹、城市改造的實際案例，以及它與文化部文博會的分工。",
+    "city": "彰化"
+  },
+  {
     "title": "台灣農業現代化：打三通電話種一季稻，下田的人換成了代耕隊",
     "lat": 24.758095,
     "lng": 121.759733,
@@ -2354,6 +2420,17 @@
     "city": "台南"
   },
   {
+    "title": "工具機聚落：大肚山精密機械王國",
+    "lat": 24.145058,
+    "lng": 120.668424,
+    "category": "economy",
+    "region": "central",
+    "link": "/economy/%E5%B7%A5%E5%85%B7%E6%A9%9F%E8%81%9A%E8%90%BD%E5%A4%A7%E8%82%9A%E5%B1%B1%E7%B2%BE%E5%AF%86%E6%A9%9F%E6%A2%B0%E7%8E%8B%E5%9C%8B",
+    "lang": "zh-TW",
+    "desc": "台中市府資料稱大肚山六十公里黃金縱谷聚集一千五百家精密機械廠與上萬家供應商，就業超過三十萬人。本文不重述工具機產業史，專談聚落如何運作、隱形冠軍如何分工、出口景氣循環如何傳導，以及學徒變老闆的傳承模式正在面對什麼考驗。",
+    "city": "台中"
+  },
+  {
     "title": "文化內容策進院：一個被要求跑得像企業的政府機構，和它七年來撞的同一面牆",
     "lat": 25.034789,
     "lng": 121.563886,
@@ -2363,6 +2440,17 @@
     "lang": "zh-TW",
     "desc": "2019 年 11 月揭牌的文策院，受託執行國發基金匡列的百億元投資額度，用投資入股的方式把錢放進台灣的故事，不走補助。截至 2024 年底它代國發基金投出 57.37 億元，連同民間資金合計破百億，卻沒有公開過任何一案的損益。一個被要求跑得像企業的政府機構，被要求快的那部分跟必須慢下來交代的那部分，是同一套制度的兩面。",
     "city": "台北"
+  },
+  {
+    "title": "文博會：文化內容如何變成產業",
+    "lat": 23.001281,
+    "lng": 120.224614,
+    "category": "economy",
+    "region": "south",
+    "link": "/economy/%E6%96%87%E5%8D%9A%E6%9C%83%E6%96%87%E5%8C%96%E5%85%A7%E5%AE%B9%E5%A6%82%E4%BD%95%E8%AE%8A%E6%88%90%E7%94%A2%E6%A5%AD",
+    "lang": "zh-TW",
+    "desc": "台灣文博會表面上是排隊買文創商品的大型市集，骨子裡卻是兩門生意同時運轉：消費者買走商品，買家買走角色與品牌的授權權利。2026 年它吸引逾 67 萬人次、品牌商展交易金額約 16.5 億元。本文拆解 IP 授權如何變現、地方文化如何被做成商品、文策院在其中扮演什麼角色，以及它和台灣設計展的分工與重疊。",
+    "city": "台南"
   },
   {
     "title": "新創生態系",
@@ -2398,6 +2486,17 @@
     "city": "宜蘭"
   },
   {
+    "title": "月子中心：產後照護的產業化",
+    "lat": 25.026446,
+    "lng": 121.572814,
+    "category": "economy",
+    "region": "north",
+    "link": "/economy/%E6%9C%88%E5%AD%90%E4%B8%AD%E5%BF%83%E7%94%A2%E5%BE%8C%E7%85%A7%E8%AD%B7%E7%9A%84%E7%94%A2%E6%A5%AD%E5%8C%96",
+    "lang": "zh-TW",
+    "desc": "坐月子在台灣變成可以預約比價簽約的產業。產後護理之家兩百多家，一天數千到上萬元，背後是護理人力、感控、契約與少子化消費邏輯。",
+    "city": "台北"
+  },
+  {
     "title": "發票：1951 年那張把全民變成稅務稽查員的紙",
     "lat": 25.030154,
     "lng": 121.568524,
@@ -2407,6 +2506,17 @@
     "lang": "zh-TW",
     "desc": "每兩個月開獎一次、末三碼對中就能換兩百元，這張紙同時是收據、彩券，也是給國家的報告。1950 年底財政廳長任顯群研擬兩份辦法，1951 年元旦上路，讓消費者為了對獎向店家要發票，一年把營業稅收拉高七成五；1986 年營業稅改加值型後，它又成為企業勾稽交易鏈的憑證。設計者 1955 年以知匪不報入獄、2019 年才撤銷判決，制度則七十五年一期未斷，直到 2024 年集點樹抽獎被揭以權重放大中獎率。",
     "city": "台北"
+  },
+  {
+    "title": "石斑與養殖漁業：台灣餐桌如何外銷亞洲",
+    "lat": 22.676606,
+    "lng": 120.476371,
+    "category": "economy",
+    "region": "south",
+    "link": "/economy/%E7%9F%B3%E6%96%91%E8%88%87%E9%A4%8A%E6%AE%96%E6%BC%81%E6%A5%AD%E5%8F%B0%E7%81%A3%E9%A4%90%E6%A1%8C%E5%A6%82%E4%BD%95%E5%A4%96%E9%8A%B7%E4%BA%9E%E6%B4%B2",
+    "lang": "zh-TW",
+    "desc": "台灣石斑二〇二〇至二〇二二年平均年產約一萬八千公噸、平均產值約四十一億五千萬元，外銷卻長期集中單一市場。從 ECFA 活魚船、二〇二二年檢疫禁令到龍虎斑輸日，這篇談一條魚承載的技術、市場與政治風險。",
+    "city": "屏東"
   },
   {
     "title": "紐澳旅客眼中的台灣：為風景而來，記得的是美食",
@@ -2429,6 +2539,28 @@
     "lang": "zh-TW",
     "desc": "1950年代初，台灣平均每人所得只有一百多美元，一位農家女兒的「好日子」是地瓜簽配三成白米。四十年後，台灣人均所得突破萬美元，躋身「亞洲四小龍」。但這段翻身史的起點不是加工出口區，是一場把地契換成機會的土地改革——中間還有每天工作12小時的女工、把全家積蓄押進小工廠的老闆，和一場外匯存底只有10億美元卻砸下兩千億的豪賭。",
     "city": "高雄"
+  },
+  {
+    "title": "臺灣國際熱氣球嘉年華：鹿野高台的四十一天",
+    "lat": 22.907,
+    "lng": 121.122,
+    "category": "economy",
+    "region": "east",
+    "link": "/economy/%E8%87%BA%E7%81%A3%E5%9C%8B%E9%9A%9B%E7%86%B1%E6%B0%A3%E7%90%83%E5%98%89%E5%B9%B4%E8%8F%AF%E9%B9%BF%E9%87%8E%E9%AB%98%E5%8F%B0%E7%9A%84%E5%9B%9B%E5%8D%81%E4%B8%80%E5%A4%A9",
+    "lang": "zh-TW",
+    "desc": "2026 年臺灣國際熱氣球嘉年華自 7 月 4 日至 8 月 20 日在臺東鹿野高台舉行，每週二公休，實際展演四十一天，縣府統計吸引百萬人次。活動自 2011 年起辦，歷經飛行員培訓、法規建立、造型球與光雕音樂會擴張，也在疫情、颱風與地震之間起伏。本文談鹿野高台的地形條件、嘉年華的制度與經濟效果，以及百萬人潮留給地方的交通與土地課題。",
+    "city": "台東"
+  },
+  {
+    "title": "芒果外交：水果如何變成國際籌碼",
+    "lat": 23.004503,
+    "lng": 120.220375,
+    "category": "economy",
+    "region": "south",
+    "link": "/economy/%E8%8A%92%E6%9E%9C%E5%A4%96%E4%BA%A4%E6%B0%B4%E6%9E%9C%E5%A6%82%E4%BD%95%E8%AE%8A%E6%88%90%E5%9C%8B%E9%9A%9B%E7%B1%8C%E7%A2%BC",
+    "lang": "zh-TW",
+    "desc": "農業部於 2023 年 8 月估計台灣芒果外銷量約占產量 2.2%，卻屢次登上國際新聞。這篇談禁令與應援背後的市場結構，以及新市場能否取代舊市場。",
+    "city": "台南"
   },
   {
     "title": "萊爾富：從光泉紅到聯邦綠，台灣「超商老三」的靈魂突圍",
@@ -2484,6 +2616,17 @@
     "lang": "zh-TW",
     "desc": "1917 年研究者開始尋找蔗渣製紙的方法；1935 年宜蘭五結的臺灣興業株式會社成立，以蔗渣與鬼芒製漿，曾是台灣規模最大的造紙工廠。戰後五家日治紙廠合組台灣紙業公司；1979 年新紙機完成試車，年產量達五萬公噸。埔里在 1970 年代一度有五十多家手工紙工廠，主要出口日本與韓國；2014 年宜蘭縣政府把舊廠區活化為中興文化創意園區。2024 年台灣紙類總產量約 389.6 萬公噸。",
     "city": "宜蘭"
+  },
+  {
+    "title": "遊艇王國：高雄如何造出全球富豪的船",
+    "lat": 22.628135,
+    "lng": 120.301732,
+    "category": "economy",
+    "region": "south",
+    "link": "/economy/%E9%81%8A%E8%89%87%E7%8E%8B%E5%9C%8B%E9%AB%98%E9%9B%84%E5%A6%82%E4%BD%95%E9%80%A0%E5%87%BA%E5%85%A8%E7%90%83%E5%AF%8C%E8%B1%AA%E7%9A%84%E8%88%B9",
+    "lang": "zh-TW",
+    "desc": "台灣 80 呎以上大型遊艇製造訂單全球第四、亞洲第一，高雄占全台產值八成以上。這座王國不靠量產，靠木工師傅、客製化與自有品牌，把一艘艘海上豪宅賣給美國與全球富豪。本文拆排名、聚落、品牌與人才法規缺口。",
+    "city": "高雄"
   },
   {
     "title": "麥寮填出來的地：宜蘭不要的六輕落在雲林外海，抽砂填出2255公頃新生地",
@@ -2575,8 +2718,8 @@
   },
   {
     "title": "台東紅烏龍：低海拔茶園把夏天的苦澀，焙成橙紅的甜",
-    "lat": 22.907,
-    "lng": 121.122,
+    "lat": 22.913191,
+    "lng": 121.11935,
     "category": "food",
     "region": "east",
     "link": "/food/%E5%8F%B0%E6%9D%B1%E7%B4%85%E7%83%8F%E9%BE%8D",
@@ -2715,6 +2858,17 @@
     "lang": "zh-TW",
     "desc": "台南冰果室的桌上，黑柿番茄切盤配一碟薑泥醬油膏，甜鹹一起沾。番茄17世紀前後來到台灣，先被寫進方志的果之屬，1989年農友種苗推出聖女、2000年育成玉女之後，小果番茄被市場定位為水果，大果牛番茄仍留在菜鍋裡。同一個物種在台灣被分成菜與水果兩種身分，靠的是育種、溫室與一碟沾醬，外來果實就這樣被吃成了台灣自己的日常。",
     "city": "台南"
+  },
+  {
+    "title": "台灣的草莓季：十二月的大湖，一台斤六百元的冬天",
+    "lat": 24.558565,
+    "lng": 120.813943,
+    "category": "food",
+    "region": "central",
+    "link": "/food/%E5%8F%B0%E7%81%A3%E7%9A%84%E8%8D%89%E8%8E%93%E5%AD%A3",
+    "lang": "zh-TW",
+    "desc": "台灣草莓季從十一月下旬採到隔年四月，苗栗大湖是最大產區。二〇二六年十二月第一期果自採每台斤約六百到七百元，暖冬讓產期延後。豐香退場、香水當家、戀香與台農一號接棒，一顆溫帶果實在亞熱帶島上靠育苗、品種和觀光採果，把台灣的冬天變成一門年年準時開張的生意。",
+    "city": "苗栗"
   },
   {
     "title": "台灣眷村菜：四川豆瓣醬，是河南人推著腳踏車賣出名的",
@@ -3285,7 +3439,7 @@
     "region": "central",
     "link": "/food/%E8%82%89%E5%9C%93",
     "lang": "zh-TW",
-    "desc": "1898 年一場毀滅性的戊戌大水災，竟催生了台灣國民小吃「肉圓」。從北斗神壇文筆生范萬居手下的救命粉丸，到南蒸北炸的味覺邊界，這不只是一場美味的演化，更是台灣人在匱乏中求生的韌性記憶。",
+    "desc": "肉圓的起源眾說紛紜：一說是 1898 年戊戌大水災後，北斗文筆生范萬居以地瓜粉做成「粉丸」賑災；另有信徒求神看病、神明會分享原鄉點心等說法。北斗肉圓的「三掐痕」來自包餡時從淺碟挖出粉漿的動作，三角形與較小的份量和早年生活條件有關；今日「南蒸北炸」的流派以嘉義、台南之間為界，北部以油泡或酥炸為主，南部多隔水清蒸，醬料各有鹹甜。這道小吃走過百年，成為台灣人的共同記憶。",
     "city": "彰化"
   },
   {
@@ -11187,6 +11341,17 @@
     "city": "台北"
   },
   {
+    "title": "2025 雙北世界壯年運動會：第二次上場",
+    "lat": 25.0278,
+    "lng": 121.571268,
+    "category": "society",
+    "region": "north",
+    "link": "/society/2025%E9%9B%99%E5%8C%97%E4%B8%96%E7%95%8C%E5%A3%AF%E5%B9%B4%E9%81%8B%E5%8B%95%E6%9C%83%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%8A%E5%A0%B4",
+    "lang": "zh-TW",
+    "desc": "2025 年 5 月 17 日至 30 日，臺北市與新北市共同主辦世界壯年運動會，涵蓋 35 種運動。賽前公布有 25,746 名選手及隊職員報名，執委會在閉幕時公布累計約 4 萬 8 千參賽人次。最年長選手是 105 歲的泰國退休校長薩旺，104 歲的林友茂與奧運金牌李洋搭檔打羽球，88 歲的林潘秀雲拿下 4 面金牌。本文談壯年運動員如何第二次上場，以及這場賽會在超高齡社會裡留下的意義與爭議。",
+    "city": "台北"
+  },
+  {
     "title": "2026 鄭習會：國共領導人十年再會的十分鐘",
     "lat": 25.040396,
     "lng": 121.560602,
@@ -12749,6 +12914,17 @@
     "city": "高雄"
   },
   {
+    "title": "載板與被動元件：晶片背後的隱形冠軍",
+    "lat": 22.633555,
+    "lng": 120.307574,
+    "category": "technology",
+    "region": "south",
+    "link": "/technology/%E8%BC%89%E6%9D%BF%E8%88%87%E8%A2%AB%E5%8B%95%E5%85%83%E4%BB%B6%E6%99%B6%E7%89%87%E8%83%8C%E5%BE%8C%E7%9A%84%E9%9A%B1%E5%BD%A2%E5%86%A0%E8%BB%8D",
+    "lang": "zh-TW",
+    "desc": "AI 晶片的光環在 GPU，晶片能不能裝上系統、能不能穩定供電，卻握在兩群不起眼的零件手裡。以企業總部所在地計，台灣業者在 2024 年的全球 IC 載板市占最高，欣興居個別公司首位。載板決定算力如何落地，被動元件決定電力如何不失控，兩者都是景氣循環劇烈、平時沒人看、缺貨時全世界排隊的隱形冠軍。",
+    "city": "高雄"
+  },
+  {
     "title": "開放文化基金會：幫台灣最不受控的一群人，做最無聊的那件事",
     "lat": 25.030689,
     "lng": 121.57187,
@@ -13321,17 +13497,6 @@
     "city": "台北"
   },
   {
-    "title": "التيار (Yangliu): مصطلح انتخابي تحول من سخرية إلى علامة تجارية، وقصته مع 664,586 صوتاً",
-    "lat": 25.040021,
-    "lng": 121.560191,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "«التيار» هو الاسم الذي أطلقه مؤيدو شين بو-يانغ على أنفسهم والعلامة التجارية لحملته في انتخابات بلدية تايبيه لعام 2026. بدأ هذا المصطلح كنوع من السخرية، ثم انتشر بسرعة عبر منصة Threads بعد جولة في سوق نينغشيا الليلي في أغسطس؛ حيث أطلق المؤيدون على أنفسهم اسم «القطرات الصغيرة»، واستخدموا الأشرطة والسلع الصغيرة ومكانس السيارات لنقل الزخم الرقمي إلى الشوارع. في 28 نوفمبر، حصل شين بو-يانغ على 664,586 صوتاً بنسبة 45.69%، وهو ثاني أعلى عدد أصوات يحصل عليه مرشح للحزب الديمقراطي التقدمي في انتخابات بلدية تايبيه تاريخياً، لكنه خسر أمام تشيانغ وان-آن الذي فاز بولاية ثانية بفارق 117,079 صوتاً. يلخص هذا المقال كيفية تشكل «التيار»، وكيف فسر الطرفان الأزرق والأخضر هذا المصطلح، بالإضافة إلى النقاش حول تعديل قانون التبرعات السياسية الذي أثارته عمليات التبرع عبر البث المباشر بعد الانتخابات.",
-    "city": "台北"
-  },
-  {
     "title": "الإسكان الحكومي والعدالة السكنية: من الذي يستفيد في النهاية من سلم الثروة الناتج عن المساكن الرخيصة التي تبنيها الحكومة؟",
     "lat": 25.025204,
     "lng": 121.568022,
@@ -13871,17 +14036,6 @@
     "city": "台北"
   },
   {
-    "title": "Ozean-Strömung: Ein Wahlkampfbegriff vom Spott zur Marke, und seine 664.586 Stimmen",
-    "lat": 25.033298,
-    "lng": 121.565028,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "„Ozean-Strömung“ ist 2026 bei der Bürgermeisterwahl in Taipeh die Selbstbezeichnung und Wahlkampfmarke der Unterstützer von Shen Po-yang. Der Begriff war anfangs ironisch gemeint und ging im August nach einem Streifzug über den Ningxia-Nachtmarkt in Threads viral. Die Unterstützer nannten sich „kleine Wassertröpfchen“ und trugen die Online-Dynamik mit Bändern, Kleinigkeiten und Autobesen auf die Straße. Am 28. November erhielt Shen Po-yang 664.586 Stimmen bzw. 45,69 Prozent, das zweithöchste Ergebnis einer DPP-Kandidatur in der Geschichte der Taipeher Bürgermeisterwahlen, unterlag jedoch dem amtierenden Bürgermeister Chiang Wan-an mit 117.079 Stimmen Abstand. Der Artikel beschreibt, wie die Ozean-Strömung entstand, wie das blaue und das grüne Lager sie deuteten, und die Debatte über eine Reform der Parteispendenregeln, die durch Spendenaufrufe in Live-Streams nach der Wahl ausgelöst wurde.",
-    "city": "台北"
-  },
-  {
     "title": "Neuauszählung und Stimmenprüfung: Wie ein unterlegener Kandidat, der nur eine Stimme fehlte, einen Richter um eine erneute Zählung bitten kann",
     "lat": 23.990538,
     "lng": 121.605781,
@@ -14146,6 +14300,17 @@
     "city": "桃園"
   },
   {
+    "title": "Taroko National Park: Canyons and Unresolved Land Issues Left After a Shelved Hydroelectric Project",
+    "lat": 24.162842,
+    "lng": 121.624814,
+    "category": "geography",
+    "region": "east",
+    "link": "/en/geography/taroko-national-park",
+    "lang": "en",
+    "desc": "Established in 1986, Taroko National Park was born from a trade-off regarding the Liwu River: a Taipower hydroelectric project was shelved, and the construction roads for seventeen tunnels eventually became the Baiyang Trail. When the boundaries were drawn that year, the Datong and Dali indigenous communities were also enclosed within the park area; tribal members protested from 1994 through to the 2022 briefing sessions, demanding land rights and livelihoods. Following the 2024 Hualien earthquake, Swallow Grotto, Shakadang, and Jiuqudong remain closed, and the management office states that \"restoration\" does not mean returning to how things used to be.",
+    "city": "花蓮"
+  },
+  {
     "title": "Yongkang Street: Where Japanese Professors Once Lived, Mainlanders Fled to, and Japanese and Korean Tourists Now Find Their Taipei",
     "lat": 25.027875,
     "lng": 121.565115,
@@ -14374,17 +14539,6 @@
     "link": "/en/politics/2026-taipei-mayoral-election",
     "lang": "en",
     "desc": "On November 28, 2026, the Blue-Green showdown in the Taipei mayoral election saw 72.14% turnout. Chiang Wan-an won re-election with 781,665 votes (53.74%), while Shen Po-yang received 664,586 votes (45.69%) — the DPP's second-highest vote share in Taipei mayoral history. Chiang carried 10 of 12 districts; Shen won only Datong and Shilin. In Wenshan, Chiang reached 60.42%; in Shilin the margin was just 1.81 percentage points. This article breaks down votes, districts, and turnout using CEC data, and reviews Chiang's four years from 42% in 2022 to re-election.",
-    "city": "台北"
-  },
-  {
-    "title": "Ocean Currents: An Election Term Turned Brand from Mockery, and Its 664,586 Votes",
-    "lat": 25.031539,
-    "lng": 121.572912,
-    "category": "politics",
-    "region": "north",
-    "link": "/en/politics/puma-shen-wave",
-    "lang": "en",
-    "desc": "\"Ocean Currents\" (Yangliu) is the self-designation and campaign brand used by supporters of Shen Po-yang in the 2026 Taipei Mayoral Election. Originally a mocking term, it went viral on Threads after a street campaign at Ningxia Night Market in August. Supporters called themselves \"Little Water Drops,\" bringing online momentum to the streets with streamers, small merchandise, and car brooms. On November 28, Shen Po-yang secured 664,586 votes (45.69%), marking the second-highest vote count for a Democratic Progressive Party candidate in Taipei''s mayoral history, though he still lost to incumbent Chiang Wan-an by 117,079 votes. This article explores how the \"Ocean Currents\" phenomenon formed, how both Blue and Green camps interpreted it, and the discussions regarding political donation law reforms triggered by post-election livestream donations.",
     "city": "台北"
   },
   {
@@ -15037,17 +15191,6 @@
     "city": "台北"
   },
   {
-    "title": "Corriente oceánica: un término de campaña que pasó de burla a marca, y sus 664,586 votos",
-    "lat": 25.03033,
-    "lng": 121.571856,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "«Corriente oceánica» es el nombre con que se autodenominan los simpatizantes de Shen Boyang en la elección a la alcaldía de Taipéi de 2026, y también su marca de campaña. El término nació con tono de burla y se volvió viral en Threads tras la recorrida por el mercado nocturno Ningxia en agosto. Los seguidores se llamaban a sí mismos «gotitas de agua» y llevaron el calor en línea a las calles con cintas, pequeños objetos y escobas de coche. El 28 de noviembre, Shen Boyang obtuvo 664,586 votos, el 45.69 %, el segundo mayor número de votos en la historia de las elecciones a la alcaldía de Taipéi del Partido Progresista Democrático, pero perdió por 117,079 votos frente al alcalde reelecto Chiang Wan-an. Este artículo recoge cómo surgió la corriente oceánica, cómo la interpretan los bandos azul y verde, y el debate sobre la reforma de la ley de donaciones políticas que surgió a raíz de las donaciones recaudadas en transmisiones en vivo tras la elección.",
-    "city": "台北"
-  },
-  {
     "title": "Recuento y verificación de votos: cómo el candidato derrotado por un voto pide al juez que vuelva a contar las papeletas",
     "lat": 23.986243,
     "lng": 121.602082,
@@ -15675,17 +15818,6 @@
     "city": "台北"
   },
   {
-    "title": "Le courant océanique : un mot de campagne passé de la moquerie à une marque, et ses 664 586 voix",
-    "lat": 25.035638,
-    "lng": 121.56984,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "« Le courant océanique » est l'autodésignation et la marque de campagne des soutiens de Shen Bo-yang lors de l'élection municipale de Taipei 2026. Ce terme, initialement moqueur, a explosé sur Threads après un passage au marché de nuit de Ningxia en août ; les soutiens se sont surnommés « petites gouttes d'eau » et ont utilisé rubans, petits objets et balais de voiture pour porter la ferveur en ligne dans la rue. Le 28 novembre, Shen Bo-yang a obtenu 664 586 voix (45,69 %), le deuxième meilleur score historique pour le DPP à une élection municipale de Taipei, mais a tout de même perdu par 117 079 voix face au sortant Chiang Wan-an. Cet article retrace la formation du « courant océanique », son interprétation par les deux camps, et le débat sur la réforme du financement politique suscité par les dons en direct après le scrutin.",
-    "city": "台北"
-  },
-  {
     "title": "Recensement et vérification des votes : comment un candidat battu d'une seule voix peut demander à un juge de recompter les bulletins",
     "lat": 23.993554,
     "lng": 121.607633,
@@ -15904,6 +16036,17 @@
     "lang": "zh-TW",
     "desc": "ताइनान के लोग दूध मछली (虱目魚) को 'घर की मछली' कहते हैं, लेकिन इसकी उत्पत्ति डच ईस्ट इंडिया कंपनी द्वारा इंडोनेशिया से लाई गई पालन तकनीक में है, जो कॉक्सिंगा के ताइवान आने से सैंतीस साल पहले की बात है। चिगु (七股) के 4,500 हेक्टेयर के मछली तालाब और पूरी मछली के सात से अधिक व्यंजन विधियाँ, इस चार सौ साल के पालन इतिहास द्वारा छोड़े गए जीवित जीवाश्म हैं।",
     "city": "台南"
+  },
+  {
+    "title": "जेल से निकली स्वादिष्ट मिठाइयाँ: एग योक पेस्ट्री पहले ही बाहर आ गई, लेकिन बनाने वाला अभी तक नहीं लौटा है",
+    "lat": 24.146286,
+    "lng": 120.670658,
+    "category": "food",
+    "region": "central",
+    "link": "/food/prison-made-food-brands",
+    "lang": "zh-TW",
+    "desc": "अक्टूबर 2026 में, इलान जेल के ''शेंग कोको'' (Sheng Cocoa) ने भारी मांग के कारण ऑर्डर लेना बंद कर दिया, जिसके बाद कमेंट सेक्शन में \"शेंग कोको के लिए, सजा की अवधि बढ़ाने का सुझाव है\" और पूर्व पति को मदद के लिए जेल भेजने जैसे मजाक देखने को मिले। चांगहुआ की एग योक पेस्ट्री, पिंटोंग की डिंगशिन सोया सॉस से लेकर ताइनान की गुइरेन शा लुन वेफर तक, सुधार संस्थानों द्वारा निर्मित खाद्य पदार्थों की बिक्री 2025 में 80.5 लाख यूनिट रही। ये खाद्य पदार्थ दीवारों को पार कर पहले परिवारों की मेज तक पहुँच गए, जबकि उन्हें बनाने वाले अभी भी दीवार के भीतर हैं; उपभोक्ता मजाक में यह भी उम्मीद करते हैं कि मास्टर जेल से बाहर न आएं, और उत्पादों का बंद होना या फिर से शुरू होना उनके ठिकाने पर निर्भर करता है।",
+    "city": "台中"
   },
   {
     "title": "अलीशान: मैदानी इलाकों से पुकारा गया नाम, जो ज़ू (Tsou) जनजाति के शिकार स्थलों में बसा है",
@@ -16423,6 +16566,17 @@
     "city": "台北"
   },
   {
+    "title": "झू गे लियांग: टीवी चाहता था कि वह मंदारिन बोलें, लेकिन वह ताइवानी भाषा के साथ टूरिस्ट बसों में पहुँच गए",
+    "lat": 25.060765,
+    "lng": 121.504367,
+    "category": "people",
+    "region": "north",
+    "link": "/people/zhuge-liang-showman",
+    "lang": "zh-TW",
+    "desc": "काऊशुंग के लैपिस लाजुली ग्रैंड कॉन्सर्ट हॉल (Sapphire Grand Ballroom) के होस्ट झू गे लियांग ने कहा कि टेलीविजन स्टेशनों ने उनसे संपर्क किया था, लेकिन वे मंदारिन बोलने की शर्त रख रहे थे, जिसे उन्होंने स्वीकार नहीं किया। 1980 के दशक में, उनके ताइवानी चुटकुले वीडियो टेप के माध्यम से टूरिस्ट बसों, रेंटल दुकानों और केबल टीवी पर लोकप्रिय हुए; सीसीएनएस (CNA) ने उनके सात सौ से अधिक एपिसोड रिकॉर्ड किए। 2009 में उन्होंने वापसी की और FTV पर ताइवानी भाषा में एक वैरायटी शो होस्ट किया, जिसके लिए उन्हें अगले वर्ष गोल्डन बेल अवार्ड मिला। यह लेख बताता है कि कैसे वह ज़ुयिंग के सब्जी स्टाल से कॉन्सर्ट हॉल के मंच तक पहुँचे, चुटकुलों में भाषाई प्रतिस्पर्धा, महिला कलाकारों के प्रति उनके व्यवहार और जुए के कर्ज के कारण आए दस साल के अंतराल के बारे में भी बताता है।",
+    "city": "台北"
+  },
+  {
     "title": "2026 ताइपे मेयर चुनाव: 72.14% मतदान दर, और चियांग वान-आन की 53.74% जीत",
     "lat": 25.033018,
     "lng": 121.559109,
@@ -16431,17 +16585,6 @@
     "link": "/politics/2026-taipei-mayoral-election",
     "lang": "zh-TW",
     "desc": "28 नवंबर, 2026 को नीले बनाम हरे संघर्ष वाले ताइपे मेयर चुनाव में 72.14% मतदान हुआ, जहाँ चियांग वान-आन ने 7,81,665 मतों (53.74%) के साथ पुन: निर्वाचन प्राप्त किया; शेन पो-यांग ने 6,64,586 मत (45.69%) हासिल किए, जो ताइपे मेयर चुनाव इतिहास में डेमोक्रेटिक प्रोग्रेसिव पार्टी (DPP) के लिए दूसरा सबसे बड़ा वोट है।",
-    "city": "台北"
-  },
-  {
-    "title": "समुद्री धारा (Ocean Current): एक व्यंग्य से ब्रांड में बदला चुनावी शब्द, और इसके 664,586 वोट",
-    "lat": 25.025008,
-    "lng": 121.561866,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "2026 के ताइपे मेयर चुनाव में 'समुद्री धारा' (Yangliu) शेन बो-यांग के समर्थकों द्वारा इस्तेमाल किया गया आत्म-नाम और चुनावी ब्रांड है। यह शब्द शुरुआत में व्यंग्यात्मक था, लेकिन अगस्त में निंग्ज़िया नाइट मार्केट के दौरे के बाद Threads पर वायरल हो गया। समर्थकों ने खुद को 'छोटी बूंदें' (Little Water Drops) कहा और रिबन, छोटे सामानों और झाड़ू वाले वाहनों के माध्यम से इंटरनेट की लोकप्रियता को सड़कों तक पहुँचाया। 28 नवंबर को शेन बो-यांग ने 664,586 वोट (45.69%) हासिल किए, जो डेमोक्रेटिक प्रोग्रेसिव पार्टी (DPP) के ताइपे मेयर चुनाव इतिहास में दूसरा सबसे अधिक वोट है, फिर भी वह पुनर्निर्वाचित जियांग वान-आन से 117,079 वोटों से हार गए। यह लेख बताता है कि 'समुद्री धारा' कैसे बनी, नीले और हरे खेमों ने इसकी व्याख्या कैसे की, और चुनाव के बाद लाइव स्ट्रीम दान से शुरू हुई राजनीतिक चंदा कानून में संशोधन की चर्चा के बारे में है।",
     "city": "台北"
   },
   {
@@ -17094,17 +17237,6 @@
     "city": "桃園"
   },
   {
-    "title": "Arus (Yangliu): Dari Istilah Ejekan Menjadi Brand Kampanye, dan 664.586 Suaranya",
-    "lat": 25.029845,
-    "lng": 121.559014,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "\"Yangliu\" (Arus) adalah sebutan diri dan brand kampanye para pendukung Shen Po-yang dalam pemilihan Walikota Taipei tahun 2026. Istilah ini awalnya bermuatan ejekan, namun menjadi viral di Threads setelah aksi menyapa warga di Pasar Malam Ningxia pada bulan Agustus; para pendukung menyebut diri mereka sebagai \"tetesan air kecil\" (Xiao Shuidi) dan membawa popularitas internet ke jalanan menggunakan pita, aksesori, serta sapu mobil. Pada 28 November, Shen Po-yang memperoleh 664.586 suara atau 45,69%, yang merupakan perolehan suara tertinggi kedua dalam sejarah pemilihan Walikota Taipei dari Partai Progresif Demokratik (DPP), meskipun tetap kalah dengan selisih 117.079 suara dari Chiang Wan-an yang terpilih kembali. Artikel ini merangkum bagaimana fenomena Yangliu terbentuk, bagaimana pihak Pan-Biru dan Pan-Hijau menafsirkannya, serta diskusi mengenai revisi undang-undang sumbangan politik yang dipicu oleh donasi melalui siaran langsung pasca-pemilu.",
-    "city": "台北"
-  },
-  {
     "title": "Penghitungan Ulang dan Verifikasi Suara: Bagaimana Kandidat yang Kalah Selisih Satu Suara Meminta Hakim Menghitung Kembali Suara",
     "lat": 23.994835,
     "lng": 121.598585,
@@ -17235,6 +17367,17 @@
     "lang": "ja",
     "desc": "1967年冬、25歳の江賢二はパリへジャコメッティを訪ねるが、偶像が前年に亡くなっていたことを知る。その後45年間、彼はニューヨーク・ソーホーで窓を塞ぎ心の光を探し、1975年にはラマーニャ画廊で一枚も絵が売れなかった。1990年代に父が転倒した年、彼は龍山寺の線香の煙の中で「百年廟」を描き出した。2008年に台東・金樽に定住したのは65歳の時、2025年に江賢二芸術園区が開館した時にはすでに83歳になっていた。",
     "city": "台北"
+  },
+  {
+    "title": "雲門舞集：麺料理店の二階、わずか10坪余りから、数万人が座る広場へ",
+    "lat": 23.126832,
+    "lng": 121.225859,
+    "category": "art",
+    "region": "east",
+    "link": "/ja/art/cloud-gate-dance-theatre",
+    "lang": "ja",
+    "desc": "1973年、ある若きダンサーたちが台北の信義路にある麺料理店の二階、わずか10坪余りのスペースを借りて練習を始めました。当時は録音機さえも友人からの贈り物でした。「雲門」と呼ばれるこのコンテンポラリーダンス団は、嘉義体育館での『先民渡海』の上演や美濃体育館でのチャリティー公演を経て、1988年の活動休止、2008年の稽古場の焼失といった困難を乗り越えてきました。そして4,000件を超える民間からの寄付により、淡水に劇場を建設しました。2026年の夏、屋外公演は31年目を迎え、観客は二つの劇場広場に座ってピクニックを楽しみながら開演を待ち、開演前には共にストレッチを行います。",
+    "city": "台東"
   },
   {
     "title": "台湾の現代美術",
@@ -17534,15 +17677,15 @@
     "city": "台北"
   },
   {
-    "title": "台湾の現代詩",
-    "lat": 24.084968,
-    "lng": 120.53762,
+    "title": "台湾現代詩：ある植字工によって直された「轉」という文字から、インクのない詩集まで",
+    "lat": 25.035005,
+    "lng": 121.564101,
     "category": "art",
-    "region": "central",
+    "region": "north",
     "link": "/ja/art/taiwanese-modern-poetry",
     "lang": "ja",
-    "desc": "1956年1月15日、紀弦は台北で「現代詩とは横方向の移植であり、縦方向の継承ではない」と宣言しました。これを受け、「現代詩社」「藍星」「創世紀」の三大詩社に所属する102名の詩人たちが、急進的なモダニズム実験を開始しました。この西洋化運動が20年後、意外にも最も郷土主義的な詩歌革命を促すことになるとは誰も予想していませんでした。1977年の郷土文学論争の総決算において、呉晟は『泥土』を通じて田園へと立ち返り、向陽は台湾語詩の理論を構築しました。最も急進的な反逆の中で、詩人たちは図らずも最も深い本土へのアイデンティティを見出したのです。",
-    "city": "彰化"
+    "desc": "1955年10月、林亨泰が「轉」という文字を斜めに配置して〈輪子〉に掲載したところ、印刷工が誤字だと思い直し、手作業で直してしまいました。台湾の現代詩は日本語から始まり、1930年代には毎号わずか75部しか発行されない『風車』があり、1956年には「横方向の移植」が起こり、1970年代には唐文標による激しい論争や「方言詩」と呼ばれる台語（台湾語）詩が登場しました。その後は夏宇による自費出版の詩集や、34.7万人が「いいね」を押した「おやすみ詩」へと続きます。この記事では、「どのような文字こそが、詩の文字と言えるのか」という同じ問いが、どのように何度も繰り返されてきたかを綴ります。",
+    "city": "台北"
   },
   {
     "title": "謝德慶（しゃ・とっけい／ツァイ・ダーチン）：14年間の不法滞在を一つのパフォーマンス・アートとして生きた台湾の芸術家",
@@ -19151,6 +19294,17 @@
     "city": "台北"
   },
   {
+    "title": "台湾国際気球フェスティバル：鹿野高原での41日間",
+    "lat": 22.900733,
+    "lng": 121.128094,
+    "category": "economy",
+    "region": "east",
+    "link": "/ja/economy/taiwan-international-balloon-festival",
+    "lang": "ja",
+    "desc": "2026年の台湾国際気球フェスティバルは、7月4日から8月20日まで台東の鹿野高原で開催されます。毎週火曜日は休止日となり、実際の開催期間は41日間です。県政府の統計によると、延べ100万人以上が訪れています。本イベントは2011年から始まり、パイロットの育成、法規制の整備、シェイプバル（造形気球）やライトアップ・コンサートへの拡大を経て、パンデミックや台風、地震などの困難を乗り越えてきました。本記事では、鹿野高原の地形条件、フェスティバルの制度と経済効果、そして膨大な観光客が地域に残した交通や土地利用の課題について論じます。",
+    "city": "台東"
+  },
+  {
     "title": "台湾機械工具産業",
     "lat": 24.155699,
     "lng": 120.675492,
@@ -19613,6 +19767,17 @@
     "city": "台北"
   },
   {
+    "title": "姜母鴨と冬の滋養：街へ出た人々が、田舎の冬の滋養を橋の下や軒下へと持ち込んだ物語",
+    "lat": 25.035829,
+    "lng": 121.567164,
+    "category": "food",
+    "region": "north",
+    "link": "/ja/food/ginger-duck",
+    "lang": "ja",
+    "desc": "姜は老姜（熟成した生姜）を使い、鴨は多くが雄の紅面番鴨です。「三千年の歴史がある補身料理」としばしば称されるこの料理は、1980年代初頭になってようやく、雲林から来た侯翔笙姉弟や病後に起業した田正徳らによって、台北の街角の商売へと形を変えました。この記事では、百齢橋の下からのひとつのラジオ電話から物語を始め、米酒が130元まで値上がりした時期や、飲酒運転検査、鍋の具材の変化をどう乗り越えてきたのか、そしてなぜ夏になるとシャッターを下ろしてしまうのか、さらには泉州や厦門の二種類の鴨料理との相互影響についても紐解いていきます。",
+    "city": "台北"
+  },
+  {
     "title": "台湾の茶文化",
     "lat": 24.152229,
     "lng": 120.674086,
@@ -20028,6 +20193,17 @@
     "link": "/ja/food/taiwan-fruit-kingdom",
     "lang": "ja",
     "desc": "玉井の山腹に訪れる朝、麻豆の文旦の老木、浜沿いの早朝競り、皮をむくおばあちゃん、そしてライチの椿セミと外国人技能実習生がいる果樹園まで。この亜熱帯の島では、フルーツが土地や世代、そして世界と対話するための手段となっています。",
+    "city": "台北"
+  },
+  {
+    "title": "台湾火鍋：一杯の鍋に魂を込めて、島国の味覚が辿った進化史",
+    "lat": 25.033271,
+    "lng": 121.559277,
+    "category": "food",
+    "region": "north",
+    "link": "/ja/food/taiwan-hotpot-culture",
+    "lang": "ja",
+    "desc": "一杯の鍋に魂を込めた国民食、その市場規模は数百億元に達する。1926年に余水勝（よみず・まさる）氏が担ぎ棒で羊肉を売り歩いたことから始まった「大新羊肉炉」をはじめ、日本統治時代の「鋤焼（すき焼き）」、戦後の移民が持ち込んだ麻辣鍋や打辺炉、そして潮汕（ちょうさん）由来の沙茶醤（サチャジャン）の現地化。1979年には蔣介石氏の料理人であった蔣陸寧（しょう・りくねい）氏が「寧記」を開業し、1981年には「天喜ミニ火鍋」が一人一鍋の時代を切り拓いた。火鍋の変遷は、まさに台湾社会の変容と民族融合の縮図である。",
     "city": "台北"
   },
   {
@@ -20603,6 +20779,17 @@
     "city": "基隆"
   },
   {
+    "title": "墾丁：国立公園の狩猟禁止から40年、講座を開いて猟師に鹿の捕獲を依頼",
+    "lat": 21.943151,
+    "lng": 120.802328,
+    "category": "geography",
+    "region": "south",
+    "link": "/ja/geography/kenting",
+    "lang": "ja",
+    "desc": "1984年に墾丁（ケンティン）国立公園管理処が設立され、社頂（シェディン）の住民は山での狩猟や薬草採集ができなくなりました。当時、里長が先頭に立って管理処を墾丁から追い出そうと叫んだほどでした。それから20年後、猟師出身の職員が担当者を連れて毛柿林へと案内するようになり、部族は自ら山を見守り、解説を行うようになりました。銃声は減り、1994年から山に戻されたミカドジカは3,000頭以上にまで増えています。2026年、管理処は再び講座を開き、地元の猟師に鹿の捕獲を依頼します。政府が引いた保護の境界線によって、その内側に住む人々は、後にその線を守る存在となりました。",
+    "city": "屏東"
+  },
+  {
     "title": "金門県：1949年あの56時間が、金門75年の運命を決めた",
     "lat": 24.443932,
     "lng": 118.384802,
@@ -21054,6 +21241,17 @@
     "city": "桃園"
   },
   {
+    "title": "太魯閣国家公園：水力発電計画の棚上げ、残された峡谷、そして未完の土地を巡る物語",
+    "lat": 24.164054,
+    "lng": 121.628481,
+    "category": "geography",
+    "region": "east",
+    "link": "/ja/geography/taroko-national-park",
+    "lang": "ja",
+    "desc": "1986年に設立された太魯閣国家公園は、かつて立霧渓（りつむけい）を巡る選択の歴史がありました。台電による水力発電計画は棚上げされ、17本のトンネルを掘削した施工用道路は後に白楊歩道へと姿を変えました。境界線が引かれた際、大同・大禮の両部族も公園内に組み込まれ、住民たちは1994年から2022年の説明会に至るまで、土地と生活を守るために抗議を続けてきました。2024年の花蓮地震後、燕子口、砂卡礑、九曲洞は現在も封鎖されており、管理事務所は「復旧」とは以前の状態に戻ることではないと述べています。",
+    "city": "花蓮"
+  },
+  {
     "title": "台湾のプレート運動と地震活動",
     "lat": 25.02886,
     "lng": 121.562971,
@@ -21215,7 +21413,7 @@
     "region": "central",
     "link": "/ja/geography/yunlin-county",
     "lang": "ja",
-    "desc": "1987年12月13日、陳定南（さい・えいぶん／ツァイ・インウェン）氏が華視のスタジオで六輕（りっこう）を宜蘭から排除。1991年6月26日に行政院は六輕を雲林麦寮外海に移設と承認し、1994年に着工、1998年に第1期稼働開始。現在まで2,255平方キロメートルを埋め立てています。2011年には台大公衛の詹長権（せん・ちょうけん／ジャン・チャンクエン）チームが六輕周辺10km以内の住民の癌発生率が台湾平均の1.29倍であることを発見しました。しかし、同じ県内には、1694年清康熙33年より北港朝天宮（きたこうちょうてんぐう）が媽祖を祀り続けており、1953年1月28日には西螺大橋（せいらだいきょう）が開通しました。一つの県が、台湾最古の媽祖廟の一つであり、最も重要な米倉であり、最大の石化王国でもあるという事実を紹介します。",
+    "desc": "1987年12月13日、陳定南（Chen Ding-nan）氏が華視のスタジオで六輕（りっこう）を宜蘭から排除。1991年6月26日に行政院は六輕を雲林麦寮外海に移設と承認し、1994年に着工、1998年に第1期稼働開始。現在まで2,255平方キロメートルを埋め立てています。2011年には台大公衛の詹長権（せん・ちょうけん／ジャン・チャンクエン）チームが六輕周辺10km以内の住民の癌発生率が台湾平均の1.29倍であることを発見しました。しかし、同じ県内には、1694年清康熙33年より北港朝天宮（きたこうちょうてんぐう）が媽祖を祀り続けており、1953年1月28日には西螺大橋（せいらだいきょう）が開通しました。一つの県が、台湾最古の媽祖廟の一つであり、最も重要な米倉であり、最大の石化王国でもあるという事実を紹介します。",
     "city": "雲林"
   },
   {
@@ -21941,7 +22139,7 @@
     "region": "north",
     "link": "/ja/history/shihmen-reservoir",
     "lang": "ja",
-    "desc": "1954年、陳誠（さい・えいぶん）氏が主導した石門貯水池設計委員会は、桃園の水不足、戦後の財政難、そして米軍援助技術を結集させ、この巨大ダムを国家的な議題に押し上げました。1964年の竣工後、それは灌漑、発電、治水、公共用水を供給する一方で、湛水地住民を故郷から移住させることにもなりました。石門貯水池の歴史は単なる工学的勝利ではなく、「誰が水を享受し、誰が代償を負い、国家がいかにして工学的な便益と地域生活を一枚の地図上に協調させたか」という長期にわたる交渉の物語です。",
+    "desc": "1954年、陳誠（ちん・せい）氏が主導した石門貯水池設計委員会は、桃園の水不足、戦後の財政難、そして米国援助による技術支援を結集させ、この巨大ダムを国家的な議題に押し上げました。1964年の竣工後、それは灌漑、発電、治水、公共用水を供給する一方で、湛水地住民を故郷から移住させることにもなりました。石門貯水池の歴史は単なる工学的勝利ではなく、「誰が水を享受し、誰が代償を負い、国家がいかにして工学的な便益と地域生活を一枚の地図上に協調させたか」という長期にわたる交渉の物語です。",
     "city": "桃園"
   },
   {
@@ -27522,14 +27720,14 @@
     "city": "嘉義"
   },
   {
-    "title": "大宇ダブルソード：あの午後、あなたは DOS のウィンドウで泣いた",
+    "title": "大宇双剣：あの午後、あなたはDOSウィンドウの中で涙を流した",
     "lat": 25.029138,
     "lng": 121.568896,
     "category": "technology",
     "region": "north",
     "link": "/ja/technology/softstar-twin-classics",
     "lang": "ja",
-    "desc": "1995年7月、320×200解像度の DOS ゲームが、何百万人ものプレイヤーに初めてバーチャルキャラクターのために涙を流させた。仙剣奇侠伝と軒轅剣、台北・内湖から鍛えられた二振りの剣は、中文世界における「RPGとは何であり得るか」という想像を定義した。",
+    "desc": "1995年7月、320×200の解像度を持つあるDOSゲームが、数百万人ものプレイヤーに仮想キャラクターへの涙を初めて経験させました。『仙剣奇侠伝』と『軒轅剣』。台北の内湖で鍛え上げられたこの二振りの剣は、中華圏全体における「RPGとは何か」という想像力を定義しました。",
     "city": "台北"
   },
   {
@@ -27973,6 +28171,28 @@
     "city": "台中"
   },
   {
+    "title": "대만 디자인 전시회: 디자인이 어떻게 도시를 번갈아 가며 변화시키는가",
+    "lat": 24.078944,
+    "lng": 120.542133,
+    "category": "economy",
+    "region": "central",
+    "link": "/ko/economy/taiwan-design-expo",
+    "lang": "ko",
+    "desc": "대만 디자인 전시회는 2003년부터 매년 한 곳의 현(縣) 또는 시(市)를 선정하여 공동 주최하고 있습니다. 최근에는 준비 기간을 2년으로 앞당겨, 전시가 시작되기 전 디자인이 먼저 투입되어 보도, 역, 상권 및 노후 건축물을 개선하도록 하고 있습니다. 2025년 창화는 17일간 783.9만 명, 2026년 타오위안은 18일간 756만 명이 방문했습니다. 본문에서는 지자체 순회 개최 메커니즘, 메인 비주얼이 도시를 자기소개하는 방식, 도시 재생의 실제 사례, 그리고 문화부 문박회와의 역할 분담을 분석합니다.",
+    "city": "彰化"
+  },
+  {
+    "title": "대만 국제 열기구 축제: 루예 고대의 41일",
+    "lat": 22.905488,
+    "lng": 121.122039,
+    "category": "economy",
+    "region": "east",
+    "link": "/ko/economy/taiwan-international-balloon-festival",
+    "lang": "ko",
+    "desc": "2026년 대만 국제 열기구 축제가 7월 4일부터 8월 20일까지 타이둥 루예 고대에서 개최됩니다. 매주 화요일은 휴무이며 실제 운영 기간은 41일로, 현 정부 통계에 따르면 백만 명 이상의 인파가 방문할 것으로 예상됩니다. 이 행사는 2011년부터 시작되어 조종사 양성, 법규 수립, 모양 열기구 및 라이트 쇼 콘서트의 확장 등을 거쳐왔으며, 팬데믹과 태풍, 지진 등의 변수 속에서도 지속되어 왔습니다. 본문에서는 루예 고대의 지형적 조건, 축제의 운영 제도와 경제적 효과, 그리고 백만 명에 달하는 인파가 지역 사회에 남긴 교통 및 토지 과제에 대해 다룹니다.",
+    "city": "台東"
+  },
+  {
     "title": "타이완 자매체 창작자 경제: 2,300만 명의 파편화된 전장",
     "lat": 25.029509,
     "lng": 121.568065,
@@ -28090,7 +28310,7 @@
     "region": "north",
     "link": "/ko/food/tianbula-taiwanese-tempura",
     "lang": "ko",
-    "desc": "지룽 미아오커우(廟口) 16번 노점의 왕더위안은 원래 어묵을 팔았으나, 이후 일식 전문점 요리사에게 어묵 튀기는 법을 배웠습니다. 같은 어묵이라도 지룽 미아오커우에서는 즉석에서 튀겨 바로 판매하는 반면, 다른 곳에서는 미리 튀긴 후 삶아서 소스를 뿌려 먹는 방식이 흔합니다. 남부로 가면 '헤이룬(黑輪)'이라 불리며 삶거나 굽거나 튀기는 등 다양한 방식으로 즐깁니다. 오사카 사람이 말하는 덴푸라부터 신주쿠 어시장(新竹魚鋪)에서 팔다 남은 생선 이야기, 그리고 2026년 완화(萬華) 노포의 내려진 철문까지, 이 세 글자가 대만에서 어떻게 다양한 먹거리로 변모했는지, 그리고 왜 남부에서는 대만어 명칭을 사용하는지 살펴봅니다.",
+    "desc": "지룽 미아오커우(廟口) 16번 노점의 왕더는 원래 어묵을 팔았으나, 이후 일식 전문점 요리사에게 어묵 튀기는 법을 배웠습니다. 같은 어묵이라도 지룽 미아오커우에서는 즉석에서 튀겨 바로 판매하는 반면, 다른 곳에서는 미리 튀긴 후 삶아서 소스를 뿌려 먹는 방식이 흔합니다. 남부로 가면 '헤이룬(黑輪)'이라 불리며 삶거나 굽거나 튀기는 등 다양한 방식으로 즐깁니다. 오사카 사람이 말하는 덴푸라부터 신주쿠 어시장(新竹魚鋪)에서 팔다 남은 생선 이야기, 그리고 2026년 완화(萬華) 노포의 내려진 철문까지, 이 세 글자가 대만에서 어떻게 다양한 먹거리로 변모했는지, 그리고 왜 남부에서는 대만어 명칭을 사용하는지 살펴봅니다.",
     "city": "新竹"
   },
   {
@@ -28356,6 +28576,17 @@
     "lang": "ko",
     "desc": "2018년 10월 14일 새벽, 가오슝 철도 지하화 개통 후 첫 남행 열차가 34분 지연되었다. 총연장 15.37km, 총 예산 NT$1,000억 원에 육박하며 12년간 공사한 이 프로젝트는 개통과 동시에 또 다른 목록의 시작점이 되었다. 타이베이는 네 개의 프로젝트를 통해 20여 년간 도심 철도를 지하로 연결했고, 타이난은 1991년 계획부터 2026년 개통까지 긴 시간을 기다려야 하며 노선 주변 사람들은 여전히 주택 담보 대출을 안고 있다. 철로를 지하화함으로써 철도가 도시를 갈라놓는 문제는 해결되었지만, 확보된 지상을 무엇으로 채울 것인가는 더 오랜 시간이 걸릴 또 다른 과제다.",
     "city": "高雄"
+  },
+  {
+    "title": "타이루거 국가공원: 수력 발전 계획을 보류한 뒤 남겨진 협곡과 아직 끝나지 않은 토지 논쟁",
+    "lat": 24.155441,
+    "lng": 121.617817,
+    "category": "geography",
+    "region": "east",
+    "link": "/ko/geography/taroko-national-park",
+    "lang": "ko",
+    "desc": "1986년에 설립된 타이루거 국가공원은 리우우강(立霧溪)을 둘러싼 선택의 결과물입니다. 대만전력공사의 수력 발전 계획은 보류되었고, 17개의 터널을 뚫던 공사 도로는 이후 바이양 산책로가 되었습니다. 공원 경계가 설정되던 해, 다통(大同)과 다리(大禮) 부족 마을도 공원 구역에 포함되었습니다. 부족민들은 1994년부터 2022년 설명회에 이르기까지 토지와 생존권을 요구하며 항의해 왔습니다. 2024년 화롄 지진 이후 엔즈커우, 사카탕, 주취둥은 여전히 폐쇄된 상태이며, 관리처는 '복구'가 예전 모습으로 돌아가는 것을 의미하지는 않는다고 밝히고 있습니다.",
+    "city": "花蓮"
   },
   {
     "title": "우구(烏坵): 섬 중의 섬, 잊힌 군사 고도와 핵폐기물 그림자",
@@ -28905,17 +29136,6 @@
     "link": "/ko/politics/2026-taipei-mayoral-election",
     "lang": "ko",
     "desc": "2026년 11월 28일, 여야 대결로 치러진 타이베이 시장 선거에서 투표율 72.14%, 장완안이 78만 1,665표(53.74%)로 재선, 션보양이 66만 4,586표(45.69%)로 민진당 타이베이 시장 선거 사상 두 번째 고득표를 기록했으며, 장완안이 12개 행정구 중 10개 구에서 승리, 션보양은 다퉁과 스린만 승리, 원산구에서 장완안 득표율 60.42%, 스린에서 양자 격차 1.81%포인트에 불과했다는 중선관위 개표 자료 분석.",
-    "city": "台北"
-  },
-  {
-    "title": "양류(洋流): 조롱에서 브랜드가 된 선거 용어와 그 664,586표",
-    "lat": 25.036665,
-    "lng": 121.567355,
-    "category": "politics",
-    "region": "north",
-    "link": "/ko/politics/puma-shen-wave",
-    "lang": "ko",
-    "desc": "「洋流」는 2026년 타이베이 시장 선거에서 선청보(沈伯洋) 지지자들이 스스로를 부르는 명칭이자 선거 브랜드다. 이 말은 처음에는 조롱의 뜻을 담고 있었으나, 8월 닝샤 야시장 거리 유세 이후 Threads에서 크게 확산되었다. 지지자들은 스스로를 '샤오수이디(小水滴)'라고 부르며, 리본, 작은 소품, 차량용 빗자루 등으로 온라인의 열기를 거리로 가져왔다. 11월 28일 선청보는 664,586표, 45.69%를 얻어 민진당 타이베이 시장 선거 사상 두 번째로 높은 득표를 기록했으나, 연임에 성공한 장완안(蔣萬安)에게 117,079표 차이로 패배했다. 이 글은 양류가 어떻게 형성되었는지, 청록 양 진영이 이를 어떻게 해석하는지, 그리고 선거 후 생중계 모금을 계기로 제기된 정치자금법 개정 논의를 정리한다.",
     "city": "台北"
   },
   {
@@ -29590,17 +29810,6 @@
     "city": "台北"
   },
   {
-    "title": "Correntes Oceânicas: de um termo de escárnio a uma marca eleitoral, e seus 664.586 votos",
-    "lat": 25.037695,
-    "lng": 121.557909,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "“Correntes Oceânicas” (Yangliu) é o autodenominado nome e a marca eleitoral dos apoiadores de Shen Po-yang na eleição para prefeito de Taipei em 2026. O termo começou com um tom de escárnio, mas tornou-se viral no Threads após uma visita ao mercado noturno de Ningxia em agosto; os apoiadores chamam-se de “pequenas gotas d'água” e levaram a popularidade da internet para as ruas usando fitas, acessórios e vassouras de carro. Em 28 de novembro, Shen Po-yang obteve 664.586 votos (45,69%), o segundo maior número de votos na história do Partido Progressista Democrático para a prefeitura de Taipei, perdendo ainda por 117.079 votos para o reeleito Chiang Wan-an. Este artigo analisa como as Correntes Oceânicas se formaram, como os campos azul e verde interpretaram o fenômeno e as discussões sobre a reforma das doações políticas desencadeadas pelas doações via live streaming após a eleição.",
-    "city": "台北"
-  },
-  {
     "title": "Recrutamento e Verificação de Votos: Como um candidato derrotado por apenas um voto pode pedir ao juiz para contar os votos novamente",
     "lat": 23.996135,
     "lng": 121.609917,
@@ -30173,17 +30382,6 @@
     "city": "台北"
   },
   {
-    "title": "Океаническое течение: как насмешливый термин превратился в политический бренд и принес 664 586 голосов",
-    "lat": 25.037175,
-    "lng": 121.565723,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "«Океаническое течение» (Янлю) — это самоназвание сторонников Шэнь Бояна и их предвыборный бренд на выборах мэра Тайбэя в 2026 году. Изначально этот термин носил насмешливый характер, но после агитации на ночном рынке Нинся в августе он стал вирусным в Threads. Сторонники называют себя «маленькими каплями воды» и используют ленты, сувениры и автомобильные щетки, чтобы перенести интернет-популярность на улицы. 28 ноября Шэнь Боян набрал 664 586 голосов (45,69%), что стало вторым самым высоким результатом для кандидата от Демократической прогрессивной партии на выборах мэра Тайбэя в истории, однако он все же уступил переизбранному Цзян Ваньаню, набравшему на 117 079 голосов больше. В этой статье рассматривается процесс формирования бренда «Океаническое течение», то, как его интерпретировали синие и зеленые силы, а также дискуссия об изменении закона о политических пожертвованиях, вызванная сбором средств во время прямых эфиров после выборов.",
-    "city": "台北"
-  },
-  {
     "title": "Пересчет и проверка голосов: как проигравшему из-за одного голоса добиться от судьи повторного подсчета",
     "lat": 23.996296,
     "lng": 121.599118,
@@ -30753,17 +30951,6 @@
     "link": "/politics/2026-taipei-mayoral-election",
     "lang": "zh-TW",
     "desc": "Ngày 28/11/2026, cuộc đối đầu giữa hai phe Xanh - Lục trong bầu cử Thị trưởng Đài Bắc có tỷ lệ cử tri đi bỏ phiếu là 72,14%. Tưởng Vạn An tái đắc cử với 781.665 phiếu (53,74%), trong khi Thẩm Bá Dương (Shen Po-yang) giành được 664.586 phiếu (45,69%) — mức phiếu cao thứ hai trong lịch sử bầu cử Thị trưởng Đài Bắc của Đảng Dân tiến.",
-    "city": "台北"
-  },
-  {
-    "title": "Dòng hải lưu: Từ một thuật ngữ tranh cử bị chế giễu trở thành thương hiệu, cùng 664.586 phiếu bầu của nó",
-    "lat": 25.028314,
-    "lng": 121.566432,
-    "category": "politics",
-    "region": "north",
-    "link": "/politics/puma-shen-wave",
-    "lang": "zh-TW",
-    "desc": "“Dòng hải lưu” (Yangliu) là cách tự xưng và thương hiệu tranh cử của những người ủng hộ Thẩm Bá Dương trong cuộc bầu cử Thị trưởng Đài Bắc năm 2026. Thuật ngữ này ban đầu mang hàm ý chế giễu, nhưng đã trở nên bùng nổ trên Threads sau chuyến đi thực tế tại chợ đêm Ninh Hạ vào tháng 8; những người ủng hộ tự gọi mình là “những giọt nước nhỏ”, sử dụng dải ruy băng, vật phẩm lưu niệm và chổi quét đường để đưa sức nóng từ mạng xã hội ra đường phố. Vào ngày 28 tháng 11, Thẩm Bá Dương đã giành được 664.586 phiếu bầu (tương đương 45,69%), là số phiếu cao thứ hai trong lịch sử tranh cử Thị trưởng Đài Bắc của Đảng Dân tiến, nhưng vẫn kém 117.079 phiếu so với người tái đắc cử Tưởng Vạn An. Bài viết này tổng hợp quá trình hình thành của “Dòng hải lưu”, cách hai phe Xanh - Lục diễn giải về nó, cũng như các cuộc thảo luận về việc sửa đổi luật hiến tặng chính trị nảy sinh từ các buổi livestream quyên góp sau bầu cử.",
     "city": "台北"
   },
   {

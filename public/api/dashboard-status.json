@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T22:06:17.633Z",
+  "generated_at": "2026-12-28T22:07:48.697Z",
   "routines": {
-    "fetched_at": "2026-12-28T06:06:15+08:00",
+    "fetched_at": "2026-12-29T06:07:46+08:00",
     "stale_hours": 0,
     "items": [
       {
@@ -10,12 +10,8 @@
         "cadence_human": "每天 07:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-27T07:04:20+08:00",
+        "last_fire": "2026-12-28T07:04:00+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "missed"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -66,6 +62,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -76,12 +76,8 @@
         "cadence_human": "每天 00:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-28T00:38:37+08:00",
+        "last_fire": "2026-12-29T00:40:23+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "missed"
@@ -132,6 +128,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "fired"
           }
         ]
@@ -142,12 +142,8 @@
         "cadence_human": "每天 06:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-27T06:06:24+08:00",
+        "last_fire": "2026-12-28T06:06:26+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -198,6 +194,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -211,10 +211,6 @@
         "last_fire": "2026-12-27T03:06:59+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -264,6 +260,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -274,12 +274,8 @@
         "cadence_human": "每天 05:00",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-27T06:20:00+08:00",
+        "last_fire": "2026-12-28T06:25:04+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -330,6 +326,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -343,10 +343,6 @@
         "last_fire": "2026-07-12T23:54:15+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -396,6 +392,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -405,13 +405,9 @@
         "cron": "30 8 * * *",
         "cadence_human": "每天 08:30",
         "enabled": true,
-        "status": "operational",
+        "status": "degraded",
         "last_fire": "2026-12-27T08:30:00+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -462,6 +458,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -475,10 +475,6 @@
         "last_fire": "2026-12-27T01:06:07+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -528,6 +524,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -541,10 +541,6 @@
         "last_fire": "2026-07-18T19:09:26+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-16",
             "state": "missed"
           },
@@ -594,6 +590,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -607,10 +607,6 @@
         "last_fire": "2026-12-27T21:09:39+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -660,6 +656,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -670,12 +670,8 @@
         "cadence_human": "每天 05:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-28T05:38:37+08:00",
+        "last_fire": "2026-12-29T05:39:26+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -726,6 +722,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "fired"
           }
         ]
@@ -739,10 +739,6 @@
         "last_fire": "2026-12-27T04:08:48+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -792,6 +788,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -802,12 +802,8 @@
         "cadence_human": "每天 06:30",
         "enabled": true,
         "status": "operational",
-        "last_fire": "2026-12-27T06:42:17+08:00",
+        "last_fire": "2026-12-28T06:42:12+08:00",
         "grid14": [
-          {
-            "date": "2026-12-15",
-            "state": "fired"
-          },
           {
             "date": "2026-12-16",
             "state": "fired"
@@ -858,6 +854,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -871,10 +871,6 @@
         "last_fire": "2026-06-14T08:03:52+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-16",
             "state": "missed"
           },
@@ -924,6 +920,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -937,10 +937,6 @@
         "last_fire": "2026-06-14T17:40:39+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "missed"
-          },
-          {
             "date": "2026-12-16",
             "state": "missed"
           },
@@ -990,6 +986,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -1003,10 +1003,6 @@
         "last_fire": "2026-12-28T01:14:08+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -1057,6 +1053,10 @@
           {
             "date": "2026-12-28",
             "state": "fired"
+          },
+          {
+            "date": "2026-12-29",
+            "state": "idle"
           }
         ]
       },
@@ -1069,10 +1069,6 @@
         "last_fire": "2026-12-05T10:53:13+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -1122,6 +1118,10 @@
           },
           {
             "date": "2026-12-28",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
             "state": "idle"
           }
         ]
@@ -1135,10 +1135,6 @@
         "last_fire": "2026-12-27T02:06:03+08:00",
         "grid14": [
           {
-            "date": "2026-12-15",
-            "state": "idle"
-          },
-          {
             "date": "2026-12-16",
             "state": "idle"
           },
@@ -1189,126 +1185,137 @@
           {
             "date": "2026-12-28",
             "state": "idle"
+          },
+          {
+            "date": "2026-12-29",
+            "state": "idle"
           }
         ]
       }
     ]
   },
   "babel": {
-    "snapshot_ts": "2026-12-28T00:37:51+08:00",
-    "total_zh": 1528,
+    "snapshot_ts": "2026-12-29T00:37:04+08:00",
+    "total_zh": 1545,
     "langs": [
       {
         "lang": "en",
-        "fresh": 1039,
-        "stale": 286,
-        "missing": 203,
-        "coverage_pct": 86.7
+        "fresh": 1049,
+        "stale": 281,
+        "missing": 215,
+        "coverage_pct": 86.1
       },
       {
         "lang": "ja",
-        "fresh": 1043,
-        "stale": 285,
-        "missing": 200,
-        "coverage_pct": 86.9
+        "fresh": 1047,
+        "stale": 288,
+        "missing": 210,
+        "coverage_pct": 86.4
       },
       {
         "lang": "ko",
-        "fresh": 1039,
-        "stale": 285,
-        "missing": 204,
-        "coverage_pct": 86.6
+        "fresh": 1044,
+        "stale": 289,
+        "missing": 212,
+        "coverage_pct": 86.3
       },
       {
         "lang": "es",
-        "fresh": 1022,
-        "stale": 299,
-        "missing": 207,
-        "coverage_pct": 86.5
+        "fresh": 1032,
+        "stale": 300,
+        "missing": 213,
+        "coverage_pct": 86.2
       },
       {
         "lang": "fr",
-        "fresh": 1020,
-        "stale": 303,
-        "missing": 205,
-        "coverage_pct": 86.6
+        "fresh": 1025,
+        "stale": 306,
+        "missing": 214,
+        "coverage_pct": 86.1
       },
       {
         "lang": "vi",
-        "fresh": 1038,
-        "stale": 284,
-        "missing": 206,
-        "coverage_pct": 86.5
+        "fresh": 1041,
+        "stale": 287,
+        "missing": 217,
+        "coverage_pct": 86
       },
       {
         "lang": "id",
-        "fresh": 1026,
-        "stale": 298,
-        "missing": 204,
-        "coverage_pct": 86.6
+        "fresh": 1032,
+        "stale": 300,
+        "missing": 213,
+        "coverage_pct": 86.2
       },
       {
         "lang": "pt",
-        "fresh": 1046,
-        "stale": 275,
-        "missing": 207,
-        "coverage_pct": 86.5
+        "fresh": 1053,
+        "stale": 279,
+        "missing": 213,
+        "coverage_pct": 86.2
       },
       {
         "lang": "hi",
-        "fresh": 1011,
-        "stale": 316,
-        "missing": 201,
-        "coverage_pct": 86.8
+        "fresh": 1016,
+        "stale": 318,
+        "missing": 211,
+        "coverage_pct": 86.3
       },
       {
         "lang": "ar",
-        "fresh": 1006,
-        "stale": 320,
-        "missing": 202,
-        "coverage_pct": 86.8
+        "fresh": 1011,
+        "stale": 319,
+        "missing": 215,
+        "coverage_pct": 86.1
       },
       {
         "lang": "ru",
-        "fresh": 1028,
-        "stale": 299,
-        "missing": 201,
-        "coverage_pct": 86.8
+        "fresh": 1030,
+        "stale": 301,
+        "missing": 214,
+        "coverage_pct": 86.1
       },
       {
         "lang": "de",
-        "fresh": 992,
-        "stale": 336,
-        "missing": 200,
-        "coverage_pct": 86.9
+        "fresh": 997,
+        "stale": 335,
+        "missing": 213,
+        "coverage_pct": 86.2
+      },
+      {
+        "lang": "th",
+        "fresh": 4,
+        "stale": 0,
+        "missing": 1541,
+        "coverage_pct": 0.3
       }
     ],
-    "gap_total": 6026,
-    "gap_delta_vs_prev": 3648,
-    "fresh_delta_24h": 0,
+    "gap_total": 7704,
+    "gap_delta_vs_prev": 1678,
+    "fresh_delta_24h": 71,
     "nodes": [
       {
         "name": "worker:nemo",
-        "ok": 499,
-        "fail": 759,
-        "avg_s": 214.3
+        "ok": 0,
+        "fail": 198,
+        "avg_s": null
       },
       {
         "name": "worker:haiku1",
         "ok": 14,
-        "fail": 10,
+        "fail": 8,
         "avg_s": 102.5
       },
       {
         "name": "worker:macm4max",
-        "ok": 2260,
-        "fail": 341,
-        "avg_s": 210.4
+        "ok": 769,
+        "fail": 112,
+        "avg_s": 372.9
       },
       {
         "name": "worker:?",
         "ok": 0,
-        "fail": 12,
+        "fail": 2,
         "avg_s": null
       },
       {
@@ -1335,43 +1342,49 @@
   },
   "incidents": [
     {
+      "ts": "2026-12-28",
+      "level": "yellow",
+      "text": "routine twmd-maintainer-daily 沉默死亡：2026-12-28T00:30 fire 後 21.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-29 08:30（台北），還有 2 小時",
+      "source": "routine-live-state.json × git log"
+    },
+    {
       "ts": "2026-10-23",
       "level": "yellow",
-      "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 727 天）、rd-gdp（年資料，期間到 2024-12-31，已 727 天）、ghg-emissions（年資料，期間到 2024-12-31，已 727 天）、museums（年資料，期間到 2024-12-31，已 727 天）、isbn-titles（年資料，期間到 2024-12-31，已 727 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 728 天）、rd-gdp（年資料，期間到 2024-12-31，已 728 天）、ghg-emissions（年資料，期間到 2024-12-31，已 728 天）、museums（年資料，期間到 2024-12-31，已 728 天）、isbn-titles（年資料，期間到 2024-12-31，已 728 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json"
     },
     {
       "ts": "2026-07-05",
       "level": "yellow",
-      "text": "免疫 v3=58：漂移 — 多維度退化中，最大缺口 review_coverage=11.7（少 22.07 分）",
+      "text": "免疫 v3=58：漂移 — 多維度退化中，最大缺口 review_coverage=11.6（少 22.1 分）",
       "source": "dashboard-immune.json"
     }
   ],
   "deploys": [
     {
-      "ts": "2026-12-27T21:56:24Z",
-      "conclusion": "success",
-      "title": "Routine stall alert: Routine stall alert"
-    },
-    {
-      "ts": "2026-12-27T21:47:08Z",
+      "ts": "2026-12-28T21:50:28Z",
       "conclusion": "failure",
       "title": "Incremental build shadow: Incremental build shadow"
     },
     {
-      "ts": "2026-12-27T21:39:45Z",
+      "ts": "2026-12-28T21:40:32Z",
       "conclusion": "success",
-      "title": "Python tests: 🧬 [routine] twmd-routine-sync: 對賬沒有漂移，主工作樹在晨鏈前已經對齊 — 2026-12-28"
+      "title": "Deploy to Cloudflare: 🧬 [routine] twmd-routine-sync: 對賬沒有漂移，八條 launchd 排程維持原狀等哲宇決定 — 2026-1…"
     },
     {
-      "ts": "2026-12-27T21:39:45Z",
+      "ts": "2026-12-28T21:40:32Z",
       "conclusion": "success",
-      "title": "Deploy to Cloudflare: 🧬 [routine] twmd-routine-sync: 對賬沒有漂移，主工作樹在晨鏈前已經對齊 — 2026-12-28"
+      "title": "Python tests: 🧬 [routine] twmd-routine-sync: 對賬沒有漂移，八條 launchd 排程維持原狀等哲宇決定 — 2026-1…"
     },
     {
-      "ts": "2026-12-27T20:30:58Z",
+      "ts": "2026-12-28T20:58:46Z",
       "conclusion": "failure",
       "title": "Incremental build shadow: Incremental build shadow"
+    },
+    {
+      "ts": "2026-12-28T20:49:23Z",
+      "conclusion": "success",
+      "title": "Deploy to Cloudflare: Merge remote-tracking branch 'origin/main'"
     }
   ]
 }

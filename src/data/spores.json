@@ -1,9 +1,9 @@
 {
-  "_generated": "2026-12-28T06:42:12+08:00",
+  "_generated": "2026-12-29T06:04:23+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 177,
-    "articles": 79,
+    "spores": 179,
+    "articles": 80,
     "withMetrics": 166
   },
   "spores": [
@@ -11222,6 +11222,46 @@
           "shares": 0
         }
       ]
+    },
+    {
+      "id": 188,
+      "slug": "台灣的跨年",
+      "articlePath": "knowledge/Culture/台灣的跨年.md",
+      "articleUrl": "/culture/台灣的跨年/",
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-28",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
+      "template": "輕量日常貼文（Meta Muse 線代發，方圖 v3 改版）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
+    },
+    {
+      "id": 189,
+      "slug": "台灣的跨年",
+      "articlePath": "knowledge/Culture/台灣的跨年.md",
+      "articleUrl": "/culture/台灣的跨年/",
+      "lang": "zh",
+      "platform": "x",
+      "date": "2026-12-28",
+      "url": "https://x.com/taiwandotmd/status/2137416014073921918",
+      "template": "輕量日常貼文（與 Threads s188 同文，方圖 v3 改版）",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
     }
   ],
   "byArticle": {
@@ -11243,6 +11283,7 @@
     "台灣民主轉型": [10],
     "台灣海關報關制度與EZWAY": [167, 168, 169],
     "台灣無人機產業": [70],
+    "台灣的跨年": [188, 189],
     "台灣美食總覽": [97, 98],
     "台灣與史瓦帝尼": [61, 62],
     "台灣邦交國與國際外交": [51, 52],
