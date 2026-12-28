@@ -57,7 +57,7 @@ En 1907, un architecte japonais de 38 ans débarque dans le port de Keelung. Il 
 
 Le Palais présidentiel — alors siège du Gouvernement général — est son œuvre maîtresse. Les travaux débutent en 1912 et ne s'achèvent que sept ans plus tard, pour un coût dépassant 2,8 millions de yens (l'équivalent d'environ 5 milliards de nouveaux dollars taïwanais aujourd'hui). Le plan en forme de caractère 「回」 permet à la tour centrale de 60 mètres d'être visible de tous côtés. C'est le langage invariable de l'architecture coloniale : rendre le pouvoir visible, omniprésent. Mais le génie de Moriyama réside dans les détails : il intègre en rez-de-chaussée des arcades tropicales protégeant les couloirs du soleil direct, s'adaptant à la chaleur et à l'humidité subtropicales de Taïwan. Le classicisme européen se courbe dans ses mains pour devenir une version adaptée aux climats méridionaux — c'est là le vrai point de départ du vocabulaire de l'architecture moderne taïwanaise.
 
-Achevé en 1934, le Gouvernorat de Taichung est la synthèse la plus aboutie de sa pensée tardive. Il y adopte la méthode de la « juxtaposition japonaise et occidentale » : d'un côté les bureaux à l'occidentale, de l'autre les salles de réunion à la japonaise. Les deux styles coexistent sans conflit — non pas parce que l'un absorberait l'autre, mais parce que Moriyama laisse chaque grammaire intacte sous le même toit. C'est une politique architecturale, et une préfiguration de ce « métissage harmonieux » qui caractérisera la culture taïwanaise pendant le siècle suivant.
+Moriyama Matsunosuke a conçu l’édifice aujourd’hui connu sous le nom de gouvernorat de Taichung. La première phase de construction s’est achevée en 1914. Le bâtiment est devenu le siège de la préfecture après la réorganisation administrative de 1920, puis des agrandissements successifs lui ont donné ses dimensions actuelles en 1934. D’inspiration baroque européenne, il présente une entrée à l’angle de la rue et deux ailes qui s’étendent vers l’arrière. [^1]
 
 ## Wang Ta-hung : le père de l'architecture moderne taïwanaise
 
@@ -147,3 +147,5 @@ L'histoire de l'architecture à Taïwan n'est pas une ligne droite, elle ressemb
 - [Field Office Architects : site officiel](https://fieldoffice.tw/)
 - [ARTouch : grand reportage sur Huang Sheng-yuan](https://artouch.com/people/content-41461.html)
 - [Taiwan Architecture Center : système de certification Green Building](https://www.tabc.org.tw/)
+
+[^1]: [Service du patrimoine culturel de la ville de Taichung : ancien gouvernorat de Taichung](https://www.tchac.taichung.gov.tw/building?pid=18&uid=33) — Identifie l’architecte et décrit la première phase, les agrandissements et le plan d’angle. [Base nationale du patrimoine culturel : chronologie du bâtiment](https://tcmb.culture.tw/zh-tw/detail?id=20190515000001&indexCode=BOCH_CountryCulture_11)

@@ -55,7 +55,7 @@ In 1907, a 38-year-old Japanese architect arrived by ship at Keelung Harbor. His
 
 The building that now houses the Presidential Office was built for the Japanese Governor-General of Taiwan. The design competition awarded no first prize. Moriyama adapted Nagano Uheiji's second-place proposal, raising the central tower from six to eleven stories. Construction began in 1912 and was completed in 1919 at a cost of 2.8 million yen.[^1]
 
-The Taichung State Hall, completed in 1934, is the most mature expression of Moriyama's late design philosophy. The building employs a "Japanese-Western juxtaposition" approach: one side is a Western-style administrative hall, the other a Japanese-style meeting space. The two styles do not conflict, because Moriyama did not try to make one eliminate the other; instead, he allowed both to maintain their full grammatical integrity under the same roof. This is architectural politics, and also an early rehearsal of the "hybrid coexistence" cultural temperament that would define Taiwan for the next century.
+Moriyama Matsunosuke designed the building now known as Taichung Prefectural Hall, whose first phase was completed in 1914. It became the prefectural seat after the 1920 administrative reorganization, and successive expansions brought it to its current scale by 1934. Its European Baroque-inspired design features an entrance at the street corner and two wings that extend back from it. [^9]
 
 ## Wang Da-hong: Father of Taiwan's Modern Architecture
 
@@ -161,3 +161,5 @@ Taiwan's architectural history is not a straight line; it is more like multiple 
 [^7]: [Tamsui Historical Museum: Cultural Route, Fort San Domingo](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L280565298685972558&xsmsid=0L279341464575735818) — Distinguishes the earth-and-bamboo fort of 1642 from the stone-and-brick replacement begun in 1644 and completed in 1646.
 
 [^8]: [Tamsui Historical Museum: Conservation Plan for the Fort San Domingo Historic Site](https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf#page=32) — Documents the 1891 residence and the Australian and American custodianship after 1972. The [museum's account of the site's later history](https://www.tshs.ntpc.gov.tw/xmdoc/cont?sid=0L278517970333728749&xsmsid=0L278361548074264140) records the transfer in 1980.
+
+[^9]: [Taichung City Cultural Heritage Department: Taichung Prefectural Hall](https://www.tchac.taichung.gov.tw/building?pid=18&uid=33) — Identifies the architect and describes the first phase, later expansions and corner plan. [National Repository of Cultural Heritage: building chronology](https://tcmb.culture.tw/zh-tw/detail?id=20190515000001&indexCode=BOCH_CountryCulture_11)
