@@ -657,6 +657,8 @@ const scenarios = [
     display: block;
     font-size: 0.72rem;
     font-weight: 400;
+    /* 「名目金額，未扣物價」整句留在一行，窄欄不再斷成三行 */
+    white-space: nowrap;
   }
   .inc-tool.inc-pension .pen-chart {
     margin: 0;
@@ -665,9 +667,12 @@ const scenarios = [
     gap: 0.4rem;
     min-width: 0;
   }
+  .inc-tool.inc-pension .pen-chart {
+    container-type: inline-size;
+  }
   .inc-tool.inc-pension .pen-chart [data-svg] {
     width: 100%;
-    max-width: 34rem;
+    max-width: 480px;
     margin-inline: auto;
   }
   .inc-tool.inc-pension .inc-kv dd {
@@ -703,6 +708,12 @@ const scenarios = [
   }
   .inc-tool.inc-pension :global(.inc-svg text) {
     font-size: 13.5px;
+  }
+  /* 圖寬到上限（480px，約 1.33 倍）時把字縮回去，1920 寬的圖字跟 1440 一樣大，不跟著 SVG 放大 */
+  @container (min-width: 470px) {
+    .inc-tool.inc-pension :global(.inc-svg text) {
+      font-size: 11.5px;
+    }
   }
 </style>
 

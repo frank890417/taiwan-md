@@ -8,6 +8,7 @@
  */
 import ToolShell from './ToolShell.astro';
 import Field from './Field.astro';
+import IncomeHelp from '../../income/IncomeHelp.astro';
 import { labelsFor } from './labels';
 import { useTranslations } from '../../../i18n/utils';
 import type { TranslationKey } from '../../../i18n/utils';
@@ -111,6 +112,46 @@ const f = (
     <form class="hst-form" autocomplete="off" onsubmit="return false">
       <fieldset class="hst-group">
         <legend>{L('mortgage.group.loan')}</legend>
+        <div class="hst-group-help">
+          <IncomeHelp label={L('mortgage.group.loan')}>
+            <p
+              class="hst-help"
+              data-hs-when="scenario=general"
+              hidden={hid('scenario=general')}
+            >
+              {
+                fill(L('mortgage.rateNote.general'), {
+                  period: periodLabel(fx, lang),
+                  rate: fmtRate(rate),
+                })
+              }
+            </p>
+            <p
+              class="hst-help"
+              data-hs-when="scenario=qingan3"
+              hidden={hid('scenario=qingan3')}
+            >
+              {
+                fill(L('mortgage.rateNote.qingan3'), {
+                  steps: stepsText,
+                  asOf: q.asOf,
+                })
+              }
+            </p>
+            <p
+              class="hst-help"
+              data-hs-when="scenario=qingan2"
+              hidden={hid('scenario=qingan2')}
+            >
+              {
+                fill(L('mortgage.rateNote.qingan2'), {
+                  steps: stepsText,
+                  asOf: q.asOf,
+                })
+              }
+            </p>
+          </IncomeHelp>
+        </div>
         <Field
           {...f('scenario', L('mortgage.f.scenario'), {
             kind: 'select',
@@ -176,42 +217,6 @@ const f = (
             when: 'scenario=general',
           })}
         />
-        <p
-          class="hst-help"
-          data-hs-when="scenario=general"
-          hidden={hid('scenario=general')}
-        >
-          {
-            fill(L('mortgage.rateNote.general'), {
-              period: periodLabel(fx, lang),
-              rate: fmtRate(rate),
-            })
-          }
-        </p>
-        <p
-          class="hst-help"
-          data-hs-when="scenario=qingan3"
-          hidden={hid('scenario=qingan3')}
-        >
-          {
-            fill(L('mortgage.rateNote.qingan3'), {
-              steps: stepsText,
-              asOf: q.asOf,
-            })
-          }
-        </p>
-        <p
-          class="hst-help"
-          data-hs-when="scenario=qingan2"
-          hidden={hid('scenario=qingan2')}
-        >
-          {
-            fill(L('mortgage.rateNote.qingan2'), {
-              steps: stepsText,
-              asOf: q.asOf,
-            })
-          }
-        </p>
       </fieldset>
 
       <details

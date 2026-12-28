@@ -596,3 +596,86 @@
 .hst-hub .hst-hub-lead a {
   color: var(--color-accent);
 }
+
+/* ── 2026-12-28 改版（chief-1228-1068，照勞保勞退試算頁的標準）────────────
+ * 1. 欄位說明收進 ⓘ（IncomeHelp），群組層級的說明放在群組框右上角的 ⓘ。
+ * 2. 數字欄兩欄並排（手機也是），下拉選單與勾選整列。
+ * 3. 以工具本身的寬度（container query）決定版面：單獨頁拉寬後，表單固定寬、
+ *    結果用滿剩下的寬度；特寬時結果再分成「數字」與「圖表」兩欄，圖表字不會跟著放大。
+ * ─────────────────────────────────────────────────────────────────────── */
+.hst {
+  container: hst / inline-size;
+}
+.hst .hst-group {
+  position: relative;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+  align-items: end;
+  gap: 0.65rem 0.7rem;
+}
+.hst .hst-group > summary,
+.hst .hst-group > .hst-field-wide,
+.hst .hst-group > .hst-field-check,
+.hst .hst-group > .hst-help {
+  grid-column: 1 / -1;
+}
+.hst .hst-label-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+  min-width: 0;
+  min-height: 2rem;
+  overflow-wrap: anywhere;
+}
+.hst .hst-label-row label {
+  line-height: 1.4;
+}
+.hst .hst-label-row .hst-help,
+.hst .hst-group-help .hst-help {
+  font-size: inherit;
+  color: inherit;
+}
+/* 群組說明：ⓘ 疊在群組框右上角，點開的說明框對齊整個群組 */
+.hst .hst-group-help {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hst .hst-group-help .inc-help summary {
+  position: absolute;
+  inset-block-start: -1.5rem;
+  inset-inline-end: 0.45rem;
+  pointer-events: auto;
+  background: var(--color-surface);
+}
+.hst .hst-group-help .inc-help-panel {
+  inset-inline: 0.5rem;
+  inset-block-start: 0.6rem;
+  pointer-events: auto;
+}
+.hst .hst-group-help .inc-help-panel p + p {
+  margin-top: 0;
+}
+
+@container hst (min-width: 900px) {
+  .hst-inline .hst-layout,
+  .hst-page .hst-layout {
+    grid-template-columns: minmax(20rem, 24rem) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .hst .hst-stats {
+    grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  }
+  .hst .hst-stat-key dd {
+    font-size: 1.45rem;
+    color: var(--hst-a);
+  }
+}
+@container hst (min-width: 1480px) {
+  .hst-page .hst-layout > .hst-results {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: start;
+    gap: 1.5rem;
+  }
+}
