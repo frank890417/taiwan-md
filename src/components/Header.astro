@@ -137,6 +137,7 @@ const navConfig = [
       currentPath.startsWith('/mcp') ||
       currentPath.startsWith(mcpPath) ||
       currentPath.startsWith('/embed') ||
+      underPath('/civil-defense') ||
       isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
@@ -192,6 +193,14 @@ const mobileSubLinks: Record<
     { href: navHref('/budget'), label: `🧾 ${t('nav.data.budget')}` },
   ],
   '/resources': [
+    ...(lang === 'zh-TW' || lang === 'en'
+      ? [
+          {
+            href: navHref('/civil-defense'),
+            label: lang === 'en' ? 'Civil defense' : '民防',
+          },
+        ]
+      : []),
     { href: navHref('/tools'), label: t('nav.tools') },
     { href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` },
     // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name

@@ -1,0 +1,429 @@
+---
+import Layout from '../layouts/Layout.astro';
+import css from '../styles/civil-defense.css?raw';
+import { getLangFromUrl } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const en = lang === 'en';
+const t = (zh: string, english: string) => (en ? english : zh);
+const title = t('民防', 'Civil defense');
+const mnd = 'https://prepare.mnd.gov.tw';
+const response = mnd + '/emergency-responses';
+const shelter = 'https://adr.npa.gov.tw/adr-web/ShelterInfo.html';
+const chapters = [
+  ['alert', t('防空警報', 'Air raid')],
+  ['map', t('避難地圖', 'Shelters')],
+  ['aid', t('緊急救護', 'First aid')],
+  ['radio', t('停電斷網', 'Blackouts')],
+  ['family', t('家人聯繫', 'Family')],
+  ['pack', t('平時準備', 'Supplies')],
+  ['verify', t('查證訊息', 'Verify')],
+  ['learn', t('手冊與培訓', 'Guides')],
+];
+const actions = [
+  [
+    t('室內', 'Indoors'),
+    t(
+      '進地下室，或到離窗戶較遠的房間。不要搭電梯。',
+      'Use a basement or a room away from windows. No elevators.',
+    ),
+  ],
+  [
+    t('戶外', 'Outside'),
+    t(
+      '就近找「防空避難」標誌，依現場人員引導。空曠處找堅固掩蔽，沒有掩蔽就找低處趴下。',
+      'Follow 防空避難 signs or local directions. In the open, seek solid cover. If none, lie flat on low ground.',
+    ),
+  ],
+  [
+    t('車上', 'Driving'),
+    t(
+      '靠邊停妥，下車進入附近建築物避難。',
+      'Pull over safely. Get out and shelter indoors nearby.',
+    ),
+  ],
+];
+const stations = [
+  [t('北部', 'North'), '94.3', '101.3'],
+  [t('中部', 'Central'), '94.5', '98.1'],
+  [t('南部', 'South'), '93.1', '99.3'],
+  [t('東部', 'East'), '88.9', '94.3'],
+  [t('澎湖', 'Penghu'), '99.1', '105.3'],
+  [t('金門、馬祖', 'Kinmen, Matsu'), '88.9', '91.5'],
+];
+const kit = [
+  [
+    t('家中儲備', 'At home'),
+    t('至少 7 天', '7 days or more'),
+    t(
+      '全家一起算。每人每天至少備 3 公升飲用水，再備常吃的食物、藥品、手電筒與電池。',
+      'Plan for everyone. Store at least 3 litres of drinking water per person per day, familiar foods, medicines, a flashlight and batteries.',
+    ),
+    'household-supplies',
+  ],
+  [
+    t('隨身避難包', 'Go bag'),
+    t('1 至 3 天', '1–3 days'),
+    t(
+      '每人一包，試背看看。放入水、即食食品、個人用藥、證件影本、紙本地圖與聯絡卡。',
+      'Pack one bag per person and try carrying it. Include water, ready-to-eat food, personal medication, copies of ID, a paper map and contacts.',
+    ),
+    'go-bag',
+  ],
+];
+const links = [
+  [
+    mnd + '/',
+    t('動員署・臺灣全民安全指引', 'Taiwan’s National Public Safety Guide'),
+  ],
+  [
+    mnd + '/download-pdf',
+    t(
+      '官方手冊 PDF・中文、英文、泰文',
+      'Official PDF · Chinese, English, Thai',
+    ),
+  ],
+  [
+    mnd + '/making-contributions',
+    t(
+      '防災士課程與地方民防團隊',
+      'Disaster preparedness training and local teams',
+    ),
+  ],
+  [
+    'https://kuma-academy.org/course/12',
+    t('民間培訓・黑熊學院民防入門', 'Community training · Kuma Academy'),
+  ],
+];
+---
+
+<Layout
+  feedback={false}
+  title={title}
+  lang={lang}
+  description={t(
+    '防空警報響起時怎麼做？查各縣市防空避難處所，保存斷網廣播頻率與家庭聯絡卡。',
+    'What to do during an air raid in Taiwan. Find shelters, save radio frequencies and print a family contact card.',
+  )}
+>
+  <style is:inline id="cd-style" set:html={css}></style>
+  <article class="cd" id="guide">
+    <div class="cd-top">
+      <h1>{title}</h1>
+      <div class="cd-controls">
+        <a href={en ? '/civil-defense/' : '/en/civil-defense/'}
+          >{en ? '中文' : 'English'}</a
+        >
+        <button id="cd-print" type="button" hidden>{t('列印', 'Print')}</button>
+        <a
+          id="cd-save"
+          hidden
+          download={en ? 'Taiwan-civil-defense.html' : '台灣民防.html'}
+          >{t('↓ 存離線版', '↓ Save offline')}</a
+        >
+      </div>
+    </div>
+    <div class="cd-grid">
+      <nav aria-label={t('民防目錄', 'Guide sections')}>
+        {
+          chapters.map(([id, name], i) => (
+            <a href={'#' + id}>
+              <small>0{i + 1}</small>
+              {name}
+            </a>
+          ))
+        }
+      </nav>
+      <div>
+        <section id="alert" class="cd-alert">
+          <div class="cd-flag">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+              ><path
+                d="M3 20h18M5 17v-5a7 7 0 0 1 14 0v5zM12 0v3M2 4l2 2m18-2-2 2M9 13a3 3 0 0 1 3-3"
+              ></path></svg
+            >{
+              t(
+                '防空指引 · 以官方警報與現場指示為準',
+                'Follow official alerts and local instructions',
+              )
+            }
+          </div>
+          <h2>
+            {
+              t(
+                '防空警報響起，先就近避難',
+                'Air raid alert? Take shelter nearby.',
+              )
+            }
+          </h2>
+          <dl>
+            {
+              actions.map(([label, action]) => (
+                <div>
+                  <>
+                    <dt>{label}</dt>
+                    <dd>{action}</dd>
+                  </>
+                </div>
+              ))
+            }
+          </dl>
+          <p class="cd-cover">
+            {
+              t(
+                '室內靠牆坐下，戶外趴下。背向爆炸方向，身體微拱，雙手抱頭護住眼耳，嘴微張。保持姿勢，等解除警報聲。',
+                'Sit against a wall indoors or lie face down outside. Turn away from the blast. Curl slightly, shield your head, eyes and ears, mouth slightly open. Hold until the all-clear.',
+              )
+            }
+          </p>
+          <div class="cd-buttons">
+            <a href={shelter}>{t('查防空避難處所', 'Shelter map')} ↗</a><a
+              href="#aid">{t('大量出血・119', 'Bleeding · 119')} ↓</a
+            >
+          </div>
+        </section>
+        <section class="cd-signal">
+          <h3>{t('怎麼分辨警報？', 'Recognise the signal')}</h3>
+          <p>
+            {
+              t(
+                '手機收到細胞廣播，先讀警報類型與指示。以下聲響只適用於防空。',
+                'Read the type and instructions on a cell broadcast. These sirens apply only to air raids.',
+              )
+            }
+          </p>
+          <div class="cd-tones">
+            <b>{t('防空', 'Alert')}</b><span aria-hidden="true"></span>{
+              t(
+                '長鳴 15 秒、短鳴 5 秒兩聲，聲間隔 5 秒，整組 3 次。',
+                '15 seconds long, then two 5-second blasts, with 5-second gaps. Three cycles.',
+              )
+            }
+          </div>
+          <div class="cd-tones">
+            <b>{t('解除', 'All clear')}</b><span aria-hidden="true"></span>{
+              t('連續長鳴 90 秒。', 'One continuous 90-second tone.')
+            }
+          </div>
+          <a href={response}
+            >{t('動員署・聽警報範例', 'Official siren samples')} ↗</a
+          >
+        </section>
+        <section id="map">
+          <h2>{t('去哪裡避難？', 'Where can I go?')}</h2>
+          <p>
+            {
+              t(
+                '平時分別查住家、學校和工作地附近的入口。先截圖，再走一遍。離線版不含地圖，開設情形請看當地公告。',
+                'Look up entrances near home, school and work. Save screenshots and walk the routes in advance. Maps require a connection. Check local notices for openings.',
+              )
+            }
+          </p>
+          <div class="cd-pair">
+            <div>
+              <h3>{t('空襲時掩蔽', 'During an air raid')}</h3><p>
+                {
+                  t(
+                    '按所在縣市、行政區開啟地圖，認明「防空避難」標誌。',
+                    'Select your city or county and district. Look for signs marked 防空避難.',
+                  )
+                }
+              </p><a href={shelter}
+                >{t('警政署・各縣市防空地圖', 'National Police Agency maps')} ↗</a
+              >
+            </div>
+            <div>
+              <h3>{t('失去住處或缺物資', 'Housing or supplies')}</h3><p>
+                {
+                  t(
+                    '查避難收容處所。戰時失去住家可投靠親友或到政府開設的救濟站，缺物資查配售站。',
+                    'Find evacuation centres. In wartime, stay with relatives or friends or seek an open relief station if displaced. Look for ration stations for supplies.',
+                  )
+                }
+              </p><a href="https://bear.emic.gov.tw/"
+                >{t('消防署・全民防災 e 點通', 'National Fire Agency map')} ↗</a
+              >
+            </div>
+          </div>
+        </section>
+        <section id="aid">
+          <h2>
+            {t('大量出血，立即撥', 'Severe bleeding? Call')}
+            <a href="tel:119">119</a>
+          </h2>
+          <p>
+            {
+              t(
+                '等候救護時，手腳大量出血可用乾淨布料持續加壓。頸部傷口不可用力壓迫或環繞包紮。除非現場仍有危險、必須移動才能保命，避免搬動傷者。',
+                'While waiting for help, apply steady pressure with a clean cloth to heavy bleeding on a limb. Do not press hard on a neck wound or wrap the neck. Avoid moving an injured person unless necessary to escape immediate danger.',
+              )
+            }
+          </p>
+          <a href={mnd + '/casualty-care-procedures'}
+            >{
+              t(
+                '動員署・分部位止血、燒燙傷與搬運',
+                'Official guide to bleeding, burns and moving casualties',
+              )
+            } ↗</a
+          >
+        </section>
+        <section id="radio">
+          <h2>
+            {t('停電斷網，打開收音機', 'No power or internet? Use a radio.')}
+          </h2>
+          <p>
+            {
+              t(
+                '準備可攜式收音機與備用電池，平時先試收。以下節選各區頻率，收訊依地點而異。安全時也可向附近派出所、村里辦公室詢問。',
+                'Keep a portable radio and spare batteries. Test these selected frequencies in advance. Reception varies. When safe, ask at a local police station or village office.',
+              )
+            }
+          </p>
+          <div class="cd-radio">
+            {
+              stations.map(([area, a, b]) => (
+                <div>
+                  <>
+                    <b>{area}</b>
+                    <span>
+                      FM {a} · {b}
+                    </span>
+                  </>
+                </div>
+              ))
+            }
+          </div>
+          <a href={response}
+            >{t('動員署・完整分區頻率', 'Full official frequency list')} ↗</a
+          >
+        </section>
+        <section id="family">
+          <h2>
+            {t('聯絡不上，在哪裡碰面？', 'If calls fail, where will we meet?')}
+          </h2>
+          <p>
+            {
+              t(
+                '平時和家人約好安全後的會合地點，再選一個備用地點。列印後填寫，每人帶一份，放進避難包。',
+                'Agree on a meeting place and a backup for when it is safe. Print and fill in a copy for each person’s go bag.',
+              )
+            }
+          </p>
+          <div class="cd-paper">
+            {
+              [
+                t('會合地點', 'Meeting place'),
+                t('備用地點', 'Backup place'),
+                t('親友姓名與電話', 'Contact and phone'),
+                t('本地電台', 'Local radio'),
+              ].map((label) => <div>{label}</div>)
+            }
+          </div>
+        </section>
+        <section id="pack">
+          <h2>{t('留在家、帶著走，分開準備', 'Prepare to stay or leave')}</h2>
+          <div class="cd-pair">
+            {
+              kit.map(([name, amount, body, path]) => (
+                <div>
+                  <>
+                    <b>{name}</b>
+                    <h3>{amount}</h3>
+                    <p>{body}</p>
+                    <a href={mnd + '/emergency-supplies/' + path}>
+                      {t('動員署清單', 'Official checklist')} · {name} ↗
+                    </a>
+                  </>
+                </div>
+              ))
+            }
+          </div>
+        </section>
+        <section id="verify">
+          <h2>
+            {
+              t(
+                '群組說避難點改了，怎麼查？',
+                'A message says the shelter moved. Is it true?',
+              )
+            }
+          </h2>
+          <ol>
+            <li>
+              {
+                t(
+                  '先別轉傳，也別點陌生連結。截圖上有發布單位、時間和適用地區嗎？',
+                  'Pause before sharing. Avoid unfamiliar links. Does the screenshot show who issued it, when and for which area?',
+                )
+              }
+            </li>
+            <li>
+              {
+                t(
+                  '自行開啟發布機關網站找原文，比對當地公告或廣播。',
+                  'Go directly to the issuing agency’s website. Compare the original with local notices or radio reports.',
+                )
+              }
+            </li>
+            <li>
+              {
+                t(
+                  '查不到就保留疑問。警報中先避難，依現場指示行動。',
+                  'Treat unconfirmed claims as uncertain. During an alert, shelter first and follow on-site directions.',
+                )
+              }
+            </li>
+          </ol>
+          <a href={mnd + '/misinformation-prevention'}
+            >{
+              t(
+                '動員署・假資訊防範與澄清管道',
+                'Official guidance and fact-checking resources',
+              )
+            } ↗</a
+          >
+        </section>
+        <section id="learn">
+          <h2>
+            {t('官方手冊與民間培訓', 'Official guides and community training')}
+          </h2>
+          <p>
+            {
+              t(
+                '本頁由 Taiwan.md 整理，不提供即時警報。外部連結需連網。',
+                'Compiled by Taiwan.md. No live alerts. External links require internet access.',
+              )
+            }
+            {t('資料核對', 'Checked')} 2026-12-28
+          </p>
+          {links.map(([url, label]) => <a href={url}>{label} ↗</a>)}
+        </section>
+        <a href="#guide">↑ {t('回到防空指引', 'Back to air raid guidance')}</a>
+      </div>
+    </div>
+  </article>
+  <script>
+    const guide = document.querySelector<HTMLElement>('#guide');
+    const save = document.querySelector<HTMLAnchorElement>('#cd-save');
+    const print = document.querySelector<HTMLButtonElement>('#cd-print');
+    if (guide && save && print) {
+      const copy = guide.cloneNode(true) as HTMLElement;
+      copy.querySelector('.cd-controls')?.remove();
+      const css = document.getElementById('cd-style')?.textContent;
+      const html = `<!doctype html><html lang="${document.documentElement.lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taiwan.md · ${guide.querySelector('h1')?.textContent}</title><style>${css}</style><body>${copy.outerHTML}</body></html>`;
+      save.href = URL.createObjectURL(
+        new Blob([html], { type: 'text/html;charset=utf-8' }),
+      );
+      save.hidden = print.hidden = false;
+      print.onclick = () => window.print();
+    }
+  </script>
+</Layout>

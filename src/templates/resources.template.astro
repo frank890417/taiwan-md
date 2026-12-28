@@ -404,7 +404,22 @@ const mindmapData = JSON.stringify({
         title={t('resources.hero.title')}
         subtitleHtml={t('resources.hero.subtitle.html')}
       />
-      <!-- Mindmap hidden for now -->
+      {
+        (lang === 'zh-TW' || lang === 'en') && (
+          <a
+            class="mb-4 flex items-center justify-between gap-4 rounded-xl bg-[#064e3b] px-6 py-4 text-white hover:underline"
+            href={translatePath('/civil-defense/')}
+          >
+            <strong>{lang === 'en' ? 'Civil defense' : '民防'}</strong>
+            <span>
+              {lang === 'en'
+                ? 'Air raids, shelters & offline guide'
+                : '防空警報、避難地圖與離線指引'}{' '}
+              ↗
+            </span>
+          </a>
+        )
+      }
 
       <!-- breadcrumb removed -->
 
