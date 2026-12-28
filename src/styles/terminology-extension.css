@@ -19,6 +19,14 @@
   margin: 0.75rem 0 0;
 }
 
+/* 深綠底上的麵包屑與語言連結：global.css 的 main a:not(…) 連結色（權重 0,9,2）
+   在這裡幾乎看不見，只能用 !important 蓋過，範圍只限這個頁首 */
+.extension-hero a,
+.extension-hero a:hover {
+  color: #f3d58a !important;
+  border-bottom-color: color-mix(in srgb, #f3d58a 45%, transparent) !important;
+}
+
 .extension-hero h1 {
   margin: 0.35rem 0 0;
   font: 700 clamp(2rem, 5vw, 3.65rem) / 1.15 var(--font-heading, serif);

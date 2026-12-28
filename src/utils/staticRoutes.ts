@@ -124,6 +124,20 @@ function buildHubPresence(): Record<string, string[]> {
   return map;
 }
 
+/**
+ * zh 樹這一層有沒有叫 seg 的靜態資料夾（不是 [param]、不是語言前綴）。
+ * 只看 zh 的根以下；語言前綴資料夾（en/、ja/…）本身不算 zh 的頁。
+ */
+function zhStaticDir(zhNode: PageNode | undefined, seg: string): boolean {
+  if (!zhNode || seg.startsWith('[')) return false;
+  if (
+    zhNode === _root &&
+    (NON_DEFAULT_LANGS as readonly string[]).includes(seg)
+  )
+    return false;
+  return zhNode.children.has(seg);
+}
+
 /** 這個 segment 能不能被本層的動態頁吃掉。[category] 只吃真實分類 slug。 */
 function dynamicAccepts(node: PageNode, seg: string): boolean {
   for (const dn of node.dynamicNames) {
@@ -212,16 +226,21 @@ export function staticPageExists(
       const dir = node.children.get(seg);
       if (dir && (dir.pages.has('index') || dir.hasRest)) return true;
       // zh 有同名靜態頁而這個語言沒有（/terminology/converter、/quiz）：
-      // 那是一張沒翻的頁，不能讓 [id] 之類的動態頁當參數吃掉
-      if (zhNode?.pages.has(seg)) return false;
+      // 那是一張沒翻的頁，不能讓 [id] 之類的動態頁當參數吃掉。
+      // 同名靜態資料夾也一樣（/terminology/extension/ 是資料夾裡的 index）。
+      if (zhNode?.pages.has(seg) || zhStaticDir(zhNode, seg)) return false;
       return dynamicAccepts(node, seg);
     }
     const child = node.children.get(seg);
+    const zhDir = zhStaticDir(zhNode, seg);
     zhNode = zhNode?.children.get(seg);
     if (child) {
       node = child;
       continue;
     }
+    // zh 這一段是靜態資料夾、這個語言沒有：底下是沒翻的頁
+    // （/terminology/extension/privacy），不讓動態頁把資料夾名當參數吃掉
+    if (zhDir) return false;
     // 動態目錄（[param]/...）：seg 被動態頁接受才放行剩餘層
     return dynamicAccepts(node, seg);
   }
