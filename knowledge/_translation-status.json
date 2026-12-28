@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T05:08:08+08:00",
-    "zhCommitHead": "526312145e",
+    "lastUpdated": "2026-12-29T05:16:54+08:00",
+    "zhCommitHead": "850a936a6b",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -69,10 +69,10 @@
       },
       "id": {
         "total_zh": 1545,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 264,
         "metadata_stale": 36,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "pt": {
@@ -14171,8 +14171,8 @@
           "sourceContentHash": "sha256:456b4dd1f2cee7c5",
           "sourceBodyHash": "sha256:6ee96654fce388e0",
           "translatedAt": "2026-12-28T19:22:07.013127+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "850a936a",
+          "translationLastModified": "2026-12-29T05:08:09+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 60404,
@@ -32750,7 +32750,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Technology/ic-substrates-and-passive-components.md",
+          "translatedFrom": "Technology/載板與被動元件晶片背後的隱形冠軍.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:a1c39e0e556f1367",
+          "sourceBodyHash": "sha256:6e0b218678e38174",
+          "translatedAt": "2026-12-28T21:08:24.167180+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 50607,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -47312,8 +47326,8 @@
           "sourceContentHash": "sha256:9c8e98348d5660f5",
           "sourceBodyHash": "sha256:266fc36f9d419849",
           "translatedAt": "2026-12-28T20:55:41.659406+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "850a936a",
+          "translationLastModified": "2026-12-29T05:08:09+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 46562,
