@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-28T12:35:57+08:00",
-    "zhCommitHead": "1723881af4",
+    "lastUpdated": "2026-12-28T12:47:27+08:00",
+    "zhCommitHead": "9f96a22a3b",
     "totalZh": 1528,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1528,
-        "fresh": 1041,
-        "stale": 253,
+        "fresh": 1042,
+        "stale": 252,
         "metadata_stale": 36,
         "missing": 198,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1528,
-        "fresh": 1037,
+        "fresh": 1038,
         "stale": 259,
         "metadata_stale": 31,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "es": {
@@ -51101,8 +51101,8 @@
           "sourceContentHash": "sha256:bdbd3b4bd7b92f6f",
           "sourceBodyHash": "sha256:73677097e994ebdd",
           "translatedAt": "2026-12-28T02:51:58.032735+00:00",
-          "translationLastCommit": "c84fa685",
-          "translationLastModified": "2026-12-25T14:34:19+08:00",
+          "translationLastCommit": "9f96a22a",
+          "translationLastModified": "2026-12-28T12:35:58+08:00",
           "inferred": false,
           "footnoteDefs": 89,
           "bytes": 58857,
@@ -125130,7 +125130,21 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/yu-kwang-chung.md",
+          "translatedFrom": "People/余光中.md",
+          "sourceCommitSha": "832174f8c2",
+          "sourceContentHash": "sha256:0f94fabffc81dcbe",
+          "sourceBodyHash": "sha256:98c1d70964e724cd",
+          "translatedAt": "2026-12-28T04:36:55.034205+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 73,
+          "bytes": 52739,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -210919,21 +210933,19 @@
         "ja": {
           "path": "ja/Food/taiwan-banquet-culture.md",
           "translatedFrom": "Food/台灣辦桌文化.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:050249e143e4dbb3",
-          "sourceBodyHash": "sha256:22ecadf2b6d21f0e",
-          "translatedAt": "2026-10-14T23:34:27.222060+00:00",
+          "sourceCommitSha": "dd0d184273",
+          "sourceContentHash": "sha256:cecb6f39130ae1f4",
+          "sourceBodyHash": "sha256:ad0d6477c4c22d7f",
+          "translatedAt": "2026-12-28T04:36:35.571786+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
           "footnoteDefs": 33,
-          "bytes": 61829,
+          "bytes": 62060,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Food/taiwan-banquet-culture.md",
