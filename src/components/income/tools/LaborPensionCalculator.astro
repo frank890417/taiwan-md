@@ -529,6 +529,10 @@ const scenarios = [
     border-radius: 0.75rem;
     background: var(--color-bg-soft);
   }
+  /* 手機寬（390）欄位維持兩欄：外框加了內距後 9rem 放不下兩欄，會掉成一欄、整頁變很長 */
+  .inc-tool.inc-pension .inc-row {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+  }
   .inc-tool.inc-pension .inc-legend {
     padding-inline: 0.4rem;
     color: var(--color-ink);
@@ -691,6 +695,11 @@ const scenarios = [
   }
   .inc-tool.inc-pension :global(.pen-sel-label) {
     fill: var(--inc-warm);
+    /* 終點標籤會壓到另一條線：描一圈底色，字才讀得清楚 */
+    paint-order: stroke;
+    stroke: var(--color-surface, #fff);
+    stroke-width: 4px;
+    stroke-linejoin: round;
   }
   .inc-tool.inc-pension :global(.inc-svg text) {
     font-size: 13.5px;
