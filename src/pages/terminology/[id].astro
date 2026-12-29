@@ -1,4 +1,6 @@
 ---
+import { termTopic } from '../../utils/terminology-index';
+import { useTranslations } from '../../i18n/utils';
 /**
  * Per-term SEO landing page — /terminology/{id}
  * ─────────────────────────────────────────────
@@ -126,15 +128,14 @@ interface TermProps {
   /** data/terminology/ 底下的檔名；id 跟檔名不一定相同（video-conference ← 視訊會議.yaml） */
   file: string;
   related: TermRef[];
+  more: TermRef[];
   prev?: TermRef;
   next?: TermRef;
   /** 有值＝這一頁是英文別名（值是別名 slug），渲染跳轉殼，p 是正本詞條的 props */
   aliasOf?: string;
 }
 
-export async function getStaticPaths() {
-  // NOTE: Astro runs getStaticPaths in an isolated module context, so the
-  // helpers above are NOT visible here; anything it needs is imported inside.
+export async function getTermPaths() {
   // 讀檔與收錄規則住 src/utils/terminology-load.mjs（/embed/term/ 用語小卡的分片也用它），
   // 這裡只拿結果。fileOfId 是頁面輸入帳（詞條 id → 來源 yaml 檔名）。
   const { resolve } = await import('path');
@@ -144,6 +145,21 @@ export async function getStaticPaths() {
   );
   type Parsed = (typeof entries)[number];
   const fileOfId = new Map<string, string>(entries.map((e) => [e.id, e.file]));
+
+  // 同細分類可能跨大分類，例如「黃皮」與「拔乾」。
+  const bySub = new Map<string, Parsed[]>();
+  for (const e of entries) {
+    if (!e.subcategory) continue;
+    if (!bySub.has(e.subcategory)) bySub.set(e.subcategory, []);
+    bySub.get(e.subcategory)!.push(e);
+  }
+  for (const [sub, list] of bySub) {
+    list.sort((a, b) => a.taiwan.localeCompare(b.taiwan, 'zh-TW'));
+    defineGroup(
+      `terminology-subcategory:${sub}`,
+      list.map((o) => `data/terminology/${o.file}`),
+    );
+  }
 
   // Build a category → sorted-member index ONCE for deterministic related-term
   // picking (no Math.random; nearest neighbours by zh-TW collation of taiwan).
@@ -190,6 +206,22 @@ export async function getStaticPaths() {
   });
   const RELATED_MAX = 6;
 
+  // 有些原始分類只有三筆，扣掉前後詞後改用總覽所屬主題。
+  const topics = new Map<string, Parsed[]>();
+  const topicMembers = (topic: string) => {
+    if (!topics.has(topic)) {
+      const members = entries
+        .filter((o) => termTopic(o.category, o.subcategory) === topic)
+        .sort((a, b) => a.taiwan.localeCompare(b.taiwan, 'zh-TW'));
+      defineGroup(
+        `terminology-topic:${topic}`,
+        members.map((o) => `data/terminology/${o.file}`),
+      );
+      topics.set(topic, members);
+    }
+    return topics.get(topic)!;
+  };
+
   const paths: any[] = entries.map((e) => {
     const key = e.category || '_uncategorized';
     const sibs = byCategory.get(key)!;
@@ -211,7 +243,27 @@ export async function getStaticPaths() {
         .sort((a, b) => shared.get(b)! - shared.get(a)! || near(a, b))
         .slice(0, RELATED_MAX),
     );
-    // 由近到遠往兩側補：同子分類 → 同一種分歧 → 同分類；上一個／下一個另有入口，不重複放
+    // 先保留字詞直接相關的結果，再為頁尾留出同細分類的詞。
+    // 不同 id 可能是同一個詞（例如洗面乳），按台灣主詞去重。
+    const more: TermRef[] = [];
+    const primary = (o: Parsed) => o.taiwan.split('/')[0].trim();
+    const used = new Set(
+      [e, prev, next, ...picked].filter(Boolean).map(primary),
+    );
+    const addMore = (o: Parsed) => {
+      if (!o || used.has(primary(o)) || more.length >= 4) return;
+      used.add(primary(o));
+      more.push(toRef(o));
+    };
+    const fillNearby = (list: Parsed[], center = list.indexOf(e)) => {
+      for (let d = 1; d < list.length && more.length < 4; d++) {
+        addMore(list[center - d]);
+        addMore(list[center + d]);
+      }
+    };
+    const sub = bySub.get(e.subcategory);
+    if (sub) fillNearby(sub);
+    // 相關用語依同細分類、同分歧、同大分類補齊，最後才替頁尾補鄰近詞。
     const tiers: ((o: Parsed) => boolean)[] = [
       (o) => Boolean(e.subcategory) && o.subcategory === e.subcategory,
       (o) => Boolean(e.forkKey) && o.forkKey === e.forkKey,
@@ -220,11 +272,22 @@ export async function getStaticPaths() {
     for (const ok of tiers) {
       for (let d = 1; d < sibs.length && picked.size < RELATED_MAX; d++) {
         for (const o of [sibs[pos - d], sibs[pos + d]]) {
-          if (!o || o === prev || o === next || !ok(o)) continue;
-          if (picked.size < RELATED_MAX) picked.add(o);
+          if (
+            !o ||
+            used.has(primary(o)) ||
+            !ok(o) ||
+            picked.size >= RELATED_MAX
+          )
+            continue;
+          picked.add(o);
+          used.add(primary(o));
         }
       }
     }
+    fillNearby(sibs, pos);
+    const fallbackTopic =
+      more.length < 3 ? termTopic(e.category, e.subcategory) : null;
+    if (fallbackTopic) fillNearby(topicMembers(fallbackTopic));
     const related = [...picked].map(toRef);
 
     const props: TermProps = {
@@ -250,6 +313,7 @@ export async function getStaticPaths() {
       updated: e.updated,
       file: e.file,
       related,
+      more,
       prev: prev && toRef(prev),
       next: next && toRef(next),
     };
@@ -269,12 +333,22 @@ export async function getStaticPaths() {
         ...depsProp(
           `data/terminology/${fileOfId.get(e.id)}`,
           `@group:terminology-category:${catKey}`,
+          ...(sub ? [`@group:terminology-subcategory:${e.subcategory}`] : []),
+          ...(fallbackTopic
+            ? [`@group:terminology-topic:${fallbackTopic}`]
+            : []),
           '@dir:data/terminology',
         ),
       },
     };
   });
 
+  return paths;
+}
+
+export async function getStaticPaths() {
+  const { resolve } = await import('node:path');
+  const paths = await getTermPaths();
   // ── 英文別名側門（2026-12-10 share-copy-ux）──────────────────────────────
   // 登記檔 config/terminology-aliases.json（只增不改，產生器
   // scripts/core/generate-terminology-aliases.mjs）。別名頁沿用正本詞條的 props，
@@ -316,6 +390,13 @@ export async function getStaticPaths() {
 
 // ── Body: single entry, cheap string work only ───────────────────────────────
 const p = Astro.props as TermProps;
+const topic = termTopic(p.category, p.subcategory);
+const topicLabel = useTranslations('zh-TW')(`contribute.form.category.${topic}`)
+  .replace(/[\p{Extended_Pictographic}\u{FE0F}→]/gu, '')
+  .trim();
+const categoryHref = p.subcategory
+  ? `/terminology/?subcat=${encodeURIComponent(p.subcategory)}`
+  : `/terminology/?topic=${topic}`;
 recordPropDeps(Astro.props);
 if (p.aliasOf) {
   recordJsonKey('config/terminology-aliases.json', `terminology/${p.aliasOf}`);
@@ -542,19 +623,11 @@ const faqLD = {
       <header class="td-head">
         <div class="td-wrap">
           <nav class="td-crumb" aria-label="所在位置">
-            <a href="/terminology/">用語保存計畫</a>
-            {
-              p.subcategory && (
-                <Fragment>
-                  <span aria-hidden="true">／</span>
-                  <a
-                    href={`/terminology/?subcat=${encodeURIComponent(p.subcategory)}`}
-                  >
-                    {p.subcategory}
-                  </a>
-                </Fragment>
-              )
-            }
+            <a href="/terminology/"
+              ><span aria-hidden="true">←</span> 用語保存計畫</a
+            >
+            <span aria-hidden="true">/</span>
+            <a href={categoryHref}>{p.subcategory || topicLabel}</a>
             <a
               class="td-lang"
               href={`/en/terminology/${encodeURIComponent(p.id)}/`}
@@ -844,6 +917,25 @@ const faqLD = {
           </nav>
         )
       }
+      {
+        p.more.length > 0 && (
+          <nav class="td-wrap td-similar" aria-labelledby="td-more-title">
+            <h2 id="td-more-title">同類的其他用語</h2>
+            <div class="td-pager">
+              {p.more.map(
+                (o: { id: string; taiwan: string; china: string }) => (
+                  <a href={`/terminology/${encodeURIComponent(o.id)}/`}>
+                    <span class="td-rel-tw" lang="zh-Hant">
+                      {o.taiwan.split('/')[0].trim()}
+                    </span>
+                    <span class="td-rel-cn">中國：{o.china}</span>
+                  </a>
+                ),
+              )}
+            </div>
+          </nav>
+        )
+      }
     </main>
 
     <!-- DefinedTerm JSON-LD — single-term definitional intent -->
@@ -859,3 +951,33 @@ const faqLD = {
     <EmbedPopover lang="zh-TW" />
   </Layout>
 </AliasGate>
+
+<style>
+  .td-head .td-crumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 44px;
+    box-sizing: border-box;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: rgb(255 255 255 / 55%);
+    text-underline-offset: 0.3em;
+  }
+  .td-head .td-crumb .td-lang {
+    padding-inline: 0.65rem;
+    text-decoration: none;
+  }
+  .td-similar h2 {
+    margin: 2rem 0 0;
+    font-size: 1.2rem;
+  }
+  .td-similar .td-pager {
+    margin-top: 0.75rem;
+  }
+  @media (min-width: 48rem) {
+    .td-similar .td-pager {
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    }
+  }
+</style>
