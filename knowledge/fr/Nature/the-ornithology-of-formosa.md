@@ -161,11 +161,11 @@ Ces oiseaux vivaient à Formosa depuis des millénaires. 1863 est l'année où i
 
 ## Pour approfondir
 
-- **→ [史溫侯](/zh-tw/people/史溫侯)** — Article biographique sur la figure centrale de cet texte, couvrant l'ensemble de sa carrière diplomatique et ses recherches non ornithologiques à Taïwan.
-- **→ [台灣島嶼博物學](/zh-tw/nature/台灣島嶼博物學)** — Un cadre d'histoire naturelle plus large : la ligne Wallace, les migrations austronésiennes, l'ADn du mûrier à papier dans une perspective interdisciplinaire.
-- **→ [清法戰爭](/zh-tw/history/清法戰爭)** — Un autre épisode de la rencontre entre Formosa et l'Occident à la même époque, à 22 ans d'intervalle.
-- **→ [李仙得](/zh-tw/people/李仙得)** — Un autre Occidental de la même époque ayant transformé le récit de Formosa, en 1867 lors de l'incident du _Rover_.
-- **→ [黑冠麻鷺](/zh-tw/nature/黑冠麻鷺)** — Le Musée national des sciences naturelles fait remonter le premier signalement de cet oiseau à Taïwan à un spécimen trouvé à Kaohsiung en juin 1865. Swinhoe a publié cette observation dans la revue _Ibis_ en 1866[^26]. Autrefois jugé rare, l’oiseau est aujourd’hui courant dans les parcs et sur les campus de Taipei.
+- **→ [史溫侯](/fr/people/robert-swinhoe-naturalist/)** — Article biographique sur la figure centrale de cet texte, couvrant l'ensemble de sa carrière diplomatique et ses recherches non ornithologiques à Taïwan.
+- **→ [台灣島嶼博物學](/fr/nature/taiwan-island-natural-history/)** — Un cadre d'histoire naturelle plus large : la ligne Wallace, les migrations austronésiennes, l'ADn du mûrier à papier dans une perspective interdisciplinaire.
+- **→ [清法戰爭](/fr/history/sino-french-war-in-taiwan/)** — Un autre épisode de la rencontre entre Formosa et l'Occident à la même époque, à 22 ans d'intervalle.
+- **→ [李仙得](/fr/people/charles-le-gendre/)** — Un autre Occidental de la même époque ayant transformé le récit de Formosa, en 1867 lors de l'incident du _Rover_.
+- **→ [黑冠麻鷺](/fr/nature/malayan-night-heron/)** — Le Musée national des sciences naturelles fait remonter le premier signalement de cet oiseau à Taïwan à un spécimen trouvé à Kaohsiung en juin 1865. Swinhoe a publié cette observation dans la revue _Ibis_ en 1866[^26]. Autrefois jugé rare, l’oiseau est aujourd’hui courant dans les parcs et sur les campus de Taipei.
 
 ---
 
