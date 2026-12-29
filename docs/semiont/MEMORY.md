@@ -352,3 +352,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-29 | 050200-twmd-embeddings-nightly | 14 語 bge-m3 重建 17,401 向量 fail 0；泰文 th 僅 4 篇入索引（爬升期）；commit 92a51e614f 已落 origin | 長 build 以 log 檔為準，單一 monitor 的 filter 會斷 | [→](memory/2026-12-29-050200-twmd-embeddings-nightly.md) |
 | 2026-12-29 | 064500-twmd-spore-harvest-am | 耳返貼文一夜 55 則留言，讀者補的詞轉給用語班；八支孢子補數字；跨年貼文煙火秒數寫錯，更正草稿等哲宇；Threads 第四班未登入 | 答案在站上，缺的是送到提問的人手上 | [→](memory/2026-12-29-064500-twmd-spore-harvest-am.md) |
 | 2026-12-29 | 070400-twmd-feedback-triage | 佇列空，寫入端四層活著；archive 對賬 216/216、留言對賬 215/216（#1252 上游刪）；甦醒檔讀完、測驗 3/3，沒開 issue | 零筆要連同寫入端一起讀，才分得出安靜與壞掉 | [→](memory/2026-12-29-070400-twmd-feedback-triage.md) |
+| 2026-12-29 | 083553-semiont-heartbeat | 影子對賬連紅：收入試算欄位用隨機 id，改本頁流水號（待下一輪對賬驗）；#169 結案、登記 #181 | 產物不穩定先查隨機值，再查相依 | [→](memory/2026-12-29-083553-semiont-heartbeat.md) |
