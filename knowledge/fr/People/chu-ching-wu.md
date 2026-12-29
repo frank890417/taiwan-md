@@ -1,6 +1,6 @@
 ---
 title: "Paul Chu : percée de la température de l'azote liquide en 1987, co-découvreur du supraconducteur à haute température Tc=93 K"
-description: "Co-découvreur dans le domaine de la supraconductivité à haute température. Né dans le Hunan, grandi à Taïwan, diplômé du département de physique de l'Université nationale Cheng Kung, il part aux États-Unis pour obtenir un doctorat. À partir de 1979, il constitue une équipe de recherche sur la supraconductivité à l'Université de Houston. En janvier 1987, il découvre l'oxyde d'yttrium-baryum-cuivre, avec une température critique de 93 K, franchissant pour la première fois le seuil de la température de l'azote liquide, ce qui fait passer la supraconductivité à haute température des laboratoires de pointe à la faisabilité industrielle. De 2001 à 2009, il occupe le poste de président de l'Université des sciences et technologies de Hong Kong. En 2026, à 85 ans, il publie encore une nouvelle percée avec Tc=151 K dans les Annales de l'Académie nationale des sciences des États-Unis, sans jamais s'éloigner de cette courbe de température en constante augmentation."
+description: "Co-découvreur dans le domaine de la supraconductivité à haute température. Né dans le Hunan, grandi à Taïwan, diplômé du département de physique de l'Université nationale Cheng Kung, il part aux États-Unis pour obtenir un doctorat. À partir de 1979, il constitue une équipe de recherche sur la supraconductivité à l'Université de Houston. En janvier 1987, il découvre l'oxyde d'yttrium-baryum-cuivre, avec une température critique de 93 K, franchissant pour la première fois le seuil de la température de l'azote liquide, ce qui fait passer la supraconductivité à haute température des laboratoires de pointe à la faisabilité industrielle. De 2001 à 2009, il occupe le poste de président de l'Université des sciences et technologies de Hong Kong. En mars 2026, à 84 ans, il publie encore une nouvelle percée avec Tc=151 K dans les Annales de l'Académie nationale des sciences des États-Unis, sans jamais s'éloigner de cette courbe de température en constante augmentation."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,7 +28,7 @@ translatedAt: '2026-11-27T02:28:52.126595+00:00'
 
 # Chu Ching-wu : co-découvreur en 1987 de la supraconductivité à haute température critique Tc = 93 K, franchissant le seuil de l'azote liquide
 
-> **En 30 secondes :** Chu Ching-wu naît en 1941 au Hunan, obtient son diplôme en physique de l'Université nationale de Tainan (Cheng Kung) puis part aux États-Unis, où il décroche un doctorat en physique de l'Université de Californie à San Diego.[^1] En janvier 1987, son équipe de l'Université de Houston et celle de Wu Maw-kun (Université d'Alabama) découvrent simultanément que l'oxyde de yttrium, baryum et cuivre (YBCO) atteint une température critique de 93 K, franchissant pour la première fois le seuil de l'azote liquide (77 K) et ouvrant l'ère de la supraconductivité à haute température.[^2] Il est président de l'Université des sciences et technologies de Hong Kong (HKUST) de juillet 2001 à 2009.[^3] En mars 2026, il publie dans PNAS une nouvelle percée à Tc = 151 K,[^4] toujours actif en recherche à 85 ans.
+> **En 30 secondes :** Chu Ching-wu naît en 1941 au Hunan, obtient son diplôme en physique de l'Université nationale de Tainan (Cheng Kung) puis part aux États-Unis, où il décroche un doctorat en physique de l'Université de Californie à San Diego.[^1] En janvier 1987, son équipe de l'Université de Houston et celle de Wu Maw-kun (Université d'Alabama) découvrent simultanément que l'oxyde de yttrium, baryum et cuivre (YBCO) atteint une température critique de 93 K, franchissant pour la première fois le seuil de l'azote liquide (77 K) et ouvrant l'ère de la supraconductivité à haute température.[^2] Il est président de l'Université des sciences et technologies de Hong Kong (HKUST) de juillet 2001 à 2009.[^3] En mars 2026, il publie dans PNAS une nouvelle percée à Tc = 151 K,[^4] alors qu’il mène toujours des recherches à 84 ans.
 
 ## 1941 : du Hunan à Taïwan
 
@@ -52,17 +52,17 @@ La percée supraconductrice de 1987 déclenche une vague de fièvre : le _New Yo
 
 ## Président de la HKST : de juillet 2001 à 2009
 
-Le 1er juillet 2001, Chu Ching-wu devient le troisième président de l'Université des sciences et technologies de Hong Kong (HKUST), fonction qu'il occupe jusqu'en 2009.[^3] Durant son mandat, il promeut le développement des sciences physiques et renforce le positionnement international de la HKUST dans le monde académique. Après avoir quitté ses fonctions, il retourne à l'Université de Houston pour poursuivre ses travaux de recherche.
+Le 1er juillet 2001, Chu Ching-wu devient le deuxième président de l'Université des sciences et technologies de Hong Kong (HKUST), fonction qu'il occupe jusqu'en 2009.[^3] Durant son mandat, il promeut le développement des sciences physiques et renforce le positionnement international de la HKUST dans le monde académique. Après avoir quitté ses fonctions, il retourne à l'Université de Houston pour poursuivre ses travaux de recherche.
 
 Le rôle de président de la HKUST a transformé Chu Ching-wu de chercheur en bâtisseur institutionnel. Sous sa direction, l'université a consolidé sa vocation de recherche, avec des avancées dans les domaines de la physique, du génie et des sciences de gestion. Cette transition (de la mesure de températures critiques en laboratoire à la planification stratégique universitaire depuis un bureau administratif) constitue la reconversion la plus inhabituelle de sa carrière, et témoigne de compétences qui dépassent la seule conception expérimentale.
 
 ## Tc = 151 K : la nouvelle percée de PNAS 2026
 
-En mars 2026, Chu Ching-wu publie un article dans les _Comptes rendus de l'Académie nationale des sciences des États-Unis_ (PNAS) rapportant la réalisation d'une température critique supraconductrice de Tc = 151 K dans un nouveau matériau.[^4] 151 K reste inférieur à la température de la glace sèche (195 K) et nécessite toujours un refroidissement, mais cette percée élargit davantage la plage de température d'application des matériaux supraconducteurs.
+En mars 2026, Chu Ching-wu et ses coauteurs ont publié dans les _Comptes rendus de l’Académie nationale des sciences des États-Unis_ (PNAS) une étude sur le cuprate supraconducteur déjà connu HgBa₂Ca₂Cu₃O₈₊δ (Hg1223). Après avoir mis le matériau sous pression puis relâché rapidement cette pression à basse température, ils ont obtenu une température de transition supraconductrice allant jusqu’à 151 K à pression ambiante.[^4] Cette température reste inférieure à celle de sublimation de la glace carbonique (environ 195 K sous une atmosphère), ce qui exige de refroidir davantage le matériau.
 
 De Tc = 93 K (1987) à Tc = 151 K (2026), ces 39 années de progrès montrent que la recherche en supraconductivité à haute température n'a pas atteint son terme. Chaque nouveau record de Tc rouvre la question : « La supraconductivité à température ambiante est-elle possible ? » Un supraconducteur fonctionnant à température ambiante transformerait radicalement les coûts d'infrastructure du transport d'électricité, des transports à sustentation magnétique, de l'informatique quantique et de nombreux autres domaines.
 
-Lors de la publication de ces résultats, Chu Ching-wu a 85 ans et dirige toujours son laboratoire à l'Université de Houston.
+Lors de la publication de ces résultats, Chu Ching-wu a 84 ans et dirige toujours son laboratoire à l'Université de Houston.
 
 ## Identité académique et distinctions
 
@@ -80,7 +80,7 @@ Parmi ses distinctions académiques confirmées figurent : membre de l'Academia 
 >
 > Le mandat de Chu Ching-wu en tant que président de la HKUST (2001-2009) lui a conféré, au-delà de son identité de physicien taïwanais, un rôle de bâtisseur de l'enseignement supérieur asiatique. La coexistence de ces deux identités en lui illustre une trajectoire typique de la circulation mondiale des talents scientifiques et techniques taïwanais entre les années 1970 et 2000 : formation fondamentale à Taïwan, recherche aux États-Unis, construction institutionnelle ailleurs en Asie.
 >
-> En 2026, à 85 ans, il publie encore un article dans PNAS — ce fait en soi est un énoncé sur la vitalité scientifique : la recherche sur la supraconductivité n'est pas terminée, et lui non plus.
+> En mars 2026, à 84 ans, il publie encore un article dans PNAS — ce fait en soi est un énoncé sur la vitalité scientifique : la recherche sur la supraconductivité n'est pas terminée, et lui non plus.
 >
 > De la physique de Cheng Kung à l'Université de Californie à San Diego, de Houston à la HKUST, le parcours de Chu Ching-wu est un modèle standard de la circulation mondiale des talents scientifiques taïwanais, tout en devenant un cas atypique en raison de ce 93 K de 1987. Son histoire montre qu'un parcours standard peut mener à des résultats non standard, à condition d'investir suffisamment de temps sur la bonne question.
 
@@ -92,12 +92,12 @@ Entre la percée de 1987 et l'article de PNAS de 2026, 39 ans se sont écoulés.
 
 ## Références
 
-[^1]: [Wikipédia : Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Confirme la naissance en 1941, les études de physique à l'Université Cheng Kung, le doctorat de l'Université de Californie à San Diego, le poste de professeur à l'Université de Houston, l'élection à l'Academia Sinica (1994).
+[^1]: [Wikipédia : Chu Ching-wu](https://zh.wikipedia.org/wiki/朱經武) — Confirme la naissance en 1941, les études de physique à l'Université Cheng Kung, le doctorat de l'Université de Californie à San Diego, le poste de professeur à l'Université de Houston, l'élection à l'Academia Sinica (1994). · [Annuaire 2016 de la TWAS : Chu Ching-wu](https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf#page=181)
 
 [^2]: [ETHW : Jalon de la supraconductivité à haute température (1987)](https://ethw.org/Milestones:High-Temperature_Superconductivity,_1987) — Confirme la percée de janvier 1987 du YBCO à Tc = 93 K, la découverte conjointe par Chu Ching-wu (Université de Houston) et Wu Maw-kun (Université d'Alabama), la publication dans _Physical Review Letters_.
 
-[^3]: [Université des sciences et technologies de Hong Kong : Présidents successifs](https://www.ust.hk/) — Confirme l'entrée en fonction de Chu Ching-wu comme président de la HKUST le 1er juillet 2001, mandat jusqu'en 2009.
+[^3]: [HKUST : Entrée en fonction du deuxième président](https://hkust.edu.hk/sites/default/files/2025-09/Prof%20Paul%20Ching-Wu%20Chu%20was%20appointed%20the%20second%20HKUST%20President.pdf#page=1) — Documente la prise de fonctions de Chu comme deuxième président le 1er juillet 2001. · [Université de Houston : Retour de Chu en 2009](https://www.uh.edu/news-events/stories/2009articles/november2009/1118paulchu.php)
 
-[^4]: [Chinatimes : Percée de Chu Ching-wu dans PNAS 2026, Tc = 151 K](https://www.chinatimes.com/realtimenews/20260330004531-260408) — Couverture de l'article PNAS de mars 2026 et du nouveau record Tc = 151 K.
+[^4]: [Deng et al. (2026), PNAS](https://doi.org/10.1073/pnas.2536178123) — Décrit une température de transition atteignant jusqu’à 151 K à pression ambiante après détente rapide. · [Chinatimes : Percée de Chu Ching-wu dans PNAS 2026, Tc = 151 K](https://www.chinatimes.com/realtimenews/20260330004531-260408)
 
 [^5]: [Academia Sinica : Fiche du membre Chu Ching-wu](https://db1x.sinica.edu.tw/textdb/academicians/02.php?func=22&_op=?ID:M075) — Confirmation du statut de membre et des contributions académiques.
