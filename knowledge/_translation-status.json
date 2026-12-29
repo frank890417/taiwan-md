@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T08:36:08+08:00",
-    "zhCommitHead": "6fca5d3ed0",
+    "lastUpdated": "2026-12-29T08:46:35+08:00",
+    "zhCommitHead": "89f4b887b9",
     "totalZh": 1545,
     "activeLanguages": [
       "en",
@@ -61,10 +61,10 @@
       },
       "vi": {
         "total_zh": 1545,
-        "fresh": 1045,
+        "fresh": 1046,
         "stale": 262,
         "metadata_stale": 24,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "id": {
@@ -14119,7 +14119,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Economy/kaohsiung-yacht-industry.md",
+          "translatedFrom": "Economy/遊艇王國高雄如何造出全球富豪的船.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:9dfee08c330b6d30",
+          "sourceBodyHash": "sha256:10bb61400fb1d421",
+          "translatedAt": "2026-12-29T00:36:32.067089+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 35,
+          "bytes": 61594,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Economy/kaohsiung-yacht-industry.md",
@@ -14128,8 +14142,8 @@
           "sourceContentHash": "sha256:9dfee08c330b6d30",
           "sourceBodyHash": "sha256:10bb61400fb1d421",
           "translatedAt": "2026-12-28T22:51:33.071796+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "89f4b887",
+          "translationLastModified": "2026-12-29T08:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 49621,
@@ -219086,8 +219100,8 @@
       "zh": {
         "lastCommit": "203258ba",
         "lastModified": "2026-12-16T21:16:21+08:00",
-        "contentHash": "sha256:4b6c70d0fd8de132",
-        "bodyHash": "sha256:402d0d087252b30e"
+        "contentHash": "sha256:8f674ce57c45c550",
+        "bodyHash": "sha256:a84a38f157559f8d"
       },
       "translations": {
         "en": {
