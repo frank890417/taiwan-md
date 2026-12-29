@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-10T09:48:24+08:00'
 ---
@@ -106,7 +106,7 @@ translatedAt: '2026-08-10T09:48:24+08:00'
 
 - **[شركة تايوانية: مجموعة يوني (統一企業)](/ar/economy/taiwan-enterprise-uni-president)** — التخطيط الاستراتيجي لمجموعة يوني (統一集團) لدمج مشهد التجزئة في تايوان
 - **[مركز رفاهية تشوان ليان (全聯福利中心)](/ar/economy/pxmart-supermarket)** — من جمعية رفاهية إلى ملك التجزئة في ساحة تنافس القنوات
-- **[شوبينج ديزاين (Shopping Design)](/culture/Shopping Design)** — ممارسة إعلامية لتحويل التصميم إلى استهلاك يومي وأسلوب حياة
+- **[شوبينج ديزاين (Shopping Design)](/ar/culture/shopping-design/)** — ممارسة إعلامية لتحويل التصميم إلى استهلاك يومي وأسلوب حياة
 
 ## المراجع
 

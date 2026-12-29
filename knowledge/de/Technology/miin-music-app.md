@@ -137,10 +137,10 @@ Also: Wenn du das nächste Mal einen Beitrag siehst, der sagt „Wir ziehen nach
 
 ## Weiter lesen
 
-- [Ethan Tu](/people/Ethan Tu) – Vom 486er-PC zur PTT, von Microsoft zu Cortana, und schließlich zurück als KI-Forscher
-- [Taiwan AI Labs](/technology/Taiwan AI Labs) – Das nicht-kommerzielle KI-Institut hinter Miin, von TAIDE bis zur Kriegsführungsprävention
-- [Informationskriegsführung](/society/Informationskriegsführung) – Warum Taiwan von der Wissenschaft als Frontlinie dieser Informationskrieges definiert wird
-- [Geschichte der taiwanesischen sozialen Medien](/technology/Geschichte_der_taiwanesischen_sozialen_Medien) – Von BBS über das mystische Netz bis zu Threads: Wie Taiwanesen immer wieder umziehen
+- [Ethan Tu](/de/people/ethan-tu/) – Vom 486er-PC zur PTT, von Microsoft zu Cortana, und schließlich zurück als KI-Forscher
+- [Taiwan AI Labs](/de/technology/taiwan-ai-labs/) – Das nicht-kommerzielle KI-Institut hinter Miin, von TAIDE bis zur Kriegsführungsprävention
+- [Informationskriegsführung](/de/society/cognitive-warfare-against-taiwan/) – Warum Taiwan von der Wissenschaft als Frontlinie dieser Informationskrieges definiert wird
+- [Geschichte der taiwanesischen sozialen Medien](/de/technology/taiwan-online-community-migration/) – Von BBS über das mystische Netz bis zu Threads: Wie Taiwanesen immer wieder umziehen
 
 ## Bildnachweise
 

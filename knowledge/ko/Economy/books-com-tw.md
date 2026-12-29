@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T10:51:40+08:00'
 ---
@@ -106,7 +106,7 @@ Books.com.tw의 역사는 곧 타이완 인터넷과 디지털 소매 발전의 
 
 - **[타이완 기업: 유니 기업(統一企業)](/ko/economy/taiwan-enterprise-uni-president)** — 유니 그룹의 타이완 전역 소매 영토 통합 전략
 - **[PX Mart (全聯福利中心)](/ko/economy/pxmart-supermarket)** — 복지사에서 소매 왕국으로 거듭난 채널 경쟁 구도
-- **[Shopping Design](/culture/Shopping Design)** — 디자인을 일상적 소비와 라이프스타일로 만드는 미디어의 실천
+- **[Shopping Design](/ko/culture/shopping-design/)** — 디자인을 일상적 소비와 라이프스타일로 만드는 미디어의 실천
 
 ## 참고 자료
 

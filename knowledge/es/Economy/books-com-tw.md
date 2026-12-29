@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T10:51:39+08:00'
 ---
@@ -106,7 +106,7 @@ La historia de Books.com.tw es, en esencia, un microcosmos del desarrollo de int
 
 - **[Empresas de Taiwán: Uni-President Enterprises](/es/economy/taiwan-enterprise-uni-president)** — La estrategia de expansión del Grupo Uni-President en todo el panorama minorista de Taiwán.
 - **[PX Mart (P\u02CA\u02CA Mart)](/es/economy/pxmart-supermarket)** — La competencia de canales desde una cooperativa de bienestar hasta el rey del retail.
-- **[Shopping Design](/culture/Shopping Design)** — Un medio que transforma el diseño en consumo cotidiano y estilo de vida.
+- **[Shopping Design](/es/culture/shopping-design/)** — Un medio que transforma el diseño en consumo cotidiano y estilo de vida.
 
 ## Referencias
 

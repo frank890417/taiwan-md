@@ -22,8 +22,8 @@ lastVerified: 2026-08-07
 lastHumanReview: false
 readingTime: 12
 translatedFrom: 'Economy/博客來.md'
-sourceCommitSha: '5e15a7d9d'
-sourceContentHash: 'sha256:204a3cf0ff763d30'
+sourceCommitSha: '5adc203bb1'
+sourceContentHash: 'sha256:0fe0aaeefa7c26b6'
 sourceBodyHash: 'sha256:70cf0c01c1c3b9f1'
 translatedAt: '2026-08-09T15:02:43+08:00'
 ---
@@ -106,7 +106,7 @@ A história da Books.com.tw é quase um microcosmo do desenvolvimento da interne
 
 - **[Empresa de Taiwan: Grupo Uni-President](/pt/economy/taiwan-enterprise-uni-president)** — O posicionamento estratégico do Grupo Uni-President na consolidação do mapa de varejo de Taiwan
 - **[PX Mart 全聯福利中心](/pt/economy/pxmart-supermarket)** — Da cooperativa de bem-estar ao rei do varejo: a batalha de canais
-- **[Shopping Design](/culture/Shopping Design)** — A prática mediática de transformar design em consumo diário e estilo de vida
+- **[Shopping Design](/pt/culture/shopping-design/)** — A prática mediática de transformar design em consumo diário e estilo de vida
 
 ## Referências
 
