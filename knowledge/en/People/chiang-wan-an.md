@@ -452,7 +452,7 @@ At the Dome construction site more than three years earlier, what he said was "e
 **Further reading**:
 
 - [Shen Po-yang](/en/people/puma-shen): the other candidate in the same election, a scholar of Chinese cognitive warfare who entered the Taipei mayoral race after being placed under investigation by Beijing
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉): the full picture of these local elections, of which the Taipei mayoral race is one contest
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/): the full picture of these local elections, of which the Taipei mayoral race is one contest
 - [Ko Wen-je](/en/people/ko-wen-je): the previous Taipei mayor, under whom the Dome's work stoppage and resumption and the Core Pacific City detailed plan took place
 - [Taipei Smoking Rooms](/en/society/taipei-smoking-room): the glass boxes where the smoke-free city policy landed, one of the topics the two clashed over in the debate
 - [Taipei Rat Problem](/en/society/taipei-rat-problem): the full picture of the rat problem after the 2026 hantavirus death, with the accounts of the city, the council, and experts

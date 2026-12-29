@@ -14,8 +14,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-17T06:43:36+08:00'
 ---
@@ -191,7 +191,7 @@ OECD 38개국의 투표 연령을 정리하면 다음과 같다:
 ## 참고 자료
 
 - [아홉 가지 직위 선거란 무엇인가](/ko/politics/nine-in-one-elections-explained): 2026년 11월에 열릴 아홉 가지 직위 지방선거 제도의 기원
-- [2026 아홉 가지 직위 선거](/politics/2026 九合一選舉): 이번 선거 일정, 후보 지명, 의제 추적
+- [2026 아홉 가지 직위 선거](/ko/politics/2026-local-elections-taiwan/): 이번 선거 일정, 후보 지명, 의제 추적
 - [태양화학운](/ko/society/sunflower-movement): 2014년 청년 세대의 정치 의식 각성의 상징적 사건
 - [민주화](/ko/history/taiwan-democratization-history): 타이완 전후 민주화의 장기적 구조
 - [타이완 민주 전환](/ko/history/taiwan-democratization): 권위주의에서 민주주의로의 제도 변화

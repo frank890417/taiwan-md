@@ -113,7 +113,7 @@ None of these three things are purely technical issues; each has been recalculat
 
 - [CEC System](/en/politics/central-election-commission) — The agency that manages the entire path of a referendum from proposal and signatures to voting.
 - [History of Voting Thresholds](/en/politics/voting-rights-threshold-history) — The line determining who is eligible to enter a polling station, which has also been amended repeatedly.
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The other half of the vote on November 28.
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — The other half of the vote on November 28.
 - [Discussions on Taiwan and Nuclear Energy](/en/society/taiwan-nuclear-debate) — Regarding Proposal No. 22 itself: the debate over Nuclear Plant No. 3 is being reviewed stage by stage, and the condition of "social consensus" was placed into the same day's referendum.
 
 ## References

@@ -109,7 +109,7 @@ Der dritte Hinweis betrifft die Wahlbeteiligung. 72,14 % ist der höchste Wert s
 - [Chiang Wan-an](/de/people/chiang-wan-an) — der wiedergewählte Bürgermeister und seine vierjährige kommunalpolitische Bilanz
 - [Shen Po-yang](/de/people/puma-shen) — Forscher zur chinesischen kognitiven Kriegsführung, 45,69 % bei seiner ersten Kommunalwahl
 - [Ozeanströmung](/de/politics/puma-shen-wave) — das Wahlkampfphänomen der Shen-Po-yang-Unterstützer: von Spott zur Marke, die Kluft zwischen öffentlicher Resonanz und tatsächlichen Stimmen
-- [2026 Neun-in-eins-Wahlen](/politics/2026 九合一選舉) — das Gesamtbild dieser Kommunalwahlen
+- [2026 Neun-in-eins-Wahlen](/de/politics/2026-local-elections-taiwan/) — das Gesamtbild dieser Kommunalwahlen
 
 ## Referenzen
 

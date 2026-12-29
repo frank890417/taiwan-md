@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-18T00:53:10+08:00'
 ---
@@ -199,7 +199,7 @@ OECD के 38 देशों के चुनाव उम्र का वि
 ## आगे पढ़ें
 
 - [क्या है साउथ-ओशन चुनाव](/hi/politics/nine-in-one-elections-explained): 2026 के नवंबर में आयोजित 9 प्रकार के पदों के स्थानीय चुनावों का इतिहास
-- [2026 साउथ-ओशन चुनाव](/politics/2026 九合一選舉): इस चुनाव का समय सारणी, नामांकन, मुद्दों का पालन
+- [2026 साउथ-ओशन चुनाव](/hi/politics/2026-local-elections-taiwan/): इस चुनाव का समय सारणी, नामांकन, मुद्दों का पालन
 - [सूरज का फूल आंदोलन](/hi/society/sunflower-movement): 2014 के युवा पीढ़ी के राजनीतिक जागरूकता का प्रतीकात्मक घटना
 - [लोकतंत्र के साथ मिलता है](/hi/history/taiwan-democratization-history): ताइवान के युद्ध के बाद के लोकतंत्र की दीर्घकालिक संरचना
 - [ताइवान के लोकतंत्र के साथ मिलता है](/hi/history/taiwan-democratization): अधिकार से लोकतंत्र तक के संरचनात्मक परिवर्तन

@@ -22,8 +22,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-11T00:35:00+08:00'
 ---
@@ -283,7 +283,7 @@ Veintidós años, un flujo de dinero invisible se vuelve consultable.
 
 - [Comunidad de código abierto y g0v](/es/technology/open-source-and-g0v) — Cómo funciona la comunidad de hackers ciudadanos y por qué Taiwán tiene este ecosistema
 - [Centro de Política](/politics) — Perspectiva panorámica de la infraestructura democrática
-- [Elecciones unificadas de 2026](/politics/2026 九合一選舉) — Organización del sistema y calendario de las elecciones de 2026
+- [Elecciones unificadas de 2026](/es/politics/2026-local-elections-taiwan/) — Organización del sistema y calendario de las elecciones de 2026
 - [Sistema de la Comisión Electoral Central](/es/politics/central-election-commission) — Diseño y funcionamiento de la Comisión Electoral Central
 - [Qué son las elecciones unificadas](/es/politics/nine-in-one-elections-explained) — Nueve tipos de cargos, nueve historias
 

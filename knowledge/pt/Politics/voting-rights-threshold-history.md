@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-07-31T22:46:19+08:00'
 ---
@@ -199,7 +199,7 @@ A escala temporal do sistema democrático é mais longa que uma geração. Os 20
 ## Leituras complementares
 
 - [o que são as eleições unificadas (九合一選舉是什麼)](/pt/politics/nine-in-one-elections-explained): origem do sistema de eleições locais de nove cargos que se realiza em novembro de 2026
-- [eleições unificadas de 2026 (2026 九合一選舉)](/politics/2026 九合一選舉): calendário, nomeações, acompanhamento de temas desta eleição
+- [eleições unificadas de 2026 (2026 九合一選舉)](/pt/politics/2026-local-elections-taiwan/): calendário, nomeações, acompanhamento de temas desta eleição
 - [Movimento Girassol](/pt/society/sunflower-movement/) (/history/太陽花學運): evento marcante do despertar da consciência política da geração jovem em 2014
 - [democratização](/pt/history/taiwan-democratization-history/) (/pt/history/taiwan-democratization-history): estrutura de longo prazo da democratização pós-guerra de Taiwan
 - [transição democrática de Taiwan](/pt/history/taiwan-democratization/) (/pt/history/taiwan-democratization): evolução institucional do autoritarismo para a democracia

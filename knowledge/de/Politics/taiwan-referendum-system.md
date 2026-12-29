@@ -113,7 +113,7 @@ Keines dieser drei Themen ist ein rein technisches Problem; jedes wurde auf der 
 
 - [Das System der CEC](/politics/中選會制度) — Die Behörde, die den Weg einer Vorlage von der Einreichung über die Unterschrift bis zur Abstimmung verwaltet.
 - [Geschichte der Wahlhürden](/politics/投票權門檻歷史) — Die Linie, wer berechtigt ist, ein Wahllokal zu betreten, wurde ebenfalls stetig reformiert.
-- [2026 Kommunalwahlen](/politics/2026 九合一選舉) — Die andere Hälfte der Stimme vom 28. November.
+- [2026 Kommunalwahlen](/de/politics/2026-local-elections-taiwan/) — Die andere Hälfte der Stimme vom 28. November.
 - [Debatten über Taiwan und Kernenergie](/society/台灣與核能的討論) — Das Thema der 22. Vorlage selbst: Die Frage der Kernkraft wird in Etappen geprüft, wobei die Bedingung „gesellschaftlicher Konsens“ in dieselbe Abstimmung einfloss.
 
 ## Referenzen

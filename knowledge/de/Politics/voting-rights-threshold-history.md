@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/投票權門檻歷史.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:eb0a0062b5494500'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:79db6e0325eb869c'
 sourceBodyHash: 'sha256:a759a5339dd81f4b'
 translatedAt: '2026-09-23T08:41:09+08:00'
 ---
@@ -199,7 +199,7 @@ Die Zeitabläufe demokratischer Systeme sind langsamer als eine Generation. Die 
 ## Weiterführende Literatur
 
 - [Was sind „Neun-in-einem“-Wahlen?](/de/politics/nine-in-one-elections-explained): Die Herkunft des Systems der neun verschiedenen lokalen Wahlen, die im November 2026 erneut stattfinden
-- [2026er Neun-in-einem-Wahlen](/politics/2026 九合一選舉): Zeitplan, Kandidaturen und Themen der aktuellen Wahlen
+- [2026er Neun-in-einem-Wahlen](/de/politics/2026-local-elections-taiwan/): Zeitplan, Kandidaturen und Themen der aktuellen Wahlen
 - [Sunflower-Bewegung](/de/society/sunflower-movement): Ein prägendes Ereignis der politischen Bewusstseinsbildung junger Menschen im Jahr 2014
 - [Demokratisierung Taiwans](/de/history/taiwan-democratization-history): Die langsame Strukturwandel von Taiwan nach dem Krieg
 - [Taiwans demokratischer Umbau](/de/history/taiwan-democratization): Die institutionelle Entwicklung von der Autoritarherrschaft zur Demokratie

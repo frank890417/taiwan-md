@@ -234,7 +234,7 @@ Na mesma reunião informativa, Hsu Yung-hui disse que as usinas nucleares não p
 - [Os resíduos nucleares de Lanyu](/pt/history/orchid-island-nuclear-waste) — Os resíduos de baixa radioatividade enviados para o lar do povo Tao em 1982, e os quarenta anos após uma promessa de remoção.
 - [A crise climática e a transição para o zero líquido em Taiwan](/pt/nature/taiwan-climate-change-net-zero-transition) — Caminhos de descarbonização além da energia nuclear e o limite físico da eletricidade; este artigo foca apenas em como a questão da energia nuclear foi decidida.
 - [Resiliência da rede elétrica](/pt/society/taiwan-grid-resilience) — A estrutura da rede por trás dos sinais de reserva de energia, e quem pode ser restaurado primeiro após um apagão.
-- [Eleições municipais de 2026](/politics/2026 九合一選舉) — No dia da votação do Caso nº 22, haverá também a eleição para nove cargos públicos locais.
+- [Eleições municipais de 2026](/pt/politics/2026-local-elections-taiwan/) — No dia da votação do Caso nº 22, haverá também a eleição para nove cargos públicos locais.
 
 ## Dados Públicos
 

@@ -246,7 +246,7 @@ Lors de cette même réunion d'information, Hsu Yung-hui a déclaré qu'une cent
 - [Les déchets nucléaires de Lanyu](/fr/history/orchid-island-nuclear-waste) — Les déchets de faible activité envoyés sur la terre des Tao en 1982, et les quatre décennies qui ont suivi une promesse de démantèlement.
 - [Crise climatique et transition vers le zéro net à Taïwan](/fr/nature/taiwan-climate-change-net-zero-transition) — Les voies de décarbonation autres que le nucléaire et les limites physiques de l'électricité ; cet article traite spécifiquement de la manière dont la question du nucléaire a été tranchée.
 - [Résilience du réseau électrique](/fr/society/taiwan-grid-resilience) — La structure du réseau derrière les signaux de réserve électrique, et qui peut être rétabli en premier après une coupure.
-- [Élections municipales « neuf-en-un » de 2026](/politics/2026 九合一選舉) — Le jour du vote pour le projet n° 22, neuf autres fonctions locales seront également élues le même jour.
+- [Élections municipales « neuf-en-un » de 2026](/fr/politics/2026-local-elections-taiwan/) — Le jour du vote pour le projet n° 22, neuf autres fonctions locales seront également élues le même jour.
 
 ## Données publiques
 

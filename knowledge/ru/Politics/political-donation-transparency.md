@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-07-29T02:35:17+08:00'
 ---
@@ -283,7 +283,7 @@ g0v пытался сделать «политические пожертвов�
 
 - [Открытое сообщество и g0v](/ru/technology/open-source-and-g0v) — как работает сообщество гражданских хакеров, почему у Тайваня есть эта экосистема
 - [Политический хаб](/politics) — панорамный взгляд на демократическую инфраструктуру
-- [Выборы 2026: девять в одном](/politics/2026 九合一選舉) — систематизация системы и графика выборов 2026
+- [Выборы 2026: девять в одном](/ru/politics/2026-local-elections-taiwan/) — систематизация системы и графика выборов 2026
 - [Система ЦИК](/ru/politics/central-election-commission) — дизайн и работа Центральной избирательной комиссии
 - [Что такое девять в одном](/ru/politics/nine-in-one-elections-explained) — девять должностей, девять историй
 

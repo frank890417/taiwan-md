@@ -113,7 +113,7 @@ Essas três questões nunca são puramente técnicas; cada uma é recalculada no
 
 - [Sistema da CEC](/pt/politics/central-election-commission) — O órgão que percorre todo o caminho de uma proposta de referendo, desde a proposição e assinatura até a votação.
 - [Histórico dos limites de direito ao voto](/pt/politics/voting-rights-threshold-history) — A linha que define quem tem o direito de entrar em uma seção eleitoral também foi construída através de sucessivas reformas.
-- [Eleições locais de 2026](/politics/2026 九合一選舉) — A outra metade do voto de 28 de novembro.
+- [Eleições locais de 2026](/pt/politics/2026-local-elections-taiwan/) — A outra metade do voto de 28 de novembro.
 - [Discussões sobre Taiwan e energia nuclear](/pt/society/taiwan-nuclear-debate) — O tema da 22ª proposta em si: a questão da usina nuclear é analisada etapa por etapa, e a condição de "consenso social" foi colocada na mesma cédula de votação do dia.
 
 ## Referências

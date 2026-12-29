@@ -246,7 +246,7 @@ En la misma sesión informativa, Hsu Yung-hui afirmó que es imposible alcanzar 
 - [Los residuos nucleares de Lanyu](/es/history/orchid-island-nuclear-waste) — Los residuos de baja actividad enviados al hogar del pueblo Tao en 1982, y los cuarenta años transcurridos tras una promesa de traslado.
 - [La crisis climática y la transición hacia el cero neto en Taiwán](/es/nature/taiwan-climate-change-net-zero-transition) — Rutas de descarbonización más allá de la energía nuclear y los límites físicos de la electricidad; este artículo se centra únicamente en cómo se ha decidido el tema de la energía nuclear.
 - [Resiliencia de la red eléctrica](/es/society/taiwan-grid-resilience) — La estructura de la red detrás de las reservas de potencia y quién puede restablecer el servicio primero tras un apagón.
-- [Elecciones locales de tres niveles de 2026](/politics/2026 九合一選舉) — El día de la votación del caso n.º 22, también se elegirán nueve cargos públicos locales.
+- [Elecciones locales de tres niveles de 2026](/es/politics/2026-local-elections-taiwan/) — El día de la votación del caso n.º 22, también se elegirán nueve cargos públicos locales.
 
 ## Datos públicos
 

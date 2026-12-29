@@ -113,7 +113,7 @@ Ces trois enjeux ne sont jamais purement techniques ; ils sont systématiquement
 
 - [Le système de la CEC](/fr/politics/central-election-commission) — L'institution qui gère le parcours du référendum, de la proposition au vote.
 - [Histoire des seuils de droit de vote](/fr/politics/voting-rights-threshold-history) — La ligne qui définit qui peut entrer dans l'urne, elle aussi fruit d'évolutions constantes.
-- [Élections locales 2026](/politics/2026 九合一選舉) — L'autre moitié du scrutin du 28 novembre.
+- [Élections locales 2026](/fr/politics/2026-local-elections-taiwan/) — L'autre moitié du scrutin du 28 novembre.
 - [Débats sur le nucléaire à Taïwan](/fr/society/taiwan-nuclear-debate) — Le sujet même de la proposition n° 22 : les enjeux nucléaires se jouent étape par étape, et la condition d'un « consensus social » est intégrée dans ce vote couplé.
 
 ## Références

@@ -22,8 +22,8 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/政治獻金透明度.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:8a7814971a9249c7'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:d30a52fd806683c2'
 sourceBodyHash: 'sha256:214c403ec0d7137c'
 translatedAt: '2026-09-17T06:43:41+08:00'
 ---
@@ -283,7 +283,7 @@ Selama dua puluh dua tahun, sebuah aliran dana yang tak terlihat menjadi dapat d
 
 - [Komunitas Open Source dan g0v](/id/technology/open-source-and-g0v) — Bagaimana komunitas peretas warga beroperasi, mengapa Taiwan memiliki ekosistem ini
 - [Pusat Politik (Political Hub)](/politics) — Pandangan menyeluruh tentang infrastruktur dasar demokrasi
-- [Pemilu Sembilan-Satu 2026](/politics/2026 九合一選舉) — Ringkasan sistem dan jadwal pemilu 2026
+- [Pemilu Sembilan-Satu 2026](/id/politics/2026-local-elections-taiwan/) — Ringkasan sistem dan jadwal pemilu 2026
 - [Sistem KPU](/id/politics/central-election-commission) — Desain dan operasi Komisi Pemilihan Nasional
 - [Apa itu Pemilu Sembilan-Satu](/id/politics/nine-in-one-elections-explained) — Sembilan jabatan, sembilan sejarah
 

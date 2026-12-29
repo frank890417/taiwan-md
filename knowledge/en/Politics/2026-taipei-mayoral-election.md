@@ -109,7 +109,7 @@ The third reminder is the voter turnout. At 72.14%, it is the highest in the las
 - [Chiang Wan-an](/en/people/chiang-wan-an) — The re-elected mayor, and a list of his four years in municipal administration
 - [Shen Po-yang](/en/people/puma-shen) — A scholar studying China's cognitive warfare; 45.69% in his first local election
 - [Ocean Current](/en/politics/puma-shen-wave) — An electoral phenomenon among Shen Po-yang's supporters: from mockery to a brand, and the gap between buzz and votes
-- [2026 Nine-in-One Elections](/politics/2026 九合一選舉) — The full picture of this local election
+- [2026 Nine-in-One Elections](/en/politics/2026-local-elections-taiwan/) — The full picture of this local election
 
 ## References
 
