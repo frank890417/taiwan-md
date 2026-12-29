@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T12:56:20+08:00",
-    "zhCommitHead": "b530ca2ae2",
+    "lastUpdated": "2026-12-29T13:36:25+08:00",
+    "zhCommitHead": "7027fb8d38",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -69,10 +69,10 @@
       },
       "id": {
         "total_zh": 1547,
-        "fresh": 1029,
+        "fresh": 1030,
         "stale": 271,
         "metadata_stale": 37,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "pt": {
@@ -13177,7 +13177,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/postpartum-care-centers.md",
+          "translatedFrom": "Economy/月子中心產後照護的產業化.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:476588b3e5bd5a76",
+          "sourceBodyHash": "sha256:abddf131702d5cf9",
+          "translatedAt": "2026-12-28T21:35:39+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 29,
+          "bytes": 41910,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -28372,8 +28386,8 @@
           "sourceContentHash": "sha256:47e02ec7da68b3aa",
           "sourceBodyHash": "sha256:66a6bf3ce4f65b35",
           "translatedAt": "2026-12-29T03:14:55.019354+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7027fb8d",
+          "translationLastModified": "2026-12-29T12:56:20+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 99860,
