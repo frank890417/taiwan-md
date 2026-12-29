@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T20:40:46+08:00",
-    "zhCommitHead": "781a532ef8",
+    "lastUpdated": "2026-12-29T21:04:06+08:00",
+    "zhCommitHead": "0c7fc2d513",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -21,10 +21,10 @@
     "summary": {
       "en": {
         "total_zh": 1547,
-        "fresh": 1044,
+        "fresh": 1045,
         "stale": 261,
         "metadata_stale": 29,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "ja": {
@@ -109,10 +109,10 @@
       },
       "de": {
         "total_zh": 1547,
-        "fresh": 991,
+        "fresh": 992,
         "stale": 285,
         "metadata_stale": 58,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "th": {
@@ -274511,8 +274511,8 @@
           "sourceContentHash": "sha256:103f96e9d1af8dbe",
           "sourceBodyHash": "sha256:7537784e75bd23ea",
           "translatedAt": "2026-12-29T10:53:31.448386+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0c7fc2d5",
+          "translationLastModified": "2026-12-29T20:40:47+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 71342,
@@ -274599,7 +274599,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T12:41:13.923096+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 70573,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -287715,7 +287729,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/yilan-international-childrens-folklore-festival.md",
+          "translatedFrom": "Culture/宜蘭國際童玩藝術節冬山河的夏天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:2e9689eb7f1d9224",
+          "sourceBodyHash": "sha256:2f93121cad145421",
+          "translatedAt": "2026-12-29T12:54:40.035799+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 55300,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
