@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-09T11:46:03+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Taichung: 1887 fast zur Hauptstadt geworden, 2010 erst zur zweitgrößten regierungsunmittelbaren Stadt
@@ -148,7 +148,7 @@ Shigangs Wunde war nicht nur die Todeszahl. **Der Shigang-Damm lag genau auf der
 
 Weiter südlich in Wufeng durchquerte die Chelungpu-Verwerfung den Sportplatz der Guangfu-Mittelschule, „verursachte ca. 2,5 m Versatz und Aufwölbung“. Später wurde dieser Sportplatz im Originalzustand bewahrt, 2001 als „921-Erdbeben-Bildungspark“ benannt, am 21. September 2004 vollständig eröffnet; heute ist er das vollständigste Erdbebenmuseum Taiwans, 340 m Verwerfungsband mit Oberflächenbruch wurden originalgetreu belassen, **man kann mit eigenen Augen sehen, wie die Verwerfung den Sportplatz einer Schule in zwei Hälften riss**.
 
-Die Zentral-Querstraßen-Autobahn von Guguan bis zum Deji-Stausee wies nach dem 921-Erdbeben „eine Hangrutsch-Streckenlänge von über 80 %, an über 26 Stellen war der Straßenkörper vollständig weggespült“[^15]. Erst am 16. November 2018 wurde der Abschnitt Tongxiao wieder für Busse geöffnet, aber nur beschränkt. Das Exekutivyuan genehmigte 2024 den Wiederaufbauplan, „übernimmt die Qingshan-Umgehungsroute, Gesamtkosten über 20,6 Milliarden Neuer Taiwan-Dollar, voraussichtliche Fertigstellung frühestens 2037“[^15]. Von 1999 bis 2037 wird diese Straße im Zentralgebirge 38 Jahre lang repariert und ist noch nicht fertig. **Taichungs Bergland verarbeitet bis heute die Wunden jener 102 Sekunden**.
+Nach dem Erdbeben vom 21. September 1999 waren auf mindestens 80 % der Strecke der Central Cross-Island Highway zwischen Guguan und dem Deji-Stausee die Hänge abgerutscht. An 26 Stellen ging der Straßenunterbau vollständig verloren. Am 16. November 2018 durfte die Buslinie 865 von Fengyuan Bus die provisorische Straße zwischen Guguan und Lishan unter Auflagen befahren[^15]. Der Exekutivyuan genehmigte 2024 die Machbarkeitsstudie zum Wiederaufbau des Abschnitts zwischen Guguan und Deji. Damals wurden die Kosten auf rund 20,56 Milliarden Neue Taiwan-Dollar geschätzt. Die Verkehrsfreigabe wurde für 2037 angestrebt[^26]. **Taichungs Bergland verarbeitet bis heute die Wunden jener 102 Sekunden**.
 
 Auf der Nantou-Seite lagen die Wunden in Zhongliao, Jiufeng-Ershan, dem Lin-Familien-Garten in Wufeng; auf der Taichung-Seite in Dongshi, Shigang-Damm, Guguan. Dieselbe Verwerfung schnitt die beiden mittleren Kreisregierungen zu Brüdern mit gemeinsamer Trauma[^16].
 
@@ -289,7 +289,7 @@ Lizenzbedingungen: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0
 
 [^14]: [Hakka-Kultur Taichung — Hakka-Komitee Taiwan Hakka-Sprachenerhebung](https://www.hakka.gov.tw/) — Hakka-Komitee Exekutivyuan Taiwan Hakka-Sprachenerhebung. Dongshi-Bezirk Hakka ca. 80 %, lokale Umgangssprache taiwanesisches Hakka Dapu-Dialekt, Dongshi größte Hakka-Siedlung Taichungs, Shigang Ende Kangxi Qing Dapu-Hakka eingewandert, Xinshe zweitgrößte Hakka-Siedlung Taichungs – vollständige Volksgruppenverteilung.
 
-[^15]: [Zentral-Querstraßen-Autobahn Guguan-Abschnitt nach 921 gesperrt — Generaldirektion für Autobahnen](https://www.thb.gov.tw/) — Verkehrsministerium Generaldirektion für Autobahnen offizielle Aufzeichnung. Nach 921 Erdbeben Guguan bis Deji Hangrutsch-Streckenlänge über 80 %, Straßenkörper vollständig weggespült an 26 Stellen, 2018/11/16 Tongxiao-Abschnitt Busverkehr wiederaufgenommen, 2024 Exekutivyuan Qingshan-Umgehung Wiederaufbauplan genehmigt, Gesamtkosten 20,6 Mrd. NT$, Fertigstellung frühestens 2037 – vollständige Rettungsaufzeichnung.
+[^15]: [Straßenbauverwaltung, Regionalstelle Mitte: Notreparaturen nach Naturkatastrophen](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Erdbebenschäden zwischen Guguan und Deji sowie Freigabedatum und Strecke der Buslinie 865 auf der provisorischen Straße.
 
 [^16]: [Chelungpu-Verwerfung — Zentrales Geologisches Institut](https://www.moeacgs.gov.tw/) — Wirtschaftsministerium Zentrales Geologisches Institut offizielle Chelungpu-Verwerfungsdaten. Verwerfungsnordabschnitt von Miaoli Zhuolan entlang Dajia-Fluss, Wu-Fluss-Einzugsgebiet südwärts, durchquert Kreis Taichung Hügelland (Dongshi, Shigang, Dali, Taiping, Wufeng), Südende Nantou Zhushan Tongtou, weiter Chiayi Zhongpu. 1999/09/21 von Mittelabschnitt Jiji-Stadt Untergrund Bruch nordwärts 100 km, quert Kreis Taichung Gemeinden – vollständige Verwerfungsband-Geologie.
 
@@ -310,3 +310,5 @@ Lizenzbedingungen: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0
 [^24]: [Taichung World Flora Exposition 2018 — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Chinesische Wikipedia. 2018/11/03-2019/04/24 gesamt 173 Tage, „Anerkennung Internationaler Vereinigung Gartenbauproduzenten als A2/B1 internationale Gartenbauausstellung“, Houli-Pferderennbahn-Waldpark 30,04 ha (Ökologie Nature Natur-Symbiose), Waipu-Park 14,32 ha (Produktion Green Grün-Teilen), Fengyuan Huludun-Park 16,52 ha (Leben People Menschlich-Teilen einziger kostenloser) – vollständige Ausstellungsdaten und drei Parkbereiche.
 
 [^25]: [Bevölkerungsstatistik Taichung — Zivilamt Stadtregierung Taichung](https://www.civil.taichung.gov.tw/) — Offizielle Bevölkerungsstatistik Stadtregierung Taichung. April 2026 Taichung Bevölkerung 2.868.452, zweitgrößte Stadt der Insel (nach Neu-Taipeh 4,01 Mio.), 29 Bezirke Monatsstatistik synchron aktualisiert auf Wikipedia Taichung-Eintrag neueste Daten.
+
+[^26]: [Public Television Service: Wiederaufbau der Querstraße mit angestrebter Verkehrsfreigabe 2037](https://news.pts.org.tw/article/681176) — Genehmigung der Machbarkeitsstudie 2024 und damalige Kosten- und Terminplanung.
