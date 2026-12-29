@@ -87,6 +87,9 @@ test('跨詞湊出來的字不標，正常用法照標', () => {
     '點贊成',
     '前提交代',
     '移動端點',
+    '身體質量指數',
+    '調諧質量阻尼器',
+    '預算法第52條',
   ])
     assert.deepEqual(match(text), [], text);
   for (const [text, word] of [
