@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T03:57:27+08:00",
-    "zhCommitHead": "2a5abeb217",
+    "lastUpdated": "2026-12-30T04:06:45+08:00",
+    "zhCommitHead": "1cc55d8424",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -69,10 +69,10 @@
       },
       "id": {
         "total_zh": 1548,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 275,
         "metadata_stale": 38,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "pt": {
@@ -48301,8 +48301,8 @@
           "sourceContentHash": "sha256:fdee96d38afd0706",
           "sourceBodyHash": "sha256:16ec0020047f62de",
           "translatedAt": "2026-12-29T18:13:20.802108+00:00",
-          "translationLastCommit": "23e102c0",
-          "translationLastModified": "2026-12-24T03:16:53+08:00",
+          "translationLastCommit": "1cc55d84",
+          "translationLastModified": "2026-12-30T03:57:27+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 47589,
@@ -279029,7 +279029,21 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/east-coast-land-arts-festival.md",
+          "translatedFrom": "Culture/東海岸大地藝術節太平洋邊的駐地創作.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:459b4fe08c02fae4",
+          "sourceBodyHash": "sha256:2845b2bc0a40da0e",
+          "translatedAt": "2026-12-29T19:57:48.348454+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 33,
+          "bytes": 47522,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
