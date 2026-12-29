@@ -25,25 +25,25 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/議員制度.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:00af5d0f37a777ff'
-sourceBodyHash: 'sha256:9359ef48b07d6033'
-translatedAt: '2026-11-19T08:04:09.503307+00:00'
+sourceCommitSha: 'b2af2e4871'
+sourceContentHash: 'sha256:68e7b8c675a7fa25'
+sourceBodyHash: 'sha256:946d96a92cca72d7'
+translatedAt: '2026-12-28T04:13:16+00:00'
 ---
 
 # Das System der Ratsmitglieder: Was ist der Unterschied zu den Legislativmitgliedern und warum wird bei Lokalwahlen noch das alte SNTV-System verwendet?
 
-> **30-Sekunden-Überblick:** Am 12. Januar 2008 wurde bei der siebten Wahl der Legislativmitglieder in Taiwan erstmals das „Single-Member District Two-Vote System“ (Parallelwahlrecht) eingeführt – eine Stimme für die Person, eine für die Partei. Die Anzahl der Sitze im Legislativ-Yuan wurde von 225 auf 113 reduziert, und die Wahlmodalitäten wurden grundlegend neu geschrieben. Bei den Wahlen der sechzehnten Legislaturperiode der Stadträte und Landräte im Dezember desselben Jahres wurde jedoch weiterhin das in den 1980er Jahren etablierte „Single Non-Transferable Vote“-System (SNTV) angewandt – ein System, bei dem in einem Wahlkreis fünf bis zehn Sitze vergeben werden, die Wähler nur eine Person ankreuzen können und überschüssige Stimmen nicht an Parteikollegen übertragen werden können. Zwei Ämter, die im selben Jahr von derselben Wählerschaft auf demselben Wahlkalender angekreuzt wurden, unterlagen zwei völlig unterschiedlichen Spielregeln. Dies war kein technischer Fehler, sondern das Ergebnis einer Systemreform, die bewusst mitten im Prozess gestoppt wurde. Dahinter standen die Bindung lokaler Fraktionen und der beiden großen Parteien an die SNTV-Struktur, die hohen Kosten begleitender Reformen sowie die Schwierigkeit, einen parteiübergreifenden Konsens zu finden – es bleibt eine der am meisten unterschätzten unvollendeten Aufgaben auf dem 30-jährigen Weg der demokratischen Vertiefung Taiwans.
+> **30-Sekunden-Überblick:** Bei der siebten Wahl des Legislativ-Yuans in Taiwan am 12. Januar 2008 kam erstmals ein System mit einer Stimme für den Wahlkreiskandidaten und einer weiteren für die Partei zur Anwendung. Die Zahl der Sitze sank von 225 auf 113. Bei den 17. regulären Wahlen zu den Kreis- und Stadträten am 5. Dezember 2009 blieb die nicht übertragbare Einzelstimme (SNTV) in Kraft. Dahinter standen die Bindung lokaler Fraktionen und der beiden großen Parteien an die SNTV-Struktur, die hohen Kosten begleitender Reformen sowie die Schwierigkeit, einen parteiübergreifenden Konsens zu finden – es bleibt eine der am meisten unterschätzten unvollendeten Aufgaben auf dem 30-jährigen Weg der demokratischen Vertiefung Taiwans.
 
 ---
 
-## Im selben Jahr, zwei Systeme
+## Reform der Parlamentswahl und unveränderte Kommunalwahl
 
 Am 12. Januar 2008 wurden die Stimmen für die siebte Legislativwahl ausgezählt. Dies war das erste Mal in der Geschichte der taiwanesischen Legislativwahlen, dass das „Mehrheitswahlrecht in Einpersonenwahlkreisen mit zwei Stimmen“ (Single-Member District Two-Vote System) angewandt wurde – das Land wurde in 73 Wahlbezirke unterteilt, aus denen jeweils nur eine Person gewählt wurde; zusätzlich wurden 34 Sitze über die Parteienstimme nach dem Verhältniswahlrecht vergeben; 6 Sitze waren für indigene Abgeordnete reserviert, davon jeweils 3 für Bewohner der Ebenen und 3 für die Bergregionen[^1]. Die Anzahl der Sitze im Legislativ-Yuan wurde von 225 in der vorangegangenen Legislaturperiode auf 113 reduziert, was umgangssprachlich als „Halbierung der Abgeordnetenzahl“ [^2] bezeichnet wird.
 
-Am 13. Dezember desselben Jahres fanden in den Landkreisen und Städten außerhalb von Yunlin und Chiayi die Wahlen zu den Stadtrats- und Gemeinderatsmitgliedern statt (in Yunlin und Chiayi verschoben sich diese aufgrund einer Nachwahl im Jahr 2005) [^3]. Die Stimmzettel für die Ratsmitglieder, die dieselbe Gruppe von Wählern erhielt, basierten jedoch weiterhin auf dem System der Lokalparlamentswahlen der 1980er Jahre – ein Wahlbezirk wählte fünf bis zehn Sitze aus, wobei die Wähler nur eine Person ankreuzen konnten. Alle Kandidaten wurden ungeachtet ihrer Parteizugehörigkeit nach der Anzahl der erhaltenen Stimmen geordnet, und die erstplatzierten Personen wurden gewählt[^4].
+Die 16. regulären Wahlen zu den Kreis- und Stadträten fanden am 3. Dezember 2005 statt. Nach Inkrafttreten der Parlamentswahlreform folgten am 5. Dezember 2009 die 17. regulären Wahlen zu diesen Räten[^3]. Dabei blieb das System der nicht übertragbaren Einzelstimme (SNTV) bestehen. In Mehrpersonenwahlkreisen gibt jede Person eine Stimme ab, die nicht auf andere Kandidierende übertragen wird[^4].
 
-Zwei Ämter, dasselbe Jahr, dieselbe Wählerschaft. Für die Legislativwahlen galt das „Mehrheitswahlrecht in Einpersonenwahlkreisen mit zwei Stimmen“ (Mixed-Member Majoritarian, MMM), für die Stadträte hingegen das „Single Non-Transferable Vote“-System (SNTV). In Lehrbüchern über Wahlsysteme gehören diese beiden Begriffe zu unterschiedlichen Kapiteln – das eine ist ein Mischsystem, das nach den 1990er Jahren schrittweise von OECD-Staaten übernommen wurde, das andere ist ein altes System, das in Japan von 1947 bis 1994 angewandt wurde und von der Fachwelt später allgemein als „förderlich für Fraktionspolitik und nachteilig für die Parteienintegration“ bewertet wurde[^5].
+Für diese beiden Ämter galten unterschiedliche Wahlregeln. Für die Legislativwahlen galt das „Mehrheitswahlrecht in Einpersonenwahlkreisen mit zwei Stimmen“ (Mixed-Member Majoritarian, MMM), für die Stadträte hingegen das „Single Non-Transferable Vote“-System (SNTV). In Lehrbüchern über Wahlsysteme gehören diese beiden Begriffe zu unterschiedlichen Kapiteln – das eine ist ein Mischsystem, das nach den 1990er Jahren schrittweise von OECD-Staaten übernommen wurde, das andere ist ein altes System, das in Japan von 1947 bis 1994 angewandt wurde und von der Fachwelt später allgemein als „förderlich für Fraktionspolitik und nachteilig für die Parteienintegration“ bewertet wurde[^5].
 
 Bei den Legislativabgeordneten gab es eine Änderung. Bei den Stadträten blieb alles beim Alten.
 
@@ -210,11 +210,11 @@ Detaillierte Diskussionen zum Wahlsystem finden Sie unter: [Politik Hub](/politi
 
 ---
 
-[^1]: [Überblick über die 7. Legislativwahlen — Zentrale Wahlkommission](https://www.cec.gov.tw/) — Am 12.01.2008 fand die Wahl statt; landesweit wurden 73 Wahlkreise gebildet, mit 34 Sitzen für die Verhältniswahl und 6 Sitzen für die indigene Bevölkerung (jeweils 3 Sitze für Bewohner des Flachlandes bzw. der Berge).
+[^1]: [Überblick über die 7. Legislativwahlen — Zentrale Wahlkommission](https://web.cec.gov.tw/api/file/f20b0655-6e30-4a8d-8fd1-0630b3880c76.pdf#page=1) — Am 12.01.2008 fand die Wahl statt; landesweit wurden 73 Wahlkreise gebildet, mit 34 Sitzen für die Verhältniswahl und 6 Sitzen für die indigene Bevölkerung (jeweils 3 Sitze für Bewohner des Flachlandes bzw. der Berge).
 
 [^2]: [Systemdesign zur Halbierung der Sitze im Legislativ-Yuan — Legislativ-Yuan](https://www.ly.gov.tw/) — Durch die siebte Verfassungsreform im Jahr 2005 wurde die Zahl der Sitze im Legislativ-Yuan von 225 auf 113 reduziert und die Amtszeit von 3 auf 4 Jahre verlängert.
 
-[^3]: [Daten zur Wahl der Stadtratsmitglieder des Landkreises Yunlin — Zentrale Wahlkommission](https://www.cec.gov.tw/) — Aufgrund von Nachwahlen infolge eines Korruptionsskandals um den Ratsvorsitzenden in den Landkreisen Yunlin und Chiayi im Jahr 2005 verschoben sich die Wahltermine, sodass sie nicht mit denen anderer Landkreise und Städte übereinstimmten.
+[^3]: [Geschichte der Wahlen zu den Kreis- und Stadträten](https://web.cec.gov.tw/central/article/18789) — Die 16. regulären Wahlen zu den Kreis- und Stadträten fanden am 3. Dezember 2005 statt. Nach Inkrafttreten der Parlamentswahlreform folgten am 5. Dezember 2009 die 17. regulären Wahlen zu diesen Räten.
 
 [^4]: [Single Non-Transferable Vote (SNTV) in Mehrpersonenwahlkreisen — Wikipedia](https://zh.wikipedia.org/wiki/單記不可讓渡投票制) — Zusammenfassung der Systemregeln, historisch anwendender Länder und akademischen Bewertungen.
 
