@@ -1,0 +1,25 @@
+id: 洗面奶
+category: daily
+fork_type: B
+display:
+  taiwan: 洗面乳
+  china: 洗面奶
+english: facial cleanser
+etymology:
+  origin: 洗臉用的乳狀清潔產品。台灣通路與品牌長期叫洗面乳，中國叫洗面奶。
+  taiwan_path: 台灣藥妝、專櫃與品牌官網寫洗面乳，詞庫已有洗面乳詞條。
+  china_path: 中國電商與護膚測評普遍寫洗面奶，跟著代購與短影音進到台灣。
+  fork_point: '~2000s'
+  fork_cause: 兩岸美妝通路各自定名。
+usage:
+  example: 早上用溫和的洗面乳洗臉就好。
+  note: 講中國商品名時洗面奶是原名。台灣寫產品類別用洗面乳。
+  taiwan_formal: false
+  taiwan_casual: false
+status: stable
+notes: |
+  觀察詞：兩岸美妝用語對照表穩定列台灣洗面乳、中國洗面奶。詞庫已有洗面乳一側，這一條補中國側入口。
+sources:
+  - https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e6%b0%91%e9%96%93%e7%bf%92%e4%bf%97/%e5%a4%a7%e9%99%b8%e7%9a%84ok%e8%b9%a6%e5%8f%ab%e4%bb%80%e9%ba%bc%ef%bc%9f/（兩岸美妝對照：台灣洗面乳、中國洗面奶）
+added: '2026-12-29'
+updated: '2026-12-29'

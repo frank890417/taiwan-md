@@ -1,0 +1,27 @@
+id: 搓泥
+category: daily
+fork_type: C
+display:
+  taiwan: 起屑
+  china: 搓泥
+english: pilling
+etymology:
+  origin: 保養品或底妝疊擦時，成膜與增稠成分被摩擦捲成小顆粒、細條。中國美妝圈叫搓泥，台灣保養討論長期叫起屑、搓出屑屑。
+  taiwan_path: 台灣化妝品配方師與保養文章寫保養品起屑、底妝起屑，屑屑多半是成分結塊不是角質。
+  china_path: 中國護膚測評把 pilling 叫搓泥，搓泥寶、防搓泥等商品話術跟著短影音進來。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝平台測評用語擴散，台灣原本用起屑描述同一現象。
+usage:
+  example: 精華還沒吸收就疊防曬，很容易起屑。
+  note: 台灣站現在也看得到搓泥寫法，兩詞並存。寫給台灣讀者，起屑比較直觀。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：台灣痞客邦美妝文已把搓泥列為脫妝類型之一，台灣保養站也直接用搓泥當標題，顯示正在進入台灣用法，狀態標 shifting。依據是兩側用例對照，不是辭典定性。
+sources:
+  - https://blog.fjb100.com/article/guide-to-preventing-skincare-pilling（台灣配方師寫保養品起屑）
+  - https://softhours.tw/%e7%94%9f%e6%b4%bb/%e4%bf%9d%e9%a4%8a%e5%93%81%e6%90%93%e6%b3%a5%e5%8e%9f%e5%9b%a0/（台灣站已用搓泥，兩詞並存）
+  - https://myyblogg.pixnet.net/blog/posts/968238331861284904（台灣美妝文列搓泥為脫妝類型）
+added: '2026-12-29'
+updated: '2026-12-29'
