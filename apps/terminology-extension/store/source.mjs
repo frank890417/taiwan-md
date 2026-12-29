@@ -25,6 +25,9 @@ const terms = (
 const files = [
   'src/utils/terminology-load.mjs',
   'public/images/footer-tiles.webp',
+  ...['mark-light-1024.png', 'hero-wall.webp', 'panel-1600.webp'].map(
+    (file) => 'public/brand/tile/render/' + file,
+  ),
   ...[
     'build.mjs',
     'dictionary.mjs',
@@ -35,6 +38,7 @@ const files = [
     'popup.html',
     'popup.js',
     'store/listing.json',
+    'store/promo-words.json',
   ].map((file) => app + '/' + file),
   ...terms,
 ];

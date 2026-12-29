@@ -1,57 +1,110 @@
 import sharp from 'sharp';
 import { readFile, writeFile } from 'node:fs/promises';
 
-// Two underlined lines and the project's existing tile border, in its reading palette.
-const mark = `<rect x="16" y="16" width="96" height="96" rx="19" fill="#1a3c34"/>
-  <path d="M38 39h52M38 53h37M38 73h52M38 87h30" stroke="#fffdf6" stroke-width="6" stroke-linecap="round"/>
-  <path d="M38 59h37" stroke="#e9b551" stroke-width="3" stroke-linecap="round"/>
-  <path d="M38 94h30" stroke="#75cead" stroke-width="3" stroke-linecap="round"/>`;
-
-async function icon(size, storeLogo = false) {
-  const svg = Buffer.from(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="${storeLogo ? '8 8 112 112' : '0 0 128 128'}">${mark}</svg>`,
+// 圖示＝Taiwan.md App 的台灣花磚；宣傳圖＝同一套花磚牆加上一組真的用語。
+const render = '../../public/brand/tile/render/';
+const svg = (w, h, body) =>
+  Buffer.from(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${body}</svg>`,
   );
-  return sharp(svg).resize(size, size).png().toBuffer();
+
+async function tile(size, radius) {
+  return sharp(await readFile(render + 'mark-light-1024.png'))
+    .resize(size, size, { kernel: 'lanczos3' })
+    .ensureAlpha()
+    .composite([
+      {
+        input: svg(
+          size,
+          size,
+          `<rect width="${size}" height="${size}" rx="${radius}"/>`,
+        ),
+        blend: 'dest-in',
+      },
+    ])
+    .png()
+    .toBuffer();
+}
+
+// 商店的 128 圖示四周留 16px 透明邊；工具列尺寸滿版，才看得清楚。
+async function icon(size) {
+  if (size !== 128) return tile(size, Math.round(size * 0.16));
+  return sharp(await tile(96, 16))
+    .extend({
+      top: 16,
+      bottom: 16,
+      left: 16,
+      right: 16,
+      background: { r: 0, g: 0, b: 0, alpha: 0 },
+    })
+    .png()
+    .toBuffer();
+}
+
+async function promo(width, height, layout) {
+  const words = JSON.parse(await readFile('store/promo-words.json', 'utf8'));
+  const { wall, cell, from, to, name, skip = 0 } = layout;
+  const put = (word, { x, y, size }, fill) =>
+    `<path transform="translate(${x} ${y}) scale(${size / 1000})" fill="${fill}" d="${words[word].path}"/>`;
+  const span = (word, { size }) => (words[word].width * size) / 1000;
+  const ground = await sharp(await readFile(render + 'hero-wall.webp'))
+    .resize(width, height, { fit: 'cover', position: 'left' })
+    .toBuffer();
+  const cols = Math.ceil((width - wall) / cell);
+  const rows = Math.ceil(height / cell);
+  const side = await sharp(await readFile(render + 'panel-1600.webp'))
+    .extract({
+      left: 400 * skip,
+      top: 0,
+      width: 400 * cols,
+      height: 400 * rows,
+    })
+    .resize(cell * cols, cell * rows)
+    .extract({ left: 0, top: 0, width: width - wall, height })
+    .toBuffer();
+  await sharp(ground)
+    .composite([
+      {
+        input: svg(
+          width,
+          height,
+          `<rect width="${width}" height="${height}" fill="#0c2c25" opacity=".55"/>`,
+        ),
+      },
+      { input: side, left: wall, top: 0 },
+      {
+        input: svg(
+          width,
+          height,
+          put('from', from, '#c9d6cc') +
+            `<rect x="${from.x}" y="${from.y + from.size * 1.08}" width="${span('from', from)}" height="${Math.max(3, from.size * 0.07)}" fill="#e9b551"/>` +
+            put('to', to, '#fffdf6') +
+            (name ? put('name', name, '#e9b551') : ''),
+        ),
+      },
+    ])
+    .removeAlpha()
+    .png()
+    .toFile(`store/promo-${width}x${height}.png`);
 }
 
 export async function storeArtwork() {
   await writeFile('store/icon-chrome-128.png', await icon(128));
-  await writeFile('store/logo-edge-300.png', await icon(300, true));
-  const tiles = await readFile('../../public/images/footer-tiles.webp');
-
-  for (const [width, height] of [
-    [440, 280],
-    [1400, 560],
-  ]) {
-    const stripe = Math.round(height * 0.15);
-    const zoom = height / 280;
-    const left = (width - 364 * zoom) / 2;
-    const panel =
-      Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
-      <g transform="translate(${left} ${46 * zoom}) scale(${zoom})">
-        <rect width="364" height="148" rx="22" fill="#fffdf6"/>
-        <g transform="translate(12 10)">${mark}</g>
-        <rect x="144" y="32" width="106" height="9" rx="4.5" fill="#647e70"/>
-        <rect x="144" y="59" width="174" height="13" rx="6.5" fill="#1a3c34"/>
-        <rect x="144" y="82" width="128" height="11" rx="5.5" fill="#b17b1b"/>
-        <rect x="144" y="105" width="153" height="11" rx="5.5" fill="#388069"/>
-      </g>
-    </svg>`);
-    const border = await sharp(tiles)
-      .resize(width, stripe, { fit: 'cover' })
-      .png()
-      .toBuffer();
-    await sharp({
-      create: { width, height, channels: 3, background: '#1a3c34' },
-    })
-      .composite([
-        { input: panel, top: 0, left: 0 },
-        { input: border, top: height - stripe, left: 0 },
-      ])
-      .removeAlpha()
-      .png()
-      .toFile(`store/promo-${width}x${height}.png`);
-  }
+  await writeFile('store/logo-edge-300.png', await tile(300, 48));
+  await promo(440, 280, {
+    wall: 300,
+    cell: 140,
+    skip: 1,
+    from: { x: 30, y: 52, size: 40 },
+    to: { x: 27, y: 128, size: 80 },
+  });
+  await promo(1400, 560, {
+    wall: 840,
+    cell: 280,
+    from: { x: 92, y: 96, size: 84 },
+    to: { x: 84, y: 222, size: 208 },
+    name: { x: 92, y: 462, size: 34 },
+  });
 
   return Object.fromEntries(
     await Promise.all(
