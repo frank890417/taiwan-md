@@ -165,7 +165,7 @@ Le bras de Jensen Huang arbore désormais un tatouage portant le logo d'une entr
 - [NVIDIA à Taïwan : l'entreprise la plus chère du monde, sans puce faite en interne](/fr/technology/nvidia-in-taiwan) — L'écosystème symbiotique entre son entreprise et cette île : puces, serveurs, siège social, pour une valeur de 44,34 milliards
 - [Chi Huai Hsin : l'individu taïwanais qui apprend à l'IA à « penser pas à pas »](/fr/people/chi-huai-hsin) — Un autre individu taïwanais à la pointe de l'IA. Les puces de Jensen Huang font fonctionner l'IA rapidement, tandis que les chaînes de pensée de Chi Huai Hsin apprennent au IA à raisonner étape par étape
 - [Andre Chiang](/fr/people/andre-chiang-taiwanese-culinary-innovator) — Un autre individu taïwanais ayant atteint le sommet international, mais qui a emprunté un chemin opposé : il s'est tourné pour partir au sommet et refuse d'être défini par un titre
-- [Histoires de la technologie à Taïwan : 100 points pour les puces, 60 pour le micro](/fr/technology/taiwan-tech-stories) — Mettre en parallèle l'individu taïwanais qui raconte le mieux l'histoire des puces et l'industrie qui raconte le moins d'histoires, pour mesurer cet écart de 40 points
+- [Histoires de la technologie à Taïwan : 100 points pour les puces, 60 pour le micro](/fr/technology/taiwan-tech-storytelling/) — Mettre en parallèle l'individu taïwanais qui raconte le mieux l'histoire des puces et l'industrie qui raconte le moins d'histoires, pour mesurer cet écart de 40 points
 
 ## Sources des images
 

@@ -165,7 +165,7 @@ Di lengan Jensen Huang kini terdapat tato merek perusahaan. Teman sekamarnya yan
 - [NVIDIA di Taiwan: Perusahaan termahal di dunia, tidak ada satu pun chip yang dibuat sendiri](/technology/NVIDIA在台灣) — Perusahaan yang ia dirikan bersimbiosis dengan industri pulau ini: chip, server, kantor pusat, dan lahan senilai 4,434 miliar.
 - [Ji Huai-xin: Orang Taiwan yang mengajari AI untuk "berpikir selangkah demi selangkah"](/people/ji-huai-xin) — Orang Taiwan lainnya yang berdiri di garis depan AI; chip Jensen Huang membuat AI berjalan cepat, rantai pemikiran Ji Huai-xin membuat AI belajar menalar selangkah demi selangkah.
 - [Chiang Chen-cheng](/people/chiang-chen-cheng) — Orang Taiwan lainnya yang mencapai puncak internasional, namun mengambil jalan sebaliknya: secara aktif berbalik dan pergi dari puncak, menolak didefinisikan oleh sebuah gelar.
-- [Cerita Teknologi Taiwan: Chip bernilai 100 poin, mikrofon bernilai 60 poin](/technology/taiwan-tech-stories) — Menempatkan orang yang paling mahir bercerita tentang chip dengan industri yang paling tidak pandai bercerita dalam satu artikel, untuk mengukur selisih 40 poin tersebut.
+- [Cerita Teknologi Taiwan: Chip bernilai 100 poin, mikrofon bernilai 60 poin](/id/technology/taiwan-tech-storytelling/) — Menempatkan orang yang paling mahir bercerita tentang chip dengan industri yang paling tidak pandai bercerita dalam satu artikel, untuk mengukur selisih 40 poin tersebut.
 
 ## Sumber Gambar
 
