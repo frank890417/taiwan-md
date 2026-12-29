@@ -73,7 +73,7 @@ En una entrevista de 2026, Liu explicó que la calidad de la IA todavía no alca
 
 - [La subcontratación de servicios de animación en Taiwán](/es/economy/taiwan-creator-economy/) — Otra rama del sector, dedicada a producir animación para estudios extranjeros.
 - [Historia de la televisión en Taiwán](/es/technology/taiwan-television-industry-history/) — Cómo aumentó el número de canales antes y después de la aparición del diseño de identidad televisiva.
-- [Exposiciones inmersivas y proyecciones a gran escala](/art/沉浸式展覽與大型投影) (en chino) — El negocio de llevar las imágenes en movimiento de la pantalla a muros y edificios.
+- [Exposiciones inmersivas y proyecciones a gran escala](/es/art/immersive-exhibitions-and-projection/) — El negocio de llevar las imágenes en movimiento de la pantalla a muros y edificios.
 
 ## Referencias
 
