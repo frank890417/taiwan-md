@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T15:27:25+08:00",
-    "zhCommitHead": "4ef093dfde",
+    "lastUpdated": "2026-12-29T15:39:13+08:00",
+    "zhCommitHead": "651873b649",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -93,18 +93,18 @@
       },
       "ar": {
         "total_zh": 1547,
-        "fresh": 1009,
+        "fresh": 1010,
         "stale": 299,
         "metadata_stale": 27,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1547,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 282,
         "metadata_stale": 26,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "de": {
@@ -13140,8 +13140,8 @@
           "sourceContentHash": "sha256:d49dfe1314824bf6",
           "sourceBodyHash": "sha256:bbc230ed140057d6",
           "translatedAt": "2026-12-29T07:17:36.698569+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "651873b6",
+          "translationLastModified": "2026-12-29T15:27:25+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 88273,
@@ -13287,8 +13287,8 @@
           "sourceContentHash": "sha256:476588b3e5bd5a76",
           "sourceBodyHash": "sha256:abddf131702d5cf9",
           "translatedAt": "2026-12-28T21:35:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "651873b6",
+          "translationLastModified": "2026-12-29T15:27:25+08:00",
           "inferred": false,
           "footnoteDefs": 29,
           "bytes": 79342,
@@ -13298,10 +13298,38 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/postpartum-care-centers.md",
+          "translatedFrom": "Economy/月子中心產後照護的產業化.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:476588b3e5bd5a76",
+          "sourceBodyHash": "sha256:abddf131702d5cf9",
+          "translatedAt": "2026-12-28T21:35:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 29,
+          "bytes": 52657,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/postpartum-care-centers.md",
+          "translatedFrom": "Economy/月子中心產後照護的產業化.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:476588b3e5bd5a76",
+          "sourceBodyHash": "sha256:abddf131702d5cf9",
+          "translatedAt": "2026-12-28T21:35:46+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 29,
+          "bytes": 62842,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/postpartum-care-centers.md",
