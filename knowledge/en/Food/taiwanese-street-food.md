@@ -179,7 +179,7 @@ The confusion of that German professor is, in fact, the answer.
 
 - [Stinky Tofu: China's Strange Fragrance](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — _Taiwan Guanghua Magazine_, 1993
 - [Taiwanese Night Market Culture: Not a Romantic Legend](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — _Taiwan Guanghua Magazine_
-- [One Cup of Bubble Tea Shakes Up Taiwan's New Economic Miracle](https://event.gvm.com.tw/201811_bubble-tea/) — _View Magazine_
+- [One Cup of Bubble Tea Shakes Up Taiwan's New Economic Miracle](https://event.gvm.com.tw/201811_bubble-tea/) — _Global Views Monthly_
 - [Taiwanese Snacks](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — Wikipedia
 - [Were Oyster Omelets Invented by Koxinga? It Relates to a Battle 300 Years Ago!](https://today.line.me/tw/v2/article/YaYa5DQ) — _Lvdú Magazine_, 2024
 - [Vendor Statistical Report](https://www.moea.gov.tw/) — Ministry of Economic Affairs, Central Taiwan Office, 2023

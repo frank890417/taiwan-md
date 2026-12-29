@@ -179,7 +179,7 @@ Kebingungan profesor Jerman itu sebenarnya adalah jawabannya.
 
 - [Tahu Busuk: Aroma Ajaib Tiongkok](https://www.taiwan-panorama.com/Articles/Details?Guid=beb7ff70-9a54-42a4-8a57-49f402159aab&CatId=10) — Taiwan Guanghua Magazine, 1993
 - [Budaya Pasar Malam Taiwan: Bukan Kisah Romantis](https://www.taiwan-panorama.com/Articles/Details?Guid=8c15ae35-f89b-461c-bed1-f481e2681fb7&CatId=10) — Taiwan Guanghua Magazine
-- [Satu Cangkir Boba Menciptakan Keajaiban Ekonomi Baru Taiwan](https://event.gvm.com.tw/201811_bubble-tea/) — Farandasi Magazine
+- [Satu Cangkir Boba Menciptakan Keajaiban Ekonomi Baru Taiwan](https://event.gvm.com.tw/201811_bubble-tea/) — Global Views Monthly
 - [Kuliner Taiwan](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%B0%8F%E5%90%83) — Wikipedia
 - [Apakah Oyster Omelet Diciptakan oleh Cheng Tsung-ch'ang? Ini Terkait dengan Perang 300 Tahun Lalu?](https://today.line.me/tw/v2/article/YaYa5DQ) — Travel Reading Magazine, 2024
 - [Laporan Statistik Pedagang](https://www.moea.gov.tw/) — Kantor Pusat Ekonomi Kementerian, 2023
