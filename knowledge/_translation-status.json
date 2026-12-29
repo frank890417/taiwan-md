@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T11:33:25+08:00",
-    "zhCommitHead": "14e7b35be6",
+    "lastUpdated": "2026-12-29T11:43:43+08:00",
+    "zhCommitHead": "78767bada8",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -101,10 +101,10 @@
       },
       "ru": {
         "total_zh": 1547,
-        "fresh": 1026,
+        "fresh": 1027,
         "stale": 282,
         "metadata_stale": 26,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "de": {
@@ -24006,8 +24006,8 @@
           "sourceContentHash": "sha256:6facdb720ca0280c",
           "sourceBodyHash": "sha256:daf945d3f5a06544",
           "translatedAt": "2026-12-29T01:50:34.432391+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "78767bad",
+          "translationLastModified": "2026-12-29T11:33:25+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 44879,
@@ -24142,7 +24142,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/mango-diplomacy.md",
+          "translatedFrom": "Economy/芒果外交水果如何變成國際籌碼.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:6facdb720ca0280c",
+          "sourceBodyHash": "sha256:daf945d3f5a06544",
+          "translatedAt": "2026-12-29T03:33:45.676937+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 83631,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
