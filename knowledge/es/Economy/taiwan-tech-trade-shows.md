@@ -21,9 +21,9 @@ lastHumanReview: false
 readingTime: 6
 curation: incubating
 translatedFrom: 'Economy/台灣科技展覽版圖.md'
-sourceCommitSha: '8a35c652fd'
-sourceContentHash: 'sha256:6be1ecfb27ac1d3d'
-sourceBodyHash: 'sha256:18e4274140a43a11'
+sourceCommitSha: '1f1277bde6'
+sourceContentHash: 'sha256:e452ec147e7be5e1'
+sourceBodyHash: 'sha256:f8cebd3d17fab4f5'
 translatedAt: '2026-12-28T04:15:50Z'
 ---
 
@@ -71,7 +71,7 @@ En 2026 hubo pabellones de 18 países. El número de puestos en esos pabellones 
 
 ## Por qué una feria puede publicar dos cifras de asistencia
 
-El comunicado de clausura de la feria de ciudades inteligentes anunció cerca de 160 000 visitas entre Taipéi y Kaohsiung. [^2] El balance histórico incluye las fechas de ambas sedes y registra más de 140 000 visitas acumuladas, sin precisar qué recintos abarca esa cifra. [^1] La diferencia entre los dos datos no permite deducir cuántas visitas recibió la sede de Kaohsiung.
+El comunicado de clausura de la feria de ciudades inteligentes anunció cerca de 160 000 visitas entre Taipéi y Kaohsiung. [^2] El balance histórico incluye las fechas de ambas sedes y registra más de 140 000 visitas acumuladas, y advierte que sus datos cuantitativos se concentran principalmente en la sede de Nangang, en Taipéi, sin estimar las cifras de Kaohsiung. [^1] La diferencia entre los dos datos no permite deducir cuántas visitas recibió la sede de Kaohsiung.
 
 El comunicado posterior a AI EXPO Taiwan informó de más de 50 000 inscripciones, un 93 % más que en 2025. [^3] El balance en la web de la feria habla de cerca de 30 000 profesionales y responsables de decisiones empresariales que asistieron. Otro balance, publicado en la web de DIGITIMES, el organizador, habla de casi 50 000 asistentes. Como ninguna de las dos páginas explica su método de recuento, esas cifras no permiten calcular qué proporción de las personas inscritas acudió. [^10]
 
@@ -106,7 +106,7 @@ _Declaración de intereses: el autor ha colaborado con COMPUTEX y TAITRA en la p
 
 ## Referencias
 
-[^1]: [Smart City Summit & Expo: balance de 2026](https://smartcity.org.tw/history.php) — La página del organizador recoge más de 700 entidades expositoras, 2250 puestos, más de 140 000 visitas acumuladas y 513 autoridades municipales, sin precisar qué recintos entran en el recuento de visitas. Las fechas de la edición de Taipéi de 2027 figuran en [otro comunicado del organizador](https://smartcity.org.tw/news_release1.php?id=1020).
+[^1]: [Smart City Summit & Expo: balance de 2026](https://smartcity.org.tw/history.php) — La página del organizador recoge más de 700 entidades expositoras, 2250 puestos, más de 140 000 visitas acumuladas y 513 autoridades municipales, y advierte que los datos cuantitativos se concentran principalmente en la sede de Nangang, en Taipéi. Las fechas de la edición de Taipéi de 2027 figuran en [otro comunicado del organizador](https://smartcity.org.tw/news_release1.php?id=1020).
 
 [^2]: [Smart City Summit & Expo: comunicado de clausura de 2026](https://smartcity.org.tw/news_release1.php?id=1011) — La Asociación de Informática de Taipéi publicó el 22 de marzo de 2026 la cifra conjunta de cerca de 160 000 visitas en ambos recintos, la primera participación de Tokio y el memorando del puerto de Gdynia. El [sitio de la Asociación de Informática de Taipéi](https://www.tca.org.tw/news_detail.php?n=2478&t=h) publicó el mismo comunicado.
 
