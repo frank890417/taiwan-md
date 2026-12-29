@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T05:53:58+08:00",
-    "zhCommitHead": "48f4046d5e",
+    "lastUpdated": "2026-12-30T06:28:43+08:00",
+    "zhCommitHead": "416861a8e5",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -61,10 +61,10 @@
       },
       "vi": {
         "total_zh": 1548,
-        "fresh": 1036,
+        "fresh": 1037,
         "stale": 276,
         "metadata_stale": 27,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "id": {
@@ -97388,7 +97388,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/sweat-rewards-sports-coin.md",
+          "translatedFrom": "Society/揮汗有禮.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:73d15250a3875f47",
+          "sourceBodyHash": "sha256:44aa885d6e21913c",
+          "translatedAt": "2026-12-29T18:21:03+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 39123,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -279142,8 +279156,8 @@
           "sourceContentHash": "sha256:459b4fe08c02fae4",
           "sourceBodyHash": "sha256:2845b2bc0a40da0e",
           "translatedAt": "2026-12-29T20:07:10.605815+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e320abe6",
+          "translationLastModified": "2026-12-30T05:53:59+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 48266,
