@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T18:01:10+08:00",
-    "zhCommitHead": "55416af4dd",
+    "lastUpdated": "2026-12-29T19:05:12+08:00",
+    "zhCommitHead": "e2051a7976",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -21,34 +21,34 @@
     "summary": {
       "en": {
         "total_zh": 1547,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 261,
         "metadata_stale": 29,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1547,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 261,
         "metadata_stale": 38,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1547,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 265,
         "metadata_stale": 32,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "es": {
         "total_zh": 1547,
-        "fresh": 1031,
+        "fresh": 1032,
         "stale": 279,
         "metadata_stale": 28,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "fr": {
@@ -101,10 +101,10 @@
       },
       "ru": {
         "total_zh": 1547,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 283,
         "metadata_stale": 26,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "de": {
@@ -13136,8 +13136,8 @@
           "sourceContentHash": "sha256:d49dfe1314824bf6",
           "sourceBodyHash": "sha256:bbc230ed140057d6",
           "translatedAt": "2026-12-29T08:13:35.490374+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e2051a79",
+          "translationLastModified": "2026-12-29T18:01:11+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 40058,
@@ -13210,7 +13210,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/grouper-aquaculture.md",
+          "translatedFrom": "Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:d49dfe1314824bf6",
+          "sourceBodyHash": "sha256:bbc230ed140057d6",
+          "translatedAt": "2026-12-29T10:01:29.408851+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 76046,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -274440,16 +274454,72 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T10:21:45.792287+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 63262,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T10:30:47.421016+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 69499,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T10:41:46.556066+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 63738,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T10:53:31.448386+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 71342,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
