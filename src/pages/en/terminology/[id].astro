@@ -1,5 +1,6 @@
 ---
 import { termTopic } from '../../../utils/terminology-index';
+import { getTermPaths, type TermProps } from '../../../utils/terminology-paths';
 import { useTranslations } from '../../../i18n/utils';
 import { termImage } from '../../../utils/term-share';
 import Layout from '../../../layouts/Layout.astro';
@@ -20,7 +21,6 @@ import {
 } from '../../../utils/terminology-wording';
 
 export async function getStaticPaths() {
-  const { getTermPaths } = await import('../../terminology/[id].astro');
   const { readFile } = await import('node:fs/promises');
   const { resolve } = await import('node:path');
   const dir = resolve('data/terminology');
@@ -33,7 +33,7 @@ export async function getStaticPaths() {
     props: { ...props, tr: translations[params.id] || {} },
   }));
 }
-const p = Astro.props;
+const p = Astro.props as TermProps & { tr: Record<string, any> };
 const { tr } = p;
 const topic = termTopic(p.category, p.subcategory);
 const topicLabel = useTranslations('en')(`contribute.form.category.${topic}`)
