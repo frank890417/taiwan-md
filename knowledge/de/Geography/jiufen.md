@@ -1,6 +1,6 @@
 ---
 title: 'Jiufen: Wie der Film die Bergstadt nach dem Ende des Bergbaus neu benannte'
-description: 'Der Name leitet sich von neunzig Kampferöfen ab; nach der Entdeckung von Goldadern um 1890 wuchs die Bevölkerung rasant, bis der Bergbau 1971 endete. Das 1931 fertiggestellte Shengping-Theater wurde durch den Niedergang des Bergbaus und das Aufkommen des Fernsehens geschlossen und 2010 als Baudenkmal anerkannt. Der Film „A City of Sadness“ (1989) prägte das Bild von Jiufen mit seinen Treppen und Teehäusern, während Gerüchte über „Chihiros Reise ins Zauberland“ von Studio Ghibli dementiert wurden.'
+description: 'Der Name leitet sich von neunzig Kampferöfen ab; nach der Entdeckung von Goldadern um 1890 wuchs die Bevölkerung rasant, bis der Bergbau 1971 endete. Das 1931 fertiggestellte Shengping-Theater wurde durch den Niedergang des Bergbaus und das Aufkommen des Fernsehens geschlossen und 2010 als Baudenkmal anerkannt. Der Film „A City of Sadness“ (1989) prägte das Bild von Jiufen mit seinen Treppen, dem Nebel und den Häusern am Hang, während Gerüchte über „Chihiros Reise ins Zauberland“ von Studio Ghibli dementiert wurden.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-05T14:10:20+08:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T18:15:58+08:00'
 ---
 
 ## 30-Sekunden-Überblick
 
 Jiufen war vor dem Goldrausch keine „leere Stadt, die darauf wartete, entdeckt zu werden“. Laut den lokalen Aufzeichnungen des Tourismusministeriums war der Ort ursprünglich durch die Kampfergewinnung geprägt. Der Name „Jiufen“ (Neun Portionen) bezieht sich auf die Art und Weise, wie die Kampferöfen in Einheiten von jeweils zehn Öfen unterteilt wurden. Erst nach der Entdeckung von Goldadern um 1890 konzentrierten sich Bevölkerung und Kapital schnell an den Berghängen und bildeten eine neue Siedlungsstruktur. [^10]
 
-Der zweite Wendepunkt für Jiufen erfolgte nach dem Ende des Bergbaus. Nachdem der Goldabbau 1971 offiziell eingestellt wurde, musste auch das Shengping-Theater unter dem Druck von Fernsehen, Videokassetten, Bevölkerungsabwanderung und operativen Verlusten schließen. Die Veröffentlichung des Films _A City of Sadness_ (悲情城市) im Jahr 1989 rückte die Treppen, den Nebel und die Teehäuser von Jiufen in das Bewusstsein der Kinogänger. Die anschließenden Erhaltungsmaßnahmen versuchten nicht, die Stadt als reines Bergmannsdorf wiederherzustellen, sondern verknüpften das Theater, Bergbauarchive, die Teehäuserkultur und den Tourismuskonsum zu einer gemeinsamen Erzählung. [^1] [^2] [^6] [^11]
+Der zweite Wendepunkt für Jiufen erfolgte nach dem Ende des Bergbaus. Nachdem der Goldabbau 1971 offiziell eingestellt wurde, musste auch das Shengping-Theater unter dem Druck von Fernsehen, Videokassetten, Bevölkerungsabwanderung und operativen Verlusten schließen. Die Veröffentlichung des Films _A City of Sadness_ (悲情城市) im Jahr 1989 rückte die Treppen, den Nebel und die Häuser am Hang von Jiufen in das Bewusstsein der Kinogänger. Die anschließenden Erhaltungsmaßnahmen versuchten nicht, die Stadt als reines Bergmannsdorf wiederherzustellen, sondern verknüpften das Theater, Bergbauarchive, die Teehäuserkultur und den Tourismuskonsum zu einer gemeinsamen Erzählung. [^1] [^2] [^6] [^11]
 
 ![A-Mei Tea House in Jiufen und die Bergstadt-Straßenansicht, Aufnahme 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer, Wikimedia Commons, CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ Die Geschichte von Jiufen lässt sich am besten anhand des industriellen Wandels
 | 1893–1896 | Jiufen und Jinguashi erhalten jeweils Bergbaurechte; Institutionalisierung des Bergbaus              | Bergbaurechte in Jiufen und Jinguashi sowie unterschiedliche Abbaumethoden [^2]              |
 | 1931      | Fertigstellung des Shengping-Theaters (Kapazität: 543 Zuschauer)                                     | Zweistöckiges Theater mit Funktionen für Aufführungen und Filmvorführungen [^11]             |
 | 1957–1971 | Niedergang der Minen in Jiufen, offizieller Stopp des Abbaus 1971                                    | Bevölkerungsabwanderung, Bruch der Handelsnetzwerke [^1] [^2]                                |
-| 1989      | Veröffentlichung von _A City of Sadness_; Jiufens Bilder gelangen in den internationalen Filmverkehr | Shuzik-Straße, Shengping-Theater, Teehäuser und Bergbau-Landschaft [^6]                      |
+| 1989      | Veröffentlichung von _A City of Sadness_; Jiufens Bilder gelangen in den internationalen Filmverkehr | Shuqi-Straße, Shengping-Theater, Szenen in Schanklokalen und Bergbaulandschaft [^6]                      |
 | 2009–2010 | Wendepunkt bei der Erhaltung des Shengping-Theaters; Anerkennung als Baudenkmal                      | Kulturelle Einrichtungen der Altstadt und Sanierungsprojekte [^11]                           |
 | 2010–2020 | Umwandlung des Shengping-Theaters in einen Raum für Kultur, Ausstellungen und Aufführungen           | Dokumentation lokaler Persönlichkeiten, Theaterausstellungen, partizipative Vorschläge [^11] |
 
@@ -84,7 +84,7 @@ Auch hier zeigt sich der Unterschied zwischen Jiufen und Jinguashi. Als das Arch
 
 ## Das Shengping-Theater: Von 543 Sitzen zum kulturellen Raum
 
-Das Shengping-Theater erhielt seinen kulturellen Wert nicht erst nach dem Dreh von _A City of Sadness_. Laut Berichten des Kulturministeriums wurde sein Vorgänger, das „Shengping-Zuo“, 1931 fertiggestellt. Es war ein zweistöckiges Gebäude für Theateraufführungen und Filmvorführungen mit einem Backsteingeschoss im Erdgeschoss und einer Holzkonstruktion im Obergeschoss, das 543 Zuschauer fassen konnte. Es diente zuerst als Unterhaltungsstätte der Bergbau-Siedlung und wurde erst später zu einem geschützten historischen Gebäude. [^11]
+Das Shengping-Theater erhielt seinen kulturellen Wert nicht erst nach dem Dreh von _A City of Sadness_. Laut Berichten des Kulturministeriums wurde sein Vorgänger, das „Shengping-Zuo“, 1931 fertiggestellt. Es war ein zweistöckiges Gebäude für Theateraufführungen und Filmvorführungen mit einem Backsteingeschoss im Erdgeschoss und einer Holzkonstruktion im Obergeschoss, das 543 Zuschauer fassen konnte. Taiwan Panorama nennt 1934 als Baujahr des Theaters[^7]. Es diente zuerst als Unterhaltungsstätte der Bergbau-Siedlung und wurde erst später zu einem geschützten historischen Gebäude. [^11]
 
 Die 1950er und 1960er Jahre waren die Blütezeit des Theaters. Der Niedergang des Goldbergbaus, Bevölkerungsabwanderung und sich ändernde Investitionsbedingungen machten den Betrieb zunehmend schwierig. In den 1970er Jahren, als die Filmindustrie reifte, wandelte sich das Theater zeitweise in ein reines Kino um, bevor es durch Fernsehen, Videokassetten und neue Medien beeinflusst wurde und schließlich aufgrund von Verlusten den Betrieb einstellte. Diese Entwicklung ist konkreter als die bloße Aussage „das alte Theater erlebte Glanz und Niedergang“, da sie zeigt, dass sich Publikum, Medien und Industrie gleichzeitig veränderten. [^11]
 
@@ -100,7 +100,7 @@ Jiufen begann nach 1957 zu schrumpfen und stellte den Goldabbau 1971 offiziell e
 
 Nach dem Ende des Bergbaus verschwanden nicht zuerst die Häuser, sondern die Menschen, denen diese Häuser dienten. Die Bergleute kamen nicht mehr täglich zur Arbeit, das Theater verlor sein Stammpublikum, die Geschäfte ihre Stammkunden, und auch Unternehmer sowie Familien zogen allmählich weg. Der spätere „Niedergang“ von Jiufen war kein plötzliches Verschlechtern der Landschaft, sondern ein Bruch des Arbeitsnetzwerks, das diese Landschaft stützte.
 
-In den 1980er Jahren begannen die Vertreter der „Taiwan New Cinema“-Bewegung, Jiufen und Jinguashi als erzählerische Räume zu nutzen. Wu Nien-jen ermutigte Freunde, in Jiufen zu drehen; Filme wie _A Day at the Beach_, _A City of Sadness_ und _Dosan_ brachten die Berghänge, Bergarbeiterkrankenhäuser, alten Häuser und Theater auf die Leinwand. [^6] [^7]
+In den 1980er Jahren begannen die Vertreter der „Taiwan New Cinema“-Bewegung, Jiufen und Jinguashi als erzählerische Räume zu nutzen. Wu Nien-jen ermutigte Freunde, in Jiufen zu drehen; Filme wie _A Day at the Beach_, _A City of Sadness_ und andere brachten die Hänge der Bergstadt, das Bergarbeiterkrankenhaus, alte Häuser und das Theater auf die Leinwand. Als Wu später _Dosan_ (多桑) über seinen Vater drehte, war das berühmt gewordene Jiufen laut seiner Schilderung so verändert, dass er für die Dreharbeiten nach Pingxi und Houtong auswich. [^6] [^7]
 
 Der 1989 erschienene Film _A City of Sadness_, der vor dem Hintergrund des Machtwechsels und des 228-Zwischenfalls spielt, nutzte lange Einstellungen, um den Nebel, die Treppen und die Häuser von Jiufen einzufangen, und gewann den Goldenen Löwen in Venedig. Der Film dokumentierte nicht die gesamte Industriegeschichte von Jiufen, sondern wählte jene Straßenecken aus, die Geschichten tragen konnten, und brachte diese so einem Publikum näher, das weit entfernt von Ruifang lebte. [^6]
 
@@ -114,7 +114,7 @@ Dieses Gerücht ist es wert, erwähnt zu werden – nicht weil es interessanter 
 
 ## Teehäuser und Kulinarik: Tourismus ist mehr als nur ein Foto der Altstadt
 
-Die Teehäuserkultur in Jiufen entstand nicht erst nach dem Film und lässt sich nicht auf den Begriff „nostalgisch“ reduzieren. Eine Studie von Han Xiu-li aus dem Jahr 2012 analysierte mittels Tiefeninterviews die Geschichte, Essenskultur und das touristische Umfeld von Jiufen. Sie stellte fest, dass die lokale Kulturindustrie aus der historischen Landschaft, dem Lebensgedächtnis und traditionellen Kulturgütern besteht, wobei die Teehäuserkultur eng mit der Lebensweise und dem Rhythmus von Jiufen verknüpft ist. [^12]
+Die Teehäuser in Jiufen erlebten ihren Aufschwung nach _A City of Sadness_. Laut StoryStudio eröffnete der Maler Hong Zhisheng am Weihnachtstag 1991 das erste Teehaus für Teekunst in Jiufen, das Jiufen Teahouse. In den Jahren 1992 und 1993 folgten weitere Teehäuser[^16]. Diese Kultur lässt sich kaum mit einem einzigen nostalgischen Begriff erfassen. Eine Studie von Han Xiu-li aus dem Jahr 2012 analysierte mittels Tiefeninterviews die Geschichte, Essenskultur und das touristische Umfeld von Jiufen. Sie stellte fest, dass die lokale Kulturindustrie aus der historischen Landschaft, dem Lebensgedächtnis und traditionellen Kulturgütern besteht, wobei die Teehäuserkultur eng mit der Lebensweise und dem Rhythmus von Jiufen verknüpft ist. [^12]
 
 Die Studie wies auch darauf hin, dass die Ladenbesitzer der Altstadt eine Handelsvereinigung gegründet haben, was auf eine Stabilisierung der kommerziellen Organisation hindeutet. Dies bedeutet, dass die touristische Transformation nicht nur das Ergebnis externer Besucher ist, sondern dass auch die lokalen Händler einen gemeinsamen kommerziellen Raum schaffen. Die Frage bleibt: Je klarer das gemeinsame Branding des Viertels wird, desto weniger Platz bleibt möglicherweise für das individuelle Gedächtnis der Bewohner und nicht-kommerzielle Erinnerungen. [^12]
 
@@ -178,3 +178,5 @@ Wenn die Erhaltung von Jiufen nur die fotogenen Straßenbilder restauriert, verl
 [^14]: [Wikimedia Commons: Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — CC BY-SA 4.0 Qualitätsbild-Seite; Autor Another Believer, dokumentiert das heutige Erscheinungsbild der Altstadt und der Hangstraßen.
 
 [^15]: [Wikimedia Commons: Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — CC BY-SA 4.0 Qualitätsbild-Seite; Autor Another Believer, dokumentiert das heutige religiöse Gebäude in Jiufen.
+
+[^16]: [StoryStudio: Das Teehaus, das Jiufen wiederbelebte](https://storystudio.tw/article/gushi/jiufen-tea-house) — 2017 bei StoryStudio wiederveröffentlichter Beitrag von Bank of Culture mit einem Interview mit dem Gründer Hong Zhisheng über die Eröffnung am Weihnachtstag 1991 und die nachfolgenden Teehäuser.
