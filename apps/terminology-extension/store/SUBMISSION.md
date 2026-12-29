@@ -1,6 +1,6 @@
 # Taiwan.md 用語保存計畫｜送出清單
 
-1.0.0，桌面版。送出前先確認[介紹頁](https://taiwan.md/terminology/extension/)和[隱私權政策](https://taiwan.md/terminology/extension/privacy/)均回 HTTP 200，並完成下方各家對應瀏覽器的試裝。帳號、商店條款、費用、發行範圍及送審由帳號持有人確認。
+1.0.1，桌面版。2026-12-29 起只上 Chrome，Edge 與 Firefox 暫停送審，兩者的 1.0.1 尚未實測。1.0.0 會讓部分 React 網頁出錯，不要再送。送出前先確認[介紹頁](https://taiwan.md/terminology/extension/)和[隱私權政策](https://taiwan.md/terminology/extension/privacy/)均回 HTTP 200，並完成下方各家對應瀏覽器的試裝。帳號、商店條款、費用、發行範圍及送審由帳號持有人確認。
 
 ## 檔案與貼文欄位
 
@@ -22,8 +22,8 @@
 - **單一用途**　`Show Taiwan Mandarin equivalents and usage notes in the current web page, with optional local replacement and restoration.`
 - **網站存取原因**　`The extension automatically highlights selected terms on top-level HTTP and HTTPS pages and can replace eligible terms in the current view. Matching uses the bundled dictionary on the device. No page content is retained or transmitted.`
 - **storage 原因**　`storage.local only saves hostnames the user explicitly pauses so the extension can leave those sites in their original wording. The preference stays in that browser profile.`
-- **遠端程式與資料申報**　Remote code 選 No。依插件 1.0.0 的行為，資料蒐集類型全部不勾，資料使用聲明依實際行為確認。Firefox 同樣在 manifest 宣告 `required: ["none"]`。[Firefox 內建資料同意](https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/)
-- **審核備註**　`No account is required. Open a regular HTTP(S) page with a plain paragraph containing 服務器 and 軟件. The original text is highlighted after refresh. Hover or use Tab for the usage note. Open the toolbar popup to select Replace or Original. The site pause checkbox persists only the hostname in local extension storage. The interface is in Traditional Chinese.`
+- **遠端程式與資料申報**　Remote code 選 No。依插件 1.0.1 的行為，資料蒐集類型全部不勾，資料使用聲明依實際行為確認。Firefox 同樣在 manifest 宣告 `required: ["none"]`。[Firefox 內建資料同意](https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/)
+- **審核備註**　`No account is required. Open a regular HTTP(S) page with a plain paragraph containing 服務器 and 軟件. The original text is highlighted after refresh. Hover for the usage note. Open the toolbar popup to select Replace or Original and to see the list of terms found on the page. The site pause checkbox persists only the hostname in local extension storage. The interface is in Traditional Chinese.`
 
 ## Chrome Web Store
 

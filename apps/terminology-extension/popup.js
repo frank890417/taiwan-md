@@ -1,6 +1,7 @@
 const api = globalThis.browser ?? chrome;
 const summary = document.querySelector('#summary');
 const off = document.querySelector('#off');
+const terms = document.querySelector('#terms');
 const buttons = document.querySelectorAll('button');
 async function init() {
   const [tab] = await api.tabs.query({ active: true, currentWindow: true });
@@ -26,6 +27,20 @@ async function init() {
       button.setAttribute('aria-pressed', button.id === state.mode);
       button.onclick = () => update(button.id).catch(unavailable);
     }
+    terms.replaceChildren(
+      ...state.terms.map(({ id, from, to, count }) => {
+        const item = document.createElement('li');
+        const link = document.createElement('a');
+        link.href =
+          'https://taiwan.md/terminology/' + encodeURIComponent(id) + '/';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = from + ' → ' + to;
+        item.append(link, ' ' + count + ' 處');
+        return item;
+      }),
+    );
+    terms.hidden = !state.terms.length;
     summary.textContent = state.off
       ? '本站已停用'
       : state.mode === 'original'
@@ -38,6 +53,7 @@ async function init() {
 }
 function unavailable() {
   summary.textContent = '無法讀取本頁。請在一般網頁重新整理後再試。';
+  terms.hidden = true;
   off.disabled = true;
   buttons.forEach((b) => (b.disabled = true));
 }

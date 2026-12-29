@@ -50,25 +50,42 @@ try {
       : route.abort(),
   );
   await page.goto(base + '/demo.html');
-  const term = page
-    .getByText('服務器', { exact: true })
-    .and(page.locator('[data-twmd-term]'));
-  await term.waitFor();
-  const marks = await page.locator('article [data-twmd-term]').count();
+  // 標示畫在文字上，沒有元素可選，改從 CSS.highlights 讀位置。
+  const find = () =>
+    page.evaluate(() =>
+      [...CSS.highlights].flatMap(([, set]) =>
+        [...set].map(({ startContainer, startOffset, endOffset }) => {
+          const range = document.createRange();
+          range.setStart(startContainer, startOffset);
+          range.setEnd(startContainer, endOffset);
+          const r = range.getBoundingClientRect();
+          return {
+            word: String(range),
+            skipped: !!startContainer.parentElement.closest('blockquote,code'),
+            x: r.left + r.width / 2,
+            y: r.top + r.height / 2,
+          };
+        }),
+      ),
+    );
+  let found = [];
+  for (let i = 0; i < 40 && !found.length; i++) {
+    await page.waitForTimeout(100);
+    found = await find();
+  }
+  const marks = found.length;
   assert.equal(marks, 2);
-  assert.equal(await page.locator('blockquote [data-twmd-term]').count(), 0);
-  assert.equal(await page.locator('code [data-twmd-term]').count(), 0);
+  assert.ok(found.every((hit) => !hit.skipped));
   await page.screenshot({ path: resolve(shots, `${target}-mark.png`) });
-  await term.focus();
-  const tip = page.locator('body > div[style*="2147483647"]');
+  const { x, y } = found.find((hit) => hit.word === '服務器');
+  await page.mouse.move(x, y);
+  const tip = page.locator('html > div[style*="2147483647"]');
   await tip.waitFor();
   await page.screenshot({ path: resolve(shots, `${target}-context.png`) });
-  await page.keyboard.press('Enter');
-  assert.equal(await tip.evaluate((el) => el === document.activeElement), true);
   await page.keyboard.press('Escape');
   await tip.waitFor({ state: 'detached' });
   console.log(
-    `PASS ${target}: ${marks} terms marked, quote/code skipped, focus/Enter/Escape passed, 2 screenshots (1280×800)`,
+    `PASS ${target}: ${marks} terms marked, quote/code skipped, hover/Escape passed, 2 screenshots (1280×800)`,
   );
 } finally {
   await context.close();

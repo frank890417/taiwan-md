@@ -1,14 +1,18 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { dictionary } from './dictionary.mjs';
+import { dictionary, extraExceptions } from './dictionary.mjs';
 import { storeArtwork } from './store-artwork.mjs';
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)));
 const { total, rules } = await dictionary();
 if (!rules.length) throw Error('詞庫沒有偵測規則');
 const phrases = rules
-  .filter((r) => r.replace && !r.exceptions.length)
+  .filter(
+    (r) =>
+      r.replace &&
+      r.exceptions.length === (extraExceptions[r.from]?.length ?? 0),
+  )
   .map((r) => ['tw' + r.from, r.to]);
 await mkdir('packages', { recursive: true });
 await writeFile(
@@ -33,7 +37,7 @@ const icons = await storeArtwork();
 const manifest = {
   manifest_version: 3,
   name: '__MSG_extensionName__',
-  version: '1.0.0',
+  version: '1.0.1',
   description: '__MSG_extensionDescription__',
   default_locale: 'zh_TW',
   homepage_url: 'https://taiwan.md/terminology/extension/',
@@ -46,6 +50,7 @@ const manifest = {
     {
       matches: ['http://*/*', 'https://*/*'],
       js: ['rules.js', 'engine.js', 'reader.js'],
+      css: ['reader.css'],
     },
   ],
 };
@@ -76,7 +81,7 @@ for (const target of ['chromium', 'edge', 'firefox']) {
             },
           },
         }
-      : manifest;
+      : { ...manifest, minimum_chrome_version: '105' };
   const out = 'build/' + target;
   const files = {
     'manifest.json': JSON.stringify(targetManifest, null, 2),
@@ -88,6 +93,7 @@ for (const target of ['chromium', 'edge', 'firefox']) {
   for (const name of [
     'engine.js',
     'reader.js',
+    'reader.css',
     'popup.html',
     'popup.css',
     'popup.js',

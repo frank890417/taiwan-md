@@ -63,3 +63,13 @@ a {
   color: #075942;
   font-weight: bold;
 }
+#terms {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  max-height: 150px;
+  overflow: auto;
+}
+#terms li {
+  padding: 3px 0;
+}

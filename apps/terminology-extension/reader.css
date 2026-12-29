@@ -1,0 +1,13 @@
+/* 用 Custom Highlight 畫標示，不在網頁裡插入任何元素。 */
+::highlight(twmd-swap) {
+  background-color: #ffd66755;
+  text-decoration: underline 2px solid #c18a22;
+}
+::highlight(twmd-context) {
+  background-color: #ffd66755;
+  text-decoration: underline 2px dotted #c18a22;
+}
+::highlight(twmd-changed) {
+  background-color: #66d7b455;
+  text-decoration: underline 2px solid #16876b;
+}
