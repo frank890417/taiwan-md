@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T08:46:35+08:00",
-    "zhCommitHead": "89f4b887b9",
-    "totalZh": 1545,
+    "lastUpdated": "2026-12-29T09:14:50+08:00",
+    "zhCommitHead": "be3355a2b4",
+    "totalZh": 1547,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1545,
-        "fresh": 1051,
-        "stale": 252,
-        "metadata_stale": 28,
-        "missing": 214,
+        "total_zh": 1547,
+        "fresh": 1042,
+        "stale": 260,
+        "metadata_stale": 29,
+        "missing": 216,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1545,
-        "fresh": 1050,
-        "stale": 252,
-        "metadata_stale": 35,
-        "missing": 208,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1545,
-        "fresh": 1048,
-        "stale": 257,
-        "metadata_stale": 31,
-        "missing": 209,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1545,
-        "fresh": 1035,
-        "stale": 272,
-        "metadata_stale": 27,
-        "missing": 211,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1545,
-        "fresh": 1027,
-        "stale": 276,
-        "metadata_stale": 29,
-        "missing": 213,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1545,
-        "fresh": 1046,
-        "stale": 262,
-        "metadata_stale": 24,
-        "missing": 213,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1545,
-        "fresh": 1036,
-        "stale": 264,
-        "metadata_stale": 36,
-        "missing": 209,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1545,
-        "fresh": 1057,
-        "stale": 252,
-        "metadata_stale": 26,
+        "total_zh": 1547,
+        "fresh": 1039,
+        "stale": 260,
+        "metadata_stale": 38,
         "missing": 210,
         "orphan": 0
       },
-      "hi": {
-        "total_zh": 1545,
-        "fresh": 1018,
-        "stale": 285,
-        "metadata_stale": 33,
+      "ko": {
+        "total_zh": 1547,
+        "fresh": 1040,
+        "stale": 264,
+        "metadata_stale": 32,
+        "missing": 211,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1547,
+        "fresh": 1032,
+        "stale": 278,
+        "metadata_stale": 28,
         "missing": 209,
         "orphan": 0
       },
-      "ar": {
-        "total_zh": 1545,
-        "fresh": 1014,
-        "stale": 292,
-        "metadata_stale": 26,
-        "missing": 213,
+      "fr": {
+        "total_zh": 1547,
+        "fresh": 1020,
+        "stale": 282,
+        "metadata_stale": 30,
+        "missing": 215,
         "orphan": 0
       },
-      "ru": {
-        "total_zh": 1545,
-        "fresh": 1033,
-        "stale": 275,
-        "metadata_stale": 25,
+      "vi": {
+        "total_zh": 1547,
+        "fresh": 1038,
+        "stale": 268,
+        "metadata_stale": 26,
+        "missing": 215,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1547,
+        "fresh": 1029,
+        "stale": 271,
+        "metadata_stale": 37,
+        "missing": 210,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1547,
+        "fresh": 1049,
+        "stale": 259,
+        "metadata_stale": 27,
         "missing": 212,
         "orphan": 0
       },
+      "hi": {
+        "total_zh": 1547,
+        "fresh": 1013,
+        "stale": 290,
+        "metadata_stale": 34,
+        "missing": 210,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1547,
+        "fresh": 1006,
+        "stale": 299,
+        "metadata_stale": 27,
+        "missing": 215,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1547,
+        "fresh": 1025,
+        "stale": 282,
+        "metadata_stale": 26,
+        "missing": 214,
+        "orphan": 0
+      },
       "de": {
-        "total_zh": 1545,
-        "fresh": 997,
-        "stale": 278,
-        "metadata_stale": 57,
-        "missing": 213,
+        "total_zh": 1547,
+        "fresh": 991,
+        "stale": 284,
+        "metadata_stale": 58,
+        "missing": 214,
         "orphan": 0
       },
       "th": {
-        "total_zh": 1545,
+        "total_zh": 1547,
         "fresh": 4,
         "stale": 0,
         "metadata_stale": 0,
-        "missing": 1541,
+        "missing": 1543,
         "orphan": 0
       }
     },
@@ -397,8 +397,8 @@
           "sourceContentHash": "sha256:e1bc3aa8197e4184",
           "sourceBodyHash": "sha256:c0bd2cc77ca9d51c",
           "translatedAt": "2026-12-16T06:33:30.626372+00:00",
-          "translationLastCommit": "65c95c1b",
-          "translationLastModified": "2026-12-16T15:01:27+08:00",
+          "translationLastCommit": "3831b168",
+          "translationLastModified": "2026-12-28T12:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 26084,
@@ -414,11 +414,11 @@
           "sourceContentHash": "sha256:e1bc3aa8197e4184",
           "sourceBodyHash": "sha256:c0bd2cc77ca9d51c",
           "translatedAt": "2026-12-16T05:49:02.455879+00:00",
-          "translationLastCommit": "79d310dd",
-          "translationLastModified": "2026-12-16T14:12:01+08:00",
+          "translationLastCommit": "3831b168",
+          "translationLastModified": "2026-12-28T12:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 29725,
+          "bytes": 29726,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -431,11 +431,11 @@
           "sourceContentHash": "sha256:e1bc3aa8197e4184",
           "sourceBodyHash": "sha256:c0bd2cc77ca9d51c",
           "translatedAt": "2026-12-16T06:34:14.125021+00:00",
-          "translationLastCommit": "d8dc905e",
-          "translationLastModified": "2026-12-16T15:31:20+08:00",
+          "translationLastCommit": "3831b168",
+          "translationLastModified": "2026-12-28T12:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 31148,
+          "bytes": 31149,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -448,11 +448,11 @@
           "sourceContentHash": "sha256:e1bc3aa8197e4184",
           "sourceBodyHash": "sha256:c0bd2cc77ca9d51c",
           "translatedAt": "2026-12-16T06:24:36.001523+00:00",
-          "translationLastCommit": "66a7430b",
-          "translationLastModified": "2026-12-16T14:58:26+08:00",
+          "translationLastCommit": "3831b168",
+          "translationLastModified": "2026-12-28T12:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 24377,
+          "bytes": 24378,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -465,11 +465,11 @@
           "sourceContentHash": "sha256:e1bc3aa8197e4184",
           "sourceBodyHash": "sha256:c0bd2cc77ca9d51c",
           "translatedAt": "2026-12-16T05:49:29.297210+00:00",
-          "translationLastCommit": "8ea8b101",
-          "translationLastModified": "2026-12-16T14:25:41+08:00",
+          "translationLastCommit": "3831b168",
+          "translationLastModified": "2026-12-28T12:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 38,
-          "bytes": 33247,
+          "bytes": 33248,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -14069,10 +14069,10 @@
     },
     "Economy/遊艇王國高雄如何造出全球富豪的船.md": {
       "zh": {
-        "lastCommit": "160fabca",
-        "lastModified": "2026-12-28T14:11:37+08:00",
-        "contentHash": "sha256:9dfee08c330b6d30",
-        "bodyHash": "sha256:10bb61400fb1d421"
+        "lastCommit": "9f5df75e",
+        "lastModified": "2026-12-28T14:50:21+08:00",
+        "contentHash": "sha256:78d9b2e669cbe59b",
+        "bodyHash": "sha256:4ae5c50ff758dccb"
       },
       "translations": {
         "en": {
@@ -14092,8 +14092,8 @@
           "bytes": 50651,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→35)"
         },
         "ko": {
           "path": "ko/Economy/kaohsiung-yacht-industry.md",
@@ -14109,8 +14109,8 @@
           "bytes": 46948,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→35)"
         },
         "es": {
           "status": "missing"
@@ -14132,8 +14132,8 @@
           "bytes": 61594,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→35)"
         },
         "id": {
           "path": "id/Economy/kaohsiung-yacht-industry.md",
@@ -14149,8 +14149,8 @@
           "bytes": 49621,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→35)"
         },
         "pt": {
           "status": "missing"
@@ -23636,10 +23636,10 @@
     },
     "Economy/外貿協會.md": {
       "zh": {
-        "lastCommit": "992850ce",
-        "lastModified": "2026-12-24T15:16:36+08:00",
-        "contentHash": "sha256:2dd425059c37831b",
-        "bodyHash": "sha256:d9d9cac8d23daf7d"
+        "lastCommit": "0f09bfd3",
+        "lastModified": "2026-12-28T12:47:45+08:00",
+        "contentHash": "sha256:5945efbd925616b0",
+        "bodyHash": "sha256:d6888eee7d990965"
       },
       "translations": {
         "en": {
@@ -23652,7 +23652,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taitra.md",
+          "translatedFrom": "Economy/外貿協會.md",
+          "sourceCommitSha": "0f09bfd362",
+          "sourceContentHash": "sha256:5945efbd925616b0",
+          "sourceBodyHash": "sha256:d6888eee7d990965",
+          "translatedAt": "2026-12-28T04:45:04Z",
+          "translationLastCommit": "b1f24350",
+          "translationLastModified": "2026-12-28T12:49:19+08:00",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 16598,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -23976,13 +23990,41 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Economy/mango-diplomacy.md",
+          "translatedFrom": "Economy/芒果外交水果如何變成國際籌碼.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:6facdb720ca0280c",
+          "sourceBodyHash": "sha256:daf945d3f5a06544",
+          "translatedAt": "2026-12-29T00:46:56.548236+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 48143,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/mango-diplomacy.md",
+          "translatedFrom": "Economy/芒果外交水果如何變成國際籌碼.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:6facdb720ca0280c",
+          "sourceBodyHash": "sha256:daf945d3f5a06544",
+          "translatedAt": "2026-12-29T01:04:58.487583+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 104180,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -26289,10 +26331,10 @@
     },
     "Economy/台灣動態設計產業.md": {
       "zh": {
-        "lastCommit": "a228c1f6",
-        "lastModified": "2026-12-24T15:20:29+08:00",
-        "contentHash": "sha256:2e01c52e690ea6b9",
-        "bodyHash": "sha256:676c28cc9e2405d5"
+        "lastCommit": "12cbfcf7",
+        "lastModified": "2026-12-28T12:30:31+08:00",
+        "contentHash": "sha256:b161d26590f8aeba",
+        "bodyHash": "sha256:8dd332121d3d61e5"
       },
       "translations": {
         "en": {
@@ -26305,7 +26347,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-motion-design-industry.md",
+          "translatedFrom": "Economy/台灣動態設計產業.md",
+          "sourceCommitSha": "12cbfcf79b",
+          "sourceContentHash": "sha256:b161d26590f8aeba",
+          "sourceBodyHash": "sha256:8dd332121d3d61e5",
+          "translatedAt": "2026-12-28T04:31:46Z",
+          "translationLastCommit": "500bfa2f",
+          "translationLastModified": "2026-12-28T12:33:25+08:00",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 14212,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -26322,15 +26378,15 @@
         "hi": {
           "path": "hi/Economy/taiwan-motion-design-industry.md",
           "translatedFrom": "Economy/台灣動態設計產業.md",
-          "sourceCommitSha": "a228c1f69a",
-          "sourceContentHash": "sha256:2e01c52e690ea6b9",
-          "sourceBodyHash": "sha256:676c28cc9e2405d5",
-          "translatedAt": "2026-12-25T09:05:30+08:00",
-          "translationLastCommit": "296ce055",
-          "translationLastModified": "2026-12-26T14:03:05+08:00",
+          "sourceCommitSha": "12cbfcf79b",
+          "sourceContentHash": "sha256:b161d26590f8aeba",
+          "sourceBodyHash": "sha256:8dd332121d3d61e5",
+          "translatedAt": "2026-12-28T04:31:46Z",
+          "translationLastCommit": "500bfa2f",
+          "translationLastModified": "2026-12-28T12:33:25+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 32696,
+          "footnoteDefs": 14,
+          "bytes": 33220,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28608,24 +28664,24 @@
     },
     "Economy/博客來.md": {
       "zh": {
-        "lastCommit": "5e15a7d9",
-        "lastModified": "2026-08-07T08:53:18+08:00",
-        "contentHash": "sha256:204a3cf0ff763d30",
+        "lastCommit": "5adc203b",
+        "lastModified": "2026-12-28T12:14:35+08:00",
+        "contentHash": "sha256:0fe0aaeefa7c26b6",
         "bodyHash": "sha256:70cf0c01c1c3b9f1"
       },
       "translations": {
         "en": {
           "path": "en/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T10:51:39+08:00",
-          "translationLastCommit": "7d418dbc",
-          "translationLastModified": "2026-08-09T18:44:47+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 14318,
+          "bytes": 14323,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28638,28 +28694,30 @@
           "sourceContentHash": "sha256:5bead514abf0635b",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-10T02:07:09.674130+00:00",
-          "translationLastCommit": "5662fa47",
-          "translationLastModified": "2026-10-10T23:40:42+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 15670,
+          "bytes": 15674,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T10:51:40+08:00",
-          "translationLastCommit": "c84fa685",
-          "translationLastModified": "2026-12-25T14:34:19+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 14617,
+          "bytes": 14622,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28668,15 +28726,15 @@
         "es": {
           "path": "es/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T10:51:39+08:00",
-          "translationLastCommit": "c84fa685",
-          "translationLastModified": "2026-12-25T14:34:19+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 15766,
+          "bytes": 15771,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28685,15 +28743,15 @@
         "fr": {
           "path": "fr/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T10:51:40+08:00",
-          "translationLastCommit": "f81038c9",
-          "translationLastModified": "2026-08-09T18:33:41+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 14911,
+          "bytes": 14916,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28702,15 +28760,15 @@
         "vi": {
           "path": "vi/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T08:07:25+08:00",
-          "translationLastCommit": "a3ec9a54",
-          "translationLastModified": "2026-10-10T23:43:08+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 18920,
+          "bytes": 18925,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28723,28 +28781,30 @@
           "sourceContentHash": "sha256:5bead514abf0635b",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T07:44:42.876068+00:00",
-          "translationLastCommit": "ab72f06d",
-          "translationLastModified": "2026-10-10T23:41:59+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 14183,
+          "bytes": 14187,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T15:02:43+08:00",
-          "translationLastCommit": "2a13170e",
-          "translationLastModified": "2026-10-10T23:18:58+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 15166,
+          "bytes": 15171,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28753,15 +28813,15 @@
         "hi": {
           "path": "hi/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-10T09:48:23+08:00",
-          "translationLastCommit": "0e249950",
-          "translationLastModified": "2026-10-10T23:16:36+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 30617,
+          "bytes": 30622,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28770,15 +28830,15 @@
         "ar": {
           "path": "ar/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-10T09:48:24+08:00",
-          "translationLastCommit": "f1daf600",
-          "translationLastModified": "2026-10-10T23:14:31+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 20885,
+          "bytes": 20890,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28787,15 +28847,15 @@
         "ru": {
           "path": "ru/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-08-09T15:02:45+08:00",
-          "translationLastCommit": "7d2147b6",
-          "translationLastModified": "2026-10-10T23:19:55+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 24572,
+          "bytes": 24577,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -28804,15 +28864,15 @@
         "de": {
           "path": "de/Economy/books-com-tw.md",
           "translatedFrom": "Economy/博客來.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:204a3cf0ff763d30",
+          "sourceCommitSha": "5adc203bb1",
+          "sourceContentHash": "sha256:0fe0aaeefa7c26b6",
           "sourceBodyHash": "sha256:70cf0c01c1c3b9f1",
           "translatedAt": "2026-09-12T19:24:15+08:00",
-          "translationLastCommit": "77172bdf",
-          "translationLastModified": "2026-10-10T23:15:27+08:00",
+          "translationLastCommit": "d88c3a70",
+          "translationLastModified": "2026-12-28T12:14:36+08:00",
           "inferred": false,
           "footnoteDefs": 4,
-          "bytes": 14848,
+          "bytes": 14853,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -29815,10 +29875,10 @@
     },
     "Economy/台灣科技展覽版圖.md": {
       "zh": {
-        "lastCommit": "992850ce",
-        "lastModified": "2026-12-24T15:16:36+08:00",
-        "contentHash": "sha256:9d04355285efffc0",
-        "bodyHash": "sha256:38d16c3efcee13df"
+        "lastCommit": "1f1277bd",
+        "lastModified": "2026-12-29T09:06:14+08:00",
+        "contentHash": "sha256:e452ec147e7be5e1",
+        "bodyHash": "sha256:f8cebd3d17fab4f5"
       },
       "translations": {
         "en": {
@@ -29831,7 +29891,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/taiwan-tech-trade-shows.md",
+          "translatedFrom": "Economy/台灣科技展覽版圖.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:e452ec147e7be5e1",
+          "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
+          "translatedAt": "2026-12-28T04:15:50Z",
+          "translationLastCommit": "366476a9",
+          "translationLastModified": "2026-12-29T09:09:22+08:00",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 15827,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -32089,11 +32163,11 @@
           "sourceContentHash": "sha256:e317c3018b82f2b6",
           "sourceBodyHash": "sha256:bbf79206e74e0a59",
           "translatedAt": "2026-11-18T16:54:43.409569+00:00",
-          "translationLastCommit": "aca1a6f8",
-          "translationLastModified": "2026-11-19T01:50:34+08:00",
+          "translationLastCommit": "3aa6cc56",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 33962,
+          "bytes": 33972,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -32899,8 +32973,8 @@
           "sourceContentHash": "sha256:a1c39e0e556f1367",
           "sourceBodyHash": "sha256:6e0b218678e38174",
           "translatedAt": "2026-12-28T23:00:13.638652+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6fb59a29",
+          "translationLastModified": "2026-12-29T08:46:36+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 52461,
@@ -46228,10 +46302,10 @@
     },
     "Technology/半導體產業.md": {
       "zh": {
-        "lastCommit": "ad004df0",
-        "lastModified": "2026-12-23T18:45:11+08:00",
-        "contentHash": "sha256:927a146c79efb9ca",
-        "bodyHash": "sha256:c43cd393e53bbd53"
+        "lastCommit": "0b0ee0b9",
+        "lastModified": "2026-12-28T17:12:32+08:00",
+        "contentHash": "sha256:5026a7e88c3ceea1",
+        "bodyHash": "sha256:213dadb06eb54e37"
       },
       "translations": {
         "en": {
@@ -46367,8 +46441,10 @@
           "bytes": 65107,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "hi": {
           "path": "hi/Technology/taiwan-semiconductor-industry.md",
@@ -46401,8 +46477,10 @@
           "bytes": 93171,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "ru": {
           "path": "ru/Technology/taiwan-semiconductor-industry.md",
@@ -47630,10 +47708,10 @@
     },
     "Technology/海底電纜.md": {
       "zh": {
-        "lastCommit": "d37ecb07",
-        "lastModified": "2026-12-23T18:53:40+08:00",
-        "contentHash": "sha256:121953198bcb8a9e",
-        "bodyHash": "sha256:3d42c74e703bf4e0"
+        "lastCommit": "1f1277bd",
+        "lastModified": "2026-12-29T09:06:14+08:00",
+        "contentHash": "sha256:fdee96d38afd0706",
+        "bodyHash": "sha256:16ec0020047f62de"
       },
       "translations": {
         "en": {
@@ -47650,8 +47728,8 @@
           "bytes": 44318,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ja": {
           "path": "ja/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47667,8 +47745,8 @@
           "bytes": 51538,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ko": {
           "path": "ko/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47684,8 +47762,8 @@
           "bytes": 46951,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "es": {
           "path": "es/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47701,8 +47779,8 @@
           "bytes": 49637,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "fr": {
           "path": "fr/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47718,8 +47796,8 @@
           "bytes": 51974,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "vi": {
           "path": "vi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47735,8 +47813,8 @@
           "bytes": 56094,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "id": {
           "path": "id/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47752,8 +47830,8 @@
           "bytes": 46816,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "pt": {
           "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47769,8 +47847,8 @@
           "bytes": 48014,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "hi": {
           "path": "hi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47786,8 +47864,8 @@
           "bytes": 99097,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ar": {
           "path": "ar/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47803,8 +47881,8 @@
           "bytes": 66142,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ru": {
           "path": "ru/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47820,8 +47898,8 @@
           "bytes": 77108,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "de": {
           "path": "de/Technology/submarine-cables-taiwan-lifeline.md",
@@ -47837,8 +47915,8 @@
           "bytes": 49782,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "th": {
           "status": "missing"
@@ -49005,10 +49083,10 @@
     },
     "Art/沉浸式展覽與大型投影.md": {
       "zh": {
-        "lastCommit": "a228c1f6",
-        "lastModified": "2026-12-24T15:20:29+08:00",
-        "contentHash": "sha256:bd511dae4b8cf145",
-        "bodyHash": "sha256:726135302527ce35"
+        "lastCommit": "b99c69dd",
+        "lastModified": "2026-12-28T14:53:01+08:00",
+        "contentHash": "sha256:34387b9708349363",
+        "bodyHash": "sha256:9cbb289e9f050be7"
       },
       "translations": {
         "en": {
@@ -49021,7 +49099,21 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddf",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-28T06:49:45Z",
+          "translationLastCommit": "f66257cb",
+          "translationLastModified": "2026-12-28T14:53:01+08:00",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 19518,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -49055,8 +49147,8 @@
           "bytes": 28693,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "de": {
           "status": "missing"
@@ -52873,11 +52965,11 @@
           "sourceContentHash": "sha256:bdbd3b4bd7b92f6f",
           "sourceBodyHash": "sha256:73677097e994ebdd",
           "translatedAt": "2026-12-28T02:51:58.032735+00:00",
-          "translationLastCommit": "9f96a22a",
-          "translationLastModified": "2026-12-28T12:35:58+08:00",
+          "translationLastCommit": "472c23d2",
+          "translationLastModified": "2026-12-28T14:47:49+08:00",
           "inferred": false,
           "footnoteDefs": 89,
-          "bytes": 58857,
+          "bytes": 58870,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -58111,15 +58203,15 @@
           "sourceContentHash": "sha256:bfb2a15605b728f2",
           "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
           "translatedAt": "2026-12-23T00:00:02.097668+00:00",
-          "translationLastCommit": "329452aa",
-          "translationLastModified": "2026-12-27T09:14:38+08:00",
+          "translationLastCommit": "ebe0f72a",
+          "translationLastModified": "2026-12-28T12:46:13+08:00",
           "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 27610,
+          "footnoteDefs": 9,
+          "bytes": 27776,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (51→8)"
+          "reason": "footnote-loss (51→9)"
         },
         "ja": {
           "path": "ja/Art/taiwanese-architecture.md",
@@ -58179,15 +58271,15 @@
           "sourceContentHash": "sha256:bfb2a15605b728f2",
           "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
           "translatedAt": "2026-12-23T00:06:17.507212+00:00",
-          "translationLastCommit": "eda863f1",
-          "translationLastModified": "2026-12-23T10:15:36+08:00",
+          "translationLastCommit": "ebe0f72a",
+          "translationLastModified": "2026-12-28T12:46:13+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 29672,
+          "footnoteDefs": 1,
+          "bytes": 29981,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (51→0)"
+          "reason": "footnote-loss (51→1)"
         },
         "vi": {
           "path": "vi/Art/taiwanese-architecture.md",
@@ -58247,15 +58339,15 @@
           "sourceContentHash": "sha256:bfb2a15605b728f2",
           "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
           "translatedAt": "2026-12-23T00:08:27.860483+00:00",
-          "translationLastCommit": "c9b3ed7a",
-          "translationLastModified": "2026-12-23T09:37:16+08:00",
+          "translationLastCommit": "ebe0f72a",
+          "translationLastModified": "2026-12-28T12:46:13+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 63725,
+          "footnoteDefs": 1,
+          "bytes": 64022,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (51→0)"
+          "reason": "footnote-loss (51→1)"
         },
         "ar": {
           "path": "ar/Art/taiwanese-architecture.md",
@@ -58264,15 +58356,15 @@
           "sourceContentHash": "sha256:bfb2a15605b728f2",
           "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
           "translatedAt": "2026-12-22T23:51:27.138678+00:00",
-          "translationLastCommit": "3caab269",
-          "translationLastModified": "2026-12-23T07:51:47+08:00",
+          "translationLastCommit": "ebe0f72a",
+          "translationLastModified": "2026-12-28T12:46:13+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 37638,
+          "footnoteDefs": 1,
+          "bytes": 37992,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (51→0)"
+          "reason": "footnote-loss (51→1)"
         },
         "ru": {
           "path": "ru/Art/taiwanese-architecture.md",
@@ -67188,10 +67280,10 @@
     },
     "Lifestyle/戰鬥陀螺.md": {
       "zh": {
-        "lastCommit": "a63cd734",
-        "lastModified": "2026-11-03T08:58:25+08:00",
-        "contentHash": "sha256:91aa52253afb126e",
-        "bodyHash": "sha256:2c69a76b1198a9c8"
+        "lastCommit": "1f1277bd",
+        "lastModified": "2026-12-29T09:06:14+08:00",
+        "contentHash": "sha256:86c109f85b4f07f3",
+        "bodyHash": "sha256:88f9305930424833"
       },
       "translations": {
         "en": {
@@ -67208,8 +67300,8 @@
           "bytes": 17640,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "ja": {
           "path": "ja/Lifestyle/beyblade-in-taiwan.md",
@@ -67225,8 +67317,8 @@
           "bytes": 20206,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "ko": {
           "path": "ko/Lifestyle/beyblade-in-taiwan.md",
@@ -67242,8 +67334,8 @@
           "bytes": 19093,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "es": {
           "path": "es/Lifestyle/beyblade-in-taiwan.md",
@@ -67259,8 +67351,8 @@
           "bytes": 19605,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "fr": {
           "path": "fr/Lifestyle/beyblade-in-taiwan.md",
@@ -67276,8 +67368,8 @@
           "bytes": 20174,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "vi": {
           "path": "vi/Lifestyle/beyblade-in-taiwan.md",
@@ -67293,8 +67385,8 @@
           "bytes": 23607,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "id": {
           "path": "id/Lifestyle/beyblade-in-taiwan.md",
@@ -67310,8 +67402,8 @@
           "bytes": 20303,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "pt": {
           "path": "pt/Lifestyle/beyblade-in-taiwan.md",
@@ -67327,8 +67419,8 @@
           "bytes": 17824,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "hi": {
           "path": "hi/Lifestyle/beyblade-in-taiwan.md",
@@ -67344,8 +67436,8 @@
           "bytes": 36869,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "ar": {
           "path": "ar/Lifestyle/beyblade-in-taiwan.md",
@@ -67361,8 +67453,8 @@
           "bytes": 25736,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "ru": {
           "path": "ru/Lifestyle/beyblade-in-taiwan.md",
@@ -67378,8 +67470,8 @@
           "bytes": 28452,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "de": {
           "path": "de/Lifestyle/beyblade-in-taiwan.md",
@@ -67395,8 +67487,8 @@
           "bytes": 19455,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→0)"
         },
         "th": {
           "status": "missing"
@@ -77916,10 +78008,10 @@
     },
     "Society/台灣與核能的討論.md": {
       "zh": {
-        "lastCommit": "eb64cdb8",
-        "lastModified": "2026-12-23T13:49:13+08:00",
-        "contentHash": "sha256:147407ceb406fcdd",
-        "bodyHash": "sha256:7222edec6e1ea830"
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:00cc010ae34e4cce",
+        "bodyHash": "sha256:81aa71e47509ba41"
       },
       "translations": {
         "en": {
@@ -77929,11 +78021,11 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-08T23:00:05.640992+00:00",
-          "translationLastCommit": "0cf8a2a3",
-          "translationLastModified": "2026-12-09T07:53:23+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 92786,
+          "bytes": 92797,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -77946,15 +78038,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-23T12:58:32.476713+00:00",
-          "translationLastCommit": "78a37242",
-          "translationLastModified": "2026-12-23T22:49:14+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 112917,
+          "bytes": 112928,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Society/taiwan-nuclear-debate.md",
@@ -77963,11 +78057,11 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-04T22:59:25.265851+00:00",
-          "translationLastCommit": "b9c72799",
-          "translationLastModified": "2026-12-26T21:05:49+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 93056,
+          "bytes": 93067,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -77980,15 +78074,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-24T19:56:04.432839+00:00",
-          "translationLastCommit": "cb4cd0db",
-          "translationLastModified": "2026-12-25T04:19:37+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 119865,
+          "bytes": 119876,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Society/taiwan-nuclear-debate.md",
@@ -77997,15 +78093,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-23T20:09:32.296549+00:00",
-          "translationLastCommit": "0ed276b1",
-          "translationLastModified": "2026-12-24T06:00:36+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 120456,
+          "bytes": 120467,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Society/taiwan-nuclear-debate.md",
@@ -78014,11 +78112,11 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-06T00:21:46.285087+00:00",
-          "translationLastCommit": "c61ded26",
-          "translationLastModified": "2026-12-06T09:21:25+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 124987,
+          "bytes": 124998,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -78031,15 +78129,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-23T20:29:10.846762+00:00",
-          "translationLastCommit": "79d0e8fa",
-          "translationLastModified": "2026-12-24T06:23:15+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 110815,
+          "bytes": 110826,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Society/taiwan-nuclear-debate.md",
@@ -78048,11 +78148,11 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-04T22:10:21.040724+00:00",
-          "translationLastCommit": "988c2f0b",
-          "translationLastModified": "2026-12-05T06:25:01+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 100095,
+          "bytes": 100106,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -78065,11 +78165,11 @@
           "sourceContentHash": "sha256:d55f1999b7d617ed",
           "sourceBodyHash": "sha256:583eba1885d17bb8",
           "translatedAt": "2026-12-07T07:19:20.329246+00:00",
-          "translationLastCommit": "7da7fbf1",
-          "translationLastModified": "2026-12-07T17:11:35+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 72,
-          "bytes": 187132,
+          "bytes": 187143,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -78082,15 +78182,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-24T15:15:02.130030+00:00",
-          "translationLastCommit": "c66016e4",
-          "translationLastModified": "2026-12-25T01:07:00+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 156660,
+          "bytes": 156671,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Society/taiwan-nuclear-debate.md",
@@ -78099,15 +78201,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-23T21:03:54.934837+00:00",
-          "translationLastCommit": "3e54e0bf",
-          "translationLastModified": "2026-12-24T07:00:08+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 184191,
+          "bytes": 184202,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Society/taiwan-nuclear-debate.md",
@@ -78116,15 +78220,17 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-24T23:32:53.251726+00:00",
-          "translationLastCommit": "1efe9139",
-          "translationLastModified": "2026-12-25T07:51:55+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 85,
-          "bytes": 117902,
+          "bytes": 117913,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "th": {
           "status": "missing"
@@ -85730,10 +85836,10 @@
     },
     "Society/2025雙北世界壯年運動會第二次上場.md": {
       "zh": {
-        "lastCommit": "160fabca",
-        "lastModified": "2026-12-28T14:11:37+08:00",
-        "contentHash": "sha256:e8d5f646fb909f30",
-        "bodyHash": "sha256:b737fefdd71774ab"
+        "lastCommit": "1f1277bd",
+        "lastModified": "2026-12-29T09:06:14+08:00",
+        "contentHash": "sha256:ee901a58f3c47f56",
+        "bodyHash": "sha256:3fc27613fd715960"
       },
       "translations": {
         "en": {
@@ -87185,11 +87291,11 @@
           "sourceContentHash": "sha256:672f8b4df1c422b7",
           "sourceBodyHash": "sha256:ff708086fed4d9aa",
           "translatedAt": "2026-09-19T14:46:13.939211+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "4588e84d",
+          "translationLastModified": "2026-12-28T14:48:55+08:00",
           "inferred": false,
           "footnoteDefs": 43,
-          "bytes": 52272,
+          "bytes": 52231,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -96463,6 +96569,55 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/揮汗有禮.md": {
+      "zh": {
+        "lastCommit": "1f1277bd",
+        "lastModified": "2026-12-29T09:06:14+08:00",
+        "contentHash": "sha256:73d15250a3875f47",
+        "bodyHash": "sha256:44aa885d6e21913c"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"
@@ -113943,6 +114098,55 @@
         }
       }
     },
+    "Nature/台灣的落羽松.md": {
+      "zh": {
+        "lastCommit": "e7c12170",
+        "lastModified": "2026-12-28T04:07:07+00:00",
+        "contentHash": "sha256:293aae3ab854a6a2",
+        "bodyHash": "sha256:385fd99f00a5c40c"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
     "Nature/特有種.md": {
       "zh": {
         "lastCommit": "e7af2969",
@@ -115551,9 +115755,9 @@
     },
     "Nature/福爾摩沙鳥類學.md": {
       "zh": {
-        "lastCommit": "fffa96c4",
-        "lastModified": "2026-12-27T00:36:52+08:00",
-        "contentHash": "sha256:50e5dbe981fddf85",
+        "lastCommit": "6872e197",
+        "lastModified": "2026-12-28T14:47:08+08:00",
+        "contentHash": "sha256:e7d5d8fdf2699e1c",
         "bodyHash": "sha256:44c9000276437d2c"
       },
       "translations": {
@@ -115571,8 +115775,10 @@
           "bytes": 26349,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "ja": {
           "path": "ja/Nature/the-ornithology-of-formosa.md",
@@ -115588,8 +115794,10 @@
           "bytes": 30170,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "ko": {
           "path": "ko/Nature/the-ornithology-of-formosa.md",
@@ -115598,15 +115806,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 29412,
+          "bytes": 29454,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "es": {
           "path": "es/Nature/the-ornithology-of-formosa.md",
@@ -115615,15 +115825,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 29267,
+          "bytes": 29309,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "fr": {
           "path": "fr/Nature/the-ornithology-of-formosa.md",
@@ -115632,15 +115844,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 29581,
+          "bytes": 29623,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "vi": {
           "path": "vi/Nature/the-ornithology-of-formosa.md",
@@ -115656,8 +115870,10 @@
           "bytes": 31397,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "id": {
           "path": "id/Nature/the-ornithology-of-formosa.md",
@@ -115666,15 +115882,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 27066,
+          "bytes": 27108,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "pt": {
           "path": "pt/Nature/the-ornithology-of-formosa.md",
@@ -115683,15 +115901,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 27549,
+          "bytes": 27591,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "hi": {
           "path": "hi/Nature/the-ornithology-of-formosa.md",
@@ -115700,15 +115920,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 55026,
+          "bytes": 55068,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "ar": {
           "path": "ar/Nature/the-ornithology-of-formosa.md",
@@ -115717,15 +115939,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 36935,
+          "bytes": 36977,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "ru": {
           "path": "ru/Nature/the-ornithology-of-formosa.md",
@@ -115734,15 +115958,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 40937,
+          "bytes": 40968,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "de": {
           "path": "de/Nature/the-ornithology-of-formosa.md",
@@ -115751,15 +115977,17 @@
           "sourceContentHash": "sha256:50e5dbe981fddf85",
           "sourceBodyHash": "sha256:44c9000276437d2c",
           "translatedAt": "2026-12-26T16:35:19.749141+00:00",
-          "translationLastCommit": "fd7583a0",
-          "translationLastModified": "2026-12-27T00:36:53+08:00",
+          "translationLastCommit": "6872e197",
+          "translationLastModified": "2026-12-28T14:47:08+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 27320,
+          "bytes": 27372,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -5"
         },
         "th": {
           "status": "missing"
@@ -117080,10 +117308,10 @@
     },
     "Politics/台灣公投制度.md": {
       "zh": {
-        "lastCommit": "857b5cae",
-        "lastModified": "2026-12-15T17:21:14+08:00",
-        "contentHash": "sha256:544dab997033189a",
-        "bodyHash": "sha256:85d978c739b4b76a"
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:6b1ac79288a716d5",
+        "bodyHash": "sha256:9a4cf950e5266c22"
       },
       "translations": {
         "en": {
@@ -117093,15 +117321,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:39:41.242596+00:00",
-          "translationLastCommit": "d9556690",
-          "translationLastModified": "2026-12-16T13:03:54+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20382,
+          "bytes": 20393,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Politics/taiwan-referendum-system.md",
@@ -117110,15 +117340,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:37:38.118827+00:00",
-          "translationLastCommit": "8223fe20",
-          "translationLastModified": "2026-12-16T12:59:50+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20955,
+          "bytes": 20966,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Politics/taiwan-referendum-system.md",
@@ -117127,15 +117359,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:43:56.763543+00:00",
-          "translationLastCommit": "57fc3bdb",
-          "translationLastModified": "2026-12-16T13:07:08+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 18781,
+          "bytes": 18792,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Politics/taiwan-referendum-system.md",
@@ -117144,15 +117378,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:44:11.218233+00:00",
-          "translationLastCommit": "5c39588c",
-          "translationLastModified": "2026-12-16T12:54:24+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20378,
+          "bytes": 20389,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Politics/taiwan-referendum-system.md",
@@ -117161,15 +117397,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:38:19.187395+00:00",
-          "translationLastCommit": "a524fd32",
-          "translationLastModified": "2026-12-16T13:11:43+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 19844,
+          "bytes": 19855,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Politics/taiwan-referendum-system.md",
@@ -117178,15 +117416,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T18:20:03.353254+00:00",
-          "translationLastCommit": "5bb53af9",
-          "translationLastModified": "2026-12-17T03:45:47+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25883,
+          "bytes": 25894,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Politics/taiwan-referendum-system.md",
@@ -117195,15 +117435,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T03:14:23.815070+00:00",
-          "translationLastCommit": "5a0d8b68",
-          "translationLastModified": "2026-12-16T11:43:38+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 21391,
+          "bytes": 21402,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Politics/taiwan-referendum-system.md",
@@ -117212,15 +117454,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:41:03.350453+00:00",
-          "translationLastCommit": "e820ddcd",
-          "translationLastModified": "2026-12-16T13:08:09+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 21161,
+          "bytes": 21172,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Politics/taiwan-referendum-system.md",
@@ -117229,15 +117473,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:39:00.106497+00:00",
-          "translationLastCommit": "0c20fecd",
-          "translationLastModified": "2026-12-16T13:15:24+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 41046,
+          "bytes": 41057,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Politics/taiwan-referendum-system.md",
@@ -117246,15 +117492,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:45:32.251692+00:00",
-          "translationLastCommit": "3607d488",
-          "translationLastModified": "2026-12-16T13:09:01+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 26017,
+          "bytes": 26028,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Politics/taiwan-referendum-system.md",
@@ -117263,15 +117511,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T04:45:13.228202+00:00",
-          "translationLastCommit": "fb096819",
-          "translationLastModified": "2026-12-16T12:58:31+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 32095,
+          "bytes": 32106,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Politics/taiwan-referendum-system.md",
@@ -117280,15 +117530,17 @@
           "sourceContentHash": "sha256:544dab997033189a",
           "sourceBodyHash": "sha256:85d978c739b4b76a",
           "translatedAt": "2026-12-16T03:27:08.442936+00:00",
-          "translationLastCommit": "37b1c192",
-          "translationLastModified": "2026-12-16T12:23:42+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 21546,
+          "bytes": 21557,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "th": {
           "status": "missing"
@@ -117540,211 +117792,189 @@
         "ja": {
           "path": "ja/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-05T07:30:22.035483+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 40070,
+          "bytes": 39431,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T03:31:58.478433+00:00",
-          "translationLastCommit": "f9b336ee",
-          "translationLastModified": "2026-11-19T13:07:17+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 33718,
+          "bytes": 33191,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T03:32:29.353197+00:00",
-          "translationLastCommit": "1ad042b1",
-          "translationLastModified": "2026-11-19T11:49:20+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 44475,
+          "bytes": 43570,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-05T18:53:45.205123+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 46779,
+          "bytes": 46064,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f04522",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-20T03:30:12.519203+00:00",
-          "translationLastCommit": "966f0e81",
-          "translationLastModified": "2026-11-20T13:01:13+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 44649,
+          "bytes": 43858,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T03:33:46.748386+00:00",
-          "translationLastCommit": "c1c009f2",
-          "translationLastModified": "2026-11-19T13:08:35+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 41830,
+          "bytes": 41048,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T05:46:31.296294+00:00",
-          "translationLastCommit": "b292c714",
-          "translationLastModified": "2026-11-19T14:14:13+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 42371,
+          "bytes": 41674,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f04522",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-20T04:57:38.294935+00:00",
-          "translationLastCommit": "15776d59",
-          "translationLastModified": "2026-11-20T13:42:44+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 90813,
+          "bytes": 88978,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f04522",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-20T00:35:10.016365+00:00",
-          "translationLastCommit": "885cfbcf",
-          "translationLastModified": "2026-11-20T10:18:37+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 57253,
+          "bytes": 56041,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T04:03:15.348839+00:00",
-          "translationLastCommit": "b83c1dd8",
-          "translationLastModified": "2026-11-19T12:56:41+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 71564,
+          "bytes": 70191,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/city-councilor-system-taiwan.md",
           "translatedFrom": "Politics/議員制度.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:00af5d0f37a777ff",
-          "sourceBodyHash": "sha256:9359ef48b07d6033",
-          "translatedAt": "2026-11-19T08:04:09.503307+00:00",
-          "translationLastCommit": "d7b64ea4",
-          "translationLastModified": "2026-11-19T17:35:05+08:00",
+          "sourceCommitSha": "b2af2e4871",
+          "sourceContentHash": "sha256:68e7b8c675a7fa25",
+          "sourceBodyHash": "sha256:946d96a92cca72d7",
+          "translatedAt": "2026-12-28T04:13:16+00:00",
+          "translationLastCommit": "3940c879",
+          "translationLastModified": "2026-12-28T12:14:27+08:00",
           "inferred": false,
           "footnoteDefs": 31,
-          "bytes": 44632,
+          "bytes": 43676,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -118653,11 +118883,11 @@
           "sourceContentHash": "sha256:529adc4e4a8cd340",
           "sourceBodyHash": "sha256:4dad7b27d2c04ae8",
           "translatedAt": "2026-08-02T14:36:49.531605+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 86325,
+          "bytes": 86336,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -118721,10 +118951,10 @@
     },
     "Politics/2026 台北市長選舉.md": {
       "zh": {
-        "lastCommit": "585ff664",
-        "lastModified": "2026-12-13T08:58:32+08:00",
-        "contentHash": "sha256:5ee08ef5ece0c6f2",
-        "bodyHash": "sha256:e251eb6f5210e07d"
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:ea49fb5a29bf42f8",
+        "bodyHash": "sha256:5df47ca6d4d6b685"
       },
       "translations": {
         "en": {
@@ -118734,15 +118964,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:17:54.195429+00:00",
-          "translationLastCommit": "7f1c5a40",
-          "translationLastModified": "2026-12-13T21:50:31+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 11542,
+          "bytes": 11553,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Politics/2026-taipei-mayoral-election.md",
@@ -118751,15 +118983,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T15:35:59.707075+00:00",
-          "translationLastCommit": "3bffc238",
-          "translationLastModified": "2026-12-14T01:07:20+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13651,
+          "bytes": 13662,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Politics/2026-taipei-mayoral-election.md",
@@ -118768,15 +119002,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:19:41.043568+00:00",
-          "translationLastCommit": "9d8a966b",
-          "translationLastModified": "2026-12-13T21:32:36+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 11915,
+          "bytes": 11926,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Politics/2026-taipei-mayoral-election.md",
@@ -118785,15 +119021,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:20:08.967688+00:00",
-          "translationLastCommit": "12382e78",
-          "translationLastModified": "2026-12-13T21:54:53+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 12716,
+          "bytes": 12727,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Politics/2026-taipei-mayoral-election.md",
@@ -118802,15 +119040,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T13:21:37.385523+00:00",
-          "translationLastCommit": "ad162098",
-          "translationLastModified": "2026-12-13T22:55:10+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13818,
+          "bytes": 13829,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Politics/2026-taipei-mayoral-election.md",
@@ -118819,15 +119059,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T15:38:37.761900+00:00",
-          "translationLastCommit": "4f8c0bcd",
-          "translationLastModified": "2026-12-14T01:12:38+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 17080,
+          "bytes": 17091,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Politics/2026-taipei-mayoral-election.md",
@@ -118836,15 +119078,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T14:06:38.164851+00:00",
-          "translationLastCommit": "eceb1ffb",
-          "translationLastModified": "2026-12-13T23:07:17+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 14443,
+          "bytes": 14454,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Politics/2026-taipei-mayoral-election.md",
@@ -118853,15 +119097,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T15:39:29.503822+00:00",
-          "translationLastCommit": "4237eb41",
-          "translationLastModified": "2026-12-14T01:12:56+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 12996,
+          "bytes": 13007,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Politics/2026-taipei-mayoral-election.md",
@@ -118870,15 +119116,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T16:33:12.323596+00:00",
-          "translationLastCommit": "5d5402f2",
-          "translationLastModified": "2026-12-14T02:05:53+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 24722,
+          "bytes": 24733,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Politics/2026-taipei-mayoral-election.md",
@@ -118887,15 +119135,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T16:35:01.865188+00:00",
-          "translationLastCommit": "5da54472",
-          "translationLastModified": "2026-12-14T01:30:08+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 19328,
+          "bytes": 19339,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Politics/2026-taipei-mayoral-election.md",
@@ -118904,15 +119154,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T15:40:02.305755+00:00",
-          "translationLastCommit": "1c0c4764",
-          "translationLastModified": "2026-12-13T23:53:52+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 18875,
+          "bytes": 18852,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Politics/2026-taipei-mayoral-election.md",
@@ -118921,15 +119173,17 @@
           "sourceContentHash": "sha256:5ee08ef5ece0c6f2",
           "sourceBodyHash": "sha256:e251eb6f5210e07d",
           "translatedAt": "2026-12-13T12:54:05.523054+00:00",
-          "translationLastCommit": "c74554bb",
-          "translationLastModified": "2026-12-13T20:56:18+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 13762,
+          "bytes": 13773,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "th": {
           "status": "missing"
@@ -118938,24 +119192,24 @@
     },
     "Politics/政治獻金透明度.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:8a7814971a9249c7",
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:d30a52fd806683c2",
         "bodyHash": "sha256:214c403ec0d7137c"
       },
       "translations": {
         "en": {
           "path": "en/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-11T00:35:00+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 28340,
+          "bytes": 28353,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -118964,15 +119218,15 @@
         "ja": {
           "path": "ja/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-11T00:35:00+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 31858,
+          "bytes": 31871,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -118981,15 +119235,15 @@
         "ko": {
           "path": "ko/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-11T00:35:00+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 29096,
+          "bytes": 29109,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -118998,15 +119252,15 @@
         "es": {
           "path": "es/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-11T00:35:00+08:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 32891,
+          "bytes": 32904,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119015,15 +119269,15 @@
         "fr": {
           "path": "fr/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-11T00:35:00+08:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 33818,
+          "bytes": 33831,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119043,21 +119297,23 @@
           "bytes": 35121,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-09-17T06:43:41+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 28353,
+          "bytes": 28366,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119066,15 +119322,15 @@
         "pt": {
           "path": "pt/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-28T06:15:59+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 29967,
+          "bytes": 29980,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119083,15 +119339,15 @@
         "hi": {
           "path": "hi/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-28T08:53:32+08:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 58805,
+          "bytes": 58818,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119100,15 +119356,15 @@
         "ar": {
           "path": "ar/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-29T03:36:25+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 40655,
+          "bytes": 40668,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119117,15 +119373,15 @@
         "ru": {
           "path": "ru/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-07-29T02:35:17+08:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 47516,
+          "bytes": 47529,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -119134,15 +119390,15 @@
         "de": {
           "path": "de/Politics/political-donation-transparency.md",
           "translatedFrom": "Politics/政治獻金透明度.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:8a7814971a9249c7",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:d30a52fd806683c2",
           "sourceBodyHash": "sha256:214c403ec0d7137c",
           "translatedAt": "2026-09-22T17:41:10+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 31248,
+          "bytes": 31261,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120047,24 +120303,24 @@
     },
     "Politics/投票權門檻歷史.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:eb0a0062b5494500",
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:79db6e0325eb869c",
         "bodyHash": "sha256:a759a5339dd81f4b"
       },
       "translations": {
         "en": {
           "path": "en/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-19T01:37:15+08:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 27657,
+          "bytes": 27670,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120084,21 +120340,23 @@
           "bytes": 28746,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-17T06:43:36+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 27465,
+          "bytes": 27478,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120107,15 +120365,15 @@
         "es": {
           "path": "es/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-18T00:53:02+08:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 31037,
+          "bytes": 31050,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120124,15 +120382,15 @@
         "fr": {
           "path": "fr/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-19T01:37:21+08:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 33278,
+          "bytes": 33291,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120141,15 +120399,15 @@
         "vi": {
           "path": "vi/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-22T14:22:25+08:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 34784,
+          "bytes": 34797,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120158,15 +120416,15 @@
         "id": {
           "path": "id/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-07-24T15:52:20+08:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 30256,
+          "bytes": 30269,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120175,15 +120433,15 @@
         "pt": {
           "path": "pt/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-07-31T22:46:19+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 30595,
+          "bytes": 30608,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120192,15 +120450,15 @@
         "hi": {
           "path": "hi/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-18T00:53:10+08:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 56384,
+          "bytes": 56397,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120209,15 +120467,15 @@
         "ar": {
           "path": "ar/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-23T11:48:01+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 39976,
+          "bytes": 39989,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120226,15 +120484,15 @@
         "ru": {
           "path": "ru/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-09T15:33:03+08:00",
-          "translationLastCommit": "95f6b359",
-          "translationLastModified": "2026-12-27T00:58:43+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 52755,
+          "bytes": 52768,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -120243,15 +120501,15 @@
         "de": {
           "path": "de/Politics/voting-rights-threshold-history.md",
           "translatedFrom": "Politics/投票權門檻歷史.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:eb0a0062b5494500",
+          "sourceCommitSha": "129f9fe0f7",
+          "sourceContentHash": "sha256:79db6e0325eb869c",
           "sourceBodyHash": "sha256:a759a5339dd81f4b",
           "translatedAt": "2026-09-23T08:41:09+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 29965,
+          "bytes": 29978,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -128123,11 +128381,11 @@
           "sourceContentHash": "sha256:0f94fabffc81dcbe",
           "sourceBodyHash": "sha256:98c1d70964e724cd",
           "translatedAt": "2026-12-28T04:47:47.437889+00:00",
-          "translationLastCommit": "d7fa2918",
-          "translationLastModified": "2026-12-28T14:36:07+08:00",
+          "translationLastCommit": "472c23d2",
+          "translationLastModified": "2026-12-28T14:47:49+08:00",
           "inferred": false,
           "footnoteDefs": 73,
-          "bytes": 56033,
+          "bytes": 56025,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -175459,11 +175717,11 @@
           "sourceContentHash": "sha256:a095996d9797f69b",
           "sourceBodyHash": "sha256:e51dd9f7a0df41eb",
           "translatedAt": "2026-11-27T02:53:46.084255+00:00",
-          "translationLastCommit": "9e99737a",
-          "translationLastModified": "2026-11-27T11:29:41+08:00",
+          "translationLastCommit": "9e0c7a86",
+          "translationLastModified": "2026-12-28T12:46:12+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 43262,
+          "bytes": 43223,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -175942,10 +176200,10 @@
     },
     "People/朱經武.md": {
       "zh": {
-        "lastCommit": "c1d78114",
-        "lastModified": "2026-12-27T18:04:09+08:00",
-        "contentHash": "sha256:88b9a817b5bd6f4e",
-        "bodyHash": "sha256:a824f84e61d207bd"
+        "lastCommit": "22736369",
+        "lastModified": "2026-12-28T12:00:13+08:00",
+        "contentHash": "sha256:403cc5dfbd893ddc",
+        "bodyHash": "sha256:758deb8ff00fd440"
       },
       "translations": {
         "en": {
@@ -175955,17 +176213,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:27:28.547723+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12945,
+          "bytes": 13477,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "ja": {
           "path": "ja/People/chu-ching-wu.md",
@@ -175974,17 +176232,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:21:52.581769+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13126,
+          "bytes": 13677,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "ko": {
           "path": "ko/People/chu-ching-wu.md",
@@ -175993,17 +176251,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:22:05.213073+00:00",
-          "translationLastCommit": "758c2605",
-          "translationLastModified": "2026-12-25T08:21:20+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12390,
+          "bytes": 13029,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "es": {
           "path": "es/People/chu-ching-wu.md",
@@ -176012,17 +176270,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:22:17.299803+00:00",
-          "translationLastCommit": "b78e6858",
-          "translationLastModified": "2026-12-27T18:04:10+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 14042,
+          "bytes": 14664,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "fr": {
           "path": "fr/People/chu-ching-wu.md",
@@ -176031,17 +176289,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:28:52.126595+00:00",
-          "translationLastCommit": "758c2605",
-          "translationLastModified": "2026-12-25T08:21:20+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 14480,
+          "bytes": 15088,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "vi": {
           "path": "vi/People/chu-ching-wu.md",
@@ -176050,17 +176308,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:37:29.374608+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 14993,
+          "bytes": 15386,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "id": {
           "path": "id/People/chu-ching-wu.md",
@@ -176069,17 +176327,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:28:31.776031+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12101,
+          "bytes": 12676,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "pt": {
           "path": "pt/People/chu-ching-wu.md",
@@ -176088,17 +176346,17 @@
           "sourceContentHash": "sha256:c739e36115b73548",
           "sourceBodyHash": "sha256:ebfd2d12ca29f901",
           "translatedAt": "2026-12-26T05:05:52.714917+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13349,
+          "bytes": 13912,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+10 -10"
         },
         "hi": {
           "path": "hi/People/chu-ching-wu.md",
@@ -176107,17 +176365,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:31:00.039260+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 28684,
+          "bytes": 29304,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "ar": {
           "path": "ar/People/chu-ching-wu.md",
@@ -176126,17 +176384,17 @@
           "sourceContentHash": "sha256:79c87fb84a11dd9d",
           "sourceBodyHash": "sha256:619ef92c56c46024",
           "translatedAt": "2026-11-27T02:29:31.371102+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 19086,
+          "bytes": 19722,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -2"
+          "commitsBehind": 3,
+          "diffSummary": "+11 -11"
         },
         "ru": {
           "path": "ru/People/chu-ching-wu.md",
@@ -176145,17 +176403,17 @@
           "sourceContentHash": "sha256:c739e36115b73548",
           "sourceBodyHash": "sha256:ebfd2d12ca29f901",
           "translatedAt": "2026-12-25T04:41:39.848552+00:00",
-          "translationLastCommit": "c1d78114",
-          "translationLastModified": "2026-12-27T18:04:09+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 23977,
+          "bytes": 24512,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+10 -10"
         },
         "de": {
           "path": "de/People/chu-ching-wu.md",
@@ -176164,17 +176422,17 @@
           "sourceContentHash": "sha256:c739e36115b73548",
           "sourceBodyHash": "sha256:ebfd2d12ca29f901",
           "translatedAt": "2026-12-26T05:07:37.755209+00:00",
-          "translationLastCommit": "b78e6858",
-          "translationLastModified": "2026-12-27T18:04:10+08:00",
+          "translationLastCommit": "22736369",
+          "translationLastModified": "2026-12-28T12:00:13+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13723,
+          "bytes": 14285,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "commitsBehind": 2,
+          "diffSummary": "+10 -10"
         },
         "th": {
           "status": "missing"
@@ -181831,10 +182089,10 @@
     },
     "People/蔣萬安.md": {
       "zh": {
-        "lastCommit": "50601a43",
-        "lastModified": "2026-12-04T08:43:15+08:00",
-        "contentHash": "sha256:0febee70bf014a8a",
-        "bodyHash": "sha256:b82b3f6f28a00750"
+        "lastCommit": "129f9fe0",
+        "lastModified": "2026-12-28T12:31:33+08:00",
+        "contentHash": "sha256:11a929e1599b3cc3",
+        "bodyHash": "sha256:9f4bec572e2f0ff0"
       },
       "translations": {
         "en": {
@@ -181844,15 +182102,17 @@
           "sourceContentHash": "sha256:0febee70bf014a8a",
           "sourceBodyHash": "sha256:b82b3f6f28a00750",
           "translatedAt": "2026-12-04T00:51:13+08:00",
-          "translationLastCommit": "21843a70",
-          "translationLastModified": "2026-12-04T08:50:01+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 215,
-          "bytes": 221348,
+          "bytes": 221359,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/chiang-wan-an.md",
@@ -181861,15 +182121,17 @@
           "sourceContentHash": "sha256:0febee70bf014a8a",
           "sourceBodyHash": "sha256:b82b3f6f28a00750",
           "translatedAt": "2026-12-04T01:03:01+08:00",
-          "translationLastCommit": "21843a70",
-          "translationLastModified": "2026-12-04T08:50:01+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 215,
-          "bytes": 222205,
+          "bytes": 222216,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/chiang-wan-an.md",
@@ -181878,15 +182140,17 @@
           "sourceContentHash": "sha256:0febee70bf014a8a",
           "sourceBodyHash": "sha256:b82b3f6f28a00750",
           "translatedAt": "2026-12-04T01:03:02+08:00",
-          "translationLastCommit": "21843a70",
-          "translationLastModified": "2026-12-04T08:50:01+08:00",
+          "translationLastCommit": "cf315147",
+          "translationLastModified": "2026-12-28T12:31:35+08:00",
           "inferred": false,
           "footnoteDefs": 215,
-          "bytes": 217152,
+          "bytes": 217163,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/chiang-wan-an.md",
@@ -199085,10 +199349,10 @@
     },
     "Food/牛肉麵.md": {
       "zh": {
-        "lastCommit": "d8b2face",
-        "lastModified": "2026-10-15T05:31:34+08:00",
-        "contentHash": "sha256:0f8567c72fce22ef",
-        "bodyHash": "sha256:31e72a4ea39ea451"
+        "lastCommit": "8f74315e",
+        "lastModified": "2026-12-29T08:48:11+08:00",
+        "contentHash": "sha256:5f0a3748226ad09b",
+        "bodyHash": "sha256:5fd9fc6bb13508b0"
       },
       "translations": {
         "en": {
@@ -199105,8 +199369,8 @@
           "bytes": 18831,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "ja": {
           "path": "ja/Food/beef-noodle-soup.md",
@@ -199122,8 +199386,8 @@
           "bytes": 17489,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "ko": {
           "path": "ko/Food/beef-noodle-soup.md",
@@ -199139,8 +199403,8 @@
           "bytes": 19281,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "es": {
           "path": "es/Food/beef-noodle-soup.md",
@@ -199156,8 +199420,8 @@
           "bytes": 19031,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "fr": {
           "path": "fr/Food/beef-noodle-soup.md",
@@ -199173,8 +199437,8 @@
           "bytes": 16367,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "vi": {
           "path": "vi/Food/beef-noodle-soup.md",
@@ -199190,8 +199454,8 @@
           "bytes": 23274,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "id": {
           "path": "id/Food/beef-noodle-soup.md",
@@ -199207,10 +199471,8 @@
           "bytes": 19173,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "pt": {
           "path": "pt/Food/beef-noodle-soup.md",
@@ -199226,8 +199488,8 @@
           "bytes": 20483,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "hi": {
           "path": "hi/Food/beef-noodle-soup.md",
@@ -199243,8 +199505,8 @@
           "bytes": 43845,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "ar": {
           "path": "ar/Food/beef-noodle-soup.md",
@@ -199260,8 +199522,8 @@
           "bytes": 30001,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "ru": {
           "path": "ru/Food/beef-noodle-soup.md",
@@ -199277,8 +199539,8 @@
           "bytes": 34466,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "de": {
           "path": "de/Food/beef-noodle-soup.md",
@@ -199294,8 +199556,8 @@
           "bytes": 20120,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→4)"
         },
         "th": {
           "status": "missing"
@@ -207353,10 +207615,10 @@
     },
     "Food/台灣美食總覽.md": {
       "zh": {
-        "lastCommit": "a3bb80ee",
-        "lastModified": "2026-12-26T08:58:06+08:00",
-        "contentHash": "sha256:5ccfe1eaa6db58b2",
-        "bodyHash": "sha256:29038b7008624dd3"
+        "lastCommit": "6fca8a85",
+        "lastModified": "2026-12-28T12:14:25+08:00",
+        "contentHash": "sha256:87b9f0804fe974fa",
+        "bodyHash": "sha256:bf13fb9b4cd8b6a7"
       },
       "translations": {
         "en": {
@@ -207366,15 +207628,17 @@
           "sourceContentHash": "sha256:5ccfe1eaa6db58b2",
           "sourceBodyHash": "sha256:29038b7008624dd3",
           "translatedAt": "2026-12-26T13:54:36.093550+00:00",
-          "translationLastCommit": "f65d346f",
-          "translationLastModified": "2026-12-27T18:22:15+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 73,
-          "bytes": 77249,
+          "bytes": 77411,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/Food/taiwan-food-overview.md",
@@ -207383,11 +207647,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T16:54:15.014588+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 77432,
+          "bytes": 77579,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207400,11 +207664,11 @@
           "sourceContentHash": "sha256:ce604e37b4c50919",
           "sourceBodyHash": "sha256:fdcba9ebd970dfd8",
           "translatedAt": "2026-12-25T06:04:10.148303+00:00",
-          "translationLastCommit": "43cbf35c",
-          "translationLastModified": "2026-12-25T14:04:12+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 71,
-          "bytes": 75419,
+          "bytes": 75584,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207417,11 +207681,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T06:54:28.736097+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 82105,
+          "bytes": 82225,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207434,11 +207698,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T09:37:32.796209+00:00",
-          "translationLastCommit": "f65d346f",
-          "translationLastModified": "2026-12-27T18:22:15+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 83944,
+          "bytes": 84139,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207451,11 +207715,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T16:54:15.017161+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 81153,
+          "bytes": 81389,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207468,11 +207732,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T16:54:15.019899+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 76932,
+          "bytes": 77045,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207485,15 +207749,17 @@
           "sourceContentHash": "sha256:5ccfe1eaa6db58b2",
           "sourceBodyHash": "sha256:29038b7008624dd3",
           "translatedAt": "2026-12-26T14:33:04.577862+00:00",
-          "translationLastCommit": "3030c3fe",
-          "translationLastModified": "2026-12-26T23:05:49+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 73,
-          "bytes": 83822,
+          "bytes": 84017,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/Food/taiwan-food-overview.md",
@@ -207502,11 +207768,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T16:54:15.022178+00:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 162306,
+          "bytes": 162649,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207519,11 +207785,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T16:54:15.024583+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 95965,
+          "bytes": 96251,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207536,11 +207802,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T07:19:22.137411+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 123350,
+          "bytes": 123427,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -207553,11 +207819,11 @@
           "sourceContentHash": "sha256:1ab18bf6c6736ca9",
           "sourceBodyHash": "sha256:d8ec20e1d4812ac6",
           "translatedAt": "2026-10-08T06:56:42.970562+00:00",
-          "translationLastCommit": "f65d346f",
-          "translationLastModified": "2026-12-27T18:22:15+08:00",
+          "translationLastCommit": "6fca8a85",
+          "translationLastModified": "2026-12-28T12:14:25+08:00",
           "inferred": false,
           "footnoteDefs": 70,
-          "bytes": 81329,
+          "bytes": 81536,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -210962,11 +211228,11 @@
           "sourceContentHash": "sha256:45c73e0b979ed11d",
           "sourceBodyHash": "sha256:3d3f9801d1d624a3",
           "translatedAt": "2026-11-19T16:30:21+08:00",
-          "translationLastCommit": "323cef5e",
-          "translationLastModified": "2026-11-19T19:17:46+08:00",
+          "translationLastCommit": "518e4ded",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19575,
+          "bytes": 19582,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -211064,11 +211330,11 @@
           "sourceContentHash": "sha256:45c73e0b979ed11d",
           "sourceBodyHash": "sha256:3d3f9801d1d624a3",
           "translatedAt": "2026-11-07T00:42:05.558828+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "518e4ded",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 20172,
+          "bytes": 20174,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -211081,11 +211347,11 @@
           "sourceContentHash": "sha256:45c73e0b979ed11d",
           "sourceBodyHash": "sha256:3d3f9801d1d624a3",
           "translatedAt": "2026-11-07T00:43:12.400132+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "518e4ded",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 21146,
+          "bytes": 21151,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -211134,11 +211400,11 @@
           "sourceContentHash": "sha256:45c73e0b979ed11d",
           "sourceBodyHash": "sha256:3d3f9801d1d624a3",
           "translatedAt": "2026-11-07T00:58:56.756628+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "518e4ded",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 34226,
+          "bytes": 34217,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -211151,11 +211417,11 @@
           "sourceContentHash": "sha256:45c73e0b979ed11d",
           "sourceBodyHash": "sha256:3d3f9801d1d624a3",
           "translatedAt": "2026-11-06T04:26:53.202830+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "518e4ded",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 21013,
+          "bytes": 21020,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -213135,11 +213401,11 @@
           "sourceContentHash": "sha256:ec43c04dc374e045",
           "sourceBodyHash": "sha256:c3bafaeb7fb89ca0",
           "translatedAt": "2026-10-04T05:18:01+08:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "c8ab9c1f",
+          "translationLastModified": "2026-12-28T14:45:52+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 57408,
+          "bytes": 57439,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -219098,8 +219364,8 @@
     },
     "Food/珍珠奶茶.md": {
       "zh": {
-        "lastCommit": "203258ba",
-        "lastModified": "2026-12-16T21:16:21+08:00",
+        "lastCommit": "8f74315e",
+        "lastModified": "2026-12-29T08:48:11+08:00",
         "contentHash": "sha256:8f674ce57c45c550",
         "bodyHash": "sha256:a84a38f157559f8d"
       },
@@ -219118,8 +219384,10 @@
           "bytes": 16500,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "ja": {
           "path": "ja/Food/bubble-tea.md",
@@ -219135,8 +219403,10 @@
           "bytes": 21108,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "ko": {
           "path": "ko/Food/bubble-tea.md",
@@ -219152,8 +219422,10 @@
           "bytes": 18529,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "es": {
           "path": "es/Food/bubble-tea.md",
@@ -219169,8 +219441,10 @@
           "bytes": 17119,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "fr": {
           "path": "fr/Food/bubble-tea.md",
@@ -219186,8 +219460,10 @@
           "bytes": 19494,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "vi": {
           "path": "vi/Food/bubble-tea.md",
@@ -219203,8 +219479,10 @@
           "bytes": 22535,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "id": {
           "path": "id/Food/bubble-tea.md",
@@ -219220,8 +219498,10 @@
           "bytes": 17179,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "pt": {
           "path": "pt/Food/bubble-tea.md",
@@ -219237,8 +219517,10 @@
           "bytes": 18473,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "hi": {
           "path": "hi/Food/bubble-tea.md",
@@ -219254,8 +219536,10 @@
           "bytes": 38976,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "ar": {
           "path": "ar/Food/bubble-tea.md",
@@ -219271,8 +219555,10 @@
           "bytes": 23291,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "ru": {
           "path": "ru/Food/bubble-tea.md",
@@ -219288,8 +219574,10 @@
           "bytes": 30622,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "de": {
           "path": "de/Food/bubble-tea.md",
@@ -219305,8 +219593,10 @@
           "bytes": 17512,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+6 -5"
         },
         "th": {
           "status": "missing"
@@ -263502,11 +263792,11 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-25T13:10:48+08:00",
-          "translationLastCommit": "2a76d002",
-          "translationLastModified": "2026-12-28T12:00:13+08:00",
+          "translationLastCommit": "4b29df80",
+          "translationLastModified": "2026-12-28T12:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 61048,
+          "bytes": 60931,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -263540,8 +263830,8 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-08T02:49:37.750299+00:00",
-          "translationLastCommit": "6d9868c8",
-          "translationLastModified": "2026-12-25T07:50:35+08:00",
+          "translationLastCommit": "4b29df80",
+          "translationLastModified": "2026-12-28T12:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 29,
           "bytes": 64913,
@@ -263578,11 +263868,11 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-08T02:25:57.426088+00:00",
-          "translationLastCommit": "6d9868c8",
-          "translationLastModified": "2026-12-25T07:50:35+08:00",
+          "translationLastCommit": "4b29df80",
+          "translationLastModified": "2026-12-28T12:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 71377,
+          "bytes": 71267,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -263635,11 +263925,11 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-10T03:36:23+08:00",
-          "translationLastCommit": "2077c41c",
-          "translationLastModified": "2026-11-19T01:18:05+08:00",
+          "translationLastCommit": "4b29df80",
+          "translationLastModified": "2026-12-28T12:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 121880,
+          "bytes": 121672,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -263654,11 +263944,11 @@
           "sourceContentHash": "sha256:189f50627b664502",
           "sourceBodyHash": "sha256:7144cde6e4cd475f",
           "translatedAt": "2026-09-08T15:54:52+08:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "4b29df80",
+          "translationLastModified": "2026-12-28T12:30:51+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 81295,
+          "bytes": 81087,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
@@ -283044,11 +283334,11 @@
           "sourceContentHash": "sha256:f2be686b40b1bfa3",
           "sourceBodyHash": "sha256:85fe560e3164601c",
           "translatedAt": "2026-12-18T19:19:03.128472+00:00",
-          "translationLastCommit": "afeced70",
-          "translationLastModified": "2026-12-19T03:32:48+08:00",
+          "translationLastCommit": "3aa6cc56",
+          "translationLastModified": "2026-12-28T12:15:11+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 41984,
+          "bytes": 41695,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -297589,7 +297879,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/taiwan-christmas.md",
+          "translatedFrom": "Culture/台灣的聖誕節.md",
+          "sourceCommitSha": "329452aaaf",
+          "sourceContentHash": "sha256:6c0087c9776cdcce",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-29T02:17:34+08:00",
+          "translationLastCommit": "43e4a435",
+          "translationLastModified": "2026-12-29T02:17:55+08:00",
+          "inferred": false,
+          "footnoteDefs": 35,
+          "bytes": 34812,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
