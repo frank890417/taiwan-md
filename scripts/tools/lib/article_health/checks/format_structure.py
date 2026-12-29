@@ -11,6 +11,7 @@ Dimensions ported:
   4. broken inline `[link](url)` (no http/https) — WARN
   5. `[[wikilink]]` 殘留 in list items — HARD (Astro doesn't render)
   6. 30 秒概覽 blockquote presence — WARN
+  8. 圖片佔位文字露在正文（整行 `[圖片：…]` 沒有網址）— WARN
 
 Deferred:
   3. footnote format (handled by `footnote_format` plugin)
@@ -40,6 +41,11 @@ _RE_REFERENCES_H2 = re.compile(r"^##\s*參考資料", re.MULTILINE)
 #   > **30 秒概覽：** 內文       (colon inside bold — common in real articles)
 _RE_OVERVIEW_BLOCKQUOTE = re.compile(
     r"^>\s*\*\*30\s*秒概覽[：:]?\*\*", re.MULTILINE
+)
+# 整行只有 `[圖片：…]`、後面沒有 `(url)`：草稿的佔位字直接印到頁面上。
+# 有網址的 `[圖片：x](url)` 是正常的出處連結，不算。
+_RE_IMAGE_PLACEHOLDER = re.compile(
+    r"^\[(?:圖片|图片|影片)[：:][^\]\n]*\][ \t]*$", re.MULTILINE
 )
 _RE_LIST_WIKILINK = re.compile(
     r"^(?:\s*[-*+]\s+)\[\[", re.MULTILINE
@@ -89,6 +95,17 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
             severity=Severity.WARN,
             message="使用了腳註但缺 `## 參考資料` H2",
             editorial_ref="EDITORIAL.md §citation",
+        )
+
+    # 8. 圖片佔位文字（issue #2958：讀者在頁面上看到 `[圖片：…]`）
+    for m in _RE_IMAGE_PLACEHOLDER.finditer(body):
+        yield Violation(
+            check=CHECK_NAME,
+            severity=Severity.WARN,
+            message="圖片佔位文字會直接印在頁面上 — 換成真的圖片，或連圖說一起刪掉",
+            line=body.count("\n", 0, m.start()) + 1,
+            snippet=m.group(0).strip()[:80],
+            editorial_ref="EDITORIAL.md §三",
         )
 
     # 4. List items containing raw [[wikilink]] (HARD — Astro won't render)
