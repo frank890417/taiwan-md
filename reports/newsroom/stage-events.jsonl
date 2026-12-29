@@ -1476,3 +1476,11 @@
 {"ts": "2026-12-28T22:06:42Z", "slug": "n-22", "stage": "ship", "status": "done", "source": "observed", "sha": "50770445d043"}
 {"ts": "2026-12-28T22:06:42Z", "slug": "台灣的尾牙", "stage": "ship", "status": "done", "source": "observed", "sha": "9f68386d77c5"}
 {"ts": "2026-12-28T22:06:42Z", "slug": "b1-05", "stage": "ship", "status": "done", "source": "observed", "sha": "bbae0d5a6d89"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "魔法阿媽", "stage": "ship", "status": "done", "source": "observed", "sha": "67c21ee9bfd4"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "蔣萬安", "stage": "ship", "status": "done", "source": "observed", "sha": "c1b33549112f"}
+{"ts": "2026-12-29T22:06:37Z", "slug": "台灣公投制度", "stage": "ship", "status": "done", "source": "observed", "sha": "2992f6d8d34b"}

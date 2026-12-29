@@ -1,7 +1,7 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-28T22:06:14Z",
-  "total": 1545,
+  "timestamp": "2026-12-29T22:06:12Z",
+  "total": 1548,
   "flagged": 861,
   "files": [
     {
@@ -482,7 +482,7 @@
     {
       "file": "technology/台灣數位影像與動畫產業.md",
       "score": 7,
-      "reasons": "連續bullet5行; 塑膠句1個; 後段清單堆砌65%; 稀薄段落×3; 無腳註"
+      "reasons": "連續bullet5行; 塑膠句1個; 後段清單堆砌63%; 稀薄段落×3; 無腳註"
     },
     {
       "file": "technology/護國神山.md",
@@ -843,11 +843,6 @@
       "file": "lifestyle/分級醫療.md",
       "score": 7,
       "reasons": "年份僅0個; 僅1個URL; 未人工審核; 分號7個; 英式短句開場5處"
-    },
-    {
-      "file": "lifestyle/戰鬥陀螺.md",
-      "score": 9,
-      "reasons": "僅2個URL; 未人工審核; 後段清單堆砌42%; 稀薄段落×3; 品質衰退前35%後19%; 無腳註"
     },
     {
       "file": "lifestyle/醫療滿意度.md",
@@ -1513,6 +1508,11 @@
       "file": "nature/台灣溫泉與地熱.md",
       "score": 10,
       "reasons": "空洞詞6個; 未人工審核; 塑膠句3個; 破折號8個; 套路結尾; 稀薄段落×3; 無腳註"
+    },
+    {
+      "file": "nature/台灣的落羽松.md",
+      "score": 5,
+      "reasons": "年份僅1個; 未人工審核; 英式短句開場5處"
     },
     {
       "file": "nature/台灣島嶼博物學.md",
@@ -2987,7 +2987,7 @@
     {
       "file": "food/珍珠奶茶.md",
       "score": 8,
-      "reasons": "未人工審核; 塑膠句3個; 破折號9個; 後段清單堆砌36%; 無腳註"
+      "reasons": "未人工審核; 塑膠句3個; 破折號8個; 分號4個; 後段清單堆砌38%; 無腳註"
     },
     {
       "file": "food/青草茶.md",

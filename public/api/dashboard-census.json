@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "generator": "scripts/tools/article-census.py",
-  "head": "bd6e49548",
+  "head": "e320abe60",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1543,
+  "n": 1546,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-12-01",
-      "end": "2026-12-29",
+      "start": "2026-12-02",
+      "end": "2026-12-30",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 12, "B": 35, "C": 722, "D": 159 },
-  "curation_counts": { "none": 162, "incubating": 1378, "verified": 3 },
-  "curation_reason_counts": { "none": 644, "unverified": 637, "thin": 97 },
-  "cover_counts": { "local": 821, "none": 722 },
-  "c_subtypes": { "C3": 604, "C2": 99, "C1": 19 },
+  "tier_counts": { "A": 12, "B": 35, "C": 723, "D": 159 },
+  "curation_counts": { "none": 162, "incubating": 1381, "verified": 3 },
+  "curation_reason_counts": { "none": 644, "unverified": 640, "thin": 97 },
+  "cover_counts": { "local": 823, "none": 723 },
+  "c_subtypes": { "C3": 605, "C2": 99, "C1": 19 },
   "distribution": {
     "all": {
-      "n": 1534,
+      "n": 1537,
       "cjk": {
         "p5": 1357,
-        "p10": 1629,
+        "p10": 1630,
         "p25": 2476,
         "p33": 2959,
-        "p50": 4203,
-        "p75": 4909,
-        "p90": 5807,
-        "n": 1534,
-        "mean": 3932.8
+        "p50": 4205,
+        "p75": 4913,
+        "p90": 5869,
+        "n": 1537,
+        "mean": 3936.2
       },
       "fn_defs": {
         "p5": 0,
@@ -65,12 +65,12 @@
         "p50": 14,
         "p75": 26,
         "p90": 47,
-        "n": 1534,
+        "n": 1537,
         "mean": 20.5
       }
     },
     "walked_rewrite": {
-      "n": 525,
+      "n": 526,
       "cjk": {
         "p5": 1913,
         "p10": 2533,
@@ -78,9 +78,9 @@
         "p33": 4614,
         "p50": 4852,
         "p75": 5570,
-        "p90": 7243,
-        "n": 525,
-        "mean": 4963.9
+        "p90": 7147,
+        "n": 526,
+        "mean": 4967.7
       },
       "fn_defs": {
         "p5": 8,
@@ -89,23 +89,23 @@
         "p33": 22,
         "p50": 33,
         "p75": 48,
-        "p90": 64,
-        "n": 525,
+        "p90": 63,
+        "n": 526,
         "mean": 35.6
       }
     },
     "no_evidence": {
-      "n": 817,
+      "n": 819,
       "cjk": {
         "p5": 1279,
         "p10": 1510,
         "p25": 2128,
         "p33": 2626,
-        "p50": 3537,
-        "p75": 4649,
-        "p90": 5234,
-        "n": 817,
-        "mean": 3504.6
+        "p50": 3539,
+        "p75": 4652,
+        "p90": 5239,
+        "n": 819,
+        "mean": 3507.9
       },
       "fn_defs": {
         "p5": 0,
@@ -115,22 +115,22 @@
         "p50": 12,
         "p75": 16,
         "p90": 22,
-        "n": 817,
+        "n": 819,
         "mean": 13.4
       }
     },
     "incubating": {
-      "n": 1378,
+      "n": 1381,
       "cjk": {
         "p5": 1331,
         "p10": 1601,
         "p25": 2461,
         "p33": 3007,
-        "p50": 4250,
-        "p75": 4926,
-        "p90": 5869,
-        "n": 1378,
-        "mean": 3946.8
+        "p50": 4261,
+        "p75": 4927,
+        "p90": 5908,
+        "n": 1381,
+        "mean": 3950.4
       },
       "fn_defs": {
         "p5": 0,
@@ -140,33 +140,33 @@
         "p50": 14,
         "p75": 25,
         "p90": 46,
-        "n": 1378,
+        "n": 1381,
         "mean": 20.3
       }
     },
     "recent_45d": {
-      "n": 367,
+      "n": 366,
       "cjk": {
-        "p5": 1738,
-        "p10": 2256,
-        "p25": 4192,
-        "p33": 4347,
-        "p50": 4652,
-        "p75": 5013,
-        "p90": 5646,
-        "n": 367,
-        "mean": 4441.4
+        "p5": 1867,
+        "p10": 2373,
+        "p25": 4205,
+        "p33": 4363,
+        "p50": 4666,
+        "p75": 5041,
+        "p90": 5654,
+        "n": 366,
+        "mean": 4489.9
       },
       "fn_defs": {
-        "p5": 7,
+        "p5": 8,
         "p10": 11,
         "p25": 13,
         "p33": 14,
         "p50": 16,
         "p75": 20,
-        "p90": 38,
-        "n": 367,
-        "mean": 19.8
+        "p90": 40,
+        "n": 366,
+        "mean": 20.1
       }
     }
   },
@@ -675,10 +675,10 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 51、字數 4487",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 52、字數 4557",
         "cover": "none",
-        "cjk": 4487,
-        "fn": 51
+        "cjk": 4557,
+        "fn": 52
       },
       {
         "path": "knowledge/Technology/赤燭遊戲.md",
@@ -693,6 +693,17 @@
       }
     ],
     "D": [
+      {
+        "path": "knowledge/People/鄭南榕.md",
+        "title": "鄭南榕：一個外省囝仔用生命換言論自由的算式",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "3 軸弱：字數 2266、腳註 6、段落 33 段／中位 47 字",
+        "cover": "local",
+        "cjk": 2266,
+        "fn": 6
+      },
       {
         "path": "knowledge/People/林義雄.md",
         "title": "林義雄：從台灣省議員到反核四的道德象徵",
@@ -996,9 +1007,9 @@
         "category": "Economy",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 1554、零媒體、段落 22 段／中位 53 字",
+        "reason": "3 軸弱：字數 1611、零媒體、段落 22 段／中位 53 字",
         "cover": "none",
-        "cjk": 1554,
+        "cjk": 1611,
         "fn": 13
       },
       {
@@ -1590,9 +1601,9 @@
         "category": "People",
         "curation": "incubating",
         "curationReason": "thin",
-        "reason": "3 軸弱：字數 1981、腳註 5、零媒體",
+        "reason": "3 軸弱：字數 1991、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 1981,
+        "cjk": 1991,
         "fn": 5
       },
       {
@@ -1978,17 +1989,6 @@
         "reason": "3 軸弱：字數 1974、腳註 6、零媒體",
         "cover": "none",
         "cjk": 1974,
-        "fn": 6
-      },
-      {
-        "path": "knowledge/People/鄭南榕.md",
-        "title": "鄭南榕：一個外省囝仔用生命換言論自由的算式",
-        "category": "People",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2266、腳註 6、段落 33 段／中位 47 字",
-        "cover": "local",
-        "cjk": 2266,
         "fn": 6
       },
       {
@@ -2415,9 +2415,9 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2129、腳註 0、零媒體、段落 19 段／中位 38 字",
+        "reason": "4 軸弱：字數 2219、腳註 0、零媒體、段落 19 段／中位 38 字",
         "cover": "none",
-        "cjk": 2129,
+        "cjk": 2219,
         "fn": 0
       },
       {
@@ -2566,8 +2566,8 @@
     "knowledge/People/許美華.md",
     "knowledge/Culture/生活詞彙地圖.md",
     "knowledge/Food/會客菜.md",
-    "knowledge/People/林義雄.md",
     "knowledge/Politics/議員制度.md",
+    "knowledge/People/林義雄.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/文章如何誕生.md",
     "knowledge/About/看見台灣引言集.md",
@@ -3111,6 +3111,7 @@
     "knowledge/Society/想想論壇.md",
     "knowledge/Society/技職教育.md",
     "knowledge/Society/換中國身分證.md",
+    "knowledge/Society/揮汗有禮.md",
     "knowledge/Society/教育制度與升學文化.md",
     "knowledge/Society/早餐店阿姨與社區情報網.md",
     "knowledge/Society/校事會議.md",
@@ -3808,6 +3809,16 @@
       "m": 6,
       "d": 3,
       "f": 0
+    },
+    "knowledge/Art/魔法阿媽.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
+      "f": 3
     },
     "knowledge/Art/鶯歌陶瓷博物館.md": {
       "c": "none",
@@ -11689,6 +11700,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Nature/台灣的落羽松.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Nature/台灣皇蛾.md": {
       "c": "local",
       "cr": true,
@@ -17280,6 +17301,16 @@
       "f": 0
     },
     "knowledge/Society/換中國身分證.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/揮汗有禮.md": {
       "c": "none",
       "cr": false,
       "i": 0,

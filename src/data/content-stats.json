@@ -1,19 +1,19 @@
 {
   "categories": {
     "About": 108,
-    "Art": 641,
-    "Culture": 1656,
-    "Economy": 1209,
+    "Art": 643,
+    "Culture": 1685,
+    "Economy": 1246,
     "Food": 1153,
     "Geography": 1159,
     "History": 1613,
     "Lifestyle": 734,
     "Music": 469,
-    "Nature": 524,
+    "Nature": 525,
     "People": 3942,
     "Politics": 376,
-    "Society": 1688,
-    "Technology": 918,
+    "Society": 1704,
+    "Technology": 924,
     "resources": 24
   },
   "dailyGrowth": [
@@ -1019,16 +1019,20 @@
     },
     {
       "date": "2026-12-27",
-      "count": 80
+      "count": 81
     },
     {
       "date": "2026-12-28",
-      "count": 69
+      "count": 74
     },
     {
       "date": "2026-12-29",
-      "count": 19
+      "count": 79
+    },
+    {
+      "date": "2026-12-30",
+      "count": 26
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }

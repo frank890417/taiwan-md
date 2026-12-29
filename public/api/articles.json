@@ -1189,6 +1189,26 @@
     "categorySlug": "society"
   },
   {
+    "title": "2023 世界客家博覧会：客家文化がいかにして世界規模の博覧会を実現したか",
+    "description": "2023年8月11日から10月15日まで、桃園青埔にて客家文化をテーマとした世界初の大型博覧会が開催されました。66日間で累計1,100万人を超える来場者を記録し、展示エリアには「世界館」と「台湾館」の2つのメインパビリオン、8つのサブパビリオン、そして17のサテライト展示エリアが含まれていました。本記事では、この博覧会の準備予算、キュレーション手法、自治体間の連携、パフォーマンスやマーケット、実績数値に加え、開催後の会場の活用方法や学術的な検証について解説します。",
+    "category": "Culture",
+    "tags": [
+      "世界客家博覧会",
+      "世客博",
+      "客家",
+      "桃園",
+      "博覧会",
+      "民俗信仰"
+    ],
+    "url": "https://taiwan.md/ja/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ja/Culture/world-hakka-expo-2023.md",
+    "lang": "ja",
+    "categorySlug": "culture"
+  },
+  {
     "title": "2023 世界客家博覽會：客家如何辦一場世界展",
     "description": "2023 年 8 月 11 日至 10 月 15 日，桃園青埔舉辦全球首次以客家文化為主題的大型博覽會，66 天累計逾 1,100 萬參觀人次，展區包含世界館與臺灣館 2 大主展館、8 個副展館與 17 個衛星展區。本文談這場展會的籌備經費、策展方法、縣市合作、展演與市集、成效數字，以及展後場館去向和學界檢討。",
     "category": "Culture",
@@ -1209,23 +1229,95 @@
     "categorySlug": "culture"
   },
   {
-    "title": "2025 雙北世界壯年運動會：第二次上場",
-    "description": "2025 年 5 月 17 日至 30 日，臺北市與新北市共同主辦世界壯年運動會，涵蓋 35 種運動。賽前公布有 25,746 名選手及隊職員報名，執委會在閉幕時公布累計約 4 萬 8 千參賽人次。最年長選手是 105 歲的泰國退休校長薩旺，104 歲的林友茂與奧運金牌李洋搭檔打羽球，88 歲的林潘秀雲拿下 4 面金牌。本文談壯年運動員如何第二次上場，以及這場賽會在超高齡社會裡留下的意義與爭議。",
-    "category": "Society",
+    "title": "2023 World Hakka Expo: How Hakka Hosted a Global Exhibition",
+    "description": "From August 11 to October 15, 2023, Qingpu, Taoyuan hosted the world's first large-scale expo themed around Hakka culture. Over 66 days, it accumulated more than 11 million visits. The exhibition areas included two main pavilions—the World Pavilion and the Taiwan Pavilion—along with eight sub-pavilions and 17 satellite exhibition zones. This article discusses the preparation budget, curatorial methods, inter-city cooperation, performances and markets, performance metrics, as well as the post-exhibition use of the venues and academic reviews.",
+    "category": "Culture",
     "tags": [
-      "世界壯年運動會",
-      "雙北世壯運",
-      "壯年運動員",
-      "超高齡社會",
-      "終身運動",
-      "臺北大巨蛋"
+      "World Hakka Expo",
+      "WHE",
+      "Hakka",
+      "Taoyuan",
+      "Expo",
+      "Folk Beliefs"
     ],
+    "url": "https://taiwan.md/en/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "en/Culture/world-hakka-expo-2023.md",
+    "lang": "en",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "2023 세계 객가 박람회: 객가가 어떻게 세계적인 전시를 개최했는가",
+    "description": "2023년 8월 11일부터 10월 15일까지 타오위안 청푸에서 객가 문화를 주제로 한 세계 최초의 대규모 박람회가 개최되었습니다. 66일 동안 누적 방문객 수는 1,100만 명을 넘어섰으며, 전시 구역은 세계관과 대만관이라는 2개의 주요 전시관, 8개의 부전시관, 그리고 17개의 위성 전시 구역으로 구성되었습니다. 본문에서는 이번 전시회의 준비 예산, 기획 방법, 시·현 간의 협력, 공연 및 마켓, 성과 지표와 더불어 전시 종료 후 전시관의 활용 방안 및 학계의 검토 내용을 다룹니다.",
+    "category": "Culture",
+    "tags": [
+      "세계 객가 박람회",
+      "세객박",
+      "객가",
+      "타오위안",
+      "박람회",
+      "민속 신앙"
+    ],
+    "url": "https://taiwan.md/ko/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ko/Culture/world-hakka-expo-2023.md",
+    "lang": "ko",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "2025 雙北世界壯年運動會：第二次上場",
+    "description": "2025 年 5 月 17 日至 30 日，臺北市與新北市共同主辦世界壯年運動會，涵蓋 35 種運動。賽前公布有 25,746 名選手及隊職員報名，執委會在閉幕時公布累計約 4 萬 8 千參賽人次。最年長選手是 105 歲的泰國退休校長薩旺，年逾百歲的林友茂與奧運金牌李洋搭檔打羽球，88 歲的林潘秀雲拿下 4 面金牌。本文談壯年運動員如何第二次上場，以及這場賽會在超高齡社會裡留下的意義與爭議。",
+    "category": "Society",
+    "tags": [],
     "url": "https://taiwan.md/society/2025%E9%9B%99%E5%8C%97%E4%B8%96%E7%95%8C%E5%A3%AF%E5%B9%B4%E9%81%8B%E5%8B%95%E6%9C%83%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%8A%E5%A0%B4",
     "readingTime": 16,
     "featured": false,
     "date": "2026-12-28",
     "path": "Society/2025雙北世界壯年運動會第二次上場.md",
     "lang": "zh-TW",
+    "categorySlug": "society"
+  },
+  {
+    "title": "2025 Taipei-New Taipei World Masters Games: The Second Act",
+    "description": "From May 17 to 30, 2025, Taipei City and New Taipei City will co-host the World Masters Games, featuring 35 different sports. Pre-competition announcements reported 25,746 registered athletes and officials, with the organizing committee announcing a cumulative total of approximately 48,000 participants at the closing ceremony. The oldest athlete is Sawang, a 105-year-old retired principal from Thailand; centenarian Lin You-mao partnered with Olympic gold medalist Lee Yang for badminton; and 88-year-old Lin Pan-hsiu-yun secured four gold medals. This article discusses how masters athletes take their \"second act\" on the field, as well as the significance and controversies this event leaves behind in a super-aging society.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/en/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "en/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "en",
+    "categorySlug": "society"
+  },
+  {
+    "title": "2025 신베이-타이베이 세계 마스터즈 육상 대회: 두 번째 도전",
+    "description": "2025년 5월 17일부터 30일까지 타이베이시와 신베이시가 공동 주최하는 세계 마스터즈 육상 대회가 35개 종목에 걸쳐 개최됩니다. 대회 전 발표된 등록 선수 및 팀 관계자는 25,746명이며, 조직위원회는 폐막 시 누적 참가 인원이 약 4만 8천 명에 달한다고 발표했습니다. 최고령 선수는 105세의 태국 은퇴 교장 사왕이며, 100세가 넘은 린유마오가 올림픽 금메달리스트 리양과 파트너를 이뤄 배드민턴 경기를 치렀고, 88세의 린판슈윈은 4개의 금메달을 획득했습니다. 본 글에서는 마스터즈 운동선수들이 어떻게 두 번째 도전을 이어가는지, 그리고 초고령 사회에서 이 대회가 남기는 의미와 논쟁에 대해 다룹니다.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ko/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ko/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "ko",
+    "categorySlug": "society"
+  },
+  {
+    "title": "2025年 台北・新北世界マスターズ競技大会：二度目の挑戦",
+    "description": "2025年5月17日から30日まで、台北市と新北市が共同で世界マスターズ競技大会を開催し、35種目の競技が行われます。大会前には25,746名の選手およびチームスタッフの登録が発表され、組織委員会は閉幕時に累計約4万8千人の参加者数を発表しました。最年長選手は105歳のタイの退職校長サワン氏であり、100歳を超える林友茂氏がオリンピック金メダリストの李洋氏とペアを組んでバドミントンに挑むほか、88歳の林潘秀雲氏は4つの金メダルを獲得しました。本記事では、マスターズアスリートがいかにして二度目の挑戦をするのか、そしてこの大会が超高齢社会に残す意義と論争について考察します。",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ja/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ja/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "ja",
     "categorySlug": "society"
   },
   {
@@ -2892,7 +2984,7 @@
   },
   {
     "title": "九份：礦山消失後，電影替山城重新命名",
-    "description": "地名來自九十口樟腦灶、以十口為一份的說法，約 1890 年發現金脈後，山坡上一度聚集三、四千戶淘金人口，1971 年正式停採。1931 年完工、可容納 543 名觀眾的昇平戲院，在礦業衰退與電視、錄影帶的夾擊下停業，2010 年核定為紀念性建築。1989 年《悲情城市》把階梯、霧氣與茶樓帶上銀幕，連《神隱少女》取景傳聞都被吉卜力與宮崎駿否認，觀光敘事與採礦時間至今仍須分開清點。",
+    "description": "地名來自九十口樟腦灶、以十口為一份的說法，約 1890 年發現金脈後，山坡上一度聚集三、四千戶淘金人口，1971 年正式停採。1931 年完工、可容納 543 名觀眾的昇平戲院，在礦業衰退與電視、錄影帶的夾擊下停業，2010 年核定為紀念性建築。1989 年《悲情城市》把階梯、霧氣與山城街屋帶上銀幕，連《神隱少女》取景傳聞都被吉卜力與宮崎駿否認，觀光敘事與採礦時間至今仍須分開清點。",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/geography/%E4%B9%9D%E4%BB%BD",
@@ -4464,6 +4556,19 @@
     "path": "ja/Lifestyle/taiwan-walking-green-man.md",
     "lang": "ja",
     "categorySlug": "lifestyle"
+  },
+  {
+    "title": "工作機械クラスター：大肚山の精密機械王国",
+    "description": "台中市政府の資料によると、大肚山の60キロメートルにわたる「ゴールデンバレー」には、1,500社の精密機械工場と1万社以上のサプライヤーが集結し、30万人以上の雇用を生み出しています。本記事では、工作機械産業の歴史を繰り返すのではなく、クラスターがどのように機能しているのか、隠れたチャンピオン（ニッチトップ企業）がいかに分業しているのか、輸出景気のサイクルがどのように伝播するのか、そして徒弟から経営者へと受け継がれる伝承モデルがどのような試練に直面しているのかについて詳しく解説します。",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ja/economy/dadu-plateau-machine-tool-cluster",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Economy/dadu-plateau-machine-tool-cluster.md",
+    "lang": "ja",
+    "categorySlug": "economy"
   },
   {
     "title": "工具機聚落：大肚山精密機械王國",
@@ -6338,6 +6443,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "月子センター：産後ケアの産業化",
+    "description": "台湾では「坐月子（産後養生）」が、予約・比較・契約を行う一つの産業へと変化した。200軒を超える産後護理之家が存在し、1日あたり数千から数万NTドルに及ぶその背景には、看護人材、感染管理、契約、そして少子化に伴う消費ロジックがある。",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ja/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Economy/postpartum-care-centers.md",
+    "lang": "ja",
+    "categorySlug": "economy"
+  },
+  {
     "title": "月津港燈節：鹽水小鎮的夜間美術館",
     "description": "台南鹽水的月津港燈節從整治完成後的河港出發，十六年來把水面、橋梁、老街巷弄與船屋編成一座夜間展場。它與輪流在各縣市舉辦的台灣燈會不同，場地固定在鹽水，作品逐年回應同一條彎月形水道與同一座小鎮的歷史。本文談鹽水港的興衰、燈節的策展制度、月之美術館如何把節慶延伸進日常，以及人潮、生態與地方生活之間的取捨。",
     "category": "Culture",
@@ -6545,7 +6663,7 @@
       "米其林"
     ],
     "url": "https://taiwan.md/food/%E7%89%9B%E8%82%89%E9%BA%B5",
-    "readingTime": 9,
+    "readingTime": 11,
     "featured": true,
     "date": "2026-03-17",
     "path": "Food/牛肉麵.md",
@@ -8750,7 +8868,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/ja/food/taiwan-food-overview",
-    "readingTime": 68,
+    "readingTime": 69,
     "featured": true,
     "date": "2026-05-27",
     "path": "ja/Food/taiwan-food-overview.md",
@@ -15577,6 +15695,28 @@
     "categorySlug": "culture"
   },
   {
+    "title": "台灣的落羽松：名字裡有松的北美沼澤樹，把台灣冬天染成橘紅色",
+    "description": "落羽松原產北美濕地沼澤，一九〇一年引進台灣，別名落羽杉、美國水松。它是少數會在冬天落葉的針葉樹，葉子入冬由綠轉黃、再轉橙褐，連小枝一起掉落，形狀像羽毛。種在水邊的老樹會長出膝蓋狀的呼吸根。宜蘭安農溪、桃園大溪月眉人工濕地、台南六甲菁埔埤，是台灣人每年十二月到二月追著它跑的三個座標，轉紅時間由北向南遞延，暖冬還會再慢一點。",
+    "category": "Nature",
+    "tags": [
+      "落羽松",
+      "落羽杉",
+      "冬季景觀",
+      "濕地",
+      "呼吸根",
+      "安農溪",
+      "月眉人工濕地",
+      "六甲落羽松季"
+    ],
+    "url": "https://taiwan.md/nature/%E5%8F%B0%E7%81%A3%E7%9A%84%E8%90%BD%E7%BE%BD%E6%9D%BE",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-27",
+    "path": "Nature/台灣的落羽松.md",
+    "lang": "zh-TW",
+    "categorySlug": "nature"
+  },
+  {
     "title": "台灣的跨年：101 煙火倒數、捷運通宵與全台晚會拚場",
     "description": "台灣的跨年從台北市府前廣場一路擴散到各縣市。101 在午夜施放煙火，捷運連續營運四十二小時，清潔隊在散場後接手街道。有人擠進晚會現場，有人在家圍著火鍋看轉播，也有人天未亮就去升旗或追第一道曙光。這一夜看似只為倒數十秒，背後其實是一座城市與許多工作者共同運轉一整夜的結果。",
     "category": "Culture",
@@ -16051,7 +16191,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/food/%E5%8F%B0%E7%81%A3%E7%BE%8E%E9%A3%9F%E7%B8%BD%E8%A6%BD",
-    "readingTime": 55,
+    "readingTime": 56,
     "featured": true,
     "date": "2026-05-27",
     "path": "Food/台灣美食總覽.md",
@@ -19437,6 +19577,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "外国人ヘルパー：台湾の高齢者を誰がケアしているのか",
+    "description": "2025年末時点で、台湾には20万7,165人の外国人家庭ヘルパーがおり、そのうちインドネシア籍が約86%を占めています。彼らは雇い主の家に住み込み、身体機能が低下した高齢者や認知症患者の食事、入浴、寝返り、通院などの介助を行っていますが、労働基準法の適用外となっています。2025年6月の調査によると、1日の平均労働時間は10.1時間に及び、月に4日以上の休日を取得できている人は1割にも満たない状況です。この制度は多くの家庭が仕事と生活を継続することを可能にしている一方で、休日や賃金、そしてケアの空白に関する議論を一つの家庭内に集中させています。",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ja/society/migrant-caregivers",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Society/migrant-caregivers.md",
+    "lang": "ja",
+    "categorySlug": "society"
+  },
+  {
     "title": "外省人：從被綁架的青春到認同腳下土地的台灣人",
     "description": "1949 年，一百多萬名帶著創痛與鄉愁的人們渡海來台。他們既是被威權政府猜忌的「政治犯」高風險群，也是被強行抓捕、失去故鄉的「戰爭難民」。這篇文章揭開外省族群在四次心理創傷中，如何從「流亡者」完成向「定居者」的靈魂遷徙。",
     "category": "Society",
@@ -21436,7 +21589,7 @@
   },
   {
     "title": "朱経武：1987年に液体窒素温度を突破、高温超伝導Tc=93Kの共同発見者",
-    "description": "高温超伝導分野の共同発見者。湖南省で生まれ台湾で育ち、成功大学物理学科を卒業後に渡米して博士号を取得。1979年よりヒューストン大学で超伝導研究チームを組織しました。1987年1月にはイットリウム系銅酸化物を発見し、臨界温度が93Kに達したことで初めて液体窒素温度の壁を突破し、高温超伝導を最先端の研究室から工業的実用化へと導きました。2001年から2009年まで香港科技大学の学長を務め、2026年には85歳にして米国科学アカデミー紀要にTc=151Kの新発見を発表するなど、温度が上昇し続ける曲線から離れることなく研究を続けています。",
+    "description": "高温超伝導分野の共同発見者。湖南省で生まれ台湾で育ち、成功大学物理学科を卒業後に渡米して博士号を取得。1979年よりヒューストン大学で超伝導研究チームを組織しました。1987年1月にはイットリウム系銅酸化物を発見し、臨界温度が93Kに達したことで初めて液体窒素温度の壁を突破し、高温超伝導を最先端の研究室から工業的実用化へと導きました。2001年から2009年まで香港科技大学の学長を務め、2026年3月には84歳で米国科学アカデミー紀要にTc=151Kの新発見を発表するなど、温度が上昇し続ける曲線から離れることなく研究を続けています。",
     "category": "People",
     "tags": [
       "科学と学術",
@@ -21455,7 +21608,7 @@
   },
   {
     "title": "朱經武：1987突破液氮溫度，高溫超導Tc=93K的共同發現者",
-    "description": "高溫超導領域的共同發現者。湖南出生、台灣長大，成功大學物理系畢業後赴美取得博士學位，1979年起在休士頓大學組建超導研究團隊。1987年1月發現釔鋇銅氧化物，臨界溫度達93K，首次突破液氮溫度門檻，讓高溫超導從頂尖實驗室走向工業可行。2001至2009年出任香港科技大學校長，2026年85歲仍在美國國家科學院院刊發表Tc=151K的新突破，從未離開那條溫度持續上升的曲線。",
+    "description": "高溫超導領域的共同發現者。湖南出生、台灣長大，成功大學物理系畢業後赴美取得博士學位，1979年起在休士頓大學組建超導研究團隊。1987年1月發現釔鋇銅氧化物，臨界溫度達93K，首次突破液氮溫度門檻，讓高溫超導從頂尖實驗室走向工業可行。2001至2009年出任香港科技大學校長，2026 年 3 月，84 歲的他仍在美國國家科學院院刊發表Tc=151K的新突破，從未離開那條溫度持續上升的曲線。",
     "category": "People",
     "tags": [
       "科學與學術",
@@ -23887,7 +24040,7 @@
   },
   {
     "title": "沉浸式展覽與大型投影：展期結束後，作品能不能去下一個城市",
-    "description": "2026 年中秋，九米高的小熊維尼氣偶站在嘉義北香湖畔，四天湧入 54 萬人次，廠商合約 11 月到期，市府每年重新招標。日本 teamLab 則把同系列作品從沖繩帶到台北、高雄，團隊在台 7 次展覽合計超過 50 萬人次。台灣團隊有能力做出一場光影展，也開始試著帶作品巡演，卻得面對設備昂貴、現場人力吃重，以及換了場地就要調整內容的難題。",
+    "description": "2026 年中秋，九米高的小熊維尼氣偶站在嘉義北香湖畔，四天湧入 54 萬人次，原招標公告所列的履約期限在 11 月，市府每年重新招標。日本 teamLab 則把同系列作品從沖繩帶到台北、高雄，團隊在台 7 次展覽合計超過 50 萬人次。台灣團隊有能力做出一場光影展，也開始試著帶作品巡演，卻得面對設備昂貴、現場人力吃重，以及換了場地就要調整內容的難題。",
     "category": "Art",
     "tags": [
       "沉浸式展覽",
@@ -25221,6 +25374,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "宜蘭国際玩具芸術フェスティバル：冬山河の夏",
+    "description": "1996年に始まった宜蘭国際玩具芸術フェスティバルは、毎年夏休みに冬山河親水公園で約44日間開催され、水遊び、民俗音楽と舞踊、展示、交流を一つのパーク内に集めています。2007年には赤字により中止が発表されましたが、2010年に再開され、国際民俗芸術フェスティバル協会（IOFF）の認定を受けました。2025年には累計参加国数が100カ国に達し、2026年には第31回目となる「森歴其境」をテーマに開催されます。本記事では、その創設から中止・再開の経緯、4つの主要軸の運営方法、そして混雑、財政、安全面における課題について解説します。",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ja/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ja/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "ja",
+    "categorySlug": "culture"
+  },
+  {
     "title": "宜蘭県：二度と自らの運命を選択し、蘭陽平原はもはや振り返らない",
     "description": "1987年12月13日夜、陳定南は華視スタジオで王永慶と対峙し、六軽（第六軽油熱裂工場）を蘭陽平原から追い出した。199年後の2006年6月16日、雪山トンネルが開通し、台北から宜蘭までの所要時間は2時間から40分に短縮された。開通から10年の間にこの米倉には6,137棟の農舎が建ち、坪単価は4,000元から20,000元へと跳ね上がった。2023年、宜蘭県は全台の農舎建築許可の35%を発行した。ある土地が歴史の岐路で二度と選択を行い、蘭陽平原は代償と贈り物の両方を受け取った。",
     "category": "Geography",
@@ -25464,6 +25630,19 @@
     "path": "Food/東泉辣椒醬.md",
     "lang": "zh-TW",
     "categorySlug": "food"
+  },
+  {
+    "title": "東海岸大地芸術祭：太平洋のほとりでのレジデンス・クリエイション",
+    "description": "東海岸大地芸術祭は、東部海岸国家風景区管理処によって2015年に創設され、花蓮と台東の海岸沿い、台11線、そして緑島で展開されています。アーティストによるレジデンス・クリエイション、月光・海コンサート、そして文化芸術プラットフォームの3つを大きな柱としており、作品は部落や海浜公園、ビジターセンターの芝生に残され、台風や潮風、強い日差しに耐えながら地域と共に歩んでいます。2026年には第12回目を迎え、「身即海洋」をテーマに掲げ、8回の月光・海コンサートには累計3万人以上が訪れました。本記事では、その制度、歴代のテーマ、4つの新作、そして長期的なメンテナンスの課題について解説します。",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ja/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ja/Culture/east-coast-land-arts-festival.md",
+    "lang": "ja",
+    "categorySlug": "culture"
   },
   {
     "title": "東海岸大地藝術節：太平洋邊的駐地創作",
@@ -35174,6 +35353,26 @@
     "categorySlug": "society"
   },
   {
+    "title": "揮汗有禮：每週運動換 50 元運動幣，2027 年從抽籤走向任務",
+    "description": "2027 年 1 月 18 日，運動部把揮汗有禮改成每週任務制：完成運動並上傳紀錄，審核通過可領 50 元運動幣，全年四十八週最高 2,400 元，每季限量 200 萬份。65 歲以上門檻下修，並新增分級證書。本文整理新制規則、2026 年 500 元運動幣抽籤與 300 萬份加碼券的實驗、運動部 12 月 22 日抽出的 5 萬多名 500 元得主，以及兩種運動幣的期限、用途與抽籤差別。",
+    "category": "Society",
+    "tags": [
+      "揮汗有禮",
+      "運動幣",
+      "運動部",
+      "全民運動",
+      "健康促進",
+      "運動政策"
+    ],
+    "url": "https://taiwan.md/society/%E6%8F%AE%E6%B1%97%E6%9C%89%E7%A6%AE",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "Society/揮汗有禮.md",
+    "lang": "zh-TW",
+    "categorySlug": "society"
+  },
+  {
     "title": "普發現金：AI 紅利發到每個人手上，預算卻先吵了一整年",
     "description": "2026 年 12 月 18 日，立法院以 45 票贊成、8 票反對、40 票棄權，通過 2,357 億元普發現金先行動支，每人 1 萬元預計農曆年前入帳。從 2009 年 3,600 元消費券、疫情期間的三倍券與五倍券，到 2023 年普發 6,000 元、2025 年普發 1 萬元，紅包越發越大。錢人人有份，紅包上的名字卻始終吵不清楚，誰能決定發多少、由誰出錢，成了台灣財政最日常的爭執，也牽動總預算審議與憲政程序的拉鋸。",
     "category": "Economy",
@@ -35975,7 +36174,7 @@
   },
   {
     "title": "雲林県：宜蘭が選ばなかったものを、雲林は30年の肺で引き受けた",
-    "description": "1987年12月13日、陳定南（Chen Ding-nan）氏が華視のスタジオで六輕（りっこう）を宜蘭から排除。1991年6月26日に行政院は六輕を雲林麦寮外海に移設と承認し、1994年に着工、1998年に第1期稼働開始。現在まで2,255平方キロメートルを埋め立てています。2011年には台大公衛の詹長権（せん・ちょうけん／ジャン・チャンクエン）チームが六輕周辺10km以内の住民の癌発生率が台湾平均の1.29倍であることを発見しました。しかし、同じ県内には、1694年清康熙33年より北港朝天宮（きたこうちょうてんぐう）が媽祖を祀り続けており、1953年1月28日には西螺大橋（せいらだいきょう）が開通しました。一つの県が、台湾最古の媽祖廟の一つであり、最も重要な米倉であり、最大の石化王国でもあるという事実を紹介します。",
+    "description": "1987年12月13日、陳定南（Chen Ding-nan）氏が華視のスタジオで六輕（りっこう）を宜蘭から排除。1991年6月26日に行政院は六輕を雲林麦寮外海に移設と承認し、1994年に着工、1998年に第1期稼働開始。現在まで2,255ヘクタールを埋め立てています。2011年には台大公衛の詹長権（せん・ちょうけん／ジャン・チャンクエン）チームが六輕周辺10km以内の住民の癌発生率が台湾平均の1.29倍であることを発見しました。しかし、同じ県内には、1694年清康熙33年より北港朝天宮（きたこうちょうてんぐう）が媽祖を祀り続けており、1953年1月28日には西螺大橋（せいらだいきょう）が開通しました。一つの県が、台湾最古の媽祖廟の一つであり、最も重要な米倉であり、最大の石化王国でもあるという事実を紹介します。",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ja/geography/yunlin-county",
@@ -37948,6 +38147,26 @@
     "categorySlug": "culture"
   },
   {
+    "title": "義民祭：客家信仰がいかにして一つの街を動員するか",
+    "description": "毎年旧暦7月、桃園市、新竹県、新竹市の3県市20の郷鎮市区で構成される「十五大庄」が持ち回りで新埔褒忠亭義民節の祭典を主催します。一つの庄が順番を迎えるのは15年に一度です。この祭典で祀られているのは単一の神様ではなく、200年以上前の動乱の中で犠牲となり、義民塚に合葬された客家の義民たちです。本記事では、義民信仰の歴史、持ち回り制と神猪（しんちょ）の仕組み、それがどのように客家のアイデンティティ形成の動員メカニズムとなったのか、そして神猪を巡る論争や祭典の変容という現代的な課題について述べます。",
+    "category": "Culture",
+    "tags": [
+      "義民祭",
+      "客家",
+      "褒忠亭",
+      "十五聯庄",
+      "神猪",
+      "民俗信仰"
+    ],
+    "url": "https://taiwan.md/ja/culture/yimin-festival-hakka",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Culture/yimin-festival-hakka.md",
+    "lang": "ja",
+    "categorySlug": "culture"
+  },
+  {
     "title": "義美：百年固執、食安良心，與社會共好的多維實踐",
     "description": "義美食品，這家從日治時期大稻埕「大安醫院」原址起家的糕餅店，如何在高騰蛟與高志明兩代人的固執經營下，成為台灣食品產業的標竿？本文深入探討其從傳統糕餅到現代通路、從食安實驗室到機器人產業的多維實踐，以及其在社會責任與品牌神話中的挑戰與轉型。",
     "category": "Economy",
@@ -38347,7 +38566,7 @@
   },
   {
     "title": "遊艇王國：高雄如何造出全球富豪的船",
-    "description": "台灣 80 呎以上大型遊艇製造訂單全球第四、亞洲第一，高雄占全台產值八成以上。這座王國不靠量產，靠木工師傅、客製化與自有品牌，把一艘艘海上豪宅賣給美國與全球富豪。本文拆排名、聚落、品牌與人才法規缺口。",
+    "description": "依《2026 全球遊艇訂單報告》，台灣 24 公尺以上訂造或在建遊艇的專案總長排名全球第四，高雄占全台遊艇產值八成以上。這座王國不靠量產，靠木工師傅、客製化與自有品牌，把一艘艘海上豪宅賣給美國與全球富豪。本文拆排名、聚落、品牌與人才法規缺口。",
     "category": "Economy",
     "tags": [
       "遊艇",
@@ -44954,6 +45173,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "魔法阿媽：想把阿媽賣掉的孫子，和收容孤魂的基隆阿媽",
+    "description": "1998 年上映的《魔法阿媽》由王小棣導演、黃黎明編劇，是台灣少數的原創手繪動畫長片。豆豆被送到基隆的阿媽家，一心想把這個兇巴巴、講台語、賣魚丸兼做道士的阿媽賣掉，卻在暑假裡看見阿媽收容的孤魂。金馬評審擔心它宣揚迷信，那屆最佳動畫片從缺，台北電影節則選它當年度最佳影片。2021 年它修復重映，續集預定 2027 年 1 月在鹿特丹首映。",
+    "category": "Art",
+    "tags": [],
+    "url": "https://taiwan.md/art/%E9%AD%94%E6%B3%95%E9%98%BF%E5%AA%BD",
+    "readingTime": 21,
+    "featured": false,
+    "date": "2026-12-29",
+    "path": "Art/魔法阿媽.md",
+    "lang": "zh-TW",
+    "categorySlug": "art"
+  },
+  {
     "title": "鶯歌陶瓷老街：從煙囪到捷運，兩百年陶藝的轉型與新生",
     "description": "鶯歌，這座曾以煙囪林立聞名的「台灣景德鎮」，在歷經產業轉型與觀光化浪潮後，先後迎來新北市美術館開幕與捷運三鶯線通車。新一代陶藝人正透過「產地開放日」等活動，在傳統與創新、觀光與產業間尋找永續發展的新路徑。",
     "category": "History",
@@ -49546,7 +49778,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/fr/food/taiwan-food-overview",
-    "readingTime": 157,
+    "readingTime": 158,
     "featured": true,
     "date": "2026-05-27",
     "path": "fr/Food/taiwan-food-overview.md",
@@ -52227,6 +52459,19 @@
     "path": "vi/Lifestyle/bowling.md",
     "lang": "vi",
     "categorySlug": "lifestyle"
+  },
+  {
+    "title": "Bảng mạch nền và linh kiện thụ động: Những nhà vô địch ẩn mình sau chip bán dẫn",
+    "description": "Hào quang của chip AI thường thuộc về GPU, nhưng việc chip có thể lắp vào hệ thống hay không và liệu nguồn điện có ổn định hay không lại nằm trong tay hai nhóm linh kiện ít được chú ý. Tính theo trụ sở doanh nghiệp, các nhà sản xuất Đài Loan chiếm thị phần bảng mạch nền IC cao nhất thế giới vào năm 2024, trong đó Unimicron đứng đầu xét theo từng công ty riêng biệt. Bảng mạch nền quyết định cách thức triển khai năng lực tính toán, còn linh kiện thụ động quyết định việc kiểm soát dòng điện không bị mất kiểm soát; cả hai đều là những nhà vô địch ẩn mình với chu kỳ kinh tế biến động mạnh mẽ, thường ít được để mắt tới nhưng lại khiến cả thế giới phải xếp hàng chờ đợi khi xảy ra tình trạng thiếu hụt.",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/vi/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "vi/Technology/ic-substrates-and-passive-components.md",
+    "lang": "vi",
+    "categorySlug": "technology"
   },
   {
     "title": "Bánh bánh xe: Từ bánh Imagawa-yaki của thời Nhật thống trị đến vòng cong nhận diện Đài Loan của bánh đậu đỏ",
@@ -55744,12 +55989,12 @@
     "categorySlug": "society"
   },
   {
-    "title": "Câbles sous-marins : visibles au sommet du bouclier de silicium, invisibles comme artère vitale en dessous",
-    "description": "En février 2023, deux câbles sous-marins à Matsu ont été sectionnés en l'espace de six jours, plongeant le comté de Lienchiang dans une obscurité numérique d'environ 50 jours. Li Wen, président du comité local du DPP pour le comté de Lienchiang, a décrit la situation ainsi : « Envoyer un simple message sur Line prenait entre 15 et 20 minutes ». 99 % du trafic Internet externe de Taïwan dépend des câbles sous-marins. Auparavant concentrés sur les points d'atterrissage de Danshui, Bali, Toucheng et Fangshan, ces câbles incluent désormais Dawu à Taitung. Si les salles blanches de TSMC sont les images héroïques au sommet du bouclier de silicium, les câbles sous-marins représentent le récit technique invisible — ils sont capables de déconnecter 23 millions de personnes du monde entier sans tirer un seul coup de feu.",
+    "title": "Câbles sous-marins : visibles au sommet du bouclier de silicium, invisibles comme artère vitale",
+    "description": "En février 2023, deux câbles sous-marins à Matsu ont été sectionnés en l'espace de six jours, plongeant le comté de Lienchiang dans une obscurité numérique d'environ 50 jours. Li Wen, président du comité local du DPP pour le comté de Lienchiang, a décrit la situation ainsi : « Il fallait 15 à 20 minutes pour qu'un simple message Line soit envoyé ». 99 % du trafic Internet externe de Taïwan dépend des câbles sous-marins. Auparavant concentrés sur les points d'atterrissage de Danshui, Bali, Toucheng et Fangshan, ces câbles incluent désormais Dawu à Taitung. Si les salles blanches de TSMC sont les images héroïques au sommet du bouclier de silicium, les câbles sous-marins représentent le récit technique des ingénieurs, loin des projecteurs — ils peuvent, sans tirer un seul coup de feu, déconnecter 23 millions de personnes du reste du monde.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/fr/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 96,
+    "readingTime": 98,
     "featured": true,
     "date": "2026-04-30",
     "path": "fr/Technology/submarine-cables-taiwan-lifeline.md",
@@ -55758,11 +56003,11 @@
   },
   {
     "title": "Cables submarinos: visibles en la cima del Escudo de Silicio, pero una arteria vital invisible bajo el mar",
-    "description": "En febrero de 2023, dos cables submarinos en Matsu se cortaron consecutivamente en seis días, sumiendo al condado de Lienchiang en un periodo de oscuridad digital de unos 50 días. Li Wen, presidente del comité local del DPP en Lienchiang, describió la situación diciendo que «enviar un simple mensaje de texto por Line tardaba entre 15 y 20 minutos». El 99% del tráfico de internet externo de Taiwán depende de los cables submarinos; anteriormente, estos aterrizaban principalmente en Danshui, Bali, Toucheng y Fangshan, pero en años recientes se ha sumado Dawu en Taitung. Mientras que las salas blancas de TSMC son la imagen heroica en la cima del Escudo de Silicio, los cables submarinos representan la narrativa técnica de ingenieros que nadie fotografía: pueden desconectar a 23 millones de personas del mundo sin disparar una sola bala.",
+    "description": "En febrero de 2023, dos cables submarinos en Matsu se cortaron consecutivamente en seis días, sumiendo a las islas de Lienchiang en un periodo de oscuridad digital de unos 50 días. Li Wen, presidente del comité local del DPP en Lienchiang, describió la situación diciendo que «enviar un mensaje de texto por Line tardaba entre 15 y 20 minutos». El 99% del tráfico de internet externo de Taiwán depende de los cables submarinos; anteriormente, estos desembarcaban principalmente en Danshui, Bali, Toucheng y Fangshan, pero en años recientes se ha sumado Dawu en Taitung. Mientras que las salas blancas de TSMC son la imagen heroica en la cima del Escudo de Silicio, los cables submarinos representan la narrativa de los ingenieros que nadie fotografía: pueden desconectar a 23 millones de personas del mundo sin disparar una sola bala.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/es/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 93,
+    "readingTime": 95,
     "featured": true,
     "date": "2026-04-30",
     "path": "es/Technology/submarine-cables-taiwan-lifeline.md",
@@ -55783,12 +56028,12 @@
     "categorySlug": "society"
   },
   {
-    "title": "Cabos Submarinos: Visíveis no topo do Escudo de Silício, invisíveis na base das artérias vitais",
-    "description": "Em fevereiro de 2023, dois cabos submarinos em Matsu foram cortados sucessivamente em seis dias, mergulhando o condado de Lienchiang num período de escuridão digital de cerca de 50 dias. Li Wen, presidente do comitê do Partido Progressista Democrático no condado de Lienchiang, descreveu a situação dizendo que \"uma simples mensagem de texto no Line levava de 15 a 20 minutos para ser enviada\". 99% do tráfego de internet externo de Taiwan depende de cabos submarinos. No passado, os cabos internacionais concentravam-se nos pontos de desembarque de Danshui, Bali, Toucheng e Fangshan, mas recentemente o ponto de Dawu, em Taitung, foi adicionado. Enquanto as salas limpas da TSMC são a imagem heroica no topo do Escudo de Silício, os cabos submarinos representam a narrativa técnica subjacente que ninguém fotografa — eles têm o poder de desconectar 23 milhões de pessoas do mundo sem disparar um único tiro.",
+    "title": "Cabos Submarinos: Visíveis no topo do Escudo de Silício, invisíveis como artérias vitais",
+    "description": "Em fevereiro de 2023, dois cabos submarinos em Matsu foram cortados sucessivamente em seis dias, mergulhando o condado de Lienchiang em cerca de 50 dias de escuridão digital. Li Wen, presidente do comitê do partido progressista no condado de Lienchiang, descreveu a situação dizendo que \"uma simples mensagem de texto no Line levava de 15 a 20 minutos para ser enviada\". 99% do tráfego de internet externo de Taiwan depende de cabos submarinos. Historicamente, os pontos de pouso internacionais concentravam-se em Danshui, Bali, Toucheng e Fangshan, mas recentemente Dawu, em Taitung, foi adicionado. Enquanto as salas limpas da TSMC são o foco heroico no topo do Escudo de Silício, os cabos submarinos representam a narrativa dos engenheiros que ninguém fotografa — eles têm o poder de desconectar 23 milhões de pessoas do mundo sem disparar um único tiro.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/pt/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 89,
+    "readingTime": 90,
     "featured": true,
     "date": "2026-04-30",
     "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
@@ -57062,6 +57307,19 @@
     "path": "fr/Technology/tasa-taiwan-space-agency.md",
     "lang": "fr",
     "categorySlug": "technology"
+  },
+  {
+    "title": "Centres de soins postnatals : l'industrialisation du repos après l'accouchement",
+    "description": "À Taïwan, le « mois de l'accouchement » est devenu une industrie avec réservation et comparaison des prix. Plus de 200 centres existent, coûtant de quelques milliers à plus de dix mille NT$ par jour.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/fr/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "fr/Economy/postpartum-care-centers.md",
+    "lang": "fr",
+    "categorySlug": "economy"
   },
   {
     "title": "Centro Espacial Nacional: trinta e dois anos para criar uma agência espacial para um país que ainda não tem um nome oficial",
@@ -62721,7 +62979,7 @@
   },
   {
     "title": "Chu Ching-wu: Co-descubridor de la superconductividad de alta temperatura con Tc=93K que superó la temperatura del nitrógeno líquido en 1987",
-    "description": "Co-descubridor en el campo de la superconductividad de alta temperatura. Nacido en Hunan y criado en Taiwán, se graduó en Física por la Universidad Nacional Sun Yat-sen antes de obtener su doctorado en Estados Unidos. Desde 1979, lideró un equipo de investigación en superconductividad en la Universidad de Houston. En enero de 1987, descubrió el óxido de itrio, bario y cobre con una temperatura crítica de 93K, superando por primera vez el umbral de la temperatura del nitrógeno líquido y permitiendo que la superconductividad de alta temperatura pasara de los laboratorios de élite a la viabilidad industrial. Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong entre 2001 y 2009. A los 85 años, en marzo de 2026, publicó un nuevo avance de Tc=151K en el PNAS, sin haber abandonado nunca esa curva de temperaturas en constante ascenso.",
+    "description": "Co-descubridor en el campo de la superconductividad de alta temperatura. Nacido en Hunan y criado en Taiwán, se graduó en Física por la Universidad Nacional Sun Yat-sen antes de obtener su doctorado en Estados Unidos. Desde 1979, lideró un equipo de investigación en superconductividad en la Universidad de Houston. En enero de 1987, descubrió el óxido de itrio, bario y cobre con una temperatura crítica de 93K, superando por primera vez el umbral de la temperatura del nitrógeno líquido y permitiendo que la superconductividad de alta temperatura pasara de los laboratorios de élite a la viabilidad industrial. Fue rector de la Universidad de Ciencia y Tecnología de Hong Kong entre 2001 y 2009. A los 84 años, en marzo de 2026, publicó un nuevo avance de Tc=151K en el PNAS, sin haber abandonado nunca esa curva de temperaturas en constante ascenso.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/chu-ching-wu",
@@ -62734,7 +62992,7 @@
   },
   {
     "title": "Chu Ching-wu: Co-discoverer of High-Temperature Superconductivity (Tc=93K) that Surpassed Liquid Nitrogen Temperatures in 1987",
-    "description": "A co-discoverer in the field of high-temperature superconductivity. Born in Hunan and raised in Taiwan, he graduated from National Cheng Kung University with a degree in Physics before moving to the United States to obtain his PhD. Since 1979, he has led a superconductivity research team at the University of Houston. In January 1987, he discovered Yttrium Barium Copper Oxide (YBCO) with a critical temperature of 93K, which was the first to surpass the liquid nitrogen temperature threshold, moving high-temperature superconductivity from elite laboratories toward industrial feasibility. He served as the President of the Hong Kong University of Science and Technology from 2001 to 2009. At age 85 in 2026, he continued to publish breakthroughs with Tc=151K in the Proceedings of the National Academy of Sciences (PNAS), never leaving that curve of rising temperatures.",
+    "description": "A co-discoverer in the field of high-temperature superconductivity. Born in Hunan and raised in Taiwan, he graduated from National Cheng Kung University with a degree in Physics before moving to the United States to obtain his PhD. Since 1979, he has led a superconductivity research team at the University of Houston. In January 1987, he discovered Yttrium Barium Copper Oxide (YBCO) with a critical temperature of 93K, which was the first to surpass the liquid nitrogen temperature threshold, moving high-temperature superconductivity from elite laboratories toward industrial feasibility. He served as the President of the Hong Kong University of Science and Technology from 2001 to 2009. In March 2026, at age 84, he continued to publish breakthroughs with Tc=151K in the Proceedings of the National Academy of Sciences (PNAS), never leaving that curve of rising temperatures.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/chu-ching-wu",
@@ -62747,7 +63005,7 @@
   },
   {
     "title": "Chu Ching-wu: Penemu Bersama Superkonduktivitas Suhu Tinggi Tc=93K yang Menembus Suhu Nitrogen Cair pada 1987",
-    "description": "Penemu bersama di bidang superkonduktivitas suhu tinggi. Lahir di Hunan dan tumbuh besar di Taiwan, ia memperoleh gelar doktor di Amerika Serikat setelah lulus dari Departemen Fisika Universitas Nasional Chung Hua (NCKU). Sejak tahun 1979, ia membangun tim penelitian superkonduktor di University of Houston. Pada Januari 1987, ia menemukan yttrium barium tembaga oksida dengan suhu kritis mencapai 93K, yang untuk pertama kalinya menembus ambang batas suhu nitrogen cair, membawa superkonduktivitas suhu tinggi dari laboratorium elit menuju kelayakan industri. Ia menjabat sebagai Rektor Hong Kong University of Science and Technology dari tahun 2001 hingga 2009. Pada usia 85 tahun di tahun 2026, ia masih mempublikasikan terobosan baru Tc=151K di jurnal Proceedings of the National Academy of Sciences (PNAS), AS, menunjukkan dedikasinya yang tak pernah lepas dari kurva kenaikan suhu tersebut.",
+    "description": "Penemu bersama di bidang superkonduktivitas suhu tinggi. Lahir di Hunan dan tumbuh besar di Taiwan, ia memperoleh gelar doktor di Amerika Serikat setelah lulus dari Departemen Fisika Universitas Nasional Chung Hua (NCKU). Sejak tahun 1979, ia membangun tim penelitian superkonduktor di University of Houston. Pada Januari 1987, ia menemukan yttrium barium tembaga oksida dengan suhu kritis mencapai 93K, yang untuk pertama kalinya menembus ambang batas suhu nitrogen cair, membawa superkonduktivitas suhu tinggi dari laboratorium elit menuju kelayakan industri. Ia menjabat sebagai Rektor Hong Kong University of Science and Technology dari tahun 2001 hingga 2009. Pada Maret 2026, saat berusia 84 tahun, ia masih mempublikasikan terobosan baru Tc=151K di jurnal Proceedings of the National Academy of Sciences (PNAS), AS, menunjukkan dedikasinya yang tak pernah lepas dari kurva kenaikan suhu tersebut.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/chu-ching-wu",
@@ -62799,7 +63057,7 @@
   },
   {
     "title": "Chu Jingwu: Mitentdecker der Hochtemperatur-Supraleitung mit Tc=93K, die 1987 die Flüssigstickstoff-Temperatur durchbrach",
-    "description": "Mitentdecker auf dem Gebiet der Hochtemperatur-Supraleitung. Geboren in Hunan, aufgewachsen in Taiwan, promovierte er nach seinem Studium der Physik an der National Cheng Kung University in den USA. Seit 1979 leitete er ein Forschungsteam für Supraleitung an der University of Houston. Im Januar 1987 entdeckte er Yttrium-Barium-Kupferoxid mit einer Sprungtemperatur von 93 K, was erstmals die Schwelle der Flüssigstickstoff-Temperatur überschritt und den Weg für die industrielle Anwendbarkeit der Hochtemperatur-Supraleitung ebnete. Von 2001 bis 2009 war er Präsident der Hong Kong University of Science and Technology. Im Alter von 85 Jahren veröffentlichte er im März 2026 einen neuen Durchbruch mit Tc=151 K in den Proceedings of the National Academy of Sciences (PNAS) – er hat die Kurve des stetig steigenden Temperaturverlaufs nie verlassen.",
+    "description": "Mitentdecker auf dem Gebiet der Hochtemperatur-Supraleitung. Geboren in Hunan, aufgewachsen in Taiwan, promovierte er nach seinem Studium der Physik an der National Cheng Kung University in den USA. Seit 1979 leitete er ein Forschungsteam für Supraleitung an der University of Houston. Im Januar 1987 entdeckte er Yttrium-Barium-Kupferoxid mit einer Sprungtemperatur von 93 K, was erstmals die Schwelle der Flüssigstickstoff-Temperatur überschritt und den Weg für die industrielle Anwendbarkeit der Hochtemperatur-Supraleitung ebnete. Von 2001 bis 2009 war er Präsident der Hong Kong University of Science and Technology. Im Alter von 84 Jahren veröffentlichte er im März 2026 einen neuen Durchbruch mit Tc=151 K in den Proceedings of the National Academy of Sciences (PNAS) – er hat die Kurve des stetig steigenden Temperaturverlaufs nie verlassen.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/de/people/chu-ching-wu",
@@ -62857,7 +63115,7 @@
   },
   {
     "title": "Chu Kinh Vũ: Năm 1987 đột phá nhiệt độ nitơ lỏng, đồng khám phá ra siêu dẫn nhiệt độ cao Tc=93K",
-    "description": "Đồng khám phá ra siêu dẫn nhiệt độ cao. Sinh tại Hồ Nam, lớn lên tại Đài Loan, tốt nghiệp Khoa Vật lý Đại học Thành Công sau đó sang Mỹ lấy bằng tiến sĩ. Từ năm 1979, tại Đại học Houston, ông thành lập nhóm nghiên cứu siêu dẫn. Tháng 1 năm 1987, phát hiện oxit yttrium barium đồng với nhiệt độ 임계 đạt 93K, lần đầu tiên vượt qua ngưỡng nhiệt độ nitơ lỏng, đưa siêu dẫn nhiệt độ cao từ các phòng thí nghiệm hàng đầu đi vào khả thi công nghiệp. Từ 2001 đến 2009 đảm nhiệm hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông. Năm 2026, 85 tuổi, ông vẫn công bố trên Tạp chí Viện Hàn lâm Khoa học Quốc gia Mỹ đột phá mới Tc=151K, chưa bao giờ rời xa đường cong nhiệt độ liên tục tăng lên.",
+    "description": "Đồng khám phá ra siêu dẫn nhiệt độ cao. Sinh tại Hồ Nam, lớn lên tại Đài Loan, tốt nghiệp Khoa Vật lý Đại học Thành Công sau đó sang Mỹ lấy bằng tiến sĩ. Từ năm 1979, tại Đại học Houston, ông thành lập nhóm nghiên cứu siêu dẫn. Tháng 1 năm 1987, phát hiện oxit yttrium barium đồng với nhiệt độ 임계 đạt 93K, lần đầu tiên vượt qua ngưỡng nhiệt độ nitơ lỏng, đưa siêu dẫn nhiệt độ cao từ các phòng thí nghiệm hàng đầu đi vào khả thi công nghiệp. Từ 2001 đến 2009 đảm nhiệm hiệu trưởng Đại học Khoa học và Công nghệ Hồng Kông. Tháng 3 năm 2026, ở tuổi 84, ông vẫn công bố trên Tạp chí Viện Hàn lâm Khoa học Quốc gia Mỹ đột phá mới Tc=151K, chưa bao giờ rời xa đường cong nhiệt độ liên tục tăng lên.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/chu-ching-wu",
@@ -62870,7 +63128,7 @@
   },
   {
     "title": "Chu Kinh-wu: Co-descobridor da supercondutividade de alta temperatura (Tc=93K) que rompeu a barreira do nitrogênio líquido em 1987",
-    "description": "Co-descobridor na área de supercondutividade de alta temperatura. Nascido em Hunan e criado em Taiwan, graduou-se em Física pela Universidade Nacional Sun Yat-sen e obteve seu doutorado nos Estados Unidos. Desde 1979, lidera uma equipe de pesquisa em supercondutividade na Universidade de Houston. Em janeiro de 1987, descobriu o óxido de ítrio, bário e cobre com temperatura crítica de 93K, rompendo pela primeira vez a barreira da temperatura do nitrogênio líquido e permitindo que a supercondutividade de alta temperatura passasse dos laboratórios de ponta para a viabilidade industrial. Foi reitor da Universidade de Ciência e Tecnologia de Hong Kong entre 2001 e 2009. Aos 85 anos, em 2026, publicou um novo avanço de Tc=151K no Proceedings of the National Academy of Sciences dos EUA, sem nunca abandonar a busca pela curva ascendente da temperatura.",
+    "description": "Co-descobridor na área de supercondutividade de alta temperatura. Nascido em Hunan e criado em Taiwan, graduou-se em Física pela Universidade Nacional Cheng Kung e obteve seu doutorado nos Estados Unidos. Desde 1979, lidera uma equipe de pesquisa em supercondutividade na Universidade de Houston. Em janeiro de 1987, descobriu o óxido de ítrio, bário e cobre com temperatura crítica de 93K, rompendo pela primeira vez a barreira da temperatura do nitrogênio líquido e permitindo que a supercondutividade de alta temperatura passasse dos laboratórios de ponta para a viabilidade industrial. Foi reitor da Universidade de Ciência e Tecnologia de Hong Kong entre 2001 e 2009. Em março de 2026, aos 84 anos, publicou um novo avanço de Tc=151K no Proceedings of the National Academy of Sciences dos EUA, sem nunca abandonar a busca pela curva ascendente da temperatura.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/pt/people/chu-ching-wu",
@@ -68626,6 +68884,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "Đại hội Thể thao Thế giới dành cho người lớn tuổi 2025 tại Songbei: Lần thứ hai ra sân",
+    "description": "Từ ngày 17 đến ngày 30 tháng 5 năm 2025, thành phố Đài Bắc và thành phố Tân Bắc sẽ đồng tổ chức Đại hội Thể thao Thế giới dành cho người lớn tuổi với 35 môn thi đấu. Trước thềm giải đấu, ban tổ chức công bố có 25.746 vận động viên cùng cán bộ đoàn đăng ký tham gia; tại lễ bế mạc, Ủy ban điều hành cho biết tổng số lượt người tham dự đạt khoảng 48.000 lượt. Vận động viên cao tuổi nhất là ông Sawang, một hiệu trưởng đã nghỉ hưu người Thái Lan ở tuổi 105; cụ Lâm Hữu Mậu hơn 100 tuổi đã kết hợp cùng vận động viên giành huy chương vàng Olympic Lý Dương thi đấu cầu lông; và cụ Lâm Phan Tú Vân, 88 tuổi, đã giành được 4 huy chương vàng. Bài viết này thảo luận về việc các vận động viên lớn tuổi làm thế nào để \"ra sân\" lần thứ hai, cũng như ý nghĩa và những tranh luận mà đại hội này để lại trong một xã hội siêu già.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/vi/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "vi/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "vi",
+    "categorySlug": "society"
+  },
+  {
     "title": "Đại lộ Trung Sơn Bắc: Đường xá mà người Nhật xây để đi tới đền thờ, sau cùng vẫn được các công ty Nhật tiếp nhận",
     "description": "Ngày 17 tháng 4 năm 1923, hoàng thái tử Nhật Bản Hirohito 19 tuổi leo lên xe ngựa tại ga Đài Bắc, đi trên một con đường rộng 15 mét, tới thần xã Đài Loan ở Viên Sơn. Đó là Chỉ sử phố đạo. Năm 1941 mở rộng thành đại lộ năm làn rộng 40 mét. Năm 1945 đổi tên thành \"Đường phố Trung Sơn Bắc\" để tưởng nhớ Tôn Trung Sơn. Năm 1951 Chiến tranh Triều Tiên, quân Mỹ tiến vào, Trung Sơn Bắc phần ba trở thành \"vùng cho thuê của Mỹ\". Năm 1972 gián đoạn Nhật-Trung, các công ty Nhật không rút lui; năm 1979 quân Mỹ ra đi; những năm 1980s các công ty Nhật Bản tiếp tay mở quán. Đường xá mà người Nhật Bản xây để đi tới đền thờ, sau cùng vẫn bị các công ty thương mại Nhật tiếp nhận.",
     "category": "Geography",
@@ -73788,6 +74059,32 @@
     "categorySlug": "history"
   },
   {
+    "title": "Diplomacia da Manga: Como as frutas se tornam moeda de troca internacional",
+    "description": "O Ministério da Agricultura estimou em agosto de 2023 que as exportações de manga de Taiwan representavam cerca de 2,2% da produção total, mas o tema aparece frequentemente nas notícias internacionais. Este artigo discute a estrutura de mercado por trás das proibições e do apoio, bem como se os novos mercados podem substituir os antigos.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/pt/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "pt/Economy/mango-diplomacy.md",
+    "lang": "pt",
+    "categorySlug": "economy"
+  },
+  {
+    "title": "Diplomasi Mangga: Bagaimana Buah Menjadi Alat Tawar Internasional",
+    "description": "Kementerian Pertanian memperkirakan pada Agustus 2023 bahwa volume ekspor mangga Taiwan hanya sekitar 2,2% dari total produksi, namun sering kali menjadi berita internasional. Artikel ini membahas struktur pasar di balik larangan dan dukungan, serta apakah pasar baru dapat menggantikan pasar lama.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/id/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "id/Economy/mango-diplomacy.md",
+    "lang": "id",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Diputados de lista nacional del Yuan Legislativo: 1,10 millones de votos consiguen 3 escaños, 350 mil votos no consiguen ninguno",
     "description": "El 13 de enero de 2024, tras el recuento, el Partido del Poder de la Era obtuvo 353.412 votos de lista, sin conseguir ningún escaño de lista nacional; cuatro años antes, con 1.098.100 votos, había logrado 3 escaños. La Constitución establece un umbral del 5 % para los 34 escaños de lista nacional; por proporción pura, alrededor del 2,94 % bastaría para un escaño, pero los votos que quedan entre ambos porcentajes no se traducen en escaños, sino que amplifican la proporción de los partidos que superan el umbral; en 2020, el 13,69 % de los votos de lista de partidos que no superaron el umbral no se convirtieron en escaños. La Interpretación No 721 del Consejo de Grandes Jueces declaró constitucional el umbral en 2014, pero las opiniones de los grandes jueces discrepan en las cifras, discutiendo cuántas personas quedaron realmente excluidas.",
     "category": "Politics",
@@ -75828,6 +76125,32 @@
     "categorySlug": "society"
   },
   {
+    "title": "East Coast Land Art Festival: Residency Creations by the Pacific",
+    "description": "Founded in 2015 by the Eastern Coast National Scenic Area Administration, the East Coast Land Art Festival spans the coasts of Hualien and Taitung, Provincial Highway 11, and Green Island. The festival is built upon three main pillars: artist residencies, Moonlight & Sea Concerts, and arts and culture platforms. The artworks remain in indigenous villages, seaside parks, and visitor center lawns, weathering typhoons, sea salt, and intense sun alongside the local community. For its 12th year in 2026, themed \"Being the Ocean,\" the eight Moonlight & Sea Concerts have accumulated over 30,000 attendees. This article discusses its institutional framework, past themes, four new works, and the challenges of long-term maintenance.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/en/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "en/Culture/east-coast-land-arts-festival.md",
+    "lang": "en",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "East Coast Land Art Festival: Residenz-Schaffen am Pazifik",
+    "description": "Das East Coast Land Art Festival wurde 2015 von der Verwaltung des Ostküsten-Nationallandschaftsgebiets ins Leben gerufen und erstreckt sich entlang der Küsten von Hualien und Taitung, der Straße 11 und der Insel Green Island. Die drei Hauptpfeiler sind Künstlerresidenzen, die Moonlight & Sea Konzerte sowie Kunst- und Kulturplattformen. Die Werke verbleiben in Dörfern, an Uferparks und auf den Rasenflächen von Besucherzentren und begleiten die Region durch Taifune, Meersalz und Sonneneinstrahlung. Im Jahr 2026, dem 12. Jahr des Festivals, steht das Thema unter dem Motto „Der Körper ist der Ozean“; die acht Moonlight & Sea Konzerte verzeichneten insgesamt über 30.000 Besucher. Dieser Artikel behandelt das System des Festivals, die bisherigen Themen, vier neue Werke und die Herausforderungen der langfristigen Instandhaltung.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/de/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "de/Culture/east-coast-land-arts-festival.md",
+    "lang": "de",
+    "categorySlug": "culture"
+  },
+  {
     "title": "EBC Kids: La première chaîne pour enfants de Taïwan, un escargot qui accompagne la croissance des enfants depuis vingt-huit ans",
     "description": "La chaîne EBC Cartoon a débuté sa diffusion le jour de l'An 1998, l'EBC se revendiquant comme la première chaîne pour enfants de Taïwan. Elle est devenue EBC Kids en 2000 et a été fixée sur le canal 25 en 2005. La chaîne est célèbre pour son logo en forme d'escargot et sa famille de personnages fruités ; Lin Lun-yuan, l'animateur « Grand frère Banane », anime la chaîne depuis 2000 et a remporté deux fois le prix Golden Bell de la meilleure animation pour programmes jeunesse en 2010 et 2026. L'émission « YOYO Pointing » a sorti 13 albums, plus de 500 écoles primaires ont inscrit leurs élèves à « Super Mobilization », et la série « Mo Meng Academy » a été diffusée pendant six saisons. En 2025, une vidéo avec une chanson de danse TikTok a été retirée après les protestations des parents.",
     "category": "Culture",
@@ -77431,6 +77754,19 @@
     "path": "es/Society/taiwan-teacher-discipline-dilemma.md",
     "lang": "es",
     "categorySlug": "society"
+  },
+  {
+    "title": "El diseño en movimiento en Taiwán: de la identidad de Azio TV a los Golden Melody Awards y el video corto",
+    "description": "La identidad visual de Azio TV dio paso a JL DESIGN y al diseño de los Golden Melody y los Golden Horse Awards. En una encuesta de 2025, casi seis de cada diez adultos dijeron ver videos cortos a diario. La IA generativa presiona los encargos de imágenes sueltas y sigue habiendo demanda de sistemas visuales.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/es/economy/taiwan-motion-design-industry",
+    "readingTime": 7,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "es/Economy/taiwan-motion-design-industry.md",
+    "lang": "es",
+    "categorySlug": "economy"
   },
   {
     "title": "El dólar taiwanés: Tras el cambio de 40.000 por 1, se convirtió en moneda nacional hasta el año 2000",
@@ -81008,6 +81344,45 @@
     "categorySlug": "history"
   },
   {
+    "title": "Expo Mundial Hakka 2023: Cómo organizar una exposición de clase mundial sobre la cultura Hakka",
+    "description": "Del 11 de agosto al 15 de octubre de 2023, se llevó a cabo en Qingpu, Taoyuan, la primera gran feria mundial centrada en la cultura Hakka. Durante los 66 días, se acumuló un total de más de 11 millones de visitas. Las áreas de exhibición incluyeron dos pabellones principales (el Pabellón Mundial y el Pabellón de Taiwán), 8 pabellones secundarios y 17 zonas satélite. Este artículo analiza el presupuesto de preparación, los métodos de curaduría, la cooperación entre ciudades y condados, las presentaciones y mercados, las cifras de éxito, así como el destino de los pabellones tras la feria y las evaluaciones académicas.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "es/Culture/world-hakka-expo-2023.md",
+    "lang": "es",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Expo Mundial Hakka 2023: Como os Hakka organizaram uma exposição mundial",
+    "description": "De 11 de agosto a 15 de outubro de 2023, Qingpu, em Taoyuan, sediou a primeira grande exposição do mundo com o tema da cultura Hakka. Em 66 dias, acumulou mais de 11 milhões de visitantes. A área de exposição incluiu dois pavilhões principais, o Pavilhão Mundial e o Pavilhão de Taiwan, além de 8 pavilhões secundários e 17 áreas de exposição satélites. Este artigo aborda o orçamento de preparação da exposição, os métodos de curadoria, a cooperação entre municípios, as apresentações e mercados, as estatísticas de sucesso, bem como o destino dos pavilhões após o evento e as revisões acadêmicas.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/pt/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "pt/Culture/world-hakka-expo-2023.md",
+    "lang": "pt",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Exposiciones inmersivas y proyecciones a gran escala: ¿puede una obra viajar a otra ciudad?",
+    "description": "Con un Winnie the Pooh de nueve metros, el festival de luces de Chiayi de 2026 sumó 540 000 visitas en cuatro días. El pliego fijaba el 11 de noviembre como plazo de ejecución. teamLab llevó a Taipéi y Kaohsiung obras de la misma serie que en Okinawa. Siete exposiciones en Taiwán sumaron más de 500 000 visitas. Las giras exigen adaptar las obras y afrontar los costes de equipos y personal.",
+    "category": "Art",
+    "tags": [],
+    "url": "https://taiwan.md/es/art/immersive-exhibitions-and-projection",
+    "readingTime": 7,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "es/Art/immersive-exhibitions-and-projection.md",
+    "lang": "es",
+    "categorySlug": "art"
+  },
+  {
     "title": "Extintor — El nombre encontrado junto a la piscina, cantado durante veinticinco años",
     "description": "En el año 2000, tres estudiantes de secundaria de Kaohsiung encontraron un extintor junto a la piscina y lo adoptaron como nombre de banda. Veinticinco años después, cantan punk en taiwanés como la voz de la era del Movimiento Sunflower, trasladan su sello de vuelta al sur, y en el escenario del Festival Takao dedican siete minutos a decirle a la audiencia: está bien estar decepcionado, pero no te conviertas en la clase de persona que odias.",
     "category": "Music",
@@ -81977,6 +82352,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "Festival d'Art de la Terre de la Côte Est : Résidences de création au bord du Pacifique",
+    "description": "Fondé en 2015 par le Bureau de gestion de la zone de paysage national de la côte est, le Festival d'art de la terre de la côte est se déploie le long des côtes de Hualien et de Taitung, sur la route provinciale 11 et l'île de Green Island. Le festival s'articule autour de trois axes principaux : les résidences de création d'artistes, les concerts Moonlight & Sea et une plateforme culturelle et artistique. Les œuvres sont installées dans les villages, les parcs côtiers et sur les pelouses des centres d'accueil des visiteurs, accompagnant la région à travers les typhons, le sel marin et l'ensoleillement. Pour sa 12e édition en 2026, placée sous le thème « Le corps est l'océan », les 8 concerts Moonlight & Sea ont cumulé plus de 30 000 participants. Cet article traite de son système, de ses thèmes passés, de quatre nouvelles œuvres et des enjeux de maintenance à long terme.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/fr/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "fr/Culture/east-coast-land-arts-festival.md",
+    "lang": "fr",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Festival da Vida Complexa: o \"Fórum dos Não-Sucedidos\" de dois estudantes de medicina, e cinco anos de uma geração que se recusa a dizer que é boa o suficiente",
     "description": "Em maio de 2016, Hsu Hao-ning publicou no Facebook uma thread de \"tornar a vida exaustiva\" do oitavo ano e, junto com o colega Huang Dou-ni, organizou o primeiro \"Fórum dos Não-Sucedidos\". Um médico de medicina tradicional chinesa e outro que mais tarde foi para Harvard como médico alopata reescreveram o \"simples\" cooptado comercialmente pela geração anterior como \"complexo\", permitindo falar apenas de crescimento, não de sucesso. Cinco anos depois, a alma permaneceu em Taichung abrindo uma livraria e concorrendo a vereador, mas perdeu; o assistente olhou para trás e chamou de \"a obra-prima de Hao-ning, arquivada aqui\": afinal, \"não-sucedido\" é apenas um termo de modéstia ou a autoexigência de uma geração que sempre fica aquém por um fio?",
     "category": "Society",
@@ -81988,6 +82376,32 @@
     "path": "pt/Society/complex-life-festival.md",
     "lang": "pt",
     "categorySlug": "society"
+  },
+  {
+    "title": "Festival de Arte da Terra da Costa Leste: Residência Criativa à Beira do Pacífico",
+    "description": "O Festival de Arte da Terra da Costa Leste foi fundado em 2015 pela Administração da Área Paisagística Nacional da Costa Leste, estendendo-se pelas costas de Hualien e Taitung, pela Rota 11 e pela Ilha Verde. O festival baseia-se em três pilares principais: residências criativas de artistas, os concertos Moonlight & Sea e plataformas de arte e cultura. As obras permanecem em comunidades locais, parques costeiros e gramados de centros de visitantes, acompanhando a região através de tufões, salitre e sol intenso. Em 2026, na sua 12ª edição, o tema será \"O Corpo é o Oceano\", com os concertos Moonlight & Sea acumulando mais de 30 mil participantes ao longo dos anos. Este artigo discute o seu sistema, temas de edições anteriores, quatro novas obras e os desafios da manutenção a longo prazo.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/pt/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "pt/Culture/east-coast-land-arts-festival.md",
+    "lang": "pt",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Festival de Arte de la Tierra de la Costa Este: Creación en Residencia junto al Pacífico",
+    "description": "El Festival de Arte de la Tierra de la Costa Este fue fundado en 2015 por la Administración del Área Escénica Nacional de la Costa Este, extendiéndose a lo largo de las costas de Hualien y Taitung, la Ruta 11 y la Isla Verde. Sus tres ejes principales son la creación artística en residencia, los conciertos Moonlight & Sea y una plataforma cultural y artística; las obras permanecen en comunidades locales, parques costeros y céspedes de centros de visitantes, acompañando al lugar a través de tifones, salitre y sol intenso. En 2026, su duodécima edición bajo el tema \"El cuerpo es el océano\", sus 8 conciertos Moonlight & Sea han acumulado más de 30,000 asistentes. Este artículo analiza su sistema, temas de ediciones anteriores, cuatro obras nuevas y los desafíos del mantenimiento a largo plazo.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "es/Culture/east-coast-land-arts-festival.md",
+    "lang": "es",
+    "categorySlug": "culture"
   },
   {
     "title": "Festival de Bienvenida al Rey en Donggang: Cómo un barco que no toca el agua transporta la memoria local",
@@ -82159,6 +82573,32 @@
     "categorySlug": "society"
   },
   {
+    "title": "Festival Internacional de Arte del Juguete de Yilan: El verano del río Dongshan",
+    "description": "El Festival Internacional de Arte del Juguete de Yilan, iniciado en 1996, se celebra cada verano durante aproximadamente 44 días en el Parque Recreativo del Río Dongshan, integrando juegos acuáticos, música y danza folclórica, exposiciones e intercambios culturales en un mismo recinto. Tras ser suspendido en 2007 debido a pérdidas económicas, se reanudó en 2010 obteniendo la certificación de la Asociación Internacional de Festivales de Arte Folclórico. En 2025 alcanzó el hito de recibir al centésimo país participante y, para su trigésimo primer año en 2026, presentará el tema 'Inmersión en la Naturaleza'. Este artículo analiza su fundación, suspensión y renacimiento, el funcionamiento de sus cuatro ejes principales, así como los desafíos relacionados con las multitudes, las finanzas y la seguridad.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "es/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "es",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Festival Internacional de Arte do Brinquedo de Yilan: O Verão do Rio Dongshan",
+    "description": "Iniciado em 1996, o Festival Internacional de Arte do Brinquedo de Yilan é realizado anualmente durante as férias de verão no Parque Aquático do Rio Dongshan por cerca de 44 dias, reunindo atividades aquáticas, música e dança folclórica, exposições e intercâmbios no mesmo recinto. Após ser cancelado em 2007 devido a prejuízos, o festival foi retomado em 2010 e recebeu a certificação da Associação Internacional de Festivais de Arte Folclórica. Em 2025, alcançou a marca histórica de 100 países participantes e, em 2026, celebrará seu 31º ano com o tema 'Imersão na Floresta'. Este artigo discute sua fundação, interrupção e retomada, como funcionam seus quatro pilares principais, além dos desafios deixados pelas multidões, finanças e segurança.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/pt/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "pt/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "pt",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Festival Internacional de Balões de Ar Quente de Taiwan: Os quarenta e um dias de Luye Gaotai",
     "description": "O Festival Internacional de Balões de Ar Quente de Taiwan 2026 será realizado de 4 de julho a 20 de agosto em Luye Gaotai, Taitung, com fechamento às terças-feiras e um total de quarenta e um dias de exibição, atraindo milhões de visitantes segundo estatísticas do governo local. Realizado desde 2011, o evento expandiu-se através do treinamento de pilotos, estabelecimento de regulamentações, balões temáticos e concertos de luz e música, enfrentando também desafios como a pandemia, tufões e terremotos. Este artigo discute as condições topográficas de Luye Gaotai, o sistema e os efeitos econômicos do festival, bem como os desafios de transporte e uso da terra deixados pela multidão de milhões de pessoas.",
     "category": "Economy",
@@ -82183,6 +82623,19 @@
     "path": "es/Economy/taiwan-international-balloon-festival.md",
     "lang": "es",
     "categorySlug": "economy"
+  },
+  {
+    "title": "Festival International de l'Art du Jouet d'Yilan : L'été sur la rivière Dongshan",
+    "description": "Lancé en 1996, le Festival International de l'Art du Jouet d'Yilan se tient chaque été pendant environ 44 jours au parc aquatique de la rivière Dongshan, réunissant jeux d'eau, musique et danses folkloriques, expositions et échanges culturels sur un même site. Après avoir été suspendu en 2007 en raison de déficits, il a repris en 2010 avec la certification de l'Association Internationale des Festivals d'Arts Folkloriques. En 2025, le festival accueillera son 100e pays participant, et en 2026, il célébrera sa 31e édition sous le thème « Immersion Forestière ». Cet article traite de sa création, de sa suspension et de sa reprise, du fonctionnement de ses quatre piliers principaux, ainsi que des défis liés à la foule, aux finances et à la sécurité.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/fr/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "fr/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "fr",
+    "categorySlug": "culture"
   },
   {
     "title": "Festival international de montgolfières de Taïwan : quarante et un jours à Luye Gaotai",
@@ -82220,6 +82673,32 @@
     "featured": false,
     "date": "2026-08-18",
     "path": "id/Culture/donggang-king-boat-festival.md",
+    "lang": "id",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Festival Seni Bumi Pantai Timur: Residensi Kreatif di Tepi Pasifik",
+    "description": "Festival Seni Bumi Pantai Timur didirikan oleh Kantor Pengelola Kawasan Pemandangan Nasional Pantai Timur pada tahun 2015, membentang di sepanjang pesisir Hualien dan Taitung, Jalur 11, serta Pulau Green. Tiga pilar utamanya terdiri dari residensi kreatif seniman, konser musik Moonlight Sea, dan platform seni budaya. Karya-karya yang dihasilkan tetap berada di desa-desa, taman tepi laut, dan halaman pusat pengunjung, menemani lingkungan setempat melewati badai, garam laut, dan paparan sinar matahari. Pada tahun 2026, memasuki tahun ke-12 dengan tema \"Menjadi Lautan\", 8 konser musik Moonlight Sea telah mengumpulkan lebih dari 30.000 penonton. Artikel ini membahas tentang sistemnya, tema-tema sebelumnya, empat karya baru, serta tantangan pemeliharaan jangka panjang.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/id/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "id/Culture/east-coast-land-arts-festival.md",
+    "lang": "id",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Festival Seni Permainan Anak Internasional Yilan: Musim Panas di Sungai Dongshan",
+    "description": "Festival Seni Permainan Anak Internasional Yilan yang dimulai sejak tahun 1996 diadakan selama sekitar 44 hari setiap libur musim panas di Taman Rekreasi Air Sungai Dongshan, menyatukan aktivitas bermain air, musik dan tari rakyat, pameran, serta pertukaran budaya dalam satu kawasan. Festival ini sempat dihentikan pada tahun 2007 karena kerugian, namun dimulai kembali pada tahun 2010 dan mendapatkan sertifikasi dari Asosiasi Festival Seni Rakyat Internasional. Pada tahun 2025, festival ini telah menyambut negara peserta ke-100, dan pada tahun 2026 akan memasuki tahun ke-31 dengan tema \"Keajaiban Hutan\". Artikel ini membahas tentang pendirian, penghentian, dan pemulihan festival, bagaimana empat pilar utamanya beroperasi, serta tantangan terkait kerumunan massa, keuangan, dan keamanan.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/id/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "id/Culture/yilan-international-childrens-folklore-festival.md",
     "lang": "id",
     "categorySlug": "culture"
   },
@@ -84042,6 +84521,19 @@
     "path": "id/Geography/songshan-xindian-line.md",
     "lang": "id",
     "categorySlug": "geography"
+  },
+  {
+    "title": "Garoupas e a Aquicultura: Como a Mesa de Taiwan Exporta para a Ásia",
+    "description": "Entre 2020 e 2022, a produção anual média de garoupas em Taiwan foi de cerca de 18.000 toneladas, com um valor de produção médio de aproximadamente NT$ 4,15 bilhões, mas as exportações têm se concentrado historicamente em um único mercado. Dos navios de peixes vivos sob o ECFA às proibições de quarentena de 2022 e a exportação de garoupas para o Japão, este artigo discute a tecnologia, o mercado e os riscos políticos carregados por um único peixe.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/pt/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "pt/Economy/grouper-aquaculture.md",
+    "lang": "pt",
+    "categorySlug": "economy"
   },
   {
     "title": "Garza nocturna malaya: la especie soñada de los observadores de aves, el \"pájaro torpe grande\" y el \"pájaro camote\" del campus",
@@ -94543,6 +95035,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "Internationales Spielzeugkunstfestival Yilan: Der Sommer am Dongshan River",
+    "description": "Das 1996 ins Leben gerufene Internationale Spielzeugkunstfestival Yilan findet jedes Jahr während der Sommerferien etwa 44 Tage lang im Dongshan River Waterfront Park statt und vereint Wasserspiele, Volksmusik und Tanz sowie Ausstellungen und kulturellen Austausch in einem Parkgelände. Nach einer wegen Defiziten angekündigten Einstellung im Jahr 2007 wurde es 2010 wieder aufgenommen und vom Internationalen Verband der Volkskunstfestivals zertifiziert. Im Jahr 2025 erreichte das Festival das Meilenstein-Jahr mit dem 100. teilnehmenden Land, und 2026 feiert es sein 31. Bestehen unter dem Motto „Im Wald versinken“. Dieser Artikel behandelt die Gründung, die Aussetzung und Wiederaufnahme, die Funktionsweise der vier Hauptpfeiler sowie die Herausforderungen in den Bereichen Besucherandrang, Finanzen und Sicherheit.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/de/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "de/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "de",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Intestino grande envuelve intestino delgado: la salchicha de arroz glutinoso no es pan, pero convierte la salchicha en el perro caliente de Taiwán",
     "description": "Los vendedores abren una salchicha de arroz glutinoso asada al carbón, insertan una salchicha estilo taiwanés, y luego preguntan si quieres ajo, encurtidos, polvo de maní o salsas. A menudo se le llama «perro caliente taiwanés», pero su capa exterior es de arroz glutinoso. La versión sobre su origen en la comunidad hakka de Hualien y su popularidad en los años 1990 sigue considerándose una narrativa local en circulación; en los registros públicos no hay un solo archivo histórico que pruebe de forma única a su inventor. Desde el juego de dados para ganar salchichas, el proceso de elaboración de tiendas específicas, hasta los debates sobre la seguridad alimentaria de los aditivos de las salchichas, una sola bolsa de papel combina a la vez arroz, carne, carbón y el ritmo de comida rápida de los mercados nocturnos.",
     "category": "Food",
@@ -95676,6 +96181,19 @@
     "path": "fr/Technology/mariana-games.md",
     "lang": "fr",
     "categorySlug": "technology"
+  },
+  {
+    "title": "Jeux mondiaux des masters 2025 Taipei-New Taipei : un second départ",
+    "description": "Du 17 au 30 mai 2025, les villes de Taipei et de New Taipei co-organisent les Jeux mondiaux des masters, couvrant 35 disciplines sportives. Avant l'ouverture, 25 746 athlètes et membres d'équipes étaient inscrits ; le comité organisateur a annoncé lors de la clôture un total cumulé d'environ 48 000 participants. L'athlète le plus âgé est Sawang, un directeur d'école thaïlandais à la retraite de 105 ans ; Lin You-mao, centenaire, a joué au badminton en duo avec le médaillé d'or olympique Lee Yang, tandis que Lin Pan-hsiu-yun, âgée de 88 ans, a remporté 4 médailles d'or. Cet article examine comment les athlètes masters entament leur second départ et la signification ainsi que les controverses que ces jeux suscitent dans une société super vieillissante.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/fr/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "fr/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "fr",
+    "categorySlug": "society"
   },
   {
     "title": "Ji Cheng : 10 records du monde et une course pour l'identité de Taïwan qui dure depuis cinquante ans",
@@ -96860,6 +97378,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Jogos Mundiais Master 2025 Taipei-New Taipei: A Segunda Chance",
+    "description": "De 17 a 30 de maio de 2025, as cidades de Taipei e New Taipei sediarão conjuntamente os Jogos Mundiais Master, abrangendo 35 modalidades esportivas. Antes do início das competições, foram anunciados 25.746 inscritos entre atletas e equipes técnicas; o comitê organizador informou que o número total de participações chegou a cerca de 48.000 no encerramento. O atleta mais velho foi Sawang, um diretor de escola aposentado da Tailândia de 105 anos; Lin You-mao, com mais de cem anos, jogou badminton ao lado do medalhista olímpico Lee Yang; e Lin Pan-xiu-yun, de 88 anos, conquistou 4 medalhas de ouro. Este artigo discute como os atletas master encontram sua segunda chance e o significado e as controvérsias que este evento deixa em uma sociedade superenvelhecida.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/pt/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "pt/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "pt",
+    "categorySlug": "society"
+  },
+  {
     "title": "Jolin Tsai",
     "description": "Die Diva, die kein Genie ist – von einer Tanzlehrerin als „kein Talent zum Tanzen“ abgestempelt, wurde sie 25 Jahre später die meistausgezeichnete Sängerin-Tänzerin in der Geschichte der Golden Melody Awards.",
     "category": "People",
@@ -97112,6 +97643,19 @@
     "path": "es/Technology/mariana-games.md",
     "lang": "es",
     "categorySlug": "technology"
+  },
+  {
+    "title": "Juegos Mundiales de Veteranos 2025 Taipei-Nuevo Taipei: Una segunda oportunidad",
+    "description": "Del 17 al 30 de mayo de 2025, las ciudades de Taipei y Nuevo Taipei coorganizarán los Juegos Mundiales de Veteranos, que abarcarán 35 disciplinas deportivas. Antes del inicio, se anunció la inscripción de 25,746 atletas y personal técnico; el comité organizador informó al cierre que la participación acumulada fue de aproximadamente 48,000 personas. El atleta de mayor edad fue Sawang, un director escolar jubilado de Tailandia de 105 años; Lin You-mao, con más de cien años, jugó bádminton junto a la medallista olímpica Lee Yang, y Lin Pan-hsiu-yun, de 88 años, ganó 4 medallas de oro. Este artículo analiza cómo los atletas veteranos tienen una segunda oportunidad en la vida y el significado y las controversias que estos juegos dejan en una sociedad superenvejecida.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/es/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "es/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "es",
+    "categorySlug": "society"
   },
   {
     "title": "Juillet lunaire : de la peur collective du « portail des esprits ouvert » à la réconciliation douce d'une île",
@@ -97479,11 +98023,11 @@
   },
   {
     "title": "Kabel Bawah Laut: Terlihat di Puncak Perisai Silikon, Namun Tak Kasat Mata sebagai Nadi Kehidupan",
-    "description": "Pada Februari 2023, dua kabel bawah laut di Matsu terputus dalam waktu enam hari, menyebabkan Kabupaten Lienchiang mengalami kegelapan internet selama sekitar 50 hari. Ketua Partai Progresif Demokratik (DPP) Cabang Kabupaten Lienchiang, Li Wen, menggambarkan situasi tersebut dengan mengatakan bahwa \"satu pesan teks di Line membutuhkan waktu 15 hingga 20 menit untuk terkirim\". Sebanyak 99% lalu lintas internet luar negeri Taiwan bergantung pada kabel bawah laut. Sebelumnya, kabel internasional terkonsentrasi di titik pendaratan Danshui, Bali, Toucheng, dan Fangshan, namun dalam beberapa tahun terakhir ditambahkan Dawu di Taitung. Jika ruang bersih TSMC adalah sorotan pahlawan di puncak Perisai Silikon, maka kabel bawah laut adalah narasi teknisi yang tidak pernah difoto—mereka mampu memutus hubungan 23 juta orang dari dunia tanpa perlu melepaskan satu tembakan pun.",
+    "description": "Pada Februari 2023, dua kabel bawah laut di Matsu terputus dalam waktu enam hari, menyebabkan Kabupaten Lienchiang mengalami kegelapan internet selama sekitar 50 hari. Ketua Komite Partai DPP Kabupaten Lienchiang, Li Wen, menggambarkan situasi tersebut dengan mengatakan bahwa \"satu pesan teks di Line membutuhkan waktu 15 hingga 20 menit untuk terkirim\". Sebanyak 99% lalu lintas internet luar negeri Taiwan bergantung pada kabel bawah laut; sebelumnya, kabel internasional terkonsentrasi di titik pendaratan Danshui, Bali, Toucheng, dan Fangshan, namun dalam beberapa tahun terakhir ditambahkan Dawu di Taitung. Jika ruang bersih TSMC adalah sorotan pahlawan di puncak Perisai Silikon, maka kabel bawah laut adalah narasi teknisi yang tak terpotret di bawah sana—keduanya dapat memutus hubungan 23 juta orang dari dunia tanpa perlu melepaskan satu tembakan pun.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/id/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 89,
+    "readingTime": 90,
     "featured": true,
     "date": "2026-04-30",
     "path": "id/Technology/submarine-cables-taiwan-lifeline.md",
@@ -98748,6 +99292,19 @@
     "path": "id/History/kingdom-of-middag.md",
     "lang": "id",
     "categorySlug": "history"
+  },
+  {
+    "title": "Kerajaan Kapal Pesiar: Bagaimana Kaohsiung Membangun Kapal bagi Miliarder Dunia",
+    "description": "Taiwan menempati peringkat keempat dunia dan pertama di Asia dalam pesanan pembuatan kapal pesiar besar di atas 80 kaki, dengan Kaohsiung menyumbang lebih dari 80% nilai produksi seluruh Taiwan. Kerajaan ini tidak mengandalkan produksi massal, melainkan pada pengrajin kayu, kustomisasi, dan merek sendiri untuk menjual rumah mewah terapung kepada miliarder di Amerika Serikat dan seluruh dunia. Artikel ini membahas peringkat, klaster industri, merek, serta celah dalam regulasi talenta.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/id/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "id/Economy/kaohsiung-yacht-industry.md",
+    "lang": "id",
+    "categorySlug": "economy"
   },
   {
     "title": "Kerajaan Pisang: Bagaimana Satu Buah Mengirimkan Qishan ke Tokyo, dan Membawa Globalisasi Kembali ke Ladang",
@@ -105729,6 +106286,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Las ferias tecnológicas de Taiwán: ciudades inteligentes, servidores y maquinaria para chips",
+    "description": "De marzo a septiembre de 2026, las ferias de ciudades inteligentes, IA empresarial, COMPUTEX, GTC y SEMICON compartieron los recintos de Taipéi. COMPUTEX y GTC coincidieron en junio. Unas ferias cuentan inscripciones y otras, compradores. Para disponer del espacio necesario, SEMICON adelantó su edición de 2027 de septiembre a agosto.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/es/economy/taiwan-tech-trade-shows",
+    "readingTime": 6,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "es/Economy/taiwan-tech-trade-shows.md",
+    "lang": "es",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Las mascotas de los presidentes de Taiwán: desde los perros guardianes autoritarios en la residencia oficial hasta el eco social del \"Primer Gato\"",
     "description": "Un retrato de las primeras mascotas presidenciales, desde los perros guardianes que entraron en la Residencia de Shilin alrededor de 1951, pasando por los más de treinta Golden Retrievers criados por Lee Teng-hui o el perro taiwanés \"Yong-ge\" de Chen Shui-bian, hasta cómo las mascotas han ido reflejando el estilo personal y la identidad local. Ma Xiao-jiu se vio envuelto en controversias sobre gastos especiales dentro del debate jurídico; Tsai Ing-wen acogió gatos callejeros y adoptó perros guía y de rescate retirados; mientras que Lai Ching-te acompañó al perro callejero Luke hasta su fallecimiento a los 18 años. Estos animales no solo son emblemas de la imagen de protección animal, sino que también han traído constantemente el cuestionamiento sobre el uso de recursos públicos y la responsabilidad política a la residencia oficial.",
     "category": "Politics",
@@ -106279,6 +106849,32 @@
     "featured": false,
     "date": "2026-03-20",
     "path": "vi/Culture/taiwan-temple-festivals-and-performance-troupes.md",
+    "lang": "vi",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Lễ hội Nghệ thuật Địa hình Bờ Đông: Sáng tác lưu trú bên bờ Thái Bình Dương",
+    "description": "Lễ hội Nghệ thuật Địa hình Bờ Đông được Ban Quản lý Khu danh lam thắng cảnh quốc gia vùng duyên hải phía Đông thành lập vào năm 2015, trải dài dọc theo bờ biển Hualien và Taitung, tuyến đường Quốc lộ 11 và đảo Lục Đảo. Ba trụ cột chính của lễ hội bao gồm: sáng tác lưu trú của nghệ sĩ, các buổi hòa nhạc Moonlight Sea và nền tảng văn hóa nghệ thuật. Các tác phẩm được để lại tại các bản làng, công viên ven biển và thảm cỏ của trung tâm du khách, cùng địa phương trải qua bão lũ, hơi muối biển và nắng gắt. Năm 2026 đánh dấu năm thứ 12 với chủ đề \"Thân là đại dương\", với 8 buổi hòa nhạc Moonlight Sea thu hút tổng cộng hơn 30.000 lượt người tham dự. Bài viết này thảo luận về cơ chế vận hành, các chủ đề qua các năm, bốn tác phẩm mới và vấn đề bảo tồn dài hạn.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/vi/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "vi/Culture/east-coast-land-arts-festival.md",
+    "lang": "vi",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Lễ hội Nghệ thuật Đồ chơi Trẻ em Quốc tế Yilan: Mùa hè bên dòng sông Đông Sơn",
+    "description": "Được bắt đầu từ năm 1996, Lễ hội Nghệ thuật Đồ chơi Trẻ em Quốc tế Yilan được tổ chức hàng năm tại Công viên Gần sông Đông Sơn trong khoảng 44 ngày vào kỳ nghỉ hè, kết hợp các hoạt động vui chơi dưới nước, âm nhạc và vũ đạo dân gian, cùng các triển lãm và giao lưu trong cùng một khu vực. Lễ hội từng phải tạm dừng vào năm 2007 do thua lỗ, sau đó được khôi phục vào năm 2010 và được Hiệp hội Lễ hội Nghệ thuật Dân gian Quốc tế chứng nhận. Tính đến năm 2025, lễ hội đã chào đón quốc gia tham dự thứ 100, và năm 2026 sẽ đánh dấu năm thứ 31 với chủ đề \"Trải nghiệm giữa rừng xanh\". Bài viết này thảo luận về quá trình thành lập, tạm dừng và khôi phục, cách thức vận hành của bốn trục chính, cũng như những thách thức về lượng khách, tài chính và an toàn.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/vi/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "vi/Culture/yilan-international-childrens-folklore-festival.md",
     "lang": "vi",
     "categorySlug": "culture"
   },
@@ -114976,6 +115572,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Mango Diplomacy: How Fruit Becomes International Leverage",
+    "description": "In August 2023, the Ministry of Agriculture estimated that Taiwan's mango exports accounted for only about 2.2% of total production, yet they frequently make international headlines. This article discusses the market structures behind bans and support efforts, and whether new markets can replace old ones.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/en/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "en/Economy/mango-diplomacy.md",
+    "lang": "en",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Manhwa Expo: Como o Conteúdo Cultural se Torna uma Indústria",
     "description": "A Manhwa Expo de Taiwan parece ser apenas um grande mercado onde as pessoas fazem fila para comprar produtos criativos, mas na verdade opera dois modelos de negócio simultâneos: consumidores compram produtos e compradores adquirem direitos de licenciamento de personagens e marcas. Em 2026, o evento atraiu mais de 670 mil visitantes, com um valor de transações nas exposições de marcas de aproximadamente NT$ 1,65 bilhão. Este artigo analisa como o licenciamento de IP é monetizado, como a cultura local é transformada em mercadoria, o papel desempenhado pelo TAICCA e as divisões e sobreposições entre este evento e o Taiwan Design Award.",
     "category": "Economy",
@@ -121779,6 +122388,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "Ngoại giao xoài: Trái cây trở thành quân bài quốc tế như thế nào",
+    "description": "Bộ Nông nghiệp ước tính vào tháng 8 năm 2023, lượng xoài xuất khẩu của Đài Loan chỉ chiếm khoảng 2,2% sản lượng, nhưng lại liên tục xuất hiện trên các bản tin quốc tế. Bài viết này thảo luận về cấu trúc thị trường đằng sau các lệnh cấm và sự ủng hộ, cũng như liệu các thị trường mới có thể thay thế các thị trường cũ hay không.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/vi/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "vi/Economy/mango-diplomacy.md",
+    "lang": "vi",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Ngoại thương Đài Loan và Chuỗi cung ứng toàn cầu",
     "description": "Từ may mặc, đồ chơi đến chip bán dẫn ngày nay, cảng Đài Bắc đang bốc dỡ những container viết nên kỳ tích kinh tế Đài Loan; với vị thế chủ chốt trong ngành bán dẫn và ICT, Đài Loan đóng vai trò quan trọng trong mối quan hệ tam giác Mỹ-Trung.",
     "category": "Economy",
@@ -121859,6 +122481,19 @@
     "featured": false,
     "date": "2026-12-12",
     "path": "vi/Society/taiwanese-in-china.md",
+    "lang": "vi",
+    "categorySlug": "society"
+  },
+  {
+    "title": "Người giúp việc nước ngoài: Ai đang chăm sóc người cao tuổi tại Đài Loan",
+    "description": "Tính đến cuối năm 2025, Đài Loan có 207.165 người giúp việc gia đình nước ngoài, trong đó người Indonesia chiếm khoảng 86%. Họ sống tại nhà chủ, đồng hành cùng những người cao tuổi mất khả năng vận động hoặc sa sút trí tuệ trong việc ăn uống, tắm rửa, thay đổi tư thế và đi khám bệnh, nhưng lại không được áp dụng Luật Tiêu chuẩn Lao động. Khảo sát vào tháng 6 năm 2025 cho thấy, thời gian làm việc trung bình mỗi ngày là 10,1 giờ, và tỷ lệ người được nghỉ trên 4 ngày mỗi tháng chưa tới 10%. Chế độ này giúp nhiều gia đình có thể tiếp tục duy trì công việc và cuộc sống, nhưng cũng khiến những tranh cãi về thời gian nghỉ ngơi, tiền lương và khoảng trống trong chăm sóc tập trung ngay trong cùng một mái nhà.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/vi/society/migrant-caregivers",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "vi/Society/migrant-caregivers.md",
     "lang": "vi",
     "categorySlug": "society"
   },
@@ -126155,7 +126790,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/es/food/taiwan-food-overview",
-    "readingTime": 154,
+    "readingTime": 155,
     "featured": true,
     "date": "2026-05-27",
     "path": "es/Food/taiwan-food-overview.md",
@@ -127308,7 +127943,7 @@
   },
   {
     "title": "Paul Chu : percée de la température de l'azote liquide en 1987, co-découvreur du supraconducteur à haute température Tc=93 K",
-    "description": "Co-découvreur dans le domaine de la supraconductivité à haute température. Né dans le Hunan, grandi à Taïwan, diplômé du département de physique de l'Université nationale Cheng Kung, il part aux États-Unis pour obtenir un doctorat. À partir de 1979, il constitue une équipe de recherche sur la supraconductivité à l'Université de Houston. En janvier 1987, il découvre l'oxyde d'yttrium-baryum-cuivre, avec une température critique de 93 K, franchissant pour la première fois le seuil de la température de l'azote liquide, ce qui fait passer la supraconductivité à haute température des laboratoires de pointe à la faisabilité industrielle. De 2001 à 2009, il occupe le poste de président de l'Université des sciences et technologies de Hong Kong. En 2026, à 85 ans, il publie encore une nouvelle percée avec Tc=151 K dans les Annales de l'Académie nationale des sciences des États-Unis, sans jamais s'éloigner de cette courbe de température en constante augmentation.",
+    "description": "Co-découvreur dans le domaine de la supraconductivité à haute température. Né dans le Hunan, grandi à Taïwan, diplômé du département de physique de l'Université nationale Cheng Kung, il part aux États-Unis pour obtenir un doctorat. À partir de 1979, il constitue une équipe de recherche sur la supraconductivité à l'Université de Houston. En janvier 1987, il découvre l'oxyde d'yttrium-baryum-cuivre, avec une température critique de 93 K, franchissant pour la première fois le seuil de la température de l'azote liquide, ce qui fait passer la supraconductivité à haute température des laboratoires de pointe à la faisabilité industrielle. De 2001 à 2009, il occupe le poste de président de l'Université des sciences et technologies de Hong Kong. En mars 2026, à 84 ans, il publie encore une nouvelle percée avec Tc=151 K dans les Annales de l'Académie nationale des sciences des États-Unis, sans jamais s'éloigner de cette courbe de température en constante augmentation.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/chu-ching-wu",
@@ -128163,6 +128798,19 @@
     "path": "de/People/peng-ming-min.md",
     "lang": "de",
     "categorySlug": "people"
+  },
+  {
+    "title": "Pengasuh Asing: Siapa yang Merawat Lansia di Taiwan",
+    "description": "Pada akhir tahun 2025, Taiwan memiliki 207.165 pengasuh keluarga asing, di mana sekitar 86% adalah warga negara Indonesia. Mereka tinggal di rumah pemberi kerja, menemani lansia dengan disabilitas atau demensia untuk makan, mandi, mengubah posisi tidur, dan berobat, namun tidak tunduk pada Undang-Undang Standar Ketenagakerjaan. Survei Juni 2025 menunjukkan bahwa rata-rata waktu kerja adalah 10,1 jam per hari, dan kurang dari sepuluh persen yang mendapatkan libur lebih dari 4 hari per bulan. Sistem ini memungkinkan banyak keluarga untuk terus bekerja dan menjalani kehidupan, sekaligus memusatkan kontroversi mengenai waktu istirahat, gaji, dan celah dalam perawatan di dalam satu rumah yang sama.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/id/society/migrant-caregivers",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "id/Society/migrant-caregivers.md",
+    "lang": "id",
+    "categorySlug": "society"
   },
   {
     "title": "Pengembangan Industri Keamanan Siber Taiwan",
@@ -131559,6 +132207,19 @@
     "categorySlug": "lifestyle"
   },
   {
+    "title": "Postpartum Care Centers: The Industrialization of Confinement",
+    "description": "Confinement in Taiwan has become an industry of bookings, price comparisons, and contracts. With over 200 postpartum nursing homes costing thousands to tens of thousands of NT$ per day, the sector is driven by nursing labor, infection control, contracts, and the logic of low birth rates.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/en/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "en/Economy/postpartum-care-centers.md",
+    "lang": "en",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Postwar Taiwanese Literature: Learning to Speak the Unspeakable (1945–1987)",
     "description": "In August 1945, Yeh Shih-tao was twenty years old, freshly discharged from the Japanese Imperial Army, back in Tainan, staring at a blank sheet of paper — unable to write a single character of Chinese. That blank page would wait forty-two years. In between: aphasia, imprisonment, polemic, and the slow mastery of indirection. In February 1987, he published a 232-page book whose title contained only two words: 'Taiwan.'",
     "category": "Art",
@@ -133000,6 +133661,19 @@
     "path": "id/Technology/tasa-taiwan-space-agency.md",
     "lang": "id",
     "categorySlug": "technology"
+  },
+  {
+    "title": "Pusat Perawatan Pascapersalinan: Industrialisasi Perawatan Ibu dan Bayi",
+    "description": "Tradisi \"duduk bulan\" di Taiwan telah menjadi industri yang dapat dipesan, dibandingkan harganya, dan dikontrakkan. Dengan lebih dari 200 pusat perawatan, biaya harian berkisar dari ribuan hingga puluhan ribu NT$, didorong oleh logika tenaga kerja perawat, pengendalian infeksi, kontrak, dan fenomena penurunan angka kelahiran.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/id/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "id/Economy/postpartum-care-centers.md",
+    "lang": "id",
+    "categorySlug": "economy"
   },
   {
     "title": "Pusat Seni dan Budaya Nasional Weiwuying: Bagaimana Sebuah Barak Militer Menjadi Teater Tanpa Dinding",
@@ -142486,6 +143160,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Substratos e Componentes Passivos: Os Campeões Invisíveis por Trás dos Chips",
+    "description": "Enquanto o brilho dos chips de IA recai sobre as GPUs, a capacidade de montar um chip em um sistema e garantir uma alimentação elétrica estável depende de dois grupos de componentes discretos. Com base na localização das sedes corporativas, as empresas taiwanesas detêm a maior participação no mercado global de substratos de IC em 2024, com a Unimicron ocupando o primeiro lugar entre as empresas individuais. O substrato determina como o poder de processamento é implementado, enquanto os componentes passivos garantem que o fluxo de energia não saia do controle; ambos são campeões invisíveis sujeitos a ciclos econômicos intensos, muitas vezes ignorados, mas que geram filas globais em momentos de escassez.",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/pt/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "pt/Technology/ic-substrates-and-passive-components.md",
+    "lang": "pt",
+    "categorySlug": "technology"
+  },
+  {
     "title": "Subterraneização ferroviária em Taiwan: depois que os trilhos vão para o subsolo, a conta do que fazer na superfície só começa",
     "description": "Na manhã de 14 de outubro de 2018, o primeiro trem com destino ao sul da subterraneização ferroviária de Kaohsiung atrasou 34 minutos. Essa obra, com 15,37 km de extensão, custo total de quase NT$100 bilhões e 12 anos de construção, transformou a inauguração no ponto de partida de outra lista. Taipei usou quatro projetos e mais de vinte anos para levar a ferrovia urbana para o subsolo; Tainan planejou desde 1991 e só deve inaugurar em 2026, enquanto moradores ao longo da linha ainda carregam hipotecas. Colocar os trilhos no subsolo resolve o problema de a ferrovia cortar a cidade; o que o solo liberado vai se tornar é outra conta que terá de esperar ainda mais.",
     "category": "Geography",
@@ -143076,6 +143763,19 @@
     "categorySlug": "lifestyle"
   },
   {
+    "title": "Sustratos y componentes pasivos: los campeones invisibles detrás de los chips",
+    "description": "Mientras el protagonismo de los chips de IA recae en la GPU, la capacidad de montar un chip en un sistema y garantizar un suministro eléctrico estable depende de dos grupos de componentes discretos. Según la ubicación de las sedes corporativas, las empresas taiwanesas lideraron la cuota de mercado mundial de sustratos de IC en 2024, con Unimicron ocupando el primer lugar entre las empresas individuales. El sustrato determina cómo se implementa la capacidad de cómputo y los componentes pasivos controlan que la energía no se descontrole; ambos son campeones invisibles sujetos a ciclos económicos intensos, que pasan desapercibidos en tiempos normales pero generan filas de espera mundiales cuando hay escasez.",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/es/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "es/Technology/ic-substrates-and-passive-components.md",
+    "lang": "es",
+    "categorySlug": "technology"
+  },
+  {
     "title": "Susu Kambing Taiwan: Dari Kotak Pengiriman Pagi Hari hingga Perjalanan Susu Kambing Murni Bersertifikasi GGM",
     "description": "Pukul lima pagi, petugas pengantar meletakkan botol kaca ke dalam kotak pengiriman hijau di depan pintu merupakan kenangan masa kecil bagi banyak orang Taiwan. Perjalanan ini dimulai pada tahun 1979 dengan 6 ekor kambing perah milik Li Ming-hsing di Guanmiao, Tainan: pada tahun 1985 sebanyak 108 peternak kambing mendirikan Koperasi Pemasaran Susu Kambing Jianan, dan pada tahun 1998 metode elektroforesis gel dikembangkan untuk mencegah pencampuran dengan susu sapi, yang kemudian melahirkan label GGM. Di tengah tekanan penurunan angka kelahiran dan bubuk susu kambing impor, total produksi pada tahun 2024 hanya tersisa 10.283 metrik ton; namun sistem \"berlangganan harian\" yang lebih tua dari platform streaming ini kembali populer pada tahun 2025 berkat interaksi unik di Threads.",
     "category": "Economy",
@@ -143098,6 +143798,19 @@
     "featured": false,
     "date": "2026-12-12",
     "path": "en/Society/taiwanese-chinese-id-cards.md",
+    "lang": "en",
+    "categorySlug": "society"
+  },
+  {
+    "title": "Sweat with Courtesy: Weekly Exercise for NT$50 Sports Coins, Moving from Lotteries to Missions in 2027",
+    "description": "On January 18, 2027, the Ministry of Sports will transition \"Sweat with Courtesy\" to a weekly mission system: complete exercises and upload records to earn NT$50 Sports Coins upon approval, totaling up to NT$2,400 over 48 weeks, with a quarterly limit of 2 million portions. This article covers new rules, the 2026 NT$500 lottery experiment, and differences in deadlines and usage.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/en/society/sweat-rewards-sports-coin",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "en/Society/sweat-rewards-sports-coin.md",
     "lang": "en",
     "categorySlug": "society"
   },
@@ -144520,6 +145233,19 @@
     "date": "2026-05-03",
     "path": "id/Economy/taiwan-sugar.md",
     "lang": "id",
+    "categorySlug": "economy"
+  },
+  {
+    "title": "TAITRA, la entidad que busca compradores para las fábricas de Taiwán y cambió de nombre en 2004",
+    "description": "En enero de 2004, TAITRA cambió China por Taiwan en su nombre inglés para evitar que las ferias agruparan a sus expositores con los chinos. Fundada en 1970 por el Ministerio de Economía y asociaciones empresariales, tiene más de 60 oficinas en el exterior, coorganiza COMPUTEX y gestiona el recinto de Nangang. Recibe fondos públicos y su aporte a las ventas es difícil de medir.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/es/economy/taitra",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "es/Economy/taitra.md",
+    "lang": "es",
     "categorySlug": "economy"
   },
   {
@@ -149665,7 +150391,7 @@
     "category": "Art",
     "tags": [],
     "url": "https://taiwan.md/en/art/taiwanese-architecture",
-    "readingTime": 52,
+    "readingTime": 53,
     "featured": true,
     "date": "2026-03-28",
     "path": "en/Art/taiwanese-architecture.md",
@@ -152326,7 +153052,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/de/food/taiwan-food-overview",
-    "readingTime": 152,
+    "readingTime": 153,
     "featured": true,
     "date": "2026-05-27",
     "path": "de/Food/taiwan-food-overview.md",
@@ -160612,6 +161338,19 @@
     "categorySlug": "nature"
   },
   {
+    "title": "Triển lãm Thế giới về Văn hóa Hakka 2023: Cách thức tổ chức một triển lãm tầm cỡ thế giới của người Hakka",
+    "description": "Từ ngày 11 tháng 8 đến ngày 15 tháng 10 năm 2023, tại Thanh Phố, Đào Viên đã diễn ra triển lãm quy mô lớn đầu tiên trên thế giới lấy chủ đề văn hóa Hakka. Trong suốt 66 ngày, sự kiện đã thu hút hơn 11 triệu lượt khách tham quan. Khu vực triển lãm bao gồm 2 nhà triển lãm chính là Nhà Thế giới và Nhà Đài Loan, cùng với 8 nhà triển lãm phụ và 17 khu triển lãm vệ tinh. Bài viết này thảo luận về kinh phí chuẩn bị, phương pháp giám tuyển, sự hợp tác giữa các thành phố, các hoạt động biểu diễn và chợ phiên, số liệu hiệu quả, cũng như định hướng sử dụng các địa điểm sau triển lãm và những đánh giá từ giới học thuật.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/vi/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "vi/Culture/world-hakka-expo-2023.md",
+    "lang": "vi",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Triển lãm Thiết kế Đài Loan: Cách thiết kế luân phiên cải tạo một thành phố",
     "description": "Kể từ năm 2003, Triển lãm Thiết kế Đài Loan mỗi năm đều tuyển chọn một huyện hoặc thành phố để cùng tổ chức. Những năm gần đây, thời gian chuẩn bị đã được đẩy sớm lên hai năm, cho phép thiết kế tham gia cải tạo vỉa hè, nhà ga, khu thương mại và các kiến trúc cũ trước khi triển lãm chính thức khai mạc. Năm 2025 tại Chương Hóa thu hút 7,839 triệu lượt người trong 17 ngày, năm 2026 tại Đào Viên thu hút 7,56 triệu lượt người trong 18 ngày. Bài viết này phân tích cơ chế tổ chức luân phiên giữa các địa phương, cách hình ảnh chủ đạo giúp thành phố tự giới thiệu bản thân, các trường hợp cải tạo đô thị thực tế, cũng như sự phân công công việc với Triển lãm Văn hóa và Nghệ thuật của Bộ Văn hóa.",
     "category": "Economy",
@@ -160881,6 +161620,19 @@
     "featured": false,
     "date": "2026-08-21",
     "path": "vi/Economy/zhongli.md",
+    "lang": "vi",
+    "categorySlug": "economy"
+  },
+  {
+    "title": "Trung tâm ở cữ: Sự công nghiệp hóa của dịch vụ chăm sóc sau sinh",
+    "description": "Ở cữ tại Đài Loan đã trở thành một ngành công nghiệp có thể đặt trước, so sánh giá và ký hợp đồng. Với hơn 200 cơ sở chăm sóc sau sinh, mức phí dao động từ vài nghìn đến hàng chục nghìn NT$ mỗi ngày, đằng sau đó là các vấn đề về nhân lực điều dưỡng, kiểm soát nhiễm khuẩn, hợp đồng và logic tiêu dùng trong bối cảnh tỷ lệ sinh giảm.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/vi/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "vi/Economy/postpartum-care-centers.md",
     "lang": "vi",
     "categorySlug": "economy"
   },
@@ -163866,7 +164618,7 @@
   },
   {
     "title": "Vân Lâm: Cái mà Nghi Lan từ chối, Vân Lâm dùng ba mươi năm phổi để lấy lại",
-    "description": "Năm 1987 ngày 13 tháng 12, Trần Định Nam chặn lại Lục Nhẹ ở Nghi Lan. Năm 1991 ngày 26 tháng 6, Viện Hành pháp chấp thuận chuyển Lục Nhẹ sang ngoài khơi Mại Liêu, Vân Lâm. Năm 1994 tháng 7 động công, năm 1998 giai đoạn một khai lò, cho đến nay đã lấp biển 2.255 công hectare. Năm 2011, nhóm nghiên cứu của giáo sư Trần Trường Quyền từ đại học Đài Bắc phát hiện tỷ lệ ung thư ở cư dân trong vòng 10 km xung quanh Lục Nhẹ cao 1,29 lần so với toàn Đài Loan. Nhưng ở cùng một tỉnh, năm 1694, thời Khang Hi thứ 33 triều Thanh, Miếu Triêu Thiên ở Bắc Cảng đã thờ Ma Tổ được 332 năm, năm 1953 ngày 28 tháng 1, thép viện trợ Mỹ nâng đỡ cầu Tây La dài 1.939 mét. Một tỉnh đồng thời là một trong những miếu Ma Tổ lâu đời nhất Đài Loan, kho lúa quan trọng nhất, vương quốc hóa dầu lớn nhất.",
+    "description": "Năm 1987 ngày 13 tháng 12, Trần Định Nam chặn lại Lục Nhẹ ở Nghi Lan. Năm 1991 ngày 26 tháng 6, Viện Hành pháp chấp thuận chuyển Lục Nhẹ sang ngoài khơi Mại Liêu, Vân Lâm. Năm 1994 tháng 7 động công, năm 1998 giai đoạn một khai lò, cho đến nay đã lấp biển 2.255 ha. Năm 2011, nhóm nghiên cứu của giáo sư Trần Trường Quyền từ đại học Đài Bắc phát hiện tỷ lệ ung thư ở cư dân trong vòng 10 km xung quanh Lục Nhẹ cao 1,29 lần so với toàn Đài Loan. Nhưng ở cùng một tỉnh, năm 1694, thời Khang Hi thứ 33 triều Thanh, Miếu Triêu Thiên ở Bắc Cảng đã thờ Ma Tổ được 332 năm, năm 1953 ngày 28 tháng 1, thép viện trợ Mỹ nâng đỡ cầu Tây La dài 1.939 mét. Một tỉnh đồng thời là một trong những miếu Ma Tổ lâu đời nhất Đài Loan, kho lúa quan trọng nhất, vương quốc hóa dầu lớn nhất.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/vi/geography/yunlin-county",
@@ -165199,6 +165951,19 @@
     "path": "vi/History/tungning-kingdom.md",
     "lang": "vi",
     "categorySlug": "history"
+  },
+  {
+    "title": "Vương quốc du thuyền: Cách Cao Hùng chế tạo những con tàu cho giới siêu giàu toàn cầu",
+    "description": "Đài Loan đứng thứ tư thế giới và đứng đầu châu Á về đơn đặt hàng đóng mới du thuyền cỡ lớn trên 80 feet, trong đó Cao Hùng chiếm hơn 80% giá trị sản xuất của cả nước. Vương quốc này không dựa vào sản xuất hàng loạt mà dựa vào các nghệ nhân mộc, khả năng tùy biến cao và thương hiệu riêng để bán những \"biệt thự trên biển\" cho giới tỷ phú Mỹ và thế giới. Bài viết phân tích về thứ hạng, các cụm công nghiệp, thương hiệu cũng như khoảng trống trong quy định về nhân tài.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/vi/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "vi/Economy/kaohsiung-yacht-industry.md",
+    "lang": "vi",
+    "categorySlug": "economy"
   },
   {
     "title": "Vương quốc Hải tặc: Kỹ thuật đảo ngược mô phỏng thời gian, được viết vào gen niềm tin của TSMC",
@@ -166903,6 +167668,26 @@
     "categorySlug": "people"
   },
   {
+    "title": "Weihnachten auf Taiwan: ein Feiertag für den Verfassungstag und eine Nacht für Geschenke",
+    "description": "Auf Taiwan fallen Weihnachten und der Verfassungstag auf denselben Tag. Am Heiligabend wird meist gearbeitet; abends tauscht man Geschenke, isst gemeinsam, singt von Haus zu Haus oder besucht die Mitternachtsmesse. Von den Lichtern in Neu-Taipeh bis zu den Fackeln in Luona stehen im Dezember Kommerz, Kirche und Jahresendgeselligkeit nebeneinander.",
+    "category": "Culture",
+    "tags": [
+      "Weihnachten",
+      "Verfassungstag",
+      "Heiligabend",
+      "Geschenketausch",
+      "Weihnachtslieder-Singen",
+      "Feste"
+    ],
+    "url": "https://taiwan.md/de/culture/taiwan-christmas",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-26",
+    "path": "de/Culture/taiwan-christmas.md",
+    "lang": "de",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Weißhemd-Armee: Neununddreißig Fremde verabreden sich im Netz, auf dem Ketagalan-Boulevard fällt Augustschnee",
     "description": "Am Abend des 3. August 2013 füllte sich der Ketagalan-Boulevard in Taipeh mit weiß gekleideten Menschen; die Veranstalter, das Bürgerbündnis 1985, sprachen von 250.000 Teilnehmern, die Polizei von 110.000. Sie gedachten des Armee-Unteroffiziers Hong Chung-chiu, der zwei Tage vor seiner Entlassung nach einer Strafdrill in der Arrestzelle starb, und forderten Wahrheit und Menschenrechte in der Armee. Drei Tage später novellierte der Legislativ-Yuan das Militärjustizgesetz, sodass Vergehen von Soldaten in Friedenszeiten künftig von ordentlichen Gerichten verhandelt werden. Die Straße hatte das System geändert, doch das Gerichtsverfahren zog sich viereinhalb Jahre hin – kein Angeklagter musste ins Gefängnis.",
     "category": "History",
@@ -166927,6 +167712,19 @@
     "path": "en/Art/weiwuying-arts-center.md",
     "lang": "en",
     "categorySlug": "art"
+  },
+  {
+    "title": "Weltexpo der Hakka 2023: Wie die Hakka eine Weltmesse organisierten",
+    "description": "Vom 11. August bis zum 15. Oktober 2023 fand in Qingpu, Taoyuan, die weltweit erste Großmesse mit dem Thema Hakka-Kultur statt. In den 66 Tagen verzeichnete sie insgesamt über 11 Millionen Besucher. Die Ausstellungsbereiche umfassten zwei Hauptpavillons (Weltpavillon und Taiwan-Pavillon), acht Nebenpavillons und 17 Satelliten-Ausstellungsflächen. Dieser Artikel behandelt die Vorbereitungskosten, die Kuration, die Zusammenarbeit zwischen den Städten und Landkreisen, Aufführungen und Märkte, die Erfolgszahlen sowie die zukünftige Nutzung der Gebäude und die akademische Auswertung nach der Messe.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/de/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "de/Culture/world-hakka-expo-2023.md",
+    "lang": "de",
+    "categorySlug": "culture"
   },
   {
     "title": "Weng Chi-huei",
@@ -167728,6 +168526,32 @@
     "path": "fr/People/muyao4.md",
     "lang": "fr",
     "categorySlug": "people"
+  },
+  {
+    "title": "World Masters Games 2025 in Taipeh und New Taipei City: Ein zweiter Auftritt",
+    "description": "Vom 17. bis 30. Mai 2025 veranstalten die Städte Taipeh und New Taipei City gemeinsam die World Masters Games mit 35 Sportarten. Vor dem Wettbewerb wurden 25.746 registrierte Athleten sowie Funktionäre gemeldet; das Organisationskomitee gab zum Abschluss insgesamt etwa 48.000 Teilnahmen bekannt. Der älteste Teilnehmer war der 105-jährige thailändische Schulleiter im Ruhestand, Sawang. Der über hundertjährige Lin You-mao spielte Badminton mit dem Olympiasieger Lee Yang, während die 88-jährige Lin Pan-hsiu-yun vier Goldmedaillen gewann. Dieser Artikel erörtert, wie Master-Athleten einen zweiten Auftritt erleben und welche Bedeutung sowie Kontroversen dieses Sportereignis in einer superalternden Gesellschaft aufwirft.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/de/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "de/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "de",
+    "categorySlug": "society"
+  },
+  {
+    "title": "World Masters Games 2025 Taipei New Taipei: Kesempatan Kedua",
+    "description": "Dari tanggal 17 hingga 30 Mei 2025, Kota Taipei dan Kota New Taipei akan menjadi tuan rumah bersama World Masters Games yang mencakup 35 jenis olahraga. Sebelum kompetisi dimulai, diumumkan sebanyak 25.746 atlet serta staf tim telah mendaftar, dan komite penyelenggara mengumumkan total sekitar 48.000 partisipasi saat upacara penutupan. Atlet tertua adalah Sawang, seorang pensiunan kepala sekolah asal Thailand yang berusia 105 tahun; Lin You-mao yang berusia lebih dari seratus tahun berpasangan dengan peraih medali emas Olimpiade Li Yang untuk bermain bulu tangkis; dan Lin Pan-xiu-yun yang berusia 88 tahun berhasil meraih 4 medali emas. Artikel ini membahas bagaimana para atlet master melakukan kesempatan kedua mereka, serta makna dan kontroversi yang ditinggalkan oleh ajang ini di tengah masyarakat super tua.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/id/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "id/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "id",
+    "categorySlug": "society"
   },
   {
     "title": "Worm (Wuming Xiaozhan): Những chiếc máy tính nhặt được, tuổi thanh xuân đã bán đi và một sự biến mất không người đưa tiễn",
@@ -171100,6 +171924,19 @@
     "categorySlug": "geography"
   },
   {
+    "title": "Yilan International Children's Folk Art Festival: Summer at Dongshan River",
+    "description": "Launched in 1996, the Yilan International Children's Folk Art Festival is held annually for about 44 days during summer vacation at the Dongshan River Waterfront Park, bringing water play, folk music and dance, exhibitions, and cultural exchanges together in one venue. After being suspended in 2007 due to financial losses, it was reinstated in 2010 and certified by the International Council of Festivals. By 2025, it will have welcomed its 100th participating country, and in 2026, it will mark its 31st year with the theme 'Forest Immersion.' This article discusses its founding, suspension, and revival, how its four main pillars operate, and the challenges regarding crowds, finances, and safety.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/en/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "en/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "en",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Yilan: Dos veces eligió su propio destino, la llanura de Lanyang nunca miró atrás",
     "description": "La noche del 13 de diciembre de 1987, Chen Dingnan se sentó frente a Wang Yung-ching en el estudio de Chinese Television, bloqueando el proyecto Liugqing fuera de la llanura de Lanyang. Diecinueve años después, el 16 de junio de 2006, el túnel Xueshan abrió al tráfico; el viaje de Taipéi a Yilan se redujo de dos horas a 40 minutos. En los diez años siguientes a la apertura, este granero de arroz vio nacer 6.137 viviendas agrícolas; el precio del terreno por ping pasó de 4.000 yuanes a 20.000 yuanes. En 2023, solo el condado de Yilan emitió el 35% de los permisos de construcción de viviendas agrícolas de toda la isla. Un lugar tomó decisiones en dos momentos clave de la historia; la llanura de Lanyang aceptó el precio y el regalo juntos.",
     "category": "Geography",
@@ -171858,6 +172695,19 @@
     "path": "de/History/yuanshan-zoo.md",
     "lang": "de",
     "categorySlug": "history"
+  },
+  {
+    "title": "Yuezi-Zentren: Die Industrialisierung der postnatalen Betreuung",
+    "description": "Das „Sitzen im Monat“ (Zuo Yuezi) hat sich in Taiwan zu einer Industrie entwickelt, die man buchen, vergleichen und vertraglich absichern kann. Mit über 200 Einrichtungen und Kosten von tausenden bis zehntausenden NT$ pro Tag spiegeln sie die Dynamik von Pflegepersonal, Infektionskontrolle und dem demografischen Wandel wider.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/de/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "de/Economy/postpartum-care-centers.md",
+    "lang": "de",
+    "categorySlug": "economy"
   },
   {
     "title": "Yunlin County: What Yilan Chose to Reject, Yunlin Paid for with Thirty Years of Its Lungs",
@@ -174541,6 +175391,32 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Всемирная выставка хакка 2023: как организовать выставку мирового уровня, посвященную культуре хакка",
+    "description": "С 11 августа по 15 октября 2023 года в Цинпу, Таоюань, проходила первая в мире крупная выставка, посвященная культуре хакка. За 66 дней ее посетили более 11 миллионов человек. Выставочная зона включала два главных павильона — Всемирный павильон и Павильон Тайваня, а также 8 вспомогательных павильонов и 17 сателлитных площадок. В данной статье рассматриваются бюджет подготовки, методы кураторства, сотрудничество между городами и уездами, культурные мероприятия и рынки, статистические показатели эффективности, а также дальнейшее использование площадок после выставки и анализ со стороны академического сообщества.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ru/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ru/Culture/world-hakka-expo-2023.md",
+    "lang": "ru",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Всемирные игры мастеров 2025 в Тайбэе и Новом Тайбэе: второй выход на арену",
+    "description": "С 17 по 30 мая 2025 года города Тайбэй и Новый Тайбэй совместно проведут Всемирные игры мастеров, включающие 35 видов спорта. Перед началом соревнований было объявлено о регистрации 25 746 спортсменов и членов команд; оргкомитет сообщил, что к церемонии закрытия общее число участников составило около 48 000 человек. Самым пожилым участником стал 105-летний Саванг, вышедший на пенсию директор школы из Таиланда; столетний Линь Юмао играл в бадминтон в паре с олимпийским чемпионом Ли Яном, а 88-летняя Линь Пань Сююнь завоевала 4 золотые медали. В этой статье обсуждается, как спортсмены зрелого возраста выходят на арену во второй раз, а также значение и дискуссии, которые эти игры вызывают в условиях суперстареющего общества.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ru/society/world-masters-games-2025-taipei-new-taipei",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ru/Society/world-masters-games-2025-taipei-new-taipei.md",
+    "lang": "ru",
+    "categorySlug": "society"
+  },
+  {
     "title": "Второй мозг на Тайване: как блогеры, врачи и инженеры организуют свои заметки",
     "description": "Заметки Чжань Юйаня терялись или становились непонятными спустя годы, что привело к созданию Heptabase. Врачи и программисты на Тайване переходят с Evernote на Obsidian, ставя во главу угла контроль над данными и возможности ИИ.",
     "category": "Technology",
@@ -174961,6 +175837,19 @@
     "path": "ru/Society/taiwan-indigenous-education-and-language-revival.md",
     "lang": "ru",
     "categorySlug": "society"
+  },
+  {
+    "title": "Груперы и аквакультура: как тайваньские морепродукты выходят на азиатский рынок",
+    "description": "Средний годовой объем производства групперов на Тайване в период с 2020 по 22 год составлял около 18 000 тонн при средней стоимости продукции около NT$4,15 млрд, однако экспорт долгое время был сосредоточен на одном рынке. От судов для перевозки живой рыбы в рамках ECFA и карантинных запретов 2022 года до экспорта пятнистого групера в Японию — эта статья рассказывает о технологиях, рынках и политических рисках, связанных с этой рыбой.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ru/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Economy/grouper-aquaculture.md",
+    "lang": "ru",
+    "categorySlug": "economy"
   },
   {
     "title": "Группы объединённого фронта: тонкое и бесшумное когнитивное противостояние — от дешёвого туризма к трафику интернет-знаменитостей",
@@ -177146,6 +178035,19 @@
     "categorySlug": "nature"
   },
   {
+    "title": "Кластер станкостроения: королевство точного машиностроения на холмах Дадушань",
+    "description": "Согласно данным правительства города Тайчжун, в «Золотой долине» протяженностью 60 км на холмах Дадушань сосредоточено 1500 предприятий точного машиностроения и более 10 000 поставщиков, обеспечивающих рабочие места для более чем 300 000 человек. В этой статье мы не будем пересказывать историю индустрии станкостроения, а сосредоточимся на том, как функционирует этот кластер, как распределяются роли между «скрытыми чемпионами», как циклы экспортного спроса влияют на отрасль и с какими вызовами сталкивается модель преемственности, при которой ученики становятся владельцами бизнеса.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ru/economy/dadu-plateau-machine-tool-cluster",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Economy/dadu-plateau-machine-tool-cluster.md",
+    "lang": "ru",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Климат Тайваня",
     "description": "Остров с обильными осадками, но дефицитом воды. Среднегодовое количество осадков на Тайване составляет 2500 мм, что в 2,5 раза превышает среднемировой показатель, однако 80% осадков выпадает в период с мая по октябрь. Из-за крутого рельефа и стремительных водных потоков Тайвань входит в число 20 самых вододефицитных стран мира. Сезон мейю составляет от 15% до 20% годовой нормы осадков, а тайфуны приносят от 30% до 40%, выступая одновременно и механизмом пополнения водохранилищ, и источником стихийных бедствий. Во время тайфуна Молака в 2009 году на горе Алишань было зафиксировано 1403 мм осадков за 24 часа, а во время столетней засухи 2021 года уровень воды в водохранилище Цэнвэнь упал до менее чем 5% от его емкости. Чередование периодов обильных дождей и засух вынуждает Тайвань пересматривать систему распределения водных ресурсов.",
     "category": "Geography",
@@ -177397,6 +178299,19 @@
     "path": "ru/History/tungning-kingdom.md",
     "lang": "ru",
     "categorySlug": "history"
+  },
+  {
+    "title": "Королевство яхт: как Гаосюн строит суда для мировых миллиардеров",
+    "description": "Согласно «Отчету о мировых заказах на яхты 2026», Тайвань занимает четвертое место в мире по общему количеству заказов или строящихся проектов яхт длиной более 24 метров, при этом на долю Гаосюна приходится более 80% стоимости производства яхт на острове. Это королевство полагается не на массовое производство, а на мастерство плотников, индивидуальный подход и собственные бренды, продавая роскошные морские резиденции богатейшим людям США и всего мира. В данной статье рассматриваются рейтинги, промышленные кластеры, бренды и пробелы в законодательстве относительно подготовки кадров.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ru/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Economy/kaohsiung-yacht-industry.md",
+    "lang": "ru",
+    "categorySlug": "economy"
   },
   {
     "title": "Корпорация Тайвань: Delta Electronics",
@@ -179328,6 +180243,19 @@
     "categorySlug": "lifestyle"
   },
   {
+    "title": "Манговая дипломатия: как фрукты становятся инструментом международной политики",
+    "description": "По оценкам Министерства сельского хозяйства, в августе 2023 года экспорт тайваньского манго составил лишь около 2,2% от общего объема производства, однако он неоднократно становился темой международных новостей. В этой статье рассматривается структура рынка, стоящая за запретами и мерами поддержки, а также возможность новых рынков заменить старые.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ru/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Economy/mango-diplomacy.md",
+    "lang": "ru",
+    "categorySlug": "economy"
+  },
+  {
     "title": "Маньхуа: самое оживлённое место Тайбэя в цинскую эпоху, теперь район с самым высоким средним возрастом в Тайбэе",
     "description": "Маньхуа — это фонетическая транскрипция кетагэланского слова «каноэ»; в 1738 году жители трёх уэев Цюаньчжоу совместно финансировали строительство храма Луншань, на 137 лет раньше, чем цинский двор учредил префектуру Тайбэй; в 1853 году вооружённый конфликт Тинся и Сяся оттолкнул побеждённых тунаньцев в Дадаочэн, заложив раскол Северного Тайваня на два века. В 1920 году японское колониальное управление переименовало его в Ванхуа, в 1990 году был учредил район Ванхуа, в 2010 году Ниу Чэнцзэ снял фильм «Маньхуа»; ныне индекс старения 320,78 % — самый высокий во всем городе, но в шесть утра первая палочка ладана на храмовой площади всё ещё горит: эта самая ранняя улица Тайбэя уже прошла 288 лет.",
     "category": "Geography",
@@ -179456,6 +180384,19 @@
     "path": "ru/Society/migrant-workers-in-taiwan.md",
     "lang": "ru",
     "categorySlug": "society"
+  },
+  {
+    "title": "Международный фестиваль детских игр Илань: лето на реке Дуншаньхэ",
+    "description": "Международный фестиваль детских игр Илань, основанный в 1996 году, ежегодно во время летних каникул проходит в прибрежном парке реки Дуншаньхэ на протяжении примерно 44 дней, объединяя водные развлечения, народную музыку и танцы, выставки и культурный обмен на одной территории. В 2007 году фестиваль был приостановлен из-за убытков, но возобновил работу в 2010 году и получил признание Международной ассоциации фестивалей народного искусства. В 2025 году число стран-участниц достигло 100, а в 2026 году, на 31-й год проведения, фестиваль пройдет под девизом «Погружение в лес». В данной статье рассматриваются история основания, приостановки и возрождения фестиваля, принципы работы четырех его основных направлений, а также проблемы, связанные с наплывом посетителей, финансами и безопасностью.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ru/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ru/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "ru",
+    "categorySlug": "culture"
   },
   {
     "title": "Мемориальный зал Чан Кайши",
@@ -181308,12 +182249,12 @@
     "categorySlug": "technology"
   },
   {
-    "title": "Подводные кабели: видимая часть «кремниевого щита», невидимая жизненная артерия",
-    "description": "В феврале 2023 года в Мацзу в течение шести дней один за другим оборвались два подводных кабеля, из-за чего уезд Ляньцзян погрузился в сетевую «тьму» примерно на 50 дней. Ли Вэнь, председатель отделения Демократической прогрессивной партии в уезде Ляньцзян, описал это так: «Чтобы отправить одно текстовое сообщение в Line, требовалось от 15 до 20 минут». 99% внешнего интернет-трафика Тайваня зависит от подводных кабелей. Раньше международные кабели в основном приземлялись в Даньшуе, Бали, Тоучэне и Фаншане, но в последние годы к ним добавился Давэй в Тайдуне. Если чистые помещения TSMC — это героический образ на вершине «кремниевого щита», то подводные кабели — это история инженеров, которую никто не фотографирует; они способны отрезать 23 миллиона человек от мира, не сделав ни одного выстрела.",
+    "title": "Подводные кабели: верхушка «кремниевого щита» на виду, а жизненно важные артерии — скрыты",
+    "description": "В феврале 2023 года два подводных кабеля у Мацзу были повреждены в течение шести дней, из-за чего уезд Ляньцзян погрузился в сетевую «тьму» примерно на 50 дней. Ли Вэнь, председатель отделения Демократической прогрессивной партии в уезде Ляньцзян, описал это так: «Чтобы отправить одно текстовое сообщение в Line, требовалось от 15 до 20 минут». 99% внешнего интернет-трафика Тайваня проходит через подводные кабели. Раньше международные линии в основном приземлялись в Даньшуе, Бали, Тоучэне и Фаншане, но в последние годы к ним добавился Давэй в Тайдуне. Чистые комнаты TSMC — это героические кадры на вершине «кремниевого щита», тогда как подводные кабели — это история инженеров, которую никто не фотографирует. Они способны отрезать 23 миллиона человек от остального мира, не сделав ни одного выстрела.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ru/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 89,
+    "readingTime": 90,
     "featured": true,
     "date": "2026-04-30",
     "path": "ru/Technology/submarine-cables-taiwan-lifeline.md",
@@ -181345,6 +182286,19 @@
     "path": "ru/Geography/taiwan-rail-undergrounding.md",
     "lang": "ru",
     "categorySlug": "geography"
+  },
+  {
+    "title": "Подложки и пассивные компоненты: невидимые чемпионы за кулисами чипов",
+    "description": "В то время как слава ИИ-чипов достается GPU, возможность установки чипа в систему и стабильность его электропитания зависят от двух групп незаметных компонентов. По количеству штаб-квартир тайваньские компании заняли лидирующие позиции на мировом рынке IC-подложек в 2024 году, при этом Unimicron занимает первое место среди отдельных компаний. Подложки определяют реализацию вычислительной мощности, а пассивные компоненты обеспечивают контроль над подачей энергии; обе категории являются «невидимыми чемпионами», которые подвержены резким циклическим колебаниям рынка, остаются незамеченными в обычное время, но вызывают очереди по всему миру в периоды дефицита.",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/ru/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Technology/ic-substrates-and-passive-components.md",
+    "lang": "ru",
+    "categorySlug": "technology"
   },
   {
     "title": "Поезд «Минжи» (The Rising Star): от эстетической катастрофы железных дорог до передвижного пятизвездочного зала",
@@ -186405,6 +187359,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "Фестиваль ландшафтного искусства Восточного побережья: резиденции художников на берегу Тихого океана",
+    "description": "Фестиваль ландшафтного искусства Восточного побережья был основан Управлением национального ландшафтного района восточного побережья в 2015 году и охватывает прибрежные районы Хуаляня и Тайдуна, трассу №11 и остров Людао. Три основные составляющие фестиваля — творческие резиденции художников, музыкальные концерты «Лунный свет и море» и культурно-просветительские платформы. Работы остаются в поселениях, прибрежных парках и на лужайках визит-центров, стойко перенося тайфуны, морскую соль и палящее солнце вместе с местными жителями. В 2026 году, в рамках 12-го фестиваля под девизом «Я и есть океан», было проведено 8 концертов «Лунный свет и море», собравших более 30 000 посетителей. В данной статье рассматриваются система организации фестиваля, темы прошлых лет, четыре новые работы и вопросы долгосрочного содержания экспозиций.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ru/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ru/Culture/east-coast-land-arts-festival.md",
+    "lang": "ru",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Фестиваль сложной жизни: «Форум неудачников» двух студентов-медиков и пять лет поколения, которое не хочет признать себя достаточно хорошим",
     "description": "В мае 2016 года Сю Хаонин отметки в Facebook подборку «замучивших жизнь» восьмиклассников и вместе с однокурсником Хуан Доуни организовал первый «Форум неудачников». Традиционный китайский врач и будущий врач западной медицины, поступивший в Гарвард, переписали «простоту», поглощённую коммерцией, предшествующего поколения, на «сложность» — разрешено говорить только о росте, запрещено — об успехе. Через пять лет душа организатора осталась в Тайчжунe открыть книжный магазин и проиграть выборы в депутаты, а ассистент вернулся, назвав это «представительной работой Хаонина, запечатлённой здесь навсегда»: «неудача» — это действительно скромное слово или это поколение, которое навсегда отстаёт на ту самую крошечную долю от собственных требований к себе?",
     "category": "Society",
@@ -187159,6 +188126,19 @@
     "path": "ru/Politics/central-government-general-budget.md",
     "lang": "ru",
     "categorySlug": "politics"
+  },
+  {
+    "title": "Центры послеродового ухода: индустриализация традиции «сидения месяца»",
+    "description": "Традиция «сидения месяца» на Тайване превратилась в полноценную индустрию с бронированием и сравнением цен. Более 240 центров предлагают услуги стоимостью от нескольких тысяч до десятков тысяч NT$ в день.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ru/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ru/Economy/postpartum-care-centers.md",
+    "lang": "ru",
+    "categorySlug": "economy"
   },
   {
     "title": "Цепочка поставок аппаратного обеспечения ИИ: как Тайвань превращает облака в машины",
@@ -188043,7 +189023,7 @@
   },
   {
     "title": "Чжу Цзину: соавтор открытия высокотемпературной сверхпроводимости с Tc=93K, преодолевшей температуру жидкого азота в 1987 году",
-    "description": "Соавтор открытия в области высокотемпературной сверхпроводимости. Родился в провинции Хунань, вырос на Тайване, после окончания физического факультета Национального университета Сунлунь получил докторскую степень в США. С 1979 года сформировал исследовательскую группу по сверхпроводимости в Хьюстонском университете. В январе 1987 года обнаружил оксид иттрия-бария-меди с критической температурой 93K, что впервые позволило преодолеть порог температуры жидкого азота и сделало высокотемпературную сверхпроводимость промышленно применимой, а не только объектом лабораторных исследований. С 2001 по 2009 год занимал пост ректора Гонконгского университета науки и технологий. В возрасте 85 лет, в 2026 году, он опубликовал в журнале Национальной академии наук США новое достижение с Tc=151K, ни на миг не покидая путь восходящей температурной кривой.",
+    "description": "Соавтор открытия в области высокотемпературной сверхпроводимости. Родился в провинции Хунань, вырос на Тайване, после окончания физического факультета Национального университета Сунлунь получил докторскую степень в США. С 1979 года сформировал исследовательскую группу по сверхпроводимости в Хьюстонском университете. В январе 1987 года обнаружил оксид иттрия-бария-меди с критической температурой 93K, что впервые позволило преодолеть порог температуры жидкого азота и сделало высокотемпературную сверхпроводимость промышленно применимой, а не только объектом лабораторных исследований. С 2001 по 2009 год занимал пост ректора Гонконгского университета науки и технологий. В марте 2026 года, в возрасте 84 лет, он опубликовал в журнале Национальной академии наук США новое достижение с Tc=151K, ни на миг не покидая путь восходящей температурной кривой.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/chu-ching-wu",
@@ -192757,7 +193737,7 @@
       "الحقبة اليابانية"
     ],
     "url": "https://taiwan.md/ar/art/taiwanese-architecture",
-    "readingTime": 40,
+    "readingTime": 41,
     "featured": true,
     "date": "2026-03-28",
     "path": "ar/Art/taiwanese-architecture.md",
@@ -193560,6 +194540,19 @@
     "categorySlug": "people"
   },
   {
+    "title": "الممرضات الأجنبيات: من يعتني بكبار السن في تايوان",
+    "description": "بحلول نهاية عام 2025، يوجد في تايوان 207,165 ممرضة منزلية أجنبية، تشكل الجنسية الإندونيسية حوالي 86% منهن. يعشن في منازل أصحاب العمل لمرافقة كبار السن المصابين بالعجز أو الخرف أثناء تناول الطعام والاستحمام والتقلب في الفراش والذهاب إلى الطبيب، ومع ذلك لا ينطبق عليهن قانون معايير العمل. وأظهر مسح أجري في يونيو 2025 أن متوسط ساعات العمل اليومية هو 10.1 ساعة، وأقل من 10% منهن يحصلن على أكثر من 4 أيام إجازة شهرياً. هذا النظام يتيح للعديد من الأسر مواصلة العمل والحياة، ولكنه يحصر الخلافات المتعلقة بالإجازات والأجور وفجوات الرعاية داخل المنزل نفسه.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ar/society/migrant-caregivers",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Society/migrant-caregivers.md",
+    "lang": "ar",
+    "categorySlug": "society"
+  },
+  {
     "title": "المناظر الطبيعية الزراعية وتوزيع الصناعة في تايوان",
     "description": "جزيرة زراعية جبلية، تتوزع على مساحتها البالغة 36,000 كيلومتر مربع مزارع الشاي في الشمال، وصوامع الحبوب في الوسط، وبساتين الفاكهة الاستوائية في الجنوب، والمزارع العضوية في هوا دونغ. توفر مناطق تشانغوا، ويونلين، وجياي حوالي 30% من أرز تايوان؛ وبعد اكتمال مشروع قناة جيانان الكبرى في عام 1930، أصبح يروي حوالي 150,000 هكتار عبر نظام الدورة الزراعية كل ثلاث سنوات. تشكل مساحة زراعة اللنوت (Wax Apple) في بينغتون أكثر من 70% من إجمالي تايوان، بينما يمثل إنتاج فاكهة الشيشا في تايتون حوالي 90% من الإنتاج الوطني. وفي مواجهة شيخوخة المزارعين، وفقدان الأراضي الزراعية، والطقس المتطرف، تتحول تايوان من السعي وراء كمية الإنتاج إلى التركيز على العلامات التجارية والتكنولوجيا والجودة، بحثاً عن توازن جديد للأمن الغذائي في ظل محدودية الأراضي.",
     "category": "Geography",
@@ -193752,6 +194745,19 @@
     "path": "ar/Society/taiwan-nuclear-debate.md",
     "lang": "ar",
     "categorySlug": "society"
+  },
+  {
+    "title": "الهامور وتربية الأحياء المائية: كيف تُصدّر تايوان مائدتها إلى آسيا",
+    "description": "بلغ متوسط الإنتاج السنوي للهامور في تايوان بين عامي 2020 و2022 حوالي 18,000 طن متري، بمتوسط قيمة إنتاج بلغت حوالي 4.15 مليار دولار تايواني جديد، ومع ذلك ظل التصدير يتركز لفترة طويلة في سوق واحدة. من سفن الأسماك الحية ضمن اتفاقية ECFA، إلى حظر الحجر الصحي عام 2022 وصولاً إلى تصدير هامور \"لونغ هو\" (Dragon and Tiger Grouper) إلى اليابان، يتناول هذا المقال التكنولوجيا والأسواق والمخاطر السياسية التي يحملها نوع واحد من الأسماك.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ar/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Economy/grouper-aquaculture.md",
+    "lang": "ar",
+    "categorySlug": "economy"
   },
   {
     "title": "الهوية التايوانية: في عام 1992 عرّف 17.6% فقط أنفسهم كتايوانيين، وفي عام 2026 استقر الخط عند 63.1%",
@@ -195165,6 +196171,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "تجمعات آلات الأدوات: مملكة الميكانيكا الدقيقة في جبل داتشو",
+    "description": "وفقاً لبيانات حكومة مدينة تايتشونغ، يضم وادي الذهب الممتد لمسافة 60 كيلومتراً في جبل داتشو 1500 مصنع للميكانيكا الدقيقة وعشرات الآلاف من الموردين، مما يوفر فرص عمل لأكثر من 300 ألف شخص. لا يستعرض هذا المقال تاريخ صناعة آلات الأدوات، بل يركز على كيفية عمل هذه التجمعات، وكيفية تقسيم العمل بين الأبطال الخفيين، وكيفية انتقال دورات انتعاش الصادرات، والتحديات التي تواجه نموذج انتقال الخبرة من التلمذة الصناعية إلى ملكية الأعمال.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ar/economy/dadu-plateau-machine-tool-cluster",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Economy/dadu-plateau-machine-tool-cluster.md",
+    "lang": "ar",
+    "categorySlug": "economy"
+  },
+  {
     "title": "تحديات حماية البيئة البحرية ومعالجة التلوث البحري في تايوان",
     "description": "بما أن تايوان محاطة بالبحار من جميع الجهات، فإن النفايات البحرية تتكون أساساً من البلاستيك، كما أن الصيد الجائر وتدمير الموائل وتغير المناخ تؤثر بشكل متبادل على النظام البيئي. في عام 2018، تولت اللجنة البحرية تنسيق الشؤون البحرية، وتمت الموافقة على «قانون حماية المحيطات» في القراءة الثالثة عام 2024، على أن يدخل حيز التنفيذ في عام 2025؛ وقد انخفض حجم المصيد السنوي من 1.4 مليون طن في الثمانينيات إلى 800 ألف طن في عشرينيات القرن الحالي، أي بنسبة انخفاض تجاوزت 40% خلال 40 عاماً. وفي جزيرة شياو ليوكيو، تساهم المشاركة المجتمعية في تعزيز إنقاذ السلاحف البحرية والحد من استخدام البلاستيك والسياحة البيئية، إلا أن ظاهرة ابيضاض المرجان واسعة النطاق في عام 2020 كشفت أنه مهما كانت التحركات المحلية نشطة، فإنها لا تستطيع وحدها مقاومة الاحتباس الحراري العالمي.",
     "category": "Nature",
@@ -195805,7 +196824,7 @@
   },
   {
     "title": "تشو تشينغ-وو: 1987 اختراق درجة حرارة النيتروجين السائل، المكتشف المشارك للموصلية الفائقة عالية الحرارة عند Tc=93K",
-    "description": "المكتشف المشارك في مجال الموصلية الفائقة عالية الحرارة. وُلد في هونان ونشأ في تايوان، وبعد تخرجه من قسم الفيزياء في جامعة تشنغ كونغ، ذهب إلى الولايات المتحدة وحصل على درجة الدكتوراه. ابتداءً من عام 1979، أسس فريق أبحاث الموصلية الفائقة في جامعة هيوستن. في يناير 1987، اكتشف أكسيد الإيتريوم والباريوم والنحاس، حيث بلغت درجة الحرارة الحرجة 93 كلفن، مما حقق اختراقاً لأول مرة لعتبة درجة حرارة النيتروجين السائل، وجعل الموصلية الفائقة عالية الحرارة تنتقل من المختبرات الرائدة إلى الجدوى الصناعية. تولى رئاسة جامعة هونغ كونغ للعلوم والتكنولوجيا من 2001 إلى 2009، وفي عام 2026، وفي سن 85 عاماً، نشر اختراقاً جديداً عند Tc=151K في مجلة الأكاديمية الوطنية للعلوم الأمريكية، مما يدل على أنه لم يبتعد أبداً عن منحنى ارتفاع درجات الحرارة المستمر.",
+    "description": "المكتشف المشارك في مجال الموصلية الفائقة عالية الحرارة. وُلد في هونان ونشأ في تايوان، وبعد تخرجه من قسم الفيزياء في جامعة تشنغ كونغ، ذهب إلى الولايات المتحدة وحصل على درجة الدكتوراه. ابتداءً من عام 1979، أسس فريق أبحاث الموصلية الفائقة في جامعة هيوستن. في يناير 1987، اكتشف أكسيد الإيتريوم والباريوم والنحاس، حيث بلغت درجة الحرارة الحرجة 93 كلفن، مما حقق اختراقاً لأول مرة لعتبة درجة حرارة النيتروجين السائل، وجعل الموصلية الفائقة عالية الحرارة تنتقل من المختبرات الرائدة إلى الجدوى الصناعية. تولى رئاسة جامعة هونغ كونغ للعلوم والتكنولوجيا من 2001 إلى 2009، وفي مارس 2026، وكان في سن 84 عامًا، نشر اختراقاً جديداً عند Tc=151K في مجلة الأكاديمية الوطنية للعلوم الأمريكية، مما يدل على أنه لم يبتعد أبداً عن منحنى ارتفاع درجات الحرارة المستمر.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/chu-ching-wu",
@@ -199046,6 +200065,19 @@
     "featured": false,
     "date": "2026-03-22",
     "path": "ar/Economy/largan-precision-when-craftsmanship-meets-architectural-revolution.md",
+    "lang": "ar",
+    "categorySlug": "economy"
+  },
+  {
+    "title": "دبلوماسية المانجو: كيف تتحول الفاكهة إلى ورقة ضغط دولية",
+    "description": "قدرت وزارة الزراعة في أغسطس 2023 أن حجم صادرات المانجو التايوانية يمثل حوالي 2.2% من إجمالي الإنتاج، ومع ذلك فقد تصدرت الأخبار الدولية مراراً وتكراراً. يتناول هذا المقال الهيكل السوقي وراء قرارات الحظر وحملات الدعم، وما إذا كانت الأسواق الجديدة قادرة على تعويض الأسواق القديمة.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ar/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Economy/mango-diplomacy.md",
     "lang": "ar",
     "categorySlug": "economy"
   },
@@ -204329,6 +205361,19 @@
     "categorySlug": "geography"
   },
   {
+    "title": "مراكز رعاية ما بعد الولادة: تحويل \"فترة الاستراحة\" إلى صناعة منظمة",
+    "description": "تحولت فترة \"الجلوس في الشهر\" (Zuo Yuezi) في تايوان إلى صناعة يمكن حجزها ومقارنة أسعارها والتعاقد عليها. تضم أكثر من 200 مؤسسة، وتتراوح تكاليفها بين آلاف إلى عشرات الآلاف من الدولار التايواني يوميًا.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ar/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Economy/postpartum-care-centers.md",
+    "lang": "ar",
+    "categorySlug": "economy"
+  },
+  {
     "title": "مرض السكري: 2.16 مليون شخص، وثلثهم الذين لم يتلقوا الرعاية اللازمة",
     "description": "وفقًا لإحصاءات هيئة التأمين الصحي لعام 113 (2024)، يبلغ عدد مرضى ارتفاع سكر الدم في تايوان حوالي 2.16 مليون شخص؛ من بينهم 1.77 مليون مؤهلون لبرنامج رعاية السكري، لكن 1.137 مليون فقط يتلقون الرعاية فعليًا بنسبة تغطية 64.0%. تصل نسبة الرعاية في المستشفيات الإقليمية إلى 70.8% بينما تنخفض في العيادات الأولية إلى 53.5%. يستعرض هذا المقال تقارير مؤشرات الرقابة للتأمين الصحي حول معدلات الرعاية، ومعدلات الاستشفاء، والتخطيط المتكامل لعام 115، ويوضح لماذا يظل ثلث المؤهلين خارج شبكة الرعاية، وعلاقة ذلك بغسيل الكلى.",
     "category": "Lifestyle",
@@ -204581,6 +205626,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "معرض هاكا العالمي 2023: كيف نظمت ثقافة الهاكا معرضاً عالمياً",
+    "description": "في الفترة من 11 أغسطس إلى 15 أكتوبر 2023، استضافت منطقة تشينغبو في تاويوان أول معرض ضخم في العالم يتمحور حول ثقافة الهاكا، حيث سجل أكثر من 11 مليون زيارة خلال 66 يوماً. شملت مناطق العرض قاعتين رئيسيتين هما جناح العالم وجناح تايوان، بالإضافة إلى 8 أجنحة فرعية و17 منطقة عرض فرعية. يتناول هذا المقال ميزانية التحضير لهذا المعرض، ومنهجية التقييم الفني، والتعاون بين المحافظات والمدن، والعروض والأسواق، وأرقام الإنجازات، بالإضافة إلى مصير القاعات بعد المعرض والمراجعات الأكاديمية.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ar/culture/world-hakka-expo-2023",
+    "readingTime": 18,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ar/Culture/world-hakka-expo-2023.md",
+    "lang": "ar",
+    "categorySlug": "culture"
+  },
+  {
     "title": "معركة 23 أغسطس المدفعية: أربعة وأربعون يوماً من نيران المدفعية، تاركة عشرين عاماً من الحياة اليومية في كنمن",
     "description": "في 23 أغسطس 1958، تلقت كنمن أكثر من ثلاثين ألف قذيفة مدفعية في 85 دقيقة. بعد أربعة وأربعين يوماً، لم تغادر نيران المدفعية حقاً، بل استمر نمط \"ضرب يوم وتوقف يومين\" حتى عام 1979. هذه الحرب لم تغير استراتيجية مضيق تايوان فحسب، بل أبقت السكان والطلاب والعائلات المهاجرة في ذاكرة أرض المعركة. بين القذائف والإخلاء، أصبحت كنمن جزيرة تتحمل القلق بنظام، تاركة أصعب سؤال في حفظ أرض المعركة: هل تذكر الانتصار يعني أيضاً تذكر ثمن المدنيين؟",
     "category": "History",
@@ -204796,7 +205854,7 @@
   },
   {
     "title": "مقاطعة يانمين: ما لم تختره إيلان، استخدمت يانمين رئتيها لثلاثين عامًا",
-    "description": "في 13 ديسمبر 1987، منع تشين تينغنان (陳定南) مصنع \"لي شينغ\" من الدخول إلى إيلان؛ وفي 26 يونيو 1991، وافقت الحكومة على نقله إلى خليج ماي لياو في يانمين. بدأ البناء في يوليو 1994، وشهد التشغيل التجاري للمرحلة الأولى في عام 1998، حيث تم استصلاح 2,255 كيلومترًا مربعًا حتى اليوم. اكتشف فريق جامعة تايوان للعلوم الصحية بقيادة تشانغ تشيانغتشوين (詹長權) في 2011 أن معدل الإصابة بالسرطان بين السكان ضمن دائرة 10 كيلومترات من \"لي شينغ\" كان أعلى بـ 1.29 مرة من المتوسط الوطني. وفي نفس المقاطعة، يوجد معبد مازو بيغانج (北港朝天宮) الذي يعود إلى عام 1694، وجسر شي لوا الكبير الذي دعمته مواد أمريكية في 28 يناير 1953. هذه المقاطعة هي في آن واحد واحدة من أقدم المعابد المخصصة لمازو، وأهم مخزن للأرز، ومملكة البتروكيماويات الأكبر.",
+    "description": "في 13 ديسمبر 1987، منع تشين تينغنان (陳定南) مصنع \"لي شينغ\" من الدخول إلى إيلان؛ وفي 26 يونيو 1991، وافقت الحكومة على نقله إلى خليج ماي لياو في يانمين. بدأ البناء في يوليو 1994، وشهد التشغيل التجاري للمرحلة الأولى في عام 1998، حيث تم استصلاح 2,255 هكتارًا حتى اليوم. اكتشف فريق جامعة تايوان للعلوم الصحية بقيادة تشانغ تشيانغتشوين (詹長權) في 2011 أن معدل الإصابة بالسرطان بين السكان ضمن دائرة 10 كيلومترات من \"لي شينغ\" كان أعلى بـ 1.29 مرة من المتوسط الوطني. وفي نفس المقاطعة، يوجد معبد مازو بيغانج (北港朝天宮) الذي يعود إلى عام 1694، وجسر شي لوا الكبير الذي دعمته مواد أمريكية في 28 يناير 1953. هذه المقاطعة هي في آن واحد واحدة من أقدم المعابد المخصصة لمازو، وأهم مخزن للأرز، ومملكة البتروكيماويات الأكبر.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ar/geography/yunlin-county",
@@ -204903,6 +205961,19 @@
     "path": "ar/Food/taiwan-banana-kingdom.md",
     "lang": "ar",
     "categorySlug": "food"
+  },
+  {
+    "title": "مملكة اليخوت: كيف تصنع كاوشيونج سفن أثرياء العالم",
+    "description": "وفقًا لـ \"تقرير طلبات اليخوت العالمية لعام 2026\"، يحتل تايوان المرتبة الرابعة عالميًا من حيث إجمالي طول المشاريع لليخوت المصممة حسب الطلب أو التي هي قيد الإنشاء والتي يتجاوز طولها 24 مترًا، وتستحوذ كاوشيونج على أكثر من 80% من قيمة إنتاج اليخوت في تايوان. لا تعتمد هذه المملكة على الإنتاج الضخم، بل تعتمد على معلمي النجارة، والتخصيص، والعلامات التجارية الخاصة، لبيع القصور العائمة للأثرياء في الولايات المتحدة والعالم. يستعرض هذا المقال التصنيفات، والتجمعات الصناعية، والعلامات التجارية، وفجوات المواهب واللوائح التنظيمية.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ar/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ar/Economy/kaohsiung-yacht-industry.md",
+    "lang": "ar",
+    "categorySlug": "economy"
   },
   {
     "title": "مملكة دونغنينغ: إحدى وعشرون سنة، سلالة كتبت اسم تايوان في اسمها الرسمي",
@@ -205163,6 +206234,19 @@
     "categorySlug": "people"
   },
   {
+    "title": "مهرجان إيلان الدولي لألعاب الأطفال: صيف نهر دونغشان",
+    "description": "بدأ مهرجان إيلان الدولي لألعاب الأطفال في عام 1996، ويُقام كل عام خلال العطلة الصيفية لمدة 44 يومًا تقريبًا في منتزه نهر دونغشان المائي، حيث يجمع بين الأنشطة المائية، والرقص والموسيقى الشعبية، والمعارض، والتبادل الثقافي في منطقة واحدة. توقف المهرجان في عام 2007 بسبب الخسائر المالية، ثم استؤنف في عام 2010 وحصل على اعتماد الجمعية الدولية لمهرجانات الفنون الشعبية. وفي عام 2025، احتفل المهرجان بوصول عدد الدول المشاركة إلى الدولة رقم 100، وسيكون العام 2026 هو العام الحادي والثلاثين تحت شعار \"تجربة الطبيعة الساحرة\". يتناول هذا المقال تاريخ تأسيسه، وتوقفه ثم استئنافه، وكيفية عمل محاوره الأربعة الرئيسية، بالإضافة إلى التحديات المتعلقة بالازدحام والتمويل والسلامة.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ar/culture/yilan-international-childrens-folklore-festival",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ar/Culture/yilan-international-childrens-folklore-festival.md",
+    "lang": "ar",
+    "categorySlug": "culture"
+  },
+  {
     "title": "مهرجان استقبال الملك في دونغغان: كيف تحمل سفينة لا تلمس الماء ذكريات المجتمع المحلي",
     "description": "كل ثلاث سنوات، تستقبل مدينة دونغغان في بينغتونغ 'الملك' الذي يتفقد المنطقة نيابة عن السماء من خلال طقوس دينية تمتد لثمانية أيام وسبع ليالٍ، وتنتهي بإحراق سفينة الملك المصنوعة بدقة على شاطئ البحر. هذا التقليد الشعبي الوطني الهام لا يقتصر فقط على حرق السفينة؛ بل يشمل سلسلة من العمليات تبدأ منذ العام السابق، من بناء السفينة، واستدعاء الملك، والجولات الدينية، وصولاً إلى مراسم سفينة الملك وطقوس توديعها. يعتمد هذا النظام المتكامل على تقسيم دقيق للعمل يشارك فيه فرق المحفات (Qijiaotou)، وبناة السفن، والأسر المحلية. يستخدم سكان دونغغان مصطلح 'أي دورة طقوس' لتمييز أحداث الزواج والميلاد، مما يدل على أن المهرجان قد أصبح تقويماً مشتركاً للمجتمع المحلي. من خلال سفينة الملك، وفرق المحفات، وصون التراث الثقافي، يمكننا فهم كيفية استمرار هذا التقليد الشعبي في العصر الحديث.",
     "category": "Culture",
@@ -205198,6 +206282,19 @@
     "featured": false,
     "date": "2026-08-25",
     "path": "ar/Culture/taiwan-lantern-festival.md",
+    "lang": "ar",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "مهرجان فن الأرض بالساحل الشرقي: إقامة فنية على ضفاف المحيط الهادئ",
+    "description": "تأسس مهرجان فن الأرض بالساحل الشرقي من قبل إدارة المنطقة المناظر الطبيعية الوطنية للساحل الشرقي في عام 2015، ويمتد على طول سواحل هوالين وتايتونج، والطريق رقم 11، وجزيرة غرين آيلاند. يرتكز المهرجان على ثلاثة محاور رئيسية هي: الإقامة الفنية للفنانين، وحفلات موسيقى ضوء القمر والبحر، والمنصات الثقافية والفنية. تُترك الأعمال الفنية في القرى، والمتنزهات الشاطئية، والمساحات العشبية لمراكز الزوار، لتشارك المجتمع المحلي مواجهة الأعاصير وملوحة البحر وأشعة الشمس. في عام 2026، وفي نسخته الثانية عشرة، يحمل المهرجان شعار \"الجسد هو المحيط\"، وقد سجلت حفلات موسيقى ضوء القمر والبحر الثمانية أكثر من 30 ألف زائر تراكمي. يتناول هذا المقال نظام المهرجان، ومواضيع الدورات السابقة، وأربعة أعمال جديدة، وتحديات الصيانة طويلة الأمد.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ar/culture/east-coast-land-arts-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ar/Culture/east-coast-land-arts-festival.md",
     "lang": "ar",
     "categorySlug": "culture"
   },
@@ -205809,7 +206906,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/ar/food/taiwan-food-overview",
-    "readingTime": 113,
+    "readingTime": 114,
     "featured": true,
     "date": "2026-05-18",
     "path": "ar/Food/taiwan-food-overview.md",
@@ -207509,6 +208606,25 @@
     "categorySlug": "people"
   },
   {
+    "title": "आम कूटनीति: फल अंतरराष्ट्रीय सौदेबाजी का साधन कैसे बनते हैं",
+    "description": "कृषि मंत्रालय के 2023 अगस्त के अनुमान के अनुसार, ताइवान के आमों का निर्यात कुल उत्पादन का लगभग 2.2% है, फिर भी ये बार-बार अंतरराष्ट्रीय समाचारों में बने रहते हैं। यह लेख प्रतिबंधों और समर्थन के पीछे की बाजार संरचना, तथा क्या नए बाजार पुराने बाजारों की जगह ले सकते हैं, इस पर चर्चा करता है।",
+    "category": "Economy",
+    "tags": [
+      "आम",
+      "अनानास",
+      "कृषि उत्पाद निर्यात",
+      "मुक्त अनानास",
+      "कृषि व्यापार"
+    ],
+    "url": "https://taiwan.md/hi/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "hi/Economy/mango-diplomacy.md",
+    "lang": "hi",
+    "categorySlug": "economy"
+  },
+  {
     "title": "आमीज़ु आयु श्रेणी: युग को नाम देने वाली जनजातीय व्यवस्था",
     "description": "3 से 5 वर्ष के समूहों के संयुक्त प्रशिक्षण से लेकर \"कंप्यूटर\", \"गणराज्य\" और स्थानीय घटनाओं के नाम पर रखे गए आयु समूहों तक, आमीज़ु ने सार्वजनिक कार्य, उत्सव व्यवस्था और ऐतिहासिक स्मृति को एक ऐसी व्यवस्था को सौंपा जो युग के साथ खुद को फिर से लिखती है; जब यह व्यवस्था शहरों में आई, तो विरासत को भी भाषा के नुकसान और प्रदर्शन-करण की चुनौतियों का सामना करना पड़ा।",
     "category": "Culture",
@@ -209061,6 +210177,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "ग्रुपर्स और एक्वाकल्चर: ताइवान का भोजन एशियाई बाजारों में कैसे निर्यात होता है",
+    "description": "2020 से 2022 के बीच ताइवान में ग्रुपर्स का औसत वार्षिक उत्पादन लगभग 18,000 मीट्रिक टन था, जिसका औसत मूल्य लगभग NT$4.15 बिलियन था, लेकिन इसका निर्यात लंबे समय से केवल एक ही बाजार तक सीमित रहा है। ECFA जीवित मछली जहाजों, 2022 के क्वारंटाइन प्रतिबंधों से लेकर जापान को लोंगहुबान के निर्यात तक, यह लेख एक मछली के साथ जुड़े तकनीकी, बाजार और राजनीतिक जोखिमों पर चर्चा करता है।",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/hi/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "hi/Economy/grouper-aquaculture.md",
+    "lang": "hi",
+    "categorySlug": "economy"
+  },
+  {
     "title": "ग्रैंड होटल (圓山大飯店)： लाल महल की गुप्त सुरंगें और सत्ता परिवर्तन",
     "description": "दिनांक शासन काल के मंदिर खंडहर से चियांग सोंग मेई-लिंग के राजकीय अतिथिगृह तक, ग्रैंड होटल न केवल ताइवान का सबसे प्रतिनिधि महल वास्तुकला है, बल्कि गुप्त सुरंगों और लाल दीवारों के बीच इसने निरंकुश शिखर से लोकतांत्रिक पार्टी गठन की विडंबना और किंवदंती को देखा है।",
     "category": "History",
@@ -209598,7 +210727,7 @@
   },
   {
     "title": "चू जिंगवू: 1987 में तरल नाइट्रोजन तापमान को पार करने वाले और उच्च-तापमान सुपरकंडक्टिविटी Tc=93K के सह-अविष्कारक",
-    "description": "उच्च-तापमान सुपरकंडक्टिविटी (high-temperature superconductivity) के क्षेत्र के सह-अविष्कारक। हुनान में जन्मे और ताइवान में पले-बढ़े, उन्होंने नेशनल सन यात-सेन यूनिवर्सिटी के भौतिकी विभाग से स्नातक करने के बाद अमेरिका में डॉक्टरेट की उपाधि प्राप्त की। 1979 से वे ह्यूस्टन विश्वविद्यालय में सुपरकंडक्टिविटी अनुसंधान टीम का नेतृत्व कर रहे हैं। जनवरी 1987 में, उन्होंने यट्रियम बेरियम कॉपर ऑक्साइड (YBCO) की खोज की, जिसका क्रिटिकल तापमान 93K था, जिसने पहली बार तरल नाइट्रोजन तापमान की सीमा को पार किया और उच्च-तापमान सुपरकंडक्टिविटी को अत्याधुनिक प्रयोगशालाओं से निकालकर औद्योगिक व्यवहार्यता की ओर अग्रसर किया। 2001 से 2009 तक उन्होंने हांगकांग विज्ञान एवं प्रौद्योगिकी विश्वविद्यालय के अध्यक्ष के रूप में कार्य किया। 85 वर्ष की आयु में भी, 2026 में, उन्होंने नेशनल एकेडमी ऑफ साइंसेज की पत्रिका में Tc=151K की एक नई सफलता प्रकाशित की; वे उस वक्र से कभी दूर नहीं हुए जहाँ तापमान लगातार बढ़ रहा है।",
+    "description": "उच्च-तापमान सुपरकंडक्टिविटी (high-temperature superconductivity) के क्षेत्र के सह-अविष्कारक। हुनान में जन्मे और ताइवान में पले-बढ़े, उन्होंने नेशनल सन यात-सेन यूनिवर्सिटी के भौतिकी विभाग से स्नातक करने के बाद अमेरिका में डॉक्टरेट की उपाधि प्राप्त की। 1979 से वे ह्यूस्टन विश्वविद्यालय में सुपरकंडक्टिविटी अनुसंधान टीम का नेतृत्व कर रहे हैं। जनवरी 1987 में, उन्होंने यट्रियम बेरियम कॉपर ऑक्साइड (YBCO) की खोज की, जिसका क्रिटिकल तापमान 93K था, जिसने पहली बार तरल नाइट्रोजन तापमान की सीमा को पार किया और उच्च-तापमान सुपरकंडक्टिविटी को अत्याधुनिक प्रयोगशालाओं से निकालकर औद्योगिक व्यवहार्यता की ओर अग्रसर किया। 2001 से 2009 तक उन्होंने हांगकांग विज्ञान एवं प्रौद्योगिकी विश्वविद्यालय के अध्यक्ष के रूप में कार्य किया। मार्च 2026 में, 84 वर्ष की आयु में, उन्होंने नेशनल एकेडमी ऑफ साइंसेज की पत्रिका में Tc=151K की एक नई सफलता प्रकाशित की; वे उस वक्र से कभी दूर नहीं हुए जहाँ तापमान लगातार बढ़ रहा है।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/chu-ching-wu",
@@ -214732,7 +215861,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/hi/food/taiwan-food-overview",
-    "readingTime": 137,
+    "readingTime": 138,
     "featured": true,
     "date": "2026-05-27",
     "path": "hi/Food/taiwan-food-overview.md",
@@ -219095,6 +220224,19 @@
     "categorySlug": "politics"
   },
   {
+    "title": "मंथन केंद्र (Yuezi Center): प्रसवोत्तर देखभाल का व्यवसायीकरण",
+    "description": "ताइवान में 'ज़ुओ यूएज़ी' (प्रसव के बाद का आराम) अब एक ऐसा उद्योग बन गया है जिसे बुक किया जा सकता है और जिसकी कीमतों की तुलना की जा सकती है। 200 से अधिक प्रसवोत्तर देखभाल केंद्र हैं, जिनकी लागत प्रतिदिन हजारों से लेकर दस हजार NT$ तक है, जिसके पीछे नर्सिंग श्रम, संक्रमण नियंत्रण, अनुबंध और कम जन्म दर के उपभोग तर्क छिपे हैं।",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/hi/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "hi/Economy/postpartum-care-centers.md",
+    "lang": "hi",
+    "categorySlug": "economy"
+  },
+  {
     "title": "मधुमेह: 21.6 लाख लोग, और वह एक-तिहाई जो सुरक्षा जाल से बाहर रह गए",
     "description": "2024 में राष्ट्रीय स्वास्थ्य बीमा (NHI) प्रशासन के आंकड़ों के अनुसार, ताइवान में लगभग 21.6 लाख लोग उच्च रक्त शर्करा (हाइपरग्लाइसीमिया) से पीड़ित हैं। इनमें से 17.7 लाख मधुमेह देखभाल कार्यक्रम की शर्तें पूरी करते हैं, लेकिन वास्तव में देखभाल पाने वाले केवल 11.37 लाख हैं—यानी देखभाल दर 64.0%; क्षेत्रीय अस्पतालों में यह दर 70.8% तक पहुँचती है, जबकि प्राथमिक क्लीनिकों में सिर्फ़ 53.5%। दीर्घकालिक रोग देखभाल योजना में अलग से लगभग 15.9 लाख लोग शामिल हैं, जिनकी देखभाल दर 73.4% है। यह लेख NHI पर्यवेक्षी बोर्ड की निगरानी संकेतक रिपोर्ट के आधार पर देखभाल दर, भर्ती दर और 2026 की एकीकरण योजना का विश्लेषण करता है, और यह भी बताता है कि पात्र मरीज़ों में से लगभग एक-तिहाई अब भी देखभाल नेटवर्क से बाहर क्यों हैं, तथा इसका डायलिसिस से क्या संबंध है।",
     "category": "Lifestyle",
@@ -219132,6 +220274,19 @@
     "path": "hi/History/psychological-warfare.md",
     "lang": "hi",
     "categorySlug": "history"
+  },
+  {
+    "title": "मशीन टूल क्लस्टर: दादुशान का सटीक यांत्रिकी साम्राज्य",
+    "description": "ताइचुंग नगर सरकार के आंकड़ों के अनुसार, दादुशान के साठ किलोमीटर लंबे 'गोल्डन वैली' में एक हजार पांच सौ सटीक यांत्रिकी कारखाने और दस हजार से अधिक आपूर्तिकर्ता केंद्रित हैं, जिससे तीन लाख से अधिक लोगों को रोजगार मिलता है। यह लेख मशीन टूल उद्योग के इतिहास को दोहराने के बजाय इस बात पर ध्यान केंद्रित करता है कि ये क्लस्टर कैसे काम करते हैं, 'हिडन चैंपियंस' (छिपे हुए विजेता) के बीच श्रम विभाजन कैसे होता है, निर्यात चक्र का प्रभाव कैसे फैलता है, और प्रशिक्षुओं से मालिक बनने की उत्तराधिकार प्रणाली वर्तमान में किन चुनौतियों का सामना कर रही है।",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/hi/economy/dadu-plateau-machine-tool-cluster",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "hi/Economy/dadu-plateau-machine-tool-cluster.md",
+    "lang": "hi",
+    "categorySlug": "economy"
   },
   {
     "title": "महा रिकॉल: सभी 33 मामले विफल रहने वाला इतिहास का सबसे बड़ा रिकॉल अभियान, जिसने ताइवान के लोकतंत्र के हर मानदंड को मापा",
@@ -219931,6 +221086,19 @@
     "categorySlug": "history"
   },
   {
+    "title": "युएजिनगांग लाइट फेस्टिवल: यनशुई कस्बे का रात्रि संग्रहालय",
+    "description": "ताइनान के यनशुई में युएजिनगांग लाइट फेस्टिवल का आगाज़ पुनरुद्धार के बाद बने नदी बंदरगाह से हुआ है। पिछले सोलह वर्षों में, इसने जल निकायों, पुलों, पुरानी गलियों और नाव घरों को एक रात्रि प्रदर्शनी स्थल में बदल दिया है। यह विभिन्न शहरों में बारी-बारी से आयोजित होने वाले ताइवान लाइट फेस्टिवल से अलग है; इसका स्थान यनशुई में निश्चित है, और इसकी कलाकृतियाँ हर साल उसी अर्धचंद्राकार जलमार्ग और उसी छोटे शहर के इतिहास का उत्तर देती हैं। यह लेख यनशुई बंदरगाह के उत्थान और पतन, लाइट फेस्टिवल की क्यूरेशन प्रणाली, 'मून म्यूजियम' कैसे उत्सव को दैनिक जीवन तक विस्तारित करता है, और भीड़, पारिस्थितिकी एवं स्थानीय जीवन के बीच संतुलन पर चर्चा करता है।",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/hi/culture/yuejin-lantern-festival",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "hi/Culture/yuejin-lantern-festival.md",
+    "lang": "hi",
+    "categorySlug": "culture"
+  },
+  {
     "title": "युद्ध के बाद का ताइवान साहित्य: उन बातों को कहना सीखना जो कही नहीं जा सकती थीं (1945-1987)",
     "description": "अगस्त 1945 में, ये शी ताओ 20 वर्ष की आयु में जापानी सेना से सेवानिवृत्त होकर ताइनान लौटे, लेकिन उनके सामने रखे कागज पर वे एक शब्द भी नहीं लिख पा रहे थे। उस कोरे कागज को भरने में उन्हें 42 साल लग गए। इस बीच का समय मौन रहने, जेल जाने, वैचारिक संघर्षों और घुमा-फिराकर कहना सीखने में बीता। फरवरी 1987 में, उन्होंने 232 पृष्ठों की एक पुस्तक प्रकाशित की, जिसका शीर्षक केवल दो शब्दों का था: \"ताइवान\"।",
     "category": "Art",
@@ -219945,7 +221113,7 @@
   },
   {
     "title": "युनलिन काउंटी: यिलान ने जो अस्वीकार किया, युनलिन ने तीस वर्षों के फेफड़ों से बदला",
-    "description": "13 दिसंबर 1987 को चेन डिंग-नान ने हुआशी में लिकेंग को यिलान से रोका; 26 जून 1991 को कार्यकारी परिषद ने इसे युनलिन माईलियाओ सागर में स्थानांतरित करने की पुष्टि की, जो 1994 में शुरू हुआ और आज 2,255 वर्ग किलोमीटर तक समुद्र में भर चुका है।",
+    "description": "13 दिसंबर 1987 को चेन डिंग-नान ने हुआशी में लिकेंग को यिलान से रोका; 26 जून 1991 को कार्यकारी परिषद ने इसे युनलिन माईलियाओ सागर में स्थानांतरित करने की पुष्टि की, जो 1994 में शुरू हुआ और आज 2,255 हेक्टेयर तक समुद्र में भर चुका है।",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/hi/geography/yunlin-county",
@@ -224882,6 +226050,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "공작기계 클러스터: 다두산 정밀 기계 왕국",
+    "description": "타이중시 자료에 따르면 다두산 60km 황금 계곡에는 1,500개의 정밀 기계 공장과 1만 개 이상의 공급업체가 모여 있으며, 고용 인원은 30만 명을 넘어선다. 본문은 공작기계 산업사를 재진술하는 대신, 클러스터가 어떻게 작동하는지, 숨은 챔피언들이 어떻게 분업하는지, 수출 경기 순환이 어떻게 전달되는지, 그리고 도제가 사장이 되는 전수 모델이 현재 어떤 도전에 직면해 있는지를 집중적으로 다룬다.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ko/economy/dadu-plateau-machine-tool-cluster",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Economy/dadu-plateau-machine-tool-cluster.md",
+    "lang": "ko",
+    "categorySlug": "economy"
+  },
+  {
     "title": "공중 텔레비전: 9억 원 예산에서 의사회 추방까지, 28년의 독립성은 아직 쓰지 못했습니다",
     "description": "1998년 공중 텔레비전이 방영을 시작할 때, 《공중 텔레비전법》은 정부 기부 예산을 매년 줄이고 결국 연간 9억 원으로 고정했습니다. 이 조항은 23년 동안 묶여 있었습니다. 그 사이 다섯 편의 사회를 뒤흔드는 플래그십 드라마 《우리와 악의 거리》 《차금》 《통영 소녀》 《마취 폭풍》 《한 송이 청》이 탄생했습니다. 2023년 5월 법안 수정으로 예산 제한 조항이 해제되었고 예산은 두 배인 23억 원이 되었지만, 19개월 만에 예산에서 1%가 삭감되고 25%가 동결되었습니다. 또 한 해 뒤인 2026년 5월에는 이사장 후 원희가 국회 의사회에서 추방되었습니다. 28년 동안 공중 텔레비전이 증명한 것: 예산 제한이 풀린다고 해서 독립성이 확보되는 것은 아닙니다.",
     "category": "Society",
@@ -225553,6 +226734,25 @@
     "categorySlug": "technology"
   },
   {
+    "title": "그루퍼와 양식 어업: 대만 식탁은 어떻게 아시아로 수출되는가",
+    "description": "대만의 그루퍼는 2020년부터 2022년까지 연평균 생산량 약 18,000톤, 평균 생산 가치 약 NT$4.15 billion에 달하지만, 수출은 장기간 특정 단일 시장에 집중되어 왔습니다. ECFA 활어 운반선부터 2022년 검역 금지령, 그리고 용호반(Tiger Grouper)의 일본 수출까지, 이 글은 물고기 한 마리에 담긴 기술, 시장 및 정치적 리스크를 다룹니다.",
+    "category": "Economy",
+    "tags": [
+      "그루퍼",
+      "용호반",
+      "양식 어업",
+      "농수산물 수출",
+      "검역"
+    ],
+    "url": "https://taiwan.md/ko/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Economy/grouper-aquaculture.md",
+    "lang": "ko",
+    "categorySlug": "economy"
+  },
+  {
     "title": "근육산산: 통화 야시장의 파인애플 우유에서 편의점 진열대의 한식 맛까지",
     "description": "2023년, 근육산산은 타이완 정착 후 처음으로 촬영한 영상에서 파인애플 우유를 마시고 한국에 팔고 싶다고 생각했다. 3년 후, 그는 한식 비빔밥, 춘천 닭갈비, 닭가슴살 단백질 식단을 세븐일레븐(萊爾富)에 출시했으며, 여행 콘텐츠에서 주택 담보 대출 및 이주 제도까지 다루었다. 이 여정의 가장 흥미로운 지점은 한국 맛이 타이완으로 옮겨진 것이 아니라, '외국인이 바라본 타이완'이 결국 타이완 사람들이 매일 구매하는 일상생활이 되었다는 점이다.",
     "category": "People",
@@ -225728,6 +226928,19 @@
     "path": "ko/People/chi-cheng-flying-antelope.md",
     "lang": "ko",
     "categorySlug": "people"
+  },
+  {
+    "title": "기판과 수동 소자: 칩 뒤에 숨겨진 보이지 않는 챔피언",
+    "description": "AI 칩의 영광은 GPU가 누리지만, 칩을 시스템에 장착할 수 있는지와 안정적인 전력 공급이 가능한지는 눈에 띄지 않는 두 종류의 부품에 달려 있습니다. 기업 본사 소재지 기준으로 볼 때, 2024년 대만 업체들은 글로벌 IC 기판 시장에서 가장 높은 점유율을 기록했으며, 신싱(Unimicron)이 개별 기업 중 1위를 차지했습니다. 기판은 연산 능력이 어떻게 구현될지를 결정하고, 수동 소자는 전력이 어떻게 통제될지를 결정합니다. 이 두 분야 모두 경기 순환의 영향을 크게 받으며, 평소에는 주목받지 못하다가 공급 부족 사태가 벌어지면 전 세계가 줄을 서서 기다리는 보이지 않는 챔피언입니다.",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/ko/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Technology/ic-substrates-and-passive-components.md",
+    "lang": "ko",
+    "categorySlug": "technology"
   },
   {
     "title": "김성무: 경찰 223번, 제갈량, 그리고 이케가미에서 그의 이름을 얻은 나무",
@@ -227911,7 +229124,7 @@
     "category": "Food",
     "tags": [],
     "url": "https://taiwan.md/ko/food/taiwan-food-overview",
-    "readingTime": 75,
+    "readingTime": 76,
     "featured": true,
     "date": "2026-05-27",
     "path": "ko/Food/taiwan-food-overview.md",
@@ -230376,6 +231589,19 @@
     "categorySlug": "lifestyle"
   },
   {
+    "title": "땀 흘리는 즐거움, 예의 있게: 매주 운동하고 50元 운동폐 받기, 2027년 추첨에서 미션제로의 전환",
+    "description": "2027년 1월 18일, 운동부는 '땀 흘리는 즐거움'을 매주 미션제로 변경한다. 운동 완료 후 기록을 업로드하여 승인되면 50元 운동폐를 받을 수 있으며, 연간 48주 기준 최대 2,400元까지 가능하다. 65세 이상 문턱은 낮아지고 등급별 인증서가 신설된다.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ko/society/sweat-rewards-sports-coin",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-12-28",
+    "path": "ko/Society/sweat-rewards-sports-coin.md",
+    "lang": "ko",
+    "categorySlug": "society"
+  },
+  {
     "title": "라메이도 사건: 8일간 봉쇄된 동굴, 1,000명의 섬을 비워낸 회사",
     "description": "1636년 4월 26일, 네덜란드 동인도 회사와 신항사(新港社), 방색사(放索社) 연합군은 현재의 샤오류치우에서 라메이도 사람들이 숨어 있던 거대 동굴을 찾아내 입구를 봉쇄하고 연기로 몰아냈다. 5월 4일 동굴 안에서 약 200~300구의 시신이 발견되었고, 323명이 타이완 대원(大員)으로 압송되었다. 이 섬에는 원래 약 1,000명의 남도어족 주민이 살았으나, 1645년 마지막 10여 명마저 붙잡혀 가면서 섬은 한인들의 개간지로 임대되었고 원주민들은 자신의 섬에서 사라진 채 '오귀동(烏鬼洞)' 전설만을 남겼다.",
     "category": "History",
@@ -231583,6 +232809,25 @@
     "path": "ko/Politics/eternal-parliament.md",
     "lang": "ko",
     "categorySlug": "politics"
+  },
+  {
+    "title": "망고 외교: 과일이 어떻게 국제적 협상 카드가 되는가",
+    "description": "농업부는 2023년 8월 기준 대만 망고 수출량이 생산량의 약 2.2%에 불과하다고 추산했으나, 이는 여러 차례 국제 뉴스에 보도되었습니다. 이 글은 수입 금지 조치와 지원책 뒤에 숨겨진 시장 구조, 그리고 새로운 시장이 기존 시장을 대체할 수 있을지에 대해 다룹니다.",
+    "category": "Economy",
+    "tags": [
+      "망고",
+      "파인애플",
+      "농산물 수출",
+      "자유 파인애플",
+      "농업 무역"
+    ],
+    "url": "https://taiwan.md/ko/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Economy/mango-diplomacy.md",
+    "lang": "ko",
+    "categorySlug": "economy"
   },
   {
     "title": "망카: 청나라 시기 타이베이에서 가장 번화했던 곳, 현재는 타이베이 평균 연령이 가장 높은 구",
@@ -232958,6 +234203,19 @@
     "path": "ko/Geography/sanying-line.md",
     "lang": "ko",
     "categorySlug": "geography"
+  },
+  {
+    "title": "산후조리원: 산후 케어의 산업화",
+    "description": "타이완에서 산후조리는 예약, 가격 비교, 계약이 가능한 하나의 산업이 되었다. 200여 개의 산후조리 시설이 하루 수천에서 수만 대만 달러를 호가하며, 그 이면에는 간호 인력, 감염 관리, 계약 및 저출산 소비 논리가 자리 잡고 있다.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ko/economy/postpartum-care-centers",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Economy/postpartum-care-centers.md",
+    "lang": "ko",
+    "categorySlug": "economy"
   },
   {
     "title": "삼도C: 찬물 샤워의 3도를 백만 구독자의 길로 편집하다",
@@ -235618,6 +236876,19 @@
     "categorySlug": "people"
   },
   {
+    "title": "외국인 간병인: 누가 대만의 노인을 돌보는가",
+    "description": "2025년 말 기준, 대만에는 207,165명의 외국인 가정 간병인이 있으며 그중 인도네시아 국적이 약 86%를 차지합니다. 이들은 고용주의 집에 거주하며 기능 저하 및 치매 노인의 식사, 목욕, 체위 변경 및 병원 진료를 돕지만, 근로기준법의 적용을 받지 못합니다. 2025년 6월 조사에 따르면 하루 평균 근무 시간은 10.1시간이며, 월 4일 이상 휴가를 받는 비율은 10% 미만입니다. 이 제도는 많은 가정이 일과 생활을 유지할 수 있게 해주었지만, 동시에 휴가, 임금, 돌봄 공백에 관한 논쟁을 한 집안 안으로 집중시켰습니다.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ko/society/migrant-caregivers",
+    "readingTime": 13,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Society/migrant-caregivers.md",
+    "lang": "ko",
+    "categorySlug": "society"
+  },
+  {
     "title": "외성인: 납치된 청춘에서 발 아래 대만 땅을 향한 정체성의 여정",
     "description": "1949년, 백만 명이 넘는 이들이 상처와 향수를 안고 바건너 대만으로 왔다. 이들은 독재 정부의 의심을 받는 \"정치범\" 고위험 집단이면서 동시에 강제로 끌려와 고향을 잃은 \"전쟁 난민\"이기도 했다. 이 글은 외성 민족이 네 번의 심리적 트라우마를 겪으며 \"망명자\"에서 \"정착자\"로 영혼의 이주를 완성한 과정을 조명한다.",
     "category": "Society",
@@ -235642,6 +236913,19 @@
     "path": "ko/Lifestyle/toll-station.md",
     "lang": "ko",
     "categorySlug": "lifestyle"
+  },
+  {
+    "title": "요트 왕국: 가오슝은 어떻게 전 세계 부호들의 배를 만드는가",
+    "description": "대만의 80피트 이상 대형 요트 제조 수주는 세계 4위, 아시아 1위를 기록하고 있으며, 가오슝이 대만 전체 생산 가치의 80% 이상을 차지합니다. 이 왕국은 대량 생산이 아닌 목공 장인, 맞춤 제작 및 자체 브랜드를 바탕으로 바다 위의 호화 저택을 미국과 전 세계 부호들에게 판매합니다. 본문에서는 순위, 클러스터, 브랜드 및 인재와 규제의 공백에 대해 분석합니다.",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ko/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ko/Economy/kaohsiung-yacht-industry.md",
+    "lang": "ko",
+    "categorySlug": "economy"
   },
   {
     "title": "용수리 고등훈련기: 한 국가가 두 번째로 자체 제작한 전투기, 그 사이 30년이 흘렀다",
@@ -238001,7 +239285,7 @@
   },
   {
     "title": "주징우: 1987년 액체 질소 온도를 돌파한 고온 초전도 Tc=93K의 공동 발견자",
-    "description": "고온 초전도 분야의 공동 발견자. 후난에서 태어나 대만에서 성장했으며, 성공대학교 물리학과 졸업 후 미국으로 건너가 박사 학위를 취득했다. 1979년부터 휴스턴 대학교에서 초전도 연구팀을 구성했다. 1987년 1월, 임계 온도가 93K에 달하는 이트륨 바륨 구리 산화물을 발견하여 처음으로 액체 질소 온도 문턱을 돌파함으로써 고온 초전도가 최첨단 실험실을 넘어 산업적 실현 가능성을 갖게 했다. 2001년부터 2009년까지 홍콩과학기술대학교 총장을 역임했으며, 2026년 85세의 나이에도 미국 국립과학원 회보(PNAS)에 Tc=151K라는 새로운 돌파구를 발표하는 등 온도가 계속 상승하는 그 곡선을 한 번도 떠난 적이 없다.",
+    "description": "고온 초전도 분야의 공동 발견자. 후난에서 태어나 대만에서 성장했으며, 성공대학교 물리학과 졸업 후 미국으로 건너가 박사 학위를 취득했다. 1979년부터 휴스턴 대학교에서 초전도 연구팀을 구성했다. 1987년 1월, 임계 온도가 93K에 달하는 이트륨 바륨 구리 산화물을 발견하여 처음으로 액체 질소 온도 문턱을 돌파함으로써 고온 초전도가 최첨단 실험실을 넘어 산업적 실현 가능성을 갖게 했다. 2001년부터 2009년까지 홍콩과학기술대학교 총장을 역임했으며, 2026년 3월 만 84세의 나이로 미국 국립과학원 회보(PNAS)에 Tc=151K라는 새로운 돌파구를 발표하는 등 온도가 계속 상승하는 그 곡선을 한 번도 떠난 적이 없다.",
     "category": "People",
     "tags": [
       "과학과 학술",
@@ -242931,12 +244215,12 @@
     "categorySlug": "society"
   },
   {
-    "title": "해저 케이블: 실리콘 방패의 정점에는 보이지만, 생명선인 바닥에는 보이지 않는다",
-    "description": "2023년 2월 마쭈도(Matsu)의 해저 케이블 두 개가 6일 만에 연달아 끊어지면서 롄장현은 약 50일간 인터넷 암흑기에 빠졌다. 민진당 롄장현 당부 주임 이원(李問)은 \"Line 메시지 한 통을 보내는 데 15분에서 20분이 걸렸다\"라고 묘사했다. 대만 대외 인터넷 트래픽의 99%는 해저 케이블에 의존하며, 과거 국제 해저 케이블은 단수이, 팔리, 터우청, 팡산 등에 집중되어 있었으나 최근에는 타이둥 다우 지역까지 확대되었다. TSMC의 클린룸이 실리콘 방패 정점에 있는 영웅적인 모습이라면, 해저 케이블은 아무도 사진을 찍지 않는 엔지니어들의 서사다. 이들은 총성 한 발 없이도 2,300만 명을 세계로부터 격리할 수 있다.",
+    "title": "해저 케이블: 실리콘 방패의 상단에는 보이지만, 생명선인 하단에는 보이지 않는다",
+    "description": "2023년 2월 마쭈도(Matsu)의 해저 케이블 두 개가 6일 만에 연달아 끊어지면서 롄장현은 약 50일간의 네트워크 암흑기에 빠졌다. 민진당 롄장현 당부 주임 이원(李問)은 \"Line 메시지 하나를 보내는 데 15분에서 20분이 걸린다\"라고 묘사했다. 대만 대외 인터넷 트래픽의 99%는 해저 케이블에 의존하며, 과거 국제 해저 케이블은 단수이, 팔리, 터우청, 팡산 등에 집중되어 있었으나 최근에는 타이둥 다우 지역까지 확대되었다. TSMC의 클린룸이 실리콘 방패 상단의 영웅적인 모습이라면, 해저 케이블은 아무도 사진을 찍지 않는 엔지니어들의 서사다. 이들은 총성 한 발 없이도 2,300만 명의 사람들을 세계로부터 격리할 수 있다.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ko/technology/submarine-cables-taiwan-lifeline",
-    "readingTime": 48,
+    "readingTime": 49,
     "featured": true,
     "date": "2026-04-30",
     "path": "ko/Technology/submarine-cables-taiwan-lifeline.md",
@@ -244215,6 +245499,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "サブストレートと受動部品：チップを支える隠れたチャンピオン",
+    "description": "AIチップの華やかさはGPUに注目が集まりますが、チップがシステムに搭載できるか、安定して電力を供給できるかは、目立たない二つの部品グループにかかっています。企業の本社所在地別で見ると、2024年の世界のICサブストレート市場において台湾企業が最大のシェアを占めており、その中でも欣興（Unimicron）が個別企業として首位にあります。サブストレートは演算能力の実装を左右し、受動部品は電力制御の安定性を決定します。両者とも景気循環の影響を強く受け、普段は目立ちませんが、不足時には世界中が争奪戦となる「隠れたチャンピオン」です。",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/ja/technology/ic-substrates-and-passive-components",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Technology/ic-substrates-and-passive-components.md",
+    "lang": "ja",
+    "categorySlug": "technology"
+  },
+  {
     "title": "ジェイ・チョウ（周杰倫）",
     "description": "1997年にテレビのオーディション番組で高校時代の友人の伴奏を務めた内気なピアニストでした。書いた曲が劉徳華や張恵妹にリジェクトされることもありましたが、2000年にデビューアルバム『Jay』をリリースし、華語ポップミュージックの歴史を塗り替えました。彼は「中国風」ポップミュージックというジャンルを切り開き、15回の金曲奨を受賞。アーティストからレコード会社のオーナーへ、さらには映画監督へと活動の幅を広げました。2022年には『最偉大的作品』がIFPI認定の全世界売上チャンピオンアルバムとなり、華語圏のアルバムとして初めてこのチャートの首位に輝き、オリジナル楽曲の商業的価値を証明しました。",
     "category": "People",
@@ -244889,6 +246186,25 @@
     "categorySlug": "people"
   },
   {
+    "title": "ハタと養殖漁業：台湾の食卓がいかにしてアジアへ輸出されているか",
+    "description": "台湾のハタは2020年から2022年にかけて、年間平均生産量が約1万8千トン、平均生産額は約NT$41.5億に達していますが、輸出先は長らく単一市場に集中しています。ECFAによる生け簀船、2022年の検疫禁止令から龍虎斑（リュウコハン）の日本輸出に至るまで、一種類の魚が背負う技術、市場、そして政治的リスクについて解説します。",
+    "category": "Economy",
+    "tags": [
+      "ハタ",
+      "龍虎斑",
+      "養殖漁業",
+      "農漁業輸出",
+      "検疫"
+    ],
+    "url": "https://taiwan.md/ja/economy/grouper-aquaculture",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Economy/grouper-aquaculture.md",
+    "lang": "ja",
+    "categorySlug": "economy"
+  },
+  {
     "title": "パタラ（拼板舟）は単なる船ではない：蘭嶼が森と海を綴り合わせた技術",
     "description": "蘭嶼のパタラは、部族文化から切り離して取り出せる工芸品ではありません。それは樹種の見極め、船板の接合、漁団の組織、飛魚の季節、祭儀、家族構成、そして海上航行を一つの知識体系に統合したものです。本稿では、タタラ（Tatara）の材料と構造、造舟師の学習過程、下水祭儀、伝統的知恵の保護を通して、2026年の「蘭嶼－バタン三百年初航」に至るまで、パタラが観光、文化財としての主張、国際的な南島交流の中でいかに使用され、再解釈されているかを論じます。",
     "category": "Culture",
@@ -245223,6 +246539,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "マンゴー外交：フルーツがいかにして国際的な交渉材料となるか",
+    "description": "農業部は2023年8月時点で、台湾のマンゴー輸出量は生産量の約2.2%に過ぎないと推定していますが、度々国際ニュースを賑わせています。この記事では、禁輸措置や支援活動の背後にある市場構造、そして新しい市場が旧来の市場に取って代わることができるのかについて考察します。",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ja/economy/mango-diplomacy",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Economy/mango-diplomacy.md",
+    "lang": "ja",
+    "categorySlug": "economy"
+  },
+  {
     "title": "メンタルヘルスと自殺防止：3,951人、そして死因トップ10へ戻ったあの曲線",
     "description": "113年（2024年）の全国の自殺死亡者数は4,062人、人口10万人あたりの標準化死亡率は13.4人と、109年以来の最高値を記録しました。自殺は14年ぶりに死因トップ10に返り咲き、114年には3,951人で第10位を維持しています。本記事では公式統計と立法院の予算評価に基づき、台湾の自殺防止体制、113年8月に開始された青壮年世代向けメンタルヘルス支援策、および相談窓口についてまとめます。",
     "category": "Society",
@@ -245287,6 +246616,19 @@
     "path": "ja/History/typhoon-morakot.md",
     "lang": "ja",
     "categorySlug": "history"
+  },
+  {
+    "title": "ヨット王国：高雄がいかにして世界の富豪のための船を造るのか",
+    "description": "台湾の80フィート以上の大型ヨット製造受注数は世界第4位、アジア第1位であり、その生産額の8割以上を高雄が占めています。この王国は大量生産ではなく、熟練した木工職人、カスタマイズ、そして自社ブランドを武器に、海上の豪邸とも言えるヨットをアメリカや世界中の富豪へと送り出しています。本記事では、ランキング、集積地、ブランド、そして人材と法規制の課題について解説します。",
+    "category": "Economy",
+    "tags": [],
+    "url": "https://taiwan.md/ja/economy/kaohsiung-yacht-industry",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-12-18",
+    "path": "ja/Economy/kaohsiung-yacht-industry.md",
+    "lang": "ja",
+    "categorySlug": "economy"
   },
   {
     "title": "ラアルア族：「南鄒」から自らの名へ、聖貝祭が守り抜いたもの",
