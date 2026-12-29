@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T00:54:00+08:00",
-    "zhCommitHead": "129cf0269d",
+    "lastUpdated": "2026-12-30T01:04:48+08:00",
+    "zhCommitHead": "f06ad25856",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -101,10 +101,10 @@
       },
       "ru": {
         "total_zh": 1548,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 286,
         "metadata_stale": 27,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "de": {
@@ -86414,8 +86414,8 @@
           "sourceContentHash": "sha256:ee901a58f3c47f56",
           "sourceBodyHash": "sha256:3fc27613fd715960",
           "translatedAt": "2026-12-29T15:10:06.668074+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f06ad258",
+          "translationLastModified": "2026-12-30T00:54:01+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 48107,
@@ -86550,7 +86550,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/world-masters-games-2025-taipei-new-taipei.md",
+          "translatedFrom": "Society/2025雙北世界壯年運動會第二次上場.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:ee901a58f3c47f56",
+          "sourceBodyHash": "sha256:3fc27613fd715960",
+          "translatedAt": "2026-12-29T16:54:24.183431+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 40,
+          "bytes": 86834,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
