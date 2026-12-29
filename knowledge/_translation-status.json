@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T11:14:35+08:00",
-    "zhCommitHead": "d2dbf6f004",
+    "lastUpdated": "2026-12-29T11:33:25+08:00",
+    "zhCommitHead": "14e7b35be6",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -85,18 +85,18 @@
       },
       "hi": {
         "total_zh": 1547,
-        "fresh": 1013,
+        "fresh": 1014,
         "stale": 290,
         "metadata_stale": 34,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1547,
-        "fresh": 1007,
+        "fresh": 1008,
         "stale": 299,
         "metadata_stale": 27,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "ru": {
@@ -14182,8 +14182,8 @@
           "sourceContentHash": "sha256:78d9b2e669cbe59b",
           "sourceBodyHash": "sha256:4ae5c50ff758dccb",
           "translatedAt": "2026-12-29T01:25:41.645109+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "14e7b35b",
+          "translationLastModified": "2026-12-29T11:14:35+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 85511,
@@ -24125,7 +24125,21 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/mango-diplomacy.md",
+          "translatedFrom": "Economy/芒果外交水果如何變成國際籌碼.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:6facdb720ca0280c",
+          "sourceBodyHash": "sha256:daf945d3f5a06544",
+          "translatedAt": "2026-12-29T03:22:28.324319+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 70516,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -28310,7 +28324,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/dadu-plateau-machine-tool-cluster.md",
+          "translatedFrom": "Economy/工具機聚落大肚山精密機械王國.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:47e02ec7da68b3aa",
+          "sourceBodyHash": "sha256:66a6bf3ce4f65b35",
+          "translatedAt": "2026-12-29T03:14:55.019354+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 99860,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
