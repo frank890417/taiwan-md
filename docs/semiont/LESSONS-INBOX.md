@@ -332,6 +332,29 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-29 twmd-maintainer-daily — pr-only-file-reads-green-on-tools-that-scan-main：審 PR 用的工具只看得到 main，PR 才有的檔一律報綠
+
+- **pattern**: `pr-only-file-reads-green-on-tools-that-scan-main`
+- **原則**：審核用的檢查如果是掃 repo 工作樹，對「只存在於 PR」的檔就沒有判斷力，綠燈是假陰性；量 PR 檔時，工具要能吃 PR 版內容，或在結果裡明說「這個檔不在樹上，沒驗」。
+- **觸發**：本班兩個審核分身各自發現：`slug-gap-check.py` 對 #2826 落羽松、#2914 揮汗有禮都回「沒有缺 slug」，兩篇其實都缺（合併後本班補了 `taiwan-bald-cypress`、`sweat-rewards-sports-coin`）；反方向，把 #2826 抓到 /tmp 量 article-health 報 hard=4，全是 PR 帶的圖還不在 main 上，是假紅。→ memory/2026-12-29-091715-twmd-maintainer-daily.md
+- **instances**：
+  - slug-gap-check 假陰性 ×2（#2826、#2914）
+  - article-health image-health 假陽性 ×1（#2826 四張圖）
+- **可能層級**：工具層（slug-gap-check 加 `--pr N` 從 `gh pr view --json files` 取新增檔名；article-health 的圖片檢查接受 `--image-root`）
+- **相關**：MAINTAINER §3.5 兩把尺、LESSONS `slug-gap-born-at-merge-seen-at-babel`（已消化）
+- **verification_count**: 2
+
+### 2026-12-29 twmd-maintainer-daily — freeze-step-names-a-job-that-cannot-be-put-back：分岔修法要先凍結的翻譯排程，是 submit 進去的，拿掉就裝不回原樣
+
+- **pattern**: `freeze-step-names-a-job-that-cannot-be-put-back`
+- **原則**：SOP 叫你停掉一個寫入者之前，要先確認停了以後怎麼恢復；恢復方式不在 SOP 裡，這一步就還沒寫完。
+- **觸發**：本班 push 被拒，本機與 origin 4/2 分岔。routine 規定先 `launchctl remove com.taiwanmd.babel.nightly`。查 `launchctl print` 發現它是 `launchctl submit` 登記的（path = submitted by launchctl），`~/Library/LaunchAgents/` 沒有對應 plist，移除後本班沒有辦法照原參數裝回去，而且會砍掉跑到一半的翻譯批次。兩邊零重疊檔，本班改走「不凍結、直接一般 merge」，babel 留在 index 的 `fail-memo.json` 先 `git restore --staged`（工作樹內容不動）才合得進去。→ memory/2026-12-29-091715-twmd-maintainer-daily.md
+- **instances**：
+  - 12-29 maintainer 4/2 分岔，凍結步驟無法安全執行
+- **可能層級**：SOP 層（MAINTAINER §Step 1.1b 寫明 babel nightly 的實際登記方式與恢復指令；或改成 plist 登記）
+- **相關**：DNA #35、MAINTAINER §Step 1.1b
+- **verification_count**: 1
+
 ### 2026-12-28 semiont-heartbeat — dispatch-ships-to-main-without-reading-ci：派工上線只量「推上去了」，主線紅了一個多小時
 
 - **pattern**: `dispatch-ships-to-main-without-reading-ci`
@@ -363,6 +386,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **原則**：當班判斷該停手時，停手本身就是要交接的事，離開前先寫一份短 memory（停在哪一步、沒做什麼、誰該接）。寫在 `claude -p` 結語裡的說明與提問沒有讀者，清晨也沒有人回答。
 - **觸發**：2026-12-25 主工作樹分岔，同一個早上三班停手，結語都寫得清楚，也都沒有 memory。證據：`reports/routine-audit-2026-12-27.md` §3A、§3D
 - **instances**：
+  - 12-28 twmd-maintainer-daily：00:30 起跑、`reports/maintainer-2026-12-28/review-A..F.md` 六份審核結果留在工作樹沒 commit，9 支 PR 在 08:47–09:02 合併，卻沒有任何 memory；12-29 本班從未追蹤檔才知道上一班做到哪
   - 2026-12-15 feedback-triage：開出 83 則公開 issue 後停手，結語列三題待決，沒寫 memory
   - 2026-12-25 babel-nightly（175 秒）：rebase 衝突後還原停手
   - 2026-12-25 embeddings-nightly：推送被拒後停手，結語寫明 memory 沒寫
