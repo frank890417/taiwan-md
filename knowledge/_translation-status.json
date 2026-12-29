@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T05:13:42+08:00",
-    "zhCommitHead": "9b27adbc41",
+    "lastUpdated": "2026-12-30T05:25:48+08:00",
+    "zhCommitHead": "e9f5c48a70",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -21,18 +21,18 @@
     "summary": {
       "en": {
         "total_zh": 1548,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 264,
         "metadata_stale": 30,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1548,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 264,
         "metadata_stale": 39,
-        "missing": 202,
+        "missing": 201,
         "orphan": 0
       },
       "ko": {
@@ -83020,7 +83020,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/migrant-caregivers.md",
+          "translatedFrom": "Society/外籍看護誰在照顧台灣的老人.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:4ae7aec74da1f5e8",
+          "sourceBodyHash": "sha256:463b772efcabffe0",
+          "translatedAt": "2026-12-29T21:18:02.852791+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 42879,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Society/migrant-caregivers.md",
@@ -97331,7 +97345,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/sweat-rewards-sports-coin.md",
+          "translatedFrom": "Society/揮汗有禮.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:73d15250a3875f47",
+          "sourceBodyHash": "sha256:44aa885d6e21913c",
+          "translatedAt": "2026-12-29T18:20:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 28145,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -278998,8 +279026,8 @@
           "sourceContentHash": "sha256:459b4fe08c02fae4",
           "sourceBodyHash": "sha256:2845b2bc0a40da0e",
           "translatedAt": "2026-12-29T19:28:28.064258+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e9f5c48a",
+          "translationLastModified": "2026-12-30T05:13:42+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 50111,
