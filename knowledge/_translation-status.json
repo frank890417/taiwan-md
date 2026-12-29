@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T15:06:40+08:00",
-    "zhCommitHead": "77ad37f0f8",
+    "lastUpdated": "2026-12-29T15:27:25+08:00",
+    "zhCommitHead": "4ef093dfde",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -85,10 +85,10 @@
       },
       "hi": {
         "total_zh": 1547,
-        "fresh": 1015,
+        "fresh": 1016,
         "stale": 290,
         "metadata_stale": 34,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "ar": {
@@ -13134,7 +13134,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/grouper-aquaculture.md",
+          "translatedFrom": "Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:d49dfe1314824bf6",
+          "sourceBodyHash": "sha256:bbc230ed140057d6",
+          "translatedAt": "2026-12-29T07:17:36.698569+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 88273,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -13253,8 +13267,8 @@
           "sourceContentHash": "sha256:476588b3e5bd5a76",
           "sourceBodyHash": "sha256:abddf131702d5cf9",
           "translatedAt": "2026-12-28T21:35:39+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4ef093df",
+          "translationLastModified": "2026-12-29T15:06:40+08:00",
           "inferred": false,
           "footnoteDefs": 29,
           "bytes": 41910,
