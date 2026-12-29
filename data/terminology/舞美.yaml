@@ -1,0 +1,30 @@
+id: 舞美
+category: media
+fork_type: C
+display:
+  taiwan: 舞台設計 / 劇場設計
+  china: 舞美
+english: stage design / scenography
+etymology:
+  origin: 中國戲劇院校把舞台美術簡稱舞美，涵蓋布景、燈光、服裝、道具、音響等舞台藝術設計。
+  taiwan_path: 台灣學界與業界分開講，布景空間叫舞台設計，含燈光服裝的廣義叫劇場設計，北藝大創系就叫劇場設計學系。
+  china_path: 中國巡演、綜藝與粉絲媒體把舞美設計帶進台灣，台灣演唱會報導與設計團隊已直接使用。
+  fork_point: '~2010s'
+  fork_cause: 中國戲劇教育縮略詞經巡演與粉絲文化擴散，台灣原本分舞台設計與劇場設計。
+usage:
+  example: 這場演唱會的舞台設計很震撼，燈光和布景一起變形。
+  note: 舞美涵蓋範圍比舞台設計寬，含燈光、服裝、道具。台灣寫的時候依範圍選舞台設計或劇場設計比較準。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-28 Taiwan.md 耳返篇 Threads 留言有人提舞美到底是什麼，追星圈中國用語很多。
+  誠信標註：依據是中國舞台美術縮略與台灣劇場設計對照，不是辭典定性。台灣媒體已用舞美，狀態標 shifting。
+  反方意見：舞美兩個字一次講完整個舞台視覺，寫演唱會報導很方便。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/Dhg1Wn8E8zd（2026-12-28 耳返篇留言指認舞美）
+  - https://big5.news.cn/gate/big5/www.xinhuanet.com/ent/20240424/991ab56a06184bb6a572a4290984e7ec/c.html（中國用例：舞美設計是舞台藝術設計的簡稱）
+  - https://collego.edu.tw/Highschool/DepartmentCompare?ids=028001,020059（台灣對照：北藝大劇場設計學系分舞台、服裝、燈光）
+  - https://news.nextapple.com/entertainment/20250816/AEDE040E3871A0427133C597444DC4AB（台灣已被滲透用例：演唱會報導用舞美設計）
+added: '2026-12-29'
+updated: '2026-12-29'
