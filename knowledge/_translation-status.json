@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T16:05:50+08:00",
-    "zhCommitHead": "fd497274e5",
+    "lastUpdated": "2026-12-29T16:22:04+08:00",
+    "zhCommitHead": "e4e7189789",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -21,8 +21,8 @@
     "summary": {
       "en": {
         "total_zh": 1547,
-        "fresh": 1044,
-        "stale": 260,
+        "fresh": 1043,
+        "stale": 261,
         "metadata_stale": 29,
         "missing": 214,
         "orphan": 0
@@ -30,87 +30,87 @@
       "ja": {
         "total_zh": 1547,
         "fresh": 1042,
-        "stale": 260,
+        "stale": 261,
         "metadata_stale": 38,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1547,
         "fresh": 1043,
-        "stale": 264,
+        "stale": 265,
         "metadata_stale": 32,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "es": {
         "total_zh": 1547,
-        "fresh": 1032,
-        "stale": 278,
+        "fresh": 1031,
+        "stale": 279,
         "metadata_stale": 28,
         "missing": 209,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1547,
-        "fresh": 1021,
-        "stale": 282,
+        "fresh": 1020,
+        "stale": 283,
         "metadata_stale": 30,
         "missing": 214,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1547,
-        "fresh": 1040,
-        "stale": 268,
+        "fresh": 1039,
+        "stale": 269,
         "metadata_stale": 26,
         "missing": 213,
         "orphan": 0
       },
       "id": {
         "total_zh": 1547,
-        "fresh": 1030,
-        "stale": 271,
+        "fresh": 1029,
+        "stale": 272,
         "metadata_stale": 37,
         "missing": 209,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1547,
-        "fresh": 1050,
-        "stale": 259,
+        "fresh": 1049,
+        "stale": 260,
         "metadata_stale": 27,
         "missing": 211,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1547,
-        "fresh": 1016,
-        "stale": 290,
+        "fresh": 1015,
+        "stale": 291,
         "metadata_stale": 34,
         "missing": 207,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1547,
-        "fresh": 1010,
-        "stale": 299,
+        "fresh": 1009,
+        "stale": 300,
         "metadata_stale": 27,
         "missing": 211,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1547,
-        "fresh": 1029,
-        "stale": 282,
+        "fresh": 1028,
+        "stale": 283,
         "metadata_stale": 26,
         "missing": 210,
         "orphan": 0
       },
       "de": {
         "total_zh": 1547,
-        "fresh": 992,
-        "stale": 284,
+        "fresh": 991,
+        "stale": 285,
         "metadata_stale": 58,
         "missing": 213,
         "orphan": 0
@@ -13113,10 +13113,38 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/grouper-aquaculture.md",
+          "translatedFrom": "Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:d49dfe1314824bf6",
+          "sourceBodyHash": "sha256:bbc230ed140057d6",
+          "translatedAt": "2026-12-29T08:06:13.622212+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 42392,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/grouper-aquaculture.md",
+          "translatedFrom": "Economy/石斑與養殖漁業台灣餐桌如何外銷亞洲.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:d49dfe1314824bf6",
+          "sourceBodyHash": "sha256:bbc230ed140057d6",
+          "translatedAt": "2026-12-29T08:13:35.490374+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 34,
+          "bytes": 40058,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -13213,8 +13241,8 @@
           "sourceContentHash": "sha256:476588b3e5bd5a76",
           "sourceBodyHash": "sha256:abddf131702d5cf9",
           "translatedAt": "2026-12-28T21:35:32+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "e4e71897",
+          "translationLastModified": "2026-12-29T16:05:50+08:00",
           "inferred": false,
           "footnoteDefs": 29,
           "bytes": 38409,
@@ -256073,10 +256101,10 @@
     },
     "Geography/九份.md": {
       "zh": {
-        "lastCommit": "3a84a6cf",
-        "lastModified": "2026-12-04T23:39:14+08:00",
-        "contentHash": "sha256:011b3f056f20f689",
-        "bodyHash": "sha256:5954629f667758fe"
+        "lastCommit": "657e57cf",
+        "lastModified": "2026-12-29T14:41:46+08:00",
+        "contentHash": "sha256:53893ac785e98864",
+        "bodyHash": "sha256:e5b8317684fa04d8"
       },
       "translations": {
         "en": {
@@ -256093,8 +256121,8 @@
           "bytes": 24413,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "ja": {
           "path": "ja/Geography/jiufen.md",
@@ -256110,8 +256138,8 @@
           "bytes": 23897,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "ko": {
           "path": "ko/Geography/jiufen.md",
@@ -256127,8 +256155,8 @@
           "bytes": 27550,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "es": {
           "path": "es/Geography/jiufen.md",
@@ -256144,8 +256172,8 @@
           "bytes": 27806,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "fr": {
           "path": "fr/Geography/jiufen.md",
@@ -256161,8 +256189,8 @@
           "bytes": 29396,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "vi": {
           "path": "vi/Geography/jiufen.md",
@@ -256178,8 +256206,8 @@
           "bytes": 32634,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "id": {
           "path": "id/Geography/jiufen.md",
@@ -256195,8 +256223,8 @@
           "bytes": 28050,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "pt": {
           "path": "pt/Geography/jiufen.md",
@@ -256212,8 +256240,8 @@
           "bytes": 27104,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "hi": {
           "path": "hi/Geography/jiufen.md",
@@ -256229,8 +256257,8 @@
           "bytes": 48309,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "ar": {
           "path": "ar/Geography/jiufen.md",
@@ -256246,8 +256274,8 @@
           "bytes": 33346,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "ru": {
           "path": "ru/Geography/jiufen.md",
@@ -256263,8 +256291,8 @@
           "bytes": 41286,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "de": {
           "path": "de/Geography/jiufen.md",
@@ -256280,8 +256308,8 @@
           "bytes": 28205,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (16→15)"
         },
         "th": {
           "status": "missing"
