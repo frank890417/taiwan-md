@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T00:28:57+08:00",
-    "zhCommitHead": "8c75a0f740",
+    "lastUpdated": "2026-12-30T00:40:19+08:00",
+    "zhCommitHead": "ad76541157",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -85,10 +85,10 @@
       },
       "hi": {
         "total_zh": 1548,
-        "fresh": 1011,
+        "fresh": 1012,
         "stale": 294,
         "metadata_stale": 35,
-        "missing": 208,
+        "missing": 207,
         "orphan": 0
       },
       "ar": {
@@ -288144,8 +288144,8 @@
           "sourceContentHash": "sha256:2e9689eb7f1d9224",
           "sourceBodyHash": "sha256:2f93121cad145421",
           "translatedAt": "2026-12-29T14:44:10.962633+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4717dc64",
+          "translationLastModified": "2026-12-30T00:28:57+08:00",
           "inferred": false,
           "footnoteDefs": 46,
           "bytes": 98489,
@@ -298900,7 +298900,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2026-12-29T16:29:19.124148+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 116116,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
