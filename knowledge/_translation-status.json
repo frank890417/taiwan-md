@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T22:57:21+08:00",
-    "zhCommitHead": "3fb959a561",
+    "lastUpdated": "2026-12-29T23:09:43+08:00",
+    "zhCommitHead": "cb345f18a4",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -109,10 +109,10 @@
       },
       "de": {
         "total_zh": 1548,
-        "fresh": 988,
+        "fresh": 989,
         "stale": 288,
         "metadata_stale": 59,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "th": {
@@ -86420,8 +86420,8 @@
           "sourceContentHash": "sha256:ee901a58f3c47f56",
           "sourceBodyHash": "sha256:3fc27613fd715960",
           "translatedAt": "2026-12-29T13:14:29.882148+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cb345f18",
+          "translationLastModified": "2026-12-29T22:57:22+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 51427,
@@ -288057,7 +288057,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Culture/yilan-international-childrens-folklore-festival.md",
+          "translatedFrom": "Culture/宜蘭國際童玩藝術節冬山河的夏天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:2e9689eb7f1d9224",
+          "sourceBodyHash": "sha256:2f93121cad145421",
+          "translatedAt": "2026-12-29T14:57:50.099986+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 62117,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
