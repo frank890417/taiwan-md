@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T09:14:50+08:00",
-    "zhCommitHead": "be3355a2b4",
+    "lastUpdated": "2026-12-29T09:35:53+08:00",
+    "zhCommitHead": "ff1fb0c8a4",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -93,18 +93,18 @@
       },
       "ar": {
         "total_zh": 1547,
-        "fresh": 1006,
+        "fresh": 1007,
         "stale": 299,
         "metadata_stale": 27,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1547,
-        "fresh": 1025,
+        "fresh": 1026,
         "stale": 282,
         "metadata_stale": 26,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "de": {
@@ -14159,10 +14159,38 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/kaohsiung-yacht-industry.md",
+          "translatedFrom": "Economy/遊艇王國高雄如何造出全球富豪的船.md",
+          "sourceCommitSha": "9f5df75e3c",
+          "sourceContentHash": "sha256:78d9b2e669cbe59b",
+          "sourceBodyHash": "sha256:4ae5c50ff758dccb",
+          "translatedAt": "2026-12-29T01:15:15.921839+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 36,
+          "bytes": 71100,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/kaohsiung-yacht-industry.md",
+          "translatedFrom": "Economy/遊艇王國高雄如何造出全球富豪的船.md",
+          "sourceCommitSha": "9f5df75e3c",
+          "sourceContentHash": "sha256:78d9b2e669cbe59b",
+          "sourceBodyHash": "sha256:4ae5c50ff758dccb",
+          "translatedAt": "2026-12-29T01:25:41.645109+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 36,
+          "bytes": 85511,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -33010,8 +33038,8 @@
           "sourceContentHash": "sha256:a1c39e0e556f1367",
           "sourceBodyHash": "sha256:6e0b218678e38174",
           "translatedAt": "2026-12-28T23:28:52.736639+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a25d64c",
+          "translationLastModified": "2026-12-29T09:14:51+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 86679,
@@ -176346,11 +176374,11 @@
           "sourceContentHash": "sha256:c739e36115b73548",
           "sourceBodyHash": "sha256:ebfd2d12ca29f901",
           "translatedAt": "2026-12-26T05:05:52.714917+00:00",
-          "translationLastCommit": "22736369",
-          "translationLastModified": "2026-12-28T12:00:13+08:00",
+          "translationLastCommit": "ff1fb0c8",
+          "translationLastModified": "2026-12-29T09:16:10+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 13912,
+          "bytes": 13911,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
