@@ -160,7 +160,7 @@ Le bras de Jensen Huang arbore désormais un tatouage portant le logo d'une entr
 **Lectures complémentaires** :
 
 - [Morris Chang](/fr/people/tsmc-morris-chang) — Le partenaire le plus crucial de NVIDIA, fondateur de TSMC, une relation de plus de trente ans qui soutient la chaîne d'approvisionnement mondiale de l'IA
-- [Entreprise taïwanaise : TSMC](/fr/economy/tsmc) — L'entreprise taïwanaise qui fabrique les puces les plus avancées pour NVIDIA, le « héros mondial » selon Jensen Huang
+- [Entreprise taïwanaise : TSMC](/fr/economy/tsmc) — L'entreprise taïwanaise qui fabrique les puces les plus avancées pour NVIDIA. Au Computex, Jensen Huang a qualifié Taïwan de « héros mondial ».
 - [Industrie des semi-conducteurs à Taïwan](/fr/technology/taiwan-semiconductor-industry) — Les puces de Jensen Huang et Lisa Su sont fabriquées sur cette île ; c'est le bouclier de silicium de Taïwan
 - [NVIDIA à Taïwan : l'entreprise la plus chère du monde, sans puce faite en interne](/fr/technology/nvidia-in-taiwan) — L'écosystème symbiotique entre son entreprise et cette île : puces, serveurs, siège social, pour une valeur de 44,34 milliards
 - [Chi Huai Hsin : l'individu taïwanais qui apprend à l'IA à « penser pas à pas »](/fr/people/chi-huai-hsin) — Un autre individu taïwanais à la pointe de l'IA. Les puces de Jensen Huang font fonctionner l'IA rapidement, tandis que les chaînes de pensée de Chi Huai Hsin apprennent au IA à raisonner étape par étape
