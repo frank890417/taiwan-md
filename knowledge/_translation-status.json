@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T19:44:36+08:00",
-    "zhCommitHead": "38028ce3fe",
+    "lastUpdated": "2026-12-29T20:13:02+08:00",
+    "zhCommitHead": "9fde9b3dc9",
     "totalZh": 1547,
     "activeLanguages": [
       "en",
@@ -77,10 +77,10 @@
       },
       "pt": {
         "total_zh": 1547,
-        "fresh": 1050,
+        "fresh": 1051,
         "stale": 260,
         "metadata_stale": 27,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "hi": {
@@ -13216,8 +13216,8 @@
           "sourceContentHash": "sha256:d49dfe1314824bf6",
           "sourceBodyHash": "sha256:bbc230ed140057d6",
           "translatedAt": "2026-12-29T10:01:29.408851+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9fde9b3d",
+          "translationLastModified": "2026-12-29T19:44:37+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 76046,
@@ -274545,7 +274545,21 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Culture/world-hakka-expo-2023.md",
+          "translatedFrom": "Culture/2023世界客家博覽會客家如何辦一場世界展.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:103f96e9d1af8dbe",
+          "sourceBodyHash": "sha256:7537784e75bd23ea",
+          "translatedAt": "2026-12-29T11:44:59.917046+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 41,
+          "bytes": 68611,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
