@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T06:49:32.498431+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-29T13:25:12+00:00'
 ---
 
 > **30-second overview:** Wang Shaudi is one of Taiwan's most important television directors, having nurtured an entire generation of actors and screenwriters over four decades. Her father was General Wang Sheng (王昇), the head of the intelligence and political warfare system during the martial law era, yet she chose to speak for ordinary people. From the 1980s series _Whole Family Happiness_ to the 2016 project Qseries (植劇場), she has used her camera to document the dignity of Taiwan's social underclass, proving through action that making television is a form of social movement. In 2014, she received the National Award for Arts.
@@ -56,7 +56,7 @@ In a school production she played a two-headed monster, and the audience cheered
 
 > **✦** "No one's life is easy; nobody has it easy. In that difficulty, ordinary people have limited means — and the more ordinary the person, the more worthy of respect."
 
-## From _Strawman_ to Rice Film Studio
+## From _Strawman_ to Rice Field Film Studio
 
 Returning to Taiwan in 1979, Wang Shaudi founded Minxin Film & Television and served as assistant director on the film _The Battle of Erdan_. She then worked as screenwriter for director Wang Tung (王童)'s _Strawman_ (1987) and _Banana Paradise_ (1989) — _Strawman_ earned her the Best Original Screenplay award at the 24th Golden Horse Awards.
 
@@ -64,7 +64,7 @@ But it was television that truly made her "Teacher Hsiao-ti" (小棣老師).
 
 From the late 1980s through the 1990s, she produced a series of "everyman" television dramas at CTS: _Whole Family Happiness_ (1989), _Happy Home_ (1990), _Mother Hen Leads the Ducklings_ (1992). These works didn't chase ratings miracles; instead, they aimed their cameras at Taiwanese families on the street — grandmothers playing mahjong, couples arguing, children sneaking cigarettes. In an era when Taiwanese television was dominated by prime-time dramas and variety shows, these works quietly proved that television drama could have social warmth.
 
-In 1992, she co-founded **Rice Film Studio** with her creative partner Huang Liming (黃黎明), and from then on produced primarily for public television. The name "Rice Film" captured her lifelong creative attitude — not reaching for the stars, but planting rice.
+In 1992, she co-founded **Rice Field Film Studio** (稻田電影工作室) with her creative partner Huang Li-ming (黃黎明), and from then on produced primarily for public television. The studio’s name captured her lifelong creative attitude — not reaching for the stars, but planting rice.
 
 > **📝 Curator's Note**
 > She studied film, and director [Tsai Ming-liang](/en/people/tsai-ming-liang/) has said Wang Shaudi was his film mentor. Yet she consistently chose television over film. Why? "With film, you have creative freedom. But making television is a social movement — the moment the TV turns on, it enters every household, and the impact is far greater." That sentence explains everything.
@@ -83,7 +83,7 @@ Over the next fifteen years, the name "Wang Shaudi" appeared repeatedly on Golde
 In 2014, Wang Shaudi received the **18th National Award for Arts** in recognition of her lifetime contribution to Taiwanese film and television.
 
 > **💡 Did You Know?**
-> In 1997, Wang Shaudi directed the classic Taiwanese animated feature _Grandma and Her Ghosts_ (_Magic Grandma_) — a fantasy adventure about a grandmother and her grandson. The film won awards at the Taipei Film Festival, the Hong Kong International Film Festival, and the Vancouver International Film Festival. In 2025, the long-awaited sequel _Grandma and Her Ghosts 2: Magic Bean Sprout_ was officially released, 28 years later.
+> The hand-drawn animated feature _[Grandma and Her Ghosts](/art/魔法阿媽/)_ (in Chinese) was released in 1998. Directed by Wang Shaudi and written by Huang Li-ming, who co-founded Rice Field Film Studio with Wang, it follows the fantastic adventures of a grandmother and her grandson. The film was nominated for Best Animated Feature at the Golden Horse Awards, where the award was not given that year. It won Best Film of the Year at the Taipei Film Festival and received an animation certificate of merit at the 1999 Chicago International Children's Film Festival. It also screened at festivals in Hong Kong and Vancouver ([official awards and screenings](https://mofaama.com/record)). The sequel, 《魔法阿媽2：在很遠的地方找到你》, was written and directed by Wang and selected for the 2027 International Film Festival Rotterdam. Its Taiwan release was planned for the first half of 2027 ([SET News, December 22, 2026](https://www.setn.com/news/1959922)).
 
 ## Qseries: The Gentle Revolution of _Mother Hen Leads the Ducklings_
 
@@ -127,11 +127,11 @@ Speaking of her father, her attitude is complex and honest: "I often feel I'm un
 
 Yet her actions have placed her entirely on the opposite side from her father. "Only in recent years have I felt myself becoming more and more radical. I even think in leaps — I want to launch a movement to abolish political parties. Is there really any difference between the Communist Party, the KMT, and the DPP?" (From a _Mirror Media_ interview)
 
-## Huang Liming
+## Huang Li-ming
 
-Huang Liming (黃黎明), her partner in founding Rice Film Studio in 1992, shared 28 years of deep mutual understanding with Wang Shaudi. All of their works were co-created. Around 2014, Huang Liming passed away from cancer.
+Huang Li-ming (黃黎明), her partner in founding Rice Field Film Studio in 1992, shared 28 years of deep mutual understanding with Wang Shaudi. All of their works were co-created. Around 2014, Huang Li-ming passed away from cancer.
 
-In 2017, Qseries' _A Thousand Walls in the Dream_ — a supernatural-themed production — was released to coincide with the anniversary of Huang Liming's death. Wang Shaudi said she didn't want to make a commercial ghost film; she wanted to explore: "When the person closest to you has passed away, when longing and calling still exist, what kind of force would that be?"
+In 2017, Qseries' _A Thousand Walls in the Dream_ — a supernatural-themed production — was released to coincide with the anniversary of Huang Li-ming's death. Wang Shaudi said she didn't want to make a commercial ghost film; she wanted to explore: "When the person closest to you has passed away, when longing and calling still exist, what kind of force would that be?"
 
 At the Golden Bell celebration, while the younger cast members played and laughed, she ate quietly in a corner. Speaking of Teacher Huang: "I don't really believe in the supernatural, but along this journey, I believe she has been helping me. She has always been with us."
 
