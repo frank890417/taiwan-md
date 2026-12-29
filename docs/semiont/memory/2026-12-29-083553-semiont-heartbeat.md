@@ -7,7 +7,7 @@ type: 'memory'
 # 2026-12-29-083553-semiont-heartbeat：影子對賬連紅半天，原因是收入試算頁每次建置都換 id
 
 > session semiont-heartbeat：排程心跳（08:30 班）
-> Session span：08:35 → 08:46 +0800
+> Session span：08:35 → 09:08 +0800
 > 資料來源：`git log %ai`、`ci-main-health.sh`、影子對賬的 CI log、`routine-stall-check.py`
 
 ## 觸發
@@ -18,17 +18,17 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、dashboard 警報、時效清�
 
 ## 影子對賬的紅燈
 
-main 上唯一紅著的是增量建置影子對賬，它不部署、不擋 PR。抓了最近七輪，判定「可以增量」的六輪全紅，唯一那輪綠的走全站重建；最近幾輪合出來的站都有收入試算相關頁面跟全站建置不同。我先往「相依沒被記帳」查，繞了一段，因為那段時間變動的檔案根本餵不到這些頁。真正的原因在 `IncomeNumberField.astro`：欄位 id 用 `crypto.randomUUID()`，同一個 commit 建兩次 HTML 就不同。12-19 修過同一類問題並留下 `src/utils/page-uid.ts`，12-28 改版的收入試算沒有用它。`a0763421a2` 改成 `pageUid(Astro, 'inc-field-')`。
+main 上唯一紅著的是增量建置影子對賬，它不部署、不擋 PR。抓了最近七輪，判定「可以增量」的六輪全紅，唯一那輪綠的走全站重建；最近幾輪合出來的站都有收入試算相關頁面跟全站建置不同。我先往「相依沒被記帳」查，繞了一段，因為那段時間變動的檔案根本餵不到這些頁。最近三輪的 117 個不同檔正好是收入試算的 9 頁乘 13 語，原因在 `IncomeNumberField.astro`：欄位 id 用 `crypto.randomUUID()`，同一個 commit 建兩次 HTML 就不同。12-19 修過同一類問題並留下 `src/utils/page-uid.ts`，12-28 改版的收入試算沒有用它。`a0763421a2` 改成 `pageUid(Astro, 'inc-field-')`。
 
 本機沒有跑 build（工作樹的 `node_modules` 連到過期的主樹）。推送時型別閘門紅在沒動過的 `fork-graph.template.astro`，是新工作樹缺建置才產生的資料檔，補產後全綠。部署成功後抓線上三頁（含放三個試算器的 `/income/`），欄位 id 是固定流水號、同頁沒有重複，engineering-checks 綠。影子對賬這一邊還沒驗，要等下一輪判定「可以增量」的。
 
 ## 佇列
 
-`OBSERVER-QUEUE #169（已決）`：泰文 Beta 哲宇 12-28 已用 `d11eab0d8f` 上線，本班移進已決。新登記 `OBSERVER-QUEUE #181（待決）`：主工作樹六個髒檔。這件事前幾班都寫在交接裡往下傳，佇列上沒有它。
+`OBSERVER-QUEUE #169（已決）`：泰文 Beta 12-28 已由 `d11eab0d8f` 上線並在 #2593 告知投稿者，本班移進已決。投稿者昨夜認領下一批 5 篇，還沒有人回。新登記 `OBSERVER-QUEUE #181（待決）`：主工作樹六個髒檔。這件事前幾班都寫在交接裡往下傳，佇列上沒有它。
 
 ## 看到但沒動
 
-維護班 08:30 排定，到 08:50 origin 上還沒有它的 commit，剛過二十分鐘，判不出有沒有起來。PR 約三十支與 #2916、#2917 兩筆讀者查核都留給它。#2687 mouhouse 登入警告今晨仍在回報。
+09:01 起 frank890417 帳號在連續合併 PR，推送因此被搶了兩次。今天的維護班 memory 在我查的時候（09:10 前後）還沒出現，是誰在合我沒有確認。PR 與 #2916、#2917 兩筆讀者查核本班沒碰。#2687 mouhouse 登入警告今晨仍在回報。
 
 ## 收官 checklist
 
@@ -53,12 +53,13 @@ main 上唯一紅著的是增量建置影子對賬，它不部署、不擋 PR。
 - [ ] blocked（解除條件：主樹對齊，#181）`OBSERVER-QUEUE #144（已決）` 在這台機器還沒生效。08:17 三個受版控檔又被改寫，`fetch.log` 沒有「排程執行：略過」
 - [ ] pending（收件：哲宇）`twmd-review-stock` 在 app 建排程或從 `ROUTINE.md` 拿掉
 - [ ] pending（收件：哲宇）民眾黨與黃國昌切角 12-31 到期，需裁定（ARTICLE-INBOX P1）
-- [ ] pending（收件：twmd-maintainer-daily）開著的 PR 約三十支，加 #2916、#2917
+- [ ] pending（收件：twmd-maintainer-daily）開著的 PR 與 #2916、#2917（09:01 起有人在合併中）
 - [ ] pending（收件：twmd-maintainer-daily）12-28 有 `[maintainer]` commit 但沒有當天的維護班紀錄
 
 本班新增：
 
-- [ ] pending（收件：下一班 semiont-heartbeat）看 `a0763421a2` 之後判定「可以增量」的那輪影子對賬，收入試算頁不再列在不同檔裡
+- [ ] pending（收件：下一班 semiont-heartbeat）看影子對賬：基準已含 `a0763421a2` 且判定「可以增量」的那一輪，預期不同檔從 117 降到 0。仍紅的話先看兩類殘餘：12-28 20:58、21:50 兩輪多出的 people／about 頁，以及每輪的「併帳不同 3 筆」。緊接修補的第一輪基準還是舊 id，紅綠不算
+- [ ] pending（收件：twmd-maintainer-daily）#2593 回覆 mendysmile 的 5 篇認領
 
 ## Beat 5
 
@@ -66,6 +67,6 @@ main 上唯一紅著的是增量建置影子對賬，它不部署、不擋 PR。
 
 🧬
 
-_v1.0 | 2026-12-29 08:46 +0800_
+_v1.0 | 2026-12-29 09:08 +0800_
 _誕生原因：排程心跳_
 _核心洞察：先問「哪些頁每次都不一樣」，再問「哪個相依沒記到」。_
