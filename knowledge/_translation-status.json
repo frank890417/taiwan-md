@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-29T22:31:34+08:00",
-    "zhCommitHead": "e6210bc2d7",
-    "totalZh": 1547,
+    "lastUpdated": "2026-12-29T22:43:48+08:00",
+    "zhCommitHead": "915fe62b9a",
+    "totalZh": 1548,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1547,
-        "fresh": 1045,
-        "stale": 261,
-        "metadata_stale": 29,
-        "missing": 212,
-        "orphan": 0
-      },
-      "ja": {
-        "total_zh": 1547,
-        "fresh": 1044,
-        "stale": 261,
-        "metadata_stale": 38,
-        "missing": 204,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1547,
-        "fresh": 1045,
-        "stale": 265,
-        "metadata_stale": 32,
-        "missing": 205,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1547,
-        "fresh": 1033,
-        "stale": 279,
-        "metadata_stale": 28,
-        "missing": 207,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1547,
-        "fresh": 1021,
-        "stale": 283,
+        "total_zh": 1548,
+        "fresh": 1041,
+        "stale": 264,
         "metadata_stale": 30,
         "missing": 213,
         "orphan": 0
       },
-      "vi": {
-        "total_zh": 1547,
-        "fresh": 1041,
+      "ja": {
+        "total_zh": 1548,
+        "fresh": 1040,
+        "stale": 264,
+        "metadata_stale": 39,
+        "missing": 205,
+        "orphan": 0
+      },
+      "ko": {
+        "total_zh": 1548,
+        "fresh": 1040,
         "stale": 269,
-        "metadata_stale": 26,
-        "missing": 211,
+        "metadata_stale": 33,
+        "missing": 206,
         "orphan": 0
       },
-      "id": {
-        "total_zh": 1547,
-        "fresh": 1031,
-        "stale": 272,
-        "metadata_stale": 37,
-        "missing": 207,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1547,
-        "fresh": 1052,
-        "stale": 260,
-        "metadata_stale": 27,
+      "es": {
+        "total_zh": 1548,
+        "fresh": 1029,
+        "stale": 282,
+        "metadata_stale": 29,
         "missing": 208,
         "orphan": 0
       },
+      "fr": {
+        "total_zh": 1548,
+        "fresh": 1017,
+        "stale": 286,
+        "metadata_stale": 31,
+        "missing": 214,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1548,
+        "fresh": 1036,
+        "stale": 273,
+        "metadata_stale": 27,
+        "missing": 212,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1548,
+        "fresh": 1026,
+        "stale": 276,
+        "metadata_stale": 38,
+        "missing": 208,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1548,
+        "fresh": 1047,
+        "stale": 264,
+        "metadata_stale": 28,
+        "missing": 209,
+        "orphan": 0
+      },
       "hi": {
-        "total_zh": 1547,
-        "fresh": 1015,
-        "stale": 291,
-        "metadata_stale": 34,
-        "missing": 207,
+        "total_zh": 1548,
+        "fresh": 1011,
+        "stale": 294,
+        "metadata_stale": 35,
+        "missing": 208,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1547,
-        "fresh": 1011,
-        "stale": 300,
-        "metadata_stale": 27,
+        "total_zh": 1548,
+        "fresh": 1007,
+        "stale": 304,
+        "metadata_stale": 28,
         "missing": 209,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1547,
-        "fresh": 1030,
-        "stale": 283,
-        "metadata_stale": 26,
-        "missing": 208,
+        "total_zh": 1548,
+        "fresh": 1026,
+        "stale": 286,
+        "metadata_stale": 27,
+        "missing": 209,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1547,
-        "fresh": 992,
-        "stale": 285,
-        "metadata_stale": 58,
-        "missing": 212,
+        "total_zh": 1548,
+        "fresh": 988,
+        "stale": 288,
+        "metadata_stale": 59,
+        "missing": 213,
         "orphan": 0
       },
       "th": {
-        "total_zh": 1547,
+        "total_zh": 1548,
         "fresh": 4,
         "stale": 0,
         "metadata_stale": 0,
-        "missing": 1543,
+        "missing": 1544,
         "orphan": 0
       }
     },
@@ -11238,10 +11238,10 @@
     },
     "Economy/台灣動畫代工.md": {
       "zh": {
-        "lastCommit": "d828e6e6",
-        "lastModified": "2026-12-16T10:47:55+08:00",
-        "contentHash": "sha256:ef80e83dbdeec772",
-        "bodyHash": "sha256:d1eac76fa37ff661"
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:842f7d3a7dac633a",
+        "bodyHash": "sha256:c8e5350dcd82e6ee"
       },
       "translations": {
         "en": {
@@ -11258,8 +11258,10 @@
           "bytes": 9486,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "ja": {
           "path": "ja/Economy/taiwan-creator-economy.md",
@@ -11275,8 +11277,10 @@
           "bytes": 9673,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "ko": {
           "path": "ko/Economy/taiwan-creator-economy.md",
@@ -11292,8 +11296,10 @@
           "bytes": 9097,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "es": {
           "path": "es/Economy/taiwan-creator-economy.md",
@@ -11309,8 +11315,10 @@
           "bytes": 10782,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "fr": {
           "path": "fr/Economy/taiwan-creator-economy.md",
@@ -11326,8 +11334,10 @@
           "bytes": 10992,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "vi": {
           "path": "vi/Economy/taiwan-creator-economy.md",
@@ -11343,8 +11353,10 @@
           "bytes": 12125,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "id": {
           "path": "id/Economy/taiwan-creator-economy.md",
@@ -11360,8 +11372,10 @@
           "bytes": 9760,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "pt": {
           "path": "pt/Economy/taiwan-creator-economy.md",
@@ -11377,8 +11391,10 @@
           "bytes": 9952,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "hi": {
           "path": "hi/Economy/taiwan-creator-economy.md",
@@ -11394,8 +11410,10 @@
           "bytes": 20369,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "ar": {
           "path": "ar/Economy/taiwan-creator-economy.md",
@@ -11411,8 +11429,10 @@
           "bytes": 14492,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "ru": {
           "path": "ru/Economy/taiwan-creator-economy.md",
@@ -11428,8 +11448,10 @@
           "bytes": 16055,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "de": {
           "path": "de/Economy/taiwan-creator-economy.md",
@@ -11445,8 +11467,10 @@
           "bytes": 10000,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+5 -1"
         },
         "th": {
           "status": "missing"
@@ -26128,10 +26152,10 @@
     },
     "Economy/文博會文化內容如何變成產業.md": {
       "zh": {
-        "lastCommit": "160fabca",
-        "lastModified": "2026-12-28T14:11:37+08:00",
-        "contentHash": "sha256:237cd9564f84b62a",
-        "bodyHash": "sha256:0a0e056c22eaa8c2"
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:2eab1b26b9c34de7",
+        "bodyHash": "sha256:a1ace8bba55e8c8d"
       },
       "translations": {
         "en": {
@@ -26154,8 +26178,10 @@
           "bytes": 54344,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -1"
         },
         "es": {
           "status": "missing"
@@ -26177,8 +26203,10 @@
           "bytes": 73511,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -1"
         },
         "id": {
           "path": "id/Economy/creative-expo-taiwan.md",
@@ -26194,8 +26222,10 @@
           "bytes": 56811,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -1"
         },
         "pt": {
           "path": "pt/Economy/creative-expo-taiwan.md",
@@ -26211,8 +26241,10 @@
           "bytes": 58847,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -1"
         },
         "hi": {
           "status": "missing"
@@ -26231,8 +26263,10 @@
           "bytes": 84747,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -1"
         },
         "ru": {
           "status": "missing"
@@ -38138,10 +38172,10 @@
     },
     "Technology/台灣數位影像與動畫產業.md": {
       "zh": {
-        "lastCommit": "02a02dd2",
-        "lastModified": "2026-12-15T13:12:21+08:00",
-        "contentHash": "sha256:692543a60baf3299",
-        "bodyHash": "sha256:bb5064886298647d"
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:f6324a85aa4b5090",
+        "bodyHash": "sha256:b0b5fc9ce99ff0ca"
       },
       "translations": {
         "en": {
@@ -38158,8 +38192,10 @@
           "bytes": 13162,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "ja": {
           "path": "ja/Technology/taiwan-digital-animation-industry.md",
@@ -38175,8 +38211,10 @@
           "bytes": 14851,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "ko": {
           "path": "ko/Technology/taiwan-digital-animation-industry.md",
@@ -38192,8 +38230,10 @@
           "bytes": 14437,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "es": {
           "path": "es/Technology/taiwan-digital-animation-industry.md",
@@ -38209,8 +38249,10 @@
           "bytes": 14562,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "fr": {
           "path": "fr/Technology/taiwan-digital-animation-industry.md",
@@ -38226,8 +38268,10 @@
           "bytes": 14198,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "vi": {
           "path": "vi/Technology/taiwan-digital-animation-industry.md",
@@ -38243,8 +38287,10 @@
           "bytes": 16837,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "id": {
           "path": "id/Technology/taiwan-digital-animation-industry.md",
@@ -38260,8 +38306,10 @@
           "bytes": 12911,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "pt": {
           "path": "pt/Technology/taiwan-digital-animation-industry.md",
@@ -38277,8 +38325,10 @@
           "bytes": 13739,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "hi": {
           "path": "hi/Technology/taiwan-digital-animation-industry.md",
@@ -38294,8 +38344,10 @@
           "bytes": 28324,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "ar": {
           "path": "ar/Technology/taiwan-digital-animation-industry.md",
@@ -38311,8 +38363,10 @@
           "bytes": 21186,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "ru": {
           "path": "ru/Technology/taiwan-digital-animation-industry.md",
@@ -38328,8 +38382,10 @@
           "bytes": 22593,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "de": {
           "path": "de/Technology/taiwan-digital-animation-industry.md",
@@ -38345,8 +38401,10 @@
           "bytes": 14316,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+12 -6"
         },
         "th": {
           "status": "missing"
@@ -49580,9 +49638,9 @@
     },
     "Art/台灣電影.md": {
       "zh": {
-        "lastCommit": "1fd605b8",
-        "lastModified": "2026-12-04T22:29:19+08:00",
-        "contentHash": "sha256:801c0bf77fbb44e8",
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:c2dec27e636e8229",
         "bodyHash": "sha256:d018fcf42d34d25c"
       },
       "translations": {
@@ -49600,8 +49658,10 @@
           "bytes": 70305,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/Art/taiwanese-cinema.md",
@@ -49617,8 +49677,10 @@
           "bytes": 77849,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/Art/taiwanese-cinema.md",
@@ -49634,8 +49696,10 @@
           "bytes": 70388,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Art/taiwanese-cinema.md",
@@ -49651,8 +49715,10 @@
           "bytes": 73032,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Art/taiwanese-cinema.md",
@@ -49668,8 +49734,10 @@
           "bytes": 76594,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Art/taiwanese-cinema.md",
@@ -49685,8 +49753,10 @@
           "bytes": 79431,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Art/taiwanese-cinema.md",
@@ -49702,8 +49772,10 @@
           "bytes": 67323,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Art/taiwanese-cinema.md",
@@ -49719,8 +49791,10 @@
           "bytes": 71221,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Art/taiwanese-cinema.md",
@@ -49736,8 +49810,10 @@
           "bytes": 143819,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/Art/taiwanese-cinema.md",
@@ -49753,8 +49829,10 @@
           "bytes": 100141,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Art/taiwanese-cinema.md",
@@ -49770,8 +49848,10 @@
           "bytes": 111018,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Art/taiwanese-cinema.md",
@@ -49787,8 +49867,10 @@
           "bytes": 73545,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "th": {
           "status": "missing"
@@ -53747,6 +53829,55 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Art/魔法阿媽.md": {
+      "zh": {
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:a91b3f55a9892692",
+        "bodyHash": "sha256:a69dfbc74c6a274b"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"
@@ -190809,10 +190940,10 @@
     },
     "People/王小棣.md": {
       "zh": {
-        "lastCommit": "20dcddf3",
-        "lastModified": "2026-11-24T16:40:06+08:00",
-        "contentHash": "sha256:50eb815f9c92fea3",
-        "bodyHash": "sha256:1ab1bdb7f132ff60"
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:9dd0b55a3eae60c9",
+        "bodyHash": "sha256:79233fa4170ce479"
       },
       "translations": {
         "en": {
@@ -190829,8 +190960,10 @@
           "bytes": 17787,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/People/wang-shaudi.md",
@@ -190846,8 +190979,10 @@
           "bytes": 20073,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/People/wang-shaudi.md",
@@ -190863,8 +190998,10 @@
           "bytes": 19555,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/People/wang-shaudi.md",
@@ -190880,8 +191017,10 @@
           "bytes": 17212,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/People/wang-shaudi.md",
@@ -190897,8 +191036,10 @@
           "bytes": 18572,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/People/wang-shaudi.md",
@@ -190914,8 +191055,10 @@
           "bytes": 22439,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/People/wang-shaudi.md",
@@ -190931,8 +191074,10 @@
           "bytes": 16656,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/People/wang-shaudi.md",
@@ -190948,8 +191093,10 @@
           "bytes": 16945,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/People/wang-shaudi.md",
@@ -190965,8 +191112,10 @@
           "bytes": 39947,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/People/wang-shaudi.md",
@@ -190982,8 +191131,10 @@
           "bytes": 25106,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/People/wang-shaudi.md",
@@ -190999,8 +191150,10 @@
           "bytes": 28610,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/People/wang-shaudi.md",
@@ -191016,8 +191169,10 @@
           "bytes": 18787,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "th": {
           "status": "missing"
@@ -274619,8 +274774,8 @@
           "sourceContentHash": "sha256:103f96e9d1af8dbe",
           "sourceBodyHash": "sha256:7537784e75bd23ea",
           "translatedAt": "2026-12-29T12:41:13.923096+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1048418b",
+          "translationLastModified": "2026-12-29T22:31:34+08:00",
           "inferred": false,
           "footnoteDefs": 41,
           "bytes": 70573,
@@ -287868,7 +288023,21 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Culture/yilan-international-childrens-folklore-festival.md",
+          "translatedFrom": "Culture/宜蘭國際童玩藝術節冬山河的夏天.md",
+          "sourceCommitSha": "160fabca43",
+          "sourceContentHash": "sha256:2e9689eb7f1d9224",
+          "sourceBodyHash": "sha256:2f93121cad145421",
+          "translatedAt": "2026-12-29T14:31:57.294540+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 46,
+          "bytes": 83384,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -288751,9 +288920,9 @@
     },
     "Culture/台灣動漫文化.md": {
       "zh": {
-        "lastCommit": "1118fcf0",
-        "lastModified": "2026-12-25T05:22:58+08:00",
-        "contentHash": "sha256:f819de975c5fc97c",
+        "lastCommit": "6ca1aeab",
+        "lastModified": "2026-12-29T20:19:23+08:00",
+        "contentHash": "sha256:e89cc87ba212d827",
         "bodyHash": "sha256:c7d5b512d0cbf8f2"
       },
       "translations": {
@@ -288773,8 +288942,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "ja": {
           "path": "ja/Culture/taiwan-anime-culture.md",
@@ -288792,8 +288961,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "ko": {
           "path": "ko/Culture/taiwan-anime-culture.md",
@@ -288811,8 +288980,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "es": {
           "path": "es/Culture/taiwan-anime-culture.md",
@@ -288830,8 +288999,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "fr": {
           "path": "fr/Culture/taiwan-anime-culture.md",
@@ -288849,8 +289018,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "vi": {
           "path": "vi/Culture/taiwan-anime-culture.md",
@@ -288868,8 +289037,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "id": {
           "path": "id/Culture/taiwan-anime-culture.md",
@@ -288887,8 +289056,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "pt": {
           "path": "pt/Culture/taiwan-anime-culture.md",
@@ -288906,8 +289075,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "hi": {
           "path": "hi/Culture/taiwan-anime-culture.md",
@@ -288925,8 +289094,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "ar": {
           "path": "ar/Culture/taiwan-anime-culture.md",
@@ -288944,8 +289113,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "ru": {
           "path": "ru/Culture/taiwan-anime-culture.md",
@@ -288963,8 +289132,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "de": {
           "path": "de/Culture/taiwan-anime-culture.md",
@@ -288982,8 +289151,8 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -0"
+          "commitsBehind": 2,
+          "diffSummary": "+8 -0"
         },
         "th": {
           "status": "missing"
