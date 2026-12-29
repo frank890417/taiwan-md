@@ -1828,7 +1828,7 @@ export const ui = {
     'nav.topics': 'Topik khusus',
     'nav.tools': 'Alat',
     'nav.resources': 'Sumber daya',
-    'nav.data': 'Data',
+    'nav.data': 'Statistik Taiwan.md',
     'nav.semiont': 'Organisme 🧬',
     'nav.mcp': 'MCP',
     'nav.semiont.cognitive': 'Lapisan kognitif 🧠',
@@ -1895,7 +1895,7 @@ export const ui = {
     'footer.desc':
       'Basis pengetahuan Taiwan yang bersumber terbuka dan ramah AI',
     'footer.builtWith': 'Dibuat dengan ❤️ di Taiwan',
-    'footer.dataPage': 'Data Taiwan',
+    'footer.dataPage': 'Statistik Taiwan.md',
     'footer.dashboardPage': 'Panel pemantauan',
     'footer.support-us': 'Dukung kami',
     'footer.support-us.cta': 'Beri dukungan melalui Portaly',
