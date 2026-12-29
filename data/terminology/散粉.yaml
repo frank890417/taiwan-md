@@ -1,0 +1,28 @@
+id: 散粉
+category: daily
+subcategory: 美妝
+fork_type: B
+display:
+  taiwan: 蜜粉
+  china: 散粉
+english: loose powder
+etymology:
+  origin: 底妝最後一步用的粉末狀定妝產品，幫助控油、讓妝面乾爽。中國美妝通路與測評普遍叫散粉，台灣專櫃與開架長期叫蜜粉。
+  taiwan_path: 台灣品牌、藥妝店與美妝雜誌寫蜜粉、蜜粉餅，教育部辭典粉字條例詞也有蜜粉。
+  china_path: 中國電商與短影音把 loose powder 直譯式叫散粉，定妝散粉是常見商品名。
+  fork_point: '~2000s'
+  fork_cause: 兩岸美妝通路各自定名，中國電商與短影音讓散粉進到台灣討論。
+usage:
+  example: 底妝完成後，薄薄壓一層蜜粉定妝。
+  note: 講中國商品名時散粉是原名。台灣寫產品類別用蜜粉。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026 年台灣美妝創作者公開說自己堅持講蜜粉不講散粉，留言大量附和，也有人把散粉列入美妝支語清單。台灣電商現在兩種寫法都看得到，狀態標 shifting。
+sources:
+  - https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e7%be%8e%e5%a6%9d%e4%bf%9d%e9%a4%8a/%e8%83%ad%e8%84%82%e7%8f%be%e4%bb%a3%e7%94%a8%e8%aa%9e%ef%bc%9f/（兩岸三地美妝對照：台灣蜜粉、中國散粉）
+  - https://www.instagram.com/reel/DUp3s8Yk88q/（台灣創作者堅持蜜粉說法，留言討論散粉）
+  - https://www.threads.com/@orangeyeh/post/DWeBsIsGQCc（台灣網友把散粉列入美妝中國用語）
+added: '2026-12-29'
+updated: '2026-12-29'

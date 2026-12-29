@@ -1,0 +1,28 @@
+id: 黃皮
+category: slang
+subcategory: 美妝
+fork_type: C
+display:
+  taiwan: 膚色偏黃 / 暖調膚色
+  china: 黃皮（冷白皮、暖黃皮）
+english: yellow-toned skin
+etymology:
+  origin: 中國美妝圈把膚色壓縮成皮的分類，黃皮、冷白皮、暖黃皮，用來推薦粉底色號與顯白色。把明度與冷暖底調綁成一個標籤。
+  taiwan_path: 台灣美妝討論原本說膚色偏黃、偏白、暖調、冷調，個人色彩分析也把明度與底調分開講。
+  china_path: 中國短影音與粉底測評用黃皮天菜、冷白皮顯白等話術擴散到台灣。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝平台色號測評用語擴散。
+usage:
+  example: 膚色偏黃的人，粉底選暖調比較不灰。
+  note: 黃皮不等於暖調，表面偏黃與底調是兩件事。寫選色建議，把明度與冷暖分開講比較準。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：台灣網友討論美妝中國用語時把白皮、黃皮列出來，還有人聯想到皮克敏。個人色彩術語對照指出冷白皮、暖黃皮把明度與底調綁在一起，容易誤判。
+  反方意見：黃皮兩個字在測評裡很方便，色號推薦一聽就懂。詞庫收的是台灣原本怎麼說。
+sources:
+  - https://truecolorme.com/zh-tw/color-terms-glossary（冷白皮、暖黃皮把明度與底調綁成一詞，黃皮不等於暖調）
+  - https://www.threads.com/@orangeyeh/post/DWeBsIsGQCc（台灣網友討論白皮、黃皮等美妝用語）
+added: '2026-12-29'
+updated: '2026-12-29'

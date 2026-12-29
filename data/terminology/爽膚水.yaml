@@ -1,0 +1,26 @@
+id: 爽膚水
+category: daily
+subcategory: 美妝
+fork_type: B
+display:
+  taiwan: 化妝水
+  china: 爽膚水
+english: toner
+etymology:
+  origin: 洗臉後第一步的液狀保養品。台灣長期叫化妝水，中國叫爽膚水、柔膚水。
+  taiwan_path: 台灣品牌與通路寫化妝水、保濕化妝水，日本與韓國產品在台灣也譯化妝水。
+  china_path: 中國護膚測評與電商寫爽膚水，補水爽膚水是常見商品話術。
+  fork_point: '~2000s'
+  fork_cause: 兩岸美妝通路各自定名，中國測評話術跟著短影音進來。
+usage:
+  example: 洗完臉先拍化妝水，再擦精華。
+  note: 講中國商品名時爽膚水是原名。台灣寫產品類別用化妝水。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：兩岸美妝對照表列台灣化妝水、中國爽膚水或柔膚水。台灣代購與短影音討論已看得到爽膚水，狀態標 shifting。
+sources:
+  - https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e6%b0%91%e9%96%93%e7%bf%92%e4%bf%97/%e5%a4%a7%e9%99%b8%e7%9a%84ok%e8%b9%a6%e5%8f%ab%e4%bb%80%e9%ba%bc%ef%bc%9f/（兩岸美妝對照：台灣化妝水、中國爽膚水）
+added: '2026-12-29'
+updated: '2026-12-29'

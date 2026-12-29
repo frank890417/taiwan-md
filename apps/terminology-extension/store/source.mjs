@@ -25,20 +25,23 @@ const terms = (
 const files = [
   'src/utils/terminology-load.mjs',
   'public/images/footer-tiles.webp',
+  'public/brand/tile/render/mark-light-1024.png',
   ...[
     'build.mjs',
     'dictionary.mjs',
     'store-artwork.mjs',
     'engine.js',
     'reader.js',
+    'reader.css',
     'popup.css',
     'popup.html',
     'popup.js',
     'store/listing.json',
+    'store/og-terminology.png',
   ].map((file) => app + '/' + file),
   ...terms,
 ];
-const text = `Taiwan.md Terminology 1.0.0 — Firefox review source
+const text = `Taiwan.md Terminology 1.0.1 — Firefox review source
 Use Node.js 22 or newer, npm and Python 3. From this directory run:
 
     npm install --no-audit --no-fund

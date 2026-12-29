@@ -1,4 +1,6 @@
 ---
+import { termTopic } from '../../../utils/terminology-index';
+import { useTranslations } from '../../../i18n/utils';
 import { termImage } from '../../../utils/term-share';
 import Layout from '../../../layouts/Layout.astro';
 import Icon from '../../../components/Icon.astro';
@@ -6,11 +8,7 @@ import '../../../styles/term-page.css';
 import Comparison from '../../../components/terminology/Comparison.astro';
 import RegionIcon from '../../../components/terminology/RegionIcon.astro';
 import { useTerminologyT } from '../../../i18n/terminology';
-import {
-  depsProp,
-  recordPropDeps,
-  recordJsonKey,
-} from '../../../utils/build-deps';
+import { recordPropDeps, recordJsonKey } from '../../../utils/build-deps';
 import {
   hasTermEtymology,
   hasTermEvidence,
@@ -22,25 +20,29 @@ import {
 } from '../../../utils/terminology-wording';
 
 export async function getStaticPaths() {
-  const { loadTerminology } =
-    await import('../../../utils/terminology-load.mjs');
+  const { getTermPaths } = await import('../../terminology/[id].astro');
   const { readFile } = await import('node:fs/promises');
   const { resolve } = await import('node:path');
   const dir = resolve('data/terminology');
   const translations = JSON.parse(
     await readFile(resolve(dir, '_i18n/en.json'), 'utf8'),
   );
-  const entries = await loadTerminology(dir);
-  return entries.map((term) => ({
-    params: { id: term.id },
-    props: {
-      term,
-      tr: translations[term.id] || {},
-      ...depsProp(`data/terminology/${term.file}`, '@dir:data/terminology'),
-    },
+  const paths = await getTermPaths();
+  return paths.map(({ params, props }) => ({
+    params,
+    props: { ...props, tr: translations[params.id] || {} },
   }));
 }
-const { term: p, tr } = Astro.props;
+const p = Astro.props;
+const { tr } = p;
+const topic = termTopic(p.category, p.subcategory);
+const topicLabel = useTranslations('en')(`contribute.form.category.${topic}`)
+  .replace(/[\p{Extended_Pictographic}\u{FE0F}→]/gu, '')
+  .trim();
+// 英文總覽目前只提供主題篩選，保留細分類參數並附上可用的主題。
+const categoryHref = p.subcategory
+  ? `/en/terminology/?subcat=${encodeURIComponent(p.subcategory)}&topic=${topic}`
+  : `/en/terminology/?topic=${topic}`;
 recordPropDeps(Astro.props);
 recordJsonKey('data/terminology/_i18n/en.json', p.id);
 const tt = useTerminologyT('en');
@@ -62,7 +64,7 @@ const unverified =
   termWordingBucket(p.forkKey, hasTermEvidence(fields)) === 'unverified';
 const description = [
   unverified && 'Reported usage, pending verification.',
-  `Taiwan: ${p.taiwan}. China: ${p.chinaClean}.`,
+  `Taiwan: ${p.taiwan}. China: ${p.china}.`,
   p.hongkong &&
     !/^(?:—|–|-|N\/A)$/.test(p.hongkong) &&
     `Hong Kong: ${p.hongkong}.`,
@@ -107,7 +109,11 @@ const wordSize =
     <header class="td-head">
       <div class="td-wrap">
         <nav class="td-crumb" aria-label="Breadcrumb">
-          <a href="/en/terminology/">Terminology</a>
+          <a href="/en/terminology/"
+            ><span aria-hidden="true">←</span> Terminology</a
+          >
+          <span aria-hidden="true">/</span>
+          <a href={categoryHref}>{p.subcategory || topicLabel}</a>
           <a
             class="td-lang"
             href={`/terminology/${encodeURIComponent(p.id)}/`}
@@ -227,6 +233,23 @@ const wordSize =
         </div>
       </div>
     </div>
+    {
+      p.more.length > 0 && (
+        <nav class="td-wrap td-similar" aria-labelledby="td-more-title">
+          <h2 id="td-more-title">More terms in this category</h2>
+          <div class="td-pager">
+            {p.more.map((o: { id: string; taiwan: string; china: string }) => (
+              <a href={`/en/terminology/${encodeURIComponent(o.id)}/`}>
+                <span class="td-rel-tw" lang="zh-Hant">
+                  {o.taiwan.split('/')[0].trim()}
+                </span>
+                <span class="td-rel-cn">China: {o.china}</span>
+              </a>
+            ))}
+          </div>
+        </nav>
+      )
+    }
   </main>
 </Layout>
 <style>
@@ -246,5 +269,35 @@ const wordSize =
     background: none;
     border: 0;
     padding: 0;
+  }
+</style>
+
+<style>
+  .td-head .td-crumb a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 44px;
+    box-sizing: border-box;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: rgb(255 255 255 / 55%);
+    text-underline-offset: 0.3em;
+  }
+  .td-head .td-crumb .td-lang {
+    padding-inline: 0.65rem;
+    text-decoration: none;
+  }
+  .td-similar h2 {
+    margin: 2rem 0 0;
+    font-size: 1.2rem;
+  }
+  .td-similar .td-pager {
+    margin-top: 0.75rem;
+  }
+  @media (min-width: 48rem) {
+    .td-similar .td-pager {
+      grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    }
   }
 </style>

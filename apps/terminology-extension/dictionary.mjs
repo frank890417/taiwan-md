@@ -6,6 +6,17 @@ import { loadTerminology } from '../../src/utils/terminology-load.mjs';
 const directory = fileURLToPath(
   new URL('../../data/terminology/', import.meta.url),
 );
+// 斷詞抓不到的專名與動詞用法，只影響插件，不寫回詞條。
+export const extraExceptions = {
+  視頻: ['民視頻', '公視頻', '華視頻', '中視頻', '台視頻', '臺視頻', '衛視頻'],
+  操作系統: ['操作系統性', '操作系統化', '操作系統設', '操作系統整'],
+  // 物理與醫學的 mass，台灣也這樣說。
+  質量: ['身體質量', '質量指數', '質量阻尼', '質量與重量', '質量塊'],
+  寬帶: ['寬帶涼鞋', '寬帶子', '寬帶狀'],
+};
+// 後面常接別的字、但本身不會斷錯的詞，不受斷詞影響。
+const solid = new Set(['公交車']);
+
 export async function dictionary() {
   const entries = await loadTerminology(directory);
   const targets = new Map();
@@ -40,9 +51,13 @@ export async function dictionary() {
       from,
       to,
       replace,
-      exceptions: (detection.false_positives || [])
-        .map((x) => x.pattern)
-        .filter(Boolean),
+      ...(solid.has(from) && { solid: true }),
+      exceptions: [
+        ...(detection.false_positives || [])
+          .map((x) => x.pattern)
+          .filter(Boolean),
+        ...(extraExceptions[from] || []),
+      ],
       note: (
         usageNote ||
         notes ||
