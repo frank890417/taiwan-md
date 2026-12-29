@@ -102,7 +102,7 @@ If Taiwan continues to frame rural education as "sending passion into the mounta
 - [Education system and admissions culture](/en/society/education-system-and-admissions-culture/) — Rural education is not an isolated issue; it is tightly linked to how Taiwan as a whole defines grades, advancement, and success.
 - [Taiwan low birth rate crisis](/en/society/taiwan-low-birth-rate-crisis/) — Many small rural schools face not only the pressure of educational policy but also long-term changes brought by local population loss and community decline.
 - [Indigenous language revitalization movement](/en/culture/indigenous-language-revitalization-movement/) — The core of education in indigenous homelands lies not just in academic ability, but in whether language, culture, and the lived world can be truly embraced by schools.
-- [Miscellaneous Schools](/en/society/miscellaneous-schools) (zh only: 雜學校) — A counterpoint of alternative education outside the system: not in rural areas, but holding exhibitions in cultural parks, yet dealing with "learning possibilities outside the mainstream narrative" just like rural education.
+- [Za School](/en/society/za-share/) — A counterpoint of alternative education outside the system: not in rural areas, but holding exhibitions in cultural parks, yet dealing with "learning possibilities outside the mainstream narrative" just like rural education.
 
 ## References
 
