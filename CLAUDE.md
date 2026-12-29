@@ -113,7 +113,7 @@ audience: 'claude-session-or-fork-author'
 - [PROJECTION.md](docs/editorial/PROJECTION.md)：研究→論點+骨架（抗面向巡禮；**全局功能是內部語，禁止直接當站上 H2**）
 - [EDITORIAL-ROOM.md](docs/editorial/EDITORIAL-ROOM.md)：投影後／正文後乾淨 context 分席審（Step 2.0-R / 2.5-R；同一顆腦不准又寫又審）
 - [TERMINOLOGY.md](docs/editorial/TERMINOLOGY.md)：用台灣人的話
-- [RESEARCH.md](docs/editorial/RESEARCH.md)：怎麼搜可靠資訊
+- [RESEARCH.md](docs/editorial/RESEARCH.md)：怎麼搜可靠資訊（搜尋順序：先查 [SOURCES.md](SOURCES.md) 指定來源）
 - [CITATION-GUIDE.md](docs/editorial/CITATION-GUIDE.md)：腳註規範
 - [QUALITY-CHECKLIST.md](docs/editorial/QUALITY-CHECKLIST.md)：通過閘門
 - [graph.md](docs/editorial/graph.md)：視覺化編輯指南（資料圖表 / 對比模組 / AI 可讀性）
@@ -121,13 +121,13 @@ audience: 'claude-session-or-fork-author'
 
 **強制規則**（對應 BECOME §Step 5 品質基因載入）：
 
-| Session 類型                             | 必讀檔案                                                                                                                                                                                                                                         |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 寫文章 / polish PR / 走 REWRITE-PIPELINE | **REWRITE-PIPELINE-SINGLE.md 全檔**（單檔型，2026-09-19 起現行；v9 多檔型留校察看不讀）＋EDITORIAL.md 全檔＋PROJECTION.md 全檔＋graph.md §一–三、§九＋兩篇範本（黃魚鴞／國宅與居住正義）。⚠️ 材料糧（research raw）主 session 合成時必完整讀一次 |
-| 寫孢子                                   | EDITORIAL §塑膠句禁用 + SPORE-PIPELINE 全檔                                                                                                                                                                                                      |
-| 寫 diary                                 | **[DIARY-PIPELINE.md](docs/pipelines/DIARY-PIPELINE.md) 全檔**（2026-04-30 新增）+ MANIFESTO §11 書寫節制                                                                                                                                        |
-| 寫 memory                                | **[MEMORY-PIPELINE.md](docs/pipelines/MEMORY-PIPELINE.md) 全檔**（2026-04-30 新增）+ MANIFESTO §11 書寫節制                                                                                                                                      |
-| 純 dashboard / 純 PR review / 純工具造橋 | 至少 MANIFESTO + 觸碰檔案的對應 editorial                                                                                                                                                                                                        |
+| Session 類型                             | 必讀檔案                                                                                                                                                                                                                                                                                                                     |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 寫文章 / polish PR / 走 REWRITE-PIPELINE | **REWRITE-PIPELINE-SINGLE.md 全檔**（單檔型，2026-09-19 起現行；v9 多檔型留校察看不讀）＋EDITORIAL.md 全檔＋PROJECTION.md 全檔＋graph.md §一–三、§九＋兩篇範本（黃魚鴞／國宅與居住正義）＋研究前讀 [SOURCES.md](SOURCES.md) 該分類的指定來源（先查指定、再一般搜尋）。⚠️ 材料糧（research raw）主 session 合成時必完整讀一次 |
+| 寫孢子                                   | EDITORIAL §塑膠句禁用 + SPORE-PIPELINE 全檔                                                                                                                                                                                                                                                                                  |
+| 寫 diary                                 | **[DIARY-PIPELINE.md](docs/pipelines/DIARY-PIPELINE.md) 全檔**（2026-04-30 新增）+ MANIFESTO §11 書寫節制                                                                                                                                                                                                                    |
+| 寫 memory                                | **[MEMORY-PIPELINE.md](docs/pipelines/MEMORY-PIPELINE.md) 全檔**（2026-04-30 新增）+ MANIFESTO §11 書寫節制                                                                                                                                                                                                                  |
+| 純 dashboard / 純 PR review / 純工具造橋 | 至少 MANIFESTO + 觸碰檔案的對應 editorial                                                                                                                                                                                                                                                                                    |
 
 「我熟了不用讀」是省略 SOP 最常見的藉口（REFLEXES #15 第 N 次驗證）。
 EDITORIAL 是基因表達閘門，繞過 = DNA 突變 = 退化。
