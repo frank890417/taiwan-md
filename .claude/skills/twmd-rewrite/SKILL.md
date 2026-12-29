@@ -30,6 +30,7 @@ allowed-tools:
 2. `docs/editorial/EDITORIAL.md` 全檔＋ `docs/editorial/PROJECTION.md` 全檔＋ `docs/editorial/graph.md` §一–三、§九
 3. 兩篇範本：`knowledge/Nature/黃魚鴞.md`、`knowledge/Society/國宅與居住正義.md`
 4. pipeline 叫你讀的（RESEARCH.md / RESEARCH-TEMPLATE.md / CITATION-GUIDE.md）也完整讀
+5. 根目錄 `SOURCES.md`：第一次外部搜尋前讀，按文章分類先查指定來源，再用一般搜尋補缺口（Step 0.6.4、Step 1.1）
 
 ## 3. 嚴格照 pipeline 執行
 

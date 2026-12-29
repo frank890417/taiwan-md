@@ -3,8 +3,8 @@ title: 'RESEARCH-AGENT-PROMPT'
 description: '研究 sub-agent 派發通用 prompt 模板 + 分部報告輸出模板 — copy → 填槽 → spawn，禁即興改寫（源頭解決 prompt 飄移）'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.1'
-last_updated: 2026-08-15
+current_version: 'v2.2'
+last_updated: 2026-12-30
 last_session: '2026-08-15-095913-manual（v2.1 好報告形態正面範本段——報告是給 writer 的食物不是工作日誌，三特徵附高鐵/justfont 實例；v2.0 同日：事實層與過程層分離＋配額天花板。哲宇 directive；量測斷代：reports/research-report-hygiene-evolution-2026-08-15.md）'
 upstream_canonical:
   - 'REWRITE-PIPELINE.md'
@@ -93,17 +93,18 @@ digest 直接落地端 GPU,不會全滅（2026-07-24 深夜實測場景）。can
 
 ## 填槽速查表
 
-| 槽                                                | 填什麼                                                                                                                                  | 範例                                              |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| `{TOPIC}`                                         | 文章主題一句話                                                                                                                          | 台灣茶文化 100 年縱觀                             |
-| `{ARTICLE_SLUG}`                                  | `knowledge/{Cat}/{slug}.md` 的 slug                                                                                                     | 台灣茶文化                                        |
-| `{AGENT_LETTER}`                                  | 分部代號                                                                                                                                | A / B / C / D                                     |
-| `{SUBTOPIC_SCOPE}`                                | 該 agent 負責的子領域一句話                                                                                                             | 古典茶根源＋茶藝復興運動                          |
-| `{QUESTION_LIST}`                                 | 要挖的問題清單（含要 falsify 的預設假設，逐條）                                                                                         | 「茶藝」一詞 1977 婁子匡說——查證或推翻            |
-| `{QUOTA}`                                         | 該 agent 搜尋配額（WebSearch+WebFetch 合計；**天花板制，到量即收；禁寫「下限／至少」——會邀請超跑，文策院四隻寫「下限 25」實跑 39-71**） | 30（四隻）／40（三隻）                            |
-| `{EN_QUOTA}` / `{PRIMARY_QUOTA}` / `{OPPO_QUOTA}` | 英文／一手／反方配額（per Step 1.1 比例縮放）                                                                                           | 5 / 4 / 2                                         |
-| `{OUT_PATH}`                                      | `reports/research/{YYYY-MM}/{slug}-research-{X}.md`                                                                                     | reports/research/2026-07/台灣茶文化-research-D.md |
-| `{ANTI_EXAMPLES}`                                 | 從 §Anti-example 庫挑 ≥2 條貼上                                                                                                         | 見下                                              |
+| 槽                                                | 填什麼                                                                                                                                  | 範例                                                                   |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `{TOPIC}`                                         | 文章主題一句話                                                                                                                          | 台灣茶文化 100 年縱觀                                                  |
+| `{ARTICLE_SLUG}`                                  | `knowledge/{Cat}/{slug}.md` 的 slug                                                                                                     | 台灣茶文化                                                             |
+| `{AGENT_LETTER}`                                  | 分部代號                                                                                                                                | A / B / C / D                                                          |
+| `{SUBTOPIC_SCOPE}`                                | 該 agent 負責的子領域一句話                                                                                                             | 古典茶根源＋茶藝復興運動                                               |
+| `{QUESTION_LIST}`                                 | 要挖的問題清單（含要 falsify 的預設假設，逐條）                                                                                         | 「茶藝」一詞 1977 婁子匡說——查證或推翻                                 |
+| `{QUOTA}`                                         | 該 agent 搜尋配額（WebSearch+WebFetch 合計；**天花板制，到量即收；禁寫「下限／至少」——會邀請超跑，文策院四隻寫「下限 25」實跑 39-71**） | 30（四隻）／40（三隻）                                                 |
+| `{EN_QUOTA}` / `{PRIMARY_QUOTA}` / `{OPPO_QUOTA}` | 英文／一手／反方配額（per Step 1.1 比例縮放）                                                                                           | 5 / 4 / 2                                                              |
+| `{PRIORITY_SOURCES}`                              | 從 [SOURCES.md](../../SOURCES.md) 該分類貼過來的指定與相關來源（名稱＋站內搜尋網址），v2.2                                              | 國家文化記憶庫 `https://tcmb.culture.tw/zh-tw/datasearch?keyword={詞}` |
+| `{OUT_PATH}`                                      | `reports/research/{YYYY-MM}/{slug}-research-{X}.md`                                                                                     | reports/research/2026-07/台灣茶文化-research-D.md                      |
+| `{ANTI_EXAMPLES}`                                 | 從 §Anti-example 庫挑 ≥2 條貼上                                                                                                         | 見下                                                                   |
 
 ---
 
@@ -131,6 +132,9 @@ digest 直接落地端 GPU,不會全滅（2026-07-24 深夜實測場景）。can
    反例：「新井耕吉郎 1946 命名台茶18號」=幻覺（他 1946 病逝，品種 1999 才命名）。
 
 ## 研究方法（怎麼搜）
+0. **先查指定來源，再開一般搜尋**：下面這些來源先逐家用站內搜尋查過，有收錄就取具體頁面，
+   沒收錄在 §1 搜尋軌跡記一行「查過、無相關」。指定來源答不了的子題才開一般搜尋補。
+{PRIORITY_SOURCES}
 1. 中文主題用中文 query。**WebFetch 中文網站必須用中文 prompt 並要求「逐字原文」**——
    拿到英文摘要 = 該次 fetch 作廢重做。任何可驗證的具體細節（時間／地點／動作／交通／數字）
    不可從英文摘要推導。
@@ -167,7 +171,8 @@ digest 直接落地端 GPU,不會全滅（2026-07-24 深夜實測場景）。can
 
 ## 輸出契約（違反任一條 = 收件 gate FAIL 退件）
 1. 【五段骨架】依序：§1 搜尋軌跡 / §2 Findings / §3 引語庫 / §4 negative findings / §5 質地素材。
-2. 【每來源一行】一個 finding 有 N 個來源就寫 N 行 `【來源】完整URL — 一句話標注`。
+2. 【每來源一行】一個 finding 有 N 個來源就寫 N 行 `【來源】完整URL — 一句話標注｜指定或補充`。
+   「指定」＝網址屬於上面指定來源清單裡的機構；「補充」＝一般搜尋找到的其他來源。
    URL 必須與【來源】**同一行**——「【來源】」單獨成行、URL 放次行，收件儀器同行解析會判 0% 斷源退件（2026-07-16 高教 gapfill F8）。
    交叉驗證 = 被交叉的每一條 URL 各自列出。**禁止「WebSearch 綜合」「多來源一致」「多站交叉」
    這類 aggregate 標籤當來源行**。站名／bare domain（例：tbn.org.tw）不算來源——
@@ -198,8 +203,8 @@ digest 直接落地端 GPU,不會全滅（2026-07-24 深夜實測場景）。can
 
 ## §2 Findings（依子題分節；只寫世界，不寫任務——契約第 6 條）
 ### 2-1 {子題}
-【來源】https://完整URL — 媒體名／頁面性質
-【來源】https://完整URL2 — 交叉驗證第二源
+【來源】https://完整URL — 媒體名／頁面性質｜指定
+【來源】https://完整URL2 — 交叉驗證第二源｜補充
 【逐字】「……原文……」
 【信度】一手 / 權威二手 / 存疑
 
@@ -233,6 +238,8 @@ digest 直接落地端 GPU,不會全滅（2026-07-24 深夜實測場景）。can
 **庫的維護**：新的研究病例先進 [LESSONS-INBOX](../semiont/LESSONS-INBOX.md) 走 distill，確認是新 pattern 才 append 本表（先 grep 本表＋REFLEXES，covered 就 bump 原條目——per feedback_lessons_dna_check_first）。
 
 ---
+
+_v2.2 | 2026-12-30 — 研究方法加第 0 條「先查指定來源」與 `{PRIORITY_SOURCES}` 槽（從 SOURCES.md 該分類貼入）；【來源】行句尾標 ｜指定／｜補充。配合 REWRITE-PIPELINE-SINGLE v6.8.4。_
 
 _v2.0 | 2026-08-15-095913-manual — **事實層與過程層分離＋配額天花板**。觸發：哲宇 directive「現在的報告充滿待驗證的結論、自己打臉自己、一堆錯誤澄清；最近文章都是一堆後台洩漏，因為太多拉哩拉匝的混進去研究報告了；分頭 search 要求降低到 100」。量測：2026-04〜07-08 十一份報告（含 gold standard 毒馬鈴薯 1,699 行、callout-triggered justfont）meta-noise 全部趨近於零；v1.0 誕生日（07-12）起八份報告每份帶 70-160 個 falsify 攻防標記——**契約第 5 條的【falsify 註記】把 falsification 從研究姿態變成報告文體**，writer 讀整份報告（v7.4 鐵律）被 prime 出正文的校正焦慮＝EDITORIAL §後台洩漏（08-03）與形狀十二（08-08）的上游根因。修法：心法 1 加「獵殺過程不上桌」、契約第 5 條拔【falsify 註記】、新增第 6 條「Findings 寫世界不寫任務」、搜尋配額改天花板制（到量即收）。完整診斷：[reports/research-report-hygiene-evolution-2026-08-15.md](../../reports/research-report-hygiene-evolution-2026-08-15.md)。_
 
