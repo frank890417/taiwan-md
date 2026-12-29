@@ -20,7 +20,7 @@ Full 補載只讀了 OBSERVER-QUEUE 的相關列、dashboard 警報、時效清�
 
 main 上唯一紅著的是增量建置影子對賬，它不部署、不擋 PR。抓了最近七輪，判定「可以增量」的六輪全紅，唯一那輪綠的走全站重建；最近幾輪合出來的站都有收入試算相關頁面跟全站建置不同。我先往「相依沒被記帳」查，繞了一段，因為那段時間變動的檔案根本餵不到這些頁。真正的原因在 `IncomeNumberField.astro`：欄位 id 用 `crypto.randomUUID()`，同一個 commit 建兩次 HTML 就不同。12-19 修過同一類問題並留下 `src/utils/page-uid.ts`，12-28 改版的收入試算沒有用它。`a0763421a2` 改成 `pageUid(Astro, 'inc-field-')`。
 
-本機沒有跑 build（工作樹的 `node_modules` 連到過期的主樹），只過了 prettier 和 pre-commit。要等部署後的線上頁面與下一輪「可以增量」的影子對賬才算驗過。
+本機沒有跑 build（工作樹的 `node_modules` 連到過期的主樹）。推送時型別閘門紅在沒動過的 `fork-graph.template.astro`，是新工作樹缺建置才產生的資料檔，補產後全綠。部署成功後抓線上三頁（含放三個試算器的 `/income/`），欄位 id 是固定流水號、同頁沒有重複，engineering-checks 綠。影子對賬這一邊還沒驗，要等下一輪判定「可以增量」的。
 
 ## 佇列
 
