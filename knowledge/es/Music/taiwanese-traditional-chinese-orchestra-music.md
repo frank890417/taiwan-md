@@ -184,7 +184,7 @@ Quizá la pregunta "¿de qué nación es esa música nacional?" no necesite resp
 - [Fabricación de instrumentos en Taiwán](/es/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories)
 - [Movimiento de la Canción Folk taiwanesa](/es/music/taiwan-campus-folk-song-movement)
 - [Paisaje sonoro de Taiwán](/es/music/taiwan-soundscape)
-- [Música y canciones populares taiwanesas](/es/music/Taiwan Folk Music and Songs)
+- [Música y canciones populares taiwanesas](/es/music/taiwan-folk-music-and-songs/)
 
 ## Referencias
 

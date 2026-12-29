@@ -184,7 +184,7 @@ La question « la nation du guoyue, c'est laquelle ? » n'a peut-être jamais eu
 - [La fabrication d'instruments à Taïwan](/fr/music/taiwan-instrument-making-from-houli-saxophones-to-global-music-factories) — Du saxophone de Houli aux instruments nationaux, comment Taïwan est passé d'« utilisateur » à « fabricant »
 - [Le mouvement de la chanson populaire taïwanaise](/fr/music/taiwan-campus-folk-song-movement) — Le mouvement « chanter ses propres chansons » des années 1970, partageant le même esprit d'époque que la localisation du guoyue
 - [Le paysage sonore de Taïwan](/fr/music/taiwan-soundscape) — Comment l'environnement sonore de l'île s'infiltre dans les oreilles des compositeurs
-- [Chansons populaires et mélodies taïwanaises](/fr/music/Taiwan Folk Music and Songs) — Nan-guan, bei-guan, chansons en langue locale : les traditions sonores déjà présentes sur l'île avant l'arrivée du guoyue
+- [Chansons populaires et mélodies taïwanaises](/fr/music/taiwan-folk-music-and-songs/) — Nan-guan, bei-guan, chansons en langue locale : les traditions sonores déjà présentes sur l'île avant l'arrivée du guoyue
 
 ## Références
 
