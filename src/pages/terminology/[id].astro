@@ -42,6 +42,7 @@ import { termEmbedTrigger } from '../../utils/embed/triggers';
 import AliasGate from '../../components/AliasGate.astro';
 import { termShareUrl } from '../../utils/share-url';
 import ShareLinks from '../../components/share/ShareLinks.astro';
+import { beautyPreview } from '../../utils/terminology-entry-preview';
 // 「算不算中國用語」四層說法 + 佐證判定住在 src/utils/terminology-wording.ts，
 // 讓 tests/terminology-wording.test.mjs 不用整站 build 就能驗字（OBSERVER-QUEUE #76 C）。
 import {
@@ -126,6 +127,8 @@ interface TermProps {
   /** data/terminology/ 底下的檔名；id 跟檔名不一定相同（video-conference ← 視訊會議.yaml） */
   file: string;
   related: TermRef[];
+  previewRelated?: TermRef[];
+  previewVariant?: 'a' | 'b' | 'c';
   prev?: TermRef;
   next?: TermRef;
   /** 有值＝這一頁是英文別名（值是別名 slug），渲染跳轉殼，p 是正本詞條的 props */
@@ -189,6 +192,9 @@ export async function getStaticPaths() {
     china: e.chinaClean,
   });
   const RELATED_MAX = 6;
+  const previewGroup = import.meta.env.DEV
+    ? (await import('../../utils/terminology-entry-preview')).beautyPreview
+    : undefined;
 
   const paths: any[] = entries.map((e) => {
     const key = e.category || '_uncategorized';
@@ -275,6 +281,24 @@ export async function getStaticPaths() {
     };
   });
 
+  if (previewGroup) {
+    const original = paths.find(
+      (page) => page.params.id === previewGroup.entry,
+    );
+    if (original) {
+      const previewRelated = previewGroup.related.flatMap((id) => {
+        const match = entries.find((entry) => entry.id === id);
+        return match ? [toRef(match)] : [];
+      });
+      for (const previewVariant of ['a', 'b', 'c'] as const) {
+        paths.push({
+          params: { id: `${previewGroup.entry}-preview-${previewVariant}` },
+          props: { ...original.props, previewVariant, previewRelated },
+        });
+      }
+    }
+  }
+
   // ── 英文別名側門（2026-12-10 share-copy-ux）──────────────────────────────
   // 登記檔 config/terminology-aliases.json（只增不改，產生器
   // scripts/core/generate-terminology-aliases.mjs）。別名頁沿用正本詞條的 props，
@@ -316,6 +340,9 @@ export async function getStaticPaths() {
 
 // ── Body: single entry, cheap string work only ───────────────────────────────
 const p = Astro.props as TermProps;
+const preview = import.meta.env.DEV ? p.previewVariant : undefined;
+const breadcrumbPreview = preview === 'a' || preview === 'c';
+const pillPreview = preview === 'b';
 recordPropDeps(Astro.props);
 if (p.aliasOf) {
   recordJsonKey('config/terminology-aliases.json', `terminology/${p.aliasOf}`);
@@ -542,7 +569,29 @@ const faqLD = {
       <header class="td-head">
         <div class="td-wrap">
           <nav class="td-crumb" aria-label="所在位置">
-            <a href="/terminology/">用語保存計畫</a>
+            {
+              breadcrumbPreview ? (
+                <span class="td-preview-trail">
+                  <a href="/terminology/">
+                    <Icon name="chevron-left" />
+                    用語保存計畫
+                  </a>
+                  <Icon name="chevron" />
+                  <a
+                    href={`/terminology/?subcat=${encodeURIComponent(beautyPreview.label)}`}
+                  >
+                    {beautyPreview.label}
+                  </a>
+                </span>
+              ) : pillPreview ? (
+                <a href="/terminology/" class="td-lang td-preview-pill">
+                  <Icon name="book" />
+                  用語保存計畫
+                </a>
+              ) : (
+                <a href="/terminology/">用語保存計畫</a>
+              )
+            }
             {
               p.subcategory && (
                 <Fragment>
@@ -844,6 +893,25 @@ const faqLD = {
           </nav>
         )
       }
+      {
+        preview === 'c' && p.previewRelated?.length && (
+          <div class="td-wrap td-preview-footer">
+            <nav class="td-card" aria-labelledby="td-preview-related">
+              <h2 id="td-preview-related">同類的其他用語</h2>
+              <ul class="td-rel">
+                {p.previewRelated.map((r) => (
+                  <li>
+                    <a href={termHref(r.id)}>
+                      <span class="td-rel-tw">{firstOf(r.taiwan)}</span>
+                      <span class="td-rel-cn">中國：{r.china}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+        )
+      }
     </main>
 
     <!-- DefinedTerm JSON-LD — single-term definitional intent -->
@@ -859,3 +927,32 @@ const faqLD = {
     <EmbedPopover lang="zh-TW" />
   </Layout>
 </AliasGate>
+
+<style>
+  .td-preview-trail,
+  .td-preview-trail a,
+  .term-detail-page .td-crumb .td-preview-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .td-preview-trail a {
+    min-height: 44px;
+    box-sizing: border-box;
+    color: #fff;
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .td-preview-trail :global(.twmd-icon-wrap),
+  .td-preview-pill :global(.twmd-icon-wrap) {
+    font-size: 1em;
+  }
+  .term-detail-page .td-crumb .td-preview-pill {
+    margin-inline-start: 0;
+    color: #fff;
+  }
+  .td-preview-footer {
+    margin-top: 1.25rem;
+  }
+</style>

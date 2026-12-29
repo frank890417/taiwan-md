@@ -49,6 +49,7 @@ import {
   scrubTermNotes,
 } from '../utils/terminology-wording';
 import { ROOT_LANGS, TERM_ROOTS } from '../data/terminology-roots';
+import { beautyPreview } from '../utils/terminology-entry-preview';
 import {
   TERM_ERAS,
   TERM_TOPICS,
@@ -60,6 +61,8 @@ import {
 
 const lang = getLangFromUrl(Astro.url);
 const isZh = lang === 'zh-TW';
+const previewBeauty = import.meta.env.DEV && isZh;
+const beautyTerms = new Set([beautyPreview.entry, ...beautyPreview.related]);
 const tt = useTerminologyT(lang);
 const t = useTranslations(lang);
 
@@ -212,7 +215,12 @@ for (const {
     hongkong,
     english: flat(d.english),
     gloss: trFlat(tr.gloss) || flat(d.english),
-    subcategory: isZh ? flat(d.subcategory) : '',
+    subcategory:
+      previewBeauty && beautyTerms.has(id)
+        ? beautyPreview.label
+        : isZh
+          ? flat(d.subcategory)
+          : '',
     forkKey: showFork ? forkKey : '',
     added: termAdded(d.added, today),
     details,
