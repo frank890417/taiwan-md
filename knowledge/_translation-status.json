@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T05:39:08+08:00",
-    "zhCommitHead": "67fe8b8763",
+    "lastUpdated": "2026-12-30T05:53:58+08:00",
+    "zhCommitHead": "48f4046d5e",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -21,96 +21,96 @@
     "summary": {
       "en": {
         "total_zh": 1548,
-        "fresh": 1044,
-        "stale": 264,
+        "fresh": 1041,
+        "stale": 267,
         "metadata_stale": 30,
         "missing": 210,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1548,
-        "fresh": 1044,
-        "stale": 264,
+        "fresh": 1041,
+        "stale": 267,
         "metadata_stale": 39,
         "missing": 201,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1548,
-        "fresh": 1043,
-        "stale": 268,
+        "fresh": 1040,
+        "stale": 271,
         "metadata_stale": 33,
         "missing": 204,
         "orphan": 0
       },
       "es": {
         "total_zh": 1548,
-        "fresh": 1032,
-        "stale": 281,
+        "fresh": 1029,
+        "stale": 284,
         "metadata_stale": 29,
         "missing": 206,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1548,
-        "fresh": 1020,
-        "stale": 285,
+        "fresh": 1017,
+        "stale": 288,
         "metadata_stale": 31,
         "missing": 212,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1548,
-        "fresh": 1039,
-        "stale": 273,
+        "fresh": 1036,
+        "stale": 276,
         "metadata_stale": 27,
         "missing": 209,
         "orphan": 0
       },
       "id": {
         "total_zh": 1548,
-        "fresh": 1029,
-        "stale": 275,
+        "fresh": 1026,
+        "stale": 278,
         "metadata_stale": 38,
         "missing": 206,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1548,
-        "fresh": 1050,
-        "stale": 263,
+        "fresh": 1047,
+        "stale": 266,
         "metadata_stale": 28,
         "missing": 207,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1548,
-        "fresh": 1012,
-        "stale": 294,
+        "fresh": 1009,
+        "stale": 297,
         "metadata_stale": 35,
         "missing": 207,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1548,
-        "fresh": 1009,
-        "stale": 304,
+        "fresh": 1006,
+        "stale": 307,
         "metadata_stale": 28,
         "missing": 207,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1548,
-        "fresh": 1030,
-        "stale": 285,
+        "fresh": 1027,
+        "stale": 288,
         "metadata_stale": 27,
         "missing": 206,
         "orphan": 0
       },
       "de": {
         "total_zh": 1548,
-        "fresh": 991,
-        "stale": 288,
+        "fresh": 988,
+        "stale": 291,
         "metadata_stale": 59,
         "missing": 210,
         "orphan": 0
@@ -53837,10 +53837,10 @@
     },
     "Art/魔法阿媽.md": {
       "zh": {
-        "lastCommit": "6ca1aeab",
-        "lastModified": "2026-12-29T20:19:23+08:00",
-        "contentHash": "sha256:a91b3f55a9892692",
-        "bodyHash": "sha256:a69dfbc74c6a274b"
+        "lastCommit": "cb9cd389",
+        "lastModified": "2026-12-30T05:32:05+08:00",
+        "contentHash": "sha256:9ef2286ba6b91a19",
+        "bodyHash": "sha256:444220bee7b362aa"
       },
       "translations": {
         "en": {
@@ -66310,10 +66310,10 @@
     },
     "Lifestyle/台灣垃圾車音樂.md": {
       "zh": {
-        "lastCommit": "1709b831",
-        "lastModified": "2026-12-25T04:19:55+08:00",
-        "contentHash": "sha256:2cf0e839f64a79e3",
-        "bodyHash": "sha256:ed8c90787b516ef4"
+        "lastCommit": "7b3a1fbb",
+        "lastModified": "2026-12-30T02:40:10+08:00",
+        "contentHash": "sha256:d84afed14a853a26",
+        "bodyHash": "sha256:27bb64133802ca71"
       },
       "translations": {
         "en": {
@@ -66330,8 +66330,8 @@
           "bytes": 20168,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "ja": {
           "path": "ja/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66347,8 +66347,8 @@
           "bytes": 22650,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "ko": {
           "path": "ko/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66364,8 +66364,8 @@
           "bytes": 21801,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "es": {
           "path": "es/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66381,8 +66381,8 @@
           "bytes": 21369,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "fr": {
           "path": "fr/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66398,8 +66398,8 @@
           "bytes": 21217,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "vi": {
           "path": "vi/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66415,8 +66415,8 @@
           "bytes": 25621,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "id": {
           "path": "id/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66432,8 +66432,8 @@
           "bytes": 21011,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66449,8 +66449,8 @@
           "bytes": 19543,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "hi": {
           "path": "hi/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66466,8 +66466,8 @@
           "bytes": 42353,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "ar": {
           "path": "ar/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66483,8 +66483,8 @@
           "bytes": 28824,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "ru": {
           "path": "ru/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66500,8 +66500,8 @@
           "bytes": 31778,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "de": {
           "path": "de/Lifestyle/taiwan-garbage-truck-music.md",
@@ -66517,8 +66517,8 @@
           "bytes": 21450,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "hash-match-sha-lost"
+          "status": "stale",
+          "reason": "sha-lost-hash-mismatch"
         },
         "th": {
           "status": "missing"
@@ -214523,10 +214523,10 @@
     },
     "Food/茶葉蛋.md": {
       "zh": {
-        "lastCommit": "37da4e01",
-        "lastModified": "2026-12-25T13:29:38+08:00",
-        "contentHash": "sha256:95f3c2000e51dce4",
-        "bodyHash": "sha256:9d1f5603ebd41620"
+        "lastCommit": "7b3a1fbb",
+        "lastModified": "2026-12-30T02:40:10+08:00",
+        "contentHash": "sha256:cbdc01d488a4d3c8",
+        "bodyHash": "sha256:1a089e540b028197"
       },
       "translations": {
         "en": {
@@ -214543,8 +214543,10 @@
           "bytes": 20189,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "ja": {
           "path": "ja/Food/taiwan-tea-eggs.md",
@@ -214560,8 +214562,10 @@
           "bytes": 22960,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "ko": {
           "path": "ko/Food/taiwan-tea-eggs.md",
@@ -214577,8 +214581,10 @@
           "bytes": 22583,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "es": {
           "path": "es/Food/taiwan-tea-eggs.md",
@@ -214594,8 +214600,10 @@
           "bytes": 23842,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "fr": {
           "path": "fr/Food/taiwan-tea-eggs.md",
@@ -214611,8 +214619,10 @@
           "bytes": 24825,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "vi": {
           "path": "vi/Food/taiwan-tea-eggs.md",
@@ -214628,8 +214638,10 @@
           "bytes": 27507,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "id": {
           "path": "id/Food/taiwan-tea-eggs.md",
@@ -214645,8 +214657,10 @@
           "bytes": 20995,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "pt": {
           "path": "pt/Food/taiwan-tea-eggs.md",
@@ -214662,8 +214676,10 @@
           "bytes": 21452,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "hi": {
           "path": "hi/Food/taiwan-tea-eggs.md",
@@ -214679,8 +214695,10 @@
           "bytes": 46409,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "ar": {
           "path": "ar/Food/taiwan-tea-eggs.md",
@@ -214696,8 +214714,10 @@
           "bytes": 29189,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "ru": {
           "path": "ru/Food/taiwan-tea-eggs.md",
@@ -214713,8 +214733,10 @@
           "bytes": 37215,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "de": {
           "path": "de/Food/taiwan-tea-eggs.md",
@@ -214730,8 +214752,10 @@
           "bytes": 21662,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+7 -21"
         },
         "th": {
           "status": "missing"
@@ -275001,10 +275025,10 @@
     },
     "Culture/鹽水蜂炮.md": {
       "zh": {
-        "lastCommit": "e70aa70f",
-        "lastModified": "2026-12-15T17:09:58+08:00",
-        "contentHash": "sha256:2cedbbfcbfc952b5",
-        "bodyHash": "sha256:d7c1a96e25224b11"
+        "lastCommit": "7b3a1fbb",
+        "lastModified": "2026-12-30T02:40:10+08:00",
+        "contentHash": "sha256:4cdac70013059ed5",
+        "bodyHash": "sha256:8abfc1f6218a0351"
       },
       "translations": {
         "en": {
@@ -275021,8 +275045,10 @@
           "bytes": 17309,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "ja": {
           "path": "ja/Culture/yanshui-beehive-fireworks.md",
@@ -275038,8 +275064,10 @@
           "bytes": 17780,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "ko": {
           "path": "ko/Culture/yanshui-beehive-fireworks.md",
@@ -275055,8 +275083,10 @@
           "bytes": 16872,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "es": {
           "path": "es/Culture/yanshui-beehive-fireworks.md",
@@ -275072,8 +275102,10 @@
           "bytes": 20124,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "fr": {
           "path": "fr/Culture/yanshui-beehive-fireworks.md",
@@ -275089,8 +275121,10 @@
           "bytes": 20091,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "vi": {
           "path": "vi/Culture/yanshui-beehive-fireworks.md",
@@ -275106,8 +275140,10 @@
           "bytes": 20887,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "id": {
           "path": "id/Culture/yanshui-beehive-fireworks.md",
@@ -275123,8 +275159,10 @@
           "bytes": 16880,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "pt": {
           "path": "pt/Culture/yanshui-beehive-fireworks.md",
@@ -275140,8 +275178,10 @@
           "bytes": 18099,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "hi": {
           "path": "hi/Culture/yanshui-beehive-fireworks.md",
@@ -275157,8 +275197,10 @@
           "bytes": 39998,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "ar": {
           "path": "ar/Culture/yanshui-beehive-fireworks.md",
@@ -275174,8 +275216,10 @@
           "bytes": 23082,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "ru": {
           "path": "ru/Culture/yanshui-beehive-fireworks.md",
@@ -275191,8 +275235,10 @@
           "bytes": 29356,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "de": {
           "path": "de/Culture/yanshui-beehive-fireworks.md",
@@ -275208,8 +275254,10 @@
           "bytes": 17921,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+0 -12"
         },
         "th": {
           "status": "missing"
@@ -279077,8 +279125,8 @@
           "sourceContentHash": "sha256:459b4fe08c02fae4",
           "sourceBodyHash": "sha256:2845b2bc0a40da0e",
           "translatedAt": "2026-12-29T19:57:48.348454+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5e465f79",
+          "translationLastModified": "2026-12-30T05:39:09+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 47522,
