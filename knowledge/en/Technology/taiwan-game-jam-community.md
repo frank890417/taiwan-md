@@ -13,9 +13,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T08:52:28.855096+00:00'
 ---
 
@@ -105,9 +105,9 @@ Taiwan's Game Jam community story is still being written. In every GGJ's 48 hour
 
 ### Related Topics
 
-- **→ [Taiwan Gaming Industry and Digital Entertainment](/zh-tw/technology/taiwan-gaming-industry)**
-- **→ [Red Candle Games](/zh-tw/technology/red-candle-games)**
-- **→ [Taiwan Open Source Spirit](/zh-tw/technology/taiwan-open-source-spirit)**
+- **→ [Taiwan Gaming Industry and Digital Entertainment](/en/technology/taiwan-gaming-industry/)**
+- **→ [Red Candle Games](/en/technology/red-candle-games/)**
+- **→ [Taiwan Open Source Spirit](/en/technology/taiwan-open-source-spirit/)**
 
 ---
 

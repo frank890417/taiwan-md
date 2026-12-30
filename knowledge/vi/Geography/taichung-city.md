@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-08T00:42:51+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Thành phố Đài Trung: Suýt là thủ đô năm 1887, mới trở thành thành phố trực thuộc cấp một lớn thứ hai vào năm 2010
@@ -148,7 +148,7 @@ Vết thương ở Thạch Cương không chỉ là số người chết. **Đ�
 
 Xa hơn về phía Nam là Vũ Phùng, nơi đứt gãy Xa Lung Po chạy qua sân trường Quang Phục; "gây ra sự nâng lên dịch chuyển khoảng 2,5 mét". Sau này, sân trường này được bảo tồn nguyên trạng, và vào năm 2001 nó được đặt tên là "Khu giáo dục động đất 921", mở cửa hoàn toàn vào ngày 21 tháng 9 năm 2004. Ngày nay, vết nứt mặt đất dài 340 mét vẫn còn đó, **cho bạn tận mắt thấy đứt gãy đã xé đôi sân trường của một ngôi trường như thế nào**.
 
-Đoạn đường Trung Hoành từ Cốc Quan đến hồ chứa Đức Cơ sau trận 921 "có hơn 80% độ dốc sạt lở, có tới 26 điểm mất hoàn toàn nền móng"[^15]. Chỉ được xe buýt đi lại trở lại vào ngày 16 tháng 11 năm 2018, nhưng chỉ giới hạn ở đoạn Thông Tiêu. Năm 2024, Viện Hành chính thông qua kế hoạch tái thiết "theo phương án hạ tuyến Thanh Sơn", với tổng kinh phí hơn 20,6 tỷ Đài tệ, dự kiến hoàn thành vào năm 2037[^15]. Từ năm 1999 đến 2037, con đường này đã mất 38 năm để sửa chữa trong dãy núi trung tâm. **Địa hình của Đài Trung vẫn đang xử lý vết thương do 102 giây đó để lại cho đến ngày nay.**
+Sau trận động đất năm 1999, sạt lở taluy ảnh hưởng ít nhất 80% chiều dài đoạn đường Trung Hoành từ Cốc Quan đến hồ chứa Đức Cơ. Nền đường bị cuốn trôi hoàn toàn tại 26 điểm. Ngày 16 tháng 11 năm 2018, tuyến xe buýt 865 của hãng Phong Nguyên được phép lưu thông có điều kiện trên đường tạm giữa Cốc Quan và Lê Sơn[^15]. Năm 2024, Viện Hành chính đã phê duyệt báo cáo nghiên cứu khả thi về việc tái thiết đoạn Cốc Quan–Đức Cơ. Khi đó, chi phí ước tính khoảng 20,56 tỷ Đài tệ mới, với mục tiêu thông xe vào năm 2037[^26]. **Địa hình của Đài Trung vẫn đang xử lý vết thương do 102 giây đó để lại cho đến ngày nay.**
 
 Vết thương ở Nam Đầu nằm ở Trung Liêu, Cửu Phấn Nhị Sơn, và khu vườn nhà họ Lâm ở Vũ Phùng; còn vết thương ở phía Đài Trung là Đông Thế, đập Thạch Cương, và Cốc Quan. Cùng một đứt gãy đã chia hai huyện thành những anh em mang chung chấn thương[^16].
 
@@ -288,7 +288,7 @@ Bài viết này sử dụng 5 hình ảnh có bản quyền CC từ Wikimedia C
 
 [^14]: [Văn hóa Hakka Thành phố Đài Trung — Khảo sát tiếng Hakka của Ủy ban Hakka](https://www.hakka.gov.tw/) — Tài liệu khảo sát: người Hakka chiếm khoảng tám phần mười ở Đông Thế; ngôn ngữ địa phương là tiếng Hakka Đại Bố; Đông Thế là cụm dân cư Hakka lớn nhất trong Thành phố Đài Trung; ghi chép về sự di cư của tộc người Hakka từ huyện Đại Bố vào Thanh Cương cuối thời nhà Thanh, và Tân Xã là một trong những cụm dân cư Hakka lớn thứ hai của Thành phố Đài Trung.
 
-[^15]: [Đoạn đường Trung Hoành Cốc Quan sau trận 921 bị phong tỏa — Tổng cục Đường bộ](https://www.thb.gov.tw/) — Tài liệu chính thức của Bộ Giao thông: Sau động đất 921, đoạn từ Cốc Quan đến Đức Cơ có hơn 80% độ dốc sạt lở, 26 điểm mất hoàn toàn nền móng; xe buýt được khôi phục vào ngày 16/11/2018, và kế hoạch tái thiết do Viện Hành chính phê duyệt năm 2024 với tổng kinh phí 20,6 tỷ Đài tệ, dự kiến hoàn thành vào năm 2037.
+[^15]: [Cục Đường bộ, Chi nhánh khu vực miền trung: sửa chữa khẩn cấp sau thiên tai](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Thiệt hại do động đất giữa Cốc Quan và Đức Cơ, ngày và lộ trình mở tuyến xe buýt 865 trên đường tạm.
 
 [^16]: [Đứt gãy Xa Lung Po — Viện Điều tra Địa chất Trung ương](https://www.moeacgs.gov.tw/) — Tài liệu chính thức của Viện Điều tra Địa chất: Đoạn phía Bắc đứt gãy chạy từ Trác Lan, Miêu Lật dọc sông Đại Giáp và lưu vực Ô Khê, xuyên qua chân núi Huyện Đài Trung (Đông Thế, Thạch Cương, Đại Lý, Thái Bình, Vũ Phùng); đoạn phía Nam đến Thủ Đầu, Chu Sơn của Nam Đầu, rồi chuyển sang Trung Phố của Gia Nghĩa. Ghi chép địa chất đầy đủ về dải đứt gãy kéo dài 100 km từ tâm chấn Tập Tập vào ngày 21/09/1999 và lan ra phía Bắc, xuyên qua các thị trấn của Huyện Đài Trung.
 
@@ -309,3 +309,5 @@ Bài viết này sử dụng 5 hình ảnh có bản quyền CC từ Wikimedia C
 [^24]: [Lễ hội Hoa thế giới Đài Trung năm 2018 — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Mục tiếng Trung của Wikipedia. Ghi chép đầy đủ: Diễn ra từ 03/11/2018 đến 24/04/2019, tổng cộng 173 ngày; "được công nhận là triển lãm quốc tế cấp A2/B1 bởi Hiệp hội Sản xuất Hoa kiểng Quốc tế"; tài liệu đầy đủ về ba khu vực: vườn rừng Mã (30.04 km² - sinh thái), khu Ngoại Phù (14.32 km² - sản xuất), và công viên Hồ Đôn Phong Nguyên (16.52 km² - nhân văn, miễn phí).
 
 [^25]: [Thống kê dân số Thành phố Đài Trung — Cục Dân chính Thành phố Đài Trung](https://www.civil.taichung.gov.tw/) — Tài liệu thống kê chính thức của Cục Dân chính: Số dân thành phố Đài Trung vào tháng 4 năm 2026 là 2.868.452 người, là thành phố lớn thứ hai toàn đảo (sau Tân Bắc Thị với 4,01 triệu), được cập nhật đồng bộ trong bảng thống kê hàng tháng của Wikipedia Thành phố Đài Trung.
+
+[^26]: [Đài Truyền hình Công cộng: tái thiết đường Trung Hoành với mục tiêu thông xe năm 2037](https://news.pts.org.tw/article/681176) — Phê duyệt báo cáo nghiên cứu khả thi năm 2024, dự toán và mục tiêu thông xe tại thời điểm đó.

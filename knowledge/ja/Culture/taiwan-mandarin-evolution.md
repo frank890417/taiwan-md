@@ -41,9 +41,9 @@ translatedAt: '2026-12-16T08:34:38.853275+00:00'
 
 この島の言語地層には、少なくとも五つの層があります。
 
-最も深い層はオーストロネシア語層です。漢人が大量に移住する前、台湾にはオーストロネシア語族を話す原住民族が暮らしていました。彼らがこの島に残した言語遺産は、主に地名の中に眠っています。「台湾」そのものが原住民の部落名に由来し、高雄の旧名「打狗」（タカオ）は原住民語の音訳であり、オランダ人の17世紀の文献にもこの音が記録されています。この言語層は現在、急速に消滅しつつあります。台湾原住民族の大半の言語がユネスコによって危機言語に指定されており、中には母語話者が100人にも満たない言語もあります。[台湾原住民言語復興運動](/ja/culture/indigenous-language-revitalization-movement/)(/ja/culture/indigenous-language-revitalization-movement/)
+最も深い層はオーストロネシア語層です。漢人が大量に移住する前、台湾にはオーストロネシア語族を話す原住民族が暮らしていました。彼らがこの島に残した言語遺産は、主に地名の中に眠っています。「台湾」そのものが原住民の部落名に由来し、高雄の旧名「打狗」（タカオ）は原住民語の音訳であり、オランダ人の17世紀の文献にもこの音が記録されています。この言語層は現在、急速に消滅しつつあります。台湾原住民族の大半の言語がユネスコによって危機言語に指定されており、中には母語話者が100人にも満たない言語もあります。[台湾原住民言語復興運動](/ja/culture/indigenous-language-revitalization-movement/)
 
-第二層は閩南・客家移民層です。17世紀以降、福建・広東から大勢の移民が海を渡って来台し、閩南語（台湾語）と客家語をもたらしました。これら二つの言語は単に持ち込まれた方言ではなく、四百年の島嶼生活の中で周囲のあらゆるものと交融し、台湾独自の腔調と語彙を育みました。今日台湾人が「阿莎力（アサリ、さっぱりしている）」、「古早（グーザオ、昔の）」、「透早（トウザオ、早朝から）」と言うのは、すべて台湾語が華語に浸透した日常の痕跡です。[客家文化と言語](/ja/culture/hakka-culture-and-language/)(/ja/culture/hakka-culture-and-language/)
+第二層は閩南・客家移民層です。17世紀以降、福建・広東から大勢の移民が海を渡って来台し、閩南語（台湾語）と客家語をもたらしました。これら二つの言語は単に持ち込まれた方言ではなく、四百年の島嶼生活の中で周囲のあらゆるものと交融し、台湾独自の腔調と語彙を育みました。今日台湾人が「阿莎力（アサリ、さっぱりしている）」、「古早（グーザオ、昔の）」、「透早（トウザオ、早朝から）」と言うのは、すべて台湾語が華語に浸透した日常の痕跡です。[客家文化と言語](/ja/culture/hakka-culture-and-language/)
 
 第三層は日本語層であり、台湾華語において最も厚みがあり、最も特徴的な層でもあります。
 
@@ -93,7 +93,7 @@ translatedAt: '2026-12-16T08:34:38.853275+00:00'
 
 テレビ局で台湾語番組が現れ、学校課程に「郷土言語」が加わり、後に必修の「本土言語」へと格上げされました。中央研究院言語学研究所は「台湾国語」（台湾語基層特徴を持つ華語変種）を本土言語研究の範疇に入れ、それを標準中国語の劣化版ではなく、独立して研究に値する言語現象として位置づけました。
 
-閩南語、客家語、原住民族語が教科書入りしましたが、数十年の言語抑圧は一つの課程改革で埋められるものではありません。この時期多くの言語学者が行ったのは、単なる研究ではなく、むしろ救急措置に近いものでした：録音機で老人たちの口から出る語彙を記録し、最後の母語話者が亡くなる前に言語を保存しようとしました。[言語多様性と母語文化](/ja/culture/linguistic-diversity-and-mother-tongue-culture/)(/ja/culture/linguistic-diversity-and-mother-tongue-culture/)
+閩南語、客家語、原住民族語が教科書入りしましたが、数十年の言語抑圧は一つの課程改革で埋められるものではありません。この時期多くの言語学者が行ったのは、単なる研究ではなく、むしろ救急措置に近いものでした：録音機で老人たちの口から出る語彙を記録し、最後の母語話者が亡くなる前に言語を保存しようとしました。[言語多様性と母語文化](/ja/culture/linguistic-diversity-and-mother-tongue-culture/)
 
 この時代にはまた、特別な言語美学がありました：台湾語と華語の混用は、流暢でないからではなく、そうしたいからです。「揪（ジウ）」は「約（ユエ）」よりも親密さを含み、「呷飽未（ジャーバオ・ブエ）」は「你吃了嗎（ニー・チーラ・マ）」よりも温かみがあります。これらの混合言語を話す人々は、自分が選択していることを知っています。
 
@@ -127,10 +127,10 @@ translatedAt: '2026-12-16T08:34:38.853275+00:00'
 
 ## 延伸閱讀
 
-[台湾外来語と言語接触](/ja/culture/loanwords-and-language-contact-in-taiwan/)(/ja/culture/loanwords-and-language-contact-in-taiwan/)
-[台湾原住民言語復興運動](/ja/culture/indigenous-language-revitalization-movement/)(/ja/culture/indigenous-language-revitalization-movement/)
-[言語多様性と母語文化](/ja/culture/linguistic-diversity-and-mother-tongue-culture/)(/ja/culture/linguistic-diversity-and-mother-tongue-culture/)
-[客家文化と言語](/ja/culture/hakka-culture-and-language/)(/ja/culture/hakka-culture-and-language/)
+[台湾外来語と言語接触](/ja/culture/loanwords-and-language-contact-in-taiwan/)
+[台湾原住民言語復興運動](/ja/culture/indigenous-language-revitalization-movement/)
+[言語多様性と母語文化](/ja/culture/linguistic-diversity-and-mother-tongue-culture/)
+[客家文化と言語](/ja/culture/hakka-culture-and-language/)
 
 ---
 

@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'b5cb5e54b8'
-sourceContentHash: 'sha256:e6cbdffe24ae0904'
-sourceBodyHash: 'sha256:c187ece7217d6f0a'
-translatedAt: '2026-12-15T21:06:05.365846+00:00'
+sourceCommitSha: 'eb970ef90'
+sourceContentHash: 'sha256:8537b35264c53b12'
+sourceBodyHash: 'sha256:a8d735328dd9dad4'
+translatedAt: '2026-12-29T17:53:41+08:00'
 ---
 
 # Wanhua: O lugar mais movimentado de Taipé durante o período Qing, agora é o distrito com a população mais velha de Taipé
@@ -203,15 +203,15 @@ Quanto ao mercado noturno de Huaxi Street, as placas das "snake shops" ainda exi
 
 No final, quero falar sobre a praça quadrada no Parque Mongah, bem em frente ao Templo Longshan e na esquina da Rua Guangzhou.
 
-Durante o dia, idosos se reúnem no parque para conversar, jogar xadrez e fazer alongamentos[^32], vindo dos becos próximos; a maioria viveu neste distrito por toda a vida. À noite, pessoas em situação de rua passam uma noite ao lado dos bancos, usando caixas como colchões[^32]. O governo da Cidade de Taipé planeja reformar o parque em 2025, com um projeto que visa reduzir o impacto do corredor de circulação dos moradores de rua.
+Durante o dia, idosos se reúnem no parque para conversar, jogar xadrez e fazer alongamentos[^32], vindo dos becos próximos; a maioria viveu neste distrito por toda a vida. À noite, pessoas em situação de rua passam uma noite ao lado dos bancos, usando caixas como colchões[^32]. Após a conclusão das obras de paisagismo, o Parque Mongah reabriu em 17 de outubro de 2026[^33].
 
-Uma pesquisa realizada em setembro de 2024, que coletou 168 questionários (74 de cidadãos comuns, 33 de comerciantes locais e 94 de pessoas sem-teto), mostrou: **"Até 60% das pessoas sem-teto disseram 'não querer' ir para abrigos públicos operados pelo governo"**[^32], devido a muitas restrições como controle de acesso, distância do local de trabalho e impossibilidade de casais morarem juntos[^32]; **"Quase 60% dos comerciantes apoiam a estratégia de 'gerenciamento próximo'"**[^32]. A legisladora do Distrito Wanhua, Wu Pei-yi, disse em uma entrevista em 2024 que está coordenando com agências centrais para adicionar um "capítulo dedicado às pessoas sem-teto" à Lei de Assistência Social[^32].
+A coligação de apoio a pessoas em situação de rua fez o levantamento de 13 a 21 de junho de 2024. Recolheu 168 questionários de frequentadores do parque, 74 do público em geral e 94 de pessoas em situação de rua. Os comerciantes do entorno responderam separadamente a 33 questionários. Entre as 70 pessoas entrevistadas que dormiam no parque, 60% disseram que não queriam ficar num abrigo, por motivos como os horários de recolher, a distância do trabalho e as regras que impediam casais de ficar juntos. Dos estabelecimentos consultados, 58% apoiaram a criação, no próprio bairro, de um espaço dedicado e gerido para pessoas em situação de sem-abrigo[^34]. A legisladora do Distrito Wanhua, Wu Pei-yi, disse em uma entrevista em 2024 que está coordenando com agências centrais para adicionar um "capítulo dedicado às pessoas sem-teto" à Lei de Assistência Social[^32].
 
 "A remoção foi comprovadamente ineficaz", esta é outra conclusão da pesquisa[^32].
 
 Moradores de rua, fiéis do templo e idosos que jogam xadrez na praça compartilham o mesmo espaço quadrado há pelo menos 20 anos. Os turistas vêm e vão, mas eles permanecem lá.
 
-> **📝 Nota do Curador:** A narrativa da "marginalização" em Wanhua é um espelho que reflete onde os outros distritos de Taipé jogam fora o que não querem. Recursos de bem-estar social, realocação de moradores de rua, cafés deixados após a prostituição, população idosa e famílias de baixa renda — todos são temas da cidade de Taipé, mas fisicamente estão concentrados em Wanhua. Quando 60% dos moradores de rua do Parque Mongah rejeitam abrigos públicos, eles estão dizendo: "**as formas de ajuda existentes não me servem**". Esta praça em frente ao templo, datada de 1738, transcendeu o próprio pátio há muito tempo; ela é o espaço mais honesto da estrutura de bem-estar social da cidade de Taipé.
+> **📝 Nota do Curador:** A narrativa da "marginalização" em Wanhua é um espelho que reflete onde os outros distritos de Taipé jogam fora o que não querem. Recursos de bem-estar social, realocação de moradores de rua, cafés deixados após a prostituição, população idosa e famílias de baixa renda — todos são temas da cidade de Taipé, mas fisicamente estão concentrados em Wanhua. Quando seis em cada dez entrevistados que dormiam no parque disseram que não queriam ficar num abrigo, eles estão dizendo: "**as formas de ajuda existentes não me servem**". Esta praça em frente ao templo, datada de 1738, transcendeu o próprio pátio há muito tempo; ela é o espaço mais honesto da estrutura de bem-estar social da cidade de Taipé.
 
 ## Às seis da manhã, ele reza desde 1738 até 2026
 
@@ -318,4 +318,8 @@ Este artigo utiliza 5 imagens licenciadas sob CC BY-SA do Wikimedia Commons, tod
 
 [^31]: [Snake Alley (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — Artigo da Wikipédia em inglês sobre a Rua Huaxi (Snake Alley), que descreve a transformação completa do mercado noturno de turismo, desde o auge das lojas de cobras na década de 1990 até a mudança de público após a ascensão da proteção animal e o fim da prostituição no século XXI, focando em comidas.
 
-[^32]: [【Coexistência Urbana 1-3】Reconstrução do Parque Mongah: Impacto das obras parciais e redução de corredores sociais; mais da metade dos usuários que tinham 'lar' — Right Plus Dodoei San, 04/09/2024](https://rightplus.org/2024/09/04/mongapark1/) — Relatório completo de uma visita realizada por grupos cívicos em setembro de 2024, contendo as opiniões de 94 pessoas sem-teto, 74 cidadãos comuns e 33 comerciantes locais sobre a reconstrução do Parque Mongah; o relatório também menciona que 60% dos sem-teto recusaram abrigos públicos e 60% dos comerciantes apoiaram a estratégia de 'gestão local', além da legislação promovida pela deputada Wu Peiyi para adicionar um capítulo específico sobre pessoas em situação de rua ao 《Lei de Assistência Social》.
+[^32]: [【Coexistência Urbana 1-3】Reconstrução do Parque Mongah: Impacto das obras parciais e redução de corredores sociais; mais da metade dos usuários que tinham 'lar' — Right Plus Dodoei San, 04/09/2024](https://rightplus.org/2024/09/04/mongapark1/) — Reportagem do Right Plus de setembro de 2024 sobre os planos de reforma, a utilização do parque e uma entrevista com a deputada.
+
+[^33]: [Governo municipal de Taipé — Parque Mongah reabre após reforma](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — O comunicado de 31 de outubro de 2026 confirma a conclusão das obras e a reabertura em 17 de outubro.
+
+[^34]: [Levantamento das necessidades dos frequentadores do Parque Mongah](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Relatório original da coligação, com o método, as alternativas de alojamento e a tabela 9.

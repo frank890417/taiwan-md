@@ -173,8 +173,8 @@ The next time you see a 375 lease registration application at a township office'
 **Further Reading**:
 
 - [Taiwan's Land Reform](/en/history/taiwan-land-reform) — The overall effects of the three stages (rent reduction, public land distribution, and land-to-the-tiller) and disputes over communal land.
-- [The KMT's Move to Taiwan and Post-War Reconstruction](/en/history/kmt-move-to-taiwan-and-post-war-reconstruction) — The political background around 1949.
-- [US Aid](/en/history/us-aid) — Where the funding and talent for the Council of Agriculture Reconstruction came from.
+- [The KMT's Move to Taiwan and Post-War Reconstruction](/en/history/kmt-government-relocation-and-postwar-reconstruction/) — The political background around 1949.
+- [US Aid](/en/history/us-aid-to-taiwan/) — Where the funding and talent for the Council of Agriculture Reconstruction came from.
 - [Economic Miracle](/en/economy/economic-miracle) — The transition from agriculture to industry following land reform.
 
 ## References

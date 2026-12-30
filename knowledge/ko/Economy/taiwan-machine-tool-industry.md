@@ -14,7 +14,7 @@ tags:
     '산업 집적지',
     '2026',
   ]
-subcategory: '傳統產業'
+subcategory: '經濟發展'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 13

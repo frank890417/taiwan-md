@@ -12,10 +12,10 @@ english: guava
 
 etymology:
   origin: 番石榴屬熱帶水果，台灣大量栽培
-  taiwan_path: 台灣閩南語「芭樂（pa-lá）」，源自原住民語或南島語系的音譯，是台灣最日常的水果名稱
+  taiwan_path: 台灣台語叫「菝仔」（pua̍t-á，又唸作 pa̍t-á）或「林菝仔」（ná-pua̍t-á），華語的「芭樂」是照台語的音寫出來的俗字，是台灣最日常的水果名稱
   china_path: 中國說「番石榴」，「番」指外來，「石榴」指外形，但中國產量少，知名度低
-  fork_point: "~1945s"
-  fork_cause: 台灣閩南語命名系統保留了南島語族影響，「芭樂」是原住民語音譯
+  fork_point: '~1945s'
+  fork_cause: 台灣華語直接借用台語「菝仔」的叫法寫成「芭樂」，中國沿用書面名「番石榴」。「菝」的語源有一說是西班牙語 guayaba 的部分音譯，還沒有定論
 
 usage:
   taiwan_formal: true
@@ -26,8 +26,8 @@ status: stable
 notes: 「芭樂」在台灣除水果外也是口語詞彙，如「芭樂票」（空頭支票）、「講芭樂」（說謊/說廢話），是台灣文化獨特的語義延伸。
 
 sources:
-  - "教育部閩南語辭典：芭樂"
-  - "台灣農委會水果命名"
+  - '教育部臺灣台語常用詞辭典：菝仔 https://sutian.moe.edu.tw/zh-hant/su/8936/'
+  - '中央研究院植物標本館：Psidium guajava 番石榴（拔仔、那拔） https://hast.biodiv.tw/species/35675'
 
-added: "2026-03-29"
-updated: "2026-03-29"
+added: '2026-03-29'
+updated: '2026-12-30'

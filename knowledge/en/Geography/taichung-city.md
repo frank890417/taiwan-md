@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-10T03:36:08+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Taichung City: Nearly the Capital in 1887, Became the Second Largest Special Municipality Only in 2010
@@ -148,7 +148,7 @@ Shigang's injury was not only the death toll. **Shigang Dam happened to sit dire
 
 Further south in Wufeng, the Chelungpu Fault cut through the Guangfu Junior High sports field, "**causing approximately 2.5 meters of vertical displacement and uplift**." This sports field was later preserved in situ; designated the "921 Earthquake Education Park" in 2001, fully opened on 21 September 2004; today it is Taiwan's most complete earthquake museum, with 340 meters of fault-zone surface rupture left exactly as it was, **letting you see with your own eyes how a fault tore a school sports field in two**.
 
-The Central Cross-Island Highway from Guguan to Techi Dam: after 921 "**slope collapse exceeded 80% of mileage; roadbed completely lost at 26 locations**"[^15]. Not until 16 November 2018 was bus traffic restored, and only on the Tongxiao section. The Executive Yuan approved a reconstruction plan in 2024: "**adopting the Qingshan bypass alignment, total cost exceeding NT$20.6 billion, estimated earliest completion 2037**"[^15]. From 1999 to 2037, this road has been under repair in the Central Mountain Range for 38 years and still isn't finished. **Taichung's mountain areas are still dealing with the wounds left by those 102 seconds today.**
+After the 1999 earthquake, slope failures affected at least 80% of the Central Cross-Island Highway segment between Guguan and Techi Reservoir. The roadbed was completely lost at 26 sites. On November 16, 2018, Fengyuan Bus route 865 began running under restrictions between Guguan and Lishan via the temporary road[^15]. The Executive Yuan approved a feasibility study for rebuilding the Guguan–Techi segment in 2024. At the time, the estimated cost was about NT$20.56 billion, with 2037 set as the target for opening to traffic[^26]. **Taichung's mountain areas are still dealing with the wounds left by those 102 seconds today.**
 
 Nantou's wounds were in Zhongliao, Jiufenerhshan, the Wufeng Lin Family Garden; Taichung's wounds were in Dongshi, Shigang Dam, Guguan. The same fault cut the two central counties into brothers sharing a common trauma[^16].
 
@@ -296,7 +296,7 @@ License terms: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) /
 
 [^14]: [Taichung Hakka Culture — Hakka Affairs Council Taiwan Hakka Language Survey](https://www.hakka.gov.tw/) — Executive Yuan Hakka Affairs Council Taiwan Hakka Language Survey data. Complete ethnic distribution record: Dongshi District Hakka ~80%; local vernacular Taiwan Hakka Dapu dialect; Dongshi District largest Hakka settlement in Taichung City; Shigang District late Kangxi Qing Dapu County Hakka groups migrated to cultivate; Xinshe District second largest Hakka settlement in Taichung City.
 
-[^15]: [Central Cross-Island Highway Guguan Section Post-921 Closure — Directorate General of Highways](https://www.thb.gov.tw/) — Ministry of Transportation and Communications Directorate General of Highways official record. Complete rescue record: post-921 Guguan to Techi section slope collapse >80% mileage; roadbed completely lost at 26 locations; 16 November 2018 Tongxiao section bus service restored; 2024 Executive Yuan approved Qingshan bypass reconstruction plan total cost NT$20.6 billion; estimated completion 2037.
+[^15]: [Highway Bureau Central Region Branch: Emergency repairs](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Earthquake damage between Guguan and Techi, and the date and route of bus 865’s opening on the temporary road.
 
 [^16]: [Chelungpu Fault — Central Geological Survey](https://www.moeacgs.gov.tw/) — Ministry of Economic Affairs Central Geological Survey official Chelungpu Fault data. Complete fault zone geological record: northern segment from Miaoli Zhuolan along Dajia River and Wu River basins southward, penetrating Taichung County foothills (Dongshi, Shigang, Dali, Taiping, Wufeng), southern end at Nantou Zhushan Tungtou, turning to Chiayi Zhongpu. 21 September 1999 ruptured from mid-segment Jiji Township underground extending north 100 km, traversing Taichung County townships.
 
@@ -317,3 +317,5 @@ License terms: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) /
 [^24]: [2018 Taichung World Flora Exposition — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Chinese Wikipedia entry. Complete expo period and three-zone data: 3 November 2018–24 April 2019, 173 days total; "certified by International Association of Horticultural Producers as A2/B1 international horticultural exposition"; Houli Racecourse Forest Park 30.04 hectares (Nature ecological symbiosis); Waipu Park 14.32 hectares (Green production sharing); Fengyuan Huludun Park 16.52 hectares (People cultural harmony, only free zone).
 
 [^25]: [Taichung City Population Statistics — Taichung City Government Civil Affairs Bureau](https://www.civil.taichung.gov.tw/) — Taichung City Government Civil Affairs Bureau official population statistics. April 2026 Taichung City population 2,868,452; Taiwan's second-largest city (after New Taipei's 4.01 million); 29 districts monthly statistics simultaneously updated on Wikipedia Taichung City entry latest data.
+
+[^26]: [Public Television Service: Central Cross-Island Highway reconstruction targets a 2037 opening](https://news.pts.org.tw/article/681176) — The 2024 feasibility study approval and the cost estimate and target opening date announced at the time.

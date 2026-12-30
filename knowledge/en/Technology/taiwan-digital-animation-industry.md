@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Digital Imaging and Animation Industry"
-description: 'Starting as a kingdom of animation outsourcing, Taiwan''s digital imaging industry saw the rise of Hung Guang Animation, founded in 1978, which became an overseas production partner for Disney. At its peak, it employed over 1,500 people and was hailed as the "Disney of the East." In 1998, "Magic Recipe" was nominated for Golden Horse Best Animated Feature; Saiki Animation won Daytime Emmy Awards for two consecutive years; and Replay Media won Best Visual Effects at the 56th Golden Horse Awards for "Detention." The journey from drawing dreams for others—such as Hung Guang animating Disney''s "Mulan" without owning the rights to it—to creating their own dreams is a half-century history of transformation on this island.'
+description: 'Starting as a kingdom of animation outsourcing, Taiwan''s digital imaging industry saw the rise of Hung Guang Animation, founded in 1978, which became an overseas production partner for Disney. At its peak, it employed over 1,500 people and was hailed as the "Disney of the East." In 1998, "Grandma and Her Ghosts" was nominated for Golden Horse Best Animated Feature; Saiki Animation won Daytime Emmy Awards for two consecutive years; and Replay Media won Best Visual Effects at the 56th Golden Horse Awards for "Detention." The journey from drawing dreams for others—such as Hung Guang animating Disney''s "Mulan" without owning the rights to it—to creating their own dreams is a half-century history of transformation on this island.'
 date: 2026-03-20
 category: 'Technology'
 tags:
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:692543a60baf3299'
-sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-12-16T08:05:17.258051+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:f6324a85aa4b5090'
+sourceBodyHash: 'sha256:b0b5fc9ce99ff0ca'
+translatedAt: '2026-12-29T13:25:12+00:00'
 ---
 
 # Taiwan's Digital Imaging and Animation Industry
@@ -59,20 +59,22 @@ Together, these companies sustained Taiwan's reputation as an "**Animation Outso
 
 ### _Grandma and Her Ghosts_: A Milestone for Taiwanese Animation
 
-Released in 1998, **_Grandma and Her Ghosts_** (魔法阿媽) is one of the most important works of original Taiwanese animation.
+Released in 1998, **_[Grandma and Her Ghosts](/art/魔法阿媽/)_** (Chinese-language article) is one of the most important works of original Taiwanese animation.
 
-- **Director/Producer**: Wang Hsiao-di
-- **Production Company**: Ingtien Film Studio
+- **Director**: Wang Shaudi
+- **Writer and producer**: Huang Li-ming
+- **Production Company**: Rice Field Film Studio (稻田電影工作室)
 - **Genre**: 2D hand-drawn animated feature
 - Set against the backdrop of Taiwanese folk beliefs and the Lunar Seventh Month, telling the story of a young boy, Dou-dou, and his grandmother.
-- Nominated for **Best Animated Feature** at the 1998 Golden Horse Awards.
-- Won **Best Feature Film of the Year** at the 1998 Taipei Film Awards.
-- Won the Animation Award at the 1999 Chicago International Children's Film Festival.
-- Underwent a 4K digital restoration for re-release in 2021, which garnered significant public response via crowdfunding.
+- Nominated for **Best Animated Feature** at the 35th Golden Horse Awards in 1998. The award was not given that year.
+- Won **Best Film of the Year** at the Taipei Film Festival.
+- Received a certificate of merit for animation at the 1999 Chicago International Children's Film Festival.
+- The Taiwan Film and Audiovisual Institute restored the film in 4K, and it returned to theaters in November 2021.
+- The sequel, 《魔法阿媽2：在很遠的地方找到你》, was selected for the 2027 International Film Festival Rotterdam. It began crowdfunding in 2024 under the working title 《魔法阿媽2：魔法小豆苗》.
 
 _Grandma and Her Ghosts_ proved that Taiwan possessed the capability to produce original animation with deep local cultural roots; it remains a childhood memory for many Taiwanese people.
 
-> **Sources:** [Official Website of Grandma and Her Ghosts](https://mofaama.com/); [Wikipedia — Grandma and Her．Ghosts](https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%B3%95%E9%98%BF%E5%AA%BD)
+> **Sources:** [Official Website of Grandma and Her Ghosts](https://mofaama.com/); [Wikipedia — Grandma and Her Ghosts](https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%B3%95%E9%98%BF%E5%AA%BD)
 
 ### CGCG Inc.: From Outsourcing to the Emmys
 
@@ -176,6 +178,10 @@ The story of Taiwan's digital imaging industry is a history of transformation "*
 Wang Film drew _Mulan_ for Disney but could not own _Mulan_; this lesson remains part of the industry's collective memory. A new generation of Taiwanese animators—from CGCG establishing its brand in international CG outsourcing, to Reno Studios proving Taiwan's VFX prowess with _Dear Ex_, to Studio2 forging a new path for Taiwanese original animation with _Bakery_—are writing different chapters.
 
 The key challenge remains unchanged: how to build Taiwan's own animation IPs and brands while maintaining our technological advantages. The answer may lie within this new generation of creators who are rooted in local culture and facing the international market.
+
+**Further Reading**
+
+- _[Grandma and Her Ghosts](/art/魔法阿媽/)_ (in Chinese) — The 1998 hand-drawn film, its production deadline, Taiwanese Hokkien and Ghost Festival offerings, and its festival record.
 
 ## References
 

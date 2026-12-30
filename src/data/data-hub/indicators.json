@@ -518,7 +518,7 @@
         "zh-TW": "外籍與陸港澳配偶",
         "en": "Foreign and mainland-born spouses"
       },
-      "value": 622789,
+      "value": 624911,
       "format": "count",
       "decimals": 1,
       "unit": {
@@ -526,10 +526,10 @@
         "en": "people"
       },
       "period": {
-        "zh-TW": "2026 年 8 月底",
-        "en": "end of August 2026"
+        "zh-TW": "2026 年 11 月底",
+        "en": "end of November 2026"
       },
-      "asOf": "2026-08-31",
+      "asOf": "2026-11-30",
       "compare": {
         "value": 521136,
         "period": {
@@ -547,12 +547,12 @@
       "basis": "official",
       "cadence": "monthly",
       "insight": {
-        "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 22.9 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
-        "en": "393,700 from China, Hong Kong and Macau and 229,000 from other countries, mostly women; the mainland figure counts permit applicants."
+        "zh-TW": "陸港澳配偶 39.4 萬人、外籍配偶 23.1 萬人，以女性為多；陸港澳部分計的是申請證件人數。",
+        "en": "394,100 from China, Hong Kong and Macau and 230,800 from other countries, mostly women; the mainland figure counts permit applicants."
       },
       "why": {
         "zh-TW": "62 萬名配偶與他們的孩子，讓台灣有不少家庭一開始就是跨國的。2025 年每 100 對新人，就有 18.5 對有一方是外籍或陸港澳配偶。",
-        "en": "622,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
+        "en": "625,000 spouses and their children mean many Taiwanese families are transnational from the start. In 2025, 18.5 of every 100 marrying couples included a foreign or mainland, Hong Kong or Macau spouse."
       },
       "articles": [
         "Culture/族群（閩南客家原住民外省新住民）",
@@ -999,8 +999,8 @@
       "basis": "official",
       "cadence": "annual",
       "insight": {
-        "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工）；只算本國籍全時員工是 60.2 萬。",
-        "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers); for full-time nationals alone the median is NT$602,000."
+        "zh-TW": "一半的受僱者一年領不到 56.6 萬元，平均每月約 4.72 萬，比前一年多 3.6%（含本國籍全時、部分工時與產業移工），女性 52.9 萬、男性 60.1 萬；只算本國籍全時員工是 60.2 萬。",
+        "en": "Half of employees earn less than NT$566,000 a year, about NT$47,200 a month, up 3.6% on the year (counting full-time nationals, part-timers and migrant workers), with women at NT$529,000 and men at NT$601,000; for full-time nationals alone the median is NT$602,000."
       },
       "why": {
         "zh-TW": "中位數比平均數更接近一般人的薪水。2016 到 2024 年最低工資漲了三成七，中位數只漲一成八，薪資底部和中間的距離在縮小。",

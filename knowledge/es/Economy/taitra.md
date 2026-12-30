@@ -69,7 +69,7 @@ El presupuesto de TAITRA para el ejercicio 2027 prevé que los recintos feriales
 
 La promoción comercial se financia principalmente con fondos públicos. En ese mismo presupuesto se prevé que el Fondo de Promoción del Comercio aporte 1900 millones de dólares taiwaneses para desarrollar mercados, reunir información comercial y sostener la red de oficinas en el exterior. Los proyectos encargados por organismos públicos suman otros 2470 millones.[^9]
 
-Los recintos también pasan parte del año sin utilizarse. En 2025, la tasa de utilización del pabellón 1 de Nangang fue del 60,72 % y la del pabellón 2, del 37,53 %.[^7] Al año siguiente, COMPUTEX y SEMICON llegaron a necesitar espacio adicional en el pabellón 1 del Taipei World Trade Center o en hoteles cercanos. El artículo sobre [los recintos de las ferias tecnológicas de Taiwán](/economy/台灣科技展覽版圖) (en chino) explica cómo se repartieron el espacio.
+Los recintos también pasan parte del año sin utilizarse. En 2025, la tasa de utilización del pabellón 1 de Nangang fue del 60,72 % y la del pabellón 2, del 37,53 %.[^7] Al año siguiente, COMPUTEX y SEMICON llegaron a necesitar espacio adicional en el pabellón 1 del Taipei World Trade Center o en hoteles cercanos. El artículo sobre [los recintos de las ferias tecnológicas de Taiwán](/es/economy/taiwan-tech-trade-shows/) explica cómo se repartieron el espacio.
 
 ## Las fábricas necesitan vendedores que hablen otros idiomas
 
@@ -97,7 +97,7 @@ _Divulgación de intereses: el autor colaboró con TAITRA y COMPUTEX en la creac
 
 - [COMPUTEX](/es/technology/computex) — De una feria para las empresas asociadas cerca del aeropuerto de Songshan a una cita que reúne a directivos en Taipéi cada junio.
 - [El comercio exterior de Taiwán y las cadenas globales de suministro](/es/economy/taiwan-foreign-trade-and-global-supply-chain) — Cómo ha cambiado la composición de las exportaciones taiwanesas desde que TAITRA empezó a buscar compradores para sus empresas.
-- [Los recintos de las ferias tecnológicas de Taiwán](/economy/台灣科技展覽版圖) (en chino) — Quién utiliza los recintos de Nangang, el Taipei World Trade Center y el Parque de la Exposición Floral a lo largo del año.
+- [Los recintos de las ferias tecnológicas de Taiwán](/es/economy/taiwan-tech-trade-shows/) — Quién utiliza los recintos de Nangang, el Taipei World Trade Center y el Parque de la Exposición Floral a lo largo del año.
 - [Sun Yun-suan](/es/people/sun-yun-suan) — El ministro de Economía que también fue el primer presidente de la entidad.
 
 ## Referencias

@@ -106,7 +106,7 @@ On December 17, 2012, E-United Group bought the Sinon Bulls and renamed them the
 
 ### Related Topics
 
-- **→ [Formosa Fun Coast](https://www.taiwan.md/en/Lifestyle/formosa-fun-coast)**: another attempt to turn a theme park into a resort city, but using hot springs and a hotel to carry it through all four seasons.
+- **→ [Formosa Fun Coast](/en/lifestyle/formosa-fun-coast/)**: another attempt to turn a theme park into a resort city, but using hot springs and a hotel to carry it through all four seasons.
 - **→ Leofoo Village**: another way to grow — a wildlife park first, then a theme park.
 - **→ Fo Guang Shan Buddha Memorial Center**: another hilltop attraction not far by car from E-Da World; a Dashu day trip often pairs the two.
 

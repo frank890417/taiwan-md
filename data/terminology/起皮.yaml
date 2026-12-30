@@ -1,0 +1,30 @@
+id: 起皮
+category: daily
+fork_type: E
+display:
+  taiwan: 脫皮
+  china: 起皮
+english: peeling / flaking skin
+etymology:
+  origin: 中國美妝與醫療內容形容嘴唇、皮膚表皮翹起叫起皮，唇部起皮是常見搭配。
+  taiwan_path: 台灣原本說嘴唇乾、脫皮，翹起一小片說翹皮、死皮翹起來。
+  china_path: 台灣媒體轉載小紅書內容時跟著用起皮，台灣護唇膏推薦文已起皮、脫皮混用。查不到能證明起皮由小紅書首創的討論，路徑未定案。
+  fork_point: '~2010s'
+  fork_cause: 兩側偏好不同，中國美妝內容高頻用起皮，台灣原本用脫皮。
+usage:
+  example: 冬天嘴唇很容易脫皮，護唇膏要勤擦。
+  note: 起皮專指表皮翹起還沒掉落，語意比脫皮窄一點。台灣寫保養用脫皮最自然。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人提嘴唇脫皮變起皮，起什麼皮。
+  誠信標註：標爭議。兩側偏好確實不同，但詞源路徑查不到定案，台灣網站已自然混用，不斷言小紅書起源。
+  反方意見：起皮比脫皮精確一點，台灣人也聽得懂。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhhPi79mKJm（2026-12-29 拔乾篇留言指認起皮）
+  - https://www.mfk.com/ask/20387676.shtml（中國用例：唇部起皮）
+  - https://www.threecosmetics.com.tw/blogs/guide/dry-lips-lip-balm-guide（台灣對照：嘴唇乾、脫皮）
+  - https://woman.tvbs.com.tw/beauty/36033（台灣轉載小紅書內容用起皮）
+added: '2026-12-29'
+updated: '2026-12-29'

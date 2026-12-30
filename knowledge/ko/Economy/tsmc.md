@@ -49,7 +49,7 @@ translatedFrom: 'Economy/台灣企業：台積電.md'
 sourceCommitSha: 'b1a5fea00'
 sourceContentHash: 'sha256:0052f66a7d8738c5'
 sourceBodyHash: 'sha256:6bdb1c40d1477a30'
-translatedAt: '2026-11-19T13:16:33.006402+00:00'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # 타이완 기업: TSMC
@@ -223,7 +223,7 @@ _TSMC 애리조나주 피닉스 Fab 21 공사 현장 항공 촬영(Hunter Trick,
 | 2026 Q1 매출총이익률         | 66.2% / 영업이익률 58.1%          | [^2]             |
 | 2026년 capex 예산            | USD 52-56B (vs 2025: 40.9B)       | [^3]             |
 | 3nm의 Q1 매출 비중           | 25% (vs 2023-Q3 6%)               | [^4]             |
-| 2nm 수율                     | 70-80% (test chips)               | [^5]             |
+| 2nm 양산 시작 | 2025년 4분기 | [^5] |
 | 글로벌 첨단 공정 시장 점유율 | 90% 초과 (3nm)                    | TSMC 연례 보고서 |
 | 글로벌 파운드리 시장 점유율  | 약 54%                            | TrendForce       |
 | 2026년 5월 시가총액          | 약 1.7조 달러 (세계 6위)          | [^33]            |
@@ -231,7 +231,7 @@ _TSMC 애리조나주 피닉스 Fab 21 공사 현장 항공 촬영(Hunter Trick,
 
 NVIDIA의 AI 학습용 칩, 애플의 모바일 프로세서, AMD의 서버용 칩은 모두 TSMC가 독점적으로 위탁 생산한다. 만약 TSMC의 공장이 일주일간 가동을 중단한다면, 전 세계 기술 산업은 함께 마비될 것이다.
 
-2nm 공정은 2026년 하반기에 양산될 예정이며, 신주 바오산과 가오슝 Fab 22 두 공장의 2026년 전체 생산 능력은 이미 예약이 완료되었다[^5]. 1.4nm(A14)는 2025년 4월 북미 기술 포럼에서 공식 발표되었으며, 2028년 양산을 목표로 한다. 이는 2nm 대비 속도가 10-15% 향상되거나 전력 소모가 25-30% 절감되며, 로직 밀도는 20% 이상 높아질 것으로 예상된다[^6].
+TSMC의 2nm 공정(N2)은 2025년 4분기에 양산에 들어갔다[^5]. 1.4nm(A14)는 2025년 4월 북미 기술 포럼에서 공식 발표되었으며, 2028년 양산을 목표로 한다. 이는 2nm 대비 속도가 10-15% 향상되거나 전력 소모가 25-30% 절감되며, 로직 밀도는 20% 이상 높아질 것으로 예상된다[^6].
 
 매 세대 공정의 투자 규모는 이전 세대를 상회한다. 2nm 공장 한 곳을 건설하는 데 NT$200억 달러(약 200억 달러)가 넘게 투입된다. 공정이 물리적 한계에 가까워질수록 한 걸음 나아가는 데 드는 비용은 더욱 높아지며, 이를 따라올 수 있는 경쟁자는 점점 줄어들고 있다.
 
@@ -274,13 +274,13 @@ NVIDIA의 AI 학습용 칩, 애플의 모바일 프로세서, AMD의 서버용 �
 
 [^4]: [Yahoo Finance: TSMC 2026년 Q1 역대 최고 실적](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — 국제 금융 매체의 2026년 Q1 매출 구조 분석으로, 3nm 공정이 Q1 매출의 25%를 차지함(2023-Q3의 6% 대비 3년 만에 4배 증가).
 
-[^5]: [TrendForce: TSMC 애리조나 제2공장 가속화, 2nm 완판](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — 글로벌 반도체 조사 기관의 2025-12-18 보도로, 2nm가 2025년 Q4에 양산될 예정이며 신주 Fab 20 및 가오슝 Fab 22 이원화 운영, 수율 70-80%, 2026년 말 월 생산 능력 100,000-140,000장에 도달할 것으로 예상됨을 기록함.
+[^5]: [TSMC 2025년 연차 보고서: 주주에게 보내는 서한](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — N2가 2025년 4분기에 양산에 들어갔음을 확인할 수 있다.
 
 [^6]: [TSMC 보도자료: 북미 심포지엄에서 A14(1.4nm) 공개](https://pr.tsmc.com/english/news/3228) — TSMC 공식 홈페이지의 2025-04 뉴스레터로, A14(1.4nm) 공정을 공식 발표하며 2028년 양산을 목표로 함. N2 대비 속도는 10-15% 향상되거나 전력 소모는 25-30% 절감될 것으로 예상됨.
 
 [^7]: [American Presidency Project: 트럼프-웨이 2025-03-03 백악관 녹취록](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — 미국 대통령 제도사 프로젝트 웹사이트의 축자 녹취록으로, 2025-03-03 트럼프가 TSMC의 1,000억 달러 추가 투자 및 총 투자액 1,650억 달러 상회 발표 내용을 기록함. 여기에는 "Right now, he's the most important man in the room"라는 발언과 웨이저자의 "In Phoenix, Arizona, with 3,000 employees"라는 영문 발언이 원문 그대로 포함됨.
 
-[^8]: [TrendForce: TSMC 애리조나 제2공장 가속화](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — [^5]와 동일한 자료로, 애리조나 Phase 2(3nm)가 2026-Q3에 장비 설치를 시작하여 2027년 양산(1년 앞당겨짐)될 예정이며, Phase 3 N2/A16급 공정은 2025-04에 착공됨을 기록함.
+[^8]: [TrendForce: TSMC 애리조나 제2공장 가속화](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — 애리조나 Phase 2(3nm)가 2026-Q3에 장비 설치를 시작하여 2027년 양산(1년 앞당겨짐)될 예정이며, Phase 3 N2/A16급 공정은 2025-04에 착공됨을 기록함.
 
 [^9]: [백악관 팩트 시트: Section 232 반도체 관세 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — 백악관의 2026-01-14 공식 팩트 시트로, 트럼프가 Section 232에 따른 25% 반도체 관세를 서명했으며, TSMC의 미국 투자 건은 "2.5배 계획 용량" 면제 조항을 적용받음을 기록함.
 

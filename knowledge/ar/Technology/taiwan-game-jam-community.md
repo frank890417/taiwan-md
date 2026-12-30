@@ -13,9 +13,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T07:59:02.488766+00:00'
 ---
 
@@ -105,9 +105,9 @@ Global Game Jam (GGJ) هو أكبر فعالية Game Jam سنوية على مس
 
 ### مواضيع ذات صلة
 
-- **→ [صناعة الألعاب والترفيه الرقمي في تايوان](/zh-tw/technology/台灣遊戲產業與數位娛樂)**
-- **→ [ريد كاندل غيمز (الشمعة الحمراء)](/zh-tw/technology/赤燭遊戲)**
-- **→ [روح المصادر المفتوحة في تايوان](/zh-tw/technology/台灣開源精神)**
+- **→ [صناعة الألعاب والترفيه الرقمي في تايوان](/ar/technology/taiwan-gaming-industry/)**
+- **→ [ريد كاندل غيمز (الشمعة الحمراء)](/ar/technology/red-candle-games/)**
+- **→ [روح المصادر المفتوحة في تايوان](/ar/technology/taiwan-open-source-spirit/)**
 
 ---
 
