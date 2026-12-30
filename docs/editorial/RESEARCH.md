@@ -3,7 +3,7 @@ title: 'RESEARCH'
 description: '研究方法論 SSOT — 怎麼搜可靠資訊 / 三源驗證 / WebFetch 中文 verbatim 規範'
 type: 'editorial-canonical'
 status: 'canonical'
-current_version: 'v1.4'
+current_version: 'v1.5'
 last_updated: 2026-12-30
 last_session: '2026-06-04-102449-深度研究-設計研究院'
 sister_docs:
@@ -94,7 +94,7 @@ AI 最大的問題是「知道一點就開始編」。Taiwan.md 的做法是反�
 
 **⚠️ 這是最重要的一步。不要用腦中的知識寫，用查到的資料寫。**
 
-**搜尋順序：先查 [SOURCES.md](../../SOURCES.md) 的指定來源，再用一般搜尋補缺口。** 依文章分類（歷史／人物藝術影視／社會議題／其他）讀清單 §二，把該區「指定」來源用 §三 的站內搜尋網址逐家查一輪，這一步在第一次外部搜尋（REWRITE-PIPELINE-SINGLE Step 0.6.4）就做，Stage 1 每個研究方向再回清單查一次。研究稿每條來源標 `｜指定` 或 `｜補充`，參考文獻只列實際採用、去重後的來源，並寫指定來源占比（格式見 SOURCES.md §一）。
+**指定來源與一般搜尋同時查，不分先後。** 依文章分類（歷史／人物藝術影視／社會議題／其他）讀 [SOURCES.md](../../SOURCES.md) §二，該區「指定」來源用 §三 的站內搜尋網址逐家查，同一輪也開一般搜尋，兩邊結果一起寫進研究稿。這一步從第一次外部搜尋（REWRITE-PIPELINE-SINGLE Step 0.6.4）就開始，Stage 1 每個研究方向也是兩條線同時跑。一般搜尋找到的事，指定來源仍要查到；兩邊說法衝突時以 SOURCES.md §四 等級高的為準，並寫出分歧。研究稿每條來源標 `｜指定` 或 `｜補充`，參考文獻只列實際採用、去重後的來源，並寫指定來源占比（格式見 SOURCES.md §一）。
 
 #### 搜尋量化標準（depth article，2026-06-04 v1.3 對標研究所論文升級）
 
@@ -471,11 +471,12 @@ AI 讀了品質不佳的舊文會不自覺模仿它的語氣、結構、甚至�
 
 ---
 
-_current: v1.4 | 2026-12-30_
+_current: v1.5 | 2026-12-30_
 
 **最近 milestone**（完整 changelog → `git log docs/editorial/RESEARCH.md`）：
 
-- **v1.4**（2026-12-30）— §二 Step 2 加搜尋順序：先查 SOURCES.md 指定來源再一般搜尋；來源標「指定／補充」、參考文獻按實際採用去重算占比。§三 好來源表指向 SOURCES.md，國家文化記憶庫網址改新站（舊站 memory.culture.tw 2025-12-31 終止服務）
+- **v1.5**（2026-12-30）— §二 Step 2 搜尋順序改成指定來源與一般搜尋同時查（不再先指定後一般）；兩邊衝突以 SOURCES.md §四 信任等級高的為準。
+- **v1.4**（2026-12-30）— §二 Step 2 加 SOURCES.md 指定來源的搜尋順序（指定在前，v1.5 改成同時查）；來源標「指定／補充」、參考文獻按實際採用去重算占比。§三 好來源表指向 SOURCES.md，國家文化記憶庫網址改新站（舊站 memory.culture.tw 2025-12-31 終止服務）
 - **v1.3**（2026-06-04 深度研究-設計研究院）— §二 搜尋量化標準對標研究所論文：中 4+→40+ / 英 2+→20+（英文來源 ≠ 0 硬要求）/ 一手 2+→15+ / 反方 5+；研究深度 5+ 來源→25+；新增「搜了就要寫回 report §搜尋日誌（SSOT）」。觸發：226 份歷史 report 量測 57% 英文來源 = 0，哲宇 directive 對標論文標準。canonical 數值在 [REWRITE-PIPELINE Step 1.1](../pipelines/REWRITE-PIPELINE.md)，驗收 `research-report-health.py`
 - **v1.2**（2026-04-14）— §六 紅線擴大：場景細節不能從英文 summary 推導（per [REFLEXES #23](../semiont/REFLEXES.md#23) 李洋 #29 教訓 + EDITORIAL v4.4）
 - **v1.1**（2026-04-14）— §六 「WebFetch 對中文網站的正確姿勢」整節 + §五 +2 條常見錯誤（李洋 #28 教訓 — per REFLEXES #23）

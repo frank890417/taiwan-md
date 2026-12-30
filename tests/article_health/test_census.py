@@ -166,10 +166,11 @@ def _row(**over):
             "inbox_open": False, "hold": None, "rewrite_commits": 0, "rewrite_last": None,
             "rewrite_modern": 0, "factcheck_commits": 0, "factcheck_last": None,
         },
+        "citation": {"score": 55.0, "counted": 20},
     }
     row = copy.deepcopy(base)
     for k, v in over.items():
-        if k in ("metrics", "evidence"):
+        if k in ("metrics", "evidence", "citation"):
             row[k].update(v)
         else:
             row[k] = v
@@ -219,10 +220,39 @@ def test_tier_b_requires_walk_strictly_after_tag():
     inbox = copy.deepcopy(good)
     inbox["evidence"]["inbox_open"] = True
     assert C.tier_b(inbox) == []
-    thin = copy.deepcopy(good)
-    thin["metrics"]["fn_defs"] = 5
-    assert C.tier_b(thin) == []
+    short = copy.deepcopy(good)
+    short["metrics"]["cjk"] = 2000
+    assert C.tier_b(short) == []
     assert C.tier_b({**good, "curation": None}) == []
+
+
+def test_tier_b_citation_score_is_one_of_the_gates():
+    """專業引用分是轉正門檻之一（2026-12-30 A 案）：分數或計入筆數不夠就不進 B。"""
+    good = _row(curation="incubating", curation_since="2026-08-04",
+                metrics={"cjk": 5000, "fn_defs": 20, "fn_referenced": 20},
+                evidence={"rewrite_last": "2026-09-01", "rewrite_commits": 1})
+    assert C.tier_b(good) and "專業引用分 55.0" in C.tier_b(good)[0]
+    low = copy.deepcopy(good)
+    low["citation"]["score"] = 44.9
+    assert C.tier_b(low) == []
+    few = copy.deepcopy(good)
+    few["citation"]["counted"] = 9
+    assert C.tier_b(few) == []
+    unknown = copy.deepcopy(good)
+    unknown["citation"]["score"] = None
+    assert C.tier_b(unknown) == []  # 尺讀不到就不判，寧可漏列
+    # 分數高不能替其他條件補位：沒走過流程照樣不進 B
+    walked_none = copy.deepcopy(good)
+    walked_none["citation"]["score"] = 90.0
+    walked_none["evidence"]["rewrite_last"] = None
+    assert C.tier_b(walked_none) == []
+
+
+def test_citation_summary_reads_sources_registry():
+    body = "正文[^1][^2]\n\n[^1]: [國史館](https://www.drnh.gov.tw/p/a.html)\n[^2]: [中央社](https://www.cna.com.tw/news/1)\n"
+    c = C.citation_summary(body)
+    assert c["counted"] == 2 and c["grades"]["高"] == 1 and c["grades"]["中"] == 1
+    assert c["score"] == round(100 * 1.6 / 5, 1)
 
 
 def test_tier_c_subtypes():

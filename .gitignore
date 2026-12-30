@@ -261,3 +261,6 @@ docs/brand/source/.cache/
 
 # 用語庫翻譯腳本的失敗紀錄（本機用，重跑會再試）
 data/terminology/_i18n/_failures.tsv
+
+# 專業引用分（prebuild:citation 從 knowledge/ 與 SOURCES.md 重生；reports/design-professional-citation-score-2026-12-30.md）
+src/data/citation-scores.json

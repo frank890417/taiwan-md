@@ -3,7 +3,7 @@ title: 'REWRITE-PIPELINE-SINGLE'
 description: '文章改寫主流程 canonical（單檔型，2026-09-19 起現行）— 6 stage 線性 (Stage 0 觀點 + 1-5 取材/寫/驗/形/連)，從 v6.7 續行：論點必須是一句對台灣的主張、研究 ~100 次天花板且一隻 lane 找人、開場一個人一個時刻、tw-* ≤ 4、無冷讀站'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v6.8.4'
+current_version: 'v6.8.5'
 last_updated: 2026-12-30
 last_session: '2026-09-26-230240-twmd-maintainer（v6.8.1：補回續行時漏掉的兩條——寫手讀整份研究報告（v7.4）、先判 spine 類型再鎖核心矛盾（v7.6/v7.7）；OBSERVER-QUEUE #81 哲宇拍板 B）'
 plugin_check: 'python3 scripts/tools/article-health.py {file} --profile=rewrite-stage-4'
@@ -448,7 +448,7 @@ Stage 0.6 觀點成型**當作 Fresh 在做**：從題材本身 + 一手研究�
 ```bash
 cat docs/editorial/RESEARCH.md       # 方法論：搜尋策略 / 來源判斷 / 避坑
 cat docs/editorial/RESEARCH-TEMPLATE.md  # 填空模板
-cat SOURCES.md                       # 優先來源清單：依文章分類先查哪幾家、各家怎麼搜
+cat SOURCES.md                       # 優先來源清單：依文章分類哪幾家必查、各家怎麼搜、信任等級
 ```
 
 ### Step 0.6: 觀點成型（編輯前思考）⭐ HARD GATE
@@ -533,7 +533,7 @@ Stage 0.6 跟 Stage 1.1 的差別不是「搜幾次」，是**搜的目的不一
   - 確認類型加權矩陣的問題能不能對應到具體素材
 - **Stage 1.1 深度搜尋**：**~80 次天花板**（其中約 15 次找人），目的是**驗證 / 反駁觀點 + triangulate + 累積寫作素材**
 
-**先查優先來源，再開一般搜尋**（v6.8.4）：第一次外部搜尋之前讀 [SOURCES.md](../../SOURCES.md) §二，找到這篇的分類（歷史／人物藝術影視／社會議題／其他），把該區「指定」來源用 §三 的站內搜尋網址逐家查一輪，有收錄就記下具體頁面，沒收錄也記一行「查過、無相關」。這一輪算進 20 次配額。查完再用一般搜尋補缺口。來源地圖要標出哪些子題已有指定來源可追、哪些只能靠補充來源，交給 Stage 1 排程。
+**指定來源與一般搜尋同時查**（v6.8.5，2026-12-30 起不分先後）：第一次外部搜尋之前讀 [SOURCES.md](../../SOURCES.md) §二，找到這篇的分類（歷史／人物藝術影視／社會議題／其他），把該區「指定」來源排進第一輪，跟一般搜尋同時進行：指定來源用 §三 的站內搜尋網址逐家查，有收錄就記下具體頁面，沒收錄也記一行「查過、無相關」；一般搜尋照常開，不必等指定來源查完。兩邊都算進 20 次配額。一般搜尋已經找到的事，指定來源仍要查到，不能略過。來源地圖要標出哪些子題已有指定來源可追、哪些只能靠補充來源，交給 Stage 1 排程。
 
 **全部 ≥ 20 次探索搜尋的 query + 一句話發現必須寫進 research report §探索搜尋紀錄**（per Step 1.7 SSOT 鐵律——搜了沒寫回 = 沒搜）。觀點不需要在 Stage 0 完全鎖死，Stage 1 會 refine；但「先搜夠 20 次再下觀點」是硬要求，避免 searched-first 補丁式觀點。
 
@@ -610,7 +610,7 @@ Stage 0 結束時 deliverable：
 - [x] 模式識別完成（Step 0.1）— Fresh / Evolution / Merge / Boundary 之一
 - [x] 既有素材萃取完成（Step 0.2，EVOLVE 才必跑）
 - [x] 研究方法論已讀（Step 0.5）— `cat docs/editorial/RESEARCH.md` + `RESEARCH-TEMPLATE.md` + `SOURCES.md`
-- [x] 該分類的指定來源已逐家查過一輪，結果（含「無相關」）進 §探索搜尋紀錄（Step 0.6.4）
+- [x] 該分類的指定來源已逐家查到（與一般搜尋同一輪），結果（含「無相關」）進 §探索搜尋紀錄（Step 0.6.4）
 - [x] §觀點成型 section 已寫進 research report（Step 0.6.5）
 - [x] 六個核心問題全答（Step 0.6.1）
 - [x] spine 類型已判（Step 0.1.5）+ 切入點清單 + 核心矛盾／組織主軸候選 + 研究方向 已列
@@ -641,7 +641,7 @@ Stage 0 結束時 deliverable：
 | **一手**（官方/政府/年報/法規/學術論文） | ~15      | claim 要追到原始來源，不是二手新聞的二手；primary==0 是 HARD     |
 | **反方 / 批評**（perspective scan）      | ~5       | 跨陣營對立 spectrum，落 `rationale.whats_excluded`               |
 
-- **搜尋順序：指定來源 → 一般搜尋**（v6.8.4）：每個研究方向先回 [SOURCES.md](../../SOURCES.md) 該分類的「指定」與「相關」來源查，用站內搜尋或 API 拿到具體頁面；指定來源答不了的才開一般搜尋補。派研究 agent 時把該分類的來源清單貼進 `{QUESTION_LIST}`。每條【來源】行句尾標 `｜指定` 或 `｜補充`（判準見 SOURCES.md §一）。
+- **指定來源與一般搜尋同時查**（v6.8.5）：每個研究方向同時開兩條線，一條查 [SOURCES.md](../../SOURCES.md) 該分類的「指定」與「相關」來源（站內搜尋或 API 拿具體頁面），一條開一般搜尋；兩邊結果一起進研究稿，沒有誰先誰後。兩邊說法衝突時，以 SOURCES.md §四 等級高的為準並寫出分歧。派研究 agent 時把該分類的來源清單貼進 `{PRIORITY_SOURCES}`。每條【來源】行句尾標 `｜指定` 或 `｜補充`（判準見 SOURCES.md §一），可再加 `[高]`／`[中]`／`[低]`（§四）。
 - **多語系不是 nice-to-have**：英文/國際來源是 default。真正只有中文來源的題目在 §搜尋日誌 明寫「本題英文來源稀少，因為 X」，不靜默跳過。
 - **正文有人是交付條件**：研究報告 §4 引語庫至少三個站在不同位置的真實的人（當事人／付錢或做決定的人／算尺或評論的人），找不到就在 §5 寫「找不到」＋原因，不准 Stage 2 用官員與立委的公文引語填。
 
@@ -2188,7 +2188,9 @@ _最近 milestone（完整 changelog → `git log docs/pipelines/REWRITE-PIPELIN
 
 _v6.8 | 2026-09-19 news-radar — 從 v6.7 快照（`b19194bea2`，〈國宅與居住正義〉ship 當天）續行成現行 canonical。哲宇 2026-09-19：「把 twmd-rewrite 技能先回頭對齊單檔型 rewrite-pipeline，多檔型留校察看，先不使用」。加入五條 9/18-19 三篇實驗的修正：論點是一句對台灣的主張（Step 0.6.5）／研究 ~100 次天花板＋找人 lane（Step 1.1）／開場一個人一個時刻＋數字紀律（Step 2.3）／tw-\* ≤ 4（Step 2.8）／opening-readability（Step 4.1）；無冷讀站。_
 
-_v6.8.4 | 2026-12-30 — 優先來源接進研究：Step 0.5 加讀 SOURCES.md；Step 0.6.4 第一次外部搜尋前先按分類逐家查指定來源；Step 1.1 搜尋順序改成指定來源 → 一般搜尋；Step 1.7.1 §2／§7 來源標「指定／補充」，§7 只列實際採用、去重後的來源並寫指定來源占比。SOURCES.md 同日升 v2.0。_
+_v6.8.5 | 2026-12-30 — 指定來源與一般搜尋改成同時查（哲宇 2026-12-30 決定改成並行，不排先後）：Step 0.6.4、Step 1.1 拿掉 v6.8.4 的先後順序，改成同一輪並行；研究稿「｜指定／｜補充」標記與指定來源占比照舊。Step 1.1 派研究 agent 的槽位名更正為 `{PRIORITY_SOURCES}`（v6.8.4 誤寫 `{QUESTION_LIST}`）。SOURCES.md 同日升 v2.1，加信任等級與 `citation-score.py` 專業引用分（設計待哲宇選 A／B：reports/design-professional-citation-score-2026-12-30.md）。_
+
+_v6.8.4 | 2026-12-30 — 優先來源接進研究：Step 0.5 加讀 SOURCES.md；Step 0.6.4 第一次外部搜尋前按分類逐家查指定來源；Step 1.1 加入指定來源在前的搜尋順序（v6.8.5 改成同時查）；Step 1.7.1 §2／§7 來源標「指定／補充」，§7 只列實際採用、去重後的來源並寫指定來源占比。SOURCES.md 同日升 v2.0。_
 
 _v6.8.3 | 2026-10-21 yitong — 圖片呈現比例：模板（article／category-hub）改依原比例呈現、不裁切（寬 ≤ 欄寬、高 ≤ min(75vh, 640px)），Step 1.9.2 比例表與 Step 4.3.3 從「不過就換圖」改成「看呈現尺寸、不為框裁圖補邊」；`check-aspect.sh` v3 印呈現尺寸、範圍 0.4–3.5；`image-health` §1c 極端比例 WARN。哲宇原話：「就是要能適用不同大小的比例怎麼呈現在文章中，不是強制裁切圖」「未來處理圖的比例跟原則也進化到repo」。_
 

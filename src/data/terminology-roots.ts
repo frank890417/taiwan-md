@@ -26,7 +26,7 @@ export type RootLang = (typeof ROOT_LANGS)[number];
 export const TERM_ROOTS: Readonly<
   Record<RootLang, readonly (readonly [file: string, word: string])[]>
 > = {
-  map: [['芭樂', '']],
+  map: [],
   nan: [
     ['辦桌', ''],
     ['蚵仔煎', ''],
@@ -35,7 +35,7 @@ export const TERM_ROOTS: Readonly<
     ['吐槽', 'thuh-tshàu'],
     ['奧步', '歹步'],
     ['機車', 'ki-tshia'],
-    ['芭樂', 'pa-lá'],
+    ['芭樂', 'pua̍t-á'],
     ['蓮霧', ''],
     ['布袋戲', ''],
     ['八家將', ''],
