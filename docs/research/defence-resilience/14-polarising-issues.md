@@ -477,6 +477,9 @@ existing_articles:
 | 「中國海警船沒有靠近港口」 | 海巡署副署長謝慶欽，2025-12-29 國防部臨時記者會 | [TVBS](https://news.tvbs.com.tw/politics/3090268) | 媒體轉述引號 ✓ |
 | "The US is tightening its grip, hollowing out TSMC and draining Taiwan island" | 國台辦發言人陳斌華（環球時報英文轉述） | [Global Times 2025-03-12](https://www.globaltimes.cn/page/202503/1329959.shtml) | 英文轉述，中文原話未取，寫稿不加引號或回國台辦逐字稿 |
 | 「目前只有約34%受訪者認為美國是言出必行的國家」 | 中研院政治所吳文欽 | [聯合報 2026-03-12](https://udn.com/news/story/6656/9375767) | 媒體引號 ✓ |
+| 「並非中國到台灣的單向傳播」 | IORG 週報 37 頁面文字 | [IORG 週報 37](https://iorg.tw/da/37) | 寫稿席位 2026-12-30 回原頁逐字 ✓ |
+| 「台美宣布建交，中共撤回駐美大使」 | 傳言原文（TFC #3631 標題引述） | [TFC #3631](https://tfc-taiwan.org.tw/fact-check-reports/fake-news-us-taiwan-establish-diplomatic-ties/) | 寫稿席位 2026-12-30 回原頁逐字 ✓ |
+| 「我們有不同的過去，但我們可以有共同的未來」 | 柯文哲 2014 年競選台北市長時的話，周軒 2026-11 回應羅大佑時引用 | [自由時報 2026-11-11](https://news.ltn.com.tw/news/politics/breakingnews/5636544) | 寫稿席位 2026-12-30 報導引號內逐字 ✓ |
 
 ---
 
