@@ -323,3 +323,5 @@ verification:
 32–49 中 38 與 40 跟前面同機構，依 SOURCES.md「同一機構不同頁各算一筆」仍計入。採用總數 49。
 
 查過、讀不到（留作補查線索）：英國國會圖書館 CBP-12305（403）、lt72.lt（403）、北約 SHAPE 與 USNI（403）、PISM（空頁）、Chatham House 2026-10（403）。台灣事實查核中心、報導者、公視：查過，沒有三國制度的一手資料。
+
+修稿補核（2026-12-30，皆回原頁）：立陶宛「12 小時內備妥」是全國法規，內政部向 LRT 說明「facilities with shelters will have to be ready for use, if necessary, within 12 hours of receiving information about the order of the mayor of the municipality or the head of emergency operations」（[LRT 2023-12-06](https://www.lrt.lt/en/news-in-english/19/2142011/are-lithuanian-municipalities-prepared-to-shelter-their-populations)）；SHAPE 聲明 2025-01-14 發布，Cavoli 說要對付「those observed last month」，指 Estlink 2 斷纜（Naval News）；Maruste 是前最高法院院長（1992–1998），修憲 101 席中 93 票，理由與「matters of Estonian public life…」原句見 Verfassungsblog 2025-04-25；Balodis 在東歐政策研究中心，Kepe 是 Atlantic Council 非常駐研究員、RAND 資深國防分析師（Atlantic Council 原刊作者欄）；台灣《全民安全指引》截至 2026-01-05 有 13 縣市送完、全國 942 萬份、發送率 96.72%（[內政部 2026-01-05](https://www.moi.gov.tw/News_Content.aspx?n=4&s=335810)）。Carleton 簡報作者是導師計畫的 Elizabeth Tobias，民調出處未交代。
