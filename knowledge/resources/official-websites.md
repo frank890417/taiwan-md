@@ -391,7 +391,7 @@ curationReason: unverified
 
 對外廣播電台，多語言服務
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/)（[封存](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)） 🌐
 
 台灣官方新聞平台，政策宣導
 

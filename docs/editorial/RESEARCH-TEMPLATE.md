@@ -3,7 +3,7 @@ title: 'RESEARCH-TEMPLATE'
 description: '前期研究筆記模板 — REWRITE-PIPELINE Stage 1 輸出格式 SSOT'
 type: 'editorial-canonical'
 status: 'canonical'
-current_version: 'v1.2'
+current_version: 'v1.3'
 last_updated: 2026-12-30
 last_session: '2026-06-10-113753-audit'
 sister_docs:
@@ -25,7 +25,7 @@ upstream_canonical:
 > (1) **證偽優先**：每個預備假設（含 INBOX 預載 hypothesis）的研究目標是 break 它，不是 confirm 它——蘇打綠 9/12 假設被推翻（含完全虛構的 Royal Albert Hall「亞洲首組」）即實證。
 > (2) **中文 verbatim**：任何可驗證的具體事實（時間/地點/動作/交通/數字/引語）不可從英文摘要推導；中文站用中文 prompt 要逐字（per RESEARCH.md §六 + REFLEXES #23 毒樹果實鏈）。
 >
-> **v1.2 先查指定來源**（2026-12-30）：動手搜尋前先讀 [SOURCES.md](../../SOURCES.md) 該分類的指定來源，逐家查一輪再開一般搜尋。每段資料標具體來源網址與 `指定`／`補充`。
+> **v1.3 指定來源與一般搜尋同時查**（2026-12-30）：動手搜尋前先讀 [SOURCES.md](../../SOURCES.md) 該分類的指定來源，跟一般搜尋排在同一輪同時查，不分先後。每段資料標具體來源網址與 `指定`／`補充`，可再加 `[高]`／`[中]`／`[低]`（SOURCES.md §四）。
 
 ---
 
@@ -169,7 +169,7 @@ upstream_canonical:
 
 （全篇 ≥ 100 次搜尋：Stage 0 探索 ≥20 + Stage 1 ≥80。所有 query 寫回 §搜尋日誌——搜了沒寫回 = 沒搜。）
 
-**搜尋順序**：先 [SOURCES.md](../../SOURCES.md) 該分類的指定來源（站內搜尋網址在 §三），再一般搜尋補缺口。
+**搜尋方式**：[SOURCES.md](../../SOURCES.md) 該分類的指定來源（站內搜尋網址在 §三）與一般搜尋同時查，兩邊結果一起寫進來。
 
 **搜尋關鍵字技巧：**
 

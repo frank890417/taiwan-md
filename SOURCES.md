@@ -1,6 +1,6 @@
 # Taiwan.md 優先來源清單（SOURCES.md）
 
-這份清單決定寫文章時**先查哪裡**。研究流程在兩個地方讀它：[REWRITE-PIPELINE-SINGLE](docs/pipelines/REWRITE-PIPELINE-SINGLE.md) Step 0.6.4（第一輪探索）和 Step 1.1（深度取材）。順序是：先按文章分類讀 §二 那一區，把「指定來源」逐家查過一輪，再用一般搜尋補清單沒蓋到的缺口。方法論在 [RESEARCH.md](docs/editorial/RESEARCH.md) §三，研究稿格式在 [RESEARCH-TEMPLATE.md](docs/editorial/RESEARCH-TEMPLATE.md)。
+這份清單回答兩件事：寫文章時**哪些來源一定要查**（§二、§三），以及**每個來源有多可信**（§四）。研究流程在兩個地方讀它：[REWRITE-PIPELINE-SINGLE](docs/pipelines/REWRITE-PIPELINE-SINGLE.md) Step 0.6.4（第一輪探索）和 Step 1.1（深度取材）。指定來源跟一般搜尋**同時查**，沒有先後：按文章分類讀 §二 那一區，同一輪裡一邊逐家查指定來源，一邊開一般搜尋，兩邊的結果一起進研究稿。方法論在 [RESEARCH.md](docs/editorial/RESEARCH.md) §三，研究稿格式在 [RESEARCH-TEMPLATE.md](docs/editorial/RESEARCH-TEMPLATE.md)。
 
 典藏與官方紀錄常常改變追問的方向，要在第一次搜尋時就進場，事後補引的效果差很多。讀者循著腳註能回到原件，文章的可信度也才站得住。
 
@@ -8,7 +8,7 @@
 
 ## 一、怎麼用（三條規則）
 
-1. **先查指定，再補一般搜尋。** 依文章分類（§二）把該區「指定」來源逐家查一輪（網址與查法在 §三），查不到的也記下「查過、無相關」。指定來源查完還有缺口，才用一般搜尋補。
+1. **指定來源與一般搜尋同時查。** 依文章分類（§二）列出該區「指定」來源，跟一般搜尋排在同一輪、同時進行（網址與查法在 §三），一般搜尋不用等指定來源查完，指定來源也不能因為一般搜尋已經找到就略過。指定來源每家都要查到，查不到的也記下「查過、無相關」。兩邊說法不一時，以 §四 等級高的為準，並在研究稿寫出分歧。
 2. **研究稿每段資料標來源與身分。** 每一條【來源】行寫完整網址，句尾標 `｜指定` 或 `｜補充`：
    - `指定`：網址屬於本清單 §二、§三列出的機構或網站（各區「指定」與「相關」都算）。
    - `補充`：一般搜尋找到、不在清單上的來源。
@@ -21,9 +21,9 @@
 
 ---
 
-## 二、依文章分類的查詢順序
+## 二、依文章分類的指定來源
 
-每區分「指定」（必查一輪）與「相關」（依題目挑查）。分類跟 `knowledge/` 資料夾的對應寫在每區標題下。
+每區分「指定」（每家都要查到）與「相關」（依題目挑查）。分類跟 `knowledge/` 資料夾的對應寫在每區標題下。
 
 ### 2.1 歷史（History、Politics 的歷史題）
 
@@ -169,15 +169,182 @@
 
 ---
 
-## 四、來源分級
+## 四、信任等級與權重
 
-分級回答「這個來源有多可靠」，§二、§三回答「先查哪裡」。兩件事分開看：指定來源大多是 T1，但報導者、公視、事實查核中心是 T2。
+§二、§三回答「哪些一定要查」，這一節回答「這個來源有多可信」。兩件事分開看：指定來源多數是高，但報導者、公視、事實查核中心是中；清單外的來源也照本節規則歸類。[`scripts/tools/citation-score.py`](scripts/tools/citation-score.py) 直接讀本節的兩張表算「專業引用分」（定義見 [reports/design-professional-citation-score-2026-12-30.md](reports/design-professional-citation-score-2026-12-30.md)；2026-12-30 起分數顯示在文章頁腳註區，也是文章升等級的門檻之一，見報告 §九），改表就是改尺，站上分數跟著變，改之前先看報告。立場鮮明的媒體（例如政治或宗教團體經營的報紙）怎麼分級，屬於 MANIFESTO §自主權邊界的政治判斷，等哲宇決定前不列表、照「未列」計。
 
-- **T1 一手**：政府機關、國家級資料庫、博物館、典藏與研究機構、法規、官方統計、學術論文。
-- **T2 專業媒體與研究出版**：有編輯審核的調查報導與公共媒體（報導者、公視、READr、中央社、天下、遠見）、學術期刊（《臺灣史研究》、《歷史臺灣》、《Taiwan Journal of Anthropology》）、事實查核機構。
-- **T3 補充**：地方文史網站（如 [澎湖知識服務平台](https://penghu.info)）、縣市文化局文史資料、普及寫作平台。用於找線索與在地細節，關鍵事實要回到 T1／T2 交叉。
+### 4.1 三個等級
 
-研究稿可在來源後加 `[T1]`／`[T2]`／`[T3]`，跟 `｜指定`／`｜補充` 並用。
+| 等級 | 權重 | 判準                                                                                   | 例                                                                                                      |
+| ---- | ---- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| 高   | 1.0  | 原件或原件的保存者：政府原始資料、國家級典藏與資料庫、博物館、研究機構、學術期刊與論文 | 國史館、國家文化記憶庫、法規與判決、官方統計、獎項主辦單位的歷屆紀錄、《臺灣史研究》、博碩士論文        |
+| 中   | 0.6  | 有編輯審核、會更正的轉述者：公共媒體、通訊社、主流媒體、調查報導、事實查核、當事人自述 | 公視、報導者、中央社、各大報與電視台新聞網、天下、遠見、台灣事實查核中心、當事人或機構自己的官方網站    |
+| 低   | 0.2  | 看不出誰負責、不會更正、或只是轉貼：個人部落格、內容農場、匿名轉貼、聚合站、維基       | 個人網誌與社群貼文、新聞聚合轉貼站、無作者的懶人包、維基百科（§五 第 2 條：只當找原件的索引，不當出處） |
+
+歸類時問三個問題，依序回答：
+
+1. **這是原件，或原件的保存者嗎？** 是 → 高。政府公告、統計表、法規、判決、檔案、館藏、論文都算；獎項主辦單位自己的歷屆紀錄也算（金馬獎資料庫對「那屆誰得獎」是原件）。
+2. **有沒有一個具名的編輯台替內容負責、會公開更正？** 有 → 中。當事人或機構自己的網站也放這級：它是自己的事的一手說法，但它有立場，關鍵事實仍要第二個來源。
+3. **都不是** → 低。
+
+**機構放在影音或社群平台的內容，照發布者歸類，不照網址**：國家影視聽中心、金馬影展、公視在 YouTube 上的自製節目，等級跟機構本身一樣；一般使用者上傳、看不出發布者的，算低。下面網域表等級欄寫「平台」的就是這類網站，工具會讀腳註標題開頭的機構名稱（表上「名稱」欄，別名用／分隔）來判斷。
+
+**縣市政府**：公告、統計、議會紀錄算高；文化局委外撰寫的文史介紹頁算中（多半沒有作者與出處）。
+
+**舊標記對照**：v2.0 用的 `[T1]`／`[T2]`／`[T3]` 依序對應高、中、低。唯一的改動是學術期刊從 T2 移到高。研究稿可在來源後加 `[高]`／`[中]`／`[低]`，跟 `｜指定`／`｜補充` 並用。
+
+### 4.2 網域分級表
+
+工具從網址的網域查這張表，最長的比對勝出（`booksfromtaiwan.moc.gov.tw` 先比 `moc.gov.tw`，再比 `.gov.tw`）。網域欄以 `.` 開頭的是網域結尾規則。`web.archive.org` 的存檔網址照原網址分級。表上沒有的網域，工具印「未列」，**權重照低算**，並提醒要補進表裡；補表時照 4.1 三個問題歸類，不為了讓某篇分數變高而改等級。
+
+| 網域                      | 名稱（別名用／分隔）                               | 等級 | 類型                       |
+| ------------------------- | -------------------------------------------------- | ---- | -------------------------- |
+| .gov.tw                   | 中華民國政府機關                                   | 高   | 政府原始資料               |
+| .gov                      | 各國政府機關                                       | 高   | 政府原始資料               |
+| .mil.tw                   | 國軍單位                                           | 高   | 政府原始資料               |
+| .edu.tw                   | 大專院校與學術單位                                 | 高   | 研究機構                   |
+| .edu                      | 外國大學                                           | 高   | 研究機構                   |
+| .gov.taipei               | 臺北市政府各機關                                   | 高   | 政府原始資料               |
+| gov.taipei                | 臺北市政府                                         | 高   | 政府原始資料               |
+| .go.jp                    | 日本政府機關                                       | 高   | 政府原始資料               |
+| .gov.uk                   | 英國政府機關                                       | 高   | 政府原始資料               |
+| .edu.hk                   | 香港大專院校                                       | 高   | 研究機構                   |
+| .ac.jp                    | 日本大專院校                                       | 高   | 研究機構                   |
+| .ac.uk                    | 英國大專院校                                       | 高   | 研究機構                   |
+| .museum                   | 博物館                                             | 高   | 國家級典藏                 |
+| sinica.edu.tw             | 中央研究院／中研院                                 | 高   | 研究機構                   |
+| drnh.gov.tw               | 國史館                                             | 高   | 國家級典藏                 |
+| tcmb.culture.tw           | 國家文化記憶庫                                     | 高   | 國家級典藏                 |
+| nrch.culture.tw           | 國家文化資料庫／台灣大百科全書                     | 高   | 國家級典藏                 |
+| moc.gov.tw                | 文化部                                             | 高   | 政府原始資料               |
+| culture.tw                | 文化部資料網站                                     | 高   | 政府原始資料               |
+| digitalarchives.tw        | 典藏台灣                                           | 高   | 國家級典藏                 |
+| tm.ncl.edu.tw             | 國圖臺灣記憶                                       | 高   | 國家級典藏                 |
+| tfai.org.tw               | 國家電影及視聽文化中心／國家影視聽中心／影視聽中心 | 高   | 國家級典藏                 |
+| goldenhorse.org.tw        | 金馬獎／金馬影展／台北金馬影展／TGHFF              | 高   | 獎項主辦單位紀錄           |
+| ncafroc.org.tw            | 國家文化藝術基金會／國藝會                         | 高   | 政府捐助機構紀錄           |
+| nhrm.gov.tw               | 國家人權博物館                                     | 高   | 國家級典藏                 |
+| twse.com.tw               | 臺灣證券交易所／公開資訊觀測站                     | 高   | 官方揭露                   |
+| portal.taibif.tw          | TaiBIF 台灣生物多樣性資訊機構                      | 高   | 研究資料庫                 |
+| tbn.org.tw                | 台灣生物多樣性網絡                                 | 高   | 研究資料庫                 |
+| openmuseum.tw             | 開放博物館                                              | 高    | 國家級典藏                      |
+| taicol.tw                 | 臺灣物種名錄／TaiCOL                                      | 高    | 研究資料庫                      |
+| e-dictionary.ilrdf.org.tw | 原住民族語言線上詞典                                         | 高    | 官方辭典                       |
+| taiwan.net.tw             | 觀光署                                             | 高   | 政府原始資料               |
+| openjournals.uwaterloo.ca | Kinema                                             | 高   | 學術期刊                   |
+| doi.org                   | DOI 論文                                           | 高   | 學術期刊                   |
+| jstor.org                 | JSTOR                                              | 高   | 學術期刊                   |
+| airitilibrary.com         | 華藝線上圖書館                                     | 高   | 學術期刊                   |
+| tfam.museum               | 臺北市立美術館／北美館                             | 高   | 國家級典藏                 |
+| npac-ntch.org             | 國家表演藝術中心／國表藝                           | 高   | 政府捐助機構紀錄           |
+| 228.org.tw                | 二二八事件紀念基金會                               | 高   | 政府捐助機構紀錄           |
+| sciencedirect.com         | ScienceDirect                                      | 高   | 學術期刊                   |
+| twreporter.org            | 報導者                                             | 中   | 調查報導                   |
+| pts.org.tw                | 公視／公視新聞網／公視台語台                       | 中   | 公共媒體                   |
+| readr.tw                  | READr                                              | 中   | 調查報導                   |
+| cna.com.tw                | 中央社／中央通訊社                                 | 中   | 通訊社                     |
+| focustaiwan.tw            | Focus Taiwan                                       | 中   | 通訊社                     |
+| taipeitimes.com           | Taipei Times／台北時報                             | 中   | 主流媒體                   |
+| tfc-taiwan.org.tw         | 台灣事實查核中心                                   | 中   | 事實查核                   |
+| mygopen.com               | MyGoPen                                            | 中   | 事實查核                   |
+| cofacts.tw                | Cofacts 真的假的／Cofacts                               | 低    | 社群查核（回應由社群撰寫）              |
+| cw.com.tw                 | 天下雜誌                                           | 中   | 主流媒體                   |
+| gvm.com.tw                | 遠見雜誌                                           | 中   | 主流媒體                   |
+| businessweekly.com.tw     | 商業周刊                                           | 中   | 主流媒體                   |
+| udn.com                   | 聯合新聞網／聯合報                                 | 中   | 主流媒體                   |
+| chinatimes.com            | 中時新聞網／中國時報                               | 中   | 主流媒體                   |
+| ltn.com.tw                | 自由時報                                           | 中   | 主流媒體                   |
+| setn.com                  | 三立新聞網                                         | 中   | 主流媒體                   |
+| tvbs.com.tw               | TVBS 新聞網／TVBS                                  | 中   | 主流媒體                   |
+| ettoday.net               | ETtoday 新聞雲／ETtoday 星光雲／ETtoday            | 中   | 主流媒體                   |
+| nownews.com               | NOWnews 今日新聞／NOWnews                          | 中   | 主流媒體                   |
+| storm.mg                  | 風傳媒                                             | 中   | 主流媒體                   |
+| thenewslens.com           | 關鍵評論網                                         | 中   | 主流媒體                   |
+| mirrormedia.mg            | 鏡週刊                                             | 中   | 主流媒體                   |
+| ftvnews.com.tw            | 民視新聞網                                         | 中   | 主流媒體                   |
+| newtalk.tw                | 新頭殼                                             | 中   | 主流媒體                   |
+| theinitium.com            | 端傳媒                                             | 中   | 主流媒體                   |
+| storystudio.tw            | 故事 StoryStudio                                   | 中   | 普及寫作（有編輯台）       |
+| penghu.info               | 澎湖知識服務平台                                   | 中   | 縣市文史介紹               |
+| bbc.com                   | BBC                                                | 中   | 主流媒體                   |
+| nytimes.com               | New York Times                                     | 中   | 主流媒體                   |
+| reuters.com               | Reuters                                            | 中   | 通訊社                     |
+| apnews.com                | AP                                                 | 中   | 通訊社                     |
+| theguardian.com           | The Guardian                                       | 中   | 主流媒體                   |
+| nhk.or.jp                 | NHK                                                | 中   | 公共媒體                   |
+| ketagalanmedia.com        | Ketagalan Media                                    | 中   | 主流媒體                   |
+| tatlerasia.com            | Tatler Asia                                        | 中   | 主流媒體                   |
+| acas.world                | ACAS／Association for Chinese Animation Studies    | 中   | 學會網站文章（非同儕審查） |
+| mofaama.com               | 魔法阿媽官方網站／魔法阿媽官方                     | 中   | 當事人官方網站             |
+| par.npac-ntch.org         | PAR 表演藝術雜誌／表演藝術雜誌                     | 中   | 主流媒體                   |
+| rti.org.tw                | 中央廣播電臺／央廣／Rti                            | 中   | 公共媒體                   |
+| cts.com.tw                | 華視／華視新聞                                     | 中   | 公共媒體                   |
+| ipcf.org.tw               | 原住民族電視台／原視                               | 中   | 公共媒體                   |
+| taiwan-panorama.com       | 台灣光華雜誌／光華雜誌                             | 中   | 主流媒體                   |
+| ocacnews.net              | 宏觀僑務新聞                                       | 中   | 主流媒體                   |
+| bnext.com.tw              | 數位時代                                           | 中   | 主流媒體                   |
+| businesstoday.com.tw      | 今周刊                                             | 中   | 主流媒體                   |
+| ctee.com.tw               | 工商時報                                           | 中   | 主流媒體                   |
+| cnyes.com                 | 鉅亨網                                             | 中   | 主流媒體                   |
+| managertoday.com.tw       | 經理人                                             | 中   | 主流媒體                   |
+| technews.tw               | 科技新報                                           | 中   | 主流媒體                   |
+| ithome.com.tw             | iThome                                             | 中   | 主流媒體                   |
+| inside.com.tw             | INSIDE                                             | 中   | 主流媒體                   |
+| ebc.net.tw                | 東森新聞                                           | 中   | 主流媒體                   |
+| nextapple.com             | 壹蘋新聞網                                         | 中   | 主流媒體                   |
+| ctwant.com                | CTWANT                                             | 中   | 主流媒體                   |
+| upmedia.mg                | 上報                                               | 中   | 主流媒體                   |
+| peoplenews.tw             | 民報                                               | 中   | 主流媒體                   |
+| worldjournal.com          | 世界日報                                           | 中   | 主流媒體                   |
+| hk01.com                  | 香港01                                             | 中   | 主流媒體                   |
+| taiwannews.com.tw         | Taiwan News／台灣英文新聞                          | 中   | 主流媒體                   |
+| nippon.com                | nippon.com                                         | 中   | 主流媒體                   |
+| e-info.org.tw             | 環境資訊中心                                       | 中   | 調查報導                   |
+| newsmarket.com.tw         | 上下游                                             | 中   | 調查報導                   |
+| coolloud.org.tw           | 苦勞網                                             | 中   | 調查報導                   |
+| agriharvest.tw            | 農傳媒                                             | 中   | 主流媒體                   |
+| foodnext.net              | 食力                                               | 中   | 主流媒體                   |
+| pansci.asia               | 泛科學／PanSci                                     | 中   | 普及寫作（有編輯台）       |
+| verse.com.tw              | VERSE                                              | 中   | 主流媒體                   |
+| blow.streetvoice.com      | 吹音樂／BLOW                                       | 中   | 主流媒體                   |
+| artouch.com               | 典藏 ARTouch／典藏雜誌                             | 中   | 主流媒體                   |
+| openbook.org.tw           | Openbook 閱讀誌                                    | 中   | 主流媒體                   |
+| biosmonthly.com           | BIOS monthly                                       | 中   | 主流媒體                   |
+| marieclaire.com.tw        | 美麗佳人／Marie Claire                             | 中   | 主流媒體                   |
+| thinkingtaiwan.net        | 想想論壇                                           | 中   | 主流媒體                   |
+| taiwaninsight.org         | Taiwan Insight                                     | 中   | 學會網站文章（非同儕審查） |
+| hakkanews.tw              | 客家新聞                                           | 中   | 主流媒體                   |
+| guide.michelin.com        | 米其林指南                                         | 中   | 主流媒體                   |
+| asianmoviepulse.com       | Asian Movie Pulse                                  | 低   | 小型評論網站               |
+| n.yam.com                 | 蕃新聞                                             | 低   | 新聞聚合轉貼               |
+| wikipedia.org             | 維基百科                                           | 低   | 維基                       |
+| tw.news.yahoo.com         | Yahoo 奇摩新聞                                     | 低   | 新聞聚合轉貼               |
+| today.line.me             | LINE TODAY                                         | 低   | 新聞聚合轉貼               |
+| news.pchome.com.tw        | PChome 新聞                                        | 低   | 新聞聚合轉貼               |
+| commons.wikimedia.org     | 維基共享資源                                       | 低   | 維基                       |
+| wikisource.org            | 維基文庫                                           | 低   | 維基                       |
+| books.com.tw              | 博客來                                             | 低   | 書店商品頁                 |
+| kingstone.com.tw          | 金石堂                                             | 低   | 書店商品頁                 |
+| youtube.com               | —                                                  | 平台 | 影音平台                   |
+| youtu.be                  | —                                                  | 平台 | 影音平台                   |
+| facebook.com              | —                                                  | 平台 | 社群平台                   |
+| instagram.com             | —                                                  | 平台 | 社群平台                   |
+| threads.net               | —                                                  | 平台 | 社群平台                   |
+| x.com                     | —                                                  | 平台 | 社群平台                   |
+| twitter.com               | —                                                  | 平台 | 社群平台                   |
+| medium.com                | —                                                  | 平台 | 部落格平台                 |
+| vocus.cc                  | —                                                  | 平台 | 部落格平台                 |
+| blogspot.com              | —                                                  | 平台 | 部落格平台                 |
+| ptt.cc                    | —                                                  | 平台 | 論壇                       |
+| threads.com               | —                                                  | 平台 | 社群平台                   |
+| streetvoice.com           | —                                                  | 平台 | 影音平台                   |
+| kkbox.com                 | —                                                  | 平台 | 影音平台                   |
+| spotify.com               | —                                                  | 平台 | 影音平台                   |
+| podcasts.apple.com        | —                                                  | 平台 | 影音平台                   |
+| github.com                | —                                                  | 平台 | 程式碼平台                 |
+| peopo.org                 | —                                                  | 平台 | 公民新聞平台               |
+
+**本站網址**（taiwan.md）不分級、不計分：自己引自己不能替自己加分。查核方法見 `scripts/tools/self-citation-check.py`。
 
 ---
 
@@ -199,6 +366,7 @@
 
 ---
 
+_v2.2 | 2026-12-30 — 指定來源與一般搜尋改成同時查（不再分先後）；§四 改為高／中／低三級與權重，加網域分級表，`scripts/tools/citation-score.py` 直接讀這張表算專業引用分；學術期刊從 T2 移到高。v2.1 新增的開放博物館、TaiCOL、族語詞典、Cofacts 一併分級。_
 _v2.1 | 2026-12-30 — 併入研究主管交付的各分類來源清單：按機構與入口去重後新增 22 列、25 個機構（人權記憶庫、開放博物館、故宮、ARTouch、Cofacts、監察院、審計部、內政部與衛福部統計、天下遠見、TaiCOL、林保署、族語詞典、地名資訊服務網、關務署、經濟部統計處、中研院經濟所、數發部、國科會、移民署、勞動部、健保署、全民安全指引、環境部），新增 §2.5 依資料夾的第一輪提示；§三 補國家文化記憶庫開放資料集網址與授權版本提醒、典藏台灣授權、國史館引用格式。占比照寫稿當時的版本算，v2.0 原文存於 docs/editorial/sources-versions/。_
 _v2.0 | 2026-12-30 — 依文章分類重編，加入十一家核心指定來源的站內搜尋與公開 API 核對，接進 REWRITE-PIPELINE-SINGLE Step 0.6.4 與 Step 1.1。研究稿來源標「指定／補充」，參考文獻按實際採用、去重後計算占比。_
 _v1.0 | 2026-03-31 — 建立分級清單（配合臺史博開放資料整合計畫）。_

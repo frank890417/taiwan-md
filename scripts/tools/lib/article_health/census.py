@@ -36,6 +36,7 @@ from typing import Any, Iterable
 from .checks.word_count import _count_cjk_in_body
 from .checks import paragraph_rhythm as _pr
 from .langs import TRANSLATION_LANGS
+from ..citation_score import score_text as _citation_score_text
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 KNOWLEDGE = REPO_ROOT / "knowledge"
@@ -67,9 +68,21 @@ THRESHOLDS: dict[str, Any] = {
     "d_para_median": 55,
     "d_para_count": 8,
     "d_min_weak_axes": 3,
-    # B 級（已標 🌱、可人審轉正）地板＝走過 REWRITE 文章的 p25：腳註 11、字數 3,097→3000。
-    "b_fn": 11,
+    # B 級（已標 🌱、可人審轉正）地板＝走過 REWRITE 文章的 p25：字數 3,097→3000。
+    #   2026-12-30 起腳註那條改成「專業引用分」（哲宇選 A、B 兩個都要，A＝當升等級的門檻之一；
+    #   reports/design-professional-citation-score-2026-12-30.md §九）。原本的「腳註 ≥ 11」拿掉，
+    #   不然腳註多寡會被算兩次；改看去重、扣同單位上限後的「計入來源」筆數。
+    #   b_cite_score 45 ≈ 全站中位（45.3，n=1,440）。報告 A 案寫 60，那是「單憑分數就轉正」
+    #   用的高度；這裡只是必要條件之一，而且表上未列網域仍有 23% 照低算、會壓低在地題目，
+    #   先用中位。未列比例降到一成以下後再往上調。
+    #   b_cite_counted 10：計入來源至少 10 筆（舊門檻腳註 11 去掉重複與本站後的高度）。
     "b_cjk": 3000,
+    "b_cite_score": 45,
+    "b_cite_counted": 10,
+    # 🔎 已深度查證（curation-tag.py --set verified）的門檻之一：專業引用分 ≥ 60 且計入 ≥ 10。
+    #   報告 A 案原值（全站前 16%）。仍要有逐條查證證據，分數只擋「來源撐不起 🔎」的文章。
+    "verified_cite_score": 60,
+    "verified_cite_counted": 10,
     # 「現代流程」起算日：Stage 3.6 STORY ATOM AUDIT 誕生（2026-04-24）之後的 rewrite
     # 才帶逐條查證；之前的只記錄、不當 B 級證據。
     "modern_pipeline_since": "2026-04-24",
@@ -543,6 +556,7 @@ def build_row(
         "n_commits": len(commits),
         "last_commit": commits[0].date if commits else None,
         "metrics": metrics,
+        "citation": citation_summary(body),
         "cover": cov["cover"],
         "cover_path": cov["cover_path"],
         "cover_credit": bool(fm.get("imageCredit") or fm.get("imageLicense") or fm.get("imageSource")),
@@ -568,6 +582,28 @@ def build_row(
         # FACTCHECK audit trail 落在 research 檔（§1d Stage 2 規則），也算查證流程
         row["evidence"]["factcheck_commits"] = row["evidence"]["factcheck_commits"] or 1
     return row
+
+
+def citation_summary(body: str) -> dict[str, Any]:
+    """專業引用分（SOURCES.md §四）。SOURCES.md 讀不到時回 None 分數，B 級就不判。"""
+    try:
+        r = _citation_score_text(body)
+    except Exception as e:  # noqa: BLE001 — 讀不到尺就不判，不讓整份普查掛掉
+        return {"score": None, "counted": 0, "error": str(e)}
+    return {"score": r["score"], "counted": r["counted"], "grades": r["grades"]}
+
+
+def citation_gate(row: dict[str, Any], score_key: str, counted_key: str,
+                  t: dict[str, Any] = THRESHOLDS) -> str | None:
+    """專業引用分門檻。過了回 None，沒過回原因（給 B 級與 curation-tag.py 共用）。"""
+    c = row.get("citation") or {}
+    score, counted = c.get("score"), c.get("counted") or 0
+    if score is None:
+        return "專業引用分算不出來（SOURCES.md 讀不到）"
+    if score < t[score_key] or counted < t[counted_key]:
+        return (f"專業引用分 {score}（門檻 {t[score_key]}）、計入來源 {counted} 筆"
+                f"（門檻 {t[counted_key]}）")
+    return None
 
 
 def classify(row: dict[str, Any], t: dict[str, Any] = THRESHOLDS) -> dict[str, list[str]]:
@@ -659,7 +695,8 @@ def tier_b(row: dict[str, Any], t: dict[str, Any] = THRESHOLDS) -> list[str]:
     """已標 🌱 但可能已夠好、可人審轉正。回理由；空 = 不是 B。
 
     條件全中：curation=incubating ∧ 標記之後走過現代 REWRITE 或 FACTCHECK（commit 日 > 標記日）
-    ∧ 腳註 ≥ b_fn ∧ 字數 ≥ b_cjk ∧ 腳註都有被正文引用 ∧ 無可查證性 warn
+    ∧ 字數 ≥ b_cjk ∧ 專業引用分 ≥ b_cite_score 且計入來源 ≥ b_cite_counted
+    ∧ 腳註大多有被正文引用 ∧ 無可查證性 warn
     ∧ ARTICLE-INBOX 沒有這篇的未完成條目。
     """
     if row["curation"] != "incubating":
@@ -676,7 +713,7 @@ def tier_b(row: dict[str, Any], t: dict[str, Any] = THRESHOLDS) -> list[str]:
     ]
     if not walked_after:
         return []
-    if m["fn_defs"] < t["b_fn"] or m["cjk"] < t["b_cjk"]:
+    if m["cjk"] < t["b_cjk"] or citation_gate(row, "b_cite_score", "b_cite_counted", t):
         return []
     if m["fn_referenced"] < m["fn_defs"] * 0.8:
         return []
@@ -689,6 +726,7 @@ def tier_b(row: dict[str, Any], t: dict[str, Any] = THRESHOLDS) -> list[str]:
         kinds.append(f"FACTCHECK {ev['factcheck_last']}")
     return [
         f"標記於 {since} 之後走過 {'、'.join(kinds)}；腳註 {m['fn_defs']}、字數 {m['cjk']}"
+        f"、專業引用分 {row['citation']['score']}"
     ]
 
 

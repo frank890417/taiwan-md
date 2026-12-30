@@ -32,8 +32,8 @@ rationale:
   where_it_hedges: '受益戶數與訂約面積採台灣省地政局統計經後續研究轉引的數字，44.5% 是占全省農戶的比例，31.4% 是占耕地總面積的比例，兩者分母不同。37.5% 的由來有二五減租與生產成本平分兩種算法，本文並列。立法院通過條例的確切日期各來源記載不一，本文只寫 1951 年立法、6 月 7 日公布。'
   whos_pushing_back: '官方成功敘事把減租寫成扶植自耕農與安定農村的起點，徐世榮等批判研究指出行政命令先行、戒嚴威嚇與地主財產權受限，廖彥豪與瞿宛文則提醒地主並非全盤弱勢，改革是兼顧地主的妥協。三種說法在本文並列具名。'
 translatedFrom: 'History/三七五減租.md'
-sourceCommitSha: 'c1912d438d'
-sourceContentHash: 'sha256:db79400482211c72'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:dde4e778c3da83db'
 sourceBodyHash: 'sha256:c96fb5d59893732e'
 translatedAt: '2026-12-14T09:23:59+08:00'
 ---
@@ -185,7 +185,7 @@ The next time you see a 375 lease registration application at a township office'
 
 [^3]: [Do you know what "375" Rent Reduction is?](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — Taipei City Government Land Administration Bureau "Land E-Museum" article (noting it was reprinted from a Longteng version of a technical high school textbook), explaining the 25% reduction method and pre-reform rent/lease conditions.
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Report from the Ministry of Foreign Affairs' English website _Taiwan Today_, August 28, 2009, regarding the 37.5% cost-splitting method, the two-year average harvest basis, and the nine phases of public land distribution from 1951 to 1975.
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Report from the Ministry of Foreign Affairs' English website _Taiwan Today_, August 28, 2009, regarding the 37.5% cost-splitting method, the two-year average harvest basis, and the nine phases of public land distribution from 1951 to 1975 ([archived](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [Land Reform that Accommodated Landlords: The Historical Process of Implementing Land-to-the-Tiller in Taiwan](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — Liao Yen-hao and Qu Wan-wen, _Taiwan Social Science Quarterly_ No. 98 (March 2015), pp. 69–145; the full PDF was originally on Qu Wan-wen's Academia Sinica personal webpage; this is an Internet Archive copy. Records the 1949 renewal rate of 44.5% of households, 74.7% of semi-independent farmers and tenants, standard harvest assessment, and implementation under quasi-war conditions.
 

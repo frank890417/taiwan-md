@@ -23,8 +23,8 @@ difficulty: 'beginner'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'History/台灣糖業鐵路.md'
-sourceCommitSha: '9f64c386b'
-sourceContentHash: 'sha256:e6b87ed9f332b973'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:08b160265491fdd0'
 sourceBodyHash: 'sha256:618dd92cacb51567'
 translatedAt: '2026-09-12T01:48:42+08:00'
 ---
@@ -117,7 +117,7 @@ Ainsi, ce que le _Wufenche_ mérite le plus de retenir, ce n'est pas sa lenteur,
 
 [^2]: [La Fondation nationale pour la culture et les arts : Garder le goût sucré de la culture — Entretien avec la Taïwan Sugar Corporation](https://anb.ncafroc.org.tw/story_detail?id=402888227887cfe90178ca7960a4008a) — Entretien avec les travailleurs du patrimoine culturel de la TSC, enregistrant les perspectives de terrain sur les près de 3 000 km de chemin de fer du sucre, le pic du transport de passagers en 1957-1958, la préservation technique et la transition touristique.
 
-[^3]: [Le portail des services de données culturelles : Le passé et le présent de l'industrie du sucre](https://opendata.culture.tw/frontsite/sugar) — Le Ministère de la Culture organise l'essor de l'industrie sucrière à Taïwan, la transformation industrielle, les chemins de fer des usines de sucre et les cas de réutilisation du patrimoine culturel, fournissant un contexte à long terme pour l'industrie.
+[^3]: [Le portail des services de données culturelles : Le passé et le présent de l'industrie du sucre](https://opendata.culture.tw/frontsite/sugar) — Le Ministère de la Culture organise l'essor de l'industrie sucrière à Taïwan, la transformation industrielle, les chemins de fer des usines de sucre et les cas de réutilisation du patrimoine culturel, fournissant un contexte à long terme pour l'industrie ([archive](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^4]: [Taïwan Sugar : L'histoire du Wufenche de l'usine de sucre de Soutou (2) — Les cinq grands parcs du chemin de fer du sucre : chapitre historique](https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1488&p=13388966&s=13388977) — Article spécialisé de la TSC distinguant les lignes de matières premières, les lignes commerciales et la ligne préparée parallèle nord-sud, expliquant la première voie de train de sucre en 1907 et la standardisation d'après-guerre.
 

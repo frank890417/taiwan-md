@@ -25,8 +25,8 @@ rationale:
   where_it_hedges: '日治與戰後糖業統計常依公司、年度與產量口徑不同，正文保留來源差異，不把單一公司敘述當成全時期唯一答案。'
   whos_pushing_back: '糖業帶來工業化與交通，也伴隨殖民資本、契作控制與勞動階序。文化保存若只留下甜味，便會漏掉生產者的工時、土地與生活。'
 translatedFrom: 'Economy/台灣糖業.md'
-sourceCommitSha: '92ecf85ea'
-sourceContentHash: 'sha256:df3537706e58c616'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:16c719456021860f'
 sourceBodyHash: 'sha256:8b037e5204101e2f'
 translatedAt: '2026-09-11T09:49:58+08:00'
 ---
@@ -177,12 +177,12 @@ Por lo tanto, lo que el tren de cinco centavos realmente transportaba nunca fue 
 
 - [Fábrica de Azúcar de Qiaozaitou](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [Cultura de las calles antiguas y distritos comerciales de Taiwán](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [Ministerio de Cultura <El pasado y el presente de la industria azucarera>](https://opendata.culture.tw/frontsite/sugar)
+- [Ministerio de Cultura <El pasado y el presente de la industria azucarera>](https://opendata.culture.tw/frontsite/sugar) ([archivado](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [Portal de Patrimonio Cultural Nacional <Fábrica de Azúcar de Qiaozaitou>](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## Referencias
 
-[^1]: [Ministerio de Cultura, Servicio de Datos Abiertos del Patrimonio Cultural <El pasado y el presente de la industria azucarera>](https://opendata.culture.tw/frontsite/sugar) — Recopila datos específicos sobre el patrimonio cultural de la industria azucarera, como la Estación del Tren de Cinco Centavos de la Fábrica de Azúcar de Xihu, el Puente Ferroviario de la Fábrica de Azúcar de Hulin y el Pueblo de Arte de la Fábrica de Azúcar de Qiaozaitou.
+[^1]: [Ministerio de Cultura, Servicio de Datos Abiertos del Patrimonio Cultural <El pasado y el presente de la industria azucarera>](https://opendata.culture.tw/frontsite/sugar) — Recopila datos específicos sobre el patrimonio cultural de la industria azucarera, como la Estación del Tren de Cinco Centavos de la Fábrica de Azúcar de Xihu, el Puente Ferroviario de la Fábrica de Azúcar de Hulin y el Pueblo de Arte de la Fábrica de Azúcar de Qiaozaitou ([archivado](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — Verifica específicamente la inauguración del ferrocarril azucarero en 1907, el trocho de 762 mm, las líneas comerciales y el contexto del transporte de pasajeros local.
 
