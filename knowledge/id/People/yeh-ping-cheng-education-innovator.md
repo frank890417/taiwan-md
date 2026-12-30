@@ -1,14 +1,14 @@
 ---
-title: 'Yeh Ping-cheng'
-description: 'Profesor Teknik Elektro Universitas Taiwan, menciptakan platform pembelajaran bergamifikasi PaGamO karena tidak puas dengan pendidikan mengepak, meraih penghargaan inovasi pendidikan global tahun 2014'
+title: 'Yeh Bing-cheng'
+description: 'Profesor Departemen Teknik Elektro NTU yang menciptakan platform pembelajaran gamifikasi PaGamO karena tidak puas dengan sistem pendidikan hafalan, memenangkan penghargaan inovasi pendidikan global pada tahun 2014.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Pendidikan',
-    'Kelas Terbalik',
+    'Flipped Classroom',
     'PaGamO',
-    'Pembelajaran Bergamifikasi',
+    'Pembelajaran Gamifikasi',
     'NTU',
     'Inovasi Pendidikan',
   ]
@@ -20,49 +20,50 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/葉丙成.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:340bb6abbf6b93a5'
-sourceBodyHash: 'sha256:f85ae58b5cc5815d'
-translatedAt: '2026-08-04T17:42:35+08:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:bb77011cb83fd260'
+sourceBodyHash: 'sha256:c6971609c3ac11e4'
+translatedAt: '2026-12-30T09:32:14+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Yeh Ping-cheng: Dari Kelas Probabilitas ke Revolusi Pendidikan Bergame
+# Yeh Bing-cheng: Dari Kelas Probabilitas Menuju Revolusi Pendidikan Berbasis Gim
 
-> **Ringkasan 30 detik:** Profesor Teknik Elektro Universitas Taiwan Yeh Ping-cheng, pada 2013 memimpin mahasiswa menciptakan PaGamO—sebuah permainan daring yang memungkinkan siswa "melatih pengetahuan mata pelajaran melalui memerangi monster dan menduduki wilayah". Pada 2014, PaGamO unggul di antara 1.500 proposal global, meraih Penghargaan Wharton-QS Reimagine Education. Kalimat yang paling sering dikutipnya: "Siswa bukan tidak suka belajar, mereka tidak suka belajar yang membosankan."[^1]
+> **Ringkasan 30 Detik:** Yeh Bing-cheng (葉丙成), profesor Departemen Teknik Elektro Universitas Nasional Taiwan (NTU), memimpin mahasiswanya untuk menciptakan PaGamO pada tahun 2013—sebuah gim daring yang memungkinkan siswa melatih pengetahuan akademik dengan cara "menyerang monster dan menaklukkan wilayah". Pada tahun 2014, dari 427 peserta dari 43 negara, PaGamO bersama PhET dari University of Colorado, Amerika Serikat, dinobatkan sebagai pemenang utama Wharton-QS Reimagine Education Award. Kalimatnya yang paling sering dikutip adalah: "Siswa bukannya tidak suka belajar, mereka hanya tidak suka pembelajaran yang membosankan."[^1]
 
-## Pemberontakan di Suatu Kelas Probabilitas
+## Pemberontakan di Kelas Probabilitas
 
-Tahun 2012, di kelas probabilitas Teknik Elektro Universitas Taiwan, sebuah insiden membuat Yeh Ping-cheng memutuskan untuk berbuat berbeda. Ia melihat mahasiswa berprestasi duduk di ruang kelas, namun tatapan mereka melayang ke luar jendela—mereka hafal rumus, tetapi tidak benar-benar memahami mengapa mereka perlu mempelajarinya. Pendidikan mengepak melatih "menjawab benar" dengan sangat baik, namun naluri "ingin tahu" perlahan padam.
+Pada tahun 2012, di sebuah kelas probabilitas di Departemen Teknik Elektro NTU, satu hal membuat Yeh Bing-cheng memutuskan untuk melakukan sesuatu yang berbeda. Ia melihat mahasiswa berprestasi duduk di ruang kelas, namun tatapan mereka kosong ke arah jendela—mereka ingat rumus-rumusnya, tetapi tidak benar-benar memahami mengapa mereka perlu mempelajarinya. Pendidikan model hafalan (spoon-feeding) melatih kemampuan "menjawab dengan benar" dengan sangat baik, namun naluri untuk "ingin tahu" justru perlahan padam.
 
-Ia memutuskan memulai dari kelas terbalik (Flipped Classroom): siswa menonton video di rumah untuk persiapan, waktu kelas disisihkan untuk diskusi dan pemecahan masalah. Hal ini pada saat itu dianggap tidak biasa di Taiwan, namun suasana kelasnya berubah nyata. Namun ia masih menginginkan lebih.
+Ia memutuskan untuk memulai dengan _Flipped Classroom_ (kelas terbalik): siswa menonton video materi di rumah sebagai persiapan, sementara waktu di kelas digunakan untuk diskusi dan penyelesaian soal. Pada saat itu, hal ini dianggap sebagai metode yang tidak lazim di Taiwan, namun atmosfer kelasnya berubah secara signifikan. Namun, ia menginginkan lebih dari itu.
 
-## PaGamO: Membungkus Buku Teks jadi Permainan
+## PaGamO: Membungkus Buku Teks Menjadi Gim
 
-Tahun 2013, Yeh Ping-cheng bersama mahasiswanya menciptakan PaGamO (diambil dari bahasa Taiwan "打 Game 學" — main Game sambil belajar). Logika desainnya sangat langsung: siswa suka main game video, karena game punya umpan balik instan, kompetisi, dan rasa pencapaian. Lalu mengapa tidak memindahkan mekanisme ini ke pembelajaran?
+Pada tahun 2013, Yeh Bing-cheng bersama mahasiswanya menciptakan PaGamO (diambil dari istilah bahasa Hokkien "ta̍k game ha̍k", yang berarti belajar melalui bermain gim). Logika desainnya sangat lugas: siswa menyukai gim karena adanya umpan balik instan, kompetisi, dan rasa pencapaian. Lantas, mengapa mekanisme ini tidak dibawa ke dalam pembelajaran?
 
-Di PaGamO, siswa menjawab soal untuk "menduduki" wilayah di peta virtual, bersaing dengan teman sekelas. Jawab benar = memperluas wilayah; jawab salah = diserang. Kulit permainan yang digamifikasi membungkus latihan mata pelajaran yang nyata. Demi menaklukkan kota dan tak ingin kalah, siswa sendiri mencari rumus.[^2]
+Di dalam PaGamO, siswa menjawab pertanyaan untuk "menaklukkan" wilayah di peta virtual, sambil berkompetisi satu sama lain. Menjawab dengan benar = memperluas wilayah; menjawab salah = wilayah diserang. Di balik cangkang gamifikasi tersebut terdapat latihan mata pelajaran yang sesungguhnya. Demi memenangkan penaklukan kota dan tidak ingin kalah, siswa akhirnya mencari rumus sendiri secara mandiri.[^2]
 
-Tahun 2014, PaGamO meraih juara pertama di Penghargaan Wharton-QS Reimagine Education, mengalahkan lebih dari 1.500 proposal inovasi pendidikan dari seluruh dunia. Penghargaan ini membuat inovasi pendidikan Taiwan pertama kali mendapat perhatian internasional.[^3]
+Pada tahun 2014, PaGamO bersama PhET dinobatkan sebagai pemenang utama dalam ajang perdana Wharton-QS Reimagine Education Award, berbagi hadiah sebesar NT$50.000 (setara dengan pembagian hadiah total US$50.000), yang dipilih dari 427 peserta dari 43 negara.[^3]
 
-Platform kemudian berkembang ke ribuan sekolah di seluruh Taiwan, dan masuk pasar pendidikan di Hong Kong, Singapura, dan lain-lain, mencakup mata pelajaran matematika, bahasa Inggris, pemrograman, dll.
+Platform ini kemudian berkembang ke ribuan sekolah di seluruh Taiwan dan merambah pasar pendidikan di Hong Kong, Singapura, dan wilayah lainnya, mencakup mata pelajaran seperti matematika, bahasa Inggris, pemrograman, dan lain-lain.
 
-## Dari Alat ke Medan Pertarungan Konsep
+## Dari Alat Menjadi Medan Perang Gagasan
 
-Yeh Ping-cheng tidak berhenti di lapisan alat. Ia lama menyuarakan pandangan di forum publik soal sistem perguruan tinggi, pendidikan literasi, pembelajaran digital, juga menerbitkan beberapa buku pendidikan, mengumpulkan banyak pengikut di media sosial.
+Yeh Bing-cheng tidak berhenti pada level alat saja. Ia secara konsisten menyuarakan pendapatnya di forum publik mengenai sistem seleksi masuk perguruan tinggi, pendidikan berbasis kompetensi (literasi), dan pembelajaran digital. Ia juga telah menerbitkan banyak buku tentang pendidikan dan mengumpulkan banyak pengikut di media sosial.
 
-Gagasan intinya tak berubah: pendidikan Taiwan melatih kemampuan siswa "menjawab soal dengan benar", tapi tidak menumbuhkan kemampuan "mengajukan pertanyaan baik" dan "memecahkan masalah nyata". Ia berpendapat, di era AI yang cepat mengambil alih "hafal dan hitung", sekolah Taiwan masih menguji kemampuan yang paling mudah digantikan. Kritikan ini bukan tuduhan ke guru, tapi pertanyaan ke desain sistem secara keseluruhan.
+Argumen intinya tetap tidak berubah: pendidikan di Taiwan melatih kemampuan siswa untuk "menjawab soal dengan benar", tetapi gagal membina kemampuan untuk "mengajukan pertanyaan yang baik" dan "menyelesaikan masalah nyata". Ia berpendapat bahwa di era di mana AI dengan cepat mengambil alih tugas "memori dan kalkulasi", sekolah-sekolah di Taiwan masih menguji kemampuan yang paling mudah digantikan. Kritik ini bukanlah tuduhan terhadap guru, melainkan keraguan terhadap desain sistem secara keseluruhan.
 
 **Bacaan Lanjutan**:
 
-- [Huang Kuo-chen](/id/people/huang-kuo-chen) — Inovator pendidikan lain yang mendorong pendidikan literasi membaca di Taiwan
-- [Lu Kuan-wei](/id/people/lu-guan-wei-junyiacademy-founder) — Ketua Yayasan Platform Pendidikan Merata, meninggalkan kedokteran untuk mengajar, membangun versi Taiwan Khan Academy
-- [Yen Chang-shou](/id/people/stanley-yen) — Dari industri pariwisata beralih ke pendidikan pedalaman sebagai pengusaha sosial
-- [Audrey Tang](/id/people/audrey-tang) — Titik temu tata kelola digital dan inovasi pendidikan
+- [Huang Kuo-chen](/id/people/huang-kuo-chen) — Inovator pendidikan lainnya yang mendorong pendidikan literasi membaca di Taiwan
+- [Lu Kuan-wei](/id/people/lu-guan-wei-junyiacademy-founder) — Ketua Junyi Education Platform, meninggalkan profesi medis untuk mengajar dan membangun "Khan Academy versi Taiwan"
+- [Yen Chang-shou](/id/people/stanley-yen) — Wirausahawan sosial yang beralih dari industri pariwisata ke pendidikan di daerah terpencil
+- [Tang Feng](/id/people/audrey-tang) — Titik temu antara tata kelola digital dan inovasi pendidikan
 
 ## Referensi
 
-[^1]: Yeh Ping-cheng berulang kali mengutip kalimat ini di berbagai pidato publik dan wawancara media, termasuk TEDx Taipei 2014 dan rubrik pendidikan _Tianxia Magazine_. Teks asli lihat liputan masing-masing media.
+[^1]: Yeh Bing-cheng berulang kali mengutip kalimat ini dalam berbagai pidato publik dan wawancara media, termasuk TEDx Taipei 2014 dan topik khusus pendidikan di majalah _天下雜誌_ (CommonWealth Magazine). Teks asli dapat ditemukan dalam berbagai laporan media.
 
-[^2]: [Perkenalan Resmi PaGamO](https://www.pagamo.com/) — Penjelasan mekanisme game PaGamO
+[^2]: [Pengenalan Resmi PaGamO](https://www.pagamo.com/) — Penjelasan mekanisme gim PaGamO
 
-[^3]: [Penghargaan Wharton-QS Reimagine Education 2014](https://www.reimagine-education.com/) — Penghargaan inovasi pendidikan global, tiap tahun memilih proposal inovasi pengajaran paling terobosan; PaGamO pada 2014 meraih juara pertama kategori "Pembelajaran Bergamifikasi Terbaik"
+[^3]: [Knowledge at Wharton: A Glimpse of the Future: The ‘Oscars of Innovation in Higher Education’](https://knowledge.wharton.upenn.edu/article/glimpse-future-oscars-innovation-higher-education/) — Laporan Wharton School mengenai penghargaan perdana: 427 peserta dari 43 negara, PaGamO dan PhET berbagi gelar pemenang utama serta membagi hadiah US$50.000
