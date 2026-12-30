@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T19:25:42+08:00",
-    "zhCommitHead": "f7b117028e",
+    "lastUpdated": "2026-12-30T20:02:57+08:00",
+    "zhCommitHead": "98d06faef9",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -21,34 +21,34 @@
     "summary": {
       "en": {
         "total_zh": 1562,
-        "fresh": 1063,
-        "stale": 263,
+        "fresh": 1064,
+        "stale": 262,
         "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1562,
-        "fresh": 1049,
+        "fresh": 1050,
         "stale": 266,
         "metadata_stale": 38,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1562,
-        "fresh": 1044,
+        "fresh": 1045,
         "stale": 270,
         "metadata_stale": 34,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "es": {
         "total_zh": 1562,
-        "fresh": 1033,
+        "fresh": 1034,
         "stale": 281,
         "metadata_stale": 30,
-        "missing": 218,
+        "missing": 217,
         "orphan": 0
       },
       "fr": {
@@ -54156,8 +54156,8 @@
           "sourceContentHash": "sha256:a80e761658c408a3",
           "sourceBodyHash": "sha256:9cfb30cd55a9850d",
           "translatedAt": "2026-12-30T09:42:24.577945+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "98d06fae",
+          "translationLastModified": "2026-12-30T19:25:43+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 62841,
@@ -89812,21 +89812,19 @@
         "en": {
           "path": "en/Society/kuma-academy-civil-defense-school.md",
           "translatedFrom": "Society/黑熊學院.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f79e860b49a16b41",
-          "sourceBodyHash": "sha256:dd6e524ad9f23527",
-          "translatedAt": "2026-06-22T00:40:58+08:00",
+          "sourceCommitSha": "b34d32e6f2",
+          "sourceContentHash": "sha256:c1799647bb903291",
+          "sourceBodyHash": "sha256:d33f4da214503945",
+          "translatedAt": "2026-12-30T11:27:42.124580+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 34,
-          "bytes": 52386,
+          "bytes": 52922,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/kuma-academy-civil-defense-school.md",
@@ -95923,13 +95921,55 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/taiwan-polarizing-issues-real-questions.md",
+          "translatedFrom": "Society/對立議題的真問題.md",
+          "sourceCommitSha": "6217b79ae4",
+          "sourceContentHash": "sha256:ad7e16fa9ee32d22",
+          "sourceBodyHash": "sha256:ec3b479bab5aa1d6",
+          "translatedAt": "2026-12-30T11:28:03.792421+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 70692,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwan-polarizing-issues-real-questions.md",
+          "translatedFrom": "Society/對立議題的真問題.md",
+          "sourceCommitSha": "6217b79ae4",
+          "sourceContentHash": "sha256:ad7e16fa9ee32d22",
+          "sourceBodyHash": "sha256:ec3b479bab5aa1d6",
+          "translatedAt": "2026-12-30T11:39:04.207019+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 66657,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/taiwan-polarizing-issues-real-questions.md",
+          "translatedFrom": "Society/對立議題的真問題.md",
+          "sourceCommitSha": "6217b79ae4",
+          "sourceContentHash": "sha256:ad7e16fa9ee32d22",
+          "sourceBodyHash": "sha256:ec3b479bab5aa1d6",
+          "translatedAt": "2026-12-30T11:50:57.448795+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 75075,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
