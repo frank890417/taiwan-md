@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T02:03:12+08:00",
-    "zhCommitHead": "8792636344",
+    "lastUpdated": "2026-12-31T02:38:19+08:00",
+    "zhCommitHead": "1349fcccd9",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -21,26 +21,26 @@
     "summary": {
       "en": {
         "total_zh": 1562,
-        "fresh": 1063,
-        "stale": 263,
+        "fresh": 1064,
+        "stale": 262,
         "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1562,
-        "fresh": 1051,
+        "fresh": 1052,
         "stale": 267,
         "metadata_stale": 38,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1562,
-        "fresh": 1045,
+        "fresh": 1046,
         "stale": 271,
         "metadata_stale": 34,
-        "missing": 212,
+        "missing": 211,
         "orphan": 0
       },
       "es": {
@@ -101,18 +101,18 @@
       },
       "ru": {
         "total_zh": 1562,
-        "fresh": 1033,
+        "fresh": 1034,
         "stale": 288,
         "metadata_stale": 28,
-        "missing": 213,
+        "missing": 212,
         "orphan": 0
       },
       "de": {
         "total_zh": 1562,
-        "fresh": 995,
+        "fresh": 996,
         "stale": 291,
         "metadata_stale": 60,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "th": {
@@ -76217,21 +76217,19 @@
         "en": {
           "path": "en/Society/taiwan-grid-resilience.md",
           "translatedFrom": "Society/電網韌性.md",
-          "sourceCommitSha": "8bbc79579",
-          "sourceContentHash": "sha256:52b4e137a0d1dffc",
-          "sourceBodyHash": "sha256:c1f8a1d7abba6456",
-          "translatedAt": "2026-11-03T00:29:48+08:00",
+          "sourceCommitSha": "b34d32e6f2",
+          "sourceContentHash": "sha256:23f0857124ec46cb",
+          "sourceBodyHash": "sha256:72b984e45939e00e",
+          "translatedAt": "2026-12-30T19:26:23+08:00",
           "translationLastCommit": "41a7fd98",
           "translationLastModified": "2026-12-12T14:49:27+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 31205,
+          "bytes": 31487,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-grid-resilience.md",
@@ -100625,8 +100623,8 @@
           "sourceContentHash": "sha256:6f95aa11607ce271",
           "sourceBodyHash": "sha256:424e8f5c3c2fdfd7",
           "translatedAt": "2026-12-30T19:26:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1349fccc",
+          "translationLastModified": "2026-12-31T02:03:12+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 63669,
@@ -100702,10 +100700,38 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/prc-cognitive-warfare-narrative-index.md",
+          "translatedFrom": "Society/中國對台認知戰敘事索引.md",
+          "sourceCommitSha": "b1b674832b",
+          "sourceContentHash": "sha256:6f95aa11607ce271",
+          "sourceBodyHash": "sha256:424e8f5c3c2fdfd7",
+          "translatedAt": "2026-12-30T19:27:01+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 83957,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/prc-cognitive-warfare-narrative-index.md",
+          "translatedFrom": "Society/中國對台認知戰敘事索引.md",
+          "sourceCommitSha": "b1b674832b",
+          "sourceContentHash": "sha256:6f95aa11607ce271",
+          "sourceBodyHash": "sha256:424e8f5c3c2fdfd7",
+          "translatedAt": "2026-12-30T19:27:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 59057,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -105953,10 +105979,38 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/civil-defense-and-community-cooperation.md",
+          "translatedFrom": "Society/民防與社區協作.md",
+          "sourceCommitSha": "ca48073370",
+          "sourceContentHash": "sha256:52d1286a1b578d22",
+          "sourceBodyHash": "sha256:873425014b0d8deb",
+          "translatedAt": "2026-12-30T19:26:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 27,
+          "bytes": 53840,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/civil-defense-and-community-cooperation.md",
+          "translatedFrom": "Society/民防與社區協作.md",
+          "sourceCommitSha": "ca48073370",
+          "sourceContentHash": "sha256:52d1286a1b578d22",
+          "sourceBodyHash": "sha256:873425014b0d8deb",
+          "translatedAt": "2026-12-30T19:26:31+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 27,
+          "bytes": 50776,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
