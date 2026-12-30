@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T08:10:39+08:00",
-    "zhCommitHead": "6c1c5bea45",
+    "lastUpdated": "2026-12-30T08:19:18+08:00",
+    "zhCommitHead": "dbaf073285",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -21,26 +21,26 @@
     "summary": {
       "en": {
         "total_zh": 1548,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 266,
         "metadata_stale": 30,
-        "missing": 210,
+        "missing": 209,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1548,
-        "fresh": 1041,
-        "stale": 267,
+        "fresh": 1042,
+        "stale": 266,
         "metadata_stale": 39,
         "missing": 201,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1548,
-        "fresh": 1040,
+        "fresh": 1041,
         "stale": 271,
         "metadata_stale": 33,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "es": {
@@ -49568,13 +49568,41 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:20:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 18343,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:20:50+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 19201,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Art/immersive-exhibitions-and-projection.md",
@@ -67857,19 +67885,19 @@
         "ja": {
           "path": "ja/Lifestyle/beyblade-in-taiwan.md",
           "translatedFrom": "Lifestyle/戰鬥陀螺.md",
-          "sourceCommitSha": "a63cd7340",
-          "sourceContentHash": "sha256:91aa52253afb126e",
-          "sourceBodyHash": "sha256:2c69a76b1198a9c8",
-          "translatedAt": "2026-11-03T19:41:24+08:00",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:86c109f85b4f07f3",
+          "sourceBodyHash": "sha256:88f9305930424833",
+          "translatedAt": "2026-12-29T18:20:45+08:00",
           "translationLastCommit": "194dc375",
           "translationLastModified": "2026-11-03T19:54:56+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 20206,
+          "footnoteDefs": 12,
+          "bytes": 23909,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Lifestyle/beyblade-in-taiwan.md",
@@ -97439,8 +97467,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:21:07+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dbaf0732",
+          "translationLastModified": "2026-12-30T08:10:40+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 33159,
@@ -294959,8 +294987,8 @@
           "sourceContentHash": "sha256:e76245cd29f29e63",
           "sourceBodyHash": "sha256:e7324a0e98d85835",
           "translatedAt": "2026-12-29T22:29:53.294184+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dbaf0732",
+          "translationLastModified": "2026-12-30T08:10:40+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 50364,
