@@ -52,6 +52,7 @@ main 的 CI 全綠。上一班指名的三項上線覆核完成：〈魔法阿�
 - [ ] pending（收件：哲宇）`OBSERVER-QUEUE #181（待決）`、`#179（待決）`、`#180（待決）`、`#95（待決，已到期，動作是公開發佈）`
 - [ ] pending（收件：哲宇）PR #2894、#2902；孢子圖是否比照分享圖放寬授權判斷
 - [ ] pending（收件：twmd-maintainer-daily）今早維護班那份紀錄的 §Handoff 九條（除本班做掉的〈艋舺〉）與未落地的 LESSONS
+- [ ] pending（收件：twmd-maintainer-daily）營運機上 `reports/maintainer-2026-12-28/`、`-29/`、`-30/` 的審核報告仍未追蹤，維護班紀錄引用的就是它們；本班沒代存
 - [ ] pending（收件：twmd-maintainer-daily）`src/data/corrections.json` 還沒收芭樂詞源更正（#2963–#2965）
 - [ ] pending（收件：twmd-terminology-trends-monthly）`OBSERVER-QUEUE #143（待決，已到期）`
 - [ ] pending（收件：網站工程）`/resilience/` 未登記進 `/topics/`、十五篇未回連中英總頁
