@@ -2,11 +2,6 @@
 title: 'PaGamO：答對一題攻下一格地，孩子為領土回來做題'
 description: '期中考前的教室裡，孩子盯著平板喊著領土快被攻下，手上答的卻是數學與國語題。2013 年台大機率課的線上遊戲，2014 年成立幫你優、拿下 43 國 427 隊的教學創新大獎，2024 年公司稱國中小註冊用戶超過 233 萬。免費題庫把人帶進來，付費素養課程與縣市採購把平台留下來，遊戲動機能不能換成學習成效，始終是這張地圖上最難守的一格。'
 date: 2026-12-30
-image: '/article-images/society/pagamo-cover-tablet-classroom.webp'
-imageAlt: '學生在教室用平板電腦上數學課的示意圖'
-imageCredit: 'Aigner Ronja, Kohlmeier Michelle / Wikimedia Commons'
-imageLicense: 'CC0 1.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Tabletunterricht_07.jpg'
 category: 'Society'
 tags: ['PaGamO', '幫你優', '葉丙成', '遊戲化學習', '素養品學堂', '數位學習']
 subcategory: '教育'
@@ -25,6 +20,8 @@ rationale:
 ---
 
 # PaGamO：答對一題攻下一格地，孩子為領土回來做題
+
+<!-- 圖片待放（封面）：圖檔 public/article-images/society/pagamo-cover-tablet-classroom.webp；frontmatter image: '/article-images/society/pagamo-cover-tablet-classroom.webp'；imageAlt: '學生在教室用平板電腦上數學課的示意圖'；imageCredit: 'Aigner Ronja, Kohlmeier Michelle / Wikimedia Commons'；imageLicense: 'CC0 1.0'；imageSource: 'https://commons.wikimedia.org/wiki/File:Tabletunterricht_07.jpg'；放入時補回 frontmatter 五欄，來源見文末「圖片來源」 -->
 
 > **30 秒概覽：**PaGamO 是台灣團隊開發的多人線上遊戲化學習平台，名字取台語「打 Game 學」的諧音。學生註冊後領到一塊領土，答對題目擴張領土，答錯或被攻擊就可能失去土地。2013 年從台大機率課的線上課程出發，2014 年成立幫你優公司，同年在華頓商學院與 QS 合辦的首屆 Reimagine Education 大獎中，從 43 國 427 個參賽單位裡與美國科羅拉多大學的 PhET 並列總冠軍。免費學科題庫讓它進入大量國中小教室，付費的素養品學堂、英語素養與縣市採購則是它留下來的方式。[^1][^2]
 
@@ -60,8 +57,7 @@ rationale:
 
 ## 機率課裡長出來的地圖
 
-![國立臺灣大學總圖書館外觀](/article-images/society/pagamo-ntu-library.webp)
-_國立臺灣大學總圖書館，2006 年攝影，PaGamO 從台大機率課的線上課程長出來。Photo: peellden / Wikimedia Commons, CC BY-SA 3.0_
+<!-- 圖片待放：圖檔 public/article-images/society/pagamo-ntu-library.webp；alt：國立臺灣大學總圖書館外觀；圖說：_國立臺灣大學總圖書館，2006 年攝影，PaGamO 從台大機率課的線上課程長出來。Photo: peellden / Wikimedia Commons, CC BY-SA 3.0_；預定位置：本註釋處（「機率課裡長出來的地圖」節）；放入時改回 ![國立臺灣大學總圖書館外觀](/article-images/society/pagamo-ntu-library.webp) 並在下一行放圖說，來源見文末「圖片來源」 -->
 
 故事的起點在一堂大學機率課。葉丙成帶領台大電機、資訊系學生，把多人線上競技遊戲放進 Coursera 的華語線上課程，讓學生在遊戲裡解機率題，2013 年教師節上線。[^1]
 
@@ -91,8 +87,7 @@ _國立臺灣大學總圖書館，2006 年攝影，PaGamO 從台大機率課的�
 
 ## 素養任務派進花蓮的教室
 
-![學生在學校使用電腦的示意圖](/article-images/society/pagamo-students-computer.webp)
-_學生使用學校電腦示意圖，2024 年攝影，不是 PaGamO 教室實景。Photo: Bright Kwame Ayisi / Wikimedia Commons, CC0 1.0_
+<!-- 圖片待放：圖檔 public/article-images/society/pagamo-students-computer.webp；alt：學生在學校使用電腦的示意圖；圖說：_學生使用學校電腦示意圖，2024 年攝影，不是 PaGamO 教室實景。Photo: Bright Kwame Ayisi / Wikimedia Commons, CC0 1.0_；預定位置：本註釋處（「素養任務派進花蓮的教室」節）；放入時改回 ![學生在學校使用電腦的示意圖](/article-images/society/pagamo-students-computer.webp) 並在下一行放圖說，來源見文末「圖片來源」 -->
 
 平台進入縣市教育體系，靠的是 108 課綱之後的素養題。幫你優的素養教學團隊在給學校的服務說明裡寫，2019 年推出素養學習服務，2022 年「生生用平板」數位內容採購案中，全台 11 個縣市大規模導入、超過 100 間學校個別採購，服務約 900 所學校、近 22 萬名學生，這是公司自己的口徑。[^13]
 
@@ -159,8 +154,7 @@ _學生使用學校電腦示意圖，2024 年攝影，不是 PaGamO 教室實景
 
 ## 動機先到，成績未必跟上
 
-![孩子在家使用筆記型電腦的示意圖](/article-images/society/pagamo-child-laptop.webp)
-_孩子在家用電腦示意圖，2020 年攝影，螢幕時間與學習成效的討論常在家長這一端相遇。Photo: Nenad Stojković / Wikimedia Commons, CC BY 2.0_
+<!-- 圖片待放：圖檔 public/article-images/society/pagamo-child-laptop.webp；alt：孩子在家使用筆記型電腦的示意圖；圖說：_孩子在家用電腦示意圖，2020 年攝影，螢幕時間與學習成效的討論常在家長這一端相遇。Photo: Nenad Stojković / Wikimedia Commons, CC BY 2.0_；預定位置：本註釋處（「動機先到，成績未必跟上」節）；放入時改回 ![孩子在家使用筆記型電腦的示意圖](/article-images/society/pagamo-child-laptop.webp) 並在下一行放圖說，來源見文末「圖片來源」 -->
 
 成效證據要分兩邊讀。公司頁面宣稱課程能顯著提升學業成績與專注力，獨立研究給的答案比較節制，而且多半是小樣本。[^16]
 
@@ -217,6 +211,8 @@ _孩子在家用電腦示意圖，2020 年攝影，螢幕時間與學習成效�
 創辦人進出政府，沒有改變教室裡的地圖。孩子答對一題，領土還是多一格，答錯還是可能被攻下。PaGamO 留給台灣教育的問題，從 2013 年那堂機率課多年來都沒有換過，遊戲動機把孩子帶回題目前面之後，學習成效要由誰、用什麼證據來守。[^1]
 
 ## 圖片來源
+
+以下圖片尚未放入正文，授權已逐一查證，預定位置與圖檔路徑標在正文註釋裡，正式放圖時依 repo 慣例補上圖檔、圖說與封面欄位。
 
 - 封面平板教室示意圖（Aigner Ronja, Kohlmeier Michelle，CC0 1.0）：[Tabletunterricht 07.jpg](https://commons.wikimedia.org/wiki/File:Tabletunterricht_07.jpg)
 - 國立臺灣大學總圖書館（peellden，CC BY-SA 3.0）：[National Taiwan University Library 20060802.jpg](https://commons.wikimedia.org/wiki/File:National_Taiwan_University_Library_20060802.jpg)
