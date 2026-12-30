@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T19:12:35+08:00",
-    "zhCommitHead": "fa1c5de648",
+    "lastUpdated": "2026-12-30T19:25:42+08:00",
+    "zhCommitHead": "f7b117028e",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -109,10 +109,10 @@
       },
       "de": {
         "total_zh": 1562,
-        "fresh": 993,
+        "fresh": 994,
         "stale": 290,
         "metadata_stale": 60,
-        "missing": 219,
+        "missing": 218,
         "orphan": 0
       },
       "th": {
@@ -54122,8 +54122,8 @@
           "sourceContentHash": "sha256:a80e761658c408a3",
           "sourceBodyHash": "sha256:9cfb30cd55a9850d",
           "translatedAt": "2026-12-30T09:20:46.049944+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f7b11702",
+          "translationLastModified": "2026-12-30T19:12:36+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 58293,
@@ -54289,7 +54289,21 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Art/grandma-and-her-ghosts.md",
+          "translatedFrom": "Art/魔法阿媽.md",
+          "sourceCommitSha": "25d734f1d8",
+          "sourceContentHash": "sha256:a80e761658c408a3",
+          "sourceBodyHash": "sha256:9cfb30cd55a9850d",
+          "translatedAt": "2026-12-30T11:13:05.749197+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 30,
+          "bytes": 63809,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
