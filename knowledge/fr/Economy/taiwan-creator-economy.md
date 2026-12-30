@@ -20,10 +20,11 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: 'd828e6e640'
-sourceContentHash: 'sha256:ef80e83dbdeec772'
-sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-12-17T03:31:16.266196+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:842f7d3a7dac633a'
+sourceBodyHash: 'sha256:c8e5350dcd82e6ee'
+translatedAt: '2026-12-30T08:35:10.557871+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # L'animation sous-traitée à Taïwan
@@ -38,21 +39,21 @@ translatedAt: '2026-12-17T03:31:16.266196+00:00'
 
 ## Comprendre en 5 minutes
 
-### Origines : les débuts en 1978 du « Disney de l'Orient »
+### Origines : le « Disney de l'Orient » lancé en 1978
 
-En 1978, Wang Chung-yüan et d'autres fondent le Cuckoos' Nest Studio (renommé plus tard Hong Guang Cartoon Company), qui collabore avec l'américain Hanna-Barbera, devenant ainsi la première base professionnelle d'externalisation d'animation de Taïwan[^1]. Au début, l'entreprise ne compte que 50 personnes, mais s'étend rapidement à plus de 300, attirant les talents des studios vétérans comme Yingren Cartoon et CTS Cartoon. La main-d'œuvre abondante et techniquement solide de Taïwan, couplée au soutien initial du gouvernement, permet à Hong Guang de devenir rapidement le choix privilégié pour l'externalisation internationale[^2].
+En 1978, Wang Chung-yuan et d'autres fondent le Cuckoos' Nest Studio (rebaptisé plus tard Wang Film Productions), qui collabore avec la société américaine Hanna-Barbera pour devenir la première base professionnelle de sous-traitance d'animation à Taïwan[^1]. Partant de seulement 50 employés, l'entreprise s'est rapidement développée pour compter plus de 300 personnes, attirant les talents des studios pionniers tels que Yingren Cartoon ou TTV Cartoon. La main-d'œuvre abondante de Taïwan, une technique solide et le soutien initial du gouvernement ont permis à Wang Film Productions de devenir rapidement le premier choix pour la sous-traitance internationale[^2].
 
-### Âge d'or : la main de Taïwan derrière les classiques d'Hollywood
+### L'âge d'or : la main taïwanaise derrière les classiques d'Hollywood
 
-Les années 1980-1990 marquent l'apogée de la sous-traitance d'animation à Taïwan. Hong Guang signe des contrats avec Disney, Warner Bros. et Walt Disney, prenant en charge les étapes de dessin original, de mise en couleur et de décors pour des classiques tels que 《La Petite Sirène》, 《Aladdin》, 《Le Roi Lion》, 《Mulan》 et 《Tarzan》[^3][^4]. Une seule entreprise arrive à absorber environ un tiers de la valeur mondiale de la sous-traitance d'animation, ce qui vaut aux médias de la surnommer « Disney de l'Orient »[^5][^6]. Parallèlement, elle assure aussi la sous-traitance d'animation japonaise, posant les bases de l'expertise taïwanaise en dessin 2D à la main.
+Les années 1980 et 1990 ont marqué l'apogée de la sous-traitance d'animation à Taïwan. Wang Film Productions a signé des contrats avec Disney et Warner Bros., prenant en charge des étapes cruciales telles que l'animation clé (_key animation_), la mise en couleur et les décors pour des classiques tels que 《La Petite Sirène》, 《Aladdin》, 《Le Roi Lion》, 《Mulan》 ou encore 《Tarzan》[^3][^4]. Une seule entreprise a par le passé assuré environ un tiers de la valeur de la production mondiale d'animation sous-traitée, ce qui lui a valu d'être surnommée le « Disney de l'Orient »[^5][^6]. Parallèlement, elle a également accepté des contrats de sous-traitance pour l'animation japonaise, jetant ainsi les bases de l'expertise taïwanaise en animation 2D dessinée à la main.
 
-### Défis de la transformation : une rupture sous la vague numérique
+### Défis de la transition : la fracture face à la vague numérique
 
-Après 2000, l'essor de la 3D/CG et des coûts de main-d'œuvre plus bas en Chine entraînent une chute drastique des commandes traditionnelles de sous-traitance 2D. L'industrie taïwanaise connaît alors une rupture de talents et un rétrécissement de ses capacités. Mais la crise force aussi la reconversion : de nombreux dessinateurs se tournent vers la création originale locale (comme 《Magic Ah Ma》 en 1998) et la collaboration avec l'animation japonaise[^7][^8].
+Après l'an 2000, avec l'essor des technologies 3D/CG et des coûts de main-d'œuvre plus bas en Chine, les commandes de sous-traitance 2D traditionnelle ont considérablement diminué. L'industrie taïwanaise a alors connu une période de pénurie de talents et de contraction de sa capacité de production. Cependant, cette crise a forcé une transformation : de nombreux dessinateurs se sont tournés vers la création originale locale (un exemple précoce est le film [《Mofa Ama》](/art/魔法阿媽) en 1998, qui avait fait appel à des dessinateurs issus de Wang Film Productions pour travailler en urgence avec une société d'animation coréenne) ainsi qu'à la collaboration avec l'animation japonaise[^7][^8].
 
-### Renaissance contemporaine : le talent du dessin original revient sur la scène internationale
+### Renaissance contemporaine : le retour de l'expertise de l'animation clé sur la scène internationale
 
-Aujourd'hui, les dessinateurs taïwanais sont actifs sur les étapes de dessin original d'animations japonaises telles que 《L'Attaque des Titans》, 《One Piece》, 《Demon Slayer》. Les studios de la nouvelle génération comme R. Animation collaborent déjà avec TMS Entertainment et Toei Animation, et ont même implanté des antennes à Tokyo[^9]. Les équipes créées en 2024 comme Erzhi Studio attirent davantage l'attention de l'industrie japonaise, montrant que Taïwan passe de la « sous-traitance pure » à une « participation approfondie » et à une « sortie en création originale ».
+Aujourd'hui, les dessinateurs taïwanais sont très actifs dans les étapes d'animation clé de productions japonaises telles que 《L'Attaque des Titans》, 《One Piece》 ou 《Demon Slayer》. De nouveaux studios de la nouvelle génération, comme R. Animation, collaborent déjà avec TMS Entertainment et Toei Animation, et disposent de points de présence à Tokyo[^9]. Des équipes comme Erzhi She, fondées en 2024, attirent davantage l'attention de l'industrie japonaise, démontrant que Taïwan passe d'une phase de « pure sous-traitance » à une phase de « participation approfondie » et d'« exportation de créations originales ».
 
 ## Ressources complètes et approfondies
 
@@ -70,13 +71,17 @@ La sous-traitance d'animation à Taïwan n'est pas seulement une histoire écono
 
 ---
 
-## Réflexions approfondies
+## Réflexion approfondie
 
 ### Questions de discussion
 
-1. Si Taïwan n'avait pas choisi la voie de la « sous-traitance » à l'époque, mais s'était lancé directement dans la création originale, où en serait l'industrie de l'animation aujourd'hui ?
-2. Face au choc de l'animation générée par l'IA, comment les dessinateurs taïwanais peuvent-ils maintenir leur avantage concurrentiel grâce à la « chaleur humaniste » et à « l'âme du dessin à la main » ?
-3. Comment le gouvernement et l'industrie doivent-ils unir leurs forces pour que la nouvelle génération de talents ne se contente pas de la sous-traitance, mais porte les histoires de Taïwan sur la scène mondiale ?
+1. Si Taïwan n'avait pas choisi la voie de la « sous-traitance » à l'époque, mais s'était directement concentrée sur le développement de contenus originaux, à quel stade en serait aujourd'hui son industrie de l'animation ?
+2. Face à l'impact de l'animation générée par l'IA, comment les dessinateurs taïwanais peuvent-ils maintenir leur avantage concurrentiel grâce à la « chaleur humaine » et à « l'âme du dessin fait main » ?
+3. Comment le gouvernement et l'industrie devraient-ils collaborer pour que la nouvelle génération de talents ne se contente pas de l'externalisation, mais puisse propulser les récits taïwanais sur la scène mondiale ?
+
+**Lectures complémentaires** :
+
+- [Magic Ma](/art/魔法阿媽) — L'un des rares longs métrages d'animation originaux de l'ère de la sous-traitance : une production impliquant des dessinateurs issus de Hong Guang et le studio coréen Plus One, avec un cycle de production d'un an.
 
 ## Références
 

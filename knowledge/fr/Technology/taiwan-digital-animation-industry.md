@@ -18,10 +18,11 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:692543a60baf3299'
-sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-12-25T05:31:22+08:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:f6324a85aa4b5090'
+sourceBodyHash: 'sha256:b0b5fc9ce99ff0ca'
+translatedAt: '2026-12-30T08:11:23.517389+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # L'industrie de l'image numérique et de l'animation à Taïwan
@@ -55,39 +56,41 @@ Outre Wang Film, plusieurs autres sociétés de sous-traitance étaient actives 
 
 Ces entreprises ont collectivement porté le titre de « **royaume de l'animation par sous-traitance** » et ont formé la première génération de professionnels taïwanais du secteur. Toutefois, le destin de ce modèle était prévisible : la technique restait entre leurs mains, mais la marque et la propriété intellectuelle (IP) appartenaient toujours à autrui.
 
-## Transition et tentatives de création originale (années 1990-2010)
+## Transition et tentatives d'originalité (années 1990-2010)
 
-### _Grandma and Her Ghosts_ : Un jalon pour l'animation taïwanaise
+### 《魔法阿媽》 : Un jalon de l'animation taïwanaise
 
-Sorti en 1998, **_Grandma and Her Ghosts_** (_魔法阿媽_) est l'une des œuvres les plus importantes de l'animation originale taïwanaise.
+Sorti en 1998, 《[**魔法阿媽**](/art/魔法阿媽)》 (_Grandma and Her Ghosts_) est l'une des œuvres les plus importantes de l'animation originale à Taïwan.
 
-- **Réalisateur/Producteur** : Wang Hsiao-ti (王小棣)
-- **Studio de production** : Inao Film Studio (稻田電影工作室)
+- **Réalisateur** : Wang Hsiao-ti
+- **Scénario/Producteur** : Huang Li-ming
+- **Société de production** : Tao-tien Film Studio
 - **Genre** : Long métrage d'animation 2D dessiné à la main
-- Basé sur les croyances populaires taïwanaises et le septième mois lunaire, le film raconte l'histoire du petit garçon Dou-dou et de sa grand-mère.
-- Nommé au **Golden Horse Award pour le meilleur film d'animation** en 1998.
-- Lauréat du prix du **Meilleur film de l'année aux Taipei Film Awards** en 1998.
-- Prix spécial de l'animation au Festival international du film pour enfants de Chicago en 1999.
-- Réédition en 4K après une restauration numérique financée par crowdfunding en 2021, suscitant un large écho.
+- Basé sur les croyances populaires taïwanaises et le septième mois lunaire, le film raconte l'histoire du petit garçon Dou-dou et de sa grand-mère (_A-ma_).
+- Nommé au **Golden Horse Award du meilleur film d'animation** lors de la 35e édition en 1998 (la catégorie était absente cette année-là).
+- Lauréat du prix du **Meilleur film de l'année au Taipei Film Festival**.
+- Prix de l'animation au Chicago International Children's Film Festival en 1999.
+- Restauré en numérique 4K par le Taiwan Film and Audiovisual Institute, puis ressorti en salles en novembre 2021.
+- La suite, 《魔法阿媽2：在很遠的地方找到你》, a lancé un financement participatif en 2024 et a été sélectionnée pour le Festival international du film de Rotterdam en 2027.
 
-_Grandma and Her Ghosts_ a prouvé que Taïwan était capable de produire des animations originales dotées d'une profondeur culturelle locale, et reste à ce jour un souvenir d'enfance pour de nombreux Taïwanais.
+《魔法阿媽》 a prouvé que Taïwan était capable de produire des animations originales dotées d'une profonde culture locale ; l'œuvre demeure, encore aujourd'hui, un souvenir d'enfance pour de nombreux Taïwanais.
 
-> **Sources :** [Site officiel de Grandma and Her Ghosts](https://mofaama.com/) ; [Wikipédia — Grandma and Her Ghosts](https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%B3%95%E9%98%BF%E5%AA%BD)
+> **Sources :** [Site officiel de 魔法阿媽](https://mofaama.com/) ; [Wikipédia — 魔法阿媽](https://zh.wikipedia.org/zh-tw/%E9%AD%94%E6%B3%95%E9%98%BF%E5%AA%BD)
 
 ### CGCG Inc. : De la sous-traitance aux Emmy Awards
 
-**CGCG Inc. (西基電腦動畫)**, fondée en 1988, est pionnière de l'animation 3D à Taïwan. Contrairement au modèle 2D de Wang Film, CGCG s'est spécialisée dès le départ dans l'animation par ordinateur (CG) 3D :
+Fondée en 1988, **CGCG Inc. (西基電腦動畫)** est une pionnière de l'animation 3D à Taïwan. Contrairement à la sous-traitance 2D de Hung Guang, CGCG s'est spécialisée dès le départ dans l'animation 3D par ordinateur :
 
-- Production d'animations CG pour les séries **_LEGO Star Wars_** et **_Star Wars_** pour **Lucasfilm Animation**.
+- Production d'animations CG pour les séries 《LEGO Star Wars》 et 《Star Wars》 pour **Lucasfilm Animation**.
 - Collaborations à long terme avec **DreamWorks Animation**, **Nickelodeon** et **Warner Bros.**
 - Production de séries d'animation 3D de haute qualité pour des plateformes de streaming telles que Disney+, Netflix et Apple TV.
-- Lauréat, deux années consécutives, du **prix de l'excellence pour les programmes d'animation (catégorie spéciale) aux Daytime Emmy Awards**.
+- Lauréat pendant deux années consécutives du **Daytime Emmy Award pour l'excellence dans les programmes d'animation (catégorie spéciale)**.
 - Lauréat du prix de la meilleure série télévisée d'animation pour enfants aux **Annie Awards**.
-- Trois distinctions à **SIGGRAPH**.
+- Trois distinctions **SIGGRAPH**.
 
-CGCG est aujourd'hui l'entreprise taïwanaise la plus représentative dans le domaine international de la sous-traitance CG, prouvant que les équipes taïwanaises peuvent produire des animations 3D de niveau hollywoodien.
+CGCG est actuellement l'entreprise taïwanaise la plus représentative dans le domaine de la sous-traitance internationale d'animation CG, prouvant que les équipes taïwanaises ont la capacité de produire des animations 3D de niveau hollywoodien.
 
-> **Sources :** [Site officiel de CGCG Inc.](https://www.cgcg.com.tw/) ; [Wikipédia — CGCG Inc.](https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E5%9F%BA%E9%9B%BB%E8%85%A6%E5%8B%95%E7%95%AB)
+> **Sources :** [Site officiel de CGCG Inc.](https://www.cgcg.com.tw/) ; [Wikipédia — 西基電腦動畫](https://zh.wikipedia.org/zh-tw/%E8%A5%BF%E5%9F%BA%E9%9B%BB%E8%85%A6%E5%8B%95%E7%95%AB)
 
 ## L'essor des effets visuels (années 2010-présent)
 
@@ -171,11 +174,15 @@ Selon les enquêtes industrielles du Taiwan Creative Content Agency (TAICCA), l'
 
 ## Perspectives
 
-L'histoire de l'industrie de l'image numérique à Taïwan est celle d'une transformation : « **de dessiner les rêves des autres à créer ses propres rêves** ».
+L'histoire de l'industrie de l'image numérique à Taïwan est une chronique de transformation, passant du statut de « **celui qui dessine les rêves des autres à celui qui crée ses propres rêves** ».
 
-Le fait que Wang Film ait dessiné _Mulan_ pour Disney sans pouvoir en posséder l'œuvre reste une leçon gravée dans la mémoire collective de l'industrie. Une nouvelle génération d'animateurs taïwanais — de CGCG qui établit sa marque dans la sous-traitance CG internationale, à Reno Studios prouvant la puissance des VFX taïwanais avec _Detention_, jusqu'à Studio2 traçant une nouvelle voie pour l'animation originale avec _A Cat in Taipei_ — est en train d'écrire de nouveaux chapitres.
+Le fait que Chung Hwa (Hong Guang) ait dessiné _Mulan_ pour Disney sans pouvoir en posséder les droits reste, encore aujourd'hui, un souvenir collectif marquant pour l'industrie. Une nouvelle génération de créateurs d'animation taïwanais est en train d'écrire des chapitres différents : de Saiki, qui a bâti une marque grâce à la sous-traitance CG internationale, à Replay Vision qui a prouvé la capacité de Taïwan en matière d'effets visuels avec _Detention_ (返校), jusqu'à Studio2 qui a ouvert une nouvelle voie pour l'animation originale taïwanaise avec _Cat Nap_ (小貓巴克里).
 
-Le défi majeur demeure : comment conserver l'avantage technologique tout en bâtissant ses propres marques et propriétés intellectuelles d'animation taïwanaises. La réponse réside peut-être dans ces nouveaux créateurs qui s'enracinent dans la culture locale tout en s'adressant au marché international.
+Le défi majeur demeure inchangé : comment établir des marques et des propriétés intellectuelles (IP) d'animation propres à Taïwan tout en conservant un avantage technologique. La réponse réside peut-être dans cette nouvelle génération de créateurs qui s'enracinent dans la culture locale tout en s'adressant au marché international.
+
+**Lectures complémentaires** :
+
+- [Magic Grandma (魔法阿媽)](/art/魔法阿媽) — Long-métrage d'animation original dessiné à la main sorti en 1998 : une production réalisée en un an, l'usage du taïwanais et des rituels de _pudu_, l'absence de prix aux Golden Horse Awards et le Prix du meilleur film au Taipei Film Festival.
 
 ## Références
 
