@@ -91,6 +91,7 @@ upstream_canonical:
 - 同一個網站最多算 2 個來源（5 個維基百科連結 ≠ 5 個來源）
 - 至少 **2 個一手來源**（政府/學術/官方報告）
 - 至少 **1 個英文來源**
+- **專業引用分**（2026-12-30 起）：每個來源依 [SOURCES.md §四](../../SOURCES.md) 分高／中／低，文章實際引用、去重後的腳註加權成一個分數，顯示在文章頁腳註區開頭。它也是升等級的門檻之一：🌱 轉正候選要 ≥ 45、🔎 要 ≥ 60，計入來源都要 ≥ 10 筆。寫完跑 `python3 scripts/tools/citation-score.py knowledge/{分類}/{檔名}.md` 看每條腳註的等級。分數只看引用了誰，說法對不對照樣要逐條查證。設計：[reports/design-professional-citation-score-2026-12-30.md](../../reports/design-professional-citation-score-2026-12-30.md) §九
 
 ---
 

@@ -4,7 +4,7 @@ citation-score.py — 一篇文章引用的來源，加權算出「專業引用�
 
 為什麼存在（2026-12-30）：哲宇要每個來源有信任指數，再依文章實際引用的來源加權，
 算出一個分數。設計與兩種用法（A 案併入文章等級／B 案獨立顯示）在
-reports/design-professional-citation-score-2026-12-30.md。這支只量、不改任何檔案。
+reports/design-professional-citation-score-2026-12-30.md。這支只量、不改任何 knowledge/ 檔案。
 
 資料來源（一份 SSOT，人讀機讀共用）：根目錄 SOURCES.md
   - §四 4.1 表：等級 → 權重（高／中／低）
@@ -30,249 +30,71 @@ reports/design-professional-citation-score-2026-12-30.md。這支只量、不改
   python3 scripts/tools/citation-score.py reports/research/2026-12/魔法阿媽-優先來源試跑.md --research
   python3 scripts/tools/citation-score.py knowledge/Art/*.md --summary   # 每篇一行
   加 --json 輸出機器可讀結果
+  python3 scripts/tools/citation-score.py --site-out src/data/citation-scores.json
+    # 網站建置用（npm run prebuild:citation）：掃全部中文文章，寫每篇的分數、全站分位與
+    # 每條腳註的等級，文章頁腳註區照它顯示（B 案；哲宇 2026-12-30 選 A、B 兩個都要）
+
+計算核心在 scripts/tools/lib/citation_score.py；普查 B 級（可轉正）的門檻（A 案）也 import 那一份。
 
 exit: 0（量測不是閘門）／2（讀不到 SOURCES.md 或輸入檔）
 """
 import argparse
+import bisect
 import json
-import re
 import sys
+from datetime import date
 from pathlib import Path
-from urllib.parse import parse_qsl, urlencode, urlparse
 
-ROOT = Path(__file__).resolve().parents[2]
-SOURCES = ROOT / "SOURCES.md"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lib.citation_score import (  # noqa: E402
+    PER_UNIT_CAP, PRIOR_EMPTY, ROOT, RegistryError, load_registry, score_file,
+)
 
-PER_UNIT_CAP = 5
-PRIOR_EMPTY = 3
-SELF_HOSTS = {"taiwan.md"}
-
-FOOTNOTE_RE = re.compile(r"^\[\^([^\]]+)\]:\s*(.*)$")
-LINK_RE = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
-BARE_URL_RE = re.compile(r"https?://[^\s)｜>\]]+")
-RESEARCH_RE = re.compile(r"【來源】\s*(https?://[^\s｜]+)\s*(?:[—–-]+\s*)?(.*)$")
+GRADE_CODE = {"高": "h", "中": "m", "低": "l", "本站": "s"}
 
 
-def norm_host(host: str) -> str:
-    host = host.lower().split(":")[0]
-    for pre in ("www.", "m."):
-        if host.startswith(pre):
-            host = host[len(pre):]
-    return host
+def site_articles():
+    """全部中文文章（knowledge/{分類}/*.md，不含 _ 開頭的分類首頁）。"""
+    sys.path.insert(0, str(ROOT / "scripts" / "tools" / "lib"))
+    from categories import FOLDER_NAMES  # noqa: E402
+    for folder in FOLDER_NAMES:
+        d = ROOT / "knowledge" / folder
+        if d.is_dir():
+            for f in sorted(d.glob("*.md")):
+                if not f.name.startswith("_"):
+                    yield folder, f
 
 
-def norm_url(url: str) -> str:
-    u = urlparse(url.strip().rstrip(".,，。、"))
-    host = norm_host(u.netloc)
-    path = u.path.rstrip("/")
-    query = [(k, v) for k, v in parse_qsl(u.query, keep_blank_values=True)
-             if not k.lower().startswith("utm_")]
-    if host == "youtu.be":
-        host, query, path = "youtube.com", [("v", path.strip("/"))], "/watch"
-    if host == "youtube.com" and path == "/watch":
-        query = [(k, v) for k, v in query if k == "v"]
-    q = urlencode(query)
-    return host + path + (("?" + q) if q else "")
+def build_site_data(weights, domains, listed):
+    """文章頁要的最小資料：分數、計入筆數、三級筆數、全站分位、每條腳註的等級。
 
-
-def section(text: str, head_prefix: str) -> str:
-    m = re.search(r"^## " + re.escape(head_prefix) + r".*?$(.*?)(?=^## |\Z)", text, re.M | re.S)
-    return m.group(1) if m else ""
-
-
-def table_rows(block: str):
-    for line in block.splitlines():
-        line = line.strip()
-        if not line.startswith("|") or re.match(r"^\|[\s\-|:]+\|$", line):
+    分位只拿非 About、有計分來源的文章當母體（About 是站務頁；零腳註的不顯示分數）。
+    percentile＝本站分數嚴格低於這篇的文章占比（整數 %）。
+    """
+    rows = {}
+    for folder, f in site_articles():
+        res = score_file(f, False, weights, domains, listed, quiet=True)
+        if res["mode"] != "footnote" or not res["counted"]:
             continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        yield cells
-
-
-def load_registry():
-    if not SOURCES.exists():
-        print(f"❌ 讀不到 {SOURCES}", file=sys.stderr)
-        sys.exit(2)
-    text = SOURCES.read_text(encoding="utf-8")
-    sec4 = section(text, "四")
-    weights = {}
-    m41 = re.search(r"### 4\.1.*?(?=^### )", sec4, re.M | re.S)
-    for cells in table_rows(m41.group(0) if m41 else ""):
-        if len(cells) >= 2 and cells[0] in ("高", "中", "低"):
-            try:
-                weights[cells[0]] = float(cells[1])
-            except ValueError:
-                pass
-    domains = []
-    m42 = re.search(r"### 4\.2.*", sec4, re.S)
-    for cells in table_rows(m42.group(0) if m42 else ""):
-        if len(cells) < 4 or cells[0] in ("網域",):
-            continue
-        dom, names, grade = cells[0].lower(), cells[1], cells[2]
-        if grade not in ("高", "中", "低", "平台"):
-            continue
-        aliases = [] if names in ("—", "-", "") else [n.strip() for n in names.split("／") if n.strip()]
-        domains.append({"domain": dom, "name": aliases[0] if aliases else dom,
-                        "aliases": aliases, "grade": grade, "type": cells[3]})
-    listed = set()
-    for head in ("二", "三"):
-        for _t, url in LINK_RE.findall(section(text, head)):
-            h = norm_host(urlparse(url).netloc)
-            if h:
-                listed.add(h)
-    if not weights or not domains:
-        print("❌ SOURCES.md §四 讀不到權重表或網域表", file=sys.stderr)
-        sys.exit(2)
-    return weights, domains, listed
-
-
-def match_domain(host: str, domains):
-    best = None
-    for d in domains:
-        dom = d["domain"]
-        hit = (host.endswith(dom) and dom.startswith(".")) or host == dom or host.endswith("." + dom)
-        if hit and (best is None or len(dom.lstrip(".")) > len(best["domain"].lstrip("."))):
-            best = d
-    return best
-
-
-def match_publisher(title: str, domains):
-    t = title.strip().lstrip("《〈[").strip()
-    best = None
-    for d in domains:
-        if d["grade"] == "平台":
-            continue
-        for a in d["aliases"]:
-            if t.startswith(a) and (best is None or len(a) > best[1]):
-                best = (d, len(a))
-    return best[0] if best else None
-
-
-def is_listed(host: str, listed) -> bool:
-    return any(host == h or host.endswith("." + h) for h in listed)
-
-
-def extract(path: Path, research: bool):
-    lines = path.read_text(encoding="utf-8").splitlines()
-    items, no_url = [], []
-    if not research:
-        for ln in lines:
-            m = FOOTNOTE_RE.match(ln)
-            if not m:
-                continue
-            lm = LINK_RE.search(m.group(2))
-            if lm:
-                items.append({"ref": m.group(1), "title": lm.group(1), "url": lm.group(2)})
-            else:
-                bu = BARE_URL_RE.search(m.group(2))
-                if bu:
-                    items.append({"ref": m.group(1), "title": m.group(2)[:40], "url": bu.group(0)})
-                else:
-                    no_url.append(m.group(1))
-        if items or no_url:
-            body = "\n".join(ln for ln in lines if not FOOTNOTE_RE.match(ln))
-            for it in items:
-                it["cited"] = f"[^{it['ref']}]" in body
-            return items, no_url, "footnote"
-    n = 0
-    for ln in lines:
-        m = RESEARCH_RE.search(ln)
-        if m:
-            n += 1
-            items.append({"ref": str(n), "title": m.group(2).strip(), "url": m.group(1)})
-    return items, no_url, "research"
-
-
-ARCHIVE_RE = re.compile(r"^https?://(?:www\.)?web\.archive\.org/web/[^/]+/(https?://.+)$")
-
-
-def unwrap_archive(url: str):
-    m = ARCHIVE_RE.match(url.strip())
-    return (m.group(1), True) if m else (url, False)
-
-
-def classify(item, weights, domains, listed):
-    real, archived = unwrap_archive(item["url"])
-    host = norm_host(urlparse(real).netloc)
-    out = dict(item, host=host)
-    if archived:
-        out = classify(dict(item, url=real), weights, domains, listed)
-        out["url"] = item["url"]
-        out["note"] = ("存檔，照原網址；" + out.get("note", "")).rstrip("；")
-        return out
-    if host in SELF_HOSTS or host.endswith(".taiwan.md"):
-        out.update(grade="本站", weight=0.0, unit="taiwan.md", unit_name="本站",
-                   listed_domain=False, listed_publisher=False, note="本站，不計分")
-        return out
-    d = match_domain(host, domains)
-    note = ""
-    if d and d["grade"] == "平台":
-        pub = match_publisher(item["title"], domains)
-        if pub:
-            out.update(grade=pub["grade"], unit=pub["domain"], unit_name=pub["name"],
-                       listed_domain=False,
-                       listed_publisher=is_listed(pub["domain"].lstrip("."), listed),
-                       note=f"{host} 上的機構內容，照發布者")
-        else:
-            out.update(grade="低", unit=host, unit_name=host, listed_domain=False,
-                       listed_publisher=False, note=f"{host} 上傳，發布者不在表上")
-    elif d:
-        lst = is_listed(host, listed)
-        unit = host if d["domain"].startswith(".") else d["domain"]
-        name = host if d["domain"].startswith(".") else d["name"]
-        out.update(grade=d["grade"], unit=unit, unit_name=name,
-                   listed_domain=lst, listed_publisher=lst, note=note)
-    else:
-        lst = is_listed(host, listed)
-        out.update(grade="低", unit=host, unit_name=host, listed_domain=lst,
-                   listed_publisher=lst, note="未列，權重照低算，請補進 SOURCES.md §四 4.2")
-        out["unlisted"] = True
-    out["weight"] = weights.get(out["grade"], 0.0)
-    return out
-
-
-def score_file(path: Path, research: bool, weights, domains, listed):
-    items, no_url, mode = extract(path, research)
-    if not items:
-        print(f"⚠️ {path}：沒有腳註，也沒有【來源】行，分數記 0", file=sys.stderr)
-    uncited = [it["ref"] for it in items if it.get("cited") is False]
-    items = [it for it in items if it.get("cited", True)]
-    seen, rows = {}, []
-    for it in items:
-        key = norm_url(unwrap_archive(it["url"])[0])
-        if key in seen:
-            seen[key]["dups"].append(it["ref"])
-            continue
-        c = classify(it, weights, domains, listed)
-        c["key"], c["dups"] = key, []
-        seen[key] = c
-        rows.append(c)
-    scored = [r for r in rows if r["grade"] != "本站"]
-    per_unit = {}
-    for r in sorted(scored, key=lambda r: -r["weight"]):
-        per_unit.setdefault(r["unit"], 0)
-        per_unit[r["unit"]] += 1
-        r["counted"] = per_unit[r["unit"]] <= PER_UNIT_CAP
-    for r in rows:
-        r.setdefault("counted", False)
-    counted = [r for r in scored if r["counted"]]
-    total_w = sum(r["weight"] for r in counted)
-    score = round(100 * total_w / (len(counted) + PRIOR_EMPTY), 1) if counted else 0.0
-    avg = round(100 * total_w / len(counted), 1) if counted else 0.0
-    n = len(scored)
-    ld = sum(1 for r in scored if r["listed_domain"])
-    lp = sum(1 for r in scored if r["listed_publisher"])
-    grades = {g: sum(1 for r in scored if r["grade"] == g) for g in ("高", "中", "低")}
+        fn = {}
+        for r in res["rows"]:
+            code = GRADE_CODE.get(r["grade"], "l")
+            for ref in [r["ref"], *r["dups"]]:
+                fn[ref] = code
+        g = res["grades"]
+        rows[f"{folder}/{f.stem}".replace("\\", "/")] = {
+            "s": res["score"], "n": res["counted"],
+            "g": [g["高"], g["中"], g["低"]], "fn": fn, "_about": folder == "About",
+        }
+    pool = sorted(v["s"] for v in rows.values() if not v["_about"])
+    for v in rows.values():
+        v["p"] = round(100 * bisect.bisect_left(pool, v["s"]) / len(pool)) if pool else 0
+        del v["_about"]
     return {
-        "file": str(path), "mode": mode, "footnotes": len(items),
-        "unique": len(rows), "scored": n, "counted": len(counted),
-        "capped": n - len(counted), "no_url": no_url, "uncited": uncited,
-        "unlisted": sorted({r["host"] for r in scored if r.get("unlisted")}),
-        "grades": grades, "weighted_avg": avg, "score": score,
-        "listed_domain": ld, "listed_publisher": lp,
-        "listed_domain_pct": round(100 * ld / n, 1) if n else 0.0,
-        "listed_publisher_pct": round(100 * lp / n, 1) if n else 0.0,
-        "rows": rows,
+        "generated": date.today().isoformat(),
+        "rule": "SOURCES.md §四；reports/design-professional-citation-score-2026-12-30.md",
+        "weights": weights, "pool": len(pool),
+        "articles": dict(sorted(rows.items())),
     }
 
 
@@ -306,12 +128,26 @@ def print_detail(res):
 
 def main():
     ap = argparse.ArgumentParser(description="專業引用分：依 SOURCES.md 信任等級加權文章的腳註來源")
-    ap.add_argument("files", nargs="+")
+    ap.add_argument("files", nargs="*")
     ap.add_argument("--research", action="store_true", help="讀研究稿【來源】行，不讀腳註")
     ap.add_argument("--summary", action="store_true", help="每篇一行")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--site-out", help="掃全部中文文章，寫網站建置用的 JSON 到這個路徑")
     a = ap.parse_args()
-    weights, domains, listed = load_registry()
+    try:
+        weights, domains, listed = load_registry()
+    except RegistryError as e:
+        print(f"❌ {e}", file=sys.stderr)
+        sys.exit(2)
+    if a.site_out:
+        data = build_site_data(weights, domains, listed)
+        out = Path(a.site_out)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"✅ 專業引用分：{len(data['articles'])} 篇（分位母體 {data['pool']} 篇）→ {out}")
+        return
+    if not a.files:
+        ap.error("要給文章路徑，或用 --site-out")
     results = []
     for f in a.files:
         p = Path(f)

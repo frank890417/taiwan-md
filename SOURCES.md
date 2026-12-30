@@ -125,7 +125,7 @@
 
 ## 四、信任等級與權重
 
-§二、§三回答「哪些一定要查」，這一節回答「這個來源有多可信」。兩件事分開看：指定來源多數是高，但報導者、公視、事實查核中心是中；清單外的來源也照本節規則歸類。[`scripts/tools/citation-score.py`](scripts/tools/citation-score.py) 直接讀本節的兩張表算「專業引用分」（定義與兩種用法見 [reports/design-professional-citation-score-2026-12-30.md](reports/design-professional-citation-score-2026-12-30.md)），改表就是改尺，改之前先看報告。立場鮮明的媒體（例如政治或宗教團體經營的報紙）怎麼分級，屬於 MANIFESTO §自主權邊界的政治判斷，等哲宇決定前不列表、照「未列」計。
+§二、§三回答「哪些一定要查」，這一節回答「這個來源有多可信」。兩件事分開看：指定來源多數是高，但報導者、公視、事實查核中心是中；清單外的來源也照本節規則歸類。[`scripts/tools/citation-score.py`](scripts/tools/citation-score.py) 直接讀本節的兩張表算「專業引用分」（定義見 [reports/design-professional-citation-score-2026-12-30.md](reports/design-professional-citation-score-2026-12-30.md)；2026-12-30 起分數顯示在文章頁腳註區，也是文章升等級的門檻之一，見報告 §九），改表就是改尺，站上分數跟著變，改之前先看報告。立場鮮明的媒體（例如政治或宗教團體經營的報紙）怎麼分級，屬於 MANIFESTO §自主權邊界的政治判斷，等哲宇決定前不列表、照「未列」計。
 
 ### 4.1 三個等級
 
