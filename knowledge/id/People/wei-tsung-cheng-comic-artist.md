@@ -65,9 +65,9 @@ Oleh karena itu, lokalitas dalam 《Ming Zhan Lu》 tidak hanya muncul dari nama
 Pintu masuk pembacaan ini dapat dihubungkan dengan tiga artikel latar belakang di situs ini. Pembaca pertama-tama memahami Wei Zong-cheng dari konteks penerbitan dan media komik Taiwan, kemudian memahami posisi keagamaan Mazu dari budaya kuil dan agama Taiwan, dan terakhir mengaitkan 《Ming Zhan Lu》 dengan seni pertunjukan tradisional melalui artikel opera rakyat. Ketiga titik ini bukanlah daftar karya, melainkan sisi yang berbeda dari satu masalah: bagaimana sebuah karakter dapat mengubah maknanya di antara komik, kepercayaan, dan panggung.
 
 ```tw-article
-art/Komik Taiwan | Memahami posisi kreasi Wei Zong-cheng dari konteks industri dan media komik Taiwan
-culture/Agama dan Budaya Kuil Taiwan | Mengenal latar belakang budaya Mazu dan kepercayaan rakyat, agar Lin Mo-niang tidak hanya dilihat sebagai karakter imut
-art/Opera Rakyat | Mengaitkan bahasa pertunjukan 《Ming Zhan Lu》 yang ditranslasi dari komik
+art/台灣漫畫 | Memahami posisi kreasi Wei Zong-cheng dari konteks industri dan media komik Taiwan
+culture/台灣宗教與寺廟文化 | Mengenal latar belakang budaya Mazu dan kepercayaan rakyat, agar Lin Mo-niang tidak hanya dilihat sebagai karakter imut
+art/歌仔戲 | Mengaitkan bahasa pertunjukan 《Ming Zhan Lu》 yang ditranslasi dari komik
 ```
 
 ## Dimulai dari 《Ma Huang Jiang Lin》: Lelucon Sebenarnya Adalah Metode Observasi
