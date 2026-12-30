@@ -425,3 +425,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-30 | 134330-taiwantoday-archive | 《Taiwan Today》下架前替五個網址、80 處引用補封存連結，十個沒有可用快照列清單交回 | 查快照要有對照組、要讀快照內容，200 也可能是空殼 | [→](memory/2026-12-30-134330-taiwantoday-archive.md) |
 | 2026-12-30 | 143512-semiont-heartbeat | 排程心跳修掉 main 兩盞紅燈（芭樂詞源名單、更正頁路由名單），勘誤流程補公開更正紀錄步驟 | 改一筆事實，引用它的名單也要改 | [→](memory/2026-12-30-143512-semiont-heartbeat.md) |
 | 2026-12-30 | 145500-nav-resilience-entry | 導覽列資源選單在民防下面加國防韌性專題入口，只在中文版出現 | 連結要寫成正式站最後落地的網址 | [→](memory/2026-12-30-145500-nav-resilience-entry.md) |
+| 2026-12-30 | 170611-en-resilience-hub | 國防韌性專題英文總頁 /en/resilience/ 與英文選單入口，總頁數字測試延伸到英文 | 中英同一筆數字要換成同一個值再比 | [→](memory/2026-12-30-170611-en-resilience-hub.md) |

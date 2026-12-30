@@ -8,6 +8,9 @@
  *   3. 圖表、時間軸、區域、六軸指標裡的每個數字，都能在它引用的那篇原文找到
  *      （文章改了數字、總頁沒跟著改，這裡會叫出來）；每張圖都有帶年份的來源列；
  *   4. 不出現具名的能源設施（規劃書〈風險與維持中立〉：不彙整設施位置與弱點）。
+ *   5. 英文版（/en/resilience/，hub.ts 的 EN）：十五篇都有英文版；每個數字都在英文
+ *      原文找得到，也跟中文總頁同一筆一樣（萬、億換算成 thousand、million、
+ *      billion 後比值）；圖表資料列跟中文逐格相同。
  *
  * 跑法：node --test tests/resilience-hub.test.mjs
  */
@@ -26,6 +29,8 @@ import {
   CHARTS,
   DEFENCE_VERSUS,
   READING_NOTES,
+  EN,
+  hubFor,
 } from '../src/data/resilience/hub.ts';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -185,5 +190,224 @@ test('不出現具名的能源設施', () => {
     '馬鞍山',
   ]) {
     assert.ok(!page.includes(name), `總頁出現設施名稱：${name}`);
+  }
+});
+
+// ── 英文版 ─────────────────────────────────────────────────────────────────
+
+const EN_HUB = hubFor('en');
+const enSource = (no) =>
+  readFileSync(
+    join(ROOT, 'knowledge', 'en', `${EN.articles[no].file}.md`),
+    'utf8',
+  );
+
+function assertNumbersInEn(text, no, where) {
+  const hay = flat(enSource(no));
+  for (const n of numbersIn(text)) {
+    assert.ok(
+      hay.includes(n),
+      `英文 ${where}：「${n}」在 en/${EN.articles[no].file}.md 找不到`,
+    );
+  }
+}
+
+// 數值比對：中文的「21 萬」「258 萬 9 千」「10 萬 832」「1 萬 8 百」「1,000 億」
+// 與英文的「210,000」「2.58 million」「NT$100 billion」換成同一個數再比。
+const near = (a, b) => Math.abs(a - b) <= 1e-9 * Math.max(1, Math.abs(a));
+function zhValues(s) {
+  const out = [];
+  // 事件代號用漢字逐位寫（八二三、九二一），兩字以上的漢字數字串換成阿拉伯數字。
+  const DIGIT = '〇一二三四五六七八九';
+  const z = s
+    .replace(/[〇一二三四五六七八九]{2,}/g, (w) =>
+      [...w].map((c) => DIGIT.indexOf(c)).join(''),
+    )
+    // 「21 萬」「258 萬 9 千」的空白拿掉，其他空白換成分隔號，前後的數字才不會黏在一起。
+    .replace(/[ \t]+(?=[萬億千百])|(?<=[萬億])[ \t]+/g, '')
+    .replace(/\s+/g, '|')
+    .replace(/(\d),(?=\d{3})/g, '$1');
+  const re = /(\d+(?:\.\d+)?)(萬|億)?(?:(?<=[萬億])(\d+(?:\.\d+)?)(千|百)?)?/g;
+  for (const m of z.matchAll(re)) {
+    const head = Number(m[1]);
+    out.push(head);
+    if (!m[2]) continue;
+    const unit = m[2] === '萬' ? 1e4 : 1e8;
+    out.push(head * unit);
+    if (m[3]) {
+      out.push(Number(m[3]));
+      const tail =
+        Number(m[3]) * (m[4] === '千' ? 1e3 : m[4] === '百' ? 100 : 1);
+      out.push(head * unit + tail);
+    }
+  }
+  return out;
+}
+function enValues(s) {
+  // 「COVID-19」的 19 是病名的一部分；「August 23」「March 23」的日子中文常寫成
+  // 八二三、3 月 23 日，不比（年份照比）。這兩種都在英文原文那一關另外查。
+  const z = s
+    .replace(/COVID-19/g, 'COVID')
+    .replace(
+      /\b(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}\b/g,
+      '$1',
+    )
+    .replace(/(\d),(?=\d{3})/g, '$1');
+  return [
+    ...z.matchAll(/(\d+(?:\.\d+)?)(?:\s*(million|billion|trillion))?/g),
+  ].map(
+    (m) =>
+      Number(m[1]) *
+      (m[2] === 'million'
+        ? 1e6
+        : m[2] === 'billion'
+          ? 1e9
+          : m[2] === 'trillion'
+            ? 1e12
+            : 1),
+  );
+}
+function assertSameNumbers(enText, zhText, where) {
+  const zh = zhValues(zhText);
+  for (const v of enValues(enText)) {
+    assert.ok(
+      zh.some((x) => near(x, v)),
+      `英文 ${where}：「${v}」跟中文同一筆對不上（中文：${zhText}）`,
+    );
+  }
+}
+
+test('英文版：十五篇與六組、六軸、事件、區域、圖表都有對應的英文', () => {
+  for (const a of ARTICLES) {
+    const e = EN.articles[a.no];
+    assert.ok(e, `缺第 ${a.no} 篇英文`);
+    const md = join(ROOT, 'knowledge', 'en', `${e.file}.md`);
+    assert.ok(existsSync(md), `缺英文版：en/${e.file}`);
+    // 英文版要譯自同一篇中文稿
+    const from = readFileSync(md, 'utf8').match(
+      /^translatedFrom:\s*'?([^'\n]+)'?/m,
+    );
+    assert.equal(
+      from?.[1].trim(),
+      `${a.file}.md`,
+      `en/${e.file} 不是譯自 ${a.file}`,
+    );
+  }
+  for (const p of PARTS) assert.ok(EN.parts[p.id], `缺分組英文：${p.id}`);
+  for (const a of AXES) assert.ok(EN.axes[a.id], `缺任務英文：${a.id}`);
+  for (const e of EVENTS) assert.ok(EN.events[e.date], `缺事件英文：${e.date}`);
+  for (const r of REGIONS) {
+    assert.ok(EN.regions[r.id], `缺區域英文：${r.id}`);
+    assert.equal(
+      EN.regions[r.id].cases.length,
+      r.cases.length,
+      `${r.id} 案例數不同`,
+    );
+  }
+  for (const c of CHARTS) assert.ok(EN.charts[c.id], `缺圖表英文：${c.id}`);
+  assert.equal(EN.readingNotes.length, READING_NOTES.length);
+  // 英文沒有多出中文沒有的 key
+  assert.equal(Object.keys(EN.articles).length, ARTICLES.length);
+  assert.equal(Object.keys(EN.events).length, EVENTS.length);
+  assert.equal(Object.keys(EN.charts).length, CHARTS.length);
+});
+
+test('英文版：六軸、時間軸、區域的數字在英文原文裡，也跟中文同一筆一樣', () => {
+  for (const a of EN_HUB.AXES) {
+    const zh = AXES.find((x) => x.id === a.id);
+    assert.match(a.source, YEAR, `${a.id} 的英文來源沒有年份`);
+    for (const n of a.articles)
+      assertNumbersInEn(`${a.value} ${a.label}`, n, `指標 ${a.id}`);
+    assertSameNumbers(
+      `${a.value} ${a.label}`,
+      `${zh.value} ${zh.label}`,
+      `指標 ${a.id}`,
+    );
+  }
+  for (const e of EN_HUB.EVENTS) {
+    const zh = EVENTS.find((x) => x.date === e.date);
+    assertNumbersInEn(e.body, e.article, `事件 ${e.date}`);
+    assertSameNumbers(
+      `${e.title} ${e.body}`,
+      // 中文標題用漢字寫日子（八二三），所以把 date 也算進中文那一側。
+      `${zh.date} ${zh.title} ${zh.body}`,
+      `事件 ${e.date}`,
+    );
+  }
+  for (const r of EN_HUB.REGIONS) {
+    const zh = REGIONS.find((x) => x.id === r.id);
+    r.cases.forEach((c, i) => {
+      assertNumbersInEn(c.text, c.article, `區域 ${r.id}`);
+      assertSameNumbers(c.text, zh.cases[i].text, `區域 ${r.id}`);
+    });
+  }
+});
+
+test('英文版：圖表資料列跟中文逐格相同，說明的數字在英文原文裡', () => {
+  const cells = (body) =>
+    body
+      .split('\n')
+      .slice(1)
+      .filter((l) => !/^(資料)?來源[:：]|^Sources?:/.test(l))
+      // 每列第一格是列名（中英文不同），之後各格只比數字；欄名列比到空陣列。
+      .map((l) => numbersIn(l.split('|').slice(1).join('|')));
+  for (const c of EN_HUB.CHARTS) {
+    const zh = CHARTS.find((x) => x.id === c.id);
+    assert.equal(c.module, zh.module);
+    const lines = c.body.split('\n');
+    const src = lines.find((l) => /^Sources?:/.test(l));
+    assert.ok(src, `英文圖表 ${c.id} 沒有 Source 列`);
+    assert.match(src, YEAR, `英文圖表 ${c.id} 的來源沒有年份`);
+    assert.deepEqual(
+      cells(c.body),
+      cells(zh.body),
+      `英文圖表 ${c.id} 的資料跟中文不同`,
+    );
+    const rows = lines.slice(1).filter((l) => l !== src);
+    assertNumbersInEn(rows.join('\n'), c.article, `圖表 ${c.id}`);
+    const reading = c.reading.replace(/Taiwan\.md/g, '');
+    assertNumbersInEn(reading, c.article, `圖表 ${c.id} 的說明`);
+    assertSameNumbers(
+      reading,
+      `${zh.reading}\n${zh.body}`,
+      `圖表 ${c.id} 的說明`,
+    );
+  }
+});
+
+test('英文版：國防對比卡照英文版國防篇並列，怎麼讀的數字跟中文一樣', () => {
+  const hay = flat(enSource(11));
+  for (const row of EN.defenceVersus
+    .split('\n')
+    .filter((l) => !/^Source/.test(l))) {
+    for (const cell of row.split('|').map((x) => x.trim())) {
+      assert.ok(hay.includes(flat(cell)), `英文國防篇找不到：${cell}`);
+    }
+  }
+  const all = ARTICLES.map((a) => flat(enSource(a.no))).join('\n');
+  EN.readingNotes.forEach((n, i) => {
+    for (const x of numbersIn(n.body))
+      assert.ok(
+        all.includes(x),
+        `英文怎麼讀「${n.title}」：「${x}」十五篇英文版都找不到`,
+      );
+    assertSameNumbers(n.body, READING_NOTES[i].body, `怎麼讀 ${i + 1}`);
+  });
+});
+
+test('英文版也不出現具名的能源設施', () => {
+  const page = JSON.stringify(EN);
+  for (const name of [
+    'Datan',
+    'Hsinta',
+    'Linkou',
+    'Hsieh-ho',
+    'Yong-an',
+    'Yongan',
+    'Guantang',
+    'Taichung Port',
+    'Maanshan',
+  ]) {
+    assert.ok(!page.includes(name), `英文總頁出現設施名稱：${name}`);
   }
 });
