@@ -143,6 +143,7 @@ const navConfig = [
       currentPath.startsWith(mcpPath) ||
       currentPath.startsWith('/embed') ||
       underPath('/civil-defense') ||
+      currentPath.startsWith('/resilience') ||
       isToolsArea;
   }
   // 2026-06-10: /opendata（OpenData 策展）lives under 數據 subnav.
@@ -206,6 +207,8 @@ const mobileSubLinks: Record<
           },
         ]
       : []),
+    // 國防韌性專題總頁（2026-12-30 哲宇：放在資源裡民防下面）；十五篇只有中文版，其他語言不出這條
+    ...(lang === 'zh-TW' ? [{ href: '/resilience/', label: '國防韌性' }] : []),
     { href: navHref('/tools'), label: t('nav.tools') },
     { href: navHref('/mcp'), label: `🔌 ${t('nav.mcp')}` },
     // 嵌入中心（2026-12-02 哲宇：放在「資源」主分類）；名稱住 i18n/embed.ts center.name
