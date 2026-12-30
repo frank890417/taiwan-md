@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T15:17:17+08:00",
-    "zhCommitHead": "11a86f4b05",
+    "lastUpdated": "2026-12-30T15:28:30+08:00",
+    "zhCommitHead": "da215c4e74",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -45,32 +45,32 @@
       },
       "es": {
         "total_zh": 1562,
-        "fresh": 1028,
-        "stale": 286,
+        "fresh": 1029,
+        "stale": 285,
         "metadata_stale": 30,
         "missing": 218,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1562,
-        "fresh": 1016,
-        "stale": 292,
+        "fresh": 1017,
+        "stale": 291,
         "metadata_stale": 32,
         "missing": 222,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1562,
-        "fresh": 1036,
+        "fresh": 1037,
         "stale": 279,
         "metadata_stale": 27,
-        "missing": 220,
+        "missing": 219,
         "orphan": 0
       },
       "id": {
         "total_zh": 1562,
-        "fresh": 1029,
-        "stale": 279,
+        "fresh": 1030,
+        "stale": 278,
         "metadata_stale": 39,
         "missing": 215,
         "orphan": 0
@@ -115492,7 +115492,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Nature/taiwan-plum-blossom.md",
+          "translatedFrom": "Nature/台灣的梅花.md",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:ef0ede27961d2854",
+          "sourceBodyHash": "sha256:661d65874a9671ee",
+          "translatedAt": "2026-12-30T09:32:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 39598,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Nature/taiwan-plum-blossom.md",
@@ -115552,8 +115566,8 @@
           "sourceContentHash": "sha256:ef0ede27961d2854",
           "sourceBodyHash": "sha256:661d65874a9671ee",
           "translatedAt": "2026-12-30T09:32:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "da215c4e",
+          "translationLastModified": "2026-12-30T15:17:18+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 37973,
@@ -154504,8 +154518,8 @@
           "sourceContentHash": "sha256:7c9aa4497464d54a",
           "sourceBodyHash": "sha256:2ee3c057b02415d3",
           "translatedAt": "2026-12-30T09:32:20+08:00",
-          "translationLastCommit": "002ceb67",
-          "translationLastModified": "2026-11-25T16:00:21+08:00",
+          "translationLastCommit": "da215c4e",
+          "translationLastModified": "2026-12-30T15:17:18+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 45818,
@@ -192497,21 +192511,19 @@
         "es": {
           "path": "es/People/wang-shaudi.md",
           "translatedFrom": "People/王小棣.md",
-          "sourceCommitSha": "20dcddf339",
-          "sourceContentHash": "sha256:50eb815f9c92fea3",
-          "sourceBodyHash": "sha256:1ab1bdb7f132ff60",
-          "translatedAt": "2026-11-25T08:44:38+08:00",
+          "sourceCommitSha": "6ca1aeab3c",
+          "sourceContentHash": "sha256:9dd0b55a3eae60c9",
+          "sourceBodyHash": "sha256:79233fa4170ce479",
+          "translatedAt": "2026-12-30T07:18:00.162549+00:00",
           "translationLastCommit": "75f82c5e",
           "translationLastModified": "2026-11-25T11:44:08+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 17212,
+          "bytes": 18346,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/wang-shaudi.md",
@@ -192554,21 +192566,19 @@
         "id": {
           "path": "id/People/wang-shaudi.md",
           "translatedFrom": "People/王小棣.md",
-          "sourceCommitSha": "20dcddf339",
-          "sourceContentHash": "sha256:50eb815f9c92fea3",
-          "sourceBodyHash": "sha256:1ab1bdb7f132ff60",
-          "translatedAt": "2026-11-25T01:38:50.677140+00:00",
+          "sourceCommitSha": "6ca1aeab3c",
+          "sourceContentHash": "sha256:9dd0b55a3eae60c9",
+          "sourceBodyHash": "sha256:79233fa4170ce479",
+          "translatedAt": "2026-12-30T09:32:14+08:00",
           "translationLastCommit": "86ef4c7c",
           "translationLastModified": "2026-11-25T10:27:07+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16656,
+          "bytes": 19234,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/wang-shaudi.md",
@@ -290815,21 +290825,19 @@
         "fr": {
           "path": "fr/Culture/taiwan-anime-culture.md",
           "translatedFrom": "Culture/台灣動漫文化.md",
-          "sourceCommitSha": "3b1a0da451",
-          "sourceContentHash": "sha256:4f2929a499d24ac8",
-          "sourceBodyHash": "sha256:87f8032127a53d42",
-          "translatedAt": "2026-12-09T02:04:01.967895+00:00",
+          "sourceCommitSha": "6ca1aeab3c",
+          "sourceContentHash": "sha256:e89cc87ba212d827",
+          "sourceBodyHash": "sha256:c7d5b512d0cbf8f2",
+          "translatedAt": "2026-12-30T07:18:52.309158+00:00",
           "translationLastCommit": "18d359e3",
           "translationLastModified": "2026-12-09T10:07:27+08:00",
           "inferred": false,
           "footnoteDefs": 2,
-          "bytes": 17219,
+          "bytes": 18485,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+8 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Culture/taiwan-anime-culture.md",
