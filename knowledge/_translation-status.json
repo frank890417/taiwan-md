@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T14:20:57+08:00",
-    "zhCommitHead": "4a87ae4cc1",
+    "lastUpdated": "2026-12-30T14:40:34+08:00",
+    "zhCommitHead": "931c5ba1ff",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -45,18 +45,18 @@
       },
       "es": {
         "total_zh": 1562,
-        "fresh": 1027,
+        "fresh": 1028,
         "stale": 286,
         "metadata_stale": 30,
-        "missing": 219,
+        "missing": 218,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1562,
-        "fresh": 1015,
+        "fresh": 1016,
         "stale": 292,
         "metadata_stale": 32,
-        "missing": 223,
+        "missing": 222,
         "orphan": 0
       },
       "vi": {
@@ -115433,8 +115433,8 @@
           "sourceContentHash": "sha256:ef0ede27961d2854",
           "sourceBodyHash": "sha256:661d65874a9671ee",
           "translatedAt": "2026-12-30T09:32:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "931c5ba1",
+          "translationLastModified": "2026-12-30T14:20:57+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 34216,
@@ -115444,10 +115444,38 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Nature/taiwan-plum-blossom.md",
+          "translatedFrom": "Nature/台灣的梅花.md",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:ef0ede27961d2854",
+          "sourceBodyHash": "sha256:661d65874a9671ee",
+          "translatedAt": "2026-12-30T09:32:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 31318,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Nature/taiwan-plum-blossom.md",
+          "translatedFrom": "Nature/台灣的梅花.md",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:ef0ede27961d2854",
+          "sourceBodyHash": "sha256:661d65874a9671ee",
+          "translatedAt": "2026-12-30T09:32:10+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 27089,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -154301,8 +154329,8 @@
           "sourceContentHash": "sha256:7c9aa4497464d54a",
           "sourceBodyHash": "sha256:2ee3c057b02415d3",
           "translatedAt": "2026-12-30T09:32:06+08:00",
-          "translationLastCommit": "1b7ef3a8",
-          "translationLastModified": "2026-11-25T14:07:38+08:00",
+          "translationLastCommit": "931c5ba1",
+          "translationLastModified": "2026-12-30T14:20:57+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 34839,
