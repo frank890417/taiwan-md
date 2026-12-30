@@ -3,8 +3,8 @@ title: 'CORRECTION-PIPELINE'
 description: '勘誤處理流程 SSOT — 收到/發現錯誤後的 5 stage TRIAGE/VERIFY/FIX/NOTIFY/LOG + 錯誤邊界=可追溯性 + 【勘誤通知】正式格式 + reply 5 鐵律 + 16 案例表 (v1.0)'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.0'
-last_updated: 2026-06-24
+current_version: 'v1.1'
+last_updated: 2026-12-30
 last_session: '2026-06-24-142554-龜山島-rewrite'
 plugin_check: 'python3 scripts/tools/article-health.py {file} --check=prose-health'
 sister_docs:
@@ -270,3 +270,5 @@ upstream_canonical:
 ---
 
 _v1.0 | 2026-06-24 龜山島-rewrite — 誕生於龜山島孢子「出雪隧往右看龜山島」方向勘誤（@mingzeke / @thisismoin0212 + monolab D+0 callout）。哲宇 directive：【勘誤通知】正式格式 + 建勘誤 pipeline 參考過去所有案例。把散在 SPORE-HARVEST（5-Bucket + Error Boundary + Reply 5 鐵律）/ REWRITE（0.2-bis 防火牆）/ FACTCHECK / 6 feedback memory / 16 worked case 的勘誤 SOP 收斂成單一 canonical + 新增【勘誤通知】格式。對應 [REFLEXES #15 反覆浮現要儀器化] + project_error_boundary_traceability。_
+
+_v1.1 | 2026-12-30 semiont-heartbeat — Stage 5 加一步：外界指出的文章錯誤登記進 `src/data/corrections.json`（公開更正紀錄頁的資料源）。_
