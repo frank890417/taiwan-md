@@ -1,6 +1,6 @@
 ---
-title: 'Bing-Cheng Yeh'
-description: 'Professor do Departamento de Engenharia Elétrica da NTU, criou a plataforma de aprendizagem gamificada PaGamO por insatisfação com a educação de "encher o ganso", venceu prêmio global de inovação educacional em 2014'
+title: 'Yeh Bing-cheng (葉丙成)'
+description: 'Professor de Engenharia Elétrica da NTU que criou a plataforma PaGamO para combater o ensino tradicional, vencendo o prêmio global de inovação educacional em 2014.'
 date: 2026-03-20
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Educação',
     'Sala de Aula Invertida',
     'PaGamO',
-    'Aprendizagem Gamificada',
+    'Gamificação',
     'NTU',
     'Inovação Educacional',
   ]
@@ -20,49 +20,50 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/葉丙成.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:340bb6abbf6b93a5'
-sourceBodyHash: 'sha256:f85ae58b5cc5815d'
-translatedAt: '2026-08-04T17:42:35+08:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:bb77011cb83fd260'
+sourceBodyHash: 'sha256:c6971609c3ac11e4'
+translatedAt: '2026-12-30T09:32:16+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Bing-Cheng Yeh: Da aula de probabilidade à revolução da educação por jogos
+# Yeh Bing-cheng: Da aula de probabilidade à revolução da educação por jogos
 
-> **Visão geral em 30 segundos:** O professor do Departamento de Engenharia Elétrica da Universidade de Taiwan, Bing-Cheng Yeh, liderou estudantes em 2013 na criação do PaGamO — um jogo online que permite aos alunos "praticar conhecimentos disciplinares combatendo monstros e conquistando territórios". Em 2014, o PaGamO destacou-se entre 1.500 propostas globais e conquistou o Wharton-QS Reimagine Education Award. Sua frase mais citada é: "Os alunos não odeiam aprender, odeiam aprender de forma entediante." [^1]
+> **Resumo em 30 segundos:** Yeh Bing-cheng (葉丙成), professor do Departamento de Engenharia Elétrica da Universidade Nacional Taiwan (NTU), liderou seus alunos na criação do PaGamO em 2013 — um jogo online que permite aos estudantes praticar conhecimentos acadêmicos "derrotando monstros e conquistando territórios". Em 2014, o PaGamO foi declarado co-campeão do Wharton-QS Reimagine Education Award, dividindo o título com o PhET da Universidade do Colorado (EUA), entre 427 participantes de 43 países. Sua frase mais citada é: "Os alunos não odeiam aprender; eles odeiam o aprendizado entediante."[^1]
 
-## Uma aula de probabilidade rebelde
+## Uma rebeldia em uma aula de probabilidade
 
-Em 2012, na sala de aula de probabilidade do Departamento de Engenharia Elétrica da NTU, um fato fez Bing-Cheng Yeh decidir fazer diferente. Ele observava alunos com excelentes notas sentados na sala, mas com o olhar perdido pela janela — eles decoravam fórmulas, mas não compreendiam verdadeiramente por que precisavam aprendê-las. A educação de "encher o ganso" treinava bem o "acertar a resposta", mas o instinto de "querer saber" ia se apagando gradualmente.
+Em 2012, durante uma aula de probabilidade no Departamento de Engenharia Elétrica da NTU, algo fez Yeh Bing-cheng decidir agir de forma diferente. Ele observava alunos com excelente desempenho sentados na sala, mas com o olhar perdido pela janela — eles memorizavam as fórmulas, mas não compreendiam verdadeiramente por que precisavam aprendê-las. O ensino tradicional ("estilo enchimento") treinava muito bem a capacidade de "acertar a resposta", mas extinguia gradualmente o instinto da "curiosidade".
 
-Ele decidiu começar pela sala de aula invertida (Flipped Classroom): os alunos assistiam a vídeos em casa para preparação prévia, e o tempo de aula era reservado para discussão e resolução de problemas. Isso era uma abordagem incomum em Taiwan na época, mas mudou visivelmente o clima da sala. Mas ele queria mais.
+Ele decidiu começar com a Sala de Aula Invertida (_Flipped Classroom_): os alunos assistiam a vídeos em casa para se prepararem, deixando o tempo de aula para discussões e resolução de problemas. Na época, isso era uma prática atípica em Taiwan, mas mudou visivelmente o clima de suas aulas. No entanto, ele queria mais.
 
-## PaGamO: Transformar o livro didático em jogo
+## PaGamO: Transformando livros didáticos em jogos
 
-Em 2013, Bing-Cheng Yeh liderou estudantes na criação do PaGamO (origem do taiwanês "打 Game 學" — "jogar Game para aprender"). A lógica de design era direta: os alunos gostam de jogar videogame porque os jogos têm feedback imediato, competição, senso de realização. Por que não trazer esses mecanismos para a aprendizagem?
+Em 2013, Yeh Bing-cheng e seus alunos criaram o PaGamO (nome derivado da expressão em dialeto taiwanês para "aprender jogando"). A lógica do design era direta: os alunos gostam de videogames porque eles oferecem feedback imediato, competição e senso de conquista. Por que não trazer esses mecanismos para o aprendizado?
 
-No PaGamO, os alunos "conquistam" territórios em um mapa virtual respondendo a questões, competindo entre si. Acertar a questão = expandir o território; errar = ser invadido. A casca gamificada envolve prática real de disciplinas. Para não perder na conquista de cidades, os alunos iam por conta própria consultar fórmulas. [^2]
+No PaGamO, os alunos respondem a questões para "conquistar" territórios em um mapa virtual, competindo entre si. Acertar a questão = expandir o território; errar = ser invadido. A camada de gamificação envolve exercícios acadêmicos reais. Para não perderem o cerco ao castelo, os alunos acabam pesquisando as fórmulas por conta própria.[^2]
 
-Em 2014, o PaGamO ganhou o primeiro prêmio no Wharton-QS Reimagine Education Award, superando mais de 1.500 propostas de inovação educacional do mundo todo. Esse prêmio fez a inovação educacional de Taiwan receber atenção internacional pela primeira vez. [^3]
+Em 2014, o PaGamO foi co-campeão da primeira edição do Wharton-QS Reimagine Education Award, dividindo o prêmio de NT$3.1 milhões (US$50.000) com o PhET, selecionado entre 427 instituições de 43 países.[^3]
 
-A plataforma depois se expandiu para milhares de escolas em toda Taiwan e entrou nos mercados educacionais de Hong Kong, Singapura e outros lugares, abrangendo disciplinas como matemática, inglês, programação, etc.
+A plataforma expandiu-se posteriormente para milhares de escolas em todo Taiwan e entrou em mercados educacionais como Hong Kong e Singapura, abrangendo disciplinas como matemática, inglês e programação.
 
-## Da ferramenta ao campo de batalha conceitual
+## De ferramenta a campo de batalha de conceitos
 
-Bing-Cheng Yeh não parou na camada de ferramenta. Ele há muito intervém em fóruns públicos sobre sistema de acesso ao ensino superior, educação por competências, aprendizagem digital, e publicou vários livros sobre educação, acumulando grande número de seguidores nas redes sociais.
+Yeh Bing-cheng não parou no nível da ferramenta. Ele atua há muito tempo em fóruns públicos defendendo mudanças nos sistemas de admissão escolar, na educação baseada em competências e no aprendizado digital, além de ter publicado diversos livros sobre educação e acumulado um grande número de seguidores nas redes sociais.
 
-Sua tese central nunca mudou: a educação de Taiwan treinou a capacidade dos alunos de "acertar questões", mas não cultivou a capacidade de "formular boas perguntas" e "resolver problemas reais". Ele acredita que, na era em que a IA assume rapidamente a "memória e o cálculo", as escolas de Taiwan ainda avaliam as capacidades mais fáceis de serem substituídas. Essa crítica não é uma acusação aos professores, mas um questionamento ao desenho do sistema como um todo.
+Sua tese central permanece inalterada: a educação em Taiwan treinou os alunos para a capacidade de "acertar questões", mas não cultivou a capacidade de "fazer boas perguntas" e "resolver problemas reais". Ele acredita que, na era em que a IA assume rapidamente as funções de "memória e cálculo", as escolas de Taiwan ainda testam justamente as habilidades mais fáceis de serem substituídas. Essa crítica não é um ataque aos professores, mas um questionamento ao design de todo o sistema.
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Huang Kuo-chen](/pt/people/huang-kuo-chen) — Outro inovador educacional que impulsiona a educação para a literacia de leitura em Taiwan
-- [Lu Kuan-wei](/pt/people/lu-guan-wei-junyiacademy-founder) — Presidente da plataforma Junyi Academy, abandonou a medicina para ensinar e fazer a versão taiwanesa da Khan Academy
-- [Yen Chang-shou](/pt/people/stanley-yen) — Do setor de turismo para a educação em áreas remotas, empreendedor social
-- [Audrey Tang](/pt/people/audrey-tang) — Ponto de encontro entre governança digital e inovação educacional
+- [Huang Kuo-chen](/pt/people/huang-kuo-chen) — Outro inovador educacional que promove a alfabetização de leitura em Taiwan
+- [Lü Kuan-wei](/pt/people/lu-guan-wei-junyiacademy-founder) — Presidente da Junyi Learning Platform, que deixou a medicina para fundar o "Khan Academy de Taiwan"
+- [Yen Chang-shou](/pt/people/stanley-yen) — Empreendedor social que migrou do turismo para a educação em áreas rurais
+- [Audrey Tang (唐鳳)](/pt/people/audrey-tang) — O ponto de encontro entre governança digital e inovação educacional
 
 ## Referências
 
-[^1]: Bing-Cheng Yeh citou repetidamente esta frase em diversas palestras públicas e entrevistas à mídia, incluindo TEDx Taipei 2014 e reportagem especial de educação da _CommonWealth Magazine_. Texto original nas respectivas reportagens.
+[^1]: Yeh Bing-cheng citou esta frase repetidamente em diversas palestras públicas e entrevistas à mídia, incluindo o TEDx Taipei 2014 e edições especiais sobre educação da revista _天下雜誌_ (CommonWealth Magazine). O texto original pode ser encontrado nos relatos de cada veículo de comunicação.
 
-[^2]: [Introdução oficial do PaGamO](https://www.pagamo.com/) — Explicação das mecânicas de jogo do PaGamO
+[^2]: [Apresentação oficial do PaGamO](https://www.pagamo.com/) — Explicação dos mecanismos de jogo do PaGamO
 
-[^3]: [Wharton-QS Reimagine Education Awards 2014](https://www.reimagine-education.com/) — Prêmio global de inovação educacional, seleciona anualmente as propostas de inovação pedagógica mais inovadoras; PaGamO venceu o primeiro prêmio de "Melhor Aprendizagem Gamificada" em 2014
+[^3]: [Knowledge at Wharton: A Glimpse of the Future: The ‘Oscars of Innovation in Higher Education’](https://knowledge.wharton.upenn.edu/article/glimpse-future-oscars-innovation-higher-education/) — Reportagem da Wharton School sobre o primeiro prêmio: 427 participantes de 43 países, PaGamO e PhET dividem o título de campeão e o prêmio de US$50.000
