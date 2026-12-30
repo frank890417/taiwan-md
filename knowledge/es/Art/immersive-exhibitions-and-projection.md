@@ -79,7 +79,7 @@ Trasladar la exposición de Kaohsiung a Taoyuan implicó crear casi la mitad de 
 
 - [Arte de nuevos medios en Taiwán](/es/art/taiwan-new-media-art/) — cómo usaban los artistas la proyección y la interacción antes de su llegada a las exposiciones comerciales
 - [Festival de los Faroles de Taiwán](/es/culture/taiwan-lantern-festival/) — origen de los festivales de faroles y tradiciones locales
-- [Industria del diseño en movimiento en Taiwán](/economy/台灣動態設計產業) (en chino) — estudios que crean imágenes en movimiento para pantallas y ceremonias
+- [Industria del diseño en movimiento en Taiwán](/es/economy/taiwan-motion-design-industry/) — estudios que crean imágenes en movimiento para pantallas y ceremonias
 
 ## Referencias
 
