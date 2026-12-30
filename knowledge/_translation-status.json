@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T13:39:39+08:00",
-    "zhCommitHead": "3e96951563",
+    "lastUpdated": "2026-12-30T14:06:01+08:00",
+    "zhCommitHead": "8906eb528d",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -93,24 +93,24 @@
       },
       "ar": {
         "total_zh": 1562,
-        "fresh": 1006,
-        "stale": 310,
+        "fresh": 1007,
+        "stale": 309,
         "metadata_stale": 28,
         "missing": 218,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1562,
-        "fresh": 1025,
+        "fresh": 1026,
         "stale": 291,
         "metadata_stale": 28,
-        "missing": 218,
+        "missing": 217,
         "orphan": 0
       },
       "de": {
         "total_zh": 1562,
-        "fresh": 986,
-        "stale": 295,
+        "fresh": 987,
+        "stale": 294,
         "metadata_stale": 60,
         "missing": 221,
         "orphan": 0
@@ -73581,8 +73581,8 @@
           "sourceContentHash": "sha256:42dfde1d0faae53d",
           "sourceBodyHash": "sha256:6749f226070f75c7",
           "translatedAt": "2026-12-30T03:54:51.625376+00:00",
-          "translationLastCommit": "0f2248dd",
-          "translationLastModified": "2026-12-16T19:12:22+08:00",
+          "translationLastCommit": "8906eb52",
+          "translationLastModified": "2026-12-30T13:39:39+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 78077,
@@ -73594,19 +73594,19 @@
         "de": {
           "path": "de/Lifestyle/convenience-store-culture.md",
           "translatedFrom": "Lifestyle/台灣便利商店文化.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:33d2f6cba1a3b0f2",
-          "sourceBodyHash": "sha256:9a55ab468883045f",
-          "translatedAt": "2026-12-16T09:11:02.358743+00:00",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:42dfde1d0faae53d",
+          "sourceBodyHash": "sha256:6749f226070f75c7",
+          "translatedAt": "2026-12-30T05:55:48.942660+00:00",
           "translationLastCommit": "c91f5293",
           "translationLastModified": "2026-12-16T17:11:31+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 21825,
+          "footnoteDefs": 43,
+          "bytes": 50217,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (43→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "path": "th/Lifestyle/convenience-store-culture.md",
@@ -154388,19 +154388,19 @@
         "ar": {
           "path": "ar/People/jensen-huang.md",
           "translatedFrom": "People/黃仁勳.md",
-          "sourceCommitSha": "00dc1f6e04",
-          "sourceContentHash": "sha256:28ebca4abc1527e4",
-          "sourceBodyHash": "sha256:2ae685b1d23ee474",
-          "translatedAt": "2026-11-25T07:57:04.326667+00:00",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:7c9aa4497464d54a",
+          "sourceBodyHash": "sha256:2ee3c057b02415d3",
+          "translatedAt": "2026-12-30T09:32:20+08:00",
           "translationLastCommit": "002ceb67",
           "translationLastModified": "2026-11-25T16:00:21+08:00",
           "inferred": false,
-          "footnoteDefs": 18,
-          "bytes": 40337,
+          "footnoteDefs": 23,
+          "bytes": 45818,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (23→18)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/jensen-huang.md",
@@ -296171,7 +296171,21 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Culture/yimin-festival-hakka.md",
+          "translatedFrom": "Culture/義民祭客家信仰如何動員一座城.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:e76245cd29f29e63",
+          "sourceBodyHash": "sha256:e7324a0e98d85835",
+          "translatedAt": "2026-12-30T05:45:36.289929+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 32,
+          "bytes": 86302,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
