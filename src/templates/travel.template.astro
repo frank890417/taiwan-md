@@ -70,6 +70,7 @@ import TravelStamp from '../components/travel/TravelStamp.astro';
 import TravelHow from '../components/travel/TravelHow.astro';
 import TopicCrossLinks from '../components/topics/TopicCrossLinks.astro';
 import TravelStale from '../components/travel/TravelStale.astro';
+import HelpCard from '../components/HelpCard.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import {
   getTopic,
@@ -375,6 +376,7 @@ const jsonld = {
                         <div class="tv-first" set:html={lede} />
                       )}
                       <TravelProse html={s.html} lang={lang} />
+                      {s.id === TRAVEL_HELP_SECTION && <HelpCard lang={lang} />}
                     </div>
                   ) : (
                     <p class="tv-pending">{t('sec.pending')}</p>
