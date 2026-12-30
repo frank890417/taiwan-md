@@ -40,7 +40,17 @@ def test_templates_that_read_the_date_record_it():
     assert not missing, f"讀了建置日期但沒呼叫 recordBuildDate()：{missing}"
 
 
-@pytest.mark.skipif(shutil.which("node") is None, reason="需要 node")
+def test_compare_treats_build_date_as_changed():
+    """不需要 node 相依的守門：CI 的 Python 工作沒有裝 npm 套件，下面那支會跳過。"""
+    script = ROOT.parent / "scripts/tools/verify-build-deps.mjs"
+    assert "dep === '@build-date'" in script.read_text(encoding="utf-8")
+
+
+@pytest.mark.skipif(
+    shutil.which("node") is None
+    or not (ROOT.parent / "node_modules/gray-matter").exists(),
+    reason="需要 node 與 npm 相依（gray-matter）",
+)
 def test_plan_rebuilds_only_the_dated_page(tmp_path):
     """記號要讓那一頁重產，不能讓整輪變成全站重建。
 
