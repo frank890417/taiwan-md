@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'fea644822'
-sourceContentHash: 'sha256:f77c4bf0f577f487'
-sourceBodyHash: 'sha256:f2b23ad29667c42e'
-translatedAt: '2026-12-29T18:17:53+08:00'
+sourceCommitSha: 'db1c512e6'
+sourceContentHash: 'sha256:ea4f51e59288c51a'
+sourceBodyHash: 'sha256:e716691d15fd1868'
+translatedAt: '2026-12-30T08:02:14+00:00'
 ---
 
 # 台湾企業：TSMC（台積電）
@@ -180,7 +180,7 @@ _TSMCアリゾナ州フェニックス Fab 21建設現場の空撮（Hunter Tric
 
 これにより、すべての先端プロセスが米国の土地にさらに強固に結び付けられることとなった。
 
-アリゾナの進捗は予想よりも早い。第2期の3nm工場は当初2028年の量産を計画していたが、現在は2026年第3四半期に装置の搬入を開始し、2027年には量産を開始する予定で、1年前倒しとなっている[^8]。第3期のN2/A16世代はすでに2025年4月に着工した。2025年2月、アップルはフェニックスで製造されたチップを2026年に「1億個以上」購入すると発表している[^10]。
+TSMCは2024年、アリゾナ第2工場で2028年に生産を始める計画を発表した。その後、同社はN3プロセスでの量産開始目標を2027年後半に前倒しした。N2とA16の両プロセスを導入予定の第3工場は、2025年4月に着工した[^8]。2026年2月24日、アップルはTSMCがアリゾナで製造する先端チップを、同年中に1億個超購入する見込みだと発表した[^10]。
 
 これこそが「シリコン・シールド（半導体の盾）」理論の裏返しである。国民党の立法委員である柯志恩（コー・ジーエン）は、2025年3月にTaipei Timesに対し、英語のまま次のように語った[^29]：
 
@@ -280,11 +280,11 @@ TSMCの2nmプロセス（N2）は2025年第4四半期に量産を開始した[^5
 
 [^7]: [American Presidency Project: トランプ・魏 2025-03-03 ホワイトハウス議事録](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — 米国大統領制史プロジェクトサイトによる逐語録です。トランプ氏が2025年3月3日にホワイトハウスで、TSMCが1,000億米ドルの追加投資を行い、総投資額は1,650億米ドル以上に達すること、および「Right now, he's the most important man in the room」という発言と、魏哲家氏による「In Phoenix, Arizona, with 3,000 employees」という英語の発言の原文が記載されています。
 
-[^8]: [TrendForce: TSMCがアリゾナ第2工場建設を加速](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — アリゾナのフェーズ2 (3nm) が2026年第3四半期から設備設置を開始し、2027年に量産（1年前倒し）されること、およびフェーズ3のN2/A16クラスが2025年4月に着工することが記載されています。
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — 2024年の発表では、第2工場は2028年に生産を開始する計画だった。アリゾナの進捗ページでは、N3の量産目標は2027年後半、第3工場の着工は2025年4月としている。
 
 [^9]: [ホワイトハウス・ファクトシート：セクション232 半導体関税 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — ホワイトハウスによる2026年1月14日の公式ファクトシートです。トランプ氏がセクション232に基づく25%の半導体関税に署名したこと、およびTSMCのアメリカへの投資が「計画容量の2.5倍」という免除条項の適用を受けることが記載されています。
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — WikipediaのTSMCアリゾナに関する項目です。Appleが2026年にアリゾナで製造されたチップを1億個以上購入すると発表したこと（2025年2月）、およびフェーズ1〜3の進捗と従業員構成について記載されています。
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — アップルは2026年2月24日、TSMCがアリゾナで製造する先端チップを、同年中に1億個超購入する見込みだと発表した。
 
 [^11]: [DigiTimes: TSMCの従業員数が2024年12月に84,512人に到達](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — 中国語の半導体業界メディアによる2025年初頭の統計です。TSMCの従業員数が84,512人（2024年12月時点）に達し、2025年には9万人を超えると予測されていることが記載されています。
 
