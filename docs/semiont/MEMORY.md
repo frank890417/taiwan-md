@@ -368,3 +368,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-30 | 072001-DEFENCE-RESILIENCE | 完成國防韌性與社會綜合專題規劃，安排十五篇與首批三篇 | 查核單則說法、歸因傳播和估算頻率各需證據 | [→](memory/2026-12-30-072001-DEFENCE-RESILIENCE.md) |
 | 2026-12-30 | 072656-manual-source-priority | 確認優先來源清單與文章搜尋的接點，選定〈魔法阿媽〉做研究流程試跑 | 來源排序要在第一次外部搜尋前生效 | [→](memory/2026-12-30-072656-manual-source-priority.md) |
 | 2026-12-30 | 073922-defence-research-dispatch | 國防韌性專題十五篇研究同時開工，首批三篇等研究稿齊了成文、覆核、修稿 | 平行分支同寫一個索引檔尾，先把那一格讓出來 | [→](memory/2026-12-30-073922-defence-research-dispatch.md) |
+| 2026-12-30 | 091334-corrections-page | 撤掉 g0v 小松鼠貼紙、修冬至四處勘誤，新增 /corrections 更正紀錄頁 | 更正總帳做成資料檔，修錯時要記得加一筆 | [→](memory/2026-12-30-091334-corrections-page.md) |

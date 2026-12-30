@@ -23,6 +23,23 @@ const navHref = (p: string) => resolveStaticHref(lang, p);
 // used for the RSS label below. Falls back to en for any unlisted lang.
 const L = (m: Record<string, string>) => m[lang] ?? m.en;
 const label = {
+  // 2026-12-30：/corrections 公開更正紀錄（目前只有中文頁，navHref 會退回中文路徑）
+  corrections: L({
+    'zh-TW': '更正紀錄',
+    th: 'บันทึกการแก้ไข',
+    en: 'Corrections',
+    ja: '訂正記録',
+    ko: '정정 기록',
+    es: 'Correcciones',
+    fr: 'Rectificatifs',
+    vi: 'Đính chính',
+    id: 'Ralat',
+    pt: 'Correções',
+    hi: 'सुधार',
+    ar: 'التصحيحات',
+    ru: 'Исправления',
+    de: 'Korrekturen',
+  }),
   dataRoom: L({
     'zh-TW': '資料室',
     th: 'ข้อมูล',
@@ -530,6 +547,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           >GitHub</a
         >
         <a href={navHref('/changelog')}>{t('footer.changelog')}</a>
+        <a href={navHref('/corrections')}>{label.corrections}</a>
         <a href="/rss.xml">{label.rss}</a>
         <a
           href="https://github.com/frank890417/taiwan-md/issues"
