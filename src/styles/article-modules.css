@@ -228,6 +228,40 @@ table.tw-sr-only {
   box-shadow: var(--shadow-soft);
   text-align: center;
 }
+/* 選擇器疊 .prose .tw-stat 以壓過 article.template.astro 的 .prose :global(a) 底線與 border-bottom: none */
+.prose .tw-stat a.tw-stat-card--link,
+.prose .tw-stat a.tw-stat-card--link:hover {
+  display: block;
+  padding: var(--space-4) 1em;
+  color: var(--color-ink);
+  text-decoration: none;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+.prose .tw-stat a.tw-stat-card--link .tw-stat-val {
+  font-size: clamp(1.3rem, 3.5vw, 1.55rem);
+  line-height: 1.25;
+}
+.prose .tw-stat a.tw-stat-card--link:hover,
+.prose .tw-stat a.tw-stat-card--link:focus-visible {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-2px);
+}
+.prose .tw-stat a.tw-stat-card--link:active {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 6%, var(--color-surface));
+  transform: scale(0.985);
+}
+@media (min-width: 601px) {
+  .tw-stat:has(> .tw-stat-card--link:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .tw-stat-val {
   font-family: var(--font-title);
   font-weight: 700;
@@ -246,6 +280,26 @@ table.tw-sr-only {
   font-size: 0.74rem;
   color: var(--color-ink-soft);
   opacity: 0.8;
+}
+/* 只套用在可點擊跳轉的字卡（.tw-stat-card--link），一般字卡維持原樣 */
+@media (max-width: 600px) {
+  .tw-stat:has(> .tw-stat-card--link:nth-child(3)) {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0.25rem;
+    padding-block: 0.25rem 0.5rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tw-stat:has(> .tw-stat-card--link:nth-child(3))::-webkit-scrollbar {
+    display: none;
+  }
+  .tw-stat:has(> .tw-stat-card--link:nth-child(3)) > .tw-stat-card {
+    flex: 0 0 60%;
+    scroll-snap-align: start;
+  }
 }
 
 /* ════════════════════════════ 3. 對比卡 .tw-versus ════════════════════════════ */
@@ -499,6 +553,493 @@ table.tw-sr-only {
   font-weight: 700;
   font-size: 1.02rem;
   color: var(--color-ink);
+}
+/* 分層展牆式時間軸（含 `---` 政權時代分界線 × `*` 個人重大轉折圓點，緊湊比例） */
+.tw-timeline.tw-timeline--layered {
+  padding: 1rem 1.15rem 0.35rem;
+}
+.tw-timeline--layered .tw-timeline-item {
+  position: relative;
+  grid-template-columns: 3.1em 1.05em 1fr;
+  gap: 0.65em;
+  padding-bottom: 0.72rem;
+}
+.tw-timeline--layered .tw-timeline-year {
+  font-size: 0.9rem;
+}
+.tw-timeline--layered .tw-timeline-title {
+  font-size: 0.93rem;
+  line-height: 1.38;
+}
+.tw-timeline--layered .tw-timeline-desc {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin-top: 0.1em;
+}
+.tw-timeline--layered .tw-timeline-item .tw-timeline-node::before {
+  display: none;
+}
+.tw-timeline--layered
+  .tw-timeline-item:not(:last-child):not(:has(+ .tw-timeline-era))::after {
+  content: '';
+  position: absolute;
+  left: calc(3.1em + 0.65em + 0.525em - 0.75px);
+  top: 1.05em;
+  bottom: -0.25em;
+  width: 1.5px;
+  background: var(--color-border);
+}
+.tw-timeline-era {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  margin: 0.1rem 0 0.75rem;
+  font-family: var(--font-interface);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--color-accent);
+}
+.tw-timeline-era::before {
+  content: '';
+  width: 3.1em;
+  height: 1px;
+  background: color-mix(in srgb, var(--color-accent) 38%, transparent);
+  flex-shrink: 0;
+}
+.tw-timeline-era::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: color-mix(in srgb, var(--color-accent) 28%, transparent);
+}
+.tw-timeline--layered .tw-timeline-item--minor .tw-timeline-year {
+  color: var(--color-ink-soft);
+  font-weight: 600;
+  opacity: 0.85;
+}
+.tw-timeline--layered .tw-timeline-item--minor .tw-timeline-node {
+  width: 0.46em;
+  height: 0.46em;
+  margin-top: 0.42em;
+  background: color-mix(
+    in srgb,
+    var(--color-ink-soft) 45%,
+    var(--color-border)
+  );
+  box-shadow: 0 0 0 2.5px var(--color-surface);
+}
+.tw-timeline--layered .tw-timeline-item--minor .tw-timeline-title {
+  font-weight: 600;
+  color: var(--color-ink-soft);
+}
+.tw-timeline--layered .tw-timeline-item--turn .tw-timeline-year {
+  color: var(--tw-warm);
+  font-weight: 700;
+}
+.tw-timeline--layered .tw-timeline-item--turn .tw-timeline-node {
+  width: 0.6em;
+  height: 0.6em;
+  margin-top: 0.35em;
+  background: var(--tw-warm);
+  box-shadow: 0 0 0 2.5px var(--color-surface);
+}
+
+/* ══════════════ 點年份看畫風切換器 .tw-works（純 CSS 零 JS） ══════════════ */
+.tw-works {
+  margin: 1.5rem 0;
+  padding: 1rem 1.15rem 1.15rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--tw-mod-radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+.tw-works-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.tw-works-tabs-wrap {
+  position: relative;
+  margin-bottom: 1rem;
+}
+/* 單排簡潔文字年份列＋把底下橫線變成常駐可見的小滑桿（跨電腦、iPad、手機皆可拖拉或滑動） */
+.tw-works-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.2rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x proximity;
+  padding-bottom: 0.35rem;
+}
+.tw-works-tabs::-webkit-scrollbar {
+  height: 6px;
+  -webkit-appearance: none;
+}
+.tw-works-tabs::-webkit-scrollbar-track {
+  background: color-mix(in srgb, var(--color-ink-soft) 12%, transparent);
+  border-radius: 999px;
+}
+.tw-works-tabs::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--color-accent) 45%, transparent);
+  border-radius: 999px;
+}
+.tw-works-tabs::-webkit-scrollbar-thumb:hover,
+.tw-works-tabs::-webkit-scrollbar-thumb:active {
+  background: var(--color-accent);
+}
+.tw-works-tab {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  white-space: nowrap;
+  padding: 0.42rem 0.68rem;
+  text-align: center;
+  font-family: var(--font-interface);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink-soft);
+  border: none;
+  border-bottom: 2.5px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .tw-works-tab {
+    padding: 0.48rem 0.82rem;
+    font-size: 0.88rem;
+  }
+}
+.tw-works-tab:hover {
+  color: var(--color-ink);
+}
+.tw-works-pane {
+  display: none;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1.15rem;
+  align-items: center;
+}
+@media (max-width: 700px) {
+  .tw-works-pane {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+}
+.tw-works-radio:nth-of-type(1):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(1),
+.tw-works-radio:nth-of-type(2):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(2),
+.tw-works-radio:nth-of-type(3):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(3),
+.tw-works-radio:nth-of-type(4):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(4),
+.tw-works-radio:nth-of-type(5):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(5),
+.tw-works-radio:nth-of-type(6):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(6),
+.tw-works-radio:nth-of-type(7):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(7),
+.tw-works-radio:nth-of-type(8):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(8),
+.tw-works-radio:nth-of-type(9):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(9),
+.tw-works-radio:nth-of-type(10):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(10),
+.tw-works-radio:nth-of-type(11):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(11),
+.tw-works-radio:nth-of-type(12):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(12),
+.tw-works-radio:nth-of-type(13):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(13),
+.tw-works-radio:nth-of-type(14):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(14),
+.tw-works-radio:nth-of-type(15):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(15),
+.tw-works-radio:nth-of-type(16):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(16),
+.tw-works-radio:nth-of-type(17):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(17),
+.tw-works-radio:nth-of-type(18):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(18),
+.tw-works-radio:nth-of-type(19):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(19),
+.tw-works-radio:nth-of-type(20):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(20),
+.tw-works-radio:nth-of-type(21):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(21),
+.tw-works-radio:nth-of-type(22):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(22),
+.tw-works-radio:nth-of-type(23):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(23),
+.tw-works-radio:nth-of-type(24):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(24),
+.tw-works-radio:nth-of-type(25):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(25),
+.tw-works-radio:nth-of-type(26):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(26),
+.tw-works-radio:nth-of-type(27):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(27),
+.tw-works-radio:nth-of-type(28):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(28),
+.tw-works-radio:nth-of-type(29):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(29),
+.tw-works-radio:nth-of-type(30):checked
+  ~ .tw-works-tabs-wrap
+  .tw-works-tab:nth-child(30) {
+  color: var(--color-accent);
+  font-weight: 700;
+  border-bottom-color: var(--color-accent);
+  background: transparent;
+}
+.tw-works-radio:nth-of-type(1):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(1),
+.tw-works-radio:nth-of-type(2):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(2),
+.tw-works-radio:nth-of-type(3):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(3),
+.tw-works-radio:nth-of-type(4):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(4),
+.tw-works-radio:nth-of-type(5):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(5),
+.tw-works-radio:nth-of-type(6):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(6),
+.tw-works-radio:nth-of-type(7):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(7),
+.tw-works-radio:nth-of-type(8):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(8),
+.tw-works-radio:nth-of-type(9):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(9),
+.tw-works-radio:nth-of-type(10):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(10),
+.tw-works-radio:nth-of-type(11):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(11),
+.tw-works-radio:nth-of-type(12):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(12),
+.tw-works-radio:nth-of-type(13):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(13),
+.tw-works-radio:nth-of-type(14):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(14),
+.tw-works-radio:nth-of-type(15):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(15),
+.tw-works-radio:nth-of-type(16):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(16),
+.tw-works-radio:nth-of-type(17):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(17),
+.tw-works-radio:nth-of-type(18):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(18),
+.tw-works-radio:nth-of-type(19):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(19),
+.tw-works-radio:nth-of-type(20):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(20),
+.tw-works-radio:nth-of-type(21):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(21),
+.tw-works-radio:nth-of-type(22):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(22),
+.tw-works-radio:nth-of-type(23):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(23),
+.tw-works-radio:nth-of-type(24):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(24),
+.tw-works-radio:nth-of-type(25):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(25),
+.tw-works-radio:nth-of-type(26):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(26),
+.tw-works-radio:nth-of-type(27):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(27),
+.tw-works-radio:nth-of-type(28):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(28),
+.tw-works-radio:nth-of-type(29):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(29),
+.tw-works-radio:nth-of-type(30):checked
+  ~ .tw-works-panes
+  .tw-works-pane:nth-child(30) {
+  display: grid;
+}
+.tw-works-pic {
+  height: 360px;
+  padding: 0.65rem;
+  box-sizing: border-box;
+  border-radius: 10px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.prose .tw-works .tw-works-pic img {
+  display: block;
+  max-width: 100%;
+  max-height: 336px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 3px;
+  box-shadow: 0 3px 14px rgba(26, 60, 52, 0.12);
+}
+@media (max-width: 600px) {
+  .tw-works-pic {
+    height: 300px;
+  }
+  .prose .tw-works .tw-works-pic img {
+    max-height: 276px;
+  }
+}
+.tw-works-ph {
+  text-align: center;
+  padding: 1rem;
+}
+.tw-works-ph-name {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--color-ink);
+}
+.tw-works-ph-note {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.25rem;
+}
+.prose .tw-works a.tw-works-ph-link {
+  display: inline-block;
+  margin-top: 0.65rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 35%, transparent);
+  text-decoration: none;
+}
+.prose .tw-works a.tw-works-ph-link:hover {
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  text-decoration: none;
+}
+.tw-works-meta {
+  font-size: 0.8rem;
+  color: var(--color-ink-soft);
+}
+.tw-works-name {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--color-ink);
+  margin-top: 0.15rem;
+}
+.tw-works-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-ink);
+  margin-top: 0.4rem;
+}
+.tw-works-credit {
+  font-size: 0.78rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.55rem;
+}
+.tw-works-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--color-border);
+  font-family: var(--font-interface);
+}
+.tw-works-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-soft);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+  cursor: pointer;
+  user-select: none;
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease,
+    background-color 0.15s ease;
+}
+.tw-works-nav-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+.tw-works-nav-btn.is-disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+.tw-works-count {
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink-soft);
 }
 .tw-timeline-desc {
   margin-top: 0.2em;
@@ -1459,6 +2000,7 @@ table.tw-sr-only {
       .tw-figure,
       .tw-stat,
       .tw-stat-wrap,
+      .tw-works,
       .tw-versus,
       .tw-bars,
       .tw-waffle,
