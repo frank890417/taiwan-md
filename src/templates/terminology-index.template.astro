@@ -21,6 +21,7 @@
  *   - 說明逐欄覆蓋：有譯文用譯文，沒有照中文並標「中文原文」。fork_point 與 sources 照原文；
  *   - 不放轉換器、測驗與語言分支樹（三頁都只有中文），子分類沒有譯名也不出。
  */
+import { recordBuildDate } from '../utils/build-deps';
 import { readFile } from 'fs/promises';
 import { existsSync } from 'fs';
 import { resolve, join } from 'path';
@@ -120,6 +121,7 @@ for (const key of ROOT_LANGS)
 // 「—」是詞條註明那裡沒有這個說法
 const place = (v: unknown) => flat(v).replace(/^[—–-]$/, '');
 
+recordBuildDate();
 const today = new Date().toISOString().slice(0, 10);
 const terms: Term[] = [];
 const seenSources = new Set<string>();

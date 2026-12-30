@@ -211,6 +211,15 @@ export function recordInput(name: string): void {
   note(name.startsWith('@') ? name : `@${name}`);
 }
 
+/**
+ * 這一頁的內容跟「建置當天的日期」有關（已過／下一站、倒數天數、今年年份）。
+ * 日期不是檔案，不記就會被判成「輸入沒變」而沿用昨天的 HTML。
+ * `@build-date` 是驗證工具不認得的虛擬輸入，一律視為「可能變了」→ 每輪重產。
+ */
+export function recordBuildDate(): void {
+  recordInput('build-date');
+}
+
 /** 這一頁用了某個模組層快取群組（群組的檔案清單在輸出裡展開）。 */
 export function recordGroup(group: string): void {
   if (!DEPS_ENABLED) return;

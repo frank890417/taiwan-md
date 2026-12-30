@@ -1,4 +1,5 @@
 ---
+import { recordBuildDate } from '../utils/build-deps';
 import { txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import '../styles/elections.css';
@@ -4459,6 +4460,7 @@ const timelineItems = (timelineDataRaw as unknown as { items: TimelineItem[] })
   .items;
 const lookups = electionsData.lookups;
 // 預覽別的日期：ELECTIONS_TODAY=2026-11-28 npm run dev（只在建置時讀，正式站不設）
+recordBuildDate();
 const today = resolveToday(process.env.ELECTIONS_TODAY);
 const phase = electionPhase(today);
 // 選後的分頁標題與摘要：投票日過後不再寫「11/28 投票、投票所查詢」，改寫開票結果。

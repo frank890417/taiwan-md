@@ -18,6 +18,7 @@
  *   - 制度是活的：聯考 → 學測 → 108課綱自由選考
  *   - 每張卡片都連回知識庫文章或站內人物頁（Taiwan.md 策展層）
  */
+import { recordBuildDate } from '../utils/build-deps';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import { txTree } from '../i18n/overlay';
@@ -1066,6 +1067,7 @@ const pageDescription = copy.meta.description;
 
 // ===== build-time countdown to the next GSAT (116 academic year: 2027-01-22) =====
 const nextExamDate = new Date('2027-01-22T08:30:00+08:00');
+recordBuildDate();
 const nowBuild = new Date();
 const msPerDay = 86_400_000;
 const daysUntil = Math.max(
