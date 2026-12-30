@@ -24,6 +24,7 @@ interface Props {
   hrefs: {
     dashboard: string;
     changelog: string;
+    corrections: string;
     newsroom: string;
   };
 }
@@ -172,6 +173,15 @@ const sources = [
         data-ga-label="changelog"
       >
         {s('about.trust.errata.link.changelog')}
+        <span class="ab-trust__arrow" aria-hidden="true">→</span>
+      </a>
+      <a
+        class="ab-trust__link"
+        href={hrefs.corrections}
+        data-ga-section="about_trust"
+        data-ga-label="corrections"
+      >
+        {s('about.trust.errata.link.corrections')}
         <span class="ab-trust__arrow" aria-hidden="true">→</span>
       </a>
     </div>

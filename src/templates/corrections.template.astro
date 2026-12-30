@@ -1,0 +1,271 @@
+---
+/**
+ * /corrections/ — 公開更正紀錄。2026-12-30 新增。
+ *
+ * 資料唯一來源是 src/data/corrections.json，一條更正一筆；這頁只負責排版。
+ * 跟 /changelog 的分工：changelog 記網站每一版加了什麼功能，這頁只記「內容
+ * 寫錯、誰指出、改成什麼、哪個 commit 改的」。跟 /voices 的分工：voices 的
+ * 「讀者教我們的事」記的是讀者指正讓我們改了哪條做法，這頁記的是文章本身的錯。
+ *
+ * 目前只有中文版。其他語言的連結由 resolveStaticHref 退回這一頁。
+ */
+import Layout from '../layouts/Layout.astro';
+import '../styles/home-sections.css';
+import corrections from '../data/corrections.json';
+
+const REPO = 'https://github.com/frank890417/taiwan-md';
+const entries = [...corrections.entries].sort((a, b) =>
+  a.date === b.date ? 0 : a.date < b.date ? 1 : -1,
+);
+const articleCount = new Set(entries.map((e) => e.article.href)).size;
+const fmt = (d: string) => {
+  const [y, m, day] = d.split('-').map(Number);
+  return `${y} 年 ${m} 月 ${day} 日`;
+};
+
+const title = '更正紀錄';
+const description = `Taiwan.md 文章被讀者或我們自己查出的錯，每一條都公開記下：原本寫錯什麼、改成什麼、誰指出、哪個 commit 修的。目前收錄 ${entries.length} 筆，涉及 ${articleCount} 篇文章。`;
+---
+
+<Layout lang="zh-TW" title={title} description={description} pageType="corrections">
+  <div class="corrections-page">
+    <header class="corrections-hero home-wrap">
+      <p class="home-eyebrow">
+        <a href="/" data-ga-section="corrections" data-ga-label="home"
+          >Taiwan.md</a
+        >
+      </p>
+      <h1 class="home-title corrections-title">{title}</h1>
+      <p class="home-lead">
+        Taiwan.md 的文章會寫錯。寫錯被指出來之後，我們查證、改正，再把這件事記在這裡：原本寫了什麼、改成什麼、是誰指出的，還有改動的
+        commit，任何人都可以點進去看前後差別。
+      </p>
+      <p class="home-lead">
+        目前收錄 {entries.length} 筆更正，涉及 {articleCount}
+        篇文章，新的在最上面。指出錯誤的人只列公開署名或公開帳號，沒有署名的寫「讀者」。
+      </p>
+    </header>
+
+    <section
+      class="home-section"
+      aria-labelledby="corrections-list-heading"
+      data-ga-view="corrections_list"
+    >
+      <div class="home-wrap">
+        <h2 id="corrections-list-heading" class="visually-hidden">
+          更正清單
+        </h2>
+        <ol class="corrections-list">
+          {
+            entries.map((e) => (
+              <li class="corrections-item">
+                <p class="corrections-meta">
+                  <time datetime={e.date}>{fmt(e.date)}</time>
+                  <span aria-hidden="true">・</span>
+                  <a
+                    href={e.article.href}
+                    class="corrections-article"
+                    data-ga-section="corrections"
+                    data-ga-label="article"
+                  >
+                    〈{e.article.title}〉
+                  </a>
+                </p>
+                <dl class="corrections-body">
+                  <div class="corrections-row">
+                    <dt>原本寫錯</dt>
+                    <dd>{e.wrong}</dd>
+                  </div>
+                  <div class="corrections-row">
+                    <dt>改成</dt>
+                    <dd>{e.fixed}</dd>
+                  </div>
+                  <div class="corrections-row">
+                    <dt>誰指出</dt>
+                    <dd>
+                      {e.reporter.url ? (
+                        <a
+                          href={e.reporter.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {e.reporter.name}
+                        </a>
+                      ) : (
+                        e.reporter.name
+                      )}
+                      （{e.reporter.via}，{fmt(e.reportedDate)}）
+                    </dd>
+                  </div>
+                  <div class="corrections-row">
+                    <dt>修正</dt>
+                    <dd class="corrections-commits">
+                      {e.commits.map((c) => (
+                        <a
+                          href={`${REPO}/commit/${c}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          translate="no"
+                        >
+                          <code>{c}</code>
+                        </a>
+                      ))}
+                    </dd>
+                  </div>
+                </dl>
+              </li>
+            ))
+          }
+        </ol>
+
+        <div class="corrections-foot">
+          <h2 class="corrections-foot-title">看到錯，怎麼告訴我們</h2>
+          <p>
+            每篇文章頁尾都有回報錯誤的入口，也可以直接到 GitHub
+            <a
+              href={`${REPO}/issues`}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-ga-section="corrections"
+              data-ga-label="issues">開 issue</a
+            >。附上來源會讓查證快很多。查證後確定是錯的，我們會改正文章，並把它加進這一頁。
+          </p>
+          <p>
+            這一頁只記文章內容的更正。網站每一版新增了什麼，請看<a
+              href="/changelog"
+              data-ga-section="corrections"
+              data-ga-label="changelog">更新紀錄</a
+            >；讀者的指正怎麼改變了我們的做法，請看<a
+              href="/voices"
+              data-ga-section="corrections"
+              data-ga-label="voices">讀者的聲音</a
+            >。
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
+<style>
+  /* home-sections.css 的間距與顏色變數只掛在 .home-page／.voices-page 上，
+     這裡照抄一份給本頁，不去改共用樣式。 */
+  .corrections-page {
+    --home-gap-lg: calc(var(--space-8) * 1.5);
+    --home-gap-md: var(--space-7);
+    --home-gap-sm: var(--space-4);
+    --home-gutter: clamp(1.25rem, 5vw, 5rem);
+    --home-rule: color-mix(in srgb, var(--color-ink) 12%, transparent);
+    --home-accent: var(--cat-geography);
+  }
+  :global(:root[data-theme='dark']) .corrections-page {
+    --home-rule: color-mix(in srgb, var(--color-ink) 20%, transparent);
+    --home-accent: var(--status-tier-excellent);
+  }
+  @media (max-width: 768px) {
+    .corrections-page {
+      --home-gap-lg: var(--space-8);
+      --home-gap-md: var(--space-6);
+    }
+  }
+  .corrections-hero {
+    padding-block-start: var(--home-gap-lg);
+  }
+  .corrections-title {
+    font-size: clamp(2.1rem, 5vw, 3.2rem);
+  }
+  .corrections-hero .home-lead {
+    max-width: 44rem;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .corrections-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .corrections-item {
+    border: 1px solid var(--home-rule);
+    border-radius: var(--radius-chip);
+    background: var(--color-surface);
+    padding: 1.3rem 1.5rem;
+  }
+  .corrections-meta {
+    margin: 0 0 0.9rem;
+    font-family: var(--font-interface);
+    font-size: 0.9rem;
+    color: var(--color-ink-soft);
+  }
+  .corrections-article {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--color-ink);
+  }
+  .corrections-body {
+    margin: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .corrections-row {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0 1rem;
+  }
+  .corrections-row dt {
+    font-family: var(--font-interface);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--home-accent);
+    padding-top: 0.2rem;
+  }
+  .corrections-row dd {
+    margin: 0;
+    font-family: var(--font-reading);
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--color-ink);
+    overflow-wrap: anywhere;
+  }
+  .corrections-commits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .corrections-commits code {
+    font-size: 0.85rem;
+  }
+  .corrections-foot {
+    margin: var(--home-gap-md) 0 0;
+    border-block-start: 1px solid var(--home-rule);
+    padding-block-start: var(--home-gap-sm);
+    font-family: var(--font-interface);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: var(--color-ink-soft);
+    max-width: 44rem;
+  }
+  .corrections-foot-title {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    color: var(--color-ink);
+  }
+  @media (max-width: 640px) {
+    .corrections-item {
+      padding: 1.1rem 1.1rem;
+    }
+    .corrections-row {
+      grid-template-columns: 1fr;
+    }
+    .corrections-row dt {
+      padding-top: 0;
+    }
+  }
+</style>

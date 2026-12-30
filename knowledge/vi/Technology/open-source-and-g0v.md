@@ -105,9 +105,6 @@ Mỗi hai tháng tổ chức một lần "đại tiệc" (hackathon quy mô lớ
 2. **Phi tập trung**: Không có tầng lớp lãnh đạo, bất kỳ ai cũng có thể khởi xướng dự án
 3. **Thực thi là trên hết**: "Nói dễ làm khó, hãy cho tôi xem mã nguồn"
 
-> **💡 Bạn có biết không**
-> Cộng đồng g0v có một truyền thống: mỗi hackathon đều chuẩn bị tem "con sóc nhỏ". Nếu bạn tham gia lần đầu, sẽ nhận được một tem con sóc nhỏ. Thiết kế này ngụ ý: ngay cả khi bạn là người mới, cũng được chào đón đóng góp một chút sức lực, giống như sóc thu thập hạt sồi, mỗi đóng góp nhỏ bé đều quan trọng.
-
 ## Các dự án quan trọng và tác động xã hội
 
 8 năm qua, cộng đồng g0v đã tạo ra hàng trăm dự án, trong đó nhiều dự án tác động trực tiếp đến chính sách chính phủ và vận hành xã hội.

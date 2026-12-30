@@ -105,9 +105,6 @@ Alle zwei Monate findet ein „Großer Hackathon“ statt, bei dem Teilnehmer vo
 2. **Dezentralisierung**: Es gibt keine Hierarchie; jeder kann ein Projekt initiieren.
 3. **Umsetzung zählt**: „Talk is cheap, show me the code“.
 
-> **💡 Wussten Sie schon?**
-> In der g0v-Community gibt es eine Tradition: Zu jedem Hackathon werden „Eichhörnchen“-Sticker vorbereitet. Wenn man zum ersten Mal teilnimmt, erhält man einen solchen Sticker. Das Design impliziert: Auch wenn du ein Neuling bist, bist du willkommen, ein kleines bisschen Kraft beizusteuern – so wie Eichhörnchen Eicheln sammeln, ist jeder kleine Beitrag wichtig.
-
 ## Wichtige Projekte und gesellschaftliche Auswirkungen
 
 In den letzten acht Jahren hat die g0v-Community hunderte Projekte hervorgebracht, von denen viele direkten Einfluss auf die Regierungspolitik und das gesellschaftliche Funktionieren hatten.
