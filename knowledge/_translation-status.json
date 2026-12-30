@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T09:37:58+08:00",
-    "zhCommitHead": "10ae752bae",
-    "totalZh": 1549,
+    "lastUpdated": "2026-12-30T09:49:07+08:00",
+    "zhCommitHead": "91aafb1f84",
+    "totalZh": 1550,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1549,
+        "total_zh": 1550,
         "fresh": 1046,
         "stale": 265,
         "metadata_stale": 30,
-        "missing": 208,
+        "missing": 209,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1549,
+        "total_zh": 1550,
         "fresh": 1045,
         "stale": 266,
         "metadata_stale": 38,
-        "missing": 200,
+        "missing": 201,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1549,
+        "total_zh": 1550,
         "fresh": 1042,
         "stale": 271,
         "metadata_stale": 33,
-        "missing": 203,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1549,
-        "fresh": 1031,
-        "stale": 283,
-        "metadata_stale": 29,
-        "missing": 206,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1549,
-        "fresh": 1020,
-        "stale": 288,
-        "metadata_stale": 31,
-        "missing": 210,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1549,
-        "fresh": 1038,
-        "stale": 276,
-        "metadata_stale": 27,
-        "missing": 208,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1549,
-        "fresh": 1032,
-        "stale": 276,
-        "metadata_stale": 38,
-        "missing": 203,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1549,
-        "fresh": 1050,
-        "stale": 267,
-        "metadata_stale": 28,
         "missing": 204,
         "orphan": 0
       },
-      "hi": {
-        "total_zh": 1549,
-        "fresh": 1011,
-        "stale": 297,
-        "metadata_stale": 35,
-        "missing": 206,
+      "es": {
+        "total_zh": 1550,
+        "fresh": 1031,
+        "stale": 283,
+        "metadata_stale": 29,
+        "missing": 207,
         "orphan": 0
       },
-      "ar": {
-        "total_zh": 1549,
-        "fresh": 1009,
-        "stale": 307,
+      "fr": {
+        "total_zh": 1550,
+        "fresh": 1020,
+        "stale": 288,
+        "metadata_stale": 31,
+        "missing": 211,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1550,
+        "fresh": 1039,
+        "stale": 275,
+        "metadata_stale": 27,
+        "missing": 209,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1550,
+        "fresh": 1032,
+        "stale": 276,
+        "metadata_stale": 38,
+        "missing": 204,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1550,
+        "fresh": 1050,
+        "stale": 267,
         "metadata_stale": 28,
         "missing": 205,
         "orphan": 0
       },
+      "hi": {
+        "total_zh": 1550,
+        "fresh": 1011,
+        "stale": 297,
+        "metadata_stale": 35,
+        "missing": 207,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1550,
+        "fresh": 1009,
+        "stale": 307,
+        "metadata_stale": 28,
+        "missing": 206,
+        "orphan": 0
+      },
       "ru": {
-        "total_zh": 1549,
+        "total_zh": 1550,
         "fresh": 1029,
         "stale": 288,
         "metadata_stale": 27,
-        "missing": 205,
+        "missing": 206,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1549,
-        "fresh": 990,
-        "stale": 292,
+        "total_zh": 1550,
+        "fresh": 991,
+        "stale": 291,
         "metadata_stale": 59,
-        "missing": 208,
+        "missing": 209,
         "orphan": 0
       },
       "th": {
-        "total_zh": 1549,
+        "total_zh": 1550,
         "fresh": 7,
         "stale": 3,
         "metadata_stale": 0,
-        "missing": 1539,
+        "missing": 1540,
         "orphan": 0
       }
     },
@@ -30393,11 +30393,11 @@
           "sourceContentHash": "sha256:e452ec147e7be5e1",
           "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
           "translatedAt": "2026-12-28T04:15:50Z",
-          "translationLastCommit": "366476a9",
-          "translationLastModified": "2026-12-29T09:09:22+08:00",
+          "translationLastCommit": "433440d3",
+          "translationLastModified": "2026-12-30T09:45:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 15827,
+          "bytes": 15813,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -30512,8 +30512,8 @@
           "sourceContentHash": "sha256:e452ec147e7be5e1",
           "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
           "translatedAt": "2026-12-29T18:21:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "33847102",
+          "translationLastModified": "2026-12-30T09:37:58+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 22667,
@@ -68304,8 +68304,8 @@
           "sourceContentHash": "sha256:86c109f85b4f07f3",
           "sourceBodyHash": "sha256:88f9305930424833",
           "translatedAt": "2026-12-29T18:21:24+08:00",
-          "translationLastCommit": "031aebc3",
-          "translationLastModified": "2026-11-03T20:21:21+08:00",
+          "translationLastCommit": "33847102",
+          "translationLastModified": "2026-12-30T09:37:58+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 30786,
@@ -73480,19 +73480,19 @@
         "vi": {
           "path": "vi/Lifestyle/convenience-store-culture.md",
           "translatedFrom": "Lifestyle/台灣便利商店文化.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:33d2f6cba1a3b0f2",
-          "sourceBodyHash": "sha256:9a55ab468883045f",
-          "translatedAt": "2026-12-16T10:25:57.897183+00:00",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:42dfde1d0faae53d",
+          "sourceBodyHash": "sha256:6749f226070f75c7",
+          "translatedAt": "2026-12-30T01:39:02.320780+00:00",
           "translationLastCommit": "33f31369",
           "translationLastModified": "2026-12-16T18:27:08+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 25885,
+          "footnoteDefs": 43,
+          "bytes": 58826,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (43→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Lifestyle/convenience-store-culture.md",
@@ -77099,8 +77099,8 @@
           "sourceContentHash": "sha256:547ad9feeefb694d",
           "sourceBodyHash": "sha256:7db61cc2c6aad963",
           "translatedAt": "2026-12-30T01:37:03.142615+00:00",
-          "translationLastCommit": "aafbb0f6",
-          "translationLastModified": "2026-12-06T04:28:23+08:00",
+          "translationLastCommit": "33847102",
+          "translationLastModified": "2026-12-30T09:37:58+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 97560,
@@ -77112,21 +77112,19 @@
         "de": {
           "path": "de/Society/doublethink-lab.md",
           "translatedFrom": "Society/台灣民主實驗室.md",
-          "sourceCommitSha": "cc8c43d5f9",
-          "sourceContentHash": "sha256:6ceb4537a3a1b038",
-          "sourceBodyHash": "sha256:1552e5d243b14d6d",
-          "translatedAt": "2026-12-05T18:52:30.650532+00:00",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:547ad9feeefb694d",
+          "sourceBodyHash": "sha256:7db61cc2c6aad963",
+          "translatedAt": "2026-12-30T01:38:38.138244+00:00",
           "translationLastCommit": "14ea2d9d",
           "translationLastModified": "2026-12-06T04:41:06+08:00",
           "inferred": false,
           "footnoteDefs": 54,
-          "bytes": 65193,
+          "bytes": 65276,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -77344,6 +77342,55 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "footnote-loss (9→8)"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/烏克蘭芬蘭以色列的民防經驗.md": {
+      "zh": {
+        "lastCommit": "03c1d2b2",
+        "lastModified": "2026-12-30T09:11:02+08:00",
+        "contentHash": "sha256:6604450435ba4af4",
+        "bodyHash": "sha256:ec6b41d32ae06257"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"
@@ -97819,8 +97866,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:21:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "33847102",
+          "translationLastModified": "2026-12-30T09:37:58+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 46162,
