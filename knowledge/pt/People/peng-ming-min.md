@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:54+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **Resumo em 30 segundos:** Peng Ming-min (1923–2022) nasceu em Dajia. Em 1945, perdeu o braço esquerdo durante um bombardeio americano no Japão. Em 1954, obteve um doutorado em Direito pela Universidade de Paris e, aos 38 anos, tornou-se diretor do Departamento de Política da Universidade Nacional Taiwan (NTU) e consultor da delegação de Taiwan na ONU. Em 1964, redigiu com os estudantes Hsieh Tsung-min (謝聰敏) e Wei Ting-chao (魏廷朝) o "Manifesto do Movimento de Autossalvação do Povo Taiwanês", defendendo um país China e um país Taiwan; após ser condenado a 8 anos, recebeu anistia e foi colocado sob prisão domiciliar. Em 1970, fugiu para a Suécia com um passaporte falsificado, mudando-se depois para os EUA. Após 22 anos de exílio, retornou a Taiwan em 1992 e, em 1996, foi o primeiro candidato do DPP à eleição presidencial direta, obtendo 21,13% dos votos. Faleceu em 2022, aos 98 anos. [^1][^2]
@@ -53,7 +53,7 @@ Em 3 de janeiro de 1970, diante do balcão de check-out do Aeroporto de Songshan
 Este fugitivo era, menos de dez anos antes, consultor da delegação da República da China (Taiwan) na ONU, considerado uma elite taiwanesa digna de cultivo aos olhos do regime do KMT. De consultor a rebelde, e de sua residência sob prisão domiciliar para Estocolmo, Peng Ming-min percorreu essa distância em seis anos, tendo como ponto de partida um manifesto que não chegou a ser distribuído.
 
 ![Peng Ming-min em uma sessão de autógrafos, 2017](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_Maio de 2017, Peng Ming-min, aos 94 anos, participa de uma sessão de autógrafos de sua obra. Foto: Departamento de Notícias do Governo Municipal de Taichung, Attribution, Wikimedia Commons_
+_Maio de 2017, Peng Ming-min, aos 94 anos, participa de uma sessão de autógrafos de sua obra. Foto: Departamento de Notícias do Governo Municipal de Taichung, Declaração de abertura de informações dos sites governamentais, Wikimedia Commons_
 
 ## O navio no mar de Nagasaki e a manga vazia
 
@@ -150,7 +150,7 @@ Sua lista de obras também é uma linha do tempo. _A Taste of Freedom_ foi publi
 
 ## Fontes de Imagem
 
-- Peng Ming-min em sessão de autógrafos (2017): Departamento de Notícias do Governo Municipal de Taichung, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Peng Ming-min em sessão de autógrafos (2017): Departamento de Notícias do Governo Municipal de Taichung, [Declaração de abertura de informações dos sites governamentais](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Foto de 1954 de Peng Ming-min com colegas da NTU: Anônimo, Domínio Público, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## Referências

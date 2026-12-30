@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:37+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **30-second overview:** Peng Ming-min (1923–2022) was born in Dajia, lost his left arm in a U.S. bombing raid in Japan in 1945, earned a doctorate in law from the University of Paris in 1954, and became chair of the NTU Department of Political Science at age 38, concurrently serving as advisor to the Republic of China delegation to the United Nations. In 1964 he drafted the Declaration of Formosan Self-Salvation with students Hsieh Tsung-min and Wei Ting-chao, advocating "one China, one Taiwan," and was sentenced to eight years before being pardoned and placed under house arrest. In 1970 he fled to Sweden on a forged passport, then moved to the United States, spending 22 years in exile. He returned to Taiwan in 1992 and ran as the DPP candidate in the first direct presidential election in 1996, winning 21.13% of the vote. He passed away in 2022 at the age of 98.[^1][^2]
@@ -53,7 +53,7 @@ On 3 January 1970, at the exit counter of Taipei Songshan Airport, stood a beard
 The man who escaped had, less than a decade earlier, been an advisor to the Republic of China delegation to the United Nations — a Taiwanese elite the KMT regime considered worth cultivating. From advisor to seditionist, then from a guarded residence to Stockholm, Peng Ming-min traversed this distance in six years, starting with a declaration that never had the chance to be distributed.
 
 ![Peng Ming-min attends book signing event, 2017](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_May 2017, 94-year-old Peng Ming-min attends a book signing event. Photo: Taichung City Government News Bureau, Attribution, Wikimedia Commons_
+_May 2017, 94-year-old Peng Ming-min attends a book signing event. Photo: Taichung City Government News Bureau, Government Website Open Information Announcement, Wikimedia Commons_
 
 ## The Ship off Nagasaki's Outer Sea, Leaving an Empty Sleeve
 
@@ -150,7 +150,7 @@ His bibliography is also a timeline. _A Taste of Freedom_ was published abroad a
 
 ## Image Sources
 
-- Peng Ming-min at book signing event (2017): Taichung City Government News Bureau, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Peng Ming-min at book signing event (2017): Taichung City Government News Bureau, [Government Website Open Information Announcement](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Peng Ming-min with NTU colleagues, 1954: Anonymous, public domain, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## References

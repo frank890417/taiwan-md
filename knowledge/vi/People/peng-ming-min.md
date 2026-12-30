@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:49+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Bành Minh Mẫn (1923–2022) sinh ra tại Đại Giáp, năm 1945 bị mất cánh tay trái do máy bay Mỹ ném bom tại Nhật Bản, năm 1954 nhận bằng Tiến sĩ Luật tại Đại học Paris, 38 tuổi trở thành Trưởng khoa Chính trị Đại học Quốc lập Đài Loan kiêm Cố vấn Phái đoàn Đài Loan tại Liên Hợp Quốc. Năm 1964, ông cùng sinh viên Tạ Thông Mẫn và Ngụy Đình Triều soạn thảo "Tuyên ngôn Phong trào Tự cứu của Nhân dân Đài Loan", chủ trương "Một Trung Quốc, Một Đài Loan", bị kết án 8 năm tù rồi được đặc xá nhưng bị quản thúc. Năm 1970, ông dùng hộ chiếu giả trốn sang Thụy Điển, sau đó chuyển sang Mỹ, lưu vong hải ngoại 22 năm, trở về Đài Loan năm 1992, và năm 1996 đại diện Đảng Dân tiến tranh cử Tổng thống trực tiếp lần đầu tiên với 21,13% số phiếu. Ông qua đời năm 2022, hưởng thọ 98 tuổi. [^1][^2]
@@ -53,7 +53,7 @@ Ngày 3 tháng 1 năm 1970, trước quầy xuất cảnh tại sân bay Tùng S
 Người đào tẩu này, chưa đầy mười năm trước đó vẫn là Cố vấn Phái đoàn Trung Hoa Dân Quốc (Đài Loan) tại Liên Hợp Quốc, là một tinh hoa Đài Loan được chính quyền Quốc dân Đảng kỳ vọng bồi dưỡng. Từ một cố vấn trở thành tội phạm phản loạn, từ nơi quản thúc tại gia đến Stockholm, Bành Minh Mẫn đã đi hết quãng đường này trong sáu năm, mà điểm khởi đầu là một bản tuyên ngôn chưa kịp phát tán.
 
 ![Bành Minh Mẫn tham dự buổi chia sẻ ký tặng sách, năm 2017](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_Tháng 5 năm 2017, Bành Minh Mẫn ở tuổi 94 tham dự buổi chia sẻ ký tặng sách. Ảnh: Cục Tin tức Chính quyền Thành phố Đài Trung, Attribution, Wikimedia Commons_
+_Tháng 5 năm 2017, Bành Minh Mẫn ở tuổi 94 tham dự buổi chia sẻ ký tặng sách. Ảnh: Cục Tin tức Chính quyền Thành phố Đài Trung, Tuyên bố mở dữ liệu trên trang thông tin điện tử của chính phủ, Wikimedia Commons_
 
 ## Con tàu ngoài khơi Nagasaki để lại ống tay áo trống rỗng
 
@@ -150,7 +150,7 @@ Danh mục tác phẩm của ông cũng là một dòng thời gian. Cuốn _V�
 
 ## Nguồn ảnh
 
-- Bành Minh Mẫn tham dự buổi chia sẻ ký tặng sách (2017): Cục Tin tức Chính quyền Thành phố Đài Trung, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Bành Minh Mẫn tham dự buổi chia sẻ ký tặng sách (2017): Cục Tin tức Chính quyền Thành phố Đài Trung, [Tuyên bố mở dữ liệu trên trang thông tin điện tử của chính phủ](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Năm 1954, Bành Minh Mẫn và đồng nghiệp Đại học Quốc lập Đài Loan: Khuyết danh, Miền công cộng, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## Tài liệu tham khảo
