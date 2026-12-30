@@ -12,8 +12,7 @@
 //   有封面照的放封面照（第一版樣張的版面），沒有的維持純文字。
 //   標題「主題：副標」拆成大字與小字；沒有副標才放摘要，摘要只切在句讀上。
 //   斷行只斷在詞與詞之間，行寬盡量平均。
-//   封面照只用授權允許改作的（CC BY／BY-SA／CC0／公有領域／政府開放資料）；
-//   合理使用、授權未定的走純文字版。
+//   有封面照就用，不看授權欄（哲宇 2026-12-30：封面圖也是合理使用，不自我限制）。
 //
 // 輸出：public/og-images/[lang]/{分類}/{slug}.jpg、public/og-images/semiont/diary/{slug}.jpg
 //   路徑跟舊版一模一樣，SEO.astro、別名頁、日記頁都不用改。gitignore，CI 用 actions/cache 保存。
@@ -291,7 +290,7 @@ export function breakLines(
 
 const OPEN_LICENSE =
   /CC[ -]?BY(?!.*ND)|CC0|public domain|公有領域|公眾領域|OGDL|開放宣告|開放授權|^attribution/i;
-/** 封面照能不能裁進分享圖。看不出授權的一律不用。 */
+/** 照片能不能裁進孢子發文圖（lib/card-photo.mjs 用；文章分享圖不看授權）。 */
 export const photoAllowed = (license) => {
   const s = String(license ?? '').trim();
   return OPEN_LICENSE.test(s) && !/fair use|合理使用|-ND|確認中/i.test(s);
@@ -422,11 +421,6 @@ async function loadEntries(version) {
   }
   for (const e of list) e.data = readFront(path.join(KNOWLEDGE, e.file));
 
-  // 授權以中文原文登記的為準（譯文可能沒帶到那一欄）
-  const license = new Map();
-  for (const e of list)
-    if (e.data.image && e.data.imageLicense && !license.has(e.data.image))
-      license.set(e.data.image, e.data.imageLicense);
   const photos = new Map();
   const photoOf = (image) => {
     if (typeof image !== 'string' || !image.startsWith('/')) return null;
@@ -434,7 +428,7 @@ async function loadEntries(version) {
       const p = path.join(ROOT, 'public', image);
       photos.set(
         image,
-        photoAllowed(license.get(image)) && fs.existsSync(p)
+        fs.existsSync(p)
           ? {
               path: p,
               hash: createHash('sha1').update(fs.readFileSync(p)).digest('hex'),

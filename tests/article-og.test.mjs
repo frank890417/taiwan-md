@@ -155,7 +155,7 @@ test('短的英文人名排一行，不拆開', () => {
   assert.deepEqual(f.title.lines, ['Ma Ying-jeou']);
 });
 
-test('封面照只用授權允許改作的', () => {
+test('孢子發文圖的照片只用授權允許改作的', () => {
   for (const ok of [
     'CC BY-SA 4.0',
     'CC BY 2.0',
@@ -247,4 +247,10 @@ test('建置走開關，不直接叫某一支引擎', () => {
   const s = JSON.parse(read('package.json')).scripts;
   for (const k of ['prebuild:og', 'og:generate'])
     assert.equal(s[k], 'node scripts/core/generate-og.mjs', k);
+});
+
+test('文章分享圖有封面照就用，不看授權欄（哲宇 2026-12-30）', () => {
+  const src = read('scripts/core/generate-article-og.mjs');
+  const body = src.slice(src.indexOf('async function loadEntries'));
+  assert.ok(!/photoAllowed\(/.test(body));
 });
