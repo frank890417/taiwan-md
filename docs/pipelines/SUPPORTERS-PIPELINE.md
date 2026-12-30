@@ -56,7 +56,7 @@ Stage 1  CHECKPOINT — 讀 data/supporters/transactions.json 的 last_fetched �
 Stage 2  PULL     — Gmail search {from:portaly.cc subject:支持了您} after:{checkpoint}，逐封讀 FULL_CONTENT
 Stage 3  PARSE    — envelope JSON → fetch-portaly-supporters.py（--dry-run 先驗，再正式寫）
 Stage 4  REGEN    — generate-supporters-data.js 重算兩個 derived view
-Stage 5  VERIFY   — 隱私 hard gate（grep 結構檢查，不開瀏覽器）
+Stage 5  VERIFY   — 隱私 hard gate（grep 結構檢查，不開瀏覽器）＋ node --test tests/supporters-data.test.mjs
 Stage 6  SHIP     — git commit + push origin main（main-direct）
 Stage 7  FINALE   — /twmd-finale 收官
 ```
@@ -229,3 +229,5 @@ _v1.0 | 2026-07-12 | 2026-07-12-172122-manual session — 誕生：哲宇 direct
 _v1.1 | 2026-12-07 | 2026-12-07-011520-twmd-supporters-weekly — Stage 2 加 HG2b「零命中先過正控制」：10-26、11-30、12-07 三班都自己去驗 0 封是不是真的安靜，第三次寫進閘門。_
 
 _v1.2 | 2026-12-21 | 2026-12-21-011506-twmd-supporters-weekly — Stage 2 與 HG2b 的查詢加上 `subject:支持了您`：群組把一封通知信的寄件人改寫成自己的地址，只認寄件人的查法與它的正控制一起漏掉；改寫過的信入帳前先驗原始標頭。_
+
+_v1.3 | 2026-12-30 | 2026-12-30-233500-supporters-display-fix — 派生視圖兩處修正，SSOT 不動：留言「無」是 Portaly 沒留言時的空值，不再顯示成留言泡泡（沈宗杰卡片曾有七個「無」）；匿名每月定額改成「匿名＋定額＋同金額」歸成一位，續扣不再每扣一次多算一位（匿名 14 → 8、總人數 17 → 11）。兩條規則與 SSOT 對帳寫進 `tests/supporters-data.test.mjs`（含「名單檔沒跟 SSOT 重算會紅」）。Stage 4 之後跑一次這支測試。_

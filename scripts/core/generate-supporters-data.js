@@ -22,7 +22,8 @@
  * 聚合規則:
  *   - 實名 group by name（跨筆合併 messages，顯示最新）
  *   - 匿名一次性:  每筆獨立 card（不合併）
- *   - 匿名定額:    暫不合併（等 Portaly 提供 subscription_id 再 backfill）
+ *   - 匿名定額:    同金額歸成一位（見 supporterKey；有 subscription_id 時改用它）
+ *   - 留言「無」是 Portaly 的空值，不顯示（見 cleanMessage）
  *
  * Tier（About 顯示用，v1 option C — 2026-04-20）:
  *   - 🌱 sprout:  < 1,000 TWD 累計
@@ -100,6 +101,43 @@ function pickTier(totalAmount) {
   return null;
 }
 
+/**
+ * Portaly 通知信在贊助者沒留言時，「留言」欄寫的是「無」。那是表單的空值，
+ * 不是贊助者說的話，不進留言泡泡（2026-12-30：沈宗杰卡片曾出現七個「無」）。
+ */
+const EMPTY_MESSAGE_PLACEHOLDERS = new Set([
+  '無',
+  '无',
+  '-',
+  '—',
+  'none',
+  'n/a',
+]);
+
+function cleanMessage(raw) {
+  const text = (raw || '').trim();
+  if (!text) return '';
+  if (EMPTY_MESSAGE_PLACEHOLDERS.has(text.toLowerCase())) return '';
+  return text;
+}
+
+/**
+ * 同一位支持者的歸戶鍵。
+ *   - 具名：照名字
+ *   - 匿名定額：通知信沒有訂閱編號，同一筆定額每月續扣都是一封新信、新的支持編號。
+ *     用「匿名＋每月定額＋同金額」歸成一位，否則每扣一次就多算一位匿名支持者
+ *     （2026-12-30 前 14 位匿名裡有 8 筆是同幾位的續扣）。
+ *     代價：兩位不同的匿名者剛好定額同金額時會被算成一位，寧可少算不灌水。
+ *     Portaly 日後提供訂閱編號時，改用 subscription_id。
+ *   - 匿名一次性：每筆一位
+ */
+function supporterKey(t) {
+  if (!t.anonymous) return `__named__${t.name}`;
+  if (t.subscription_id) return `__anon_sub__${t.subscription_id}`;
+  if (t.type === 'monthly') return `__anon_monthly__${t.currency}_${t.amount}`;
+  return `__anon__${t.id}`;
+}
+
 function loadTransactions() {
   if (!fs.existsSync(TRANSACTIONS_PATH)) {
     console.warn(
@@ -124,13 +162,9 @@ function buildDashboard(doc) {
   // Count unique supporters (rough heuristic):
   //   - named person: count by display name
   //   - anonymous: count each anonymous tx separately (conservative)
-  const namedSet = new Set();
-  let anonCount = 0;
-  for (const t of txs) {
-    if (t.anonymous) anonCount += 1;
-    else namedSet.add(t.name);
-  }
-  const supporterCount = namedSet.size + anonCount;
+  //   same identity rule as About view (supporterKey)
+  const supporterCount = new Set(txs.map(supporterKey)).size;
+  const anonCount = txs.filter((t) => t.anonymous).length;
 
   const monthlyCount = txs.filter((t) => t.type === 'monthly').length;
   const oneTimeCount = txs.filter((t) => t.type === 'one-time').length;
@@ -195,11 +229,10 @@ function buildAbout(doc) {
 
   for (const t of txs) {
     // key: named → name; anonymous → unique per tx id
-    const key = t.anonymous ? `__anon__${t.id}` : `__named__${t.name}`;
+    const key = supporterKey(t);
     const existing = grouped.get(key);
-    const messageEntry = t.message
-      ? { date: t.date, text: t.message, type: t.type }
-      : null;
+    const text = cleanMessage(t.message);
+    const messageEntry = text ? { date: t.date, text, type: t.type } : null;
     if (existing) {
       if (messageEntry) existing.messages.push(messageEntry);
       existing.transaction_count += 1;
@@ -280,4 +313,9 @@ function main() {
   );
 }
 
-main();
+export { buildAbout, buildDashboard, cleanMessage, supporterKey };
+
+// 直接執行才寫檔；被測試 import 時不動 public/api/
+if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
+  main();
+}

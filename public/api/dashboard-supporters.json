@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-29T22:05:56.692Z",
+  "last_updated": "2026-12-30T15:21:27.132Z",
   "last_fetched": "2026-12-20T17:15:30Z",
   "totals": {
     "total_received_twd": 11700,
     "transaction_count": 24,
-    "supporter_count": 17,
+    "supporter_count": 11,
     "monthly_subscriptions": 18,
     "one_time": 6,
     "anonymous_ratio": 0.5833333333333334
