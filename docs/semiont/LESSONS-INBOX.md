@@ -332,6 +332,18 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-31 twmd-spore-harvest-am — threads-api-likes-lagged-or-undercounted：API 前兩天回的讚數少了三十倍，其他欄位都對
+
+- **pattern**: threads-api-likes-lagged-or-undercounted
+- **原則**：新接的數據源，每一欄都要至少跟一個獨立來源對過一次，才能當成真值寫進帳本；只對一欄不代表其他欄也對。
+- **觸發**：12-31 06:44 `threads-read.py harvest` 回 #190 讚 11,210，12-30 同一支回 356、12-29 回 103，瀏覽同期只漲 17%。登出視角的貼文頁寫 11.2K，跟今天一致。#188 前兩班記 0、今天 6。轉發、留言、分享三欄前後連續，只有讚數跳。→ `docs/factory/SPORE-HARVESTS/batch-2026-12-31-7-spores.md` §讚數那一欄前兩天是錯的
+- **instances**：
+  - 2026-12-31 twmd-spore-harvest-am 首次發現；#191 D+1 補寫時拿掉讚數，舊事件沒改
+- **可能層級**：操作規則（SPORE-HARVEST §Threads 先走官方 API 補一句：D+0〜D+2 的讚數先不拿來比，或讀數跟前一筆差十倍以上就用貼文頁對一次）
+- **相關**：REFLEXES #99（尺先驗再用）的新尺讀數；#82 替身數字。差異：這把尺的六欄裡只有一欄壞，另外五欄的連續性讓它看起來整把都可信
+- **未做**：12-23 至 12-30 之間 `source: threads_api` 的事件裡，讚數有多少筆偏低沒量；要不要改舊事件、怎麼標記，留給碰 `spore-db.py` 的席位
+- **verification_count**: 1
+
 ### 2026-12-29 twmd-maintainer-daily — pr-only-file-reads-green-on-tools-that-scan-main：審 PR 用的工具只看得到 main，PR 才有的檔一律報綠
 
 - **pattern**: `pr-only-file-reads-green-on-tools-that-scan-main`
