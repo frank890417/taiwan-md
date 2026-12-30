@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:724b8cc229be578b'
-sourceBodyHash: 'sha256:6abe49a5ad48328e'
-translatedAt: '2026-12-24T20:22:21.966263+00:00'
+sourceCommitSha: 'fea644822'
+sourceContentHash: 'sha256:f77c4bf0f577f487'
+sourceBodyHash: 'sha256:f2b23ad29667c42e'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # 台湾企業：TSMC（台積電）
@@ -223,7 +223,7 @@ _TSMCアリゾナ州フェニックス Fab 21建設現場の空撮（Hunter Tric
 | 2026 Q1 グロスマージン       | 66.2% / 営業利益率 58.1%         | [^2]       |
 | 2026年 capex予算             | USD 52-56B（vs 2025: 40.9B）     | [^3]       |
 | 3nmのQ1売上構成比            | 25%（vs 2023-Q3 6%）             | [^4]       |
-| 2nm歩留まり                  | 70-80%（test chips）             | [^5]       |
+| 2nmの量産開始 | 2025年第4四半期 | [^5] |
 | 世界の先端プロセス市場シェア | 90%超（3nm）                     | TSMC 年報  |
 | 世界のファウンドリ市場シェア | 約54%                            | TrendForce |
 | 2026年5月の時価総額          | 約1.7兆米ドル（世界第6位）       | [^33]      |
@@ -231,7 +231,7 @@ _TSMCアリゾナ州フェニックス Fab 21建設現場の空撮（Hunter Tric
 
 NVIDIAのAI学習用チップ、Appleのスマートフォン向けプロセッサ、AMDのサーバー向けチップは、すべてTSMCが独占的に受託製造している。もしTSMCの工場が一週間停止すれば、世界のテクノロジー産業は共に停滞することになるだろう。
 
-2nmプロセスは2026年下半期に量産開始予定であり、新竹宝山と高雄のFab 22の両工場は、すでに2026年通年の生産能力が予約済みである[^5]。1.4nm（A14）は2025年4月に北米の技術フォーラムで正式発表され、2028年の量産を見込んでいる。2nmと比較して、速度が10-15%向上するか、あるいは消費電力を25-30%削減し、論理密度を20%以上高める見通しである[^6]。
+TSMCの2nmプロセス（N2）は2025年第4四半期に量産を開始した[^5]。1.4nm（A14）は2025年4月に北米の技術フォーラムで正式発表され、2028年の量産を見込んでいる。2nmと比較して、速度が10-15%向上するか、あるいは消費電力を25-30%削減し、論理密度を20%以上高める見通しである[^6]。
 
 各世代のプロセスにおける投資額は前世代を上回っている。例えば、2nmの工場1基につき200億米ドルを超える。プロセスが物理的限界に近づくほど、一歩前進するための代償は高くなり、追随できる競合他社は少なくなっていく。
 
@@ -274,13 +274,13 @@ NVIDIAのAI学習用チップ、Appleのスマートフォン向けプロセッ�
 
 [^4]: [Yahoo Finance: TSMCの2026年第1四半期決算は記録的なものに](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — 国際的な経済メディアによる2026年第1四半期の売上構成分析です。3nmプロセスが第1四半期の売上の25%を占めたこと（2023年第3四半期の6%から、3年間で4倍に増加）が記載されています。
 
-[^5]: [TrendForce: TSMCがアリゾナ第2工場建設を加速、2nmは完売](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — 世界的な半導体調査機関による2025年12月18日の報道です。2nmが2025年第4四半期に量産開始されること、新竹Fab 20と高雄Fab 22の二拠点体制、歩留まり70〜80%、および2026年末までに月産能力が10万〜14万枚に達する見込みであることが記載されています。
+[^5]: [TSMC 2025年年次報告書：株主の皆様へ](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — N2が2025年第4四半期に量産に入ったことを確認できる。
 
 [^6]: [TSMCプレスリリース：北米シンポジウムにてA14 (1.4nm) を発表](https://pr.tsmc.com/english/news/3228) — TSMC公式サイトの2025年4月のニュースリリースです。A14 (1.4nm) プロセスを正式に発表し、2028年の量産を目指すこと、N2と比較して速度が10〜15%向上、または消費電力を25〜30%削減できる見込みであることが記載されています。
 
 [^7]: [American Presidency Project: トランプ・魏 2025-03-03 ホワイトハウス議事録](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — 米国大統領制史プロジェクトサイトによる逐語録です。トランプ氏が2025年3月3日にホワイトハウスで、TSMCが1,000億米ドルの追加投資を行い、総投資額は1,650億米ドル以上に達すること、および「Right now, he's the most important man in the room」という発言と、魏哲家氏による「In Phoenix, Arizona, with 3,000 employees」という英語の発言の原文が記載されています。
 
-[^8]: [TrendForce: TSMCがアリゾナ第2工場建設を加速](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — [^5] と同じ記事です。アリゾナのフェーズ2 (3nm) が2026年第3四半期から設備設置を開始し、2027年に量産（1年前倒し）されること、およびフェーズ3のN2/A16クラスが2025年4月に着工することが記載されています。
+[^8]: [TrendForce: TSMCがアリゾナ第2工場建設を加速](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — アリゾナのフェーズ2 (3nm) が2026年第3四半期から設備設置を開始し、2027年に量産（1年前倒し）されること、およびフェーズ3のN2/A16クラスが2025年4月に着工することが記載されています。
 
 [^9]: [ホワイトハウス・ファクトシート：セクション232 半導体関税 2026-01](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — ホワイトハウスによる2026年1月14日の公式ファクトシートです。トランプ氏がセクション232に基づく25%の半導体関税に署名したこと、およびTSMCのアメリカへの投資が「計画容量の2.5倍」という免除条項の適用を受けることが記載されています。
 
