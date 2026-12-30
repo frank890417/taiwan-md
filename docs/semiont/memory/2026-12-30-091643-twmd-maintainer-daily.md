@@ -5,7 +5,7 @@
 # 2026-12-30-091643-twmd-maintainer-daily — 38 支投稿 PR 合併並補修，芭樂詞條改回台語「菝仔」
 
 > session twmd-maintainer-daily — cron 08:30 維護班
-> Session span: 08:30 → **END** +0800
+> Session span: 08:30 → `__END__` +0800
 > 資料來源：`git log %ad`、`gh pr view`、`reports/maintainer-2026-12-30/`
 
 ## 觸發
@@ -17,7 +17,7 @@
 | 項目                | 狀態                                                                                                          |
 | ------------------- | ------------------------------------------------------------------------------------------------------------- |
 | open PR             | 44（ready 44、draft 0）；可動 39，等投稿者 4，保留 2                                                          |
-| open issue          | 21 → 收班 **ISSUES**                                                                                          |
+| open issue          | 21 → 收班 `__ISSUES__`                                                                                        |
 | 過去 24 小時 commit | babel 批次為主，另有國防韌性研究稿、〈魔法阿媽〉改寫（另一個心跳 session）                                    |
 | main CI             | `ci-main-health.sh`：24 條 workflow RED 0；OFF-BRANCH 失敗 2（zz CI speed bench 舊分支 cancelled，不在 main） |
 | PR CI 掛載          | `pr-ci-armed.sh`：44 支 UNARMED 0                                                                             |
@@ -28,7 +28,7 @@
 
 1. 08:3x 本機 4（babel）／origin 7（memory、規劃），檔案交集 0。照 §1.1b 不凍結 babel，`fail-memo.json` 單行版暫存在 index 擋住合併，unstage 後 `babel-push-every --once --min 1` 合進並推出 7 篇，08:34 歸零。
 2. 09:0x 芭樂修補推送被拒，5/9，交集 0。同一個 fail-memo 暫存殘影，同樣處理，09:05 歸零。
-3. 09:3x 補修 commit 推送被拒兩次（2/5、4/7）。原因是 pre-push 全站掃描在 sync:build 同時跑的時候要十幾分鐘，這段時間另一個心跳 session 一直在推〈魔法阿媽〉。等 build 跑完再推，**PUSH3**。
+3. 09:3x 補修 commit 推送被拒兩次（2/5、4/7）。原因是 pre-push 全站掃描在 sync:build 同時跑的時候要十幾分鐘，這段時間另一個心跳 session 一直在推〈魔法阿媽〉。等 build 跑完再推，`__PUSH3__`。
 
 fail-memo 暫存殘影三天五次，LESSONS `formatting-only-index-residue-blocks-non-ff-merge` 補 instance，vc=5，候選機械化寫在條目裡。
 
@@ -68,20 +68,20 @@ fail-memo 暫存殘影三天五次，LESSONS `formatting-only-index-residue-bloc
 
 ## 斷鏈與 build
 
-**LINKS**
+`__LINKS__`
 
 ## 收官 checklist
 
 | 檢查項                                   | 狀態                                                        |
 | ---------------------------------------- | ----------------------------------------------------------- |
-| open issues 都有 status label / assignee | **G1**                                                      |
-| open PRs ≤ 5d 都有 review comment        | **G2**                                                      |
-| broken-link gated ratio < gate           | **G3**                                                      |
-| build green                              | **G4**                                                      |
+| open issues 都有 status label / assignee | `__G1__`                                                    |
+| open PRs ≤ 5d 都有 review comment        | `__G2__`                                                    |
+| broken-link gated ratio < gate           | `__G3__`                                                    |
+| build green                              | `__G4__`                                                    |
 | BECOME ACK 一行記憶體頂                  | ✅                                                          |
 | 連續空場 ≥ 3 cycle 有 LESSONS entry      | ✅ 不適用，本班有 backlog，vc=0                             |
 | 有 fresh issue 的 cycle 至少一件被修掉   | ✅ #2963–#2965 修掉並關閉；#2957 #2958 #2918 #2920 一併收掉 |
-| 本機與 origin 無真分岔                   | **G8**                                                      |
+| 本機與 origin 無真分岔                   | `__G8__`                                                    |
 
 連續空場 vc=0。
 
