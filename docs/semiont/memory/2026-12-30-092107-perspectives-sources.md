@@ -18,7 +18,7 @@
 
 ## 怎麼驗的
 
-舊四篇在本機站拍區塊截圖，390 與 1440 兩種寬度，改前改後 8 張逐像素相同。示範頁（臨時檔，拍完移除）確認三條有網址的出處是連結、沒網址的只有文字、`javascript:` 那條不出出處行。單元測試 `tests/perspectives.test.mjs`（9 條，已接進 `test:contracts`），翻譯照抄測試 `tests/test_perspectives_passthrough.py` 釘住整篇與分段兩條引擎都把新欄位原樣複製（補丁引擎走同一個 `render_field`）。四篇的兩把文章尺與 `--page` 都過。
+舊四篇在本機站拍區塊截圖，390 與 1440 兩種寬度，改前改後 8 張逐像素相同。示範頁（臨時檔，拍完移除）確認三條有網址的出處是連結、沒網址的只有文字、`javascript:` 那條不出出處行。單元測試 `tests/perspectives.test.mjs`（8 條，已接進 `test:contracts`），翻譯照抄測試 `tests/test_perspectives_passthrough.py` 釘住整篇與分段兩條引擎都把新欄位原樣複製（補丁引擎走同一個 `render_field`）。四篇的兩把文章尺與 `--page` 都過。
 
 ## 收官 checklist
 
