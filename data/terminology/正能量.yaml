@@ -1,0 +1,29 @@
+id: 正能量
+category: daily
+fork_type: C
+display:
+  taiwan: 正面思考 / 正向思考
+  china: 正能量
+english: positive energy
+etymology:
+  origin: 勵志義的正能量是中國網路流行語，2010 年前後在中國網路爆紅，2012 年被選為中國年度網路流行語，後來也被官方收編成口號。
+  taiwan_path: 台灣原本說正面思考、正向思考、積極樂觀，對應的是負面情緒、消極。
+  china_path: 中國網路與勵志話語擴散到台灣，2016 年台灣大學畢業典禮致詞已用傳遞正能量，和正向思考並存同文。
+  fork_point: '~2010s'
+  fork_cause: 中國網路流行語擴散，台灣原本用正面思考、正向思考。
+usage:
+  example: 她很正面思考，遇到低潮也先想下一步怎麼辦。
+  note: 正能量在台灣已高度收編，日常與官方致詞都常見。這條記的是它勵志義的來路，和中國政治口號義分開看。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-28 Taiwan.md 耳返篇 Threads 留言有人提在脆滑到正能量噁心的由來。
+  誠信標註：依據是流行語源流紀錄與台灣用例對照。台灣已普遍使用，狀態標 shifting，不寫成台灣不說。
+  反方意見：正能量三個字好記好傳播，台灣用的人多半只取勵志義。詞庫收的是來路與台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhgCi5yn5cy（2026-12-28 耳返篇留言提正能量由來）
+  - https://zh.wikipedia.org/wiki/%E6%AD%A3%E8%83%BD%E9%87%8F_(%E6%B5%81%E8%A1%8C%E8%AA%9E)（中國流行語源流）
+  - https://www.ntust.edu.tw/p/16-1000-54693.php?Lang=zh-tw（台灣用例：2016 年畢業典禮致詞用正能量與正向思考並存）
+added: '2026-12-29'
+updated: '2026-12-29'
