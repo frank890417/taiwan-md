@@ -1013,14 +1013,14 @@
   "guava": {
     "gloss": "Jambu biji",
     "glossHash": "a3bfc4c862aa",
-    "model": "gemma4:12b",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "「芭樂」di Taiwan selain sebagai nama buah juga merupakan kosakata lisan, seperti 「芭樂票」(cek kosong) dan 「講芭樂」(berbohong/berbicara omong kosong), yang merupakan perluasan makna unik dalam budaya Taiwan.",
     "origin": "番石榴 adalah buah tropis, dan ditanam dalam jumlah besar di Taiwan.",
-    "taiwan_path": "Bahasa Minnan di Taiwan menyebutnya 「芭樂（pa-lá）」, berasal dari transliterasi bahasa asli atau rumpun bahasa Austronesia, merupakan nama buah yang paling umum digunakan di Taiwan.",
+    "taiwan_path": "Dalam bahasa Taiwan (Taigi), buah ini disebut 「菝仔」 (pua̍t-á, juga dilafalkan pa̍t-á) atau 「林菝仔」 (ná-pua̍t-á). 「芭樂」 dalam bahasa Mandarin adalah ejaan populer yang menuliskan bunyi bahasa Taiwan, dan merupakan nama buah ini yang paling sehari-hari di Taiwan.",
     "china_path": "Tiongkok menyebutnya 「番石榴」, \"番\" merujuk pada sesuatu yang datang dari luar, \"石榴\" merujuk pada bentuk luarnya, namun jumlah produksi di Tiongkok sedikit dan tingkat popularitasnya rendah.",
-    "fork_cause": "Sistem penamaan bahasa Minnan di Taiwan mempertahankan pengaruh rumpun bahasa Austronesia, 「芭樂」 adalah transliterasi dari bahasa asli.",
-    "exceptions": "Nama botani resmi 「番石榴」 juga digunakan di Taiwan, namun di pasar dan dalam kehidupan sehari-hari selalu disebut 「芭樂」.",
-    "textHash": "fd2b46cf2dd7"
+    "fork_cause": "Bahasa Mandarin Taiwan langsung meminjam sebutan bahasa Taiwan 「菝仔」 dan menuliskannya sebagai 「芭樂」, sementara Tiongkok tetap memakai nama tertulis 「番石榴」. Ada teori bahwa 「菝」 merupakan transliterasi sebagian dari kata Spanyol guayaba, tetapi belum dipastikan.",
+    "exceptions": "Nama botani resmi 「番石榴」 juga digunakan di Taiwan, namun di pasar dan dalam kehidupan sehari-hari selalu disebut 「芭樂」."
   },
   "guo-dao": {
     "gloss": "Jalan raya nasional di Taiwan",
