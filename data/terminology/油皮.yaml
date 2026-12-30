@@ -1,0 +1,30 @@
+id: 油皮
+category: daily
+fork_type: C
+display:
+  taiwan: 油肌 / 乾肌（油性肌膚 / 乾性肌膚）
+  china: 油皮 / 乾皮
+english: oily skin / dry skin
+etymology:
+  origin: 中國美妝測評把膚質叫油皮、乾皮，產品分版也標油皮版、乾皮版，還有油皮親媽這種測評腔。
+  taiwan_path: 台灣美妝原本用肌稱膚質，油肌、乾肌、混合肌、敏感肌，正式一點說油性肌膚、乾性肌膚。
+  china_path: 小紅書護膚與粉底測評帶進台灣，台灣論壇與賣場已用油皮親媽，談的多是中國品牌。本次搜尋未查到台灣本土品牌官網用例。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝測評用語擴散，台灣原本用油肌、乾肌。
+usage:
+  example: 油肌夏天選粉底，要先看控油和持妝。
+  note: 台灣寫膚質用油肌、乾肌，正式場合用油性肌膚、乾性肌膚。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言多人提油肌、乾肌變油皮、乾皮。天下投書也明寫黃肌、油肌被黃皮、油皮取代。
+  誠信標註：依據是兩側美妝用例對照。台灣論壇與賣場已滲入，狀態標 shifting。
+  反方意見：油皮、乾皮短，產品分版標籤好用。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhhUSUhGfBV（2026-12-29 拔乾篇留言列油皮、乾皮取代油肌、乾肌）
+  - https://opinion.cw.com.tw/blog/profile/52/article/15292（台灣討論：黃肌、油肌被黃皮、油皮取代）
+  - https://woman.udn.com/woman/story/123163/9626670?from=udn-tagging_ch4087（台灣對照：油肌、乾肌、油性肌膚、乾性肌膚）
+  - https://www.dcard.tw/@seesee1327/post/261090396（台灣論壇已用油皮親媽、乾皮版）
+added: '2026-12-29'
+updated: '2026-12-29'

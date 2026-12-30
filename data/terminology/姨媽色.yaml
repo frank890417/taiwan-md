@@ -1,0 +1,30 @@
+id: 姨媽色
+category: daily
+fork_type: C
+display:
+  taiwan: 酒紅 / 勃根地紅 / 深梅紅
+  china: 姨媽色
+english: burgundy / dark berry red
+etymology:
+  origin: 中國美妝圈把深紅系列唇膏色叫姨媽色，2015 年前後流行，範圍比酒紅寬，含棕調深紅、紫調深紅、梅子色。
+  taiwan_path: 台灣原本依色調說酒紅、勃根地紅、深梅紅，品牌官網與美妝站都這樣寫。
+  china_path: 2019 年台灣媒體明寫這兩年在小紅書竄紅的姨媽色，後來台灣美妝站直接拿它當唇膏色系分類。
+  fork_point: '~2010s'
+  fork_cause: 中國美妝色號命名經小紅書擴散，台灣原本用酒紅、勃根地紅。
+usage:
+  example: 這支是勃根地紅，擦起來很有氣勢。
+  note: 詞源有爭議，一派說大姨媽經血色，一派說像姨媽那輩擦的成熟顏色，兩說並列不定案。台灣寫色號用酒紅、勃根地紅依色調選最準。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人說最受不了深紅系列口紅色號都叫姨媽色，對應深酒紅、勃根地紅。
+  誠信標註：詞源標爭議，兩派說法並列。marsala 是同族深紅棕，只能說色系接近，不寫成英文原名定案。
+  反方意見：姨媽色辨識度高，台灣媒體 2019 年就已用。詞庫收的是台灣原本怎麼說，不是要禁止誰講話。
+sources:
+  - https://www.threads.net/t/DhhUVLzmMXF（2026-12-29 拔乾篇留言指認姨媽色）
+  - https://woman.tvbs.com.tw/beauty/11899（台灣媒體明寫小紅書竄紅的姨媽色，類似酒紅色）
+  - https://language.chinadaily.com.cn/a/201811/13/WS5bea6457a310eff30328862a.html（中國對照：姨媽色對 burgundy 酒紅色）
+  - https://www.lancome.com.tw/3614274915594.html（台灣對照：勃根地櫻桃紅、酒紅櫻桃色調）
+added: '2026-12-29'
+updated: '2026-12-29'

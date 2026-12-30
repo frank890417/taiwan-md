@@ -1,6 +1,6 @@
 ---
 title: 'Jiufen : après la disparition des mines, le cinéma a renommé la ville de montagne'
-description: "Le nom provient de la présence de quatre-vingt-dix fours à camphre ; après la découverte de filons d'or vers 1890, la population a explosé avant l'arrêt de l'extraction en 1971. Le cinéma Shengping, achevé en 1931, a fermé face au déclin minier et à l'essor de la télévision, avant d'être classé monument historique en 2010. En 1989, le film « Yi Yi » (A City of Sadness) a projeté les escaliers, la brume et les maisons de thé sur grand écran, bien que Studio Ghibli ait nié que « Le Voyage de Chihiro » y ait été tourné."
+description: "Le nom provient de la présence de quatre-vingt-dix fours à camphre ; après la découverte de filons d'or vers 1890, la population a explosé avant l'arrêt de l'extraction en 1971. Le cinéma Shengping, achevé en 1931, a fermé face au déclin minier et à l'essor de la télévision, avant d'être classé monument historique en 2010. En 1989, le film « La Cité des douleurs » a projeté les escaliers, la brume et les maisons à flanc de colline sur grand écran, bien que Studio Ghibli ait nié que « Le Voyage de Chihiro » y ait été tourné."
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-05T17:48:09+08:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T18:15:58+08:00'
 ---
 
 ## Aperçu en 30 secondes
 
 Avant l'exploitation de l'or, Jiufen n'était pas une ville vide « attendant d'être découverte ». Selon les archives locales de l'Administration du Tourisme du Ministère des Transports et des Communications, la région pratiquait initialement la production de camphre par distillation ; le nom « Jiufen » (neuf parts) serait lié à la manière dont les quatre-vingt-dix fours à camphre étaient répartis, par lots de dix. C'est après la découverte de filons d'or vers 1890 que la population et les capitaux se sont rapidement concentrés sur les pentes, créant un nouveau type de peuplement. [^10]
 
-Le second tournant de Jiufen est survenu après la fin de l'ère minière. L'extraction de l'or s'est officiellement arrêtée à Jiufen en 1971, et le cinéma Shengping a dû fermer ses portes sous la pression conjuguée de la télévision, des cassettes vidéo, de l'exode démographique et des pertes d'exploitation. La sortie du film _A City of Sadness_ (悲情城市) en 1989 a projeté les escaliers, la brume et les maisons de thé de Jiufen dans le regard du public cinématographique. Les efforts de conservation ultérieurs n'ont pas cherché à reconstituer une ville de mineurs, mais ont plutôt intégré le cinéma, les archives minières, la culture des maisons de thé et la consommation touristique dans un même récit narratif. [^1] [^2] [^6] [^11]
+Le second tournant de Jiufen est survenu après la fin de l'ère minière. L'extraction de l'or s'est officiellement arrêtée à Jiufen en 1971, et le cinéma Shengping a dû fermer ses portes sous la pression conjuguée de la télévision, des cassettes vidéo, de l'exode démographique et des pertes d'exploitation. La sortie du film _A City of Sadness_ (悲情城市) en 1989 a projeté les escaliers, la brume et les maisons à flanc de colline de Jiufen dans le regard du public cinématographique. Les efforts de conservation ultérieurs n'ont pas cherché à reconstituer une ville de mineurs, mais ont plutôt intégré le cinéma, les archives minières, la culture des maisons de thé et la consommation touristique dans un même récit narratif. [^1] [^2] [^6] [^11]
 
 ![La maison de thé A-Mei à Jiufen et le paysage urbain de montagne, photographié en 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer, Wikimedia Commons, CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ L'histoire de Jiufen se lit mieux à travers ses mutations industrielles qu'à t
 | 1893–1896 | Jiufen et Jinguashi obtiennent respectivement des droits miniers ; institutionnalisation de l'industrie | Droits miniers de Jiufen, de Jinguashi et différentes méthodes d'extraction [^2]                 |
 | 1931      | Achèvement du cinéma Shengping (capacité : 543 spectateurs)                                             | Cinéma de deux étages, fonctions de théâtre et de projection [^11]                               |
 | 1957–1971 | Déclin des mines de Jiufen, arrêt officiel en 1971                                                      | Exode démographique, rupture des réseaux commerciaux [^1] [^2]                                   |
-| 1989      | Sortie de _A City of Sadness_, l'image de Jiufen circule dans le cinéma international                   | Rue Shuzhikou, cinéma Shengping, maisons de thé et paysages miniers [^6]                         |
+| 1989      | Sortie de _A City of Sadness_, l'image de Jiufen circule dans le cinéma international                   | Rue Shuqi, cinéma Shengping, scènes dans des tavernes et paysages miniers [^6]                         |
 | 2009–2010 | Tournant pour la conservation du cinéma Shengping, classé monument historique                           | Installations culturelles de la vieille rue et projets de restauration [^11]                     |
 | 2010–2020 | Le cinéma Shengping devient un espace d'exposition et de culture locale                                 | Archives des figures locales, expositions sur le vieux cinéma, propositions participatives [^11] |
 
@@ -84,7 +84,7 @@ La différence entre Jiufen et Jinguashi s'illustre également ici. Lorsque l'Ad
 
 ## Le cinéma Shengping : de 543 sièges à l'espace culturel local
 
-La valeur culturelle du cinéma Shengping ne date pas de l'après-_A City of Sadness_. Selon les articles du Ministère de la Culture, son prédécesseur, le « Shengping-zuò », fut achevé en 1931. C'était un bâtiment de deux étages combinant théâtre et projection cinématographique, avec une structure en briques au rez-de-chaussée et en bois à l'étage, pouvant accueillir 543 spectateurs. Il fut d'abord une installation de divertissement pour la communauté minière avant de devenir un monument historique protégé. [^11]
+La valeur culturelle du cinéma Shengping ne date pas de l'après-_A City of Sadness_. Selon les articles du Ministère de la Culture, son prédécesseur, le « Shengping-zuò », fut achevé en 1931. C'était un bâtiment de deux étages combinant théâtre et projection cinématographique, avec une structure en briques au rez-de-chaussée et en bois à l'étage, pouvant accueillir 543 spectateurs. La revue Taiwan Panorama situe la construction du cinéma en 1934[^7]. Il fut d'abord une installation de divertissement pour la communauté minière avant de devenir un monument historique protégé. [^11]
 
 Les années 1950 et 1960 marquèrent l'âge d'or du cinéma. Le déclin de l'industrie aurifère, l'exode démographique et les changements dans l'environnement d'investissement rendirent l'exploitation difficile. Dans les années 1970, avec la maturité de l'industrie cinématographique, le lieu se transforma en salle de cinéma pure, avant d'être impacté par la télévision, les cassettes et les nouveaux médias, menant finalement à sa fermeture pour cause de déficit. Ce fil conducteur est plus précis que le simple récit du « vieux cinéma témoin de la prospérité et du déclin », car il souligne l'évolution simultanée des spectateurs, des supports et de l'industrie. [^11]
 
@@ -100,7 +100,7 @@ Jiufen a commencé son déclin après 1957, pour cesser officiellement l'extract
 
 Après la fin de l'extraction, ce ne sont pas les maisons qui ont disparu en premier, mais les personnes qu'elles servaient. Les mineurs ne rentraient plus quotidiennement, le cinéma perdit son public régulier, les commerces leurs clients fidèles, et les entrepreneurs ainsi que les familles partirent progressivement. Le « déclin » ultérieur de Jiufen n'a pas été une dégradation soudaine du paysage, mais la rupture du réseau de travail qui soutenait ce paysage.
 
-Dans les années 1980, le Nouveau Cinéma taïwanais a commencé à utiliser Jiufen et Jinguashi comme espaces narratifs. Wu Nien-jen encourageait ses amis à venir tourner à Jiufen ; des films tels que _A Day at the Beach_, _A City of Sadness_ ou _Dosan_ ont porté les pentes de la ville, les hôpitaux de mineurs, les vieilles maisons et le cinéma sur grand écran. [^6] [^7]
+Dans les années 1980, le Nouveau Cinéma taïwanais a commencé à utiliser Jiufen et Jinguashi comme espaces narratifs. Wu Nien-jen encourageait ses amis à venir tourner à Jiufen ; des films tels que _A Day at the Beach_, _A City of Sadness_ et d’autres ont porté à l’écran les pentes de la ville, l’hôpital des mineurs, les vieilles maisons et le cinéma. Plus tard, en réalisant _Dosan_ (多桑), consacré à son père, Wu raconte qu’il a dû tourner à Pingxi et à Houtong, tant la notoriété de Jiufen avait transformé le paysage. [^6] [^7]
 
 Sorti en 1989, _A City of Sadness_, dont le contexte est celui de la transition politique et de l'incident du 228, a utilisé des plans-séquences pour capturer la brume, les escaliers et les habitations de Jiufen, remportant le Lion d'Or à la Mostra de Venise. Le film n'a pas documenté l'intégralité de l'histoire industrielle de Jiufen ; il a choisi des coins de rue capables de porter un récit pour les présenter à un public éloigné de Ruifang. [^6]
 
@@ -114,7 +114,7 @@ Cette rumeur mérite d'être mentionnée, non parce qu'elle est plus intéressan
 
 ## Maisons de thé et gastronomie : le tourisme n'est pas qu'une photo de vieille rue
 
-La culture des maisons de thé à Jiufen n'est pas apparue après le cinéma, et elle ne peut être réduite au terme de « saveur d'autrefois ». L'étude de Han Hsiu-li en 2012, basée sur des entretiens approfondis et une analyse documentaire, analyse l'histoire, la culture gastronomique et l'environnement touristique de Jiufen. Elle souligne que l'industrie culturelle locale est constituée par le paysage historique, la mémoire de vie et les produits culturels traditionnels, la culture des maisons de thé étant intrinsèquement liée au rythme et au paysage de Jiufen. [^12]
+Les maisons de thé de Jiufen ont pris leur essor après la sortie de _A City of Sadness_. Selon StoryStudio, le peintre Hong Zhisheng a ouvert le premier établissement consacré à l’art du thé à Jiufen, le Jiufen Teahouse, le jour de Noël 1991. D’autres maisons de thé ont suivi en 1992 et en 1993[^16]. Cette culture va au-delà de la nostalgie qu’évoque la « saveur d’autrefois ». L'étude de Han Hsiu-li en 2012, basée sur des entretiens approfondis et une analyse documentaire, analyse l'histoire, la culture gastronomique et l'environnement touristique de Jiufen. Elle souligne que l'industrie culturelle locale est constituée par le paysage historique, la mémoire de vie et les produits culturels traditionnels, la culture des maisons de thé étant intrinsèquement liée au rythme et au paysage de Jiufen. [^12]
 
 Cette étude indique également que les commerçants de la vieille rue ont formé une association commerciale, stabilisant l'organisation économique. Cela signifie que la transition touristique n'est pas seulement le résultat d'un apport extérieur, mais aussi d'une structuration de l'espace commercial par les locaux. La question est de savoir si, à mesure que la marque commune du quartier s'affine, il reste une place pour la mémoire individuelle et non commerciale des résidents. [^12]
 
@@ -178,3 +178,5 @@ Si la conservation de Jiufen se limite à restaurer les rues les plus photogéni
 [^14]: [Wikimedia Commons : Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Page d'image de qualité CC BY-SA 4.0, auteur Another Believer, documentant l'aspect contemporain de la vieille rue et des ruelles en pente de Jiufen.
 
 [^15]: [Wikimedia Commons : Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Page d'image de qualité CC BY-SA 4.0, auteur Another Believer, documentant l'architecture actuelle du temple Qingyun à Jiufen.
+
+[^16]: [StoryStudio : la maison de thé qui a revitalisé Jiufen](https://storystudio.tw/article/gushi/jiufen-tea-house) — Article de Bank of Culture repris en 2017, avec un entretien avec Hong Zhisheng, fondateur du Jiufen Teahouse sur l’ouverture le jour de Noël 1991 et les établissements qui ont suivi.

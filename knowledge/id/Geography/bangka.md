@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'b5cb5e54b8'
-sourceContentHash: 'sha256:e6cbdffe24ae0904'
-sourceBodyHash: 'sha256:c187ece7217d6f0a'
-translatedAt: '2026-12-15T21:05:03.471616+00:00'
+sourceCommitSha: 'eb970ef90'
+sourceContentHash: 'sha256:8537b35264c53b12'
+sourceBodyHash: 'sha256:a8d735328dd9dad4'
+translatedAt: '2026-12-29T17:53:41+08:00'
 ---
 
 # Wanhua: Tempat Paling Ramai di Taipei Era Qing, Kini Distrik dengan Usia Rata-rata Tertua di Taipei
@@ -203,15 +203,15 @@ Mengenai Pasar Malam Huaxi Street, meskipun papan nama ular masih ada, hanya ter
 
 Paragraf terakhir ingin saya tulis tentang Taman Mongah, alun-alun berbentuk persegi tepat di seberang Longshan Temple dan di persimpangan Guangzhou Street.
 
-Pada siang hari, taman ini dipenuhi oleh para lansia[^32] yang mengobrol santai, bermain catur, dan melakukan peregangan; mereka datang dari gang-gang terdekat, sebagian besar telah tinggal di distrik ini seumur hidup mereka. Pada malam hari, tunawisma menghabiskan satu malam di dekat bangku dengan beralaskan kardus[^32]. Pemerintah Kota Taipei berencana merenovasi taman pada tahun 2025, dengan rencana mengurangi dampak koridor terhadap pergerakan para pengemis.
+Pada siang hari, taman ini dipenuhi oleh para lansia[^32] yang mengobrol santai, bermain catur, dan melakukan peregangan; mereka datang dari gang-gang terdekat, sebagian besar telah tinggal di distrik ini seumur hidup mereka. Pada malam hari, tunawisma menghabiskan satu malam di dekat bangku dengan beralaskan kardus[^32]. Setelah penataan lanskap selesai, Taman Mongah dibuka kembali pada 17 Oktober 2026[^33].
 
-Survei yang dilakukan pada September 2024 mengumpulkan 168 kuesioner (74 dari warga umum, 33 dari pedagang sekitar, dan 94 dari tunawisma) menunjukkan: **"Hingga 60% tunawisma menyatakan 'tidak bersedia' tinggal di penampungan tunawisma yang dikelola pemerintah"**[^32], karena terlalu banyak batasan seperti pembatasan akses, jarak yang jauh dari tempat kerja, dan larangan pasangan untuk tinggal bersama[^32]; **"Hingga 60% pedagang mendukung strategi 'manajemen lokal'"**[^32]. Legislator Distrik Wanhua, Wu Peiyi, mengatakan dalam wawancara tahun 2024 bahwa ia sedang berkoordinasi dengan lembaga pusat untuk menambahkan "Bab Khusus Tunawisma" ke dalam _Undang-Undang Bantuan Sosial_[^32].
+Koalisi advokasi bagi warga tunawisma mengadakan survei pada 13–21 Juni 2024. Mereka menerima 168 kuesioner pengguna taman, yakni 74 dari masyarakat umum dan 94 dari orang tanpa tempat tinggal. Selain itu, 33 kuesioner dijawab secara terpisah oleh usaha di sekitarnya. Dari 70 responden yang bermalam di taman, 60% menyatakan tidak ingin tinggal di penampungan karena alasan seperti jam malam, jauhnya tempat kerja, dan larangan pasangan tinggal bersama. Sebanyak 58% usaha yang disurvei mendukung penyediaan tempat khusus yang dikelola di lingkungan setempat bagi orang tanpa tempat tinggal[^34]. Legislator Distrik Wanhua, Wu Peiyi, mengatakan dalam wawancara tahun 2024 bahwa ia sedang berkoordinasi dengan lembaga pusat untuk menambahkan "Bab Khusus Tunawisma" ke dalam _Undang-Undang Bantuan Sosial_[^32].
 
 "Pengusiran terbukti tidak efektif," adalah kesimpulan lain dari survei tersebut[^32].
 
 Para pengemis, jemaat kuil, dan para lansia yang bermain catur di alun-alun berbagi ruang persegi yang sama ini selama setidaknya 20 tahun. Para turis datang dan pergi, tetapi mereka tetap berada di sana.
 
-> **📝 Catatan Kurator:** Narasi "terpinggirkan" di Wanhua berfungsi seperti cermin; apa yang terpantul sebenarnya adalah tempat sampah bagi hal-hal yang tidak diinginkan oleh distrik lain di Taipei. Sumber daya kesejahteraan sosial, penampungan pengemis, ruang teh peninggalan prostitusi, populasi lansia, dan keluarga berpenghasilan rendah—semua ini adalah isu kota Taipei secara keseluruhan, tetapi secara fisik mereka terkonsentrasi di Distrik Wanhua. Ketika 60% pengemis Taman Mongah menolak penampungan pemerintah, sebenarnya mereka mengatakan "cara bantuan yang ada tidak cocok untuk saya." Alun-alun di depan kuil yang berusia 1738 tahun ini, perannya pada tahun 2026 jauh melampaui halaman kuil itu sendiri; ia adalah ruang pameran paling jujur dari struktur kesejahteraan sosial kota Taipei.
+> **📝 Catatan Kurator:** Narasi "terpinggirkan" di Wanhua berfungsi seperti cermin; apa yang terpantul sebenarnya adalah tempat sampah bagi hal-hal yang tidak diinginkan oleh distrik lain di Taipei. Sumber daya kesejahteraan sosial, penampungan pengemis, ruang teh peninggalan prostitusi, populasi lansia, dan keluarga berpenghasilan rendah—semua ini adalah isu kota Taipei secara keseluruhan, tetapi secara fisik mereka terkonsentrasi di Distrik Wanhua. Ketika enam dari sepuluh responden yang bermalam di taman mengatakan tidak ingin tinggal di penampungan, sebenarnya mereka mengatakan "cara bantuan yang ada tidak cocok untuk saya." Alun-alun di depan kuil yang berusia 1738 tahun ini, perannya pada tahun 2026 jauh melampaui halaman kuil itu sendiri; ia adalah ruang pameran paling jujur dari struktur kesejahteraan sosial kota Taipei.
 
 ## Pukul enam pagi, ia telah menyembah dari tahun 1738 hingga 2026
 
@@ -318,4 +318,8 @@ Artikel ini menggunakan 5 gambar berlisensi CC BY-SA dari Wikimedia Commons, yan
 
 [^31]: [Snake Alley (Taipei) — Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — Entri Wikipedia bahasa Inggris tentang Huaxi Street (Gang Ular), yang mencatat proses lengkap transformasi pasar malam wisata Huaxi Street dari masa kejayaan toko ular di tahun 1990-an hingga perubahan basis pengunjung setelah kebangkitan perlindungan hewan dan pembuangan prostitusi pada tahun 2000-an, menjadi pasar makanan kecil.
 
-[^32]: [【Koeksistensi Kota 1-3】Rehabilitasi Taman Mongah: Pembangunan Bertahap, Pengurangan Koridor Mempengaruhi Komunitas Lokal, Lebih dari Setengah Pengguna yang Sebelumnya 'Memiliki Rumah' — Right Plus Dodoi San 4 September 2024](https://rightplus.org/2024/09/04/mongapark1/) — Laporan lengkap kunjungan kelompok warga pada bulan September 2024 dengan 168 kuesioner, termasuk pandangan 94 tunawisma, 74 warga umum, dan 33 toko di sekitar rehabilitasi Taman Mongah; 60% tunawisma menolak panti asuhan publik, 60% toko mendukung strategi 'manajemen terdekat', dan mencatat upaya anggota parlemen Wu Peiyi untuk merevisi undang-undang dengan bab khusus tentang tunawisma.
+[^32]: [【Koeksistensi Kota 1-3】Rehabilitasi Taman Mongah: Pembangunan Bertahap, Pengurangan Koridor Mempengaruhi Komunitas Lokal, Lebih dari Setengah Pengguna yang Sebelumnya 'Memiliki Rumah' — Right Plus Dodoi San 4 September 2024](https://rightplus.org/2024/09/04/mongapark1/) — Pemberitaan Right Plus pada September 2024 mengenai rencana penataan, penggunaan taman, dan wawancara dengan anggota legislatif.
+
+[^33]: [Pemerintah Kota Taipei — Taman Mongah dibuka kembali setelah penataan](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — Siaran 31 Oktober 2026 mengonfirmasi selesainya pekerjaan dan pembukaan kembali pada 17 Oktober.
+
+[^34]: [Survei kebutuhan pengguna Taman Mongah](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Laporan asli koalisi, khususnya metode survei, pilihan tempat tinggal, dan Tabel 9.

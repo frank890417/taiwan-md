@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-09T23:25:31+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Taichung: la ciudad que estuvo a punto de ser la capital en 1887 y se convirtió en la segunda ciudad de nivel municipal más grande en 2010
@@ -148,7 +148,7 @@ El daño en Shigang no fue solo en número de muertos. **La presa de Shigang se 
 
 Más al sur, en Wufeng, la falla de Chelungpu atravesó el campo de deportes de la Escuela Secundaria Guangfu, "causando un levantamiento de desplazamiento de aproximadamente 2,5 metros". Más tarde, este campo se conservó en su estado original, se nombró "Parque Educativo del Terremoto del 921" en 2001, y se abrió completamente el 21 de septiembre de 2004; hoy es el museo de terremotos más completo de Taiwán, con 340 metros de ruptura superficial de la falla conservados en su lugar original, **permitiéndote ver con tus propios ojos cómo la falla desgarró el campo de deportes de una escuela en dos**.
 
-En esta sección de la Carretera Central de Taiwán desde Guguan hasta la Presa de Deji, después del 921, "**el kilometraje de colapso de taludes alcanzó más del 80%, y en más de 26 lugares la base de la carretera se perdió por completo**"[^15]. Solo se volvió a permitir el tránsito de autobuses en el tramo de Tongxiao el 16 de noviembre de 2018. El Consejo Ejecutivo aprobó un plan de reconstrucción en 2024, "**adoptando la línea inferior de la montaña verde, con un costo total de reconstrucción de más de 20.600 millones de yuanes taiwaneses, con una finalización prevista para 2037 como mínimo**"[^15]. De 1999 a 2037, esta carretera ha estado reparándose en las Montañas Centrales durante 38 años y aún no se ha terminado. **Las montañas de Taichung aún están procesando las heridas dejadas por esos 102 segundos**.
+Tras el terremoto de 1999, los desprendimientos de laderas afectaron al menos al 80 % del tramo de la Carretera Transinsular Central entre Guguan y el embalse de Deji. La base de la calzada quedó completamente destruida en 26 puntos. El 16 de noviembre de 2018 se autorizó, con restricciones, la circulación de la línea 865 de Fengyuan Bus por la vía provisional entre Guguan y Lishan[^15]. En 2024, el Yuan Ejecutivo aprobó el estudio de viabilidad para reconstruir el tramo entre Guguan y Deji. En aquel momento se estimó un coste de unos 20 560 millones de nuevos dólares taiwaneses y se fijó 2037 como objetivo para la apertura al tráfico[^26]. **Las montañas de Taichung aún están procesando las heridas dejadas por esos 102 segundos**.
 
 Las heridas en el lado de Nantou están en Zhongliao, Jiufen'er Shan y el Jardín de la Familia Lin en Wufeng; las heridas en el lado de Taichung están en Dongshi, la presa de Shigang y Guguan. La misma falla dividió los dos gobiernos condado de la región central en hermanos con una herida común[^16].
 
@@ -289,7 +289,7 @@ Cláusulas de licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-s
 
 [^14]: [Cultura Hakka de la Ciudad de Taichung — Censo de Lenguas Hakka de Taiwán, Comisión Hakka](https://www.hakka.gov.tw/) — Datos del Censo de Lenguas Hakka de Taiwán de la Comisión Hakka del Consejo Ejecutivo. Población hakka en el distrito de Dongshi representa aproximadamente el 80%, el dialecto local es el dialecto Dabu del hakka taiwanés, el distrito de Dongshi es el mayor asentamiento hakka en Taichung, migración y colonización de la población hakka del condado de Dabu en el condado de Shigang a finales del reinado Kangxi, el distrito de Xinshe es el segundo mayor asentamiento hakka en Taichung, registro completo de distribución étnica.
 
-[^15]: [Cierre de la sección Guguan de la Carretera Central de Taiwán post-921 — Dirección General de Carreteras](https://www.thb.gov.tw/) — Registro oficial de la Dirección General de Carreteras del Ministerio de Transporte. Colapso de taludes en más del 80% del tramo Guguan a Deji después del terremoto del 921, pérdida completa de la base de la carretera en 26 lugares, reanudación del tránsito de autobuses en el tramo Tongxiao el 16/11/2018, aprobación del plan de reconstrucción de la línea inferior de la montaña verde por el Consejo Ejecutivo en 2024 con un costo total de 20.600 millones de yuanes taiwaneses, finalización prevista para 2037, registro completo de rescate.
+[^15]: [Oficina de Carreteras, delegación de la región central: reparaciones de emergencia](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Daños del terremoto entre Guguan y Deji, y fecha y recorrido de la línea 865 por la vía provisional.
 
 [^16]: [Falla de Chelungpu — Instituto Central de Geología](https://www.moeacgs.gov.tw/) — Datos oficiales de la falla de Chelungpu del Instituto Central de Geología del Ministerio de Economía. La sección norte de la falla se extiende desde Zhuolan en Miaoli a lo largo de las cuencas del río Dajia y el río Wusi hacia el sur, atravesando la zona de pie de monte del condado de Taichung (Dongshi, Shigang, Dali, Taiping, Wufeng), el extremo sur llega a Tongtou en Zhushan, Nantou, y luego gira hacia Zhongpu, Chiayi. Ruptura desde el suelo de Jiji en la sección media de la falla de Chelungpu el 21/09/1999 hacia el norte, extendiéndose 100 kilómetros, atravesando los distritos/pueblos/ciudades del condado de Taichung, registro geológico completo de la falla.
 
@@ -310,3 +310,5 @@ Cláusulas de licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-s
 [^24]: [Exposición Mundial de Flores de Taichung de 2018 — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Artículo de la Wikipedia en chino. Del 3/11/2018 al 24/4/2019, 173 días en total, "certificada y autorizada por la Asociación Internacional de Productores de Floricultura como Exposición Internacional de Floricultura de nivel A2/B1", Parque Forestal del Campo de Caballos de Houli 30,04 hectáreas (Ecología Nature Simbiosis Natural), Parque Waipu 14,32 hectáreas (Producción Green Verde Compartido), Parque Huludun de Fengyuan 16,52 hectáreas (Vida People Bienestar Humano único gratuito), datos completos de período de exposición y tres parques.
 
 [^25]: [Estadísticas de población de la Ciudad de Taichung — Departamento de Asuntos Civiles del Gobierno Municipal de Taichung](https://www.civil.taichung.gov.tw/) — Estadísticas oficiales de población del Departamento de Asuntos Civiles del Gobierno Municipal de Taichung. Población de la ciudad de Taichung en abril de 2026 de 2.868.452 personas, segunda ciudad más grande de Taiwán (después de Nuevas Taipéi con 4,01 millones), estadísticas mensuales de 29 distritos actualizadas同步 (sincrónicamente) en el artículo de Wikipedia de la ciudad de Taichung, datos más recientes.
+
+[^26]: [Servicio de Televisión Pública: reconstrucción de la carretera con apertura prevista para 2037](https://news.pts.org.tw/article/681176) — Aprobación del estudio en 2024 y estimaciones de coste y puesta en servicio de aquel momento.

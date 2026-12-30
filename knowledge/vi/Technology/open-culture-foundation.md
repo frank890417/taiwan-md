@@ -198,7 +198,7 @@ Bạn đã sử dụng thành quả của nó (bản đồ khẩu trang, robot k
 - [Tinh thần mã nguồn mở Đài Loan](/vi/technology/taiwan-open-source-spirit) — OCF thể hiện ý tưởng "Tiền công cộng, mã công cộng", đúng là phần mở rộng của văn hoá mã nguồn mở Đài Loan từ vòng tròn công nghệ bước vào quản lý công cộng.
 - [Đường Phượng](/vi/people/audrey-tang) — Từ người tham gia g0v thành bộ trưởng phát triển kỹ thuật số đầu tiên, OCF nhiều lần giao dịch với bộ phát triển kỹ thuật số do cô ấy chủ trì, vừa hợp tác vừa canh chừng.
 - [Thao tác nhận thức](/vi/society/cognitive-warfare-against-taiwan) — Cảnh chiến tin giả mà robot Cofacts kiểm chứng đối mặt, Đài Loan gặp phải thao tác thông tin.
-- [Tại sao Đài Loan lại cần kho kiến thức của bản thân](/vi/about/why-taiwan-needs-knowledge-base) — Khi AI trở thành cánh cửa đầu tiên để độc giả nước ngoài hỏi "Đài Loan là gì", OCF luôn thúc đẩy mở công khai kiến thức lại có thể kiểm chứng, đúng là cơ sở hạ tầng để đẩy lại cái im lặng đó.
+- [Tại sao Đài Loan lại cần kho kiến thức của bản thân](/vi/about/why-taiwan-needs-its-own-knowledge-base/) — Khi AI trở thành cánh cửa đầu tiên để độc giả nước ngoài hỏi "Đài Loan là gì", OCF luôn thúc đẩy mở công khai kiến thức lại có thể kiểm chứng, đúng là cơ sở hạ tầng để đẩy lại cái im lặng đó.
 
 ## Nguồn hình ảnh
 

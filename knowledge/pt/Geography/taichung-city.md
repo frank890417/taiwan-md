@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-10T03:36:21+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Taichung: Quase Capital em 1887, Tornou-se a Segunda Grande Cidade Metropolitana em 2010
@@ -148,7 +148,7 @@ Os ferimentos em Shiga não foram apenas o número de mortes. **A Barragem de Sh
 
 Mais ao sul, Wufeng, onde a falha de Chaluopu atravessou o campo de treinamento da Escola Secundária Guangfu, "causando um levantamento de cerca de 2,5 metros". Mais tarde, este campo foi preservado como estava e nomeado como "Parque Educacional Sísmico 921", totalmente aberto em 21 de setembro de 2004. Hoje, a ruptura superficial de 340 metros é mantida ali, **permitindo que você veja pessoalmente como a falha rasgou o campo de treinamento de uma escola ao meio**.
 
-Na seção do eixo Central Mountain Pass (Zhongheng), entre Guli e o Reservatório Deyi, "mais de 80% da extensão de deslizamento de terra foi perdida, com mais de 26 locais onde todo o leito foi perdido"[^15]. O ônibus só voltou a circular em 16 de novembro de 2018, mas apenas na seção Tongxiao. Em 2024, o Conselho da Administração aprovou um plano de reconstrução, "adotando uma abordagem de descida do verde, com um custo total superior a 20,6 bilhões de NTD, e prevendo conclusão até 2037"[^15]. De 1999 a 2037, esta estrada levou 38 anos para ser reconstruída na montanha. **As montanhas de Taipé ainda estão lidando com as feridas deixadas em 102 segundos.**
+Após o sismo de 1999, deslizamentos de encostas afetaram pelo menos 80% da extensão da Estrada Transinsular Central entre Guguan e o reservatório de Deji. A base da estrada foi totalmente destruída em 26 pontos. Em 16 de novembro de 2018, a linha 865 da Fengyuan Bus foi autorizada a circular com restrições pela via provisória entre Guguan e Lishan[^15]. Em 2024, o Yuan Executivo aprovou o estudo de viabilidade para a reconstrução do trecho entre Guguan e Deji. Na altura, estimou-se um custo de cerca de 20,56 mil milhões de novos dólares taiwaneses e fixou-se 2037 como meta para a abertura ao trânsito[^26]. **As montanhas de Taichung ainda lidam com as feridas deixadas por aqueles 102 segundos.**
 
 Os ferimentos em Nantou estavam em Zhongliao, Jiufen e o jardim da família Lin em Wufeng; os ferimentos em Taichang estavam em Dongshi, Barragem de Shiga e Guli. A mesma falha cortou as duas prefeituras centrais, transformando-as em irmãos com trauma compartilhado[^16].
 
@@ -288,7 +288,7 @@ Termos de Licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.
 
 [^14]: [Cultura Hakka em Taipé — Censo Dialetal Hakka do Comitê Hakka](https://www.hakka.gov.tw/) — Dados do censo: cerca de 80% dos habitantes de Dongshi são Hakka; o dialeto local é o Dialeto Hakka Dapu; Dongshi é o maior assentamento Hakka da cidade de Taipé; registro completo da migração dos grupos Hakka de Qingkangxi para Shiga e a formação do segundo maior assentamento Hakka na cidade de Taipé.
 
-[^15]: [Estrada Zhongheng, seção Guli, fechada após 921 — Departamento Nacional de Estradas](https://www.thb.gov.tw/) — Registro oficial: Após o terremoto 921, mais de 80% da extensão do deslizamento de terra entre Guli e Deyi foi perdida; 26 locais com perda total do leito; a reabertura do ônibus em 16/11/2018 na seção Tongxiao; o plano de reconstrução aprovado pelo Conselho da Administração em 2024, com um custo total de 20,6 bilhões de NTD e previsão de conclusão até 2037.
+[^15]: [Departamento de Estradas, delegação da região central: reparações de emergência](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Danos do sismo entre Guguan e Deji, e data e percurso da linha 865 na via provisória.
 
 [^16]: [Falha de Chaluopu — Centro Nacional de Pesquisa Geológica](https://www.moeacgs.gov.tw/) — Dados oficiais: A seção norte da falha se estende ao longo do Rio Dajia, passando pelas encostas do Condado de Taichang (Dongshi, Shiga, Dali, Taiping, Wufeng); a extremidade sul chega a Zhushan Tongtou em Nantou e depois a Zhongpu, Chiayi; o registro geológico completo da zona da falha que se estende por 100 km para o norte do epicentro de Jiji.
 
@@ -309,3 +309,5 @@ Termos de Licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.
 [^24]: [Feira Internacional de Flores de Taipé 2018 — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Artigo da Wikipédia em chinês. Dados completos: Duração de 3/11/2018 a 24/04/2019, totalizando 173 dias; certificação A2/B1 pela AIPH; os parques de Houli (30.04 hectares - Ecologia Natureza), Waipu (14.32 hectares - Produção Verde) e Yonghuan (16.52 hectares - Vida Humana, único gratuito).
 
 [^25]: [Estatísticas Populacionais de Taipé — Escritório de Registro Civil da Prefeitura de Taipé](https://www.civil.taichung.gov.tw/) — Dados oficiais: Em abril de 2026, a população era de 2.868.452 pessoas; segunda maior cidade em Taiwan (atrás de Nova Taipei com 4 milhões); atualização mensal dos 29 distritos no artigo da Wikipédia sobre Taichung.
+
+[^26]: [Public Television Service: reconstrução da estrada com abertura prevista para 2037](https://news.pts.org.tw/article/681176) — Aprovação do estudo de viabilidade em 2024, estimativa de custo e meta de abertura à época.

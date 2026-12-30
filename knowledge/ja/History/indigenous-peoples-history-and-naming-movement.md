@@ -141,4 +141,4 @@ translatedAt: '2026-11-05T04:56:34.029226+00:00'
 - [原住民族委員会 — 各民族紹介](https://www.apc.gov.tw/portal/index.html)
 - [Taiwan's Indigenous Peoples — Council of Indigenous Peoples](https://www.apc.gov.tw/portal/index.html)
 
-_関連記事：[台湾原住民族の土地正義と伝統領域](/ja/society/indigenous-land-justice-and-traditional-territories/) · [台湾原住民族16族文化マップ](/ja/culture/indigenous-peoples-16-tribes-cultural-map/) · [台湾原住民の言語復興運動](/ja/culture/indigenous-language-revitalization/) · [台湾原住民の食文化](/ja/food/taiwan-indigenous-foodways/) · 台湾原住民族の生態知恵と環境保全（台湾原住民族の生態知恵と環境保育） · [台湾原住民の現代アート](/ja/art/contemporary-indigenous-art-taiwan/)_
+_関連記事：[台湾原住民族の土地正義と伝統領域](/ja/society/indigenous-land-justice-and-traditional-territories/) · [台湾原住民族16族文化マップ](/ja/culture/indigenous-peoples-16-tribes-cultural-map/) · [台湾原住民の言語復興運動](/ja/culture/indigenous-language-revitalization-movement/) · [台湾原住民の食文化](/ja/food/taiwan-indigenous-foodways/) · 台湾原住民族の生態知恵と環境保全（台湾原住民族の生態知恵と環境保育） · [台湾原住民の現代アート](/ja/art/contemporary-indigenous-art-taiwan/)_

@@ -1013,14 +1013,14 @@
   "guava": {
     "gloss": "Guave (Taiwan: 芭樂)",
     "glossHash": "a3bfc4c862aa",
-    "model": "gemma4:12b",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "„芭樂“ (Bā-lè) wird in Taiwan neben der Bezeichnung für die Frucht auch als umgangssprachlicher Begriff verwendet, wie zum Beispiel „芭樂票“ (ein Scheck ohne Deckung) oder „講芭樂“ (lügen/Unsinn reden). Dies ist eine einzigartige semantische Erweiterung in der taiwanesischen Kultur.",
     "origin": "番石榴 (Pānshíliù) gehört zu den tropischen Früchten und wird in Taiwan in großen Mengen angebaut.",
-    "taiwan_path": "Das taiwanesische Hokkien „芭樂 (pa-lá)“ stammt aus einer Transliteration indigener Sprachen oder der austronesischen Sprachfamilie und ist der gebräuchlichste Name für diese Frucht in Taiwan.",
+    "taiwan_path": "Auf Taiwanisch (Taigi) heißt die Frucht 「菝仔」 (pua̍t-á, auch pa̍t-á ausgesprochen) oder 「林菝仔」 (ná-pua̍t-á). Das mandarinische 「芭樂」 ist eine volkstümliche Schreibung, die den taiwanischen Laut wiedergibt, und der alltäglichste Name der Frucht in Taiwan.",
     "china_path": "In China wird „番石榴“ (Pānshíliù) gesagt; „番“ bezieht sich auf die Herkunft aus dem Ausland und „石榴“ auf die äußere Form, aber die Produktion und Bekanntheit sind in China gering.",
-    "fork_cause": "Das Benennungssystem im taiwanesischen Hokkien bewahrt den Einfluss der austronesischen Sprachen; „芭樂“ ist eine lautliche Transliteration aus einer indigenen Sprache.",
-    "exceptions": "Der offizielle botanische Name „番石榴“ wird auch in Taiwan verwendet, aber auf dem Markt und im Alltag wird einheitlich „芭樂“ gesagt.",
-    "textHash": "fd2b46cf2dd7"
+    "fork_cause": "Das taiwanische Mandarin hat das taiwanische Wort 「菝仔」 direkt übernommen und als 「芭樂」 geschrieben, während China beim Schriftnamen 「番石榴」 blieb. Einer Theorie zufolge ist 「菝」 eine teilweise Transliteration des spanischen guayaba, geklärt ist das aber nicht.",
+    "exceptions": "Der offizielle botanische Name „番石榴“ wird auch in Taiwan verwendet, aber auf dem Markt und im Alltag wird einheitlich „芭樂“ gesagt."
   },
   "guo-dao": {
     "gloss": "Nationalstraße in Taiwan.",

@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-07-26T10:35:19+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Kota Taichung: Hampir Menjadi Ibu Kota pada 1887, Baru Menjadi Kota Langsung Kedua Terbesar pada 2010
@@ -132,7 +132,7 @@ Luka di Shigang bukan hanya jumlah kematian. **Bendungan Shigang dibangun tepat 
 
 Lebih jauh ke selatan di Wufeng, Sesar Che Longpu menembus lapangan olahraga Sekolah Menengah Atas Guangfu, "**menyebabkan pergeseran dan pengangkatan sekitar 2,5 meter**. Lapangan olahraga ini kemudian dipertahankan dalam keadaan asli, dinamai "Taman Pendidikan Gempa 921" pada 2001, dan dibuka sepenuhnya pada 21 September 2004; hari ini merupakan museum gempa paling lengkap di Taiwan, patahan permukaan jalur sesar 340 meter dipertahankan di tempatnya, **membiarkan Anda melihat dengan mata kepala sendiri bagaimana sesar merobek lapangan olahraga sekolah menjadi dua**.
 
-Bagian Jalan Raya Zhongheng dari Guguan hingga Bendungan Deji ini, setelah 921 "**jarak longsoran lereng mencapai lebih dari 80%, dan jalur dasar hilang sepenuhnya di 26 tempat**"[^15]. Pada 16 November 2018, bus kembali diizinkan berjalan, tetapi hanya untuk bagian Tongxiao. Dewan Eksekutif Yuan (Yuan) mengesahkan rencana rekonstruksi pada 2024, "**mengambil jalur bawah bukit hijau, dengan total biaya lebih dari 20,6 miliar NTD, dan diharapkan selesai paling cepat pada 2037**"[^15]. Dari 1999 hingga 2037, jalan ini telah diperbaiki di Pegunungan Central Taiwan selama 38 tahun dan belum selesai. **Daerah pegunungan Taichung, hingga hari ini masih memproses luka yang ditinggalkan oleh 102 detik itu**.
+Setelah gempa bumi 1999, longsor lereng berdampak pada setidaknya 80% panjang ruas jalan lintas tengah dari Guguan ke Waduk Deji. Badan jalan hilang sepenuhnya di 26 titik. Pada 16 November 2018, bus Fengyuan rute 865 diizinkan beroperasi dengan pembatasan melalui jalan sementara antara Guguan dan Lishan[^15]. Pada 2024, Yuan Eksekutif menyetujui studi kelayakan pembangunan kembali ruas Guguan–Deji. Saat itu, biayanya diperkirakan sekitar NT$20,56 miliar, dengan target pembukaan untuk lalu lintas pada 2037[^26]. **Daerah pegunungan Taichung, hingga hari ini masih memproses luka yang ditinggalkan oleh 102 detik itu**.
 
 Luka di sisi Nantou ada di Zhongliao, Jiufen'er Mountain, dan Taman Keluarga Lin Wufeng; luka di sisi Taichung ada di Dongshi, Bendungan Shigang, dan Guguan. Sesar yang sama, memotong dua pemerintah kabupaten di daerah tengah menjadi saudara dengan luka bersama[^16].
 
@@ -273,7 +273,7 @@ Klausul lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 [^14]: [Budaya Hakka Kota Taichung — Sensus Bahasa Hakka Taiwan Komisi Hakka](https://www.hakka.gov.tw/) — Data Sensus Bahasa Hakka Taiwan Komisi Hakka. Dongshi Hakka sekitar 80%, bahasa lokal yang umum adalah dialek Dapu Taiwan Hakka, Dongshi adalah pemukiman Hakka terbesar di Taichung, Shigang akhir Kangxi memigrasikan kelompok bahasa Hakka Dapu untuk membuka lahan, Xinshe adalah pemukiman Hakka terbesar kedua di Taichung catatan lengkap distribusi etnis.
 
-[^15]: [Jalan Zhongheng Guguan 921 Setelah Penutupan — Biro Jalan Utama](https://www.thb.gov.tw/) — Catatan resmi Biro Jalan Utama. 921 gempa Guguan hingga Deji lereng longsor jarak mencapai lebih dari 80%, jalur dasar hilang sepenuhnya 26 tempat, 2018/11/16 Tongxiao bagian bus kembali, 2024 Dewan Eksekutif Yuan mengesahkan rencana rekonstruksi jalur bawah bukit hijau total biaya 20,6 miliar NTD, diharapkan 2037 selesai catatan lengkap penyelamatan.
+[^15]: [Biro Jalan Raya, cabang wilayah tengah: perbaikan darurat](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Kerusakan akibat gempa antara Guguan dan Deji serta tanggal pembukaan dan rute bus 865 di jalan sementara.
 
 [^16]: [Sesar Che Longpu — Biro Survei Geologi Pusat](https://www.moeacgs.gov.tw/) — Data resmi Sesar Che Longpu Biro Survei Geologi Pusat. Bagian utara dari Zhuolan Miaoli sepanjang Sungai Dajia, aliran Wuxi selatan, menembus daerah kaki gunung Kabupaten Taichung (Dongshi, Shigang, Dali, Taiping, Wufeng), ujung selatan ke Zhutong Nantou, kemudian ke Zhongpu Chiayi. 1999/09/21 dari Jiji bawah tanah tengah pecah ke utara 100 kilometer, melintasi kabupaten/kota Kabupaten Taichung catatan geologi jalur sesar lengkap.
 
@@ -294,3 +294,5 @@ Klausul lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 [^24]: [Pameran Bunga Dunia Taichung 2018 — Wikipedia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Artikel Wikipedia bahasa Mandarin. 2018/11/03-2019/04/24 total 173 hari, "diperoleh sertifikasi Asosiasi Produsen Hortikultura Internasional sebagai Pameran Hortikultura Internasional Tingkat A2/B1", Houlì Horse Forest Park 30.04 hektar (Ekologi Nature Alam Simbiosis), Waipu Park 14.32 hektar (Produksi Green Berbagi Hijau), Fengyuan Huludun Park 16.52 hektar (Hidup People Humanities Bersama Baik satu-satunya gratis) catatan lengkap periode pameran dan tiga taman.
 
 [^25]: [Statistik Populasi Kota Taichung — Biro Sipil Pemerintah Kota Taichung](https://www.civil.taichung.gov.tw/) — Statistik populasi resmi Biro Sipil Pemerintah Kota Taichung. April 2026 populasi Kota Taichung 2.868.452 jiwa, kota terbesar kedua di Taiwan (setelah Taipei Baru 4,01 juta), statistik bulanan 29 distrik diperbarui simultan di artikel Wikipedia Kota Taichung data terbaru.
+
+[^26]: [Public Television Service: pembangunan kembali jalan dengan target pembukaan pada 2037](https://news.pts.org.tw/article/681176) — Persetujuan studi kelayakan pada 2024, serta perkiraan biaya dan target pembukaan saat itu.

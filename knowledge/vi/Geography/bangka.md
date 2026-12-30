@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: 'b5cb5e54b8'
-sourceContentHash: 'sha256:e6cbdffe24ae0904'
-sourceBodyHash: 'sha256:c187ece7217d6f0a'
-translatedAt: '2026-12-16T02:06:13.837725+00:00'
+sourceCommitSha: 'eb970ef90'
+sourceContentHash: 'sha256:8537b35264c53b12'
+sourceBodyHash: 'sha256:a8d735328dd9dad4'
+translatedAt: '2026-12-29T17:53:41+08:00'
 ---
 
 # Bangka: Quảng trường sôi động nhất Đài Bắc thời Thanh, giờ là quận có tuổi trung bình cao nhất
@@ -203,15 +203,15 @@ Còn chợ đêm du lịch Hoa Tây, biển hiệu bán rắn vẫn có, nhưng 
 
 Cuối cùng tôi muốn viết Công Viên Bangka, chính xác ở trước Miếu Long Sơn, phía bàn phố Quảng Châu.
 
-Ngày, công viên tụ tập những người nhàn đạo, chơi cờ, vận động giãn cơ của những cụ lâu niên[^32], họ từ hẻm gần đó bước qua, phần lớn sống ở quận này cả đời. Thời tối, những người vô gia cư dùng hộp giấy làm nệm, ngủ bên cạnh ghế dài để qua một đêm[^32]. Thành phố Bắc Kinh dự kiến năm 2025 tu sửa công viên, kế hoạch quy mô hiên giảm ảnh hưởng tuyến người vô gia cư.
+Ngày, công viên tụ tập những người nhàn đạo, chơi cờ, vận động giãn cơ của những cụ lâu niên[^32], họ từ hẻm gần đó bước qua, phần lớn sống ở quận này cả đời. Thời tối, những người vô gia cư dùng hộp giấy làm nệm, ngủ bên cạnh ghế dài để qua một đêm[^32]. Công viên Bangka mở cửa trở lại vào ngày 17 tháng 10 năm 2026 sau khi hoàn thành công trình cải tạo cảnh quan[^33].
 
-Năm 2024 tháng 9 một cuộc khảo sát thu hồi 168 phiếu hỏi (74 phiếu dân thường, 33 phiếu cửa hàng xung quanh, 94 phiếu người vô gia cư) chỉ ra: **"Tới 6 thập dân vô gia cư cho biết 'không sẵn sàng' ở trại chứa vô gia cư do công ty mở"**[^32], lý do là giờ giới, khoảng cách công việc xa, vợ chồng không thể ở cùng và những giới hạn quá nhiều khác[^32]; **"Gần 6 thập cửa hàng ủng hộ 'chiến lược quản lý tại chỗ'"**[^32]. Đại biểu lập pháp quận Vạn Hóa Ngô Mộc Dự trong cuộc phỏng vấn năm 2024 nói cô đang phối hợp cơ quan trung ương, sẽ thêm "chương chuyên biệt vô gia cư" vào "Luật Cứu Trợ Xã Hội"[^32].
+Liên minh hỗ trợ người vô gia cư khảo sát từ ngày 13 đến ngày 21 tháng 6 năm 2024. Họ thu được 168 phiếu từ người sử dụng công viên, gồm 74 phiếu của người dân nói chung và 94 phiếu của người vô gia cư. Các cửa hàng lân cận trả lời 33 phiếu riêng. Trong số 70 người được hỏi từng ngủ qua đêm tại công viên, 60% nói không muốn ở tại cơ sở tạm trú. Lý do bao gồm giờ giới nghiêm, nơi làm việc ở xa và quy định không cho vợ chồng ở cùng nhau. Có 58% số cửa hàng được khảo sát ủng hộ lập một địa điểm dành riêng, có quản lý, ngay trong khu phố cho người không có nhà ở[^34]. Đại biểu lập pháp quận Vạn Hóa Ngô Mộc Dự trong cuộc phỏng vấn năm 2024 nói cô đang phối hợp cơ quan trung ương, sẽ thêm "chương chuyên biệt vô gia cư" vào "Luật Cứu Trợ Xã Hội"[^32].
 
 "Đuổi đi đã chứng minh là không hiệu quả", đây là kết luận khác của cuộc khảo sát[^32].
 
 Người vô gia cư, tín đồ miếu, những cụ già chơi cờ trên quảng trường, ba loại người chia sẻ cùng một không gian hình chữ nhật, đã chia sẻ ít nhất 20 năm. Khách du lịch đi lại, họ vẫn ở đó.
 
-> **📝 Ghi chú của người cổ động viên:** Tường thuật "biên duyên hóa" của Vạn Hóa như một cánh gương, phản chiếu cái thứ mà khu vực Đài Bắc khác bỏ lại ở đâu. Tài nguyên phúc lợi xã hội, an tâm người vô gia cư, phòng trà bỏ công để lại, dân số cao tuổi, gia đình thu nhập thấp, tất cả đều là vấn đề của toàn thành phố Đài Bắc, nhưng về vật lý nó tập trung ở quận Vạn Hóa. Khi 6 thập người vô gia cư Công Viên Bangka từ chối trại chứa công ty mở, họ thực sự nói "**hình thức hỗ trợ hiện tại không thích hợp với tôi**". Sân Miếu Long Sơn lúc 1738, năm 2026 có vai trò đã vượt quá sân miếu chính nó rất xa rồi, nó là không gian hiển thị trung thực nhất của cấu trúc phúc lợi xã hội của thành phố Đài Bắc.
+> **📝 Ghi chú của người cổ động viên:** Tường thuật "biên duyên hóa" của Vạn Hóa như một cánh gương, phản chiếu cái thứ mà khu vực Đài Bắc khác bỏ lại ở đâu. Tài nguyên phúc lợi xã hội, an tâm người vô gia cư, phòng trà bỏ công để lại, dân số cao tuổi, gia đình thu nhập thấp, tất cả đều là vấn đề của toàn thành phố Đài Bắc, nhưng về vật lý nó tập trung ở quận Vạn Hóa. Khi sáu trong số mười người được hỏi từng ngủ qua đêm tại công viên nói họ không muốn ở tại cơ sở tạm trú, họ thực sự nói "**hình thức hỗ trợ hiện tại không thích hợp với tôi**". Sân Miếu Long Sơn lúc 1738, năm 2026 có vai trò đã vượt quá sân miếu chính nó rất xa rồi, nó là không gian hiển thị trung thực nhất của cấu trúc phúc lợi xã hội của thành phố Đài Bắc.
 
 ## Sáu giờ sáng, ông ấy bái lạy từ năm 1738 đến năm 2026
 
@@ -318,4 +318,8 @@ Bài viết này dùng 5 hình ảnh CC BY-SA authorized Wikimedia Commons, tấ
 
 [^31]: [Snake Alley (Taipei) - Wikipedia](<https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)>) — )) — Bài viết Wikipedia tiếng Anh Hoa Tây (Phố Rắn) ghi chép Đại Đạo Điền chợ đêm du lịch từ những năm 1990 tiệm bán rắn toàn thịnh tới sau năm 2000 ý thức bảo vệ động vật nâng cao, khách quay đổi, toàn bộ chợ đêm chuyển hóa đồ ăn chủ yếu quá trình chuyển hóa hoàn chỉnh
 
-[^32]: [【Cư Dân Chung Sống 1-3】Công Viên Bangka Tu Sửa: Thi Hành Phân Đoạn, Quy Mô Hiên Giảm Ảnh Hưởng Người Vô Gia Cư, Nửa Số Lượng Trở Lên Người Dùng Gốc Rồi Có Nhà" - Right Plus Đa Đa Ích Thiện 2024-09-04](https://rightplus.org/2024/09/04/mongapark1/) — Năm 2024 tháng 9 tổ chức dân sự khảo sát 168 phiếu hỏi hoàn chỉnh báo cáo, bao gồm 94 phiếu người vô gia cư, 74 phiếu dân thường, 33 phiếu tiệm hàng xung quanh ý kiến Công Viên Bangka tu sửa, 6 thập người vô gia cư từ chối trại chứa công ty mở lý do, 6 thập tiệm hàng ủng hộ "chiến lược quản lý tại chỗ", đại biểu lập pháp Ngô Mộc Dự thúc đẩy "Luật Cứu Trợ Xã Hội" chuyên biệt vô gia cư sửa đạo luật v.v. ghi chép.
+[^32]: [【Cư Dân Chung Sống 1-3】Công Viên Bangka Tu Sửa: Thi Hành Phân Đoạn, Quy Mô Hiên Giảm Ảnh Hưởng Người Vô Gia Cư, Nửa Số Lượng Trở Lên Người Dùng Gốc Rồi Có Nhà" - Right Plus Đa Đa Ích Thiện 2024-09-04](https://rightplus.org/2024/09/04/mongapark1/) — Bài viết tháng 9 năm 2024 của Right Plus về kế hoạch cải tạo, việc sử dụng công viên và cuộc phỏng vấn với đại biểu lập pháp.
+
+[^33]: [Chính quyền thành phố Đài Bắc — Công viên Bangka mở cửa lại sau cải tạo](https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=A6DCB6E31067539F&sms=72544237BBE4C5F6) — Thông cáo ngày 31 tháng 10 năm 2026 xác nhận công trình đã hoàn thành và công viên mở lại vào ngày 17 tháng 10.
+
+[^34]: [Khảo sát nhu cầu của người sử dụng Công viên Bangka](https://docs.google.com/document/d/1NrvcYmavqxF2PAwY6wFWfXgfOrNKMCnP2jO6EFpwQLc/edit?usp=drive_link) — Báo cáo gốc của liên minh, xem phương pháp khảo sát, phương án chỗ ở và bảng 9.

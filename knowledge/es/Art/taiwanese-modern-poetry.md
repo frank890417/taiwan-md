@@ -103,15 +103,13 @@ _Lo Fu, del grupo poético 《創世紀》, fotografiado en 2012. Foto: [目宿�
 
 A partir de su undécima edición en abril de 1959, 《創世紀》 comenzó a promover el surrealismo[^43]. Ese mismo año se publicó el poema extenso de Lo Fu, 《石室之死亡》, sobre cuya creación afirmó que «se completó entre el silbido de los proyectiles en Kinmen»[^44]. El poema consta de 64 estrofas de 10 versos cada una; el editor Hou Chi-liang marcó su periodo de creación entre 1959 y 1963[^45].
 
-Cuando 《石室之死亡》 se publicó por primera vez, incluía una nota introductoria que sugería, en esencia, que la poesía no necesita título, y que este es como una fila de botones en el lado izquierdo de un abrigo: meramente decorativo. Sin embargo, en 1995, Lo Fu escribió una carta al crítico Hou Zuozhen [sic]\* indicando que el título era sumamente importante y servía como la llave de todo el poema[^46]. [Ya Hsien (瘂弦)](/es/people/ya-hsien-poet/) también fue uno de los fundadores de 《創世紀》[^20], y su historia cuenta con un artículo dedicado.
+Cuando 《石室之死亡》 se publicó por primera vez, incluía una nota introductoria que sugería, en esencia, que la poesía no necesita título, y que este es como una fila de botones en el lado izquierdo de un abrigo: meramente decorativo. Sin embargo, en 1995, Lo Fu escribió una carta al crítico Chen Zu-jun (陳祖君) indicando que el título era sumamente importante y servía como la llave de todo el poema[^46]. [Ya Hsien (瘂弦)](/es/people/ya-hsien-poet/) también fue uno de los fundadores de 《創世紀》[^20], y su historia cuenta con un artículo dedicado.
 
 También en 1959, Chou Meng-die, tras obtener su licencia comercial, comenzó a vender libros bajo el porche del Café Star en la calle Wuchang de Taipéi; ese mismo año se publicó su poemario 《孤獨國》, lo que llevó a Cheng Chou-yu a bromear llamándolo el «padre fundador del País de la Soledad»[^47].
 
 El poema 〈鄉愁〉 de Yu Kwang-chung fue escrito el 21 de enero de 1972 en su antigua residencia de la calle Xiamen, en Taipéi; según los apuntes de un programa de la Radio Televisión de Hong Kong, solo le tomó 20 minutos escribirlo[^48]. El 6 de junio de 1975, Yang Hsien organizó el «Concierto de Creación de Baladas Modernas» en el Zhongshan Hall de Taipéi; las canciones del concierto se grabaron posteriormente en la colección 《中國現代民歌集》, donde las nueve canciones fueron musicalizaciones de los poemas de Yu Kwang-chung[^49]. Para más detalles, consulta 〈[Movimiento de la canción popular taiwanesa](/es/music/taiwan-campus-folk-song-movement)〉.
 
 ---
-
-_Nota del traductor: El texto original menciona a 陳祖君 (Chen Zu-jun), pero el contexto de la correspondencia sobre este tema suele referirse a Hou Zuozhen._
 
 ## Dos personas que dispararon contra la poesía moderna
 

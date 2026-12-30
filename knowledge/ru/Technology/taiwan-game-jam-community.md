@@ -13,9 +13,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T08:08:00.578700+00:00'
 ---
 
@@ -105,9 +105,9 @@ Global Game Jam (GGJ) — крупнейшее в мире ежегодное Ga
 
 ### Связанные темы
 
-- **→ [Тайваньская игровая индустрия и цифровое развлечение](/zh-tw/technology/台灣遊戲產業與數位娛樂)**
-- **→ [Red Candle Games](/zh-tw/technology/赤燭遊戲)**
-- **→ [Дух открытого исходного кода Тайваня](/zh-tw/technology/台灣開源精神)**
+- **→ [Тайваньская игровая индустрия и цифровое развлечение](/ru/technology/taiwan-gaming-industry/)**
+- **→ [Red Candle Games](/ru/technology/red-candle-games/)**
+- **→ [Дух открытого исходного кода Тайваня](/ru/technology/taiwan-open-source-spirit/)**
 
 ---
 

@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:724b8cc229be578b'
-sourceBodyHash: 'sha256:6abe49a5ad48328e'
-translatedAt: '2026-12-24T00:02:51.828954+00:00'
+sourceCommitSha: 'fea644822'
+sourceContentHash: 'sha256:f77c4bf0f577f487'
+sourceBodyHash: 'sha256:f2b23ad29667c42e'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # Entreprises taïwanaises : TSMC
@@ -223,7 +223,7 @@ La réponse de Jensen Huang est d'une autre nature[^32] :
 | Marge brute T1 2026                                        | 66,2 % / Marge opérationnelle 58,1 %                | [^2]                   |
 | Budget capex 2026                                          | 52-56 milliards USD (contre 40,9 milliards en 2025) | [^3]                   |
 | Part du 3 nm dans le CA du T1                              | 25 % (contre 6 % au T3 2023)                        | [^4]                   |
-| Rendement du 2 nm                                          | 70-80 % (puces de test)                             | [^5]                   |
+| Début de la production en série du 2 nm | Quatrième trimestre 2025 | [^5] |
 | Part de marché mondiale des procédés avancés               | Plus de 90 % (pour le 3 nm)                         | Rapport annuel de TSMC |
 | Part de marché mondiale de la fonderie de semi-conducteurs | Environ 54 %                                        | TrendForce             |
 | Capitalisation boursière en mai 2026                       | Environ 1,7 billion USD (6e mondiale)               | [^33]                  |
@@ -231,7 +231,7 @@ La réponse de Jensen Huang est d'une autre nature[^32] :
 
 Les puces d'entraînement IA de NVIDIA, les processeurs mobiles d'Apple et les puces pour serveurs d'AMD sont tous fabriqués exclusivement par TSMC. Si les usines de TSMC s'arrêtaient pendant une semaine, l'industrie technologique mondiale serait paralysée.
 
-La production de masse du 2 nm est prévue pour le second semestre 2026 ; la capacité de production pour toute l'année 2026 des deux sites de Baoshan (Hsinchu) et de la Fab 22 (Kaohsiung) est déjà entièrement réservée[^5]. Le procédé 1,4 nm (A14), officiellement présenté lors d'un forum technique en Amérique du Nord en avril 2025, devrait entrer en production de masse en 2028. Par rapport au 2 nm, il devrait offrir une augmentation de vitesse de 10 à 15 %, une économie d'énergie de 25 à 30 % et une densité logique supérieure de plus de 20 %[^6].
+Le procédé 2 nm (N2) de TSMC est entré en production en série au quatrième trimestre 2025[^5]. Le procédé 1,4 nm (A14), officiellement présenté lors d'un forum technique en Amérique du Nord en avril 2025, devrait entrer en production de masse en 2028. Par rapport au 2 nm, il devrait offrir une augmentation de vitesse de 10 à 15 %, une économie d'énergie de 25 à 30 % et une densité logique supérieure de plus de 20 %[^6].
 
 L'investissement pour chaque nouvelle génération de procédé dépasse celui de la précédente : une seule usine pour le 2 nm coûte plus de 20 milliards USD. À mesure que les procédés s'approchent des limites physiques, chaque pas en avant devient plus coûteux et le nombre de concurrents capables de suivre diminue.
 
@@ -274,13 +274,13 @@ Cet article utilise 2 images, toutes mises en cache dans `public/article-images/
 
 [^4]: [Yahoo Finance : Records de bénéfices pour TSMC au T1 2026](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — Analyse de la structure des revenus du T1 2026 par un média financier international, indiquant que le procédé 3 nm représentait 25 % du chiffre d'affaires du T1 (contre 6 % au T3 2023 — soit une multiplication par 4 en trois ans).
 
-[^5]: [TrendForce : TSMC accélère la construction de sa 2e usine en Arizona, le 2nm est déjà complet](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Rapport du 18-12-2025 d'un institut de recherche mondial sur les semi-conducteurs, indiquant une production de masse du 2nm au T4 2025, un déploiement double sur les sites Hsinchu Fab 20 + Kaohsiung Fab 22, un taux de rendement de 70-80 %, et une capacité mensuelle prévue de 100 000 à 140 000 plaquettes d'ici fin 2026.
+[^5]: [Rapport annuel 2025 de TSMC : lettre aux actionnaires](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — Confirme le début de la production en série du N2 au quatrième trimestre 2025.
 
 [^6]: [Communiqué de presse de TSMC : Le procédé A14 (1,4 nm) dévoilé au North America Symposium](https://pr.tsmc.com/english/news/3228) — Communiqué de presse d'avril 2025 du site officiel de TSMC, présentant officiellement le procédé A14 (1,4 nm), avec une production de masse prévue pour 2028, offrant une vitesse 10 à 15 % supérieure par rapport au N2 ou une économie d'énergie de 25 à 30 %.
 
 [^7]: [American Presidency Project : Transcription de la réunion à la Maison Blanche entre Trump et Wei le 03-03-2025](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Transcription intégrale du site historique sur la présidence américaine, rapportant l'annonce par Trump le 03-03-2025 d'un investissement supplémentaire de 100 milliards USD par TSMC, portant l'investissement total à plus de 165 milliards USD, incluant les propos verbatim en anglais : « Right now, he's the most important man in the room » et de C.C. Wei : « In Phoenix, Arizona, with 3,000 employees ».
 
-[^8]: [TrendForce : TSMC accélère la construction de sa 2e usine en Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Même source que [^5], indiquant que l'installation des équipements pour la Phase 2 (3 nm) en Arizona débutera au T3 2026 pour une production de masse en 2027 (un an d'avance) ; et le début des travaux en avril 2025 pour les niveaux N2/A16 de la Phase 3.
+[^8]: [TrendForce : TSMC accélère la construction de sa 2e usine en Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Indiquant que l'installation des équipements pour la Phase 2 (3 nm) en Arizona débutera au T3 2026 pour une production de masse en 2027 (un an d'avance) ; et le début des travaux en avril 2025 pour les niveaux N2/A16 de la Phase 3.
 
 [^9]: [Fiche d'information de la Maison Blanche : Tarifs sur les semi-conducteurs Section 232, janvier 2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Fiche officielle de la Maison Blanche du 14-01-2026, indiquant que Trump a signé des tarifs de 25 % sur les semi-conducteurs via la Section 232, avec une clause d'exemption pour les investissements de TSMC aux États-Unis basée sur « 2,5x la capacité planifiée ».
 

@@ -14,7 +14,7 @@ tags:
     'clúster industrial',
     '2026',
   ]
-subcategory: '傳統產業'
+subcategory: '經濟發展'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 13

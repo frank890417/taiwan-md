@@ -1013,14 +1013,14 @@
   "guava": {
     "gloss": "goûtier",
     "glossHash": "a3bfc4c862aa",
-    "model": "gemma4:12b",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "Le terme 「芭樂」 à Taïwan est également utilisé comme expression familière en dehors du fruit, comme dans 「芭樂票」(chèque sans provision) ou 「講芭樂」(mentir/dire des bêtises), ce qui constitue une extension sémantique unique à la culture de Taïwan.",
     "origin": "Le 「番石榴」 est un fruit tropical, largement cultivé à Taïwan.",
-    "taiwan_path": "Le terme en Hokkien de Taïwan 「芭樂（pa-lá）」 provient d'une transcription phonétique des langues autochtones ou des langues austronésiennes, et constitue le nom le plus courant pour ce fruit à Taïwan.",
+    "taiwan_path": "En taïwanais (taigi), le fruit s'appelle 「菝仔」 (pua̍t-á, aussi prononcé pa̍t-á) ou 「林菝仔」 (ná-pua̍t-á). Le 「芭樂」 du mandarin est une graphie populaire qui note le son taïwanais ; c'est le nom le plus courant de ce fruit à Taïwan.",
     "china_path": "En Chine, on dit 「番石榴」 ; « 番 » désigne l'origine étrangère et « 石榴 » désigne la forme, mais la production en Chine est faible et la notoriété est moindre.",
-    "fork_cause": "Le système de dénomination en Hokkien de Taïwan a conservé l'influence des langues austronésiennes, et 「芭樂」 est une transcription phonétique des langues autochtones.",
-    "exceptions": "Le nom botanique officiel 「番石榴」 est également utilisé à Taïwan, mais sur les marchés et dans la vie quotidienne, on dit systématiquement 「芭樂」.",
-    "textHash": "fd2b46cf2dd7"
+    "fork_cause": "Le mandarin de Taïwan a repris directement le mot taïwanais 「菝仔」 en l'écrivant 「芭樂」, tandis que la Chine a conservé le nom écrit 「番石榴」. Selon une hypothèse, 「菝」 serait une translittération partielle de l'espagnol guayaba, mais la question n'est pas tranchée.",
+    "exceptions": "Le nom botanique officiel 「番石榴」 est également utilisé à Taïwan, mais sur les marchés et dans la vie quotidienne, on dit systématiquement 「芭樂」."
   },
   "guo-dao": {
     "gloss": "Autoroute nationale",
