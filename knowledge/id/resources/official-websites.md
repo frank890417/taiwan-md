@@ -396,7 +396,7 @@ Situs berita Inggris Kantor Berita Nasional, perspektif internasional
 
 Stasiun radio luar negeri, layanan multibahasa
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([arsip](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Platform berita resmi Taiwan, promosi kebijakan
 

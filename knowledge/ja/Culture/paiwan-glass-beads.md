@@ -157,7 +157,7 @@ qataを見たとき、第一印象では通常、色、透明度、串の仕方�
 
 [^5]: [物質文化｜臺東縣金峰鄉公所](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — 地方自治体による排灣族の物質文化、排灣三宝、階級と継承の文脈に関する整理です。
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Taiwan Today による巫瑪斯の経歴、1972年のガラスビーズへの転換、5年間の試作、および模様についての報道です。
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Taiwan Today による巫瑪斯の経歴、1972年のガラスビーズへの転換、5年間の試作、および模様についての報道です（[アーカイブ](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)）。
 
 [^7]: [琉璃珠對於排灣族與魯凱族的社會文化意涵](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — 国立雲林科技大学による地方創生とデジタルアーカイブに関する論文で、古代ビーズの継承品、婚姻、同盟、儀式、現代の贈与用途を整理しています。
 

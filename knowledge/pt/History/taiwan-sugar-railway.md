@@ -117,7 +117,7 @@ Portanto, o que mais vale lembrar no trem de cinco fen não é que ele anda deva
 
 [^2]: [Fundação Nacional de Cultura e Artes: Guardar o Sabor Doce da Cultura — Entrevista com a Taiwan Sugar Corporation](https://anb.ncafroc.org.tw/story_detail?id=402888227887cfe90178ca7960a4008a) — Entrevista com trabalhadores de patrimônio cultural da Taiwan Sugar, registra os quase 3.000 km da ferrovia, pico de passageiros em 1957-1958, técnicas de preservação e visão de campo sobre a transformação turística.
 
-[^3]: [Rede de Dados Culturais Abertos: O Passado e o Presente da Indústria Açucareira](https://opendata.culture.tw/frontsite/sugar) — Ministério da Cultura compila o surgimento da indústria açucareira de Taiwan, transformação industrial, ferrovias de usinas e casos de reutilização de patrimônio cultural, fornecendo pano de fundo de longa duração.
+[^3]: [Rede de Dados Culturais Abertos: O Passado e o Presente da Indústria Açucareira](https://opendata.culture.tw/frontsite/sugar) — Ministério da Cultura compila o surgimento da indústria açucareira de Taiwan, transformação industrial, ferrovias de usinas e casos de reutilização de patrimônio cultural, fornecendo pano de fundo de longa duração ([arquivado](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^4]: [Taiwan Sugar: Ventos e Nuvens do Trem de Cinco Fen de Suantou (2) Cinco Grandes Parques da Ferrovia Açucareira — Edição Histórica](https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1488&p=13388966&s=13388977) — Artigo da Taiwan Sugar distingue linhas de matéria-prima, linhas comerciais e linhas paralelas de reserva norte-sul, e explica a primeira ferrovia de produção de açúcar em 1907 e a padronização do pós-guerra.
 

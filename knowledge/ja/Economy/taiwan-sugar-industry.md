@@ -170,12 +170,12 @@ _画像提供：SuinegMai〈File:Ciaotou Sugar Refinery 01.jpg〉, Wikimedia Com
 
 - [橋仔頭製糖所](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [台湾の古い街並みと商業地区](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [文化部〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar)
+- [文化部〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar)（[アーカイブ](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)）
 - [国家文化資産網〈橋仔頭製糖所〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## 参考文献
 
-[^1]: [文化部文化資料開放サービス網〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar) — 溪湖製糖所の五分駅、虎尾製糖所の鉄橋、橋仔頭製糖所の芸術村などの製糖文化資産に関する具体的な資料を収録しています。
+[^1]: [文化部文化資料開放サービス網〈製糖業の過去と現在〉](https://opendata.culture.tw/frontsite/sugar) — 溪湖製糖所の五分駅、虎尾製糖所の鉄橋、橋仔頭製糖所の芸術村などの製糖文化資産に関する具体的な資料を収録しています（[アーカイブ](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)）。
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — 1907年の製糖鉄道の稼働、762mm軌間、営業線と地域の旅客運送の文脈について具体的に照合しています。
 

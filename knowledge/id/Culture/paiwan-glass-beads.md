@@ -157,7 +157,7 @@ Ketiga gambar yang digunakan dalam teks ini berasal dari halaman file individual
 
 [^5]: [Budaya Material | Kantor Distrik Jinfeng, Taitung](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — Pengorganisasian budaya material Paiwan, Tiga Harta Karun Paiwan, sistem kelas, dan konteks warisan oleh pemerintah daerah.
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Laporan Taiwan Today tentang kehidupan Umas, peralihan ke manik Murano pada tahun 1972, eksperimen lima tahun, dan penjelasan motif.
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Laporan Taiwan Today tentang kehidupan Umas, peralihan ke manik Murano pada tahun 1972, eksperimen lima tahun, dan penjelasan motif ([arsip](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)).
 
 [^7]: [Makna Sosial Budaya Manik Murano bagi Paiwan dan Rukai](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — Artikel dari Universitas Teknologi Yunlin mengenai penciptaan lokal dan koleksi digital yang menyusun penggunaan manik kuno untuk warisan, pernikahan, aliansi, upacara, dan pemberian modern.
 

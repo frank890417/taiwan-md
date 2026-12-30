@@ -185,7 +185,7 @@ _1949年5月に公布された台湾省戒厳令。三七五減租の契約切�
 
 [^3]: [耕地の「三七五」減租とは何かを知っていますか](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — 台北市政府地政局「地政E博館」短文（龍騰版技術高中国文教科書からの転載と注記あり）。二五減租の計算方法、改革前の賃料および契約期間の状態について。
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 外交部英語サイト『Taiwan Today』2009年8月28日報道。37.5%のコスト折半計算、過去2年間の平均収穫に基づく基準、および1951年から1975年にかけて9期に分けて実施された公地放領について。
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 外交部英語サイト『Taiwan Today』2009年8月28日報道。37.5%のコスト折半計算、過去2年間の平均収穫に基づく基準、および1951年から1975年にかけて9期に分けて実施された公地放領について（[アーカイブ](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)）。
 
 [^5]: [地主にも配慮した土地改革：台湾における耕者有其田の歴史的プロセス](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — 廖彥豪、瞿宛文、『台湾社会研究季刊』第98期（2015年3月）、69–145頁。全文PDFは瞿宛文氏の政研院個人ウェブサイトに置かれていたが、現在はインターネットアーカイブによる保存。1949年の契約切り替えが農家の44.5%を占めたこと、半自耕農および小作農の74.7%、標準収穫量の評定、および準戦争状態下での推進プロセスについて記載。
 

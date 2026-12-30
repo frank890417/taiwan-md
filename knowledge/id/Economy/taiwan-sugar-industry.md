@@ -177,12 +177,12 @@ Jadi, yang benar-benar diangkut kereta api kecil (五分車) dari dulu bukan cum
 
 - [Pabrik Gula Qiaotou](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [Budaya Jalan Lama Taiwan dan Kawasan Komersial](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [Kementerian Budaya〈Masa Lalu dan Sekarang Industri Gula〉](https://opendata.culture.tw/frontsite/sugar)
+- [Kementerian Budaya〈Masa Lalu dan Sekarang Industri Gula〉](https://opendata.culture.tw/frontsite/sugar) ([arsip](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [Jaringan Aset Budaya Nasional〈Pabrik Gula Qiaotou〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## Referensi
 
-[^1]: [Jaringan Layanan Data Budaya Terbuka Kementerian Budaya〈Masa Lalu dan Sekarang Industri Gula〉](https://opendata.culture.tw/frontsite/sugar) — Mencatat data konkret aset budaya industri gula seperti Stasiun Kereta Api Kecil Xihu, Jembatan Pabrik Gula Huwei, dan Desa Seni Pabrik Gula Qiaotou.
+[^1]: [Jaringan Layanan Data Budaya Terbuka Kementerian Budaya〈Masa Lalu dan Sekarang Industri Gula〉](https://opendata.culture.tw/frontsite/sugar) — Mencatat data konkret aset budaya industri gula seperti Stasiun Kereta Api Kecil Xihu, Jembatan Pabrik Gula Huwei, dan Desa Seni Pabrik Gula Qiaotou ([arsip](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — Verifikasi konkret pembukaan kereta api gula 1907, lebar rel 762 milimeter, jalur komersial dan konteks angkutan lokal.
 

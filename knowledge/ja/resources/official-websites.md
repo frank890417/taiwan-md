@@ -396,7 +396,7 @@ translatedAt: '2026-09-19T11:59:02+08:00'
 
 対外放送電台、多言語サービス
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/)（[アーカイブ](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)） 🌐
 
 台湾公式ニュースプラットフォーム、政策宣伝
 

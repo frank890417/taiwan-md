@@ -157,7 +157,7 @@ translatedAt: '2026-09-12T11:18:14+08:00'
 
 [^5]: [الثقافة المادية｜مكتب تايتونغ لمقاطعة جينفونغ](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — 정리 الحكومة المحلية للثقافة المادية البايوانية، كنوز البايوان الثلاثة، التسلسل الطبقي والتوريثي.
 
-[^6]: [رجل من قبيلة البايوان يقود عودة حرفة خرز الزجاج](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — تقرير "تايوان توداي" (Taiwan Today) عن سيرة ووماس، تحوله لخرز الزجاج عام 1972، التجارب الخمس سنوات، وأقواله عن نقوش الخرز.
+[^6]: [رجل من قبيلة البايوان يقود عودة حرفة خرز الزجاج](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — تقرير "تايوان توداي" (Taiwan Today) عن سيرة ووماس، تحوله لخرز الزجاج عام 1972، التجارب الخمس سنوات، وأقواله عن نقوش الخرز ([نسخة مؤرشفة](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)).
 
 [^7]: [المعاني الاجتماعية والثقافية لخرز كاتا لشعبي البايوان والروكاي](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — مقالة ذات صلة بالإحياء المحلي والأرشيف الرقمي من جامعة يونلين للعلوم والتكنولوجيا (國立雲林科技大學)، 정리 استخدامات الخرز القديمة في التوريث، الزواج، التحالف، الطقوس، واستخدامات إهداء الخرز الحديثة.
 

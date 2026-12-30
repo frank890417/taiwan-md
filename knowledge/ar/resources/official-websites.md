@@ -396,7 +396,7 @@ translatedAt: '2026-09-19T11:59:10+08:00'
 
 إذاعة بث خارجي، خدمات متعددة اللغات
 
-### [تايوان اليوم](https://www.taiwantoday.tw/) 🌐
+### [تايوان اليوم](https://www.taiwantoday.tw/) ([نسخة مؤرشفة](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 منصة أخبار تايوان الرسمية، نشر السياسات
 

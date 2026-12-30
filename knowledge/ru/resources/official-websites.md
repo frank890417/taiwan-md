@@ -396,7 +396,7 @@ translatedAt: '2026-09-19T11:59:11+08:00'
 
 Радиовещательная станция для внешних целей, многоязычное обслуживание.
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([архив](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Официальная новостная платформа Тайваня, политическая пропаганда.
 

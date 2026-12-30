@@ -177,12 +177,12 @@ _चित्र स्रोत: SuinegMai〈File:Ciaotou Sugar Refinery 01.jpg
 
 - [पुलिया-तौ चीनी मिल](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [ताइवान पुरानी गली संस्कृति और वाणिज्यिक सड़क क्षेत्र](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [संस्कृति मंत्रालय〈चीनी उद्योग का अतीत और वर्तमान〉](https://opendata.culture.tw/frontsite/sugar)
+- [संस्कृति मंत्रालय〈चीनी उद्योग का अतीत और वर्तमान〉](https://opendata.culture.tw/frontsite/sugar) ([संग्रहीत](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [राष्ट्रीय सांस्कृतिक संपत्ति नेटवर्क〈पुलिया-तौ चीनी मिल〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## संदर्भ सामग्री
 
-[^1]: [संस्कृति मंत्रालय सांस्कृतिक डेटा खुला सेवा नेटवर्क〈चीनी उद्योग का अतीत और वर्तमान〉](https://opendata.culture.tw/frontsite/sugar) — शी-हू चीनी मिल पांच-फेन ट्रेन स्टेशन, हू-वेई चीनी मिल रेलवे पुल और पुलिया-तौ चीनी मिल कला गांव आदि चीनी उद्योग सांस्कृतिक संपत्ति के ठोस डेटा शामिल हैं।
+[^1]: [संस्कृति मंत्रालय सांस्कृतिक डेटा खुला सेवा नेटवर्क〈चीनी उद्योग का अतीत और वर्तमान〉](https://opendata.culture.tw/frontsite/sugar) — शी-हू चीनी मिल पांच-फेन ट्रेन स्टेशन, हू-वेई चीनी मिल रेलवे पुल और पुलिया-तौ चीनी मिल कला गांव आदि चीनी उद्योग सांस्कृतिक संपत्ति के ठोस डेटा शामिल हैं। ([संग्रहीत](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — 1907 में चीनी रेल उद्घाटन, 762 मिलीमीटर गेज, व्यावसायिक लाइन और स्थानीय यात्री परिवहन संदर्भ की ठोस पुष्टि।
 

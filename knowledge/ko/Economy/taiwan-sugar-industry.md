@@ -171,12 +171,12 @@ _사진 출처: SuinegMai 〈File:Ciaotou Sugar Refinery 01.jpg〉, Wikimedia Co
 
 - [차오저우 설탕 공장](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [타이완 노점 문화와 상업 지구](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [문화부 〈설탕 산업의 과거와 현재〉](https://opendata.culture.tw/frontsite/sugar)
+- [문화부 〈설탕 산업의 과거와 현재〉](https://opendata.culture.tw/frontsite/sugar) ([보관본](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [국가 문화유산망 〈차오저우 설탕 공장〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## 참고 자료
 
-[^1]: [문화부 문화 자료 개방 서비스 네트워크 〈설탕 산업의 과거와 현재〉](https://opendata.culture.tw/frontsite/sugar) — 시후 설탕 공장 오분차 역, 후웨이 설탕 공장 철교, 차오저우 설탕 공장 예술촌 등 설탕 산업 문화유산의 구체적인 자료를 수록.
+[^1]: [문화부 문화 자료 개방 서비스 네트워크 〈설탕 산업의 과거와 현재〉](https://opendata.culture.tw/frontsite/sugar) — 시후 설탕 공장 오분차 역, 후웨이 설탕 공장 철교, 차오저우 설탕 공장 예술촌 등 설탕 산업 문화유산의 구체적인 자료를 수록 ([보관본](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — 1907년 설탕 철도 가동, 762mm 궤간, 영업 노선 및 지역 여객 문맥을 구체적으로 대조.
 

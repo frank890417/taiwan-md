@@ -396,7 +396,7 @@ Site de notícias em inglês da Agência Central, perspectiva internacional
 
 Rádio de radiodifusão exterior, serviços multilíngues
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([arquivado](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Plataforma oficial de notícias de Taiwan, promoção de políticas
 

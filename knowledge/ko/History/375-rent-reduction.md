@@ -185,7 +185,7 @@ _1949년 5월 공포된 타이완 성 계엄령. 375 감세 계약 갱신과 계
 
 [^3]: [경작지 '375' 감세가 무엇인지 아십니까?](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — 타이베이시 정부 지정국 '지정E박물관' 단문 (용텅판 기술고등학교 국문 교과서 전재 명기), 25 감세 계산법 및 개혁 전 임대료·임대 기간 상황.
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 외교부 영문 사이트 Taiwan Today 2009년 8월 28일 보도, 37.5%의 원가 분할 계산법, 직전 2년 평균 수확량 기준 및 공유지 방령 1951~1975년 9기 실시 내용.
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — 외교부 영문 사이트 Taiwan Today 2009년 8월 28일 보도, 37.5%의 원가 분할 계산법, 직전 2년 평균 수확량 기준 및 공유지 방령 1951~1975년 9기 실시 내용 ([보관본](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [지주를 배려한 토지 개혁: 타이완 경자유전 실시 역사 과정](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — 랴오옌하오·취완원, 《타이완 사회연구 계간》 제98기 (2015년 3월), 69–145쪽; 전문 PDF는 취완원의 연구원 개인 웹페이지에 원본이 있었으나 현재는 인터넷 아카이브에 보관됨. 1949년 계약 갱신 농가 44.5%, 반자경농 및 소작농 74.7%, 표준 수확량 평가 및 준전시 상태에서의 추진 과정 기록.
 

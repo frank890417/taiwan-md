@@ -396,7 +396,7 @@ translatedAt: '2026-09-19T11:59:03+08:00'
 
 대외 방송국으로 다국어 서비스를 제공한다.
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([보관본](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 타이완의 공식 뉴스 플랫폼으로 정책 홍보에 사용된다.
 

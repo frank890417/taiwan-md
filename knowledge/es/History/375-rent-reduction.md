@@ -185,7 +185,7 @@ La próxima vez que veas una solicitud de registro de un contrato "375" en una o
 
 [^3]: [¿Sabes qué es la reducción de alquileres "375"?](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — Artículo de la Dirección de Tierras de Taipéi; métodos de cálculo y situación previa a la reforma.
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Informe de _Taiwan Today_ (2009); método de división de costes y cronograma de distribución de tierras públicas.
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Informe de _Taiwan Today_ (2009); método de división de costes y cronograma de distribución de tierras públicas ([archivado](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [Reforma agraria que consideró a los terratenientes: proceso histórico en Taiwán](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — Liao Yen-hao y Quu Wan-wen, _Revista de Estudios Sociales de Taiwán_ n.º 98 (2015); detalles sobre la implementación bajo estado de semiguerra.
 

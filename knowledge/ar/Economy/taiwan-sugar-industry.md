@@ -177,12 +177,12 @@ _مصدر الصورة: SuinegMai〈File:Ciaotou Sugar Refinery 01.jpg〉، Wiki
 
 - [مصنع سكر تشياوتوه](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [ثقافة الشوارع القديمة في تايوان ومناطق الشوارع التجارية](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [وزارة الثقافة〈ماضي وحاضر صناعة السكر〉](https://opendata.culture.tw/frontsite/sugar)
+- [وزارة الثقافة〈ماضي وحاضر صناعة السكر〉](https://opendata.culture.tw/frontsite/sugar) ([نسخة مؤرشفة](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [شبكة الأصول الثقافية الوطنية〈مصنع سكر تشياوتوه〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## المراجع
 
-[^1]: [شبكة البيانات الثقافية المفتوحة بوزارة الثقافة〈ماضي وحاضر صناعة السكر〉](https://opendata.culture.tw/frontsite/sugar) — تضم بيانات ملموسة عن أصول ثقافة السكر مثل محطة قطار الخمس دقائق في مصنع شيهو، وجسر مصنع هووي، وقرية تشياوتوه الفنية.
+[^1]: [شبكة البيانات الثقافية المفتوحة بوزارة الثقافة〈ماضي وحاضر صناعة السكر〉](https://opendata.culture.tw/frontsite/sugar) — تضم بيانات ملموسة عن أصول ثقافة السكر مثل محطة قطار الخمس دقائق في مصنع شيهو، وجسر مصنع هووي، وقرية تشياوتوه الفنية ([نسخة مؤرشفة](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [هان تشيونغ، «تايوان في الزمن: قطار السكر السريع»، _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — تحقق ملموس من تشغيل سكة السكر 1907، وعرض 762 مم، والخطوط التجارية وسياق النقل المحلي.
 

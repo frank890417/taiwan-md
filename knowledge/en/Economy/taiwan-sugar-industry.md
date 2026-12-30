@@ -177,12 +177,12 @@ Thus, what the narrow-gauge rail truly carried away was never just sugarcane. It
 
 - [Qiaozaitou Sugar Mill](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [Taiwan Old Street Culture and Commercial Districts](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [Ministry of Culture <The Past and Present of Sugar Industry>](https://opendata.culture.tw/frontsite/sugar)
+- [Ministry of Culture <The Past and Present of Sugar Industry>](https://opendata.culture.tw/frontsite/sugar) ([archived](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [National Cultural Heritage Network <Qiaozaitou Sugar Mill>](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## References
 
-[^1]: [Ministry of Culture Cultural Data Open Data Service <The Past and Present of Sugar Industry>](https://opendata.culture.tw/frontsite/sugar) — Contains specific data on sugar industry cultural assets such as Hukou Sugar Mill narrow-gauge station, Huwei Sugar Mill Iron Bridge, and Qiaozaitou Sugar Mill Art Village.
+[^1]: [Ministry of Culture Cultural Data Open Data Service <The Past and Present of Sugar Industry>](https://opendata.culture.tw/frontsite/sugar) — Contains specific data on sugar industry cultural assets such as Hukou Sugar Mill narrow-gauge station, Huwei Sugar Mill Iron Bridge, and Qiaozaitou Sugar Mill Art Village ([archived](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [Han Cheung, “Taiwan in Time: The sugar express,” _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — Specifically verifies 1907 sugar rail opening, 762mm gauge, commercial lines, and local passenger context.
 

@@ -396,7 +396,7 @@ Die englische Nachrichtenseite der CNA mit internationaler Perspektive.
 
 Ein Rundfunksender für den internationalen Austausch; mehrsprachige Dienste.
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([archiviert](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Eine offizielle Nachrichtenplattform Taiwans zur politischen Information.
 

@@ -157,7 +157,7 @@ Ba hình ảnh trong bài này đều đến từ các trang tệp riêng lẻ c
 
 [^5]: [Vật chất văn hóa｜Huyện Kim Phong, Tỉnh Đông Bắc](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — Tổng hợp của chính quyền địa phương về vật chất văn hóa Paiwan, ba báu vật Paiwan, ngữ cảnh thứ bậc và sự thừa kế.
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Báo cáo của Taiwan Today về cuộc đời của Umas Zingrur, sự chuyển hướng năm 1972 sang hạt ngọc cẩm thạch, quy trình thí nghiệm năm năm và cách giải thích họa tiết.
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Báo cáo của Taiwan Today về cuộc đời của Umas Zingrur, sự chuyển hướng năm 1972 sang hạt ngọc cẩm thạch, quy trình thí nghiệm năm năm và cách giải thích họa tiết ([bản lưu trữ](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)).
 
 [^7]: [Ý nghĩa xã hội văn hóa của hạt ngọc cẩm thạch đối với Paiwan và La Kiều](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — Bài viết của Đại học Kỹ thuật Yên Bản về sáng tạo địa phương và lưu trữ số, tổng hợp cách sử dụng của hạt ngọc cũ trong thừa kế, lễ cưới, liên minh, nghi lễ và cách sử dụng hiện đại.
 

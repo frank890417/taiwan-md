@@ -157,7 +157,7 @@ qata를 볼 때, 첫눈에는 색상, 투명도, 줄 방법 및 문양이 눈에
 
 [^5]: [물질 문화｜타이둥현 진펑향 공소](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — 지방 정부가 파위안족 물질 문화, 파위안 삼보, 계층 및 상속 맥로를 정리한 자료.
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Taiwan Today의 우마스 생애, 1972년 리우리주로 전환, 5년간 시제품 제작 및 구슬 문양 설명에 대한 보도.
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — Taiwan Today의 우마스 생애, 1972년 리우리주로 전환, 5년간 시제품 제작 및 구슬 문양 설명에 대한 보도 ([보관본](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)).
 
 [^7]: [리우리주가 파위안족과 루카이족의 사회문화적 의미](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — 국립 윈린 과학기술대학 지방 창생 및 디지털 소장 관련 기사, 고대 구슬의 가보, 결혼, 동맹, 의식 및 현대 선물 구슬 용도를 정리합니다.
 

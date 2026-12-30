@@ -396,7 +396,7 @@ translatedAt: '2026-09-20T00:52:45+08:00'
 
 विदेशी प्रसारण रेडियो, बहुभाषी सेवा
 
-### [ताइवान टुडे (Taiwan Today)](https://www.taiwantoday.tw/) 🌐
+### [ताइवान टुडे (Taiwan Today)](https://www.taiwantoday.tw/) ([संग्रहीत](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 ताइवान का आधिकारिक समाचार मंच, नीति प्रचार
 

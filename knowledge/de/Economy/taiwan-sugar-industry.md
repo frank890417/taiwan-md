@@ -177,12 +177,12 @@ Die Wufenchē transportierte also nie nur Zuckerrohr. Sie transportierte ein Sys
 
 - [Qiaozitou Sugar Factory](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 - [Alte Straßenkultur und Geschäftsviertel Taiwans](https://taiwan.md/culture/%E5%8F%B0%E7%81%A3%E8%80%81%E8%A1%97%E6%96%87%E5%8C%96%E8%88%87%E5%95%86%E6%A5%AD%E8%A1%97%E5%8D%80)
-- [Ministerium für Kultur〈Die Vergangenheit und Gegenwart der Zuckerindustrie〉](https://opendata.culture.tw/frontsite/sugar)
+- [Ministerium für Kultur〈Die Vergangenheit und Gegenwart der Zuckerindustrie〉](https://opendata.culture.tw/frontsite/sugar) ([archiviert](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar))
 - [Nationale Kulturerbe-Datenbank〈Qiaozitou Sugar Factory〉](https://nchdb.boch.gov.tw/assets/overview/monument/20201124000003)
 
 ## Referenzen
 
-[^1]: [Nationales Kulturdatenbankdienst 〈Die Vergangenheit und Gegenwart der Zuckerindustrie〉](https://opendata.culture.tw/frontsite/sugar) — Enthält spezifische Daten zu kulturellen Erben wie der Wufenchē-Station in Xihu, die Brücke von Huwai und das Kunstdorf Qiaozitou.
+[^1]: [Nationales Kulturdatenbankdienst 〈Die Vergangenheit und Gegenwart der Zuckerindustrie〉](https://opendata.culture.tw/frontsite/sugar) — Enthält spezifische Daten zu kulturellen Erben wie der Wufenchē-Station in Xihu, die Brücke von Huwai und das Kunstdorf Qiaozitou ([archiviert](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^2]: [Han Cheung, „Taiwan in Time: The sugar express“, _Taipei Times_](https://www.taipeitimes.com/News/feat/archives/2024/09/08/2003823428) — Überprüfung des Betriebsbeginns der Zuckerbahnen 1907, der 762-mm-Spurweite und die lokale Personenbeförderung.
 

@@ -396,7 +396,7 @@ Trang web tin tức tiếng Anh của Thông tấn xã Trung ương, tầm nhìn
 
 Đài phát thanh đối ngoại, dịch vụ đa ngôn ngữ.
 
-### [Taiwan Today](https://www.taiwantoday.tw/) 🌐
+### [Taiwan Today](https://www.taiwantoday.tw/) ([bản lưu trữ](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 Nền tảng tin tức chính thức của Đài Loan, tuyên truyền chính sách.
 

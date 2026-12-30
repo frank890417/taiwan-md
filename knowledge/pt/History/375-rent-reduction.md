@@ -185,7 +185,7 @@ A próxima vez que você vir um pedido de registro de contrato "375" no balcão 
 
 [^3]: [Você sabe o que é a Redução de Aluguel "375"?](https://land.gov.taipei/Content_List.aspx?n=325C729356D80EC3) — Texto do "Museu Digital de Terras" do Departamento de Terras de Taipé (republicado de livro didático); lógica da redução 25 e condições pré-reforma.
 
-[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Reportagem de 28 de agosto de 2009 do site _Taiwan Today_ (MOFA); lógica de divisão de custos de 37,5%, base de colheita média e fases da distribuição de terras públicas.
+[^4]: [Land-to-the-tiller program transformed Taiwan](https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan) — Reportagem de 28 de agosto de 2009 do site _Taiwan Today_ (MOFA); lógica de divisão de custos de 37,5%, base de colheita média e fases da distribuição de terras públicas ([arquivado](https://web.archive.org/web/20260608015440/https://taiwantoday.tw/AMP/society/top-news/15716/land-to-the-tiller-program-transformed-taiwan)).
 
 [^5]: [Reforma agrária que considerou os proprietários: o processo histórico em Taiwan](https://web.archive.org/web/20221225042041/https://idv.sinica.edu.tw/wwchu/TS%20pdf/TS%2098%20wwchu%20middle.pdf) — Liao Yen-hao, Qu Yu-wen, _Taiwan Social Science Quarterly_ nº 98 (março de 2015), pp. 69–145; PDF original no site pessoal de Qu Yu-wen (arquivo da Internet Archive). Detalha a renovação de contratos em 1949 e o processo de avaliação de colheita sob estado de quase guerra.
 

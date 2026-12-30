@@ -157,7 +157,7 @@ The three images used in this article are all from individual file pages on Wiki
 
 [^5]: [Material Culture | Jinfeng Township Office, Taitung County](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — Local government compilation of Paiwan material culture, the Paiwan Three Treasures, hierarchy, and inheritance context.
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — _Taiwan Today_ report on Umas’s life, shift to glass beads in 1972, five-year experimentation, and bead pattern explanations.
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — _Taiwan Today_ report on Umas’s life, shift to glass beads in 1972, five-year experimentation, and bead pattern explanations ([archived](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts)).
 
 [^7]: [The Social and Cultural Implications of Glass Beads for the Paiwan and Rukai Tribes](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — National Yunlin University of Science and Technology local revitalization and digital collection article, compiling ancient bead uses for passing down families, marriage, alliances, rituals, and modern gift-giving.
 
