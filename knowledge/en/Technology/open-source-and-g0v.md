@@ -1,6 +1,6 @@
 ---
-title: 'Open Source Communities and g0v'
-description: 'On February 6, 2020, the government announced the release of mask inventory data from 13,000 contracted pharmacies across Taiwan. Two days later, the first mask map went online, and by the following day, there were already over 100 versions available. The story began in October 2012, when Hung Chia-liang grew increasingly frustrated watching a promotional video produced by the government at a cost of over NT$40 million, so he changed the "o" in gov.tw to a "0". With no boss, no budget, and no office, g0v evolved from visualizing 500-page budget documents to providing non-stop live streaming during the 318 Sunflower Movement for 24 days. The conclusion of this experiment is: to fork the government is not to overthrow it, but to prove that better possibilities exist.'
+title: 'Open Source Community and g0v'
+description: 'On February 2, 2020, software engineer Howard Wu launched a mask map for convenience stores. On February 6, when the name-based mask rationing system took effect, a pharmacy mask map went live, with more than 140 versions eventually developed. The story began in October 2012, when CL Kao grew increasingly frustrated watching a government promotional video that had cost more than NT$40 million to produce. He changed the "o" in gov.tw to a "0." With no boss, no budget, and no office, g0v went from visualizing a 500-plus-page budget document to providing 24 days of uninterrupted livestreaming during the Sunflower Movement. The lesson of this experiment is that forking the government is not about overthrowing it, but demonstrating that better alternatives are possible.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Technology', 'Open Source Community', 'g0v', 'Civic Tech']
@@ -11,38 +11,38 @@ lastVerified: 2026-03-23
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'fbc4a394b2'
-sourceContentHash: 'sha256:49bc798dac7c0848'
-sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-12-07T04:10:42.047655+00:00'
+sourceCommitSha: '1b8aee2ab6'
+sourceContentHash: 'sha256:f8a81f63a14fbffb'
+sourceBodyHash: 'sha256:0247040afa5d5a23'
+translatedAt: '2026-12-30T07:05:09.499119+00:00'
 ---
 
 # Open Source Community and g0v
 
-> **30-second overview:** In 2012, because the government spent a fortune on a content-free advertisement, a group of engineers decided to "fork the government"—changing gov.tw to g0v.tw and redesigning what government should look like. Eight years later, when COVID-19 broke out, these "amateur" programmers built a mask map in 72 hours that let everyone in Taiwan check real-time mask inventory at 13,000 pharmacies. This wasn't a government achievement; it was a citizens' victory.
+> **30-second overview:** In 2012, the government spent a fortune on a content-free advertisement. In response, a group of engineers decided to "fork the government" by changing gov.tw to g0v.tw and redesigning what government should look like. Eight years later, when COVID-19 broke out, these "amateur" programmers built a mask map in 72 hours that let everyone in Taiwan check real-time mask inventory at pharmacies contracted with Taiwan's National Health Insurance (NHI) program. This wasn't a government achievement; it was a citizens' victory.
 
 On a night in October 2012, CL Kao (高嘉良) sat at his computer watching the government's "Economic Dynamism Promotion Plan" advertisement, growing angrier by the minute. The government had spent over NT$40 million producing a promotional video, but the content was so vacuous it made one wonder: would throwing that money into a ditch have been more meaningful?
 
 That night, he made a decision that would change Taiwan: **If the government won't do it right, we'll do it ourselves.**
 
-He took the government's domain name gov.tw and changed the "o" to a "0," creating g0v.tw[^1]. This simple wordplay symbolized a brand-new concept: **fork the government**. Just like open source software—if the original version has problems, you fork a branch and rewrite a better version yourself.
+He took the government's domain name gov.tw and changed the "o" to a "0," creating g0v.tw[^1]. This simple wordplay symbolized a brand-new concept: **fork the government**. The idea comes from open-source software. If the original version has problems, you create a fork and rewrite it yourself to make a better version.
 
 ## Forking the Government: A Digital-Era Civic Experiment
 
-g0v isn't about overthrowing the government; it's about running a "parallel" government—using open-source collaboration to reimagine what government services should look like.
+g0v isn't about overthrowing the government. Instead, it seeks to create a "parallel" government through open-source collaboration, reimagining what government services should look like.
 
 **December 2012** saw the zeroth g0v hackathon held at Academia Sinica, with 40-plus participants. The first project was rescuing the _Central Government General Budget_ from PDF hell and turning it into an interactive visualization website.
 
-The government's original budget document was a 500-plus-page PDF, dense with numbers and tables that ordinary people simply couldn't understand. g0v volunteers reorganized the data and built interactive charts—**one click and you could see exactly where the government spent your tax money.**
+The government's original budget document was a 500-plus-page PDF, dense with numbers and tables that ordinary people simply couldn't understand. g0v volunteers reorganized the data and built interactive charts. **With one click, you could see exactly where the government spent your tax money.**
 
 > **📝 Curator's Note**
-> g0v's first project choosing budget visualization was no coincidence. The budget is the core of democratic politics—what the government does with the people's money, the people have a right to know. But traditional budget documents are practically designed to be incomprehensible. g0v used technology to crack this "intentional opacity."
+> g0v's first project choosing budget visualization was no coincidence. The budget is at the heart of democratic politics. People have a right to know how the government spends their money. But traditional budget documents are practically designed to be incomprehensible. g0v used technology to crack this "intentional opacity."
 
 This small experiment proved one thing: **The government not doing something doesn't mean it can't be done. It just means no one had done it yet.**
 
 ## The Sunflower Movement: A Showcase of Civic Tech Firepower
 
-On the evening of March 18, 2014, students occupied the Legislative Yuan. The next morning, g0v volunteers appeared on site—not to protest, but to "build infrastructure."
+On the evening of March 18, 2014, students occupied the Legislative Yuan. The next morning, g0v volunteers appeared on site. They were there to "build infrastructure," not to protest.
 
 **No one organized it, no one directed it.** g0v community participants spontaneously did the following:
 
@@ -57,12 +57,13 @@ More importantly, they proved the power of "transparency." Because of the live s
 
 ## The Mask Map: A 72-Hour Miracle
 
-In early February 2020, COVID-19 erupted in Taiwan. The government announced a mask rationing policy: each person could buy two masks per week. The problem: where to buy? Which pharmacy still had stock?
+In early February 2020, COVID-19 erupted in Taiwan. The government announced a name-based mask rationing policy: each person could buy two masks per week. The problem: where to buy? Which pharmacy still had stock?
 
-**February 6**, Digital Minister Audrey Tang (herself a g0v founding member) announced: the government would open mask inventory data for all 13,000 contracted pharmacies nationwide, updated every 30 minutes[^4].
+**February 2:** Software engineer Howard Wu (吳展瑋) launched a mask map for convenience stores[^9], relying on users to manually report stock levels[^10].
 
-**February 8**, the first mask map went live.
-**February 9**, over 100 different versions of mask maps appeared.
+**February 3:** Audrey Tang (唐鳳), then a minister without portfolio, contacted Wu and announced on a g0v platform that the government would release data on NHI-contracted pharmacy locations, mask deliveries, and inventory levels, asking the civic tech community to help develop a new mask map[^4].
+
+**February 6:** At 10 a.m., the pharmacy mask map went live. More than 140 versions were eventually developed[^4].
 
 This wasn't a government-contracted IT project; it was the result of programmers across Taiwan "voluntarily working overtime." **Everyone wanted to contribute to epidemic prevention, and what programmers could do was write code.**
 
@@ -83,7 +84,7 @@ g0v's operating model is simple: **no bosses, no employees, no budget, no office
 
 ### Hackathon Culture
 
-A major hackathon ("大松") is held every two months, where participants propose, form teams, and implement on the spot. The process:
+Every two months, a *dàsōng* (大松, a major hackathon) brings participants together to pitch ideas, form teams, and build projects on the spot[^11]. The process:
 
 1. **Three-minute pitch**: Anyone can take the stage to propose an idea
 2. **Free team formation**: Interested people can join projects
@@ -105,6 +106,9 @@ A major hackathon ("大松") is held every two months, where participants propos
 2. **Decentralized**: No leadership hierarchy; anyone can initiate a project
 3. **Implementation first**: "Talk is cheap, show me the code"
 
+> **💡 Did You Know?**
+> In the g0v community, *sōng* (松) is short for hackathon (黑客松). A dàsōng is a large, day-long hackathon organized every two months by g0v Jothon (揪松團). Afterward, participants openly invite others to join smaller hackathons called *xiǎosōng* (小松) to keep working on their projects[^11]. First-time participants who are unsure where to start can find a newcomer’s guide on the official g0v website[^1].
+
 ## Key Projects and Social Impact
 
 Over eight years, the g0v community has produced hundreds of projects, many directly influencing government policy and social operations.
@@ -118,7 +122,7 @@ Over eight years, the g0v community has produced hundreds of projects, many dire
 - **Voting records**: Voting results on important bills
 - **Bill tracking**: Complete process from proposal to third reading
 
-The result: **Legislators started caring about their "data."** Attendance rates, interpellation counts, proposal numbers—figures no one used to care about—now had websites automatically tracking them. Elected representatives discovered their every move was being monitored, and behavior began to change.
+The result: **Legislators started caring about their "data."** Figures such as attendance rates, interpellation counts, and proposal counts had previously drawn little attention. Now websites tracked them automatically. Elected representatives discovered their every move was being monitored, and behavior began to change.
 
 ### vTaiwan: A Digital Democracy Experiment
 
@@ -138,11 +142,11 @@ g0v's advocacy directly influenced government policy:
 - **2013**: Legislative transparency project prompted live streaming of Legislative Yuan sessions
 - **2014**: Post-Sunflower Movement, government pledged to amend the _Government Information Disclosure Act_
 - **2015**: vTaiwan platform became an official government policy participation channel
-- **2016**: Audrey Tang became Digital Minister, bringing g0v experience into government
+- **2016**: Audrey Tang became a minister without portfolio responsible for digital affairs, bringing g0v experience into government
 
 ## International Impact and Connections
 
-g0v's experience hasn't just influenced Taiwan—it has inspired civic tech movements worldwide.
+g0v's influence has reached far beyond Taiwan. It has inspired civic tech movements worldwide.
 
 ### Code for All Network
 
@@ -190,7 +194,7 @@ This experiment has proven several things:
 1. **Technology can be a tool for civic participation**, not just a means for commercial profit
 2. **Openness and transparency matter more than government efficiency**, because transparency brings efficiency
 3. **Small anger can change the world**, if you're willing to roll up your sleeves and do it
-4. **Forking the government isn't overthrowing it**—it's proving better possibilities exist
+4. **Forking the government isn't about overthrowing it.** It's about showing that better alternatives are possible
 
 In this era of democratic backsliding, g0v reminds us: **Citizens aren't users of government; they're co-creators.** What the government does poorly, we can do ourselves. What the government does well, we can help do better.
 
@@ -206,7 +210,7 @@ The answer is still being written, and every person willing to contribute is an 
 
 [^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Friedrich Naumann Foundation introduces civic tech handbook co-written by g0v community, calling g0v one of Taiwan's most important digital democracy forces and a potential global model; handbook includes cases from South Korea, Thailand, Japan, Germany
 
-[^4]: [How digital innovation can fight pandemics and strengthen democracy (Audrey Tang, TED2020)](https://www.ted.com/talks/audrey_tang_how_digital_innovation_can_fight_pandemics_and_strengthen_democracy) — Audrey Tang at TED on how Taiwan avoided lockdown in early 2020 using digital tools, including the mask map
+[^4]: [Manager Today: "I make no decisions or directives!" Audrey Tang on how radical transparency helps teams find the best solutions](https://www.managertoday.com.tw/articles/view/62063) — Documents the development of the pharmacy mask map from February 3 to 6, 2020, and the number of versions that followed
 
 [^5]: [Mask Map Developer Interviews](https://www.ithome.com.tw/news/136038) — iThome interviews with mask map developers documenting their journey contributing to epidemic prevention projects
 
@@ -216,8 +220,14 @@ The answer is still being written, and every person willing to contribute is an 
 
 [^8]: [Code for All International Network](https://codeforall.org/) — Official website of Code for All international network connecting global civic tech organizations
 
+[^9]: [Storm Media: The Moving Story Behind the Mask Map](https://www.storm.mg/lifestyle/3159648) — Published on October 30, 2020; describes Wu launching the convenience store mask map on his own website at 10 a.m. on February 2
+
+[^10]: [TechNews: Behind the Scenes on the First Day of Name-Based Mask Rationing](https://technews.tw/2020/02/08/behind-the-scenes-of-mask-real-name-system/) — Published on February 8, 2020; explains that the convenience store map relied on manual stock reports from users
+
+[^11]: [g0v Hackathon (g0v Jothon)](https://jothon.g0v.tw/) — The event page from the organizers describes day-long hackathons held every two months, three-minute pitches, five-minute progress presentations, and participants publicly organizing smaller follow-up hackathons
+
 ## Related Topics
 
-- [Open Culture Foundation](/en/technology/open-culture-foundation): The foundation behind g0v that handles accounting, issues receipts, and shoulders administrative work for the community—and its story of growing from backstage into a digital rights watchdog
+- [Open Culture Foundation](/en/technology/open-culture-foundation): The foundation behind g0v handles accounting, issues receipts, and shoulders administrative work for the community. Its story traces how it grew from a behind-the-scenes role into a digital rights watchdog
 - [Semiconductor Industry](/en/technology/taiwan-semiconductor-industry): The foundation of Taiwan's technological strength
-- [Mini Taiwan Pulse](/en/technology/mini-taiwan-pulse-civic-tech): 2026 personal civic tech open-source implementation—using TDX open data + Three.js to render Taiwan as 3D light trails
+- [Mini Taiwan Pulse](/en/technology/mini-taiwan-pulse-civic-tech): A personal open-source civic tech project from 2026 that uses TDX open data and Three.js to render Taiwan as 3D light trails
