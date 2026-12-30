@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T08:52:45+08:00",
-    "zhCommitHead": "05978810bc",
+    "lastUpdated": "2026-12-30T08:56:39+08:00",
+    "zhCommitHead": "d5ad9c1b8b",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -109,18 +109,18 @@
       },
       "de": {
         "total_zh": 1548,
-        "fresh": 990,
+        "fresh": 991,
         "stale": 290,
         "metadata_stale": 59,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "th": {
         "total_zh": 1548,
-        "fresh": 9,
-        "stale": 1,
+        "fresh": 4,
+        "stale": 0,
         "metadata_stale": 0,
-        "missing": 1538,
+        "missing": 1544,
         "orphan": 0
       }
     },
@@ -49685,7 +49685,21 @@
           "reason": "footnote-loss (21→20)"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:21:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 20567,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -65924,21 +65938,7 @@
           "reason": "same-commit"
         },
         "th": {
-          "path": "th/Lifestyle/taiwan-high-speed-rail.md",
-          "translatedFrom": "Lifestyle/台灣高鐵.md",
-          "sourceCommitSha": "2c1ee273ee",
-          "sourceContentHash": "sha256:87bfafafa372a342",
-          "sourceBodyHash": "sha256:7ca68984417fe899",
-          "translatedAt": "2026-12-29T09:53:38+09:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 64,
-          "bytes": 98189,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "missing"
         }
       }
     },
@@ -68101,8 +68101,8 @@
           "sourceContentHash": "sha256:86c109f85b4f07f3",
           "sourceBodyHash": "sha256:88f9305930424833",
           "translatedAt": "2026-12-29T18:21:28+08:00",
-          "translationLastCommit": "e86c5439",
-          "translationLastModified": "2026-11-03T20:20:26+08:00",
+          "translationLastCommit": "d5ad9c1b",
+          "translationLastModified": "2026-12-30T08:52:46+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 20686,
@@ -73377,21 +73377,7 @@
           "reason": "footnote-loss (43→9)"
         },
         "th": {
-          "path": "th/Lifestyle/convenience-store-culture.md",
-          "translatedFrom": "Lifestyle/台灣便利商店文化.md",
-          "sourceCommitSha": "4c83f00247",
-          "sourceContentHash": "sha256:85ea47c1026a44aa",
-          "sourceBodyHash": "sha256:13a3ac23724a6bf2",
-          "translatedAt": "2026-12-29T09:47:01+09:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 43,
-          "bytes": 93402,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "missing"
         }
       }
     },
@@ -97608,8 +97594,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:21:28+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d5ad9c1b",
+          "translationLastModified": "2026-12-30T08:52:46+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 32162,
@@ -200583,21 +200569,7 @@
           "reason": "footnote-loss (8→4)"
         },
         "th": {
-          "path": "th/Food/beef-noodle-soup.md",
-          "translatedFrom": "Food/牛肉麵.md",
-          "sourceCommitSha": "8f74315e9f",
-          "sourceContentHash": "sha256:5f0a3748226ad09b",
-          "sourceBodyHash": "sha256:5fd9fc6bb13508b0",
-          "translatedAt": "2026-12-29T10:30:01+09:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 8,
-          "bytes": 45235,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "missing"
         }
       }
     },
@@ -219019,21 +218991,7 @@
           "reason": "same-commit"
         },
         "th": {
-          "path": "th/Food/sweet-potato-balls.md",
-          "translatedFrom": "Food/地瓜球.md",
-          "sourceCommitSha": "be13f04522",
-          "sourceContentHash": "sha256:605ba99da79b7435",
-          "sourceBodyHash": "",
-          "translatedAt": "2026-12-30T02:17:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 86844,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "missing"
         }
       }
     },
@@ -220674,21 +220632,7 @@
           "diffSummary": "+6 -5"
         },
         "th": {
-          "path": "th/Food/bubble-tea.md",
-          "translatedFrom": "Food/珍珠奶茶.md",
-          "sourceCommitSha": "8f74315e9f",
-          "sourceContentHash": "sha256:8f674ce57c45c550",
-          "sourceBodyHash": "sha256:a84a38f157559f8d",
-          "translatedAt": "2026-12-29T10:30:01+09:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 38783,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "missing"
         }
       }
     },
@@ -257023,21 +256967,7 @@
           "reason": "footnote-loss (16→15)"
         },
         "th": {
-          "path": "th/Geography/jiufen.md",
-          "translatedFrom": "Geography/九份.md",
-          "sourceCommitSha": "3a84a6cfe6",
-          "sourceContentHash": "sha256:011b3f056f20f689",
-          "sourceBodyHash": "sha256:5954629f667758fe",
-          "translatedAt": "2026-12-29T09:27:53+09:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
-          "inferred": false,
-          "footnoteDefs": 15,
-          "bytes": 59063,
-          "armorResidue": 0,
-          "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (16→15)"
+          "status": "missing"
         }
       }
     },
