@@ -105,9 +105,6 @@ A major hackathon ("大松") is held every two months, where participants propos
 2. **Decentralized**: No leadership hierarchy; anyone can initiate a project
 3. **Implementation first**: "Talk is cheap, show me the code"
 
-> **💡 Did You Know**
-> g0v has a tradition: every hackathon prepares "little squirrel" stickers. If it's your first time attending, you get a little squirrel sticker. The design implies: even if you're a newcomer, you're welcome to contribute a little bit of effort, like squirrels gathering acorns—every tiny contribution matters.
-
 ## Key Projects and Social Impact
 
 Over eight years, the g0v community has produced hundreds of projects, many directly influencing government policy and social operations.

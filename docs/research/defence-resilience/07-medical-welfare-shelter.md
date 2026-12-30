@@ -122,7 +122,7 @@ A 當骨架，B 當方法段，C 收成「平時的限制」一節。
   - 聯合報：「推動國產自製至少五十項關鍵藥物」「協助國內卅一家原料藥藥廠、一四三家製藥工廠，提升原料藥國產比率」。 [聯合報 2026-03-06](https://udn.com/news/story/7266/9362617)〔媒體〕
   - GMF：「Taiwan imports about 85% of the raw ingredients that are needed to produce drugs」。2023 年進口原料藥 45.7% 來自中國，官員估 2024 年降到約 30%。 [GMF 2026-02](https://www.gmfus.org/news/taiwans-push-societal-resilience)〔學術〕
 - **社區端的擔心**：藥師公會全聯會理事長黃金舜（報導轉述，非引號原話）：「藥品應視為國家戰略物資，目前受規範的597項必要藥品存量必須足夠」。「對慢性病患而言如高血壓、糖尿病、巴金森氏症等用藥，則攸關病情控制與穩定，這類病患不能斷藥」。報導寫「以台灣慢性病用藥庫存量6個月來說」「他坦言，對安全存量是否達標存疑」。 [蕃新聞 2025-04-09](https://n.yam.com/Article/20250409973949)〔媒體〕
-- **2026 年 3 月的實際壓力測試**（中東衝突造成塑膠醫材漲價）：臺大醫院院長余忠仁說進口成本上升 20%、交期延長。新光醫院說高用量耗材存量超過一年。醫院協會理事長洪子仁說部分醫材漲 5% 至 20% 或延遲兩週到一個月，主張把醫療耗材視為國安問題。食藥署說「changes are limited to price fluctuations without stock or capacity shortages」。衛福部次長林靜儀提到某項措施「remains on hold given that related budgets have yet to be passed by the legislature」（原文沒寫明是哪一項，寫稿不要推論成藥物韌性計畫被擋）。 [Taipei Times 2026-03-28](https://www.taipeitimes.com/News/taiwan/archives/2026/03/28/2003854610)〔媒體〕
+- **2026 年 3 月的實際壓力測試**（中東衝突造成塑膠醫材漲價）：臺大醫院院長余忠仁說進口成本上升 20%、交期延長。新光醫院說高用量耗材存量超過一年。台灣醫務管理學會理事長洪子仁說部分醫材漲 5% 至 20% 或延遲兩週到一個月，主張把醫療耗材視為國安問題。食藥署說「changes are limited to price fluctuations without stock or capacity shortages」。衛福部次長林靜儀說「Although the Executive Yuan has launched a program to enhance the nation's pharmaceutical resilience, it remains on hold given that related budgets have yet to be passed by the legislature」（原文明寫是藥物韌性計畫；預算後來是否通過未查到）。 [Taipei Times 2026-03-28](https://www.taipeitimes.com/News/taiwan/archives/2026/03/28/2003854610)〔媒體〕
 - **研究者的提醒**：臺大衛生政策研究生吳宗翰投書，主張三件事：建立全國必要藥品與醫材庫存的可視性、分散供應商與分散式儲備、預先和可信夥伴談好緊急物流與互助，並在平時測試。 [Taipei Times 投書 2026-09-24](https://www.taipeitimes.com/News/editorials/archives/2026/09/24/2003864789)〔其他：個人投書〕
 
 ### A4. 離島：在地醫療為主，空中轉診為輔
@@ -215,7 +215,7 @@ A 當骨架，B 當方法段，C 收成「平時的限制」一節。
 
 - 護理團體關切人力：離職率、三班護病比無罰則。台灣醫療公會聯合會秘書長高若想：「今天醫院如果它做到了三班護病比的話，會有獎勵，沒有做到的話，沒有懲罰」。 [公視 2025-03-18](https://news.pts.org.tw/article/742779)〔媒體〕
 - GMF 訪談整理：醫療人員受訓意願不足，「participation is voluntary」，有人怕受訓後緊急時責任更多。也有人認為戰爭不可能或只能投降，覺得動員「provocative or useless」。 [GMF 2026-02](https://www.gmfus.org/news/taiwans-push-societal-resilience)〔學術〕
-- 醫院協會洪子仁：醫療耗材是國安問題，應建預警系統與價格緩衝機制。 [Taipei Times 2026-03-28](https://www.taipeitimes.com/News/taiwan/archives/2026/03/28/2003854610)〔媒體〕
+- 台灣醫務管理學會理事長洪子仁：醫療耗材是國安問題，應建預警系統與價格緩衝機制。 [Taipei Times 2026-03-28](https://www.taipeitimes.com/News/taiwan/archives/2026/03/28/2003854610)〔媒體〕
 
 ### 藥師與社區藥局
 
@@ -405,7 +405,9 @@ A 當骨架，B 當方法段，C 收成「平時的限制」一節。
 | 受災民眾（專書轉述） | 醫生，我的健保卡和藥都被大水沖走了，要怎麼看病？ | 馬太鞍災區 | 衛福部專書 PDF | Ctrl-F ✓（專書內為醫院主管回憶，屬二手轉述） |
 | 吳郁玶（NCDR） | 目前臺灣其實已經有超過123萬的身心障礙者 | Podcast | 逐字稿 PDF | Ctrl-F ✓ |
 | 國崎信江（日本防災專家） | 台灣在地震發生後2小時做好相關準備，震後3小時開始收容災民 | 日本電視節目，中央社轉譯 | 中央社 2024-04-08 | 經 WebFetch，譯文 |
-| 高若想（醫療公會聯合會） | 今天醫院如果它做到了三班護病比的話，會有獎勵，沒有做到的話，沒有懲罰 | 記者會 | 公視 2025-03-18 | 經 WebFetch |
+| 高若想（醫療公會聯合會） | 沒有罰則，也就是說，今天醫院如果它做到了三班護病比的話，會有獎勵，沒有做到的話，沒有懲罰。 | 記者會 | 公視 2025-03-18 | 2026-12-30 全句回原頁 Ctrl-F ✓ |
+| 林彥雄（部立花蓮醫院院長） | 阿公、阿嬤，免煩惱。衛福部已經啟動了『例外就醫』，只要您人在這裡，部立花蓮醫院就一定管到底，您的藥一包都不會少。 | 馬太鞍災後，電話交代前線同仁 | 衛福部專書 PDF | 2026-12-30 Ctrl-F ✓（PDF 換頁把「部立花／蓮醫院」切開，原書為雙引號內單引號） |
+| 國崎信江（日本防災專家） | 這次換我們必須向台灣學習 | 日本電視節目，中央社轉譯 | 中央社 2024-04-08 | 2026-12-30 回原頁 Ctrl-F ✓，譯文 |
 
 黃金舜的句子在報導中沒有引號，只能轉述，不放引號。
 

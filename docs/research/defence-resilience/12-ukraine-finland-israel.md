@@ -121,7 +121,7 @@ A 當骨架、B 當方法、C 做成圖表，三者可並用。
 
 **地方政府**
 
-- 基輔經濟學院（KSE）2024 年報告：2014 年起的地方分權改革讓地方（hromada）的財政自主顯著提升，支撐了戰時財政韌性，但城鄉落差仍大，鄉村地方自有收入能力較低。【來源】[KSE Institute：地方自治現況分析報告（2024，完整版）](https://kse.ua/wp-content/uploads/2024/05/Full-version.-English.pdf)〔學術〕（只讀到搜尋摘要）
+- 基輔經濟學院（KSE）2024 年報告：2014 年起的地方分權改革讓地方（hromada）的財政自主顯著提升，支撐了戰時財政韌性，但城鄉落差仍大，鄉村地方自有收入能力較低。【來源】[KSE Institute：地方自治現況分析報告（2024，完整版）](https://kse.ua/wp-content/uploads/2024/05/Full-version.-English.pdf)〔學術〕（修稿時已讀原文：§1.1 寫 2014 年起的分權改革 "considered one of the most successful reforms after Euromaidan and an essential factor in Ukraine’s resilience to Russian invasion"，hromada 資源 "effectively transferred to local governments accountable to their residents"；§1.3 寫靠近邊境與前線的地方 "limits their priorities to security, evacuation, and basic services"。報告題名《(De)centralisation? Trends in the Interaction of Local Self-Government and State Authorities at the Local Level in Ukraine》，作者 Andrii Darkovich、Ostap Hnyda。「財政自主顯著提升」「城鄉落差」兩點這次沒有逐句對原文，仍視為搜尋摘要）
 - 另有研究指出部分地區（如赫爾松州）地方議會被軍事行政機關取代，中央與地方關係在戰時大幅改變。【來源】[Zenodo：Ukrainian decentralization under martial law](https://zenodo.org/records/18848400)〔學術〕（只讀到搜尋摘要）
 
 ### A2. 芬蘭：平時的跨部門準備
@@ -172,7 +172,7 @@ A 當骨架、B 當方法、C 做成圖表，三者可並用。
 **避難所與防護**（審計長 2026 年 1 月避難所報告新聞頁）
 
 - 標題：「One-third of Israel's residents are not adequately protected against missile attacks」；近三百萬人沒有強化安全室（mamad）、公共避難所或其他標準防護。【來源】[以色列國家審計長：Special reports（2026-01-06）](https://www.mevaker.gov.il/en/newsroom/2026-01-06-special-reports)〔官方〕
-- 「fewer than 0.5% of Israel's public shelters are located in Arab localities」，其中部分不能用；約 12% 公共避難所不堪使用；邊境 9 公里內社區有逾 4.2 萬居民；「保護北部」計畫預算不到政府核定額的一半，且沒用完；本土前線司令部凍結了市政防護計畫第二階段。【來源】同上〔官方〕
+- 「fewer than 0.5% of Israel's public shelters are located in Arab localities」，其中部分不能用；約 12% 公共避難所不堪使用；三分之一防護不足的居民裡，包括距敘利亞與黎巴嫩邊界 9 公里內社區的逾 4.2 萬名居民（原文 "including more than 42,000 residents living in communities located within 9 kilometers of the border"，4.2 萬是其中防護不足的人數，不是邊境社區總人口；修稿時更正）；「保護北部」計畫預算不到政府核定額的一半，且沒用完；本土前線司令部凍結了市政防護計畫第二階段。【來源】同上〔官方〕
 - Ynet 對同一報告寫的是 320 萬人、33.6%，且具體寫阿拉伯城鎮占 11,775 座公共避難所中的 37 座（約 0.3%），其中 8 座不能用。【來源】[Ynet：One-third of Israelis lack adequate protection against missile attacks](https://www.ynetnews.com/article/sjffc594we)〔媒體〕（跟審計長新聞頁的「近三百萬」不一致，見 (e)）
 
 **貝都因未承認村落**
@@ -265,7 +265,7 @@ A 當骨架、B 當方法、C 做成圖表，三者可並用。
 | 個人的角色 | 用 Diia 找據點、回報問題〔官方〕 | 72 小時家戶準備；策略寫「每個人依能力為自己準備」〔官方〕 | 進安全室、跟從警報；約三分之一居民沒有標準防護可進〔官方〕 |
 | 一個可驗證的成果 | 已滿足至少 200 億美元復原需求（世銀）；基輔斷暖氣兩天內恢復 85%（市府）〔官方〕〔媒體〕 | 逾九成避難所檢查合格（2023 年 245 份紀錄）〔官方〕 | 第一個月安置 13 萬人進約 700 家旅館〔官方〕 |
 | 一個可驗證的失誤 | 2023 年基輔上鎖避難所、盤點逾三成不適用〔媒體〕 | 2020 年口罩採購失誤〔媒體〕 | 沒有更新的疏散計畫；半年只掌握一半撤離者資料〔官方〕 |
-| 地理條件 | 與侵略方有長陸地邊界；國土大、縱深長 | 與俄羅斯陸地邊界約 1,300 公里（待補一手來源）；寒冷氣候 | 國土小、邊境社區距前線數公里；邊境 9 公里內逾 4.2 萬人〔官方〕 |
+| 地理條件 | 與侵略方有長陸地邊界；國土大、縱深長 | 與俄羅斯陸地邊界約 1,300 公里（待補一手來源）；寒冷氣候 | 國土小、邊境社區距前線數公里；邊境 9 公里內逾 4.2 萬人防護不足〔官方〕 |
 | 戰爭狀態 | 2022 年起全面戰爭、戒嚴 | 未在戰爭中；2023 年加入北約 | 2023 年 10 月起多線戰爭 |
 | 結盟 | 非北約；大量國際援助 | 歐盟＋北約成員 | 非正式條約同盟，美國長期軍援 |
 
@@ -417,3 +417,10 @@ A 當骨架、B 當方法、C 做成圖表，三者可並用。
 - 讀原文：世銀 RDNA5 新聞稿、芬蘭策略 PDF（下載後用 pdftotext 取文字層）、以色列審計長兩份新聞頁、WHO 2026-02-23、烏克蘭政府不屈服據點新聞稿、FIIA 評論、Yle 2020。
 - 只讀搜尋摘要：芬蘭內政部避難所兩頁（403）、KSE、Zenodo、INSS、ACRI、Bimkom、地下學校、Midas 行動、北部返家、伊朗飛彈死傷。
 - 查過沒找到：烏克蘭「不屈服據點」盤點的結果（搜尋只找到 2026 年 1 月宣布盤點）；以色列北部官方返家統計；芬蘭年度《社會安全報告》全文；芬蘭策略全文以「72 hours」檢索無命中（策略本身沒寫 72 小時建議，該建議來自 SPEK 與緊急供應局）。
+
+## 修稿補核（2026-12-30）
+
+- 覆核指出正文把審計長 2026-01-06 的「逾 4.2 萬」寫成邊境 9 公里內總人口；原文是三分之一防護不足的居民「including more than 42,000 residents」，A3、D1 已更正。
+- Kyiv Independent 2023-06-01 原文是 "Both the Interior Ministry and the mayor have already promised regular police checks"，只有承諾，沒有寫已經開始巡查；市長要求總統撤換的是醫療機構負責人與區首長 "both men"；碎片落在 "a clinic and a residential building"，原文沒有「隔壁」。
+- 《台灣全民安全指引》實際送達：內政部 2026-01-16 新聞稿〈守護安全不落人後！感謝全國村里鄰長及公所人員協助完成小橘書發放〉（https://www.moi.gov.tw/News_Content.aspx?n=4&s=336244）：自 114 年 11 月 19 日起發放，115 年 1 月 16 日完成全國家戶發放，總計 972 萬 9,315 份，發送率 99.83%。1 月 5 日原定期限當天發送率 96.72%、942 萬份（同站 s=335810）。
+- Yle 2020-04-10：「Lounema subsequently admitted that he had agreed contracts with both Sarmaste and Jylhä, each worth five million euros」，合約是局長本人談定，不是承辦人。
