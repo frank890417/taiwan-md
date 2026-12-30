@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T03:43:27+08:00",
-    "zhCommitHead": "1e0ab1a874",
+    "lastUpdated": "2026-12-31T03:52:03+08:00",
+    "zhCommitHead": "f81001d99b",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -21,18 +21,18 @@
     "summary": {
       "en": {
         "total_zh": 1562,
-        "fresh": 1064,
-        "stale": 262,
+        "fresh": 1065,
+        "stale": 261,
         "metadata_stale": 30,
         "missing": 206,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1562,
-        "fresh": 1052,
+        "fresh": 1053,
         "stale": 267,
         "metadata_stale": 38,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "ko": {
@@ -31009,21 +31009,19 @@
         "en": {
           "path": "en/Economy/taiwan-machine-tool-industry.md",
           "translatedFrom": "Economy/台灣機械工具產業.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:74fc634acab51c40",
-          "sourceBodyHash": "sha256:f5ecba58cc661bc1",
-          "translatedAt": "2026-12-17T03:37:04.825103+00:00",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:30460e475513eb73",
+          "sourceBodyHash": "sha256:4744ccba919f17de",
+          "translatedAt": "2026-12-30T19:44:34.048935+00:00",
           "translationLastCommit": "99d02966",
           "translationLastModified": "2026-12-29T13:34:52+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 27020,
+          "bytes": 28386,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+8 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Economy/taiwan-machine-tool-industry.md",
@@ -88894,7 +88892,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/baltic-states-civil-resilience.md",
+          "translatedFrom": "Society/波羅的海三國的民生韌性.md",
+          "sourceCommitSha": "d7313d34aa",
+          "sourceContentHash": "sha256:8fd7d1e4c6adf521",
+          "sourceBodyHash": "sha256:e53bd9e77fe87a6f",
+          "translatedAt": "2026-12-30T19:26:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 52325,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -100706,8 +100718,8 @@
           "sourceContentHash": "sha256:6f95aa11607ce271",
           "sourceBodyHash": "sha256:424e8f5c3c2fdfd7",
           "translatedAt": "2026-12-30T19:27:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f81001d9",
+          "translationLastModified": "2026-12-31T03:43:28+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 83957,
@@ -106110,11 +106122,11 @@
           "sourceContentHash": "sha256:52d1286a1b578d22",
           "sourceBodyHash": "sha256:873425014b0d8deb",
           "translatedAt": "2026-12-30T19:27:01+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f81001d9",
+          "translationLastModified": "2026-12-31T03:43:28+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 77271,
+          "bytes": 77273,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
