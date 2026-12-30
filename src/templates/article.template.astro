@@ -25,6 +25,8 @@ import ArticleSidebar from '../components/ArticleSidebar.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import ArticleProse from '../components/ArticleProse.astro';
 import Perspectives from '../components/Perspectives.astro';
+import TcmbCollection from '../components/TcmbCollection.astro';
+import { getTcmbCollection } from '../utils/tcmb-collection';
 import SporeFootprint from '../components/SporeFootprint.astro';
 import DiaryTeaser from '../components/DiaryTeaser.astro';
 import NewsroomTrail from '../components/NewsroomTrail.astro';
@@ -297,6 +299,9 @@ const { fullHtml, splitIndex, heroImageInBody } = renderArticleHtml(
   },
 );
 
+// 延伸館藏（國家文化記憶庫開放館藏，src/data/tcmb/collections.json）
+const tcmbItems = getTcmbCollection(lang, category as string, slug);
+
 // ── 專業引用分（B 案，reports/design-professional-citation-score-2026-12-30.md §九）──
 // 腳註區開頭一行「引用來源 N 筆：高／中／低｜專業引用分」，中文頁每條腳註前另加等級小標。
 // 譯文頁用 zh 來源那一篇的分數（腳註網址相同），只放總覽那一行。資料缺檔就不顯示。
@@ -323,6 +328,7 @@ const _cite = (html: string) =>
   );
 
 const hasSSoDT =
+  tcmbItems.length > 0 ||
   frontmatter.perspectives?.length > 0 ||
   frontmatter.sporeLinks?.length > 0 ||
   frontmatter.diaryLink;
@@ -568,10 +574,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                 <ArticleProse html={contentBeforeReading} lang={lang} />
               </div>
               {/* ── SSODT sections between article body and 延伸閱讀 ── */}
+              <TcmbCollection items={tcmbItems} />
               {frontmatter.perspectives &&
                 frontmatter.perspectives.length > 0 && (
                   <Perspectives
                     perspectives={frontmatter.perspectives}
+                    meta={frontmatter.perspectivesMeta}
                     lang={lang}
                   />
                 )}
@@ -609,6 +617,7 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
               <div class="prose">
                 <ArticleProse html={processedContent} lang={lang} />
               </div>
+              <TcmbCollection items={tcmbItems} />
               {/* 無 SSODT split 的文章（多數 About / 短文）footer 也要能掛日記 */}
               {frontmatter.relatedDiary &&
               frontmatter.relatedDiary.length > 0 ? (

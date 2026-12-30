@@ -105,9 +105,6 @@ Tous les deux mois, un grand hackathon (大松) est organisé : les participants
 2. **Décentralisé** : pas de hiérarchie, n'importe qui peut lancer un projet
 3. **Primauté à la réalisation** : « Talk is cheap, show me the code »
 
-> **💡 Le saviez-vous ?**
-> La communauté g0v a une tradition : à chaque hackathon, on prépare des autocollants « petit écureuil ». Si c'est votre première participation, vous en recevez un. Ce design suggère : même si vous êtes débutant, vous êtes bienvenu pour apporter votre petite contribution, comme l'écureuil qui ramasse des glands, chaque minuscule apport compte.
-
 ## Projets majeurs et impact social
 
 En huit ans, la communauté g0v a produit des centaines de projets, dont beaucoup ont directement influencé les politiques gouvernementales et le fonctionnement de la société.
