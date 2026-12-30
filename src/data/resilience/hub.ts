@@ -592,3 +592,483 @@ export const READING_NOTES: { title: string; body: string }[] = [
     body: '對核能、兵役或兩岸路線有不同看法，是正常的公共討論。對立議題篇把各方最強的論點與真實的擔心並列，查證只針對說法，不針對持不同立場的人。',
   },
 ];
+
+// ── 英文版（/en/resilience/）────────────────────────────────────────────────
+//
+// 跟上面的中文資料用同一組 key（篇號、id、事件日期）對上，中文那份一個字都不動。
+// 數字只取自十五篇的英文版正文與圖表（英文版譯自覆核過的中文稿），而且每個數字都
+// 要跟中文總頁同一筆一樣（萬、億換成 thousand、million、billion 的寫法）。
+// tests/resilience-hub.test.mjs 兩邊都比：英文數字在英文原文裡找得到，也在中文
+// 同一筆裡找得到；圖表的資料列要跟中文逐格相同。
+//
+// 圖表 body 照英文版文章裡同一張圖的寫法（列名、來源列），來源列寫「Source:」。
+
+export interface HubEn {
+  articles: Record<number, { file: string; question: string }>;
+  parts: Record<string, { title: string; lede: string }>;
+  kinds: Record<IndicatorKind, { label: string; hint: string }>;
+  axes: Record<
+    string,
+    {
+      name: string;
+      /** 頭圖那一圈的短名。 */
+      short: string;
+      covers: string;
+      value: string;
+      label: string;
+      source: string;
+    }
+  >;
+  /** key 是中文事件的 date。 */
+  events: Record<string, { title: string; body: string }>;
+  eventKinds: Record<HubEvent['kind'], string>;
+  /** cases 跟中文同一區的 cases 同順序。 */
+  regions: Record<string, { name: string; cases: string[] }>;
+  charts: Record<string, { kicker: string; reading: string; body: string }>;
+  defenceVersus: string;
+  /** 跟中文 READING_NOTES 同順序。 */
+  readingNotes: { title: string; body: string }[];
+}
+
+export const EN: HubEn = {
+  articles: {
+    1: {
+      file: 'Society/whole-of-society-defense-resilience',
+      question:
+        'When the power goes out, the network goes down, or a major disaster strikes, which services have to hold, who is responsible, and which numbers can you check?',
+    },
+    2: {
+      file: 'Society/how-to-fact-check-a-message',
+      question:
+        'Find the original words, the original footage, and the date it was published, and recover the part that was cut as the message spread.',
+    },
+    3: {
+      file: 'Society/taiwan-economic-resilience',
+      question:
+        'When part of a market is lost, can it be replaced? Which industries recover quickly, and who bears the cost?',
+    },
+    4: {
+      file: 'Society/taiwan-electricity-and-imported-energy',
+      question:
+        'Fuel arrives by ship, yet every nationwide blackout began with one piece of equipment inside Taiwan. What does each way of failing call for?',
+    },
+    5: {
+      file: 'Society/food-distribution-and-transport-resilience',
+      question:
+        'There is enough rice in storage; the hard part is getting it from the warehouse to every village. After a bridge goes down, how long do trucks wait?',
+    },
+    6: {
+      file: 'Society/matsu-submarine-cable-outages-and-repair',
+      question:
+        'When every submarine cable was cut, what did the backup keep running? Why does the repair ship still wait in a foreign queue?',
+    },
+    7: {
+      file: 'Society/healthcare-welfare-and-shelter-resilience',
+      question:
+        'Medicine swept away by floodwater, patients flown out from outlying islands, older people in a shelter: how does care keep going?',
+    },
+    8: {
+      file: 'Society/civil-defense-and-community-cooperation',
+      question:
+        'Between the number on the roster and the number who show up in a disaster, what training and connections are missing?',
+    },
+    9: {
+      file: 'History/823-bombardment-and-1996-missile-crisis',
+      question:
+        'In two military crises, how did residents get by, and how did the first direct presidential election go ahead on schedule?',
+    },
+    10: {
+      file: 'Society/from-921-earthquake-to-covid-19',
+      question:
+        'Both national crises began by borrowing money to buy speed. Who was caught by the safety net, and who fell outside it?',
+    },
+    11: {
+      file: 'Society/taiwan-defense-modernization',
+      question:
+        'One-year conscription, the new reservist training, and a defense budget past NT$1 trillion: where do the numbers on paper and what actually arrives part ways?',
+    },
+    12: {
+      file: 'Society/ukraine-finland-israel-civil-defense-lessons',
+      question:
+        'Three countries often held up as models: what did each get right, and at which step of the last mile did each go wrong?',
+    },
+    13: {
+      file: 'Society/baltic-states-civil-resilience',
+      question:
+        'The three countries put "how long to hold out, and who carries the load" into numbers. Who helped them take their power grids off Russia\'s?',
+    },
+    14: {
+      file: 'Society/taiwan-polarizing-issues-real-questions',
+      question:
+        'Ten of the most polarizing topics: which facts can both sides check together, and which value choices are left once they do?',
+    },
+    15: {
+      file: 'Society/prc-cognitive-warfare-narrative-index',
+      question:
+        'Seven common claims: who said each one first, who amplified it, and how far does the evidence go?',
+    },
+  },
+  parts: {
+    overview: {
+      title: 'Start with the full picture',
+      lede: "The committee's six tasks, how far each has come, and the gaps that audits and drills keep pointing to.",
+    },
+    services: {
+      title: 'Keeping daily services running',
+      lede: 'Power, food and transport, communications, medical care and shelter, and volunteers. Each article starts from a real event.',
+    },
+    'defence-economy': {
+      title: 'Defense and the economy',
+      lede: 'Conscription, reservist training, and the budget are read separately; the economy is read through how fast markets shifted and the costs left behind.',
+    },
+    history: {
+      title: 'Past crises',
+      lede: 'Contemporary records and later recollections are labelled separately, to see what carried society through each time and who paid for it.',
+    },
+    abroad: {
+      title: 'What other countries tried',
+      lede: 'Geography, wartime status, and alliances differ, so these articles set the countries side by side without ranking them.',
+    },
+    information: {
+      title: 'Information and disagreement',
+      lede: 'How to check a message, the real questions behind polarizing issues, and chains of spread that can be traced back to the original text.',
+    },
+  },
+  kinds: {
+    roster: {
+      label: 'Roster',
+      hint: 'People registered or certified; not the number who will turn up in a disaster',
+    },
+    stock: {
+      label: 'Stockpile',
+      hint: 'How much is in storage at one point in time',
+    },
+    legal: {
+      label: 'Legal minimum',
+      hint: 'The minimum the law requires; actual stocks are counted separately',
+    },
+    planVsActual: {
+      label: 'Plan vs. actual',
+      hint: 'What was prepared on paper, set beside what was actually used',
+    },
+    event: {
+      label: 'Real event',
+      hint: 'A figure measured during one actual event',
+    },
+  },
+  axes: {
+    people: {
+      name: 'Civilian manpower',
+      short: 'People',
+      covers:
+        'Civil defense units, disaster prevention specialists, and community response teams, and how they connect to public services',
+      value: '210,000+',
+      label:
+        'Certified disaster prevention specialists, end of November 2026; the 2027 target is 400,000',
+      source:
+        'Ministry of the Interior, via CNA reports of 2026-12-22 and 2026-12-24',
+    },
+    supplies: {
+      name: 'Essential supplies',
+      short: 'Supplies',
+      covers:
+        "Stocks of food and daily necessities, and the last stretch to people's doors",
+      value: '560,000 tonnes',
+      label:
+        'Government rice stockpile, end of 2025; the safety-stock standard is 300,000 tonnes',
+      source:
+        'National Audit Office, audit report on the 2025 (ROC 114) central government final accounts, as reported by the Liberty Times on 2026-07-26',
+    },
+    energy: {
+      name: 'Energy and critical infrastructure',
+      short: 'Energy',
+      covers:
+        'Fuel imports, the generation mix, and how reliably power is supplied',
+      value: '11+ days',
+      label:
+        'Statutory natural gas reserve; expected to rise to 14 days in 2027',
+      source:
+        'Wu Chih-wei, Acting Director-General of the Energy Administration, reported by PTS News on 2026-03-05',
+    },
+    care: {
+      name: 'Social welfare, medical care, and shelter',
+      short: 'Care',
+      covers:
+        'Emergency responsibility hospitals, transfers from outlying islands, long-term care, and shelters',
+      value: '2.58 million → 10,000',
+      label:
+        "In 2024, shelters planned by local governments could hold about 2,589,000 people; during that year's five typhoons and earthquakes they actually took in about 10,800 person-visits",
+      source:
+        'Ministry of Health and Welfare, Taiwan Health and Welfare Report, 2025 edition',
+    },
+    network: {
+      name: 'Communications and financial networks',
+      short: 'Networks',
+      covers:
+        'Submarine cables, microwave and satellite backup, and everyday transactions such as cash withdrawals and card payments',
+      value: '12.6 Gbps',
+      label:
+        "Microwave backup capacity when both Taiwan-Matsu cables failed in February 2025, above Matsu's usual peak of 9.5 Gbps",
+      source: 'Ministry of Digital Affairs press release, 2025',
+    },
+    transport: {
+      name: 'Transportation',
+      short: 'Transport',
+      covers:
+        'Roads, railways, and sea links, and how soon they reopen after a cut',
+      value: '3 days → 57 days',
+      label:
+        'After the April 3, 2024 earthquake, the days until the Suhua Xiaqingshui Bridge reopened to small vehicles and to large vehicles',
+      source:
+        'PTS News, 2024-04-06 and 2024-05-30; days counted from the day the road was cut',
+    },
+  },
+  events: {
+    '1958-08-23': {
+      title: 'The August 23 Bombardment',
+      body: 'Kinmen residents were organized into civil defense units, dug shelters without pay, and hauled rice and salt under shellfire.',
+    },
+    '1996-03': {
+      title: 'The missile crisis and the first direct presidential election',
+      body: 'Missiles splashed down off Keelung and Kaohsiung; on March 23 the vote went ahead as scheduled, with a turnout of 76.04%.',
+    },
+    '1999-09-21': {
+      title: 'The 921 earthquake',
+      body: 'That day the government announced that the central bank would set aside NT$100 billion for reconstruction loans; nobody took over the principal on old mortgages for homes that had collapsed.',
+    },
+    '2003': {
+      title: 'SARS',
+      body: 'Exposed the lack of a cross-ministry command system for communicable disease control; a 2004 amendment added the response center.',
+    },
+    '2017-08-15': {
+      title: 'The 815 blackout',
+      body: 'After work to replace power supply units, generating units at a power plant tripped and about 5.92 million households lost power.',
+    },
+    '2020–2023': {
+      title: 'COVID-19',
+      body: 'The command center operated for more than 1,192 days; the special relief and stimulus budget closed at about NT$835 billion, 96.18% of it borrowed.',
+    },
+    '2021-05-13': {
+      title: 'The 513 blackout',
+      body: 'A fault at one extra-high-voltage substation kept power from being delivered; about 4 million households lost power, and all were restored that evening.',
+    },
+    '2022-03-03': {
+      title: 'The 303 blackout',
+      body: 'About 5.49 million households lost power. Before the incident the operating reserve margin was still 24.61%; there was enough electricity, and the whole country still went dark.',
+    },
+    '2023-02': {
+      title: 'Both Matsu cables cut within six days',
+      body: 'Microwave backup carried only 2.2 Gbps; residents recall that one LINE text message took 15 to 20 minutes to get through.',
+    },
+    '2024-01-13': {
+      title: 'Presidential election counting night',
+      body: 'A tally error at a Changhua polling station was corrected on the spot, but the video that spread stops before the correction.',
+    },
+    '2024-04-03': {
+      title: 'The Hualien earthquake',
+      body: 'The Suhua Xiaqingshui Bridge reopened to small vehicles on day 3; large trucks carrying supplies had to wait until day 57.',
+    },
+    '2025-02': {
+      title: 'Both Matsu cables cut again',
+      body: 'Microwave backup had grown to 12.6 Gbps, and residents kept withdrawing cash, paying by card, and shopping online.',
+    },
+    '2025-09-23': {
+      title: 'The Mataian River barrier lake overflows',
+      body: 'Floodwater swept into Guangfu, Hualien; older evacuees in shelters lost their chronic-condition medicine and NHI cards to the water.',
+    },
+  },
+  eventKinds: {
+    war: 'Military crisis',
+    disaster: 'Natural disaster',
+    health: 'Epidemic',
+    grid: 'Blackout',
+    cable: 'Cable cut',
+    info: 'Information and institutions',
+  },
+  regions: {
+    islands: {
+      name: 'Outlying islands',
+      cases: [
+        'Kinmen: civil defense units and evacuation during the August 23 Bombardment',
+        'Matsu: repeated total failures and repairs of the Taiwan-Matsu cables',
+        'Kinmen, Lienchiang, Penghu: 288 emergency air medical transfers by stationed aircraft',
+      ],
+    },
+    north: {
+      name: 'North',
+      cases: [
+        'Missiles land off Keelung',
+        'A tally error at a Taipei polling station, corrected on the spot',
+      ],
+    },
+    central: {
+      name: 'Central',
+      cases: [
+        'The 921 earthquake and reconstruction',
+        'A correction at a Changhua polling station, and the video that stops before it',
+      ],
+    },
+    south: { name: 'South', cases: ['Missiles land off Kaohsiung'] },
+    east: {
+      name: 'East',
+      cases: [
+        'The Suhua Highway reopens vehicle by vehicle after the Hualien earthquake',
+        'Flooding, shelters, and medical care after the disaster in Guangfu',
+      ],
+    },
+  },
+  charts: {
+    exports: {
+      kicker: 'Economy | Markets',
+      reading:
+        "In 2015 China and Hong Kong took 39.5% of Taiwan's exports; by 2025 the share had fallen to 26.6%. Over the same period the US rose from 12.1% to 31.0%, while ASEAN stayed between 15.4% and 18.5%. The shares are customs destinations, not final demand, and they cannot show that every industry was able to switch markets.",
+      body: `In 2025 the US overtook China and Hong Kong as Taiwan's largest export market (% of total exports that year)
+Year | China + Hong Kong | US | ASEAN
+2015 | 39.5 | 12.1 | 18.1
+2016 | 40.1 | 12.0 | 18.4
+2017 | 41.2 | 11.7 | 18.5
+2018 | 41.3 | 11.8 | 17.4
+2019 | 40.1 | 14.1 | 16.4
+2020 | 43.9 | 14.6 | 15.4
+2021 | 42.3 | 14.7 | 15.7
+2022 | 38.8 | 15.7 | 16.8
+2023 | 35.2 | 17.6 | 17.6
+2024 | 31.7 | 23.4 | 18.5
+2025 | 26.6 | 31.0 | 18.5
+Source: Ministry of Finance, Department of Statistics, open data on exports, calculated by Taiwan.md from annual US-dollar values (2015–2025)`,
+    },
+    power: {
+      kicker: 'Energy | Generation',
+      reading:
+        "Gas rose from 24.39% of electricity generation in 2010 to 47.69% in 2025, while coal fell from 49.52% to 35.29%, nuclear dropped to 1.12%, and renewables climbed to 13.32%. The larger gas's share, the more often people ask how many days the natural gas safety stock lasts.",
+      body: `In fifteen years, gas replaced coal as the largest source of power (% of national generation)
+Year | Coal | Gas | Nuclear | Renewables | Other
+2010 | 49.52 | 24.39 | 16.85 | 3.50 | 5.74
+2015 | 45.39 | 30.61 | 14.13 | 4.06 | 5.81
+2020 | 44.94 | 35.65 | 11.22 | 5.48 | 2.71
+2025 | 35.29 | 47.69 | 1.12 | 13.32 | 2.58
+Source: Energy Administration, Energy Statistics Handbook, 2025 edition, Table 3-01; \"Other\" includes oil and pumped-storage hydro`,
+    },
+    food: {
+      kicker: 'Essential supplies | Food',
+      reading:
+        "In 2025 Taiwan's overall food self-sufficiency (calorie-weighted) was 30.4%. Rice stood at 107.3%, cereals at only 28.3%, and seeds and oilseeds, the group that includes soybeans, at just 2.3%. Self-sufficiency measures a year's flow; what sits in storage is counted separately.",
+      body: `In the same year, rice self-sufficiency was above 100% while cereals were at 28% (2025, calorie-weighted)
+*Rice | 107.3%
+Seafood | 112.3%
+Eggs | 99.9%
+Vegetables | 80.8%
+Fruit | 76.6%
+Meat | 70.0% | Livestock and poultry feed is mostly imported
+Dairy | 34.0%
+Overall self-sufficiency | 30.4%
+Cereals | 28.3% | Includes wheat and corn
+Seeds and oilseeds | 2.3% | Includes soybeans
+Source: Ministry of Agriculture, Agricultural Statistics Yearbook 2025 (ROC 114), food self-sufficiency table`,
+    },
+    microwave: {
+      kicker: 'Communications | Backup',
+      reading:
+        'Microwave backup from Taiwan to Matsu carried only 2.2 Gbps when both cables failed in February 2023; when both failed again in February 2025 it had 12.6 Gbps. The backup could be built up, but repairing the cables themselves still waits for a foreign repair ship to become available.',
+      body: `Microwave backup between Taiwan and Matsu grew more than fivefold from 2023 to 2025
+February 2023, both cables down | 2.2 Gbps
+March 2023, emergency expansion | 3.8 Gbps
+December 2023, new microwave stations online | 10.6 Gbps
+*February 2025, both cables down again | 12.6 Gbps
+Source: PTS P# News Lab, iThome citing Chunghwa Telecom, Ministry of Digital Affairs press releases (2023–2025)`,
+    },
+    volunteers: {
+      kicker: 'Civilian manpower | Disaster prevention specialists',
+      reading:
+        "Certified disaster prevention specialists grew from 100,832 at the end of December 2025 to more than 210,000 by the end of November 2026, and the government's target is 400,000 in 2027. The certificate has no expiry date and carries no duty to respond; the National Audit Office also found duplicate entries across the volunteer forces the government manages, and that only the supply side had been counted. The roster tells you how many people took the course. How many would turn up in a disaster has to be measured separately.",
+      body: `Disaster prevention specialists went from 100,000 to 210,000 in a year; the 2027 target is 400,000
+End of Dec 2025 | 100,832
+Apr 2026 | 110,000
+Nov 12, 2026 | 200,000
+*End of Nov 2026 | 210,000
+Source: China Times 2026-01-01; Ministry of the Interior 2026-04-08 and 2026-11-12; CNA 2026-12-22 and 2026-12-24`,
+    },
+    factcheck: {
+      kicker: 'Information | Fact-checks',
+      reading:
+        'Taiwan.md read, one by one, the 2,347 reports the Taiwan FactCheck Center published from January 2023 to December 2026; 247 of them fell within ten polarizing topics. Election disputes led with 77, followed by military service and the armed forces with 40. A single person did the coding, and the count measures which claims the center chose to check, not how many rumors circulate online.',
+      body: `Over four years, fact-checks on elections nearly doubled those on military service (reports)
+*Election disputes | 77
+Military service, armed forces | 40
+Unification/independence, cross-Strait policy | 32
+Skepticism toward the US | 26
+Food safety | 22
+North-south divide, power shortages | 21
+Generations, low birth rate | 13
+Nuclear energy | 10
+Provincial origin, ethnicity | 3
+Cross-Strait trade | 3
+Source: Taiwan FactCheck Center report database, 2023-01-03 to 2026-12-29, each report judged by Taiwan.md`,
+    },
+  },
+  defenceVersus: `Asymmetric first: survive the first wave | Fighters and warships too: deal with every day
+Large numbers of small, mobile, inexpensive air defense and anti-ship systems, more survivable when dispersed | Gray-zone incursions happen daily and call for fighters and warships that can stay on station and be seen
+Expensive platforms will struggle to survive the opening attacks of an invasion | Asymmetric equipment is designed for the last line of defense, ill-suited to everyday incursions and to a blockade
+Keep small numbers of fighters and submarines for gray-zone missions | Also agrees that asymmetry should be the foundation of reform
+Lee Hsi-ming; Timbie and Ellis (2021) | University of Nottingham Taiwan Research Hub report (2025)
+Source: TNSR, December 2021; University of Nottingham Taiwan Research Hub, 2025 report`,
+  readingNotes: [
+    {
+      title: 'Read declarations, drills, and actual recovery separately',
+      body: 'How many stations were set up and how many drills were held are different evidence from how long a service took to come back when something really happened. Each indicator is labelled with the kind of evidence it is.',
+    },
+    {
+      title: 'Numbers with different denominators are not compared',
+      body: "Energy import dependence of 94.62% in 2025 and China and Hong Kong's 26.6% share of exports are an energy indicator and a share of customs destinations. They cannot be added together or set off against each other.",
+    },
+    {
+      title: 'Other countries are for comparison only',
+      body: 'Ukraine is at war, Finland and the Baltic states sit inside NATO and the EU, and Israel has a different geography and conscription system. The articles compare methods and mistakes and do not rank resilience.',
+    },
+    {
+      title: 'Attribution comes in degrees',
+      body: 'Text from state media can be quoted directly; similar wording across many accounts is only a lead. Attribution is written more firmly only when several separate studies point to the same source.',
+    },
+    {
+      title: 'Disagreement is not the same as manipulation',
+      body: "Holding different views on nuclear power, military service, or cross-Strait policy is ordinary public debate. The polarizing-issues article sets out each side's strongest arguments and real worries side by side; fact-checking targets claims, not the people who hold a different position.",
+    },
+  ],
+};
+
+/** 依頁面語言拿總頁資料：中文直接回上面那份，英文用 EN 蓋上同一組 key。 */
+export function hubFor(lang: string) {
+  if (lang !== 'en')
+    return {
+      ARTICLES,
+      PARTS,
+      // 頭圖一圈的短名：超過四個字的取前兩字（能源、社福、資通；四字以內照原名）。
+      AXES: AXES.map((a) => ({
+        ...a,
+        short: a.name.length > 4 ? a.name.slice(0, 2) : a.name,
+      })),
+      INDICATOR_KINDS,
+      EVENTS,
+      EVENT_KINDS,
+      REGIONS,
+      CHARTS,
+      DEFENCE_VERSUS,
+      READING_NOTES,
+    };
+  return {
+    ARTICLES: ARTICLES.map((a) => ({ ...a, ...EN.articles[a.no] })),
+    PARTS: PARTS.map((p) => ({ ...p, ...EN.parts[p.id] })),
+    AXES: AXES.map((a) => ({ ...a, ...EN.axes[a.id] })),
+    INDICATOR_KINDS: EN.kinds,
+    EVENTS: EVENTS.map((e) => ({ ...e, ...EN.events[e.date] })),
+    EVENT_KINDS: EN.eventKinds,
+    REGIONS: REGIONS.map((r) => ({
+      ...r,
+      name: EN.regions[r.id].name,
+      cases: r.cases.map((c, i) => ({ ...c, text: EN.regions[r.id].cases[i] })),
+    })),
+    CHARTS: CHARTS.map((c) => ({ ...c, ...EN.charts[c.id] })),
+    DEFENCE_VERSUS: EN.defenceVersus,
+    READING_NOTES: EN.readingNotes,
+  };
+}

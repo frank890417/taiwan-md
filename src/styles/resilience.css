@@ -942,3 +942,8 @@
     padding-inline: 1.05rem;
   }
 }
+
+/* 英文版頭圖：英文短名比兩個漢字長，字級縮小才放得進圓圈 */
+.rz-ring-node text.rz-ring-sm {
+  font-size: 11px;
+}
