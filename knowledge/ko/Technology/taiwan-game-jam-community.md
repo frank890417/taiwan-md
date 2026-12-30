@@ -13,9 +13,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T08:53:34.655293+00:00'
 ---
 
@@ -105,9 +105,9 @@ KUSO GAME JAM 역대 작품은 황당한 외모 아래 보통 명확한 디자�
 
 ### 관련 주제
 
-- **→ [타이완 게임 산업과 디지털 엔터테인먼트](/zh-tw/technology/台灣遊戲產業與數位娛樂)**
-- **→ [적촉 게임](/zh-tw/technology/赤燭遊戲)**
-- **→ [타이완 오픈소스 정신](/zh-tw/technology/台灣開源精神)**
+- **→ [타이완 게임 산업과 디지털 엔터테인먼트](/ko/technology/taiwan-gaming-industry/)**
+- **→ [적촉 게임](/ko/technology/red-candle-games/)**
+- **→ [타이완 오픈소스 정신](/ko/technology/taiwan-open-source-spirit/)**
 
 ---
 
