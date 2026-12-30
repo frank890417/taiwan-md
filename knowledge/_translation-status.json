@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T09:58:55+08:00",
-    "zhCommitHead": "d68d833502",
-    "totalZh": 1550,
+    "lastUpdated": "2026-12-30T10:16:30+08:00",
+    "zhCommitHead": "b3fcf161bf",
+    "totalZh": 1552,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1550,
+        "total_zh": 1552,
         "fresh": 1046,
         "stale": 265,
         "metadata_stale": 30,
-        "missing": 209,
-        "orphan": 0
-      },
-      "ja": {
-        "total_zh": 1550,
-        "fresh": 1045,
-        "stale": 266,
-        "metadata_stale": 38,
-        "missing": 201,
-        "orphan": 0
-      },
-      "ko": {
-        "total_zh": 1550,
-        "fresh": 1042,
-        "stale": 271,
-        "metadata_stale": 33,
-        "missing": 204,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1550,
-        "fresh": 1031,
-        "stale": 283,
-        "metadata_stale": 29,
-        "missing": 207,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1550,
-        "fresh": 1020,
-        "stale": 288,
-        "metadata_stale": 31,
         "missing": 211,
         "orphan": 0
       },
+      "ja": {
+        "total_zh": 1552,
+        "fresh": 1045,
+        "stale": 266,
+        "metadata_stale": 38,
+        "missing": 203,
+        "orphan": 0
+      },
+      "ko": {
+        "total_zh": 1552,
+        "fresh": 1042,
+        "stale": 271,
+        "metadata_stale": 33,
+        "missing": 206,
+        "orphan": 0
+      },
+      "es": {
+        "total_zh": 1552,
+        "fresh": 1031,
+        "stale": 283,
+        "metadata_stale": 29,
+        "missing": 209,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1552,
+        "fresh": 1020,
+        "stale": 288,
+        "metadata_stale": 31,
+        "missing": 213,
+        "orphan": 0
+      },
       "vi": {
-        "total_zh": 1550,
+        "total_zh": 1552,
         "fresh": 1039,
         "stale": 275,
         "metadata_stale": 27,
-        "missing": 209,
+        "missing": 211,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1550,
+        "total_zh": 1552,
         "fresh": 1032,
         "stale": 276,
         "metadata_stale": 38,
-        "missing": 204,
+        "missing": 206,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1550,
+        "total_zh": 1552,
         "fresh": 1050,
         "stale": 267,
         "metadata_stale": 28,
-        "missing": 205,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1550,
-        "fresh": 1011,
-        "stale": 297,
-        "metadata_stale": 35,
         "missing": 207,
         "orphan": 0
       },
-      "ar": {
-        "total_zh": 1550,
-        "fresh": 1009,
-        "stale": 307,
-        "metadata_stale": 28,
-        "missing": 206,
-        "orphan": 0
-      },
-      "ru": {
-        "total_zh": 1550,
-        "fresh": 1029,
-        "stale": 288,
-        "metadata_stale": 27,
-        "missing": 206,
-        "orphan": 0
-      },
-      "de": {
-        "total_zh": 1550,
-        "fresh": 991,
-        "stale": 291,
-        "metadata_stale": 59,
+      "hi": {
+        "total_zh": 1552,
+        "fresh": 1011,
+        "stale": 297,
+        "metadata_stale": 35,
         "missing": 209,
         "orphan": 0
       },
+      "ar": {
+        "total_zh": 1552,
+        "fresh": 1009,
+        "stale": 307,
+        "metadata_stale": 28,
+        "missing": 208,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1552,
+        "fresh": 1029,
+        "stale": 288,
+        "metadata_stale": 27,
+        "missing": 208,
+        "orphan": 0
+      },
+      "de": {
+        "total_zh": 1552,
+        "fresh": 991,
+        "stale": 291,
+        "metadata_stale": 59,
+        "missing": 211,
+        "orphan": 0
+      },
       "th": {
-        "total_zh": 1550,
+        "total_zh": 1552,
         "fresh": 7,
         "stale": 3,
         "metadata_stale": 0,
-        "missing": 1540,
+        "missing": 1542,
         "orphan": 0
       }
     },
@@ -30376,8 +30376,8 @@
           "sourceContentHash": "sha256:e452ec147e7be5e1",
           "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
           "translatedAt": "2026-12-29T18:20:50+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b3fcf161",
+          "translationLastModified": "2026-12-30T09:58:55+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 15182,
@@ -49758,8 +49758,8 @@
           "sourceContentHash": "sha256:34387b9708349363",
           "sourceBodyHash": "sha256:9cbb289e9f050be7",
           "translatedAt": "2026-12-29T18:20:50+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b3fcf161",
+          "translationLastModified": "2026-12-30T09:58:55+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 19201,
@@ -76959,8 +76959,8 @@
           "sourceContentHash": "sha256:547ad9feeefb694d",
           "sourceBodyHash": "sha256:7db61cc2c6aad963",
           "translatedAt": "2026-12-30T01:33:54.680478+00:00",
-          "translationLastCommit": "a8750bc1",
-          "translationLastModified": "2026-12-06T02:59:38+08:00",
+          "translationLastCommit": "b3fcf161",
+          "translationLastModified": "2026-12-30T09:58:55+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 56499,
@@ -88536,6 +88536,55 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/波羅的海三國的民生韌性.md": {
+      "zh": {
+        "lastCommit": "9d8d62d6",
+        "lastModified": "2026-12-30T09:18:41+08:00",
+        "contentHash": "sha256:aea2caf54e0bbe70",
+        "bodyHash": "sha256:7b4b8576190de3f6"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"
@@ -103389,6 +103438,55 @@
           "hexEscape": 0,
           "status": "fresh",
           "reason": "same-commit"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/糧食配送與交通韌性.md": {
+      "zh": {
+        "lastCommit": "a6d449a3",
+        "lastModified": "2026-12-30T09:22:50+08:00",
+        "contentHash": "sha256:75f996fe8b162362",
+        "bodyHash": "sha256:018a65be525093dd"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"

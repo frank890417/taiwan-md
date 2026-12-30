@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T17:59:32.013775+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:34:55.993670+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Résumé en 30 secondes :** Doublethink Lab (DTL) est une organisation à but non lucratif fondée en septembre 2019 et basée à Taipei. ([KKTIX](https://dtl.kktix.cc/)) Ses recherches incluent l'indice _China Index_, des rapports d'observation lors des périodes électorales ainsi que des sondages d'opinion ; ces rapports comportent les hypothèses et les limites de recherche définies par DTL elle-même. ([Site officiel de DTL](https://doublethinklab.org/), [Rapport sur les élections de 2022](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [Déclaration préliminaire de 2024](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) Depuis 2025, des représentants élus du Kuomintang (KMT) et du New Party ont remis en question les sources de financement de DTL. DTL et l'American Institute in Taiwan (AIT) ont chacun apporté des réponses, et le bureau du procureur de Taipei ainsi que les tribunaux ont traité les plaintes et litiges associés. ([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [EBC News](https://news.ebc.net.tw/news/politics/583543), [United Daily News](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [CNA](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -198,14 +199,14 @@ Le même jour, EBC News a rapporté que Hou Han-ting, conseiller municipal du Ne
 
 ## Des autocollants tricolores à l'observation des élections de 2026
 
-En 2019, Wu Ming-hsuan a utilisé des autocollants rouges, orange et verts sur COCONET pour marquer l'influence de la Chine. [^1] La version 2024 du China Index utilise 99 indicateurs pour évaluer 101 pays, les indicateurs étant étayés par des faits fournis par des experts locaux de chaque pays. [^4][^5] En 2026, DTL mettra en œuvre le « Projet de plateforme d'observation de l'influence étrangère sur les élections de 2026 ». [^40]
+En 2019, Wu Ming-hsuan utilisait des autocollants rouges, orange et verts sur COCONET pour signaler l'influence de la Chine. [^1] La version 2024 du China Index utilise 99 indicateurs pour évaluer 101 pays, ces indicateurs étant étayés par des faits fournis par des experts locaux de chaque pays. [^4][^5] En 2026, DTL mettra en œuvre le « Projet de plateforme d'observation de l'influence étrangère sur les élections de 2026 ». [^40]
 
 **Lectures complémentaires** :
 
-- [Shen Po-yang](/fr/people/puma-shen) : Biographie du président fondateur de DTL, ainsi que les dates de publication des différentes éditions du China Index et le nombre de pays couverts.
-- [Guerre cognitive](/fr/society/cognitive-warfare-against-taiwan) : Le contexte global auquel Taïwan est confronté en matière de guerre cognitive et la répartition des tâches entre les organisations de vérification civiles.
-- [TikTok](/fr/society/tiktok-in-taiwan) : Analyse approfondie des utilisateurs de TikTok issue de l'enquête 2025 de DTL.
-- [Je suis un habitant de OO](/fr/society/i-am-from) : Les méthodes utilisées par les pages de fans étrangères pour usurper une identité locale.
+- [Shen Po-yang](/fr/people/puma-shen) : La vie du président fondateur de DTL, ainsi que le calendrier de publication des différentes éditions du China Index et le nombre de pays couverts.
+- [Guerre cognitive](/fr/society/cognitive-warfare-against-taiwan) : Le contexte global auquel Taïwan est confrontée en matière de guerre cognitive et la répartition des tâches entre les organisations civiles de vérification des faits.
+- [TikTok](/fr/society/tiktok-in-taiwan) : Une analyse approfondie des utilisateurs de TikTok issue de l'enquête 2025 de DTL.
+- [Je suis un habitant de OO](/fr/society/i-am-from) : Comment des pages Facebook se faisant passer pour des habitants locaux parviennent à présenter des contenus dont les sources et les flux financiers sont obscurs sous un ton de compatriote.
 
 ## Références
 
