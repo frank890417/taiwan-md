@@ -2,6 +2,10 @@
 title: 'Cultura de Anime e Mangá em Taiwan'
 description: 'Em outubro de 1979, a TTV transmitiu pela primeira vez a versão dublada em mandarim de "Mazinger Z", tornando os animes japoneses o pano de fundo do crescimento de várias gerações; "Slam Dunk" e "Sailor Moon" são memórias compartilhadas após o horário escolar. Em 1999, um grupo de entusiastas organizou o Kaidaku Anime Festival na Universidade Nacional Taiwan, que já ultrapassou 40 edições, atraindo mais de cem mil pessoas por evento. O termo "otaku" deixou de ser pejorativo para se tornar uma identidade cultural neutra ou até positiva, enquanto as doujinshis servem como um palco de prática de baixo risco: muitos membros das equipes criativas de "Detention" e "Devotion" têm histórico em criações doujin. A cultura otaku, aparentemente não convencional, acabou por cultivar a próxima geração de talentos para a indústria criativa.'
 date: 2026-03-20
+image: '/article-images/culture/fancy-frontier-8-ntu-sports-center-2006.webp'
+imageCredit: 'Littleb / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Fancy_Frontier_8_at_NTU_Sports_Center_main_court.jpg'
 category: 'Culture'
 tags:
   [
@@ -22,10 +26,11 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 9
 translatedFrom: 'Culture/台灣動漫文化.md'
-sourceCommitSha: '3b1a0da451'
-sourceContentHash: 'sha256:4f2929a499d24ac8'
-sourceBodyHash: 'sha256:87f8032127a53d42'
-translatedAt: '2026-12-09T02:04:43.173842+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:e89cc87ba212d827'
+sourceBodyHash: 'sha256:c7d5b512d0cbf8f2'
+translatedAt: '2026-12-30T07:29:23.477669+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Cultura de anime e mangá em Taiwan
@@ -42,11 +47,14 @@ Vale mencionar a cultura de dublagem de animação em Taiwan. Dubladores taiwane
 
 ## Fancy Frontier FF: o maior encontro de anime e mangá de Taiwan
 
-Em 1999, um grupo de fãs de anime e mangá organizou na NTU a primeira edição do "Fancy Frontier" (FF), o ponto de partida da mais importante feira de dōjin de Taiwan. De 1999 até hoje, o FF já realizou mais de 40 edições, alternando anualmente entre o Ginásio Poliesportivo da NTU, o World Trade Center e outros locais, atraindo mais de cem mil visitantes por edição.[^1]
+Em 1999, um grupo de entusiastas de anime e mangá realizou a primeira edição da "Fancy Frontier" (FF) na Universidade Nacional de Taiwan (NTU), marcando o nascimento da exposição de _doujin_ mais importante de Taiwan. De 1999 até hoje, a FF já realizou mais de 40 edições, ocorrendo alternadamente em locais como o Ginásio Esportivo da NTU e o Taipei World Trade Center, atraindo centenas de milhares de visitantes em cada evento. [^1]
 
-O que diferencia o FF de uma feira puramente comercial é sua natureza "dōjin": metade dos estandes são de criadores amadores vendendo suas próprias obras derivadas ou originais impressas (dōjinshi, produtos dōjin), a outra metade são fabricantes comerciais vendendo mercadorias. Para os criadores, o FF é um campo de treino — aqui você pode colocar à venda o que desenhou, ver diretamente se os leitores gostam, se estão dispostos a pagar.
+![Vista aérea do local do Fancy Frontier, com fileiras de mesas de estandes repletas de pessoas](/article-images/culture/fancy-frontier-16-third-floor-2010.webp)
+_24 de julho de 2010, no terceiro andar do Ginásio Esportivo da NTU durante a 16ª edição da Fancy Frontier. Photo: [othree / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Fancy%5FFrontier%5F16%5F3F%5F%E6%9C%83%E5%A0%B4%5F(4823334911).jpg>), CC BY 2.0_
 
-Além do FF, Taiwan tem outra feira de dōjin importante, a "Comic World Taiwan" (CWT). As duas feiras somadas às várias feiras locais de dōjin totalizam mais de 20 eventos por ano em toda a ilha. Essa alta densidade de atividades dōjin, na Ásia, só fica atrás do próprio Japão.
+O que diferencia a FF de uma exposição puramente comercial é a sua natureza "_doujin_": metade dos estandes é composta por criadores amadores vendendo suas próprias obras de criação secundária ou originais (revistas _doujinshi_, produtos _doujin_), enquanto a outra metade é dedicada à venda de produtos de empresas comerciais. Para os criadores, a FF funciona como um campo de treinamento — é o lugar onde você pode colocar suas ilustrações à venda e ver diretamente se os leitores gostam delas ou se estão dispostos a pagar por elas.
+
+Além da FF, Taiwan possui outra importante exposição de _doujin_, a "Comic World Taiwan" (CWT). Somando essas duas grandes feiras com diversas exposições locais, ocorrem mais de 20 eventos de _doujin_ em todo o país todos os anos. Essa alta densidade de atividades _doujin_ é superada em toda a Ásia apenas pelo próprio Japão.
 
 ## Cosplay: transformação e experimentação de identidade
 
@@ -99,11 +107,12 @@ Isso corre em dois eixos diferentes do desenvolvimento dos [quadrinhos de Taiwan
 
 Juntos, os dois eixos compõem a imagem completa do ecossistema de anime e mangá de Taiwan.
 
-## Leitura complementar
+## Leitura Complementar
 
-- [Quadrinhos de Taiwan](/pt/art/taiwanese-comics-and-illustration) — Lado da criação de quadrinhos: genealogia completa de Zheng Wen, Cai Zhizhong, Liu Xingqin, Ao Youxiang, coletivo criativo CCC
-- [História da migração das comunidades de rede de Taiwan](/pt/technology/taiwan-online-community-migration) — Eixo de migração dos fãs de anime no BBS, Wretch, Facebook, Discord
-- [Threads em Taiwan](/pt/technology/threads-in-taiwan) — Padrão de agregação da comunidade bidimensional na nova plataforma
+- [Mangás de Taiwan](/pt/art/taiwanese-comics-and-illustration) — O lado da criação: a linhagem completa de Cheng Wen, Tsai Chih-chung, Liu Hsing-chin, Ao You-hsiang e as coleções criativas CCC.
+- [Magical Ama](/art/魔法阿媽) — Filme de animação original de 1998; as fitas VHS e as reprises na TV tornaram-no uma memória de desenho animado compartilhada por muitas crianças em Taiwan.
+- [História da Migração das Comunidades Online em Taiwan](/pt/technology/taiwan-online-community-migration) — O eixo de migração dos fãs de anime e mangá entre BBS, Wavenet, Facebook e Discord.
+- [Threads em Taiwan](/pt/technology/threads-in-taiwan) — Os padrões de concentração da comunidade otaku na nova plataforma.
 
 ## Referências
 
