@@ -21,8 +21,8 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/排灣族琉璃珠.md'
-sourceCommitSha: 'a90805a83'
-sourceContentHash: 'sha256:09bb72854ee365a4'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:412b30cc6f2d2ee3'
 sourceBodyHash: 'sha256:6759735a132d6ff9'
 translatedAt: '2026-09-11T13:02:06+08:00'
 ---

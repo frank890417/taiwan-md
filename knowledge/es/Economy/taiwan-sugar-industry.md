@@ -25,8 +25,8 @@ rationale:
   where_it_hedges: '日治與戰後糖業統計常依公司、年度與產量口徑不同，正文保留來源差異，不把單一公司敘述當成全時期唯一答案。'
   whos_pushing_back: '糖業帶來工業化與交通，也伴隨殖民資本、契作控制與勞動階序。文化保存若只留下甜味，便會漏掉生產者的工時、土地與生活。'
 translatedFrom: 'Economy/台灣糖業.md'
-sourceCommitSha: '92ecf85ea'
-sourceContentHash: 'sha256:df3537706e58c616'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:16c719456021860f'
 sourceBodyHash: 'sha256:8b037e5204101e2f'
 translatedAt: '2026-09-11T09:49:58+08:00'
 ---

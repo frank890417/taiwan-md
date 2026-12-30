@@ -23,8 +23,8 @@ difficulty: 'beginner'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'History/台灣糖業鐵路.md'
-sourceCommitSha: '9f64c386b'
-sourceContentHash: 'sha256:e6b87ed9f332b973'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:08b160265491fdd0'
 sourceBodyHash: 'sha256:618dd92cacb51567'
 translatedAt: '2026-09-14T14:50:08+08:00'
 ---
