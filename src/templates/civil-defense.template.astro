@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import css from '../styles/civil-defense.css?raw';
 import { getLangFromUrl } from '../i18n/utils';
+import HelpCard from '../components/HelpCard.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const en = lang === 'en';
@@ -14,6 +15,7 @@ const chapters = [
   ['alert', t('防空警報', 'Air raid')],
   ['map', t('避難地圖', 'Shelters')],
   ['aid', t('緊急救護', 'First aid')],
+  ['help', t('求助電話', 'Helplines')],
   ['radio', t('停電斷網', 'Blackouts')],
   ['family', t('家人聯繫', 'Family')],
   ['pack', t('平時準備', 'Supplies')],
@@ -274,6 +276,17 @@ const links = [
               )
             } ↗</a
           >
+        </section>
+        <section id="help">
+          <h2>
+            {
+              t(
+                '不會說中文，要打哪支電話？',
+                'Who to call if you do not speak Chinese',
+              )
+            }
+          </h2>
+          <HelpCard lang={lang} id="cd-help" heading={false} />
         </section>
         <section id="radio">
           <h2>
