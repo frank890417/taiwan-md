@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T03:59:44+08:00",
-    "zhCommitHead": "76a40d22b4",
+    "lastUpdated": "2026-12-31T04:06:28+08:00",
+    "zhCommitHead": "a0938bad25",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -45,10 +45,10 @@
       },
       "es": {
         "total_zh": 1562,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 282,
         "metadata_stale": 30,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "fr": {
@@ -31013,8 +31013,8 @@
           "sourceContentHash": "sha256:30460e475513eb73",
           "sourceBodyHash": "sha256:4744ccba919f17de",
           "translatedAt": "2026-12-30T19:44:34.048935+00:00",
-          "translationLastCommit": "99d02966",
-          "translationLastModified": "2026-12-29T13:34:52+08:00",
+          "translationLastCommit": "a0938bad",
+          "translationLastModified": "2026-12-31T03:59:44+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 28386,
@@ -76219,8 +76219,8 @@
           "sourceContentHash": "sha256:23f0857124ec46cb",
           "sourceBodyHash": "sha256:72b984e45939e00e",
           "translatedAt": "2026-12-30T19:26:23+08:00",
-          "translationLastCommit": "41a7fd98",
-          "translationLastModified": "2026-12-12T14:49:27+08:00",
+          "translationLastCommit": "a0938bad",
+          "translationLastModified": "2026-12-31T03:59:44+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 31487,
@@ -88926,7 +88926,21 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/baltic-states-civil-resilience.md",
+          "translatedFrom": "Society/波羅的海三國的民生韌性.md",
+          "sourceCommitSha": "d7313d34aa",
+          "sourceContentHash": "sha256:8fd7d1e4c6adf521",
+          "sourceBodyHash": "sha256:e53bd9e77fe87a6f",
+          "translatedAt": "2026-12-30T19:26:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 47893,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
