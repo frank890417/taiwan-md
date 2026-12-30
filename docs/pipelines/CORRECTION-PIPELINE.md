@@ -233,6 +233,7 @@ upstream_canonical:
 
 ## Stage 5：LOG（記錄）
 
+- 外界指出的文章錯誤修完 → 在 `src/data/corrections.json` 的 `entries` 最前面加一筆（公開 [/corrections](https://taiwan.md/corrections/) 頁的唯一資料源；欄位與署名規則見該檔 `_about`）。這一步沒做，公開更正頁就停在舊的那一天。
 - 孢子勘誤 → spore blueprint §Ship log 加「🔴 D+N 勘誤」條（posted spore body 不可改，記錄差異）。
 - session memory 記勘誤事件 + **teach（抽可複用教訓）**：這類錯下次怎麼防。
 - pattern 級教訓 → LESSONS-INBOX（vc 累積）；達閾值 distill 到 REFLEXES/MANIFESTO。
