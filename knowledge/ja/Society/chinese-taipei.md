@@ -19,7 +19,7 @@ lastVerified: 2026-06-04
 lastHumanReview: false
 researchReport: 'reports/research/2026-06/中華台北.md'
 image: '/article-images/society/under-protest-rome-1960.webp'
-imageCredit: '1960 年羅馬奧運開幕，福爾摩沙（台灣）代表團持「UNDER PROTEST」抗議牌進場。攝影 Harry Pot，荷蘭國家檔案館，CC0'
+imageCredit: '1960 年羅馬奧運開幕，福爾摩沙（台灣）代表團持「UNDER PROTEST」抗議牌進場。攝影 Harry Pot，荷蘭國家檔案館'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Olympische_Spelen_te_Rome_Opening_Formosa_liep_onder_protest,_Bestanddeelnr_911-5406.jpg'
 viewpoint_formed: true
 rationale:
@@ -42,8 +42,9 @@ sporeLinks:
     url: 'https://x.com/taiwandotmd/status/2062529681283522655'
 curation: 'incubating'
 curationReason: 'unverified'
+imageLicense: 'CC0 1.0'
 translatedFrom: 'Society/中華台北.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eae6856c'
 sourceContentHash: 'sha256:177fea3750c80f10'
 sourceBodyHash: 'sha256:dab437d622fd59b0'
 translatedAt: '2026-10-10T19:08:30.314655+00:00'
