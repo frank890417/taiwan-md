@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T07:13:06+08:00",
-    "zhCommitHead": "83925c8a2e",
+    "lastUpdated": "2026-12-31T07:20:32+08:00",
+    "zhCommitHead": "f79b1dc48e",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1562,
-        "fresh": 997,
-        "stale": 291,
+        "fresh": 998,
+        "stale": 290,
         "metadata_stale": 60,
         "missing": 214,
         "orphan": 0
@@ -81824,19 +81824,19 @@
         "de": {
           "path": "de/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:56+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-30T19:27:04+08:00",
           "translationLastCommit": "c6d7615e",
           "translationLastModified": "2026-10-21T01:12:33+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 12353,
+          "footnoteDefs": 25,
+          "bytes": 46330,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -100498,8 +100498,8 @@
           "sourceContentHash": "sha256:193baf00deb45d7b",
           "sourceBodyHash": "sha256:a2f1c0d5acc83d39",
           "translatedAt": "2026-12-30T19:26:31+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f79b1dc4",
+          "translationLastModified": "2026-12-31T07:13:07+08:00",
           "inferred": false,
           "footnoteDefs": 26,
           "bytes": 46180,
