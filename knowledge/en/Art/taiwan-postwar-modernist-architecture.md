@@ -151,7 +151,7 @@ Built to house 400,000 volumes and seat 750 readers in open stacks, the library 
 
 Coverage in the _China Times_ credited the building with pioneering Taiwan's very first open-stack library.[^38] Tunghai University's institutional history offers a competing account, noting that when Tunghai opened in 1955—with its temporary library still housed inside a men's dormitory—students were already permitted to walk freely into the stacks to browse and retrieve books.[^15] As the _China Times_ framed the distinction, however, it was the 1985 completion of Chung Yuan's purpose-built library that first transformed Taiwanese libraries from traditional closed book-depositories into modern open-stack reading environments, prompting institutions island-wide to visit and emulate its model.[^38]
 
-In late 2019, Wang became the first woman ever to win the National Award for Arts in the architecture category.[^35] In her acceptance speech, she recalled thinking as a student that architecture was simply an engaging and practical art form; "only after many years in practice," she said, "did I gradually come to appreciate the social responsibility that an architect ought to bear."[^34] Her life is chronicled in greater detail in a dedicated profile on Wang Chiu-hwa (English translation forthcoming).
+In late 2019, Wang became the first woman ever to win the National Award for Arts in the architecture category.[^35] In her acceptance speech, she recalled thinking as a student that architecture was simply an engaging and practical art form; "only after many years in practice," she said, "did I gradually come to appreciate the social responsibility that an architect ought to bear."[^34] Her life is chronicled in greater detail in a dedicated profile on Wang Chiu-hwa (王秋華).
 
 ## A 1967 Awards Roster Placed Both Sides Side by Side
 
@@ -179,7 +179,7 @@ Whether the building was even still standing, he did not know. "Forty years have
 
 - [Taiwanese Architecture](/en/art/taiwanese-architecture): From government halls of the Japanese colonial period (1895–1945) to corrugated sheet-metal roofs—and who stepped in to alter the blueprints after the architects finished drawing
 - [Wang Da-hong](/en/people/wang-da-hong-architect): The architect of the National Sun Yat-sen Memorial Hall and the house Taiwan rebuilt for him
-- Wang Chiu-hwa: The architect who worked thirty years in New York before returning to Taiwan to reimagine the modern library (English article forthcoming)
+- Wang Chiu-hwa (王秋華): The architect who worked thirty years in New York before returning to Taiwan to reimagine the modern library
 - [The Grand Hotel](/en/history/grand-hotel-taipei): How Yang Cho-cheng's fourteen-story palace tower became Taiwan's ceremonial state facade
 - [Taichung City](/en/geography/taichung-city): Both sides of the debate over who designed Tunghai University's Luce Memorial Chapel
 

@@ -1,6 +1,8 @@
 id: 媽生
 category: daily
+subcategory: 美妝
 fork_type: E
+auto_convert: false
 display:
   taiwan: 天生好膚質 / 好膚質
   china: 媽生（媽生好皮、媽生皮、媽生感）
@@ -26,4 +28,4 @@ sources:
   - https://woman.tvbs.com.tw/beauty/45369（台灣媒體明寫小紅書彩妝師示範媽生好皮）
   - https://opinion.cw.com.tw/blog/profile/52/article/15292（天下投書：媽生好皮是小紅書台詞進台灣美妝）
 added: 2026-03-30
-updated: '2026-12-29'
+updated: '2026-12-30'

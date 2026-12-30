@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T17:40:05.737800+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:33:24.103917+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30秒概覽：** 台湾民主実験室（Doublethink Lab、略称 DTL）は、2019年9月に設立された台北にオフィスを置く社団法人である。（[KKTIX](https://dtl.kktix.cc/)）その研究には「China Index」指数、選挙期間の観測報告および世論調査が含まれており、報告内にはDTL自身が明記した仮説と研究の限界が記載されている。（[DTL公式サイト](https://doublethinklab.org/)、[2022年選挙報告](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1)、[2024年暫定声明](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)）2025年以降、国民党および新党の民意代表がDTLの資金源に疑問を呈しており、DTLと米国在台協会（AIT）はそれぞれ回答を行っている。また、台北地方検察署（北検）および裁判所も関連する告発や訴訟を取り扱っている。（[NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html)、[東森新聞](https://news.ebc.net.tw/news/politics/583543)、[聯合報](https://udn.com/news/story/6656/9916760)、[FTNN](https://www.ftnn.com.tw/news/521486)、[中央社](https://www.cna.com.tw/news/asoc/202607090297.aspx)）
@@ -198,14 +199,14 @@ FTNNはさらに、台北地検による終結のその他の理由について�
 
 ## 3色のステッカーから2026年の選挙観測へ
 
-2019年、吳銘軒（ご・めいけん／ウー・ミンシュエン）はCOCONETにおいて、赤、オレンジ、緑の3色のステッカーを用いて中国の影響力を可視化した。[^1] 2024年版のChina Indexでは、99の指標を用いて101カ国のスコアを算出しており、各指標は各国の現地専門家による事実の裏付けに基づいている。[^4][^5] そして2026年、DTLは「2026年 外部影響選挙観測プラットフォーム計画」を実行する。[^40]
+2019年、吳銘軒（ウ・メイシュエン／ウー・ミンシュエン）はCOCONETにおいて、赤、オレンジ、緑の3色のステッカーを用いて中国の影響力を可視化した。[^1] 2024年版のChina Indexでは、99の指標を用いて101カ国のスコアリングを行っており、各指標は各国の現地専門家による事実の裏付けに基づいている。[^4][^5] そして2026年には、DTLは「2026年 外部影響選挙観測プラットフォーム計画」を実行する予定である。[^40]
 
 **延伸閱讀**：
 
-- [沈伯洋（しん・ひゃくよう／シェン・ボーヤン）](/ja/people/puma-shen)：DTL創設理事長の経歴、およびChina Index各版の発表時期と対象国数について
-- [認知戦](/ja/society/cognitive-warfare-against-taiwan)：台湾が直面している認知戦の全体的な文脈と、民間ファクトチェック組織の役割分担
+- [沈伯洋（シェン・ボーヤン／シェン・ボヤン）](/ja/people/puma-shen)：DTL創設理事長の経歴、およびChina Index各版の発行時期と対象国数について
+- [認知作戦](/ja/society/cognitive-warfare-against-taiwan)：台湾が直面している認知作戦の全体的な文脈と、民間ファクトチェック組織の役割分担
 - [TikTok](/ja/society/tiktok-in-taiwan)：DTLによる2025年の調査に基づく、TikTokユーザーに関するさらなる分析
-- [私は〇〇人](/ja/society/i-am-from)：海外のファンページが現地住民を装う手法について
+- [我是OO人](/ja/society/i-am-from)：自称「地元住民」を掲げるFacebookページが、出所や資金流が不明なコンテンツをどのようにして地元の人の口調でパッケージ化しているか
 
 ## 參考資料
 

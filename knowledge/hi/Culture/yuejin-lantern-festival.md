@@ -12,7 +12,7 @@ tags:
     'मून म्यूजियम',
     'यनशुई फेंगपाओ',
   ]
-subcategory: '文化產業'
+subcategory: '節慶與禮俗'
 author: '林思翰'
 featured: false
 lastVerified: 2026-12-28
@@ -24,7 +24,7 @@ imageCredit: 'Mk2010 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Yuejin_Lantern_Festival,_Yanshui,_Tainan_(Taiwan).jpg'
 translatedFrom: 'Culture/月津港燈節鹽水小鎮的夜間美術館.md'
-sourceCommitSha: '160fabca43'
+sourceCommitSha: '99d02966'
 sourceContentHash: 'sha256:b9c45774948fb8fd'
 sourceBodyHash: 'sha256:f3ea4fcafff26de7'
 translatedAt: '2026-12-29T16:29:19.124148+00:00'

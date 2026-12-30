@@ -418,6 +418,13 @@ const links = [
             {t('資料核對', 'Checked')} 2026-12-28
           </p>
           {links.map(([url, label]) => <a href={url}>{label} ↗</a>)}
+          {
+            !en && (
+              <a href="/resilience/" data-cd-online>
+                想知道這些準備做到哪裡、還缺什麼：國防韌性專題 →
+              </a>
+            )
+          }
         </section>
         <a href="#guide">↑ {t('回到防空指引', 'Back to air raid guidance')}</a>
       </div>
@@ -430,6 +437,8 @@ const links = [
     if (guide && save && print) {
       const copy = guide.cloneNode(true) as HTMLElement;
       copy.querySelector('.cd-controls')?.remove();
+      // 站內連結在存下來的離線檔裡打不開，離線版不放。
+      copy.querySelectorAll('[data-cd-online]').forEach((el) => el.remove());
       const css = document.getElementById('cd-style')?.textContent;
       const html = `<!doctype html><html lang="${document.documentElement.lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taiwan.md · ${guide.querySelector('h1')?.textContent}</title><style>${css}</style><body>${copy.outerHTML}</body></html>`;
       save.href = URL.createObjectURL(

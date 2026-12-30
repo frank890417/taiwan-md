@@ -11,7 +11,7 @@ tags:
     'Grupo de Dança Lanyang',
     'Festivais e Eventos',
   ]
-subcategory: '節慶活動'
+subcategory: '節慶與禮俗'
 author: '林思翰'
 featured: false
 lastVerified: 2026-12-28
@@ -23,7 +23,7 @@ imageCredit: 'Bob Tan / Wikimedia Commons'
 imageLicense: 'CC BY 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Dongshan_River.jpg'
 translatedFrom: 'Culture/宜蘭國際童玩藝術節冬山河的夏天.md'
-sourceCommitSha: '160fabca43'
+sourceCommitSha: '99d02966'
 sourceContentHash: 'sha256:2e9689eb7f1d9224'
 sourceBodyHash: 'sha256:2f93121cad145421'
 translatedAt: '2026-12-29T14:09:40.875030+00:00'

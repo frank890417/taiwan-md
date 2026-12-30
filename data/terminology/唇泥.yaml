@@ -1,6 +1,8 @@
 id: 唇泥
 category: daily
+subcategory: 美妝
 fork_type: C
+auto_convert: false
 display:
   taiwan: 霧面唇釉 / 慕斯唇彩（近似，非等同）
   china: 唇泥
@@ -15,7 +17,7 @@ usage:
   example: 想要霧面妝感，可以選慕斯質地的唇彩。
   note: 標爭議。唇泥是行銷造詞、不是法規品類，台灣品牌與通路已正式採用。對應欄是近似說法，不能寫等同。
   taiwan_formal: false
-  taiwan_casual: false
+  taiwan_casual: true
 status: shifting
 notes: |
   觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人列唇泥。
@@ -27,4 +29,4 @@ sources:
   - https://www.watsons.com.tw/heme-heme-空氣唇泥-01-lilac-haze-3.5g/p/BP_332744（台灣品牌已用空氣唇泥）
   - https://joelin.cc/p/9665（台灣分析：唇泥是行銷造詞，近霧面慕斯唇彩）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'

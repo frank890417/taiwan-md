@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T17:49:49.847464+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:33:54.680478+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30초 개요:** 타이완민주실험실(Doublethink Lab, 약칭 DTL)은 2019년 9월 설립되었으며, 사무실이 타이베이에 있는 사단법인이다.([KKTIX](https://dtl.kktix.cc/)) 그 연구에는 China Index 지수, 선거 기간의 관찰 보고서 및 여론조사가 포함되며, 보고서에는 DTL이 직접 명시한 가설과 연구 한계가 있다.([DTL 공식 웹사이트](https://doublethinklab.org/), [2022 선거 보고서](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [2024 초기 성명](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) 2025년부터 국민당과 신당의 민의대표들이 DTL의 자금 출처를 의심했으며, DTL과 미국재대만협회(AIT)가 각각 대응했고, 타이베이지방검찰청(북검)과 법원도 관련 고발과 소송을 처리했다.([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [동삼뉴스](https://news.ebc.net.tw/news/politics/583543), [연합보](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [중앙사](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -196,16 +197,16 @@ FTNN은 북검 종결의 기타 사유도 보도했다. 출자자가 각국 정�
 
 같은 날, 동삼신문(ETtoday) 보도에 따르면, 신당 시의원 허우한팅(侯漢廷)이 DTL의 미국 측 보조금을 문제 삼으며, 관련 보조금 다수가 '19.040 공공외교 계획'(19.040은 미국 연방 보조금 계획 번호)에 속한다고 주장했다. 그는 이류 계획을 '대외 국민에게 정보 제공 및 영향력 행사'와 연결 지으며, DTL의 업무가 순수 학술 연구인지 의문을 제기했다. AIT 대변인의 답변은, 미국이 장기간 세계 각지 시민사회와 독립 언론을 지원하며, 연간 소액 보조금 계획을 통해 타이완 시민단체를 지원하는데, 보조금 주제는 교육 교류·자연재해 방비·외국 악성 영향력에 대한 회복력 강화 등 분야를 포괄한다고 했다.[^48] 12월 3일, 연합보 보도에 따르면, AIT는 신청 및 보조금 정보가 공개·투명하다고 밝혔다. 허우한팅(侯漢廷)은 6월에 끝난 것은 OSF 자금뿐이며, 미국 국무부의 지원은 계속되고 있다며, 역외 자금에 일관된 기준을 적용할 것을 요구했다.[^49]
 
-## 세 가지 색 포스트잇에서 2026년 선거 관측까지
+## 세 가지 색상 스티커에서 2026년 선거 관측까지
 
-2019년, 우밍쉬안(吳銘軒)은 COCONET에서 빨강, 주황, 초록 세 가지 색 포스트잇으로 중국의 영향력을 표시했다.[^1] 2024년판 China Index는 99개 지표로 101개국을 채점했으며, 지표는 각국의 현지 전문가가 사실 증빙을 제공했다.[^4][^5] 2026년, DTL은 '2026 역외 영향 선거 관측 플랫폼 계획'을 수행한다.[^40]
+2019년, 우밍쉬안(吳銘軒)은 COCONET에서 빨강, 주황, 초록의 세 가지 색상 스티커를 사용하여 중국의 영향력을 표시했다.[^1] 2024년판 China Index는 99개 지표를 통해 101개 국가의 점수를 산출하며, 각 지표는 해당 국가의 현지 전문가가 제공한 사실 근거를 바탕으로 한다.[^4][^5] 2026년, DTL은 「2026 역외 영향 선거 관측 플랫폼 계획」을 실행한다.[^40]
 
-**더 읽어보기**:
+**연관 읽기**:
 
-- [선보양](/ko/people/puma-shen)：DTL 창립 이사장의 이력, 및 China Index 각 판의 발행 시점과 대상 국가 수
-- [인지전](/ko/society/cognitive-warfare-against-taiwan)：타이완이 직면한 인지전의 전체 맥락, 및 민간 팩트체크 조직의 분업
-- [TikTok](/ko/society/tiktok-in-taiwan)：DTL 2025년 조사에서 TikTok 사용자에 대한 추가 분석
-- [나는 OO인](/ko/society/i-am-from)：역외 팬페이지가 현지 신분을 사칭하는 수법
+- [선보양(沈伯洋)](/ko/people/puma-shen): DTL 창립 이사장의 생애, 그리고 China Index 각 버전의 발표 시점과 포함 국가 수
+- [인지전(認知作戰)](/ko/society/cognitive-warfare-against-taiwan): 타이완이 직면한 인지전의 전체적 맥락과 민간 팩트체크 조직의 역할 분담
+- [TikTok](/ko/society/tiktok-in-taiwan): DTL 2025년 조사에 따른 TikTok 사용자에 대한 심층 분석
+- [나는 OO 사람이다](/ko/society/i-am-from): 현지인이라고 자처하는 페이스북 페이지가 출처와 자금 흐름이 불분명한 콘텐츠를 어떻게 이웃의 말투로 포장하는지에 대하여
 
 ## 참고 자료
 

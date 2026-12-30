@@ -12,7 +12,7 @@ tags:
     'промышленный кластер',
     'скрытые чемпионы',
   ]
-subcategory: '傳統產業'
+subcategory: '經濟發展'
 author: '林思翰'
 featured: false
 lastVerified: 2026-12-28
@@ -24,7 +24,7 @@ imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:M%C3%B6bius_Strip,_Taichung_Industrial_Park_20220219.jpg'
 translatedFrom: 'Economy/工具機聚落大肚山精密機械王國.md'
-sourceCommitSha: '160fabca43'
+sourceCommitSha: '99d02966'
 sourceContentHash: 'sha256:47e02ec7da68b3aa'
 sourceBodyHash: 'sha256:66a6bf3ce4f65b35'
 translatedAt: '2026-12-29T06:04:58.483109+00:00'

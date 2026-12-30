@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T17:31:20.389626+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:32:50.302417+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:** Doublethink Lab (DTL) is a Taipei-based non-profit organization established in September 2019. ([KKTIX](https://dtl.kktix.cc/)) Its research includes the China Index, observation reports during election periods, and public opinion polls; these reports contain hypotheses and research limitations identified by DTL itself. ([DTL Official Website](https://doublethinklab.org/), [2022 Election Report](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [2024 Preliminary Statement](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) Since 2025, representatives from the Kuomintang (KMT) and the New Party have questioned DTL's funding sources. DTL and the American Institute in Taiwan (AIT) have both issued responses, and the Taipei District Prosecutors Office and courts have handled related complaints and litigation. ([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [EBC News](https://news.ebc.net.tw/news/politics/583543), [United Daily News](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [CNA](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -198,14 +199,14 @@ On the same day, EBC News reported that New Party City Councilor Hou Han-ting qu
 
 ## From Three-Color Stickers to the 2026 Election Observation
 
-In 2019, Wu Ming-hsuan used red, orange, and green stickers on COCONET to mark China's influence. [^1] The 2024 version of the _China Index_ scores 101 countries using 99 indicators, with factual evidence for these indicators provided by local experts in each country. [^4][^5] In 2026, DTL will implement the "2026 Foreign Influence Election Observation Platform Project." [^40]
+In 2019, Wu Ming-hsuan used red, orange, and green stickers on COCONET to mark China's influence.[^1] The 2024 version of the _China Index_ scores 101 countries using 99 indicators, with factual evidence provided by local experts in each country.[^4][^5] In 2026, DTL will implement the "2026 Foreign Influence Election Observation Platform Project."[^40]
 
 **Further Reading**:
 
-- [Shen Po-yang](/en/people/puma-shen): The biography of DTL's founding chairperson, and the release timelines and country coverage for various versions of the _China Index_
-- [Cognitive warfare](/en/society/cognitive-warfare-against-taiwan): The overall context of Taiwan facing cognitive warfare and the division of labor among civil society fact-checking organizations
-- [TikTok](/en/society/tiktok-in-taiwan): Further analysis of TikTok users from DTL's 2025 study
-- [I am an OO person](/en/society/i-am-from): Methods used by overseas fan pages to impersonate local identities
+- [Shen Po-yang](/en/people/puma-shen): The biography of DTL's founding chairperson, and the release timelines and country coverage of various _China Index_ editions.
+- [Cognitive Warfare](/en/society/cognitive-warfare-against-taiwan): The overall context of Taiwan facing cognitive warfare and the division of labor among civil society fact-checking organizations.
+- [TikTok](/en/society/tiktok-in-taiwan): DTL's 2025 study providing further analysis of TikTok users.
+- [I am an OO person](/en/society/i-am-from): How Facebook pages claiming to be locals package content with unclear sources and funding into a "fellow townsman" tone.
 
 ## References
 

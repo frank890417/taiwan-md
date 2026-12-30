@@ -1,6 +1,7 @@
 id: 報銷
 category: daily
-fork_type: E
+fork_type: F
+auto_convert: false
 display:
   taiwan: 核銷 / 報帳（報銷本有報廢義）
   china: 報銷（費用請款）
@@ -26,4 +27,4 @@ sources:
   - https://pedia.cloud.edu.tw/Entry/Detail/?title=報銷&search=一來二去（教育部辭典：報銷兩義，含物品破損不堪使用）
   - https://www.threads.com/@npbear/post/Dg_S_brE3q9（台灣語感討論：報銷先想到丟東西，熟悉的是核銷）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'
