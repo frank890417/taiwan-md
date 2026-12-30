@@ -3,70 +3,120 @@
  * Perspectives — SSODT 多面向觀點
  * 紀實文學風格。不遊戲化、不數據導向。
  * 呈現同一個議題在不同讀者心中的不同形狀。
+ *
+ * 2026-12-30：每一條觀點可以自帶出處（sourceName／url／date）、身分（role）、
+ * 性質標籤（kind：事實查核／官方說法／研究資料／立場主張／當事人說法／讀者留言），
+ * 整組可以有 perspectivesMeta（title／intro／sourceName／url／date）。判斷全在
+ * src/utils/perspectives.mjs；舊格式（只有 author／text／dimension）畫面照舊。
+ * 寫法：docs/editorial/graph.md §多元觀點區塊。
  */
 import type { Lang } from '../config/languages';
+import { normalizePerspectives } from '../utils/perspectives.mjs';
 
 interface Perspective {
   author: string;
   text: string;
   dimension?: string;
+  kind?: string;
+  role?: string;
+  sourceName?: string;
+  /** 舊欄位：內部編輯紀錄，不顯示 */
+  source?: string;
+  url?: string;
+  date?: string | Date;
+}
+
+interface PerspectivesMeta {
+  title?: string;
+  intro?: string;
+  sourceName?: string;
+  url?: string;
+  date?: string | Date;
 }
 
 interface Props {
   perspectives: Perspective[];
+  meta?: PerspectivesMeta;
   lang?: Lang;
 }
 
-const { perspectives, lang = 'zh-TW' } = Astro.props;
+const { perspectives, meta, lang = 'zh-TW' } = Astro.props;
 
 if (!perspectives || perspectives.length === 0) return;
 
-const title =
-  lang === 'zh-TW'
-    ? '這篇文章在不同人心中的形狀'
-    : lang === 'ja'
-      ? 'この記事が読者の心に映った形'
-      : lang === 'ko'
-        ? '이 글이 독자 마음에 비친 모습'
-        : 'How this story landed differently';
-
-const footer =
-  lang === 'zh-TW'
-    ? '以上觀點來自社群讀者，呈現同一件事的不同面向。Taiwan.md 策展多元觀點，不裁判對錯。'
-    : 'Perspectives from community readers. Taiwan.md curates diverse viewpoints without judging right or wrong.';
-
-const source =
-  lang === 'zh-TW'
-    ? '觀點來源：Threads 留言，2026-04-13'
-    : 'Source: Threads comments, 2026-04-13';
+const view = normalizePerspectives(perspectives, meta, lang);
+if (view.items.length === 0) return;
+const legacy = view.mode === 'legacy';
+const linkClass =
+  'text-[#8a7e70] underline decoration-[#d4cec4] underline-offset-2 hover:text-[#4a3f35]';
 ---
 
-<section class="my-14">
+<section class="my-14" data-perspectives={view.mode}>
   {/* Section title — subtle, editorial */}
   <div class="mb-8 border-b border-[#d4cec4] pb-3">
     <h2
       class="m-0 font-['Georgia','Noto_Serif_TC',serif] text-[1.3rem] font-normal italic text-[#4a3f35] max-[768px]:text-[1.1rem]"
     >
-      {title}
+      {view.title}
     </h2>
+    {
+      view.intro && (
+        <p class="m-0 mt-3 font-['Georgia','Noto_Serif_TC',serif] text-[0.9rem] leading-relaxed text-[#6b5f52]">
+          {view.intro}
+        </p>
+      )
+    }
   </div>
 
   {/* Perspectives — each as a quiet block quote */}
   <div class="flex flex-col gap-6">
     {
-      perspectives.map((p) => (
+      view.items.map((p) => (
         <div class="border-s-2 border-[#c4b8a4] py-1 ps-5 max-[768px]:ps-4">
           <p class="m-0 whitespace-pre-line font-['Georgia','Noto_Serif_TC',serif] text-[0.95rem] leading-[1.85] text-[#3d3530]">
             {p.text}
           </p>
           <p class="m-0 mt-2 text-[0.8rem] text-[#9a8e80]">
-            — {p.author}
+            — {p.authorLine}
+            {!legacy && p.kindLabel && (
+              <span
+                data-perspective-kind={p.kind}
+                class:list={[
+                  'ms-2 rounded px-1.5 py-0.5 text-[0.7rem]',
+                  p.isRecord
+                    ? 'bg-[#e8e0d3] text-[#5a4e42]'
+                    : 'border border-dashed border-[#c9bfb0] text-[#8a7e70]',
+                ]}
+              >
+                {p.kindLabel}
+              </span>
+            )}
             {p.dimension && (
               <span class="ms-2 rounded border border-[#ddd5c8] px-1.5 py-0.5 text-[0.7rem] text-[#a09484]">
                 {p.dimension}
               </span>
             )}
           </p>
+          {p.sourceLine && (
+            <p
+              class="m-0 mt-1 text-[0.75rem] text-[#a09484]"
+              data-perspective-source
+            >
+              {p.sourceLine.map((seg) =>
+                seg.href ? (
+                  <a
+                    href={seg.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class={linkClass}
+                    set:text={seg.text}
+                  />
+                ) : (
+                  seg.text
+                ),
+              )}
+            </p>
+          )}
         </div>
       ))
     }
@@ -77,8 +127,34 @@ const source =
     <p
       class="m-0 font-['Georgia','Noto_Serif_TC',serif] text-[0.8rem] leading-relaxed text-[#8a7e70]"
     >
-      {footer}
+      {view.footer}
     </p>
-    <p class="m-0 mt-1 text-[0.75rem] text-[#a09484]">{source}</p>
+    {
+      view.groupSource &&
+        (view.groupSource.plain ? (
+          <p class="m-0 mt-1 text-[0.75rem] text-[#a09484]">
+            {view.groupSource.text}
+          </p>
+        ) : (
+          <p
+            class="m-0 mt-1 text-[0.75rem] text-[#a09484]"
+            data-perspective-group-source
+          >
+            {view.groupSource.line?.map((seg) =>
+              seg.href ? (
+                <a
+                  href={seg.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class={linkClass}
+                  set:text={seg.text}
+                />
+              ) : (
+                seg.text
+              ),
+            )}
+          </p>
+        ))
+    }
   </div>
 </section>
