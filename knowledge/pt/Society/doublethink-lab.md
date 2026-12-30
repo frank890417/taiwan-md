@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T18:20:02.392262+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:35:58.031693+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumo de 30 segundos:** O Doublethink Lab (DTL) é uma organização sem fins lucrativos fundada em setembro de 2019, com sede em Taipé. ([KKTIX](https://dtl.kktix.cc/)) Suas pesquisas incluem o índice China Index, relatórios de observação durante períodos eleitorais e pesquisas de opinião; os relatórios contêm hipóteses e limitações de pesquisa indicadas pelo próprio DTL. ([Website Oficial da Doublethink Lab](https://doublethinklab.org/), [2022 Taiwan Election Foreign Influence Observation Report](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [2024 Taiwan Elections: Foreign Influence Observation, Preliminary Statement](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) A partir de 2025, representantes do Kuomintang (KMT) e do New Party questionaram as fontes de financiamento do DTL. O DTL e o American Institute in Taiwan (AIT) responderam individualmente, e o Escritório Regional do Ministério Público de Taipé e os tribunais também trataram de denúncias e litígios relacionados. ([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [東森新聞](https://news.ebc.net.tw/news/politics/583543), [聯合報](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [CNA](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -198,14 +199,14 @@ No mesmo dia, a EBC News reportou que o vereador do Novo Partido, Hou Han-ting, 
 
 ## Dos adesivos coloridos à observação eleitoral de 2026
 
-Em 2019, Wu Ming-hsuan utilizou adesivos nas cores vermelho, laranja e verde no COCONET para marcar a influência da China. [^1] A versão de 2024 do China Index utiliza 99 indicadores para pontuar 101 países, com os indicadores fornecidos por especialistas locais de cada país para comprovação dos fatos. [^4][^5] Em 2026, o DTL executará o "Projeto de Plataforma de Observação da Influência Estrangeira nas Eleições de 2026". [^40]
+Em 2019, Wu Ming-hsuan utilizou adesivos nas cores vermelho, laranja e verde no COCONET para marcar a influência da China. [^1] A versão de 2024 do China Index utiliza 99 indicadores para pontuar 101 países, com os indicadores fornecidos por especialistas locais de cada país para comprovação dos fatos. [^4][^5] Em 2026, o DTL executará o "Projeto da Plataforma de Observação de Influência Estrangeira nas Eleições de 2026". [^40]
 
-**Leitura complementar**:
+**Leituras complementares**:
 
-- [Shen Po-yang](/pt/people/puma-shen): A trajetória do presidente fundador do DTL, bem como os períodos de lançamento de cada versão do China Index e o número de países abrangidos.
-- [Guerra Cognitiva](/pt/society/cognitive-warfare-against-taiwan): O contexto geral de Taiwan diante da guerra cognitiva e a divisão de tarefas entre as organizações civis de checagem de fatos.
-- [TikTok](/pt/society/tiktok-in-taiwan): Uma análise mais detalhada dos usuários do TikTok baseada na pesquisa do DTL de 2025.
-- [Eu sou de OO](/pt/society/i-am-from): Métodos utilizados por páginas de fãs estrangeiras para se passarem por residentes locais.
+- [Shen Po-yang](/pt/people/puma-shen): A trajetória do presidente fundador do DTL, bem como o cronograma de lançamento e o número de países abrangidos pelas diversas edições do China Index
+- [Guerra cognitiva](/pt/society/cognitive-warfare-against-taiwan): O contexto geral enfrentado por Taiwan na guerra cognitiva e a divisão de tarefas entre as organizações civis de checagem de fatos
+- [TikTok](/pt/society/tiktok-in-taiwan): Uma análise detalhada dos usuários do TikTok baseada na pesquisa do DTL de 2025
+- [Eu sou de OO](/pt/society/i-am-from): Como páginas de fãs que se autodenominam locais embalam conteúdos com fontes e fluxos financeiros obscuros sob o pretexto de serem "vozes da comunidade"
 
 ## Referências
 
