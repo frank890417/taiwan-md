@@ -1,20 +1,20 @@
 ---
-title: 'Beyblade: un plan promocional de un fabricante de juguetes que, tras veintisiete años, se convirtió en un deporte con más de seiscientas competiciones en toda Taiwán'
-description: 'A las 00:00 del 23 de mayo de 2026, ya se formaba una cola frente al centro comercial Honghui Plaza en Xinzhuang; no esperaban zapatillas de edición limitada, sino el campeonato nacional de Beyblade, donde los tres primeros se llevan lanzadores dorado, plateado y bronce. En 1999, la japonesa Takara lanzó el anime homónimo para vender peonzas; los niños que vieron el doblaje taiwanés hoy son los adultos que madrugan para hacer cola. Un juguete no deja de crecer, sino que crece hasta tener árbitros, puntuación y premios en metálico.'
+title: 'Beyblade: Una campaña promocional de juguetes que, tras veintisiete años, se ha convertido en un deporte con seiscientos torneos en Taiwán'
+description: 'El 23 de mayo de 2026, largas filas de personas esperan ante el centro comercial Hung Fuai en Xinzhuang; no es para comprar zapatillas, sino para un torneo nacional de Beyblade. Lo que empezó como una estrategia de marketing japonesa se ha transformado en un deporte competitivo con árbitros y premios.'
 date: 2026-08-19
 category: 'Lifestyle'
 tags:
   [
     'Beyblade',
     'juguetes',
-    'memoria infantil',
-    'deporte de competición',
+    'recuerdos de la infancia',
+    'deporte competitivo',
     'economía de la nostalgia',
   ]
 subcategory: '休閒與娛樂'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-08-19
+lastVerified: 2026-12-28
 lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
@@ -28,125 +28,135 @@ rationale:
   where_it_hedges: '「全台每年 600 場以上比賽」來自第三方賽事整合平台而非官方統計；Hasbro 財報數字以新聞稿口徑為準。'
   whos_pushing_back: '玩具業者會主張這仍是「玩具」而非運動；玩家社群對 GEAR SPORTS 官方化的接受度也有分歧。'
 translatedFrom: 'Lifestyle/戰鬥陀螺.md'
-sourceCommitSha: 'a63cd7340'
-sourceContentHash: 'sha256:91aa52253afb126e'
-sourceBodyHash: 'sha256:2c69a76b1198a9c8'
-translatedAt: '2026-11-03T19:41:31+08:00'
+sourceCommitSha: '1f1277bde6'
+sourceContentHash: 'sha256:86c109f85b4f07f3'
+sourceBodyHash: 'sha256:88f9305930424833'
+translatedAt: '2026-12-29T18:20:54+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-# Beyblade: un plan promocional de un fabricante de juguetes que, tras veintisiete años, se convirtió en un deporte con más de seiscientas competiciones en toda Taiwán
+# Beyblade: Una campaña promocional de juguetes que, tras veintisiete años, se ha convertido en un deporte con seiscientos torneos en Taiwán
 
-> **Resumen en 30 s:** Beyblade no es un juguete que «se deja de jugar al crecer». Tras el lanzamiento de la cuarta generación Beyblade X en 2023, el fabricante original reposicionó la línea como «GEAR SPORTS» (deporte de engranajes) y en 2025 celebró por primera vez un campeonato mundial que incluía la división de Taiwán. Hoy en Taiwán se disputan más de seiscientas competiciones al año, y las colas de adultos comprando peonzas de edición limitada salen en los telediarios. Esta es la historia de un deporte-juguete nacido en un anime de TV Tokyo, que ha atravesado cuatro sistemas de piezas, y un caso de estudio donde la economía de la nostalgia y la deportivización fermentan a la vez.
+> **Resumen en 30 segundos:** Beyblade no es un juguete de los que «dejas de usar cuando creces». Tras el lanzamiento de la cuarta generación, Beyblade X, en 2023, el fabricante reposicionó la marca como «GEAR SPORTS» (deportes de engranajes), organizando en 2025 el primer Campeonato Mundial con sedes en Taiwán. Actualmente, en Taiwán se celebran más de seiscientos torneos anuales, y las escenas de adultos haciendo cola para comprar modelos limitados aparecen en las noticias. Es la historia de un deporte nacido de una serie de animación en la televisión japonesa, que ha evolucionado a través de cuatro sistemas de piezas, siendo un caso donde la economía de la nostalgia y la profesionalización competitiva fermentan simultáneamente.
 
 ---
 
-## La escena de la cola a medianoche: fuera del mercado de zapatillas, entran las peonzas
+## Escenas de colas al amanecer: más allá del mercado de zapatillas, entran los trompos
 
-A las 00:00 del 23 de mayo de 2026, frente al centro comercial Honghui Plaza en Xinzhuang, Nuevo Taipéi, se agolpaban multitud de jugadores de Beyblade para hacer cola para el campeonato nacional «Copa Extrema G2»; muchos habían llegado de madrugada para conseguir lanzadores y peonzas de edición limitada, y los tres primeros clasificados del día se llevaban lanzadores dorado, plateado y bronce. Ese mismo fin de semana, el campeón del abierto de Taiwán central se embolsaba 6 000 NT$, el subcampeón 5 000 NT$, y la organización publicó en redes la configuración de la peonza ganadora para que la comunidad la estudiara.
+El 23 de mayo de 2026, una gran multitud de jugadores de Beyblade se congregó frente al centro comercial Hung Fuai en Xinzhuang, Nuevo Taipéi, para hacer cola para el torneo nacional de ese día. Muchos llegaron temprano con la esperanza de adquirir modelos limitados; los tres primeros puestos del torneo recibirían lanzadores en colores oro, plata y bronce. [^1] A finales de ese mismo mes, el premio para el campeón del primer Abierto de Beyblade de Taiwán Central fue de NT$6,000, mientras que el subcampeón recibió NT$5,000; los organizadores anunciaron las posiciones y premios en redes sociales. [^2]
 
-Si desglosamos la cifra de «seiscientas», vemos que ese calor tiene esqueleto: Taipéi, Taichung y Kaohsiung cuentan con sedes fijas, cadenas de tiendas y grandes almacenes organizan torneos cada semana, sumando más de seiscientas al año. El juguete de los diez minutos de recreo en la primaria ahora tiene jugadores adultos que madrugan, árbitros que dictaminan victorias y análisis de configuraciones publicados en redes.
+Al analizar la cifra de «seiscientos torneos», se percibe la estructura real de este fenómeno: ciudades como Taipéi, Taichung y Kaohsiung cuentan con sedes fijas, y tiendas locales o centros comerciales organizan competiciones semanales, sumando más de seiscientos eventos al año. [^3] Lo que antes era un juguete para los diez minutos de descanso de un escolar, hoy cuenta con jugadores adultos haciendo cola al amanecer, árbitros que dictaminan la victoria y una comunidad competitiva que utiliza básculas electrónicas para seleccionar piezas y estudiar configuraciones. [^7]
 
 ```tw-quote
 3, 2, 1, let it rip!
-ADK Emotions NY | Hasbro, agente autorizado del negocio Beyblade, nota de prensa del campeonato mundial
+Representante de ADK Emotions NY | Comunicado de prensa de Hasbro, 21 de marzo de 2025
 ```
 
-## De beigoma a peonza de plástico: el nacimiento de un plan promocional
+## Del Beigoma al trompo de plástico: el nacimiento de una promoción
 
-El linaje de Beyblade remonta al juguete tradicional japonés «beigoma» (ベーゴマ), una peonza de madera transmitida desde el periodo Edo; los jugadores la hacían girar tirando de una cuerda enrollada en la yema del dedo y luego las chocaban para decidir el vencedor. En 1999, la juguetera Takara (fusionada con Tomy en 2006 formando Takara Tomy) se inspiró en el beigoma para lanzar peonzas de plástico desmontables, y simultáneamente publicó manga y anime homónimos, usando el contenido para impulsar el juguete.
+El linaje de Beyblade se remonta al juguete tradicional japonés «Beigoma» (べいこま), un trompo de madera heredado de la era Edo que los jugadores hacían girar golpeándolo con una cuerda enrollada en el dedo, compitiendo mediante colisiones. En 1999, la empresa de juguetes Takara (que se fusionó con Tomy en 2006 para formar Takara Tomy) lanzó trompos de plástico intercambiables inspirados en el Beigoma, lanzando simultáneamente un manga y una serie de animación para promocionar el producto. [^4]
 
-![Un conjunto de beigoma sobre una mesa, pequeñas peonzas metálicas alineadas, junto a las cuerdas para enrollar](/article-images/lifestyle/beigoma-traditional-japanese-top.webp)
-_Beigoma: peonza japonesa transmitida desde el periodo Edo, se hace girar tirando de la cuerda y se choca contra la rival; es la inspiración de Beyblade (Foto: Σ64, CC BY 3.0, vía Wikimedia Commons)_
+![Un conjunto de Beigoma extendidos sobre una mesa; pequeños trompos metálicos alineados junto a cuerdas para enrollar](/article-images/lifestyle/beigoma-traditional-japanese-top.webp)
+_Beigoma: Trompo japonés tradicional de la era Edo que gira al ser golpeado con una cuerda y compite mediante colisiones. Es la fuente de inspiración de Beyblade (Foto: Σ64, CC BY 3.0, vía Wikimedia Commons)_
 
-Este modelo aterrizó en Taiwán con un éxito particular, y el doblaje taiwanés tuvo mucho que ver. _Beyblade_ se emitió en TV Tokyo desde 2001, 51 episodios, producción de Madhouse. El doblaje taiwanés contó con He Shih-fang, Chien Hsin-yu, Chan Ya-ching y otros, emitido por China Television (CTV) y GTV Variety Show; el director de doblaje era Kuan Chih-hung. El anime dotó a las peonzas de «bestias sagradas» con personalidad: Dragón Azul, Ave Fénix, Tigre Blanco, Tortuga Negra, cada una con su portador; así, la peonza de plástico estandarizada de cada niño se convirtió en un compañero con nombre. La arena redonda a la puerta de la juguetería se volvió el jianghu (mundo marcial) de después de clase.
+Este modelo tuvo un éxito excepcional al llegar a Taiwán, gracias en gran medida a la versión doblada del anime. La serie _Beyblade_ se emitió en Japón por la cadena TV Tokyo desde 2001, con un total de cincuenta y un episodios producidos por Madhouse. [^5] En la versión taiwanesa, el doblaje contó con voces como las de He Shi-fang (賀世芳), Chien Hsin-yu (錢欣郁) y Chan Ya-ching (詹雅菁), y se emitió a través de China Television y Eight Dazongtai; el director del doblaje fue Kuan Chih-hung (官志宏). [^6] La animación dotó a los trompos de personalidades basadas en «Bestias Sagradas» (Dragón Azure, Pájaro Bermellón, Tigre Blanco y Tortuga Negra), convirtiendo cada pieza de plástico en un compañero con nombre propio para los niños. El patio de recreo tras las clases se convirtió en un campo de batalla.
 
-## Cuatro generaciones de piezas: cada rediseño es un «corte generacional»
+## Cuatro generaciones de piezas: cada actualización es un «cambio de era»
 
-Las piezas de las cuatro generaciones de Beyblade son mutuamente incompatibles; cada generación es un reinicio independiente. Ese «corte generacional» deliberado sirve al fabricante para limpiar stock y al jugador para renovar equipo:
+Las piezas de las cuatro generaciones de Beyblade no son compatibles entre sí; cada generación representa un reinicio independiente. Este diseño deliberado de «ruptura generacional» sirve para que la industria agote el inventario antiguo y para que los jugadores renueven su equipo:
 
 ```tw-timeline
 Trayectoria generacional de Beyblade
-1999 | 1.ª generación (Bakuten Shoot Beyblade) | Takara lanza peonzas de plástico y anime homólogo; Hasbro obtiene licencia internacional en 2002
-2008 | Metal Fight Beyblade | Incorporación de piezas metálicas, refuerzo del sonido de impacto y efecto chispas. Anime en 2009
-2015 | Burst (Explosión) | Sistema de piezas en capas. La peonza «explota» (se desmonta) al recibir un golpe fuerte, añadiendo un nuevo criterio de victoria
-2023 | Beyblade X | Sistema de carril de engranajes y estadio Xtreme; el fabricante la define como deporte GEAR SPORTS
+1999 | Primera Gen (Bakuten Shoot) | Takara lanza trompos de plástico y anime; Hasbro obtiene licencia internacional en 2002.
+2008 | Metal Fusion | Se añaden piezas metálicas, reforzando el sonido de colisión y efectos visuales. El anime inicia en 2009.
+2015 | Burst | Sistema de capas. El trompo puede «explotar» (desarmarse) ante ataques fuertes, añadiendo un nuevo modo de victoria.
+2023 | Beyblade X | Sistema de rieles de engranaje y pista de batalla Xtreme; la marca se posiciona como GEAR SPORTS.
 Fuente: Hasbro Newsroom, Wikipedia, 2025
 ```
 
-La generación Metal Fight (juguete 2008, anime 2009) dio a la peonza el sonido metálico y las chispas al chocar. La generación Burst (desde 2015) introdujo la estructura en capas: la peonza estalla (se desarma) al recibir un ataque potente, añadiendo tensión dramática instantánea al criterio de victoria. Cabe destacar para los jugadores taiwaneses que los campeones oficiales de la Copa Asiática de 2017 y 2018 fueron jugadores de Taiwán, que ya en esa generación era un mercado competitivo de peso.
+La generación Metal Fusion (juguetes en 2008, anime en 2009) aportó el sonido metálico y las chispas de las colisiones. La generación Burst (desde 2015) introdujo la estructura de capas, donde el trompo se desintegra al recibir un impacto fuerte, añadiendo dramatismo a la victoria. [^4] Cabe destacar que los jugadores de Taiwán ganaron los campeonatos oficiales de Asia en 2017 y 2018, demostrando que Taiwán ya era un mercado competitivo consolidado en esa época. [^7]
 
-La cuarta generación, Beyblade X, lanzada en 2023, tiene su mayor innovación en el carril de engranajes en el borde del estadio: el eje de la peonza engrana con el carril y acelera de golpe hasta una velocidad visible a simple vista. El fabricante definió oficialmente esta línea como «GEAR SPORTS»: vende juguetes, pero también organiza deporte.
+La cuarta generación, Beyblade X, se lanzó en 2023 con la gran innovación de añadir rieles dentados en los bordes de la pista de batalla: cuando el eje del trompo encaja en el riel, acelera violentamente, alcanzando una velocidad visible al ojo humano. La marca ha definido oficialmente este juguete como «GEAR SPORTS», vendiendo un producto pero organizando un deporte. [^4][^7]
 
-![Dos niños sentados a cada lado de un estadio de plástico azul, uno tira de la cuerda del lanzador, dentro dos peonzas siguen girando, adultos y otros niños observan alrededor](/article-images/lifestyle/beyblade-tournament-incirlik-2012-hero.webp)
-_Escena competitiva de peonzas chocando en el estadio: gana la que sigue girando al final (Foto: U.S. Air Force photo by Senior Airman Clayton Lenhardt, dominio público, vía Wikimedia Commons)_
+![Dos niños sentados a ambos lados de una pista de batalla de plástico azul; uno tira del lanzador mientras dos trompos siguen girando en la pista, rodeados por adultos y otros niños](/article-images/lifestyle/beyblade-tournament-incirlik-2012-hero.webp)
+_Escena competitiva de trompos colisionando en una pista de batalla: el trompo que sigue girando es el ganador (Foto: U.S. Air Force photo by Senior Airman Clayton Lenhardt, dominio público, vía Wikimedia Commons)_
 
-## La matemática de la puntuación dentro del estadio
+## La ciencia de la puntuación en la pista
 
-En competición oficial, dos jugadores lanzan sus peonzas al estadio cóncavo; hay cuatro criterios de victoria: victoria por giro (girar más que el rival) 1 punto, victoria por expulsión (sacar al rival del estadio) 2 puntos, victoria por explosión (hacer estallar al rival) 2 puntos, y la victoria extrema propia de la generación X (la peonza rival cae en la zona de recogida y no puede volver a la zona de batalla) 3 puntos, la más alta. Las peonzas se clasifican en cuatro tipos: ataque, defensa, resistencia, equilibrio, con una lógica de tijera-papel-piedra: ataque gana a resistencia, resistencia gana a defensa, defensa gana a ataque.
+En las competiciones oficiales, los dos jugadores lanzan sus trompos en una pista en forma de cuenco. Existen cuatro formas de determinar el ganador: victoria por rotación (girar más tiempo que el oponente) otorga 1 punto; victoria por expulsión (sacar al rival de la pista) otorga 2 puntos; victoria por explosión (desarmar al rival mediante impacto) otorga 2 puntos; y la victoria «Xtreme», exclusiva de la generación X (cuando el trompo rival cae en la zona de recolección y no puede volver a la zona de combate), otorga el máximo de 3 puntos. Los trompos se dividen en cuatro tipos: ataque, defensa, resistencia y equilibrio, con una lógica de contraataque similar al piedra, papel o tijera (el ataque vence a la resistencia, la resistencia a la defensa, y la defensa al ataque). [^7]
 
 ```tw-stat
-3 puntos | Valor de la «victoria extrema» en la generación X | Triple de la victoria por giro
+3 puntos | Valor de la victoria «Xtreme» en la Gen X | El triple que una victoria por rotación
 Fuente: GQ Taiwan, 2026
 ```
 
-La carrera armamentística de la comunidad de jugadores es más fina que estas reglas básicas. Cada peonza del mismo modelo tiene minúsculas diferencias de «constitución»; los jugadores avanzados usan balanzas electrónicas para elegir las piezas más pesadas. La fuerza del tirón, el ángulo y el punto de caída influyen en el combate; la app oficial registra incluso las RPM de cada lanzamiento. Este juguete ya tiene datos, entrenamiento, configuración; está muy lejos del «dejarlo a la suerte».
+La carrera armamentista de la comunidad de jugadores es mucho más detallada que estas reglas básicas. Cada trompo del mismo modelo tiene micro-diferencias; los jugadores avanzados usan básculas electrónicas para elegir las piezas más pesadas. La fuerza del lanzamiento, el ángulo y el punto de impacto influyen en el combate, e incluso existe una aplicación oficial que registra la velocidad de rotación tras cada lanzamiento. [^7] Beyblade ha dejado de ser un juguete de «suerte» para convertirse en uno de datos, entrenamiento y configuración técnica.
 
-## El escenario mundial y la contabilidad de Hasbro
+## El escenario mundial y las cuentas de Hasbro
 
-La deportivización del fabricante no se queda en eslóganes. El 21 de marzo de 2025, «Día Beyblade», Hasbro anunció el campeonato mundial BEYBLADE X a escala global; desde abril arrancaron las clasificatorias regionales y la final recaló en la Torre de Tokio a principios de octubre. La nota de prensa oficial cita como regiones participantes EE. UU., Canadá, Francia, Taiwán, Brasil. La misma nota cita datos de la consultora Circana: el set Beyblade X Xtreme Battle Set fue el nº 1 en ventas de la categoría figuras de acción en 2024.
+La profesionalización no es solo un eslogan. El 21 de marzo de 2025, durante el «Beyblade Day», Hasbro anunció el inicio del Campeonato Mundial de BEYBLADE X; las clasificatorias regionales comenzaron en abril y la final se celebrará a principios de octubre en la Torre de Tokio. El comunicado oficial menciona regiones participantes como Estados Unidos, Canadá, Francia, Taiwán y Brasil. El mismo informe cita datos de la firma de investigación de mercado Circana: el set de batalla extrema Beyblade X (Xtreme Battle Set) fue el producto número uno en ventas de la categoría de figuras de acción en 2024. [^8]
 
-En ese mismo momento, la industria juguetera sopla viento en contra. En el primer semestre de 2025, los ingresos de la división de juguetes de Hasbro cayeron por el impacto de los aranceles y la debilidad de pedidos del retail; las líneas tradicionales sufren presión. Sin embargo, en el informe financiero del mismo año, Hasbro destaca a Beyblade como uno de los puntos brillantes de crecimiento de la división de productos de consumo. En medio de una curva descendente, una peonza de veintisiete años crece a contracorriente. La nostalgia, en este negocio, es de las pocas categorías que siguen expandiéndose, no un placebo para la fase de declive.
+Al mismo tiempo, la industria del juguete en general atraviesa un periodo difícil. En el segundo trimestre de 2025, los ingresos de la división de productos de consumo de Hasbro cayeron debido al impacto de los aranceles y a la debilidad de los pedidos de los minoristas. [^9] Sin embargo, al revisar los informes financieros anuales de 2025 publicados en febrero de 2026, Hasbro destacó a Beyblade como uno de los puntos de crecimiento de su división de consumo. [^10] En medio de una curva descendente, un trompo de veintisiete años crece contra la corriente. La nostalgia, en este negocio, es una categoría que sigue expandiéndose en lugar de ser un simple consuelo para un mercado en declive.
 
 ```tw-stat
-Una subida y una bajada en el mismo informe Hasbro (2025)
-−4 % | Ingresos anuales de la división Consumer Products | En un solo trimestre del primer semestre cayó un 16 %
-Nº 1 | Ventas 2024 del Beyblade X Xtreme Battle Set en figuras de acción | El mismo informe cita a Beyblade como punto brillante de crecimiento de la división
-Fuente: Nota de prensa de resultados Hasbro, 2026
+Un ascenso y un descenso en los datos financieros de Hasbro (2025)
+−4% | Ingresos anuales de la división de productos de consumo | Cayó un 16% en el segundo trimestre
+N.º 1 | Ventas de Beyblade X Xtreme Battle Set en figuras de acción (2024) | Datos de Circana, comunicado de marzo de 2025
+Fuente: CNBC, comunicados de Hasbro, 2025–2026
 ```
 
-## Tendencia y nostalgia: cómo la peonza volvió al bolsillo de los adultos
+## Tendencia y nostalgia: cómo el trompo volvió al bolsillo de los adultos
 
-En 2024, el actor Timothée Chalamet apareció en el estreno de _A Complete Unknown_ sosteniendo una Beyblade; la imagen se viralizó en redes. En Taiwán, el detonante de este retorno fue más cotidiano: durante el Año Nuevo Lunar de este año, un hilo en Threads preguntando por Beyblade se convirtió en un masivo «punto de encuentro para novatos»; el presentador de stand-up Bowen apareció en los comentarios compartiendo su propia configuración.
-
-> **📝 Nota del curador**
-> A la economía de la nostalgia se la suele describir como «vender recuerdos», pero el retorno de Beyblade revela un mecanismo más interesante: **el recuerdo es solo la entrada, la competición es lo que retiene**. El renacer de las cartas Pokémon se apoya en el mercado de coleccionismo, Tamagotchi en la reedición nostálgica; solo Beyblade rediseñó el objeto de la infancia como un deporte con datos, calendario y ranking; así el consumidor pasa de «comprar para coleccionar» a «comprar para competir», subiendo ticket medio y recompra a la vez. 2018: campeón taiwanés en la Copa Asiática; 2025: Taiwán incluida en las clasificatorias mundiales; 2026: jugadores haciendo cola al amanecer. Estas tres piezas encajadas muestran que Taiwán es uno de los mercados donde la «deportivización» ha dado resultados más evidentes.
-
-## Zona gris: la seriedad de los adultos y el juguete de los niños
-
-Llegada a este punto, la deportivización trae problemas a los que la industria juguetera no está acostumbrada. Informaciones periodísticas han destapado que en competiciones oficiales algunos jugadores hacían trampa añadiendo peso ilegal a sus peonzas para clasificar, e incluso se disfrazaban para inscribirse varias veces. Cuando el afán de ganar de los adultos supera el espíritu de juego de los niños, el sistema arbitral y los agujeros del reglamento se convierten en dolores de crecimiento obligados. Esos propios desórdenes son una prueba: la peonza ya importa lo suficiente como para hacer trampa.
+En 2024, la imagen del actor Timothée Chalamet sosteniendo un Beyblade en el estreno de la película _A Complete Unknown_ se volvió viral en redes sociales. En Taiwán, este resurgimiento fue más cotidiano: una publicación en Threads preguntando sobre Beyblade durante el Año Nuevo Lunar se convirtió en un enorme foro de intercambio, donde incluso el presentador de comedia stand-up Bo En (博恩) comentó compartiendo su propia configuración. [^11]
 
 > **📝 Nota del curador**
-> Fíjate en el desfase generacional de este renacimiento: **el fabricante usa las especificaciones de un juguete infantil para vendérselo a adultos nada infantiles**. La edad recomendada oficial es 8+, pero quienes hacen cola al amanecer por lanzadores de edición limitada son adultos. El campeonato mundial creó una Regular Class (8-12 años) y una Open Class (13+), pero no impide que los adultos se apilen en la categoría adulta. El «límite de edad superior» del juguete queda invalidado ante la deportivización; probablemente no era el final que nadie escribió en la presentación del plan de Takara en 1999.
+> La economía de la nostalgia suele describirse como «vender recuerdos», pero el resurgimiento de Beyblade revela un mecanismo más interesante: **el recuerdo es solo la entrada; la competición es lo que retiene al cliente**. El renacimiento de las cartas de Pokémon se basa en el mercado de coleccionismo, y Tamagotchi en la nostalgia de los productos originales, pero solo Beyblade ha rediseñado un objeto infantil en un deporte con datos, calendarios y rankings. Así, el consumidor pasa de «comprar para coleccionar» a «comprar para competir», elevando tanto el valor por cliente como la tasa de recompra. El hecho de que jugadores taiwaneses ganaran el campeonato asiático en 2018, que Taiwán fuera incluido en las clasificatorias mundiales en 2025 y que los jugadores hicieran cola al amanecer en 2026, demuestra que Taiwán es uno de los mercados donde la «transformación competitiva» ha sido más efectiva.
 
-## Final: el próximo lanzamiento
+## La zona gris: la seriedad del adulto y el juguete del niño
 
-Volvamos a esa mañana en Honghui Plaza. Entre la gente que hace cola, muchos también hacían cola hace más de veinte años —entonces por la serie de las Cuatro Bestias Sagradas: Dragón Caballero, Fénix Llameante, Tigre Plateado, Tortuga Acorazada, juntando la paga para comprar el modelo de iniciación. Hoy usan ingresos de adultos, investigan el número de dientes del eje, pesan piezas en balanzas electrónicas, hacen cola al amanecer por lanzadores limitados.
+Llegar a este nivel de competición trae problemas desconocidos para la industria del juguete. Informes de prensa han revelado que, en competiciones oficiales, algunos jugadores han modificado ilegalmente sus piezas añadiendo peso para avanzar de fase, o incluso se han disfrazado para inscribirse repetidamente. Cuando el deseo de ganar del adulto supera el espíritu de juego del niño, los sistemas de arbitraje y los vacíos legales se vuelven parte inevitable del crecimiento. Estos desórdenes son una prueba en sí misma: Beyblade es tan importante que la gente está dispuesta a hacer trampas. [^7]
 
-La peonza no ha cambiado; quien la lanza ha crecido. El fabricante no se opuso a la corriente, sino que la convirtió en competición. La próxima vez que oigas «3, 2, 1, GO SHOOT», escucha bien: puede que sea un grupo de adultos completando, con veinte años de retraso, el campeonato nacional de aquellos diez minutos de recreo.
+> **📝 Nota del curador**
+> Observen el desfase generacional en este renacimiento: **los fabricantes de juguetes usan especificaciones infantiles para vender a adultos que ya no actúan como niños**. La edad recomendada es de ocho años en adelante, pero quienes hacen cola al amanecer son adultos. Aunque el Campeonato Mundial tiene una clase regular (8-12 años) y una clase abierta (más de 13 años) [^8], esto no impide que los adultos se infiltren en las categorías competitivas. El «límite de edad» del juguete pierde su efecto ante la profesionalización; este es probablemente un desenlace que nadie incluyó en las presentaciones de Takara en 1999.
 
-## Lecturas recomendadas
+## Conclusión: el próximo lanzamiento
 
-- ¿Por qué «Beyblade» ha vuelto a estallar? Análisis único desde el origen del anime, reglas de combate, equipamiento y estrategia (GQ Taiwan)
-- Web oficial de BEYBLADE X
+Volvamos a aquella mañana en el centro comercial Hung Fuai. Entre la gente que hace cola, muchos también hicieron cola hace veinte años; solo que entonces esperaban por la serie de las Cuatro Bestias Sagradas (Dragón, Fénix, Tigre y Tortuga), comprando sus primeros modelos con dinero de su paga. [^12] Hoy, usan sus ingresos de adultos para estudiar el número de dientes de los engranajes, usar básculas electrónicas y hacer cola al amanecer por un modelo limitado.
+
+El trompo no ha cambiado; lo que ha cambiado es que quienes lo lanzan han crecido. Los fabricantes, lejos de impedirlo, han aprovechado la tendencia para convertirlo en deporte. La próxima vez que escuches «3, 2, 1, GO SHOOT», escucha con atención: podría ser un grupo de adultos completando una competición nacional que llega veinte años tarde, recuperando esos diez minutos de recreo de su infancia.
+
+## Lecturas adicionales
+
+- ¿Por qué Beyblade ha vuelto a ser tendencia? Análisis desde sus orígenes hasta las reglas y estrategias (GQ Taiwan)
+- Sitio web oficial de BEYBLADE X
 
 ## Referencias
 
-1. Yahoo News / TVBS: Exclusivo. Campeonato nacional de Beyblade. Jugadores hacen cola al amanecer «para comprar peonzas limitadas» (mayo 2026) — Crónica del campeonato nacional «Copa Extrema» del 23 de mayo de 2026 en Honghui Plaza, Xinzhuang; jugadores haciendo cola al amanecer por peonzas y lanzadores limitados; los tres primeros se llevan lanzadores dorado, plateado y bronce.
-2. Threads @ctptaichung: Concluye con éxito el 1.er Abierto de Beyblade de Taiwán central (mayo 2026) — Anuncio oficial del organizador: premio al campeón 6 000 NT$, subcampeón 5 000 NT$, y publicación de la configuración de la peonza ganadora para estudio de la comunidad.
-3. Beyblade Hub: Horarios, mapa e inscripción de las clasificatorias G3 de toda Taiwán (2026) — Plataforma integradora de torneos de Beyblade en Taiwán; contabiliza más de seiscientas competiciones al año cubriendo sedes fijas en norte, centro y sur.
-4. Wikipedia: Beyblade — Entrada en inglés de Wikipedia; recoge su inspiración en el beigoma japonés, lanzamiento en Japón en 1999, licencia internacional a Hasbro en 2002 y evolución por generaciones.
-5. Wikipedia (zh): Beyblade — Entrada en chino de Wikipedia; resume el origen del juguete y anime de Takara, información de producción del anime y series por generaciones.
-6. Wiki de doblaje taiwanés: Beyblade — Registra el reparto del doblaje taiwanés (He Shih-fang, Chien Hsin-yu, Chan Ya-ching, etc.), canales de emisión en Taiwán (CTV, GTV Variety Show) y el trasfondo de «anime y manga nacidos para promocionar la peonza».
-7. GQ Taiwan: ¿Por qué «Beyblade» ha vuelto a estallar? Análisis único desde el origen del anime, reglas de combate, equipamiento y estrategia (marzo 2026) — Detalla la evolución de cuatro generaciones, criterios de victoria y puntuación, lógica de contrapeso de piezas, campeones taiwaneses en la Copa Asiática 2017 y 2018, y problemas de trampas e inscripciones duplicadas en competiciones oficiales.
-8. Hasbro Newsroom: BEYBLADE X Universe Expands on BEYBLADE Day (21 marzo 2025) — Fuente primaria: anuncia calendario del campeonato mundial y final en Torre de Tokio; cita a Taiwán como región clasificatoria; cita datos de Circana situando al Xtreme Battle Set como nº 1 en figuras de acción en 2024.
-9. NBC Philadelphia / CNBC: Hasbro beats second-quarter expectations (23 julio 2025) — Crónica financiera en inglés: ingresos de la división Consumer Products de Hasbro caen 16 % en el 2T 2025; líneas de juguetes golpeadas por aranceles y debilidad de pedidos del retail.
-10. Hasbro Newsroom: Fourth Quarter and Full Year 2025 Financial Results (10 febrero 2026) — Fuente primaria: resultados anuales 2025 de Hasbro; ingresos de Consumer Products −4 % y, a la vez, Beyblade citado como punto brillante de crecimiento de la división.
-11. FLO MAG: ¿Beyblade se ha vuelto accesorio de moda? Cómo Beyblade pasó de juguete infantil a nuevo favorito social de la Gen Z (marzo 2026) — Registra a Timothée Chalamet con peonza en el estreno viralizando redes, hilo de Threads en Año Nuevo Lunar en Taiwán y comentario de Bowen, y analiza el contexto de la economía de la nostalgia.
-12. Dudian: Beyblade vuelve a encender la fiebre: historia, jugabilidad y clásicos imprescindibles del juguete divino de la infancia (abril 2026) — Recopila modelos representativos por generación, incluyendo la serie de las Cuatro Bestias Sagradas como modelo de iniciación de los jugadores taiwaneses, y canales oficiales y rangos de precio en Taiwán.
+[^1]: [¡Exclusiva! ¡Torneo Nacional de Beyblade! Jugadores hacen cola al amanecer para «comprar modelos limitados»](https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E6%88%B0%E9%AC%A5%E9%99%80%E8%9E%BA%E5%85%A8%E5%9C%8B%E8%B3%BD-%E7%8E%A9%E5%AE%B6%E6%B8%85%E6%99%A8%E6%8E%92%E9%9A%8A-%E8%B2%B7%E9%99%90%E5%AE%9A%E9%99%80%E8%9E%BA-061134450.html) — Yahoo News (ETTV) Reporte del 23 de mayo de 2026: Gran afluencia de fans en Xinzhuang, Nuevo Taipéi, para el torneo nacional; los tres primeros ganan lanzadores de colores.
 
-> Estas doce fuentes fueron proporcionadas por el autor en agosto de 2026; los enlaces Markdown originales se perdieron en el proceso de envío. En la versión corregida del 3 de noviembre de 2026 se conservan los títulos y descripciones originales de las fuentes; las URLs y notas al pie frase a frase se completarán en la siguiente ronda de verificación; hasta entonces, los hechos de este artículo deben contrastarse con las fuentes listadas arriba, que son localizables por cuenta propia.
+[^2]: [El primer Abierto de Beyblade de Taiwán Central concluye con éxito](https://www.threads.com/@ctptaichung/post/DZA3PGPHxAP/) — Anuncio de Threads @ctptaichung: Premios de 6,000 NT$ para el campeón, 5,000 NT$ para el subcampeón y 3,000 NT$ para el tercer lugar.
 
-## Créditos de imágenes
+[^3]: [Competiciones de Beyblade 2026 | Calendario anual de torneos G3 locales y GP mundiales](https://beybladehub.app/events/2026) — BeybladeHub organiza los torneos en Taiwán para 2026; se mencionan más de 600 eventos anuales en tiendas y sedes regionales.
+
+[^4]: [Beyblade - Wikipedia](https://en.wikipedia.org/wiki/Beyblade) — Entrada en inglés que detalla la inspiración en el Beigoma, su lanzamiento en 1999, la licencia de Hasbro en 2002 y las generaciones Metal Fusion (2008), Burst (2015) y Beyblade X (2023).
+
+[^5]: [Beyblade - Wikipedia, la enciclopedia libre](https://zh.wikipedia.org/wiki/%E6%88%B0%E9%AC%A5%E9%99%80%E8%9E%BA) — Entrada en chino que detalla la estrategia de Takara con manga y anime, la emisión en TV Tokyo en 2001 por Madhouse y las distintas series.
+
+[^6]: [Beyblade | Wiki de doblaje de Taiwán](https://vocustaiwan.fandom.com/zh-tw/wiki/%E6%88%B0%E9%AC%A5%E9%99%80%E8%9E%BA) — Registra el elenco de doblaje taiwanés (He Shi-fang, Chien Hsin-yu, etc.), canales de emisión (CTV, Eight Dazongtai) y el contexto promocional del anime.
+
+[^7]: [¿Por qué Beyblade ha vuelto a ser tendencia? Análisis completo](https://www.gq.com.tw/article/%E6%88%B0%E9%AC%A5%E9%99%80%E8%9E%BA%E7%88%86%E7%B4%85%E8%A7%A3%E6%9E%90) — Reporte de GQ Taiwan (19 de marzo de 2026): Evolución de las cuatro generaciones, sistemas de puntuación, uso de básculas y apps, victorias asiáticas de Taiwán y problemas de irregularidades en torneos.
+
+[^8]: [BEYBLADE X Universe Expands on BEYBLADE Day to Announce World Championship and Exciting Products](https://newsroom.hasbro.com/news-releases/news-release-details/beyblade-x-universe-expands-beyblade-day-announce-world) — Comunicado de Hasbro Newsroom (21 de marzo de 2025): Anuncio del Mundial 2025 con final en la Torre de Tokio y participación de Taiwán.
+
+[^9]: [Hasbro beats second-quarter expectations as gaming division offsets tariff-fueled toy slump](https://www.cnbc.com/2025/07/23/hasbro-has-earnings-q2-2025.html) — CNBC (23 de julio de 2025): Reporte sobre la caída del 16% en ingresos de productos de consumo de Hasbro debido a aranceles y logística.
+
+[^10]: [Hasbro Reports Fourth Quarter and Full Year 2025 Financial Results](https://newsroom.hasbro.com/news-releases/news-release-details/hasbro-reports-fourth-quarter-and-full-year-2025-financial) — Hasbro Newsroom (10 de febrero de 2026): Informe financiero donde Beyblade se menciona como punto de crecimiento frente a la caída general del sector.
+
+[^11]: [¿Es Beyblade un accesorio de moda? Cómo pasó de juguete infantil a favorito de la Gen Z](https://flomag.com.tw/trends/beyblade-x-gen-z-icon/8256) — FLO MAG (9 de marzo de 2026): Analiza el fenómeno viral de Timothée Chalamet y el resurgimiento en Taiwán mediante redes sociales.
+
+[^12]: [El nuevo auge de Beyblade: historia, formas de juego y modelos clásicos](https://www.moredetailnews.com/%E5%A5%87%E8%81%9E%E8%B6%A3%E4%BA%8B/%E6%88%B0%E9%AC%A5%E9%99%80%E8%9E%BA%E5%86%8D%E6%8E%80%E7%86%B1%E6%BD%AE%EF%BC%9A%E7%AB%A5%E5%B9%B4%E7%A5%9E%E7%8E%A9%E5%85%B7%E7%9A%84%E6%AD%B7%E5%8F%B2%E3%80%81%E7%8E%A9%E6%B3%95%E8%88%87%E4%B8%8D/) — ReadMore (20 de abril de 2026): Resumen de los modelos representativos de cada generación, incluyendo la serie original de las Cuatro Bestias Sagradas.
+
+## Fuentes de imágenes
 
 - [Σ64 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beigoma_01.jpg) — CC BY 3.0
-- [Foto de la Fuerza Aérea de EE. UU. por el soldado de primera Clayton Lenhardt](https://commons.wikimedia.org/wiki/File:Beyblades_rip_into_Incirlik_120418-F-BS505-223.jpg) — Dominio público
+- [U.S. Air Force photo by Senior Airman Clayton Lenhardt](https://commons.wikimedia.org/wiki/File:Beyblades_rip_into_Incirlik_120418-F-BS505-223.jpg) — Dominio público
