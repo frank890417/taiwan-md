@@ -1,4 +1,5 @@
 ---
+import { recordBuildDate } from '../utils/build-deps';
 import { pickLoc, txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
@@ -1083,6 +1084,7 @@ const fmtDate = (iso: string) => {
 };
 
 // 時間軸狀態：建置當天（台北時間）之前的標「已過」，第一個未到的標「下一站」
+recordBuildDate();
 const todayIso = new Date(Date.now() + 8 * 60 * 60 * 1000)
   .toISOString()
   .slice(0, 10);
