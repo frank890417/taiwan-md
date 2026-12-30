@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T18:52:30.650532+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:38:38.138244+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Sekunden-Überblick:** Das Doublethink Lab (DTL) ist eine im September 2019 gegründete gemeinnützige Organisation mit Sitz in Taipeh. ([KKTIX](https://dtl.kktix.cc/)) Zu seinen Forschungsarbeiten gehören der China Index, Beobachtungsberichte während Wahlperioden sowie Meinungsumfragen; die Berichte enthalten von DTL selbst ausgewiesene Hypothesen und Forschungseinschränkungen. ([DTL-Offizielle Website](https://doublethinklab.org/), [Bericht zur Wahl 2022](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [Vorläufige Erklärung 2024](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) Seit 2025 stellen Volksvertreter der Kuomintang (KMT) und der New Party die Finanzierungsquellen des DTL infrage. Das DTL und das American Institute in Taiwan (AIT) haben jeweils darauf reagiert, und auch die Bezirksstaatsanwaltschaft Taipeh sowie die Gerichte haben sich mit den damit verbundenen Anzeigen und Rechtsstreitigkeiten befasst. ([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [EBC News](https://news.ebc.net.tw/news/politics/583543), [United Daily News](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [CNA](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -196,16 +197,16 @@ Am 2-Dezember äußerte sich Zhu Fenglian, Sprecherin des Büros für Taiwan-Ang
 
 Am selben Tag berichtete EBC News, dass der New Party Stadtrat Hou Han-ting die US-Förderung des DTL infrage stellte und sagte, die entsprechenden Zuschüsse gehörten größtenteils zum „19.040 Public Diplomacy Program“ (19.040 ist die Nummer eines US-Bundesförderprogramms). Er verknüpfte diese Art von Programmen mit der „Bereitstellung von Informationen an ausländische Bürger und der Ausübung von Einfluss“ und stellte infrage, ob die Arbeit des DTL rein akademischer Forschung diene. Die Antwort des AIT-Sprechers lautete, dass die USA die Zivilgesellschaft und unabhängigen Medien weltweit langfristig unterstützen und taiwanische zivilgesellschaftliche Organisationen durch jährliche Kleinförderprogramme unterstützen, wobei die Themen der Förderung Bereiche wie den Bildungsaustausch, die Katastrophenvorsorge sowie die Stärkung der Resilienz gegen böswillige ausländische Einflussnahme abdecken.[^48] Am 3. Dezember berichtete United Daily News, das AIT erklärte, dass Informationen über Anträge und Zuschüsse transparent seien. Hou Han-ting entgegnete hingegen, dass nur die OSF-Mittel im Juni ausgelaufen seien, die Unterstützung durch das US-Außenministerium jedoch fortbestehe, und forderte einen einheitlichen Standard im Umgang mit ausländischen Geldern.[^49]
 
-## Von den dreifarbigen Aufklebern zur Wahlbeobachtung 2026
+## Von den dreifarbigen Stickern zur Wahlbeobachtung 2026
 
-Im Jahr 2019 markierte Wu Ming-hsuan in COCONET die chinesische Einflussnahme mit rot, orange und grünen Aufklebern. [^1] Die Version des China Index von 2024 nutzt 99 Indikatoren, um 101 Länder zu bewerten, wobei die Indikatoren durch Faktenbelege lokaler Experten aus den jeweiligen Ländern gestützt werden. [^4][^5] Im Jahr 2026 führt das DTL das „Projekt zur Beobachtung ausländischer Einflussnahme auf Wahlen 2026“ durch. [^40]
+Im Jahr 2019 markierte Wu Ming-hsuan in COCONET die chinesische Einflussnahme mit roten, orangefarbenen und grünen Stickern.[^1] Die Version des China Index von 2024 nutzt 99 Indikatoren, um 101 Länder zu bewerten, wobei die Indikatoren durch Faktenbelege lokaler Experten aus den jeweiligen Ländern gestützt werden.[^4][^5] Im Jahr 2026 führt das DTL das „Projekt zur Beobachtung ausländischer Einflussnahme auf Wahlen 2026“ durch.[^40]
 
 **Weiterführende Literatur**:
 
-- [Shen Po-yang](/de/people/puma-shen): Das Leben des Gründungsvorsitzenden des DTL sowie die Veröffentlichungszeiten der verschiedenen Versionen des China Index und die Anzahl der abgedeckten Länder
-- [Kognitive Kriegsführung](/de/society/cognitive-warfare-against-taiwan): Der allgemeine Kontext, in dem Taiwan mit kognitiver Kriegsführung konfrontiert ist, und die Arbeitsteilung zwischen zivilen Fact-Checking-Organisationen
-- [TikTok](/de/society/tiktok-in-taiwan): Eine weiterführende Analyse der TikTok-Nutzer aus der DTL-Untersuchung von 2025
-- [Ich bin ein [Ortsname]-Mensch](/de/society/i-am-from): Methoden ausländischer Fanseiten, die sich durch die Imitation lokaler Identitäten tarnen
+- [Shen Po-yang](/de/people/puma-shen): Das Leben des Gründungsvorsitzenden des DTL sowie die Veröffentlichungszeitpunkte und die Anzahl der abgedeckten Länder der verschiedenen China Index-Versionen
+- [Cognitive Warfare](/de/society/cognitive-warfare-against-taiwan): Der allgemeine Kontext, in dem Taiwan mit kognitiver Kriegsführung konfrontiert ist, und die Arbeitsteilung zwischen zivilen Fact-Checking-Organisationen
+- [TikTok](/de/society/tiktok-in-taiwan): Eine weiterführende Analyse der DTL-Untersuchung zu TikTok-Nutzern aus dem Jahr 2025
+- [Ich bin ein Bewohner von OO](/de/society/i-am-from): Wie Facebook-Seiten, die behaupten, Einheimische zu sein, Inhalte mit unklaren Quellen und Finanzströmen als „Stimme der Landsleute“ tarnen
 
 ## Referenzen
 
