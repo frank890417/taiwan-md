@@ -12,9 +12,9 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'resources/official-websites.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:029227bd7721737f'
-sourceBodyHash: 'sha256:0c3be7e5f653ab89'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:5469cfab86bdf995'
+sourceBodyHash: 'sha256:ef419f18d710963e'
 translatedAt: '2026-09-20T00:52:45+08:00'
 ---
 
@@ -396,7 +396,7 @@ translatedAt: '2026-09-20T00:52:45+08:00'
 
 विदेशी प्रसारण रेडियो, बहुभाषी सेवा
 
-### [ताइवान टुडे (Taiwan Today)](https://www.taiwantoday.tw/) 🌐
+### [ताइवान टुडे (Taiwan Today)](https://www.taiwantoday.tw/) ([संग्रहीत](https://web.archive.org/web/20261219141731/https://taiwantoday.tw/)) 🌐
 
 ताइवान का आधिकारिक समाचार मंच, नीति प्रचार
 

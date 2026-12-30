@@ -21,8 +21,8 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/排灣族琉璃珠.md'
-sourceCommitSha: 'a90805a83'
-sourceContentHash: 'sha256:09bb72854ee365a4'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:412b30cc6f2d2ee3'
 sourceBodyHash: 'sha256:6759735a132d6ff9'
 translatedAt: '2026-09-14T00:53:33+08:00'
 ---
@@ -157,7 +157,7 @@ translatedAt: '2026-09-14T00:53:33+08:00'
 
 [^5]: [भौतिक संस्कृति | ताइदोंग काउंटी जिनफेंग गाँव कार्यालय](https://www.ttjfng.gov.tw/home/index.php/about/cultural-characteristics/170-2018-06-27-14-58-00) — स्थानीय सरकार द्वारा पाइवान भौतिक संस्कृति, पाइवान की तीन महान वस्तुओं, श्रेणीबद्धता और विरासत प्रणालियों का संकलन।
 
-[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — ताइवान टुडे द्वारा उमास के जीवन, 1972 में शीशे के मनकों पर ध्यान केंद्रित करने, पाँच साल के प्रयोग और पैटर्न की व्याख्या पर रिपोर्ट।
+[^6]: [Paiwan tribesman leads comeback of glass bead crafts](https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts) — ताइवान टुडे द्वारा उमास के जीवन, 1972 में शीशे के मनकों पर ध्यान केंद्रित करने, पाँच साल के प्रयोग और पैटर्न की व्याख्या पर रिपोर्ट। ([संग्रहीत](https://web.archive.org/web/20261129163914/https://taiwantoday.tw/AMP/culture/top-news/24505/paiwan-tribesman-leads-comeback-of-glass-bead-crafts))
 
 [^7]: [पाइवान और लुकाई जनजातियों के लिए शीशे के मनके का सामाजिक-सांस्कृतिक महत्व](https://ildsc.yuntech.edu.tw/13-sep-2021-%E7%90%89%E7%92%83%E7%8F%A0%E5%B0%8D%E6%96%BC%E6%8E%92%E7%81%A3%E6%97%8F%E8%88%87%E9%AD%AF%E5%87%B1%E6%97%8F%E7%9A%84%E7%A4%BE%E6%9C%83%E6%96%87%E5%8C%96%E6%84%8F%E6%B6%B5/) — राष्ट्रीय युनलिन विज्ञान और प्रौद्योगिकी विश्वविद्यालय के स्थानीय नवाचार और डिजिटल संग्रह लेख, जो प्राचीन मनकों के विरासत, विवाह, गठबंधन, समारोह और आधुनिक उपहार उपयोग को संकलित करता है।
 

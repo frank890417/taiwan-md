@@ -23,8 +23,8 @@ difficulty: 'beginner'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'History/台灣糖業鐵路.md'
-sourceCommitSha: '9f64c386b'
-sourceContentHash: 'sha256:e6b87ed9f332b973'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:08b160265491fdd0'
 sourceBodyHash: 'sha256:618dd92cacb51567'
 translatedAt: '2026-09-14T14:49:55+08:00'
 ---
@@ -117,7 +117,7 @@ So the narrow-gauge train is worth remembering not for how slowly it moves, but 
 
 [^2]: [National Cultural Arts Foundation: "Preserving the Sweetness of Culture—An Interview with Taiwan Sugar"](https://anb.ncafroc.org.tw/story_detail?id=402888227887cfe90178ca7960a4008a) — Interviews Taiwan Sugar cultural-assets staff, recording the tram's nearly 3,000 kilometres, the 1957–1958 passenger peak, conservation techniques and the tourist conversion on the ground.
 
-[^3]: [Cultural Data Open Service Network: "The Past and Present of the Sugar Industry"](https://opendata.culture.tw/frontsite/sugar) — Ministry of Culture overview of the rise of Taiwan's sugar industry, industrial restructuring, mill railways and cultural-asset reuse, giving long-term industry background.
+[^3]: [Cultural Data Open Service Network: "The Past and Present of the Sugar Industry"](https://opendata.culture.tw/frontsite/sugar) — Ministry of Culture overview of the rise of Taiwan's sugar industry, industrial restructuring, mill railways and cultural-asset reuse, giving long-term industry background ([archived](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^4]: [Taiwan Sugar: "The Legend of the Sanyi Narrow-Gauge Train (2)—The Five Sugar Tram Parks—History"](https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1488&p=13388966&s=13388977) — Taiwan Sugar feature distinguishing branch lines, public lines and north–south parallel link lines, and explaining the first sugar tram in 1907 and post-war standardisation.
 

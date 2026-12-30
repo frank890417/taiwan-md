@@ -38,6 +38,8 @@ const ZH_ONLY = {
     '民防頁目前只出中英版（選單與資源頁入口也只給中英讀者）；開其他語言時拿掉本條',
   'resilience.astro':
     '國防韌性專題的十五篇目前只有中文完整版，總頁先只出中文；各篇有譯文後再開其他語言',
+  'corrections.astro':
+    '公開更正紀錄目前只有中文資料（src/data/corrections.json），其他語言連結退回中文頁；開其他語言時拿掉本條',
   'embed/card.astro': '嵌入卡外框，內容依嵌入參數的語言載入',
   'embed/stat.astro': '嵌入卡外框，網址參數決定中文或英文',
   'embed/term.astro': '台灣用語卡，內容就是華語用語',

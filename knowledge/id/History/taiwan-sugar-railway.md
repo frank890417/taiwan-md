@@ -23,8 +23,8 @@ difficulty: 'beginner'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'History/台灣糖業鐵路.md'
-sourceCommitSha: '9f64c386b'
-sourceContentHash: 'sha256:e6b87ed9f332b973'
+sourceCommitSha: 'f8dc558b'
+sourceContentHash: 'sha256:08b160265491fdd0'
 sourceBodyHash: 'sha256:618dd92cacb51567'
 translatedAt: '2026-09-12T11:18:05+08:00'
 ---
@@ -117,7 +117,7 @@ Jadi, yang paling patut diingat dari kereta lima persen bukan ia jalan lambat, m
 
 [^2]: [Yayasan Kebudayaan dan Seni Nasional: Menyimpan Rasa Manis Budaya — Wawancara Taiwan Sugar Corporation](https://anb.ncafroc.org.tw/story_detail?id=402888227887cfe90178ca7960a4008a) — Wawancara pekerja aset budaya Taiwan Sugar Corporation, mencatat kereta api gula hampir tiga ribu kilometer, puncak angkutan penumpang 1957–1958, teknis pelestarian, dan sudut pandang lapangan transformasi wisata.
 
-[^3]: [Layanan Data Budaya Terbuka: Masa Lalu dan Kini Industri Gula](https://opendata.culture.tw/frontsite/sugar) — Kementerian Kebudayaan merangkum bangkitnya industri gula Taiwan, transformasi industri, rel kereta api pabrik gula, dan kasus pemanfaatan ulang aset budaya, memberikan latar belakang jangka panjang industri.
+[^3]: [Layanan Data Budaya Terbuka: Masa Lalu dan Kini Industri Gula](https://opendata.culture.tw/frontsite/sugar) — Kementerian Kebudayaan merangkum bangkitnya industri gula Taiwan, transformasi industri, rel kereta api pabrik gula, dan kasus pemanfaatan ulang aset budaya, memberikan latar belakang jangka panjang industri ([arsip](https://web.archive.org/web/20240622231759/https://opendata.culture.tw/frontsite/sugar)).
 
 [^4]: [Taiwan Sugar Corporation: Angin dan Awan Kereta Lima Persen Suantou (2) Lima Kawasan Utama Kereta Api Gula — Edisi Sejarah](https://www.taisugar.com.tw/monthly/CPN.aspx?ms=1488&p=13388966&s=13388977) — Artikel khusus Taiwan Sugar Corporation membedakan jalur bahan baku, jalur komersial, dan jalur cadangan sejajar utara-selatan, serta menjelaskan jalur kereta api gula pertama 1907 dan standarisasi pasca perang.
 
