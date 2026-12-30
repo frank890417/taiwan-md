@@ -1,6 +1,6 @@
 ---
-title: 'Wang Xiao-di: Revolusi Lembut Boyhood dan Televisi Taiwan'
-description: 'Seorang sutradara drama televisi Taiwan; meskipun ayahnya adalah Jenderal Wang Sheng, tokoh inti dalam sistem intelijen selama masa darurat, ia justru mendedikasikan hidupnya untuk menyoroti kehidupan orang-orang kecil. Ia memenangkan Penghargaan Skenario Asli Terbaik Golden Horse melalui "The Scarecrow". Sejak akhir 1980-an, ia menyutradarai drama keluarga seperti "All in the Family" dan "Mother Hen and Ducklings" di CTS. Pada tahun 1992, ia mendirikan Rice Field Film Studio dan menciptakan drama profesional seperti "Big Hospital, Small Doctor" untuk PTS. Ia dianugerahi Penghargaan Seni Nasional pada tahun 2014, mempelopori pengembangan aktor baru dan perluasan genre melalui Plant Theater pada tahun 2016, serta meluncurkan Zhuo Theater pada tahun 2022. Ia sangat dihormati oleh generasi penerusnya sebagai Guru Xiao-di.'
+title: 'Wang Shaudi: Revolusi Lembut "Lelaki Paruh Baya" dan Televisi Taiwan'
+description: 'Sutradara drama televisi Taiwan yang putra beliau adalah Jenderal Wang Sheng, tokoh inti sistem intelijen era darurat; ia mendedikasikan hidupnya untuk menyoroti rakyat kecil.'
 date: 2026-03-28
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Sutradara',
     'Televisi',
     'Film',
-    'Plant Theater',
+    'Z-Series',
     'PTS',
     'Golden Bell Awards',
     'LGBTQ+',
@@ -19,137 +19,138 @@ featured: false
 lastVerified: 2026-03-28
 lastHumanReview: true
 translatedFrom: 'People/王小棣.md'
-sourceCommitSha: '20dcddf339'
-sourceContentHash: 'sha256:50eb815f9c92fea3'
-sourceBodyHash: 'sha256:1ab1bdb7f132ff60'
-translatedAt: '2026-11-25T01:38:50.677140+00:00'
+sourceCommitSha: '6ca1aeab3c'
+sourceContentHash: 'sha256:9dd0b55a3eae60c9'
+sourceBodyHash: 'sha256:79233fa4170ce479'
+translatedAt: '2026-12-30T09:32:14+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Ringkasan 30 Detik:** Wang Shaodi adalah salah satu sutradara drama televisi paling penting di Taiwan, selama empat puluh tahun ia telah membesarkan seluruh generasi aktor dan penulis naskah. Ayahnya adalah Jenderal Wang Sheng, kepala sistem keamanan politik era hukum darurat, namun ia justru memilih jalan berbicara untuk orang kecil. Dari _Quan Jia Fu_ (全家福) era 1980-an hingga [[植劇場]] pada 2016, ia menggunakan kamera merekam martabat lapisan bawah masyarakat Taiwan, dan dengan tindakan membuktikan bahwa membuat televisi adalah suatu gerakan sosial. Pada 2014 ia menerima Penghargaan Seni Nasional.
+> **Ringkasan 30 Detik:** Wang Shaudi adalah salah satu sutradara drama televisi terpenting di Taiwan, yang selama empat puluh tahun telah membina seluruh generasi aktor dan penulis skenario. Ayahnya adalah Jenderal Wang Sheng, kepala sistem intelijen pada era darurat, namun ia memilih jalan untuk menyuarakan rakyat kecil. Dari serial _Family_ (1980-an) hingga [Z-Series](/id/art/qseries-drama-platform/) pada tahun 2016, ia menggunakan kamera untuk merekam martabat lapisan bawah masyarakat Taiwan, dan membuktikan melalui tindakannya bahwa membuat televisi adalah sebuah gerakan sosial. Ia dianugerahi Penghargaan Seni Nasional pada tahun 2014.
 
 ## Air Mata Guru Matematika
 
-1953, Wang Shaodi lahir di Taipei dalam keluarga militer. Ayahnya Wang Sheng menjabat Jenderal Letnan Angkatan Darat, adalah orang kepercayaan Chiang Ching-kuo, Kepala Departemen Politik Umum Kementerian Pertahanan era hukum darurat: figur inti sistem keamanan politik Taiwan. Keluarga beranak lima, Wang Shaodi anak keempat, satu-satunya yang tak tertahankan.
+Pada tahun 1953, Wang Shaudi lahir di sebuah keluarga militer di Taipei. Ayahnya, Wang Sheng, menjabat sebagai Jenderal Angkatan Darat dan merupakan orang kepercayaan Chiang Ching-kuo, serta menjabat sebagai Direktur Departemen Operasi Politik Kementerian Pertahanan pada era darurat: sosok inti dalam sistem intelijen dan politik pertahanan Taiwan. Dari lima bersaudara, Wang Shaudi adalah anak keempat, dan satu-satunya yang tidak bisa diatur.
 
-> 「Rumah kami tidak ada yang merokok atau main kartu, di meja diletakkan beberapa batang korek api dan rokok, untuk tamu. Saya SD kelas 5-6, penasaran ambil rokok ke toilet, merokok sampai tersedak, tidak ada yang mengajar.」（Kutipan dari wawancara _Mirror Media_）
+"Di keluarga kami tidak ada yang merokok atau bermain kartu; piring di meja berisi beberapa batang korek api atau rokok hanya untuk tamu. Saat saya kelas lima atau enam SD, karena penasaran saya mengambil rokok ke toilet, lalu tersedak asapnya, dan tidak ada yang mengajari saya." (Dikutip dari wawancara majalah _Next Magazine_)
 
-Ia merokok, bolos sekolah, SD saja sudah ganti tiga kali. SMP di Jinling Girls' High School menginap, musim dingin ia menyiram air dari kamar mandi pertama ke kamar terakhir. Buat kesalahan di luar, pulang kakak berdiri di pintu menunggu memukul, ayah lanjut memukul. 「Bukan tidak takut, tapi mainnya sudah kena, semuanya lupa.」
+Ia merokok, membolos, dan pindah tiga sekolah saat masih SD. Ia bersekolah di SMP Putri Jinling dengan sistem asrama, di mana saat musim dingin ia akan menyiramkan air dari kamar mandi pertama hingga yang terakhir. Jika berbuat salah di luar, kakak laki-lakinya akan menunggu di depan pintu untuk menghajarnya, lalu ayahnya akan menyusul memukulnya. "Bukannya tidak takut, tapi begitu sudah mulai bermain, saya melupakan segalanya."
 
-Nilai matematika satuan, les privat juga tidak berguna. Ayah menggelengkan kepala suruh pindah sekolah. Di ruang kerja orang-orang dewasa berbicara, ia lari dari lantai 3 ke lantai 1, sambil berteriak 「Selamat tinggal semuanya, saya mau pindah sekolah!」Ternyata naik mobil ayah bilang, guru matematika bilang padanya, Wang Shaodi sebenarnya pintar: setiap soal guru jelas tiga kali, dia kali pertama sudah mengerti, jadi 엎드려 tidur. Jadi tidak pindah.
+Nilai matematikanya selalu di angka satuan, bahkan les privat pun tidak membantu. Ayahnya menggelengkan kepala dan memintanya pindah sekolah. Saat orang dewasa sedang berdiskusi serius di kantor, ia berlari dari lantai tiga ke lantai satu sambil berteriak, "Selamat tinggal semuanya, aku mau pindah sekolah!" Namun setelah naik mobil, ayahnya berkata bahwa guru matematikanya memberi tahu bahwa Wang Shaudi sebenarnya sangat pintar: setiap soal dijelaskan guru sebanyak tiga kali, dan dia sudah mengerti pada penjelasan pertama, sehingga ia memilih untuk tidur. Akhirnya, ia tidak jadi pindah.
 
-Sejak itu pelajaran dari geometri jadi aljabar, nilai dari puluhan melonjak jadi 95. Tapi ganti bab lain, lagi anjlok drastis. Hari wisuda, guru matematika berceruk kebaya tanya dia tidak ikut ujian masuk kuliah mau ngapain? Dia bilang main basket. Guru diam saja, dia kira mau dipukul: _pak_, air mata guru jatuh: 「Wang Shaodi, kamu ah, sayang sekali, pulang saja.」
-
-> **📝 Catatan Kurator**
-> 「Sayang sekali」 ini, nanti mengubah segalanya. Masuk tim basket Tamkang Senior High School, main sampai kejurprov, bisa rekomendasi jurusan olahraga. Tapi suatu hari ia tiba-tiba ingat kalimat itu, mulai memikirkan apakah hidup ada kemungkinan lain. Ikut seleksi masuk perguruan tinggi (聯招), lulus jurusan Teater Universitas Chinese Culture.
-
-## Seorang Biarawati, Seorang Guru, Satu Kalimat
-
-Lulus jurusan Teater, ia malu. 「Kecil dulu lari ke luar nonton panggung tradisional (野台戲), orang dewasa sering bilang 『為戲子與女人難養也』, kuliah begitu susah, susah sampai jadi bintang tamasha juga harus kuliah?」Tapi ayah senang: anak bisa kuliah sudah baik: bahkan kasih dia satu buku _Sepuluh Maestro Teater Tiongkok Terkenal_.
-
-Sebenarnya waktu SMP ada biarawati Nona De (德姑娘) yang menembus dia: kamu begitu suka main nakal di kelas, meniru guru, kenapa tidak coba masuk jurusan Teater? Saat itu dia cengeng, kira biarawati mengolok-olok siswa buruk. Hasilnya ujian masuk kuliah benar-benar lulus.
-
-Lulus jurusan Teater Universitas Chinese Culture, 1975 ke AS, Trinity University Texas S2 Teater. Di sana ia menemukan momen lain yang mengubah hidup.
-
-Pertunjukan kampus, ia main monster dua kepala, semua tepuk tangan. Tahun depan guru suruh main _A Streetcar Named Desire_ (乘望街車) peran Blanche DuBois: seorang perempuan. Ia menolak: 「Saya tidak main perempuan.」 Guru tanya: 「Tidak mau main, atau tidak bisa main?」 Ia bilang bisa, tapi tidak mau.
-
-> 「Guru tanya satu kalimat 『So you want to be less?』——kamu mau jadi orang yang lebih sempit? Kalimat ini membungkam saya. Saya bungkam, saya tidak pernah memikirkan masalah dari sudut ini. Nanti, saya main, sangat sukses. Sejak itu tidak lagi terganggu pertanyaan semacam ini.」（Kutipan dari wawancara _Mirror Media_）
-
-> **✦** 「Tidak ada satu orang pun yang hidupnya mudah, semua orang tidak mudah. Di dalam ketidakmudahan itu, orang biasa kondisinya terbatas, semakin biasa orangnya semakin patut dihormati.」
-
-## Dari _The Straw Man_ (稻草人) ke Studio Da Tian (稻田工作室)
-
-1979 kembali Taiwan, Wang Shaodi mendirikan perusahaan Civil Heart Film (民心影視), jadi asisten sutradara film _Blood Battle at Er Dan_ (血戰大二膽). Berikutnya untuk sutradara Wang Tong (王童) menulis naskah _The Straw Man_ (稻草人, 1987) dan _Banana Paradise_ (香蕉天堂, 1989) — _The Straw Man_ bawakan dia dapat Penghargaan Kuda Emas ke-24 Kategori Naskah Asli Terbaik.
-
-Tapi yang benar-benar bikin dia jadi 「Guru Xiao Di」 (小棣老師), adalah televisi.
-
-Akhir 1980-an sampai 1990-an, di CTS (華視) ia sutradarai serangkaian drama 「jenis orang kecil」: _Quan Jia Fu_ (全家福, 1989), _Jia Jia Fu_ (佳家福, 1990), _Mu Ji Dai Xiao Ya_ (母雞帶小鴨, 1992). Karya-karya ini tidak mengejar keajaiban rating, tapi mengarahkan kamera ke keluarga pasar Taiwan — nenek main kartu, suami istri berantem, anak nakal merokok. Di era televisi Taiwan masih didominasi drama prime time 8 malam dan acara variety, karya-karya ini dengan diam-diam membuktikan, drama televisi bisa punya suhu sosial.
-
-1992, ia bersama rekan kreasi Huang Li-ming (黃黎明) mendirikan **Studio Film Da Tian (稻田電影工作室)**, sejak itu utamanya produksi untuk Televisi Publik (公共電視). Nama 「Da Tian」 (稻田), seperti sikap kreasi seumur hidupnya — bukan摘星星 (mencetak bintang), tapi 種稻子 (menanam padi).
+Setelah itu, materi pelajarannya berubah dari geometri ke aljabar, dan nilainya melonjak dari belasan menjadi 95. Namun saat berganti unit pelajaran lain, nilainya merosot tajam lagi. Pada hari kelulusan, guru matematika yang mengenakan qipao bertanya mengapa ia tidak ikut ujian masuk universitas bersama? Ia menjawab ingin bermain basket. Guru itu terdiam, dan ia mengira akan dipukul: _plak!_ Ternyata air mata sang guru jatuh: "Wang Shaudi, kamu... sayang sekali, pulanglah."
 
 > **📝 Catatan Kurator**
-> Ia kuliah film, sutradara [[蔡明亮]] bilang Wang Shaodi adalah pembuka pikirannya film. Tapi ia selalu pilih televisi lebih dari film. Kenapa? 「Bikin film, kebebasan kreasi. Tapi bikin televisi adalah gerakan sosial — televisi nyala langsung masuk rumah-rumah, pengaruhnya lebih besar.」 Kalimat ini jelasin semua.
+> Kata "sayang sekali" ini kemudian mengubah segalanya. Ia masuk ke tim basket SMA Tan Kang dan bermain hingga tingkat provinsi, yang seharusnya bisa memberinya jalur masuk fakultas olahraga. Namun suatu hari ia tiba-tiba teringat kata-kata itu, dan mulai memikirkan apakah ada kemungkinan lain dalam hidupnya. Ia mengikuti ujian masuk universang gabungan dan diterima di Departemen Teater, Universitas Kultur.
 
-## Era PTS: Pelopor Drama Tempat Kerja
+## Seorang Biarawati, Seorang Guru, dan Sebuah Kalimat
 
-2000, Wang Shaodi untuk PTS sutradarai _The Hospital_ (大醫院小醫師), dibintangi Lan Cheng-lung (藍正龍) dan Ma Chih-hsiang (馬志翔). Tahun itu _Meteor Garden_ (流星花園) menghebohkan Asia, drama idola resmi jadi kata kunci televisi Taiwan. _The Hospital_ dibandingin sama _Meteor Garden_, dipuji sebagai 「drama idola generasi pertama Taiwan」——tapi ia sekaligus juga **drama tempat kerja (職場劇) pertama yang benar-benar berarti di Taiwan**.
+Setelah diterima di departemen teater, ia merasa malu. "Waktu kecil saya sering menonton teater jalanan, orang dewasa sering bilang 'sulit membesarkan pemain sandiwara dan perempuan', seberapa sulitkah ujian universitas sampai-sampai untuk menjadi pemain sandiwara pun harus kuliah?" Namun ayahnya sangat senang: asalkan putranya bisa masuk universitas itu sudah cukup; ia bahkan memberinya buku _Sepuluh Dramawan Terkenal Tiongkok_.
 
-Lima belas tahun berikutnya, daftar nominasi Penghargaan Golden Bell (金鐘獎) berulang kali muncul nama 「Wang Shaodi」:
+Sebenarnya, seorang biarawati bernama Sister De saat masa sekolah telah melihat potensinya: "Kamu sangat suka melucu dan meniru guru di kelas, mengapa tidak mencoba ujian departemen teater?" Saat itu ia mencibirnya, mengira biarawati itu sedang mengejek siswa. Ternyata, ia benar-benar lulus ujian masuk tersebut.
 
-1. **1999** — Penghargaan Sutradara Drama Golden Bell: PTS _Jiu Sui Na Nian_ (九歲那年)
-2. **2004** — Penghargaan Drama Terbaik Golden Bell: PTS _Fu Yan_ (赴宴)
-3. **2008** — Penghargaan Penulis Naskah Drama Golden Bell: PTS _Wo Zai Kenting Tian Qi Qing_ (我在墾丁＊天氣晴) (bersama Wen Yu-fang 溫郁芳 dkk)
-4. **2014** — Penghargaan Drama Golden Bell + Penulis Naskah: PTS _Ci Wei Nan Hai_ (刺蝟男孩)
+Setelah lulus dari Departemen Teater Universitas Kultur, pada tahun 1975 ia pergi ke Trinity University di Texas, Amerika Serikat, untuk menempuh studi magister teater. Di sana, ia mengalami momen lain yang mengubah hidupnya.
 
-2014, Wang Shaodi menerima **Penghargaan Seni Nasional ke-18**, menghormati kontribusi seumur hidupnya bagi film dan televisi Taiwan.
+Dalam sebuah pementasan sekolah, ia memerankan monster berkepala dua dan mendapat tepuk tangan meriah. Tahun berikutnya, guru memintanya memerankan Blanca: sebuah karakter perempuan dalam lakon _The Streetcar Named Desire_. Ia menolak: "Saya tidak mau memerankan perempuan." Guru bertanya: "Apakah kamu tidak mau memerankannya, atau tidak bisa memerankannya?" Ia menjawab ia bisa, tapi tidak mau.
 
-> **💡 Tahukah Kamu**
-> 1997, Wang Shaodi sutradarai film animasi klasik Taiwan _Magic Grandma_ (魔法阿媽)——petualangan fantasi seorang ama dan cucu. Film ini dapat penghargaan di Festival Film Taipei, Festival Film Internasional Hong Kong, Festival Film Internasional Vancouver. 2025, setelah 28 tahun, sekuel _Magic Grandma 2: Magic Little Bean Sprout_ (魔法阿媽 2：魔法小豆苗) resmi rilis.
+"Guru bertanya satu hal: '_So you want to be less?_' — Apakah kamu ingin menjadi orang yang lebih sempit (berpikiran pendek)? Kalimat ini memukul saya. Saya terpaku, saya tidak pernah memikirkan masalah dari sudut pandang ini. Akhirnya, saya memerankannya, dan itu sukses besar. Sejak saat itu, saya tidak lagi terganggu oleh pertanyaan seperti ini." (Dikutip dari wawancara majalah _Next Magazine_)
 
-## Qseries: Revolusi Lembut Seperti Ayam Jantan Membimbing Anak Ayam
+> **✦** "Tidak ada kehidupan seseorang yang mudah, semua orang mengalami kesulitan. Di tengah kesulitan itu, dengan keterbatasan kondisi orang biasa, semakin biasa seseorang, semakin ia patut dihormati."
 
-2016, Wang Shaodi meluncurkan proyek paling ambisiusnya.
+## Dari _The Scarecrow_ hingga Studio Daotian
 
-Ia melihat lingkungan produksi Taiwan suram, genre drama datar, regenerasi aktor putus. Maka ia bergabung dengan [[蔡明亮]]、[[陳玉勳]] delapan sutradara, bersama mendirikan「**Qseries (植劇場)**」——platform eksperimen menanam aktor baru, memperluas genre drama. Empat genre (cinta dewasa, misteri thriller, horor mistis, adaptasi novel), delapan karya, memanjang setahun penuh.
+Pada tahun 1979 ia kembali ke Taiwan dan mendirikan perusahaan film Minxin, menjabat sebagai asisten sutradara untuk film _Blood Battle_ (血戰大二膽). Selanjutnya, ia menjadi penulis skenario untuk karya sutradara Wang Tung, yaitu _The Scarecrow_ (稻草人, 1987) dan _Banana Paradise_ (香蕉天堂, 1989) — _The Scarecrow_ membawanya meraih penghargaan Skenario Asli Terbaik pada ke-24 Golden Horse Awards.
 
-2017 Golden Bell, _The Teenage Psychic_ (天黑請閉眼) milik Qseries meraih Drama Terbaik plus lima penghargaan besar. Acara penghargaan, nama yang paling banyak diucapkan terima kasih adalah Wang Shaodi. Tapi pesta syukuran, ia serahkan panggung ke mereka yang nominasi tapi tidak menang, maju bicara, dia di samping sorak-sorai, lebih gembira siapa pun.
+Namun, hal yang benar-benar menjadikannya "Guru Xiaodi" adalah televisi.
 
-> 「Dunia hiburan senioritas, ada Nor-ko (乃哥), Hsien-ko (憲哥), Xiao Yan Jie (小燕姐), seperti masyarakat pertanian klan keluarga, hanya dia, melampaui kerangka gender, satu-satunya 『Guru Xiao Di』.」（Kutipan _Mirror Media_）
+Dari akhir 1980-an hingga 1990-an, ia membuat serangkaian drama televisi bertema "rakyat kecil" di CTS: _Family_ (全家福, 1989), _Jiajiafu_ (佳家福, 1990), dan _Mother Hen and Her Chicks_ (母雞帶小鴨, 1992). Karya-karya ini tidak mengejar rekor rating, melainkan mengarahkan kamera pada keluarga masyarakat biasa di Taiwan — nenek yang bermain kartu, pasangan suami istri yang bertengkar, anak-anak yang mencuri waktu untuk merokok. Di era ketika televisi Taiwan masih didominasi oleh drama jam delapan malam (_eight o'clock dramas_) dan acara varietas, karya-karya ini secara tenang membuktikan bahwa drama televisi dapat memiliki kehangatan sosial.
 
-Pasca Qseries, 2022 ia lagi luncurkan 「**Zhuo Theatre (茁劇場)**», melanjutkan semangat sama — menggali bakat baru, mengeksplor genre, menghadapi setiap cerita dengan serius.
+Pada tahun 1992, ia bersama mitra kreatifnya Huang Li-ming mendirikan **Studio Film Daotian** (稻田電影工作室), dan sejak saat itu ia fokus memproduksi untuk PTS (Public Television Service). Nama "Daotian" (Sawah) mencerminkan sikap kreatifnya sepanjang hidup — bukan memetik bintang, melainkan menanam padi.
 
 > **📝 Catatan Kurator**
-> Dari 「Qseries」 ke 「Zhuo Theatre」, nama sendiri sudah sikap. Tanaman mau besar, butuh waktu, tanah, dan kesabaran. Di era mengejar trafik, ia masih perlahan menanam pohon.
+> Saat ia belajar film, sutradara [Tsai Ming-liang](/id/people/tsai-ming-liang/) mengatakan bahwa Wang Shaudi adalah inspirasi filmnya. Namun ia tetap memilih televisi daripada film. Mengapa? "Membuat film memberikan kebebasan kreatif. Tetapi membuat televisi adalah sebuah gerakan sosial — begitu televisi dinyalakan, ia masuk ke setiap rumah tangga, pengaruhnya jauh lebih besar." Kalimat ini menjelaskan segalanya.
 
-## Anak Laki-laki Usia Enam Puluh Tahun
+## Era PTS: Pionir Drama Tempat Kerja
 
-Wang Shaodi sejak kecil merasa 「jiwa tinggal di gender yang salah」. Kecil sekolah pakai seragam tidak bisa, tapi keluarga makan luar minta pakai rok, di rumah nangis tinju kaki. SMA di dekat Zhongshan Hall, bioskop Xinsheng nonton film soal identitas gender, sendirian di es krim nangis: 「Ternyata dunia ini bukan hanya saya seorang seperti ini.」
+Pada tahun 2000, Wang Shaudi memproduksi _Great Hospital, Little Doctor_ (大醫院小醫師) untuk PTS, dibintangi oleh Lan Cheng-lung dan Ma Chih-hsiang. Tahun itu, _Meteor Garden_ melanda Asia, dan drama idola resmi menjadi kata kunci dalam televisi Taiwan. _Great Hospital, Little Doctor_ sering dibandingkan dengan _Meteor Garden_ dan dijuluki sebagai "drama idola generasi pertama Taiwan" — namun pada saat yang sama, ini adalah drama **tempat kerja** (_workplace drama_) sejati pertama di Taiwan.
 
-Ia tidak suka liputan pakai kata ganti perempuan 「她」 (ta) sebut dirinya. Hingga sekarang keluar kalau ada pilihan, pilih toilet netral gender. Pernah mikir operasi ubah seks? 「Saya mikir. Sisi satu merasa tubuh rambut kulit diterima dari orang tua, tidak berani; sisi satu tubuh saya sehat, tidak tau satu pisau ini turun akan mengubah apa.」
+Selama lima belas tahun berikutnya, nama "Wang Shaudi" berulang kali muncul dalam daftar Golden Bell Awards:
 
-Kembali Taiwan setelahnya, ia putus tidak lagi bicara soal gender, juga tidak berpura-pura: 「Kamu dulu sendiri nyaman, orang lain baru nyaman.」
+1. **1999** — Penghargaan Sutradara Program Drama Golden Bell: _Nine Years Old_ (九歲那年) - PTS
+2. **2004** — Penghargaan Program Drama Terbaik Golden Bell: _The Banquet_ (赴宴) - PTS
+3. **2008** — Penghargaan Penulis Skenario Program Drama Golden Bell: _Kenting, Sunny Day_ (我在墾丁＊天氣晴) - PTS (bersama Wen Yu-fang dkk.)
+4. **2014** — Penghargaan Program Drama + Penulis Skenario Golden Bell: _Hedgehog Boy_ (刺蝟男孩) - PTS
 
-Usia enam puluh tahun, hati masih menampung anak laki-laki. Penulis naskah Wen Yu-fang bilang, 2005 syuting cerita Lian Jia-en (連加恩) _Under the 45°C Sky_ (45 度 C 的天空下) terbang ke Afrika, dia bisa di pesawat main game 20 jam terus, main sampai jempol luka. Suka [[周杰倫]], jalan survey lagu _An Hao_ (暗號) diulang terus. Jiwa muda, jadi _The Hospital_, _Police et vous_ (波麗士大人), _Ci Wei Nan Hai_, karya deret, semuanya cerita dewasa anak laki-laki.
+Pada tahun 2014, Wang Shaudi dianugerahi **Penghargaan Seni Nasional ke-18**, sebagai penghargaan atas kontribusi seumur hidupnya terhadap industri film dan televisi Taiwan.
 
-> **✦** 「Saya juga tidak mau jadi guru ah, cuma mau dalam proses tumbuh, orang lain gimana bantu saya, saya juga gimana bantu orang lain.」
+> **💡 Tahukah Anda?**
+> Pada tahun 1998, film animasi panjang karya sutradara Wang Shaudi, [_Magic Grandma_](/art/魔法阿媽), dirilis dengan skenario oleh Huang Li-ming, mitra pendiri Studio Film Daotian; film ini mengisahkan petualangan fantasi antara seorang nenek dan cucunya. Film ini masuk nominasi Animasi Terbaik Golden Horse (tahun itu kategori tersebut tidak ada pemenang), memenangkan Film Terbaik Tahunan di Taipei Film Festival serta penghargaan animasi terbaik di Chicago International Children's Film Festival 1999, dan ditayangkan di berbagai festival film seperti Hong Kong dan Vancouver ([Catatan resmi penghargaan dan partisipasi](https://mofaama.com/record)). Sekuelnya, _Magic Grandma 2: Finding You in a Faraway Place_, disutradarai dan ditulis oleh Wang Shaudi, terpilih dalam Rotterdam International Film Festival 2027, dan dijadwalkan tayang di Taiwan pada paruh pertama tahun 2027 ([Sinyet News 2026-12-22](https://www.setn.com/news/1959922)).
 
-## Di Antara Batu dan Telur
+## Z-Series: Revolusi Lembut "Mother Hen and Her Chicks"
 
-Anak jenderal berdiri di sisi protes — kontradiksi ini menembus hidup Wang Shaodi.
+Pada tahun 2016, Wang Shaudi meluncurkan proyek paling ambisiusnya.
 
-2013, kasus Dapu (大埔事件) meledak, ia publik marah: 「Ibu saya! Negara kita jelek banget! ⋯⋯ Saya didesak sampai mau kandidat presiden!」 Kemudian ia terus dukung sengketa evikasi Wenlin Yuan (文林苑), Hua Long Self-Help Association (華隆自救會), buruh pabrik tutup, dll gerakan sosial.
+Ia melihat lingkungan produksi di Taiwan yang lesu, genre drama yang datar, dan kurangnya regenerasi aktor. Maka ia bekerja sama dengan delapan sutradara lainnya, termasuk [Tsai Ming-liang](/id/people/tsai-ming-liang/) dan [Chen Yu-hsun](/id/people/chen-yu-hsun-taiwan-comedy-film-magician/), untuk mendirikan "**Z-Series**" (植劇場) — sebuah platform eksperimental untuk membina aktor baru dan memperluas genre drama. Dengan empat genre (pertumbuhan romansa, misteri thriller, horor supranatural, adaptasi karya asli), delapan karya diproduksi dalam kurun waktu satu tahun penuh.
 
-| Tindakan vs Kontradiksi                                                                 |
-| --------------------------------------------------------------------------------------- |
-| Ayah figur inti rezim hukum darurat, ia jadi pendukung terbuka gerakan sosial           |
-| Lahir di kediaman jenderal dengan privilese, tapi seumur hidup bikin cerita orang kecil |
+Pada Golden Bell Awards 2017, _Close Your Eyes When It's Dark_ dari Z-Series memenangkan lima penghargaan besar termasuk Drama Terbaik. Dalam upacara penghargaan tersebut, nama yang paling banyak menerima ucapan terima kasih adalah Wang Shaudi. Namun di pesta perayaan, ia justru memberikan panggung kepada para nominator lain yang tidak menang untuk berpidato, sementara ia sendiri bersorak dan bertepuk tangan di samping dengan kegembiraan yang lebih besar dari siapa pun.
 
-Soal ayah, sikapnya kompleks tapi jujur: 「Saya sering rasa tidak berbakti. Saya cuma punya satu perasaan — ayah yang saya lihat sama sekali beda sama yang ditulis di luar. Tapi saya rasa, yang saya tahu masih tidak cukup banyak.」
+"Dunia hiburan sangat mementingkan senioritas — seperti Na-ge, Xian-ge, Xiao-yan-jie — layaknya klan dalam masyarakat agraris; hanya dia yang keluar dari kerangka gender dan menjadi satu-satunya 'Guru Xiaodi'." (Dikutip dari _Next Magazine_)
 
-Tindakannya tapi sepenuhnya di sisi berlawanan ayah. 「Baru beberapa tahun ini saya rasa saya semakin radikal, saya bahkan berpikir melompat, mau gerakkan gerakan hapus partai — Partai Komunis, KMT, DPP bedanya apa?」（Kutipan _Mirror Media_）
+Setelah Z-Series, pada tahun 2022 ia meluncurkan "**Zuo-Series**" (茁劇場), melanjutkan semangat yang sama — menggali bakat baru, mengeksplorasi genre, dan memperlakukan setiap cerita dengan serius.
+
+> **📝 Catatan Kurator**
+> Dari "Z-Series" ke "Zuo-Series", namanya sendiri adalah sebuah sikap. Tanaman membutuhkan waktu, tanah, dan kesabaran untuk tumbuh besar. Di era yang hanya mengejar trafik, ia masih terus menanam pohon secara perlahan.
+
+## Lelaki Paruh Baya
+
+Sejak kecil, Wang Shaudi merasa bahwa "jiwanya tinggal di gender yang salah". Saat sekolah dasar ia tidak punya pilihan selain memakai seragam, tetapi saat makan di luar bersama keluarga ia harus memakai rok, yang membuatnya menangis dan menghentakkan kaki di rumah. Saat SMA, ia menonton film tentang identitas gender di Bioskop Xinsheng dekat Zhongshan Hall, dan menangis sendirian di ruang es: "Ternyata bukan hanya aku satu-satunya orang yang seperti ini di dunia."
+
+Ia tidak suka menggunakan kata ganti perempuan "dia" (她) untuk mendeskripsikan dirinya dalam laporan berita. Hingga kini, jika ada pilihan saat bepergian, ia akan memilih toilet netral gender. Apakah ia pernah mempertimbangkan transisi gender? "Saya pernah memikirkannya. Di satu sisi, saya merasa tubuh dan rambut adalah pemberian orang tua, itu tidak berbakti; di sisi lain, kondisi fisik saya sangat baik, saya tidak tahu apa yang akan berubah setelah operasi tersebut."
+
+Setelah kembali ke Taiwan, ia memutuskan untuk tidak lagi membicarakan gender, namun juga tidak berpura-pura: "Jika Anda nyaman dengan diri sendiri terlebih dahulu, maka orang lain pun akan merasa nyaman."
+
+Meski telah melewati usia enam puluh tahun (_huajia_), di dalam hatinya masih ada seorang lelaki kecil. Penulis skenario Wen Yu-fang mengatakan bahwa saat memproduksi kisah Lian Chia-en berjudul _Under the 45°C Sky_ pada tahun 2005 dan terbang ke Afrika, ia bisa bermain video game selama 20 jam berturut-turut di pesawat hingga jempolnya lecet. Ia menyukai [Jay Chou](/id/people/jay-chou/), dan terus mendengarkan lagu 〈Code〉 saat melakukan survei lokasi. Dengan jiwa muda tersebut, karya-karyanya seperti _Great Hospital, Little Doctor_, _Lord Boris_, dan _Hedgehog Boy_ semuanya adalah kisah tentang pertumbuhan seorang lelaki.
+
+> **✦** "Saya juga tidak ingin menjadi guru, saya hanya ingin membantu orang lain sebagaimana orang lain telah membantu saya dalam proses pertumbuhan saya."
+
+## Antara Batu dan Telur
+
+Seorang anak jenderal berdiri di sisi para demonstran — kontradiksi ini meresap sepanjang hidup Wang Shaudi.
+
+Pada tahun 2013, saat insiden Dapu meletus, ia secara terbuka mengecam: "Ya Tuhan! Negara kita sangat buruk! ... Saya merasa terdesak hingga ingin mencalonkan diri sebagai presiden!" Sejak saat itu, ia terus mendukung gerakan sosial seperti kontroversi renovasi Wenshan Liturgical Garden, asosiasi penyelamatan diri Hualong, dan para pekerja pabrik yang ditutup.
+
+| Tindakan vs Kontradiksi                                                                          |
+| :----------------------------------------------------------------------------------------------- |
+| Ayahnya adalah tokoh inti sistem darurat, namun ia menjadi pendukung terbuka gerakan sosial      |
+| Lahir dengan hak istimewa di kediaman jenderal, namun seumur hidup memfilmkan kisah rakyat kecil |
+
+Membicarakan ayahnya, sikapnya kompleks dan jujur: "Saya sering merasa tidak berbakti. Saya hanya punya satu perasaan — ayah yang saya lihat sangat berbeda dengan apa yang tertulis di luar sana. Tapi menurut saya, apa yang saya ketahui masih belum cukup banyak."
+
+Namun tindakannya sepenuhnya berada di sisi yang berlawanan dari ayahnya. "Baru dalam beberapa tahun terakhir ini saya merasa semakin radikal, saya bahkan berpikir secara lompat, ingin menggerakkan gerakan penghapusan partai politik — apakah Partai Komunis, Kuomintang, dan DPP ada bedanya?" (Dikutip dari wawancara majalah _Next Magazine_)
 
 ## Huang Li-ming
 
-1992 mendirikan Studio Da Tian rekan Huang Li-ming, dengan Wang Shaodi saling kenal menghargai 28 tahun. Semua karya keduanya ciptaan bersama. 2014 sekitarnya, Huang Li-ming meninggal karena kanker.
+Huang Li-ming, mitra yang mendirikan Studio Film Daotian pada tahun 1992, telah berbagi visi dengan Wang Shaudi selama 28 tahun. Semua karya adalah hasil kolaborasi mereka berdua. Sekitar tahun 2014, Huang Li-ming meninggal dunia karena kanker.
 
-2017 Qseries _A Thousand Walls in Dreams_ (夢裡的一千道牆)——karya genre mistis——rilis tepat hari kematian Huang Li-ming. Wang Shaodi bilang, dia tidak mau cuma bikin film hantu komersial, tapi mau tahu: 「Orang paling dekat meninggal, rasa tidak rela dan panggilan masih ada, akan jadi kekuatan seperti apa?」
+Pada tahun 2017, penayangan Z-Series _A Thousand Walls in a Dream_ — sebuah tema supranatural — bertepatan dengan hari peringatan kematian Huang Li-ming. Wang Shaudi mengatakan bahwa ia tidak ingin sekadar membuat film hantu komersial, melainkan ingin tahu: "Ketika orang terdekat meninggal dunia, ketika rasa kehilangan dan panggilan itu masih ada, kekuatan seperti apa yang akan muncul?"
 
-Pesta syukuran Golden Bell, anak-anak rame, dia di sudut makan diam. Bicara soal Guru Huang: 「Saya tidak terlalu percaya mistis, tapi jalan ini, saya percaya dia bantu. Dia selalu berserta kita.」
+Di pesta perayaan Golden Bell, saat anak-anak sedang bermain, ia duduk tenang makan di sudut. Berbicara tentang Guru Huang: "Saya tidak terlalu percaya hal supranatural, tetapi sepanjang jalan ini, saya percaya dia membantu saya. Dia selalu bersama kami."
 
-Ada kata mau bilang ke Guru Huang? 「Juga tidak ada apa-apa mau bilang. Kalau dia tahu, hatinya pasti jelas — tidak ada dia, saya sekarang tidak seperti ini.」
+Apakah ada kata yang ingin disampaikan kepada Guru Huang? "Tidak ada hal khusus untuk dikatakan padanya. Jika dia tahu, dia akan sangat mengerti di dalam hatinya — tanpa dia, saya yang sekarang tidak akan menjadi seperti ini."
 
-Zaman Guru Huang hidup, dia malam main game tidak tidur, minta Guru Huang suruh baru mau tidur. Guru Huang pergi, dia sering bilang ke orang sekitar, kenapa waktu itu tidak tahu menahan waktu, baik-baik sayang orang di samping, non harus main game segitu banyak.
+Saat Guru Huang masih ada, ia sering begadang bermain game, dan harus didesak oleh Guru Huang baru mau tidur. Setelah Guru Huang pergi, ia sering berkata kepada orang-orang di sekitarnya mengapa dulu ia tidak menghargai waktu dan lebih baik menghargai orang-orang di sekitarnya daripada menghabiskan begitu banyak waktu untuk video game.
 
-> **✦** Pengalaman tumbuh karena masalah orientasi seksual menderita pedih, dia paham empati. Di antara telur dan batu, selamanya berdiri di sisi telur.
+> **✦** Karena pengalaman pertumbuhannya yang penuh penderitaan akibat masalah orientasi seksual, ia memiliki empati yang tinggi. Di antara telur dan batu, ia akan selalu berdiri di sisi telur.
 
 ## Referensi
 
-- [Wang Shaodi — Wikipedia](https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%B0%8F%E6%A3%A3)（Indeks）
-- [Wang Shaodi — Wikipedia (English)](https://en.wikipedia.org/wiki/Wang_Shaudi)（Perspektif Internasional）
-- [【One Shot】Guru Baik, Juga Murid Nakal — Wawancara Wang Shaodi Bagian 1](https://www.mirrormedia.mg/story/20171002pol002)（Wawancara Primer, _Mirror Media_ 2017）
-- [【One Shot】Jiwa Tinggal di Gender yang Salah — Wawancara Wang Shaodi Bagian 2](https://www.mirrormedia.mg/story/20171002pol003)（Wawancara Primer, _Mirror Media_ 2017）
-- [【One Shot】Bikin Televisi Adalah Gerakan Sosial — Wawancara Wang Shaodi Bagian 3](https://www.mirrormedia.mg/story/20171002pol004)（Wawancara Primer, _Mirror Media_ 2017）
-- [【One Shot】Cinta Remaja — Wawancara Wang Shaodi Bagian 4](https://www.mirrormedia.mg/story/20171002pol005)（Wawancara Primer, _Mirror Media_ 2017）
-- [Wang Shaodi: Negara Jelek Sampai Saya Mau Kandidat Presiden! — Pusat Isu Berita PTS](https://web.archive.org/web/20130813164849/http://pnn.pts.org.tw/main/2013/08/10/%E7%8E%8B%E5%B0%8F%E6%A3%A3%EF%BC%9A%E5%9C%8B%E5%AE%B6%E7%88%9B%E5%88%B0%E6%88%91%E6%83%B3%E5%87%BA%E4%BE%86%E9%81%B8%E7%B8%BD%E7%B5%B1%EF%BC%81/)（Primer, PTS 2013）
-- [Taiwan Mundur Wang Shaodi: Negara Jelek Sampai Saya Mau Kandidat Presiden — Liberty Times](https://news.ltn.com.tw/news/politics/breakingnews/851870)（Liputan Berita 2013）
-- [Wang Shaodi — IMDb](https://www.imdb.com/name/nm0910918/)（Database Film Internasional）
-- [Situs Resmi Studio Film Da Tian](https://web.archive.org/web/20050128074850/http://www.ricefilm.com.tw/)（Primer, Arsip Archive.org）
+- [Wang Shaudi — Wikipedia](https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%B0%8F%E6%A3%A3) (Indeks)
+- [Wang Shaudi — Wikipedia (English)](https://en.wikipedia.org/wiki/Wang_Shaudi) (Perspektif Internasional)
+- [【One Take】Guru yang baik, sekaligus murid yang buruk: Wawancara Wang Shaudi I](https://www.mirrormedia.mg/story/20171002pol002) (Wawancara primer, _Next Magazine_ 2017)
+- [【One Take】Jiwa yang tinggal di gender yang salah: Wawancara Wang Shaudi II](https://www.mirrormedia.mg/story/20171002pol003) (Wawancara primer, _Next Magazine_ 2017)
+- [【One Take】Membuat televisi adalah sebuah gerakan sosial: Wawancara Wang Shaudi III](https://www.mirrormedia.mg/story/20171002pol004) (Wawancara primer, _Next Magazine_ 2017)
+- [【One Take】Cinta masa muda: Wawancara Wang Shaudi IV](https://www.mirrormedia.mg/story/20171002pol005) (Wawancara primer, _Next Magazine_ 2017)
+- [Wang Shaudi: Negara sangat buruk hingga saya ingin mencalonkan diri sebagai presiden! — PTS News Issue Center](https://web.archive.org/web/20130813164849/http://pnn.pts.org.tw/main/2013/08/10/%E7%8E%8B%E5%B0%8F%E6%A3%A3%EF%BC%9A%E5%9C%8B%E5%AE%B6%E7%88%9B%E5%88%B0%E6%88%91%E6%83%B3%E5%87%BA%E4%BE%86%E9%81%B8%E7%B8%BD%E7%B5%B1%EF%BC%81/) (Sumber primer, PTS 2013)
+- [Kemunduran Taiwan, Wang Shaudi: Negara sangat buruk hingga saya ingin jadi presiden — Liberty Times](https://news.ltn.com.tw/news/politics/breakingnews/851870) (Laporan berita 2013)
+- [Wang Shaudi — IMDb](https://www.imdb.com/name/nm0910918/) (Database film internasional)
+- [Situs Resmi Studio Film Daotian](https://web.archive.org/web/20050128074850/http://www.ricefilm.com.tw/) (Sumber primer, arsip Archive.org)
