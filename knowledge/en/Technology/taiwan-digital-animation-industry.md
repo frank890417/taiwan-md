@@ -59,7 +59,7 @@ Together, these companies sustained Taiwan's reputation as an "**Animation Outso
 
 ### _Grandma and Her Ghosts_: A Milestone for Taiwanese Animation
 
-Released in 1998, **_[Grandma and Her Ghosts](/art/魔法阿媽/)_** (Chinese-language article) is one of the most important works of original Taiwanese animation.
+Released in 1998, **_[Grandma and Her Ghosts](/en/art/grandma-and-her-ghosts/)_** is one of the most important works of original Taiwanese animation.
 
 - **Director**: Wang Shaudi
 - **Writer and producer**: Huang Li-ming
@@ -181,7 +181,7 @@ The key challenge remains unchanged: how to build Taiwan's own animation IPs and
 
 **Further Reading**
 
-- _[Grandma and Her Ghosts](/art/魔法阿媽/)_ (in Chinese) — The 1998 hand-drawn film, its production deadline, Taiwanese Hokkien and Ghost Festival offerings, and its festival record.
+- _[Grandma and Her Ghosts](/en/art/grandma-and-her-ghosts/)_ — The 1998 hand-drawn film, its production deadline, Taiwanese Hokkien and Ghost Festival offerings, and its festival record.
 
 ## References
 
