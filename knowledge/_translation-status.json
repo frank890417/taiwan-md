@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T16:55:15+08:00",
-    "zhCommitHead": "8e855ea1b1",
+    "lastUpdated": "2026-12-30T17:07:58+08:00",
+    "zhCommitHead": "ef928e83b5",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -61,10 +61,10 @@
       },
       "vi": {
         "total_zh": 1562,
-        "fresh": 1041,
+        "fresh": 1042,
         "stale": 275,
         "metadata_stale": 27,
-        "missing": 219,
+        "missing": 218,
         "orphan": 0
       },
       "id": {
@@ -109,8 +109,8 @@
       },
       "de": {
         "total_zh": 1562,
-        "fresh": 992,
-        "stale": 291,
+        "fresh": 993,
+        "stale": 290,
         "metadata_stale": 60,
         "missing": 219,
         "orphan": 0
@@ -11336,8 +11336,8 @@
           "sourceContentHash": "sha256:842f7d3a7dac633a",
           "sourceBodyHash": "sha256:c8e5350dcd82e6ee",
           "translatedAt": "2026-12-30T08:36:08.376596+00:00",
-          "translationLastCommit": "fc7763f4",
-          "translationLastModified": "2026-12-17T11:38:31+08:00",
+          "translationLastCommit": "ef928e83",
+          "translationLastModified": "2026-12-30T16:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 12826,
@@ -11436,21 +11436,19 @@
         "de": {
           "path": "de/Economy/taiwan-creator-economy.md",
           "translatedFrom": "Economy/台灣動畫代工.md",
-          "sourceCommitSha": "d828e6e640",
-          "sourceContentHash": "sha256:ef80e83dbdeec772",
-          "sourceBodyHash": "sha256:d1eac76fa37ff661",
-          "translatedAt": "2026-12-17T03:32:25.990328+00:00",
+          "sourceCommitSha": "6ca1aeab3c",
+          "sourceContentHash": "sha256:842f7d3a7dac633a",
+          "sourceBodyHash": "sha256:c8e5350dcd82e6ee",
+          "translatedAt": "2026-12-30T08:56:20.441671+00:00",
           "translationLastCommit": "94811290",
           "translationLastModified": "2026-12-17T12:01:17+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 10000,
+          "bytes": 10809,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+5 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -38446,8 +38444,8 @@
           "sourceContentHash": "sha256:f6324a85aa4b5090",
           "sourceBodyHash": "sha256:b0b5fc9ce99ff0ca",
           "translatedAt": "2026-12-30T09:32:12+08:00",
-          "translationLastCommit": "c1152e53",
-          "translationLastModified": "2026-12-16T15:49:39+08:00",
+          "translationLastCommit": "ef928e83",
+          "translationLastModified": "2026-12-30T16:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 16823,
@@ -54133,7 +54131,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Art/grandma-and-her-ghosts.md",
+          "translatedFrom": "Art/魔法阿媽.md",
+          "sourceCommitSha": "25d734f1d8",
+          "sourceContentHash": "sha256:a80e761658c408a3",
+          "sourceBodyHash": "sha256:9cfb30cd55a9850d",
+          "translatedAt": "2026-12-30T08:56:41.487928+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 30,
+          "bytes": 72798,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -115498,8 +115510,8 @@
           "sourceContentHash": "sha256:ef0ede27961d2854",
           "sourceBodyHash": "sha256:661d65874a9671ee",
           "translatedAt": "2026-12-30T09:32:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ef928e83",
+          "translationLastModified": "2026-12-30T16:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 39598,
@@ -162662,8 +162674,8 @@
           "sourceContentHash": "sha256:bb77011cb83fd260",
           "sourceBodyHash": "sha256:c6971609c3ac11e4",
           "translatedAt": "2026-12-30T09:32:12+08:00",
-          "translationLastCommit": "a3ec9a54",
-          "translationLastModified": "2026-10-10T23:43:08+08:00",
+          "translationLastCommit": "ef928e83",
+          "translationLastModified": "2026-12-30T16:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 7198,
@@ -290842,8 +290854,8 @@
           "sourceContentHash": "sha256:e89cc87ba212d827",
           "sourceBodyHash": "sha256:c7d5b512d0cbf8f2",
           "translatedAt": "2026-12-30T07:52:28.251685+00:00",
-          "translationLastCommit": "b0f76085",
-          "translationLastModified": "2026-12-09T10:18:12+08:00",
+          "translationLastCommit": "ef928e83",
+          "translationLastModified": "2026-12-30T16:55:15+08:00",
           "inferred": false,
           "footnoteDefs": 2,
           "bytes": 20444,
