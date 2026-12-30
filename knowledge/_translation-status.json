@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T10:16:30+08:00",
-    "zhCommitHead": "b3fcf161bf",
-    "totalZh": 1552,
+    "lastUpdated": "2026-12-30T10:17:58+08:00",
+    "zhCommitHead": "e70db1369a",
+    "totalZh": 1553,
     "activeLanguages": [
       "en",
       "ja",
@@ -20,107 +20,107 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 1046,
         "stale": 265,
         "metadata_stale": 30,
-        "missing": 211,
+        "missing": 212,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 1045,
         "stale": 266,
         "metadata_stale": 38,
-        "missing": 203,
+        "missing": 204,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1552,
-        "fresh": 1042,
+        "total_zh": 1553,
+        "fresh": 1041,
         "stale": 271,
-        "metadata_stale": 33,
-        "missing": 206,
-        "orphan": 0
-      },
-      "es": {
-        "total_zh": 1552,
-        "fresh": 1031,
-        "stale": 283,
-        "metadata_stale": 29,
-        "missing": 209,
-        "orphan": 0
-      },
-      "fr": {
-        "total_zh": 1552,
-        "fresh": 1020,
-        "stale": 288,
-        "metadata_stale": 31,
-        "missing": 213,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1552,
-        "fresh": 1039,
-        "stale": 275,
-        "metadata_stale": 27,
-        "missing": 211,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1552,
-        "fresh": 1032,
-        "stale": 276,
-        "metadata_stale": 38,
-        "missing": 206,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1552,
-        "fresh": 1050,
-        "stale": 267,
-        "metadata_stale": 28,
+        "metadata_stale": 34,
         "missing": 207,
         "orphan": 0
       },
+      "es": {
+        "total_zh": 1553,
+        "fresh": 1030,
+        "stale": 283,
+        "metadata_stale": 30,
+        "missing": 210,
+        "orphan": 0
+      },
+      "fr": {
+        "total_zh": 1553,
+        "fresh": 1019,
+        "stale": 288,
+        "metadata_stale": 32,
+        "missing": 214,
+        "orphan": 0
+      },
+      "vi": {
+        "total_zh": 1553,
+        "fresh": 1039,
+        "stale": 275,
+        "metadata_stale": 27,
+        "missing": 212,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1553,
+        "fresh": 1031,
+        "stale": 276,
+        "metadata_stale": 39,
+        "missing": 207,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1553,
+        "fresh": 1049,
+        "stale": 267,
+        "metadata_stale": 29,
+        "missing": 208,
+        "orphan": 0
+      },
       "hi": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 1011,
         "stale": 297,
         "metadata_stale": 35,
-        "missing": 209,
+        "missing": 210,
         "orphan": 0
       },
       "ar": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 1009,
         "stale": 307,
         "metadata_stale": 28,
-        "missing": 208,
+        "missing": 209,
         "orphan": 0
       },
       "ru": {
-        "total_zh": 1552,
-        "fresh": 1029,
+        "total_zh": 1553,
+        "fresh": 1028,
         "stale": 288,
-        "metadata_stale": 27,
-        "missing": 208,
+        "metadata_stale": 28,
+        "missing": 209,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 991,
         "stale": 291,
         "metadata_stale": 59,
-        "missing": 211,
+        "missing": 212,
         "orphan": 0
       },
       "th": {
-        "total_zh": 1552,
+        "total_zh": 1553,
         "fresh": 7,
         "stale": 3,
         "metadata_stale": 0,
-        "missing": 1542,
+        "missing": 1543,
         "orphan": 0
       }
     },
@@ -30410,8 +30410,8 @@
           "sourceContentHash": "sha256:e452ec147e7be5e1",
           "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
           "translatedAt": "2026-12-29T18:20:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "13b92b88",
+          "translationLastModified": "2026-12-30T10:16:31+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 14688,
@@ -48336,9 +48336,9 @@
     },
     "Technology/海底電纜.md": {
       "zh": {
-        "lastCommit": "1f1277bd",
-        "lastModified": "2026-12-29T09:06:14+08:00",
-        "contentHash": "sha256:fdee96d38afd0706",
+        "lastCommit": "f8531d64",
+        "lastModified": "2026-12-30T09:21:55+08:00",
+        "contentHash": "sha256:cbe42b0da4290113",
         "bodyHash": "sha256:16ec0020047f62de"
       },
       "translations": {
@@ -48390,8 +48390,10 @@
           "bytes": 48063,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Technology/submarine-cables-taiwan-lifeline.md",
@@ -48407,8 +48409,10 @@
           "bytes": 50680,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Technology/submarine-cables-taiwan-lifeline.md",
@@ -48424,8 +48428,10 @@
           "bytes": 52743,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -48458,8 +48464,10 @@
           "bytes": 47589,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
@@ -48475,8 +48483,10 @@
           "bytes": 48583,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -48526,8 +48536,10 @@
           "bytes": 78042,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Technology/submarine-cables-taiwan-lifeline.md",
@@ -49792,8 +49804,8 @@
           "sourceContentHash": "sha256:34387b9708349363",
           "sourceBodyHash": "sha256:9cbb289e9f050be7",
           "translatedAt": "2026-12-29T18:20:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "13b92b88",
+          "translationLastModified": "2026-12-30T10:16:31+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 20330,
@@ -76993,8 +77005,8 @@
           "sourceContentHash": "sha256:547ad9feeefb694d",
           "sourceBodyHash": "sha256:7db61cc2c6aad963",
           "translatedAt": "2026-12-30T01:34:55.993670+00:00",
-          "translationLastCommit": "31d47647",
-          "translationLastModified": "2026-12-06T02:41:38+08:00",
+          "translationLastCommit": "13b92b88",
+          "translationLastModified": "2026-12-30T10:16:31+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 66464,
@@ -97827,8 +97839,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:20:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "13b92b88",
+          "translationLastModified": "2026-12-30T10:16:31+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 30309,
@@ -99677,6 +99689,55 @@
           "hexEscape": 0,
           "status": "stale",
           "reason": "footnote-loss (40→9)"
+        },
+        "th": {
+          "status": "missing"
+        }
+      }
+    },
+    "Society/馬祖海纜斷線與修復.md": {
+      "zh": {
+        "lastCommit": "f8531d64",
+        "lastModified": "2026-12-30T09:21:55+08:00",
+        "contentHash": "sha256:592175b0511137eb",
+        "bodyHash": "sha256:548734517a24e993"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         },
         "th": {
           "status": "missing"

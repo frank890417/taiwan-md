@@ -29,10 +29,11 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣民主實驗室.md'
-sourceCommitSha: 'cc8c43d5f9'
-sourceContentHash: 'sha256:6ceb4537a3a1b038'
-sourceBodyHash: 'sha256:1552e5d243b14d6d'
-translatedAt: '2026-12-05T18:10:28.760392+00:00'
+sourceCommitSha: 'ae70739905'
+sourceContentHash: 'sha256:547ad9feeefb694d'
+sourceBodyHash: 'sha256:7db61cc2c6aad963'
+translatedAt: '2026-12-30T01:35:28.350880+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:** Taiwan Democracy Lab (Doublethink Lab, disingkat DTL) adalah sebuah badan hukum yang didirikan pada September 2019 dengan kantor di Taipei. ([KKTIX](https://dtl.kktix.cc/)) Penelitiannya mencakup indeks China Index, laporan observasi selama periode pemilu, dan jajak pendapat publik; laporan-laporan tersebut memuat hipotesis serta batasan penelitian yang ditentukan sendiri oleh DTL. ([Situs Resmi DTL](https://doublethinklab.org/), [Laporan Pemilihan 2022](https://medium.com/doublethinklab/2022-taiwan-election-foreign-influence-observation-report-89951af668f1), [Pernyataan Awal 2024](https://medium.com/doublethinklab/2024-taiwan-elections-foreign-influence-observation-preliminary-statement-caeeccb5b88e)) Mulai tahun 2025, perwakilan rakyat dari Kuomintang (KMT) dan Partai Baru (New Party) mempertanyakan sumber pendanaan DTL. DTL dan American Institute in Taiwan (AIT) masing-masing telah memberikan tanggapan, dan Kejaksaan Distrik Taipei serta pengadilan juga telah menangani laporan serta litigasi terkait hal tersebut. ([NextTV](https://www.nexttv.com.tw/NextTV/News/Home/Politics/m/2025-02-27/1908677.html), [EBC News](https://news.ebc.net.tw/news/politics/583543), [United Daily News](https://udn.com/news/story/6656/9916760), [FTNN](https://www.ftnn.com.tw/news/521486), [CNA](https://www.cna.com.tw/news/asoc/202607090297.aspx))
@@ -196,16 +197,16 @@ Pada 2 Desember, juru bicara Kantor Urusan Taiwan dari Dewan Negara RRT (TAO), Z
 
 Pada hari yang sama, EBC News melaporkan bahwa anggota dewan kota dari New Party, Hou Han-ting, mempertanyakan bantuan pihak Amerika kepada DTL, dengan menyatakan bahwa sebagian besar bantuan terkait termasuk dalam "Program Diplomasi Publik 19.040" (19.040 adalah nomor program hibah federal Amerika Serikat). Ia menghubungkan jenis program ini dengan "menyediakan informasi dan memberikan pengaruh kepada masyarakat asing", serta mempertanyakan apakah pekerjaan DTL murni merupakan penelitian akademik. Tanggapan dari juru bicara AIT adalah bahwa Amerika Serikat telah lama mendukung masyarakat sipil dan media independen di seluruh dunia, dan melalui program hibah tahunan skala kecil untuk mendukung organisasi masyarakat sipil di Taiwan, dengan tema bantuan yang mencakup pertukaran pendidikan, kesiapsiagaan bencana alam, serta penguatan ketahanan terhadap pengaruh buruk asing.[^48] Pada 3 Desember, United Daily News melaporkan bahwa AIT menyatakan informasi mengenai pengajuan dan hibah dilakukan secara transparan. Sementara itu, Hou Han-ting menyatakan bahwa yang berakhir pada bulan Juni hanyalah dana dari OSF, sedangkan dukungan dari Departemen Luar Negeri Amerika Serikat terus berlanjut, dan ia menuntut penerapan standar yang konsisten terhadap pendanaan asing.[^49]
 
-## Dari Stiker Tiga Warna hingga Observasi Pemilu Tahun 2026
+## Dari Stiker Tiga Warna hingga Observasi Pemilu 2026
 
-Pada tahun 2019, Wu Ming-hsuan menggunakan stiker berwarna merah, oranye, dan hijau di COCONET untuk menandai pengaruh Tiongkok. [^1] China Index edisi tahun 2024 menggunakan 99 indikator untuk memberi skor pada 101 negara, di mana indikator tersebut didukung oleh bukti fakta yang disediakan oleh para ahli lokal dari masing-masing negara. [^4][^5] Pada tahun 2026, DTL akan melaksanakan "Proyek Platform Observasi Pemilu Pengaruh Luar Negeri 2026". [^40]
+Pada tahun 2019, Wu Ming-hsuan menggunakan stiker berwarna merah, oranye, dan hijau di COCONET untuk menandai pengaruh Tiongkok. [^1] Edisi China Index tahun 2024 menggunakan 99 indikator untuk memberi skor pada 101 negara, dengan indikator yang didukung oleh bukti fakta dari para ahli lokal di masing-masing negara. [^4][^5] Pada tahun 2026, DTL akan melaksanakan "Proyek Platform Observasi Pengaruh Luar Negeri dalam Pemilu 2026". [^40]
 
 **Bacaan Lanjutan**:
 
 - [Shen Po-yang](/id/people/puma-shen): Biografi pendiri dan ketua dewan DTL, serta waktu rilis berbagai edisi China Index dan jumlah negara yang dicakup
-- [Perang Kognitif](/id/society/cognitive-warfare-against-taiwan): Konteks menyeluruh mengenai tantangan perang kognitif yang dihadapi Taiwan, serta pembagian tugas organisasi pemeriksa fakta sipil
+- [Perang Kognitif](/id/society/cognitive-warfare-against-taiwan): Konteks menyeluruh mengenai tantangan perang kognitif yang dihadapi Taiwan, serta pembagian tugas dengan organisasi pemeriksa fakta sipil
 - [TikTok](/id/society/tiktok-in-taiwan): Analisis lebih lanjut dari survei DTL tahun 2025 terhadap pengguna TikTok
-- [Saya adalah Orang OO](/id/society/i-am-from): Metode halaman penggemar luar negeri dalam memalsukan identitas lokal
+- [Saya Orang OO](/id/society/i-am-from): Bagaimana halaman penggemar (fan page) yang mengaku sebagai penduduk lokal mengemas konten dengan sumber dan aliran dana yang tidak jelas agar terdengar seperti gaya bicara warga setempat
 
 ## Referensi
 
