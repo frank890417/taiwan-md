@@ -25,10 +25,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:DEPCT_Waste_Collection_Tru
 readingTime: 18
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣垃圾車音樂.md'
-sourceCommitSha: '9b1c78ba36'
-sourceContentHash: 'sha256:2cf0e839f64a79e3'
-sourceBodyHash: 'sha256:ed8c90787b516ef4'
-translatedAt: '2026-12-25T12:09:37+08:00'
+sourceCommitSha: '7b3a1fbbb'
+sourceContentHash: 'sha256:d84afed14a853a26'
+sourceBodyHash: 'sha256:27bb64133802ca71'
+translatedAt: '2026-12-30T23:56:21+08:00'
 ---
 
 > **30-Second Overview:** At dusk, Beethoven’s “Für Elise” or Tekla Bądarzewska’s “A Maiden’s Prayer” brings neighbors out to the corner with their sorted trash. Taipei bought its first musical garbage trucks from Japan in 1967. They entered service in early 1968. The daily wait at the collection point gives neighbors time to catch up.[^17]
@@ -62,7 +62,7 @@ _A yellow municipal garbage truck beside the Taichung Botanical Garden in May 20
 
 ## Taiwan's Pavlovian Experiment: When Classical Music Becomes Collective Conditioning
 
-From the perspective of behavioral psychology, Taiwan's garbage truck music has undoubtedly created one of the largest behavioral conditioning experiments in human history. For nearly half a century, 23 million people, several times a week, have developed a conditioned reflex to want to take out the trash upon hearing "Für Elise" or "A Maiden's Prayer"[^16].
+Taipei’s first musical garbage trucks entered service in early 1968[^17]. Today, hearing “Für Elise” or “A Maiden’s Prayer” is a cue for residents to take out their trash.
 
 Foreign media often describe this phenomenon with amazement. _The Guardian_ described the yellow garbage trucks playing classical music as triggering a "Pavlovian response"[^16], and _The New York Times_ also wrote that people reflexively head out to dispose of trash upon hearing "Für Elise"[^6]. The depth of this conditioning even crosses professional boundaries; a 32-year-old sanitation worker interviewed by _The Guardian_ said that every time he hears "Für Elise," he also feels it is time to go take out the trash[^16].
 
