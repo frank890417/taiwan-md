@@ -65,9 +65,9 @@ Por lo tanto, la localización de "Registro del Mundo Subterráneo" no solo apar
 Esta entrada de lectura se puede conectar con tres artículos de fondo en este sitio. Los lectores primero comprenden a Wei Zongcheng a través del contexto de publicación y medios del cómic taiwanés, luego entienden la posición de la fe de Mazu a través de la cultura religiosa y de los templos de Taiwán, y finalmente contrastan cómo "Registro del Mundo Subterráneo" entra en las artes escénicas tradicionales a través del artículo sobre la ópera de Gzai Xi. Estos tres nodos no son una lista de obras, sino diferentes caras de la misma pregunta: cómo cambia el significado de un personaje entre el cómic, la fe y el escenario.
 
 ```tw-article
-art/Comics Taiwaneses | Comprender la posición creativa de Wei Zongcheng a través del contexto industrial y mediático de los cómics taiwaneses
-culture/Cultura Religiosa y de Templos de Taiwán | Comprender el contexto cultural de Mazu y las creencias populares, evitando ver a Lin Moniang solo como un personaje "moe"
-art/Opera de Gzai Xi | Contrastar la traducción de la obra de "Registro del Mundo Subterráneo" al lenguaje escénico de la ópera de Gzai Xi
+art/台灣漫畫 | Comprender la posición creativa de Wei Zongcheng a través del contexto industrial y mediático de los cómics taiwaneses
+culture/台灣宗教與寺廟文化 | Comprender el contexto cultural de Mazu y las creencias populares, evitando ver a Lin Moniang solo como un personaje "moe"
+art/歌仔戲 | Contrastar la traducción de la obra de "Registro del Mundo Subterráneo" al lenguaje escénico de la ópera de Gzai Xi
 ```
 
 ## Comenzando con "Emperador Ma Desciende": El chiste como método de observación
