@@ -288,13 +288,15 @@ export function breakLines(
 
 /* ── 讀文章與日記 ───────────────────────────────────────────────────── */
 
-const OPEN_LICENSE =
-  /CC[ -]?BY(?!.*ND)|CC0|public domain|公有領域|公眾領域|OGDL|開放宣告|開放授權|^attribution/i;
-/** 照片能不能裁進孢子發文圖（lib/card-photo.mjs 用；文章分享圖不看授權）。 */
-export const photoAllowed = (license) => {
-  const s = String(license ?? '').trim();
-  return OPEN_LICENSE.test(s) && !/fair use|合理使用|-ND|確認中/i.test(s);
-};
+/**
+ * 文章的封面照檔案。有檔就用，不看授權欄（哲宇 2026-12-30：封面圖也是合理使用）。
+ * 回傳檔案絕對路徑；沒有封面或檔案不存在回空字串。
+ */
+export function coverPhotoPath(image, root = ROOT) {
+  if (typeof image !== 'string' || !image.startsWith('/')) return '';
+  const p = path.join(root, 'public', image);
+  return fs.existsSync(p) ? p : '';
+}
 
 // 只讀檔頭：五千多篇全文讀進來要兩秒，frontmatter 幾乎都在前 16 KB
 const HEAD = Buffer.alloc(16384);
@@ -423,12 +425,11 @@ async function loadEntries(version) {
 
   const photos = new Map();
   const photoOf = (image) => {
-    if (typeof image !== 'string' || !image.startsWith('/')) return null;
     if (!photos.has(image)) {
-      const p = path.join(ROOT, 'public', image);
+      const p = coverPhotoPath(image);
       photos.set(
         image,
-        fs.existsSync(p)
+        p
           ? {
               path: p,
               hash: createHash('sha1').update(fs.readFileSync(p)).digest('hex'),

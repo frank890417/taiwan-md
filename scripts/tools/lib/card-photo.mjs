@@ -1,10 +1,19 @@
 // 孢子圖的照片：授權判斷、署名、裁切、花磚牆。方圖與 IG 輪播共用。
 import { join, resolve } from 'node:path';
 import sharp from 'sharp';
-import { photoAllowed } from '../../core/generate-article-og.mjs';
 import { BRAND_DIR, dataUri } from './card-brand.mjs';
 
 const REPO = resolve(BRAND_DIR, '..', '..');
+
+// 孢子發文圖會裁切、加署名再發到社群，只收授權允許改作的照片。
+// 這組規則原本放在文章分享圖產生器，2026-12-30 文章分享圖改成有封面就用之後搬來這裡，判斷一字未改。
+const OPEN_LICENSE =
+  /CC[ -]?BY(?!.*ND)|CC0|public domain|公有領域|公眾領域|OGDL|開放宣告|開放授權|^attribution/i;
+/** 照片能不能裁進孢子發文圖。看不出授權的一律不用。 */
+export const photoAllowed = (license) => {
+  const s = String(license ?? '').trim();
+  return OPEN_LICENSE.test(s) && !/fair use|合理使用|-ND|確認中/i.test(s);
+};
 
 /**
  * 文章主圖能不能放上發文圖。回傳 { src } 或 { why }（不能用的理由）。
