@@ -64,12 +64,17 @@ function articleInfo(file: string) {
   };
 }
 
+// 十五篇都已上線：原稿不在就讓建置失敗，不在總頁上留「撰寫中」的空卡。
 const articles = new Map(
-  ARTICLES.map((a) => [a.no, { ...a, ...articleInfo(a.file) }]),
+  ARTICLES.map((a) => {
+    const info = articleInfo(a.file);
+    if (!info.live)
+      throw new Error(`國防韌性總頁：缺原稿 knowledge/${a.file}.md`);
+    return [a.no, { ...a, ...info }];
+  }),
 );
 const art = (no: number) => articles.get(no)!;
 const no2 = (n: number) => String(n).padStart(2, '0');
-const liveCount = [...articles.values()].filter((a) => a.live).length;
 
 const charts = CHARTS.map((c) => ({
   ...c,
@@ -123,21 +128,20 @@ const ring = AXES.map((a, i) => {
 
 const title = '國防韌性與社會專題：十五篇看台灣遇到衝擊時怎麼撐住';
 const description =
-  '停電、斷纜、天災、封鎖與假訊息來的時候，電、糧食、通訊、醫療和交通怎麼維持？十五篇文章對照委員會的六項任務、八二三到馬太鞍溪的十四次衝擊，以及烏克蘭、芬蘭、以色列與波羅的海三國的經驗，數字都附出處與年份。';
+  '停電、斷纜、天災、封鎖與假訊息來的時候，電、糧食、通訊、醫療和交通怎麼維持？十五篇文章對照委員會的六項任務、八二三到馬太鞍溪的十三次衝擊，以及烏克蘭、芬蘭、以色列與波羅的海三國的經驗，數字都附出處與年份。';
 ---
 
 <Layout
   title={title}
   description={description}
   lang="zh-TW"
-  image={art(1).live
-    ? '/article-images/society/whole-society-resilience-committee-8th-2026.webp'
-    : undefined}
+  image="/article-images/society/whole-society-resilience-committee-8th-2026.webp"
   dateModified={CHECKED}
   readerSettings={true}
-  collectionItems={[...articles.values()]
-    .filter((a) => a.live)
-    .map((a) => ({ name: a.title, url: `https://taiwan.md${a.href}` }))}
+  collectionItems={[...articles.values()].map((a) => ({
+    name: a.title,
+    url: `https://taiwan.md${a.href}`,
+  }))}
   breadcrumb={[
     { name: 'Taiwan.md', url: 'https://taiwan.md/' },
     { name: '國防韌性專題', url: 'https://taiwan.md/resilience/' },
@@ -158,19 +162,15 @@ const description =
             每篇都把政府的宣告、演練與實際復原分開寫，數字附出處與年份；有爭議的題目，各方的論點與證據並列。
           </p>
           <ul class="rz-facts" aria-label="專題概況">
-            <li><b>{liveCount}</b><span>篇已上線</span></li>
+            <li><b>{articles.size}</b><span>篇文章</span></li>
             <li><b>6</b><span>項民生任務</span></li>
             <li><b>{events.length}</b><span>次衝擊紀錄</span></li>
             <li><b>{firstYear}–{lastYear}</b><span>時間跨度</span></li>
           </ul>
           <div class="rz-cta">
-            {
-              art(1).live && (
-                <a class="rz-btn rz-btn-primary" href={art(1).href}>
-                  從〈{art(1).short}〉開始讀 →
-                </a>
-              )
-            }
+            <a class="rz-btn rz-btn-primary" href={art(1).href}>
+              從〈{art(1).short}〉開始讀 →
+            </a>
             <a class="rz-btn" href="/civil-defense/">
               警報響了怎麼做：民防行動指引 →
             </a>
@@ -264,14 +264,10 @@ const description =
               <p class="rz-axis-links">
                 {a.articles.map((n) => {
                   const x = art(n);
-                  return x.live ? (
+                  return (
                     <a href={x.href}>
                       讀 {no2(n)}〈{x.short}〉→
                     </a>
-                  ) : (
-                    <span>
-                      {no2(n)}〈{x.short}〉撰寫中
-                    </span>
                   );
                 })}
               </p>
@@ -303,11 +299,9 @@ const description =
                   <p class="rz-chart-kicker">{c.kicker}</p>
                   <div class="rz-chart-body" set:html={c.html} />
                   <p class="rz-chart-reading">{c.reading}</p>
-                  {x.live && (
-                    <a class="rz-chart-link" href={x.href}>
-                      出自 {no2(c.article)}〈{x.short}〉→
-                    </a>
-                  )}
+                  <a class="rz-chart-link" href={x.href}>
+                    出自 {no2(c.article)}〈{x.short}〉→
+                  </a>
                 </article>
               );
             })
@@ -320,13 +314,9 @@ const description =
             預算要多放在小型、分散的防空反艦系統，還是戰機與軍艦？兩派都同意不對稱應該是改革的基礎，差別在要先應付入侵初期，還是天天發生的灰色地帶侵擾。
           </p>
           <div class="rz-chart-body" set:html={versusHtml} />
-          {
-            art(11).live && (
-              <a class="rz-chart-link" href={art(11).href}>
-                出自 11〈{art(11).short}〉→
-              </a>
-            )
-          }
+          <a class="rz-chart-link" href={art(11).href}>
+            出自 11〈{art(11).short}〉→
+          </a>
         </article>
       </div>
     </section>
@@ -372,11 +362,9 @@ const description =
                       </p>
                       <h3 class="rz-ev-title">{e.title}</h3>
                       <p class="rz-ev-body">{e.body}</p>
-                      {x.live && (
-                        <a class="rz-ev-link" href={x.href}>
-                          {no2(e.article)}〈{x.short}〉→
-                        </a>
-                      )}
+                      <a class="rz-ev-link" href={x.href}>
+                        {no2(e.article)}〈{x.short}〉→
+                      </a>
                     </li>
                   );
                 })}
@@ -415,11 +403,7 @@ const description =
                     return (
                       <li>
                         <span class="rz-region-year">{c.year}</span>
-                        {x.live ? (
-                          <a href={x.href}>{c.text}</a>
-                        ) : (
-                          <span>{c.text}</span>
-                        )}
+                        <a href={x.href}>{c.text}</a>
                       </li>
                     );
                   })}
@@ -439,11 +423,7 @@ const description =
                   return (
                     <li>
                       <span class="rz-region-year">{no2(n)}</span>
-                      {x.live ? (
-                        <a href={x.href}>{x.short}</a>
-                      ) : (
-                        <span>{x.short}（撰寫中）</span>
-                      )}
+                      <a href={x.href}>{x.short}</a>
                     </li>
                   );
                 })
@@ -498,21 +478,15 @@ const description =
                     <div class="rz-card-text">
                       <h4 class="rz-card-title">{a.short}</h4>
                       <p class="rz-card-q">{a.question}</p>
-                      <span class="rz-card-go">
-                        {a.live ? '閱讀全文 →' : '撰寫中'}
-                      </span>
+                      <span class="rz-card-go">閱讀全文 →</span>
                     </div>
                   </>
                 );
                 return (
                   <li>
-                    {a.live ? (
-                      <a class="rz-card" href={a.href} title={a.title}>
-                        {inner}
-                      </a>
-                    ) : (
-                      <div class="rz-card is-pending">{inner}</div>
-                    )}
+                    <a class="rz-card" href={a.href} title={a.title}>
+                      {inner}
+                    </a>
                   </li>
                 );
               })}
@@ -567,7 +541,8 @@ const description =
           <ul class="rz-extras">
             <li>
               <a href="/civil-defense/"
-                >民防行動指引：警報、避難、斷網與家庭聯絡卡</a>
+                >民防行動指引：警報、避難、斷網與家庭聯絡卡</a
+              >
             </li>
             {
               extras.map((x) => (

@@ -823,12 +823,6 @@
   font-weight: 700;
   color: var(--id-brand-strong);
 }
-.rz .rz-card.is-pending {
-  border-style: dashed;
-}
-.rz .rz-card.is-pending .rz-card-go {
-  color: var(--color-ink-soft);
-}
 
 /* ── 怎麼讀 ─────────────────────────────────────────────── */
 .rz-notes {

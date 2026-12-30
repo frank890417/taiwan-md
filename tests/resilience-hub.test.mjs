@@ -142,6 +142,35 @@ test('國防篇的兩種主張照原文並列', () => {
   }
 });
 
+test('時間軸只收衝擊事件：從八二三到馬太鞍溪共十三則', () => {
+  // 頁面描述與時間軸標題寫的是「從八二三到馬太鞍溪」「十三次衝擊」；
+  // 制度調整（委員會改組）不算衝擊，不進時間軸。
+  const sorted = [...EVENTS].sort((a, b) => a.t - b.t);
+  assert.equal(EVENTS.length, 13);
+  assert.match(sorted[0].title, /八二三/);
+  assert.match(sorted[sorted.length - 1].title, /馬太鞍溪/);
+});
+
+test('圖表不把未來目標畫成一根實測長條', () => {
+  for (const c of CHARTS) {
+    for (const row of c.body.split('\n').slice(1)) {
+      assert.ok(!/目標\s*\|/.test(row), `${c.id} 有目標列：${row}`);
+    }
+  }
+});
+
+test('怎麼讀的數字也在文章裡（能源依存度用 2025 年 94.62%）', () => {
+  const all = ARTICLES.map((a) => flat(source(a.no))).join('\n');
+  for (const n of READING_NOTES) {
+    for (const x of numbersIn(n.body)) {
+      assert.ok(
+        all.includes(x),
+        `怎麼讀「${n.title}」：「${x}」十五篇都找不到`,
+      );
+    }
+  }
+});
+
 test('不出現具名的能源設施', () => {
   const page = JSON.stringify({ AXES, EVENTS, REGIONS, CHARTS, READING_NOTES });
   for (const name of [
