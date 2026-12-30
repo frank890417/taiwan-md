@@ -1,6 +1,6 @@
 ---
 title: 'Cửu Phân: Sau khi mỏ đóng cửa, điện ảnh đặt tên lại cho thị trấn núi'
-description: 'Tên Cửu Phân bắt nguồn từ truyền thuyết về chín mươi lò nung camphor, cứ mười lò tính là một "phần". Khoảng năm 1890, sau khi phát hiện mạch vàng, sườn núi từng tập trung ba đến bốn nghìn hộ dân đào vàng, đến năm 1971 mới chính thức ngưng khai thác. Rạp Thăng Bình hoàn thành năm 1931, dung tích 543 khán giả, đã đóng cửa dưới tác động kép của sự suy thoái ngành mỏ và sự cạnh tranh của truyền hình, băng video, và năm 2010 được công nhận là di tích kiến trúc. Năm 1989, phim "Bi tình thành phố" đưa những bậc thang, sương mù và quán trà lên màn ảnh; ngay cả tin đồn lấy cảnh cho "Thần ẩn tiểu thư" cũng bị Studio Ghibli và Hayao Miyazaki bác bỏ. Cho đến nay, lời kể du lịch và lịch sử khai mỏ vẫn cần được tách biệt để kiểm điểm.'
+description: 'Tên Cửu Phân bắt nguồn từ truyền thuyết về chín mươi lò nung camphor, cứ mười lò tính là một "phần". Khoảng năm 1890, sau khi phát hiện mạch vàng, sườn núi từng tập trung ba đến bốn nghìn hộ dân đào vàng, đến năm 1971 mới chính thức ngưng khai thác. Rạp Thăng Bình hoàn thành năm 1931, dung tích 543 khán giả, đã đóng cửa dưới tác động kép của sự suy thoái ngành mỏ và sự cạnh tranh của truyền hình, băng video, và năm 2010 được công nhận là di tích kiến trúc. Năm 1989, phim "Bi tình thành phố" đưa những bậc thang, màn sương và những ngôi nhà trên sườn núi lên màn ảnh; ngay cả tin đồn lấy cảnh cho "Thần ẩn tiểu thư" cũng bị Studio Ghibli và Hayao Miyazaki bác bỏ. Cho đến nay, lời kể du lịch và lịch sử khai mỏ vẫn cần được tách biệt để kiểm điểm.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-05T07:12:38.693563+00:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T18:15:58+08:00'
 ---
 
 ## 30 giây tổng quan
 
 Cửu Phân trước khi khai thác vàng không phải là một «thành phố trống chờ được khám phá». Theo tư liệu địa phương của Cục Du lịch Bộ Giao thông, nơi đây ban đầu lấy nghề khai thác tràm và nấu nao, tên «Cửu Phân» liên quan đến cách chia phần của lò nao. Khoảng năm 1890, sau khi phát hiện mạch vàng, dân số và vốn mới nhanh chóng tập trung vào sườn núi, hình thành quy mô'agglomération mới.[^10]
 
-Lần chuyển biến thứ hai của Cửu Phân xảy ra sau khi ngành khai mỏ kết thúc. Năm 1971, Cửu Phân chính thức kết thúc khai thác vàng, Nhà hát Thăng Bình cũng trong vây hãm của truyền hình, băng video, dân số chảy đi và hoạt động lỗ vốn mà ngừng hoạt động. Năm 1989, phim «Thành phố bi thương» công chiếu, đưa những bậc thang, sương mù và quán trà của Cửu Phân vào tầm nhìn của khán giả điện ảnh. Sau đó, công tác bảo tồn không khôi phục nó thành một thành phố mỏ, mà đặt rạp hát, lưu trữ khai mỏ, văn hóa quán trà và tiêu dùng du lịch trong cùng một sự kể chuyện địa phương.[^1] [^2] [^6] [^11]
+Lần chuyển biến thứ hai của Cửu Phân xảy ra sau khi ngành khai mỏ kết thúc. Năm 1971, Cửu Phân chính thức kết thúc khai thác vàng, Nhà hát Thăng Bình cũng trong vây hãm của truyền hình, băng video, dân số chảy đi và hoạt động lỗ vốn mà ngừng hoạt động. Năm 1989, phim «Thành phố bi thương» công chiếu, đưa những bậc thang, màn sương và những ngôi nhà trên sườn núi của Cửu Phân đến với khán giả. Sau đó, công tác bảo tồn không khôi phục nó thành một thành phố mỏ, mà đặt rạp hát, lưu trữ khai mỏ, văn hóa quán trà và tiêu dùng du lịch trong cùng một sự kể chuyện địa phương.[^1] [^2] [^6] [^11]
 
 ![Quán trà A-Mei Cửu Phân và cảnh phố núi, chụp năm 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ Lịch sử Cửu Phân tốt nhất nên đọc từ sự thay đổi ngành c�
 | Năm 1893–1896   | Cửu Phân và Kim Qua Thạch lần lượt đạt được quyền khai mỏ, ngành khai khoáng thể chế hóa | Quyền khai mỏ Cửu Phân, quyền khai mỏ Kim Qua Thạch và các phương pháp khai thác khác nhau[^2] |
 | Năm 1931        | Thăng Bình Tọa hoàn thành, dung nạp 543 khán giả                                         | Rạp hát hai tầng,剧场 và chức năng chiếu phim[^11]                                             |
 | Năm 1957–1971   | Mỏ Cửu Phân suy thoái, năm 1971 chính thức ngừng khai thác                               | Dân số chảy đi, mạng lưới thương mại đứt gãy[^1] [^2]                                          |
-| Năm 1989        | 《Bi tình thành phố》 công chiếu, hình ảnh Cửu Phân bước vào lưu thông điện ảnh quốc tế  | Đường Trục Kỵ, Rạp Thăng Bình, trà lầu và cảnh quan mỏ[^6]                                     |
+| Năm 1989        | 《Bi tình thành phố》 công chiếu, hình ảnh Cửu Phân bước vào lưu thông điện ảnh quốc tế  | Đường Trục Kỵ, Rạp Thăng Bình, cảnh quán rượu và cảnh quan vùng mỏ[^6]                                     |
 | Năm 2009–2010   | Rạp Thăng Bình đạt được bước ngoặt bảo tồn, được liệt kê là kiến trúc kỷ niệm            | Cơ sở văn hóa phố cổ và kế hoạch tu sửa[^11]                                                   |
 | Năm 2010–2020   | Rạp Thăng Bình chuyển thành không gian triển diễn, trưng bày và văn hóa địa phương       | Ký lục nhân vật địa phương, triển lãm rạp hát cũ, đề xuất tham gia[^11]                        |
 
@@ -84,7 +84,7 @@ Sự khác biệt giữa Cửu Phân và Kim Qua Thạch cũng thể hiện ở 
 
 ## Rạp hát Thăng Bình: Từ 543 ghế ngồi đến không gian văn hóa địa phương
 
-Rạp hát Thăng Bình không phải chỉ được gán giá trị văn hóa sau khi phim 《悲情城市》 hoàn tất quay. Theo bài viết của Bộ Văn hóa, tiền thân "Thăng Bình tọa" (昇平座) hoàn thành năm 1931, là tòa nhà hai tầng kết hợp kịch viện và phòng chiếu phim, tầng một xây gạch, tầng hai chủ yếu bằng gỗ, có thể chứa 543 khán giả. Nó ban đầu là cơ sở giải trí của khu dân cư khai mỏ, sau này mới trở thành di tích lịch sử được bảo tồn. [^11]
+Rạp hát Thăng Bình không phải chỉ được gán giá trị văn hóa sau khi phim 《悲情城市》 hoàn tất quay. Theo bài viết của Bộ Văn hóa, tiền thân "Thăng Bình tọa" (昇平座) hoàn thành năm 1931, là tòa nhà hai tầng kết hợp kịch viện và phòng chiếu phim, tầng một xây gạch, tầng hai chủ yếu bằng gỗ, có thể chứa 543 khán giả. Tạp chí Quang Hoa Đài Loan ghi năm xây dựng của rạp là 1934[^7]. Rạp ban đầu là cơ sở giải trí của khu dân cư khai mỏ, sau này mới trở thành di tích lịch sử được bảo tồn. [^11]
 
 Thập niên 1950 đến 1960 là thời kỳ thịnh vượng của rạp hát. Ngành khai mỏ vàng suy thoái, dân số chảy đi và môi trường đầu tư thay đổi khiến hoạt động kinh doanh dần trở nên khó khăn. Thập niên 1970 công nghiệp phim ảnh trưởng thành, rạp hát từng chuyển型 thành rạp chiếu phim, sau đó lại chịu ảnh hưởng của truyền hình, băng video và phương tiện truyền thông mới, cuối cùng phải kết thúc hoạt động do lỗ vốn. Dòng suy diễn này cụ thể hơn so với "cũ rạp hát chứng kiến sự thịnh vượng và suy tàn", vì nó chỉ ra khán giả, phương tiện truyền thông và ngành công nghiệp cùng thay đổi đồng thời. [^11]
 
@@ -100,7 +100,7 @@ Cửu Phân từ sau năm 1957 bắt đầu suy thoái, năm 1971 chính thức 
 
 Sau khi khai mỏ kết thúc, thứ biến mất đầu tiên không phải là những ngôi nhà, mà là những người mà những ngôi nhà đó từng phục vụ. Các công nhân mỏ không còn đi lại hàng ngày, rạp chiếu phim mất đi khán giả cố định, cửa hàng mất đi khách hàng quen, các nhà thầu và gia đình cũng lần lượt rời đi. Sự «suy tàn» sau này của Cửu Phân không phải là cảnh quan bỗng nhiên trở nên xấu xí, mà là mạng lưới lao động duy trì cảnh quan bị đứt gãy.
 
-Đế niên 1980, Điện ảnh mới Đài Loan bắt đầu lấy Cửu Phân và Kim Qua Thạch làm không gian kể chuyện. Ngô Niêm Chân (Wu Nien-jen) từng khuyến khích bạn bè đến Cửu Phân quay phim, các tác phẩm như 《Một ngày ở bãi biển》, 《Bệ tình thành phố》, 《Đa Sang》 đã đưa những con dốc thành phố núi, bệnh viện công nhân mỏ, nhà cũ và rạp chiếu phim lên màn ảnh bạc.[^6] [^7]
+Trong thập niên 1980, Điện ảnh mới Đài Loan bắt đầu lấy Cửu Phân và Kim Qua Thạch làm bối cảnh. Ngô Niệm Chân (Wu Nien-jen) từng khuyến khích bạn bè đến Cửu Phân quay phim. Những tác phẩm như 《Một ngày ở bãi biển》 và 《Bi tình thành phố》 đã đưa các con dốc của thị trấn miền núi, bệnh viện thợ mỏ, nhà cũ và rạp hát lên màn ảnh. Khi làm phim 《Đa Sang》 (多桑) về cha mình, Ngô Niệm Chân cho biết Cửu Phân đã nổi tiếng và đổi khác đến mức ông phải sang Bình Khê (平溪) và Hầu Động (侯硐) quay phim.[^6] [^7]
 
 Tác phẩm 《Bệ tình thành phố》 công chiếu năm 1989 lấy bối cảnh chuyển giao chính quyền và sự kiện 28/2, Hầu Hiếu Hiền (Hou Hsiao-hsien) dùng các cảnh quay dài ghi lại sương mù, bậc thang và nhà cửa của Cửu Phân, và giành Giải Kim Sư tại Liên hoan phim Venice. Bộ phim không ghi chép trọn vẹn lịch sử công nghiệp của Cửu Phân, nó chọn lọc những góc phố có thể gánh vác câu chuyện, rồi mang những góc phố đó đến trước mặt khán giả xa xôi Thụy Phương.[^6]
 
@@ -114,7 +114,7 @@ Cái tin đồn này đáng được đưa vào bài viết, không phải vì n
 
 ## Trà lầu và ẩm thực: Du lịch không chỉ bán một tấm ảnh phố cổ
 
-Văn hóa trà lầu của Cửu Phân không chỉ xuất hiện sau bộ phim, cũng không thể bị đơn giản hóa thành ba chữ 「cổ vị」。 Nghiên cứu của Hán Tú Lợi năm 2012 dựa trên phỏng vấn sâu và nghiên cứu tài liệu, phân tích lịch sử, văn hóa ẩm thực và môi trường du lịch của Cửu Phân, chỉ ra rằng ngành công nghiệp văn hóa địa phương được cấu thành bởi cảnh quan lịch sử, ký ức cuộc sống và sản phẩm văn hóa truyền thống, trong khi văn hóa trà lầu kết hợp với cảnh quan và nhịp độ sống của Cửu Phân.[^12]
+Các quán trà ở Cửu Phân phát triển mạnh sau khi 《Bi tình thành phố》 ra mắt. Theo StoryStudio, họa sĩ Hồng Chí Thắng (洪志勝) khai trương Cửu Phân Trà Phường (九份茶坊), quán thưởng trà đầu tiên của thị trấn, vào ngày Giáng sinh năm 1991. Từ năm 1992 đến năm 1993, những quán trà khác lần lượt mở cửa[^16]. Văn hóa quán trà còn nhiều điều hơn nỗi hoài niệm về hương vị xưa. Nghiên cứu của Hán Tú Lợi năm 2012 dựa trên phỏng vấn sâu và nghiên cứu tài liệu, phân tích lịch sử, văn hóa ẩm thực và môi trường du lịch của Cửu Phân, chỉ ra rằng ngành công nghiệp văn hóa địa phương được cấu thành bởi cảnh quan lịch sử, ký ức cuộc sống và sản phẩm văn hóa truyền thống, trong khi văn hóa trà lầu kết hợp với cảnh quan và nhịp độ sống của Cửu Phân.[^12]
 
 Nghiên cứu này cũng chỉ ra rằng các chủ cửa hàng trên phố cổ Cửu Phân thành lập hiệp hội thương mại khu chợ, tổ chức thương mại dần ổn định. Điều này cho thấy sự chuyển型 du lịch không phải là kết quả đơn phương từ du khách bên ngoài, các chủ cửa hàng địa phương cũng đang xây dựng không gian thương mại chung. Vấn đề nằm ở chỗ, khi thương hiệu chung của khu thương mại càng rõ rệt, thì cá nhân cư dân và ký ức phi thương mại còn có vị trí được nhìn thấy hay không.[^12]
 
@@ -178,3 +178,5 @@ Nếu bảo tồn Cửu Phân chỉ tu sửa những cảnh đường đẹp nh�
 [^14]: [Wikimedia Commons：Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Trang tập tin hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi lại diện mạo đương đại của phố cổ và con dốc phố Cửu Phân.
 
 [^15]: [Wikimedia Commons：Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Trang tập tin hình ảnh chất lượng CC BY-SA 4.0, tác giả Another Believer, ghi lại hình ảnh kiến trúc của Điện Thanh Vân Cửu Phân ngày nay.
+
+[^16]: [StoryStudio: Quán trà làm sống lại Cửu Phân](https://storystudio.tw/article/gushi/jiufen-tea-house) — Bài viết được đăng lại từ Ngân hàng Văn hóa năm 2017, phỏng vấn người sáng lập Hồng Chí Thắng về ngày khai trương dịp Giáng sinh năm 1991 và những quán trà mở sau đó.
