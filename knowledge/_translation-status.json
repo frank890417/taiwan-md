@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T04:06:28+08:00",
-    "zhCommitHead": "a0938bad25",
+    "lastUpdated": "2026-12-31T04:13:17+08:00",
+    "zhCommitHead": "4f0572f1a9",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -53,10 +53,10 @@
       },
       "fr": {
         "total_zh": 1562,
-        "fresh": 1024,
+        "fresh": 1025,
         "stale": 290,
         "metadata_stale": 32,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "vi": {
@@ -88898,8 +88898,8 @@
           "sourceContentHash": "sha256:8fd7d1e4c6adf521",
           "sourceBodyHash": "sha256:e53bd9e77fe87a6f",
           "translatedAt": "2026-12-30T19:26:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4f0572f1",
+          "translationLastModified": "2026-12-31T04:06:29+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 52325,
@@ -88943,7 +88943,21 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/baltic-states-civil-resilience.md",
+          "translatedFrom": "Society/波羅的海三國的民生韌性.md",
+          "sourceCommitSha": "d7313d34aa",
+          "sourceContentHash": "sha256:8fd7d1e4c6adf521",
+          "sourceBodyHash": "sha256:e53bd9e77fe87a6f",
+          "translatedAt": "2026-12-30T19:26:39+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 47619,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -106025,11 +106039,11 @@
           "sourceContentHash": "sha256:52d1286a1b578d22",
           "sourceBodyHash": "sha256:873425014b0d8deb",
           "translatedAt": "2026-12-30T19:26:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4f0572f1",
+          "translationLastModified": "2026-12-31T04:06:29+08:00",
           "inferred": false,
           "footnoteDefs": 27,
-          "bytes": 53840,
+          "bytes": 53842,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
