@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T10:18:53+08:00",
-    "zhCommitHead": "1d6e410324",
+    "lastUpdated": "2026-12-30T10:29:36+08:00",
+    "zhCommitHead": "9d7529de6f",
     "totalZh": 1553,
     "activeLanguages": [
       "en",
@@ -29,10 +29,10 @@
       },
       "ja": {
         "total_zh": 1553,
-        "fresh": 1045,
+        "fresh": 1046,
         "stale": 266,
         "metadata_stale": 38,
-        "missing": 204,
+        "missing": 203,
         "orphan": 0
       },
       "ko": {
@@ -30461,8 +30461,8 @@
           "sourceContentHash": "sha256:e452ec147e7be5e1",
           "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
           "translatedAt": "2026-12-29T18:21:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9d7529de",
+          "translationLastModified": "2026-12-30T10:18:54+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 15081,
@@ -49841,8 +49841,8 @@
           "sourceContentHash": "sha256:34387b9708349363",
           "sourceBodyHash": "sha256:9cbb289e9f050be7",
           "translatedAt": "2026-12-29T18:21:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9d7529de",
+          "translationLastModified": "2026-12-30T10:18:54+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 20532,
@@ -77058,8 +77058,8 @@
           "sourceContentHash": "sha256:547ad9feeefb694d",
           "sourceBodyHash": "sha256:7db61cc2c6aad963",
           "translatedAt": "2026-12-30T01:35:58.031693+00:00",
-          "translationLastCommit": "332dd505",
-          "translationLastModified": "2026-12-06T02:52:09+08:00",
+          "translationLastCommit": "9d7529de",
+          "translationLastModified": "2026-12-30T10:18:54+08:00",
           "inferred": false,
           "footnoteDefs": 54,
           "bytes": 62681,
@@ -299994,7 +299994,21 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2026-12-30T02:19:18.978289+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 56100,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
