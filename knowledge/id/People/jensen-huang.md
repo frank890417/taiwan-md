@@ -121,7 +121,7 @@ Maknanya bagi Taiwan tentu jauh melampaui sekadar efek selebritas. Chip tercangg
 
 ## Satu Keluarga, Dua Imperium Chip
 
-Jensen Huang memiliki satu lagi hubungan keluarga yang jarang disebutkan: CEO AMD Lisa Su (蘇姿丰) adalah kerabatnya. Secara tepat, kakek dari pihak ibu Lisa Su adalah kakak laki-laki dari ibu Jensen Huang; dengan kata lain, Jensen Huang adalah paman sepupu (_first cousin once removed_) Lisa Su[^10]. Keduanya masing-masing memimpin dua perusahaan terbesar di pasar GPU global, dan chip dari kedua perusahaan tersebut semuanya diproduksi oleh perusahaan Taiwan yang sama, [perusahaan Taiwan: TSMC](/id/economy/tsm/).
+Jensen Huang memiliki satu lagi hubungan keluarga yang jarang disebutkan: CEO AMD Lisa Su (蘇姿丰) adalah kerabatnya. Secara tepat, kakek dari pihak ibu Lisa Su adalah kakak laki-laki dari ibu Jensen Huang; dengan kata lain, Jensen Huang adalah paman sepupu (_first cousin once removed_) Lisa Su[^10]. Keduanya masing-masing memimpin dua perusahaan terbesar di pasar GPU global, dan chip dari kedua perusahaan tersebut semuanya diproduksi oleh perusahaan Taiwan yang sama, [perusahaan Taiwan: TSMC](/id/economy/tsmc/).
 
 Dua orang yang berasal dari Taiwan ini membangun dua perusahaan chip AI paling penting di dunia di Amerika Serikat, lalu mengirimkan tahap manufaktur yang paling krusial kembali ke pulau tempat mereka dilahirkan. Lisa Su sendiri menggambarkan hubungan ini sebagai "semacam kerabat jauh yang rumit"; keduanya belum pernah bertemu sebelum ia bekerja di IBM.
 
@@ -160,12 +160,12 @@ Di lengan Jensen Huang kini terdapat tato merek perusahaan. Teman sekamarnya yan
 **Bacaan Lanjutan**:
 
 - [Morris Chang](/people/tsmc-morris-chang) — Mitra paling krusial NVIDIA, pendiri TSMC; hubungan lebih dari tiga puluh tahun mereka mengikat rantai pasok AI global.
-- [perusahaan Taiwan: TSMC](/id/economy/tsm/) — Perusahaan Taiwan yang memproduksi chip tercanggih NVIDIA, "Pahlawan Dunia" dalam kata-kata Jensen Huang.
-- [Industri Semikonduktor Taiwan](/technology/semiconductor-industry) — Chip milik Jensen Huang dan Lisa Su diproduksi di pulau ini; inilah perisai silikon (_silicon shield_) Taiwan.
+- [perusahaan Taiwan: TSMC](/id/economy/tsmc/) — Perusahaan Taiwan yang memproduksi chip tercanggih NVIDIA. Di Computex, Jensen Huang menyebut Taiwan sebagai "pahlawan dunia".
+- [Industri Semikonduktor Taiwan](/id/technology/taiwan-semiconductor-industry/) — Chip milik Jensen Huang dan Lisa Su diproduksi di pulau ini; inilah perisai silikon (_silicon shield_) Taiwan.
 - [NVIDIA di Taiwan: Perusahaan termahal di dunia, tidak ada satu pun chip yang dibuat sendiri](/technology/NVIDIA在台灣) — Perusahaan yang ia dirikan bersimbiosis dengan industri pulau ini: chip, server, kantor pusat, dan lahan senilai 4,434 miliar.
-- [Ji Huai-xin: Orang Taiwan yang mengajari AI untuk "berpikir selangkah demi selangkah"](/people/ji-huai-xin) — Orang Taiwan lainnya yang berdiri di garis depan AI; chip Jensen Huang membuat AI berjalan cepat, rantai pemikiran Ji Huai-xin membuat AI belajar menalar selangkah demi selangkah.
-- [Chiang Chen-cheng](/people/chiang-chen-cheng) — Orang Taiwan lainnya yang mencapai puncak internasional, namun mengambil jalan sebaliknya: secara aktif berbalik dan pergi dari puncak, menolak didefinisikan oleh sebuah gelar.
-- [Cerita Teknologi Taiwan: Chip bernilai 100 poin, mikrofon bernilai 60 poin](/technology/taiwan-tech-stories) — Menempatkan orang yang paling mahir bercerita tentang chip dengan industri yang paling tidak pandai bercerita dalam satu artikel, untuk mengukur selisih 40 poin tersebut.
+- [Ji Huai-xin: Orang Taiwan yang mengajari AI untuk "berpikir selangkah demi selangkah"](/id/people/chi-huai-hsin/) — Orang Taiwan lainnya yang berdiri di garis depan AI; chip Jensen Huang membuat AI berjalan cepat, rantai pemikiran Ji Huai-xin membuat AI belajar menalar selangkah demi selangkah.
+- [Chiang Chen-cheng](/id/people/andre-chiang-taiwanese-culinary-innovator/) — Orang Taiwan lainnya yang mencapai puncak internasional, namun mengambil jalan sebaliknya: secara aktif berbalik dan pergi dari puncak, menolak didefinisikan oleh sebuah gelar.
+- [Cerita Teknologi Taiwan: Chip bernilai 100 poin, mikrofon bernilai 60 poin](/id/technology/taiwan-tech-storytelling/) — Menempatkan orang yang paling mahir bercerita tentang chip dengan industri yang paling tidak pandai bercerita dalam satu artikel, untuk mengukur selisih 40 poin tersebut.
 
 ## Sumber Gambar
 
