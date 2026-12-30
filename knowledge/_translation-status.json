@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T20:15:45+08:00",
-    "zhCommitHead": "226b75c093",
+    "lastUpdated": "2026-12-30T20:28:57+08:00",
+    "zhCommitHead": "bfc0c36a20",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -61,10 +61,10 @@
       },
       "vi": {
         "total_zh": 1562,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 275,
         "metadata_stale": 27,
-        "missing": 218,
+        "missing": 217,
         "orphan": 0
       },
       "id": {
@@ -54210,8 +54210,8 @@
           "sourceContentHash": "sha256:a80e761658c408a3",
           "sourceBodyHash": "sha256:9cfb30cd55a9850d",
           "translatedAt": "2026-12-30T10:24:32.114651+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "bfc0c36a",
+          "translationLastModified": "2026-12-30T20:15:46+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 61289,
@@ -95989,7 +95989,21 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/taiwan-polarizing-issues-real-questions.md",
+          "translatedFrom": "Society/對立議題的真問題.md",
+          "sourceCommitSha": "6217b79ae4",
+          "sourceContentHash": "sha256:ad7e16fa9ee32d22",
+          "sourceBodyHash": "sha256:ec3b479bab5aa1d6",
+          "translatedAt": "2026-12-30T12:16:15.048040+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 87441,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
