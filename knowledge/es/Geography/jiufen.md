@@ -1,6 +1,6 @@
 ---
 title: 'Jiufen: tras la desaparición de la mina, el cine renombra la ciudad de montaña'
-description: 'El nombre proviene de los noventa hornos de alcanfor, contados en grupos de diez; hacia 1890 el hallazgo de un filón de oro concentró en la ladera a tres o cuatro mil familias de buscadores, y la minería cesó oficialmente en 1971. El teatro Shengping (昇平戲院), terminado en 1931 con 543 butacas, cerró bajo la presión del declive minero, la televisión y el vídeo; en 2010 fue declarado edificio conmemorativo. La película *Ciudad triste* (1989) llevó sus escaleras, niebla y casas de té a la pantalla; incluso el rumor de que inspiró *El viaje de Chihiro* fue desmentido por Ghibli y Miyazaki; hasta hoy la narrativa turística y el tiempo minero deben contabilizarse por separado.'
+description: 'El nombre proviene de los noventa hornos de alcanfor, contados en grupos de diez; hacia 1890 el hallazgo de un filón de oro concentró en la ladera a tres o cuatro mil familias de buscadores, y la minería cesó oficialmente en 1971. El teatro Shengping (昇平戲院), terminado en 1931 con 543 butacas, cerró bajo la presión del declive minero, la televisión y el vídeo; en 2010 fue declarado edificio conmemorativo. La película *Ciudad triste* (1989) llevó sus escaleras, niebla y casas de la ladera a la pantalla; incluso el rumor de que inspiró *El viaje de Chihiro* fue desmentido por Ghibli y Miyazaki; hasta hoy la narrativa turística y el tiempo minero deben contabilizarse por separado.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-05T14:10:11+08:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T17:52:25+08:00'
 ---
 
 ## 30 segundos de visión general
 
 Jiufen no era una «ciudad vacía esperando ser descubierta» antes de la extracción de oro. Los datos locales de la Administración de Turismo del Ministerio de Transporte indican que aquí la actividad temprana era la tala de alcanfor y su destilación, y el nombre «Jiufen» (九份) está relacionado con el modo de repartir los hornos de alcanfor. Hacia 1890, el descubrimiento de un filón de oro hizo que población y capital se concentraran rápidamente en la ladera, formando una nueva escala de asentamiento.[^10]
 
-El segundo giro de Jiufen se produce tras el fin de la minería. En 1971 Jiufen puso fin oficialmente a la extracción de oro, y el teatro Shengping también cerró bajo el acoso combinado de la televisión, el vídeo, la pérdida de población y las pérdidas operativas. En 1989 se estrenó _Ciudad triste_ (悲情城市), llevando las escaleras, la niebla y las casas de té de Jiufen a la mirada del público cinematográfico. La posterior labor de preservación no la devolvió a ser una ciudad de mineros, sino que colocó el teatro, los archivos mineros, la cultura de las casas de té y el consumo turístico en una misma narrativa local.[^1] [^2] [^6] [^11]
+El segundo giro de Jiufen se produce tras el fin de la minería. En 1971 Jiufen puso fin oficialmente a la extracción de oro, y el teatro Shengping también cerró bajo el acoso combinado de la televisión, el vídeo, la pérdida de población y las pérdidas operativas. En 1989 se estrenó _Ciudad triste_ (悲情城市), llevando las escaleras, la niebla y las casas de la ladera de Jiufen a la mirada del público cinematográfico. La posterior labor de preservación no la devolvió a ser una ciudad de mineros, sino que colocó el teatro, los archivos mineros, la cultura de las casas de té y el consumo turístico en una misma narrativa local.[^1] [^2] [^6] [^11]
 
 ![Casa de té A-Mei y paisaje urbano de Jiufen, foto de 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ La historia de Jiufen se lee mejor desde los cambios industriales, no desde los 
 | 1893–1896  | Jiufen y Jinguashi obtienen derechos mineros por separado, la minería se institucionaliza                 | Derechos mineros de Jiufen y Jinguashi, distintos modos de explotación[^2]                           |
 | 1931       | Se completa el teatro Shengping (昇平座), capacidad para 543 espectadores                                 | Teatro de dos plantas, funciones de teatro y cine[^11]                                               |
 | 1957–1971  | Declive de la mina de Jiufen, cese oficial en 1971                                                        | Pérdida de población, ruptura de la red comercial[^1] [^2]                                           |
-| 1989       | Estreno de _Ciudad triste_, las imágenes de Jiufen entran en la circulación cinematográfica internacional | Calle Shuqi (豎崎路), teatro Shengping, casas de té y paisaje minero[^6]                             |
+| 1989       | Estreno de _Ciudad triste_, las imágenes de Jiufen entran en la circulación cinematográfica internacional | Calle Shuqi (豎崎路), teatro Shengping, escenas en tabernas y paisaje minero[^6]                             |
 | 2009–2010  | Punto de inflexión en la preservación del teatro Shengping, declarado edificio conmemorativo              | Instalaciones culturales de la calle antigua y plan de restauración[^11]                             |
 | 2010–2020  | El teatro Shengping se convierte en espacio de exhibición, exposición y cultura local                     | Registro de figuras locales, exposiciones del viejo cine, propuestas participativas[^11]             |
 
@@ -84,7 +84,7 @@ La diferencia entre Jiufen y Jinguashi también se ve aquí. Al compilar los mat
 
 ## Teatro Shengping: de 543 butacas a espacio cultural local
 
-El teatro Shengping no adquirió valor cultural solo después del rodaje de _Ciudad triste_. Según el artículo del Ministerio de Cultura, su antecesor, el «Teatro Shengping» (昇平座), se completó en 1931 como edificio de dos plantas que combinaba teatro y proyección cinematográfica; planta baja de ladrillo, planta alta mayormente de madera, con capacidad para 543 espectadores. Fue primero instalación de ocio del asentamiento minero, y solo después edificio histórico preservado.[^11]
+El teatro Shengping no adquirió valor cultural solo después del rodaje de _Ciudad triste_. Según el artículo del Ministerio de Cultura, su antecesor, el «Teatro Shengping» (昇平座), se completó en 1931 como edificio de dos plantas que combinaba teatro y proyección cinematográfica; planta baja de ladrillo, planta alta mayormente de madera, con capacidad para 543 espectadores. La revista Taiwan Panorama sitúa su construcción en 1934[^7]. Fue primero instalación de ocio del asentamiento minero, y solo después edificio histórico preservado.[^11]
 
 Los años 1950-1960 fueron la época de esplendor del teatro. El declive de la minería aurífera, la pérdida de población y el cambio del entorno de inversión dificultaron progresivamente la explotación. En los años 1970, la madurez de la industria cinematográfica llevó al teatro a reconvertirse en cine, para luego verse afectado por televisión, vídeo y nuevos medios, cerrando finalmente por pérdidas. Este hilo es más concreto que «el viejo cine atestigua el esplendor y la caída», porque señala que público, medios e industria cambiaron a la vez.[^11]
 
@@ -100,7 +100,7 @@ Jiufen comenzó a declinar tras 1957 y cerró oficialmente la extracción en 197
 
 Cuando terminó la extracción, lo primero que desapareció no fueron las casas, sino las personas a las que servían. Los mineros dejaron de entrar y salir cada día, el teatro perdió su público fijo, las tiendas su clientela fija, subcontratistas y familias se marcharon paulatinamente. La posterior «caída» de Jiufen no fue un paisaje que se volviera feo de golpe, sino la ruptura de la red de trabajo que sostenía el paisaje.
 
-En los años 1980, el Nuevo Cine taiwanés empezó a usar Jiufen y Jinguashi como espacios narrativos. Wu Nien-jen (吳念真) animó a amigos a rodar allí; _Un día en la playa_ (海灘的一天), _Ciudad triste_ (悲情城市), _Duo Sang_ (多桑) llevaron a la pantalla las cuestas de la ciudad de montaña, el hospital de mineros, casas viejas y teatro.[^6] [^7]
+En los años 1980, el Nuevo Cine taiwanés empezó a usar Jiufen y Jinguashi como espacios narrativos. Wu Nien-jen (吳念真) animó a amigos a rodar allí; _Un día en la playa_ (海灘的一天), _Ciudad triste_ (悲情城市) y otras películas llevaron a la pantalla las cuestas de la ciudad de montaña, el hospital de mineros, casas viejas y el teatro. Cuando Wu rodó _Duo Sang_ (多桑), sobre su padre, contó que Jiufen había cambiado tanto con su fama que tuvo que ir a rodar a Pingxi y Houtong.[^6] [^7]
 
 _Ciudad triste_, estrenada en 1989, toma como telón de fondo la alternancia política y el incidente 228; Hou Hsiao-hsien (侯孝賢) usa planos secuencia para filmar la niebla, las escaleras y las casas de Jiufen, y ganó el León de Oro en Venecia. La película no registra íntegramente la historia industrial de Jiufen; elige los rincones que pueden cargar la narración y los lleva ante espectadores lejos de Ruifang (瑞芳).[^6]
 
@@ -114,7 +114,7 @@ Este rumor merece estar en el artículo no porque sea más interesante que la hi
 
 ## Casas de té y gastronomía: el turismo no vende solo una foto de calle antigua
 
-La cultura de las casas de té de Jiufen no surgió tras la película, ni puede reducirse a las tres palabras «sabor de antaño». La investigación de Han Hsiu-li (韓秀利) de 2012, mediante entrevistas en profundidad y revisión documental, analiza la historia, la cultura gastronómica y el entorno turístico de Jiufen, señalando que la industria cultural local se compone de paisaje histórico, memoria de vida y productos culturales tradicionales, y que la cultura de las casas de té se combina con el paisaje y el ritmo de vida de Jiufen.[^12]
+Las casas de té de Jiufen cobraron auge después del estreno de _Ciudad triste_. Según StoryStudio, el pintor Hong Zhisheng abrió la primera, Jiufen Teahouse, el día de Navidad de 1991. Entre 1992 y 1993 abrieron otras[^16]. Esta cultura va más allá de la nostalgia por el «sabor de antaño». La investigación de Han Hsiu-li (韓秀利) de 2012, mediante entrevistas en profundidad y revisión documental, analiza la historia, la cultura gastronómica y el entorno turístico de Jiufen, señalando que la industria cultural local se compone de paisaje histórico, memoria de vida y productos culturales tradicionales, y que la cultura de las casas de té se combina con el paisaje y el ritmo de vida de Jiufen.[^12]
 
 Ese estudio también apunta que los tenderos de la calle antigua formaron una asociación comercial, consolidándose progresivamente la organización comercial. Ello indica que la reconversión turística no es resultado unilateral de forasteros; los tenderos locales también construyen un espacio comercial compartido. La cuestión es: cuando la marca común del barrio se vuelve más nítida, ¿siguen teniendo sitio la memoria individual y no comercial de los vecinos?[^12]
 
@@ -178,3 +178,5 @@ Si la preservación de Jiufen solo restaura la calle más fotogénica, perderá 
 [^14]: [Wikimedia Commons: Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Página de archivo Quality image CC BY-SA 4.0, autor Another Believer, registra el aspecto actual de la calle antigua y callejones en ladera.
 
 [^15]: [Wikimedia Commons: Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Página de archivo Quality image CC BY-SA 4.0, autor Another Believer, registra la imagen arquitectónica del actual templo Qingyun de Jiufen.
+
+[^16]: [StoryStudio: La casa de té que revitalizó Jiufen](https://storystudio.tw/article/gushi/jiufen-tea-house) — Republicación de 2017 de Bank of Culture, con una entrevista al fundador Hong Zhisheng sobre la apertura el día de Navidad de 1991 y las casas de té que le siguieron.
