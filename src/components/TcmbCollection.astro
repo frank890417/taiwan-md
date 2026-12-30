@@ -1,0 +1,131 @@
+---
+/**
+ * TcmbCollection — 文章「延伸館藏」：國家文化記憶庫開放館藏
+ *
+ * 資料：src/data/tcmb/collections.json（scripts/tools/tcmb-collection.mjs 抓取，
+ * 授權以單筆頁為準）。每件都標：題名、圖、創作者／建檔單位、授權名稱加版本與
+ * 授權連結、原頁連結、本站對圖做了什麼。
+ *
+ * 授權紀律：館藏圖片各依自己的授權，不適用本站 CC BY-SA 4.0；頁尾明寫。
+ * 圖用 object-fit: contain，畫面上不裁切（裁切了就得在署名註明）。
+ * 圖與題名連結掛 card-link：避開 global.css 對外連結加的底線與「↗」。
+ */
+import type { TcmbItem, TcmbLicense } from '../utils/tcmb-collection';
+
+interface Props {
+  items: TcmbItem[];
+}
+
+const { items } = Astro.props;
+if (!items || items.length === 0) return;
+
+const fullWidth = (s: string) => s.replace(/\(/g, '（').replace(/\)/g, '）');
+
+function licenseLabel(lic: TcmbLicense): string {
+  if (lic.code === 'PDM' || lic.code === 'CC0')
+    return `${lic.code} ${lic.version}`;
+  return lic.version.includes('及其後')
+    ? `${lic.code}（及其後版本）`
+    : lic.code;
+}
+
+// 本站對圖的改動：逐項清單留在資料檔，頁面上寫成一句讀者看得懂的話
+function modsLine(it: TcmbItem): string {
+  if (!it.modified) return '本站未修改圖片';
+  const resized = it.modifications.some((m) => m.includes('縮小'));
+  return resized ? '本站縮小尺寸、轉存 WebP，未裁切' : '本站轉存 WebP，未裁切';
+}
+---
+
+<section class="tcmb-collection my-14" aria-labelledby="tcmb-collection-title">
+  <div class="mb-6 border-b border-[#d4cec4] pb-3">
+    <h2
+      id="tcmb-collection-title"
+      class="m-0 font-['Georgia','Noto_Serif_TC',serif] text-[1.3rem] font-normal text-[#4a3f35] max-[768px]:text-[1.1rem]"
+    >
+      延伸館藏：國家文化記憶庫
+    </h2>
+    <p class="m-0 mt-2 text-[0.85rem] leading-relaxed text-[#8a7e70]">
+      和本文相關的開放館藏，點圖或題名可以到記憶庫看原件與完整說明。
+    </p>
+  </div>
+
+  <ul class="m-0 grid list-none grid-cols-1 gap-8 p-0 min-[720px]:grid-cols-2">
+    {
+      items.map((it) => (
+        <li class="m-0 flex flex-col p-0">
+          <a
+            href={it.tcmbUrl}
+            target="_blank"
+            rel="noopener"
+            class="card-link block overflow-hidden rounded-md border border-[#e4ddd4] bg-[#f4f0ea]"
+          >
+            <img
+              src={it.image.src}
+              alt={it.alt}
+              width={it.image.width}
+              height={it.image.height}
+              loading="lazy"
+              decoding="async"
+              class="block aspect-[4/3] h-auto w-full object-contain"
+            />
+          </a>
+          <h3 class="m-0 mt-3 text-[1rem] font-semibold leading-snug text-[#3d3530]">
+            <a
+              href={it.tcmbUrl}
+              target="_blank"
+              rel="noopener"
+              class="card-link text-inherit no-underline hover:underline"
+            >
+              {it.title}
+            </a>
+          </h3>
+          <p class="m-0 mt-1.5 text-[0.9rem] leading-[1.75] text-[#4a3f35]">
+            {it.note}
+          </p>
+          <p class="m-0 mt-2 text-[0.78rem] leading-relaxed text-[#8a7e70]">
+            {it.creator && <span>創作者：{fullWidth(it.creator)}・</span>}
+            <span>建檔單位：{it.createDept}</span>
+            <br />
+            <span>
+              圖片授權：
+              <a
+                href={it.imageLicense.url}
+                target="_blank"
+                rel="license noopener"
+                class="text-[#7a6c5c] underline"
+                title={it.imageLicense.raw}
+              >
+                {licenseLabel(it.imageLicense)}
+              </a>
+              ・
+              <a
+                href={it.tcmbUrl}
+                target="_blank"
+                rel="noopener"
+                class="text-[#7a6c5c] underline"
+              >
+                原頁
+              </a>
+            </span>
+            <br />
+            <span>{modsLine(it)}。</span>
+          </p>
+        </li>
+      ))
+    }
+  </ul>
+
+  <p
+    class="m-0 mt-8 border-t border-[#e4ddd4] pt-4 text-[0.8rem] leading-relaxed text-[#8a7e70]"
+  >
+    館藏取自文化部
+    <a
+      href="https://tcmb.culture.tw/zh-tw"
+      target="_blank"
+      rel="noopener"
+      class="text-[#7a6c5c] underline">國家文化記憶庫</a
+    >開放資料集，說明文字為本站依原頁內容摘寫。每張圖依上面標示的授權使用，不適用本站的
+    CC BY-SA 4.0 授權。
+  </p>
+</section>
