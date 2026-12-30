@@ -105,9 +105,6 @@ Setiap dua bulan sekali diadakan "Big Hack" (hackathon skala besar), di mana par
 2. **Desentralisasi**: Tidak ada hierarki kepemimpinan; siapa pun dapat memulai proyek.
 3. **Implementasi adalah yang Utama**: "_Talk is cheap, show me the code_" (Bicara itu murah, tunjukkan kodenya).
 
-> **💡 Tahukah Anda?**
-> Komunitas g0v memiliki tradisi: setiap hackathon akan menyiapkan stiker "tupai kecil". Jika ini adalah pertama kalinya Anda berpartisipasi, Anda akan mendapatkan satu stiker tupai kecil. Desain ini menyiratkan bahwa meskipun Anda seorang pemula, Anda tetap disambut untuk memberikan sedikit kekuatan, seperti tupai yang mengumpulkan biji ek; setiap kontribusi kecil sangatlah penting.
-
 ## Proyek Penting dan Dampak Sosial
 
 Selama 8 tahun, komunitas g0v telah menghasilkan ratusan proyek, banyak di antaranya berdampak langsung pada kebijakan pemerintah dan operasional sosial.
