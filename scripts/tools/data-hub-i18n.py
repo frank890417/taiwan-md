@@ -12,6 +12,7 @@
   python3 scripts/tools/data-hub-i18n.py export          # 寫 data/data-hub/content/_source.json（待譯原文，zh-TW＋en）
   python3 scripts/tools/data-hub-i18n.py todo ja      # 某語言還缺的鍵與中英原文（JSON）
   python3 scripts/tools/data-hub-i18n.py check [lang…]   # 對賬（缺鍵、多鍵、空值、非 CJK 語言夾漢字）
+  python3 scripts/tools/data-hub-i18n.py stale          # 原文改了、譯文還停在舊原文的欄位（譯文補齊後才跑 export）
 """
 import json, re, sys
 from pathlib import Path
@@ -81,6 +82,24 @@ def export():
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
     (CONTENT_DIR / '_source.json').write_text(json.dumps(src, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'✅ 匯出 {len(src)} 個內容欄位 → data/data-hub/content/_source.json；介面字串 {len(ui_keys())} 個（src/i18n/dataHub.ts en）')
+
+
+def stale():
+    """原文跟 _source.json（譯文當初依據的那一版）不同的既有欄位＝譯文過期。
+
+    check 只數鍵，改了中英文的數字而沒動譯文時照樣全綠：2026-11～12 月房貸負擔率、薪資中位數、
+    新住民配偶三個指標更新後，十一語的說明停在舊一期（2026-12-31 早班發現）。
+    export 會把基準推到現在，所以要先補譯文、再 export。
+    """
+    path = CONTENT_DIR / '_source.json'
+    base = json.loads(path.read_text(encoding='utf-8'))
+    locs = content_locs()
+    old = [k for k, v in base.items() if k in locs
+           and any(v.get(l, '') != locs[k].get(l, '') for l in ('zh-TW', 'en'))]
+    for k in old:
+        print(f"  ⏰ {k}\n       舊：{base[k].get('zh-TW', '')[:80]}\n       新：{locs[k].get('zh-TW', '')[:80]}")
+    print(f"{'❌' if old else '✅'} 原文改過、譯文待同步：{len(old)} 個欄位")
+    return len(old)
 
 
 NUM = re.compile(r'-?\d+(?:\.\d+)?')
@@ -175,6 +194,8 @@ if __name__ == '__main__':
         todo(sys.argv[2])
     elif cmd == 'export':
         export()
+    elif cmd == 'stale':
+        sys.exit(1 if stale() else 0)
     else:
         langs = sys.argv[2:] or LANGS
         sys.exit(1 if check(langs) else 0)

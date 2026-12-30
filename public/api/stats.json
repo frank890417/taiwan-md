@@ -1,8 +1,8 @@
 {
-  "totalArticles": 17643,
+  "totalArticles": 17783,
   "totalCategories": 15,
   "estimatedContributors": 89,
-  "totalTags": 9566,
+  "totalTags": 9608,
   "categories": [
     {
       "name": "people",
@@ -10,27 +10,27 @@
     },
     {
       "name": "society",
-      "count": 1846
+      "count": 1916
     },
     {
       "name": "culture",
-      "count": 1823
+      "count": 1828
     },
     {
       "name": "history",
-      "count": 1743
+      "count": 1755
     },
     {
       "name": "economy",
-      "count": 1345
+      "count": 1359
     },
     {
       "name": "geography",
-      "count": 1256
+      "count": 1257
     },
     {
       "name": "food",
-      "count": 1247
+      "count": 1250
     },
     {
       "name": "technology",
@@ -38,15 +38,15 @@
     },
     {
       "name": "lifestyle",
-      "count": 795
+      "count": 797
     },
     {
       "name": "art",
-      "count": 696
+      "count": 716
     },
     {
       "name": "nature",
-      "count": 569
+      "count": 582
     },
     {
       "name": "music",
@@ -103,6 +103,10 @@
       "count": 27
     },
     {
+      "name": "台南",
+      "count": 25
+    },
+    {
       "name": "教育",
       "count": 25
     },
@@ -112,10 +116,6 @@
     },
     {
       "name": "文化",
-      "count": 24
-    },
-    {
-      "name": "台南",
       "count": 24
     },
     {
@@ -148,41 +148,41 @@
     }
   ],
   "languageDistribution": {
-    "es": 1342,
-    "hi": 1341,
-    "ko": 1344,
-    "en": 1338,
-    "pt": 1341,
-    "ja": 1347,
-    "de": 1338,
-    "fr": 1336,
-    "ru": 1342,
-    "zh-TW": 1548,
-    "vi": 1339,
-    "id": 1342,
-    "ar": 1341,
-    "th": 4
+    "es": 1348,
+    "hi": 1347,
+    "ko": 1353,
+    "en": 1356,
+    "pt": 1352,
+    "ja": 1359,
+    "de": 1348,
+    "fr": 1347,
+    "ru": 1352,
+    "zh-TW": 1562,
+    "vi": 1349,
+    "id": 1351,
+    "ar": 1349,
+    "th": 10
   },
-  "lastUpdated": "2026-12-29T22:06:04.715Z",
-  "stars": 1315,
-  "forks": 203,
-  "zhPages": 1546,
+  "lastUpdated": "2026-12-30T22:05:59.339Z",
+  "stars": 1317,
+  "forks": 204,
+  "zhPages": 1560,
   "languagePages": {
-    "zh-TW": 1546,
-    "en": 1338,
-    "ja": 1347,
-    "ko": 1344,
-    "es": 1342,
-    "fr": 1336,
-    "vi": 1339,
-    "id": 1342,
-    "pt": 1341,
-    "hi": 1341,
-    "ar": 1341,
-    "ru": 1342,
-    "de": 1338,
-    "th": 4
+    "zh-TW": 1560,
+    "en": 1356,
+    "ja": 1359,
+    "ko": 1353,
+    "es": 1348,
+    "fr": 1347,
+    "vi": 1349,
+    "id": 1351,
+    "pt": 1352,
+    "hi": 1347,
+    "ar": 1349,
+    "ru": 1352,
+    "de": 1348,
+    "th": 10
   },
-  "enPages": 1338,
-  "totalPages": 1546
+  "enPages": 1356,
+  "totalPages": 1560
 }

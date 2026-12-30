@@ -284,7 +284,11 @@ python3 scripts/tools/monitor-404.py --days 1
 
 不是獨立步驟：Step 7 跑 `generate-dashboard-alerts.mjs` 時，§12 呼叫 `python3 scripts/tools/data-hub-check.py --json`，/data 有指標過了「下一期該出來」的期限，就掛一條黃燈 `data-hub-stale`，owner 是本 routine，訊息列出過期的指標 id、期間與天數。期限的算法（cadence × 官方發布時滯）只在 `data-hub-check.py` 的 `MAX_AGE_DAYS` 一處，告警層不重算。
 
-**早班看到這條燈怎麼處理**：照 `python3 scripts/tools/data-hub-check.py --stale` 印出的出處網址找新一期官方數字。找到就改 `src/data/data-hub/indicators.json` 那一筆的 `value`、`period`、`asOf`（有 `series` 一併補一年），再跑一次 `data-hub-check.py` 確認燈滅，跟刷新 commit 一起收；機關還沒發布，就在 memory 記一句「查過，未發布」，燈留著。不估、不從新聞稿推算：這一頁的承諾是每個數字都找得到出處。同一條燈 firstSeen 超過 14 天，週體檢（`weekly-checkup.sh` §c3）會標旗，[ROUTINE-AUDIT-PIPELINE](ROUTINE-AUDIT-PIPELINE.md) Stage 4 升到 OBSERVER-QUEUE。
+**早班看到這條燈怎麼處理**：照 `python3 scripts/tools/data-hub-check.py --stale` 印出的出處網址找新一期官方數字。找到就改 `src/data/data-hub/indicators.json` 那一筆的 `value`、`period`、`asOf`（有 `series` 一併補一年），再跑一次 `data-hub-check.py` 確認燈滅，跟刷新 commit 一起收；機關還沒發布，就在 memory 記一句「查過，未發布」，燈留著。不估、不從新聞稿推算：這一頁的承諾是每個數字都找得到出處。
+
+**改完中英文，同一班把譯文也改掉（2026-12-31 新增）**：`indicators.json` 只裝中英文，其餘語言的期間與說明住 `data/data-hub/content/{lang}.json`，數字卻共用同一個 `value`；只改前者，外語頁會把新數字配上舊月份。跑 `python3 scripts/tools/data-hub-i18n.py stale` 列出原文改過的欄位，逐語補齊後再跑 `export` 把基準推到現在（先 export 會把這張清單清空）。換 `value` 時 `insight`／`why` 裡引用同一批數字的句子一起核。
+
+同一條燈 firstSeen 超過 14 天，週體檢（`weekly-checkup.sh` §c3）會標旗，[ROUTINE-AUDIT-PIPELINE](ROUTINE-AUDIT-PIPELINE.md) Stage 4 升到 OBSERVER-QUEUE。
 
 ---
 
