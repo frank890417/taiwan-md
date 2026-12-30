@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T18:10:52+08:00",
-    "zhCommitHead": "93de4b28c6",
+    "lastUpdated": "2026-12-30T18:46:37+08:00",
+    "zhCommitHead": "6ddfc4e85d",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -21,10 +21,10 @@
     "summary": {
       "en": {
         "total_zh": 1562,
-        "fresh": 1048,
-        "stale": 265,
+        "fresh": 1063,
+        "stale": 263,
         "metadata_stale": 30,
-        "missing": 219,
+        "missing": 206,
         "orphan": 0
       },
       "ja": {
@@ -53,10 +53,10 @@
       },
       "fr": {
         "total_zh": 1562,
-        "fresh": 1020,
+        "fresh": 1021,
         "stale": 289,
         "metadata_stale": 32,
-        "missing": 221,
+        "missing": 220,
         "orphan": 0
       },
       "vi": {
@@ -69,18 +69,18 @@
       },
       "id": {
         "total_zh": 1562,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 274,
         "metadata_stale": 39,
-        "missing": 215,
+        "missing": 214,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1562,
-        "fresh": 1052,
+        "fresh": 1053,
         "stale": 265,
         "metadata_stale": 29,
-        "missing": 216,
+        "missing": 215,
         "orphan": 0
       },
       "hi": {
@@ -11370,8 +11370,8 @@
           "sourceContentHash": "sha256:842f7d3a7dac633a",
           "sourceBodyHash": "sha256:c8e5350dcd82e6ee",
           "translatedAt": "2026-12-30T08:37:57.346041+00:00",
-          "translationLastCommit": "9e6402e5",
-          "translationLastModified": "2026-12-17T11:35:36+08:00",
+          "translationLastCommit": "14a165ba",
+          "translationLastModified": "2026-12-30T18:10:53+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 10794,
@@ -38478,8 +38478,8 @@
           "sourceContentHash": "sha256:f6324a85aa4b5090",
           "sourceBodyHash": "sha256:b0b5fc9ce99ff0ca",
           "translatedAt": "2026-12-30T09:32:16+08:00",
-          "translationLastCommit": "280a447c",
-          "translationLastModified": "2026-12-16T16:10:14+08:00",
+          "translationLastCommit": "14a165ba",
+          "translationLastModified": "2026-12-30T18:10:53+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 13871,
@@ -54170,7 +54170,21 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Art/grandma-and-her-ghosts.md",
+          "translatedFrom": "Art/魔法阿媽.md",
+          "sourceCommitSha": "25d734f1d8",
+          "sourceContentHash": "sha256:a80e761658c408a3",
+          "sourceBodyHash": "sha256:9cfb30cd55a9850d",
+          "translatedAt": "2026-12-30T10:11:18.816271+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 30,
+          "bytes": 64996,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Art/grandma-and-her-ghosts.md",
@@ -54190,10 +54204,38 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Art/grandma-and-her-ghosts.md",
+          "translatedFrom": "Art/魔法阿媽.md",
+          "sourceCommitSha": "25d734f1d8",
+          "sourceContentHash": "sha256:a80e761658c408a3",
+          "sourceBodyHash": "sha256:9cfb30cd55a9850d",
+          "translatedAt": "2026-12-30T10:24:32.114651+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 30,
+          "bytes": 61289,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Art/grandma-and-her-ghosts.md",
+          "translatedFrom": "Art/魔法阿媽.md",
+          "sourceCommitSha": "25d734f1d8",
+          "sourceContentHash": "sha256:a80e761658c408a3",
+          "sourceBodyHash": "sha256:9cfb30cd55a9850d",
+          "translatedAt": "2026-12-30T10:34:53.307920+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 30,
+          "bytes": 60117,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Art/grandma-and-her-ghosts.md",
@@ -77461,7 +77503,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/from-921-earthquake-to-covid-19.md",
+          "translatedFrom": "Society/從九二一到新冠疫情.md",
+          "sourceCommitSha": "1713e2d88f",
+          "sourceContentHash": "sha256:46b63e3bab63d4c3",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-30T16:45:03+08:00",
+          "translationLastCommit": "74ffe052",
+          "translationLastModified": "2026-12-30T16:50:51+08:00",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 42721,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -77510,7 +77566,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/ukraine-finland-israel-civil-defense-lessons.md",
+          "translatedFrom": "Society/烏克蘭芬蘭以色列的民防經驗.md",
+          "sourceCommitSha": "08347ed99d",
+          "sourceContentHash": "sha256:0131ae049ed2c538",
+          "sourceBodyHash": "sha256:b90b5042ad1b3ce1",
+          "translatedAt": "2026-12-30T17:00:00+08:00",
+          "translationLastCommit": "bf604ac7",
+          "translationLastModified": "2026-12-30T16:47:38+08:00",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 37363,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -78863,19 +78933,19 @@
         "en": {
           "path": "en/Society/taiwan-defense-modernization.md",
           "translatedFrom": "Society/台灣國防與軍事現代化.md",
-          "sourceCommitSha": "87dd202e87",
-          "sourceContentHash": "sha256:b2088dd609299aa4",
-          "sourceBodyHash": "sha256:962d46f623178203",
-          "translatedAt": "2026-12-24T19:13:59.296751+00:00",
-          "translationLastCommit": "f4a41d3b",
-          "translationLastModified": "2026-12-25T04:12:03+08:00",
+          "sourceCommitSha": "d4120119f9",
+          "sourceContentHash": "sha256:193dd7f5a2964590",
+          "sourceBodyHash": "sha256:f41a2b4e05b739cb",
+          "translatedAt": "2026-12-30T16:43:04+08:00",
+          "translationLastCommit": "226dd64b",
+          "translationLastModified": "2026-12-30T16:46:18+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 34759,
+          "footnoteDefs": 30,
+          "bytes": 44854,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-defense-modernization.md",
@@ -81529,19 +81599,19 @@
         "en": {
           "path": "en/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:45+08:00",
-          "translationLastCommit": "e61da47b",
-          "translationLastModified": "2026-10-21T01:11:48+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-30T16:39:02+08:00",
+          "translationLastCommit": "0e63d07a",
+          "translationLastModified": "2026-12-30T16:48:07+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 11131,
+          "footnoteDefs": 25,
+          "bytes": 45717,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/whole-of-society-defense-resilience.md",
@@ -86339,7 +86409,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a306",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-30T16:40:49+08:00",
+          "translationLastCommit": "2f70d932",
+          "translationLastModified": "2026-12-30T16:44:08+08:00",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 45192,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -88753,7 +88837,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/baltic-states-civil-resilience.md",
+          "translatedFrom": "Society/波羅的海三國的民生韌性.md",
+          "sourceCommitSha": "d7313d34a",
+          "sourceContentHash": "sha256:8fd7d1e4c6adf521",
+          "sourceBodyHash": "sha256:e53bd9e77fe87a6f",
+          "translatedAt": "2026-12-30T17:30:00+08:00",
+          "translationLastCommit": "94e5637c",
+          "translationLastModified": "2026-12-30T16:46:54+08:00",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 48164,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -95486,7 +95584,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/healthcare-welfare-and-shelter-resilience.md",
+          "translatedFrom": "Society/醫療社福與避難收容.md",
+          "sourceCommitSha": "334c92bef",
+          "sourceContentHash": "sha256:2bdd60b36ae3b7e3",
+          "sourceBodyHash": "sha256:adb7250cfdd7b999",
+          "translatedAt": "2026-12-30T16:43:30+08:00",
+          "translationLastCommit": "19d0f707",
+          "translationLastModified": "2026-12-30T16:46:27+08:00",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 43231,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -95752,7 +95864,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-polarizing-issues-real-questions.md",
+          "translatedFrom": "Society/對立議題的真問題.md",
+          "sourceCommitSha": "6217b79ae4",
+          "sourceContentHash": "sha256:ad7e16fa9ee32d22",
+          "sourceBodyHash": "sha256:ec3b479bab5aa1d6",
+          "translatedAt": "2026-12-30T16:45:56+08:00",
+          "translationLastCommit": "1e80e003",
+          "translationLastModified": "2026-12-30T16:48:19+08:00",
+          "inferred": false,
+          "footnoteDefs": 42,
+          "bytes": 60890,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -100016,7 +100142,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/matsu-submarine-cable-outages-and-repair.md",
+          "translatedFrom": "Society/馬祖海纜斷線與修復.md",
+          "sourceCommitSha": "73287583ad",
+          "sourceContentHash": "sha256:193baf00deb45d7b",
+          "sourceBodyHash": "sha256:a2f1c0d5acc83d39",
+          "translatedAt": "2026-12-30T17:10:00+08:00",
+          "translationLastCommit": "dfe3aa44",
+          "translationLastModified": "2026-12-30T16:47:27+08:00",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 43317,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -100282,7 +100422,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/prc-cognitive-warfare-narrative-index.md",
+          "translatedFrom": "Society/中國對台認知戰敘事索引.md",
+          "sourceCommitSha": "b1b674832",
+          "sourceContentHash": "sha256:6f95aa11607ce271",
+          "sourceBodyHash": "sha256:424e8f5c3c2fdfd7",
+          "translatedAt": "2026-12-30T17:30:00+08:00",
+          "translationLastCommit": "238474a3",
+          "translationLastModified": "2026-12-30T16:50:31+08:00",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 54483,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -103875,7 +104029,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/food-distribution-and-transport-resilience.md",
+          "translatedFrom": "Society/糧食配送與交通韌性.md",
+          "sourceCommitSha": "1c29c696d",
+          "sourceContentHash": "sha256:ecbdd24cab577869",
+          "sourceBodyHash": "sha256:e72714451e0f9e04",
+          "translatedAt": "2026-12-30T16:41:37+08:00",
+          "translationLastCommit": "0b640bea",
+          "translationLastModified": "2026-12-30T16:44:10+08:00",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 43357,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -103924,7 +104092,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/how-to-fact-check-a-message.md",
+          "translatedFrom": "Society/一則訊息怎麼查.md",
+          "sourceCommitSha": "da4410bb1",
+          "sourceContentHash": "sha256:20255db65b811d98",
+          "sourceBodyHash": "sha256:37f6779bb11d324f",
+          "translatedAt": "2026-12-30T16:40:17+08:00",
+          "translationLastCommit": "3ca9446a",
+          "translationLastModified": "2026-12-30T16:46:39+08:00",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 46445,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -105518,7 +105700,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/civil-defense-and-community-cooperation.md",
+          "translatedFrom": "Society/民防與社區協作.md",
+          "sourceCommitSha": "ca480733",
+          "sourceContentHash": "sha256:52d1286a1b578d22",
+          "sourceBodyHash": "sha256:873425014b0d8deb",
+          "translatedAt": "2026-12-30T16:50:00+08:00",
+          "translationLastCommit": "8006e4a2",
+          "translationLastModified": "2026-12-30T16:45:59+08:00",
+          "inferred": false,
+          "footnoteDefs": 27,
+          "bytes": 54282,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -105567,7 +105763,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-30T16:40:40+08:00",
+          "translationLastCommit": "7f0612a4",
+          "translationLastModified": "2026-12-30T16:41:43+08:00",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 44900,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -162764,8 +162974,8 @@
           "sourceContentHash": "sha256:bb77011cb83fd260",
           "sourceBodyHash": "sha256:c6971609c3ac11e4",
           "translatedAt": "2026-12-30T09:32:16+08:00",
-          "translationLastCommit": "2a13170e",
-          "translationLastModified": "2026-10-10T23:18:58+08:00",
+          "translationLastCommit": "14a165ba",
+          "translationLastModified": "2026-12-30T18:10:53+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 5809,
@@ -248170,7 +248380,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/823-bombardment-and-1996-missile-crisis.md",
+          "translatedFrom": "History/八二三砲戰與1996年飛彈危機.md",
+          "sourceCommitSha": "b4b92b1568",
+          "sourceContentHash": "sha256:4076dcc6749a68ba",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-30T16:46:38+08:00",
+          "translationLastCommit": "36e7aee5",
+          "translationLastModified": "2026-12-30T16:49:17+08:00",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 60545,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
