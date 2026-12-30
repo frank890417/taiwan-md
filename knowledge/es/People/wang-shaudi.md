@@ -22,7 +22,7 @@ translatedFrom: 'People/王小棣.md'
 sourceCommitSha: '6ca1aeab3c'
 sourceContentHash: 'sha256:9dd0b55a3eae60c9'
 sourceBodyHash: 'sha256:79233fa4170ce479'
-translatedAt: '2026-12-30T07:18:00.162549+00:00'
+translatedAt: '2026-12-30T15:43:44+00:00'
 patchedBy: 'ollama:gemma4:26b'
 ---
 
@@ -84,7 +84,7 @@ Durante los siguientes quince años, el nombre de Wang Hsiao-ti apareció repeti
 En 2014, Wang Hsiao-ti fue galardonado con el **18.º Premio Nacional de las Artes** en reconocimiento a su contribución de por vida al cine y la televisión de Taiwán.
 
 > **💡 ¿Sabías que...?**
-> En 1998 se estrenó el largometraje de animación dibujado a mano dirigido por Wang Hsiao-ti, 《魔法阿媽》 (Magic Grandma) [link](/art/魔法阿媽). El guion fue escrito por Huang Li-ming, quien cofundó con él el estudio Rice Field Film Studio, y narra una aventura fantástica entre una abuela y su nieto. La película fue nominada al premio de Mejor Película de Animación en los Premios Golden Horse (que ese año quedó vacante), ganó el premio a la Mejor Película del Año en el Taipei Film Festival y el premio a la mejor película de animación en el Chicago International Children's Film Festival de 1999, además de proyectarse en festivales de Hong Kong y Vancouver ([registro oficial de premios y participaciones](https://mofaama.com/record)). La secuela, 《魔法阿媽2：在很遠的地方找到你》 (Magic Grandma 2: Encontrarte en un lugar muy lejano), escrita y dirigida por Wang Hsiao-ti, fue seleccionada para el Festival Internacional de Cine de Róterdam de 2027 y se espera que se estrene en Taiwán durante la primera mitad de ese año ([SET News, 22-12-2026](https://www.setn.com/news/1959922)).
+> En 1998 se estrenó el largometraje de animación dibujado a mano [Grandma and Her Ghosts](/art/魔法阿媽/) (artículo en chino), dirigido por Wang Hsiao-ti y escrito por Huang Li-ming, con quien la directora cofundó Rice Film Studio. La película narra una aventura fantástica entre una abuela y su nieto. Fue nominada al premio Golden Horse a la mejor película de animación, que quedó vacante aquel año. Ganó el premio a la mejor película del año en el Festival de Cine de Taipéi y recibió una mención honorífica de animación en el Festival Internacional de Cine Infantil de Chicago en 1999. También se proyectó en festivales de Hong Kong y Vancouver ([registro oficial de premios y proyecciones](https://mofaama.com/record)). Wang escribió y dirigió la secuela «魔法阿媽2：在很遠的地方找到你», seleccionada para el Festival Internacional de Cine de Róterdam de 2027. Su estreno en Taiwán estaba previsto para el primer semestre de 2027 ([SET News, 22 de diciembre de 2026](https://www.setn.com/news/1959922)).
 
 ## Qseries Drama Platform: la suave revolución de la gallina y sus polluelos
 
