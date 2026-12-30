@@ -106,9 +106,6 @@ Cada dos meses organizan un «gran hackathon» (大松), donde los participantes
 2. **Descentralizado**: no hay jerarquía directiva, cualquiera puede iniciar un proyecto.
 3. **Primacía de la implementación**: «Talk is cheap, show me the code» (Las palabras sobran, enséñame el código).
 
-> **💡 ¿Sabías que...?**
-> La comunidad g0v tiene una tradición: en cada hackathon reparten pegatinas de «pequeña ardilla». Si es tu primera vez, recibes una pegatina de ardilla. El diseño sugiere: aunque seas novato, eres bienvenido a aportar tu pequeño grano de arena, como las ardillas que recogen bellotas; cada pequeña contribución importa.
-
 ## Proyectos destacados e impacto social
 
 En ocho años, la comunidad g0v ha producido cientos de proyectos, muchos de los cuales han influido directamente en políticas gubernamentales y en el funcionamiento social.
