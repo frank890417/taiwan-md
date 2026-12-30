@@ -427,6 +427,12 @@ async function loadEntries(version) {
   for (const e of list)
     if (e.data.image && e.data.imageLicense && !license.has(e.data.image))
       license.set(e.data.image, e.data.imageLicense);
+  // 合理使用的封面照原則上不進分享圖；哲宇逐篇點頭的，檔頭寫 ogFairUse: true 放行。
+  const fairUseOk = new Set(
+    list
+      .filter((e) => e.data.ogFairUse === true && e.data.image)
+      .map((e) => e.data.image),
+  );
   const photos = new Map();
   const photoOf = (image) => {
     if (typeof image !== 'string' || !image.startsWith('/')) return null;
@@ -434,7 +440,8 @@ async function loadEntries(version) {
       const p = path.join(ROOT, 'public', image);
       photos.set(
         image,
-        photoAllowed(license.get(image)) && fs.existsSync(p)
+        (photoAllowed(license.get(image)) || fairUseOk.has(image)) &&
+        fs.existsSync(p)
           ? {
               path: p,
               hash: createHash('sha1').update(fs.readFileSync(p)).digest('hex'),
