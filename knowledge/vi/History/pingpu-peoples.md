@@ -96,7 +96,7 @@ Khi tế lễ ban đêm "Cát Bối Tháu" ở Đông Sơn, Đài Nam được n
 ## Đọc thêm
 
 - [Lịch sử công nhân danh dân tộc bản địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement/) — Ngữ cảnh hoàn chỉnh từ "thục phàn" thời Thanh cho đến phong trào công nhân danh đương đại
-- [Bản đồ văn hóa 16 dân tộc bản địa Đài Loan](/vi/culture/16-indigenous-peoples-cultural-map/) — Toàn cảnh văn hóa của các dân tộc đã công nhân
+- [Bản đồ văn hóa 16 dân tộc bản địa Đài Loan](/vi/culture/indigenous-peoples-16-tribes-cultural-map/) — Toàn cảnh văn hóa của các dân tộc đã công nhân
 - [Thời kỳ tiền sử và dân tộc bản địa](/vi/history/prehistoric-era-and-indigenous-peoples) — Lịch sử của những cư dân sớm nhất trên hòn đảo Đài Loan
 
 ## Tài liệu tham khảo

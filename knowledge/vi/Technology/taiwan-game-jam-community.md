@@ -14,9 +14,9 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:f932c57f5b497190'
-sourceBodyHash: 'sha256:09023ab1d3d01f3b'
+sourceCommitSha: 'c700bb434'
+sourceContentHash: 'sha256:eebf80ffaf0fcf7a'
+sourceBodyHash: 'sha256:96ef34f6e50b8e4a'
 translatedAt: '2026-12-16T08:01:50.348962+00:00'
 ---
 
@@ -106,9 +106,9 @@ Câu chuyện Cộng đồng Game Jam Đài Loan vẫn đang tiếp tục viết
 
 ### Chủ đề liên quan
 
-- **→ [Ngành công nghiệp trò chơi Đài Loan與數位娛樂 (Văn hóa số giải trí)](/zh-tw/technology/台灣遊戲產業與數位娛樂)**
-- **→ [Red Candle Games (赤燭遊戲)](/zh-tw/technology/赤燭遊戲)**
-- **→ [Tinh thần mã nguồn mở Đài Loan (台灣開源精神)](/zh-tw/technology/台灣開源精神)**
+- **→ [Ngành công nghiệp trò chơi và giải trí kỹ thuật số Đài Loan](/vi/technology/taiwan-gaming-industry/)**
+- **→ [Red Candle Games (赤燭遊戲)](/vi/technology/red-candle-games/)**
+- **→ [Tinh thần mã nguồn mở Đài Loan (台灣開源精神)](/vi/technology/taiwan-open-source-spirit/)**
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: 'Jiufen: Setelah Tambang Menghilang, Film Memberi Nama Baru bagi Kota Pegunungan'
-description: 'Nama tempat ini berasal dari istilah sembilan puluh tungku kamper yang dibagi per sepuluh unit; setelah penemuan urat emas sekitar tahun 1890, lereng gunung sempat dihuni tiga hingga empat ribu rumah penambang emas sebelum resmi berhenti pada 1971. Teater Shengping yang selesai dibangun tahun 1931 dengan kapasitas 543 penonton terpaksa tutup akibat kemunduran industri tambang serta persaingan televisi dan kaset video, lalu ditetapkan sebagai bangunan peringatan pada 2010. Film "A City of Sadness" pada 1989 membawa tangga, kabut, dan kedai teh ke layar lebar; bahkan rumor lokasi syuting "Spirited Away" telah dibantah oleh Studio Ghibli dan Hayao Miyazaki, sehingga narasi wisata dan era penambangan harus tetap dipisahkan dalam catatan sejarah.'
+description: 'Nama tempat ini berasal dari istilah sembilan puluh tungku kamper yang dibagi per sepuluh unit; setelah penemuan urat emas sekitar tahun 1890, lereng gunung sempat dihuni tiga hingga empat ribu rumah penambang emas sebelum resmi berhenti pada 1971. Teater Shengping yang selesai dibangun tahun 1931 dengan kapasitas 543 penonton terpaksa tutup akibat kemunduran industri tambang serta persaingan televisi dan kaset video, lalu ditetapkan sebagai bangunan peringatan pada 2010. Film "A City of Sadness" pada 1989 membawa tangga, kabut, dan rumah-rumah di lereng ke layar lebar; bahkan rumor lokasi syuting "Spirited Away" telah dibantah oleh Studio Ghibli dan Hayao Miyazaki, sehingga narasi wisata dan era penambangan harus tetap dipisahkan dalam catatan sejarah.'
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-06T21:29:14+08:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T18:15:58+08:00'
 ---
 
 ## Ringkasan 30 Detik
 
 Sebelum penambangan emas dimulai, Jiufen bukanlah sebuah kota kosong yang "menunggu untuk ditemukan". Menurut catatan data lokal dari Biro Pariwisata Kementerian Transportasi, wilayah ini pada awalnya bergerak di bidang produksi kamper (kapur barus), dan nama "Jiufen" berkaitan dengan cara pembagian sembilan puluh tungku kamper, di mana setiap bagian terdiri dari sepuluh tungku. Setelah penemuan urat emas sekitar tahun 1890, populasi dan modal baru terkonsentrasi dengan cepat di lereng gunung, membentuk skala pemukiman yang baru. [^10]
 
-Titik balik kedua Jiufen terjadi setelah berakhirnya industri pertambangan. Penambangan emas di Jiufen resmi berakhir pada 1971, dan Teater Shengping juga berhenti beroperasi akibat tekanan dari televisi, kaset video, hilangnya populasi, serta kerugian operasional. Perilisan film _A City of Sadness_ pada tahun 1989 membuat tangga, kabut, dan kedai teh di Jiufen masuk ke dalam pandangan penonton film. Upaya pelestarian setelahnya tidak mengembalikan tempat ini menjadi kota penambang, melainkan menempatkan teater, arsip pertambangan, budaya kedai teh, dan konsumsi wisata dalam satu narasi yang sama. [^1] [^2] [^6] [^11]
+Titik balik kedua Jiufen terjadi setelah berakhirnya industri pertambangan. Penambangan emas di Jiufen resmi berakhir pada 1971, dan Teater Shengping juga berhenti beroperasi akibat tekanan dari televisi, kaset video, hilangnya populasi, serta kerugian operasional. Perilisan film _A City of Sadness_ pada tahun 1989 membuat tangga, kabut, dan rumah-rumah di lereng Jiufen masuk ke dalam pandangan penonton film. Upaya pelestarian setelahnya tidak mengembalikan tempat ini menjadi kota penambang, melainkan menempatkan teater, arsip pertambangan, budaya kedai teh, dan konsumsi wisata dalam satu narasi yang sama. [^1] [^2] [^6] [^11]
 
 ![Kedai Teh A-Mei di Jiufen dan pemandangan jalan kota pegunungan, diambil tahun 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer, Wikimedia Commons, CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ Sejarah Jiufen paling baik dibaca melalui perubahan industri, bukan dari papan n
 | 1893–1896    | Jiufen dan Jinguashi masing-masing memperoleh hak tambang, industri pertambangan terinstitusi | Hak tambang Jiufen, hak tambang Jinguashi, dan metode penambangan yang berbeda [^2] |
 | 1931         | Teater Shengping selesai dibangun, dapat menampung 543 penonton                               | Teater dua lantai, fungsi teater dan pemutaran film [^11]                           |
 | 1957–1971    | Kemunduran tambang Jiufen, resmi berhenti menambang pada 1971                                 | Hilangnya populasi, terputusnya jaringan komersial [^1] [^2]                        |
-| 1989         | Perilisan _A City of Sadness_, citra Jiufen masuk ke sirkulasi film internasional             | Jalan Shuzaki, Teater Shengping, kedai teh, dan lanskap tambang [^6]                |
+| 1989         | Perilisan _A City of Sadness_, citra Jiufen masuk ke sirkulasi film internasional             | Jalan Shuqi, Teater Shengping, adegan di kedai yang menyajikan minuman beralkohol, dan lanskap tambang [^6]                |
 | 2009–2010    | Teater Shengping mencapai titik balik pelestarian, ditetapkan sebagai bangunan peringatan     | Fasilitas budaya jalan tua dan rencana restorasi [^11]                              |
 | 2010–2020    | Teater Shengping beralih menjadi ruang pertunjukan, pameran, dan budaya lokal                 | Catatan tokoh lokal, pameran teater lama, proposal partisipatif [^11]               |
 
@@ -84,7 +84,7 @@ Perbedaan antara Jiufen dan Jinguashi juga terlihat di sini. Saat Direktorat Ars
 
 ## Teater Shengping: Dari 543 Kursi Menjadi Ruang Budaya Lokal
 
-Teater Shengping tidak mendapatkan nilai budaya setelah film _A City of Sadness_ selesai syuting. Artikel dari Kementerian Kebudayaan mencatat bahwa pendahulunya, "Shengping Zuo", selesai dibangun pada tahun 1931; merupakan bangunan dua lantai yang menggabungkan drama dan pemutaran film, dengan lantai satu berbahan bata dan lantai dua didominasi kayu, serta dapat menampung 543 penonton. Awalnya ia adalah fasilitas hiburan bagi pemukiman tambang, barulah kemudian menjadi bangunan bersejarah yang dilestarikan. [^11]
+Teater Shengping tidak mendapatkan nilai budaya setelah film _A City of Sadness_ selesai syuting. Artikel dari Kementerian Kebudayaan mencatat bahwa pendahulunya, "Shengping Zuo", selesai dibangun pada tahun 1931; merupakan bangunan dua lantai yang menggabungkan drama dan pemutaran film, dengan lantai satu berbahan bata dan lantai dua didominasi kayu, serta dapat menampung 543 penonton. Majalah Taiwan Panorama menyebut teater itu dibangun pada 1934[^7]. Awalnya ia adalah fasilitas hiburan bagi pemukiman tambang, barulah kemudian menjadi bangunan bersejarah yang dilestarikan. [^11]
 
 Tahun 1950-an hingga 1960-an adalah masa kejayaan teater ini. Kemunduran industri emas, hilangnya populasi, dan perubahan lingkungan investasi membuat operasionalnya semakin sulit. Pada tahun 1970-an, seiring matangnya industri produksi film, teater sempat bertransformasi menjadi bioskop, namun kemudian terpengaruh oleh televisi, kaset video, dan media baru, hingga akhirnya berhenti beroperasi karena kerugian. Alur ini lebih konkret daripada sekadar narasi "teater tua menyaksikan kejayaan dan kejatuhan", karena ia menunjukkan bahwa penonton, media, dan industri berubah secara bersamaan. [^11]
 
@@ -100,7 +100,7 @@ Jiufen mulai mengalami kemunduran setelah tahun 1957, dan penambangan emas resmi
 
 Setelah penambangan berakhir, yang pertama kali menghilang bukanlah rumah, melainkan orang-orang yang semula dilayani oleh rumah tersebut. Penambang tidak lagi keluar masuk setiap hari, teater kehilangan penonton tetap, toko kehilangan pelanggan tetap, dan kontraktor serta keluarga pun berangsur-angsur pergi. "Kemunduran" Jiufen di kemudian hari bukanlah karena lanskapnya tiba-tiba menjadi buruk, melainkan karena terputusnya jaringan kerja yang selama ini menopang lanskap tersebut.
 
-Pada tahun 1980-an, gerakan _New Cinema_ Taiwan mulai menjadikan Jiufen dan Jinguashi sebagai ruang cerita. Wu Nien-jen pernah mengajak teman-temannya untuk syuting film di Jiufen; film-film seperti _A Day on the Beach_, _A City of Sadness_, dan _Dosan_ membawa lereng kota pegunungan, rumah sakit penambang, rumah tua, dan teater ke layar lebar. [^6] [^7]
+Pada tahun 1980-an, gerakan _New Cinema_ Taiwan mulai menjadikan Jiufen dan Jinguashi sebagai ruang cerita. Wu Nien-jen pernah mengajak teman-temannya untuk syuting film di Jiufen; film-film seperti _A Day on the Beach_, _A City of Sadness_, dan film lainnya membawa lereng kota pegunungan, rumah sakit penambang, rumah tua, dan teater ke layar lebar. Ketika kemudian menggarap _Dosan_ (多桑) tentang ayahnya, Wu mengatakan bahwa Jiufen sudah begitu berubah setelah dikenal luas sehingga ia beralih ke Pingxi dan Houtong untuk syuting. [^6] [^7]
 
 Film _A City of Sadness_ yang dirilis tahun 1989 berlatar belakang pergantian kekuasaan dan Peristiwa 228; Hou Hsiao-hsien menggunakan teknik _long take_ untuk merekam kabut, tangga, dan rumah-rumah di Jiufen, serta memenangkan Golden Lion di Festival Film Venesia. Film tersebut tidak mencatat sejarah industri Jiufen secara lengkap; ia memilih sudut-sudut jalan yang mampu membawa cerita, lalu membawa sudut-sudut tersebut ke hadapan penonton yang jauh dari Ruifang. [^6]
 
@@ -114,7 +114,7 @@ Rumor ini layak dimasukkan ke dalam artikel, bukan karena ia lebih menarik darip
 
 ## Kedai Teh dan Kuliner: Wisata Bukan Hanya Menjual Foto Jalan Tua
 
-Budaya kedai teh di Jiufen tidak muncul setelah adanya film, dan tidak dapat disederhanakan hanya dengan istilah "rasa klasik". Penelitian Han Hsiu-li pada tahun 2012 melalui wawancara mendalam dan tinjauan literatur menganalisis sejarah, budaya kuliner, dan lingkungan wisata Jiufen; ia menunjukkan bahwa industri budaya lokal dibentuk bersama oleh lanskap sejarah, memori kehidupan, dan produk budaya tradisional, di mana budaya kedai teh menyatu dengan pemandangan dan ritme kehidupan Jiufen. [^12]
+Kedai teh di Jiufen mulai berkembang setelah _A City of Sadness_ dirilis. Menurut StoryStudio, pelukis Hong Zhisheng membuka Jiufen Teahouse, kedai pertama yang khusus menyajikan seni minum teh di Jiufen, pada Hari Natal 1991. Kedai-kedai lain menyusul pada 1992 dan 1993[^16]. Budaya ini lebih luas daripada nostalgia "rasa klasik". Penelitian Han Hsiu-li pada tahun 2012 melalui wawancara mendalam dan tinjauan literatur menganalisis sejarah, budaya kuliner, dan lingkungan wisata Jiufen; ia menunjukkan bahwa industri budaya lokal dibentuk bersama oleh lanskap sejarah, memori kehidupan, dan produk budaya tradisional, di mana budaya kedai teh menyatu dengan pemandangan dan ritme kehidupan Jiufen. [^12]
 
 Penelitian ini juga menunjukkan bahwa para pemilik toko di jalan tua Jiufen membentuk asosiasi bisnis, yang membuat organisasi komersial menjadi semakin stabil. Ini menandakan bahwa transformasi wisata bukan hanya hasil sepihak dari wisatawan luar, tetapi pemilik toko lokal juga sedang membangun ruang komersial bersama. Masalahnya adalah, ketika merek bersama dari kawasan bisnis menjadi semakin jelas, apakah masih ada tempat bagi penduduk individu dan memori non-komersial untuk terlihat? [^12]
 
@@ -178,3 +178,5 @@ Jika pelestarian Jiufen hanya memperbaiki pemandangan jalan yang paling fotogeni
 [^14]: [Wikimedia Commons: Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — Halaman file gambar berkualitas CC BY-SA 4.0, penulisnya adalah Another Believer, mencatat tampilan kontemporer jalan tua dan gang di lereng Jiufen.
 
 [^15]: [Wikimedia Commons: Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — Halaman file gambar berkualitas CC BY-SA 4.0, penulisnya adalah Another Believer, mencatat citra arsitektur Kuil Qingyun di Jiufen saat ini.
+
+[^16]: [StoryStudio: Kedai teh yang menghidupkan kembali Jiufen](https://storystudio.tw/article/gushi/jiufen-tea-house) — Artikel Bank of Culture yang diterbitkan ulang pada 2017, dengan wawancara pendiri Hong Zhisheng tentang pembukaan pada Hari Natal 1991 dan kedai-kedai yang menyusul.

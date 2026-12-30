@@ -33,10 +33,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichu
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台中市.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e6912f140d4ddcf3'
-sourceBodyHash: 'sha256:3039a7c79e8554d9'
-translatedAt: '2026-09-09T16:46:11+08:00'
+sourceCommitSha: '94c5a561e'
+sourceContentHash: 'sha256:6d65dda9a0a74bc3'
+sourceBodyHash: 'sha256:7755b91b04b8c2f4'
+translatedAt: '2026-12-29T13:48:51+08:00'
 ---
 
 # Taïwan : Taichung, faillite de la capitale en 1887, deuxième ville à statut spécial en 2010
@@ -132,7 +132,7 @@ Les dégâts à Shigang ne se limitent pas au nombre de morts. **Le barrage de S
 
 Plus au sud, à Wufeng, la faille de Chelungpu traverse le terrain de sport de l'école secondaire guangfu, « causant un soulèvement de décalage d'environ 2,5 mètres ». Ce terrain est préservé dans son état original, nommé « Parc éducatif du séisme du 921 » en 2001, ouvert entièrement le 21 septembre 2004. Aujourd'hui, c'est le musée du séisme le plus complet de Taïwan, les 340 mètres de rupture de surface de la bande de faille sont laissés tels quels, **vous permettant de voir de vos propres yeux comment la faille déchire le terrain de sport d'une école en deux**.
 
-Sur la route transversale du centre (Zhongheng), la section de Guguan au barrage de Dejhi, après le 921, « les kilomètres d'effondrement des pentes dépassent 80 %, 26 endroits où la base de la route a été complètement perdue »[^15]. Le 16 novembre 2018, la circulation des bus est à nouveau autorisée, mais uniquement sur la section de Tongxiao. Le Conseil exécutif approuve le plan de reconstruction en 2024, « adoptant la méthode de la ligne inférieure de la montagne verte, pour un coût total de plus de 20,6 milliards de dollars taïwanais, achevé au plus tôt en 2037 »[^15]. De 1999 à 2037, cette route a été réparée pendant 38 ans dans les montagnes centrales et n'est toujours pas terminée. **Les montagnes de Taichung traitent encore aujourd'hui les blessures laissées par ces 102 secondes**.
+Après le séisme de 1999, des glissements de terrain ont touché au moins 80 % du tronçon de la route transversale du centre entre Guguan et le réservoir de Dejhi. L’assise de la chaussée a entièrement disparu en 26 endroits. Le 16 novembre 2018, la ligne 865 de Fengyuan Bus a été autorisée à circuler sous conditions sur la route provisoire entre Guguan et Lishan[^15]. En 2024, le Yuan exécutif a approuvé l’étude de faisabilité pour la reconstruction du tronçon de Guguan à Dejhi. Le coût était alors estimé à environ 20,56 milliards de nouveaux dollars taïwanais, avec pour objectif une ouverture à la circulation en 2037[^26]. **Les montagnes de Taichung traitent encore aujourd'hui les blessures laissées par ces 102 secondes**.
 
 Les blessures à Nantou sont à Zhongliao, Jiufen'er Shan et le jardin de la famille Lin de Wufeng ; les blessures à Taichung sont à Dongshi, le barrage de Shigang et Guguan. Une même faille, coupant les deux préfectures du centre en frères de traumatisme commun[^16].
 
@@ -280,7 +280,7 @@ Conditions de licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-s
 
 [^14]: [Culture hakka de Taichung — Recensement des langues hakka de Taïwan, Commission des affaires hakka](https://www.hakka.gov.tw/) — Données du recensement des langues hakka de Taïwan de la Commission des affaires hakka du Conseil exécutif. Les Hakka du district de Dongshi représentent environ 80 % ; le dialecte local est le hakka de Dapu de Taïwan ; le district de Dongshi est le plus grand établissement hakka de Taichung ; migration et colonisation du groupe de dialecte hakka de Dapu du comté de Dapu à la fin de l'ère Kangxi dans le district de Shigang ; le district de Xinshe est le deuxième plus grand établissement hakka de Taichung, enregistrement complet de la distribution ethnique.
 
-[^15]: [Fermeture de la section de Guguan de la route Zhongheng après le 921 — Bureau général des routes](https://www.thb.gov.tw/) — Enregistrement officiel du Bureau général des routes du ministère des transports. Après le séisme du 921, la section de Guguan à Dejhi a plus de 80 % de kilomètres d'effondrement des pentes, 26 endroits où la base de la route a été complètement perdue ; les bus sont à nouveau autorisés sur la section de Tongxiao le 16/11/2018 ; le Conseil exécutif approuve le plan de reconstruction de la ligne inférieure de la montagne verte en 2024, coût total de 20,6 milliards de dollars taïwanais, achevé au plus tôt en 2037, enregistrement complet du sauvetage.
+[^15]: [Bureau des routes, antenne de la région centrale : travaux de remise en état d’urgence](https://thbu2.thb.gov.tw/cp.aspx?n=4570) — Dégâts du séisme entre Guguan et Dejhi, date et itinéraire de la mise en service de la ligne 865 sur la route provisoire.
 
 [^16]: [Faille de Chelungpu — Bureau central de géologie et de minéralogie](https://www.moeacgs.gov.tw/) — Données officielles du Bureau central de géologie et de minéralogie sur la faille de Chelungpu. La section nord s'étend de Zhuolan (Miaoli) le long des bassins du fleuve Dajia et du Wuxi vers le sud, traversant la zone de pied de montagne du comté de Taichung (Dongshi, Shigang, Dali, Taiping, Wufeng), l'extrémité sud allant à Tongtou de Zhushan (Nantou), puis tournant vers Zhongpu (Chiayi). Rupture à partir de Jiji (section centrale) sous les terres le 21/09/1999, s'étendant vers le nord sur 100 km, traversant les cantons/villes du comté de Taichung, enregistrement géologique complet de la bande de faille.
 
@@ -301,3 +301,5 @@ Conditions de licence : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-s
 [^24]: [Salon international des fleurs de Taichung en 2018 — Wikipédia](https://zh.wikipedia.org/zh-tw/2018%E5%B9%B4%E8%87%BA%E4%B8%AD%E4%B8%96%E7%95%8C%E8%8A%B1%E5%8D%89%E5%8D%9A%E8%A6%BD%E6%9C%83) — Article Wikipédia en chinois. Du 03/11/2018 au 24/04/2019, soit 173 jours ; « certifié par l'Association internationale des producteurs horticoles comme un salon international de niveau A2/B1 » ; parc forestier du champ de chevaux de Houli 30,04 hectares (écologie Nature / symbiose naturelle) ; parc de Waipu 14,32 hectares (production Green / partage vert) ; parc de l'aulac de Hulan de Fengyuan 16,52 hectares (vie People / bien commun humain), unique gratuit, données complètes de la période d'exposition et des trois parcs.
 
 [^25]: [Statistiques de population de Taichung — Bureau des affaires civiles du gouvernement municipal de Taichung](https://www.civil.taichung.gov.tw/) — Statistiques officielles de population du Bureau des affaires civiles du gouvernement municipal de Taichung. En avril 2026, la population de Taichung est de 2 868 452 habitants, deuxième plus grande ville de Taïwan (derrière New Taipei 4,01 millions) ; statistiques mensuelles des 29 districts mises à jour simultanément dans l'article Wikipédia de Taichung, données les plus récentes.
+
+[^26]: [Public Television Service : reconstruction de la route et objectif d’ouverture en 2037](https://news.pts.org.tw/article/681176) — Approbation de l’étude de faisabilité en 2024, coût estimé et objectif d’ouverture annoncés à l’époque.

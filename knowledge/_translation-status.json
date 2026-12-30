@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T08:30:52+08:00",
-    "zhCommitHead": "3a124be1d2",
+    "lastUpdated": "2026-12-30T09:04:12+08:00",
+    "zhCommitHead": "8226101c0a",
     "totalZh": 1548,
     "activeLanguages": [
       "en",
@@ -21,26 +21,26 @@
     "summary": {
       "en": {
         "total_zh": 1548,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 266,
         "metadata_stale": 30,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1548,
-        "fresh": 1042,
+        "fresh": 1043,
         "stale": 266,
         "metadata_stale": 39,
-        "missing": 201,
+        "missing": 200,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1548,
-        "fresh": 1041,
+        "fresh": 1042,
         "stale": 271,
         "metadata_stale": 33,
-        "missing": 203,
+        "missing": 202,
         "orphan": 0
       },
       "es": {
@@ -69,50 +69,50 @@
       },
       "id": {
         "total_zh": 1548,
-        "fresh": 1028,
-        "stale": 278,
+        "fresh": 1029,
+        "stale": 277,
         "metadata_stale": 38,
         "missing": 204,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1548,
-        "fresh": 1049,
+        "fresh": 1050,
         "stale": 266,
         "metadata_stale": 28,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1548,
-        "fresh": 1010,
-        "stale": 297,
+        "fresh": 1011,
+        "stale": 296,
         "metadata_stale": 35,
         "missing": 206,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1548,
-        "fresh": 1008,
+        "fresh": 1009,
         "stale": 306,
         "metadata_stale": 28,
-        "missing": 206,
+        "missing": 205,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1548,
-        "fresh": 1028,
-        "stale": 288,
+        "fresh": 1029,
+        "stale": 287,
         "metadata_stale": 27,
         "missing": 205,
         "orphan": 0
       },
       "de": {
         "total_zh": 1548,
-        "fresh": 990,
+        "fresh": 991,
         "stale": 290,
         "metadata_stale": 59,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "th": {
@@ -30336,13 +30336,41 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/taiwan-tech-trade-shows.md",
+          "translatedFrom": "Economy/台灣科技展覽版圖.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:e452ec147e7be5e1",
+          "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
+          "translatedAt": "2026-12-29T18:20:40+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 14279,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/taiwan-tech-trade-shows.md",
+          "translatedFrom": "Economy/台灣科技展覽版圖.md",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:e452ec147e7be5e1",
+          "sourceBodyHash": "sha256:f8cebd3d17fab4f5",
+          "translatedAt": "2026-12-29T18:20:50+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 15182,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwan-tech-trade-shows.md",
@@ -49574,8 +49602,8 @@
           "sourceContentHash": "sha256:34387b9708349363",
           "sourceBodyHash": "sha256:9cbb289e9f050be7",
           "translatedAt": "2026-12-29T18:20:40+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "45f459e0",
+          "translationLastModified": "2026-12-30T08:56:40+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 18343,
@@ -49585,7 +49613,21 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:20:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 21274,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/immersive-exhibitions-and-projection.md",
@@ -49631,13 +49673,41 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:21:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 20532,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:21:20+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 26854,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Art/immersive-exhibitions-and-projection.md",
@@ -49657,7 +49727,21 @@
           "reason": "footnote-loss (21→20)"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Art/immersive-exhibitions-and-projection.md",
+          "translatedFrom": "Art/沉浸式展覽與大型投影.md",
+          "sourceCommitSha": "b99c69ddfa",
+          "sourceContentHash": "sha256:34387b9708349363",
+          "sourceBodyHash": "sha256:9cbb289e9f050be7",
+          "translatedAt": "2026-12-29T18:21:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 20567,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -67970,19 +68054,19 @@
         "id": {
           "path": "id/Lifestyle/beyblade-in-taiwan.md",
           "translatedFrom": "Lifestyle/戰鬥陀螺.md",
-          "sourceCommitSha": "a63cd7340",
-          "sourceContentHash": "sha256:91aa52253afb126e",
-          "sourceBodyHash": "sha256:2c69a76b1198a9c8",
-          "translatedAt": "2026-11-03T19:41:41+08:00",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:86c109f85b4f07f3",
+          "sourceBodyHash": "sha256:88f9305930424833",
+          "translatedAt": "2026-12-29T18:21:07+08:00",
           "translationLastCommit": "4b1a045e",
           "translationLastModified": "2026-11-03T20:19:59+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 20303,
+          "footnoteDefs": 12,
+          "bytes": 21721,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/beyblade-in-taiwan.md",
@@ -68004,19 +68088,19 @@
         "hi": {
           "path": "hi/Lifestyle/beyblade-in-taiwan.md",
           "translatedFrom": "Lifestyle/戰鬥陀螺.md",
-          "sourceCommitSha": "a63cd7340",
-          "sourceContentHash": "sha256:91aa52253afb126e",
-          "sourceBodyHash": "sha256:2c69a76b1198a9c8",
-          "translatedAt": "2026-11-03T19:41:49+08:00",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:86c109f85b4f07f3",
+          "sourceBodyHash": "sha256:88f9305930424833",
+          "translatedAt": "2026-12-29T18:21:16+08:00",
           "translationLastCommit": "481ce179",
           "translationLastModified": "2026-11-03T20:21:07+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 36869,
+          "footnoteDefs": 12,
+          "bytes": 43578,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/beyblade-in-taiwan.md",
@@ -68025,8 +68109,8 @@
           "sourceContentHash": "sha256:86c109f85b4f07f3",
           "sourceBodyHash": "sha256:88f9305930424833",
           "translatedAt": "2026-12-29T18:21:20+08:00",
-          "translationLastCommit": "82a65604",
-          "translationLastModified": "2026-11-03T20:20:13+08:00",
+          "translationLastCommit": "8cd19168",
+          "translationLastModified": "2026-12-30T08:37:18+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 28240,
@@ -68038,19 +68122,19 @@
         "ru": {
           "path": "ru/Lifestyle/beyblade-in-taiwan.md",
           "translatedFrom": "Lifestyle/戰鬥陀螺.md",
-          "sourceCommitSha": "a63cd7340",
-          "sourceContentHash": "sha256:91aa52253afb126e",
-          "sourceBodyHash": "sha256:2c69a76b1198a9c8",
-          "translatedAt": "2026-11-03T19:41:55+08:00",
+          "sourceCommitSha": "1f1277bde6",
+          "sourceContentHash": "sha256:86c109f85b4f07f3",
+          "sourceBodyHash": "sha256:88f9305930424833",
+          "translatedAt": "2026-12-29T18:21:24+08:00",
           "translationLastCommit": "031aebc3",
           "translationLastModified": "2026-11-03T20:21:21+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 28452,
+          "footnoteDefs": 12,
+          "bytes": 30786,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (12→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Lifestyle/beyblade-in-taiwan.md",
@@ -68059,8 +68143,8 @@
           "sourceContentHash": "sha256:86c109f85b4f07f3",
           "sourceBodyHash": "sha256:88f9305930424833",
           "translatedAt": "2026-12-29T18:21:28+08:00",
-          "translationLastCommit": "e86c5439",
-          "translationLastModified": "2026-11-03T20:20:26+08:00",
+          "translationLastCommit": "d5ad9c1b",
+          "translationLastModified": "2026-12-30T08:52:46+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 20686,
@@ -97518,8 +97602,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:21:20+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8cd19168",
+          "translationLastModified": "2026-12-30T08:37:18+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 42321,
@@ -97552,8 +97636,8 @@
           "sourceContentHash": "sha256:73d15250a3875f47",
           "sourceBodyHash": "sha256:44aa885d6e21913c",
           "translatedAt": "2026-12-29T18:21:28+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d5ad9c1b",
+          "translationLastModified": "2026-12-30T08:52:46+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 32162,
@@ -200329,8 +200413,8 @@
           "sourceContentHash": "sha256:5f0a3748226ad09b",
           "sourceBodyHash": "sha256:5fd9fc6bb13508b0",
           "translatedAt": "2026-12-29T18:20:40+08:00",
-          "translationLastCommit": "26f5fa5c",
-          "translationLastModified": "2026-12-07T01:09:47+08:00",
+          "translationLastCommit": "45f459e0",
+          "translationLastModified": "2026-12-30T08:56:40+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 19633,
@@ -295021,8 +295105,8 @@
           "sourceContentHash": "sha256:e76245cd29f29e63",
           "sourceBodyHash": "sha256:e7324a0e98d85835",
           "translatedAt": "2026-12-29T22:46:39.757644+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "be5a9fca",
+          "translationLastModified": "2026-12-30T08:30:53+08:00",
           "inferred": false,
           "footnoteDefs": 32,
           "bytes": 108904,

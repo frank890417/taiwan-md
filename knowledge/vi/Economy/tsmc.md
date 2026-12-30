@@ -46,10 +46,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：台積電.md'
-sourceCommitSha: 'ad004df091'
-sourceContentHash: 'sha256:724b8cc229be578b'
-sourceBodyHash: 'sha256:6abe49a5ad48328e'
-translatedAt: '2026-12-24T00:16:22.209183+00:00'
+sourceCommitSha: 'fea644822'
+sourceContentHash: 'sha256:f77c4bf0f577f487'
+sourceBodyHash: 'sha256:f2b23ad29667c42e'
+translatedAt: '2026-12-29T18:17:53+08:00'
 ---
 
 # Doanh nghiệp Đài Loan: TSMC
@@ -223,7 +223,7 @@ Phản hồi của Jensen Huang lại mang một sắc thái khác[^32]:
 | Biên lợi nhuận gộp Q1/2026                | 66,2% / Biên lợi nhuận hoạt động 58,1%        | [^2]                     |
 | Ngân sách capex năm 2026                  | 52-56 tỷ USD (so với năm 2025: 40,9 tỷ USD)   | [^3]                     |
 | Tỷ trọng quy trình 3nm trong doanh thu Q1 | 25% (so với 6% vào Q3/2023)                   | [^4]                     |
-| Tỷ lệ thành phẩm (yield rate) 2nm         | 70-80% (chip thử nghiệm)                      | [^5]                     |
+| Bắt đầu sản xuất hàng loạt quy trình 2 nm | Quý IV năm 2025 | [^5] |
 | Thị phần quy trình tiên tiến toàn cầu     | Trên 90% (đối với 3nm)                        | Báo cáo thường niên TSMC |
 | Thị phần đúc chip (foundry) toàn cầu      | Khoảng 54%                                    | TrendForce               |
 | Vốn hóa thị trường tháng 5/2026           | Khoảng 1,7 nghìn tỷ USD (đứng thứ 6 thế giới) | [^33]                    |
@@ -231,7 +231,7 @@ Phản hồi của Jensen Huang lại mang một sắc thái khác[^32]:
 
 Chip huấn luyện AI của NVIDIA, bộ vi xử lý điện thoại của Apple và chip máy chủ của AMD đều do TSMC độc quyền gia công. Nếu các nhà máy của TSMC ngừng hoạt động trong một tuần, toàn bộ ngành công nghệ thế giới sẽ rơi vào tình trạng đình trệ.
 
-Quy trình 2nm dự kiến sẽ sản xuất hàng loạt vào nửa cuối năm 2026; năng lực sản xuất của cả hai nhà máy tại Bảo Sơn (Hsinchu) và Fab 22 (Cao Hùng) đã được đặt kín cho toàn bộ năm 2026[^5]. Quy trình 1,4nm (A14) đã được công bố chính thức tại diễn đàn công nghệ Bắc Mỹ vào tháng 4/2025, dự kiến sản xuất hàng loạt vào năm 2028; so với quy trình 2nm, nó sẽ tăng tốc độ từ 10-15% hoặc tiết kiệm điện năng 25-30%, đồng thời mật độ logic cao hơn trên 20%[^6].
+Quy trình 2 nm (N2) của TSMC bước vào giai đoạn sản xuất hàng loạt trong quý IV năm 2025[^5]. Quy trình 1,4nm (A14) đã được công bố chính thức tại diễn đàn công nghệ Bắc Mỹ vào tháng 4/2025, dự kiến sản xuất hàng loạt vào năm 2028; so với quy trình 2nm, nó sẽ tăng tốc độ từ 10-15% hoặc tiết kiệm điện năng 25-30%, đồng thời mật độ logic cao hơn trên 20%[^6].
 
 Mức đầu tư cho mỗi thế hệ quy trình đều vượt qua thế hệ trước đó: một nhà máy 2nm tiêu tốn hơn 20 tỷ USD. Khi quy trình càng tiến gần đến giới hạn vật lý, cái giá phải trả cho mỗi bước tiến càng cao, và số lượng đối thủ có khả năng theo kịp sẽ ngày càng ít đi.
 
@@ -274,13 +274,13 @@ Bài viết này sử dụng 2 hình ảnh, tất cả đã được lưu cache 
 
 [^4]: [Yahoo Finance: Kỷ lục lợi nhuận quý 1 năm 2026 của TSMC](https://finance.yahoo.com/markets/stocks/articles/tsmc-q1-2026-earnings-record-121456920.html) — Phân tích cấu trúc doanh thu quý 1 năm 2026 từ truyền thông tài chính quốc tế, ghi nhận quy trình 3nm chiếm 25% doanh thu quý 1 (so với mức 6% vào quý 3 năm 2023 — tăng gấp 4 lần trong vòng ba năm).
 
-[^5]: [TrendForce: TSMC đẩy nhanh tiến độ nhà máy thứ hai tại Arizona, quy trình 2nm đã hết hàng đặt trước](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Báo cáo từ tổ chức nghiên cứu bán dẫn toàn cầu ngày 18-12-2025, ghi nhận quy trình 2nm sẽ sản xuất hàng loạt vào quý 4 năm 2025; triển khai song song tại Fab 20 ở Tân Trúc và Fab 22 ở Cao Hùng với tỷ lệ thành phẩm đạt 70-80%, dự kiến đạt công suất tháng từ 100.000 đến 140.000 tấm vào cuối năm 2026.
+[^5]: [Báo cáo thường niên TSMC năm 2025: Thư gửi cổ đông](https://investor.tsmc.com/static/annualReports/2025/chinese/index.html) — Xác nhận N2 đi vào sản xuất hàng loạt trong quý IV năm 2025.
 
 [^6]: [Thông cáo báo chí của TSMC: Công bố quy trình A14 (1,4nm) tại Hội nghị Thượng đỉnh Bắc Mỹ](https://pr.tsmc.com/english/news/3228) — Thông cáo báo chí tháng 04-2025 từ trang web chính thức của TSMC, chính thức công bố quy trình A14 (1,4nm), dự kiến sản xuất hàng loạt vào năm 2028, tốc độ tăng trưởng so với N2 đạt 10-15% hoặc tiết kiệm điện năng từ 25-30%.
 
 [^7]: [Dự án Lịch sử Tổng thống Hoa Kỳ: Bản ghi chép cuộc gặp Trump-Ngụy ngày 03-03-2025 tại Nhà Trắng](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Bản ghi chép nguyên văn từ trang web dự án lịch sử chế độ tổng thống Hoa Kỳ, ghi lại việc ông Trump tuyên bố tại Nhà Trắng vào ngày 03-03-2025 về việc TSMC tăng vốn đầu tư thêm 100 tỷ USD, nâng tổng mức đầu tư lên hơn 165 tỷ USD; bao gồm nguyên văn phát biểu tiếng Anh: "Right now, he's the most important man in the room" và lời của Ngụy Triết Gia: "In Phoenix, Arizona, with 3,000 employees".
 
-[^8]: [TrendForce: TSMC đẩy nhanh tiến độ nhà máy thứ hai tại Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Cùng nguồn với [^5], ghi nhận Giai đoạn 2 (3nm) tại Arizona sẽ bắt đầu lắp đặt thiết bị vào quý 3 năm 2026 và sản xuất hàng loạt vào năm 2027 (sớm hơn 1 năm); Giai đoạn 3 cho các quy trình cấp độ N2/A16 sẽ khởi công vào tháng 04-2025.
+[^8]: [TrendForce: TSMC đẩy nhanh tiến độ nhà máy thứ hai tại Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Ghi nhận Giai đoạn 2 (3nm) tại Arizona sẽ bắt đầu lắp đặt thiết bị vào quý 3 năm 2026 và sản xuất hàng loạt vào năm 2027 (sớm hơn 1 năm); Giai đoạn 3 cho các quy trình cấp độ N2/A16 sẽ khởi công vào tháng 04-2025.
 
 [^9]: [Bản tóm tắt của Nhà Trắng: Thuế quan bán dẫn theo Mục 232, tháng 01-2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Bản tóm tắt chính thức từ Nhà Trắng ngày 14-01-2026, ghi nhận việc ông Trump ký sắc lệnh thuế quan 25% đối với bán dẫn theo Mục 232; TSMC được hưởng điều khoản miễn trừ "quy mô công suất quy hoạch gấp 2,5 lần" khi đầu tư vào Hoa Kỳ.
 

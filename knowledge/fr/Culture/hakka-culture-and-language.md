@@ -113,7 +113,7 @@ Ils voulaient que la génération suivante ait encore la chance d'ouvrir la bouc
 
 **Pour aller plus loin** :
 
-- [Teinture indigo](/fr/culture/indigo-dyeing) — Ressemblances et différences entre la tunique bleue hakka et l'artisanat du Ma Lan à Sanxia dans le nord, ainsi qu'une réflexion multi-ethnique sur la question « la teinture indigo est-elle exclusivement hakka »
+- [Teinture indigo](/fr/culture/taiwan-indigo-dyeing/) — Ressemblances et différences entre la tunique bleue hakka et l'artisanat du Ma Lan à Sanxia dans le nord, ainsi qu'une réflexion multi-ethnique sur la question « la teinture indigo est-elle exclusivement hakka »
 - Musique hakka de Taïwan — Des chants de montagne au rock, comment la musique en hakka est devenue le front avancé de la revitalisation ethnique
 - Culture culinaire hakka — La géographie et l'histoire du labeur derrière le salé-gras-parfumé
 - Diversité linguistique et cultures des langues maternelles — Panorama de l'environnement multilingue taïwanais et situation de chaque communauté

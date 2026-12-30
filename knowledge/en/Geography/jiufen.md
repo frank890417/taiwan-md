@@ -1,6 +1,6 @@
 ---
 title: 'Jiufen: After the Mine Vanished, Cinema Renamed the Mountain Town'
-description: "The name is said to derive from ninety camphor kilns grouped in tens; around 1890 a gold vein was discovered and the slopes briefly swelled to three or four thousand prospecting households; mining officially ceased in 1971. The Shengping Theater, completed in 1931 with 543 seats, closed under pressure from mining decline, television, and videotapes, and was designated a memorial building in 2010. The 1989 film A City of Sadness brought Jiufen's stairs, mist, and teahouses to the screen; even the rumor that Spirited Away used Jiufen as a location was denied by Ghibli and Miyazaki Hayao — tourism narrative and mining chronology still need to be kept separate."
+description: "The name is said to derive from ninety camphor kilns grouped in tens; around 1890 a gold vein was discovered and the slopes briefly swelled to three or four thousand prospecting households; mining officially ceased in 1971. The Shengping Theater, completed in 1931 with 543 seats, closed under pressure from mining decline, television, and videotapes, and was designated a memorial building in 2010. The 1989 film A City of Sadness brought Jiufen's stairs, mist, and hillside houses to the screen; even the rumor that Spirited Away used Jiufen as a location was denied by Ghibli and Miyazaki Hayao — tourism narrative and mining chronology still need to be kept separate."
 date: 2026-08-20
 category: 'Geography'
 tags:
@@ -22,17 +22,17 @@ lastHumanReview: false
 readingTime: 11
 curation: 'incubating'
 translatedFrom: 'Geography/九份.md'
-sourceCommitSha: '3a84a6cfe6'
-sourceContentHash: 'sha256:011b3f056f20f689'
-sourceBodyHash: 'sha256:5954629f667758fe'
-translatedAt: '2026-12-05T14:10:07+08:00'
+sourceCommitSha: '657e57cfb'
+sourceContentHash: 'sha256:53893ac785e98864'
+sourceBodyHash: 'sha256:e5b8317684fa04d8'
+translatedAt: '2026-12-29T17:52:25+08:00'
 ---
 
 ## 30-Second Overview
 
 Before gold mining, Jiufen was not an "empty city waiting to be discovered." Local records from the Tourism Administration, Ministry of Transportation and Communications note that the area's early livelihood was camphor extraction, and the name "Jiufen" relates to how camphor kilns were divided into shares. Around 1890, the discovery of a gold vein triggered rapid concentration of population and capital on the slopes, forming a new settlement scale.[^10]
 
-Jiufen's second turning point came after mining ended. In 1971 Jiufen officially ceased gold extraction, and the Shengping Theater also closed under the combined pressure of television, videotapes, population loss, and operating deficits. The 1989 release of A City of Sadness brought Jiufen's stairs, mist, and teahouses into the view of film audiences. Subsequent preservation work did not restore it as a miners' town, but placed the theater, mining archives, teahouse culture, and tourism consumption within a single local narrative.[^1] [^2] [^6] [^11]
+Jiufen's second turning point came after mining ended. In 1971 Jiufen officially ceased gold extraction, and the Shengping Theater also closed under the combined pressure of television, videotapes, population loss, and operating deficits. The 1989 release of A City of Sadness brought Jiufen's stairs, mist, and hillside houses into the view of film audiences. Subsequent preservation work did not restore it as a miners' town, but placed the theater, mining archives, teahouse culture, and tourism consumption within a single local narrative.[^1] [^2] [^6] [^11]
 
 ![A-Mei Tea House and Jiufen mountain townscape, photographed 2024](https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg/1920px-A-Mei_Tea_House%2C_Jiufen%2C_2024.jpg 'Another Believer，Wikimedia Commons，CC BY-SA 4.0')
 
@@ -52,7 +52,7 @@ Jiufen's history is best read from industrial change, not from today's Old Stree
 | 1893–1896 | Jiufen and Jinguashi separately obtain mining rights; mining institutionalized    | Jiufen mining rights, Jinguashi mining rights, different extraction methods[^2] |
 | 1931      | Shengping Theater completed, seating 543                                          | Two-story theater, stage and film projection functions[^11]                     |
 | 1957–1971 | Jiufen mine declines; 1971 official cessation                                     | Population loss, commercial network rupture[^1] [^2]                            |
-| 1989      | A City of Sadness released; Jiufen imagery enters international film circulation  | Shuzhi Road, Shengping Theater, teahouses, mine landscapes[^6]                  |
+| 1989      | A City of Sadness released; Jiufen imagery enters international film circulation  | Shuzhi Road, Shengping Theater, tavern scenes, mine landscapes[^6]                  |
 | 2009–2010 | Shengping Theater reaches preservation turning point; listed as memorial building | Old Street cultural facilities and restoration plan[^11]                        |
 | 2010–2020 | Shengping Theater converted to exhibition, performance, and local cultural space  | Local figure records, old theater exhibitions, participatory proposals[^11]     |
 
@@ -84,7 +84,7 @@ The difference between Jiufen and Jinguashi also shows here. When the National D
 
 ## Shengping Theater: From 543 Seats to Local Cultural Space
 
-The Shengping Theater did not gain cultural value only after A City of Sadness finished filming. Ministry of Culture articles record that its predecessor, "Shengping Theater" (昇平座), was completed in 1931 as a two-story building combining drama and film projection — first floor brick, second floor mainly wood — seating 543. It was first an entertainment facility for the mining settlement, only later becoming a preserved historic building.[^11]
+The Shengping Theater did not gain cultural value only after A City of Sadness finished filming. Ministry of Culture articles record that its predecessor, "Shengping Theater" (昇平座), was completed in 1931 as a two-story building combining drama and film projection — first floor brick, second floor mainly wood — seating 543. Taiwan Panorama gives 1934 as the year the theater was built[^7]. It was first an entertainment facility for the mining settlement, only later becoming a preserved historic building.[^11]
 
 The 1950s–1960s were the theater's heyday. Gold mining decline, population loss, and investment environment changes made operations increasingly difficult. In the 1970s the film industry matured; the theater briefly converted to a cinema, then faced television, videotapes, and new media, finally closing due to losses. This thread is more concrete than "old theater witnessed boom and bust" because it shows audiences, media, and industry changing simultaneously.[^11]
 
@@ -100,7 +100,7 @@ Jiufen began declining after 1957 and officially ended gold mining in 1971. Jing
 
 After mining ended, what disappeared first was not the houses, but the people the houses originally served. Miners no longer entered daily; the theater lost its fixed audience; shops lost their fixed clientele; subcontractors and families gradually left. Jiufen's later "decline" was not a sudden ugly landscape, but the rupture of the work network that sustained the landscape.
 
-In the 1980s, Taiwan New Cinema began using Jiufen and Jinguashi as story spaces. Wu Nien-jen encouraged friends to film in Jiufen; One Day on the Beach, A City of Sadness, Duosang, and other films brought mountain slopes, miners' hospital, old houses, and the theater to the screen.[^6] [^7]
+In the 1980s, Taiwan New Cinema began using Jiufen and Jinguashi as story spaces. Wu Nien-jen encouraged friends to film in Jiufen; One Day on the Beach, A City of Sadness, and other films brought mountain slopes, the miners' hospital, old houses, and the theater to the screen. When Wu later made A Borrowed Life (Duosang) about his father, he told Taiwan Panorama that Jiufen had changed so much that he turned to Pingxi and Houtong for filming.[^6] [^7]
 
 The 1989 A City of Sadness, set against regime change and the February 28 Incident, used long takes to capture Jiufen's mist, stairs, and houses, winning the Venice Golden Lion. The film did not fully record Jiufen's industrial history; it chose street corners that could carry story, then brought those corners to audiences far from Ruifang.[^6]
 
@@ -114,7 +114,7 @@ This rumor deserves inclusion not because it is more interesting than mining his
 
 ## Teahouses and Food: Tourism Is Not Just Selling an Old Street Photo
 
-Jiufen's teahouse culture did not appear only after film, nor can it be reduced to the three characters "ancient flavor." Han Xiu-li's 2012 study, using in-depth interviews and literature review, analyzed Jiufen's history, food culture, and tourism environment, finding that local cultural industry is constituted by historical landscape, life memory, and traditional cultural products, with teahouse culture integrated into Jiufen's life scenery and pace.[^12]
+Jiufen's teahouse culture took off after A City of Sadness. StoryStudio reports that painter Hong Zhisheng opened Jiufen Teahouse, the town's first tea arts house, on Christmas Day 1991. Other teahouses followed in 1992 and 1993[^16]. This culture encompasses more than the nostalgia evoked by "ancient flavor." Han Xiu-li's 2012 study, using in-depth interviews and literature review, analyzed Jiufen's history, food culture, and tourism environment, finding that local cultural industry is constituted by historical landscape, life memory, and traditional cultural products, with teahouse culture integrated into Jiufen's life scenery and pace.[^12]
 
 The study also notes that Jiufen Old Street shops formed a commercial association, and commercial organization gradually stabilized. This indicates tourism transformation was not solely caused by external tourists; local shops also built shared commercial space. The question is: when the commercial district's shared brand becomes clearer, do individual residents and non-commercial memories still have a place to be seen.[^12]
 
@@ -178,3 +178,5 @@ If Jiufen's preservation only restores the most photogenic streetscape, it loses
 [^14]: [Wikimedia Commons: Jiufen, November 27, 2024 - 197](https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_197.jpg) — CC BY-SA 4.0 Quality image file page, author Another Believer, recording contemporary appearance of Jiufen Old Street and slope lanes.
 
 [^15]: [Wikimedia Commons: Jiufen Qingyun Temple, Taiwan, 2024](https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg) — CC BY-SA 4.0 Quality image file page, author Another Believer, recording today's Jiufen Qingyun Temple architectural image.
+
+[^16]: [StoryStudio: The teahouse that revived Jiufen](https://storystudio.tw/article/gushi/jiufen-tea-house) — 2017 republication from Bank of Culture, interviewing founder Hong Zhisheng on the Christmas Day 1991 opening and the teahouses that followed.

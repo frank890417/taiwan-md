@@ -1013,14 +1013,14 @@
   "guava": {
     "gloss": "quả ổi",
     "glossHash": "a3bfc4c862aa",
-    "model": "gemma4:12b",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "「芭樂」tại Đài Loan ngoài là tên một loại trái cây còn là từ vựng khẩu ngữ, ví dụ như 「芭樂票」(séc giả) hay 「講芭樂」(nói dối/nói lời vô nghĩa), đây là sự mở rộng ý nghĩa đặc thù trong văn hóa Đài Loan.",
     "origin": "「番石榴」 thuộc loại trái cây nhiệt đới, được trồng với số lượng lớn tại Đài Loan",
-    "taiwan_path": "Tiếng Mân Nam tại Đài Loan gọi là 「芭樂（pa-lá）」, bắt nguồn từ việc phiên âm từ ngôn ngữ của thổ dân hoặc hệ ngôn ngữ Nam Đảo, là tên gọi trái cây thông dụng nhất tại Đài Loan",
+    "taiwan_path": "Trong tiếng Đài (Taigi), loại quả này gọi là 「菝仔」 (pua̍t-á, cũng đọc là pa̍t-á) hoặc 「林菝仔」 (ná-pua̍t-á). Chữ 「芭樂」 trong tiếng Hoa là cách viết dân gian ghi lại âm tiếng Đài, và là tên gọi thông dụng nhất của loại quả này ở Đài Loan.",
     "china_path": "Trung Quốc gọi là 「番石榴」, 「番」 chỉ sự nhập ngoại, 「石榴」 chỉ hình dáng bên ngoài, nhưng sản lượng tại Trung Quốc ít và độ nhận diện thấp",
-    "fork_cause": "Hệ thống đặt tên bằng tiếng Mân Nam tại Đài Loan giữ lại ảnh hưởng của ngữ hệ Nam Đảo, 「芭樂」 là phiên âm từ âm thanh của ngôn ngữ thổ dân",
-    "exceptions": "Tên gọi thực vật học chính thức 「番石榴」 cũng được sử dụng tại Đài Loan, nhưng tại thị trường và trong đời sống hàng ngày đều gọi là 「芭樂」",
-    "textHash": "fd2b46cf2dd7"
+    "fork_cause": "Tiếng Hoa ở Đài Loan mượn thẳng cách gọi 「菝仔」 của tiếng Đài và viết thành 「芭樂」, còn Trung Quốc giữ tên gọi trong văn viết là 「番石榴」. Có giả thuyết cho rằng 「菝」 là phiên âm một phần từ tiếng Tây Ban Nha guayaba, nhưng chưa có kết luận.",
+    "exceptions": "Tên gọi thực vật học chính thức 「番石榴」 cũng được sử dụng tại Đài Loan, nhưng tại thị trường và trong đời sống hàng ngày đều gọi là 「芭樂」"
   },
   "guo-dao": {
     "gloss": "đường cao tốc quốc gia",

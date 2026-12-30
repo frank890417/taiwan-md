@@ -1013,13 +1013,13 @@
   "guava": {
     "gloss": "guava",
     "glossHash": "a3bfc4c862aa",
-    "model": "claude-opus-5-6",
-    "textHash": "fd2b46cf2dd7",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "In Taiwan 「芭樂」 (guava) is, besides the fruit, also slang, as in 「芭樂票」 (a bad cheque) and 「講芭樂」 (telling lies or talking nonsense), an extension of meaning peculiar to Taiwanese culture.",
     "origin": "The guava is a tropical fruit widely grown in Taiwan.",
-    "taiwan_path": "The Taiwanese (Taigi) word 「芭樂（pa-lá）」, transliterated from an Indigenous or Austronesian language, is Taiwan's most everyday name for the fruit.",
+    "taiwan_path": "In Taiwanese (Taigi) the fruit is called 「菝仔」 (pua̍t-á, also pronounced pa̍t-á) or 「林菝仔」 (ná-pua̍t-á). The Mandarin 「芭樂」 is a colloquial spelling that writes down the Taiwanese sound, and it is Taiwan's most everyday name for the fruit.",
     "china_path": "China says 「番石榴」 (guava): 「番」 means foreign and 「石榴」 (pomegranate) refers to the shape. China grows little of it and it is not well known there.",
-    "fork_cause": "Naming in Taiwanese (Taigi) preserves Austronesian influence; 「芭樂」 is a transliteration from an Indigenous language.",
+    "fork_cause": "Taiwanese Mandarin took the Taiwanese word 「菝仔」 directly and wrote it as 「芭樂」, while China kept the written name 「番石榴」. One theory holds that 「菝」 is a partial transliteration of the Spanish guayaba, but this is not settled.",
     "exceptions": "The formal botanical name 「番石榴」 is also used in Taiwan, but in markets and daily life people always say 「芭樂」."
   },
   "guo-dao": {

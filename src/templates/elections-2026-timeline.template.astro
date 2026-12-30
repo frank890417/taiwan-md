@@ -10,6 +10,7 @@
  *   next = 開始日最近的未來節點（同一天的都算）；其餘 upcoming。
  * 分類篩選按鈕無 JS 時維持 hidden，時間軸全部顯示。
  */
+import { recordBuildDate } from '../utils/build-deps';
 import { hasOwnLang, fmtDateFor, pickLoc, txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
@@ -590,6 +591,7 @@ const sourceOf = (key: string) => {
 };
 
 // ── 狀態：build 時用台北日期判斷 ─────────────────────────────────────
+recordBuildDate();
 const now = new Date();
 const todayIso = new Date(now.getTime() + 8 * 60 * 60 * 1000)
   .toISOString()

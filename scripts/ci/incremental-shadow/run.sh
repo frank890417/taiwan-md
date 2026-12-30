@@ -42,6 +42,8 @@ if [ -n "$PREV" ] && [ -f "$PREV/ledger.json" ] && [ -f "$PREV/dist.tsv" ]; then
   T_INC=$(( $(now)-t ))
   mkdir -p "$OUT/all"; for f in .shards/s*/pages.json.all; do cp "$f" "$OUT/all/$(basename "$(dirname "$f")").json"; done
   node "$HERE/hashdir.mjs" dist "$OUT/inc.tsv" > /dev/null
+  # 增量產物先移開留著，紅燈時比內容用（全站建置本來就會先刪掉 dist 再寫）
+  rm -rf "$OUT/inc-dist"; mv dist "$OUT/inc-dist"
 fi
 
 t=$(now)
@@ -54,8 +56,11 @@ if [ -f "$OUT/inc.tsv" ]; then
   say ""
   say '```'
   python3 "$HERE/ledgermerge.py" "$PREV/ledger.json" "$OUT/inc-ledger.json" "$OUT/all/*.json" "$OUT/merged-ledger.json" "$OUT/ledger.json" | tee -a "$SUM"
-  python3 "$HERE/inccheck.py" "$PREV/dist.tsv" "$OUT/inc.tsv" "$OUT/dist.tsv" "$OUT/merged-ledger.json.gone.json" | tee -a "$SUM" || STATUS=1
+  python3 "$HERE/inccheck.py" "$PREV/dist.tsv" "$OUT/inc.tsv" "$OUT/dist.tsv" "$OUT/merged-ledger.json.gone.json" | tee "$OUT/inccheck.txt" | tee -a "$SUM" || STATUS=1
   say '```'
+  if [ "$STATUS" = 1 ]; then
+    python3 "$HERE/diffshow.py" "$OUT/inccheck.txt" "$OUT/inc-dist" dist || true
+  fi
   FULLPLAN=$(node -e "console.log(require('$OUT/plan.json').full ? 1 : 0)")
   if [ "$STATUS" = 1 ] && [ "$FULLPLAN" = 1 ]; then
     say "判定本來就是全站重建，增量那一輪對不上是預期的，不算失敗。"
@@ -65,7 +70,7 @@ if [ -f "$OUT/inc.tsv" ]; then
   else
     say "✅ 合出來的站跟全站建置逐檔相同。"
   fi
-  rm -rf "$OUT/inc.tsv" "$OUT/inc-ledger.json" "$OUT/merged-ledger.json" "$OUT/all"
+  rm -rf "$OUT/inc.tsv" "$OUT/inc-ledger.json" "$OUT/merged-ledger.json" "$OUT/all" "$OUT/inc-dist" "$OUT/inccheck.txt"
 else
   say "- 沒有基準，這次只建一份當下一次的基準（全站建置 ${T_FULL} 秒）"
 fi

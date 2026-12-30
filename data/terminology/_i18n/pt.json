@@ -1013,14 +1013,14 @@
   "guava": {
     "gloss": "goiaba",
     "glossHash": "a3bfc4c862aa",
-    "model": "gemma4:12b",
+    "model": "claude-opus-5-5",
+    "textHash": "c0c18af455c1",
     "notes": "「芭樂」 (guava) em Taiwan, além de ser o nome da fruta, é também um termo coloquial, como em 「芭樂票」 (cheque sem fundo) ou 「講芭樂」 (mentir/falar bobagem), representando uma extensão semântica única da cultura de Taiwan.",
     "origin": "A 「番石榴」 (guava) é uma fruta tropical, cultivada em grande quantidade em Taiwan.",
-    "taiwan_path": "Em Taiwan, o termo em minnan é 「芭樂（pa-lá）」, originado de uma transliteração de línguas indígenas ou da família das línguas austronésias, sendo o nome mais comum para esta fruta no dia a dia de Taiwan.",
+    "taiwan_path": "Em taiwanês (taigi), a fruta chama-se 「菝仔」 (pua̍t-á, também pronunciado pa̍t-á) ou 「林菝仔」 (ná-pua̍t-á). O 「芭樂」 do mandarim é uma grafia popular que registra o som taiwanês, e é o nome mais cotidiano da fruta em Taiwan.",
     "china_path": "Na China, diz-se 「番石榴」; 「番」 refere-se a algo vindo de fora e 「石榴」 refere-se à aparência externa, mas a produção na China é baixa e a popularidade é menor.",
-    "fork_cause": "O sistema de nomenclatura do dialeto minnan em Taiwan preservou a influência das línguas austronésias, onde 「芭樂」 é uma transliteração de línguas indígenas.",
-    "exceptions": "O nome botânico oficial 「番石榴」 também é usado em Taiwan, mas no mercado e no cotidiano, utiliza-se sempre 「芭樂」.",
-    "textHash": "fd2b46cf2dd7"
+    "fork_cause": "O mandarim de Taiwan adotou diretamente a palavra taiwanesa 「菝仔」 e a escreveu como 「芭樂」, enquanto a China manteve o nome escrito 「番石榴」. Uma hipótese diz que 「菝」 é uma transliteração parcial do espanhol guayaba, mas a questão não está resolvida.",
+    "exceptions": "O nome botânico oficial 「番石榴」 também é usado em Taiwan, mas no mercado e no cotidiano, utiliza-se sempre 「芭樂」."
   },
   "guo-dao": {
     "gloss": "rodovia nacional",

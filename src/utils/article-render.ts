@@ -751,6 +751,7 @@ function renderTwModule(lang: string, raw: string): string {
     'tw-arc',
     'tw-multiples',
     'tw-map',
+    'tw-works',
   ]);
   let modTitle = '';
   if (
@@ -927,14 +928,29 @@ function renderTwModule(lang: string, raw: string): string {
   }
 
   if (lang === 'tw-timeline') {
-    // 每列: 年份 | 標題 | (選填說明)
+    // 支援分層模式：若含 `--- 時代分界` 或 `*年份`（個人重大轉折），啟用 .tw-timeline--layered；
+    // 未使用的既有文章完全走原樣式，不影響全站。
+    const isLayered = lines.some(
+      (l) => l.startsWith('---') || l.startsWith('*'),
+    );
     const body = lines
       .map((l) => {
-        const [year = '', t = '', desc = ''] = l
+        if (l.startsWith('---')) {
+          const eraText = l.replace(/^---+/, '').trim();
+          return `<div class="tw-timeline-era"><span>${_escText(eraText)}</span></div>`;
+        }
+        const [rawYear = '', t = '', desc = ''] = l
           .split('|')
           .map((s) => s.trim());
+        const isTurn = rawYear.startsWith('*');
+        const year = isTurn ? rawYear.slice(1).trim() : rawYear;
+        const itemCls = isLayered
+          ? isTurn
+            ? 'tw-timeline-item tw-timeline-item--turn'
+            : 'tw-timeline-item tw-timeline-item--minor'
+          : 'tw-timeline-item';
         return (
-          `<div class="tw-timeline-item"><div class="tw-timeline-year">${_escText(year)}</div>` +
+          `<div class="${itemCls}"><div class="tw-timeline-year">${_escText(year)}</div>` +
           `<div class="tw-timeline-node"></div>` +
           `<div class="tw-timeline-content"><div class="tw-timeline-title">${_escText(t)}</div>` +
           (desc
@@ -944,28 +960,117 @@ function renderTwModule(lang: string, raw: string): string {
         );
       })
       .join('');
-    return `<div class="tw-timeline">${_title}${body}</div>${_src}`;
+    return `<div class="tw-timeline${isLayered ? ' tw-timeline--layered' : ''}">${_title}${body}</div>${_src}`;
   }
 
   if (lang === 'tw-stat') {
-    // 每列: 數值 | 標籤 | (選填註記)
+    // 每列: 數值（或 [標題](#章節錨點)） | 標籤 | (選填註記)
     const cards = lines
       .map((l) => {
-        const [val = '', label = '', note = ''] = l
+        const [rawVal = '', label = '', note = ''] = l
           .split('|')
           .map((s) => s.trim());
-        return (
-          `<div class="tw-stat-card"><div class="tw-stat-val">${_escText(val)}</div>` +
+        const linkMatch = rawVal.match(/^\[([^\]]+)\]\(#([^)]+)\)$/);
+        const val = linkMatch ? linkMatch[1].trim() : rawVal;
+        const anchorId = linkMatch ? slugifyHeadingId(linkMatch[2].trim()) : '';
+        const inner =
+          `<div class="tw-stat-val">${_escText(val)}</div>` +
           (label ? `<div class="tw-stat-label">${_escText(label)}</div>` : '') +
-          (note ? `<div class="tw-stat-note">${_escText(note)}</div>` : '') +
-          `</div>`
-        );
+          (note ? `<div class="tw-stat-note">${_escText(note)}</div>` : '');
+        return anchorId
+          ? `<a class="tw-stat-card tw-stat-card--link" href="#${_esc(anchorId)}">${inner}</a>`
+          : `<div class="tw-stat-card">${inner}</div>`;
       })
       .join('');
     const statCore = `<div class="tw-stat">${cards}</div>`;
     return _title
       ? `<div class="tw-stat-wrap">${_title}${statCore}</div>${_src}`
       : `${statCore}${_src}`;
+  }
+
+  if (lang === 'tw-works') {
+    // 純 CSS 零 JS 點年份切換作品模組
+    // 每列: (*)年份 | 作品名 | 媒材 | 說明 | 圖片路徑(選填) | 出處名稱 | 出處網址
+    // 年份前加 `*` 代表預設顯示該年（建議設在已有開放圖檔的年份）
+    const uid =
+      'tw-w-' +
+      Math.abs(
+        lines
+          .join('')
+          .split('')
+          .reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7),
+      ).toString(36);
+    const items = lines.map((l) => {
+      const [
+        rawYear = '',
+        name = '',
+        medium = '',
+        desc = '',
+        img = '',
+        credit = '',
+        url = '',
+      ] = l.split('|').map((s) => s.trim());
+      const def = rawYear.startsWith('*');
+      const year = def ? rawYear.slice(1).trim() : rawYear;
+      return { year, name, medium, desc, img, credit, url, def };
+    });
+    const defIdx = Math.max(
+      0,
+      items.findIndex((it) => it.def),
+    );
+    const radios = items
+      .map(
+        (_, i) =>
+          `<input type="radio" name="${uid}" id="${uid}-${i}" class="tw-works-radio"${i === defIdx ? ' checked' : ''}>`,
+      )
+      .join('');
+    const tabs = items
+      .map(
+        (it, i) =>
+          `<label for="${uid}-${i}" class="tw-works-tab">${_escText(it.year)}</label>`,
+      )
+      .join('');
+    const panes = items
+      .map((it, i) => {
+        const mediaHtml = it.img
+          ? `<img src="${_esc(it.img)}" alt="${_esc(it.name)}（${_esc(it.year)}）" loading="lazy">`
+          : `<div class="tw-works-ph"><div class="tw-works-ph-name">〈${_escText(it.name)}〉</div><div class="tw-works-ph-note">圖檔待授權後補入</div>` +
+            (it.url
+              ? `<a href="${_esc(it.url)}" target="_blank" rel="noopener noreferrer" class="tw-works-ph-link">先至館方典藏頁看原圖 ↗</a>`
+              : '') +
+            `</div>`;
+        const meta = [it.year + ' 年', it.medium].filter(Boolean).join(' · ');
+        const srcHtml = it.credit
+          ? it.url
+            ? `<a href="${_esc(it.url)}" target="_blank" rel="noopener noreferrer">${_escText(it.credit)}</a>`
+            : _escText(it.credit)
+          : '';
+        const prevBtn =
+          i > 0
+            ? `<label for="${uid}-${i - 1}" class="tw-works-nav-btn">‹ ${_escText(items[i - 1].year)}</label>`
+            : `<span class="tw-works-nav-btn is-disabled">‹</span>`;
+        const nextBtn =
+          i < items.length - 1
+            ? `<label for="${uid}-${i + 1}" class="tw-works-nav-btn">${_escText(items[i + 1].year)} ›</label>`
+            : `<span class="tw-works-nav-btn is-disabled">›</span>`;
+        const navHtml =
+          items.length > 1
+            ? `<div class="tw-works-nav">${prevBtn}<span class="tw-works-count">${i + 1} / ${items.length}</span>${nextBtn}</div>`
+            : '';
+        return (
+          `<div class="tw-works-pane">` +
+          `<div class="tw-works-pic">${mediaHtml}</div>` +
+          `<div class="tw-works-info">` +
+          `<div class="tw-works-meta">${_escText(meta)}</div>` +
+          `<div class="tw-works-name">〈${_escText(it.name)}〉</div>` +
+          `<div class="tw-works-desc">${_escText(it.desc)}</div>` +
+          (srcHtml ? `<div class="tw-works-credit">${srcHtml}</div>` : '') +
+          navHtml +
+          `</div></div>`
+        );
+      })
+      .join('');
+    return `<div class="tw-works">${_title}${radios}<div class="tw-works-tabs-wrap"><div class="tw-works-tabs" role="tablist">${tabs}</div></div><div class="tw-works-panes">${panes}</div></div>${_src}`;
   }
 
   if (lang === 'tw-waffle') {
