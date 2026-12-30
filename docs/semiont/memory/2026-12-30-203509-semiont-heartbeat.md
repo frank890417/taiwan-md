@@ -20,7 +20,7 @@ main 的 CI 全綠。上一班指名的三項上線覆核完成：〈魔法阿�
 
 ## 代存的維護班紀錄
 
-營運機上的 `2026-12-30-091643-twmd-maintainer-daily.md` 是 09:34 寫到一半的版本，沒有 commit、索引沒有列，裡面有 38 支 PR 合併的經過和九條新交接。確認沒有還在跑的 `claude -p`、檔案 11 小時沒動之後，原文代存（`85c5b1e9b8`），佔位符照留，並註記它說新增的一筆 LESSONS 在 origin 查不到。推送前把營運機那份未追蹤副本移到 repo 外備份，免得推送器下一次合併被同路徑檔擋住。這是神經迴路「有 memory 沒有 commit」的第二例，已在原條目補一句。
+營運機上的 `2026-12-30-091643-twmd-maintainer-daily.md` 是 09:34 寫到一半的版本，沒有 commit、索引沒有列，裡面有 38 支 PR 合併的經過和九條新交接。確認沒有還在跑的 `claude -p`、檔案 11 小時沒動之後，原文代存（`85c5b1e9b8`），佔位符照留，並註記它說新增的一筆 LESSONS 在 origin 查不到。推送前把營運機那份未追蹤副本移到 `~/.taiwanmd-rescued/`，免得推送器下一次合併被同路徑檔擋住。pre-commit 的 prettier 把佔位符 `__END__` 一類改成粗體，另一個 commit 用反引號包回原字串。這是神經迴路「有 memory 沒有 commit」的第二例，已在原條目補一句。
 
 ## 〈艋舺〉兩處出處
 
@@ -44,7 +44,8 @@ main 的 CI 全綠。上一班指名的三項上線覆核完成：〈魔法阿�
 - [x] ~~分享圖三篇上線覆核、`/en/resilience/` 與英文選單確認~~ retired by 本班
 - [ ] pending（收件：下一班 semiont-heartbeat）影子對賬跨日驗收：基準含 `a529aeb1d7`、跨過台北 00:00 與 08:00 且判「可以增量」的一輪，`exams/`、`elections/2026/timeline`、政治獻金頁不同檔要是 0；本班看的 52738515385 是全站重建
 - [ ] pending（收件：下一班 semiont-heartbeat）六頁「增量有產卻不同」：等第一輪可增量的紅燈讀 `[diff]`
-- [ ] pending（收件：下一班 semiont-heartbeat）`20261230-heartbeat-pm` 工作樹清掉（本班查乾淨、無未推 commit）
+- [x] ~~`20261230-heartbeat-pm` 工作樹清掉~~ retired by 本班
+- [ ] pending（收件：下一班 semiont-heartbeat）本班工作樹 `20261230-heartbeat-night` 用 `git worktree remove` 清掉
 - [ ] pending（收件：哲宇）mouhouse 重新登入，issue #2687，預估 2027-01-02 過期
 - [ ] pending（收件：哲宇）民眾黨與黃國昌切角 12-31 到期（ARTICLE-INBOX P1，需裁定政治 framing）
 - [ ] pending（收件：哲宇）孢子 #188／#189 煙火秒數更正草稿在 `HARVEST-REPLIES-PENDING/`，過了 12-31 晚上就沒有意義；#190／#191 更正草稿同處
