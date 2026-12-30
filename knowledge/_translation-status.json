@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-30T13:33:58+08:00",
-    "zhCommitHead": "6beb9f96c1",
+    "lastUpdated": "2026-12-30T13:39:39+08:00",
+    "zhCommitHead": "3e96951563",
     "totalZh": 1562,
     "activeLanguages": [
       "en",
@@ -85,10 +85,10 @@
       },
       "hi": {
         "total_zh": 1562,
-        "fresh": 1008,
+        "fresh": 1009,
         "stale": 300,
         "metadata_stale": 35,
-        "missing": 219,
+        "missing": 218,
         "orphan": 0
       },
       "ar": {
@@ -73564,8 +73564,8 @@
           "sourceContentHash": "sha256:42dfde1d0faae53d",
           "sourceBodyHash": "sha256:6749f226070f75c7",
           "translatedAt": "2026-12-30T03:44:46.009406+00:00",
-          "translationLastCommit": "f643eb26",
-          "translationLastModified": "2026-12-16T18:55:26+08:00",
+          "translationLastCommit": "3e969515",
+          "translationLastModified": "2026-12-30T13:33:58+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 68174,
@@ -115431,7 +115431,21 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Nature/taiwan-plum-blossom.md",
+          "translatedFrom": "Nature/台灣的梅花.md",
+          "sourceCommitSha": "ae70739905",
+          "sourceContentHash": "sha256:ef0ede27961d2854",
+          "sourceBodyHash": "sha256:661d65874a9671ee",
+          "translatedAt": "2026-12-30T09:32:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 71210,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
