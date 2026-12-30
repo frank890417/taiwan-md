@@ -1,7 +1,11 @@
 ---
 title: "Taiwan's Machine Tool Industry"
-description: 'The "Golden Valley," located approximately 60 kilometers from Mt. Dadu in Taichung, clusters 1,500 precision machinery manufacturers and tens of thousands of suppliers, making it the world''s highest-value-added precision machinery cluster per unit area. Starting with rice husk hullers in 1954, Taichung Machinery (TMTS) underwent restructuring due to NT$6.7 billion in debt in 1998 and successfully emerged from it by 2013; meanwhile, the Yu Chuan Group became the world''s third-largest machine tool manufacturer through acquisitions. A 2024 Ministry of Economic Affairs report shows Taiwan''s machine tool exports dropped from 5th to 7th globally. As TMTS prepares for 2026 with the theme "AI-Empowered Sustainable Manufacturing," the industry continues to face challenges such as the depreciation of the Japanese yen and low-price competition from China.'
+description: 'The "Golden Valley," located approximately 60 kilometers from Mt. Dadu in Taichung, clusters 1,500 precision machinery manufacturers and tens of thousands of suppliers, making it the world''s most productive precision machinery cluster per unit area. Starting with rice husk shellers in 1954, Taichung Machinery (TMTS) underwent restructuring due to NT$6.7 billion in debt in 1998 and successfully emerged from it by 2013; meanwhile, the Yu Chuan Group became the world''s third-largest machine tool manufacturer through strategic acquisitions. A 2024 Ministry of Economic Affairs report shows Taiwan''s machine tool exports dropped from 5th to 7th globally. As TMTS prepares for 2026 with the theme of AI-empowered sustainable manufacturing, the industry continues to face challenges such as the depreciation of the Japanese yen and low-price competition from China.'
 date: 2026-04-11
+image: '/article-images/economy/taipei-machine-tool-show-2017-victor-taichung-booth.webp'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:03.11_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA_(32987219170).jpg'
 category: 'Economy'
 tags:
   [
@@ -24,35 +28,39 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'd828e6e640'
-sourceContentHash: 'sha256:74fc634acab51c40'
-sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-12-17T03:37:04.825103+00:00'
+sourceCommitSha: '99d02966f2'
+sourceContentHash: 'sha256:30460e475513eb73'
+sourceBodyHash: 'sha256:4744ccba919f17de'
+translatedAt: '2026-12-30T19:44:34.048935+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Taiwan's Machine Tool Industry
 
-## A Carpenter from Changhua Houmei, a Tin-Roof Workshop in 1954
+## A Carpenter from Hemei, Changhua: The Corrugated Iron House of 1954
 
-To understand Taiwan's machine tool industry, start with a man named **Huang Chi-huang**.
+To understand Taiwan's machine tool industry, one must start with a man named **Huang Chi-huang**.
 
-Huang came from a carpentry family in Houmei, Changhua. He worked as an apprentice during the Japanese colonial period, and after the war, he and his partner Li Dao-dong opened a small factory in a tin-roof workshop in Taichung. The first thing they made was rice husking machines — agricultural equipment for dehulling rice. In 1954, they formally registered the factory as **Taichung Machinery Works Co., Ltd.**[^1]
+Huang Chi-huang came from a family of carpenters in Hemei, Changhua. He served as an apprentice during the Japanese colonial period, and after the war, he and his partner, Li Tao-tung, opened a small factory in a corrugated iron house in Taichung. Their initial products were rice husk hullers—agricultural machinery used to remove the husks from rice. In 1954, they officially registered this factory as **Taichung Machinery Co., Ltd.** [^1]
 
-The path from carpentry to husking machines to machine tools was not planned — it was **driven step by step by demand**. Once they mastered husking machines, farmers started asking if they could make more complex things. They learned casting, turning, and grinding, and began manufacturing shaper machines — the most basic of metal-working machines. Shapers sold well, and factories started ordering CNC lathes and vertical machining centers.
+The path from carpenter to rice huller manufacturer to machine tool maker was not a planned trajectory; it was **driven step-by-step by market demand**. Once they had mastered rice hullers, farmers began asking if they could make more complex implements. They learned casting, turning, and grinding, eventually producing plain hobbed shapers—a fundamental type of metalworking machine. As these shapers became commercially successful, factories began ordering custom CNC lathes and vertical machining centers.
 
-By the 1990s, Taichung Machinery was "the premier precision machinery brand in the Chinese-speaking world," with products exported globally.
+![Processing instructions for a multi-axis turning center are posted on the machine door; a person is seen from the side looking at it in the front left](/article-images/economy/taipei-machine-tool-show-2017-turning-center.webp)
+_Then-President Tsai Ing-wen visiting a multi-axis turning center at the 2017 Taipei International Machine Tool Show, photographed on March 11, 2017. Photo: [Presidential Office / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:03.11%5F%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C2017%E5%8F%B0%E5%8C%97%E5%9C%8B%E9%9A%9B%E5%B7%A5%E5%85%B7%E6%A9%9F%E5%B1%95%E8%A6%BD%E6%9C%83%E3%80%8D%EF%BC%8C%E4%B8%A6%E8%81%BD%E5%8F%96%E5%BB%A0%E5%95%86%E7%8F%BE%E5%A0%B4%E8%A7%A3%E8%AA%AA%5F(32526896024).jpg, CC BY 2.0_
 
-Then the 1998 Asian financial crisis hit.
+By the 1990s, Taichung Machinery had become the "premier precision machinery brand in the Sinophone world," with products exported globally.
 
-Taichung Machinery's stock price collapsed from **120 NTD** to become a "chicken-egg stock" (shares priced under 10 NTD). The company carried **6.7 billion NTD** in debt and entered a reorganization process. The founding family, thousands of employees, and the entire central Taiwan precision machinery supply chain were all swept into a dark period that no one knew whether they could survive.[^2]
+Then, the Asian Financial Crisis arrived in 1998.
 
-They took 15 years.
+Taichung Machinery's stock price collapsed from **NT$120** to a "penny stock" (trading below NT$10). The company faced debts of **NT$6.7 billion** and entered restructuring. The founding family, thousands of employees, and the entire precision machinery supply chain in central Taiwan were all swept into a dark period with no certain end in sight. [^2]
 
-In 2013, the Taichung District Court ruled that **Taichung Machinery's reorganization was complete** — a full five years ahead of the original plan. In 2019, Taichung Machinery built a new **3.5 billion NTD** global headquarters in the Central Taiwan Science Park Precision Machinery Technology Innovation Park, with modern design, green energy features, and an artistic interior. The second generation of the Huang family and others on the reorganization team brought a company that had nearly disappeared back to an even higher position, over 21 years.
+It took them 15 years.
 
-This story is not a motivational drama — it is a microcosm of Taiwan's machine tool industry: **it has never been stable, but it has also never truly died.**
+In 2013, the Taichung District Court ruled that **Taichung Machinery's restructuring was successful**, five years ahead of the original schedule. In 2019, Taichung Machinery built a **NT$3.5 billion** global headquarters in the Central Taiwan Science Park (CTSP) Precision Machinery Technology Innovation Park—a modern, green-designed facility with an artistic interior. The second generation of the Huang family, alongside the restructuring team, spent 21 years bringing a company that had nearly vanished back to a higher position.
 
-> **30-second overview:** Taiwan is the 7th-largest machine tool exporting country in the world (dropped from 5th to 7th in 2024). The industry is concentrated within a 60-kilometer "Golden Corridor" cluster on Dadu Mountain in Taichung — 1,500 precision machinery firms and tens of thousands of suppliers — the highest-value-per-unit-area precision machinery industrial cluster in the world. Key companies include FFG (Faunc Group, the world's third-largest machine tool manufacturer, behind only DMG Mori of Germany and Japan and Japan's Yamazaki Mazak), Taichung Machinery (founded 1954, reorganized from 6.7 billion NTD debt in 1998, completed reorganization in 2013), and Tongtai Machine (which led the M-Team alliance in 2011). TMTS 2026 (Taiwan International Machine Tool Show) was held March 25–28 at the Taichung International Convention Center, themed "AI-Enabled Sustainable Manufacturing," with over 4,500 booths and 750 exhibitors. The industry's current structural challenges are: yen depreciation, China's low-price strategy (machining centers at USD 40,000 vs. Taiwan's USD 110,000), and the transformation pressure of upgrading from OEM manufacturing to smart manufacturing.
+This story is not just an inspirational drama; it is a microcosm of Taiwan's machine tool industry: **it has never been stable, but it has never truly died.**
+
+> **30-Second Overview**: Taiwan is the world's 7th largest machine tool exporter (dropping from 5th in 2024). The global industry is concentrated within a 60-kilometer cluster in the "Golden Corridor" of Dadu Mountain, Taichung, comprising 1,500 precision machinery manufacturers and tens of thousands of suppliers, making it the world's highest-value precision machinery cluster per unit area. Core manufacturers include Yujiang Group (the world's third-largest machine tool manufacturer, behind Germany's DMG MORI and Japan's Yamazaki), Taichung Machinery (founded in 1954; underwent NT$6.7 billion debt restructuring in 1998 and emerged in 2013), and Tungaloy/Tungtai Machinery (which led the formation of the M-Team alliance in 2011). The TMTS Taiwan International Machine Tool Show will be held at the Taichung International Convention Center from March 25–28, 2026, under the theme "AI-Enabled Sustainable Manufacturing," featuring over 4,500 booths and 750 exhibitors. Current structural challenges for the industry include the depreciation of the Japanese yen, China's low-price strategies (e.g., a cutting center costing \$40,000 vs. NT$110,000 from Taiwan), and the pressure to transition from OEM manufacturing to smart manufacturing.
 
 ## The Golden Corridor: 60 Kilometers Long, Highest Density in the World
 
