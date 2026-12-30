@@ -1,6 +1,8 @@
 id: 閉口
 category: daily
+subcategory: 美妝
 fork_type: C
+auto_convert: false
 display:
   taiwan: 閉鎖性粉刺 / 白頭粉刺
   china: 閉口（閉口粉刺）
@@ -15,7 +17,7 @@ usage:
   example: 額頭一直長白頭粉刺，先把清潔和保濕顧好。
   note: 閉口粉刺全稱在台灣已被當俗稱使用，不能寫台灣完全不用。單用閉口更偏中國美妝圈，台灣寫衛教用閉鎖性粉刺、白頭粉刺最準。
   taiwan_formal: false
-  taiwan_casual: false
+  taiwan_casual: true
 status: shifting
 notes: |
   觀察詞：2026-12-29 Taiwan.md 拔乾篇 Threads 留言有人列閉口，註明閉口粉刺。
@@ -27,4 +29,4 @@ sources:
   - https://www.bohe.cn/article/view/0aruzndc9kme5oo.html（中國用例：闭口粉刺、顽固性闭口）
   - https://www.muskin.com.tw/041625/（台灣診所已把閉口粉刺列為俗稱）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'

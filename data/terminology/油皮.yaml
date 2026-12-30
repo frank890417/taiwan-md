@@ -1,6 +1,8 @@
 id: 油皮
 category: daily
+subcategory: 美妝
 fork_type: C
+auto_convert: false
 display:
   taiwan: 油肌 / 乾肌（油性肌膚 / 乾性肌膚）
   china: 油皮 / 乾皮
@@ -27,4 +29,4 @@ sources:
   - https://woman.udn.com/woman/story/123163/9626670?from=udn-tagging_ch4087（台灣對照：油肌、乾肌、油性肌膚、乾性肌膚）
   - https://www.dcard.tw/@seesee1327/post/261090396（台灣論壇已用油皮親媽、乾皮版）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'

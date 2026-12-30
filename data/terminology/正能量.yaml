@@ -1,6 +1,7 @@
 id: 正能量
 category: daily
 fork_type: C
+auto_convert: false
 display:
   taiwan: 正面思考 / 正向思考
   china: 正能量
@@ -15,7 +16,7 @@ usage:
   example: 她很正面思考，遇到低潮也先想下一步怎麼辦。
   note: 正能量在台灣已高度收編，日常與官方致詞都常見。這條記的是它勵志義的來路，和中國政治口號義分開看。
   taiwan_formal: false
-  taiwan_casual: false
+  taiwan_casual: true
 status: shifting
 notes: |
   觀察詞：2026-12-28 Taiwan.md 耳返篇 Threads 留言有人提在脆滑到正能量噁心的由來。
@@ -26,4 +27,4 @@ sources:
   - https://zh.wikipedia.org/wiki/%E6%AD%A3%E8%83%BD%E9%87%8F_(%E6%B5%81%E8%A1%8C%E8%AA%9E)（中國流行語源流）
   - https://www.ntust.edu.tw/p/16-1000-54693.php?Lang=zh-tw（台灣用例：2016 年畢業典禮致詞用正能量與正向思考並存）
 added: '2026-12-29'
-updated: '2026-12-29'
+updated: '2026-12-30'
