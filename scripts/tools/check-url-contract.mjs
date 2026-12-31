@@ -191,6 +191,9 @@ const LINK_TAG_RE = /<link\s+([^>]*\brel="(?:alternate|canonical)"[^>]*)>/g;
 const HREF_RE = /\bhref="([^"]*)"/;
 const REL_RE = /\brel="([^"]*)"/;
 
+// HTML 屬性與 XML 裡的 & 寫成 &amp;，比對前先還原（檔名帶 & 的文章）
+const unescapeAmp = (s) => s.replace(/&(?:amp|#38|#x26);/gi, '&');
+
 function extractHeadLinks(html) {
   const out = []; // { source: 'hreflang'|'canonical', href }
   let m;
@@ -202,7 +205,7 @@ function extractHeadLinks(html) {
     if (!hrefMatch || !relMatch) continue;
     const rel = relMatch[1];
     const source = rel === 'canonical' ? 'canonical' : 'hreflang'; // alternate (hreflang or rss) → 'hreflang' bucket
-    out.push({ source, href: hrefMatch[1] });
+    out.push({ source, href: unescapeAmp(hrefMatch[1]) });
   }
   return out;
 }
@@ -214,7 +217,7 @@ function extractSitemapLocs(xml) {
   let m;
   LOC_RE.lastIndex = 0;
   while ((m = LOC_RE.exec(xml)) !== null) {
-    out.push(m[1]);
+    out.push(unescapeAmp(m[1]));
   }
   return out;
 }
