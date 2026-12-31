@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T16:01:46+08:00",
-    "zhCommitHead": "e8cff2f0c1",
+    "lastUpdated": "2026-12-31T16:27:47+08:00",
+    "zhCommitHead": "5afa83d154",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -61,18 +61,18 @@
       },
       "vi": {
         "total_zh": 1564,
-        "fresh": 1053,
+        "fresh": 1054,
         "stale": 273,
         "metadata_stale": 27,
-        "missing": 211,
+        "missing": 210,
         "orphan": 0
       },
       "id": {
         "total_zh": 1564,
-        "fresh": 1043,
+        "fresh": 1044,
         "stale": 275,
         "metadata_stale": 39,
-        "missing": 207,
+        "missing": 206,
         "orphan": 0
       },
       "pt": {
@@ -86796,7 +86796,21 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/taiwan-electricity-and-imported-energy.md",
+          "translatedFrom": "Society/台灣的電與進口能源.md",
+          "sourceCommitSha": "40e03a3063",
+          "sourceContentHash": "sha256:0b5a72cb1492532b",
+          "sourceBodyHash": "sha256:c4fc05f5337f2de7",
+          "translatedAt": "2026-12-31T13:41:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 60031,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwan-electricity-and-imported-energy.md",
@@ -90411,8 +90425,8 @@
           "sourceContentHash": "sha256:c1799647bb903291",
           "sourceBodyHash": "sha256:d33f4da214503945",
           "translatedAt": "2026-12-31T06:22:14.189957+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "5afa83d1",
+          "translationLastModified": "2026-12-31T16:01:46+08:00",
           "inferred": false,
           "footnoteDefs": 34,
           "bytes": 51354,
@@ -302261,7 +302275,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Culture/yuejin-lantern-festival.md",
+          "translatedFrom": "Culture/月津港燈節鹽水小鎮的夜間美術館.md",
+          "sourceCommitSha": "99d02966f2",
+          "sourceContentHash": "sha256:b9c45774948fb8fd",
+          "sourceBodyHash": "sha256:f3ea4fcafff26de7",
+          "translatedAt": "2026-12-31T08:17:35.233610+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 48,
+          "bytes": 54121,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
