@@ -19,12 +19,15 @@ export type CitationEntry = {
   s: number;
   /** 計入的來源筆數（去重、扣同單位上限、不含本站） */
   n: number;
-  /** 高／中／低 筆數（去重後、不含本站） */
-  g: [number, number, number];
+  /**
+   * 高／中／低／未列 筆數（去重後、不含本站）。第四格＝SOURCES.md §四 4.2 表上沒有的網域，
+   * 顯示「未分級」、權重照低算；2026-12-31 前產的檔只有三格，讀成 0。
+   */
+  g: [number, number, number] | [number, number, number, number];
   /** 全站分位：本站分數低於這篇的文章占比（整數 %） */
   p: number;
-  /** 腳註 label → 等級（h／m／l／s＝本站） */
-  fn: Record<string, 'h' | 'm' | 'l' | 's'>;
+  /** 腳註 label → 等級（h／m／l／u＝未列，顯示「未分級」／s＝本站） */
+  fn: Record<string, 'h' | 'm' | 'l' | 'u' | 's'>;
 };
 
 let _cache: Record<string, CitationEntry> | null = null;
@@ -82,8 +85,8 @@ export function citationSummaryHtml(
   const dot = cjk ? '・' : ' · ';
   const [open, close] = cjk ? ['（', '）'] : [' (', ')'];
   const sep = cjk ? '｜' : ' | ';
-  const [h, m, l] = entry.g;
-  const total = h + m + l;
+  const [h, m, l, u = 0] = entry.g;
+  const total = h + m + l + u;
   const grade = (cls: string, label: string, n: number) =>
     `<span class="cite-grade cite-grade-${cls}">${esc(label)} ${n}</span>`;
   return (
@@ -92,6 +95,7 @@ export function citationSummaryHtml(
     `<span class="citation-summary-label">${esc(t('citation.label'))}</span> ` +
     `${esc(t('citation.count').replace('{n}', String(total)))}${colon}` +
     `${grade('h', t('citation.high'), h)}${dot}${grade('m', t('citation.mid'), m)}${dot}${grade('l', t('citation.low'), l)}` +
+    (u ? `${dot}${grade('u', t('citation.unrated'), u)}` : '') +
     `<span class="citation-summary-sep" aria-hidden="true">${sep}</span>` +
     `${esc(t('citation.score'))} <strong class="citation-summary-score">${Math.round(entry.s)}</strong>` +
     `<span class="citation-summary-pct">${open}${esc(t('citation.percentile').replace('{p}', String(entry.p)))}${close}</span>` +
@@ -125,6 +129,7 @@ export function injectCitation(
       h: t('citation.high'),
       m: t('citation.mid'),
       l: t('citation.low'),
+      u: t('citation.unrated'),
     };
     const title = esc(t('citation.tag'));
     out = out.replace(/<li id="fn-([^"]+)">/g, (m, raw) => {

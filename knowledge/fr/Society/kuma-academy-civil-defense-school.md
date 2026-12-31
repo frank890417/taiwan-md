@@ -2,9 +2,7 @@
 title: 'L’Académie Kuma : une école de défense civile qui espère ne plus avoir à exister un jour'
 description: 'En 2021, cinq bénévoles ont discuté pendant cinq heures dans un café et décidé d’apprendre aux Taïwanais à faire face à la guerre ; après quelques activités, ils avaient déjà 210 000 dollars taïwanais de dettes. L’année suivante, la Russie a envahi l’Ukraine, Robert Tsao a donné 600 millions, et lancé l’objectif de trois millions de « guerriers Ours noir » en trois ans. L’école enseigne les garrots, l’évacuation, la prévention des arnaques, et affirme clairement qu’elle « ne forme absolument pas de milices » ; plus elle enseigne sérieusement, plus la Chine l’inscrit sur ses listes indépendantistes et plus, à Taïwan même, elle devient un ballon politique. Une école née de la guerre, mais qui espère qu’un jour son savoir ne servira jamais.'
 date: 2026-06-21
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '公民社會'
 tags:
   [
     'défense civile',
@@ -16,22 +14,26 @@ tags:
     'résilience de défense de toute la société',
     'société civile',
   ]
+subcategory: '公民社會'
+author: 'Taiwan.md Contributors'
+difficulty: 'intermediate'
 readingTime: 20
+featured: false
 lastVerified: 2026-06-21
 lastHumanReview: false
-featured: false
+researchReport: 'reports/research/2026-06/黑熊學院.md'
+image: '/article-images/society/kuma-academy-blue-magpie-drill-2024.webp'
+imageCredit: 'Tan Xudong / Voice of America'
+imageLicense: 'Public Domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/黑熊學院.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f79e860b49a16b41'
-sourceBodyHash: 'sha256:dd6e524ad9f23527'
-translatedAt: '2026-06-22T00:40:58+08:00'
-image: /article-images/society/kuma-academy-blue-magpie-drill-2024.webp
-imageCredit: Tan Xudong / Voice of America
-imageLicense: Public Domain
-imageSource: https://commons.wikimedia.org/wiki/File:%E9%BB%91%E7%86%8A%E5%AD%B8%E9%99%A2%E8%97%8D%E9%B5%B2%E8%A1%8C%E5%8B%95_20240127.jpg
-difficulty: 'intermediate'
+sourceCommitSha: 'b34d32e6f2'
+sourceContentHash: 'sha256:c1799647bb903291'
+sourceBodyHash: 'sha256:d33f4da214503945'
+translatedAt: '2026-12-31T06:05:11.807141+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # L’Académie Kuma : une école de défense civile qui espère ne plus avoir à exister un jour
@@ -180,22 +182,23 @@ Après les leçons de l’Ukraine, l’étalon finlandais et les efforts taïwan
 
 ## Une école qui espère disparaître
 
-L’Académie Kuma formule son but fondateur dans une phrase très inhabituelle : « Son objet est d’espérer qu’un jour, Taïwan n’ait plus besoin de l’Académie Kuma. »[^34]
+L'Académie Kuma a formulé son objectif de création par une phrase très inhabituelle : « L'objectif de notre fondation est d'espérer qu'un jour, Taïwan n'ait plus besoin de l'Académie Kuma. »[^34]
 
-Peu d’organisations inscrivent dans leur mission l’espoir de devenir un jour inutile. Une entreprise veut survivre, une institution veut grandir, mais le vœu suprême de l’Académie Kuma est qu’un jour Taïwan n’ait plus besoin que quelqu’un enseigne les garrots, l’évacuation face aux raids aériens, ou la manière de rester lucide au milieu des fausses informations. Elle est née de la menace de guerre, mais elle construit toute sa méthode autour de la capacité, non de la peur. La Chine veut que les Taïwanais soient à la fois effrayés et impuissants. La réponse de l’Académie Kuma consiste à faire en sorte qu’une employée d’une trentaine d’années puisse, dans la boue et sous la pluie, serrer correctement un garrot.
+Il existe peu d'organisations au monde qui inscrivent dans leurs statuts le souhait de « ne plus être nécessaires un jour ». Une entreprise cherche à survivre, une institution cherche à croître, mais le vœu le plus cher de l'Académie Kuma est qu'un jour, Taïwan n'ait plus besoin que l'on enseigne comment utiliser un garrot, comment se protéger des raids aériens ou comment rester lucide face à la désinformation. Elle est née de la menace de la guerre, mais elle fonde toute sa méthodologie sur la « capacité » plutôt que sur la « peur ». Là où la Chine veut que les Taïwanais soient à la fois terrifiés et impuissants, la réponse de l'Académie Kuma est de permettre à un employé de bureau d'une trentaine d'années de serrer correctement un garrot dans la boue et sous la pluie.
 
-Ce n’est pas une école qui enseigne la peur. C’est même l’inverse. Plus elle réussit, plus elle est inscrite sur les listes de l’autre rive et entraînée dans la politique intérieure ; mais ce qu’elle accumule réellement, c’est ce petit supplément de compétence dans les mains de dizaines de milliers de gens ordinaires, et ce petit peu d’impuissance en moins dans leur esprit. Son succès ne devrait pas se mesurer au chiffre de trois millions, mais à une autre question : lorsqu’un Taïwanais ordinaire pense au « pire jour », ne peut-il qu’attendre, ou sait-il qu’il peut en réalité faire certaines choses ?
+Ce n'est pas une école qui enseigne la peur ; c'est précisément le contraire. Plus elle réussit, plus elle risque d'être inscrite sur les listes de l'autre rive ou d'être entraînée dans les tourments politiques de l'île ; mais ce qu'elle accumule réellement, ce sont ces quelques compétences supplémentaires entre les mains de dizaines de milliers de citoyens ordinaires, et cette diminution du sentiment d'impuissance dans leurs cœurs. Son succès ne devrait pas se mesurer par le chiffre de trois millions, mais par une autre question : lorsqu'un Taïwanais ordinaire pense au « pire jour possible », peut-il seulement attendre, ou sait-il qu'il est en réalité capable d'agir ?
 
-Revenons à cette pelouse sous une pluie fine. L’employée qui serre un garrot apprend un geste de premiers secours, mais aussi une posture : même si le pire jour arrive, je ne veux pas rester sans recours. Le vœu que l’Académie Kuma formule pour tout cela est qu’un jour elle n’ait plus jamais besoin de ce garrot. Ce jour-là, cette école acceptera de disparaître de Taïwan, de son plein gré.
+Retour à cette prairie sous une fine pluie. Cette employée qui serre son garrot a appris un geste de premiers secours, mais aussi une posture : même si le pire jour arrive, je ne resterai pas sans défense. Et le vœu que l'Académie Kuma formule pour tout cela est qu'un jour, elle n'ait plus jamais besoin de ce garrot ; et qu'en ce jour, cette école accepte volontiers de disparaître de Taïwan.
 
 ---
 
-**Pour aller plus loin** :
+**Lectures complémentaires** :
 
-- [Puma Shen](/fr/people/puma-shen) — cofondateur et doyen honoraire de l’Académie Kuma, spécialiste des opérations cognitives du Parti communiste chinois, ensuite visé par une enquête ouverte par la Chine pour « crime de sécession »
-- [Opérations cognitives](/fr/society/cognitive-warfare-against-taiwan) — contexte complet de l’un des quatre modules du camp de base de l’Académie Kuma, et panorama de la guerre informationnelle menée par le PCC contre Taïwan
-- [Défense nationale et modernisation militaire de Taïwan](/fr/society/taiwan-defense-modernization) — complémentarité entre défense civile et défense de toute la population, pour comprendre l’autre face de l’idée selon laquelle « la défense civile n’est pas la défense nationale »
-- [Le pays invisible](/fr/art/invisible-nation) — le documentaire se conclut par des Taïwanais suivant un cours de défense civile, version filmée de cette leçon de l’Académie Kuma
+- [Shen Po-yang](/fr/people/puma-shen) — Cofondateur et doyen d'honneur de l'Académie Kuma, chercheur sur la guerre cognitive du PCC, qui a par la suite fait l'objet d'une enquête en Chine pour « crime de sécession ».
+- [Guerre cognitive](/fr/society/cognitive-warfare-against-taiwan) — Contexte complet de l'un des quatre modules du camp de base de l'Académie Kuma, illustrant l'ampleur de la guerre de l'information du PCC contre Taïwan.
+- [Défense et modernisation militaire de Taïwan](/fr/society/taiwan-defense-modernization) — La relation complémentaire entre la défense civile et la défense nationale, pour comprendre l'autre face de l'idée selon laquelle « la défense civile n'est pas la défense nationale ».
+- [L'État invisible](/fr/art/invisible-nation) — Ce documentaire se conclut sur des Taïwanais suivant des cours de défense civile, ce qui constitue la version filmée des leçons de l'Académie Kuma.
+- [Résilience de toute la société : quand les communications ne sont pas coupées lors de la rupture du câble à Matsu, mais que l'alerte de Guangfu est couverte par un générateur](/fr/society/whole-of-society-defense-resilience) — Le comité de la Présidence mentionné par Liu Wen, qui a décomposé la défense civile en six missions au cours des deux dernières années.
 
 ## Sources des images
 

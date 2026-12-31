@@ -21,8 +21,8 @@ featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: People/卓榮泰.md
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1274f9fb56a6cca0'
+sourceCommitSha: '38650c24'
+sourceContentHash: 'sha256:e24bf61e1e0559e1'
 sourceBodyHash: 'sha256:98226e940e464d18'
 translatedAt: 2026-05-03T23:14:07+08:00
 difficulty: 'intermediate'
@@ -250,7 +250,7 @@ Et la majorité bleue et blanche du Yuan législatif ne déposa pas réellement 
 
 [^12]: [Premier guarantees Taiwan's minimum wage to exceed NT$30,000 next year — Focus Taiwan](https://focustaiwan.tw/society/202604290022) — Reportage en anglais de la CNA Focus Taiwan du 29 avril 2026, documentant la promesse de Cho Jung-tai lors de la cérémonie de remise des prix aux travailleurs modèles du ministère du Travail : « I can guarantee to everyone that [the monthly minimum wage] will exceed NT$30,000 next year » (les médias en chinois TVBS et United Daily News rapportant simultanément : « Je peux vous garantir que l'année prochaine, le salaire minimum dépassera certainement 30 000 dollars taïwanais »), ainsi que l'explication du mécanisme légal de la Commission de révision du salaire minimum.
 
-[^13]: [President Lai announces NT$1.25 trillion in special defense spending — Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Reportage en anglais du média officiel gouvernemental Taiwan Today, novembre 2025, documentant l'annonce par le président Lai Ching-te du projet de loi spécial de 1 250 milliards de dollars taïwanais (environ 40 milliards de dollars américains) sur 8 ans pour le « renforcement de la résilience défensive et des capacités de combat asymétriques », estimant que le budget de défense de Taïwan atteindrait 3,3 % du PIB en 2026.
+[^13]: [President Lai announces NT$1.25 trillion in special defense spending — Taiwan Today](https://taiwantoday.tw/Politics/Top-News/278281/President-Lai-announces-NT$1.25-trillion-in-special-defense-spending) — Reportage en anglais du média officiel gouvernemental Taiwan Today, novembre 2025, documentant l'annonce par le président Lai Ching-te du projet de loi spécial de 1 250 milliards de dollars taïwanais (environ 40 milliards de dollars américains) sur 8 ans pour le « renforcement de la résilience défensive et des capacités de combat asymétriques », estimant que le budget de défense de Taïwan atteindrait 3,3 % du PIB en 2026 ([archive](https://github.com/frank890417/taiwan-md/blob/main/reports/taiwantoday-archive/278281/content.json)).
 
 [^14]: [La coalition bleue et blanche exploite son avantage numérique pour bloquer pour la quatrième fois la loi spéciale de défense de 1 250 milliards — CNA](https://www.cna.com.tw/news/aipl/202512230177.aspx) — Reportage de la CNA du 23 décembre 2025, documentant le blocage par la Commission de procédure du Yuan législatif, sous la pression numérique des législateurs bleus et blancs, de la quatrième inscription du projet de loi spécial de défense de 1 250 milliards à l'ordre du jour ; incluant les citations textuelles du législateur du Kuomintang Lo Chih-chiang (« Celui qui bloque réellement le projet, c'est le président Lai Ching-te… c'est le président lui-même qui bloque les achats militaires ») et du législateur du DPP Wang Yi-chuan (« Le Kuomintang dit d'un côté vouloir renforcer la défense de la République de Chine, mais n'ose pas inscrire le projet à l'ordre du jour — c'est franchement ridicule »).
 
