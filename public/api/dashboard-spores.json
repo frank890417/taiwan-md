@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T22:05:58.993579Z",
+  "lastUpdated": "2026-12-31T22:44:11.657969Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 182,
@@ -35,10 +35,10 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhkgifeDtDl",
       "highlight": "1998 年台灣有人花四千萬畫想把阿媽賣掉的孫子，續集明年一月鹿特丹首映",
       "views_7d": null,
-      "views_latest": null,
+      "views_latest": 665,
       "engagements_7d": null,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 191,
@@ -51,7 +51,7 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhhOrSmji-Y",
       "highlight": "拔乾故事加用詞保存計畫介紹，IG 同步 5 張輪播 https://www.instagram.com/p/DhhOy7zjiBS/",
       "views_7d": null,
-      "views_latest": 74191,
+      "views_latest": 75473,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -67,7 +67,7 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dhe_Tf4jI9E",
       "highlight": "耳返故事加用詞保存計畫介紹",
       "views_7d": null,
-      "views_latest": 71905,
+      "views_latest": 77099,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -83,7 +83,7 @@
       "url": "https://x.com/taiwandotmd/status/2137416014073921918",
       "highlight": "與 Threads 同文＋同一張方圖，連結用百分比編碼的中文網址（UTM s189）；Chrome 裡的 X 預設登在個人帳號，發文前先切到 @taiwandotmd",
       "views_7d": null,
-      "views_latest": 443,
+      "views_latest": 490,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -99,7 +99,7 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
       "highlight": "這個國家的人同時做同一件事，連結自回覆 s188",
       "views_7d": null,
-      "views_latest": 504,
+      "views_latest": 515,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -191,16 +191,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DZpJfvEE4IL"
     },
     {
-      "n": 191,
+      "n": 190,
       "article": "terminology",
       "platform": "threads",
-      "views": 74191,
+      "views": 77099,
       "viewsSource": "latest",
       "engagements": null,
       "rate": null,
       "badge": "⭐ 高峰",
-      "date": "2026-12-29",
-      "url": "https://www.threads.com/@taiwandotmd/post/DhhOrSmji-Y"
+      "date": "2026-12-28",
+      "url": "https://www.threads.com/@taiwandotmd/post/Dhe_Tf4jI9E"
     }
   ],
   "amplification": [],
@@ -405,7 +405,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 8338
+      "avgViews": 8340
     },
     {
       "week": "2026-W50",
@@ -422,12 +422,12 @@
     {
       "week": "2026-W52",
       "published": 5,
-      "avgViews": 416
+      "avgViews": 420
     },
     {
       "week": "2026-W53",
       "published": 5,
-      "avgViews": 36761
+      "avgViews": 30848
     }
   ],
   "harvestStatus": [
@@ -2098,8 +2098,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 30,
       "withinHarvestWindow": false,
-      "harvestCount": 15,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 16,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 178,
@@ -2118,8 +2118,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 28,
       "withinHarvestWindow": false,
-      "harvestCount": 17,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 18,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 180,
@@ -2158,8 +2158,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 9,
       "withinHarvestWindow": false,
-      "harvestCount": 9,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 10,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 184,
@@ -2198,8 +2198,8 @@
       "publishDate": "2026-12-24",
       "daysSincePublish": 8,
       "withinHarvestWindow": false,
-      "harvestCount": 7,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 8,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 188,
@@ -2208,8 +2208,8 @@
       "publishDate": "2026-12-28",
       "daysSincePublish": 4,
       "withinHarvestWindow": true,
-      "harvestCount": 3,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 4,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 189,
@@ -2218,8 +2218,8 @@
       "publishDate": "2026-12-28",
       "daysSincePublish": 4,
       "withinHarvestWindow": true,
-      "harvestCount": 2,
-      "lastHarvest": "2026-12-30 06:43"
+      "harvestCount": 3,
+      "lastHarvest": "2027-01-01 06:43"
     },
     {
       "n": 190,
@@ -2228,8 +2228,8 @@
       "publishDate": "2026-12-28",
       "daysSincePublish": 4,
       "withinHarvestWindow": true,
-      "harvestCount": 3,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 4,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 191,
@@ -2238,8 +2238,8 @@
       "publishDate": "2026-12-29",
       "daysSincePublish": 3,
       "withinHarvestWindow": true,
-      "harvestCount": 2,
-      "lastHarvest": "2026-12-31 06:44"
+      "harvestCount": 3,
+      "lastHarvest": "2027-01-01 06:42"
     },
     {
       "n": 192,
@@ -2248,8 +2248,8 @@
       "publishDate": "2026-12-30",
       "daysSincePublish": 2,
       "withinHarvestWindow": true,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2027-01-01 06:42"
     }
   ]
 }

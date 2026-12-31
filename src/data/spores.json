@@ -1,10 +1,10 @@
 {
-  "_generated": "2027-01-01T06:04:16+08:00",
+  "_generated": "2027-01-01T06:44:11+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 182,
     "articles": 81,
-    "withMetrics": 170
+    "withMetrics": 171
   },
   "spores": [
     {
@@ -10354,16 +10354,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": 1825,
+        "views": 1829,
         "likes": 75,
         "reposts": 16,
         "comments": 4,
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 29,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 30,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -10516,6 +10516,16 @@
           "reposts": 16,
           "comments": 4,
           "shares": 9
+        },
+        {
+          "dPlus": 30,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 1829,
+          "likes": 75,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
         }
       ]
     },
@@ -10606,16 +10616,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 6560,
+        "views": 6566,
         "likes": 463,
         "reposts": 58,
         "comments": 20,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 27,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 28,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -10784,6 +10794,16 @@
           "harvestDate": "2026-12-31 06:44",
           "batch": "batch-2026-12-31-7-spores",
           "views": 6560,
+          "likes": 463,
+          "reposts": 58,
+          "comments": 20,
+          "shares": 43
+        },
+        {
+          "dPlus": 28,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 6566,
           "likes": 463,
           "reposts": 58,
           "comments": 20,
@@ -10970,16 +10990,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 642,
+        "views": 647,
         "likes": 4,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 8,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 9,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11068,6 +11088,16 @@
           "harvestDate": "2026-12-31 06:44",
           "batch": "batch-2026-12-31-7-spores",
           "views": 642,
+          "likes": 4,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
+        },
+        {
+          "dPlus": 9,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 647,
           "likes": 4,
           "reposts": 0,
           "comments": 1,
@@ -11298,16 +11328,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
       "template": "B 冷知識型",
       "metrics": {
-        "views": 390,
+        "views": 397,
         "likes": 6,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 7,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 8,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11380,6 +11410,16 @@
           "reposts": 0,
           "comments": 1,
           "shares": 0
+        },
+        {
+          "dPlus": 8,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 397,
+          "likes": 6,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
         }
       ]
     },
@@ -11394,16 +11434,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dhesqd8D_fe",
       "template": "輕量日常貼文（Meta Muse 線代發，方圖 v3 改版）",
       "metrics": {
-        "views": 504,
+        "views": 515,
         "likes": 6,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 4,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11436,6 +11476,16 @@
           "reposts": 0,
           "comments": 1,
           "shares": 0
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 515,
+          "likes": 6,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
         }
       ]
     },
@@ -11450,16 +11500,16 @@
       "url": "https://x.com/taiwandotmd/status/2137416014073921918",
       "template": "輕量日常貼文（與 Threads s188 同文，方圖 v3 改版）",
       "metrics": {
-        "views": 443,
+        "views": 490,
         "likes": 13,
         "reposts": 0,
         "comments": 1,
         "shares": 1
       },
       "metricsAsOf": {
-        "dPlus": 2,
-        "harvestDate": "2026-12-30 06:43",
-        "batch": "batch-2026-12-30-9-spores",
+        "dPlus": 4,
+        "harvestDate": "2027-01-01 06:43",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11482,6 +11532,16 @@
           "reposts": 0,
           "comments": 1,
           "shares": 1
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2027-01-01 06:43",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 490,
+          "likes": 13,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 1
         }
       ]
     },
@@ -11496,16 +11556,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dhe_Tf4jI9E",
       "template": "輕量日常貼文（Meta Muse 線代發）",
       "metrics": {
-        "views": 71905,
-        "likes": 11211,
-        "reposts": 1641,
-        "comments": 173,
-        "shares": 386
+        "views": 77099,
+        "likes": 11792,
+        "reposts": 1712,
+        "comments": 186,
+        "shares": 409
       },
       "metricsAsOf": {
-        "dPlus": 3,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 4,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11538,6 +11598,16 @@
           "reposts": 1641,
           "comments": 173,
           "shares": 386
+        },
+        {
+          "dPlus": 4,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 77099,
+          "likes": 11792,
+          "reposts": 1712,
+          "comments": 186,
+          "shares": 409
         }
       ]
     },
@@ -11552,16 +11622,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhhOrSmji-Y",
       "template": "輕量日常貼文（Meta Muse 線代發）",
       "metrics": {
-        "views": 74191,
-        "likes": 10022,
-        "reposts": 1246,
-        "comments": 345,
-        "shares": 217
+        "views": 75473,
+        "likes": 10112,
+        "reposts": 1258,
+        "comments": 346,
+        "shares": 218
       },
       "metricsAsOf": {
-        "dPlus": 2,
-        "harvestDate": "2026-12-31 06:44",
-        "batch": "batch-2026-12-31-7-spores",
+        "dPlus": 3,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
         "source": "harvest"
       },
       "history": [
@@ -11584,6 +11654,16 @@
           "reposts": 1246,
           "comments": 345,
           "shares": 217
+        },
+        {
+          "dPlus": 3,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 75473,
+          "likes": 10112,
+          "reposts": 1258,
+          "comments": 346,
+          "shares": 218
         }
       ]
     },
@@ -11598,14 +11678,30 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhkgifeDtDl",
       "template": "輕量日常貼文（Meta Muse 線代發）",
       "metrics": {
-        "views": null,
-        "likes": null,
-        "reposts": null,
-        "comments": null,
-        "shares": null
+        "views": 665,
+        "likes": 71,
+        "reposts": 5,
+        "comments": 4,
+        "shares": 2
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 2,
+        "harvestDate": "2027-01-01 06:42",
+        "batch": "batch-2027-01-01-9-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 2,
+          "harvestDate": "2027-01-01 06:42",
+          "batch": "batch-2027-01-01-9-spores",
+          "views": 665,
+          "likes": 71,
+          "reposts": 5,
+          "comments": 4,
+          "shares": 2
+        }
+      ]
     }
   ],
   "byArticle": {

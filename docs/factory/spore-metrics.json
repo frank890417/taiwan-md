@@ -8117,6 +8117,18 @@
       "source": "threads_api"
     },
     {
+      "spore": 177,
+      "dPlus": 30,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 1829,
+      "likes": 75,
+      "reposts": 16,
+      "comments": 4,
+      "shares": 9,
+      "source": "threads_api"
+    },
+    {
       "spore": 178,
       "dPlus": 4,
       "at": "2026-12-06 06:40",
@@ -8381,6 +8393,18 @@
       "source": "threads_api"
     },
     {
+      "spore": 179,
+      "dPlus": 28,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 6566,
+      "likes": 463,
+      "reposts": 58,
+      "comments": 20,
+      "shares": 43,
+      "source": "threads_api"
+    },
+    {
       "spore": 180,
       "dPlus": 2,
       "at": "2026-12-06 06:40",
@@ -8590,6 +8614,18 @@
       "at": "2026-12-31 06:44",
       "batch": "batch-2026-12-31-7-spores",
       "views": 642,
+      "likes": 4,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
+      "spore": 183,
+      "dPlus": 9,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 647,
       "likes": 4,
       "reposts": 0,
       "comments": 1,
@@ -8849,6 +8885,18 @@
       "source": "threads_api"
     },
     {
+      "spore": 187,
+      "dPlus": 8,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 397,
+      "likes": 6,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
       "spore": 188,
       "dPlus": 1,
       "at": "2026-12-29 06:44",
@@ -8885,6 +8933,18 @@
       "source": "threads_api"
     },
     {
+      "spore": 188,
+      "dPlus": 4,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 515,
+      "likes": 6,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 0,
+      "source": "threads_api"
+    },
+    {
       "spore": 189,
       "dPlus": 1,
       "at": "2026-12-29 06:44",
@@ -8907,6 +8967,18 @@
       "comments": 1,
       "shares": 1,
       "source": "harvest"
+    },
+    {
+      "spore": 189,
+      "dPlus": 4,
+      "at": "2027-01-01 06:43",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 490,
+      "likes": 13,
+      "reposts": 0,
+      "comments": 1,
+      "shares": 1,
+      "source": "x_logged_out"
     },
     {
       "spore": 190,
@@ -8945,6 +9017,18 @@
       "source": "threads_api"
     },
     {
+      "spore": 190,
+      "dPlus": 4,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 77099,
+      "likes": 11792,
+      "reposts": 1712,
+      "comments": 186,
+      "shares": 409,
+      "source": "threads_api"
+    },
+    {
       "spore": 191,
       "dPlus": 1,
       "at": "2026-12-30 06:43",
@@ -8966,6 +9050,30 @@
       "reposts": 1246,
       "comments": 345,
       "shares": 217,
+      "source": "threads_api"
+    },
+    {
+      "spore": 191,
+      "dPlus": 3,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 75473,
+      "likes": 10112,
+      "reposts": 1258,
+      "comments": 346,
+      "shares": 218,
+      "source": "threads_api"
+    },
+    {
+      "spore": 192,
+      "dPlus": 2,
+      "at": "2027-01-01 06:42",
+      "batch": "batch-2027-01-01-9-spores",
+      "views": 665,
+      "likes": 71,
+      "reposts": 5,
+      "comments": 4,
+      "shares": 2,
       "source": "threads_api"
     }
   ]
