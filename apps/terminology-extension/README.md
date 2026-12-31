@@ -24,7 +24,7 @@
 1. Chrome 解開 [chromium.zip](packages/chromium.zip)，Edge 解開 [edge.zip](packages/edge.zip)，在 `chrome://extensions` 或 `edge://extensions` 的開發人員模式選「載入未封裝項目」，選取含 manifest.json 的資料夾。
 2. Firefox 140 以上解開 [firefox.zip](packages/firefox.zip)，在 `about:debugging#/runtime/this-firefox` 選「載入暫時附加元件」，選取 manifest.json。這是未簽署的測試包，重開瀏覽器後需重新載入。
 3. 已開的網頁請重新整理，從工具列開啟[面板](shots/popup.png)。要恢復頁面可選「原文」，或停用擴充功能後重新整理。工具列面板會列出這一頁出現的詞，可用鍵盤打開詞條，Esc 關閉提示。
-4. 造詞另附 [Mac 文字替代](packages/Text%20Substitutions.plist)和[對照表](packages/phrases.tsv)，不需安裝插件。
+4. 造詞另附 [Mac 文字替代](packages/Text%20Substitutions.plist)和[對照表](packages/phrases.tsv)，不需安裝擴充功能。
 
 ## 建置和測試
 
@@ -37,7 +37,7 @@ node --test apps/terminology-extension/engine.test.mjs
 
 建置會更新本目錄的 packages 和未封裝的 build/{chromium,edge,firefox}。第一版從 2,339 筆詞條取得 42 個主動偵測詞，其中 21 個可替換。其餘詞條可在[用語總覽](https://taiwan.md/terminology/)查詢。「內存」可能跨詞，「地鐵站」與「煤氣」涉及實際交通或燃料差異，這三個詞額外降為提示。停用網站以主機名為準，子網域分開處理。
 
-瀏覽器回歸測試自帶測試頁，建置後執行 `node apps/terminology-extension/browser.mjs`。它會在真的 Chromium 載入插件，檢查標示不改動網頁、滑過提示、面板、停用網站、嚴格 CSP、換頁，並隨機增刪改搬網頁文字各 3,000 次，確認畫面與網頁自己的狀態一致。`EXT` 可改測其他解開的插件資料夾。
+瀏覽器回歸測試自帶測試頁，建置後執行 `node apps/terminology-extension/browser.mjs`。它會在真的 Chromium 載入擴充功能，檢查標示不改動網頁、滑過提示、面板、停用網站、嚴格 CSP、換頁，並隨機增刪改搬網頁文字各 3,000 次，確認畫面與網頁自己的狀態一致。`EXT` 可改測其他解開的擴充功能資料夾。
 
 以下是 1.0.0 首版的截圖：
 

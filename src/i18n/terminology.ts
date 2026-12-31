@@ -904,7 +904,7 @@ export const terminologyUI = {
     'hero.btn.converter': '🔄 用語轉換器 →',
     'hero.btn.forkGraph': '🌿 語言分支樹 →',
     'hero.btn.quiz': '🗺️ 日常用語測驗 →',
-    'hero.btn.extension': '瀏覽器插件',
+    'hero.btn.extension': '瀏覽器擴充功能',
     'filter.forkAria': '依分歧類型篩選',
     'filter.all': '全部',
     'filter.toggle': '篩選',
