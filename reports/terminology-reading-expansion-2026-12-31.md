@@ -94,26 +94,26 @@ from pathlib import Path
 from urllib.parse import unquote
 
 tuning_ids = set("""
-Facebook Google an-zan ashari ba-mian bandwidth bicycle bit bonus_dividend buluo-ke coding 
-college_entrance_exam_tw college_entrance_exam_tw2 comment_section consultation 
-convenience_store ditiezhan fu-jian gao-jia-qiao gong-che-zhan gongche guo-dao 
-instant_noodles izakaya ji-pai jiche jiyi-ti kiwi leng-qi ma-zu metal-shed photocopy 
-pineapple ping-ban planning_proposal potato print queue ren-gong-zhi-hui ren-she resolution 
-search song-bing sponsored_content su-jiao-dai submit tanzania three-views tomato top-student 
-tu-di-gong variable waiter wassi window-gui xing-dong-zhi-fu xiu-xian yansuan-fa 
-year_end_party you-er-yuan young-woman-address zhi-hui-xing-shou-ji zhi-xun 串子 串流 主機板 
-乙太網路 休士頓 例外 保存 修補程式 傳送 元件 免運 入口網站 全球資訊網 公交 刊登 利多 利比裡亞 
-副業 劇情片 劊客 助理 動畫片 勞動基準法 匹配 厄瓜多 含金量 命令列 咋的 商業模式 嘎了 園遊會 
-圖元 土石流 在學 報導文學 塑料 增資 夜餐 大型機 太陽眼鏡 奧巴馬 字型 字首 孟加拉 安非他命 
-實習醫師 寫死 封禁 小費 屏幕文字 屏蔽 巨量 帛琉 床戲 廁所 建置 復原 意大利 愛滋 慢動作 慢班 
-手搓 打工人 打錢 拉滿 拉黑 持續整合 掉線 損益表 搜尋引擎 擴充 攝影機 散架 整合裝置電路 
-數位媒體 數位落差 數據機 斷檔、缺售 方便麵 晶片 智慧財產權 智能手機 智能體 最頂 杜拜 梵高 
-標配 機率 檔名 檔案 檔案名稱 氣喘 治癒 法定代理人 洋芋片 涼麵 渡輪 滾回 瀏覽 瀏覽量 無限捲動 
-營業稅 玻璃纖維 瓜地馬拉 生命線 發動機 白酒 監視 直譯器 矢量 破防 硅谷 社會保險 神經網路 
-程式設計 程式設計師 稽核 突尼西亞 立方公尺 管飽 純水 絲滑 緊張 縮圖 群組 義大利麵 翻車 聯考 
-育幼院 腦子 臉部辨識 臺式計算機 航太 艾特 芮氏 草泥馬 萌新 螢光幕 行政處分 視覺化 觀光局 
-解除合約 許可證 語音辨識 谷底 負成長 貼上 貼圖 資料來源 資遣 質性研究 超額 跳樓機 跳閘 身分證 
-轉折點 逆轉 通膨 連線 過街橋 遺失 還原 郵輪 金槍魚 金融卡 錄影帶 關係企業 雜湊 雪梨歌劇院 
+Facebook Google an-zan ashari ba-mian bandwidth bicycle bit bonus_dividend buluo-ke coding
+college_entrance_exam_tw college_entrance_exam_tw2 comment_section consultation
+convenience_store ditiezhan fu-jian gao-jia-qiao gong-che-zhan gongche guo-dao
+instant_noodles izakaya ji-pai jiche jiyi-ti kiwi leng-qi ma-zu metal-shed photocopy
+pineapple ping-ban planning_proposal potato print queue ren-gong-zhi-hui ren-she resolution
+search song-bing sponsored_content su-jiao-dai submit tanzania three-views tomato top-student
+tu-di-gong variable waiter wassi window-gui xing-dong-zhi-fu xiu-xian yansuan-fa
+year_end_party you-er-yuan young-woman-address zhi-hui-xing-shou-ji zhi-xun 串子 串流 主機板
+乙太網路 休士頓 例外 保存 修補程式 傳送 元件 免運 入口網站 全球資訊網 公交 刊登 利多 利比裡亞
+副業 劇情片 劊客 助理 動畫片 勞動基準法 匹配 厄瓜多 含金量 命令列 咋的 商業模式 嘎了 園遊會
+圖元 土石流 在學 報導文學 塑料 增資 夜餐 大型機 太陽眼鏡 奧巴馬 字型 字首 孟加拉 安非他命
+實習醫師 寫死 封禁 小費 屏幕文字 屏蔽 巨量 帛琉 床戲 廁所 建置 復原 意大利 愛滋 慢動作 慢班
+手搓 打工人 打錢 拉滿 拉黑 持續整合 掉線 損益表 搜尋引擎 擴充 攝影機 散架 整合裝置電路
+數位媒體 數位落差 數據機 斷檔、缺售 方便麵 晶片 智慧財產權 智能手機 智能體 最頂 杜拜 梵高
+標配 機率 檔名 檔案 檔案名稱 氣喘 治癒 法定代理人 洋芋片 涼麵 渡輪 滾回 瀏覽 瀏覽量 無限捲動
+營業稅 玻璃纖維 瓜地馬拉 生命線 發動機 白酒 監視 直譯器 矢量 破防 硅谷 社會保險 神經網路
+程式設計 程式設計師 稽核 突尼西亞 立方公尺 管飽 純水 絲滑 緊張 縮圖 群組 義大利麵 翻車 聯考
+育幼院 腦子 臉部辨識 臺式計算機 航太 艾特 芮氏 草泥馬 萌新 螢光幕 行政處分 視覺化 觀光局
+解除合約 許可證 語音辨識 谷底 負成長 貼上 貼圖 資料來源 資遣 質性研究 超額 跳樓機 跳閘 身分證
+轉折點 逆轉 通膨 連線 過街橋 遺失 還原 郵輪 金槍魚 金融卡 錄影帶 關係企業 雜湊 雪梨歌劇院
 雷射 電機 電腦磁盤 電鍋 青年活動中心 音訊 預設 預購 頻率 駭客 高級感 黃油 黏貼
 """.split())
 index = json.loads(Path("src/data/terminology-articles.json").read_text())
@@ -179,4 +179,104 @@ for term in ("Google", "resolution", "consultation"):
 
 for route in ("/terminology/" + quote("貼上") + "/", "/en/terminology/Google/"):
     assert 'id="td-reading"' not in page(route)
+```
+
+## 第二輪逐條覆核
+
+沿用 6 分候選門檻及每詞最多三篇。從先前未顯示的候選補入 36 詞，每詞一篇。新增例包括〈外籍看護誰在照顧台灣的老人〉說明勞動契約的休假約定，〈擲筊〉用實例說明機率，〈戰後初期的經濟危機〉說明惡性通膨與幣制改革。略過用「快取」指圖片整理作業的圖說、把「反饋」配到地方回饋金的異義，以及把「話題恰好發生在某地」當成地名解說的配對。
+
+最終 **410／2,355 詞（17.41%）**、432 條連結，首版 104 條全數保留，離四成仍差 532 詞。原研究的 40.5% 是候選覆蓋率。第二輪的上架比例以實際產生的連結計算。本文前段的首輪數字與樣本保留供查核。
+
+### 第二輪抽樣
+
+在擴充資料後才抽樣。以種子 `20261231` 排序，排除首輪用來調門檻的 245 個詞條 ID 及首輪抽出的 40 對。母體 253 對，取前 40 對。依正文是否有同義的解說或具體實例判讀，**34 對通過、6 對未過（85%）**。這次抽樣結果沒有回頭改配對。
+
+|  序 | 詞條 ID            | 文章路徑                               | 判讀                                                                   |
+| --: | ------------------ | -------------------------------------- | ---------------------------------------------------------------------- |
+|   1 | `失智症`           | `/society/台灣長期照顧制度發展/`       | 通過。以失智長者的家庭看護案例具體寫日常照護。                         |
+|   2 | `掩埋場`           | `/society/台灣環境正義與鄰避爭議/`     | 通過。用山區接收都市垃圾的案例交代掩埋場的功能與選址爭議。             |
+|   3 | `點心`             | `/food/鳳梨酥/`                        | 通過。說明鳳梨酥如何從大餅縮成招待用的小點心。                         |
+|   4 | `輝達`             | `/technology/NVIDIA在台灣/`            | 通過。全篇說明輝達在台灣的研發、設立法人與供應鏈關係。                 |
+|   5 | `轉帳`             | `/technology/台灣行動支付/`            | 通過。說明支付工具用拆帳轉帳服務朋友聚餐等情境。                       |
+|   6 | `熊貓`             | `/society/台灣有哪些動物園/`           | 通過。記錄大貓熊來台、圓仔出生與動物園的飼養展示。                     |
+|   7 | `ke-yun`           | `/lifestyle/遊覽車/`                   | 通過。交代公路客運的歷史及遊覽車客運業准入門檻。                       |
+|   8 | `索羅門群島`       | `/society/台灣邦交國與國際外交/`       | 未過。只用斷交時序帶過索羅門群島，未展開對台關係或國情。               |
+|   9 | `hong-bao`         | `/culture/台灣婚喪喜慶與人生禮俗/`     | 通過。專節分析紅包的種類、禮數與社會功能。                             |
+|  10 | `乳酪`             | `/culture/飲食詞彙錯位/`               | 通過。比對乳酪在台港的不同指涉及起司等名稱。                           |
+|  11 | `zhen-zhu-nai-cha` | `/food/珍珠奶茶全球化/`                | 通過。專文解說珍珠奶茶的海外展店、供應及授權模式。                     |
+|  12 | `篩檢`             | `/people/宋瑞樓/`                      | 通過。交代捐血篩檢的檢測項目及社區肝病篩檢的用途。                     |
+|  13 | `玩家共和國`       | `/economy/台灣企業：華碩/`             | 通過。以 Project G 與 Crosshair 說明玩家共和國的品牌起點。             |
+|  14 | `醫生`             | `/people/王金河/`                      | 通過。以王金河的診所及烏腳病照護呈現鄉村醫生的工作。                   |
+|  15 | `員工訓練`         | `/food/麥當樂/`                        | 未過。員工訓練只在經營系統中列舉，僅提到練習問候，缺少訓練流程或方式。 |
+|  16 | `勞動契約`         | `/society/外籍看護誰在照顧台灣的老人/` | 通過。說明住家看護的工時和休假如何寫進勞動契約。                       |
+|  17 | `程式語言`         | `/art/王新仁/`                         | 通過。用 Processing 說明創作者如何將程式語言用於生成藝術。             |
+|  18 | `光碟機`           | `/technology/台灣軟體產業發展/`        | 通過。交代光碟機與播放軟體綁定銷售的硬體用途和市場。                   |
+|  19 | `烏賊、墨魚`       | `/food/台灣海鮮文化/`                  | 未過。列出花枝丸和花枝燒，未解說花枝與其他頭足類的差異。               |
+|  20 | `由下而上`         | `/society/台灣社區與里文化/`           | 通過。具體說明居民自主參與如何推動由下而上的社區營造。                 |
+|  21 | `行動網路`         | `/society/全社會防衛韌性/`             | 通過。以城鎮韌性演習的限速情境說明行動網路與公共服務的關係。           |
+|  22 | `電芯`             | `/technology/台灣電動車產業鏈發展/`    | 通過。區分電池芯與電池組，並說明台灣電動巴士的採購與在地化。           |
+|  23 | `短影音`           | `/society/泛科學/`                     | 通過。從泛科學的製作流程說明科普內容如何改製成短影音。                 |
+|  24 | `zhuo-ji`          | `/technology/Computex/`                | 通過。對照桌機零組件曾是展場主力與後來雲端設備接棒的過程。             |
+|  25 | `速食`             | `/food/麥當樂/`                        | 通過。用麥當樂的點餐時間、廚房和供應安排說明速食運作。                 |
+|  26 | `叫外送`           | `/lifestyle/外送平台/`                 | 通過。全篇交代叫外送之後訂單如何透過平台流向店家與外送員。             |
+|  27 | `坦克`             | `/society/台灣國防與軍事現代化/`       | 通過。以進口戰車及其在軍事現代化中的爭論說明具體案例。                 |
+|  28 | `投屏`             | `/art/沉浸式展覽與大型投影/`           | 未過。展覽投影是影像對位技術，詞條指手機或電腦畫面投放到電視。         |
+|  29 | `回饋金`           | `/economy/麥寮填出來的地/`             | 通過。解釋六輕回饋金的來源、分配與鄉鎮預算關係。                       |
+|  30 | `資料中心`         | `/technology/AI硬體供應鏈/`            | 通過。說明資料中心如何容納伺服器及其用電、散熱與維修需求。             |
+|  31 | `閱聽人`           | `/economy/台灣自媒體創作者經濟/`       | 通過。依媒體與年齡分布說明創作者如何找到不同閱聽人。                   |
+|  32 | `點數`             | `/technology/台灣行動支付/`            | 通過。具體列出點數追蹤、轉贈及其與支付工具的關係。                     |
+|  33 | `股利`             | `/economy/台灣企業：長榮海運/`         | 通過。以長榮海運每股配發與殖利率說明股利。                             |
+|  34 | `詮釋資料`         | `/culture/國家圖書館/`                 | 通過。以老照片的時間、地點、來源與主題解釋詮釋資料。                   |
+|  35 | `保質期`           | `/food/水潤餅/`                        | 通過。具體比較水潤餅的常溫保存期限與冷凍延長方式。                     |
+|  36 | `諾魯`             | `/society/台灣邦交國與國際外交/`       | 通過。專段交代諾魯與台灣斷交、復交及再次斷交的時序與人物。             |
+|  37 | `信息素`           | `/nature/台灣皇蛾/`                    | 通過。以雄蛾觸角接收費洛蒙、尋找雌蛾說明其作用。                       |
+|  38 | `不斷電系統`       | `/society/電網韌性/`                   | 未過。只將不斷電系統列成備援設備，沒有運作解說或使用案例。             |
+|  39 | `沙盒`             | `/economy/台灣金融科技發展/`           | 通過。以監管沙盒的制度及 Joinvest 畢業案例說明金融試驗。               |
+|  40 | `衣索比亞`         | `/food/台灣咖啡產業/`                  | 未過。衣索比亞只用來標記進口咖啡來源與比較成本。                       |
+
+第 15 對雖有員工練習問候的片段，對訓練內容的說明仍不足。抽樣保留這筆判讀。
+
+### 第二輪重跑
+
+執行 `npm run prebuild:term-articles`。沿用首輪的 Git 基準與取樣程式，將原程式最後的排序與輸出換成下列程式。先抓首輪報告表內的 40 對，再以第二輪種子從目前資料取樣。
+
+```python
+import re
+
+report = Path("reports/terminology-reading-expansion-2026-12-31.md").read_text()
+first_table = report.split("## 固定抽樣", 1)[1].split("## 重跑", 1)[0]
+first_pairs = set(re.findall(r"^\| +\d+ +\| +`([^`]+)` +\| +`([^`]+)` +\|", first_table, re.M))
+assert len(first_pairs) == 40
+pool = [pair for pair in pairs if pair not in first_pairs]
+assert len(pool) == 253
+sample = sorted(pool, key=lambda pair: hashlib.sha256(
+    f"20261231\n{pair[0]}\n{pair[1]}".encode()
+).hexdigest())[:40]
+last_table = report.split("### 第二輪抽樣", 1)[1].split("### 第二輪重跑", 1)[0]
+rows = re.findall(r"^\| +\d+ +\| +`([^`]+)` +\| +`([^`]+)` +\| (通過|未過)", last_table, re.M)
+assert sample == [(term, href) for term, href, _ in rows]
+assert sum(result == "通過" for _, _, result in rows) == 34
+```
+
+重跑首輪程式的前半段時，將 `assert len(pairs) == 261` 改為第二輪的 `assert len(pairs) == 293`。
+
+```text
+[terminology-articles] 1563 篇文章，410/2355 個正式詞條有延伸閱讀（17.41%），432 條連結
+```
+
+沿用首輪的本機檢查，將詞頁清單換成 `("勞動契約", "機率", "通膨")`。這三頁在首版的審核表均無配對。開站使用 `astro dev --ignore-lock`，避免背景行程脫離驗證工具的行程群組。輸出中的詞條網址已解碼。
+
+```text
+HTTP 200 /terminology/勞動契約/ → /society/外籍看護誰在照顧台灣的老人/
+HTTP 200 /terminology/機率/ → /culture/擲筊/
+HTTP 200 /terminology/通膨/ → /economy/戰後初期的經濟危機/
+HTTP 200 /terminology/貼上/ 延伸閱讀=0
+HTTP 200 /en/terminology/Google/ 延伸閱讀=0
+ℹ tests 29
+ℹ pass 29
+ℹ fail 0
+```
+
+```text
+preserved=396 added=36 max=3 holdout=253 sample=40 correct=34 incorrect=6
 ```
