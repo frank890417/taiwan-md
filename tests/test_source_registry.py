@@ -38,6 +38,14 @@ def test_sources_md_tables_match_registry():
     assert sr.table_diff(DATA) == []
 
 
+def test_weights_table_displays_the_same_precision_as_scoring():
+    data = copy.deepcopy(DATA)
+    data["weights"][1]["weight"] = 0.625
+    assert sr.validate(data) == []
+    assert sr.weights(data)["中"] == 0.625
+    assert "| 中 | 0.625 |" in sr.render_weights_table(data)
+
+
 def test_cli_check_passes():
     r = subprocess.run([sys.executable, str(ROOT / "scripts/tools/source-registry.py"), "--check"],
                        capture_output=True, text=True)

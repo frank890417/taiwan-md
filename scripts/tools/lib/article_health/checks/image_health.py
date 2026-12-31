@@ -216,20 +216,33 @@ def _parse_severity(value: Any, fallback: Severity) -> Severity:
         return fallback
 
 
-_RE_HTML_COMMENT = re.compile(r"<!--.*?-->", re.S)
+# 依出現順序辨認片段。範例裡的開頭符不能跟正文的結尾符配成一則註釋，
+# 真註釋裡的反引號也不能跟外面的反引號合成程式碼。
+_RE_COMMENT_OR_LITERAL = re.compile(
+    r"\\[\\<`]"
+    r"|^ {0,3}(?P<fence>(?P<mark>`|~)(?P=mark){2,})[^\n]*\n"
+    r".*?(?:^ {0,3}(?P=fence)(?P=mark)*[ \t]*(?=\n|\Z)|\Z)"
+    r"|(?<!`)(?P<ticks>`+)(?!`)(?:[^\n]|\n(?![ \t]*\n))*?(?<!`)(?P=ticks)(?!`)"
+    r"|(?P<comment><!--.*?-->)",
+    re.M | re.S,
+)
 
 
 def _mask_html_comments(body: str) -> tuple[str, list["re.Match"]]:
     """HTML 註釋不會渲染，裡面的 `![…](…)` 不是圖片，不該被量。
     把註釋換成等長空白（保留換行），行號照舊；回傳遮好的 body 與註釋清單。
     誕生：2026-12-31 四支投稿把待放圖改成註釋，註釋裡的圖片語法照樣被報「圖片檔不存在」hard。"""
-    comments = list(_RE_HTML_COMMENT.finditer(body))
-    if not comments:
-        return body, comments
-    masked = _RE_HTML_COMMENT.sub(
-        lambda m: "".join(c if c == "\n" else " " for c in m.group(0)), body
-    )
-    return masked, comments
+    if "<!--" not in body:
+        return body, []
+    comments = []
+
+    def mask(match: re.Match) -> str:
+        if match.group("comment") is None:
+            return match.group(0)
+        comments.append(match)
+        return "".join(c if c == "\n" else " " for c in match.group(0))
+
+    return _RE_COMMENT_OR_LITERAL.sub(mask, body), comments
 
 
 def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:

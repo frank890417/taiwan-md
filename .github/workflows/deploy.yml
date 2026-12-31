@@ -23,12 +23,27 @@ concurrency:
   group: "pages"
   # 2026-12-31 改成 false：一次部署約 10 分鐘，推送間隔常比這短，設 true 時每次新推送
   # 都取消正在跑的部署，09:49 之後連續七次全被取消、正式站停在舊版兩個多小時。
-  # false 時正在跑的會跑完；排隊的只留最新一個（較舊的排隊者由 GitHub 自動取消），
-  # 同一群組一次只跑一個，所以不會有舊 commit 晚完成蓋掉新的。要還原就改回 true。
+  # false 讓正在跑的部署完成。佇列順序跟 commit 順序可以不同，重跑也會拿舊 commit，
+  # 所以取得這組鎖後先由 revision 查 main，過期版不進建置。
   cancel-in-progress: false
 
 jobs:
+  revision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      deploy: ${{ steps.revision.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: scripts/ci
+      - id: revision
+        run: bash scripts/ci/deploy-revision.sh
   build:
+    needs: revision
+    if: needs.revision.outputs.deploy == 'true'
     # 2026-05-04: ubuntu-latest → ubuntu-24.04-arm. Free for public repos
     # (4 vCPU / 16 GB), and arm64 is reported 1.3-1.7× faster on Node + Sharp
     # workloads. Playwright Chromium binary supports linux/arm64 since 1.40.
@@ -402,6 +417,8 @@ jobs:
   # 快取）照舊；Cloudflare 部署會先等 validate 的結果（deploy-cloudflare-gated.sh），
   # validate 紅就不部署。
   validate:
+    needs: revision
+    if: needs.revision.outputs.deploy == 'true'
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 30
     steps:

@@ -267,17 +267,16 @@ def load_existing() -> dict[str, Any]:
 def merge(existing: dict[str, Any], new_items: list[dict[str, Any]]) -> tuple[dict[str, Any], int]:
     """Append new transactions to existing, dedupe by `id`. Returns (new_doc, added_count)."""
     by_id = {tx["id"]: tx for tx in existing.get("transactions", [])}
-    seen = set(by_id)
     added = 0
     for item in new_items:
-        if item["id"] in seen:
-            cur = by_id[item["id"]]
+        cur = by_id.get(item["id"])
+        if cur is not None:
             if tx_via(cur) == "admin" and item.get("gmail_message_id"):
                 cur["via"] = "email+admin"
                 cur["gmail_message_id"] = item["gmail_message_id"]
             continue
         existing["transactions"].append(item)
-        seen.add(item["id"])
+        by_id[item["id"]] = item
         added += 1
 
     # Sort ASC by timestamp (oldest first; timeline reads chronologically)

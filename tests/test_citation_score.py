@@ -135,7 +135,7 @@ def _git(cwd, *args):
 
 
 def test_changed_files_script():
-    """scripts/ci/changed-files.sh：中文路徑不轉義；push 用 before..HEAD，before 全零時退回 HEAD^1。"""
+    """scripts/ci/changed-files.sh：能確定比較範圍時，中文路徑不轉義。"""
     script = ROOT / "scripts/ci/changed-files.sh"
     with tempfile.TemporaryDirectory() as d:
         _git(d, "init", "-q")
@@ -154,4 +154,3 @@ def test_changed_files_script():
 
         assert run(GITHUB_EVENT_NAME="pull_request") == ["伍佰.md"]
         assert run(GITHUB_EVENT_NAME="push", EVENT_BEFORE=first) == ["b.txt", "伍佰.md"]
-        assert run(GITHUB_EVENT_NAME="push", EVENT_BEFORE="0" * 40) == ["伍佰.md"]
