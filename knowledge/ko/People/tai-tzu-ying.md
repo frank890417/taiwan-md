@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
@@ -155,7 +155,7 @@ _2022년 7월 24일, 타이쯔잉(戴資穎)이 타이베이 오픈 배드민턴
 
 [^3]: [위엔젠(遠見): 홍콩 배드민턴 대회에서 타이쯔잉(戴資穎) 우승 수성, 올해 7번째 우승 차지](https://www.gvm.com.tw/article/41198) — 2017년 11월 27일 게재, 그녀가 2017년에 거둔 우승 중 전영 오픈이 포함되어 있으며, 2016년 홍콩 오픈 이후 타이완 최초의 세계 랭킹 1위가 되었음을 기록함.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — 여자 단식 결승 점수와 경기장을 보도. 중앙통신사의 [여자 단식 은메달](https://www.cna.com.tw/news/firstnews/202108010248.aspx) 및 [남자 복식 금메달](https://www.cna.com.tw/news/firstnews/202107310270.aspx) 보도도 참고.
 
 - [타이쯔잉(戴資穎) 여자 단식 세계 랭킹 톱 10 12년 연속 유지 세계 기록 달성 - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [천재 소녀에서 214주 세계 1위까지, 타이쯔잉(戴資穎)의 '화려한 변신' 여자 단식 최다 32관왕 달성 - ETtoday](https://sports.ettoday.net/news/2788571)

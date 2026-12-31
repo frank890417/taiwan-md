@@ -143,4 +143,4 @@ More important still is Tai Tzu-ying's spirit — never giving up, always improv
 - [Breaking news — Three-game thriller! Tai Tzu-ying falls to Chen Yu-fei, wins Olympic badminton silver — Newtalk](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying — Wikipedia (zh-Hant)](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
 
-[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Reports the women’s singles final score and venue. See also CNA’s reports on [women’s singles silver](https://www.cna.com.tw/news/firstnews/202108010248.aspx) and [men’s doubles gold](https://www.cna.com.tw/news/firstnews/202107310270.aspx).

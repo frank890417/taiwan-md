@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 ---
@@ -154,7 +154,7 @@ _24 июля 2022 года Тай Цзыин завоевала титул че�
 
 [^3]: [View Magazine: Тай Цзыин защитила титул на турнире в Гонконге, завоевав 7-й титул в этом году](https://www.gvm.com.tw/article/41198) — опубликовано 27 ноября 2017 года; упоминаются ее победы, включая All England, и то, что после турнира в Гонконге в 2016 году она стала первой первой ракеткой мира из Тайваня.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Сообщает счёт и место проведения финала женского одиночного разряда. См. также материалы CNA о [серебре в женском одиночном разряде](https://www.cna.com.tw/news/firstnews/202108010248.aspx) и [золоте в мужском парном разряде](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Тай Цзыин установила рекорд: 12 лет непрерывного нахождения в топ-10 женского одиночного разряда - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [От гениальной девочки до первой ракетки мира на 214 недель: «Блестящая трансформация» Тай Цзыин и рекорд в 32 титула - ETtoday](https://sports.ettoday.net/news/2788571)

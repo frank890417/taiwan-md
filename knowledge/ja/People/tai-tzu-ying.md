@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 ---
@@ -154,7 +154,7 @@ _2022年7月24日、台北オープン女子シングルスで優勝した戴資
 
 [^3]: [遠見：香港バドミントン選手権で戴資穎が連覇、今年7勝目を獲得](https://www.gvm.com.tw/article/41198) — 2017年11月27日掲載。彼女の2017年の優勝タイトルに全英オープンが含まれること、および2016年の香港オープン後に台湾初の世界女王となったことを記載。
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — 女子シングルス決勝のスコアと会場を報道。中央社の[女子シングルス銀メダル](https://www.cna.com.tw/news/firstnews/202108010248.aspx)と[男子ダブルス金メダル](https://www.cna.com.tw/news/firstnews/202107310270.aspx)の記事も参照。
 
 - [戴資穎が女子シングルス世界ランクトップ10を12年間維持する世界記録を樹立 - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [天才少女から214週の世界女王へ、戴資穎の「華麗なる転身」が女子シングルス最多32冠を記録 - ETtoday](https://sports.ettoday.net/news/2788571)

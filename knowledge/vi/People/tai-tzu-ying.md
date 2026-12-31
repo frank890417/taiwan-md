@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
@@ -155,7 +155,7 @@ Quan trọng hơn cả, tinh thần của Đới Tư Dĩnh — không bao giờ 
 
 [^3]: [View Magazine: Đới Tư Dĩnh bảo vệ thành công ngôi vô địch tại giải cầu lông Hong Kong, thu về chức vô địch thứ 7 trong năm](https://www.gvm.com.tw/article/41198) — Đăng ngày 27 tháng 11 năm 2017, ghi chép các chức vô địch cô giành được năm 2017 bao gồm All England, và sau giải Hong Kong Open 2016, cô đã trở thành nữ hoàng cầu lông thế giới đầu tiên của Đài Loan.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Đưa tin về tỷ số và địa điểm trận chung kết đơn nữ. Xem thêm các bài của CNA về [huy chương bạc đơn nữ](https://www.cna.com.tw/news/firstnews/202108010248.aspx) và [huy chương vàng đôi nam](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Đới Tư Dĩnh thiết lập kỷ lục thế giới duy trì vị trí Top 10 đơn nữ trong 12 năm liên tiếp - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [Từ thiếu nữ thiên tài đến Nữ hoàng cầu lông thế giới 214 tuần, Đới Tư Dĩnh "lột xác rực rỡ" giữ kỷ lục 32 chức vô địch đơn nữ - ETtoday](https://sports.ettoday.net/news/2788571)

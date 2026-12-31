@@ -143,4 +143,4 @@ Más importante aún, el espíritu de Tai Tzu-ying —nunca rendirse, mejorar co
 - [Noticia de última hora: ¡Tres sets de infarto! Tai Tzu-ying no puede con Chen Yufei y se lleva la plata olímpica en bádminton - 新頭殼](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying - Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
 
-[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Informa del resultado y la sede de la final individual femenina. Véanse también las crónicas de CNA sobre [la plata en individuales femeninos](https://www.cna.com.tw/news/firstnews/202108010248.aspx) y [el oro en dobles masculinos](https://www.cna.com.tw/news/firstnews/202107310270.aspx).

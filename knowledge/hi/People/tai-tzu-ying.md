@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
@@ -155,7 +155,7 @@ _24 जुलाई, 2022, ताई त्ज़ु-यिंग ने ता�
 
 [^3]: [View Magazine: हांगकांग बैडमिंटन में ताई त्ज़ु-यिंग ने अपना खिताब बरकरार रखा, इस वर्ष का सातवां खिताब जीता](https://www.gvm.com.tw/article/41198) — 27 नवंबर, 2017 को प्रकाशित, जिसमें उल्लेख है कि उनके 2017 के खिताबों में ऑल इंग्लैंड ओपन शामिल था, और वह 2016 हांगकांग ओपन के बाद ताइवान की पहली विश्व नंबर 1 बनीं।
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — महिला एकल फ़ाइनल के स्कोर और आयोजन स्थल की रिपोर्ट। सीएनए की [महिला एकल के रजत पदक](https://www.cna.com.tw/news/firstnews/202108010248.aspx) और [पुरुष युगल के स्वर्ण पदक](https://www.cna.com.tw/news/firstnews/202107310270.aspx) पर रिपोर्टें भी देखें।
 
 - [ताई त्ज़ु-यिंग ने लगातार 12 वर्षों तक महिला एकल में शीर्ष 10 में रहने का विश्व रिकॉर्ड बनाया - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [प्रतिभाशाली किशोरी से 214 सप्ताह की विश्व नंबर 1 तक, ताई त्ज़ु-यिंग के 'शानदार परिवर्तन' ने महिला एकल में सर्वाधिक 32 खिताबों का रिकॉर्ड बनाया - ETtoday](https://sports.ettoday.net/news/2788571)

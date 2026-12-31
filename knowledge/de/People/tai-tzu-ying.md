@@ -143,4 +143,4 @@ Wichtiger noch: Tais Geist – nie aufgeben, immer weiterlernen, bescheiden und 
 - [Eilmeldung > Drei Sätze Kampf! Tai Tzu-ying unterliegt Chen Yufei, holt Olympia-Silber im Badminton – NewTalk](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying – Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
 
-[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Bericht über das Ergebnis und den Austragungsort des Dameneinzelfinales. Die CNA berichtet über [Silber im Dameneinzel](https://www.cna.com.tw/news/firstnews/202108010248.aspx) und [Gold im Herrendoppel](https://www.cna.com.tw/news/firstnews/202107310270.aspx).

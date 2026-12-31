@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 ---
@@ -154,7 +154,7 @@ _في 24 يوليو 2022، فازت تاي تسي-ينغ بلقب فردي ال�
 
 [^3]: [مجلة View Magazine: تاي تسي-ينغ تدافع عن لقبها في بطولة هونج كونج للريشة وتحصد لقبها السابع هذا العام](https://www.gvm.com.tw/article/41198) — نُشر في 27 نوفمبر 2017، يذكر أن ألقابها في عام 2017 شملت بطولة إنجلترا المفتوحة، وأنها أصبحت أول ملكة عالمية من تايوان بعد بطولة هونج كونج المفتوحة عام 2016.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — تقرير عن نتيجة نهائي فردي السيدات ومكان إقامته. وتغطّي وكالة الأنباء المركزية [فضية فردي السيدات](https://www.cna.com.tw/news/firstnews/202108010248.aspx) إلى جانب [ذهبية زوجي الرجال](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [تاي تسي-ينغ تحقق رقماً قياسياً بالبقاء في قائمة أفضل 10 لاعبات لفردي السيدات لمدة 12 عاماً متتالية - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [من فتاة موهوبة إلى ملكة عالمية لـ 214 أسبوعاً: التحول المذهل لتاي تسي-ينغ التي سجلت رقماً قياسياً بـ 32 لقباً في فردي السيدات - ETtoday](https://sports.ettoday.net/news/2788571)

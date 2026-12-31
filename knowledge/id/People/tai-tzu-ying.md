@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
@@ -155,7 +155,7 @@ Yang lebih penting, semangat Tai Tzu-ying—tidak pernah menyerah, terus berkemb
 
 [^3]: [View Report: Tai Tzu-ying mempertahankan gelar di Hong Kong Open, meraih gelar ke-7 tahun ini](https://www.gvm.com.tw/article/41198) — Diterbitkan 27 November 2017, mencatat bahwa gelar yang diraihnya pada tahun 2017 termasuk All England, dan ia menjadi ratu dunia pertama dari Taiwan setelah Hong Kong Open 2016.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Melaporkan skor dan lokasi final tunggal putri. Lihat juga liputan CNA tentang [medali perak tunggal putri](https://www.cna.com.tw/news/firstnews/202108010248.aspx) dan [medali emas ganda putra](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Tai Tzu-ying menciptakan rekor dunia mempertahankan posisi 10 besar tunggal putri selama 12 tahun berturut-turut - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [Dari gadis jenius hingga ratu dunia 214 minggu, "transformasi gemilang" Tai Tzu-ying meninggalkan rekor 32 gelar tunggal putri - ETtoday](https://sports.ettoday.net/news/2788571)

@@ -23,8 +23,8 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: 'e68a0df2de'
-sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceCommitSha: 'cc1de8bb78'
+sourceContentHash: 'sha256:bf1708176fc3bdd5'
 sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
 translatedAt: '2026-12-31T19:03:03+08:00'
 ---
@@ -154,7 +154,7 @@ Mais importante que isso, o espírito de Tai Tzu-ying — nunca desistir, progre
 
 [^3]: [CommonWealth Magazine: Tai Tzu-ying defende título no torneio de Hong Kong, conquistando seu 7º título do ano](https://www.gvm.com.tw/article/41198) — Publicado em 27 de novembro de 2017, registrando que seus títulos de 2017 incluíram o All England, e que ela se tornou a primeira rainha mundial de Taiwan após o Aberto de Hong Kong em 2016.
 
-[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) — Informa o placar e o local da final de simples feminino. Veja também as reportagens da CNA sobre [a prata em simples feminino](https://www.cna.com.tw/news/firstnews/202108010248.aspx) e [o ouro em duplas masculinas](https://www.cna.com.tw/news/firstnews/202107310270.aspx).
 
 - [Tai Tzu-ying estabelece recorde de 12 anos consecutivos no top 10 do simples feminino - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [De prodígio a rainha mundial por 214 semanas: A "transformação gloriosa" de Tai Tzu-ying com recorde de 32 títulos no simples feminino - ETtoday](https://sports.ettoday.net/news/2788571)
