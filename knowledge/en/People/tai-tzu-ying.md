@@ -31,7 +31,7 @@ translatedAt: '2026-12-04T20:59:51.664557+00:00'
 
 On the evening of August 1, 2021, at the Musashino Forest Sport Plaza in Tokyo, 27-year-old Tai Tzu-ying faced China's Chen Yu-fei in the Olympic women's singles final. She lost the first game 18-21, fought back to win the second 21-19, but fell short in the third 18-21, ultimately taking the silver medal.
 
-That silver medal is the highest honor in the history of Taiwanese badminton — but for Tai Tzu-ying, it is only one chapter in a legendary career. From a little girl in Kaohsiung's Qianzhen District to the queen of world badminton, she redefined Taiwan's position in international sports with 214 weeks at world number one.
+That was Taiwan’s first Olympic silver medal in women’s singles badminton.[^1] For Tai Tzu-ying, it is only one chapter in a legendary career. From a little girl in Kaohsiung's Qianzhen District to the queen of world badminton, she redefined Taiwan's position in international sports with 214 weeks at world number one.
 
 ## Badminton Beginnings in Kaohsiung's Qianzhen District
 
@@ -71,11 +71,11 @@ Her dominance was reflected not just in duration but in the quality of her perfo
 
 The 2021 Tokyo Olympics was the most important stage of Tai Tzu-ying's career. As the reigning world number one, she bore enormous expectations while also facing unprecedented pressure. Before Tokyo, she had encountered setbacks at World Championships and previous Olympics, drawing questions about whether she could perform in the biggest moments.
 
-In Tokyo, Tai Tzu-ying answered those doubts with action. She came back from behind to defeat Thailand's Ratchanok Intanon in the quarterfinals, defeated India's Sindhu in the semifinals, and made history by reaching the Olympic final — already the best result Taiwanese badminton had ever achieved at the Games.
+In Tokyo, Tai Tzu-ying answered those doubts with action. She came back from behind to defeat Thailand's Ratchanok Intanon in the quarterfinals, defeated India's Sindhu in the semifinals, and made history by reaching the Olympic final and securing a medal in women’s singles.
 
 In the final against China's Chen Yu-fei, Tai Tzu-ying displayed the resilience of a top-tier player. Though she dropped the first game, she held firm under pressure to level the match in the second game. The third game fell short, but her fighting spirit throughout moved all of Taiwan.
 
-This Olympic silver medal carries enormous historical weight. It is not only the highest honor in Taiwanese badminton history — it broke the so-called "curse of big tournaments" against Tai Tzu-ying, proving she could deliver on the biggest stage.
+Lee Yang and Wang Chi-lin had won gold in men’s doubles the previous day. For Tai Tzu-ying, silver in women’s singles was a milestone that broke her so-called big-tournament curse.[^1]
 
 ## A Unique Technical Style and the "Doctor Tai" Nickname
 
@@ -142,3 +142,5 @@ More important still is Tai Tzu-ying's spirit — never giving up, always improv
 - [From gifted girl to 214-week world number one — Tai Tzu-ying's glorious transformation, 32 titles, all-time women's singles record — ETtoday](https://sports.ettoday.net/news/2788571)
 - [Breaking news — Three-game thriller! Tai Tzu-ying falls to Chen Yu-fei, wins Olympic badminton silver — Newtalk](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying — Wikipedia (zh-Hant)](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
+
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)

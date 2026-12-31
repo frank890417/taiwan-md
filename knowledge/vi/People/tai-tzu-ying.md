@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: '246b788b9c'
-sourceContentHash: 'sha256:09508783c6cb88c7'
-sourceBodyHash: 'sha256:d6c334a05958a296'
-translatedAt: '2026-12-25T09:04:49+08:00'
+sourceCommitSha: 'e68a0df2de'
+sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
+translatedAt: '2026-12-31T19:03:03+08:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
@@ -36,7 +36,7 @@ translatedBy: 'ollama:gemma4:26b'
 
 Tối ngày 1 tháng 8 năm 2021, tại Nhà thi đấu Tổng hợp Musashino Forest của Tokyo, Đới Tư Dĩnh (Tai Tzu-ying), 27 tuổi, đã đối đầu với tay vợt Trung Quốc Trần Vũ Phi (Chen Yufei) trong trận chung kết đơn nữ cầu lông Olympic. Cô để thua ván thứ nhất với tỷ số 18-21, sau đó nỗ lực giành lại ván thứ hai với tỷ số sát sao 21-19, nhưng đáng tiếc để thua ván thứ ba 18-21 và nhận huy chương bạc.
 
-Tấm huy chương bạc này là vinh quang cao quý nhất trong lịch sử cầu lông Đài Loan, nhưng đối với Đới Tư Dĩnh, đây chỉ là một chương trong sự nghiệp huyền thoại của cô. Từ một cô bé ở quận Tiền Trấn, Cao Hùng trở thành nữ hoàng cầu lông thế giới, cô đã dùng kỷ lục 214 tuần đứng đầu thế giới để định nghĩa lại vị thế của Đài Loan trên đấu trường thể thao quốc tế.
+Đây là huy chương bạc Olympic đầu tiên của Đài Loan ở nội dung cầu lông đơn nữ[^4], nhưng đối với Đới Tư Dĩnh, đây chỉ là một chương trong sự nghiệp huyền thoại của cô. Từ một cô bé ở quận Tiền Trấn, Cao Hùng trở thành nữ hoàng cầu lông thế giới, cô đã dùng kỷ lục 214 tuần đứng đầu thế giới để định nghĩa lại vị thế của Đài Loan trên đấu trường thể thao quốc tế.
 
 ## Khởi đầu đam mê tại Tiền Trấn, Cao Hùng
 
@@ -79,11 +79,11 @@ Olympic Tokyo 2021 là sân khấu quan trọng nhất trong sự nghiệp của
 ![Đới Tư Dĩnh ôm búp bê linh vật Olympic Tokyo, chụp ảnh giơ ngón tay cái cùng ba lãnh đạo chính phủ trước bậc thang](/article-images/people/tai-tzu-ying-our-heroes-party-2021.webp)
 _Ngày 1 tháng 9 năm 2021, trong buổi tiệc "Our Heroes! Đài Loan Anh Hùng Khải Hoàn", Đới Tư Dĩnh (thứ hai từ phải sang) chụp ảnh cùng Tổng thống đương nhiệm Thái Anh Văn (Tsai Ing-wen) (thứ hai từ trái sang) và những người khác. Ảnh: [Phủ Tổng thống / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021.%5F09.01%5F%E7%B8%BD%E7%B5%B1%E5%81%95%E5%90%8C%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8COur%5FHeroes%EF%BC%81%E5%8F%B0%E7%81%A3%E8%8B%B1%E9%9B%84%5F%E5%87%B1%E6%97%8B%E6%B4%BE%E5%B0%8D%E3%80%8D%5F(51416192847).jpg, CC BY 2.0_
 
-Tại Tokyo, Đới Tư Dĩnh đã dùng hành động thực tế để đáp trả mọi nghi ngờ. Cô lội ngược dòng đánh bại tay vợt Thái Lan Ratchanok Intanon tại tứ kết, đánh bại tay vợt Ấn Độ PV Sindhu tại bán kết, để đi vào trận chung kết Olympic một cách lịch sử. Đây cũng là thành tích tốt nhất của cầu lông Đài Loan tại Olympic.
+Tại Tokyo, Đới Tư Dĩnh đã dùng hành động thực tế để đáp trả mọi nghi ngờ. Cô lội ngược dòng đánh bại tay vợt Thái Lan Ratchanok Intanon tại tứ kết, đánh bại tay vợt Ấn Độ PV Sindhu tại bán kết, để đi vào trận chung kết Olympic một cách lịch sử. Qua đó, cô chắc chắn có huy chương ở nội dung đơn nữ.
 
 Trong trận chung kết đối đầu với tay vợt Trung Quốc Trần Vũ Phi, Đới Tư Dĩnh đã thể hiện bản lĩnh của một vận động viên hàng đầu. Dù để thua ván đầu tiên, cô vẫn chịu được áp lực để gỡ hòa ở ván thứ hai. Tuy dù thất bại ở ván thứ ba, nhưng tinh thần chiến đấu trong trận đấu này đã làm lay động cả Đài Loan.
 
-Tấm huy chương bạc Olympic này mang ý nghĩa lịch sử trọng đại. Nó không chỉ là vinh quang cao nhất của cầu lông Đài Loan mà còn phá bỏ "lời nguyền giải đấu lớn" của Đới Tư Dĩnh, chứng minh cô có khả năng phát huy tối đa thực lực trên sân khấu cao nhất.
+Một ngày trước đó, Lý Dương và Vương Tề Lân đã giành huy chương vàng đôi nam. Với Đới Tư Dĩnh, tấm huy chương bạc đơn nữ là một cột mốc giúp cô phá bỏ cái gọi là lời nguyền ở các giải đấu lớn.[^4]
 
 ## Phong cách kỹ thuật độc đáo và danh hiệu "Tiến sĩ Đới"
 
@@ -154,6 +154,8 @@ Quan trọng hơn cả, tinh thần của Đới Tư Dĩnh — không bao giờ 
 [^2]: [PTS News: Đới Tư Dĩnh đánh bại Trần Vũ Phi giành chức vô địch All England, trở lại ngôi vị số 1 thế giới](https://news.pts.org.tw/article/470506) — Báo cáo ngày 16 tháng 3 năm 2020, ghi chép đây là chức vô địch All England thứ ba của cá nhân cô, giúp cô trở lại vị trí số 1 sau khi giành chức vô địch.
 
 [^3]: [View Magazine: Đới Tư Dĩnh bảo vệ thành công ngôi vô địch tại giải cầu lông Hong Kong, thu về chức vô địch thứ 7 trong năm](https://www.gvm.com.tw/article/41198) — Đăng ngày 27 tháng 11 năm 2017, ghi chép các chức vô địch cô giành được năm 2017 bao gồm All England, và sau giải Hong Kong Open 2016, cô đã trở thành nữ hoàng cầu lông thế giới đầu tiên của Đài Loan.
+
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
 
 - [Đới Tư Dĩnh thiết lập kỷ lục thế giới duy trì vị trí Top 10 đơn nữ trong 12 năm liên tiếp - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [Từ thiếu nữ thiên tài đến Nữ hoàng cầu lông thế giới 214 tuần, Đới Tư Dĩnh "lột xác rực rỡ" giữ kỷ lục 32 chức vô địch đơn nữ - ETtoday](https://sports.ettoday.net/news/2788571)

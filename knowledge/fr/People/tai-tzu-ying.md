@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-03-21
 lastHumanReview: true
 translatedFrom: 'People/戴資穎.md'
-sourceCommitSha: '246b788b9c'
-sourceContentHash: 'sha256:09508783c6cb88c7'
-sourceBodyHash: 'sha256:d6c334a05958a296'
-translatedAt: '2026-12-25T09:04:36+08:00'
+sourceCommitSha: 'e68a0df2de'
+sourceContentHash: 'sha256:cb76f4828aaa8f05'
+sourceBodyHash: 'sha256:c8b6c224a08fd1ee'
+translatedAt: '2026-12-31T19:03:03+08:00'
 ---
 
 # Tai Tzu-ying
@@ -35,7 +35,7 @@ translatedAt: '2026-12-25T09:04:36+08:00'
 
 Le soir du 1er août 2021, au Musashino Forest Sport Plaza de Tokyo, Tai Tzu-ying, 27 ans, affrontait la joueuse chinoise Chen Yufei lors de la finale olympique de badminton en simple dames. Après avoir perdu le premier set 18-21, elle a remporté le deuxième set dans un combat intense (21-19), avant de s'incliner 18-21 au troisième set, décrochant ainsi la médaille d'argent.
 
-Cette médaille d'argent représente l'honneur le plus élevé de l'histoire du badminton taïwanais, mais pour Tai Tzu-ying, ce n'est qu'un chapitre de sa carrière légendaire. De la petite fille de Qianzhen à Kaohsiung à la reine mondiale du badminton, elle a redéfini la place de Taïwan sur la scène sportive internationale grâce à son record de 214 semaines au sommet du monde.
+C’était la première médaille d’argent olympique de Taïwan en badminton en simple dames[^4], mais pour Tai Tzu-ying, ce n'est qu'un chapitre de sa carrière légendaire. De la petite fille de Qianzhen à Kaohsiung à la reine mondiale du badminton, elle a redéfini la place de Taïwan sur la scène sportive internationale grâce à son record de 214 semaines au sommet du monde.
 
 ## L'éveil au badminton à Qianzhen, Kaohsiung
 
@@ -78,11 +78,11 @@ Les Jeux olympiques de Tokyo en 2021 ont représenté la scène la plus importan
 ![Tai Tzu-ying tenant la mascotte des JO de Tokyo, posant avec trois hauts dignitaires du gouvernement en faisant un signe de la main devant des escaliers](/article-images/people/tai-tzu-ying-our-heroes-party-2021.webp)
 _Le 1er septembre 2021, lors de la fête « Our Heroes ! Taïwan Heroes », Tai Tzu-ying (deuxième en partant de la droite) pose avec la présidente de l'époque Tsai Ing-wen (deuxième en partant de la gauche) et d'autres officiels. Photo : [Présidence / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2021.%5F09.01%5F%E7%B8%BD%E7%B5%B1%E5%81%95%E5%90%8C%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8COur%5FHeroes%EF%BC%81%E5%8F%B0%E7%81%A3%E8%8B%B1%E9%9B%84%5F%E5%87%B1%E6%97%8B%E6%B4%BE%E5%B0%8D%E3%80%8D%5F(51416192847).jpg>), CC BY 2.0_
 
-À Tokyo, Tai Tzu-ying a répondu aux critiques par ses actes. Elle renverse la situation face à la Thaïlandaise Ratchanok Intanon en quart de finale, bat l'Indienne PV Sindhu en demi-finale et atteint historiquement la finale olympique. Ce résultat constitue la meilleure performance de l'histoire du badminton taïwanais aux Jeux olympiques.
+À Tokyo, Tai Tzu-ying a répondu aux critiques par ses actes. Elle renverse la situation face à la Thaïlandaise Ratchanok Intanon en quart de finale, bat l'Indienne PV Sindhu en demi-finale et atteint historiquement la finale olympique. Elle s’assurait ainsi une médaille en simple dames.
 
 En finale contre la Chinoise Chen Yufei, elle a fait preuve d'une résilience exemplaire. Bien qu'elle ait perdu le premier set, elle a réussi à égaliser dans le deuxième sous une pression intense. Malgré sa défaite au troisième set, son esprit combatif a ému tout Taïwan.
 
-Cette médaille d'argent olympique revêt une importance historique majeure. Elle n'est pas seulement l'honneur suprême du badminton taïwanais, elle a aussi brisé la « malédiction des grands tournois » qui pesait sur Tai Tzu-ying, prouvant sa capacité à exceller sur la scène mondiale la plus exigeante.
+Lee Yang et Wang Chi-lin avaient déjà remporté l’or en double messieurs la veille. Pour Tai Tzu-ying, cette médaille d’argent en simple dames a marqué un tournant et mis fin à sa supposée malédiction dans les grands tournois.[^4]
 
 ## Style technique unique et surnom de « Dr Tai »
 
@@ -153,6 +153,8 @@ Plus important encore, l'esprit de Tai Tzu-ying — ne jamais abandonner, progre
 [^2]: [PTS News : Tai Tzu-ying remporte l'All England en battant Chen Yufei et retrouve son trône de reine mondiale](https://news.pts.org.tw/article/470506) — Rapport du 16 mars 2020, précisant qu'il s'agit de son troisième titre d'All England et de son retour au rang de numéro un mondial.
 
 [^3]: [Vista : Tai Tzu-ying conserve son titre à l'Hong Kong Super Series, décrochant son 7e titre de l'année](https://www.gvm.com.tw/article/41198) — Publié le 27 novembre 2017, mentionnant ses titres de 2017 incluant l'All England, et son accession au rang de première reine mondiale de Taïwan après l'Open de Hong Kong en 2016.
+
+[^4]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
 
 - [Tai Tzu-ying établit un record mondial de 12 années consécutives dans le top 10 du simple dames - TBO Taiwan](https://tbotaiwan.com/pride-of-taiwan-tai-tzu-ying-set-a-new-record-of-bwf-world-ranking/)
 - [De la jeune prodige à la reine mondiale pendant 214 semaines, le "renouveau glorieux" de Tai Tzu-ying avec un record de 32 titres en simple dames - ETtoday](https://sports.ettoday.net/news/2788571)

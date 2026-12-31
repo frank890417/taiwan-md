@@ -31,7 +31,7 @@ translatedAt: '2026-08-13T04:30:00+08:00'
 
 Am Abend des 1. August 2021, in der Musashino Forest Sports Plaza in Tokio, traf die 27-jährige Tai Tzu-ying im olympischen Badminton-Finale im Dameneinzel auf die Chinesin Chen Yufei. Sie verlor den ersten Satz mit 18-21, kämpfte sich im zweiten mit 21-19 zurück, unterlag aber im dritten Satz mit 18-21 – am Ende gab es Silber.
 
-Diese Silbermedaille ist die höchste Ehre in der Geschichte des taiwanesischen Badmintons. Für Tai Tzu-ying selbst ist sie nur ein Kapitel ihrer legendären Karriere. Vom kleinen Mädchen aus dem Bezirk Qianzhen in Kaohsiung zur Königin des Weltbadminton: Mit dem Rekord von 214 Wochen auf Platz eins definierte sie die Position Taiwans im internationalen Sport neu.
+Diese Silbermedaille war Taiwans erste olympische Silbermedaille im Dameneinzel im Badminton.[^1] Für Tai Tzu-ying selbst ist sie nur ein Kapitel ihrer legendären Karriere. Vom kleinen Mädchen aus dem Bezirk Qianzhen in Kaohsiung zur Königin des Weltbadminton: Mit dem Rekord von 214 Wochen auf Platz eins definierte sie die Position Taiwans im internationalen Sport neu.
 
 ## Die Badminton-Prägung von Qianzhen, Kaohsiung
 
@@ -71,11 +71,11 @@ Ihre Dominanz zeigt sich nicht nur in der Länge der Zeit, sondern auch in der Q
 
 Die Olympischen Spiele 2021 in Tokio waren die wichtigste Bühne in Tais Karriere. Als Nummer eins der Welt trug sie enorme Erwartungen, hatte aber auch mit beispiellosem Druck zu kämpfen. Zuvor war sie bei Weltmeisterschaften und Olympia auf Rückschläge gestoßen und von außen mit „Pech bei großen Turnieren“ beurteilt worden.
 
-In Tokio antwortete Tai mit Taten. Im Viertelfinale drehte sie das Spiel gegen die Thailänderin Ratchanok Intanon; im Halbfinale besiegte sie die Inderin Pusarla Sindhu und zog historisch ins Olympia-Finale ein. Das war bereits die beste olympische Platzierung des taiwanesischen Badmintons.
+In Tokio antwortete Tai mit Taten. Im Viertelfinale drehte sie das Spiel gegen die Thailänderin Ratchanok Intanon; im Halbfinale besiegte sie die Inderin Pusarla Sindhu und zog historisch ins Olympia-Finale ein. Damit sicherte sie sich eine Medaille im Dameneinzel.
 
 Im Finale gegen die Chinesin Chen Yufei zeigte Tai die Zähigkeit einer Spitzenspielerin. Auch wenn sie den ersten Satz verlor, glich sie im zweiten unter Druck aus. Im dritten Satz fehlte am Ende nur wenig – doch ihr Kampfgeist berührte ganz Taiwan.
 
-Diese olympische Silbermedaille ist von großer historischer Bedeutung. Sie ist nicht nur die höchste Ehre des taiwanesischen Badmintons, sondern durchbrach auch Tais „große-Turnier-Fluch“ und bewies, dass sie auf höchster Bühne ihr Können abrufen kann.
+Lee Yang und Wang Chi-lin hatten bereits am Vortag Gold im Herrendoppel geholt. Für Tai Tzu-ying war das Silber im Dameneinzel ein historischer Erfolg, mit dem sie ihren vermeintlichen „Fluch bei großen Turnieren“ durchbrach.[^1]
 
 ## Der einzigartige Spielstil und der Spitzname „Dr. Tai“
 
@@ -142,3 +142,5 @@ Wichtiger noch: Tais Geist – nie aufgeben, immer weiterlernen, bescheiden und 
 - [Vom Wunderkind zur 214-Wochen-Weltranglistenkönigin – Tai Tzu-yings „glanzvoller Abgang“ mit 32 Titeln, Rekord im Dameneinzel – ETtoday](https://sports.ettoday.net/news/2788571)
 - [Eilmeldung > Drei Sätze Kampf! Tai Tzu-ying unterliegt Chen Yufei, holt Olympia-Silber im Badminton – NewTalk](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying – Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
+
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)

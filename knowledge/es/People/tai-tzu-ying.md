@@ -31,7 +31,7 @@ translatedAt: '2026-12-04T21:00:42.945233+00:00'
 
 La noche del 1 de agosto de 2021, en el Musashino Forest Sport Plaza de Tokio, Tai Tzu-ying, de 27 años, se enfrentó a la china Chen Yufei en la final de individuales femeninos de bádminton olímpico. Perdió el primer set 18-21, remontó en el segundo con un 21-19, pero cayó en el tercero 18-21, quedándose finalmente con la medalla de plata.
 
-Esa plata fue el mayor honor en la historia del bádminton taiwanés, pero para Tai Tzu-ying fue solo un capítulo de una carrera legendaria. Desde la niña del distrito de Qianzhen, Kaohsiung, hasta la reina mundial del bádminton, sus 214 semanas como número uno redefinieron el lugar de Taiwán en el panorama deportivo internacional.
+Fue la primera medalla de plata olímpica de Taiwán en bádminton individual femenino.[^1] Para Tai Tzu-ying fue solo un capítulo de una carrera legendaria. Desde la niña del distrito de Qianzhen, Kaohsiung, hasta la reina mundial del bádminton, sus 214 semanas como número uno redefinieron el lugar de Taiwán en el panorama deportivo internacional.
 
 ## Inicios en el bádminton en Qianzhen, Kaohsiung
 
@@ -71,11 +71,11 @@ Su dominio no se reflejó solo en la duración, sino también en la calidad de s
 
 Los Juegos Olímpicos de Tokio 2021 fueron el escenario más importante de la carrera de Tai Tzu-ying. Como número uno del mundo, cargaba enormes expectativas, pero también una presión sin precedentes. Antes de eso, había sufrido decepciones en campeonatos mundiales y Juegos Olímpicos, y los medios cuestionaban su supuesta "mala suerte en las grandes citas".
 
-En Tokio, Tai Tzu-ying respondió a las dudas con hechos. En cuartos de final, remontó y venció a la tailandesa Ratchanok Intanon; en semifinales, derrotó a la india P. V. Sindhu, alcanzando históricamente la final olímpica. Esto ya constituía el mejor resultado del bádminton taiwanés en unos Juegos Olímpicos.
+En Tokio, Tai Tzu-ying respondió a las dudas con hechos. En cuartos de final, remontó y venció a la tailandesa Ratchanok Intanon; en semifinales, derrotó a la india P. V. Sindhu, alcanzando históricamente la final olímpica. Con ello se aseguró una medalla en individuales femeninos.
 
 En la final ante la china Chen Yufei, Tai Tzu-ying mostró la resiliencia de una jugadora de élite. Aunque perdió el primer set, aguantó la presión en el segundo para igualar el marcador. Aunque el tercero se le escapó, el espíritu de lucha en ese partido conmovió a todo Taiwán.
 
-Esta medalla de plata olímpica tiene un profundo significado histórico. No solo es el mayor honor en la historia del bádminton taiwanés, sino que también rompió la "maldición de las grandes citas" de Tai Tzu-ying, demostrando que era capaz de rendir al máximo en el escenario más importante.
+Lee Yang y Wang Chi-lin habían ganado el oro en dobles masculinos el día anterior. Para Tai Tzu-ying, la plata en individuales femeninos fue un hito con el que rompió su supuesta maldición en los grandes torneos.[^1]
 
 ## Un estilo técnico único y el apodo de "Doctora Tai"
 
@@ -142,3 +142,5 @@ Más importante aún, el espíritu de Tai Tzu-ying —nunca rendirse, mejorar co
 - [De joven prodigio a 214 semanas como número uno mundial: la "transformación brillante" de Tai Tzu-ying deja 32 títulos, récord en individuales femeninos - ETtoday](https://sports.ettoday.net/news/2788571)
 - [Noticia de última hora: ¡Tres sets de infarto! Tai Tzu-ying no puede con Chen Yufei y se lleva la plata olímpica en bádminton - 新頭殼](https://newtalk.tw/news/view/2021-08-01/613903)
 - [Tai Tzu-ying - Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%88%B4%E8%B3%87%E7%A9%8E)
+
+[^1]: [Taipei Times](https://www.taipeitimes.com/News/front/archives/2021/08/02/2003761870) · [CNA — 2021-08-01](https://www.cna.com.tw/news/firstnews/202108010248.aspx) · [CNA — 2021-07-31](https://www.cna.com.tw/news/firstnews/202107310270.aspx)
