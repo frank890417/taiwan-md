@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T20:48:39+08:00",
-    "zhCommitHead": "11c9cf2527",
+    "lastUpdated": "2026-12-31T21:00:47+08:00",
+    "zhCommitHead": "81a0e6b5e6",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -69,10 +69,10 @@
       },
       "id": {
         "total_zh": 1565,
-        "fresh": 1034,
+        "fresh": 1035,
         "stale": 287,
         "metadata_stale": 39,
-        "missing": 205,
+        "missing": 204,
         "orphan": 0
       },
       "pt": {
@@ -82064,19 +82064,21 @@
         "pt": {
           "path": "pt/Society/whole-of-society-defense-resilience.md",
           "translatedFrom": "Society/全社會防衛韌性.md",
-          "sourceCommitSha": "3cde84550",
-          "sourceContentHash": "sha256:e3c3e7869d3e91e4",
-          "sourceBodyHash": "sha256:71d5e3eb23a0c63b",
-          "translatedAt": "2026-10-21T00:46:52+08:00",
+          "sourceCommitSha": "9d03733423",
+          "sourceContentHash": "sha256:a87d5f3993d24cb1",
+          "sourceBodyHash": "sha256:33fdebb85347a3a8",
+          "translatedAt": "2026-12-31T13:41:55+08:00",
           "translationLastCommit": "6205788e",
           "translationLastModified": "2026-10-21T01:11:37+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 12485,
+          "footnoteDefs": 25,
+          "bytes": 44679,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "stale",
-          "reason": "footnote-loss (25→2)"
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Society/whole-of-society-defense-resilience.md",
@@ -105164,7 +105166,21 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/food-distribution-and-transport-resilience.md",
+          "translatedFrom": "Society/糧食配送與交通韌性.md",
+          "sourceCommitSha": "1c29c696d1",
+          "sourceContentHash": "sha256:ecbdd24cab577869",
+          "sourceBodyHash": "sha256:e72714451e0f9e04",
+          "translatedAt": "2026-12-31T13:41:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 22,
+          "bytes": 40885,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -105269,8 +105285,8 @@
           "sourceContentHash": "sha256:20255db65b811d98",
           "sourceBodyHash": "sha256:37f6779bb11d324f",
           "translatedAt": "2026-12-31T13:41:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "81a0e6b5",
+          "translationLastModified": "2026-12-31T20:48:39+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 44618,
@@ -107220,8 +107236,8 @@
           "sourceContentHash": "sha256:baecdce072b89821",
           "sourceBodyHash": "sha256:1f22cee4b1d6950c",
           "translatedAt": "2026-12-31T13:41:45+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "81a0e6b5",
+          "translationLastModified": "2026-12-31T20:48:39+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 53440,
