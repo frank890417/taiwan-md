@@ -5,6 +5,22 @@
       "date": "2026-12-30",
       "reportedDate": "2026-12-29",
       "article": {
+        "title": "芭樂（用語詞條）",
+        "href": "/terminology/guava"
+      },
+      "wrong": "寫華語「芭樂」的台語是 pa-lá，並說它源自原住民語或南島語的音譯。這個說法找不到出處；詞條引用的辭典也寫成舊名。",
+      "fixed": "照教育部臺灣台語常用詞辭典改寫：台語叫「菝仔」pua̍t-á（又唸作 pa̍t-á）或「林菝仔」，華語「芭樂」是照台語音寫的俗字；西班牙語 guayaba 的來源只標成「有一說」；拿掉沒有出處的原住民語音譯說法，並從原住民語借詞清單撤下。辭典改成現行名稱並附詞目網址，另外六個寫舊名的詞條一起改。十二種語言同步。",
+      "reporter": {
+        "name": "讀者",
+        "via": "站上回報，轉為 GitHub issue #2963、#2964、#2965",
+        "url": "https://github.com/frank890417/taiwan-md/issues/2963"
+      },
+      "commits": ["4bb5c2bc57", "20fddb71b3"]
+    },
+    {
+      "date": "2026-12-30",
+      "reportedDate": "2026-12-29",
+      "article": {
         "title": "冬至",
         "href": "/culture/冬至"
       },
@@ -15,10 +31,7 @@
         "via": "GitHub issue #2920",
         "url": "https://github.com/frank890417/taiwan-md/issues/2920"
       },
-      "commits": [
-        "3230a36c5e",
-        "13304690f9"
-      ]
+      "commits": ["3230a36c5e", "13304690f9"]
     },
     {
       "date": "2026-12-30",
@@ -34,9 +47,7 @@
         "via": "g0v Slack 公開頻道",
         "url": "https://g0v-slack-archive.g0v.ronny.tw/index/channel/C09SYTY5U7R/2026-04"
       },
-      "commits": [
-        "1b8aee2ab6"
-      ]
+      "commits": ["1b8aee2ab6"]
     },
     {
       "date": "2026-12-29",
@@ -52,9 +63,7 @@
         "via": "GitHub issue #2918",
         "url": "https://github.com/frank890417/taiwan-md/issues/2918"
       },
-      "commits": [
-        "657e57cfb4"
-      ]
+      "commits": ["657e57cfb4"]
     },
     {
       "date": "2026-12-29",
@@ -70,9 +79,7 @@
         "via": "GitHub issue #2917",
         "url": "https://github.com/frank890417/taiwan-md/issues/2917"
       },
-      "commits": [
-        "8f74315e9f"
-      ]
+      "commits": ["8f74315e9f"]
     },
     {
       "date": "2026-12-29",
@@ -88,9 +95,7 @@
         "via": "GitHub issue #2916",
         "url": "https://github.com/frank890417/taiwan-md/issues/2916"
       },
-      "commits": [
-        "8f74315e9f"
-      ]
+      "commits": ["8f74315e9f"]
     },
     {
       "date": "2026-12-22",
@@ -106,9 +111,7 @@
         "via": "GitHub issue #2595",
         "url": "https://github.com/frank890417/taiwan-md/issues/2595"
       },
-      "commits": [
-        "016ffd73c2"
-      ]
+      "commits": ["016ffd73c2"]
     },
     {
       "date": "2026-12-14",
@@ -124,9 +127,7 @@
         "via": "站上回報，轉為 GitHub issue #2374",
         "url": "https://github.com/frank890417/taiwan-md/issues/2374"
       },
-      "commits": [
-        "9d0bd348b8"
-      ]
+      "commits": ["9d0bd348b8"]
     },
     {
       "date": "2026-09-20",
@@ -142,9 +143,7 @@
         "via": "GitHub issue #1752",
         "url": "https://github.com/frank890417/taiwan-md/issues/1752"
       },
-      "commits": [
-        "a17bb572e5"
-      ]
+      "commits": ["a17bb572e5"]
     },
     {
       "date": "2026-06-24",
@@ -160,9 +159,7 @@
         "via": "Threads 公開留言",
         "url": ""
       },
-      "commits": [
-        "2320c29b48"
-      ]
+      "commits": ["2320c29b48"]
     },
     {
       "date": "2026-06-12",
@@ -178,9 +175,7 @@
         "via": "站上回報，GitHub issue #1139",
         "url": "https://github.com/frank890417/taiwan-md/issues/1139"
       },
-      "commits": [
-        "36a6231ff8"
-      ]
+      "commits": ["36a6231ff8"]
     },
     {
       "date": "2026-06-01",
@@ -196,9 +191,7 @@
         "via": "Threads 公開留言",
         "url": ""
       },
-      "commits": [
-        "b0c92a2d2c"
-      ]
+      "commits": ["b0c92a2d2c"]
     },
     {
       "date": "2026-05-27",
@@ -214,9 +207,7 @@
         "via": "Threads 公開留言",
         "url": ""
       },
-      "commits": [
-        "1a14b67459"
-      ]
+      "commits": ["1a14b67459"]
     },
     {
       "date": "2026-04-14",
@@ -232,9 +223,7 @@
         "via": "Threads 公開留言",
         "url": ""
       },
-      "commits": [
-        "25c2b0c164"
-      ]
+      "commits": ["25c2b0c164"]
     }
   ]
 }

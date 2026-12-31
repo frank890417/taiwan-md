@@ -7,7 +7,7 @@ tags: ['Technology', 'Open Source Community', 'g0v', 'Civic Tech']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-03-23
+lastVerified: 2026-12-30
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
@@ -84,7 +84,7 @@ g0v's operating model is simple: **no bosses, no employees, no budget, no office
 
 ### Hackathon Culture
 
-Every two months, a *dàsōng* (大松, a major hackathon) brings participants together to pitch ideas, form teams, and build projects on the spot[^11]. The process:
+Every two months, a _dàsōng_ (大松, a major hackathon) brings participants together to pitch ideas, form teams, and build projects on the spot[^11]. The process:
 
 1. **Three-minute pitch**: Anyone can take the stage to propose an idea
 2. **Free team formation**: Interested people can join projects
@@ -107,7 +107,7 @@ Every two months, a *dàsōng* (大松, a major hackathon) brings participants t
 3. **Implementation first**: "Talk is cheap, show me the code"
 
 > **💡 Did You Know?**
-> In the g0v community, *sōng* (松) is short for hackathon (黑客松). A dàsōng is a large, day-long hackathon organized every two months by g0v Jothon (揪松團). Afterward, participants openly invite others to join smaller hackathons called *xiǎosōng* (小松) to keep working on their projects[^11]. First-time participants who are unsure where to start can find a newcomer’s guide on the official g0v website[^1].
+> In the g0v community, _sōng_ (松) is short for hackathon (黑客松). A dàsōng is a large, day-long hackathon organized every two months by g0v Jothon (揪松團). Afterward, participants openly invite others to join smaller hackathons called _xiǎosōng_ (小松) to keep working on their projects[^11]. First-time participants who are unsure where to start can find a newcomer’s guide on the official g0v website[^1].
 
 ## Key Projects and Social Impact
 
