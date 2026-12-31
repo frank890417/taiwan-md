@@ -216,8 +216,36 @@ def _parse_severity(value: Any, fallback: Severity) -> Severity:
         return fallback
 
 
+_RE_HTML_COMMENT = re.compile(r"<!--.*?-->", re.S)
+
+
+def _mask_html_comments(body: str) -> tuple[str, list["re.Match"]]:
+    """HTML 註釋不會渲染，裡面的 `![…](…)` 不是圖片，不該被量。
+    把註釋換成等長空白（保留換行），行號照舊；回傳遮好的 body 與註釋清單。
+    誕生：2026-12-31 四支投稿把待放圖改成註釋，註釋裡的圖片語法照樣被報「圖片檔不存在」hard。"""
+    comments = list(_RE_HTML_COMMENT.finditer(body))
+    if not comments:
+        return body, comments
+    masked = _RE_HTML_COMMENT.sub(
+        lambda m: "".join(c if c == "\n" else " " for c in m.group(0)), body
+    )
+    return masked, comments
+
+
 def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
-    body = target.body
+    body, html_comments = _mask_html_comments(target.body)
+    for cm in html_comments:
+        if _RE_INLINE_IMAGE.search(cm.group(0)):
+            yield Violation(
+                check=CHECK_NAME,
+                severity=Severity.WARN,
+                message=(
+                    "HTML 註釋裡有待放的圖片語法（不會顯示，也不計入圖片數）。"
+                    "圖到位就改回圖片；不放就整段刪掉"
+                ),
+                line=target.body.count("\n", 0, cm.start()) + 1,
+                editorial_ref=EDITORIAL_REF,
+            )
     repo_root = Path.cwd()
     public_root = repo_root / "public"
     options = config or {}
