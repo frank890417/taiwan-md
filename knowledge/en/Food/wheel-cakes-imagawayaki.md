@@ -49,7 +49,7 @@ At the end of the 19th century, with the rule of the Japanese, this snack, which
 
 The key turning point that transformed the wheel cake from a "high-end Japanese wagashi" into a "national snack" occurred in Wudan, Pingtung, in the 1960s.
 
-According to records from the Council of Agriculture, Executive Yuan, and the Wudan Township Agricultural Association, the planting of red beans in Pingtung County began in the 50th year of the Republic of China (1960s), introducing "Laizai Zhong" red beans from Alishan, Chiayi[^3]. After the successful formal field trial planting by the people of Wudan Township, within less than three years, red beans became an economic crop for the second rice crop in the Wudan area.
+According to the Wandan Township Farmers’ Association, red bean cultivation in Pingtung County began in the 1960s with a local variety called “Zailai Zhong” from Alishan in Chiayi[^3]. Less than three years after successful field trials in Wandan, red beans became a cash crop grown after the second rice harvest.
 
 In 1970 (the 59th year of the Republic of China), a small stall appeared next to Wudan Elementary School, where the founder, Huang Yuanlai, began making snacks using the freshest local red beans[^4].
 
@@ -86,7 +86,7 @@ From the expensive Japanese "Imagawa-yaki," to the "Red Bean Cake" in the Pingtu
 
 [^2]: [TLife Taiwan High Speed Rail: Eat Red Bean Cake, First Get to Know Wheel Cake!](https://tlife.thsrc.com.tw/tw/article/1438) — Introduces the background of wheel cake's introduction to Taiwan during the Japanese colonial period and its social status as a high-end snack in the early days.
 
-[^3]: [Wudan Township Agricultural Association: Introduction and History of Red Bean Industry](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Official records of the planting origins of Wudan red beans, from successful trial planting in the 1960s to becoming a local specialty.
+[^3]: [Wandan Township Farmers’ Association: Introduction to the Red Bean Industry](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Traces the origins of red bean cultivation in Wandan and its development into a local specialty.
 
 [^4]: [Shang Shan Wan Jia: Wudan Red Bean Cake Ancestor! 49-Year-Old Shop](https://today.line.me/tw/v3/article/NpnjKG) — Interviews with the founding shop Huang Family of Wudan Red Bean Cake, recording its business story and flavor characteristics from the 59th year of the Republic of China to the present.
 
@@ -96,6 +96,6 @@ From the expensive Japanese "Imagawa-yaki," to the "Red Bean Cake" in the Pingtu
 
 [^7]: [Threads: Is Red Bean Cake Taiwanese or Japanese?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Cultural discussions on social media platforms, collecting the identity and memories of many local netizens regarding the name "Red Bean Cake."
 
-[^8]: [Academic Paper: Shaping Red Bean Cake Culture - Power Crossing and Identity Transfer](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — A master's thesis from the Department of Taiwanese Literature, National Taiwan Normal University, systematically studying the identity transfer and globalization phenomena of red bean cake in Taiwan.
+[^8]: [The Culture Making of Red Bean Cake: Transfers of Cross-border Powers and Identities](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Ling-huei Lee’s master’s thesis at National Kaohsiung University of Hospitality and Tourism (2011) examines how Japanese imagawayaki developed into Taiwanese red bean cakes.
 
 [^9]: [Ministry of Agriculture: Economic Analysis of Red Bean Industry Production and Sales](https://www.moa.gov.tw/ws.php?id=4431) — Provides official statistical data on Taiwan's red bean industry, analyzing changes in production volume and market competitiveness.

@@ -49,7 +49,7 @@ Pada akhir abad ke-19, selama dominasi Jepang, camilan yang berasal dari sekitar
 
 Perubahan kue karoen dari "kue khas tinggi" menjadi "makanan jalanan" terjadi pada 1960-an di Wan'an, Pingtung.
 
-Menurut rekaman Dinas Pertanian dan Pengolahan Hasil Tani Kecamatan Wan'an, penanaman merah ketan di Pingtung dimulai pada era ke-50 Masehi (1960-an). Varietas yang diimpor berasal dari Gunung Alishan di Chiayi, disebut "Varietas Kembali Lagi"[^3]. Setelah warga Wan'an berhasil menanamnya secara percobaan di ladang, dalam tiga tahun merah ketan menjadi tanaman pendukung ekonomi pasca panen padi kedua di wilayah tersebut.
+Menurut catatan Asosiasi Petani Wandan, budidaya kacang azuki di Kabupaten Pingtung dimulai pada 1960-an dengan varietas lokal “Zailai Zhong” dari Alishan, Chiayi[^3]. Kurang dari tiga tahun setelah uji tanam berhasil di Wandan, azuki menjadi tanaman komersial yang ditanam setelah panen padi kedua.
 
 Pada tahun 1970 (Masehi ke-59), sebuah gerai kecil dibuka di dekat Sekolah Dasar Wan'an oleh seorang pengusaha bernama Huang Guan-lai yang mulai membuat camilan menggunakan merah ketan terbaik dari lokal[^4].
 
@@ -86,7 +86,7 @@ Dari "Imagawayaki" yang mahal pada masa kolonial Jepang, ke "kue merah ketan" di
 
 [^2]: [TLife Stasiun Kereta Api Tiongkok: Kue Merah Ketan, Apa Itu Kue Karoen?!](https://tlife.thsrc.com.tw/tw/article/1438) — Menjelaskan asal-usul kue karoen dari masa kolonial Jepang, serta statusnya sebagai camilan khas di masa awal.
 
-[^3]: [Serikat Pengolahan Hasil Tani Wan'an: Profil Industri Merah Ketan dan Sejarahnya](https://www.pwfa.org.tw/m/404-1023-1190.php?Lang=zh-tw) — Rekam medis resmi tentang awal penanaman merah ketan, dari percobaan pada 1960-an hingga menjadi produk khas lokal.
+[^3]: [Asosiasi Petani Wandan: Pengantar industri kacang azuki](https://www.pwfa.org.tw/pages/introduction-to-red-bean-industry) — Menjelaskan awal budidaya azuki di Wandan hingga menjadi produk khas setempat.
 
 [^4]: [Pemain Baru: Asal Usul Warung Kue Merah Ketan Wan'an! 49 Tahun Beroperasional](https://today.line.me/tw/v3/article/NpnjKG) — Wawancara dengan keluarga Huang tentang warung pertama yang membuat kue merah ketan di Wan'an, termasuk cerita bisnis dan rasa khasnya sejak Masehi ke-59.
 
@@ -96,6 +96,6 @@ Dari "Imagawayaki" yang mahal pada masa kolonial Jepang, ke "kue merah ketan" di
 
 [^7]: [Threads: Merah Ketan adalah milik Taiwan atau Jepang?](https://www.threads.com/@jojoh.food/post/DRj4eeWjPrd/) — Diskusi budaya di platform sosial, mencakup respons berbagai warga lokal tentang nama "merah ketan" dan kenangan masa lalu.
 
-[^8]: [Tesis Magister: Budaya Kue Merah Ketan dalam Bentuk—Kekuasaan Lintas Wilayah dan Perpindahan Identitas](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tesis Magister Fakultas Ilmu Sosial Humaniora, Taiwan, yang meneliti secara sistematis perpindahan identitas kue merah ketan di Taiwan serta fenomena globalisasi.
+[^8]: [Pembentukan budaya kue kacang merah: Peralihan kuasa dan identitas lintas batas](https://ndltd.ncl.edu.tw/handle/62383881563079120266) — Tesis magister Ling-huei Lee di Universitas Nasional Perhotelan dan Pariwisata Kaohsiung (2011), tentang adaptasi imagawayaki Jepang menjadi kue kacang merah Taiwan.
 
 [^9]: [Kementerian Pertanian: Analisis Ekonomi dan Penjualan Industri Merah Ketan Taiwan](https://www.moa.gov.tw/ws.php?id=4431) — Menyediakan data statistik resmi industri merah ketan Taiwan, termasuk volum produksi dan daya saing pasar.
