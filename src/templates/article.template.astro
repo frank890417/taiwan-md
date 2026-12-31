@@ -1867,14 +1867,26 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
       padding-inline-start: 0.1rem;
       margin-inline-start: -0.1rem;
     }
+    /* 返回鍵的觸控區放在看不見的 ::after 上，不撐高行盒：
+       以前每個鍵是 44px 高的 inline-block，一條被引用十幾次的腳註會
+       拉出好幾行 44px 的空白（2026-12-31 修）。字本身照文字行高排，
+       鍵與鍵之間至少 32px 寬，觸控區上下延伸到 44px。 */
     .prose :global(.footnote-backref) {
-      padding: 0.5rem 0.4rem;
-      margin: -0.5rem -0.4rem;
+      position: relative;
       display: inline-block;
-      min-width: 44px;
-      min-height: 44px;
-      line-height: 44px;
+      min-width: 32px;
       text-align: center;
+    }
+    .prose :global(a.footnote-backref:has(sup)) {
+      margin-inline-start: 0;
+    }
+    .prose :global(.footnote-backref)::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      top: 50%;
+      height: 44px;
+      transform: translateY(-50%);
     }
     .prose :global(.footnotes) {
       margin-inline: -0.25rem;

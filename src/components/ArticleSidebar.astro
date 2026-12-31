@@ -209,7 +209,9 @@ import { articleEmbedTrigger } from '../utils/embed/triggers';
       )
     }
     {
-      /* 專業引用分＋文章狀態：等級色只上在比例條，分數與文字都是墨色（規範：/brand/#sources） */
+      /* 專業引用分＋文章狀態：等級色只上在比例條，分數與文字都是墨色（規範：/brand/#sources）。
+         分數包一層 dir="ltr"，阿拉伯文頁才不會排成「100/ 47」；不放在 ms-auto 那層，免得靠邊方向跟著翻。
+         值不換行，英文「Not scored」才不會斷成兩行。 */
     }
     {
       citation && (
@@ -221,24 +223,28 @@ import { articleEmbedTrigger } from '../utils/embed/triggers';
               citation.href ? (
                 <a
                   href={citation.href}
-                  class="ms-auto font-semibold tabular-nums text-[var(--cg-ink)] no-underline hover:underline"
+                  class="ms-auto whitespace-nowrap font-semibold tabular-nums text-[var(--cg-ink)] no-underline hover:underline"
                   title={citation.data.aria}
                 >
-                  {citation.data.score}
-                  <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  <span dir="ltr">
+                    {citation.data.score}
+                    <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  </span>
                 </a>
               ) : (
                 <span
-                  class="ms-auto font-semibold tabular-nums text-[var(--cg-ink)]"
+                  class="ms-auto whitespace-nowrap font-semibold tabular-nums text-[var(--cg-ink)]"
                   title={citation.data.aria}
                 >
-                  {citation.data.score}
-                  <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  <span dir="ltr">
+                    {citation.data.score}
+                    <span class="font-normal text-[var(--cg-ink-3)]">/100</span>
+                  </span>
                 </span>
               )
             ) : (
               <span
-                class="ms-auto text-[var(--cg-ink-3)]"
+                class="ms-auto whitespace-nowrap text-[var(--cg-ink-3)]"
                 title={citation.noneHint}
                 data-citation-none
               >
@@ -457,6 +463,31 @@ import { articleEmbedTrigger } from '../utils/embed/triggers';
         if (textEl) textEl.textContent = defaultLabel;
         btn.style.color = '';
       }, 2200);
+    });
+  })();
+
+  // 引用分連到參考資料上方的統計框。頁面設了平滑捲動，而內文配圖是 lazy 且沒寫
+  // 寬高，捲動途中經過的圖一張張載入把頁面撐長，平滑捲動停下時會差兩千多像素。
+  // 改成瞬間跳過去（中間的圖不會被觸發載入），下一幀再對齊一次。
+  (function () {
+    const link = document.querySelector<HTMLAnchorElement>(
+      '[data-sidebar-citation] a[href^="#"]',
+    );
+    if (!link) return;
+    link.addEventListener('click', (e) => {
+      const hash = link.getAttribute('href') || '';
+      const target = document.getElementById(hash.slice(1));
+      if (!target) return;
+      e.preventDefault();
+      const root = document.documentElement;
+      const prev = root.style.scrollBehavior;
+      root.style.scrollBehavior = 'auto';
+      if (location.hash === hash) target.scrollIntoView({ block: 'start' });
+      else location.hash = hash;
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ block: 'start' });
+        root.style.scrollBehavior = prev;
+      });
     });
   })();
 </script>

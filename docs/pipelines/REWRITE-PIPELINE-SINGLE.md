@@ -1537,6 +1537,25 @@ grep -E "^title:|^description:" knowledge/{Category}/{slug}.md
 
 兩次 check 是雙重保險，不是重複。Title 三明治是 SC 入口品質 + reader entry framing 的 spine，不能漏。
 
+### Step 3.6: 跑引用分，補判未列網域（量測，不擋 commit）
+
+腳註定稿後跑一次：
+
+```bash
+python3 scripts/tools/citation-score.py knowledge/{Category}/{slug}.md
+```
+
+表上每條腳註有等級（高／中／低／未列），最後印專業引用分。這一步是量測：分數高低不擋 commit，也不為了拉高分數換來源或改等級，等級只照 [SOURCES.md §四 4.1](../../SOURCES.md) 三個問題判。
+
+印出「未列網域」的，每個網域二選一：
+
+1. **補判進名單**：照 4.1 三個問題歸類，在 `data/sources/registry.json` 加一筆（理由寫一句話、更新日期寫當天），跑 `python3 scripts/tools/source-registry.py --write-table` 重產 SOURCES.md 兩張表，再用 `python3 scripts/tools/citation-score.py --url 網址 --title 腳註標題` 確認比中那一列。
+2. **先不列，在研究稿記原因**：判不了，或分級牽涉立場（MANIFESTO §自主權邊界，等哲宇決定），就不列，在研究稿 §7 參考文獻那筆旁寫一句為什麼。
+
+平台網址（YouTube 等）一定要帶 `--title`，工具靠標題開頭的機構名稱判斷發布者。想看全站還有哪些網域沒分級，跑 `citation-score.py --unlisted`。
+
+上線時 CI（`engineering-checks.yml` 的 citation job）會對這次改到的文章再算一次，未列網域在 PR 與推送紀錄上標 warning、不擋上線。這裡先處理掉，上線時就不會亮。
+
 ---
 
 ## Stage 4: 形（Format + Media，預算 5-10%）
@@ -2140,6 +2159,7 @@ REWRITE 是 routine 飛輪 10 條核心 routine 之一（`twmd-rewrite-daily`）
 bash scripts/core/sync.sh
 python3 scripts/tools/article-health.py knowledge/{Cat}/{文章}.md --profile=rewrite-stage-4
 python3 scripts/tools/article-health.py knowledge/{Cat}/{文章}.md --check=image-health
+python3 scripts/tools/citation-score.py knowledge/{Cat}/{文章}.md   # Step 3.6 查分，未列網域補判或記原因
 
 # 全部通過才 commit
 git add knowledge/{Cat}/{文章}.md src/content/
@@ -2187,6 +2207,8 @@ _最近 milestone（完整 changelog → `git log docs/pipelines/REWRITE-PIPELIN
 🧬
 
 _v6.8 | 2026-09-19 news-radar — 從 v6.7 快照（`b19194bea2`，〈國宅與居住正義〉ship 當天）續行成現行 canonical。哲宇 2026-09-19：「把 twmd-rewrite 技能先回頭對齊單檔型 rewrite-pipeline，多檔型留校察看，先不使用」。加入五條 9/18-19 三篇實驗的修正：論點是一句對台灣的主張（Step 0.6.5）／研究 ~100 次天花板＋找人 lane（Step 1.1）／開場一個人一個時刻＋數字紀律（Step 2.3）／tw-\* ≤ 4（Step 2.8）／opening-readability（Step 4.1）；無冷讀站。_
+
+_v6.8.6 | 2026-12-31 — 新增 Step 3.6：腳註定稿後跑 `citation-score.py` 查分，未列網域照 SOURCES.md §四 4.1 補判進 `data/sources/registry.json`，或在研究稿記下原因；屬於量測，不擋 commit。單一網址用 `--url`（平台網址加 `--title`），全站未列網域用 `--unlisted`。上線時 `engineering-checks.yml` 的 citation job 對改到的文章重算，未列網域只標 warning。哲宇要寫稿的人用系統查分、上線時系統也自己檢查。_
 
 _v6.8.5 | 2026-12-30 — 指定來源與一般搜尋改成同時查（哲宇 2026-12-30 決定改成並行，不排先後）：Step 0.6.4、Step 1.1 拿掉 v6.8.4 的先後順序，改成同一輪並行；研究稿「｜指定／｜補充」標記與指定來源占比照舊。Step 1.1 派研究 agent 的槽位名更正為 `{PRIORITY_SOURCES}`（v6.8.4 誤寫 `{QUESTION_LIST}`）。SOURCES.md 同日升 v2.1，加信任等級與 `citation-score.py` 專業引用分（設計待哲宇選 A／B：reports/design-professional-citation-score-2026-12-30.md）。_
 
