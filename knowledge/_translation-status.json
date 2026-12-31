@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T23:40:47+08:00",
-    "zhCommitHead": "a87e49f1e0",
+    "lastUpdated": "2026-12-31T23:52:14+08:00",
+    "zhCommitHead": "f58f211321",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -37,8 +37,8 @@
       },
       "ko": {
         "total_zh": 1565,
-        "fresh": 1029,
-        "stale": 296,
+        "fresh": 1030,
+        "stale": 295,
         "metadata_stale": 35,
         "missing": 205,
         "orphan": 0
@@ -82023,8 +82023,8 @@
           "sourceContentHash": "sha256:a87d5f3993d24cb1",
           "sourceBodyHash": "sha256:33fdebb85347a3a8",
           "translatedAt": "2026-12-31T13:41:45+08:00",
-          "translationLastCommit": "59fba2e5",
-          "translationLastModified": "2026-10-21T01:11:25+08:00",
+          "translationLastCommit": "f58f2113",
+          "translationLastModified": "2026-12-31T23:40:48+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 45609,
@@ -153156,21 +153156,19 @@
         "ko": {
           "path": "ko/People/lin-chia-chen-singer.md",
           "translatedFrom": "People/林佳辰.md",
-          "sourceCommitSha": "19ed30a279",
-          "sourceContentHash": "sha256:11fc2d2ddbeac051",
-          "sourceBodyHash": "sha256:ecc6d9a502536bda",
-          "translatedAt": "2026-12-02T14:45:06.140495+00:00",
+          "sourceCommitSha": "f25d717b25",
+          "sourceContentHash": "sha256:4a574a082cebf5f4",
+          "sourceBodyHash": "sha256:4ffdf0aadf293922",
+          "translatedAt": "2026-12-31T13:41:38+08:00",
           "translationLastCommit": "1e037d1a",
           "translationLastModified": "2026-12-31T08:57:11+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 27685,
+          "bytes": 28153,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+7 -5"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/People/lin-chia-chen-singer.md",
