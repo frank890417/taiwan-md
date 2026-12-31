@@ -1,6 +1,6 @@
 ---
 title: 'Bowling: Dari Klub Militer AS ke Enam Emas Asian Games Bangkok, Bangkit dan Runtuhnya Bowling "Flying Saucer" Taiwan'
-description: 'Pada 1990-an, bowling adalah olahraga nasional paling gila di Taiwan. Berbekal teknik "Flying Saucer" (UFO Ball) ciptaan sendiri, Taiwan menyapu bersih enam emas di Asian Games Bangkok 1998, jumlah bowling center di seluruh Taiwan pernah melebihi 600, dengan pendapatan harian mencapai 300.000 yuan.'
+description: 'Pada 1990-an, bowling adalah olahraga nasional paling gila di Taiwan. Berbekal teknik "Flying Saucer" (UFO Ball) ciptaan sendiri, Taiwan meraih enam medali emas di Asian Games Bangkok 1998, jumlah bowling center di seluruh Taiwan pernah melebihi 600, dengan pendapatan harian mencapai 300.000 yuan.'
 date: 2026-06-27
 category: 'Lifestyle'
 tags:
@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T14:12:35+08:00'
 
 1946, pasca Perang Dunia II, pasukan AS yang bertugas di Taiwan membawa bowling ke wilayah militer Zuoying dan "China Friendship Club" di Taipei. [^13] Saat itu, ini adalah olahraga eksklusif bagi pejabat tinggi dan nama-nama besar. 1963, bowling center swasta pertama Taiwan "Rongxing Bowling Center" dibuka di Jalan Nanjing Barat, Taipei (lokasi kini adalah Eslite Life Nanjing West), menandai bowling masuk ke kalangan masyarakat. [^13]
 
-Di era itu, "mahal"nya bowling nyata: satu game berharga 20 yuan, sedangkan satu mangkok mie daging sapi hanya 3 yuan, gaji bulanan fresh graduate sekitar 1.200 yuan. [^13] Artinya, main dua game saja sudah menghabiskan gaji sehari. Baru 1966, Grand Hotel Bowling Center dibuka dengan investasi 70 juta yuan, memiliki 36 lorong otomatis penuh, benar-benar membuka babak agung bowling Taiwan. [^12][^13]
+Di era itu, "mahal"nya bowling nyata: satu game berharga 20 yuan, sedangkan satu mangkok mie daging sapi hanya 3 yuan, gaji bulanan fresh graduate sekitar 1.200 yuan. [^13] Artinya, main dua game saja sudah menghabiskan gaji sehari. Baru 1966, Pusat Boling Yuanshan dibuka dengan investasi 30 juta dolar Taiwan baru, memiliki 36 lorong otomatis penuh, benar-benar membuka babak agung bowling Taiwan. [^12][^13]
 
 ## Datangnya Flying Saucer: Jalan Keluar yang Ditempuh di Atas "Lorong Rusak"
 
@@ -46,7 +46,7 @@ Bola Flying Saucer (UFO Ball) mewajibkan pemain saat melepaskan bola telapak tan
 
 ## Asian Games Bangkok: Kejayaan Emas dengan Pendapatan Harian 300.000
 
-Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah bowling Taiwan. Kontingen Taipei Tionghoa meraih 19 emas, di mana bowling saja menyumbang 6 emas, menyapu bersih kategori putra/putri tunggal, ganda, tiga orang, dan lima orang. [^5] Pemenang emas putra tunggal saat itu Wu Fu-lung (吳福龍) bahkan menerima telegram selamat dari Wakil Presiden. [^6]
+Asian Games Bangkok 1998 adalah momen paling gemilang dalam sejarah bowling Taiwan. Kontingen Tionghoa Taipei meraih 19 medali emas, enam di antaranya dari boling: tunggal, ganda, dan tim lima pemain putra, serta trio, tim lima pemain, dan masters putri. [^5] Pemenang emas putra tunggal saat itu Wu Fu-lung (吳福龍) bahkan menerima telegram selamat dari Wakil Presiden. [^6]
 
 Kegilaan itu tercermin dalam angka ekonomi: investasi bowling center 30 lorong sekitar 30 juta yuan, tapi di puncak 1990-an pendapatan harian bisa mencapai 200.000–300.000 yuan, modal balik hanya butuh setahun. [^13] Di bowling center sering ada "Permainan Pin Merah" — jika pin merah muncul di posisi 1 dan pemain strike, game itu gratis atau dapat hadiah. [^13] Bowling center zaman itu bukan hanya arena kompetisi, tapi juga pusat sosial 24 jam non-stop. [^8]
 
@@ -54,7 +54,7 @@ Kegilaan itu tercermin dalam angka ekonomi: investasi bowling center 30 lorong s
 
 Di antara para pahlawan, paling tak terlupakan adalah "Putri Flying Saucer" Tseng Su-fen (曾素芬). Ia memenangkan gelar juara AMF World Cup 1997 di Kairo, menjadi satu-satunya pemain putri Taiwan yang masuk World Bowling Hall of Fame. [^9] Namun, legenda itu berakhir mendadak 2002. Tseng Su-fen yang baru berusia 28 tahun bunuh diri karena masalah asmara, mengejutkan seluruh Taiwan. [^10]
 
-Kepergiannya seolah meramalkan senja era keemasan. 11 Mei 1992 dini hari, kebakaran besar di Bowling Center Ziqiang, Zhonghe, menewaskan 20 orang, menghancurkan citra keamanan umum bowling center. [^15][^16] Seiring penyesuaian pola olesan minyak di arena internasional untuk membongkar teknik Flying Saucer, serta bangkitnya hiburan internet, bowling center mulai tutup satu per satu. [^11][^13] Juni 2026, Grand Hotel Bowling Center yang beroperasi hampir 60 tahun tiba-tiba tutup tanpa pemberitahuan, melambangkan berakhirnya sebuah era. [^12][^13]
+Kepergiannya seolah meramalkan senja era keemasan. 11 Mei 1992 dini hari, kebakaran besar di Bowling Center Ziqiang, Zhonghe, menewaskan 20 orang, menghancurkan citra keamanan umum bowling center. [^15][^16] Seiring penyesuaian pola olesan minyak di arena internasional untuk membongkar teknik Flying Saucer, serta bangkitnya hiburan internet, bowling center mulai tutup satu per satu. [^11][^13] Juni 2026, Pusat Boling Yuanshan yang beroperasi hampir 60 tahun tiba-tiba tutup tanpa pemberitahuan, melambangkan berakhirnya sebuah era. [^12][^13]
 
 📝 Catatan Kurator: Yang kita rindukan bukan bola 15 pon itu, tapi era murni saat tiga-lima teman berkumpul di samping lorong, bersorak seharian demi satu strike.
 
@@ -76,7 +76,7 @@ Meskipun bowling tidak lagi jadi headline berita olahraga, ia tetap berputar dia
 
 [^4]: [Bola Flying Saucer Asal Taiwan yang Pernah Gempar Dunia, Apa Saja Keunikan dan Daya Tariknya?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Gunung-gunung Zhu Gong 2024 Penjelasan Video
 
-[^5]: [Asian Games Hangzhou / Menengok Kembali Bangkok 1998: 19 Emas Terbaik Sepanjang Sejarah, Bowling Sapu 6 Emas Tapi Dibuang](https://www.nownews.com/news/6257390) — NOWnews Today News 2023 Karangan Lu Hao-wei
+[^5]: [Bangkok 1998: Taiwan meraih enam medali emas dalam boling](https://www.nownews.com/news/6257390) — NOWnews Today News 2023 Karangan Lu Hao-wei
 
 [^6]: [Wakil Presiden Kirim Telegram Selamat ke Kontingen Asian Games, Wu Fu-lung Berjaya Raih Emas Putra Tunggal Bowling Asian Games Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Kantor Presiden Republik Tiongkok (Taiwan) 1998 Pers Rilis
 
@@ -90,7 +90,7 @@ Meskipun bowling tidak lagi jadi headline berita olahraga, ia tetap berputar dia
 
 [^11]: [Bangkit Runtuhnya Bowling Menjaga Kenangan Masa Muda](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University Chung Cheng E-News 2024 Berita Mahasiswa
 
-[^12]: [Grand Hotel Bowling Center Tiba-tiba Tutup! Era Keemasan Flying Saucer Jadi Kenangan](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Threads 2026 Posting Saksi Mata Warga Lokal
+[^12]: [Pusat Boling Yuanshan tutup setelah hampir 60 tahun](https://www.nownews.com/news/6846404) — NOWnews, 2026: pusat boling ini dibuka pada 1966 dengan investasi 30 juta dolar Taiwan baru dan kemudian berhenti beroperasi.
 
 [^13]: [Sejarah Bangkit Runtuh 60 Tahun Bowling Taiwan: Dari Olahraga Bangsawan ke Air Mata Zaman](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Masuk ke Sejarah 2024 Dokumenter
 

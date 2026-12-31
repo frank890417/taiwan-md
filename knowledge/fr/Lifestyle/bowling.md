@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T12:41:09+08:00'
 
 En 1946, les forces américaines stationnées à Taïwan après la Seconde Guerre mondiale ont introduit le bowling dans la zone militaire de Zuoying et au « Club des Amis de la Chine » à Taipei.[^13] À l'époque, il s'agissait d'un sport aristocratique réservé aux hauts fonctionnaires et à l'élite. En 1963, l'ouverture du premier bowling privé taïwanais, le « Rongxing Bowling Alley », sur la rue Nanjing West à Taipei (aujourd'hui l'emplacement de l'Eslite Bookstore Nanxi) a marqué l'entrée du bowling dans la sphère civile.[^13]
 
-À cette époque, le caractère « coûteux » du bowling était concret : une partie coûtait 20 dollars, tandis qu'un bol de nouilles au bœuf ne coûtait que 3 dollars, et le salaire mensuel d'un jeune travailleur débutant était d'environ 1 200 dollars.[^13] En d'autres termes, jouer deux parties représentait une journée entière de salaire. Ce n'est qu'en 1966, avec l'ouverture du Bowling Alley Yuanshan, doté de 36 pistes entièrement automatisées et ayant nécessité un investissement de 70 000 000 dollars, que le grand chapitre du bowling taïwanais s'est véritablement ouvert.[^12][^13]
+À cette époque, le caractère « coûteux » du bowling était concret : une partie coûtait 20 dollars, tandis qu'un bol de nouilles au bœuf ne coûtait que 3 dollars, et le salaire mensuel d'un jeune travailleur débutant était d'environ 1 200 dollars.[^13] En d'autres termes, jouer deux parties représentait une journée entière de salaire. Ce n'est qu'en 1966, avec l'ouverture du Bowling Alley Yuanshan, doté de 36 pistes entièrement automatisées et ayant nécessité un investissement de 30 millions de nouveaux dollars taïwanais, que le grand chapitre du bowling taïwanais s'est véritablement ouvert.[^12][^13]
 
 ## L'arrivée des "soucoupes" : une stratégie de survie forgée sur des pistes dégradées
 
@@ -46,7 +46,7 @@ Le _UFO Ball_ exige que le joueur oriente la paume vers le bas au moment du lâc
 
 ## Jeux asiatiques de Bangkok : l'âge d'or aux revenus journaliers de 300 000 dollars
 
-Les Jeux asiatiques de Bangkok en 1998 représentent le moment le plus éclatant de l'histoire du bowling taïwanais. La délégation de la République de Chine a remporté 19 médailles d'or, dont 6 provenant uniquement du bowling, balayant les épreuves individuelles, doubles, trios et quintettes (hommes et femmes).[^5] Le vainqueur de l'épreuve individuelle masculine, Wu Fu-long, a même reçu un télégramme de félicitations du vice-président.[^6]
+Les Jeux asiatiques de Bangkok en 1998 représentent le moment le plus éclatant de l'histoire du bowling taïwanais. La délégation de Taipei chinois a remporté 19 médailles d’or, dont six au bowling : individuel, double et équipe de cinq chez les hommes, trio, équipe de cinq et Masters chez les femmes.[^5] Le vainqueur de l'épreuve individuelle masculine, Wu Fu-long, a même reçu un télégramme de félicitations du vice-président.[^6]
 
 Cette ferveur se reflétait dans les données économiques : investir dans un bowling de 30 pistes coûtait environ 30 millions de dollars, mais à son apogée dans les années 1990, le revenu journalier pouvait atteindre 200 000 à 300 000 dollars, permettant un retour sur investissement en seulement un an.[^13] On trouvait souvent dans les centres le « jeu de la quille rouge » : si une quille rouge apparaissait en position n°1 et qu'un _strike_ était réalisé, la partie était gratuite ou accompagnée d'un prix.[^13] À l'époque, les centres de bowling n'étaient pas seulement des arènes sportives, mais des centres sociaux ouverts 24 heures sur 24.[^8]
 
@@ -54,7 +54,7 @@ Cette ferveur se reflétait dans les données économiques : investir dans un bo
 
 Parmi tous les héros, la plus mémorable reste la « Princesse des soucoupes », Tseng Su-fen. Elle a remporté la couronne lors de la Coupe du monde AMF au Caire en 1997, devenant la seule joueuse taïwanaise admise au Temple de la renommée mondial du bowling.[^9] Cependant, la légende s'est arrêtée brusquement en 2002. À seulement 28 ans, Tseng Su-fen a mis fin à ses jours suite à des problèmes personnels, provoquant un choc à Taïwan.[^10]
 
-Son départ semblait présager le déclin de l'âge d'or. Dans la nuit du 11 mai 1992, un incendie s'est déclaré au bowling Alley Ziqiang à Zhonghe, causant la mort de 20 personnes et ébranlant gravement l'image de sécurité publique des centres de bowling.[^15][^16] Avec les ajustements des pistes par les instances internationales pour contrer le _UFO Ball_ et l'essor des loisirs numériques, les lumières des centres de bowling ont commencé à s'éteindre une à une.[^11][^13] En juin 2026, le bowling Alley Yuanshan, en activité depuis près d'un demi-siècle, a fermé ses portes sans préavis, symbolisant la fin d'une ère.[^12][^13]
+Son départ semblait présager le déclin de l'âge d'or. Dans la nuit du 11 mai 1992, un incendie s'est déclaré au bowling Alley Ziqiang à Zhonghe, causant la mort de 20 personnes et ébranlant gravement l'image de sécurité publique des centres de bowling.[^15][^16] Avec les ajustements des pistes par les instances internationales pour contrer le _UFO Ball_ et l'essor des loisirs numériques, les lumières des centres de bowling ont commencé à s'éteindre une à une.[^11][^13] En juin 2026, le bowling Alley Yuanshan, en activité depuis près de soixante ans, a fermé ses portes sans préavis, symbolisant la fin d'une ère.[^12][^13]
 
 📝 Note du conservateur : Ce n'est pas cette balle de 15 livres qui nous manque, mais cette époque innocente où des amis se réunissaient au bord des pistes pour célébrer un _strike_ toute la nuit.
 
@@ -76,7 +76,7 @@ Bien que le bowling ne fasse plus la une de l'actualité sportive, il continue d
 
 [^4]: [Quelles sont les caractéristiques et le charme du UFO Ball, originaire de Taïwan et qui a conquis le monde ?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Gungung Zhugong, explication vidéo (2024)
 
-[^5]: [Jeux asiatiques de Hangzhou / Rétrospective : 19 records historiques à Bangkok en 1998, le bowling avec ses 6 médailles d'or est pourtant exclu](https://www.nownews.com/news/6257390) — NOWnews, article de Lu Hao-wei (2023)
+[^5]: [Bangkok 1998 : Taïwan remporte six médailles d’or au bowling](https://www.nownews.com/news/6257390) — NOWnews, article de Lu Hao-wei (2023)
 
 [^6]: [Télégramme de félicitations du Vice-Président : Notre représentant aux Jeux asiatiques, Wu Fu-long, remporte l'or en bowling individuel masculin à Bangkok 1998](https://www.president.gov.tw/NEWS/5152) — Bureau de la Présidence de la République de Chine (1998)
 
@@ -90,7 +90,7 @@ Bien que le bowling ne fasse plus la une de l'actualité sportive, il continue d
 
 [^11]: [L'ascension et le déclin du bowling protègent les souvenirs de jeunesse](https://enews.ccu.edu.tw/p/405-1089-64556,c179.php?Lang=zh-tw) — National Chung Cheng University, CC E-News (2024)
 
-[^12]: [Fermeture surprise du bowling Alley Yuansshan ! L'âge d'or du UFO Ball n'est plus qu'un souvenir](https://www.threads.com/@r2sale/post/DZjRp78gWo/) — Threads, témoignage de résidents locaux (2026)
+[^12]: [Le bowling Yuanshan ferme après près de 60 ans](https://www.nownews.com/news/6846404) — NOWnews, 2026 : le bowling a ouvert en 1966 après un investissement de 30 millions de nouveaux dollars taïwanais, puis a cessé son activité.
 
 [^13]: [60 ans d'histoire du bowling taïwanais : d'un sport aristocratique aux larmes d'une époque](https://m.youtube.com/watch?v=i7WGrfWthns) — YouTube Histoire en marche, documentaire (2024)
 
