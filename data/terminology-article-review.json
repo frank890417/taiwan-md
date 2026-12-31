@@ -521,7 +521,11 @@
   ],
   "出圈": ["/food/飯糰/", "/people/木曜4超玩/", "/culture/台灣感性/"],
   "出貨": ["/technology/justfont與台灣字體發展/"],
-  "分散式": ["/geography/桃園埤塘/", "/society/認知作戰/", "/society/電網韌性/"],
+  "分散式": [
+    "/geography/桃園埤塘/",
+    "/society/認知作戰/",
+    "/society/電網韌性/"
+  ],
   "分頁": ["/technology/mini-taiwan-pulse/"],
   "刊登": ["/art/台灣現代詩/", "/art/日治時期文學/", "/history/美麗島事件/"],
   "列舉": ["/technology/BlueUASClearedList台灣廠商/", "/history/東番記/"],
@@ -632,5 +636,121 @@
     "/lifestyle/台灣行道樹/",
     "/culture/臺南孔廟/",
     "/society/防空避難/"
-  ]
+  ],
+  "年資": ["/culture/台灣乖乖文化/"],
+  "幻燈片": [
+    "/technology/mini-taiwan-pulse/",
+    "/technology/台灣各大技術Conference/",
+    "/technology/台灣科技說故事/"
+  ],
+  "幾內亞比索": ["/people/連戰/"],
+  "底層邏輯": ["/society/台灣再生醫療雙法沿革從業人員告白/"],
+  "建教合作": ["/economy/工具機聚落大肚山精密機械王國/", "/society/報導者/"],
+  "引廠進店": ["/economy/三花棉業/"],
+  "形容詞": ["/politics/黨外/"],
+  "彩色電視機": ["/culture/台灣廣告史/"],
+  "得主": ["/people/陳建騏/", "/people/尹衍樑/", "/music/金曲獎/"],
+  "得獎產品": ["/economy/外貿協會/"],
+  "心臟內科": ["/society/台灣與史瓦帝尼/"],
+  "快退": ["/music/小虎隊/"],
+  "快進": ["/art/紀柏豪/"],
+  "性價比": ["/economy/三商炸雞/"],
+  "悉尼": [
+    "/people/莊智淵/",
+    "/music/台灣影視配樂/",
+    "/economy/紐澳旅客眼中的台灣/"
+  ],
+  "情緒價值": ["/people/李安/", "/people/張志祺/"],
+  "意大利": ["/people/田馥甄/", "/culture/巧固球/"],
+  "愛滋病": ["/society/公部門社群媒體/"],
+  "慢車道": ["/geography/中山北路條通/", "/lifestyle/機車待轉區/"],
+  "慣竊": ["/people/廖添丁/"],
+  "憋屈": ["/people/廖添丁/"],
+  "應屆畢業生": ["/lifestyle/台灣教育制度/"],
+  "應收帳款": ["/economy/台灣企業：宏碁/", "/people/黃崇仁/"],
+  "應用": ["/society/2025雙北世界壯年運動會第二次上場/"],
+  "應用程式": ["/society/2025雙北世界壯年運動會第二次上場/"],
+  "懵逼": ["/food/台灣小吃/"],
+  "手搓": [
+    "/nature/台灣步道文化與公民守護/",
+    "/culture/原住民織布/",
+    "/technology/迷音Miin/"
+  ],
+  "手辦": ["/history/中正紀念堂轉型/", "/culture/openchan/", "/people/尊/"],
+  "手雷": [
+    "/history/二七部隊/",
+    "/history/台海危機與兩岸關係發展/",
+    "/history/鹿窟事件/"
+  ],
+  "手電": ["/food/台灣水果王國/", "/culture/中秋/"],
+  "打工人": ["/people/凹與山/", "/people/彎彎/"],
+  "打底": ["/culture/台灣漆器/"],
+  "打車": ["/lifestyle/台灣交通系統/", "/lifestyle/夜生活與KTV文化/"],
+  "打醬油": ["/culture/台灣迷因/"],
+  "技術棧": ["/society/想想論壇/"],
+  "抽風": [
+    "/culture/台灣乖乖文化/",
+    "/economy/台灣企業：華碩/",
+    "/lifestyle/小綠人/"
+  ],
+  "拉滿": ["/history/動保/", "/people/曾博恩/"],
+  "拉胯": ["/culture/台灣新文學運動/"],
+  "招募": [
+    "/society/台灣的詐騙與打詐/",
+    "/food/燒臘便當/",
+    "/lifestyle/收費站/"
+  ],
+  "指導教授": ["/people/尹衍樑/", "/people/魏哲家/", "/people/紀懷新/"],
+  "捲動": ["/culture/阿貴動畫/"],
+  "掃描器": ["/people/黃崇仁/", "/technology/台灣軟體產業發展/"],
+  "授權協議": ["/economy/台灣企業：宏達電/", "/economy/台灣企業：華碩/"],
+  "授權條款": ["/society/國立臺灣歷史博物館/"],
+  "排程": ["/people/阿神/"],
+  "掙錢": ["/people/謝雪紅/", "/people/陳文郁/", "/people/蕭上農/"],
+  "接口、端口": [
+    "/people/六指淵/",
+    "/politics/政治獻金透明度/",
+    "/people/紀懷新/"
+  ],
+  "提領": ["/economy/台灣加密貨幣與虛擬資產/", "/history/江南案與十信風暴/"],
+  "擴充": [
+    "/technology/載板與被動元件晶片背後的隱形冠軍/",
+    "/people/巴爾頓/",
+    "/society/馬祖海纜斷線與修復/"
+  ],
+  "擺件": ["/culture/電鍋/", "/lifestyle/吉祥物/"],
+  "攢錢": ["/people/陳樹菊/"],
+  "散架": ["/lifestyle/戰鬥陀螺/"],
+  "整合測試": ["/geography/北捷環狀線/"],
+  "數位化": [
+    "/food/夜市文化/",
+    "/economy/台灣產業轉型升級/",
+    "/culture/國家圖書館/"
+  ],
+  "數位版權": ["/music/台灣音樂產業與串流時代/", "/technology/赤燭遊戲/"],
+  "數位發行": ["/music/台灣音樂祭文化/", "/technology/台灣電視產業史/"],
+  "數位相機": ["/culture/痞客邦/", "/economy/台灣企業：大立光電/"],
+  "數位簽章": ["/economy/台灣企業：瑞昱半導體/"],
+  "數位電視": ["/economy/台灣企業：瑞昱半導體/"],
+  "數碼相機": ["/culture/痞客邦/", "/economy/台灣企業：大立光電/"],
+  "文化": ["/culture/Yoyotv/", "/culture/國語運動/"],
+  "文書處理": ["/people/連日清/"],
+  "文獻回顧": ["/society/台灣首例本土茲卡/", "/technology/第二大腦在台灣/"],
+  "文獻探討": ["/food/台灣新住民美食融合/", "/geography/九份/"],
+  "斯大林": ["/people/蔣中正/"],
+  "斷檔、缺售": [
+    "/culture/茄芷袋/",
+    "/technology/載板與被動元件晶片背後的隱形冠軍/"
+  ],
+  "日班": ["/music/拍謝少年/"],
+  "旺銷，快銷": ["/people/黃山料/", "/people/柏楊/", "/people/嚴長壽/"],
+  "普京": ["/technology/海底電纜/"],
+  "普遍化": ["/art/EEWH綠建築標章/"],
+  "智慧化": ["/economy/遊艇王國高雄如何造出全球富豪的船/"],
+  "智慧卡": ["/lifestyle/台灣醫療與全民健保/"],
+  "智慧財產權保護": ["/food/阿婆鐵蛋/", "/people/林義傑/"],
+  "月付": ["/music/台灣音樂產業與串流時代/"],
+  "有效期間": ["/about/台灣官方網站資源重寫/"],
+  "期末考": ["/people/楊牧/"],
+  "木馬程式": ["/economy/台灣企業：瑞昱半導體/"]
 }
