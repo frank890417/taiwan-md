@@ -1,6 +1,6 @@
 ---
-title: 'Aiyu: Jeli yang Dicuci dengan Tangan, dan Seekor Lebah yang Hanya Bekerja untuknya'
-description: "Jeli aiyu tidak dimasak atau menggunakan bahan pengental; cukup dengan mencuci bijinya dalam air. Artikel ini menghubungkan kisah sejarah dari Lian Heng tentang putri seorang warga Tong'an dengan temuan laboratorium modern mengenai peran ion kalsium, enzim, dan lebah penyerbuk khusus."
+title: 'Aiyu: Jelly yang Dicuci dengan Tangan, dan Satu-satunya Lebah Penyerbuknya'
+description: 'Jeli aiyu tidak dimasak dan tidak ditambahkan bahan pengental; satu gram biji dicampur dengan empat puluh hingga delapan puluh kali lipat air, dicuci dengan tangan atau diaduk perlahan selama dua menit, lalu didiamkan selama sepuluh menit untuk membeku. Sejarah mencatat kisah antara seorang pria dari Tong''an dan putrinya yang bernama Aiyu dalam "Sejarah Taiwan" pada awal masa Daoguang; dua ratus tahun kemudian, laboratorium mengukur bagaimana kalsium ion dan enzim mengubah air menjadi jeli, serta bagaimana biji tersebut hanya dapat tumbuh berkat satu-satunya serangga penyerbuk aiyu, yaitu sejenis lebah kecil. Artikel ini menghubungkan kedua sisi tersebut.'
 rationale:
   why_this_hook: '開場放農業部教材裡那份十分鐘食譜，讓讀者先看到「沒有火、沒有凝固劑」這個反直覺的事實，再回頭講連橫怎麼記載、實驗室怎麼量、種籽又是怎麼長出來的。'
   whats_excluded: '不寫愛玉冰的店家名單與排名，不寫各家配料與價格。日本與東南亞的消費不寫，手上沒有可掛腳註的一手來源。愛玉子的醫藥與保健功效不寫。'
@@ -11,13 +11,13 @@ category: 'Food'
 tags:
   [
     'Aiyu',
-    'biji aiyu',
-    'jeli aiyu',
-    'lebah aiyu',
+    'Biji Aiyu',
+    'Jeli Aiyu',
+    'Lebah Aiyu',
     'Ficus pumila',
     'Chiayi',
-    'pektin',
-    'Sejarah Umum Taiwan',
+    'Pektin',
+    'Sejarah Taiwan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
@@ -31,20 +31,21 @@ imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Making_aiyu_jelly_in_the_bucket.jpg'
 curation: 'incubating'
 translatedFrom: 'Food/愛玉.md'
-sourceCommitSha: '9d2957096d'
-sourceContentHash: 'sha256:5f892d97eb093a4a'
-sourceBodyHash: 'sha256:5fee3e8672eae145'
-translatedAt: '2026-11-23T11:07:40+08:00'
+sourceCommitSha: 'e68fab6574'
+sourceContentHash: 'sha256:97d5fb2bb839886c'
+sourceBodyHash: 'sha256:25358421d40964e6'
+translatedAt: '2026-12-31T21:56:14.411449+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ![Dua tangan yang mengenakan sarung tangan plastik sedang menggosok kantong kain berisi biji aiyu di dalam ember putih, air di dalam ember berwarna cokelat muda](/article-images/food/aiyu-washing-bucket-2005.webp)
-_Mencuci biji aiyu dengan tangan di dalam ember, diambil di Aiyu Ice Shop Bao-lai 36, Oktober 2005. Photo: 阿坤 Wang kun hung, CC BY 2.0._
+_Mencuci biji aiyu dengan tangan di dalam ember, diambil di Bao Lai 36 Aiyu Ice Shop, Oktober 2005. Photo: 阿坤 Wang kun hung, CC BY 2.0._
 
-> **Ringkasan 30 Detik:** Jeli aiyu adalah jeli yang terbentuk dari hasil menggosok biji aiyu di dalam air pada suhu ruangan, sehingga pektin, enzim, dan ion divalen di dalam biji menyatu dengan air tanpa perlu dimasak atau ditambah bahan pengental[^1][^4]. Catatan tertulis yang paling luas beredar terdapat dalam _Sejarah Umum Taiwan_ (臺灣通史) karya Lian Heng (連橫), yang menyebutkan bahwa pada awal masa pemerintahan Daoguang, seorang warga Tong'an menemukan tanaman ini di tepi sungai di Hou Dapu, Chiayi; putrinya bernama Aiyu[^3]. Biji aiyu hanya dapat tumbuh dengan bantuan lebah aiyu kecil yang khusus menyerbukinya[^2]. Setelah pengumpulan liar berkurang setiap tahunnya, Stasiun Perbaikan Pertanian Distrik Miaoli meluncurkan dua varietas baru pada tahun 2012 dan 2013 dengan hasil panen sekitar tiga kali lipat dari spesies liar[^6].
+> **Ringkasan 30 Detik:** Jeli aiyu adalah jeli yang terbentuk dari hasil menggosok biji aiyu di dalam air, sehingga pektin, enzim di dalam biji, dan ion divalen di dalam air menggumpal pada suhu ruangan; tidak perlu dimasak dan tidak perlu tambahan bahan pengental[^1][^4]. Catatan tertulis yang paling luas beredar terdapat dalam 《臺灣通史》 (Sejarah Umum Taiwan) karya Lian Heng, yang menyebutkan bahwa pada awal masa pemerintahan Daoguang, seorang pria dari Tong'an menemukan tanaman ini di tepi sungai dekat Hou Dapu, Chiayi, dan putrinya bernama Aiyu[^3]. Biji aiyu hanya dapat tumbuh berkat satu-satunya serangga penyerbuknya, yaitu lebah kecil aiyu (_awkeotsang bee_)[^2]. Setelah pengumpulan liar berkurang dari tahun ke tahun, Stasiun Perbaikan Pertanian Distrik Miaoli meluncurkan dua varietas baru pada tahun 2012 dan 2013 dengan hasil panen sekitar tiga kali lipat dari spesies liar[^6].
 
-Materi pembelajaran "Aiyu" yang diterbitkan oleh Institut Keanekaragaman Hayati, Kementerian Pertanian pada September 2024, menyertakan resep versi blender: satu gram biji aiyu dicampur dengan 40 hingga 80 kali lipat air matang dingin atau air mineral, diaduk perlahan selama sekitar dua menit (perhatikan agar tidak menghancurkan bijinya), lalu saring cairan ke dalam wadah yang dilapisi kantong kain katun dan diamkan selama sepuluh menit. Setelah mengental sepenuhnya, itulah jeli aiyu[^1].
+Materi pembelajaran 〈Aiyu〉 yang diterbitkan oleh Institut Keanekaragaman Hayati Kementerian Pertanian pada September 2024 menyertakan sebuah resep versi blender: satu gram biji aiyu dicampur dengan 40 hingga 80 kali lipat air matang dingin atau air mineral, lalu diaduk dengan kecepatan rendah selama sekitar dua menit; perhatikan agar bijinya tidak pecah. Tuangkan cairan tersebut ke dalam wadah yang telah dilapisi kantong kain katun untuk diperas, lalu diamkan selama sepuluh menit, dan setelah mengental sepenuhnya, itulah jeli aiyu[^1].
 
-Resep ini tidak menggunakan api, gula, gelatin, maupun agar-agar. Air yang dituangkan awalnya berupa cairan, namun setelah sepuluh menit berubah menjadi jeli. Berbeda dengan pektin buah pada umumnya yang memerlukan pemanasan, penambahan gula, dan asam untuk mengental, gel aiyu akan terbentuk hanya dengan menambahkan air pada suhu ruangan[^4]. Bagaimana jeli ini bisa terbentuk? Jawabannya tersembunyi di dalam kantong biji yang digosok tersebut.
+Dalam resep ini tidak ada api, tidak ada gula, tidak ada gelatin atau agar-agar. Air yang dituangkan awalnya berbentuk cair, namun sepuluh menit kemudian berubah menjadi jeli. Pektin dari buah pada umumnya memerlukan pemanasan, penambahan gula, dan penambahan asam agar dapat menggumpal, tetapi gel aiyu akan terbentuk hanya dengan menambahkan air pada suhu ruangan[^4]. Bagaimana jeli tersebut bisa tercipta? Jawabannya tersembunyi di dalam kantong biji yang sedang digosok tersebut.
 
 ## Enzim yang Tercipta dari Gosokan Biji
 

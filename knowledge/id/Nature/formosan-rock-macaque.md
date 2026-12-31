@@ -1,117 +1,130 @@
 ---
-title: 'Ratu Berkuasa: Masyarakat Matrilineal Makak Taiwan, Budaya Merampas Makanan, dan Dilema Koeksistensi Pasca-Konservasi'
-description: 'Artikel mendalam ini mengungkap struktur masyarakat matrilineal makak Taiwan (Macaca cyclopis), membongkar mitos "raja monyet", mengeksplorasi budaya merampas makanan yang diturunkan lintas generasi, serta mengeksplorasi konflik manusia-monyet di era pasca-konservasi di mana status perlindungan diturunkan, memicu kasus penyalahgunaan, dan menuntut redefinisi hubungan tetangga antara manusia dan primata terdekat mereka.'
+title: 'Monyet Makaka Taiwan: Permainan Bertahan Hidup di Universitas Sun Yat-sen, Kekuasaan Matrilineal, dan Kebenaran tentang Penduduk Tetap Abadi'
+description: 'Dari rutinitas absurd mahasiswa Universitas Sun Yat-sen yang "membawa senjata untuk mengambil pesanan", hingga koleksi spesimen ilmiah pertama oleh Robert Swinhoe sekitar tahun 1862, monyet makaka Taiwan sering dijuluki sebagai "preman". Di baliknya terdapat masyarakat matrilineal yang ketat di Gunung Chai yang telah menetap sejak puluhan ribu tahun lalu, yang terpaksa mengembangkan budaya bertahan hidup akibat ekspansi kampus dan pemberian makan oleh manusia.'
 date: 2026-04-25
 category: 'Nature'
 tags:
   [
-    'makak Taiwan',
-    'Macaca cyclopis',
-    'masyarakat matrilineal',
-    'konflik manusia-satwa liar',
-    'konservasi satwa liar',
-    'budaya primata',
-    'ekologi perilaku',
-    'etika satwa liar',
-    'Shoushan',
+    'Monyet Makaka Taiwan',
     'Universitas Sun Yat-sen',
-    'Swinhoe',
+    'Gunung Shoushan',
+    'masyarakat matrilineal',
+    'Robert Swinhoe',
+    'konflik manusia-monyet',
+    'konservasi satwa liar',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
+image: '/article-images/nature/formosan-macaque-chaishan-2021.webp'
+imageCredit: 'LiCheng Shih / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Macaca_cyclopis_2021-09-24.jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣獼猴.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:cdaa1e14237e0765'
-sourceBodyHash: 'sha256:a5f55aca8739dd3e'
-translatedAt: '2026-07-26T11:16:43+08:00'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:294a7d3e998e461e'
+sourceBodyHash: 'sha256:93a09723ba5b2c37'
+translatedAt: '2027-01-01T01:56:18+08:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-### Sejarah Penemuan: Dari "Daging Manis" ke Nama Ilmiah
+> **Ringkasan 30 Detik:** Monyet makaka Taiwan adalah satu-satunya primata asli di pulau ini selain manusia (_Homo sapiens_), yang memiliki hierarki "pewarisan matrilineal" yang ketat. Konflik antara manusia dan monyet di Universitas Sun Yat-sen dan Gunung Shoushan berakar pada kecerdasan tinggi mereka yang memasukkan perilaku manusia ke dalam logika bertahan hidup di bawah tekanan tumpang tindih habitat. Artikel ini akan membawa Anda menelusuri sejarah penemuan dari abad ke-19, mendalami inti kekuasaan yang dikuasai oleh para "ratu", dan memikirkan kembali situasi nyata kelompok penduduk tetap selama puluhan ribu tahun ini di "era pasca-konservasi".
 
-Pada tahun 1862, Robert Swinhoe — seorang diplomat Inggris yang berprofesi sebagai ahli biologi — menemukan primata ini di Taiwan dan menerbitkan deskripsi ilmiahnya tahun berikutnya [^4].
+Di kampus Nasional Universitas Sun Yat-sen (中山大學), terdapat sebuah "budaya pengiriman makanan" yang unik. Ketika kurir tiba di depan asrama, beberapa mahasiswa akan turun untuk mengambil makanan dengan membawa pistol BB atau tongkat kayu demi mencegah perampasan [^1]. Keamanan kampus tidak memburuk; mahasiswa membawa senjata justru untuk berjaga-jaga terhadap kelompok "senior" yang gesit dan selalu siap mencegat roti lapis serta minuman boba—yaitu monyet makaka Taiwan. Pada tahun 2022, sebuah video bahkan viral di internet: seorang profesor Universitas Sun Yat-sen, demi mengusir monyet yang berada di atas atap mobilnya, mengayunkan sapu ke udara dengan penuh semangat, gerakannya sangat mirip dengan karakter Lu Bu dalam video game, sehingga ia dijuluki sebagai "Pertempuran Sapu Melawan Monyet Liar" [^2].
 
-Menariknya, Swinhoe mencatat dengan jujur: "Dagingnya manis dan empuk" [^5]. Di era itu, makak dianggap warga pulau sebagai buruan liar, dan bagi para ahli biologi museum sebagai spesies baru yang menarik. Swinhoe mengamati kelincahan mereka melintasi tebing batu, lalu menamainya _Macaca cyclopis_. Mungkin sulit dibayangkan sang penemu, bahwa spesies yang ia sebut "buruan liar" akan menjadi isu sosial paling kontroversial di pulau ini seratus lima puluh tahun kemudian.
+![Monyet makaka Taiwan di kampus Universitas Sun Yat-sen](/article-images/nature/formosan-macaque-nsysu-campus-2019.webp)
+_Monyet makaka Taiwan yang difoto di kampus Universitas Sun Yat-sen, September 2019 (foto telah dipotong). Foto: [Aa7778273 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%E6%A0%A1%E5%8D%80%E7%99%BC%E7%8F%BE%E7%9A%84%E5%8F%B0%E7%81%A3%E7%8D%BC%E7%8C%B4.jpg), CC BY-SA 4.0_
 
-### Ratu Berkuasa: Kebenaran di Balik Mitos "Raja Monyet"
+Namun, ketika kita mengeluh tentang monyet yang menerobos masuk ke kantor, menelepon ekstensi kampus [^3], atau bahkan "menyergap" kurir di depan asrama mahasiswa, kita sering melupakan urutan sejarahnya. Permainan di kampus yang telah berlangsung selama setengah abad ini sebenarnya adalah sebuah tragedi mendalam mengenai habitat, kekuasaan, dan pembelajaran yang salah.
 
-Masyarakat umum percaya kawanan monyet dipimpin oleh jantan terkuat ("raja monyet"), namun ini keliru sepenuhnya. Makak Taiwan adalah masyarakat **matrilineal** standar: inti kelompok terdiri dari betina berkerabat darah, dan kekuasaan mereka diturunkan secara keturunan. Jika induk monyet berstatus tinggi, anak perempuannya sejak lahir sudah memiliki hak prioritas atas makanan, ruang, dan "layanan mengeruti bulu" [^6].
+### Pertemuan Pertama Tahun 1862: Dari "Buruan Beradab" hingga Penemuan Ilmiah
 
-Sedangkan jantan-jantan berbadan besar di dalam kelompok lebih mirip "penduduk migran". Jantan usia 3–5 tahun harus meninggalkan kelompok kelahiran, menjadi "monyet sendirian" yang mengembara. Mereka harus menunjukkan ketulusan dan kestabilan agar diterima kelompok betina lain, menjadi "jantan inti". Peran mereka lebih mirip "penjaga ketua RW": mengawasi bahaya, mengasuh bayi, memediasi konflik internal. Jika performa buruk, atau sudah bertahun-tahun (untuk hindari kawin dekat), mereka akan bermigrasi lagi mencari tempat baru [^6].
+Dunia Barat sudah mengetahui bahwa Taiwan memiliki monyet setelah misionaris Prancis, de Mailla, datang ke Taiwan pada tahun 1715[^13]. Spesimen ilmiah pertama baru dikumpulkan sekitar tahun 1862 oleh naturalis Inggris, Robert Swinhoe (史溫侯)[^13]. Swinhoe saat itu adalah wakil konsul Inggris yang bertugas di Taiwan; ia menerbitkan laporan pada tahun 1863 untuk memperkenalkan dan menamai primata ini kepada dunia akademis [^4].
 
-| Peran                       | Fungsi Sosial                                                       | Sumber Kekuasaan                               |
-| :-------------------------- | :------------------------------------------------------------------ | :--------------------------------------------- |
-| **Betina tingkatan tinggi** | Menentukan rute pergerakan, memulai mencari makanan, menguasai inti | Keturunan keturunan, pewarisan matrilineal     |
-| **Jantan inti**             | Mengawasi ancaman, merawat bayi, mediasi sengketa                   | Penerimaan & pengakuan kelompok betina         |
-| **Jantan pinggiran**        | Penjaga lingkungan, mengamati lingkungan, mendeteksi bahaya         | Pendatang baru, anggota pengamatan             |
-| **Jantan pengembara**       | Pertukaran gen, mencari kelompok baru, mengeksplorasi habitat       | Berkeliaran mandiri, belajar pengalaman sosial |
+Menariknya, dalam catatannya, Swinhoe pernah menulis secara blak-blakan: "Daging mereka manis dan empuk" [^5]. Pada masa itu, monyet makaka adalah buruan liar di mata penduduk pulau, sekaligus spesies baru yang menarik bagi para naturalis. Swinhoe menamainya _Macaca cyclopis_. Para peneliti menduga bahwa nama _cyclopis_ diambil dari bahasa Yunani yang berarti "bulat", merujuk pada kepala bulat spesimen bayi monyet di mata Swinhoe[^13]. Saat itu, ia mungkin tidak dapat membayangkan bahwa makhluk yang ia anggap sebagai "buruan" ini akan menjadi isu sosial yang paling kontroversial di pulau ini seratus lima puluh tahun kemudian.
 
-> 📝 **Catatan Kurator**: Di dunia makak, kekuasaan diwariskan lewat darah, bukan kekuatan tempur. Monyet-monyet yang "menghalangi jalan" di gerbang Universitas Sun Yat-sen sering kali adalah jantan muda yang sedang belajar aturan sosial, mencoba bergabung ke kelompok baru.
+### Kepemimpinan Sang Ratu: Kebenaran tentang "Raja Monyet" yang Disalahpahami
 
-### Asuransi Sosial: Menggeruti Jauh Lebih dari Kebersihan
+Masyarakat umum sering mengira kelompok monyet dikuasai oleh seekor jantan terkuat (raja monyet), tetapi ini adalah kesalahpahaman total. Monyet makaka Taiwan adalah "masyarakat matrilineal" standar, di mana inti komunitas terdiri dari monyet betina yang memiliki hubungan darah, dan kekuasaan mereka bersifat turun-temurun. Jika induk monyet memiliki status tinggi, maka anak perempuannya akan memiliki hak prioritas atas makanan, ruang, dan "layanan grooming (perawatan bulu)" sejak lahir [^6].
 
-Di rumputan Shoushan, sering terlihat makak saling menggeruti bulu. Perilaku ini sering disalahartikan "mencari kutu", tapi sebenarnya menggeruti adalah alat sosial paling penting. Melalui menggeruti, individu rendah status "membayar premi asuransi" ke atasan untuk mendapat perlindungan; sedangkan sebaya membangun aliansi.
+Adapun monyet jantan bertubuh besar, peran mereka dalam komunitas lebih menyerupai "penduduk migran". Setelah mencapai kedewasaan pada usia 3 hingga 5 tahun, monyet jantan harus meninggalkan kelompok asalnya dan menjadi "monyet pengelana" yang berkelana ke mana-mana. Mereka harus menunjukkan ketulusan dan stabilitas yang cukup agar dapat diterima oleh kelompok betina lain dan menjadi "jantan inti". Peran mereka lebih dekat dengan "penjaga lingkungan", yang bertanggung jawab mengawasi bahaya dan menengahi perselisihan internal. Jika performa mereka buruk, atau setelah menetap selama empat tahun untuk menghindari perkawinan sedarah, mereka akan memulai migrasi lagi untuk mencari tempat tinggal baru [^6].
 
-Ini sistem **"asuransi sosial"** yang kompleks. Penelitian menunjukkan betina dewasa menghabiskan banyak waktu untuk menggeruti, memastikan saat konflik pecah ada sekutu di sisinya [^7]. "Butiran putih" yang dimasukkan mulut saat menggeruti biasanya garam sekresi kulit atau kulit mati — imbalan kecil setelah bersosialisasi.
+| Peran                          | Fungsi Sosial                                                        | Sumber Kekuasaan                                 |
+| :----------------------------- | :------------------------------------------------------------------- | :----------------------------------------------- |
+| **Betina Status Tinggi**       | Menentukan rute pergerakan, memimpin pencarian makan, menguasai inti | Pewarisan garis keturunan, suksesi matrilineal   |
+| **Jantan Inti**                | Mengawasi ancaman, merawat bayi monyet, menengahi konflik            | Penerimaan dan pengakuan dari kelompok betina    |
+| **Jantan Perifer (Pinggiran)** | Penjaga komunitas, mengamati lingkungan, menemukan bahaya            | Pendatang baru, anggota dalam masa observasi     |
+| **Jantan Terasing**            | Pertukaran genetik, mencari komunitas baru, eksplorasi habitat       | Pengelana mandiri, mempelajari pengalaman sosial |
 
-> 📝 **Catatan Kurator**: Menggeruti adalah mata uang sosial makak. Bayar premi, dapat polis asuransi kehidupan.
+> 📝 Catatan Kurator: Di dunia monyet makaka, kekuasaan bergantung pada pewarisan garis keturunan, bukan pada kekuatan pertarungan. Monyet-monyet yang "menghadang jalan" di gerbang Universitas Sun Yat-sen sering kali adalah jantan muda yang sedang mempelajari aturan sosial dan mencoba berintegrasi ke dalam komunitas baru.
 
-### Warisan Budaya Merampas Makanan: Harga Kecerdasan Tinggi
+### Asuransi Sosial: Grooming Lebih dari Sekadar Kebersihan
 
-Perilaku merampas makanan bahkan menunjukkan **"penurunan lintas generasi"**. Para "antropolog manusia" ber-IQ tinggi ini mempelajari kelemahan dan pola manusia. Penelitian di Taroko dan Shoushan menemukan anak monyet mengamati induknya merampas tas plastik dari wisatawan, belajar mengenali kemasan mana (seperti sandwich minimarket) yang berisi makanan lebih enak [^8].
+Di padang rumput Gunung Shoushan, sering terlihat monyet makaka saling merapikan bulu satu sama lain. Perilaku ini sering disalahartikan sebagai "mencari kutu", namun kenyataannya, _grooming_ adalah alat sosial terpenting bagi mereka. Melalui _grooming_, individu berstatus rendah dapat "membayar uang perlindungan" kepada individu berstatus tinggi untuk mendapatkan perlindungan; sementara individu dengan status yang sama membangun aliansi melalui _grooming_.
 
-Harga "pembelajaran keliru" ini berdarah-darah. Tahun 2021, seorang petugas kebersihan Shoushan makan roti lalu dirampas hingga tendon putus [^9]. Saat manusia memberi makan karena kasih sayang atau rasa ingin tahu, pesan yang disampaikan ke makak: "Manusia = sumber makanan". Akibatnya makak memandang manusia sebagai "mesin ATM" yang bisa ditagih; saat mesin tidak mengeluarkan uang (makanan), mereka bereaksi lebih agresif.
+![Monyet makaka Taiwan sedang melakukan grooming di Gunung Chai](/article-images/nature/formosan-macaque-grooming-chaishan-2022.webp)
+_Dua ekor monyet makaka Taiwan sedang melakukan grooming di Gunung Chai, difoto pada Januari 2022. Foto: [LiCheng Shih / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Macaca%5Fcyclopis%5Fat%5FShoushan,%5FKaohsiung%5F2022-01-08.jpg), CC BY 2.0_
 
-> 📝 **Catatan Kurator**: Saat kita menandai satwa liar "hama", sering lupa siapa yang mengetuk pintu rumah mereka dulu. Di Chai-shan, makak sudah hadir ribuan tahun; kita yang menduduki rumah monyet, lalu menyalahkan mereka tidak mengerti peraturan kampus.
+Ini adalah sebuah "sistem asuransi sosial" yang kompleks. Penelitian menunjukkan bahwa betina dewasa menghabiskan banyak waktu untuk interaksi _grooming_, hal ini memastikan adanya sekutu yang mendukung saat terjadi konflik [^7]. Adapun "butiran putih" yang dimasukkan ke dalam mulut saat _grooming_, biasanya adalah garam atau ketombe dari kulit; bagi monyet makaka, itu adalah imbalan kecil setelah interaksi sosial.
 
-### Tantangan Era Pasca-Konservasi: Tarik-Tarik Hukum dan Kekerasan
+### Penyebaran Kebiasaan Merebut Makanan: Harga dari Kecerdasan Tinggi
 
-Tahun 2019, makak Taiwan diturunkan dari "Konservasi" ke "Umum". Keputusan ini mencerminkan populasi stabil, tapi menimbulkan efek samping psikologis tak terduga: kasus penyalahgunaan makak meledak-ledak, bahkan ada makak yang tangan dipotong perangkap lalu disiram cat merah dengan sengaja [^10].
+Beberapa monyet yang telah lama diberi makan oleh manusia belajar bahwa manusia adalah sumber makanan, sehingga mereka menjadi apa yang disebut sebagai "etnolog". Mereka akan mengais sampah di paviliun atau tempat istirahat, menunggu untuk diberi makan, bahkan merebut makanan dari tangan wisatawan atau dari dalam kantong plastik; kebiasaan ini menyebar dengan sangat cepat di dalam kelompok monyet [^8].
 
-Saat ini Kota Tinggi telah mengesahkan _Peraturan Otonomi Konservasi Satwa Liar_, memberi makan makak di zona tertentu denda maksimal Rp10 juta [^11]. Namun hukum hanyalah batas bawah. Di Universitas Sun Yat-sen, kampus mulai mendorong edukasi "tas kanvas anti-monyet" dan "makanan tidak terlihat", berusaha menemukan kembali batas rasa hormat yang hilang antara penduduk ribuan tahun lalu dan mahasiswa masa kini.
+Harga dari "pembelajaran yang salah" ini sangatlah berdarah. Pada Desember 2020, seorang petugas kebersihan di Gunung Shoushan mengalami putusnya tendon karena makanannya direbut saat sedang makan roti [^9]. Ketika manusia memberi makan karena rasa kasih atau rasa ingin tahu, sebenarnya mereka sedang memberi tahu monyet makaka: "Manusia sama dengan sumber makanan". Hal ini menyebabkan monyet makaka memandang manusia sebagai "mesin penjual otomatis" yang bisa diminta; begitu mesin tersebut tidak memberikan koin (tidak memberi makanan), mereka akan mengambil tindakan yang lebih agresif.
 
-### Penutup: Belajar Lagi Menjadi Tetangga
+> 📝 Catatan Kurator: Ketika kita mendefinisikan satwa liar sebagai "hama", kita sering lupa siapa yang pertama kali mengetuk pintu rumah mereka. Di Gunung Chai, monyet makaka telah ada sejak puluhan ribu tahun lalu; kitalah yang merebut rumah mereka, namun malah menyalahkan mereka karena tidak mengerti aturan kampus.
 
-Kunci memecahkan konflik manusia-monyet bukan memindahkan monyet, tapi mengubah perilaku manusia. Makak Taiwan adalah makhluk di pulau ini yang paling dekat darahnya dengan kita; keintiman mereka menggeruti di hutan, perhatian pada bayi monyet, menunjukkan emosi primata paling primitif.
+### Tantangan Era Pasca-Konservasi: Tarik Ulur Hukum dan Kekerasan
 
-Daripada memandang mereka sebagai preman, lebih baik belajar lagi menjaga **"jarak yang tepat"**. Karena di tanah hidup bersama ini, kita dan mereka, sebenarnya sama-sama penghuni pulau.
+Pada tahun 2019, status monyet makaka Taiwan diturunkan dari "spesies dilindungi" menjadi "spesies umum". Meskipun keputusan ini mencerminkan stabilitas jumlah populasi, hal ini menimbulkan efek samping psikologis sosial yang tidak terduga. Setelah penurunan status, insiden penyiksaan monyet makaka sering dilaporkan di berbagai tempat, bahkan muncul pemandangan tragis di mana tangan monyet putus akibat jebakan hewan, lalu disiram cat merah dengan sengaja [^10].
+
+Saat ini, Kota Kaohsiung telah mengesahkan _Peraturan Otonomi Konservasi Satwa Liar_, di mana memberi makan monyet makaka di area tertentu dapat dikenakan denda maksimal NT$10.000 [^11]. Namun, hukum hanyalah batas minimum. Di Universitas Sun Yat-sen, pihak kampus mulai mempromosikan "tas kanvas anti-monyet" dan edukasi "jangan memperlihatkan makanan secara terbuka", mencoba menemukan kembali batasan rasa hormat yang hilang antara penduduk tetap dari puluhan ribu tahun lalu dengan para pelajar modern.
+
+### Kesimpulan: Belajar Kembali Menjadi Tetangga
+
+Untuk menyelesaikan konflik manusia-monyet, kuncinya bukan pada mengusir monyet, melainkan mengubah perilaku manusia. Monyet makaka Taiwan adalah makhluk yang secara biologis paling dekat dengan kita di pulau ini; keintiman mereka saat melakukan _grooming_ di antara pepohonan dan cara mereka merawat bayi menunjukkan emosi primata yang paling murni.
+
+Daripada menganggap mereka sebagai preman, lebih baik belajar kembali untuk menjaga "jarak yang tepat". Bagaimanapun juga, di tanah tempat kita hidup bersama ini, kita dan mereka sebenarnya adalah sesama penghuni pulau.
 
 ---
 
 ## Bacaan Lanjutan
 
-- [Etika Kebun Binatang & Satwa Pertunjukan](/id/society/zoo-and-exhibition-animal-ethics) — Diskusi etika satwa tertahan, melengkapi kerangka "tetangga" makak liar dalam artikel ini
-- [Daftar Kebun Binatang di Taiwan](/id/society/taiwan-zoos) — Kebun Binatang Shoushan dan populasi makak Shoushan yang hidup berdampingan di geografi yang sama
-- [Robert Swinhoe: Dari Diplomat Jadi Ahli Biologi](/id/people/robert-swinhoe-naturalist) — Ahli biologi Inggris 1862 yang menamai _Macaca cyclopis_, latar belakang sejarah [^4][^5] artikel ini
-- [Bangau Hitam](/id/nature/malayan-night-heron) — Kasus satwa liar lain memasuki area aktivitas manusia; makak mendekat karena makanan, bangau hitam masuk kota lebih karena perluasan habitat — manusia tanpa sadar menciptakan habitat hutan dataran rendah di perkotaan
+- [Etika Kebun Binatang dan Hewan Pertunjukan](/id/society/zoo-and-exhibition-animal-ethics) — Diskusi etika tentang hewan dalam penangkaran, melengkapi kerangka "tetangga" dengan monyet liar dalam artikel ini.
+- [Kebun Binatang Apa Saja yang Ada di Taiwan](/id/society/taiwan-zoos) — Koeksistensi geografis antara Kebun Binatang Shoushan dan populasi monyet makaka Shoushan.
+- [Swinhoe: Ketika Diplomat Menjadi Naturalis](/id/people/robert-swinhoe-naturalist) — Sejarah pra-ilmiah dari [^4][^5] dalam artikel ini mengenai naturalis Inggris yang menamai _Macaca cyclopis_ pada tahun 1862.
+- [Black-crowned Laughingthrush](/id/nature/malayan-night-heron) — Kasus lain di mana satwa liar memasuki area aktivitas manusia; pendekatan monyet makaka lebih banyak dipicu oleh godaan makanan, sementara masuknya burung ini ke kota lebih dekat dengan ekspansi habitat—manusia secara tidak sengaja menciptakan habitat perkotaan yang menyerupai hutan dataran rendah.
 
 ## Referensi
 
-[^1]: [Mahasiswi Universitas Sun Yat-sen Harus Bawa Senjata Angin Ambil Antar Jemput Agar Tak Dirampas Makak Taiwan - Vocus](https://vocus.cc/article/62d68611fd8978000162d34e) — Artikel Vocus mencatat kehidupan sehari-hari "antar jemput anti-monyet" di kampus Universitas Sun Yat-sen.
+[^1]: [Masalah Perebutan Makanan Monyet di Universitas Sun Yat-sen Sangat Serius, Mahasiswi Membawa Pistol BB untuk Mengambil Pesanan - Berita PNN](https://news.pts.org.tw/article/519662) — Laporan Maret 2021, mencatat mahasiswa membawa pistol BB saat turun mengambil pesanan dan ada yang membawa tongkat kayu untuk mencegah perampasan.
 
-[^2]: [Dosen Universitas Sun Yat-sen Perang Sapu vs Makak Taiwan Meledak - Majalah Mirror](https://today.line.me/tw/v3/article/KwkWwXn) — Liputan media video "perang sapu menyiram monyet" 2022 yang meledak.
+[^2]: [Video Profesor Universitas Sun Yat-sen Bertempur dengan Sapu Melawan Monyet Makaka Viral - Mirror Media](https://today.line.me/tw/v3/article/KwkWwXn) — Laporan media mengenai video viral "Pertempuran Sapu Melawan Monyet Liar" tahun 2022.
 
-[^3]: [Konflik Manusia-Monyet: Kehidupan Sehari-hari Universitas Sun Yat-sen? - YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Rekaman visual konflik manusia-monyet di Universitas Sun Yat-sen, adegan monyet masuk kantor, menelepon ekstensi, dll.
+[^3]: [Konflik Manusia-Monyet: Rutinitas di Universitas Sun Yat-sen? - YouTube](https://www.youtube.com/watch?v=t44iOLV0FGE) — Rekaman video konflik manusia-monyet di Universitas Sun Yat-sen, termasuk adegan monyet menerobos kantor dan menelepon ekstensi.
 
-[^4]: [Makak Taiwan: Penemuan & Penamaan Swinhoe - Museum Terbuka](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — Koleksi Museum Terbuka Kementerian Kebudayaan, mencatat sejarah sains Swinhoe menamai _Macaca cyclopis_ 1862.
+[^4]: [Monyet Makaka Taiwan: Penemuan dan Penamaan oleh Swinhoe - Museum Terbuka](https://openmuseum.tw/muse/digi_object/8585f19d3cedbdfcf8290ef26164c6dc) — Koleksi Museum Terbuka Kementerian Kebudayaan, mencatat sejarah ilmiah penamaan _Macaca cyclopis_ oleh Swinhoe pada tahun 1862.
 
-[^5]: [Peradaban Buruan Liar di Mata Swinhoe - Media Pertanian](https://www.agriharvest.tw/archives/108299/) — Media Pertanian merangkum observasi Swinhoe abad ke-19 terhadap makak Taiwan & catatan "buruan liar".
+[^5]: [Buruan Beradab yang Dilihat Swinhoe - Media Pertanian](https://www.agriharvest.tw/archives/108299/) — Media Pertanian merangkum observasi Swinhoe terhadap monyet makaka Taiwan di abad ke-19 dan catatan tentang "buruan liar".
 
-[^6]: [Makak Adalah Masyarakat Matrilineal, Wanita yang Berkuasa - Asosiasi Promosi Koeksistensi Makak Taiwan](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — Asosiasi Promosi Koeksistensi Makak Taiwan menjelaskan struktur masyarakat matrilineal, pewarisan kekuasaan betina, budaya migrasi jantan.
+[^6]: [Monyet Makaka adalah Masyarakat Matrilineal, Pemimpinnya adalah Betina - Asosiasi Promosi Koeksistensi Monyet Makaka Taiwan](https://twmonkey.com/%E7%8D%BC%E7%8C%B4%E6%98%AF%E6%AF%8D%E7%B3%BB%E7%A4%BE%E6%9C%83/) — Asosiasi Promosi Koeksistensi Monyet Makaka Taiwan menjelaskan struktur masyarakat matrilineal, kekuasaan turun-temurun betina, dan budaya migrasi jantan.
 
-[^7]: [Penelitian Menggeruti Sosial Betina Dewasa Makak Taiwan - Sistem Nilai Tambah Tesis Pascasarjana Taiwan](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Indeks tesis akademis, mencatat penelitian perilaku menggeruti betina dewasa & makna sosial pembentukan aliansi.
+[^7]: [Studi Grooming Sosial pada Betina Dewasa Monyet Makaka Taiwan - Sistem Penambahan Nilai Tesis Doktoral dan Magister Taiwan](https://ndltd.ncl.edu.tw/handle/sg3jfr) — Indeks tesis akademik, mencatat penelitian tentang makna sosial perilaku _grooming_ betina dewasa dan pembentukan aliansi.
 
-[^8]: [Jangan Jadikan Makak Taiwan "Antropolog Manusia" - Taman Sains Teknologi](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — Artikel khusus Taman Sains Teknologi, menganalisis fenomena "pembelajaran keliru" makak belajar perilaku manusia lintas generasi.
+[^8]: [Jangan Biarkan Monyet Makaka Taiwan Menjadi "Etnolog" - Science Tech](https://scitechvista.nat.gov.tw/Article/C000003/detail?ID=f93ab151-3742-4235-97ff-2bd1e0049da3) — Artikel khusus Science Tech yang menjelaskan fenomena monyet makaka mengembangkan kebiasaan merebut makanan akibat pemberian makan manusia yang menyebar di kelompok mereka.
 
-[^9]: [Petugas Kebersihan Shoushan Makan Roti Dirampas Makak Hingga Tendon Putus - Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Liputan konkret 2021 petugas kebersihan Shoushan dirampas makak hingga cedera.
+[^9]: [Petugas Kebersihan Shoushan Mengalami Putusnya Tendon Akibat Perebutan Roti oleh Monyet - Liberty Times](https://news.ltn.com.tw/news/Kaohsiung/breakingnews/3398642) — Laporan kejadian spesifik mengenai petugas kebersihan Shoushan yang terluka akibat makanan direbut monyet pada Desember 2020.
 
-[^10]: [Makak Chai-shan Tangan Putus Lalu Disiram Cat, Memberi Makan Manusia Mungkin Penyebab - Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Media perlindungan hewan Wuo-Wuo melaporkan konteks & analisis penyebab kasus penyalahgunaan pasca-penurunan status 2019.
+[^10]: [Monyet di Gunung Chai Mengalami Tangan Putus dan Disiram Cat, Pemberian Makan Manusia Mungkin Menjadi Penyebabnya - Wuo-Wuo](https://wuo-wuo.com/report/106-wuo-weekly-news/1278-harassmacaque) — Media perlindungan hewan Wuo-Wuo melaporkan konteks dan analisis penyebab insiden penyiksaan monyet setelah penurunan status pada tahun 2019.
 
-[^11]: [Warga Sengaja Memberi Makan Picu Kekerasan Kelompok Monyet, Dinas Pertanian Denda Maks 10 Ribu - FTV News](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — FTV News melaporkan sanksi denda _Peraturan Otonomi Konservasi Satwa Liar_ Kota Tinggi.
+[^11]: [Masyarakat Sengaja Memberi Makan Kelompok Monyet yang Menyebabkan Kerusuhan, Biro Pertanian Dapat Didenda Maksimal NT$10.000 - Berita PTS](https://www.ftvnews.com.tw/news/detail/2025913U11M1) — Berita PTS melaporkan hukuman pemberian makan dalam _Peraturan Otonomi Konservasi Satwa Liar_ Kota Kaohsiung.
 
-[^12]: [Gangguan Manusia Berkelanjutan, Monyet Chai-shan Makan Kehilangan - Jaringan Kampus Universitas Sun Yat-sen (Kutipan Taiwan Stand News)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — Jaringan kampus Universitas Sun Yat-sen mengutip Taiwan Stand News, mencatat dampak jangka panjang memberi makan manusia pada perilaku populasi makak Chai-shan.
+[^12]: [Gangguan Manusia Terus Berlanjut, Monyet Shoushan Menanggung Kerugian - Situs Web Universitas Sun Yat-sen (Dikutip dari Taiwan Liberty)](https://www.nsysu.edu.tw/p/404-1000-37155.php?Lang=zh-tw) — Situs web Universitas Sun Yat-sen mengutip laporan Taiwan Liberty, mencatat dampak jangka panjang pemberian makan manusia terhadap perilaku populasi monyet makaka di Gunung Chai.
+
+[^13]: [Fooden & Wu, Systematic review of the Taiwanese macaque (2001)](https://archive.org/stream/systematicreview98food/systematicreview98food_djvu.txt) — Mencatat kedatangan de Mailla ke Taiwan pada 1715, koleksi spesimen ilmiah pertama oleh Swinhoe sekitar tahun 1862, serta spekulasi asal usul nama spesies _cyclopis_.
