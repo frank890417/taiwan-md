@@ -10,6 +10,8 @@
  * 2. 文章頁參考資料上方的統計框（src/utils/citation-score.ts citationSummaryHtml）
  * 3. 腳註 hover 卡（src/components/FootnoteCard.astro）：卡片從腳註 li 複製內容，
  *    用 CITE_GRADE_SELECTOR 把小標整顆搬到卡片頂端，不讓它跟來源標題黏成「低PBS…」。
+ * 4. 文章右側資訊欄（src/components/ArticleSidebar.astro）：「專業引用分」那一欄用 citeMixBarHtml()
+ *    畫同一條比例條，「文章狀態」那一欄用 citeStatusHtml() 的外框小標（2026-12-31 加）。
  *
  * 三重辨識，不只靠顏色：
  * - 顏色：同一個綠色系由深到淺（高最深），色盲模擬下兩兩仍分得開；
@@ -104,4 +106,43 @@ export function citeGradeHtml(
       ? ''
       : `<span class="cg-n">${esc(opts.count)}</span>`;
   return `<span class="${cls}"${title}>${citeGradeGlyph(g)}<span class="cg-label">${esc(label)}</span>${n}</span>`;
+}
+
+/**
+ * 高／中／低／未分級的比例條（統計框與右側資訊欄共用）。只畫筆數大於 0 的等級；
+ * 意思由 aria 文字承擔（例：「高 19、中 26、低 0、未分級 6」）。
+ */
+export function citeMixBarHtml(
+  count: Record<CiteGrade, number>,
+  aria: string,
+  grades: readonly CiteGrade[] = CITE_GRADES,
+): string {
+  const segs = grades
+    .filter((g) => count[g] > 0)
+    .map(
+      (g) =>
+        `<span class="cs-seg cs-seg-${g}" style="flex-grow:${count[g]}"></span>`,
+    )
+    .join('');
+  return `<div class="cs-bar" role="img" aria-label="${esc(aria)}">${segs}</div>`;
+}
+
+/** 文章查證狀態：incubating＝進化中（待查證／待擴寫）、verified＝深度策展、standard＝正式文章。 */
+export type CiteStatus = 'incubating' | 'verified' | 'standard';
+
+/**
+ * 查證狀態的外框小標，沿用等級小標的外框與墨色文字，不帶三格符號（符號只給來源等級用）。
+ * 還沒走完查證的（incubating）用未分級那套虛線外框：在這套視覺裡虛線一律表示「還沒判」，
+ * 不是警告色。
+ */
+export function citeStatusHtml(status: CiteStatus, label: string): string {
+  const cls = [
+    'cg',
+    'cg-chip',
+    'cg-status',
+    status === 'incubating' ? 'cg-u' : '',
+  ]
+    .filter(Boolean)
+    .join(' ');
+  return `<span class="${cls}" data-curation="${status}"><span class="cg-label">${esc(label)}</span></span>`;
 }

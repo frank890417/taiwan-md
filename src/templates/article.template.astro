@@ -33,7 +33,14 @@ import NewsroomTrail from '../components/NewsroomTrail.astro';
 import RelatedDiaries from '../components/RelatedDiaries.astro';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import FootnoteCard from '../components/FootnoteCard.astro';
-import { getCitationEntry, injectCitation } from '../utils/citation-score';
+import {
+  CITATION_SUMMARY_ID,
+  citationSidebarData,
+  getCitationEntry,
+  hasCitationData,
+  injectCitation,
+} from '../utils/citation-score';
+import type { CiteStatus } from '../components/cite-grade/cite-grade';
 // 來源等級共用元件的樣式（統計框、參考資料小標、hover 卡三處共用；規範見 /brand/#sources）
 import '../components/cite-grade/cite-grade.css';
 import { useTranslations } from '../i18n/utils';
@@ -341,6 +348,30 @@ const contentAfterReading = _cite(
   splitIndex !== -1 && hasSSoDT ? fullHtml.slice(splitIndex) : '',
 );
 const processedContent = _cite(fullHtml);
+
+// ── 右側資訊欄：專業引用分＋文章狀態（2026-12-31，哲宇要放在日期與修訂次數之間）──
+// 分數與比例條用 components/cite-grade 的共用元件；有統計框（這頁有腳註區）才連過去。
+// 分數檔沒讀到（沒跑 prebuild 的 dev）整欄不放；讀到了但這篇沒有可計分腳註＝空狀態。
+const sidebarCitation = hasCitationData()
+  ? {
+      label: t('citation.score' as any),
+      data: citationSidebarData(citationEntry, (k) => t(k as any), lang),
+      href: processedContent.includes(`id="${CITATION_SUMMARY_ID}"`)
+        ? `#${CITATION_SUMMARY_ID}`
+        : '',
+      none: t('citation.none' as any),
+      noneHint: t('citation.noneHint' as any),
+    }
+  : undefined;
+const sidebarStatusKind: CiteStatus = pageCuration ?? 'standard';
+const sidebarStatus = {
+  label: t('curation.label' as any),
+  kind: sidebarStatusKind,
+  value:
+    sidebarStatusKind === 'incubating'
+      ? t(`curation.stage.incubating.${noticeKind}` as any)
+      : t(`curation.stage.${sidebarStatusKind}` as any),
+};
 
 // ── Estimate reading time if not in frontmatter ────────────────────────────────
 const estimatedReadingTime =
@@ -926,6 +957,8 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
           lastModified={lastModified || frontmatter.modified}
           commitHash={commitHash}
           revisionCount={revisionCount}
+          citation={sidebarCitation}
+          status={sidebarStatus}
           contributors={contributors}
           category={category}
           categoryName={categoryInfo.name}

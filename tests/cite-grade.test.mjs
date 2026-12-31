@@ -77,3 +77,16 @@ test('文字標籤與說明會跳脫 HTML', () => {
   assert.match(h, /<span class="cg-label">&lt;b&gt;<\/span>/);
   assert.match(h, /title="&quot;x"/);
 });
+
+test('文章狀態小標：外框沿用等級小標，進化中用未分級的虛線框，不帶三格符號', async () => {
+  const { citeStatusHtml } =
+    await import('../src/components/cite-grade/cite-grade.ts');
+  const inc = citeStatusHtml('incubating', '進化中 · 待查證');
+  assert.equal(
+    inc,
+    '<span class="cg cg-chip cg-status cg-u" data-curation="incubating"><span class="cg-label">進化中 · 待查證</span></span>',
+  );
+  assert.doesNotMatch(inc, /<svg/);
+  assert.doesNotMatch(citeStatusHtml('verified', '深度策展'), /cg-u/);
+  assert.match(citeStatusHtml('standard', '<b>'), /&lt;b&gt;/);
+});
