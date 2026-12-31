@@ -52,6 +52,8 @@ jobs:
       # fork-graph 腳本要 PyYAML；拆 job 前是前面 pytest 那步順手裝到的
       - run: pip install PyYAML==6.0.3
       - run: npm run prebuild:fork-graph
+      # 詞彙頁 import 的 terminology-articles.json 不進版控，型別檢查前要先產
+      - run: npm run prebuild:term-articles
       - run: npm run check:types
         if: ${{ !cancelled() }}
   subprojects:
