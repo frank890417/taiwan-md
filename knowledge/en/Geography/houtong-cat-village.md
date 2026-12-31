@@ -1,303 +1,314 @@
 ---
-title: "Houtong: The Camera That Saved a Mountain Town Also Fed Taiwan's Largest Cat Dumping Ground; TNVR Patches Up What Tourism's Good Intentions Couldn't Finish"
-description: "In 2009, photographer Chien Pei-ling (Cat Lady) walked into a forgotten mountain town along the Pingxi Line that had been abandoned for 19 years after the Ruisan coal mine ceased operations in 1990. Her camera turned Houtong into one of CNN's six best cat-watching destinations in the world in 2013. But the 'Cat Paradise' label bred Taiwan's largest cat dumping ground — a 2012 feline distemper outbreak, at least 10 cat abuse cases in 2013, and a 2022 abandonment case fined NT$110,000. In 2014, Cat Lady quit, leaving behind the words: 'Endlessly exploiting the cats, exploiting me, exploiting Houtong.' In January 2026, TNVR brought the cat population from 200–300 down to 30-something, and Mirror Weekly reported it under a 'village extinction' frame. But what disappeared wasn't the cat village — it was the 'single influencer IP propping up local revitalization' model."
+title: 'Houtong: The Lens that Saved a Mountain Town, Fed an Abandonment Site; TNR Mends the Kindness Tourism Cannot Complete'
+description: 'In 2007, photographer Chien Pei-ling (Madam Cat) entered Ruifang, New Taipei, a mountain town that had been silent for 17 years after the Ruisan Mining Company ceased operations in 1990. Her lens transformed Houtong into one of CNN''s top six cat-watching destinations in 2013. However, the title of "Cat Heaven" fostered Taiwan''s largest abandonment site—marked by a feline distemper outbreak in 2012, at least 10 animal cruelty incidents in 2013, and a 2022 case where two owners were fined NT$140,000 for abandoning a cat. In 2014, Madam Cat withdrew, leaving behind the words: "Constantly consuming cats, consuming me, and consuming Houtong." By January 2026, TNVR had reduced the population from 200–300 cats to over 30, yet Weekly Magazine reported it using a "village extinction" framework. What has disappeared is not the cat village, but the "local revitalization model propped up by a single influencer IP."'
 date: 2026-05-27
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '城市與人文地理'
 tags:
   [
     'Houtong',
     'Cat Village',
-    'Ruisan Coal Mine',
-    'Cat Lady',
+    'Ruisan Mining',
+    'Madam Cat',
     'TNVR',
     'Local Revitalization',
-    'Keelung River Settlements',
+    'Keelung River Settlement',
     'Influencer Paradox',
   ]
-readingTime: 17
+subcategory: '城市與人文地理'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/猴硐.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:da37ca4aa7f65da7'
-sourceBodyHash: 'sha256:e86f8f550c13eab0'
-translatedAt: '2026-06-22T00:30:00+08:00'
+readingTime: 17
 image: '/article-images/geography/houtong-keelung-river-2016.webp'
 imageCredit: 'CharlieDigital / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg'
+rationale:
+  why_this_hook: '從 2014/7 貓夫人退出聲明切入，把 19 年弧線拉出來：2007 走進光復里 → 2013 CNN → 2012 貓瘟 + 2013 虐貓 + 棄養潮 → 2014 退出 → 2024 貓公所 → 2026 貓口剩 30+。Hook 不是「貓村消失是悲歌」也不是「溫柔革命的勝利」二元，是「鏡頭救起 / 鏡頭餵肥 / TNR 收尾」反身性悖論 (D anchor)。'
+  whats_excluded: '九份茶藝觀光 + 金瓜石黃金博物園 + 平溪天燈節 三個 sibling 礦業遺址轉型只在 meta-thesis 帶過，不展開細節（各自有專文）；田代島 / 青島 / Torre Argentina / Disneyland 四個國際對照只用其結構性差異不細展發展史；瑞三鑛業李建興家族戰前政商網絡（含黨政關係）；猴硐礦工文史館 2019 周朝南等退休礦工自力集資完整故事（值得獨立 People 條目）。'
+  where_it_hedges: 'v1 [^1] 寫「1990 年 7 月瑞三鑛業正式停產」實為 1990/5/1 瑞山本坑關閉，內文用「1990 年 5 月 1 日」更正並 footnote 引一手報導。「整煤廠 1920 啟用 / 李建興 1934 創設瑞三」兩個年代並存（前者基隆炭礦株式會社建廠，後者李建興承租改組），內文雙錨呈現避免單一年代誤導。「貓口高峰 200-300 隻」採媒體偏低估算，動保處 2016 公布 240、2017/6 達 274 顯示實際更高，內文用「兩、三百隻」概括。'
+  whos_pushing_back: '光復里里長周晉億主張「貓公所應該負責繁殖植晶片管理」（提案被動保社群跟農業部反對）；2026 滅村框架的鏡週刊報導；觀光業者擔心遊客減少；本地人「猴硐從不是貓天堂」立場 — 四方都有 footnote 引用。'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/猴硐.md'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:d1a66215a6c10abd'
+sourceBodyHash: 'sha256:ff996b6796a61f5a'
+translatedAt: '2026-12-31T17:57:15.421754+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:**
-> In 2009, photographer Chien Pei-ling (Cat Lady) walked into a forgotten mountain town along the Pingxi Line that had been abandoned for 19 years after the Ruisan coal mine ceased operations in 1990. Her camera turned Houtong into one of CNN's "six best cat-watching destinations in the world" in 2013.
-> But the "Cat Paradise" label bred Taiwan's largest cat dumping ground — a 2012 feline distemper outbreak that killed multiple cats within a week, at least 10 cat abuse cases in 2013, and a 2022 abandonment case fined NT$110,000. In 2014, Cat Lady quit, leaving behind the words: "Endlessly exploiting the cats, exploiting me, exploiting Houtong."
-> In January 2026, TNVR brought the cat population from 200–300 down to 30-something, and Mirror Weekly reported it under a "village extinction" frame. But what disappeared wasn't the cat village — it was the "single influencer IP propping up local revitalization" model.
+> In 2007, photographer Chien Pei-ling (Madam Cat) entered Houtong, a mountain town in Ruifang, New Taipei City, which had been silent for 17 years since the Ruisan Mine ceased production in 1990. Her lens transformed Houtong into one of CNN's "Six travel hotspots where cats rule" in 2013.
+> However, this title of "cat paradise" fostered Taiwan's largest abandonment site—multiple feline panleukopenia deaths within a single week in 2012, at least 10 incidents of animal cruelty in 2013, and a 2022 abandonment case where two owners were fined a total of NT$140,000. Madam Cat withdrew in 2014, leaving behind the words: "Constantly consuming cats, consuming me, and consuming Houtong."
+> By January 2026, TNVR (Trap-Neuter-Vaccinate-Return) had reduced the population from 200–300 cats to just over 30, with _Next Magazine_ reporting on it through the framework of "village extinction." But what disappeared was not the cat village, but rather a "local revitalization model propped up by a single influencer IP."
 
-On July 24, 2014, "Cat Lady" Chien Pei-ling left a message on Facebook: "**Endlessly using these articles to exploit the cats, to exploit me, to exploit Houtong — in the end it's a soap opera of gossip chain explosions. Who suffers? The cats suffer. The people of Houtong who struggle every day to make a living suffer.**" She followed it with: "**Starting in July, we are officially withdrawing from here.**"[^1]
+On July 24, 2014, "Madam Cat" Chien Pei-ling left a statement on Facebook: "**Constantly using these articles to consume cats, consume me, and consume Houtong, followed by a chain reaction of soap-opera-like gossip—who is being pitied? It is those cats; what is truly pitiful are the people of Houtong who struggle every day for their livelihood.**" She immediately followed with: "**Starting in July, we are officially withdrawing from here.**" [^1]
 
-That was the fifth year of Houtong's "cat village" brand. She had been involved since October 2009, when she launched the "With Cats by Your Side, Houtong Is Most Beautiful" campaign — five years of dedication. In between, in November 2013, CNN Travel listed this mountain town among the "six best cat-watching destinations in the world."[^2]
+That marked the fifth year of the "Cat Village" brand in Houtong. Counting from her launch of the "With Cats by Our Side, Houtong is Most Beautiful" campaign in October 2009, she had dedicated five years to it. In November 2013, CNN Travel included this mountain town on its list of the "Six travel hotspots where cats rule." [^2]
 
-After she left, Houtong continued to "develop very well, even better and better"[^3] — that's what she herself later said in an interview with _Culture Journal_. But the second half of what she said was: "**Only when people are taken care of can the animals possibly be better.**"[^3]
+After her departure, Houtong continued to "develop very well, even better and better" [^3] — according to her own later comments in an interview with _Culture Journal_. But she also said the second half of that sentiment: "**Only when people are well taken care of can animals possibly be better.**" [^3]
 
-The tension in this story isn't in the romance of "the cat village saving the mountain town," nor in the elegy of "village extinction." It's this: the camera that saved the mountain town also fed the cat dumping ground. And the TNVR that came afterward was left to patch up this "good intention that couldn't stop."
+The tension in this story lies neither in the romance of "a cat village reviving a mountain town," nor in the tragedy of "village extinction." It lies in this: the very lens that rescued the mountain town simultaneously fed the abandonment site. The subsequent TNVR efforts have been an attempt to wrap up this "unstoppable kindness."
 
-## The Day the Last Fire Tag Hung at Ruisan Main Pit
+## The Day the Last "Fire Tag" Was Hung at Ruisan Mine
 
-To understand everything that happened in Houtong afterward, you have to start here.
+To understand all the stories of Houtong that followed, one must start from this day.
 
-On May 1, 1990, the Ruisan Main Pit officially closed.[^4] On that day, the miners hung up the last "fire tag" — a wooden placard marking which miners were still inside the pit and which had come out. "As long as the person is here, the tag is here" is the core phrase on the wall of the Houtong Miners' Cultural History Museum today.[^5]
+On May 1, 1990, the Ruisan Mine officially closed[^4]. On that day, the miners hung the last _huo pai zi_ (fire tag)—a wooden plaque used to mark which miners were inside the pit and which had already come out. "As long as the person is there, the tag remains" is the core phrase on the walls of the Houtong Miner Cultural Museum today[^5].
 
-The history of the Ruisan Mining Company can be traced back to 1920. That year, the Yilan Line railway section from Ruifang to Houtong opened, and the Keelung Coal Mining Corporation built a modern coal preparation plant on the east side of Houtong Station (the predecessor of the later Ruisan coal preparation plant).[^6] In 1934 (Showa 9), the Mitsui conglomerate deemed the mine exhausted and abandoned extraction. Mining magnate Lee Chien-hsing leased the operation and established the "Ruisan Mining Company," becoming its general manager.[^7] From 1934 to 1990, Ruisan dug coal in this valley for 56 years.
+The history of the Ruisan Mining Company can be traced back to 1920. That was the year the Yilan Line railway opened the section from Ruifang to Houtong, and the Keelung Coal Mine Co., Ltd. built a modern coal preparation plant on the east side of Houtong Station (the predecessor to the later Ruisan Coal Preparation Plant)[^6]. In 1934 (Showa 9), the Mitsui Group decided to abandon mining due to the depletion of mineral resources; mining tycoon Li Chien-hsing took over the lease and established the "Ruisan Mining Company," serving as its general manager[^7]. From 1934 to 1990, Ruisan mined coal in this valley for 56 years.
 
-1970 was the peak of this settlement. The Ruisan Main Mine reached its zenith, with peak production accounting for one-seventh of Taiwan's total coal output.[^4] Over 1,500 miners worked the pit, with 500 entering daily. The entire town, including surrounding mining settlements, had a population that reached as many as 25,000 at its peak.[^8]
+1970 marked the peak of this settlement. The output of the Ruisan Mine reached its zenith, with its coal production accounting for one-seventh of Taiwan's total during its prime[^4]. With over 1,500 miners, 500 would enter the pits daily, and the total population of the town—including surrounding mining settlements—once reached as many as 25,000 people[^8].
 
-By May 1, 1990, this settlement had been thinned layer by layer by mountain fires, mining disasters, and coal seam depletion. After production ceased, miners dispersed, the population aged, and shops closed. "Except for the cats, you couldn't see many young people" — this is how Chien Pei-ling described the scene on her first visit to Guangfu Village in 2009.[^9] There were 19 years of blank space in between.
+By May 1, 1990, this settlement had been thinned out layer by layer by forest fires, mining accidents, and the depletion of coal seams. After production ceased, the miners dispersed, the settlement aged, and shops closed. When Chien Pei-ling first visited Guangfu Village in 2007[^10], 17 years had already passed since the cessation of mining.
 
-📝 **Curator's Note:** Ruisan ceased production in 1990; Cat Lady visited in 2009. For those 19 years, no one wrote about Houtong. The structural problem with the "cat village saves the mountain town" narrative is that it pretends those 19 years of memory can be covered over by a photographer's lens.
+📝 **Curator's Note:** Ruisan stopped production in 1990, but it wasn't until 2007 that Madam Cat arrived with her camera; in the interim, very few people paid attention to Houtong. The structural problem with the narrative "The Cat Village Revived the Mountain Town" is that it pretends the memories of those 17 years can be overwritten by a photographer's lens.
 
-## A Photographer's Lens Walks Into Guangfu Village, 2009
+## Through a Photographer's Lens: Entering Guangfu Village in 2007
 
-Chien Pei-ling, born in Taoyuan in 1969, is a photographer; her husband is a veterinarian.[^10] In 2007, she first visited Guangfu Village in Houtong to gather material for her husband's website, and from 2008–2009 she intensively documented the area and spread the word through her blog.[^10] In her lens, street cats wove through the ruins of the mining village, and elderly residents sun-dried in alleyways. There were no tourists, no shops, no tourism infrastructure.
+Chien Pei-ling, born in Taoyuan in 1969, is a photographer whose husband is a veterinarian[^10]. She first visited Guangfu Village in Houtong in 2007 to gather material for her husband's website, and began documenting the area intensively through her blog from 2008 to 2009[^10]. Through her lens, street cats weave through the ruins of the mining village, and elderly residents soak up the sun at alleyway entrances. There were no tourists, no shops, and no tourism infrastructure.
 
-On October 31, 2009, the "With Cats by Your Side, Houtong Is Most Beautiful" cat-loving event was held in Guangfu Village — this was the starting point of the "Houtong Cat Village" brand.[^11]
+On October 31, 2009, the cat-loving event "With Cats Following, Houtong is Most Beautiful" was held in Guangfu Village, marking the starting point of the "Houtong Cat Village" brand[^9][^11].
 
-From this starting point, the curve shot upward.
+From this starting point, the curve rose sharply.
 
-- January 2010: approximately 500 visitors per month[^12]
-- Second half of 2010: tens of thousands per month
-- November 2013, after the CNN list was published: annual visitors approaching 1 million[^12]
-- 2016: approximately 870,000
-- January–September 2017: a further 12% increase over the same period the previous year[^12]
+- January 2010: Approximately 500 monthly visitors[^12]
+- December 2010: Approximately 50,000 monthly visitors[^12]
+- November 2013: CNN list published
+- 2019: Approximately 1 million visitors annually[^37]
 
-The New Taipei City Government took over and expanded the initiative. The Cat Lady's project was elevated into a government brand. On March 30, 2013, the world's first human-cat shared overpass, the "Cat Bridge," was completed at a cost of NT$18 million.[^3] A 60-meter bridge spanning the train station, its exterior evokes a coal mining tunnel in coffee-brown cat form, and it won a Golden Quality Award in engineering.[^13]
+The New Taipei City Government took over and expanded operations, the "Madam Cat" project was upgraded to a public sector brand, and on March 30, 2013, the world's first human-cat shared bridge, the "Cat Bridge," was completed at a cost of NT$18 million[^13]. The 60-meter-long bridge spans across the train station; its design mimics the imagery of a coal mine tunnel in a coffee-colored cat shape and won an Engineering Gold Award[^13].
 
-The headline of that CNN article was "Six travel hotspots where cats rule."[^2] The article described Houtong's real attraction as "a 120-strong cat colony."[^2] The same list included: Largo di Torre Argentina in Rome (an ancient ruin cat sanctuary), Tashirojima in Miyagi Prefecture, Japan, Ainoshima in Fukuoka, Kalkan in Turkey, and the Hemingway House in Florida.
+The title of the CNN report that selected it was "Six travel hotspots where cats rule"[^2]. The article stated, "Houtong's true attraction is a 120-strong cat colony"[^2]. Other locations on the same list included: Rome's Largo di Torre Argentina (a stray cat sanctuary at an ancient ruin), Miyashiro Island in Japan, Aoshima in Fukuoka, Kalkan in Turkey, and the Hemingway Home in Florida.
 
-📝 **Curator's Note:** The words CNN used were "rule," "outshine," "lure" — vocabulary that turns cats into spectacle. Every problem in the story that follows is connected to this framing. The cats of Tashirojima are descendants of domestic cats introduced in the 1600s for silkworm pest control; the islanders never developed tourism, with no shops or restaurants. Houtong's cats were "manufactured" by tourism.[^14]
+📝 **Curator's Note:** The words used in that CNN report were "rule," "outshine," and "lure"—vocabulary that turns cats into a _spectacle_. All the problems in the subsequent story are related to this framing. The cats on Japan's Tashirojima are descendants of domestic cats originally introduced for rodent control during the early years of sericulture, and the island also sells cat souvenirs; another place where residents did not intend to develop tourism based on cats and has no restaurants or shops is Aoshima in Ehime Prefecture[^14]. The cats in Houtong, however, were "manufactured" for tourism.
 
-## The Mountain Town the Camera Saved, the Cat Dumping Ground the Camera Fed
+## A Mountain Town Rescued by the Lens, a Feral Cat Dumping Ground Fattened by It
 
-Within 2–3 years after the CNN listing, Houtong entered a period of mass abandonment.[^15]
+The issue of abandonment appeared long before CNN's selection; as early as June 2010, there were reports of a surge in abandoned cats in Houtong[^39], and even in 2019, owners continued to come and abandon cats[^37].
 
-On July 7, 2012, feline distemper broke out. Within a week, three adult cats plus several kittens died, suspected to have been infected by abandoned cats brought in as disease vectors — at the time, most street cats had not been fully vaccinated.[^16]
+On July 7, 2012, an outbreak of feline panleukopenia occurred. Within one week, three adult cats and several kittens died, suspected to have been introduced by abandoned pets—at that time, most street cats had not been fully vaccinated[^16].
 
-In June 2013, at least 10 cat abuse cases occurred.[^15] "Cat abuse incidents were frequently reported in the cat village. Many stray cats disappeared without explanation; some were found injured or had been abused to death, and some cats were even found disemboweled."[^15]
+In June 2013, at least 10 incidents of animal cruelty were reported[^15]. "Incidents of cat abuse have occurred frequently in the 'Cat Village'; many stray cats have gone missing without reason, and some were found injured or abused to death, with some even suffering horrific mutilation" [^15].
 
-In April 2022, a cat abandonment case was captured on surveillance camera. A woman surnamed Huang, who found her cat too aggressive, abandoned it in Houtong with her boyfriend, then falsely claimed the boyfriend had acted alone. The animal protection office reviewed surveillance footage and discovered it was a joint act. Each was fined NT$30,000. Huang was fined an additional NT$80,000 for failing to vaccinate against rabies and failing to spay, for a total of NT$110,000.[^17]
+In April 2022, a cat abandonment case was captured on surveillance footage. A woman surnamed Huang, along with her boyfriend, abandoned a cat in Houtong because they felt the cat was too aggressive; she later lied, claiming her boyfriend had abandoned it alone. The Animal Protection Office reviewed the surveillance footage and discovered they were accomplices. Ms. Huang was fined a total of NT$110,000 for abandonment, failure to vaccinate against rabies, and failure to spay/neuter; her boyfriend was fined NT$30,000 for abandonment, bringing the total fine to NT$140,000[^17].
 
-The reason "the house cat was too aggressive" placed alongside that NT$110,000 fine is the structural flip side of the "Cat Paradise" brand — it tells every cat owner who can't cope: there's a place you can dump it.
+The reason "the house cat was too aggressive," placed alongside that NT$140,000 figure, represents the structural antithesis of the "Cat Paradise" brand—it tells everyone who can no longer care for their cats: there is a place where you can dump them.
 
-Veterinarians have warned for years that many tourists, trying to lure cats closer, feed them high-salt, high-phosphorus meat paste treats, which places enormous strain on cats' kidneys, causing many to suffer kidney failure at a young age.[^18] The average lifespan of a stray cat is only 3–5 years (compared to 12–16 for a house cat), and Houtong's damp, cold winters frequently give cats respiratory infections.[^15]
+Veterinarians have warned for years that many tourists, in an attempt to attract cats, feed them meat paste snacks that are high in salt and phosphorus. This places an immense burden on a cat's kidneys, leading many cats to suffer from kidney failure at a young age[^18]. The average lifespan of a stray cat is only 3–5 years (compared to 12–16 years for house cats), and during the cold, damp winters in Houtong, cats frequently suffer from respiratory infections[^15].
 
-Local volunteer Sister Ka (the village chief's wife) once told tourists in an in-depth Wuo-Wuo report, "Don't feed high-salt treats." The tourist's retort was: "**Then tell the vendors downstairs not to sell them, and we won't buy them!**"[^19] Xiao Pei, a volunteer with the Black Coal Cat Rescue, quoted her father's words from years ago: "**Dogs are fed this way all the time — how much can a cat eat.**"[^19]
+A 2016 report by _Wuo-Wuo_ mentioned that artificial colorants can easily cause kidney failure in cats. In the area around the local village chief's wife and the volunteer "Auntie Ga," visitors were eventually allowed to feed the cats, but they were advised not to use colored pet food. Some tourists retorted: "**Then tell the shopkeepers down there not to sell it, and we won't buy it!**" Xiao-pei, a rescue volunteer for the _Heimeimao_ (Black Coal Cat) rescue group, also recounted what her father said when he first started feeding cats years ago: "**We feed dogs like this; how much can a cat actually eat?**" [^19]
 
-Those rescue volunteers aren't tourism operators. They are people who live in this valley and watch cats die of kidney failure one by one.
+Those rescue volunteers are not tourism operators; they are the people living in this valley, watching cats die one by one from kidney failure.
 
-Academic research has documented this tension. Lin Hung-chi's _The Rise of Cat City: The Construction of Cat Tourism Landscape in Houtong, New Taipei City_ (National Taiwan University master's thesis, 2016) points out that the commodification/symbolization/anthropomorphization process of the cat economy "marginalizes certain residents, other animals (such as dogs), sick and abandoned cats, as well as mining village memory and identity."[^20]
+Academic research has documented this tension. Yeh Wen-chi's _The Rise of Cat City: The Formation of Houtong's Cat Tourism Landscape in New Taipei City_ (National Taiwan University Master's Thesis, 2016) points out that the commodification, symbolization, and anthropomorphization of the "cat economy" "has also caused the marginalization of some residents, dogs and other animals, sick and abandoned cats, as well as the memories and identity of the mining village" [^20].
 
-## Why Cat Lady Quit — "Houtong Was Never a Cat Paradise"
+## Why Madam Cat Withdrew — "Houtong Was Never a Cat Paradise"
 
-Returning to that July 2014 Facebook post.
+Returning to those Facebook posts from July 2014.
 
-The full version reads: "**Endlessly using these articles to exploit the cats, to exploit me, to exploit Houtong — in the end it's a soap opera of gossip chain explosions. Who suffers? The cats suffer. The people of Houtong who struggle every day to make a living suffer.**" "**Starting in July, we are officially withdrawing from here.**"[^1]
+The full version read: "**Constantly using these articles to exploit the cats, exploit me, and exploit Houtong, followed by a chain reaction of soap-opera-like gossip—who is being pitied? It is the cats; it is the people of Houtong who struggle every day for their livelihood that are to be pitied.**" "**Starting in July, we are officially withdrawing from here.**" [^1]
 
 What happened in between?
 
-In 2014, she was criticized for "sending cats to shelters" and "exploiting cats without saving them." Five years of dedication accumulated to that summer, and she chose to withdraw.[^21]
+In 2014, she was criticized for "sending cats to shelters" and "exploiting cats without saving them." After five years of dedication culminated that summer, she chose to withdraw[^21].
 
-In a September 2014 post-departure interview, she said a sentence that was overlooked for a long time: "**The cats in Houtong were always street cats, not house cats. You can't impose the care standards of house cats onto street cats.**"[^22]
+In an interview following her withdrawal in September 2014, she said something that went overlooked for a long time: "**The cats in Houtong are originally street cats, not house cats; you cannot impose the care standards of house cats onto street cats.**" [^22]
 
-The significance of this sentence is that it overturns the entire premise that "Houtong should be a cat paradise." The world of street cats is different from that of house cats — street cats are feral by nature, unvaccinated, uncollared, with short average lifespans. Imposing "house cat care standards" onto street cats is itself an illusion created by the tourism narrative.
+The significance of this statement lies in how it overturns the entire premise that "Houtong should be a cat paradise." The world of street cats is different from that of house cats—street cats are inherently feral, unvaccinated, without collars, and have shorter average lifespans. Imposing "house cat care standards" on street cats is itself an illusion created by a tourism-driven narrative.
 
-She later said in an interview with _Culture Journal_: "**I once thought I was indispensable, but after withdrawing I discovered that Houtong was still developing very well, even better and better.**" "**Only when people are taken care of can the animals possibly be better.**"[^3]
+In a later interview with _Culture Journal_, she said: "**I once thought they couldn't do without me, but after withdrawing, I realized that Houtong is still developing very well, even getting better and better.**" "**Only when people are well cared for can animals potentially be better off.**" [^3]
 
-Reading these two passages together — "I was indispensable vs. getting better and better" + "Only when people are taken care of can the animals possibly be better" — is her reflection on the romantic narrative of "a single camera saving a mountain town." A camera can save a mountain town, but a camera can't finish patching up the good intentions it spawned.
+Reading these two passages together—"They can't do without me vs. getting better and better" + "Only when people are well cared for can animals potentially be better off"—is her reflection on the romantic narrative of "a single camera lens saving a mountain town." A camera lens can rescue a mountain town, but it cannot manage the goodwill that the lens itself helped spawn.
 
-![Keelung River valley mountain town landscape, overlooking from a bridge near Houtong Station, the Pingxi Line railway running along the valley](/article-images/geography/houtong-keelung-river-2016.webp)
-_Keelung River valley landscape, overlooking the mountain town from observation stairs near Houtong — the Pingxi Line railway runs through the valley, with mountain ridges fading into clouds in the background. The fate of this mountain town, from Ruisan's 1990 closure to Cat Lady's 2009 lens to the 2026 cat population of 30-something, is inseparable from this river, this railway, and these mountains. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
+![Stone steps near Houtong leading to the Keelung River bank, with several tourists walking down the steps toward the rocky riverbank](/article-images/geography/houtong-keelung-river-2016.webp)
+_Stone steps near Houtong leading to the Keelung River bank, with tourists walking down the steps toward the rocky riverbank. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
 
-## TNVR Patches Up — From 189 Cats Sterilized to the Cat Office's "Dorayaki" as First Director
+## TNVR Remediation — From 189 Sterilizations to the "Dorayaki" Era of the Cat Office
 
-In June 2015, the New Taipei City Animal Protection and Health Inspection Office began conducting TNVR (Trap, Neuter, Vaccinate, Return) on Houtong's street cats and maintaining a registry.[^23]
+In June 2015, the New Taipei City Animal Protection Office began implementing TNVR (Trap-Neuter-Vaccinate-Return) for Houtong's street cats and started maintaining a registry for management[^23].
 
-The progress curve looked like this:
+The progress curve looks like this:
 
-- November 2015: 189 cats sterilized[^23]
-- First half of 2016: 240 cats on record (showing abandoned cats were still flowing in)[^23]
-- June 2017: 274 cats (abandoned cats continued to flow in)[^23]
-- April 2024: 172 cats on record[^24]
-- January 2026: 30-something cats[^25]
+- November 2015: Completed 189 sterilizations[^23]
+- First half of 2016: 240 cats on the registry (indicating a continued influx of abandoned cats)[^23]
+- June 2017: 274 cats (continued influx of abandoned cats)[^23]
+- April 2024: 172 cats on the registry[^24]
+- January 2026: Over 30 cats[^25]
 
-It took 8 years to go from 274 to 30+. This was achieved through sterilization, adoption, and the passage of time as cats aged naturally.
+It took eight years to go from 274 to 30+. This reduction was achieved through sterilization, adoption, and the natural aging of the cat population.
 
-![Close-up of a Houtong street cat, a calico looking back at the camera on a street, wet stone steps in the background](/article-images/geography/houtong-calico-cat-2015.webp)
-_A Houtong street cat in 2015 — a calico looking back at the camera on stone steps. From the New Taipei City Animal Protection Office's TNVR launch in 2015 to the present, every registered cat has a number and a microchip record. This is what Houtong's mountain town can truly leave behind, beyond the "Cat Paradise" brand. Photo: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
+![A close-up of a Houtong street cat; a black, white, and orange calico looks back at the camera on the street, with damp stone steps in the background](/article-images/geography/houtong-calico-cat-2015.webp)
+_A Houtong street cat in 2015 — a black, white, and orange calico looks back at the camera in front of stone steps. Since the New Taipei City Animal Protection Office launched TNVR in 2015, every registered cat has an ID number and microchip record; beyond the "cat paradise" brand, this is what Houtong, this mountain town, can truly leave behind. Photo: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
 
-In 2021, the New Taipei City Animal Protection Office established the "Houtong Cat Office Preparatory Office" in a former Taiwan Railways Administration dormitory, with an exterior painted in "Ruifang Gold" tones echoing the mining landscape.[^26] It was officially unveiled on April 29, 2024, with an orange cat named "Dorayaki" voted in as the first director.[^27] At the time, there were 172 registered cats.
+In 2021, the New Taipei City Animal Protection Office established the "Houtong Cat Office Preparatory Office," housed in a former Taiwan Railways dormitory. The exterior walls are painted in a "Ruifang Gold" tone to echo the mining landscape[^26]. It was officially inaugurated on April 29, 2024, with an orange cat named "Dorayaki" voted in as its first director[^27]. At that time, there were 172 cats on the registry.
 
-The exterior features an electronic display showing the cats' locations, and the interior links to eight animal shelters for adoption. The name "Cat Office" places "office" (local government unit) alongside "cat" — treating stray cats as "residents" in the local administrative sense.
+The exterior walls feature electronic bulletin boards displaying the locations of the cats, and the interior connects to adoption services for eight animal shelters. The name "Cat Office" (貓公所) places "Office" (a local administrative unit) alongside "Cat"—treating stray cats as "residents" in a local administrative sense.
 
-On March 26, 2025, the Cat Bridge underwent major renovation and reopened. Work included bridge reinforcement, steel beam replacement, painted aluminum panel updates, component rust removal and repainting, lighting improvements, and restoration of cat platforms and seating.[^28] Due to TRA safety regulations, most work was done at night (1:00–4:00 AM), with only 3 hours of work time per day.
+On March 26, 2025, large-scale repairs on the Cat Bridge resumed. The work includes reinforcing the bridge structure, updating steel beams, repainting aluminum panels, rust removal and painting of components, improving lighting, and repairing cat platforms and seating[^28]. Due to Taiwan Railways safety regulations, most work is conducted at night (between 1:00 AM and 4:00 AM), limiting daily working hours to just three.
 
-📝 **Curator's Note:** The "fire tag" was a wooden placard miners hung at the pit entrance, marking whether a person was still inside. The "microchip" is the digital marker TNVR implants in every registered cat. Both transform things that can't be turned into tourist spectacle (miner life and death / street cat lives) into visible proof of existence.
+📝 **Curator's Note:** _Huopaizai_ (fire牌仔) refers to the wooden signs miners hung at mine entrances to mark whether a person was still inside the pit. A "microchip" is the digital marker implanted in every registered cat via TNVR. Both serve to turn things that cannot be commodified for tourism (the life and death of miners / the lives of street cats) into visible proofs of existence.
 
-But in early 2026, an unexpected counter-signal emerged. The Cat Office, operated by a private contractor commissioned by the city government, saw the "contractor terminate the agreement early" due to environmental management controversies[^25] — "after the site closed, care and tourism routes also experienced a disconnect."[^25] The entire TNVR + adoption + education infrastructure requires sustained manpower and funding, and this part hasn't been sustained by local residents the way the Miners' Cultural History Museum was.
+However, an unexpected reverse signal appeared in early 2026. The Cat Office, which was operated by a private entity commissioned by the municipal government, saw the "operator terminate the contract early" due to environmental management controversies[^25] — "following the closure of the site, gaps appeared in both care and tourism routes"[^25]. The entire infrastructure of TNVR + adoption + education requires continuous manpower and funding, which has not been sustained by local residents in the same way as the mining history museums. Starting February 1, 2026, the New Taipei City Animal Protection Office transitioned the operation of the Cat Office to the Taiwan Society for the Prevention of Cruelty to Animals (TSPCA), working in cooperation with the local volunteer group "Houtong Cat Lovers Society" to care for the cats[^38].
 
-## "Cat Village Disappearing" vs. "The Cat Office Should Breed" — The Polarized Split of 2026
+## "Cat Village Disappearing" vs. "The Cat Office Should Breed Cats" — The Polarization of 2026
 
-On January 21, 2026, Mirror Weekly reported "Houtong Cat Village Faces 'Extinction'! From a Peak of 300 Cats Plummeting to Only 30," citing three main reasons: TNR sterilization policy, natural cat aging, and tourists feeding unknown meat paste affecting cat health.[^25] In the same month, TVBS, ETtoday, TaiSounds, and CTWANT followed up.[^29] A Day Magazine on January 23, 2026, took an even sharper stance: "Houtong Cat Village Is About to Disappear: Once Named a 'World Cat-Watching Destination' by CNN, But Animals Should Never Be Human Toys."[^30]
+On January 21, 2026, _Mirror Media_ reported that "Houtong Cat Village fears 'extinction'! Population plummeted from a peak of 300 to only 30," citing three main reasons: TNR (Trap-Neuter-Return) sterilization policies, natural aging of the cats, and health issues caused by tourists feeding them unknown meat pastes[^25]. During the same month, TVBS, ETtoday, TaiSounds, and CTWANT followed up on the story[^29]. On January 23, 2026, _A Day Magazine_ took an even sharper stance: "Houtong Cat Village is about to disappear: Once rated by CNN as a 'world-class cat-watching destination,' but animals should never be human toys"[^30].
 
-Guangfu Village Chief Zhou Jin-yi proposed a solution — the Cat Office should be responsible for breeding cats, implanting microchips, and managing them.[^31]
+Zhou Jin-yi, the village chief of Guangfu Village, proposed a solution — that the Cat Office should be responsible for breeding cats and managing them with microchips[^31].
 
-This proposal immediately drew backlash from the animal protection community and the public.
+This proposal immediately triggered backlash from animal rights communities and the public.
 
-People who had already adopted cats said: "**If the Cat Office is an animal protection education base that also does TNR and adoption for stray cats, starting to breed cats for the sake of a 'feature' already violates the original purpose of the Cat Office's establishment.**" "**The decrease in Houtong's cat population means fewer and fewer cats are living as strays. I don't understand why this good thing is seen as failing to meet social expectations.**"[^31]
+Citizens who had already adopted cats stated: "**Since the Cat Office is an animal protection education base and is involved in TNR and adoption for stray cats, starting to breed them just for the sake of 'character' goes against the original purpose of the Cat Office.**" "**The decrease in Houtong's cat population means fewer cats are roaming the streets; I don't understand why such a good thing is considered contrary to social expectations?**"[^31]
 
-Chen Chung-hsing, Deputy Director of the Animal Protection Division at the Ministry of Agriculture, stated: "**Generally speaking, cats cannot be privately bred unless an application is submitted to the local animal protection authority with a detailed breeding plan and facility management plan. It must also comply with the 'Specific Pet Industry Management Regulations,' and only after approval can breeding proceed.**"[^31] The legal framework clearly blocks the direction of "breeding cats to restock."
+Chen Chung-hsing, Deputy Director of the Animal and Plant Health Inspection Agency under the Ministry of Agriculture, stated: "**Generally speaking, cats cannot be bred privately unless an application is made to local animal protection authorities, providing a detailed breeding plan and facility management plan. This must also comply with the regulations of the 'Regulations Governing the Management of Specific Pet Businesses' and receive approval before breeding can occur.**"[^31] The legal framework clearly blocks the direction of "breeding cats to restock the population."
 
-The significance of this split isn't about who's right or who's wrong. It's that it formally lays open the question of "what exactly is Houtong."
+The significance of this split is not about who is right or wrong, but rather that it formally brings the question of "what Houtong actually is" to the surface.
 
-If Houtong is a "cat village" — then the cat population dropping to 30 is a crisis, and the village chief's breeding proposal is logically valid (even if legally impermissible).
+If Houtong is a "Cat Village" — then the cat population dropping to 30 is a crisis, and the village chief's breeding proposal is logically sound (though legally impossible).
 
-If Houtong is a "TNVR policy implementation base + animal protection education center" — then the cat population dropping from 300 to 30 is a policy success, and the village chief's proposal violates the original intent.
+If Houtong is a "TNVR Policy Implementation Base + Animal Protection Education Center" — then the drop from 300 to 30 cats is a policy success, and the village chief's proposal violates its original purpose.
 
-If Houtong is a "mining heritage settlement + mountain town" — then cats are just one identity this place has had over the past 17 years, and the next identity needs to grow from the Miners' Cultural History Museum, the coal preparation plant, and the river valley landscape.
+If Houtong is a "Mining Heritage Settlement + Mountain Town" — then the cats are merely one identity this place has held for nearly 17 years; its next identity must grow anew from the Miner Cultural Museum, the coal cleaning plant, and the river valley landscape.
 
-Three answers correspond to three different "next steps."
+These three answers correspond to three different "next steps."
 
-## Miners' Cultural History Museum, Coal Preparation Plant 2022 + 2025, Four Keelung River Settlements
+## Miner History Museum, Coal Preparation Plant (2022 + 2026), and the Four Keelung River Settlements
 
-Clues to the next identity are already there.
+The clues to its next identity are already there.
 
-In 2019, retired miners including Zhou Chao-nan pooled their monthly pensions of a little over NT$3,000 to lease and renovate the former Ruisan Main Mine office, serving as their own guides, and established the "Houtong Miners' Cultural History Museum."[^32] They wrote the slogans and life wisdom passed down orally inside the pit onto the walls — "**Work carefully in the pit, for yourself, for the mine, for your family.**" "**Going into the pit to dig coal — your life is half at risk. The half at risk is about fighting; if you fight, one dies; if you don't fight, the whole family dies.**" "**When the acacia wood screams, people need to get out fast.**"[^5] Those are the real voices of this valley from before 1990.
+In 2019, retired miners including Chou Chao-nan pooled their monthly elderly pensions of over NT$3,000 to lease and renovate the former Ruisan Mine office. Acting as their own guides, they established the "Houtong Miner History Museum" [^32]. They inscribed oral slogans and life wisdom from inside the pits onto the walls: "**Watch your step in the pit; do it for yourself, the mine, and your family.**" "**Digging coal in the pit, life is halved; to keep that half, you must fight to live, not fight to die for one person and leave a family behind.**" "**When the _sangsi-mu_ (acacia) tree howls, move quickly.**" [^5] These were the authentic voices of this valley before 1990.
 
-In September 2022, the Ruisan Coal Preparation Plant, after three years of restoration in the spirit of "restoring the old as old," reopened. It won the 2022 Golden Quality Award in Public Works and attracted nearly 500,000 visitors in its first year.[^33] In 2025, Phase II restoration broke ground, with a total budget of NT$114 million (NT$57 million central + NT$57 million local), focusing on restoration of machinery relic spaces and outdoor environmental beautification.[^34]
+In 2022, the first phase of the Ruisan Coal Preparation Plant restoration was completed and opened to the public, winning a Public Works Gold Award; by October 2024, it had attracted nearly 500,000 visitors [^33]. Ground was broken for the second phase on October 21, 2024, with a total budget of NT$114 million (NT$57 million from the central government + NT$57 million from local government) [^33]. Scheduled to open in October 2026, it will reconnect the skip hoist, coal ramps, and coal tubs [^34].
 
-Placing "Miners' Cultural History Museum (self-built) + Coal Preparation Plant (joint central-local investment) + Cat Bridge (NT$18 million) + Cat Office" side by side — the infrastructure investment accumulated in Houtong over the past 16 years represents one of the few complete samples of a Phase 1 (viral fame) → Phase 2 (patching up) → Phase 3 (multiple identities) cycle among Taiwan's mining heritage settlements.
+When viewed together—the "Miner History Museum (self-built) + Coal Preparation Plant (joint central/local investment) + Cat Bridge (NT$18 million) + Cat Office"—the infrastructure investment accumulated in Houtong over the past 16 years represents a rare sample among Taiwan's mining heritage settlements to undergo a complete cycle of Phase 1 (viral popularity) $\rightarrow$ Phase 2 (restoration) $\rightarrow$ Phase 3 (diversified identity).
 
-Zooming out further, looking upstream along the Keelung River, you can see four sister settlements with different choices:
+Widening the lens and looking upstream along the Keelung River, one sees four sister settlements that have taken different paths:
 
-**Jinguashi** took the "Gold Ecological Park" eco-museum path (starting 2004), integrating Japanese-era dormitory districts, mining heritage, and natural ecology into an eco-museum.
+**Jinguashi** followed the "Golden Museum Park" eco-museum path (since 2004), integrating Japanese-style dormitory areas, mining ruins, and natural ecology into an eco-museum.
 
-**Jiufen** took the "shopping street tourism" path, where old street and coal mining memories are layered over with teahouses, taro ball shops, and the ghost of Miyazaki's _Spirited Away_.
+**Jiufen** followed the "shopping street tourism" path, where old streets and coal mining memories are overlaid with tea houses, taro ball shops, and the phantom imagery of Hayao Miyazaki's _Spirited Away_.
 
-**Pingxi** took the "sky lantern blessing" path, transforming from a mining settlement into a New Year's Eve blessing landmark, but facing transition pressure in 2026 over environmentally sustainable materials.
+**Pingxi** followed the "sky lantern blessing" path, transforming from a mining settlement into a New Year's Eve landmark, though it faces the pressure of transitioning toward environmentally friendly materials by 2026.
 
-**Houtong** took the "single influencer IP" path — a photographer's lens saved a mountain town, and then TNVR had to come patch up this "good intention that couldn't stop."
+**Houtong** followed the "single viral IP" path—where one photographer's lens revived a mountain town, and then TNVR (Trap-Neuter-Return) had to step in to manage this "unstoppable kindness."
 
-None of them is the "right answer." The four are four samples of local revitalization at Taiwan's mining heritage settlements.
+None of these is the "right answer." These four are four distinct samples of local creation within Taiwan's mining heritage settlements.
 
-📝 **Curator's Note:** What makes Houtong special is that it's the only one that clearly went through the complete cycle of Phase 1 (viral fame) → Phase 2 (patching up), leaving a record that can be learned from. Including what was done right (TNVR control + coal preparation plant rebirth + self-built cultural history museum) and what was done wrong (abandonment waves + tourist harm + Cat Lady's exhaustion from being exploited).
+📝 **Curator's Note:** Houtong is unique because it is the only one to have clearly completed a full cycle of Phase 1 (viral popularity) $\rightarrow$ Phase 2 (stabilization), leaving behind records that can be learned from. This includes what was done right (TNVR control + rebirth of the coal preparation plant + self-built history museum) and what went wrong (waves of abandonment + tourist damage + the exhaustion caused by the commercialization of Madam Cat).
 
-## From Fire Tag to Microchip, the Mountain Town's Next Identity
+## From Miner's Tags to Microchips: The Next Identity for the Mountain Town
 
-On the day the Ruisan Main Mine closed in 1990, miners hung up the last fire tag. "As long as the person is here, the tag is here" is the museum's core phrase today — a wooden placard witnessing whether a person survived.
+On the day the Ruisan Mine closed in 1990, the miners hung up their last _huopaizai_ (miner's identification tags). "As long as the person is there, the tag remains"—this is the core sentiment of the local history museum today; a wooden tag serves as witness to whether a person survived.
 
-When the Cat Office opened in 2024, every registered cat was implanted with a microchip — a digital version of the fire tag.
+When the Cat Office opened in 2024, every registered cat was implanted with a microchip, serving as a digital version of those identification tags.
 
-But by 2026, Houtong has only 30-something "cat fire tags" still transmitting signals.
+But by 2026, only about 30 "cat identification tags" will remain in Houtong, still transmitting signals.
 
-The miners' tags were proof of whether a person was alive or not; the cats' microchips are a record that "we know this life is still here." Both transform things that can't be turned into tourist spectacle (miner life and death / street cat lives) into visible proof of existence.
+A miner's tag was proof of whether they were "still there"; a cat's microchip is a record that says, "we know this life is still here." Both serve to turn things that cannot be commodified for tourism (the life and death of miners / the lives of street cats) into visible proofs of existence.
 
-What truly disappeared wasn't the cat village — it was the "local revitalization model propped up by a single influencer IP."
+What is truly disappearing is not the "Cat Village," but rather the "local revitalization model sustained by a single viral IP."
 
-When Cat Lady withdrew in 2014, she said "only when people are taken care of can the animals possibly be better." The "people" she was referring to then were the people of Houtong crushed by the tourism narrative over five years — including herself.
+When Madam Cat withdrew in 2014, she said, "Only when people are well cared for can animals be better off." The "people" she referred to back then were the residents of Houtong who had been crushed by the weight of tourism-driven narratives over five years—including herself.
 
-The next identity — perhaps the Miners' Cultural History Museum sustained by Zhou Chao-nan and his peers, perhaps the 2025 Phase II of the coal preparation plant, perhaps something not yet invented — needs to grow from beside these 30-something microchips. Starting not from the cat village, but also not from erasing the cats' existence. It's about letting this mountain town, beyond "cats," recover the memories ignored for 19 years before 1990, and the possibilities not yet unfolded after 2026.
+The next identity—perhaps the miner's history museum sustained by people like Chou Chao-nan, perhaps the newly commissioned Phase II of the coal cleaning plant, or perhaps something yet to be invented—must grow from alongside these 30 remaining microchips. It is not about starting from "Cat Village," nor is it about eliminating the presence of cats. It is about allowing this mountain town to look beyond "cats" to reclaim the overlooked memories of the mining era and the possibilities that have yet to unfold after 2026.
 
-It's the same water of the Keelung River.
+It is all the same water from the Keelung River.
 
-**Further Reading:**
+**Further Reading**:
 
-- [Jinguashi](/en/geography/jinguashi) — Sister settlement upstream on the same Keelung River, mining heritage transformed via the "Gold Ecological Park" eco-museum path
-- [History of Taiwan Railways](/en/history/taiwan-railway-history) — The Pingxi Line railway, opened in 1920, is the physical backbone of the tourism corridor linking Houtong, Pingxi, Jingtong, and Shifen
-- [Stray Animal Culture in Taiwan](/en/society/stray-animal-culture) — The Taiwan context of TNVR policy implementation; Houtong is one of the few successful cases
-- [Zoos and the Ethics of Exhibition Animals](/en/society/zoo-and-exhibition-animal-ethics) — "Cat tourism" and the same animal ethics tensions as zoos and aquariums
-- [Sky Lanterns](/en/culture/sky-lanterns-pingxi) — The Pingxi Sky Lantern Festival faces the same "local economy vs. animal protection / environmental responsibility" tensions in mining heritage settlement transformation
+- [Jinguashi](/en/geography/jinguashi) — Sister settlements upstream on the same Keelung River; a mining heritage site transformed into the "Gold Museum" ecological museum route.
+- [Taiwan's Railway History](/en/history/taiwan-railway-history) — The Pingxi Line railway, fully opened in 1921, serves as the physical foundation for the tourism backbone of the Houtong / Pingxi / Jingtong / Shifen route.
+- [Stray Animal Culture in Taiwan](/en/society/stray-animal-culture) — The Taiwanese context of TNVR (Trap-Neuter-Vaccinate-Return) policy implementation; Houtong is one of the few successful cases.
+- [Zoos and the Ethics of Displayed Animals](/en/society/zoo-and-exhibition-animal-ethics) — The ethical tensions regarding "cat tourism" are similar to those found in zoos and aquariums.
+- [Sky Lanterns](/en/culture/sky-lanterns-pingxi) — The Pingxi Sky Lantern Festival faces similar tensions between "local economy vs. animal protection / environmental responsibility" during the transformation of mining heritage settlements.
 
-## Image Credits
+## Image Sources
 
-This article uses 3 Wikimedia Commons CC-licensed images, all cached in `public/article-images/geography/` to avoid hotlinking:
+This article uses 3 Wikimedia Commons CC-licensed images, all cached in `public/article-images/geography/` to prevent hotlinking:
 
-- **Keelung River Valley Mountain Town Landscape** (hero) — Photo by CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), April 1, 2016. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Houtong Street Cat Close-up** (scene-mid 1) — Photo by Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), May 3, 2015. License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
-- **Houtong Street Scene Silhouette** (scene-mid 2) — Photo by lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), 2015. License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Keelung River stone steps** (hero) — Photo by CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), April 1, 2016. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Close-up of a Houtong street cat** (scene-mid 1) — Photo by Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), May 3, 2015. License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- **Silhouette of Houtong street view** (scene-mid 2) — Photo by lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), 2015. License: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## References
 
-[^1]: [Cat Lady's Facebook Withdrawal Statement — Liberty Times Transcript](https://news.ltn.com.tw/news/society/breakingnews/1063418) — July 24, 2014: Chien Pei-ling's original Facebook post with "endlessly exploiting the cats, exploiting me, exploiting Houtong" and "starting in July, we are officially withdrawing from here," quoted verbatim in the Liberty Times report.
+[^1]: [Madam Cat's Facebook Exit Statement — Liberty Times Transcription](https://news.ltn.com.tw/news/society/breakingnews/1063418) — On 2014/7/24, Chien Pei-ling left a message on Facebook stating, "Constant consumption of cats, consumption of me, and consumption of Houtong," and "We will officially exit this place starting in July." The original text was quoted verbatim by Liberty Times.
 
-[^2]: [CNN — Six travel hotspots where cats rule](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel, November 2013: original article listing Houtong among the "six best cat-watching destinations in the world," alongside Rome's Largo di Torre Argentina, Japan's Tashirojima, Ainoshima, Turkey's Kalkan, and Florida's Hemingway House.
+[^2]: [CNN — Six travel hotspots where cats rule](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel's 2013/11 article listed Houtong as one of the "Six Great Cat-Watching Destinations in the World," including Largo di Torre Argentina in Rome, Tashirojima and Aoshima in Japan, Kalkan in Turkey, and the Hemingway Home in Florida.
 
-[^3]: [Cat Lady's Post-Withdrawal Reflections — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Post-withdrawal reflection interview, including the original quotes "I once thought I was indispensable" and "only when people are taken care of can the animals possibly be better."
+[^3]: [Reflections After Madam Cat's Departure — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — A post-departure reflection interview including original quotes such as "I once thought things couldn't work without me" and "Only when people are well cared for can animals be better off."
 
-[^4]: [Ruisan Main Mine Closure on May 1, 1990 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — PTS Our Island report on Ruisan Mining's official closure on May 1, 1990, peak production in 1970 accounting for one-seventh of Taiwan's total output, and over 1,500 miners (correcting v1's "July closure").
+[^4]: [Ruisan Mine Closed on 1990/5/1 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — A report by PTS's "Our Island" detailing the full timeline of the Ruisan Mine's official closure on May 1, 1990, its production peak in 1970 accounting for one-seventh of Taiwan's total, and its workforce of over 1,500 miners (corrected v1 "production stopped in July").
 
-[^5]: [Houtong Miners' Cultural History Museum Pit Slogans and Tours — Museum Island](https://www.tmaroc.org.tw/2023article46/) — 2023 in-depth Museum Island interview including "as long as the person is here, the tag is here," "work carefully in the pit," "when the acacia wood screams" — complete collection of miners' orally transmitted slogans, guided by Zhou Chao-nan.
+[^5]: [Houtong Miner Cultural Museum Pit Slogans and Tours — Island of Museology](https://www.tmaroc.org.tw/2023article46/) — A 2023 deep-dive interview by Island of Museology featuring a complete collection of oral slogans from miners, such as "If the person is at the sign, they are there," "Be careful when working in the pit," and "The acacia wood is wailing," guided by Chou Chao-nan.
 
-[^6]: [Ruisan Coal Preparation Plant History — National Cultural Memory Bank](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — National Cultural Memory Bank detailed account of 1920 Yilan Line opening + Keelung Coal Mining Corporation building a modern coal preparation plant + 1934 Lee Chien-hsing leasing and reorganizing Ruisan Mining, complete timeline.
+[^6]: [History of Ruisan Coal Preparation Plant — National Digital Memory](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — National Digital Memory details the full timeline: the 1920 opening of the Yilan Line, the construction of a modern coal preparation plant by the Keelung Coal Mine Co., Ltd., and Li Chien-hsing's reorganization of Ruisan Mining through leasing in 1934.
 
-[^7]: [Lee Chien-hsing Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Mining magnate Lee Chien-hsing's family background: leasing the mining rights Mitsui abandoned in 1934 to establish Ruisan Mining Company.
+[^7]: [Li Chien-hsing — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — The family background of mining tycoon Li Chien-hsing, who established the Ruisan Mining Company in 1934 by leasing mining rights abandoned by the Mitsui Group.
 
-[^8]: [Houtong Population Curve and Coal Era — Li Wen Blog](https://litwenblog.com/ruifang-houtongcoal/) — Rapid growth after the 1920 coal preparation plant during the Japanese colonial period; peak population of 25,000+ during the 1960s–70s mining boom; dropped to under 1,000 after 1990 closure.
+[^8]: [Houtong Population Curve and the Coal Era — Li Wen's Writings](https://litwenblog.com/ruifang-houtongcoal/) — Details how the population grew rapidly during the Japanese colonial period following the 1920 coal preparation plant; reaching a peak of over 25,000 people in the 1960s-70s, and dropping to fewer than 1,000 after production ceased in 1990.
 
-[^9]: [Wikipedia — Houtong Cat Village](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Includes Chien Pei-ling's first visit to Guangfu Village in 2009, the October 31, 2009 "With Cats by Your Side, Houtong Is Most Beautiful" campaign launch, at least 10 cat abuse cases in June 2013, early abandonment waves, and complete background.
+[^9]: [Wikipedia — Houtong Cat Village](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Includes the full background of the "With Cats Following, Houtong is Most Beautiful" campaign launched on 2009/10/31, at least 10 cat abuse incidents in June 2013, and the early wave of abandonment.
 
-[^10]: [Wikipedia — Chien Pei-ling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Cat Lady Chien Pei-ling: born in Taoyuan in 1969, photographer, husband is a veterinarian, first visit to Guangfu Village in 2007 for material, intensive documentation from 2008–2009, complete background.
+[^10]: [Wikipedia — Chien Pei-ling](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Background on Madam Cat (Chien Pei-ling), born in Taoyuan in 1969, a photographer whose husband is a veterinarian; she first visited Guangfu Li for research in 2007 and began intensive documentation from 2008-2009.
 
-[^11]: [Wikipedia — Houtong Cat Village (same as ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Record of the October 31, 2009 "With Cats by Your Side, Houtong Is Most Beautiful" cat-loving event launch.
+[^11]: [Wikipedia — Houtong Cat Village (Same as ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Records of the launch of the "With Cats Following, Houtong is Most Beautiful" cat-loving campaign on 2009/10/31.
 
-[^12]: [GVM City Studies — Houtong Visitor Curve](https://city.gvm.com.tw/article/87327) — Complete curve data from approximately 500 visitors in January 2010 to nearly 1 million visitors in 2017.
+[^12]: [PTS Our Island — Real or Fake Cat Paradise](https://ourisland.pts.org.tw/content/221) — Cites statistics from the New Taipei City Tourism Bureau: 500 visitors in January 2010, increasing to 50,000 by December of the same year.
 
-[^13]: [New Taipei City Tourism — Houtong Cat Bridge](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Completed March 30, 2013, NT$18 million cost, world's first human-cat shared overpass, coal mining tunnel imagery + coffee-brown cat form, Golden Quality Award in engineering, complete details.
+[^13]: [New Taipei City Tourism Website — Houtong Cat Bridge](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Complete data on the bridge completed on 2013/3/30 at a cost of NT$18 million; it is the world's first pedestrian-cat shared bridge, featuring coal mine tunnel imagery and brown cat shapes, and won an engineering Gold Award.
 
-[^14]: [The Pet City — Japanese Cat Islands vs. Houtong Comparison](https://thepetcity.co/article/65682/) — Tashirojima: domestic cats introduced in the 1600s for silkworm pest control / Ainoshima: symbiosis with sardine fishery from 1617 / "Islanders never actively developed tourism" contrasted with Houtong's tourism-spawned cat population.
+[^14]: [The Pet City — Comparison between Japan's Cat Islands and Houtong](https://thepetcity.co/article/65682/) — Introduces how domestic cats were brought to Tashirojima for silkworm protection and rodent control, the sale of cat souvenirs, and compares this to Aoshima where residents did not intend to develop tourism based on cats and have no restaurants or shops.
 
-[^15]: [Wikipedia — Houtong Cat Village (same as ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Includes early abandonment waves causing mass street cat infections and deaths, at least 10 cat abuse cases in June 2013, average street cat lifespan of 3–5 years, complete data.
+[^15]: [Wikipedia — Houtong Cat Village (Same as ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Includes complete data regarding the early wave of abandonment causing mass infections and deaths among street cats, at least 10 cat abuse incidents in June 2013, and an average street cat lifespan of 3-5 years.
 
-[^16]: [Environmental Information Center — Houtong Feline Distemper Outbreak, July 2012](https://e-info.org.tw/node/105755) — July 7, 2012: three adult cats plus several kittens died within a week, suspected to have been infected by abandoned cats brought in as disease vectors, complete report.
+[^16]: [Environmental Information Center — Houtong 2012/7 Feline Panleukopenia Outbreak](https://e-info.org.tw/node/105755) — A full report on the outbreak in July 2012, where three adult cats and several kittens died within a week, suspected to be caused by an infection source brought in by abandoned pets.
 
-[^17]: [CNA — Ms. Huang's Cat Abandonment Case Total Fine of NT$110,000](https://www.cna.com.tw/news/asoc/202205240202.aspx) — April 2022: Ms. Huang, who found her cat too aggressive, abandoned it in Houtong with her boyfriend, captured on surveillance camera; animal protection office checked app records; total fine of NT$110,000, complete timeline.
+[^17]: [CNA — Woman Fined NT$110,000 and Boyfriend Fined NT$30,000 in Cat Abandonment Case](https://www.cna.com.tw/news/asoc/202205240202.aspx) — The full details of the April 2022 case where a woman surnamed Huang and her boyfriend abandoned cats because they were too aggressive, as captured by surveillance cameras; Huang was fined NT$110,000 and her boyfriend NT$30,000.
 
-[^18]: [GVM City Studies — Tourist High-Salt Treats and Kidney Failure](https://city.gvm.com.tw/article/129169) — Veterinarian warnings about high-salt/high-phosphorus meat paste treats straining cats' kidneys, many cats suffering kidney failure at a young age, complete background.
+[^18]: [Vision City Studies — High-Salt Snacks Cause Kidney Failure in Tourists' Pets](https://city.gvm.com.tw/article/129169) — A full background report on veterinarians warning that high-salt/high-phosphorus meat pastes place a burden on feline kidneys, leading to many cats suffering kidney failure at a young age.
 
-[^19]: [Wuo-Wuo "The Beauty and Sadness of Cat Village" Series](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Local volunteer Sister Ka vs. tourist "then tell the vendors downstairs not to sell them" dialogue; Black Coal Cat Rescue volunteer Xiao Pei's "dogs are fed this way all the time, how much can a cat eat" quote; in-depth series report.
+[^19]: [Wuo-Wuo "The Beauty and Sorrow of Cat Village" Series](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — A 2016 report covering Mrs. Ji feeding the cats, her advice to tourists not to use colored pet food, the rebuttals from tourists, and Xiao-pei's account of why her father began feeding the cats.
 
-[^20]: [Lin Hung-chi — The Rise of Cat City: The Construction of Cat Tourism Landscape in Houtong, New Taipei City](https://www.airitilibrary.com/Article/Detail/U0001-0202201614380900) — National Taiwan University master's thesis, 2016; academic analysis of cat economy commodification/symbolization/anthropomorphization + "marginalizes certain residents, other animals (such as dogs), sick and abandoned cats, mining village memory and identity," complete argument.
+[^20]: [Yeh Wen-chi — The Rise of Cat City: The Formation of Houtong's Cat Tourism Landscape in New Taipei City](https://tdr.lib.ntu.edu.tw/handle/123456789/4002) — A 2016 Master's thesis from the Graduate Institute of Architecture and Urban Design, National Taiwan University, analyzing the commodification, symbolization, and anthropomorphism of the cat economy, as well as the marginalization of some residents, other animals, sick/abandoned cats, and mining village memories.
 
-[^21]: [Cat Lady's July 2014 Withdrawal Controversy — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Chien Pei-ling's five years of dedication led to withdrawal intentions after controversy (accused of exploiting cats / unwilling to save cats / sending cats to shelters), complete background.
+[^21]: [Madam Cat's July 2014 Withdrawal Controversy — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — The full background regarding Jian Pei-ling's decision to step down after five years of dedication due to controversies (accusations of exploiting cats, unwillingness to rescue cats, and sending cats to shelters).
 
-[^22]: [Cat Lady's September 2014 Post-Withdrawal Interview — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Post-withdrawal position: "The cats in Houtong were always street cats, not house cats," distinguishing street cat vs. house cat conceptual correction.
+[^22]: [Interview with Madam Cat After Withdrawal in September 2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — The original text regarding her stance that "the cats in Houtong were originally street cats, not house cats," and a correction of the concept distinguishing between street cats vs. house cats.
 
-[^23]: [TaiSounds — Complete Houtong TNVR Data](https://www.taisounds.com/news/content/94/237355) — New Taipei City Animal Protection Office launched TNVR in June 2015, completed 189 sterilizations by November 2015, 240 cats in first half of 2016, reached 274 in June 2017, complete curve data.
+[^23]: [TaiSounds — Complete TNVR Data for Houtong](https://www.taisounds.com/news/content/94/237355) — Complete curve data showing the New Taipei City Animal Protection Office launched TNVR in June 2015, completed 189 sterilizations by November 2015, 240 in the first half of 2016, and reaching 274 by June 2017.
 
-[^24]: [CNA — Cat Office Unveiled April 29, 2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Officially unveiled after three years of preparation; orange cat "Dorayaki" voted first director; 172 registered cats at the time.
+[^24]: [CNA — Cat Office Unveiled on April 29, 2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Official unveiling after three years of preparation; the orange cat "Tongluoshao" was voted as the first director; there were 172 cats registered at the time.
 
-[^25]: [Mirror Weekly — Houtong Cat Village Faces "Extinction"](https://www.mirrormedia.mg/story/20260121edi014) — January 21, 2026 report: "from a peak of 300 cats plummeting to only 30," three reasons (TNR sterilization + natural aging + tourist feeding harm) + "Cat Office contractor terminated agreement early" + "care and tourism routes experienced a disconnect," complete current situation.
+[^25]: [Mirror Media — Houtong Cat Village Fears "Village Extinction"](https://www.mirrormedia.mg/story/20260121edi014) — A January 21, 2026 report on the current situation: why the population plummeted from a peak of 300 to only 30 (TNR sterilization + natural aging + harm from tourist feeding), plus the early contract termination by Cat Office operators and the gap in care and tourism routes.
 
-[^26]: [New Taipei City Animal Protection Office — Houtong Cat Office Preparatory Office](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Established in 2021, former TRA dormitory, exterior "Ruifang Gold" tones echoing mining landscape, background.
+[^26]: [New Taipei City Animal Protection Office — Houtong Cat Office Preparatory Office](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Established in 2021 in a former Taiwan Railways dormitory; the exterior wall uses "Ruifang Gold" tones to echo the mining landscape background.
 
-[^27]: [CNA — Cat Office "Dorayaki" First Director (same as ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Same article includes exterior electronic display showing cat locations + links to eight animal shelters for adoption function description.
+[^27]: [CNA — Cat Office's First Director "Tongluoshao" (Same as ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Same as above, including the electronic bulletin board on the exterior wall showing cat locations and links to the adoption functions for eight animal homes.
 
-[^28]: [New Taipei City Tourism — Cat Bridge 205 Renovation and Reopening](https://newtaipei.travel/zh-tw/news/detail/3263) — March 26, 2025 major renovation and reopening, nighttime construction 1:00–4:00 AM, 3 hours of work time per day, complete engineering record.
+[^28]: [New Taipei City Tourism Website — Cat Bridge Large-Scale Repairs Restart in 2025](https://newtaipei.travel/zh-tw/news/detail/3263) — Full engineering record of the large-scale repairs restarting on March 26, 2025, with night construction occurring daily from 1:00 AM to 4:00 AM (3 hours per day).
 
-[^29]: [TVBS — 200 Cats Now Only 30](https://news.tvbs.com.tw/local/3104028) — January 2026 follow-up report on "cat population plummeting" frame, with TVBS / ETtoday / TaiSounds / CTWANT reporting in parallel the same month.
+[^29]: [TVBS — From 200 Cats to Only 30 Remaining Today](https://news.tvbs.com.tw/local/3104028) — A January 2026 follow-up report on the "sharp decline in cat population" framework, including simultaneous reports by TVBS, ETtoday, TaiSounds, and CTWANT within the same month.
 
-[^30]: [A Day Magazine — Houtong Cat Village Is About to Disappear](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — January 23, 2026 sharp-positioned in-depth commentary: "animals should never be human toys" frame.
+[^30]: [A Day Magazine — Houtong Cat Village is About to Disappear](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — A sharp-edged in-depth commentary from January 23, 2026: a framework stating "animals should never actually be human toys."
 
-[^31]: [UBrand — Should the Cat Office Breed Cats](https://ubrand.udn.com/ubrand/story/123652/9276555) — Guangfu Village Chief Zhou Jin-yi's proposal "the Cat Office should be responsible for breeding, microchip implantation, and management" + public rebuttal "violates the Cat Office's founding purpose" + Ministry of Agriculture Deputy Director Chen Chung-hsing's statement "cats cannot be privately bred," complete controversy collection.
+[^31]: [Advocates — Should the Cat Station Handle Breeding?](https://ubrand.udn.com/ubrand/story/123652/9276555) — A complete collection of the controversy: Guangfu Village Chief Zhou Jin-yi's proposal that "the Cat Station should be responsible for breeding and chip management" + citizens' rebuttal that this "violates the original intention of establishing the Cat Station" + Ministry of Agriculture Deputy Director Chen Zhong-xing's statement that "cats cannot be bred privately."
 
-[^32]: [Smile Taiwan — Houtong Miners' Cultural History Museum](https://smiletaiwan.cw.com.tw/article/8270) — 2023 Smile Taiwan quarterly report on retired miners including Zhou Chao-nan pooling monthly pensions of a little over NT$3,000 to lease and renovate the former Ruisan Main Mine office, serving as their own guides, complete story.
+[^32]: [Smiling Taiwan — Houlong Miner History Museum](https://smiletaiwan.cw.com.tw/article/8270) — The 2023 Smiling Taiwan Quarterly reports on the full story of retired miners, including Zhou Chao-nan, who pooled their monthly elderly pensions of over NT$3,000 to lease and renovate the former Rui San Mine office to serve as their own guided tour site.
 
-[^33]: [UDN — Ruisan Coal Preparation Plant Phase I Reopening](https://udn.com/news/story/7323/6424633) — Opened September 2022, three years of "restoring the old as old" restoration, 2022 Golden Quality Award in Public Works, nearly 500,000 visitors in the first year, complete record.
+[^33]: [New Taipei City Tourism Bureau Press Release (2024.10.21) — Groundbreaking for Coal Cleaning Plant Phase II](https://newtaipei.travel/file/2978) — Phase II groundbreaking in October 2024 with a total budget of NT$114 million; Phase I has attracted nearly 500,000 visitors since its 2022 opening and won the Public Works Golden Award.
 
-[^34]: [UDN — Coal Preparation Plant Phase II Groundbreaking](https://udn.com/news/story/7323/8306882) — 2025 Phase II restoration groundbreaking, total budget of NT$114 million (NT$57 million central + NT$57 million local), focus on machinery relic space restoration and outdoor environmental beautification planning.
+[^34]: [Common Week — Houlong Rui San Coal Cleaning Plant Phase II Opens](https://www.businesstoday.com.tw/article/category/183031/post/202610120015/) — Opening on October 9, 2026, including details of the restoration content.
 
-[^35]: [Torre Argentina Cat Sanctuary Wikipedia](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Stray cats gathered at the Largo di Torre Argentina temple district (excavated 1929) in Rome's Piazza della Repubblica; volunteers took over spay/neuter in 1994; approximately 150 cats inhabit the ancient Roman ruins; open to visitors daily 12:00–16:30 free of charge — the sanctuary paradigm (vs. Houtong spectacle paradigm comparison).
+[^35]: [Torre Argentina Cat Sanctuary Wikipedia](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — A sanctuary model where stray cats gathered at the Largo di Torre Argentina temple area after its 1929 excavation; volunteers took over spay/neuter efforts in 1994, with about 150 cats inhabiting the Ancient Roman ruins and offering free daily visitor access from 12:00-16:30 (contrasted with the Houlong 'spectacle' model).
 
-[^36]: [VICE — Disneyland Feral Cat Program](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland has run TNR since 2001; since 2007 the internal Circle D Ranch has managed the "rat control" pragmatism path, contrasted with Houtong's spectacle path.
+[^36]: [VICE — Disneyland feral cat program](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland has operated TNR since 2001, and since 2007, the internal Circle D Ranch has taken over via a pragmatic "rat control" approach, contrasted with the Houlong 'spectacle' approach.
+
+[^37]: [Liberty Times: Houlong goes viral on CNN! Foreign media points out the biggest problem in Cat Village](https://news.ltn.com.tw/news/world/breakingnews/2752019) — Reported in April 2019, noting that Houlong attracts approximately 1 million tourists annually.
+
+[^38]: [UDN: Three-party cooperation for New Taipei Houlong Cat Station](https://udn.com/news/story/7470/9337378) — Reported on February 22, 2026, stating the Taiwan Society for the Prevention of Cruelty to Animals has resumed operations of the Cat Station since February 1.
+
+[^39]: [The Epoch Times (CNA Report): Surge in abandoned cats in Houlong Cat Street may lead to disease outbreaks](https://www.epochtimes.com/b5/10/6/21/n2944070.htm) — Reported on June 21, 2010.
