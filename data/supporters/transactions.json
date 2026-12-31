@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_fetched": "2026-12-20T17:15:30Z",
+  "last_fetched": "2026-12-31T11:49:06Z",
   "notes": "Layer 1 SSOT — append-only 流水帳，每筆 transaction 為基本單位。id = Portaly 支持編號（stable dedupe key）。Derived views 由 scripts/core/generate-supporters-data.js 從本檔聚合。禁止手動編輯 id / gmail_message_id。privacy：絕不存 email / 付款方式 / 信用卡資訊。",
   "transactions": [
     {
@@ -16,7 +16,8 @@
       "message": "謝謝！",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19da5b3a11e3f332"
+      "gmail_message_id": "19da5b3a11e3f332",
+      "via": "email+admin"
     },
     {
       "id": "2BEUGnxwRCQeA3ITfqT2",
@@ -31,7 +32,8 @@
       "message": "雖然看完介紹還似懂非懂，但感覺好佩服好厲害，也好感謝有這樣的發想且願意付出的您們",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19da65e5b4261972"
+      "gmail_message_id": "19da65e5b4261972",
+      "via": "email+admin"
     },
     {
       "id": "ZvDoaKm6laEae7Vq4dkb",
@@ -46,7 +48,8 @@
       "message": "感謝你們",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19da8d20d8a6a234"
+      "gmail_message_id": "19da8d20d8a6a234",
+      "via": "email+admin"
     },
     {
       "id": "BwUEdo2X7lUbcu1clkDM",
@@ -61,7 +64,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19e3d894372f05bd"
+      "gmail_message_id": "19e3d894372f05bd",
+      "via": "email+admin"
     },
     {
       "id": "iPryBFC8DlYeR5CnpAeE",
@@ -76,7 +80,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19e3d895d4c9d4f2"
+      "gmail_message_id": "19e3d895d4c9d4f2",
+      "via": "email+admin"
     },
     {
       "id": "fUZWRiXkN1aZ2VSBMdCT",
@@ -91,7 +96,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ec1cedfc85efec"
+      "gmail_message_id": "19ec1cedfc85efec",
+      "via": "email+admin"
     },
     {
       "id": "2T23ZCwUBx7aoXQ7W1cH",
@@ -106,7 +112,8 @@
       "message": "謝謝",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ec44df0772ddc8"
+      "gmail_message_id": "19ec44df0772ddc8",
+      "via": "email+admin"
     },
     {
       "id": "sWDmDixCbyNg18zxZkbk",
@@ -121,7 +128,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ec46ed2f594d3a"
+      "gmail_message_id": "19ec46ed2f594d3a",
+      "via": "email+admin"
     },
     {
       "id": "EySi2hDoBD8ExEbyTQV9",
@@ -136,7 +144,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ed168a1b8953b4"
+      "gmail_message_id": "19ed168a1b8953b4",
+      "via": "email+admin"
     },
     {
       "id": "yj56cMPS6jUySKni1wrE",
@@ -151,7 +160,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ed8080a24d1aec"
+      "gmail_message_id": "19ed8080a24d1aec",
+      "via": "email+admin"
     },
     {
       "id": "ehlQpzBPxptoDNubda2a",
@@ -166,7 +176,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19ed8080930a4d39"
+      "gmail_message_id": "19ed8080930a4d39",
+      "via": "email+admin"
     },
     {
       "id": "sPGLMrxGDIEvQ2U1As6k",
@@ -181,7 +192,8 @@
       "message": "很棒的站，加油！",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19f183fe0d403dd7"
+      "gmail_message_id": "19f183fe0d403dd7",
+      "via": "email+admin"
     },
     {
       "id": "e3gCsq3FP1pjAZqNqQ3g",
@@ -196,7 +208,8 @@
       "message": "支持好平台！未來給 AI 閱讀的台灣誌",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19f3205caccf5ea2"
+      "gmail_message_id": "19f3205caccf5ea2",
+      "via": "email+admin"
     },
     {
       "id": "qC6lc55bipzSwmmbEiYR",
@@ -211,7 +224,8 @@
       "message": "用一點點的力氣讓自己生活島嶼被記憶",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19f620bae37f530b"
+      "gmail_message_id": "19f620bae37f530b",
+      "via": "email+admin"
     },
     {
       "id": "6XStkrzJukuIN6JwXDpC",
@@ -226,7 +240,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19f683a4ef029495"
+      "gmail_message_id": "19f683a4ef029495",
+      "via": "email+admin"
     },
     {
       "id": "RsIg2K2iKQwR0S0aQ4fW",
@@ -241,7 +256,136 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "19f728706f8d48c9"
+      "gmail_message_id": "19f728706f8d48c9",
+      "via": "email+admin"
+    },
+    {
+      "id": "ekdDeZOeqiMKQzeHjKX9",
+      "source": "portaly",
+      "timestamp": "2026-08-13T00:01:07Z",
+      "date": "2026-08-13",
+      "name": "Anton Lee",
+      "anonymous": false,
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "0aCVqyF4iA477ytT2uby",
+      "source": "portaly",
+      "timestamp": "2026-08-15T00:00:33Z",
+      "date": "2026-08-15",
+      "name": "匿名",
+      "anonymous": true,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "iLRZX8PGr50618CkMoBa",
+      "source": "portaly",
+      "timestamp": "2026-08-17T00:00:53Z",
+      "date": "2026-08-17",
+      "name": "沈宗杰",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "gNKdXGSPznGrmNQZXdHT",
+      "source": "portaly",
+      "timestamp": "2026-09-01T07:35:36Z",
+      "date": "2026-09-01",
+      "name": "瀅瀅",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "one-time",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "lerypU5h5IWFdHHhpPjj",
+      "source": "portaly",
+      "timestamp": "2026-09-12T00:01:12Z",
+      "date": "2026-09-12",
+      "name": "Anton Lee",
+      "anonymous": false,
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "Q5KdjORTbHVSHNFKalxE",
+      "source": "portaly",
+      "timestamp": "2026-09-14T00:00:31Z",
+      "date": "2026-09-14",
+      "name": "匿名",
+      "anonymous": true,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "kNZOUbhc30yzQn5gL6Wd",
+      "source": "portaly",
+      "timestamp": "2026-09-16T00:01:08Z",
+      "date": "2026-09-16",
+      "name": "沈宗杰",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "tuBRZsJXtz5s5gbhycgw",
+      "source": "portaly",
+      "timestamp": "2026-10-12T00:00:32Z",
+      "date": "2026-10-12",
+      "name": "Anton Lee",
+      "anonymous": false,
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
     },
     {
       "id": "Kc8AWJv86fLIgHu5PKqU",
@@ -256,7 +400,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a137b69585cfc06"
+      "gmail_message_id": "1a137b69585cfc06",
+      "via": "email+admin"
     },
     {
       "id": "6a40cnfb31HLLsNpo6VD",
@@ -271,7 +416,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a142033e672c69a"
+      "gmail_message_id": "1a142033e672c69a",
+      "via": "email+admin"
     },
     {
       "id": "70IvTnKl6hgUo1TjfRDx",
@@ -286,7 +432,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a1c7e887fd3165e"
+      "gmail_message_id": "1a1c7e887fd3165e",
+      "via": "email+admin"
     },
     {
       "id": "dKimimrKvQodrmd3iiJK",
@@ -301,7 +448,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a1d2358177ce49a"
+      "gmail_message_id": "1a1d2358177ce49a",
+      "via": "email+admin"
     },
     {
       "id": "Rwc3JADr45nS1LaFZ7ey",
@@ -316,7 +464,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a1dc820b73e2267"
+      "gmail_message_id": "1a1dc820b73e2267",
+      "via": "email+admin"
     },
     {
       "id": "ien77woHvPyVdZewfzMw",
@@ -331,7 +480,8 @@
       "message": "newest from wretch",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a265b42c4b6f99b"
+      "gmail_message_id": "1a265b42c4b6f99b",
+      "via": "email+admin"
     },
     {
       "id": "w89sWqvytAaSpouYD7Fk",
@@ -346,7 +496,8 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a26cb3ef5f687ba"
+      "gmail_message_id": "1a26cb3ef5f687ba",
+      "via": "email+admin"
     },
     {
       "id": "vpgT64gRECOfWJR39GQ2",
@@ -361,7 +512,41 @@
       "message": "無",
       "subscription_id": null,
       "status": "received",
-      "gmail_message_id": "1a27700b67165a63"
+      "gmail_message_id": "1a27700b67165a63",
+      "via": "email+admin"
+    },
+    {
+      "id": "tmvm7oMMtJeUKEQknrdm",
+      "source": "portaly",
+      "timestamp": "2026-12-29T06:10:20Z",
+      "date": "2026-12-29",
+      "name": "寒霆",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "one-time",
+      "message": "加油",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
+    },
+    {
+      "id": "uPFJ85bstip9L6b6aZbr",
+      "source": "portaly",
+      "timestamp": "2026-12-30T14:58:45Z",
+      "date": "2026-12-30",
+      "name": "Rita",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "謝謝你們",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": null,
+      "via": "admin"
     }
-  ]
+  ],
+  "last_admin_sync": "2026-12-31T11:49:06Z"
 }

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-30T22:05:48.506Z",
-  "last_fetched": "2026-12-20T17:15:30Z",
-  "supporter_count": 11,
+  "last_updated": "2026-12-31T11:49:06.669Z",
+  "last_fetched": "2026-12-31T11:49:06Z",
+  "supporter_count": 14,
   "tier_counts": {
     "canopy": 0,
     "grove": 6,
-    "sprout": 5
+    "sprout": 8
   },
   "tier_config": [
     {
@@ -37,7 +37,7 @@
       "anonymous": false,
       "first_date": "2026-04-19",
       "last_date": "2026-12-15",
-      "transaction_count": 7,
+      "transaction_count": 9,
       "active_monthly": true,
       "messages": [
         {
@@ -58,7 +58,7 @@
       "anonymous": true,
       "first_date": "2026-06-16",
       "last_date": "2026-12-13",
-      "transaction_count": 5,
+      "transaction_count": 7,
       "active_monthly": true,
       "messages": [],
       "tier": {
@@ -147,11 +147,53 @@
       }
     },
     {
+      "display_name": "Rita",
+      "anonymous": false,
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "transaction_count": 1,
+      "active_monthly": true,
+      "messages": [
+        {
+          "date": "2026-12-30",
+          "text": "謝謝你們",
+          "type": "monthly"
+        }
+      ],
+      "tier": {
+        "id": "sprout",
+        "emoji": "🌱",
+        "label": "新芽",
+        "label_en": "Sprout"
+      }
+    },
+    {
+      "display_name": "寒霆",
+      "anonymous": false,
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "transaction_count": 1,
+      "active_monthly": false,
+      "messages": [
+        {
+          "date": "2026-12-29",
+          "text": "加油",
+          "type": "one-time"
+        }
+      ],
+      "tier": {
+        "id": "sprout",
+        "emoji": "🌱",
+        "label": "新芽",
+        "label_en": "Sprout"
+      }
+    },
+    {
       "display_name": "Anton Lee",
       "anonymous": false,
       "first_date": "2026-07-14",
       "last_date": "2026-11-11",
-      "transaction_count": 2,
+      "transaction_count": 5,
       "active_monthly": true,
       "messages": [
         {
@@ -160,6 +202,21 @@
           "type": "monthly"
         }
       ],
+      "tier": {
+        "id": "sprout",
+        "emoji": "🌱",
+        "label": "新芽",
+        "label_en": "Sprout"
+      }
+    },
+    {
+      "display_name": "瀅瀅",
+      "anonymous": false,
+      "first_date": "2026-09-01",
+      "last_date": "2026-09-01",
+      "transaction_count": 1,
+      "active_monthly": false,
+      "messages": [],
       "tier": {
         "id": "sprout",
         "emoji": "🌱",
