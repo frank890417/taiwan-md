@@ -20,14 +20,19 @@ author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
+image: '/article-images/technology/zhuyin-mechanical-keyboard-taiwan-2017.webp'
+imageCredit: 'Sinchen.Lin / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2017_Taiwan_Keyboard_Party_(38237147534).jpg'
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'c6a935a7c4'
-sourceContentHash: 'sha256:90551a3865db4ef0'
-sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-12-18T15:34:27.114940+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:17b8a468e65140a7'
+sourceBodyHash: 'sha256:ffca95eca4fe4f46'
+translatedAt: '2026-12-31T21:29:41.648675+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Konflik Peradaban di Papan Ketik: Evolusi Input Teks Asia Timur Selama Seratus Tahun
@@ -48,101 +53,97 @@ Setiap peradaban memberikan jawaban yang sangat berbeda, dan jawaban-jawaban ini
 
 ---
 
-## 🇹🇼 Taiwan: Simbol Zhuyin (Mencari Karakter Melalui "Pelafalan")
+## 🇹🇼 Taiwan: Zhuyin (Menggunakan "Pelafalan" untuk Mencari Karakter)
 
 ### Akar Sejarah Zhuyin
 
-Input teks arus utama di Taiwan adalah **Zhuyin**, yang menggunakan 37 simbol Zhuyin (ㄅㄆㄇㄈ...) untuk menandai pelafalan. Jika Anda ingin mengetik "Taiwan", Anda menekan `ㄊㄞˊ ㄨㄢ`, dan sistem menampilkan karakter homofon untuk dipilih.
+Metode input arus utama di Taiwan adalah **metode input Zhuyin**, yang menggunakan 37 simbol Zhuyin (ㄅㄆㄇㄈ...) untuk menandai pelafalan. Jika Anda ingin mengetik "Taiwan", Anda menekan `ㄊㄞˊ ㄨㄢ`, dan sistem akan menampilkan karakter-karakter dengan bunyi yang sama untuk Anda pilih.
 
-Simbol Zhuyin, yang awalnya disebut huruf Zhuyin, ditetapkan pada tahun 1918 setelah Kongres Unifikasi Pengucapan (教育部召開「讀音統一會」) mengadakan pertemuan berdasarkan "Niwen" dan "Yunwen" yang disederhanakan dari komponen Hanzi kuno oleh Zhang Taiyan pada tahun 1913 [^7]. Ini adalah **sistem pelafalan yang sepenuhnya independen dari alfabet Latin**, dan ini sangat penting.
+Simbol Zhuyin awalnya bernama alfabet Zhuyin. Pada tahun 1913, Kementerian Pendidikan mengadakan "Konferensi Penyatuan Pelafalan" untuk menetapkan standar berdasarkan "Niuwen" dan "Yunwen" yang disederhanakan oleh Zhang Taiyan dari radikal karakter Tionghoa kuno; sistem ini secara resmi diumumkan pada tahun 1918[^7]. Hal yang sangat krusial adalah bahwa ini merupakan **sistem pelafalan yang sepenuhnya independen dari alfabet Latin**.
 
-### Mengapa Taiwan Mempertahankan Zhuyin?
+### Mengapa Taiwan Bertahan dengan Zhuyin?
 
-Ada empat lapisan alasan yang saling menguatkan mengapa Taiwan mempertahankan Zhuyin. Sistem pendidikan adalah dasarnya: selama 10 minggu pertama di kelas satu sekolah dasar, fokus penuh diberikan pada pengajaran Zhuyin; ini adalah alat literasi paling mengakar bagi setiap orang Taiwan, dan biaya untuk menggantinya terlalu mahal. Identitas budaya adalah pendorongnya: simbol Zhuyin adalah sistem penanda khas dunia bahasa Mandarin Tradisional yang tidak menggunakan alfabet Latin, sehingga dianggap sebagai kelanjutan tradisi budaya Tionghoa. Secara teknis, Zhuyin dapat menandai nada standar (Guoyu) dan nada ringan secara akurat. Terakhir, papan ketik Taiwan mencantumkan simbol Zhuyin yang sesuai di samping setiap huruf Inggris, membentuk penanda ganda, sehingga sistem ini berakar kuat pada tingkat perangkat keras.
+Ada empat alasan yang saling memperkuat mengapa Taiwan teguh mempertahankan Zhuyin. Sistem pendidikan adalah fondasinya: selama 10 minggu pertama di kelas satu sekolah dasar, siswa fokus penuh mempelajari Zhuyin. Ini adalah alat literasi yang paling mendarah daging bagi setiap orang Taiwan, sehingga biaya untuk menggantinya terlalu tinggi. Identitas budaya adalah penggeraknya: simbol Zhuyin adalah sistem penandaan unik dalam dunia aksara Tionghoa Tradisional yang tidak menggunakan alfabet Latin, dan dianggap sebagai kelanjutan dari tradisi budaya Tionghoa. Secara teknis, Zhuyin dapat menandai empat nada bahasa Mandarin serta nada netral (_light tone_) dengan presisi. Terakhir, papan ketik di Taiwan mencantumkan simbol Zhuyin yang sesuai di samping setiap huruf Latin, membentuk penandaan ganda yang membuat sistem ini berakar kuat bahkan pada tingkat perangkat keras.
 
-### Keterbatasan Zhuyin
+### Batasan Zhuyin
 
-Masalah terbesar dari Zhuyin adalah **terlalu banyak homofon**. Bahasa Mandarin hanya memiliki sekitar 1.300 suku kata berbeda, tetapi harus mencocokkan puluhan ribu karakter Hanzi. Mengetik "ㄕˋ" dapat menghasilkan puluhan karakter seperti "是, 事, 式, 室, 市, 試, 視, 適, 勢, 世..." Pengguna harus memilih dari daftar kandidat, yang memperlambat kecepatan input.
+Masalah terbesar dari Zhuyin adalah **terlalu banyak karakter homofon** (bunyi sama). Bahasa Mandarin hanya memiliki sekitar 1.300 suku kata yang berbeda, namun harus mewakili puluhan ribu karakter Hanzi. Mengetik `ㄕˋ` dapat memunculkan puluhan karakter seperti 「是、事、式、室、市、試、視、適、勢、世⋯⋯」. Pengguna harus memilih karakter dari daftar kandidat, yang mana hal ini memperlambat kecepatan input.
 
-Dalam beberapa tahun terakhir, input Zhuyin cerdas (seperti Microsoft New Zhuyin, RIME) telah meningkatkan akurasi secara signifikan melalui prediksi konteks AI, tetapi masalah pemilihan karakter pada dasarnya masih ada.
+Dalam beberapa tahun terakhir, metode input Zhuyin cerdas (seperti Microsoft New Zhuyin atau RIME) telah meningkatkan akurasi secara signifikan melalui prediksi konteks berbasis AI, namun masalah mendasar dalam pemilihan karakter tetap ada.
 
-### Cangjie: Jalan Lain
+### Cangjie: Jalan Lainnya
 
-Pada tahun 1976, **Chu Bangfu**, yang dijuluki "Bapak Komputer Tionghoa", menciptakan **Cangjie**, sebuah metode yang sama sekali tidak mengandalkan pelafalan, melainkan mengandalkan **pemecahan bentuk karakter**. Setiap Hanzi dipecah menjadi 1-5 "akar kata" (字根), yang dipetakan ke 25 tombol pada papan ketik (A hingga Y, tanpa tombol Z [^2]).
+Pada tahun 1976, **Chu Pong-fu**, yang dijuluki sebagai "Bapak Komputer Bahasa Tionghoa", menciptakan **metode input Cangjie**, sebuah metode yang sama sekali tidak mengandalkan pelafalan, melainkan berdasarkan **dekomposisi bentuk karakter**. Setiap karakter Hanzi dipecah menjadi 1 hingga 5 "akar kata" (_radical_), yang sesuai dengan 25 tombol pada papan ketik (A hingga Y, tanpa tombol Z[^2]).
 
-Misalnya, "明" = 日 + 月 = `A` + `B`.
+Sebagai contoh, 「明」 = 日 + 月 = `A` + `B`.
 
-Keunggulan Cangjie adalah tingkat kode terendahnya di antara input teks Tionghoa [^2], sehingga pengguna yang mahir hampir tidak perlu memilih karakter. Kecepatan pengguna Cangjie yang mahir dapat melebihi Zhuyin. Pada tahun 1982, Chu Bangfu menerbitkan pengunduran hak paten untuk Cangjie [^2], memungkinkan siapa pun menggunakannya secara gratis dan terintegrasi, lebih dari sepuluh tahun sebelum konsep "sumber terbuka" muncul (1998).
+Keunggulan Cangjie adalah tingkat duplikasi karakter (_collision rate_) yang paling rendah di antara metode input bahasa Tionghoa lainnya[^2], sehingga pengguna yang mahir hampir tidak perlu memilih karakter dari daftar. Kecepatan pengguna Cangjie yang mahir bahkan dapat melampaui Zhuyin. Pada tahun 1982, Chu Pong-fu mengumumkan di surat kabar bahwa ia melepaskan hak paten metode input Cangjie[^2], sehingga siapa pun dapat menggunakannya secara gratis dan menyematkannya ke dalam sistem; hal ini terjadi lebih dari sepuluh tahun sebelum istilah "sumber terbuka" (_open source_) populer (tahun 1998).
 
-Cangjie sangat populer di Hong Kong (lebih dari separuh pengguna komputer), tetapi selalu minoritas di Taiwan karena kurva pembelajarannya yang curam.
+Cangjie adalah salah satu metode input yang paling umum digunakan di Hong Kong, namun di Taiwan ia selalu menjadi minoritas, terutama karena kurva pembelajarannya yang sangat curam.
 
-### Input Matriks (Hángniè)
+### Metode Input Hángniè
 
-**Input Matriks**, yang diciptakan oleh Liao Mingde, adalah solusi asli Taiwan lainnya, yang memecah bentuk karakter berdasarkan posisi "baris" dan "kolom" pada papan ketik. Versi awal menggunakan tombol angka di baris paling atas, dengan total 40 kode, disebut "Matriks 40"; versi saat ini, "Matriks 30", hanya menggunakan tiga baris huruf [^8]. Ini mewakili inovasi berkelanjutan Taiwan dalam bidang input teks.
+**Metode input Hángniè** yang diciptakan oleh Liao Ming-te merupakan solusi lokal Taiwan lainnya, yang mendekonstruksi bentuk karakter berdasarkan posisi "baris" (_hang_) dan "kolom" (_lie_) dari akar kata pada papan ketik. Versi awal menggunakan baris angka di paling atas dengan total 40 kode, yang disebut "Hángniè 40"; sedangkan "Hángniè 30" yang digunakan saat ini hanya menggunakan tiga baris tombol huruf[^8]. Ini merepresentasikan inovasi berkelanjutan Taiwan dalam bidang metode input.
 
----
-
-## 🇨🇳 Tiongkok: Pinyin Hanzi (Menggunakan Huruf Latin untuk Mengetik Bahasa Tionghoa)
+## 🇨🇳 Tiongkok: Hanyu Pinyin (Menulis Mandarin Menggunakan Alfabet Latin)
 
 ### Pemilihan Pinyin
 
-Input teks arus utama di Tiongkok daratan adalah **Pinyin**, yang secara langsung menggunakan 26 huruf Inggris untuk mengeja pelafalan karakter Hanzi. Untuk mengetik "Taiwan", Anda memasukkan `taiwan`, dan sistem menerjemahkannya menjadi aksara Sederhana.
+Metode input utama di Tiongkok daratan adalah **metode input Hanyu Pinyin**, yang menggunakan 26 huruf alfabet Latin secara langsung untuk mengeja pelafalan karakter Hanzi. Untuk mengetik 「台灣」, pengguna cukup memasukkan `taiwan`, dan sistem akan mengubahnya menjadi aksara Mandarin Sederhana.
 
 Pilihan ini memiliki latar belakang sejarah yang mendalam:
 
-1. **Pengesahan Skema Pinyin pada tahun 1958**: Menggantikan simbol Zhuyin (yang disebut "simbol Zhuyin" di Tiongkok) dan sistem Wade-Giles sebelumnya.
-2. **Reformasi Karakter Sederhana**: Pengenalan karakter Sederhana dimulai pada tahun 1956, yang melengkapi input Pinyin—pelajari Pinyin $\rightarrow$ ketik dengan Pinyin $\rightarrow$ hasilkan karakter Sederhana.
-3. **Pertimbangan Internasional**: Karena Pinyin menggunakan alfabet Latin, ini memudahkan orang asing mempelajari bahasa Tionghoa dan juga memudahkan penutur bahasa Tionghoa untuk mengetik di papan ketik standar apa pun.
+1. **Pengumuman Skema Hanyu Pinyin pada tahun 1958**: Menggantikan Zhuyin (yang sejak tahun 1930 disebut sebagai "Simbol Zhuyin") dan Wade-Giles.
+2. **Reformasi Aksara Sederhana**: Sejak tahun 1956, aksara Sederhana mulai diterapkan, yang saling melengkapi dengan input Pinyin—belajar Pinyin $\rightarrow$ mengetik menggunakan Pinyin $\rightarrow$ menghasilkan aksara Sederhana.
+3. **Pertimbangan Internasionalisasi**: Pinyin menggunakan alfabet Latin, sehingga memudahkan orang asing untuk mempelajari bahasa Mandarin, sekaligus memudahkan pengguna bahasa Mandarin untuk mengetik pada papan ketik standar apa pun.
 
 ### Pinyin vs Zhuyin: Perbedaan Budaya yang Mungkin Tidak Anda Sadari
 
-Secara permukaan, Zhuyin dan Pinyin sama-sama "mencari karakter melalui pelafalan". Tetapi perbedaannya sangat besar:
+Secara permukaan, baik Zhuyin maupun Pinyin sama-sama "mencari karakter melalui pelafalan". Namun, terdapat perbedaan mendalam di antara keduanya:
 
-|                       | Zhuyin Taiwan                                      | Pinyin Tiongkok                       |
-| :-------------------- | :------------------------------------------------- | :------------------------------------ |
-| Sistem Simbol         | Simbol independen (ㄅㄆㄇ)                         | Huruf Latin (bpmf)                    |
-| Akar Budaya           | Berasal dari komponen Hanzi                        | Berasal dari gerakan Latinisasi       |
-| Prasyarat Belajar     | Tidak perlu belajar bahasa Inggris terlebih dahulu | Perlu mengenal huruf Inggris          |
-| Kebutuhan Papan Ketik | Membutuhkan papan ketik yang ditandai Zhuyin       | Papan ketik Inggris apa pun           |
-| Hubungan dengan Teks  | "Mendeskripsikan pelafalan"                        | "Diterjemahkan menjadi alfabet Latin" |
+|                        | Zhuyin Taiwan                                      | Pinyin Tiongkok                    |
+| ---------------------- | -------------------------------------------------- | ---------------------------------- |
+| Sistem Simbol          | Simbol independen (ㄅㄆㄇ)                         | Alfabet Latin (bpmf)               |
+| Akar Budaya            | Berasal dari radikal Hanzi                         | Berasal dari gerakan Latinisasi    |
+| Prasyarat Belajar      | Tidak perlu belajar bahasa Inggris terlebih dahulu | Perlu mengenal alfabet Inggris     |
+| Kebutuhan Papan Ketik  | Memerlukan papan ketik dengan simbol Zhuyin        | Papan ketik bahasa Inggris apa pun |
+| Hubungan dengan Aksara | "Mendeskripsikan pelafalan"                        | "Menerjemahkan ke alfabet Latin"   |
 
-Perbedaan ini bukan hanya teknis, tetapi juga mencerminkan perbedaan mendasar antara kedua sisi selat mengenai "bagaimana bahasa Tionghoa harus terhubung secara internasional". Taiwan memilih untuk mempertahankan sistem simbol yang independen dari Barat, sementara Tiongkok memilih untuk merangkul Latinisasi.
+Perbedaan ini bukan sekadar masalah teknis, melainkan mencerminkan perbedaan mendasar antara kedua sisi selat mengenai "bagaimana seharusnya bahasa Mandarin berintegrasi dengan dunia internasional". Taiwan memilih untuk mempertahankan sistem simbol yang independen dari Barat, sementara Tiongkok memilih untuk merangkul Latinisasi.
 
-### Karakter Lima Pena: Cangjie versi Tiongkok
+### Wubi: "Cangjie" Versi Tiongkok
 
-Perlu disebutkan bahwa Tiongkok juga memiliki input berbasis bentuk karakter, yaitu **Karater Lima Pena** (Wang Yongmin, 1983). Logikanya mirip dengan Cangjie, memecah Hanzi menjadi goresan yang dipetakan ke papan ketik. Karakter Lima Pena sangat populer di kantor-kantor Tiongkok pada tahun 1990-an, tetapi penggunaannya menurun drastis seiring dengan kecerdasan input Pinyin dan penyebaran ponsel. Saat ini, sebagian besar pengguna di Tiongkok menggunakan input Pinyin.
-
----
-
-## 🇯🇵 Jepang: Transformasi Tiga Tahap dari Romaji $\rightarrow$ Kana $\rightarrow$ Hanzi
-
-### Tantangan Unik Input Bahasa Jepang
-
-Bahasa Jepang adalah salah satu sistem penulisan paling kompleks di dunia, karena menggunakan tiga set aksara secara bersamaan:
-
-- **Hiragana** (ひらがな): 46 simbol fonetik dasar
-- **Katakana** (カタカナ): 46 simbol, terutama digunakan untuk kata serapan asing
-- **Hanzi** (漢字): sekitar 2.000 hingga 3.000 yang umum digunakan
-
-Metode standar input bahasa Jepang adalah "**Input Romaji**" (ローマ字入力):
-
-1. Ketik huruf Inggris $\rightarrow$ Otomatis dikonversi menjadi Hiragana: `ka` $\rightarrow$ `か`, `n` $\rightarrow$ `ん`
-2. Terus mengetik, sistem menyusun kata: `kanji` $\rightarrow$ `かんじ`
-3. Tekan spasi untuk mengonversi menjadi Hanzi: `かんじ` $\rightarrow$ `漢字`
-
-Ini adalah proses **tiga lapisan transformasi**: Huruf Inggris $\rightarrow$ Kana $\rightarrow$ Hanzi, dan setiap lapisan memerlukan penilaian pengguna.
-
-### Mengapa Jepang Menggunakan Romaji, Bukan Langsung Hiragana?
-
-Jepang memang memiliki opsi **Input Kana Langsung** (かな入力), di mana setiap tombol pada papan ketik sesuai dengan satu Kana. Namun, ini membutuhkan hafalan lebih dari 50 posisi tombol, dan sistem pendidikan Jepang sudah mengajarkan Romaji dalam pengajaran bahasa Inggris, sehingga kebanyakan orang merasa lebih nyaman menggunakan huruf Inggris.
-
-Di komputer, mayoritas pengguna Jepang menggunakan input Romaji; sementara input Kana Langsung adalah minoritas. Sebaliknya, di ponsel, metode input yang langsung memilih Kana digunakan secara luas [^6].
-
-### Implikasi Budaya Input Bahasa Jepang
-
-Konversi Hanzi dalam bahasa Jepang memiliki efek budaya yang menarik: kaum muda mulai **lupa cara menulis Hanzi dengan tangan**. Karena input teks akan menampilkan Hanzi yang benar secara otomatis, pengguna hanya perlu tahu "cara membacanya" dan tidak perlu menghafal "cara menuliskannya". Orang Jepang sering bercanda bahwa setelah mengetik lama, mereka bisa mengenali Hanzi tetapi lupa cara menuliskannya.
+Perlu disebutkan bahwa Tiongkok juga memiliki metode input berbasis bentuk karakter (shape-based), yang diwakili oleh **Wubi** (oleh Wang Yongmin, 1983). Logikanya mirip dengan Cangjie, yaitu memecah Hanzi menjadi goresan-goresan yang sesuai dengan tombol pada papan ketik. Wubi sangat populer di perkantoran Tiongkok pada tahun 1990-an, namun seiring dengan semakin cerdasnya metode input Pinyin dan populernya ponsel pintar, tingkat penggunaannya menurun drastis. Saat ini, mayoritas pengguna di Tiongkok menggunakan input Pinyin.
 
 ---
+
+## 🇯🇵 Jepang: Transformasi Tiga Tahap Romaji → Kana → Kanji
+
+### Tantangan Unik dalam Input Bahasa Jepang
+
+Bahasa Jepang adalah salah satu sistem penulisan paling kompleks di dunia, yang menggunakan tiga set aksara secara bersamaan:
+
+- **Hiragana** (ひらがな): 46 simbol suku kata dasar
+- **Katakana** (カタカナ): 46 simbol, terutama digunakan untuk kata serapan
+- **Kanji** (漢字): sekitar 2.000–3.000 karakter yang umum digunakan
+
+Metode standar untuk input bahasa Jepang adalah "**Input Romaji**" (ローマ字入力):
+
+1. Mengetik huruf alfabet → otomatis dikonversi menjadi Hiragana: `ka` → `か`, `n` → `ん`
+2. Terus mengetik, sistem akan merangkai kata: `kanji` → `かんじ`
+3. Menekan tombol spasi untuk mengonversinya menjadi Kanji: `かんじ` → `漢字`
+
+Ini adalah proses **transformasi tiga lapis**: huruf alfabet → kana → kanji, di mana setiap lapis memerlukan penilaian dari pengguna.
+
+### Mengapa Jepang menggunakan Romaji dan bukan input langsung Kana?
+
+Jepang memang memiliki opsi **input langsung Kana** (かな入力), di mana setiap tombol pada papan ketik sesuai dengan satu karakter kana. Namun, metode ini mengharuskan pengguna untuk menghafal lebih dari 50 posisi tombol, dan karena pelajaran bahasa nasional di sekolah dasar Jepang sudah mengajarkan Romaji, kebanyakan orang merasa menggunakan huruf alfabet jauh lebih praktis.
+
+Di komputer, mayoritas pengguna di Jepang menggunakan input Romaji, sementara input langsung Kana sudah menjadi minoritas. Sebaliknya, pada ponsel pintar, metode input dengan memilih kana secara langsung sangat umum digunakan[^6].
+
+### Implikasi Budaya dari Input Bahasa Jepang
+
+Konversi Kanji dalam bahasa Jepang memiliki efek budaya yang menarik: generasi muda mulai **lupa cara menulis Kanji dengan tangan**. Karena metode input akan secara otomatis menampilkan Kanji yang benar, pengguna hanya perlu tahu "bagaimana cara membacanya" tanpa perlu mengingat "bagaimana cara menulisnya". Orang Jepang sering mencela diri sendiri bahwa setelah terlalu lama mengetik, mereka bisa memahami Kanji yang dibaca, tetapi langsung lupa saat harus menuliskannya dengan pena.
 
 ## 🇰🇷 Korea: Dubeolsik (Desain Papan Ketik yang Paling Elegan)
 
@@ -169,19 +170,22 @@ Karena Hangul sendiri dirancang untuk "mudah dipelajari". Dalam序 (sebuah epilo
 
 ---
 
-## 🇹🇭 Thailand: Kedmanee (Tata Letak yang Dilanjutkan dari Era Mesin Tik)
+## 🇹🇭 Thailand: Kedmanee (Tata Letak yang Berlanjut dari Era Mesin Tik)
 
-### Tantangan Aksara Thai: 44 Konsonan + Simbol Nada
+### Tantangan Bahasa Thai: 44 Konsonan + Simbol Nada
 
-Aksara Thai memiliki 44 simbol konsonan, 16 simbol vokal (yang dapat dikombinasikan menjadi setidaknya 32 bentuk vokal), dan 4 simbol nada, yang totalnya melebihi 60 karakter, jauh melampaui jumlah tombol pada papan ketik standar [^10].
+Bahasa Thai memiliki 44 simbol konsonan, 16 simbol vokal (yang dapat dikombinasikan menjadi setidaknya 32 bentuk vokal), dan 4 simbol nada, dengan total lebih dari 60 karakter, jauh melampaui jumlah tombol pada papan ketik standar[^10].
 
-Solusinya adalah **Tata Letak Kedmanee** (เกษมณี), yang berasal dari mesin tik bahasa Thai yang diperkenalkan pada tahun 1920-an dan selalu disebut sebagai "tata letak tradisional," baru dinamai pada tahun 1970-an oleh desainer legendaris Suwanprasert Ketmanee [^4]. Ini menempatkan karakter yang paling sering digunakan di posisi yang tidak memerlukan Shift, sementara yang jarang digunakan ditempatkan di lapisan Shift.
+Solusinya adalah **tata letak Kedmanee** (เกษมณี), yang berasal dari mesin tik bahasa Thai yang diperkenalkan pada tahun 1920-an. Tata letak ini terus disebut sebagai "tata letak tradisional" hingga akhirnya dinamai berdasarkan desainer legendaris, Suwanprasert Ketmanee, pada tahun 1970-an[^4]. Desain ini menempatkan karakter yang paling sering digunakan pada posisi yang tidak memerlukan tombol Shift, sementara karakter yang lebih jarang digunakan ditempatkan pada lapisan Shift.
 
-### Keunikan Input Thai
+![Keyboard laptop perak dengan huruf alfabet Inggris dan karakter Thai tercetak bersamaan pada tombolnya](/article-images/technology/macbook-pro-thai-kedmanee-keyboard.webp)
+_Keyboard sebuah MacBook Pro dengan huruf alfabet Inggris dan karakter tata letak Kedmanee bahasa Thai tercetak bersamaan pada tombolnya. Photo: [Angkun-ane / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MacBook%5FPro%5FLate%5F2006%5Fkeyboard,%5FThai%5FKedmanee%5Flayout.jpg), CC BY-SA 4.0_
 
-Aksara Thai adalah **aksara fonetik**, tetapi aturan penulisannya sangat kompleks: vokal dapat muncul sebelum konsonan, setelah konsonan, di atas, atau di bawahnya. Misalnya, เ (e) ditulis di depan konsonan, tetapi dibaca di belakang. Ini berarti urutan pengetikan dan urutan pembacaan mungkin tidak selalu sama; pengguna perlu membiasakan diri dengan situasi tertentu "mengetik vokal terlebih dahulu baru kemudian konsonan".
+### Keunikan Input Bahasa Thai
 
-Input Thai tidak memerlukan pemilihan karakter (mirip Korea), tetapi membutuhkan hafalan dua lapisan (normal + Shift).
+Bahasa Thai adalah **aksara fonetik**, tetapi aturan penulisannya sangat kompleks: vokal dapat muncul di depan, di belakang, di atas, atau di bawah konsonan. Sebagai contoh, เ (e) ditulis di depan konsonan, tetapi saat diucapkan, suaranya berada di belakang. Ini berarti urutan mengetik dan urutan membaca tidak selalu sama, sehingga pengguna perlu terbiasa dengan situasi tertentu seperti "mengetik vokal terlebih dahulu sebelum konsonan".
+
+Input bahasa Thai tidak memerlukan pemilihan karakter (mirip dengan bahasa Korea), tetapi mengharuskan pengguna untuk mengingat dua lapisan tombol (normal + Shift).
 
 ---
 

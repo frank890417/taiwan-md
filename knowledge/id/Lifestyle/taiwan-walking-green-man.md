@@ -1,11 +1,11 @@
 ---
-title: 'Manusia Hijau Kecil: Dari Hitung Mundur ke Batas Sinyal Lalu Lintas'
-description: 'Pada tahun 1998, Taipei memasukkan hitung mundur dan animasi berbentuk manusia ke dalam sinyal pejalan kaki, membuat sosok hijau yang awalnya diam mengubah langkahnya sesuai waktu lintas; ketika hitung mundur kurang dari 10 detik, Manusia Hijau Kecil akan mempercepat langkah. Sinyal berbentuk manusia ini berasal dari desain Karl Peglau Jerman Timur tahun 1961, sedangkan versi animasi Taipei membuat hitung mundur abstrak menjadi terlihat, dari inovasi teknik masuk ke kenangan kolektif, juga memicu varian lokal, legenda urban, dan perdebatan keamanan, hingga animasi berjalan cepat secara resmi pensiun pada tahun 2026.'
+title: 'Si Manusia Hijau: Dari Hitung Mundur hingga Batas Sinyal Lalu Lintas'
+description: 'Pada tahun 1998, Taipei menyertakan hitung mundur dan animasi humanoid ke dalam sinyal pejalan kaki, membuat sosok manusia hijau yang tadinya statis mengubah langkahnya sesuai dengan sisa waktu penyeberangan; ketika hitung mundur kurang dari 10 detik, si manusia hijau akan mempercepat langkahnya. Sinyal humanoid ini berasal dari desain Karl Peglau di Jerman Timur pada tahun 1961, sementara versi animasi Taipei membuat hitung mundur yang abstrak menjadi terlihat, beralih dari inovasi teknik menuju ingatan kolektif, serta memicu variasi lokal, legenda urban, dan debat keselamatan, hingga Kementerian Perhubungan mengumumkan pembatalan animasi jalan cepat pada tahun 2026.'
 date: 2026-03-24
 category: 'Lifestyle'
 tags:
   [
-    'Manusia Hijau Kecil',
+    'Si Manusia Hijau',
     'Sinyal Pejalan Kaki',
     'Desain Lalu Lintas',
     'Budaya Taiwan',
@@ -19,10 +19,11 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/小綠人.md'
-sourceCommitSha: '1955c074c9'
-sourceContentHash: 'sha256:f214b9d9d05db4dc'
-sourceBodyHash: 'sha256:ab70eee97a6c20a9'
-translatedAt: '2026-12-05T06:00:03.223916+00:00'
+sourceCommitSha: 'f6a4893888'
+sourceContentHash: 'sha256:3596da4c4f286539'
+sourceBodyHash: 'sha256:21891805821f96eb'
+translatedAt: '2026-12-31T19:57:24.186088+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 ## Hitungan Mundur Pertama di Simpang
@@ -109,15 +110,15 @@ Ini bukanlah perdebatan estetika abstrak. Pemilihan praktik Kota Chiayi untuk "m
 
 Kritik terhadap animasi berjalan juga lebih langsung. Tai Bao mengutip Ketua Dewan Wu Yi-chien yang menyatakan bahwa percepatan tiba-tiba di jalur penyeberangan akan merusak ekspektasi pengemudi terhadap kecepatan pejalan kaki, dan pejalan kaki sendiri mungkin lebih cenderung mengabaikan lingkungan sekitar. Laporan tersebut meringkas sinyal berkedip sebagai "peringatan keamanan, bukan tembakan start."[^13] Pandangan ini tidak menyangkal kreativitas animasi itu sendiri, tetapi mengingatkan pada fakta yang lebih mendasar: sinyal lalu lintas bukanlah film pendek yang perlu dipecahkan oleh seseorang, melainkan instruksi yang memungkinkan orang membuat penilaian keselamatan secara instan.
 
-## Animasi Berjalan Pensiun
+## Animasi Berlari Cepat Akan Segera Dihapus
 
-Pada tanggal 11 Maret 2026, Kementerian Transportasi dan Kementerian Dalam Negeri merevisi Pasal 207 dari _Aturan Penempatan Rambu, Garis, dan Sinyal Lalu Lintas Jalan_. Aturan saat ini menyatakan bahwa sinyal hijau "pejalan kaki berjalan" yang menyala stabil menunjukkan bahwa jalan dapat diseberangi. Ketika lampu hijau berkedip, itu berarti waktu lampu hijau tersisa sedikit, dan mereka yang belum memasuki jalan harus menghindari menyeberang, sementara mereka yang sudah masuk ke jalan harus segera lewat atau berhenti di pulau lalu lintas.[^14]
+Pada 11 Maret 2026, Kementerian Transportasi dan Kementerian Dalam Negeri akan bersama-sama merevisi Pasal 207 dalam 《Peraturan Pemasangan Rambu, Markah, dan Sinyal Lalu Lintas Jalan》. Peraturan yang berlaku saat ini menyatakan bahwa sinyal "pejalan kaki berjalan" berwarna hijau yang menyala stabil berarti jalan dapat diseberangi. Ketika lampu hijau berkedip, itu menandakan sisa waktu lampu hijau tidak banyak lagi; mereka yang belum memasuki jalan harus menghindari melangkah masuk, sedangkan mereka yang sudah berada di jalan harus segera menyeberang atau berhenti di pulau lalu lintas di tengah jalan. [^14]
 
-Regulasi menangani makna "kedipan," sedangkan animasi berjalan adalah lapisan perangkat keras dan pemrograman lainnya. Dalam penjelasan kebijakan sehari setelahnya, Kementerian Transportasi menyatakan akan menghapus animasi berjalan pada akhir hitungan mundur Si Kecil Hijau, tetapi mempertahankan peringatan kedip untuk mencegah pejalan kaki salah mengartikan sinyal sebagai "kesempatan terakhir untuk berlari."[^15] Pada saat itu, Kementerian Transportasi juga menjelaskan bahwa program sinyal di beberapa kabupaten perlu dimodifikasi dan akan dikoordinasikan dengan pemerintah daerah, dengan target penyelesaian pada tahun 2026. Dari 19 kabupaten yang tercantum dalam CNA, semuanya memiliki sinyal pejalan kaki dengan animasi berjalan.[^15]
+Peraturan hukum menangani makna dari "kedipan", sementara animasi berlari cepat adalah lapisan perangkat keras dan pemrograman yang berbeda. Dalam penjelasan kebijakan keesokan harinya, Kementerian Transportasi menyatakan akan menghapus animasi berlari cepat pada tahap akhir hitung mundur Si Kecil Hijau, namun tetap mempertahankan indikasi kedipan untuk mencegah pejalan kaki salah menafsirkan sinyal sebagai "kesempatan terakhir untuk sprint". [^15] Saat itu, Kementerian Transportasi juga menjelaskan bahwa program sinyal di beberapa kota dan kabupaten perlu dimodifikasi, dan mereka akan berkoordinasi dengan pemerintah daerah dengan target penyeragaman dalam tahun 2026. Dari 19 kota dan kabupaten yang dicantumkan oleh Central News Agency, semuanya memiliki sinyal pejalan kaki dengan animasi berlari cepat. [^15]
 
-Ini bukanlah penyesuaian pertama untuk mengurangi implikasi dorongan. Laporan lokal _United Daily News_ pada tahun 2026 menunjukkan bahwa Kota Taipei telah menurunkan frekuensi siklus animasi lari dari 3 hingga 4 kali per detik menjadi 2 kali per detik sejak tahun 2021. Data survei yang disediakan oleh Biro Teknik dan Transportasi Kota Taipei menunjukkan penurunan persentase pejalan kaki berlari melintasi jalan dari 1,56% sebelum penyesuaian menjadi 1,12%.[^16] Data ini tidak cukup untuk membuktikan semua efek keselamatan secara terpisah, tetapi menunjukkan satu arah: kecepatan gerakan sinyal itu sendiri memang dapat memengaruhi bagaimana pejalan kaki memahami sisa waktu di persimpangan.
+Ini bukan penyesuaian pertama untuk mengurangi kesan "ajakan sprint". Laporan lokal dari United Daily News pada tahun 2026 menunjukkan bahwa sejak tahun 2021, Kota Taipei telah menurunkan frekuensi siklus animasi berlari cepat dari 3 hingga 4 siklus per detik menjadi 2 siklus per detik. Angka survei yang disediakan oleh Departemen Teknik Lalu Lintas Kota Taipei dalam laporan tersebut menunjukkan bahwa rasio pejalan kaki yang berlari saat menyeberang turun dari 1,56% sebelum penyesuaian menjadi 1,12%. [^16] Data ini tidak cukup untuk membuktikan semua efek keselamatannya secara mandiri, namun menunjukkan sebuah arah: kecepatan gerakan sinyal itu sendiri memang dapat memengaruhi bagaimana pejalan kaki memahami sisa waktu di persimpangan.
 
-Penyesuaian ini menambahkan akhir yang kurang romantis namun lebih penting pada cerita Si Kecil Hijau. Lebih dari dua puluh tahun lalu, animasi membuat hitungan mundur yang abstrak menjadi terlihat. Lebih dari dua puluh tahun kemudian, pemikiran keselamatan menuntut sinyal berbicara lebih sedikit, memberikan pejalan kaki lebih banyak waktu untuk melihat jalan dan memungkinkan pengemudi untuk memprediksi dengan lebih mudah. Makna Si Kecil Hijau tidak hanya ditentukan oleh seberapa cepat ia berlari; masalah desain yang ditinggalkannya adalah: apakah ruang publik dapat mempertahankan identitas lokal tanpa membiarkan sinyal keselamatan terpenting tertutup oleh cerita?
+Penyesuaian ini memberikan titik akhir yang kurang romantis namun lebih penting bagi kisah Si Kecil Hijau. Dua puluh tahun yang lalu, animasi membuat hitung mundur yang abstrak menjadi terlihat. Dua puluh tahun kemudian, pemikiran keselamatan menuntut sinyal untuk "berbicara" lebih sedikit, agar pejalan kaki memiliki lebih banyak waktu untuk melihat jalan dan pengemudi dapat memprediksi dengan lebih mudah. Makna Si Kecil Hijau tidak hanya ditentukan oleh seberapa cepat ia berlari; masalah desain yang ditinggalkannya adalah: mampukah ruang publik mempertahankan karakter lokalnya tanpa membiarkan sinyal keselamatan yang paling penting tertutup oleh sebuah cerita.
 
 ## Bacaan Lanjutan
 
