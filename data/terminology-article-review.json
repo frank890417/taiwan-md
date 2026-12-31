@@ -378,5 +378,77 @@
   "驅動程式": ["/economy/台灣企業：瑞昱半導體/"],
   "黃油": ["/food/台灣麵包與烘焙/"],
   "默認": ["/technology/功字裡的那根反斜線/"],
-  "龐克": ["/music/滅火器樂團/"]
+  "龐克": ["/music/滅火器樂團/"],
+  "Adidas": ["/people/Ray/"],
+  "Apple 電腦": ["/history/台灣盜版史/"],
+  "Nike": ["/economy/經濟奇蹟/"],
+  "UNIQLO": ["/economy/NET/"],
+  "airport_mrt": [
+    "/art/公共藝術/",
+    "/geography/城市特色與區域文化/",
+    "/history/台北車站/"
+  ],
+  "analog": ["/technology/台灣電視產業史/", "/economy/台灣企業：瑞昱半導體/"],
+  "bicycle": [
+    "/food/叭噗冰/",
+    "/culture/基督教在台灣/",
+    "/lifestyle/台灣交通系統/"
+  ],
+  "ditiezhan": ["/art/公共藝術/", "/geography/台中捷運/", "/geography/高雄市/"],
+  "explainer_summary": ["/people/張志祺/", "/technology/PTT批踢踢/"],
+  "feedback": ["/people/六指淵/", "/about/比國家還大的演算藝術/"],
+  "folder": [
+    "/about/taiwan-md/",
+    "/technology/功字裡的那根反斜線/",
+    "/technology/第二大腦在台灣/"
+  ],
+  "guava": [
+    "/society/台灣與史瓦帝尼/",
+    "/food/台灣水果王國/",
+    "/culture/生活詞彙地圖/"
+  ],
+  "huo-che-zhan": ["/geography/大稻埕/", "/geography/嘉義市/", "/people/幾米/"],
+  "interface": [
+    "/people/六指淵/",
+    "/politics/政治獻金透明度/",
+    "/people/紀懷新/"
+  ],
+  "lingdao": [
+    "/history/軍法審判/",
+    "/society/公部門社群媒體/",
+    "/people/郭廷亮/"
+  ],
+  "loading": ["/about/視覺化模組型錄/"],
+  "login": ["/lifestyle/LINE/"],
+  "performance_kpi": ["/people/張忠謀/", "/society/台灣學校輔導室的前世今生/"],
+  "planning_proposal": [
+    "/people/呱吉/",
+    "/people/Joeman/",
+    "/people/木曜4超玩/"
+  ],
+  "recursion": ["/art/王連晟/"],
+  "ren-she": ["/people/3度C/", "/people/Howhow/", "/culture/openchan/"],
+  "repost": [
+    "/technology/ai-generated-video/",
+    "/society/中國對台認知戰敘事索引/",
+    "/society/一則訊息怎麼查/"
+  ],
+  "rich-bumpkin": ["/geography/台灣都市發展與城鄉差距/"],
+  "saudi_arabia": ["/food/台灣咖啡產業/"],
+  "spam-flood": ["/politics/2026 九合一選舉/", "/culture/台灣迷因/"],
+  "tanzania": ["/food/地瓜葉/", "/economy/發票/"],
+  "taxi": [
+    "/lifestyle/台灣的公車系統/",
+    "/technology/開源社群與g0v/",
+    "/society/台灣全齡共融旅遊與生活文化/"
+  ],
+  "top-student": ["/people/楊維哲/"],
+  "traffic-jam": ["/geography/安坑輕軌/", "/lifestyle/機車待轉區/"],
+  "waiter": ["/culture/台灣諧音禁忌文化/"],
+  "wassi": [
+    "/economy/中小企業導入AI/",
+    "/people/李宗盛/",
+    "/history/去日本化與再中國化/"
+  ],
+  "yao-shi-quan": ["/culture/屏東黑鮪魚季/"]
 }
