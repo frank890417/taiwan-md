@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-05T07:14:34.630485+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **30-second overview:**
@@ -58,11 +58,11 @@ In the context of elder greeting images, the visual elements are not randomly as
 
 Rather than typing, elders often spend more time carefully selecting an image with exactly the right meaning.[^3] For them, sending a Buddha image is the equivalent of lighting a peace lantern at a temple for your sake.
 
-### "I'm Still Here, I'm Thinking of You": Social Proof of Existence on Social Media
+### "I'm Still Here, I Remember You": Social Proof of Existence on Social Media
 
-Why do elders love sending elder greeting images so much? Psychologists analyze it as a behavior of "seeking recognition and a sense of belonging."[^4] For the silver generation whose social circle has shrunk after retirement, LINE group chats are an important channel for connecting with society.
+Why do elders love sending elder greeting images so much? A popular psychology article suggests this serves much the same purpose as how young people seek recognition and a sense of belonging.[^4] For the silver generation whose social circle has shrunk after retirement, LINE group chats are an important channel for connecting with society.
 
-"Actually, for older people, typing is slow and their vision is poor — typing 'how are you' might take five minutes." One netizen on Threads sharing their mother's perspective noted that the image full of flowers really means: "I'm still alive today, and I'm thinking of you."[^5]
+"Actually, for older people, typing is slow and their vision is poor — typing 'how are you' takes five minutes." A Threads user wrote that the image full of fresh flowers and Buddhas really means: "I'm still alive today, and I still remember you."[^5]
 
 The moment of sending is when their desire to participate in the world of younger generations is fulfilled. Whether you reply, or what you reply, is often secondary to them.
 
@@ -98,13 +98,13 @@ The next time your phone dings in the early morning and you see that rainbow-lit
 
 [^4]: [Don't understand elder greeting images? Because you're only thinking about yourself](https://onyourpsy.com/051001-2/) — Psych! Psychology 2016 article analyzing the sense of belonging and identity-seeking motivation behind elder greeting images.
 
-[^5]: [Why do elders send "lotus good morning images" every morning?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads 2026, first-person account documenting the meaning of elder greeting images as life confirmation from the perspective of a mother.
+[^5]: [Why do elders send "lotus good morning images" every morning?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads 2026 first-person account viewing elder greeting images as a form of "digital roll call."
 
 [^6]: [Elder greeting image terminators - Funny board](https://www.dcard.tw/f/funny/p/224375091) — Dcard 2016 post, a real-life example of the generational conflict as young people counter the elder greeting image flood.
 
 [^7]: [Are elder greeting images wrong? These small images loved by the silver generation but mocked by young people actually serve a useful purpose](https://opinion.cw.com.tw/blog/profile/390/article/9375) — Independent Opinion @ Commonwealth 2020 in-depth commentary reinterpreting the social function of elder greeting images.
 
-[^8]: [In-depth analysis of the misinformation phenomenon spreading through elder group chats: causes in the Taiwanese context](https://home.gamer.com.tw/artwork.php?sn=6127379) — Bahamut 2025 in-depth investigation analyzing the mechanism by which misinformation spreads through elder greeting images in family group chats.
+[^8]: [In-depth analysis of the misinformation phenomenon spreading through elder group chats: causes in the Taiwanese context](https://home.gamer.com.tw/artwork.php?sn=6127379) — Overview article published by a Bahamut member in their personal creative space in 2025 (not an official Bahamut investigation), discussing how misinformation spreads through elder greeting images in family group chats.
 
 [^9]: [Elder greeting images and videos hide "Lunar New Year NT$12,000 subsidy" fake news — police notify platforms to take down](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Yahoo News 2025 case: Spring Festival subsidy misinformation spread through elder greeting images was taken down by police.
 

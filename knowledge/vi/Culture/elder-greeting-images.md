@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-05T05:31:31.411327+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **Tóm tắt 30 giây:**
@@ -58,11 +58,11 @@ Trong ngữ cảnh ảnh chào hỏi người lớn, hình ảnh không phải g
 
 So với gõ chữ, người lớn thường dành nhiều thời gian hơn để tỉ mỉ chọn lọc một bức ảnh đúng ý nghĩa。[^3] Đối với họ, gửi một bức ảnh Phật tổ tương đương với việc tại chùa thắp một đèn bình an cho bạn.
 
-### 「Tôi vẫn ở đây, tôi nhớ đến bạn」: Xác nhận sự tồn tại trên nền tảng mạng xã hội
+### 「Tôi vẫn ở đây, tôi còn nhớ bạn」: Xác nhận sự tồn tại trên nền tảng mạng xã hội
 
-Tại sao người lớn lại yêu thích gửi ảnh chào hỏi người lớn đến vậy? Nhà tâm lý học phân tích, đây là hành vi "tìm kiếm sự công nhận và cảm giác thuộc về"。[^4] Đối với người cao tuổi sau khi nghỉ hưu, vòng tròn xã hội thu hẹp, nhóm LINE là kênh quan trọng kết nối họ với xã hội.
+Tại sao người lớn lại yêu thích gửi ảnh chào hỏi người lớn đến vậy? Một bài viết phổ biến kiến thức tâm lý học cho rằng điều này có nét tương đồng thú vị với hành vi tìm kiếm sự công nhận và cảm giác thuộc về của giới trẻ.[^4] Đối với người cao tuổi sau khi nghỉ hưu, vòng tròn xã hội thu hẹp, nhóm LINE là kênh quan trọng kết nối họ với xã hội.
 
-「Thực tế với người già, gõ chữ rất chậm, mắt kém, gõ một câu 'Khỏe không' có thể mất năm phút。」Một người dùng trên Threads chia sẻ tâm sự của mẹ mình, bức ảnh đầy hoa kia, đằng sau ý nghĩa thực sự là: 「Hôm nay tôi vẫn còn sống, và tôi vẫn nhớ đến bạn。」[^5]
+「Thực tế với người già, gõ chữ rất chậm, mắt kém, gõ một câu 'Khỏe không' phải mất năm phút.」Một người dùng Threads viết rằng bức ảnh đầy hoa tươi và Phật tổ kia thực ra mang ý nghĩa: 「Hôm nay tôi vẫn còn sống, và tôi vẫn còn nhớ bạn.」[^5]
 
 Khoảnh khắc nhấn gửi tin nhắn, khao khát tham gia thế hệ con cháu của họ đã hoàn thành. Còn bạn có trả lời hay không, trả lời gì, đối với họ thường là thứ yếu.
 
@@ -98,13 +98,13 @@ Lần sau khi điện thoại reo ting ting vào buổi sáng, thấy bức ản
 
 [^4]: [Không hiểu ảnh chào hỏi người lớn? Vì bạn chỉ nghĩ đến bản thân mình](https://onyourpsy.com/051001-2/) — Wa Sai! Tâm lý học (哇賽！心理學) chuyên văn 2016, phân tích động cơ tìm kiếm sự thuộc về và công nhận đằng sau ảnh chào hỏi người lớn
 
-[^5]: [Tại sao người lớn mỗi buổi sáng đều gửi "ảnh chào buổi sáng hoa sen"?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Threads 2026 chuyển thuật ngôi thứ nhất, ghi lại góc nhìn mẹ về ý nghĩa ảnh chào hỏi người lớn như xác nhận sự tồn tại
+[^5]: [Tại sao người lớn mỗi buổi sáng đều gửi "ảnh chào buổi sáng hoa sen"?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Bài chia sẻ ngôi thứ nhất trên Threads năm 2026, xem ảnh chào hỏi người lớn như một hình thức "điểm danh số"
 
 [^6]: [Kẻ chấm dứt ảnh chào hỏi người lớn - Bảng thú vị](https://www.dcard.tw/f/funny/p/224375091) — Dcard bài đăng 2016, ví dụ thực tế xung đột thế hệ giới trẻ đối phó ảnh chào hỏi người lớn làm đầy nhóm
 
 [^7]: [Ảnh chào hỏi người lớn sai sao? Người cao tuổi yêu thích, giới trẻ châm biếm những bức ảnh nhỏ, thực tế rất hữu ích](https://opinion.cw.com.tw/blog/profile/390/article/9375) — Độc lập Bình luận@Thiên hạ (獨立評論@天下) chuyên luận sâu 2020, tái giải thích chức năng xã hội của ảnh chào hỏi người lớn
 
-[^8]: [Phân tích sâu hiện tượng tin giả lan truyền trong nhóm người lớn: Nguyên nhân trong bối cảnh Đài Loan](https://home.gamer.com.tw/artwork.php?sn=6127379) — Bahamut (巴哈姆特) điều tra sâu 2025, phân tích cơ chế tin giả lan truyền qua ảnh chào hỏi người lớn trong nhóm gia đình
+[^8]: [Phân tích sâu hiện tượng tin giả lan truyền trong nhóm người lớn: Nguyên nhân trong bối cảnh Đài Loan](https://home.gamer.com.tw/artwork.php?sn=6127379) — Bài tổng hợp do một thành viên Bahamut (巴哈姆特) đăng trong khu sáng tác cá nhân năm 2025 (không phải khảo sát chính thức của Bahamut), bàn về cách tin giả lan truyền qua ảnh chào hỏi người lớn trong các nhóm gia đình
 
 [^9]: [Ảnh chào hỏi người lớn, video giấu "trợ cấp Tết 1,2 vạn" tin giả cảnh báo gỡ bỏ](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Yahoo Tin tức案例 2025, tin giả trợ cấp Tết lan truyền qua ảnh chào hỏi người lớn bị cảnh sát gỡ bỏ
 

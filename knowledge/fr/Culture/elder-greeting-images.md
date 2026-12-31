@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/長輩圖.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a9ec01947f1e86fd'
-sourceBodyHash: 'sha256:5921893fd25166ac'
-translatedAt: '2026-11-05T07:22:29.368144+00:00'
+sourceCommitSha: 'f9f6747c3'
+sourceContentHash: 'sha256:68184281270ec9bd'
+sourceBodyHash: 'sha256:a9d2690be8c17f2e'
+translatedAt: '2026-12-31T18:45:00+00:00'
 ---
 
 > **En 30 secondes :**
@@ -58,11 +58,11 @@ Dans le contexte des images de seniors, les images ne sont pas assemblées au ha
 
 Plutôt que de taper au clavier, les aînés passent souvent plus de temps à choisir minutieusement une image au sens approprié.[^3] Pour eux, envoyer une image de Bouddha équivaut à allumer une lampe de paix pour vous dans un temple.
 
-### « Je suis encore là, tu me manques » : une confirmation de vie sur les plateformes sociales
+### « Je suis encore là, je me souviens de toi » : une confirmation de vie sur les plateformes sociales
 
-Pourquoi les aînés aiment-ils tant envoyer ces images ? Les psychologues analysent ce comportement comme une « recherche d'identification et d'appartenance ».[^4] Pour les personnes âgées dont le cercle social s'est réduit après la retraite, les groupes LINE constituent un lien essentiel avec la société.
+Pourquoi les aînés aiment-ils tant envoyer ces images ? Selon un article de vulgarisation psychologique, cette pratique rejoint au fond la quête de reconnaissance et d'appartenance propre aux jeunes générations.[^4] Pour les personnes âgées dont le cercle social s'est réduit après la retraite, les groupes LINE constituent un lien essentiel avec la société.
 
-« En réalité, pour les personnes âgées, taper est lent et la vue est mauvaise — écrire "comment vas-tu" peut prendre cinq minutes. » Un internaute partageant le témoignage de sa mère sur Threads mentionnait que cette image fleurie portait en réalité le message : « Je suis encore en vie aujourd'hui, et tu me manques. »[^5]
+« En réalité, pour les personnes âgées, taper est lent et la vue est mauvaise — écrire "comment vas-tu" prend cinq minutes. » Un internaute écrivait sur Threads que cette image remplie de fleurs et de Bouddhas portait en réalité le message : « Je suis encore en vie aujourd'hui, et je me souviens encore de toi. »[^5]
 
 Au moment où le message est envoyé, leur désir de participer au monde des plus jeunes est déjà accompli. Que vous répondiez ou non, et ce que vous répondez, est souvent secondaire à leurs yeux.
 
@@ -98,13 +98,13 @@ La prochaine fois que votre téléphone sonnera au petit matin et que vous verre
 
 [^4]: [Vous ne comprenez pas les images de seniors ? C'est parce que vous ne pensez qu'à vous-même](https://onyourpsy.com/051001-2/) — Article spécialisé de Wa Sai! Psychology 2016, analysant les motivations de recherche d'appartenance et d'identification derrière les images de seniors
 
-[^5]: [Pourquoi les aînés envoient-ils chaque matin des « images de bonjour au lotus » ?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Témoignage à la première personne sur Threads 2026, documentant la signification des images de seniors comme confirmation de vie du point de vue d'une mère
+[^5]: [Pourquoi les aînés envoient-ils chaque matin des « images de bonjour au lotus » ?](https://www.threads.com/@grandmafeelcool/post/DUc25IcAGhH/) — Récit à la première personne sur Threads 2026, présentant les images de seniors comme une forme d'« appel nominal numérique »
 
 [^6]: [Anti-images de seniors — Forum humour](https://www.dcard.tw/f/funny/p/224375091) — Publication Dcard 2016, exemple concret de conflit générationnel où les jeunes contrent l'inondation par les images de seniors
 
 [^7]: [Les images de seniors ont-elles tort ? Ces petites images adorées par les aînés et moquées par les jeunes sont en réalité très utiles](https://opinion.cw.com.tw/blog/profile/390/article/9375) — Commentaire approfondi de Independent Opinion@CommonWealth 2020, réinterprétant la fonction sociale des images de seniors
 
-[^8]: [Analyse approfondie du phénomène de circulation de fausses informations dans les groupes d'aînés : causes dans le contexte taïwanais](https://home.gamer.com.tw/artwork.php?sn=6127379) — Enquête approfondie de Bahamut 2025, analysant les mécanismes de propagation de la désinformation via les images de seniors dans les groupes familiaux
+[^8]: [Analyse approfondie du phénomène de circulation de fausses informations dans les groupes d'aînés : causes dans le contexte taïwanais](https://home.gamer.com.tw/artwork.php?sn=6127379) — Article de synthèse publié en 2025 par un membre de Bahamut dans son espace personnel de création (et non une enquête officielle de Bahamut), examinant la manière dont la désinformation se propage via les images de seniors dans les groupes familiaux
 
 [^9]: [Des images et vidéos de seniors contiennent de fausses informations sur une « allocation du Nouvel An de 12 000 $ » — la police demande leur retrait](https://tw.news.yahoo.com/%E9%95%B7%E8%BC%A9%E5%9C%96-%E5%BD%B1%E7%89%87%E8%97%8F-%E6%98%A5%E7%AF%80%E8%A3%9C%E5%8A%A91-2%E8%90%AC-%E5%81%87%E6%B6%88%E6%81%AF-121119947.html) — Cas rapporté par Yahoo News 2025, exemple de fausses informations sur une allocation du Nouvel An diffusées via des images de seniors et retirées par la police
 
