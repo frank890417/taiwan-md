@@ -113,8 +113,11 @@ _CN_WIN_CHROME_DIRECT = {
 }
 
 
-def test_definition_v2_has_both_fingerprints_until_client_signals_switched_on():
-    d = SA.definition()
+def test_definition_v2_has_both_fingerprints_and_client_signals_is_on():
+    # 2026-12-31 起預設打開 client_signals
+    assert SA.USE_CLIENT_SIGNALS is True
+    assert SA.definition()["id"] == "ga4-fingerprint-v2+client-signals"
+    d = SA.definition(use_client_signals=False)
     assert d["id"] == "ga4-fingerprint-v2" and d["clientSignals"] is None
     fps = {fp["id"]: fp for fp in d["ga4Fingerprints"]}
     assert set(fps) == {"A", "B"}
@@ -130,6 +133,7 @@ def test_definition_v2_has_both_fingerprints_until_client_signals_switched_on():
     assert "screenResolution=1280x1200" in d["text"]
     assert "browserVersion=154.0.8037.*" in d["text"]
     on = SA.definition(use_client_signals=True)
+    assert on == SA.definition()
     assert on["id"] != d["id"] and on["clientSignals"] == list(SA.CLIENT_SIGNALS_FLAGS)
     # 旗標名要跟 Layout.astro 送的一致
     layout = (ROOT / "src" / "layouts" / "Layout.astro").read_text(encoding="utf-8")
@@ -207,7 +211,7 @@ def test_generator_keeps_raw_totals_and_adds_excluding_and_share():
     assert [p["path"] for p in ga["topPagesExcludingSuspectedAutomation"]] == ["/"]
     sa = ga["suspectedAutomation"]
     assert sa["shareOfPageViews"] == 0.3 and sa["shareOfActiveUsers"] == 0.4
-    assert sa["shareOfEvents"] == 0.4 and sa["definition"]["id"] == "ga4-fingerprint-v2"
+    assert sa["shareOfEvents"] == 0.4 and sa["definition"]["id"] == SA.definition_id()
     assert sa["byFingerprint"] == []  # 快取沒有逐指紋報告時是空的，不是缺
 
 
@@ -249,4 +253,4 @@ def test_history_adds_excluding_fields_next_to_raw():
     assert d11["screenPageViews"] == 7 and d11["screenPageViewsExcludingSuspectedAutomation"] == 4
     assert d12["activeUsersExcludingSuspectedAutomation"] == 0  # 扣完沒有列 = 0，不是缺
     assert section["totals"]["screenPageViewsExcludingSuspectedAutomation"] == 4
-    assert section["suspectedAutomationDefinition"]["id"] == "ga4-fingerprint-v2"
+    assert section["suspectedAutomationDefinition"]["id"] == SA.definition_id()
