@@ -27,4 +27,15 @@ print(f'已知隨時刻變的 dashboard 頁（兩輪都有產，不計）：{len
 print(f'跟全站不同的檔：{len(bad)}；合成結果多出來（全站沒有）的檔：{len(extra)}；sitemap 不同：{len(smbad)}')
 for p in bad[:15]: print('  不同', p, '（增量有產）' if p in I else '（沿用舊檔）' if p in A else '（缺）')
 for p in extra[:15]: print('  多出', p)
+# 沿用舊檔的頁沒有舊內容可比（只留雜湊），改印同版面各語言的情況：
+# 兩次全站建置之間變了的語言裡，哪些這次有重產、哪些沿用舊檔。
+def shape(p):
+    m=re.match(r'^[a-z]{2}(?:-[A-Z]{2})?/(.*)$',p)
+    return (p[:-len(m.group(1))-1],m.group(1)) if m else ('zh-TW',p)
+stale_shapes=sorted({shape(p)[1] for p in bad if p not in I and p in A})
+for s in stale_shapes[:5]:
+    changed=[p for p in B if shape(p)[1]==s and A.get(p)!=B[p]]
+    redone=sorted(shape(p)[0] for p in changed if p in I)
+    kept=sorted(shape(p)[0] for p in changed if p not in I)
+    print(f'  版面 {s}：兩次全站之間變了 {len(changed)} 語；有重產 {" ".join(redone) or "無"}；沿用舊檔 {" ".join(kept) or "無"}')
 sys.exit(1 if bad or extra else 0)
