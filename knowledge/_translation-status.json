@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T09:38:46+08:00",
-    "zhCommitHead": "3c83aa6891",
+    "lastUpdated": "2026-12-31T10:05:41+08:00",
+    "zhCommitHead": "83faeedfa9",
     "totalZh": 1564,
     "activeLanguages": [
       "en",
@@ -53,18 +53,18 @@
       },
       "fr": {
         "total_zh": 1564,
-        "fresh": 1028,
+        "fresh": 1029,
         "stale": 287,
         "metadata_stale": 32,
-        "missing": 217,
+        "missing": 216,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1564,
-        "fresh": 1049,
+        "fresh": 1050,
         "stale": 274,
         "metadata_stale": 27,
-        "missing": 214,
+        "missing": 213,
         "orphan": 0
       },
       "id": {
@@ -77635,10 +77635,38 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/from-921-earthquake-to-covid-19.md",
+          "translatedFrom": "Society/從九二一到新冠疫情.md",
+          "sourceCommitSha": "1713e2d88f",
+          "sourceContentHash": "sha256:46b63e3bab63d4c3",
+          "sourceBodyHash": "sha256:f2e006bdef0cfec1",
+          "translatedAt": "2026-12-30T19:26:39+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 47644,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Society/from-921-earthquake-to-covid-19.md",
+          "translatedFrom": "Society/從九二一到新冠疫情.md",
+          "sourceCommitSha": "1713e2d88f",
+          "sourceContentHash": "sha256:46b63e3bab63d4c3",
+          "sourceBodyHash": "sha256:f2e006bdef0cfec1",
+          "translatedAt": "2026-12-30T19:26:42+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 54416,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
@@ -79128,8 +79156,8 @@
           "sourceContentHash": "sha256:193dd7f5a2964590",
           "sourceBodyHash": "sha256:f41a2b4e05b739cb",
           "translatedAt": "2026-12-30T23:59:25.759650+00:00",
-          "translationLastCommit": "bd75f89c",
-          "translationLastModified": "2026-12-24T12:22:42+08:00",
+          "translationLastCommit": "7903db2f",
+          "translationLastModified": "2026-12-31T09:38:46+08:00",
           "inferred": false,
           "footnoteDefs": 30,
           "bytes": 60348,
