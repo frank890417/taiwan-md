@@ -450,5 +450,97 @@
     "/people/李宗盛/",
     "/history/去日本化與再中國化/"
   ],
-  "yao-shi-quan": ["/culture/屏東黑鮪魚季/"]
+  "yao-shi-quan": ["/culture/屏東黑鮪魚季/"],
+  "you-er-yuan": ["/culture/Yoyotv/", "/culture/卡那卡那富/"],
+  "zhi-xun": ["/culture/台灣迷因/", "/people/陳致中/", "/people/黃玉嬌/"],
+  "zhuan-yun-zhan": [
+    "/culture/月津港燈節鹽水小鎮的夜間美術館/",
+    "/lifestyle/台灣的公車系統/"
+  ],
+  "三文魚": ["/food/國際品牌在地化/"],
+  "上崗": ["/lifestyle/遊覽車/"],
+  "下崗": [
+    "/culture/台灣乖乖文化/",
+    "/economy/台灣企業：台積電/",
+    "/lifestyle/收費站/"
+  ],
+  "下市": ["/people/黃崇仁/"],
+  "下載量": ["/technology/健保資料/", "/technology/雷亞遊戲/"],
+  "不限量": ["/lifestyle/台灣的公車系統/"],
+  "丟擲": ["/history/二林事件/"],
+  "主治醫師": [
+    "/technology/台灣災難醫療體系/",
+    "/people/胡勝川/",
+    "/people/蒼藍鴿/"
+  ],
+  "主詞": ["/society/一則訊息怎麼查/", "/about/文章如何誕生/"],
+  "二輪片": ["/geography/士林/"],
+  "互動式": ["/technology/開源社群與g0v/"],
+  "交易紀錄": [
+    "/lifestyle/台灣市場文化與傳統市場/",
+    "/society/台灣的詐騙與打詐/"
+  ],
+  "人機介面": ["/technology/台灣人工智慧實驗室/"],
+  "付款方式": ["/economy/Yahoo-kimo/"],
+  "仲介": ["/society/國宅與居住正義/"],
+  "休士頓": ["/people/郭正光/", "/people/朱經武/"],
+  "休閒活動": ["/society/台灣全齡共融旅遊與生活文化/"],
+  "作業系統": ["/economy/台灣企業：瑞昱半導體/"],
+  "使用者介面": ["/people/紀懷新/", "/technology/地震預警系統/"],
+  "保存": ["/technology/活俠傳/", "/technology/AI隱私與個資/"],
+  "保質期": ["/food/水潤餅/"],
+  "保險套": ["/society/台灣首例本土茲卡/"],
+  "信息量": ["/culture/看見台灣/"],
+  "個性化": [
+    "/economy/遊艇王國高雄如何造出全球富豪的船/",
+    "/music/台灣KTV文化/",
+    "/technology/均一教育平台/"
+  ],
+  "傳送": ["/culture/咖波/", "/culture/長輩圖/"],
+  "優養化": ["/geography/綠島/"],
+  "儲存": ["/society/糧食配送與交通韌性/", "/technology/AI隱私與個資/"],
+  "充值": ["/lifestyle/LINE/"],
+  "光伏": [
+    "/culture/卑南/",
+    "/society/國立臺灣歷史博物館/",
+    "/geography/屏東縣/"
+  ],
+  "光碟": ["/music/台灣嘻哈與饒舌發展/", "/technology/justfont與台灣字體發展/"],
+  "內建": [
+    "/technology/AIPC供應鏈/",
+    "/technology/台灣AI日常/",
+    "/technology/台灣軟體產業發展/"
+  ],
+  "全家桶": ["/food/丹丹漢堡/"],
+  "全錄": ["/people/紀懷新/"],
+  "公司登記": ["/culture/Shopping Design/"],
+  "公釐": [
+    "/geography/台灣海岸地形與海洋地景/",
+    "/geography/雲林縣/",
+    "/society/颱風假/"
+  ],
+  "出圈": ["/food/飯糰/", "/people/木曜4超玩/", "/culture/台灣感性/"],
+  "出貨": ["/technology/justfont與台灣字體發展/"],
+  "分散式": ["/geography/桃園埤塘/", "/society/認知作戰/", "/society/電網韌性/"],
+  "分頁": ["/technology/mini-taiwan-pulse/"],
+  "刊登": ["/art/台灣現代詩/", "/art/日治時期文學/", "/history/美麗島事件/"],
+  "列舉": ["/technology/BlueUASClearedList台灣廠商/", "/history/東番記/"],
+  "刷手機": ["/people/黃山料/"],
+  "剪綵": ["/culture/台灣婚喪喜慶與人生禮俗/", "/geography/文湖線/"],
+  "副檔名": ["/about/taiwan-md/"],
+  "加入購物車": ["/technology/台灣玩家的瘋狂時刻/"],
+  "助理": ["/people/卓榮泰/", "/people/陳昇/"],
+  "勞動契約": ["/society/外籍看護誰在照顧台灣的老人/"],
+  "北漂": ["/music/金曲獎/"],
+  "匹配": [
+    "/lifestyle/台灣海關報關制度與EZWAY/",
+    "/people/林媽利/",
+    "/economy/AAMA台北搖籃計畫/"
+  ],
+  "區域網路": ["/economy/台灣企業：瑞昱半導體/"],
+  "危地馬拉": ["/food/台灣咖啡產業/"],
+  "參照": ["/about/taiwan-md/"],
+  "叢集": ["/technology/超級電腦/"],
+  "叫車": ["/lifestyle/夜生活與KTV文化/"],
+  "可延伸": ["/culture/openchan/"]
 }
