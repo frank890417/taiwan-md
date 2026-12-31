@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-31T18:20:01+08:00",
-    "zhCommitHead": "e9a631ef87",
+    "lastUpdated": "2026-12-31T18:27:55+08:00",
+    "zhCommitHead": "174b7712d5",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -101,10 +101,10 @@
       },
       "ru": {
         "total_zh": 1565,
-        "fresh": 1030,
+        "fresh": 1031,
         "stale": 297,
         "metadata_stale": 29,
-        "missing": 209,
+        "missing": 208,
         "orphan": 0
       },
       "de": {
@@ -105234,8 +105234,8 @@
           "sourceContentHash": "sha256:20255db65b811d98",
           "sourceBodyHash": "sha256:37f6779bb11d324f",
           "translatedAt": "2026-12-31T13:42:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "174b7712",
+          "translationLastModified": "2026-12-31T18:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 59941,
@@ -107143,8 +107143,8 @@
           "sourceContentHash": "sha256:baecdce072b89821",
           "sourceBodyHash": "sha256:1f22cee4b1d6950c",
           "translatedAt": "2026-12-31T13:42:02+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "174b7712",
+          "translationLastModified": "2026-12-31T18:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 66497,
@@ -107154,7 +107154,21 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/taiwan-economic-resilience.md",
+          "translatedFrom": "Society/台灣經濟韌性.md",
+          "sourceCommitSha": "37c88cf74f",
+          "sourceContentHash": "sha256:baecdce072b89821",
+          "sourceBodyHash": "sha256:1f22cee4b1d6950c",
+          "translatedAt": "2026-12-31T13:42:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 72794,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
