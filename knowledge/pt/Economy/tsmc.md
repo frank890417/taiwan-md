@@ -180,7 +180,7 @@ Este não é um evento isolado. Em fevereiro de 2025, Lai Ching-te visitou discr
 
 Isso vincula todos os processos avançados ainda mais firmemente ao solo americano.
 
-O progresso no Arizona está sendo mais rápido do que o esperado. A segunda fase da fábrica de 3nm, originalmente planejada para produção em massa em 2028, agora começará a receber equipamentos no terceiro trimestre de 2026, com previsão de produção em massa para 2027, um ano de antecipação[^8]. A terceira fase, de nível N2/A16, teve o início das obras em abril de 2025. Em fevereiro de 2025, a Apple anunciou que compraria "mais de 100 milhões" de chips fabricados em Phoenix em 2026[^10].
+Em 2024, a TSMC anunciou que sua segunda fábrica no Arizona entraria em produção em 2028. A empresa antecipou para o segundo semestre de 2027 a meta de iniciar a produção em volume com o processo N3. As obras da terceira fábrica, que deverá adotar os processos N2 e A16, começaram em abril de 2025[^8]. Em 24 de fevereiro de 2026, a Apple informou que esperava comprar naquele ano mais de 100 milhões de chips avançados produzidos pela TSMC no Arizona[^10].
 
 Este é o reverso da teoria do "Escudo de Silício". O legislador do KMT, Ko Chih-en, disse ao _Taipei Times_ em março de 2025, em inglês verbatim[^29]:
 
@@ -280,11 +280,11 @@ Este artigo utiliza 2 imagens, todas armazenadas em cache em `public/article-ima
 
 [^7]: [American Presidency Project: Transcrição da Casa Branca Trump-Wei 03-03-2025](https://www.presidency.ucsb.edu/documents/remarks-semiconductor-manufacturing-investment-and-exchange-with-reporters) — Transcrição literal do site do projeto histórico da presidência dos EUA, registrando o anúncio de Trump na Casa Branca em 03-03-2025 sobre o aumento de investimento da TSMC em US$ 100 bilhões, com o total de investimentos podendo chegar a US$ 165 bilhões, incluindo as falas literais em inglês: "Right now, he's the most important man in the room" e C.C. Wei dizendo "In Phoenix, Arizona, with 3,000 employees".
 
-[^8]: [TrendForce: TSMC acelera segunda fábrica no Arizona](https://www.trendforce.com/news/2025/12/18/news-tsmc-reportedly-accelerates-arizona-2nd-fab-eyes-3q26-tool-install-2027-3nm-production/) — Registrando que a Fase 2 do Arizona (3nm) iniciará a instalação de equipamentos no Q3 de 2026, com produção em massa em 2027 (um ano de antecipação); e o início das obras da Fase 3 para os níveis N2/A16 em abril de 2025.
+[^8]: [TSMC, 2024-04-08](https://pr.tsmc.com/english/news/3122) · [TSMC Arizona: Key Milestones](https://www.tsmc.com/static/abouttsmcaz/index.htm) — O anúncio de 2024 previa o início da produção da segunda fábrica em 2028. A página de marcos no Arizona informa a meta de produção em volume com N3 para o segundo semestre de 2027 e o início das obras da terceira fábrica em abril de 2025.
 
 [^9]: [Fact Sheet da Casa Branca: Tarifas de semicondutores Seção 232, janeiro de 2026](https://www.whitehouse.gov/fact-sheets/2026/01/fact-sheet-president-donald-j-trump-takes-action-on-certain-advanced-computing-chips-to-protect-americas-economic-and-national-security/) — Fact sheet oficial da Casa Branca de 14-01-2026, registrando que Trump assinou a tarifa de 25% sobre semicondutores sob a Seção 232, com a TSMC recebendo uma cláusula de isenção de "2,5x a capacidade planejada" para seus investimentos nos EUA.
 
-[^10]: [Wikipedia: TSMC Arizona](https://en.wikipedia.org/wiki/TSMC_Arizona) — Entrada da Wikipedia sobre a TSMC no Arizona, registrando que em fevereiro de 2025 a Apple anunciou que compraria mais de 100 milhões de chips fabricados no Arizona em 2026; progresso das Fases 1-3 e estrutura de funcionários.
+[^10]: [Apple Newsroom, 2026-02-24](https://www.apple.com/newsroom/2026/02/apple-accelerates-us-manufacturing-with-mac-mini-production/) — Em 24 de fevereiro de 2026, a Apple informou a expectativa de comprar naquele ano mais de 100 milhões de chips avançados produzidos pela TSMC no Arizona.
 
 [^11]: [DigiTimes: Número de funcionários da TSMC atinge 84.512 em dezembro de 2024](https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=0000690785_T8Z6HY3S99B4JU4FMVK8H) — Estatística do início de 2025 da mídia chinesa do setor de semicondutores, registrando que o número de funcionários da TSMC atingiu 84.512 (dezembro de 2024), com estimativa de ultrapassar 90.000 em 2025.
 
