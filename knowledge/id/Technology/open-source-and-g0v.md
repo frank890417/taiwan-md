@@ -1,31 +1,32 @@
 ---
 title: 'Komunitas Open Source dan g0v'
-description: 'Pada 6 Februari 2020, pemerintah mengumumkan pembukaan data stok masker dari 13.000 apotek mitra di seluruh Taiwan, dan dua hari kemudian peta masker pertama diluncurkan; dalam satu hari setelah peluncuran, jumlah versinya telah melampaui 100. Cerita ini bermula pada Oktober 2012, ketika Hung Chia-liang merasa semakin geram melihat video promosi yang dibuat pemerintah dengan biaya lebih dari NT$40 juta, lalu ia mengubah huruf "o" pada gov.tw menjadi "0". g0v, yang tidak memiliki bos, anggaran, maupun kantor, telah berkembang dari visualisasi buku anggaran setebal lebih dari 500 halaman hingga siaran langsung tanpa henti selama 24 hari saat Gerakan Mahasiswa 318. Kesimpulan dari eksperimen ini adalah: melakukan "fork" terhadap pemerintah bukanlah untuk menggulingkan pemerintah, melainkan untuk membuktikan adanya kemungkinan yang lebih baik.'
+description: 'Pada 2 Februari 2020, peta masker minimarket buatan insinyur Wu Zhan-wei diluncurkan; pada 6 Februari, sistem registrasi nama asli masker dimulai bersamaan dengan peluncuran peta masker apotek, yang kemudian berkembang hingga lebih dari 140 versi. Kisah ini bermula pada Oktober 2012, ketika Kao Chia-liang merasa geram melihat video promosi pemerintah yang menghabiskan lebih dari NT$40 juta, lalu ia mengubah huruf "o" pada gov.tw menjadi "0". Tanpa bos, tanpa anggaran, dan tanpa kantor, g0v berkembang dari visualisasi buku anggaran setebal 500 halaman hingga siaran langsung nonstop selama 24 hari saat Gerakan Mahasiswa 318. Kesimpulan dari eksperimen ini adalah: melakukan fork terhadap pemerintah bukanlah untuk menggulingkan pemerintah, melainkan untuk membuktikan adanya kemungkinan yang lebih baik.'
 date: 2026-03-23
 category: 'Technology'
 tags: ['Teknologi', 'Komunitas Open Source', 'g0v', 'Teknologi Warga']
 subcategory: '開源社群'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-03-23
+lastVerified: 2026-12-30
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Technology/開源社群與g0v.md'
-sourceCommitSha: 'fbc4a394b2'
-sourceContentHash: 'sha256:49bc798dac7c0848'
-sourceBodyHash: 'sha256:3eab141a44932c8b'
-translatedAt: '2026-12-07T04:09:55.745774+00:00'
+sourceCommitSha: '1b8aee2ab6'
+sourceContentHash: 'sha256:f8a81f63a14fbffb'
+sourceBodyHash: 'sha256:0247040afa5d5a23'
+translatedAt: '2026-12-31T17:15:14.828407+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 # Komunitas Open Source dan g0v
 
-> **Ringkasan 30 Detik:** Pada tahun 2012, karena pemerintah menghabiskan banyak uang untuk iklan yang tidak berbobot, sekelompok insinyur memutuskan untuk "fork pemerintah"—mengubah gov.tw menjadi g0v.tw, dan merancang ulang bagaimana seharusnya bentuk pemerintahan. Delapan tahun kemudian, saat pandemi COVID-19 meledak, kelompok programmer "amatir" ini membangun peta masker dalam 72 jam, memungkinkan seluruh rakyat Taiwan mencari stok masker di 13.000 apotek secara real-time. Ini bukan prestasi pemerintah, melainkan kemenangan warga negara.
+> **Ringkasan 30 Detik:** Pada tahun 2012, karena pemerintah menghabiskan banyak uang untuk membuat iklan yang tidak berbobot, sekelompok insinyur memutuskan untuk "fork pemerintah"—mengubah gov.tw menjadi g0v.tw, guna merancang ulang bagaimana seharusnya rupa sebuah pemerintahan. Delapan tahun kemudian, saat pandemi COVID-19 melanda, para pemrogram "amatir" ini berhasil membangun peta masker hanya dalam waktu 72 jam, yang memungkinkan seluruh rakyat Taiwan untuk memeriksa stok masker di apotek mitra asuransi kesehatan secara real-time. Ini bukanlah prestasi pemerintah, melainkan kemenangan warga negara.
 
-Pada suatu malam di bulan Oktober 2012, Kao Chia-liang (高嘉良) duduk di depan komputer menonton iklan "Skema Pendorong Dinamika Ekonomi" milik pemerintah, dan ia merasa semakin geram. Pemerintah menghabiskan lebih dari NT$40 juta untuk membuat video promosi, tetapi isinya begitu kosong hingga membuatnya bertanya: apakah uang ini tidak lebih bermakna jika langsung dibuang ke selokan saja?
+Pada suatu malam di bulan Oktober 2012, Kao Chia-liang duduk di depan komputer sambil menonton iklan "Program Pendorong Momentum Ekonomi" milik pemerintah, dan ia merasa semakin geram. Pemerintah menghabiskan lebih dari NT$40 juta untuk memproduksi video promosi tersebut, namun isinya begitu kosong hingga membuatnya bertanya-tanya: bukankah akan lebih bermakna jika uang ini langsung dibuang ke selokan saja?
 
-Malam itu, ia membuat keputusan yang mengubah Taiwan: **Jika pemerintah tidak bisa melakukannya dengan baik, kami yang akan melakukannya sendiri.**
+Malam itu, ia membuat keputusan yang mengubah Taiwan: **Jika pemerintah tidak bisa melakukannya dengan baik, kami sendiri yang akan melakukannya.**
 
-Ia mengubah huruf "o" dalam domain pemerintah gov.tw menjadi "0", menjadi g0v.tw[^1]. Permainan kata sederhana ini melambangkan sebuah konsep baru: **fork the government**. Seperti perangkat lunak sumber terbuka (open source), jika versi aslinya bermasalah, Anda melakukan _fork_ pada cabangnya dan menulis ulang versi yang lebih baik sendiri.
+Ia mengubah huruf "o" dalam domain pemerintah gov.tw menjadi angka "0", sehingga menjadi g0v.tw[^1]. Permainan kata yang sederhana ini melambangkan sebuah konsep baru: **fork the government**. Sama seperti perangkat lunak open source, jika versi aslinya bermasalah, maka buatlah sebuah cabang (fork) dan tulis ulang versi yang lebih baik sendiri.
 
 ## Fork Pemerintah: Eksperimen Warga di Era Digital
 
@@ -57,40 +58,41 @@ Yang lebih penting, mereka membuktikan kekuatan dari "transparansi". Karena adan
 
 ## Peta Masker: Keajaiban dalam 72 Jam
 
-Pada awal Februari 2020, pandemi COVID-19 meledak di Taiwan. Pemerintah mengumumkan kebijakan pembelian masker berbasis identitas asli, di mana setiap orang dapat membeli 2 masker per minggu. Masalahnya adalah: di mana harus membelinya? Apotek mana yang masih memiliki stok?
+Pada awal Februari 2020, pandemi COVID-19 meledak di Taiwan. Pemerintah mengumumkan kebijakan registrasi nama asli untuk pembelian masker, di mana setiap orang dapat membeli dua buah masker per minggu. Masalahnya adalah: di mana bisa membelinya? Apotek mana yang masih memiliki stok?
 
-Pada **6 Februari**, Komisioner Kebijakan Digital Audrey Tang (唐鳳) (yang merupakan salah satu pendiri g0v) mengumumkan: pemerintah akan membuka data stok masker dari 13.000 apotek mitra di seluruh Taiwan, dengan pembaruan setiap 30 menit[^4].
+**2 Februari**, peta masker minimarket yang dibuat oleh insinyur Wu Chan-wei diluncurkan[^9], yang mengandalkan laporan manual dari netizen mengenai jumlah stok[^10].
 
-Pada **8 Februari**, peta masker pertama diluncurkan.
-Pada **9 Februari**, lebih dari 100 versi berbeda dari peta masker telah muncul.
+**3 Februari**, Komisioner Eksekutif Audrey Tang menemui Wu Chan-wei dan menyatakan melalui platform g0v bahwa pemerintah akan merilis data seperti peta apotek asuransi kesehatan, pengiriman masker, dan jumlah stok, serta berharap masyarakat dapat membantu mengembangkan versi baru dari peta masker tersebut[^4].
 
-Ini bukanlah proyek yang dipesan pemerintah kepada perusahaan TI, melainkan hasil dari "lembur sukarela" para programmer di seluruh Taiwan. **Setiap orang ingin berkontribusi dalam pencegahan pandemi, dan hal yang bisa dilakukan oleh programmer adalah menulis kode.**
+Pada **6 Februari** pukul 10 pagi, peta masker apotek diluncurkan, yang kemudian berkembang menjadi lebih dari 140 versi[^4].
+
+Ini bukanlah proyek yang ditenderkan pemerintah kepada perusahaan TI, melainkan hasil dari para pemrogram di seluruh Taiwan yang "bekerja lembur secara sukarela". **Setiap orang ingin memberikan kontribusi dalam pencegahan pandemi, dan hal yang bisa dilakukan oleh para pemrogram adalah menulis kode.**
 
 Versi yang paling populer meliputi:
 
 - **Taiwan Mask Map** oleh Howard Wu: Antarmuka peta yang ringkas dan jelas.
-- **Masih Ada Masker? (還有口罩嗎)** oleh netizen kiang: Mengintegrasikan ulasan apotek dan informasi jam operasional.
-- **Beli Masker di Mana (口罩哪裡買)** oleh Finjon Kiang: Mendukung fungsi pencarian suara.
+- **Masih ada masker? (還有口罩嗎)** oleh netizen kiang: Mengintegrasikan ulasan apotek dan informasi jam operasional.
+- **Beli masker di mana? (口罩哪裡買)** oleh Finjon Kiang: Mendukung fungsi pencarian melalui suara.
 
-Dalam 72 jam, Taiwan memiliki sistem pengecekan stok masker paling lengkap di dunia[^5]. **Saat warga di negara lain masih mengantre untuk berebut membeli, warga Taiwan sudah bisa mengecek melalui ponsel mereka berapa sisa masker di apotek terdekat.**
+Dalam waktu 72 jam, Taiwan telah memiliki sistem pengecekan stok masker yang paling lengkap di dunia[^5]. **Ketika warga di negara lain masih mengantre untuk berebut membeli, orang Taiwan sudah dapat memeriksa melalui ponsel mereka berapa sisa masker di apotek terdekat.**
 
 > **⚠️ Sudut Pandang Kontroversial**
-> Ada kritik yang menyebut pemerintah "mengalihdayakan tanggung jawab kepada relawan" dengan membiarkan sektor swasta membuatkan sistem secara gratis. Namun, tanggapan komunitas g0v sangat lugas: Kami tidak dimanfaatkan oleh pemerintah; kami secara aktif memilih untuk memberikan kontribusi kepada masyarakat menggunakan keahlian kami. Terlebih lagi, peta masker open source jauh lebih berguna, inovatif, dan sesuai dengan kebutuhan pengguna dibandingkan sistem yang dibuat sendiri oleh pemerintah.
+> Ada pihak yang mengkritik pemerintah karena "melimpahkan tanggung jawab kepada sukarelawan", membiarkan masyarakat membangun sistem untuk pemerintah secara gratis. Namun, tanggapan komunitas g0v sangat lugas: Kami tidak dimanfaatkan oleh pemerintah; kami secara aktif memilih untuk memberikan kontribusi kepada masyarakat menggunakan keahlian kami sendiri. Terlebih lagi, peta masker berbasis _open source_ jauh lebih mudah digunakan, lebih inovatif, dan lebih sesuai dengan kebutuhan pengguna dibandingkan sistem yang dibuat sendiri oleh pemerintah.
 
 ## Keajaiban Kolaborasi Open Source
 
-Model operasional g0v sangat sederhana: **Tanpa bos, tanpa karyawan, tanpa anggaran, tanpa kantor.** Yang ada hanyalah sekelompok orang yang bersedia menggunakan teknologi untuk menyelesaikan masalah sosial, serta sebuah budaya kolaborasi open source.
+Model operasional g0v sangat sederhana: **tidak ada bos, tidak ada karyawan, tidak ada anggaran, dan tidak ada kantor.** Yang ada hanyalah sekelompok orang yang bersedia menggunakan teknologi untuk menyelesaikan masalah sosial, serta sebuah budaya kolaborasi _open source_.
 
 ### Budaya Hackathon
 
-Setiap dua bulan sekali diadakan "Big Hack" (hackathon skala besar), di mana partisipan mengajukan proposal, membentuk tim, dan melakukan implementasi langsung di lokasi. Alurnya adalah:
+Setiap dua bulan sekali diadakan "Da Song" (hackathon skala besar), di mana para peserta mengajukan proposal, membentuk tim, dan melakukan implementasi langsung di lokasi[^11]. Alurnya adalah:
 
 1. **Proposal Tiga Menit**: Siapa pun boleh naik ke panggung untuk menyampaikan ide.
-2. **Pembentukan Tim Bebas**: Orang yang tertarik dapat bergabung dengan proyek tersebut.
-3. **Implementasi Langsung**: Mulai mengerjakan proyek pada hari itu juga.
-4. **Presentasi Hasil**: Berbagi kemajuan yang dicapai pada sore hari.
+2. **Pembentukan Tim Bebas**: Orang-orang yang tertarik dapat bergabung dengan proyek tersebut.
+3. **Implementasi Langsung**: Mulai mengerjakan proyek pada hari yang sama.
+4. **Presentasi Hasil**: Berbagi kemajuan yang dicapai hari itu pada sore harinya.
 
-**Tidak ada yang ditolak, tidak ada ide yang disangkal.** Satu-satunya syarat adalah: proyek harus bersifat open source agar orang lain dapat melanjutkan pengembangannya.
+**Tidak ada orang yang akan ditolak, dan tidak ada ide yang akan disangkal.** Satu-satunya syarat adalah: proyek harus bersifat _open source_, sehingga orang lain dapat melanjutkan pengembangannya.
 
 ### Alat Kolaborasi
 
@@ -101,9 +103,12 @@ Setiap dua bulan sekali diadakan "Big Hack" (hackathon skala besar), di mana par
 
 ### Tiga Semangat Inti
 
-1. **Open Source**: Semua kode, data, dan dokumen proyek bersifat terbuka untuk publik.
-2. **Desentralisasi**: Tidak ada hierarki kepemimpinan; siapa pun dapat memulai proyek.
-3. **Implementasi adalah yang Utama**: "_Talk is cheap, show me the code_" (Bicara itu murah, tunjukkan kodenya).
+1. **Open Source**: Semua kode, data, dan dokumen dari setiap proyek bersifat terbuka untuk umum.
+2. **Desentralisasi**: Tidak ada hierarki kepemimpinan; siapa pun dapat memulai sebuah proyek.
+3. **Implementasi adalah yang Utama**: 「Talk is cheap, show me the code」 (Bicara itu murah, tunjukkan kodenya).
+
+> **💡 Tahukah Anda?**
+> Istilah "Song" dalam lingkaran g0v adalah singkatan dari hackathon. Hackathon skala besar satu hari penuh yang diadakan oleh kelompok pengorganisir setiap dua bulan sekali disebut "Da Song"; setelah acara berakhir, para peserta juga akan secara terbuka mengorganisir "Xiao Song" (hackathon skala lebih kecil) untuk melanjutkan pengerjaan proyek tersebut[^11]. Bagi mereka yang ingin mencoba pertama kali tetapi tidak tahu harus mulai dari mana, terdapat panduan pemula di situs resmi[^1].
 
 ## Proyek Penting dan Dampak Sosial
 
@@ -200,21 +205,27 @@ Jawabannya masih ditulis, dan setiap orang yang bersedia berkontribusi adalah pe
 
 ## Referensi
 
-[^1]: [Situs Resmi g0v Zero Government](https://g0v.tw/) — Situs web komunitas g0v, memperkenalkan kegiatan hackathon dan model operasional berbagai proyek.
+[^1]: [Situs Resmi g0v Zero Hour Government](https://g0v.tw/) — Portal komunitas g0v yang memperkenalkan kegiatan hackathon dan model operasional berbagai proyek
 
-[^2]: [Folder Kolaborasi g0v hackfoldr](https://beta.hackfoldr.org/) — Platform kolaborasi dokumen dan data yang digunakan secara jangka panjang oleh komunitas g0v.
+[^2]: [Folder Kolaborasi g0v hackfoldr](https://beta.hackfoldr.org/) — Platform kolaborasi dokumen dan data yang telah digunakan secara jangka panjang oleh komunitas g0v
 
-[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Panduan civic tech yang disusun dengan partisipasi komunitas g0v dan diterbitkan oleh Yayasan Friedrich Naumann di Jerman; menyebutkan bahwa g0v adalah salah satu kekuatan terpenting dalam demokrasi digital Taiwan dan berpotensi menjadi templat dunia, mencakup kasus dari Korea Selatan, Thailand, Jepang, dan Jerman.
+[^3]: [A Guide to Win Democracy Back: Civic Tech Project and Community Handbook (Friedrich Naumann Foundation, 2025-06-09)](https://www.freiheit.org/fr/node/49973) — Buku panduan teknologi sipil yang disusun dengan partisipasi komunitas g0v dan diperkenalkan oleh Friedrich Naumann Foundation Jerman; menyebutkan bahwa g0v adalah salah satu kekuatan terpenting dalam demokrasi digital di Taiwan dan berpotensi menjadi model bagi dunia. Buku ini mencakup studi kasus dari Korea Selatan, Thailand, Jepang, dan Jerman
 
-[^4]: [How digital innovation can fight pandemics and strengthen democracy (Audrey Tang, TED2020)](https://www.ted.com/talks/audrey_tang_how_digital_innovation_can_fight_pandemics_and_strengthen_democracy) — Audrey Tang berbicara di TED tentang bagaimana Taiwan menghindari _lockdown_ pada awal 2020 melalui alat digital, termasuk peta masker.
+[^4]: [Manager: "Saya tidak membuat keputusan atau instruksi!" Tang Feng: Ketika tim progresif dan transparan, solusi terbaik akan muncul](https://www.managertoday.com.tw/articles/view/62063) — Mencatat proses pengembangan peta masker apotek dari tanggal 3 hingga 6 Februari 2020, serta jumlah versi setelahnya
 
-[^5]: [Wawancara Pengembang Peta Masker](https://www.ithome.com.tw/news/136038) — Wawancara iThome dengan pengembang peta masker, mencatat perjalanan pengembang dalam mendedikasikan diri pada proyek pencegahan pandemi.
+[^5]: [Wawancara Pengembang Peta Masker](https://www.ithome.com.tw/news/136038) — Wawancara iThome dengan pengembang peta masker yang mencatat perjalanan para pengembang dalam terlibat dalam proyek pencegahan pandemi
 
-[^6]: [Organisasi GitHub g0v](https://github.com/g0v) — Repositori kode dan catatan kolaborasi untuk proyek-proyek open source komunitas g0v.
+[^6]: [Organisasi GitHub g0v](https://github.com/g0v) — Repositori kode dan catatan kolaborasi untuk proyek-proyek sumber terbuka (open source) komunitas g0v
 
-[^7]: [Platform Demokrasi Digital vTaiwan](https://vtaiwan.tw/) — Platform diskusi kebijakan daring dan konsensus yang dikembangkan melalui kerja sama g0v dengan pemerintah.
+[^7]: [Platform Demokrasi Digital vTaiwan](https://vtaiwan.tw/) — Platform diskusi kebijakan daring dan konsensus yang bekerja sama dengan pemerintah melalui g0v
 
-[^8]: [Jaringan Internasional Code for All](https://codeforall.org/) — Situs resmi jaringan internasional Code for All yang menghubungkan organisasi civic tech di seluruh dunia.
+[^8]: [Jaringan Internasional Code for All](https://codeforall.org/) — Situs resmi jaringan internasional Code for All yang menghubungkan organisasi teknologi sipil di seluruh dunia
+
+[^9]: [風傳媒 (Blow Media): Sebelum Peta Masker Selesai, Ternyata Ada Cerita Mengharukan Ini](https://www.storm.mg/lifestyle/3159648) — Diterbitkan pada 30 Oktober 2020, menceritakan tentang Wu Zhan-wei yang mengunggah peta masker minimarket ke situs pribadinya pada tanggal 2 Februari pukul sepuluh pagi
+
+[^10]: [科技新報 (TechNews): Di Balik Layar Hari Pertama Implementasi Sistem Nama Asli Masker](https://technews.tw/2020/02/08/behind-the-scenes-of-mask-real-name-system/) — Laporan tertanggal 8 Februari 2020, menjelaskan bahwa versi peta minimarket bergantung pada laporan manual dari netizen
+
+[^11]: [Hackathon Zero Hour Government (g0v Hackathon)](https://jothon.g0v.tw/) — Halaman kegiatan hackathon yang menjelaskan bahwa acara diadakan dua bulan sekali selama satu hari, dengan presentasi proposal selama tiga menit dan laporan hasil selama lima menit; setelah acara, para peserta akan "mengajak kolaborasi secara terbuka"
 
 ## Topik Terkait
 
