@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T02:52:25+08:00",
-    "zhCommitHead": "20a5ce3245",
+    "lastUpdated": "2027-01-01T03:15:30+08:00",
+    "zhCommitHead": "c026b0e1bf",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -77,8 +77,8 @@
       },
       "pt": {
         "total_zh": 1565,
-        "fresh": 1040,
-        "stale": 290,
+        "fresh": 1041,
+        "stale": 289,
         "metadata_stale": 30,
         "missing": 205,
         "orphan": 0
@@ -117336,8 +117336,8 @@
           "sourceContentHash": "sha256:78908e033760c205",
           "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
           "translatedAt": "2026-12-31T13:41:59+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c026b0e1",
+          "translationLastModified": "2027-01-01T02:52:25+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 35839,
@@ -275224,19 +275224,19 @@
         "pt": {
           "path": "pt/Geography/houtong-cat-village.md",
           "translatedFrom": "Geography/猴硐.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:da37ca4aa7f65da7",
-          "sourceBodyHash": "sha256:e86f8f550c13eab0",
-          "translatedAt": "2026-07-29T02:35:13+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:d1a66215a6c10abd",
+          "sourceBodyHash": "sha256:ff996b6796a61f5a",
+          "translatedAt": "2026-12-31T19:04:06.089345+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 40644,
+          "footnoteDefs": 39,
+          "bytes": 48992,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/houtong-cat-village.md",

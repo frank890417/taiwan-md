@@ -25,10 +25,11 @@ rationale:
   where_it_hedges: '所有得票與投票率以中選會計票頁與中央社引述的北市選委會統計為準；2022 年 67.7%、2018 年 65.97%、2014 年 70.46% 為中央社報導的比較值；12 個行政區的得票率採風傳媒依中選會資料的整理，未自行計算；沈伯洋「民進黨史上第二高票」與文山、內湖、中山等區的比較採中央社選後分析。'
   whos_pushing_back: '認為地方選舉不該用全國政治框架解讀的讀者；認為投票率上升必然代表某一方動員成功的讀者；以及認為行政區得票率分析會掩蓋里級差異的讀者。'
 translatedFrom: 'Politics/2026 台北市長選舉.md'
-sourceCommitSha: '585ff6641f'
-sourceContentHash: 'sha256:5ee08ef5ece0c6f2'
-sourceBodyHash: 'sha256:e251eb6f5210e07d'
-translatedAt: '2026-12-13T12:54:05.523054+00:00'
+sourceCommitSha: '129f9fe0f7'
+sourceContentHash: 'sha256:ea49fb5a29bf42f8'
+sourceBodyHash: 'sha256:5df47ca6d4d6b685'
+translatedAt: '2026-12-31T17:54:57.208097+00:00'
+patchedBy: 'ollama:gemma4:26b'
 ---
 
 Am 28. November 2026 lag die Wahlbeteiligung bei der Bürgermeisterwahl in Taipeh bei 72,14 %. [^2]
@@ -96,20 +97,20 @@ Das zeitgleich stattfindende nationale Referendum (Vorlage Nr. 22) in Taipeh hat
 
 Bei der Wahl zum Stadtrat wurden 61 Sitze vergeben: 28 durch die KMT, 23 durch die DPP, 6 durch die TPP, 2 durch Unabhängige sowie jeweils einen Sitz für die SDP und die New Party. Die Wahlbeteiligung bei den Stadtratswahlen lag bei 72,12 %. [^2]
 
-## Wie dieses Ergebnis zu lesen ist
+## Wie man dieses Ergebnis interpretiert
 
-Der erste Hinweis: Stimmenanteil und Sitzverteilung sind zwei verschiedene Dinge. Bei der Bürgermeisterwahl gibt es nur ein einziges Mandat; der Unterschied zwischen 53,74 % und 45,69 % schlägt auf Bezirksebene in ein 10 : 2 um; auf Stadtviertel-Ebene (里) beträgt der Abstand zwischen den beiden Kandidaten jedoch möglicherweise nur wenige Dutzend Stimmen.[^3]
+Der erste Hinweis ist, dass der Stimmenanteil und die Anzahl der Sitze zwei verschiedene Dinge sind. Bei der Bürgermeisterwahl gibt es nur einen Sitz; der Unterschied zwischen 53,74 % und 45,69 % mag auf Bezirksebene als ein Verhältnis von 10 zu 2 erscheinen, doch auf Ebene der Stadtviertel (Li) könnte der Abstand zwischen den beiden Kandidaten nur wenige Dutzend Stimmen betragen. [^3]
 
-Der zweite Hinweis betrifft die Bedeutung des „zweithöchsten Ergebnisses“. Die 45,69 % haben Chen Shui-bians 45,91 % aus dem Jahr 1998 nicht übertroffen, aber sie haben den Stimmenanteil der DPP bei der Bürgermeisterwahl in Taipeh bereits wieder in jenen Bereich zurückgeführt.[^4]
+Der zweite Hinweis betrifft die Bedeutung der „zweitstärksten Stimmenanzahl“. Die 45,69 % haben zwar den Wert von Chen Shui-bian aus dem Jahr 1998 (45,91 %) nicht gebrochen, aber sie haben den Stimmenanteil der DPP bei Bürgermeisterwahlen in Taipeh wieder in diesen Bereich zurückgeführt. [^4]
 
-Der dritte Hinweis betrifft die Wahlbeteiligung. 72,14 % ist der höchste Wert seit vier Wahlen; woher diese zusätzlichen Stimmen stammen und ob diese Wähler bei der nächsten Wahl wieder auftauchen, lässt sich mit den vorliegenden Daten noch nicht beantworten.[^2]
+Der dritte Hinweis ist die Wahlbeteiligung. Mit 72,14 % liegt sie auf dem höchsten Stand der letzten vier Wahlperioden; aus welchen Wählergruppen diese zusätzlichen Stimmen stammten und ob sie beim nächsten Mal wieder zur Wahl gehen werden, können die vorliegenden Daten noch nicht beantworten. [^2]
 
-**Weiterführende Links**:
+**Weiterführende Literatur**:
 
-- [Chiang Wan-an](/de/people/chiang-wan-an) — der wiedergewählte Bürgermeister und seine vierjährige kommunalpolitische Bilanz
-- [Shen Po-yang](/de/people/puma-shen) — Forscher zur chinesischen kognitiven Kriegsführung, 45,69 % bei seiner ersten Kommunalwahl
-- [Ozeanströmung](/de/politics/puma-shen-wave) — das Wahlkampfphänomen der Shen-Po-yang-Unterstützer: von Spott zur Marke, die Kluft zwischen öffentlicher Resonanz und tatsächlichen Stimmen
-- [2026 Neun-in-eins-Wahlen](/de/politics/2026-local-elections-taiwan/) — das Gesamtbild dieser Kommunalwahlen
+- [Chiang Wan-an](/de/people/chiang-wan-an) — Der wiedergewählte Bürgermeister und seine vierjährige Bilanz der Stadtverwaltung
+- [Shen Po-yang](/de/people/puma-shen) — Wissenschaftler, der die kognitive Kriegsführung Chinas erforscht; 45,69 % bei seiner ersten Lokalwahl
+- [„Gezeitenströmungen“ (Yangliu)](/de/politics/puma-shen-wave) — Das Wahlkampfphänomen der Shen-Po-yang-Unterstützer: Von der Ironie zur Marke sowie die Diskrepanz zwischen Reichweite und Stimmen
+- [Die Kommunalwahlen 2026](/de/politics/2026-local-elections-taiwan/) — Das Gesamtbild dieser Lokalwahlen
 
 ## Referenzen
 
