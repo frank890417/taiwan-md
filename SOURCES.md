@@ -199,7 +199,7 @@
 
 ### 4.2 網域分級表
 
-**名單檔是 [`data/sources/registry.json`](data/sources/registry.json)**（2026-12-31 起），每筆有網域、名稱與別名、等級、類型、理由、更新日期，本節 4.1 的權重表也在同一份檔。下面這張表跟 4.1 的表都是從名單檔產生的，**改等級或補網域請改名單檔**，再跑 `python3 scripts/tools/source-registry.py --write-table` 重產兩張表；`--check` 檢查名單格式並確認表跟名單一致（測試也會檢查）。寫稿時查單一網址用 `python3 scripts/tools/citation-score.py --url 網址 --title 腳註標題`，會印出等級、比中哪一列和理由；`--unlisted` 掃全站，依出現次數列出名單上沒有的網域和用到它的文章，給人補判。
+**名單檔是 [`data/sources/registry.json`](data/sources/registry.json)**（2026-12-31 起），每筆有網域、名稱與別名、等級、類型、理由、更新日期，本節 4.1 的權重表也在同一份檔。下面這張表跟 4.1 的表都是從名單檔產生的，**改等級或補網域請改名單檔**，再跑 `python3 scripts/tools/source-registry.py --write-table` 重產兩張表；`--check` 檢查名單格式並確認表跟名單一致（測試也會檢查）。寫稿時查單一網址用 `python3 scripts/tools/citation-score.py --url 網址 --title 腳註標題`，會印出等級、比中哪一列和理由；`--unlisted` 掃全站，依出現次數列出名單上沒有的網域和用到它的文章，給人補判。寫稿流程在 [REWRITE-PIPELINE-SINGLE Step 3.6](docs/pipelines/REWRITE-PIPELINE-SINGLE.md) 跑 `python3 scripts/tools/citation-score.py knowledge/{分類}/{檔名}.md` 查分，未列網域照 4.1 補判進名單，或在研究稿記下原因；上線時 CI（`engineering-checks.yml` 的 citation job）先跑 `source-registry.py --check`（名單格式錯就紅），再用 `citation-score.py --github` 對這次改到的文章算分，未列網域標 warning、不擋上線。
 
 工具從網址的網域查名單，最長的比對勝出（`booksfromtaiwan.moc.gov.tw` 先比 `moc.gov.tw`，再比 `.gov.tw`）。網域欄以 `.` 開頭的是網域結尾規則。`web.archive.org` 的存檔網址照原網址分級。名單上沒有的網域，工具印「未列」，**權重照低算**，並提醒要補進名單；網站上這類腳註標「未分級」，不標「低」，因為它還沒被分過級，跟「分過、判定為低」是兩件事（2026-12-31 起，網站資料的等級代碼多一個 `u`）。補名單時照 4.1 三個問題歸類，理由欄寫一句話回答那三個問題，不為了讓某篇分數變高而改等級。更新欄是那一列最早加入的日期（從 git 紀錄查），改等級或理由時改成當天。
 
@@ -392,6 +392,7 @@
 
 ---
 
+_v2.4 | 2026-12-31 — §4.2 補上寫稿與上線兩處的查分：寫稿照 REWRITE-PIPELINE-SINGLE Step 3.6 跑 `citation-score.py`，上線時 CI 檢查名單格式並對改到的文章標未列網域 warning（不擋上線）。等級與名單內容沒有改。_
 _v2.3 | 2026-12-31 — §4.2 補 11 個網域（PBS、NPR、CBS News、CNBC、Defense News、Breaking Defense、Foreign Affairs、Foreign Policy、War on the Rocks、RAND、EveryCRSReport），每個附一行理由；表上沒有的網域在網站上標「未分級」，不再標成「低」，權重仍照低算。csmonitor.com 與四個立場網域不列，等哲宇決定。_
 _v2.2 | 2026-12-30 — 指定來源與一般搜尋改成同時查（不再分先後）；§四 改為高／中／低三級與權重，加網域分級表，`scripts/tools/citation-score.py` 直接讀這張表算專業引用分；學術期刊從 T2 移到高。v2.1 新增的開放博物館、TaiCOL、族語詞典、Cofacts 一併分級。_
 _v2.1 | 2026-12-30 — 併入研究主管交付的各分類來源清單：按機構與入口去重後新增 22 列、25 個機構（人權記憶庫、開放博物館、故宮、ARTouch、Cofacts、監察院、審計部、內政部與衛福部統計、天下遠見、TaiCOL、林保署、族語詞典、地名資訊服務網、關務署、經濟部統計處、中研院經濟所、數發部、國科會、移民署、勞動部、健保署、全民安全指引、環境部），新增 §2.5 依資料夾的第一輪提示；§三 補國家文化記憶庫開放資料集網址與授權版本提醒、典藏台灣授權、國史館引用格式。占比照寫稿當時的版本算，v2.0 原文存於 docs/editorial/sources-versions/。_
