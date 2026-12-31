@@ -23,7 +23,7 @@ lastVerified: 2026-12-13
 lastHumanReview: false
 image: '/article-images/people/peng-ming-min-book-signing-2017.webp'
 imageCredit: '臺中市政府新聞局 / Wikimedia Commons'
-imageLicense: 'Attribution'
+imageLicense: '政府網站資料開放宣告（需標示來源）'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg'
 curation: 'incubating'
 rationale:
@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '逃亡由誰策劃，宗像隆幸說是他策劃營救，自由時報社論寫由彭明敏本人策劃、多位外國友人與國際特赦組織協助，兩說並列。宣言正式名稱在不同版本間有差異（台灣自救運動宣言、台灣人民自救運動宣言），本文採後者。'
   whos_pushing_back: '把彭明敏寫成叛亂犯的軍法判決敘事、把他寫成台獨教父的運動紀念敘事，以及把他晚年公開信寫成派系操作的政黨敘事，三種說法都各自剪掉他作為國際法學者的一半。'
 translatedFrom: 'People/彭明敏.md'
-sourceCommitSha: '682ac0eca2'
-sourceContentHash: 'sha256:f998e826e36ec9dc'
-sourceBodyHash: 'sha256:aba637f2b1c36d4d'
-translatedAt: '2026-12-14T01:07:51+08:00'
+sourceCommitSha: '58692dd62e'
+sourceContentHash: 'sha256:27b10e17837a31bd'
+sourceBodyHash: 'sha256:7395a9cbba3df14e'
+translatedAt: '2026-12-30T16:01:39+08:00'
 ---
 
 > **Ringkasan 30 Detik:** Peng Ming-min (1923–2022) lahir di Dajia, pada 1945 kehilangan lengan kiri akibat bombardir pasukan AS di Jepang, memperoleh doktor hukum Universitas Paris pada 1954, menjabat Ketua Departemen Politik Universitas Nasional Taiwan pada usia 38 tahun, serta penasehat Delegasi Republik Tiongkok ke PBB. Pada 1964, ia bersama mahasiswanya Hsieh Tsung-min dan Wei Ting-chao menyusun Deklarasi Penyelamatan Diri Rakyat Taiwan, mengadvokasi "Satu Tiongkok, Satu Taiwan", dihukum 8 tahun penjara lalu mendapat amnesti dan ditahan di rumah. Pada 1970 ia melarikan diri ke Swedia dengan paspor palsu, lalu pindah ke AS, mengasingkan diri 22 tahun, kembali ke Taiwan pada 1992, pada 1996 mewakili DPP mencalonkan diri dalam pemilihan presiden langsung pertama, memperoleh 21,13% suara. Meninggal pada 2022, berumur 98 tahun. [^1][^2]
@@ -53,7 +53,7 @@ Pada 3 Januari 1970, di meja imigrasi Bandara Songshan Taipei, berdiri seorang p
 Orang yang melarikan diri ini, kurang dari sepuluh tahun lalu masih menjadi penasehat Delegasi Republik Tiongkok ke PBB, dianggap oleh rezim KMT sebagai elit Taiwan yang layak dikembangkan. Dari penasehat ke pelaku pemberontakan, lalu dari tempat tahanan rumah ke Stockholm, Peng Ming-min menempuh jarak itu dalam enam tahun, bermula dari sebuah deklarasi yang belum sempat disebarkan.
 
 ![彭明敏出席著作簽書分享會，2017 年](/article-images/people/peng-ming-min-book-signing-2017.webp)
-_ Mei 2017, Peng Ming-min berusia 94 tahun menghadiri acara tanda tangan buku. Foto: Biro Berita Pemerintah Kota Taichung, Attribution, Wikimedia Commons_
+_ Mei 2017, Peng Ming-min berusia 94 tahun menghadiri acara tanda tangan buku. Foto: Biro Berita Pemerintah Kota Taichung, Pernyataan Keterbukaan Informasi Situs Web Pemerintah, Wikimedia Commons_
 
 ## Kapal di Luar Laut Nagasaki, Menyisakan Lengan Kosong
 
@@ -150,7 +150,7 @@ Daftar karyanya juga garis waktu. _Rasa Kebebasan_ diterbitkan di luar negeri, d
 
 ## Sumber Gambar
 
-- Peng Ming-min menghadiri acara tanda tangan buku (2017): Biro Berita Pemerintah Kota Taichung, Attribution, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
+- Peng Ming-min menghadiri acara tanda tangan buku (2017): Biro Berita Pemerintah Kota Taichung, [Pernyataan Keterbukaan Informasi Situs Web Pemerintah](https://www.taichung.gov.tw/13599/post), Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F%E5%87%BA%E5%B8%AD%E8%91%97%E4%BD%9C%E7%B0%BD%E6%9B%B8%E5%88%86%E4%BA%AB%E6%9C%83.jpg
 - Foto bersama rekan kerja Universitas Nasional Taiwan 1954: Anonim, Domain Publik, Wikimedia Commons, https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E6%98%8E%E6%95%8F(%E4%B8%AD)%E8%88%87%E5%8A%89%E6%85%B6%E7%91%9E(%E5%B7%A6%E4%B8%80)_Peng_Ming-min_(center)_with_colleagues_at_National_Taiwan_University_in_1954.jpg
 
 ## Referensi
