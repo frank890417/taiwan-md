@@ -332,6 +332,51 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-31 twmd-maintainer-daily — instrument-reports-green-when-it-measured-nothing：量不到東西的尺，回報的是綠燈
+
+- **pattern**: `instrument-reports-green-when-it-measured-nothing`
+- **原則**：檢查工具沒有讀到任何輸入（路徑不存在、解析出零筆規則、比對到自己）時，必須回非零或明講「沒量到」。印成「通過」，讀的人會把「沒量」當成「沒問題」。
+- **觸發**：12-30 維護班記了三件（`article-health.py` 拿到不存在的路徑仍 exit 0；`pgrep -f` 比對到等待迴圈自己；沒有 node_modules 的 worktree 量 prettier 只回 warn），但那班的 memory 停在營運機、這條沒進 origin，本班補收。12-31 審核分身 D 又遇到一件：`sovereignty-lexicon-check.py` 對 ko 印「§6 解析不到任何詞（尺壞了，不是沒問題）」卻照樣 exit 0，原因是 `TRANSLATION-ko.md` §6 第一欄沒有用反引號包。ko 是投稿量最大的語言之一，主權用詞檢查等於關著。→ memory/2026-12-31-083530-twmd-maintainer-daily.md、reports/maintainer-2026-12-31/review-D.md
+- **instances**：
+  - 2026-12-30 maintainer：三件（見上）
+  - 2026-12-31 maintainer：lexicon 對 ko 解析零詞，工具自己印了警告，但沒有人會看到，因為 exit 0
+- **可能層級**：工具層（量到零筆的情況一律 exit 非 0；`article-health.py` 對不存在的路徑同理）。動到 pre-commit 用的工具算閘門調整，收件：工程班
+- **相關**：REFLEXES #99（尺先驗再用）
+- **verification_count**: 2
+
+### 2026-12-31 twmd-maintainer-daily — maintainer-merges-race-own-push：一邊在伺服器上合併 PR，一邊推 main，推送一直被拒
+
+- **pattern**: `maintainer-merges-race-own-push`
+- **原則**：`gh pr merge` 每合一支，origin/main 就前進一格，還會觸發一次部署。pre-push hook 會等部署跑完，所以一次推送要好幾分鐘；這段時間只要再合一支，推送到最後一步就因為 ref 已經變了而被拒。合併和推送要分開：先把這一輪的 PR 全部合完，再同步本機、推一次。或者在 routine 裡用 hook 本來就提供的 `TWMD_SKIP_PREPUSH_WAIT=1`（全站 sweep 照跑）。
+- **觸發**：本班推了五次，三次被拒（`cannot lock ref 'refs/heads/main': is at X but expected Y`，`X` 都是本班剛合併的 PR）。改用 `TWMD_SKIP_PREPUSH_WAIT=1`、同步完立刻推、中間不合併之後，一次就過，約兩分鐘。→ memory/2026-12-31-083530-twmd-maintainer-daily.md
+- **instances**：
+  - 2026-12-31 maintainer：20 多支 PR 分四批合併，推送被拒三次
+- **可能層級**：操作規則（MAINTAINER §collect-and-merge 寫明「先合完一輪再推」，routine 推送預設帶 `TWMD_SKIP_PREPUSH_WAIT=1`）
+- **相關**：REFLEXES #68 多核心 git 協調
+- **verification_count**: 1
+
+### 2026-12-31 twmd-maintainer-daily — maintainer-request-not-refetched：維護者要投稿者改的地方，自己沒有重抓原文
+
+- **pattern**: `maintainer-request-not-refetched`
+- **原則**：我們留言要投稿者改某句時，那個要求本身也只是一條線索，跟投稿內容一樣要重抓原文對過，才能寫進留言。投稿者照著錯的要求改，等於我們把對的改成錯的。
+- **觸發**：12-30 維護班要 #2924 把「葉丙成透過教育部回應」改成「回應」，理由是「聯合報原文寫的是葉丙成表示」。12-31 審核分身 E 抓了聯合報 `story/6885/8781623`，原文兩次寫「透過教育部回應」，投稿者原本是對的。投稿者這次剛好沒改，本班已在 #2977 留言撤回。→ reports/maintainer-2026-12-31/review-E.md LESSONS 3
+- **instances**：
+  - 2026-12-31 maintainer：#2924 PaGamO 一處
+- **可能層級**：操作規則（MAINTAINER 留言草稿：每條「請改」都附上我們抓到的原文句子；派工模板加一句「要求投稿者改的事實，也要附原文」）
+- **相關**：REFLEXES #31（peer 是線索不是 source），這次是從我們自己這一側踩到
+- **verification_count**: 1
+
+### 2026-12-31 twmd-maintainer-daily — same-red-healed-twice-across-machines：兩台機器在十分鐘內修了同一盞 CI 紅燈
+
+- **pattern**: `same-red-healed-twice-across-machines`
+- **原則**：Step 3.0 的認領（assignee）只蓋得到 issue 和 PR。main 上的紅燈（npm audit、建置失敗）沒有地方可以認領，所以每一台看到紅燈的機器都會自己修。修之前先 `git fetch` 看 origin 有沒有人剛修過，比修完才發現便宜。
+- **觸發**：指揮部 08:43 推了 js-yaml／ws 修補（7d297f427d）；營運機的維護班同一時間修同一件事，08:4x commit 完才在推送時看到 origin 多一格。兩邊改的六個檔內容相同（營運機多帶 hono 小版本），用 `merge-tree` 合成一個空差異的 merge commit。沒有損失，但兩邊各花了一輪 audit。→ memory/2026-12-31-083530-twmd-maintainer-daily.md
+- **instances**：
+  - 2026-12-31 maintainer：npm audit 紅燈 ×2 台
+- **可能層級**：操作規則（MAINTAINER Step 1.5c：動手修 main 上的紅燈前先 fetch，比對 `git log origin/main --since=1h` 有沒有同名修補）
+- **相關**：MAINTAINER Step 3.0 認領；LESSONS `external-advisory-reddens-a-gate`
+- **verification_count**: 1
+
 ### 2026-12-31 twmd-spore-harvest-am — threads-api-likes-lagged-or-undercounted：API 前兩天回的讚數少了三十倍，其他欄位都對
 
 - **pattern**: threads-api-likes-lagged-or-undercounted
@@ -352,9 +397,10 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **instances**：
   - slug-gap-check 假陰性 ×2（#2826、#2914）
   - article-health image-health 假陽性 ×1（#2826 四張圖）
+  - 2026-12-31 maintainer：slug-gap-check 對 #2968〈台灣的紫斑蝶〉、#2977〈小梅&穿穿〉又回「沒有缺 slug」，兩篇都缺，合併後補 `taiwan-purple-crow-butterflies`、`deer-may`（review-E、review-F 各自記下）
 - **可能層級**：工具層（slug-gap-check 加 `--pr N` 從 `gh pr view --json files` 取新增檔名；article-health 的圖片檢查接受 `--image-root`）
 - **相關**：MAINTAINER §3.5 兩把尺、LESSONS `slug-gap-born-at-merge-seen-at-babel`（已消化）
-- **verification_count**: 2
+- **verification_count**: 3
 
 ### 2026-12-29 twmd-maintainer-daily — freeze-step-names-a-job-that-cannot-be-put-back：分岔修法要先凍結的翻譯排程，是 submit 進去的，拿掉就裝不回原樣
 
@@ -528,7 +574,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #100 (e) 索引殘影、MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住」（11-03→11-29 四次，擋路檔不同、形狀相同）
 - **instances 補**：
   - 2026-12-20 00:3x twmd-babel-nightly：`fail-memo.json` 暫存區版本與 HEAD 同資料、只壓成單行，當班確認後 `git restore --staged`。12-19 maintainer 那次擋了推送四個半小時的也是這個檔，但原因是工作樹有未提交的新內容，不算本條
-- **verification_count**: 2
+  - 2026-12-31 08:5x twmd-maintainer-daily：`git merge origin/main` 被 babel 暫存著的 `reports/babel/fail-memo.json` 擋下（「Your local changes … would be overwritten」），進來的 commit 根本沒碰這個檔。dispatcher 在跑，不能動它的暫存區，改用 `git merge-tree --write-tree` 算合併結果、`commit-tree` 產 merge commit、`read-tree -m -u` 只更新進來的檔、`update-ref` 帶舊值移 main，全程拿 `/tmp/taiwan-md-git.lock`。本班照這個做法同步了四次，沒有碰到 babel 的任何檔。12-30 維護班說要補 12-29、12-30 的 instance，但那班的 memory 沒寫細節，這裡不代填
+- **verification_count**: 3
 
 ### 2026-12-19 twmd-data-refresh-am — 測驗的答案裡有作答格式的分隔符
 
