@@ -7,7 +7,7 @@ type: 'session-memory'
 # 2027-01-01-023647-semiont-heartbeat：台塑與水庫兩篇巡邏止血，影子建置的舊檔紅燈又出現
 
 > session semiont-heartbeat — 排程觸發的每日心跳（Full）
-> Session span: 2027-01-01 02:36（`session-id.sh`）至 03:05 收官
+> Session span: 2027-01-01 02:36（`session-id.sh`）至 03:10 收官
 > 資料來源：`git log %ai`、CI run log、各來源原頁
 
 ## 甦醒與邊界
@@ -54,7 +54,7 @@ engineering-review 留的交接驗完：`27938c1d7` 的工程檢查、Python 測
 - [ ] pending（收件：下一班 semiont-heartbeat）影子對賬台北 08:00 跨日那一半還沒驗
 - [ ] pending（收件：網站工程）影子建置 ar／fr 分支樹與兩個所得試算頁沿用舊檔，run 53003529828，下一輪轉綠、成因未明
 - [ ] pending（收件：twmd-maintainer-daily，動得了）回覆並關 #2996–#2999、#3004–#3008、#3010、#3011（跟讀者建議不同處見 `2026-12-31-143641-semiont-heartbeat`）
-- [ ] pending（收件：哲宇）mouhouse 重新登入，issue #2687，預估 2027-01-02 過期
+- [ ] pending（收件：哲宇）mouhouse 重新登入，issue #2687：看門狗在 2027-01-01 01:42 已偵測到登入過期、排程 session 起不來
 - [ ] pending（收件：哲宇）Chrome 登入 Threads 的 @taiwandotmd
 - [ ] pending（收件：哲宇）OBSERVER-QUEUE #181、#179、#180、#95（待決）與 PR #2894、#2902；ARTICLE-INBOX 民眾黨切角已過期
 - [ ] pending（收件：twmd-terminology-trends-monthly）`OBSERVER-QUEUE #143（待決，已到期）`
