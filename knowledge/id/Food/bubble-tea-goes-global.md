@@ -38,7 +38,7 @@ Perseteruan Chunshuitang (春水堂) dan Hanlin Tea House (翰林茶館) soal si
 
 Resep bisa dipakai siapa saja. Yang masih bisa menghasilkan uang hanyalah merek, bahan baku, dan metode membuka toko.
 
-Ekspansi ke luar negeri bahkan lebih dulu daripada perkara ini. Sharetea (歇腳亭) sudah masuk ke luar negeri sejak 1999. Cheng Kai-lung (鄭凱隆), ketua dewan direksi Lian Fa International (聯發國際) yang menaungi grup ini, mengingat banyak pengusaha Taiwan membawa bubble tea ke Asia Tenggara lalu menerima uang waralaba dan menghilang; akibatnya pemegang waralaba lokal tidak lagi percaya pada pemberi lisensi dari Taiwan. Sharetea mengatasinya dengan menempatkan penanggung jawab asal Taiwan di pasar setempat untuk jangka panjang untuk mengoordinasi gerai dan kantor pusat.[^5]
+Ekspansi ke luar negeri bahkan lebih dulu daripada perkara ini. Sharetea (歇腳亭) sudah masuk ke luar negeri sejak 1999. Cheng Kai-lung (鄭凱隆), ketua dewan direksi Lian Fa International (聯發國際) yang menaungi grup ini, mengingat banyak pengusaha Taiwan membawa bubble tea ke Asia Tenggara lalu menerima uang waralaba dan menghilang; akibatnya pemegang waralaba lokal tidak lagi percaya pada pemberi lisensi dari Taiwan. Sharetea mengatasinya dengan menempatkan penanggung jawab dari Taiwan di pasar setempat dalam jangka panjang guna mengoordinasikan gerai dengan kantor pusat.[^5]
 
 ## Empat merek, empat cara jalan
 
