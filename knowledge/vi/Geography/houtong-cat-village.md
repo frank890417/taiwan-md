@@ -1,27 +1,20 @@
 ---
-title: 'Houtong: Khung hình giải cứu một thành phố núi, nuôi mập một nơi nhận nuôi mèo bỏ rơi; TNVR sửa chữa – là ý thiện có thể không bao giờ kết thúc'
-description: 'Năm 2009, nhiếp ảnh gia Jiǎn Pèi Líng (Mèo Phu Nhân) bước vào một thành phố núi trên tuyến Bình Khê (Hà Ninh) - nơi mà Mỏ Ruì Tam đã dừng sản xuất vào năm 1990 và bị bỏ lãng quên suốt 19 năm. Khung hình của cô đã biến Houtong thành một trong sáu điểm ngắm mèo hàng đầu thế giới mà CNN xếp hạng vào năm 2013. Nhưng danh hiệu \"Thiên đường cho những chú mèo\" đã nuôi nên nơi bỏ rơi mèo lớn nhất trên toàn Đài Loan – năm 2012 bệnh parvo bùng phát, năm 2013 có ít nhất 10 sự kiện ngược đãi mèo, năm 2022 một vụ bỏ rơi mèo bị phạt 110,000 Tệ. Năm 2014, Mèo Phu Nhân rút lui để lại câu nói \"Liên tục tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Houtong\". Vào tháng 1 năm 2026, TNVR đã kiểm soát 200-300 chú mèo xuống chỉ còn hơn 30 chú, báo chí Mirror sử dụng khung \"tiêu diệt làng\". Nhưng cái biến mất không phải là làng mèo, mà là \"mô hình phát triển địa phương được hỗ trợ bởi một IP nhân vật nổi tiếng duy nhất\".'
+title: 'Hầu Động: Khi ống kính cứu rỗi thị trấn miền núi lại nuôi dưỡng bãi bỏ rơi mèo; TNR đang bù đắp lòng tốt mà du lịch không thể hoàn tất'
+description: 'Năm 2007, nhiếp ảnh gia Giản Bội Linh (Mèo Phu Nhân) đã đặt chân đến một thị trấn miền núi tại Thụy Phương, Tân Bắc, nơi từng chìm trong tĩnh lặng suốt 17 năm sau khi mỏ Thụy Tam ngừng hoạt động vào năm 1990. Ống kính của bà đã biến Hầu Động thành một trong sáu điểm đến ngắm mèo hàng đầu thế giới do CNN bình chọn năm 2013. Tuy nhiên, danh xưng "thiên đường mèo" đã vô tình tạo ra bãi bỏ rơi mèo lớn nhất Đài Loan — với sự bùng phát dịch bệnh mèo vào năm 2012, ít nhất 10 vụ ngược đãi mèo vào năm 2013, và một vụ bỏ rơi mèo vào năm 2022 khiến hai chủ nuôi bị phạt tổng cộng NT$140.000. Năm 2014, Mèo Phu Nhân rút lui và để lại câu nói: "Đừng ngừng tiêu thụ mèo, tiêu thụ tôi, và tiêu thụ Hầu Động". Đến tháng 1 năm 2026, chương trình TNVR đã kiểm soát số lượng từ 200-300 con mèo xuống còn hơn 30 con, nhưng Weekly Magazine lại đưa tin dưới góc nhìn "diệt thôn". Thế nhưng, thứ biến mất không phải là làng mèo, mà là "mô hình kiến tạo địa phương dựa trên một IP người nổi tiếng duy nhất".'
 date: 2026-05-27
 category: 'Geography'
 tags:
   [
-    'Houtong',
+    'Hầu Động',
     'Làng mèo',
-    'Mỏ Ruì Tam',
+    'Khai thác mỏ Thụy Tam',
     'Mèo Phu Nhân',
     'TNVR',
-    'Phát triển địa phương',
-    'Những cộng đồng Sông Cơ Long',
-    'Mâu thuẫn nhân vật nổi tiếng',
+    'Kiến tạo địa phương',
+    'Cụm dân cư sông Cơ Long',
+    'Nghịch lý người nổi tiếng',
   ]
 subcategory: '城市與人文地理'
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Geography/猴硐.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:da37ca4aa7f65da7'
-sourceBodyHash: 'sha256:e86f8f550c13eab0'
-translatedAt: '2026-08-09T10:41:15+08:00'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-27
@@ -32,277 +25,290 @@ imageCredit: 'CharlieDigital / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg'
 rationale:
-  why_this_hook: 'Bắt đầu từ tuyên bố rút lui ngày 24 tháng 7 năm 2014 của Mèo Phu Nhân, kéo dài cung tròn 17 năm: năm 2009 bước vào Quang Phục Lý → năm 2013 CNN → năm 2012 bệnh parvo + năm 2013 ngược đãi mèo + làn sóng bỏ rơi → năm 2014 rút lui → năm 2024 Cục mèo → năm 2026 mèo còn hơn 30 chú. Điểm móc không phải \"sự biến mất của làng mèo là một ca khúc buồn\" cũng không phải \"chiến thắng của cuộc cách mạng nhân đạo\" nhị nguyên, mà là một mâu thuẫn tự phản ánh (neo điểm D): \"khung hình cứu rỗi / khung hình nuôi nấy / TNVR dọn dẹp\" có thể không bao giờ kết thúc ý thiện.'
-  whats_excluded: 'Trà nghệ thuật ở Cửu Phần + Bảo tàng Vàng ở Kim Quả Thạch + Lễ hội đèn Bình Khê – ba nơi khai thác mỏ anh chị em chỉ được đề cập qua trong luận đề meta, không phát triển chi tiết (mỗi nơi đều có bài viết riêng); Thị trấn Mèo Nhật Bản / Đảo Xanh / Torre Argentina / Disneyland – bốn địa điểm so sánh quốc tế chỉ sử dụng sự khác biệt cấu trúc của chúng, không phát triển lịch sử; Mạng lưới chính trị kinh tế thời tiền chiến của gia đình Lý Kiến Hưng ở Mỏ Ruì Tam (bao gồm quan hệ Đảng Chính); Câu chuyện hoàn chỉnh về việc tự lực xây dựng Bảo tàng Lịch sử Công nhân Houtong vào năm 2019 bởi Châu Triều Nam và những công nhân khai thác hưu trí khác (xứng đáng có một bài viết riêng trong mục Nhân vật).'
-  where_it_hedges: 'v1 [^1] viết \"Mỏ Ruì Tam chính thức dừng sản xuất vào tháng 7 năm 1990\" thực tế là ngày 1 tháng 5 năm 1990 khi Hầm chính Ruì Tam đóng cửa, văn bản sử dụng \"ngày 1 tháng 5 năm 1990\" chính xác hơn và có ghi chú tham khảo báo cáo gốc. \"Nhà máy chế biến than năm 1920 được đưa vào sử dụng / Lý Kiến Hưng năm 1934 thành lập Ruì Tam\" hai năm cùng tồn tại (cái trước là Công ty Khai thác than Cơ Long xây dựng nhà máy, cái sau là Lý Kiến Hưng thuê bao và tái tổ chức), văn bản trình bày kép để tránh dẫn hướng bởi một năm duy nhất. \"Đỉnh mèo 200-300 chú\" áp dụng ước tính thấp hơn của các phương tiện truyền thông, Bộ bảo vệ động vật năm 2016 công bố 240, tháng 6 năm 2017 đạt 274 cho thấy thực tế cao hơn, văn bản sử dụng \"hai, ba trăm chú\" để tổng quát.'
-  whos_pushing_back: 'Chủ tịch Phường Quang Phục Châu Tiến Cấp chủ trương \"Cục mèo nên chịu trách nhiệm sinh sản và cấy ghép vi mạch quản lý\" (đề xuất bị cộng đồng bảo vệ động vật và Bộ Nông nghiệp phản đối); báo cáo khung \"tiêu diệt làng\" của Mirror vào năm 2026; những người kinh doanh du lịch lo lắng về sự giảm đi của du khách; lập trường của người địa phương \"Houtong không bao giờ là thiên đường cho mèo\" – cả bốn phía đều có tham khảo dấu chân.'
+  why_this_hook: '從 2014/7 貓夫人退出聲明切入，把 19 年弧線拉出來：2007 走進光復里 → 2013 CNN → 2012 貓瘟 + 2013 虐貓 + 棄養潮 → 2014 退出 → 2024 貓公所 → 2026 貓口剩 30+。Hook 不是「貓村消失是悲歌」也不是「溫柔革命的勝利」二元，是「鏡頭救起 / 鏡頭餵肥 / TNR 收尾」反身性悖論 (D anchor)。'
+  whats_excluded: '九份茶藝觀光 + 金瓜石黃金博物園 + 平溪天燈節 三個 sibling 礦業遺址轉型只在 meta-thesis 帶過，不展開細節（各自有專文）；田代島 / 青島 / Torre Argentina / Disneyland 四個國際對照只用其結構性差異不細展發展史；瑞三鑛業李建興家族戰前政商網絡（含黨政關係）；猴硐礦工文史館 2019 周朝南等退休礦工自力集資完整故事（值得獨立 People 條目）。'
+  where_it_hedges: 'v1 [^1] 寫「1990 年 7 月瑞三鑛業正式停產」實為 1990/5/1 瑞山本坑關閉，內文用「1990 年 5 月 1 日」更正並 footnote 引一手報導。「整煤廠 1920 啟用 / 李建興 1934 創設瑞三」兩個年代並存（前者基隆炭礦株式會社建廠，後者李建興承租改組），內文雙錨呈現避免單一年代誤導。「貓口高峰 200-300 隻」採媒體偏低估算，動保處 2016 公布 240、2017/6 達 274 顯示實際更高，內文用「兩、三百隻」概括。'
+  whos_pushing_back: '光復里里長周晉億主張「貓公所應該負責繁殖植晶片管理」（提案被動保社群跟農業部反對）；2026 滅村框架的鏡週刊報導；觀光業者擔心遊客減少；本地人「猴硐從不是貓天堂」立場 — 四方都有 footnote 引用。'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Geography/猴硐.md'
+sourceCommitSha: '77814eb531'
+sourceContentHash: 'sha256:d1a66215a6c10abd'
+sourceBodyHash: 'sha256:ff996b6796a61f5a'
+translatedAt: '2026-12-31T18:41:40.752436+00:00'
+translatedBy: 'ollama:gemma4:26b'
 ---
 
-> **Tổng quan 30 giây:**
-> Năm 2009, nhiếp ảnh gia Jiǎn Pèi Líng (Mèo Phu Nhân) bước vào một thành phố núi trên tuyến Bình Khê (Hà Ninh) nơi mà Mỏ Ruì Tam đã dừng sản xuất vào năm 1990 và bị bỏ lãng quên suốt 19 năm. Khung hình của cô đã biến Houtong thành một trong sáu điểm ngắm mèo hàng đầu thế giới mà CNN xếp hạng vào năm 2013.
-> Nhưng danh hiệu \"Thiên đường cho những chú mèo\" đã nuôi nên nơi bỏ rơi mèo lớn nhất trên toàn Đài Loan – năm 2012 bệnh parvo bùng phát khiến nhiều chú mèo chết trong một tuần, năm 2013 có ít nhất 10 sự kiện ngược đãi mèo, năm 2022 một vụ bỏ rơi mèo bị phạt 110,000 đô la. Năm 2014, Mèo Phu Nhân rút lui để lại câu nói \"Liên tục tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Houtong\".
-> Vào tháng 1 năm 2026, TNVR đã kiểm soát 200-300 chú mèo xuống chỉ còn hơn 30 chú, báo chí Mirror sử dụng khung \"tiêu diệt làng\". Nhưng cái biến mất không phải là làng mèo, mà là \"mô hình phát triển địa phương được hỗ trợ bởi một IP nhân vật nổi tiếng duy nhất\".
+> **Tóm tắt trong 30 giây:**
+> Năm 2007, nhiếp ảnh gia Giản Bội Linh (Chân Phu Nhân/Madame Cat) đã đặt chân đến một thị trấn miền núi tại Thụy Phương, Tân Bắc, nơi vốn tĩnh lặng suốt 17 năm kể từ khi mỏ Thụy Tam ngừng hoạt động vào năm 1990. Qua ống kính của bà, Hầu Động đã trở thành một trong "Sáu điểm du lịch ngắm mèo lớn nhất thế giới" do CNN bình chọn vào năm 2013.
+> Tuy nhiên, danh xưng "thiên đường mèo" này lại vô tình nuôi dưỡng nên bãi bỏ rơi mèo lớn nhất Đài Loan — năm 2012 nhiều con mèo chết chỉ trong một tuần do dịch bệnh, năm 2013 xảy ra ít nhất 10 vụ ngược đãi mèo, và năm 2022, hai chủ nuôi đã bị phạt tổng cộng NT$140.000 trong một vụ bỏ rơi mèo. Năm 2014, Miêu Phu Nhân rút lui, để lại câu nói: "Không ngừng tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Hầu Động".
+> Vào tháng 1 năm 2026, chương trình TNVR đã kiểm soát số lượng từ 200-300 con mèo xuống còn hơn 30 con, và Weekly Chin đã đưa tin dưới góc nhìn "diệt làng". Nhưng thứ biến mất không phải là làng mèo, mà là "mô hình kiến tạo địa phương dựa trên một IP người nổi tiếng duy nhất".
 
-Ngày 24 tháng 7 năm 2014, \"Mèo Phu Nhân\" Jiǎn Pèi Líng đã để lại một dòng trên Facebook: \"**Liên tục sử dụng những bài báo này để tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Houtong, cuối cùng giống như một vở kịch xà phòng vỡ ra một loạt tin đồn, có ai đáng thương – là những chú mèo, những người thực sự đáng thương là những người dân Houtong mỗi ngày phải vật lộn để kiếm sống.**\" Ngay sau đó cô viết: \"**Từ tháng 7 trở đi, chúng tôi chính thức rút lui từ đây.**\"[^1]
+Ngày 24 tháng 7 năm 2014, "Miêu Phu Nhân" Giản Bội Linh (Chien Pei-ling) đã để lại một dòng trạng thái trên Facebook: "**Không ngừng lấy những bài viết này để tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Hầu Động, cuối cùng là những chuỗi tin đồn bát quái như phim truyền hình dài tập, vậy thì ai đáng thương? Là đàn mèo đó, và đáng thương là những người dân Hầu Động đang phải vật lộn mưu sinh mỗi ngày.**" Ngay sau đó, bà viết: "**Bắt đầu từ tháng Bảy, chúng tôi chính thức rút lui khỏi nơi này.**" [^1]
 
-Đó là \"làng mèo\" Houtong đã đạt đến năm thứ 5. Kể từ khi cô phát động hoạt động \"Có mèo theo kèm, Houtong đẹp nhất\" vào tháng 10 năm 2009, cô đã dốc 5 năm thời gian. Ở giữa, vào tháng 11 năm 2013, CNN Travel đã đưa thành phố núi này vào danh sách \"Sáu điểm tham quan du lịch hàng đầu thế giới nơi những chú mèo thống trị\"[^2].
+Đó là năm thứ 5 thương hiệu "làng mèo" Hầu Động phát triển. Tính từ khi bà khởi xướng hoạt động 「Có mèo kề bên, Hầu Động đẹp nhất」 vào tháng 10 năm 2009, bà đã cống hiến suốt 5 năm trời. Vào tháng 11 năm 2013, CNN Travel đã đưa thị trấn miền núi này vào danh sách "Sáu điểm du lịch ngắm mèo lớn nhất thế giới" [^2].
 
-Sau khi cô rút lui, Houtong tiếp tục \"phát triển rất tốt, thậm chí ngày càng tốt hơn\"[^3] – đây là điều cô nói trong một cuộc phỏng vấn với \"Tạp chí Văn hóa\". Nhưng đó cũng là nửa câu cuối cùng của cô nói: \"**Khi những người được chăm sóc tốt, động vật mới có thể tốt hơn.**\"[^3]
+Sau khi bà rút lui, Hầu Động tiếp tục "phát triển rất tốt, thậm chí ngày càng tốt hơn" [^3] — đây là những gì chính bà đã chia sẻ trong một cuộc phỏng vấn với tờ 《Văn hóa Nhất chu》. Nhưng cũng chính bà đã nói vế sau: "**Chỉ khi con người được chăm sóc tốt, động vật mới có thể sống tốt hơn.**" [^3]
 
-Sự căng thẳng của câu chuyện này không nằm trong lãng mạn của \"làng mèo cứu một thành phố núi\", cũng không nằm trong ca khúc buồn của \"tiêu diệt làng\". Nó nằm ở: khung hình cứu rỗi một thành phố núi, đồng thời cũng nuôi nấy một nơi bỏ rơi mèo. Sau đó TNVR đến để dọn dẹp ý thiện này \"không bao giờ dừng lại\".
+Sức căng của câu chuyện này không nằm ở sự lãng mạn của việc "làng mèo cứu sống thị trấn miền núi", cũng không nằm ở bi kịch "diệt làng". Nó nằm ở chỗ: chính ống kính đã cứu sống thị trấn ấy, đồng thời cũng nuôi béo lên một bãi bỏ rơi mèo. Và chương trình TNVR sau đó chính là bước kết thúc cho "lòng tốt không thể dừng lại" này.
 
-## Ngày Hầm chính Ruì Tam treo lên khúc gỗ cân bằng cuối cùng
+## Ngày mỏ Thụy Tam Bản treo lên tấm biển lửa cuối cùng
 
-Để hiểu hết những câu chuyện sau này của Houtong, phải bắt đầu từ ngày hôm đó.
+Để hiểu được toàn bộ câu chuyện về Hầu Động sau này, phải bắt đầu từ ngày này.
 
-Ngày 1 tháng 5 năm 1990, Hầm chính Ruì Tam chính thức đóng cửa[^4]. Đúng ngày hôm đó, những người công nhân khai thác đã treo lên lần cuối cùng \"khúc gỗ cân bằng\" — đó là một khúc gỗ, đánh dấu những công nhân nào đang trong hầm, những người nào đã ra ngoài. \"Người còn ở thì khúc gỗ còn ở\" là lời nói chủ yếu trên tường của Bảo tàng Lịch sử Công nhân Houtong ngày hôm nay[^5].
+Ngày 1 tháng 5 năm 1990, mỏ Thụy Tam Bản chính thức đóng cửa[^4]. Vào ngày hôm đó, các thợ mỏ đã treo lên tấm "hỏa bài tử" (biển lửa) lần cuối cùng — đó là một tấm biển gỗ dùng để đánh dấu những thợ mỏ nào đang ở trong hầm và những ai đã ra ngoài. "Người còn thì biển còn" chính là câu nói cốt lõi trên bức tường của Bảo tàng Văn sử Thợ mỏ Hầu Động ngày nay[^5].
 
-Lịch sử của công ty Mỏ Ruì Tam có thể được suy ngược đến năm 1920. Năm đó tuyến đường sắt Nghi Lan được thông xe từ Thuyền Phương đến Houtong, Công ty Khai thác than Cơ Long xây dựng một nhà máy chế biến than hiện đại ở phía đông của nhà ga Houtong (tiền thân của nhà máy chế biến than Ruì Tam sau này)[^6]. Năm 1934 (Triều đại Showa thứ 9) Tập đoàn Mitsui cảm thấy mỏ dần cạn kiệt nên từ bỏ khai thác, vua khai thác mỏ Lý Kiến Hưng đã cho thuê và thành lập \"Công ty Khai thác mỏ Ruì Tam\", trở thành tổng giám đốc[^7]. Từ năm 1934 đến năm 1990, Ruì Tam đã khai thác than suốt 56 năm trong thung lũng này.
+Lịch sử của công ty Công nghiệp Thụy Tam có thể truy ngược về năm 1920. Năm đó, đoạn đường sắt từ Thụy Phương đến Hầu Động thuộc tuyến Yilan chính thức thông xe, Công ty Cổ phần Mỏ than Cơ Long đã xây dựng nhà máy làm sạch than hiện đại ở phía đông ga Hầu Động (tiền thân của Nhà máy làm sạch than Thụy Tam sau này)[^6]. Vào năm 1934 (năm Chiêu Hòa thứ 9), tập đoàn Mitsui nhận thấy nguồn mỏ cạn kiệt nên đã từ bỏ việc khai thác; khi đó, ông Lý Kiến Hưng (Li Jianxing) — một đại gia trong ngành khai khoáng — đã thuê lại và thành lập "Công ty Công nghiệp Thụy Tam", đồng thời đảm nhiệm chức vụ Tổng giám đốc[^7]. Từ năm 1934 đến năm 1990, Thụy Tam đã khai thác than tại thung lũng này suốt 56 năm.
 
-Năm 1970 là thời kỳ đỉnh cao của cộng đồng này. Sản lượng Hầm chính Ruì Tam đạt đỉnh, lúc cao điểm sản lượng than chiếm 1/7 toàn Đài Loan[^4]. Hơn 1.500 người công nhân khai thác vào hầm 500 người mỗi ngày, toàn thị trấn bao gồm những cộng đồng người công nhân khai thác xung quanh tối đa từng có hơn 25.000 người[^8].
+Năm 1970 là thời kỳ đỉnh cao của khu dân cư này. Sản lượng của mỏ Thụy Tam đạt mức cực thịnh, chiếm tới 1/7 sản lượng than toàn Đài Loan[^4]. Với hơn 1.500 thợ mỏ, mỗi ngày có khoảng 500 người xuống hầm; tổng dân số toàn trấn bao gồm cả các khu dân cư của thợ mỏ lân cận từng đạt mức cao nhất là hơn 25.000 người[^8].
 
-Đến ngày 1 tháng 5 năm 1990, cộng đồng này đã bị cháy rừng, thảm họa khai thác, và tầng than cạn kiệt dần dần làm yếu đi. Sau khi dừng sản xuất, những người công nhân khai thác tan rã, cộng đồng lão hóa, các cửa hàng đóng cửa. \"Ngoài mèo, bạn thấy không được nhiều người trẻ\" – đây là mô tả cảnh tượng lần đầu tiên Jiǎn Pèi Líng đến thăm Quang Phục Lý vào năm 2009[^9]. Giữa đó là 19 năm trống rỗng.
+Đến ngày 1 tháng 5 năm 1990, khu dân cư này đã bị bào mòn dần bởi cháy rừng, tai nạn mỏ và sự cạn kiệt của các tầng than. Sau khi ngừng sản xuất, thợ mỏ giải tán, khu dân cư trở nên già hóa và các cửa hàng lần lượt đóng cửa. Khi Giản Bội Linh (Jian Peiling) lần đầu tiên đến phường Quang Phục vào năm 2007[^10], việc đình trệ sản xuất đã kéo dài được 17 năm.
 
-📝 **Ghi chú của người cửa hàng:** Mỏ Ruì Tam dừng năm 1990, Mèo Phu Nhân thăm 2009, giữa có 19 năm không ai viết về Houtong. Vấn đề cấu trúc của lời tường thuật \"làng mèo cứu một thành phố núi\" là nó giả vờ rằng 19 năm ký ức này có thể bị che phủ bởi khung hình của một nhiếp ảnh gia.
+📝 **Ghi chú của giám tuyển:** Thụy Tam ngừng sản xuất vào năm 1990, trong khi Miêu Phu Nhân (Madame Cat) mãi đến năm 2007 mới mang ống kính bước vào đây; khoảng thời gian ở giữa đó rất ít người chú ý đến Hầu Động. Vấn đề trong cấu trúc của diễn ngôn "Làng mèo cứu sống thành phố núi" chính là việc nó giả vờ rằng ký ức của 17 năm này có thể được khỏa lấp bởi ống kính của một nhiếp ảnh gia.
 
-## Một nhiếp ảnh gia giới thiệu, năm 2009 bước vào Quang Phục Lý
+## Qua ống kính của một nhiếp ảnh gia, bước chân vào phường Quang Phục năm 2007
 
-Jiǎn Pèi Líng, sinh năm 1969 ở Đào Viên, là một nhiếp ảnh gia, chồng cô là một bác sĩ thú y[^10]. Năm 2007 lần đầu tiên cô đến Houtong Quang Phục Lý để lấy tư liệu cho trang web của chồng, 2008-2009 cô bắt đầu ghi lại một cách tập trung và phổ biến thông qua blog[^10]. Trong khung hình của cô, những chú mèo đường phố tung tích giữa những tảng tàn tích, những bà cụ ngoài ngõ dạo bước dưới nắng. Không có khách du lịch, không có cửa hàng, không có cơ sở hạ tầng du lịch.
+Giản Bội Linh (Chien Pei-ling), sinh năm 1969 tại Đào Viên, là một nhiếp ảnh gia; chồng bà là bác sĩ thú y[^10]. Năm 2007, lần đầu tiên bà đến phường Quang Phục, Hầu Động để thu thập tư liệu cho trang web của chồng, và từ năm 2008-2009, bà bắt đầu ghi chép dày đặc và lan tỏa hình ảnh thông qua blog[^10]. Qua ống kính của bà, những chú mèo đường phố len lỏi giữa những bức tường đổ nát của ngôi làng mỏ, trong khi các cụ già ngồi sưởi nắng nơi đầu ngõ. Khi đó không có du khách, không có cửa hàng, cũng không có hạ tầng du lịch.
 
-Ngày 31 tháng 10 năm 2009, sự kiện yêu mèo \"Có mèo theo kèm, Houtong đẹp nhất\" được tổ chức ở Quang Phục Lý, đây là điểm xuất phát của thương hiệu \"làng mèo Houtong\"[^11].
+Ngày 31 tháng 10 năm 2009, hoạt động yêu mèo với chủ đề 「Có mèo đồng hành, Hầu Động đẹp nhất」 đã được tổ chức tại phường Quang Phục, đánh dấu điểm khởi đầu cho thương hiệu 「Làng mèo Hầu Động」[^9][^11].
 
-Từ điểm xuất phát này, đường cong tăng dốc.
+Kể từ cột mốc này, biểu đồ tăng trưởng đã vọt lên theo đường cong dốc đứng.
 
-- Năm 2010 tháng 1: khoảng 500 khách mỗi tháng[^12]
-- Nửa cuối 2010: hàng chục ngàn người mỗi tháng
-- Tháng 11 năm 2013 danh sách CNN công bố: khách mỗi năm gần 1 triệu[^12]
-- Năm 2016: khoảng 870.000 người
-- 2017/1-9: cùng kỳ tăng thêm 12%[^12]
+- Tháng 1 năm 2010: Lượng khách tham quan hàng tháng khoảng 500 người[^12]
+- Tháng 12 năm 2010: Lượng khách tham quan hàng tháng khoảng 50.000 người[^12]
+- Tháng 11 năm 2013: Danh sách của CNN được công bố
+- Năm 2019: Mỗi năm đón khoảng 1 triệu lượt du khách[^37]
 
-Chính phủ Tân Bắc đã tiếp quản và mở rộng, kế hoạch của Mèo Phu Nhân nâng cấp thành một thương hiệu của bộ phận công cộng, ngày 30 tháng 3 năm 2013 đã chi 18 triệu đô la Tân Bắc để xây dựng \"Cầu mèo\" toàn cầu đầu tiên dành cho cả người và mèo[^13]. Một cây cầu dài 60 mét vượt qua nhà ga tàu, hình dáng bên ngoài giống hình ảnh hầm than khai thác, màu nâu hình mèo, đã đạt giải thưởng chất lượng kỹ thuật[^13].
+Chính quyền thành phố Tân Bắc tiếp quản và mở rộng quy mô, dự án Miêu Phu Nhân (Madame Cat) được nâng cấp thành thương hiệu thuộc khu vực công, và vào ngày 30 tháng 3 năm 2013, cây cầu vượt dành cho cả người và mèo đầu tiên trên thế giới mang tên 「Cầu Mèo」 đã được khánh thành với kinh phí đầu tư NT$18 triệu[^13]. Cây cầu dài 60 mét bắc qua nhà ga, có thiết kế mô phỏng hình ảnh đường hầm mỏ than với màu nâu hình dáng mèo, đã giành giải Vàng về kỹ thuật công trình[^13].
 
-Bài báo CNN với tiêu đề \"Six travel hotspots where cats rule\" (Sáu điểm du lịch nơi những chú mèo thống trị)[^2]. Nội dung viết rằng \"sự hấp dẫn thực sự của Houtong là 120 chú mèo\"[^2]. Trên danh sách cùng tên còn có: Largo di Torre Argentina ở Roma (khu vực tàn tích cổ đại và nơi trú ẩn mèo hoang), đảo Thada ở Nhật Bản, đảo Aishima ở Fukuoka, Kalkan ở Thổ Nhĩ Kỳ, nhà Hemingway ở Florida.
+Tiêu đề bài báo của CNN bình chọn là 「Six travel hotspots where cats rule」 (Sáu điểm du lịch nóng nơi loài mèo thống trị)[^2]. Nội dung bài viết có đoạn: 「Sức hút thực sự của Hầu Động là một quần thể gồm 120 chú mèo」[^2]. Trong danh sách cùng tên còn có: Largo di Torre Argentina tại Rome (nơi trú ẩn cho mèo hoang tại di tích cổ), đảo Tashirojima ở Miyagi, Nhật Bản; đảo Aoshima ở Fukuoka, Nhật Bản; Kalkan ở Thổ Nhĩ Kỳ; và nhà của Hemingway tại Florida.
 
-📝 **Ghi chú của người cửa hàng:** Bài báo CNN sử dụng những từ \"rule\" \"outshine\" \"lure\" – những từ biến mèo thành một khía cạnh du lịch. Tất cả những vấn đề sau được liên kết với khung hình này. Mèo ở đảo Thada Nhật Bản là những con mèo nhà thế hệ sau được mang đến vào những năm 1600 để nuôi tằm chống chuột, cư dân không phát triển du lịch, không có cửa hàng hay nhà hàng; mèo ở Houtong được tạo ra bởi du lịch[^14].
+📝 **Ghi chú của người giám tuyển:** Những từ ngữ mà bài báo của CNN sử dụng như 「rule」 (thống trị), 「outshine」 (vượt trội), 「lure」 (dẫn dụ) — đều là những từ vựng biến loài mèo thành một 「spectacle」 (cảnh tượng/hiện tượng để chiêm ngưỡng). Mọi vấn đề trong câu chuyện sau này đều liên quan đến cách đóng khung (framing) này. Những chú mèo ở đảo Tashirojima, Nhật Bản là hậu duệ của mèo nhà được đưa đến từ thời nuôi tằm để diệt chuột, và trên đảo cũng có bán đồ lưu niệm hình mèo; còn nơi mà cư dân không hề có ý định dựa vào mèo để phát triển du lịch, không có nhà hàng hay cửa hàng, chính là đảo Aoshima thuộc tỉnh Ehime[^14]. Ngược lại, mèo ở Hầu Động là sản phẩm được 「tạo ra」 bởi du lịch.
 
-## Khung hình giải cứu thành phố núi, khung hình nuôi nấy nơi bỏ rơi mèo
+## Thành phố sơn cước được cứu rỗi qua ống kính, bãi bỏ rơi mèo được nuôi béo bởi ống kính
 
-Vào 2-3 năm sau đánh giá CNN, Houtong đã bước vào thời kỳ bỏ rơi mèo hàng loạt[^15].
+Vấn đề bỏ rơi thú cưng đã xuất hiện từ trước khi CNN bình chọn; vào tháng 6 năm 2010, đã có báo cáo về việc số lượng mèo bị bỏ rơi tại Hầu Động tăng đột biến[^39], và đến tận năm 2019 vẫn có chủ nuôi tìm đến đây để vứt bỏ mèo[^37].
 
-Ngày 7 tháng 7 năm 2012, bệnh parvo bùng phát. Trong vòng một tuần, ba chú mèo trưởng thành cộng với nhiều chú mèo non bị chết, nghi ngờ được người nào đó bỏ rơi mang lại nguồn lây nhiễm – tại thời điểm đó hầu hết những chú mèo đường phố chưa được tiêm chủng toàn bộ phòng ngừa[^16].
+Ngày 7 tháng 7 năm 2012, dịch bệnh mèo bùng phát. Trong vòng một tuần, ba con mèo trưởng thành cùng nhiều mèo con đã chết, nghi vấn do bị người dân bỏ rơi mang nguồn bệnh vào — thời điểm đó đa số mèo đường phố chưa được tiêm phòng đầy đủ[^16].
 
-Tháng 6 năm 2013, ít nhất 10 sự kiện ngược đãi mèo[^15]. \"Những lần tần suất ngược đãi mèo ở làng mèo, nhiều chú mèo hoang mất tích không lý do, một số khi được tìm thấy lại có vết thương hoặc bị ngược đãi chết, thậm chí có mèo bị cắt bung bụng\"[^15].
+Tháng 6 năm 2013, ít nhất có 10 vụ ngược đãi mèo đã xảy ra[^15]. 「Các vụ ngược đãi mèo liên tục xảy ra tại 'làng mèo', nhiều con mèo hoang mất tích không rõ lý do, một số khi được tìm thấy thì trên người đầy vết thương hoặc bị ngược đãi đến chết, thậm chí có những chú mèo còn bị mổ bụng thảm khốc」[^15].
 
-Tháng 4 năm 2022, một vụ bỏ rơi mèo được camera giám sát ghi lại. Người phụ nữ tên Hoàng cho rằng mèo quá hung dữ và cùng với bạn trai bỏ rơi ở Houtong, sau đó nói dối rằng chỉ bạn trai mình bỏ rơi. Bộ bảo vệ động vật lấy camera giám sát phát hiện là cộng phạm. Mỗi người bị phạt 30.000, người phụ nữ Hoàng vì không tiêm chủng bệnh dại + không tiệt sản bị phạt thêm 80.000, tổng cộng 110.000[^17].
+Tháng 4 năm 2022, một vụ bỏ rơi mèo đã bị camera giám sát ghi lại. Một phụ nữ họ Hoàng vì chê mèo quá hung dữ nên đã cùng bạn trai bỏ rơi chúng tại Hầu Động, sau đó nói dối rằng chỉ có bạn trai cô ta bỏ rơi mèo. Cục Bảo vệ Động vật sau khi trích xuất camera mới phát hiện cả hai là đồng phạm. Người phụ nữ họ Hoàng bị phạt tổng cộng NT$110.000 vì các hành vi bỏ rơi thú cưng, không tiêm phòng dại và không triệt sản; bạn trai bị phạt NT$30.000 vì hành vi bỏ rơi, tổng cộng cả hai phải nộp phạt NT$140.000[^17].
 
-\"Mèo nhà quá hung dữ\" lý do này được để cạnh con số 110.000 đó, là tấm gương của cấu trúc đối lập của thương hiệu \"Thiên đường cho những chú mèo\" – nó nói cho mỗi người nuôi mèo không được nuôi tiếp: có một nơi có thể bỏ.
+Lý do "mèo nhà quá hung dữ" đặt cạnh con số 140.000 Đài tệ đó chính là mặt trái mang tính cấu trúc của thương hiệu mang tên "thiên đường mèo" — nó nhắn nhủ với bất kỳ ai không thể tiếp tục nuôi mèo rằng: luôn có một nơi để vứt bỏ chúng.
 
-Những bác sĩ thú y cảnh báo trong nhiều năm, rất nhiều khách du lịch để thu hút mèo gần lại, ăn các loại thịt mùn độ mặn cao, độ phosphor cao, điều này gây gánh nặng lớn cho thận mèo, khiến nhiều chú mèo ở tuổi trẻ sớm bị suy thận[^18]. Mèo hoang có tuổi thọ trung bình chỉ 3-5 năm (mèo nhà 12-16 năm), mèo ở Houtong vào mùa đông ẩm ướt thường mắc bệnh hô hấp[^15].
+Các bác sĩ thú y đã cảnh báo trong nhiều năm rằng, để thu hút mèo đến gần, nhiều du khách thường cho chúng ăn các loại thức ăn dạng sệt (meat puree) có hàm lượng muối và phốt pho cao. Điều này gây áp lực cực lớn lên thận của mèo, dẫn đến tình trạng nhiều con bị suy thận khi còn rất trẻ[^18]. Tuổi thọ trung bình của mèo hoang chỉ từ 3-5 năm (trong khi mèo nhà là 12-16 năm), và vào mùa đông tại Hầu Động, thời tiết ẩm lạnh khiến mèo thường xuyên mắc các bệnh nhiễm trùng đường hô hấp[^15].
 
-Một người tình nguyện địa phương Ga Phu Nhân (vợ chủ tịch Quang Phục Lý) đã nói chuyện với khách du lịch trong báo cáo sâu của Wuo-Wuo \"đừng ăn mặn zero\", phản ứng của khách du lịch là: \"**Thì bạn nói cho những người ở dưới đừng bán, chúng tôi sẽ không mua!**\"[^19] Những tình nguyện viên cứu hộ mèo đen Tiểu Phạt nhắc lại lời của cha vào thời đó: \"**Chó được ăn như vậy, mèo có thể ăn bao nhiêu.**\"[^19]
+Một báo cáo năm 2016 của Wuo-Wuo có đề cập rằng phẩm màu dễ gây suy thận ở mèo. Khu vực quanh phu nhân trưởng thôn địa phương và tình nguyện viên Ga-furen sau đó đã cho phép du khách cho mèo ăn, nhưng chỉ khuyên mọi người không nên dùng thức ăn có màu sắc; thế nhưng vẫn có du khách phản bác: 「**Vậy thì bà bảo mấy người bán bên dưới đừng bán nữa, chúng tôi sẽ không mua!**」 Tình nguyện viên cứu hộ mèo than đen là Hiểu Bội cũng thuật lại lời của cha mình khi bắt đầu cho mèo ăn năm xưa: 「**Đến chó còn được cho ăn thế này, thì mèo có thể ăn được bao nhiêu đâu.**」[^19]
 
-Những tình nguyện viên cứu hộ đó không phải là người kinh doanh du lịch, mà là những người sống trong thung lũng này, nhìn thấy từng chú mèo chết bỏ rơi suy thận.
+Những tình nguyện viên cứu hộ đó không phải là những người kinh doanh du lịch, họ là những người sống trong thung lũng này, tận mắt chứng kiến từng con mèo một chết dần vì suy thận.
 
-Các nghiên cứu học thuật đã ghi lại căng thẳng này. Lâm Hồng Kỳ \"Thành phố Mèo Nổi Lên: Hình dạng địa lý du lịch mèo ở Hà Ninh\" (Luận văn Thạc sĩ Đại học Quốc gia Đài Loan 2016) chỉ ra, quá trình thương mại hoá / ký hiệu hoá / nhân hóa của nền kinh tế mèo \"biên giới hoá một số cư dân, các loài động vật khác (như chó), mèo bệnh và bị bỏ rơi, bộ nhớ và bản sắc khoáng sản\"[^20].
+Các nghiên cứu học thuật đã ghi lại sự căng thẳng này. Diệp Văn Kỳ (Yeh Wen-chi) trong luận văn thạc sĩ tại Đại học Quốc gia Đài Loan năm 2016 với tiêu đề 《Sự trỗi dậy của Thành phố Mèo: Sự hình thành cảnh quan du lịch mèo tại Hầu Động, thành phố Tân Bắc》 đã chỉ ra rằng, việc hàng hóa hóa, biểu tượng hóa và nhân cách hóa nền kinh tế mèo 「cũng gây ra sự gạt ra lề đối với một bộ phận cư dân, các loài động vật khác như chó, những con mèo bệnh và mèo bị bỏ rơi, cũng như ký ức và bản sắc của ngôi làng mỏ」[^20].
 
-![Cảnh quan thung lũng Sông Cơ Long, một thành phố núi gần Nhà ga Houtong nhìn từ cây cầu, tuyến tàu điện Bình Khê chạy dọc thung lũng, phía xa là sườn núi nhập vào sương mù](/article-images/geography/houtong-keelung-river-2016.webp)
-_Cảnh quan thung lũng Sông Cơ Long, nhìn từ cấu trúc cảnh quan gần Houtong – tuyến tàu điện Bình Khê chạy dọc thung lũng, phía xa là sườn núi nhập vào sương mù. Số phận của thành phố núi này từ 1990 khi Mỏ Ruì Tam dừng hoạt động đến 2009 khi Mèo Phu Nhân bước vào đến 2026 khi số mèo còn hơn 30 chú, tất cả đều liên quan mật thiết với thung lũng này, tuyến tàu điện, sườn núi tạo thành của cảnh quan. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
+## Tại sao Miêu Phu Nhân rút lui — 「Hầu Động chưa bao giờ là thiên đường của mèo」
 
-## Tại sao Mèo Phu Nhân rút lui — \"Houtong không bao giờ là thiên đường cho mèo\"
+Quay trở lại bài đăng trên Facebook vào tháng 7 năm 2014 đó.
 
-Quay lại những dòng chữ trên Facebook tháng 7 năm 2014.
+Bản đầy đủ như sau: 「**Không ngừng dùng những bài viết này để trục lợi từ mèo, trục lợi từ tôi, và trục lợi từ Hầu Động, cuối cùng là một chuỗi tin đồn bát quái như phim truyền hình dài tập, vậy rốt cuộc ai mới là người đáng thương? Là đàn mèo đó, và đáng thương cho những người dân Hầu Động đang phải vật lộn mưu sinh mỗi ngày.**」 「**Bắt đầu từ tháng Bảy, chúng tôi chính thức rút lui khỏi nơi này.**」[^1]
 
-Phiên bản hoàn chỉnh như thế này: \"**Liên tục sử dụng những bài báo này để tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Houtong, cuối cùng giống như một vở kịch xà phòng vỡ ra một loạt tin đồn, có ai đáng thương – là những chú mèo, những người thực sự đáng thương là những người dân Houtong mỗi ngày phải vật lộn để kiếm sống.**\" \"**Từ tháng 7 trở đi, chúng tôi chính thức rút lui từ đây.**\"[^1]
+Chuyện gì đã xảy ra ở giữa giai đoạn đó?
 
-Ở giữa xảy ra điều gì?
+Năm 2014, bà bị chỉ trích vì hành vi 「đưa mèo vào trại cứu trợ」 và 「trục lợi từ mèo thay vì cứu giúp mèo」. Sau 5 năm cống hiến, đến mùa hè năm ấy, bà đã chọn cách rút lui[^21].
 
-Năm 2014 cô bị chỉ trích \"gửi mèo vào trại nhận nuôi\" \"tiêu thụ mèo chứ không cứu mèo\". 5 năm phấn đấu tích lũy đến hè năm đó, chọn rút lui[^21].
+Trong một cuộc phỏng vấn sau khi rút lui vào tháng 9 năm 2014, bà đã nói một câu bị lãng quên từ rất lâu: 「**Mèo ở Hầu Động vốn dĩ là mèo đường phố, không phải mèo nhà, nên không thể áp đặt tiêu chuẩn chăm sóc của mèo nhà lên chúng.**」[^22]
 
-Sau khi rút lui tháng 9 năm 2014 trong một cuộc phỏng vấn, cô nói một câu bị bỏ quên rất lâu: \"**Mèo ở Houtong thực ra là mèo đường phố, không phải mèo nhà, không thể sử dụng tiêu chuẩn chăm sóc mèo nhà, thêm vào trên mèo đường phố.**\"[^22]
+Ý nghĩa của câu nói này nằm ở chỗ nó đã bác bỏ toàn bộ tiền đề cho quan niệm rằng 「Hầu Động phải là thiên đường của loài mèo」. Thế giới của mèo đường phố khác với mèo nhà — mèo đường phố vốn dĩ mang tính hoang dã, không được tiêm phòng, không đeo vòng cổ và có tuổi thọ trung bình ngắn. Việc áp đặt 「tiêu chuẩn chăm sóc của mèo nhà」 lên mèo đường phố chính là một ảo tưởng do lối kể chuyện du lịch hóa tạo ra.
 
-Ý nghĩa của câu nói này là nó lật đổ cả tiền đề \"Houtong nên là thiên đường cho mèo\". Thế giới của mèo đường phố khác với mèo nhà – mèo đường phố vốn là hoang dã, không tiêm phòng, không đeo vòng cổ, tuổi thọ trung bình ngắn. Đặt \"tiêu chuẩn chăm sóc mèo nhà\" vào mèo đường phố, bản thân nó đã là ảo tưởng được tạo ra bởi lời kể chuyện du lịch hoá.
+Sau này, trong cuộc phỏng vấn với 《Culture Journal》, bà đã chia sẻ: 「**Tôi từng nghĩ rằng nếu không có mình thì mọi chuyện sẽ không ổn, nhưng sau khi rút lui mới nhận ra rằng Hầu Động vẫn phát triển rất tốt, thậm chí là ngày càng tốt hơn.**」 「**Chỉ khi con người được chăm sóc tốt, động vật mới có thể trở nên tốt hơn.**」[^3]
 
-Sau này cô nói trong cuộc phỏng vấn tại \"Tạp chí Văn hóa\": \"**Tôi từng nghĩ không có tôi là không được, nhưng sau khi rút lui tôi mới phát hiện, Houtong vẫn phát triển rất tốt, thậm chí ngày càng tốt hơn.**\" \"**Khi những người được chăm sóc tốt, động vật mới có thể tốt hơn.**\"[^3]
+Khi đặt hai đoạn này cạnh nhau — 「Không có tôi thì không ổn vs Ngày càng tốt hơn」 + 「Con người được chăm sóc tốt, động vật mới có thể trở nên tốt hơn」 — đó chính là sự phản tỉnh của bà đối với lối kể chuyện lãng mạn về việc 「dùng một ống kính duy nhất để cứu sống cả một thị trấn miền núi」. Ống kính có thể cứu vãn một thị trấn, nhưng ống kính không thể kết thúc được những thiện ý mà nó đã vô tình thúc đẩy nảy sinh.
 
-Đọc hai đoạn này cùng nhau – \"không có tôi không được vs ngày càng tốt hơn\" + \"khi những người được chăm sóc tốt, động vật mới có thể tốt hơn\" – là sự phản tư của cô đối với lời kể chuyện lãng mạn \"một khung hình cứu một thành phố núi\". Khung hình có thể cứu một thành phố núi, khung hình không thể kết thúc ý thiện nó sinh ra.
+![Những bậc thang đá gần Hầu Động dẫn ra bờ sông Cơ Long, vài du khách đang đi dọc theo các bậc thang hướng về phía bãi đá ven sông](/article-images/geography/houtong-keelung-river-2016.webp)
+_Những bậc thang đá gần Hầu Động dẫn ra bờ sông Cơ Long, du khách đang đi dọc theo các bậc thang hướng về phía bãi đá ven sông. Photo: CharlieDigital. [CC BY-SA 4.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)._
 
-## TNVR Sửa chữa — Từ 189 chú mèo hiệu chỉnh đến \"Cục mèo\" \"Bánh kếp\" Giám đốc đầu tiên
+## Khắc phục TNVR — Từ 189 con được triệt sản đến "Giám đốc" đầu tiên của Văn phòng Mèo mang tên 「Dorayaki」
 
-Tháng 6 năm 2015, Bộ bảo vệ động vật Tân Bắc bắt đầu thực hiện TNVR (Bắt, Hiệu chỉnh, Nhận nuôi, Tái định cư) cho mèo đường phố ở Houtong và tạo danh sách quản lý[^23].
+Vào tháng 6 năm 2015, Cục Bảo vệ Động vật thành phố Tân Bắc bắt đầu thực hiện quy trình TNVR (Bắt giữ, Triệt sản, Tiêm chủng, Thả về môi trường cũ) cho mèo đường phố tại Hầu Động và lập danh sách quản lý[^23].
 
-Đường cong tiến độ như thế này:
+Biểu đồ tiến độ như sau:
 
-- Tháng 11 năm 2015: Hoàn thành hiệu chỉnh 189 chú mèo[^23]
-- Nửa đầu 2016: 240 chú đã được đăng ký (cho thấy mèo bỏ rơi vẫn chảy vào)[^23]
-- Tháng 6 năm 2017: 274 chú (mèo bỏ rơi tiếp tục chảy vào)[^23]
-- Tháng 4 năm 2024: Danh sách 172 chú[^24]
-- Tháng 1 năm 2026: hơn 30 chú[^25]
+- Tháng 11 năm 2015: Hoàn thành triệt sản cho 189 con[^23]
+- Nửa đầu năm 2016: Có 240 con trong danh sách (cho thấy mèo bị bỏ rơi vẫn tiếp tục tràn vào)[^23]
+- Tháng 6 năm 2017: 274 con (mèo bị bỏ rơi tiếp tục tràn vào)[^23]
+- Tháng 4 năm 2024: Có 172 con trong danh sách[^24]
+- Tháng 1 năm 2026: Còn hơn 30 con[^25]
 
-Từ 274 xuống 30+ mất 8 năm. Ở giữa là hiệu chỉnh, nhận nuôi, và thời gian mèo già tự nhiên.
+Phải mất 8 năm để giảm từ 274 xuống còn hơn 30 con. Quá trình này dựa vào việc triệt sản, nhận nuôi và sự lão hóa tự nhiên của đàn mèo.
 
-![Chân dung mèo đường phố Houtong, một chú mèo ba màu đen trắng cam đứng trên con đường quay lại nhìn camera, nền là bậc đá ẩm ướt](/article-images/geography/houtong-calico-cat-2015.webp)
-_Mèo đường phố ở Houtong năm 2015 – một chú mèo ba màu đen trắng cam đứng trước các bậc đá quay lại nhìn camera. Từ năm 2015 khi Bộ bảo vệ động vật Tân Bắc khởi động TNVR cho đến bây giờ, mỗi chú mèo đã được đăng ký đều có mã số và ghi chép vi mạch, đây là cái mà thương hiệu \"Thiên đường cho những chú mèo\" ngoài ra, Houtong thành phố núi này thực sự có thể để lại được. Photo: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
+![Cận cảnh mèo đường phố Hầu Động, một chú mèo tam thể đen trắng cam đang ngoái nhìn ống kính trên đường phố, phía sau là những bậc thang đá ẩm ướt](/article-images/geography/houtong-calico-cat-2015.webp)
+_Mèo đường phố Hầu Động năm 2015 — Một chú mèo tam thể đen trắng cam ngoái nhìn ống kính trước bậc thang đá. Kể từ khi Cục Bảo vệ Động vật thành phố Tân Bắc khởi động TNVR vào năm 2015 đến nay, mỗi con mèo trong danh sách đều có mã số và hồ sơ chip điện tử; đây là thứ thực sự có thể để lại cho thị trấn miền núi Hầu Động này, bên cạnh thương hiệu "Thiên đường mèo". Photo: Sun Taro. CC BY-SA 2.0 via Wikimedia Commons._
 
-Năm 2021 Bộ bảo vệ động vật Tân Bắc thành lập \"Văn phòng chuẩn bị Cục mèo Houtong\", tiền thân là ký túc xá cũ của Tàu sắt, tường sơn màu \"vàng Thuyền Phương\", gợi ý địa phong khai thác mỏ[^26]. Ngày 29 tháng 4 năm 2024 chính thức khai trương, mèo cam \"Bánh kếp\" được bầu chọn làm Giám đốc đầu tiên[^27]. Lúc đó đã đăng ký 172 chú mèo.
+Năm 2021, Cục Bảo vệ Động vật thành phố Tân Bắc đã thành lập 「Ban chuẩn bị Văn phòng Mèo Hầu Động」, tiền thân là ký túc xá cũ của ngành đường sắt Đài Loan, với tường ngoài sơn tông màu 「Vàng Thụy Phường」 để gợi nhớ về cảnh quan khai thác mỏ[^26]. Ngày 29 tháng 4 năm 2024, văn phòng chính thức khánh thành, và chú mèo mướp màu cam tên 「Dorayaki」 đã được bình chọn làm giám đốc đầu tiên[^27]. Vào thời điểm đó, số lượng mèo trong danh sách là 172 con.
 
-Tường ngoài có biển điện tử hiển thị vị trí của mèo, bên trong kết nối 8 nhà nuôi động vật. Tên \"Cục mèo\", là đặt \"Cục\" (đơn vị hành chính địa phương) và \"Mèo\" song hành – coi mèo hoang là những \"cư dân\" theo nghĩa hành chính địa phương.
+Bên ngoài tường có bảng điện tử hiển thị vị trí của các chú mèo, bên trong kết nối với việc nhận nuôi tại 8 trạm cứu hộ động vật. Cái tên 「Văn phòng Mèo」 (Mèo Công Sở) là sự kết hợp giữa "Công sở" (đơn vị hành chính địa phương) và "Mèo" — coi mèo hoang như những "cư dân" theo ý nghĩa hành chính của địa phương.
 
-Ngày 26 tháng 3 năm 2025, Cầu mèo tho sửa chữa toàn bộ được khởi động lại. Tăng cường cấu trúc cầu + cập nhật dầm thép + baked aluminum boards + xử lý rỉ sét kỹ thuật + cải thiện điều kiện chiếu sáng + sửa chữa bệ nhảy mèo và ghế ngồi[^28]. Chịu hạn chế quy chuẩn an toàn của Tàu sắt, hầu hết áp dụng xây dựng ban đêm (01:00-04:00) mỗi ngày chỉ 3 giờ làm việc.
+Ngày 26 tháng 3 năm 2025, dự án đại tu Cầu Mèo được tái khởi động. Các hạng mục bao gồm: gia cố kết cấu cầu + thay mới dầm thép + sơn tấm nhôm + tẩy rỉ và sơn các bộ phận cấu thành + cải thiện chiếu sáng + sửa chữa bục nhảy và ghế ngồi cho mèo[^28]. Do bị hạn chế bởi các quy định an toàn của ngành đường sắt, hầu hết công việc được thực hiện vào ban đêm (từ 1 đến 4 giờ sáng), mỗi ngày chỉ có 3 giờ thi công.
 
-📝 **Ghi chú của người cửa hàng:** \"Khúc gỗ cân bằng\" là khúc gỗ mà công nhân khai thác treo ở miệng hầm, đánh dấu xem người còn hay không trong hầm. \"Vi mạch\" là kỹ thuật số mà TNVR cấy ghép cho mỗi chú mèo đã đăng ký. Cả hai đều là để biến những thứ không thể du lịch hoá thành bằng chứng tồn tại (cái chết của công nhân khai thác / cuộc sống của mèo đường phố).
+📝 **Ghi chú của người giám tuyển:** 「Hỏa bài tử」 (Biển hiệu lửa) là tấm biển gỗ mà thợ mỏ treo tại cửa hầm để đánh dấu xem người đó còn ở trong hầm hay không. 「Chip điện tử」 là dấu ấn kỹ thuật số được cấy vào mỗi con mèo trong danh sách TNVR. Cả hai đều biến những thứ không thể "du lịch hóa" (sự sống chết của thợ mỏ / sự sống của mèo đường phố) trở thành bằng chứng tồn tại có thể nhìn thấy được.
 
-Nhưng vào đầu năm 2026 xuất hiện một tín hiệu bất ngờ lạc hướng. Chính phủ địa phương ủy thác doanh nhân tư nhân quản lý Cục mèo, do tranh chấp quản lý môi trường \"nhà thầu chấm dứt hợp đồng sớm\"[^25] – \"sau khi điểm dừng đóng cửa, chăm sóc và động tuyến du lịch cũng xuất hiện khe nứt\"[^25]. Toàn bộ hệ thống cơ sở TNVR + nhận nuôi + giáo dục, cần nhân lực liên tục và tài chính, phần này chưa được người dân địa phương tự lực giữ lại như Bảo tàng Lịch sử Công nhân.
+Tuy nhiên, đầu năm 2026 đã xuất hiện một tín hiệu ngược ngoài dự kiến. Văn phòng Mèo do tư nhân vận hành theo ủy thác của chính quyền thành phố đã bị 「đơn vị vận hành chấm dứt hợp đồng trước thời hạn」 do tranh chấp về quản lý môi trường[^25] — 「Sau khi điểm dừng chân đóng cửa, lộ trình chăm sóc và tham quan cũng xuất hiện sự đứt gãy」[^25]. Toàn bộ cơ sở hạ tầng gồm TNVR + nhận nuôi + giáo dục này cần nguồn nhân lực và tài chính duy trì liên tục, phần này không giống như Bảo tàng Văn sử Thợ mỏ được các cư dân địa phương tự lực chống đỡ. Từ ngày 1 tháng 2 năm 2026, Cục Bảo vệ Động vật thành phố Tân Bắc đã chuyển sang giao cho Hiệp hội Phòng chống Ngược đãi Động vật Đài Loan vận hành lại Văn phòng Mèo, phối hợp với nhóm tình nguyện viên địa phương 「Hội yêu mèo Hầu Động」 để chăm sóc đàn mèo[^38].
 
-## \"Làng mèo biến mất\" vs \"Cục mèo nên sinh sản\" — Sự phân chia hai cực năm 2026
+## "Làng mèo biến mất" vs "Văn phòng Mèo nên cho nhân giống" — Sự phân cực vào năm 2026
 
-Ngày 21 tháng 1 năm 2026, báo chí Mirror báo cáo \"Làng mèo Houtong có nguy hiểm 'tiêu diệt làng'! Từ đỉnh 300 chú rơi xuống còn 30 chú\", ba lý do chính là chính sách hiệu chỉnh TNR, mèo tự nhiên già, khách du lịch ăn những thứ thịt không rõ tác động sức khỏe[^25]. Cùng tháng TVBS, ETtoday, TaiSounds, CTWANT tiếp theo[^29]. A Day Magazine 2026/1/23 với lập trường rõ ràng hơn: \"Làng mèo Houtong sắp biến mất: Từng được CNN xếp hạng là 'điểm ngắm mèo hàng đầu thế giới', nhưng động vật thực tế không bao giờ nên là đồ chơi của con người\"[^30].
+Ngày 21 tháng 1 năm 2026, tờ Mirror Media đưa tin: "Làng mèo Hầu Động có nguy cơ 'diệt vong'! Từ thời hoàng kim 300 con nay giảm mạnh chỉ còn 30 con", nêu ra ba nguyên nhân chính là chính sách triệt sản TNR, sự lão hóa tự nhiên của mèo và việc du khách cho ăn các loại thức ăn dạng sệt (meat paste) không rõ nguồn gốc gây ảnh hưởng đến sức khỏe[^25]. Trong cùng tháng đó, các đài TVBS, ETtoday, TaiSounds và CTWANT cũng đã đưa tin theo[^29]. Tạp chí A Day Magazine vào ngày 23/1/2026 đã đưa ra lập trường sắc bén hơn: "Làng mèo Hầu Động sắp biến mất: Từng được CNN đánh giá là 'điểm tham quan ngắm mèo thế giới', nhưng động vật thực chất không bao giờ nên là món đồ chơi của con người"[^30].
 
-Chủ tịch Phường Quang Phục Châu Tiến Cấp đưa ra một phương án – Cục mèo nên chịu trách nhiệm sinh sản mèo cấy ghép vi mạch quản lý[^31].
+Trưởng thôn Quang Phục (Guangfu), Chu Tấn Ức (Zhou Jin-yi) đã đề xuất một phương án — Văn phòng Mèo nên chịu trách nhiệm nhân giống mèo và gắn chip quản lý[^31].
 
-Đề xuất này ngay lập tức kích phát sự phản đối của cộng đồng bảo vệ động vật và công chúng.
+Đề xuất này ngay lập tức vấp phải sự phản đối mạnh mẽ từ cộng đồng bảo vệ động vật và người dân.
 
-Những người đã nhận nuôi mèo nói: \"**Vì Cục mèo là cơ sở giáo dục bảo vệ động vật, cũng đang làm TNVR mèo hoang và nhận nuôi, vì đặc trưng mà bắt đầu sinh sản, đã vi phạm mục đích thành lập Cục mèo.**\" \"**Số lượng mèo ở Houtong giảm đi, đại diện cho ngày càng ít mèo hoang, không hiểu tại sao sự tốt như vậy lại bị coi là không đáp ứng kỳ vọng của xã hội?**\"[^31]
+Những người dân đã từng nhận nuôi mèo cho biết: "**Vì Văn phòng Mèo vốn là căn cứ giáo dục bảo vệ động vật, cũng đang thực hiện TNR cho mèo hoang và các hoạt động nhận nuôi, nên nếu vì muốn giữ đặc sắc mà bắt đầu nhân giống thì đã đi ngược lại mục đích thành lập ban đầu của Văn phòng Mèo.**" "**Số lượng mèo ở Hầu Động giảm đi đồng nghĩa với việc ngày càng ít mèo phải lang thang hơn, không hiểu tại sao một điều tốt đẹp như vậy lại bị coi là không phù hợp với kỳ vọng của xã hội?**"[^31]
 
-Phó Giám đốc Bộ Bảo vệ Động vật của Bộ Nông nghiệp Trần Trung Hưng bày tỏ thái độ: \"**Nói chung mèo không thể sinh sản tư nhân, trừ khi xin phép cơ quan bảo vệ động vật địa phương, và trình bày kế hoạch sinh sản chi tiết và kế hoạch quản lý nơi ở, cũng phải tuân thủ 'Quy định quản lý các loài thú cưng cụ thể', sau đó được phê duyệt mới có thể sinh sản.**\"[^31] Khung pháp luật rõ ràng chặn hướng \"sinh sản mèo để bổ sung hàng\".
+Phó Cục trưởng Cục Bảo vệ Động vật thuộc Bộ Nông nghiệp, Trần Trung Hưng (Chen Zhong-xing) lên tiếng: "**Thông thường, mèo không được phép nhân giống tư nhân, trừ khi nộp đơn xin phép cơ quan bảo vệ động vật địa phương, đồng thời đưa ra kế hoạch nhân giống và kế hoạch quản lý địa điểm chi tiết, cũng như phải tuân thủ các quy định của 『Biện pháp Quản lý Doanh nghiệp Thú cưng Đặc thù』, sau khi được phê duyệt mới có thể tiến hành nhân giống.**"[^31] Khung pháp lý đã ngăn chặn rõ ràng hướng đi "nhân giống mèo để bù đắp số lượng".
 
-Ý nghĩa của sự phân chia này không phải ai đúng ai sai, mà nó đặt câu hỏi \"Houtong cuối cùng là cái gì\" ra biểu lộ chính thức.
+Ý nghĩa của sự phân cực này không nằm ở việc ai đúng ai sai, mà là nó chính thức đặt ra vấn đề: "Hầu Động rốt cuộc là gì?".
 
-Nếu Houtong là \"làng mèo\" – thì số lượng mèo xuống 30 chú là khủng hoảng, đề xuất sinh sản của chủ tịch về mặt logic có ý nghĩa (dù pháp luật không cho phép).
+Nếu Hầu Động là một "Làng mèo" — thì việc số lượng mèo giảm xuống còn 30 con là một cuộc khủng hoảng, và đề xuất nhân giống của trưởng thôn có tính logic (dù không hợp pháp).
 
-Nếu Houtong là \"cơ sở thực hành chính sách TNVR + trung tâm giáo dục bảo vệ động vật\" – thì sự giảm từ 300 xuống 30 là thành công của chính sách, đề xuất của chủ tịch vi phạm mục đích thành lập.
+Nếu Hầu Động là "Căn cứ thực thi chính sách TNVR + Trung tâm giáo dục bảo vệ động vật" — thì việc số lượng mèo giảm từ 300 xuống 30 là sự thành công của chính sách, và đề xuất của trưởng thôn đã đi ngược lại mục đích ban đầu.
 
-Nếu Houtong là \"cộng đồng địa danh khai thác mỏ + thành phố núi\" – thì mèo chỉ là một bộ sắc của nơi này 17 năm gần đây, bộ sắc tiếp theo phải mọc ra từ Bảo tàng Lịch sử Công nhân, nhà máy chế biến than, cảnh quan thung lũng.
+Nếu Hầu Động là "Cụm di tích khai thác mỏ + Thị trấn miền núi" — thì mèo chỉ là một danh tính tạm thời của nơi này trong gần 17 năm qua, và danh tính tiếp theo sẽ phải được xây dựng lại từ Bảo tàng Văn sử Thợ mỏ, nhà máy làm sạch than và cảnh quan thung lũng sông.
 
-Ba câu trả lời ứng với ba bước \"tiếp theo\" khác nhau.
+Ba câu trả lời tương ứng với ba hướng đi "tiếp theo" hoàn toàn khác biệt.
 
-## Bảo tàng Lịch sử Công nhân, Nhà máy chế biến than 2022 + 2025, Bốn cộng đồng trên Sông Cơ Long
+## Bảo tàng Văn sử Thợ mỏ, Nhà máy làm sạch than (2022 + 2026) và bốn cụm dân cư lưu vực sông Keelung
 
-Những tín hiệu của bộ sắc tiếp theo đã nằm ở đó.
+Manh mối về một bản sắc mới đã hiện hữu ở đó.
 
-Năm 2019, Châu Triều Nam và những công nhân khai thác hưu trí sử dụng hơn 3.000 đô la mỗi tháng hưu trí lão niên để tập trung tài chính, thuê tiền bằng cấp cũ của Mỏ Ruì Tam để xây dựng, tự mình làm hướng dẫn viên, thành lập \"Bảo tàng Lịch sử Công nhân Houtong\"[^32]. Họ viết những câu tục ngữ và trí tuệ sinh sống trong lòng hầm lên tường – \"**Làm việc trong hầm phải cẩn thận, vì bản thân, vì khoáng sản, vì gia đình.**\" \"**Vào hầm đào than, sinh mạng dè dặt một nửa, dè dặt một nửa cũng phải cố, muốn không chết một người, không cố thì chết cả gia đình.**\" \"**Cây tương tư hoạt động hơn, người phải chạy vội.**\"[^5] Đó là những giọng nói thực tế của thung lũng này trước năm 1990.
+Năm 2019, ông Chu Triều Nam (Chou Chao-nan) cùng những thợ mỏ đã nghỉ hưu khác đã dùng khoản lương hưu hàng tháng hơn NT$3.000 để góp vốn thuê lại văn phòng cũ của mỏ Thụy Tam, cải tạo thành bảo tàng và tự mình đảm nhận vai trò hướng dẫn viên, thành lập nên 「Bảo tàng Văn sử Thợ mỏ Hầu Động」[^32]. Họ đã viết lên tường những khẩu hiệu truyền miệng và trí tuệ cuộc sống từ dưới hầm mỏ — 「**Làm việc dưới hầm phải cẩn trọng, vì bản thân, vì mỏ và vì gia đình.**」 「**Xuống hầm đào than, mạng sống giữ một nửa; giữ một nửa là để dốc sức, dốc sức để sống chứ không phải dốc sức đến chết, đừng để cả nhà phải khóc thương.**」 「**Gỗ tương tư đang hú, người phải mau chóng rời đi.**」[^5] Đó chính là những âm thanh chân thực nhất của thung lũng này trước năm 1990.
 
-Tháng 9 năm 2022, Nhà máy chế biến than Ruì Tam sau 3 năm sửa chữa, được mở lại theo tinh thần \"sửa cũ như cũ\", đạt giải thưởng chất lượng công cộng năm 2022, năm đầu tiên thu hút gần 500.000 lượt khách[^33]. Năm 2025 động thổ giai đoạn 2 sửa chữa, tổng kinh phí 114 triệu đô la (trung ương 57 triệu + địa phương 57 triệu), trọng tâm là sửa chữa không gian dấu tích máy móc và làm đẹp môi trường ngoài trời[^34].
+Năm 2022, giai đoạn một của dự án phục hồi Nhà máy làm sạch than Thụy Tam hoàn tất và mở cửa đón khách, đạt Giải Vàng Công trình Công cộng; tính đến tháng 10 năm 2024, nơi đây đã thu hút gần 500.000 lượt khách tham quan[^33]. Dự án giai đoạn hai đã khởi công vào ngày 21 tháng 10 năm 2024 với tổng kinh phí là NT$114 triệu (Trung ương NT$57 triệu + Địa phương NT$57 triệu)[^33], dự kiến đưa vào sử dụng vào tháng 10 năm 2026, nhằm kết nối lại hệ thống máy lật, đường dốc vận chuyển than và xe gàu than[^34].
 
-Đặt \"Bảo tàng Lịch sử Công nhân (tự lực xây dựng) + Nhà máy chế biến than (đầu tư chung trung ương địa phương) + Cầu mèo (18 triệu) + Cục mèo\" song hành để xem – 16 năm qua tích lũy cơ sở hạ tầng đầu tư ở Houtong, là mẫu hiếm có của những cộng đồng địa danh khai thác mỏ Đài Loan hoàn thành giai đoạn 1 (nổi tiếng) → giai đoạn 2 (sửa chữa) → giai đoạn 3 (nhiều bộ sắc) vòng lặp.
+Khi đặt 「Bảo tàng Văn sử Thợ mỏ (tự lực xây dựng) + Nhà máy làm sạch than (Trung ương và địa phương cùng đầu tư) + Cầu mèo (NT$18 triệu) + Văn phòng Mèo」 cạnh nhau, ta có thể thấy các khoản đầu tư hạ tầng tích lũy tại Hầu Động trong 16 năm qua là một trong số ít những mẫu hình hiếm hoi của các cụm di tích ngành mỏ tại Đài Loan đi theo chu trình hoàn chỉnh: giai đoạn 1 (nổi tiếng đột biến) $\rightarrow$ giai đoạn 2 (tu bổ) $\rightarrow$ giai đoạn 3 (đa dạng hóa bản sắc).
 
-Mở khung hình rộng hơn, dọc theo Sông Cơ Long hướng lên phía trên, sẽ thấy bốn cộng đồng chị em có những lựa chọn khác nhau:
+Mở rộng góc nhìn dọc theo thượng nguồn sông Keelung, chúng ta sẽ thấy bốn cụm dân cư chị em với bốn lựa chọn phát triển khác nhau:
 
-**Kim Quả Thạch** đi theo đường \"Công viên Bảo tàng Vàng\" bảo tàng sinh thái (kể từ năm 2004), tích hợp khu ký túc xá kiểu Nhật, di tích khai thác, sinh thái tự nhiên thành một bảo tàng sinh thái.
+**Kim Qua Thạch (Jinguashi)** đi theo lộ trình bảo tàng sinh thái 「Khu phức hợp Bảo tàng Vàng」 (từ năm 2004), tích hợp khu nhà ở kiểu Nhật, di tích ngành mỏ và hệ sinh thái tự nhiên thành một mô hình eco-museum.
 
-**Cửu Phần** đi theo đường \"Du lịch cửa hàng phố cổ\", phố cổ và ký ức than được che phủ bởi lớp ảo của những tiệm trà, cửa hàng khoai môn, bóng của Vua Mặt Trời Tuyệt Đối của Miyazaki.
+**Cửu Phần (Jiufen)** đi theo lộ trình 「Du lịch phố thương mại」, nơi ký ức về khai thác than và những con phố cổ được phủ lên bởi các trà quán, tiệm khoai môn viên và ảo ảnh từ bộ phim 《Spirited Away》 của Hayao Miyazaki.
 
-**Bình Khê** đi theo đường \"Tết Đèn Trời Cầu Phúc\", từ cộng đồng khai thác mỏ thay đổi thành địa danh Tết Đèn Trời Cầu Phúc cuối năm, nhưng năm 2026 phải đối mặt với áp lực chuyển đổi của bền vững vật liệu.
+**Bình Khê (Pingxi)** đi theo lộ trình 「Thả đèn cầu nguyện」, chuyển mình từ một cụm dân cư khai thác mỏ thành địa điểm cầu nguyện đón năm mới, nhưng đang đối mặt với áp lực chuyển đổi sang vật liệu thân thiện với môi trường vào năm 2026.
 
-**Houtong** đi theo đường \"IP nhân vật nổi tiếng duy nhất\" – một khung hình nhiếp ảnh gia cứu một thành phố núi, sau đó TNVR phải đến dọn dẹp ý thiện \"không bao giờ dừng\".
+**Hầu Động (Houtong)** đi theo lộ trình 「Một IP nổi tiếng duy nhất」 — ống kính của một nhiếp ảnh gia đã cứu sống cả một thị trấn miền núi, và sau đó chương trình TNVR lại phải đứng ra thu dọn tàn cuộc cho "lòng tốt không thể dừng lại" này.
 
-Không có cái nào là \"câu trả lời đúng\". Bốn cái là bốn mẫu phát triển địa phương của những cộng đồng địa danh khai thác mỏ Đài Loan.
+Không có lựa chọn nào là "đáp án đúng". Cả bốn đều là bốn mẫu hình điển hình cho việc sáng tạo địa phương (local creation) tại các cụm di tích ngành mỏ của Đài Loan.
 
-📝 **Ghi chú của người cửa hàng:** Cái đặc biệt của Houtong là nó là cái duy nhất rõ ràng đi qua giai đoạn 1 (nổi tiếng) → giai đoạn 2 (dọn dẹp) vòng lặp hoàn chỉnh, để lại ghi chép có thể được học tập. Bao gồm những phần làm đúng (kiểm soát TNVR + tái sinh nhà máy chế biến than + tự lực xây dựng bảo tàng lịch sử), cũng bao gồm những phần làm sai (sóng bỏ rơi + tổn thương khách du lịch + sự mệt mỏi của Mèo Phu Nhân bị tiêu thụ).
+📝 **Ghi chú của giám tuyển:** Điểm đặc biệt của Hầu Động nằm ở chỗ đây là nơi duy nhất đã trải qua một chu trình hoàn chỉnh từ giai đoạn 1 (nổi tiếng đột biến) $\rightarrow$ giai đoạn 2 (thu dọn tàn cuộc), để lại những ghi chép có thể học hỏi. Bao gồm cả những phần đã làm đúng (kiểm soát TNVR + sự hồi sinh của Nhà máy làm sạch than + tự lực xây dựng Bảo tàng Văn sử), cũng như cả những phần chưa làm tốt (làn sóng bỏ rơi thú cưng + du khách gây tổn thương + sự mệt mỏi khi Miêu Phu Nhân bị thương mại hóa).
 
-## Từ khúc gỗ cân bằng đến vi mạch, bộ sắc tiếp theo của thành phố núi
+## Từ thẻ tên thợ mỏ đến chip điện tử: Bản sắc tiếp theo của thành phố núi
 
-Năm 1990 khi Hầm chính Ruì Tam đóng cửa, công nhân khai thác treo khúc gỗ cân bằng cuối cùng. \"Người còn ở thì khúc gỗ còn ở\" là lời nói chủ yếu của bảo tàng lịch sử ngày hôm nay – một khúc gỗ chứng kiến xem người có sống sót hay không.
+Vào ngày mỏ Thụy Tam (Shui San) đóng cửa năm 1990, những người thợ mỏ đã treo lên tấm thẻ tên cuối cùng. "Người còn thì thẻ còn" chính là thông điệp cốt lõi tại Bảo tàng Văn sử ngày nay — một tấm biển gỗ là minh chứng cho việc một con người có còn sống sót hay không.
 
-Năm 2024 khi Cục mèo khai trương, mỗi chú mèo đã đăng ký được cấy ghép vi mạch, tương đương phiên bản kỹ thuật số của khúc gỗ cân bằng.
+Đến khi Văn phòng Mèo khai trương vào năm 2024, mỗi chú mèo có tên trong danh sách đều được cấy chip điện tử, tương đương với một phiên bản kỹ thuật số của tấm thẻ tên thợ mỏ.
 
-Nhưng năm 2026 ở Houtong chỉ còn hơn 30 \"khúc gỗ cân bằng của mèo\" vẫn phát tín hiệu.
+Thế nhưng, đến năm 2026, tại Hầu Động (Houtong) chỉ còn lại hơn 30 "tấm thẻ tên của mèo" vẫn đang phát tín hiệu.
 
-Khúc gỗ cân bằng của công nhân khai thác là \"người có hay không\" bằng chứng; vi mạch của mèo là \"chúng tôi biết rằng cuộc sống này vẫn ở đây\" ghi chép. Cả hai đều là để biến những thứ không thể du lịch hoá (cái chết của công nhân khai thác / cuộc sống của mèo đường phố) thành bằng chứng tồn tại của cái nhìn thấy.
+Tấm thẻ của thợ mỏ là minh chứng cho việc "người còn hay mất"; chip của mèo là bản ghi chép rằng "chúng tôi biết sinh mạng này vẫn còn ở đây". Cả hai đều biến những thứ không thể thương mại hóa du lịch (sự sống chết của thợ mỏ / sự tồn tại của mèo đường phố) trở thành những minh chứng hữu hình có thể quan sát được.
 
-Cái thực sự biến mất không phải là làng mèo, mà là \"mô hình phát triển địa phương được hỗ trợ bởi IP nhân vật nổi tiếng duy nhất\".
+Thứ thực sự biến mất không phải là làng mèo, mà là "mô hình kiến tạo địa phương dựa trên một IP mạng xã hội duy nhất".
 
-Mèo Phu Nhân khi rút lui năm 2014 nói \"khi những người được chăm sóc tốt, động vật mới có thể tốt hơn\". Lúc đó cô nói về \"người\" là những người dân Houtong bị nén chặt bởi lời kể chuyện du lịch hoá suốt 5 năm – bao gồm cả chính cô.
+Khi Miêu Phu Nhân (Madame Cat) rút lui vào năm 2014, bà đã nói: "Chỉ khi con người được chăm sóc tốt, động vật mới có thể sống tốt hơn". "Con người" mà bà nhắc đến lúc đó chính là những cư dân Hầu Động — bao gồm cả chính bà — những người đã bị đè nặng bởi lối kể chuyện du lịch hóa trong suốt 5 năm qua.
 
-Bộ sắc tiếp theo – có thể là bảo tàng lịch sử công nhân mà Châu Triều Nam và những người khác đang giữ, có thể là nhà máy chế biến than giai đoạn 2 năm 2025, có thể là cái gì đó vẫn chưa được phát minh – phải mọc ra từ bên cạnh hơn 30 vi mạch này. Bắt đầu từ \"không phải làng mèo\", nhưng cũng không phải để tiêu diệt sự tồn tại của mèo. Là để cho thành phố núi này ở \"bên ngoài mèo\", tìm lại những ký ức bị bỏ quên 19 năm trước năm 1990, và những khả năng chưa được triển khai sau năm 2026.
+Bản sắc tiếp theo — có thể là Bảo tàng Văn sử Thợ mỏ do nhóm của Chu Triều Nam (Chou Chao-nan) gây dựng, có thể là giai đoạn hai của nhà máy làm sạch than vừa mới đưa vào hoạt động, hoặc có thể là một thứ gì đó còn chưa được phát minh — sẽ phải lớn lên từ chính bên cạnh hơn 30 con chip này. Đó không phải là bắt đầu từ việc "không phải làng mèo", nhưng cũng không phải là để xóa bỏ sự hiện diện của loài mèo. Đó là để thành phố núi này, ngoài yếu tố "mèo", có thể tìm lại những ký ức về thời đại khai thác mỏ từng bị lãng quên, và mở ra những khả năng chưa được triển khai sau năm 2026.
 
-Đó là nước của cùng một Sông Cơ Long.
+Đó đều là dòng nước từ cùng một con sông Cơ Long (Keelung).
 
 **Đọc thêm**:
 
-- [Kim Quả Thạch](/vi/geography/jinguashi) – Cộng đồng chị em trên Sông Cơ Long, khai thác mỏ di tích chuyển đổi đường bảo tàng sinh thái \"Công viên Bảo tàng Vàng\"
-- [Lịch sử Tàu sắt Đài Loan](/vi/history/taiwan-railway-history) – Tuyến tàu Bình Khê thông xe năm 1920 là xương sống cơ sở hạ tầng du lịch của Houtong / Bình Khê / Thanh Tùng / Mười Phần dãy route này
-- [Văn hóa động vật hoang Đài Loan](/vi/society/stray-animal-culture) – Ngữ cảnh chứng thực của chính sách TNVR Đài Loan, Houtong là ít nhất mẫu thành công
-- [Vườn bách thú và Đạo đức Động vật trưng bày](/vi/society/zoo-and-exhibition-animal-ethics) – \"Du lịch mèo\" và vườn bách thú / hải sinh viện cùng chung căng thẳng đạo đức động vật
-- [Đèn Trời](/vi/culture/sky-lanterns-pingxi) – Lễ hội đèn Bình Khê cũng phải đối mặt \"nền kinh tế địa phương vs bảo vệ động vật / trách nhiệm môi trường\" căng thẳng chuyển đổi khai thác mỏ cộng đồng
+- [Kim Qua Thạch (Jinguashi)](/vi/geography/jinguashi) — Khu định cư chị em nằm ở thượng nguồn cùng dòng sông Cơ Long, di tích khai thác mỏ đã chuyển mình thành lộ trình bảo tàng sinh thái "Công viên Bảo tàng Vàng".
+- [Lịch sử đường sắt Đài Loan](/vi/history/taiwan-railway-history) — Tuyến đường sắt Bình Khê (Pingxi) thông xe toàn tuyến vào năm 1921, là nền tảng vật chất cho trục du lịch Hầu Động / Bình Khê / Thanh Đồng (Jingtong) / Thập Phần (Shifen).
+- [Văn hóa động vật đi lạc tại Đài Loan](/vi/society/stray-animal-culture) — Bối cảnh thực chứng của chính sách TNVR tại Đài Loan, trong đó Hầu Động là một trường hợp thành công hiếm hoi.
+- [Sở thú và đạo đức đối với động vật biểu diễn](/vi/society/zoo-and-exhibition-animal-ethics) — "Du lịch mèo" mang sức căng về đạo đức động vật tương tự như ở sở thú hay thủy cung.
+- [Thiên đăng (Đèn trời)](/vi/culture/sky-lanterns-pingxi) — Lễ hội Thiên đăng Bình Khê cũng phải đối mặt với sức căng chuyển đổi của các khu định cư di tích mỏ giữa "kinh tế địa phương vs bảo vệ động vật / trách nhiệm môi trường".
 
-## Nguồn hình ảnh
+## Nguồn ảnh
 
-Bài viết này sử dụng 3 hình ảnh được cấp phép CC của Wikimedia Commons, tất cả cache tại `public/article-images/geography/` để tránh hot linking:
+Bài viết này sử dụng 3 hình ảnh được cấp phép CC từ Wikimedia Commons, tất cả đã được lưu bộ nhớ đệm (cache) tại `public/article-images/geography/` để tránh liên kết trực tiếp (hotlinking):
 
-- **Cảnh quan thung lũng Sông Cơ Long** (hero) – nhiếp ảnh CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), ngày 1 tháng 4 năm 2016. Cấp phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **Chân dung mèo đường phố Houtong** (scene-mid 1) – nhiếp ảnh Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), ngày 3 tháng 5 năm 2015. Cấp phép: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
-- **Bóng Houtong cảnh quan đường phố** (scene-mid 2) – nhiếp ảnh lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), năm 2015. Cấp phép: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- **Bậc thang đá ven sông Cơ Long** (hero) — Nhiếp ảnh gia CharlieDigital ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stairway_to_Keelung_River_near_Houtong_Cat_Village_20160401.jpg)), ngày 1 tháng 4 năm 2016. Bản quyền: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Cận cảnh mèo đường phố Hầu Động** (scene-mid 1) — Nhiếp ảnh gia Sun Taro ([Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:2015-05-03_feral_calico_cat_at_Houtong_(cropped_2022).jpg>)), ngày 3 tháng 5 năm 2015. Bản quyền: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- **Hình bóng cảnh quan đường phố Hầu Động** (scene-mid 2) — Nhiếp ảnh gia lienyuan lee ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houtong_Cat_Street_%E4%BE%AF%E7%A1%90%E8%B2%93%E8%A1%97_-_panoramio.jpg)), năm 2015. Bản quyền: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 ## Tài liệu tham khảo
 
-[^1]: [Tuyên bố rút lui trên Facebook của Mèo Phu Nhân — Tự do Thời báo](https://news.ltn.com.tw/news/society/breakingnews/1063418) — – 24/7/2014 Jiǎn Pèi Líng để lại trên Facebook \"tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Houtong\" \"từ tháng 7 trở đi chúng tôi chính thức rút lui\" toàn văn gốc, Tự do Thời báo báo cáo và dịch theo từng chữ
+[^1]: [Tuyên bố rút lui trên Facebook của Madame Cat — Trích dẫn từ Liberty Times](https://news.ltn.com.tw/news/society/breakingnews/1063418) — Ngày 24/7/2014, Giản Bội Linh đã để lại nguyên văn trên Facebook: "Không ngừng tiêu thụ mèo, tiêu thụ tôi, tiêu thụ Hầu Động" và "Bắt đầu từ tháng 7, chúng tôi chính thức rút lui khỏi nơi này", Liberty Times đã trích dẫn nguyên văn bản tin này.
 
-[^2]: [CNN – Sáu điểm tham quan du lịch nơi những chú mèo thống trị](https://www.cnn.com/travel/article/where-cats-outshine-sights) — – CNN Travel tháng 11 năm 2013 đưa Houtong vào danh sách \"Sáu điểm du lịch hàng đầu thế giới nơi mèo thống trị\" toàn văn gốc, danh sách bao gồm Largo di Torre Argentina ở Roma, đảo Thada Nhật Bản, đảo Aishima, Kalkan Thổ Nhĩ Kỳ, nhà Hemingway Florida
+[^2]: [CNN — Sáu điểm du lịch nóng nơi loài mèo thống trị](https://www.cnn.com/travel/article/where-cats-outshine-sights) — CNN Travel vào tháng 11/2013 đã đưa Hầu Động vào danh sách "Sáu địa điểm ngắm mèo hàng đầu thế giới", danh sách bao gồm Largo di Torre Argentina ở Rome, đảo Tashirojima và đảo Aoshima của Nhật Bản, Kalkan của Thổ Nhĩ Kỳ và nhà Hemingway ở Florida.
 
-[^3]: [Sự phản tư của Mèo Phu Nhân sau khi rút lui — Tạp chí Văn hóa Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — – Phỏng vấn sự phản tư sau khi rút lui, bao gồm \"tôi từng nghĩ không có tôi không được\" \"khi những người được chăm sóc tốt, động vật mới có thể tốt hơn\" toàn văn gốc
+[^3]: [Suy ngẫm sau khi Madame Cat rút lui — Culture Journal](https://medium.com/%E6%96%87%E5%8C%96%E4%B8%80%E5%91%A8-culture-journal/1346-%E8%B2%93%E5%A4%AB%E4%BA%BA-%E7%B0%A1%E4%BD%A9%E7%8E%B2-%E5%A4%A9%E6%99%82%E5%9C%B0%E5%88%A9%E4%BF%83%E7%8C%B4%E7%A1%90-%E7%9B%BC-%E5%B0%8A%E9%87%8D%E5%8B%95%E7%89%A9-%E7%B2%BE%E7%A5%9E%E7%95%99%E7%95%B6%E5%9C%B0-745b76cc341d) — Bài phỏng vấn suy ngẫm sau khi rút lui, bao gồm những câu nói gốc như "Tôi từng nghĩ rằng không có tôi thì không xong" và "Chỉ khi con người được chăm sóc tốt, động vật mới có thể trở nên tốt hơn".
 
-[^4]: [Hầm chính Ruì Tam 1990/5/1 đóng cửa — Công khai xem Đảo của chúng tôi](https://ourisland.pts.org.tw/content/11309) — – Công khai xem Đảo báo cáo Mỏ Ruì Tam chính thức đóng cửa ngày 1 tháng 5 năm 1990, năm 1970 sản lượng đạt đỉnh chiếm 1/7 toàn Đài Loan, hơn 1.500 người công nhân khai thác vào hầm 500 người mỗi ngày dãy thời gian hoàn chỉnh (sửa v1 \"dừng tháng 7\")
+[^4]: [Mỏ Thụy Tam đóng cửa ngày 1/5/1990 — PTS Our Island](https://ourisland.pts.org.tw/content/11309) — Chương trình Our Island của PTS đưa tin về việc mỏ Thụy Tam chính thức đóng cửa vào ngày 1 tháng 5 năm 1990, sản lượng đạt đỉnh vào năm 1970 chiếm 1/7 toàn Đài Loan, cùng dòng thời gian đầy đủ về hơn 1.500 công nhân mỏ (đã sửa đổi v1 từ "ngừng sản xuất vào tháng 7").
 
-[^5]: [Biểu ngữ hầm và hướng dẫn Bảo tàng Lịch sử Công nhân Houtong — Đảo Bảo tàng](https://www.tmaroc.org.tw/2023article46/) — – Phỏng vấn sâu 2023 Đảo Bảo tàng bao gồm \"người còn ở thì khúc gỗ còn ở\" \"làm việc trong hầm phải cẩn thận\" \"cây tương tư hoạt động hơn\" toàn bộ biểu ngữ miệng nói công nhân hoàn chỉnh, hướng dẫn Châu Triều Nam
+[^5]: [Khẩu hiệu cửa hầm và hướng dẫn tại Bảo tàng Văn hóa Công nhân mỏ Hầu Động — Museum Island](https://www.tmaroc.org.tw/2023article46/) — Bài phỏng vấn chuyên sâu năm 2023 của Museum Island bao gồm tập hợp đầy đủ các khẩu hiệu truyền miệng của công nhân mỏ như "Người còn ở đó thì biển báo còn ở đó", "Làm việc trong hầm phải cẩn thận", "Gỗ tương tư đang gào thét", do Chu Triều Nam hướng dẫn.
 
-[^6]: [Lịch sử Nhà máy chế biến than Ruì Tam — Kho lưu trữ Ký ức Văn hóa Quốc gia](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — – Kho lưu trữ Ký ức Văn hóa Quốc gia chi tiết 1920 tuyến Nghi Lan thông xe + Công ty Khai thác than Cơ Long xây dựng nhà máy chế biến than hiện đại + 1934 Lý Kiến Hưng thông qua cho thuê và tổ chức lại hoàn chỉnh dãy thời gian
+[^6]: [Lịch sử nhà máy làm sạch than Thụy Tam — Kho lưu trữ Ký ức Văn hóa Quốc gia](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=313163) — Kho lưu trữ Ký ức Văn hóa Quốc gia trình bày chi tiết dòng thời gian từ việc thông xe tuyến Nghi Lan năm 1920 + Công ty Cổ phần Than mỏ Keelung xây dựng nhà máy làm sạch than hiện đại + năm 1934 Lý Kiến Hưng thành lập Thụy Tam Khoáng nghiệp thông qua hình thức thuê lại.
 
-[^7]: [Lý Kiến Hưng Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — – Vua khai thác mỏ Lý Kiến Hưng năm 1934 cho thuê quyền khai thác từ Tập đoàn Mitsui và thành lập Công ty Khai thác mỏ Ruì Tam nền tảng gia đình
+[^7]: [Lý Kiến Hưng — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9D%8E%E5%BB%BA%E8%88%88) — Bối cảnh gia đình của ông trùm ngành mỏ Lý Kiến Hưng, người đã thành lập công ty Thụy Tam Khoáng nghiệp bằng cách thuê lại quyền khai thác mỏ mà tập đoàn Mitsui đã từ bỏ vào năm 1934.
 
-[^8]: [Đường cong dân số Houtong và thời kỳ than – Liu Wen Blog](https://litwenblog.com/ruifang-houtongcoal/) — – Thời kỳ Nhật trị sau 1920 nhà máy chế biến than nhanh chóng tăng trưởng, đỉnh cao khai thác 1960-70 dân số từng cao nhất hơn 25.000 người, 1990 dừng rơi xuống không đầy ngàn
+[^8]: [Biểu đồ dân số Hầu Động và thời đại khai thác than — Li Wenwen](https://litwenblog.com/ruifang-houtongcoal/) — Dân số tăng trưởng nhanh chóng sau khi có nhà máy làm sạch than vào năm 1920 trong thời kỳ Nhật thuộc, đạt đỉnh điểm vào những năm 1960-70 với hơn 25.000 người, và giảm xuống dưới 1.000 người sau khi ngừng sản xuất vào năm 1990.
 
-[^9]: [Wikipedia – Làng mèo Houtong](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — – Bao gồm lần đầu tiên Jiǎn Pèi Líng thăm Quang Phục Lý 2009, hoạt động \"Có mèo theo kèm, Houtong đẹp nhất\" phát động 2009/10/31, ít nhất 10 sự kiện ngược đãi mèo tháng 6 năm 2013, sóng bỏ rơi giai đoạn đầu toàn bộ nền tảng
+[^9]: [Wikipedia — Làng mèo Hầu Động](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Bao gồm bối cảnh đầy đủ về việc khởi xướng hoạt động "Có mèo đồng hành, Hầu Động đẹp nhất" vào ngày 31/10/2009, ít nhất 10 vụ ngược đãi mèo vào tháng 6/2013 và làn sóng bỏ rơi thú cưng thời kỳ đầu.
 
-[^10]: [Wikipedia – Jiǎn Pèi Líng](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — – Mèo Phu Nhân Jiǎn Pèi Líng sinh 1969 ở Đào Viên, nhiếp ảnh gia, chồng bác sĩ thú y, lần đầu tiên thăm Quang Phục Lý 2007 để lấy tư liệu, từ 2008-2009 bắt đầu ghi lại mật độ cao nền tảng hoàn chỉnh
+[^10]: [Wikipedia — Giản Bội Linh](https://zh.wikipedia.org/zh-tw/%E7%B0%A1%E4%BD%A9%E7%8E%B2) — Madame Cat Giản Bội Linh sinh năm 1969 tại Đào Viên, là một nhiếp ảnh gia, có chồng là bác sĩ thú y, bắt đầu đến thăm khu Quang Phục Lý để lấy tư liệu vào năm 2007 và bắt đầu ghi chép mật độ cao từ năm 2008-2009.
 
-[^11]: [Wikipedia – Làng mèo Houtong (như ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — – Hoạt động yêu mèo \"Có mèo theo kèm, Houtong đẹp nhất\" phát động ngày 31/10/2009 ghi chép
+[^11]: [Wikipedia — Làng mèo Hầu Động (tương tự ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Ghi chép về việc khởi xướng hoạt động yêu mèo "Có mèo đồng hành, Hầu Động đẹp nhất" vào ngày 31/10/2009.
 
-[^12]: [Viễn kiến thành phố học – Đường cong khách Houtong](https://city.gvm.com.tw/article/87327) — – Từ tháng 1 năm 2010 khoảng 500 khách đến dãy dữ liệu hoàn chỉnh khách gần 1 triệu năm 2017
+[^12]: [PTS Our Island — Thiên đường mèo thật và giả](https://ourisland.pts.org.tw/content/221) — Trích dẫn thống kê từ Cục Du lịch và Khách sạn Thành phố Tân Bắc: tháng 1 năm 2010 có 500 du khách, đến tháng 12 cùng năm đã tăng lên 50.000 người.
 
-[^13]: [Trang web Du lịch quan sát Tân Bắc – Cầu mèo Houtong](https://newtaipei.travel/zh-tw/attractions/detail/112430) — – Khai trương 30/3/2013, 18 triệu kinh phí, cầu mèo dùng chung người mèo toàn cầu đầu tiên, ý tưởng hầm than khai thác + mèo màu nâu, giải thưởng chất lượng kỹ thuật dữ liệu hoàn chỉnh
+[^13]: [Mạng lưới Du lịch Tân Bắc — Cầu mèo Hầu Động](https://newtaipei.travel/zh-tw/attractions/detail/112430) — Khánh thành ngày 30/3/2013, chi phí xây dựng NT$18 triệu, là cầu đi bộ dùng chung cho người và mèo đầu tiên trên thế giới, mang hình ảnh đường hầm khai thác than + hình dáng mèo màu nâu, cùng các dữ liệu đầy đủ về giải thưởng kỹ thuật chất lượng cao.
 
-[^14]: [Thành phố Thú cưng – Đảo mèo Nhật Bản vs Houtong so sánh](https://thepetcity.co/article/65682/) — – Đảo Thada 1600 nuôi tằm chống chuột mang vào mèo nhà / Đảo Aishima 1617 sinh thái cá menhaden / \"cư dân không bao giờ chủ động phát triển du lịch\" và so sánh Houtong được du lịch tạo ra phân tích
+[^14]: [The Pet City — So sánh đảo mèo Nhật Bản và Hầu Động](https://thepetcity.co/article/65682/) — Giới thiệu việc đưa mèo nhà vào đảo Tashirojima để nuôi tằm và diệt chuột, bán quà lưu niệm hình mèo, cũng như việc cư dân đảo Aoshima phát triển du lịch một cách vô tình mà không có nhà hàng hay cửa hàng.
 
-[^15]: [Wikipedia – Làng mèo Houtong (như ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — – Bao gồm sóng bỏ rơi giai đoạn đầu gây lây nhiễm chết, ít nhất 10 sự kiện ngược đãi tháng 6 năm 2013, mèo hoang tuổi thọ trung bình 3-5 năm dữ liệu hoàn chỉnh
+[^15]: [Wikipedia — Làng mèo Hầu Động (tương tự ^9)](https://zh.wikipedia.org/zh-tw/%E7%8C%B4%E7%A1%90%E8%B2%93%E6%9D%91) — Bao gồm các dữ liệu đầy đủ về việc làn sóng bỏ rơi thú cưng thời kỳ đầu khiến lượng lớn mèo đường phố bị nhiễm bệnh và chết, ít nhất 10 vụ ngược đãi mèo vào tháng 6/2013, và tuổi thọ trung bình của mèo đường phố là 3-5 năm.
 
-[^16]: [Trung tâm Thông tin Môi trường – Houtong 2012/7 bệnh parvo bùng phát](https://e-info.org.tw/node/105755) — – Ngày 7/7/2012 trong vòng một tuần ba chú mèo trưởng thành cộng với chú mèo non bị chết, nghi ngờ người nào đó bỏ rơi mang lại nguồn lây nhiễm báo cáo hoàn chỉnh
+[^16]: [Trung tâm Thông tin Môi trường — Sự bùng phát dịch bệnh mèo tại Hầu Động tháng 7/2012](https://e-info.org.tw/node/105755) — Báo cáo đầy đủ về việc ba con mèo trưởng thành và nhiều mèo con đã chết trong vòng một tuần vào ngày 7/7/2012, nghi ngờ do nguồn lây nhiễm từ việc bị bỏ rơi.
 
-[^17]: [Tin tức Trung ương – Vụ bỏ rơi mèo của người phụ nữ Hoàng tổng số tiền phạt 110.000](https://www.cna.com.tw/news/asoc/202205240202.aspx) — – Tháng 4 năm 2022 người phụ nữ tên Hoàng cảm thấy mèo quá hung dữ cùng bạn trai bỏ rơi được camera giám sát chụp, Bộ bảo vệ động vật kiểm tra ghi chép ứng dụng, tổng số tiền phạt 110.000 dãy thời gian hoàn chỉnh
+[^17]: [CNA — Vụ bỏ rơi mèo: Người phụ nữ họ Hoàng bị phạt NT$110.000, bạn trai bị phạt NT$30.000](https://www.cna.com.tw/news/asoc/202205240202.aspx) — Toàn bộ diễn biến vụ việc người phụ nữ họ Hoàng cùng bạn trai bị camera giám sát ghi lại cảnh bỏ rơi mèo vì lý do mèo quá hung dữ; người phụ nữ bị phạt NT$110.000 và bạn trai bị phạt NT$30.000.
 
-[^18]: [Viễn kiến thành phố học – Bác sĩ thú y cảnh báo độ mặn cao / đậu cà chua / suy thận](https://city.gvm.com.tw/article/129169) — – Cảnh báo bác sĩ thú y độ mặn cao / độ phosphor cao thịt mùn gánh nặng thận mèo, nhiều mèo ở tuổi trẻ sớm bị suy thận nền tảng hoàn chỉnh
+[^18]: [Vision City Studies — Đồ ăn nhẹ hàm lượng muối cao khiến du khách gây suy thận cho mèo](https://city.gvm.com.tw/article/129169) — Bối cảnh đầy đủ về cảnh báo của bác sĩ thú y về việc thịt xay hàm lượng muối/phốt pho cao gây gánh nặng cho thận mèo, dẫn đến tình trạng nhiều con mèo bị suy thận khi còn rất trẻ.
 
-[^19]: [Wuo-Wuo Wuo-Wuo \"Vẻ đẹp và buồn bã của làng mèo\" loạt bài](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — – Tình nguyện viên địa phương Ga Phu Nhân vs khách du lịch \"đó hãy nói cho bên dưới không bán\" đối thoại, tình nguyện viên cứu hộ mèo đen Tiểu Phạt \"chó được ăn như vậy, mèo có thể ăn bao nhiêu\" lời nói, báo cáo loạt bài sâu
+[^19]: [Wuo-Wuo 「Vẻ đẹp và nỗi đau của làng mèo」 series](https://wuo-wuo.com/topics/stray-animals/63-houtong-cat-village-series/506-beauty-and-sadness-role-debut-cat-village) — Báo cáo năm 2016 về việc bà Ký cho mèo ăn, khuyên du khách không nên dùng thức ăn có màu sắc, sự phản bác của du khách, cũng như lý do cha của Hiểu Bội bắt đầu cho mèo ăn được kể lại.
 
-[^20]: [Lâm Hồng Kỳ – Thành phố Mèo Nổi Lên: Hình dạng địa lý du lịch mèo ở Hà Ninh](https://www.airitilibrary.com/Article/Detail/U0001-0202201614380900) — – Luận văn Thạc sĩ Đại học Quốc gia Đài Loan 2016, phân tích học thuật kinh tế mèo thương mại hoá / ký hiệu hoá / nhân hóa + \"biên giới hoá một số cư dân, động vật khác (như chó), mèo bệnh bị bỏ rơi, bộ nhớ khoáng sản và bản sắc\" luận thuật hoàn chỉnh
+[^20]: [Diệp Văn Kỳ — Sự trỗi dậy của Thành phố Mèo: Cấu trúc cảnh quan du lịch mèo tại Hầu Động, thành phố Tân Bắc](https://tdr.lib.ntu.edu.tw/handle/123456789/4002) — Luận văn thạc sĩ năm 2016 tại Viện Thiết kế Kiến trúc và Quy hoạch Đô thị, Đại học Quốc gia Đài Loan, phân tích sự hàng hóa hóa, biểu tượng hóa và nhân cách hóa nền kinh tế mèo, cũng như sự bên lề hóa của một bộ phận cư dân, các loài động vật khác, mèo bệnh, mèo bị bỏ rơi và ký ức về làng mỏ.
 
-[^21]: [Tranh cãi rút lui Mèo Phu Nhân 2014/7 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — – 5 năm phấn đấu của Jiǎn Pèi Líng sau vì tranh cãi (bị chỉ trích tiêu thụ mèo / không muốn cứu mèo / gửi mèo vào trại nhận nuôi) đã khởi động ý định rút lui nền tảng hoàn chỉnh
+[^21]: [Miêu Phu Nhân rút lui gây tranh cãi tháng 7/2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Bối cảnh đầy đủ về việc Giản Bội Linh nảy sinh ý định rút lui sau 5 năm cống hiến do những tranh cãi (bị cáo buộc trục lợi từ mèo / không sẵn lòng cứu mèo / đưa mèo vào trạm cứu hộ).
 
-[^22]: [Phỏng vấn sau rút lui Mèo Phu Nhân 2014/9 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — – Sau rút lui \"mèo ở Houtong thực ra là mèo đường phố, không phải mèo nhà\" lập trường toàn văn gốc, khái niệm phân biệt mèo đường phố vs mèo nhà sửa chữa
+[^22]: [Phỏng vấn Miêu Phu Nhân sau khi rút lui tháng 9/2014 — Housefun](https://news.housefun.com.tw/news/article/68885877293.html) — Nguyên văn lập trường sau khi rút lui: "Mèo ở Hầu Động vốn dĩ là mèo đường phố, không phải mèo nhà", đính chính quan niệm phân biệt giữa mèo đường phố và mèo nhà.
 
-[^23]: [TaiSounds – Dữ liệu hoàn chỉnh TNVR Houtong](https://www.taisounds.com/news/content/94/237355) — – Bộ bảo vệ động vật Tân Bắc tháng 6 năm 2015 khởi động TNVR, tháng 11 năm 2015 hoàn thành hiệu chỉnh 189 chú, nửa đầu 2016 240 chú, tháng 6 năm 2017 đạt 274 chú dãy dữ liệu hoàn chỉnh
+[^23]: [TaiSounds — Dữ liệu đầy đủ về TNVR tại Hầu Động](https://www.taisounds.com/news/content/94/237355) — Dữ liệu biểu đồ đầy đủ về việc Cục Bảo vệ Động vật thành phố Tân Bắc triển khai TNVR vào tháng 6/2015, hoàn thành thiến 189 con vào tháng 11/2015, đạt 240 con trong nửa đầu năm 2016 và đạt 274 con vào tháng 6/2017.
 
-[^24]: [Tin tức Trung ương – Khai trương Cục mèo 2024/4/29](https://www.cna.com.tw/news/aloc/202404290169.aspx) — – Thực hiện 3 năm chuẩn bị khai trương chính thức, mèo cam \"Bánh kếp\" được bầu chọn Giám đốc đầu tiên, lúc đó đã đăng ký 172 chú mèo
+[^24]: [CNA — Khánh thành Văn phòng Mèo ngày 29/4/2024](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Chính thức khánh thành sau 3 năm chuẩn bị, mèo mướp "Đồng La Thiêu" được bình chọn làm giám đốc đầu tiên, số lượng mèo hiện có tại thời điểm đó là 172 con.
 
-[^25]: [Báo chí Mirror – Làng mèo Houtong có nguy hiểm \"tiêu diệt làng\"](https://www.mirrormedia.mg/story/20260121edi014) — – Báo cáo 21/1/2026 \"từ đỉnh 300 chú sụt giảm chỉ còn 30 chú\" 3 lý do chính (hiệu chỉnh TNR + mèo tự nhiên già + khách ăn thịt không rõ tác động) + \"nhà thầu Cục mèo chấm dứt hợp đồng sớm\" + \"chăm sóc động tuyến du lịch xuất hiện khe nứt\" tình hình hiện tại hoàn chỉnh
+[^25]: [Mirror Media — Làng mèo Hầu Động có nguy cơ "diệt vong"](https://www.mirrormedia.mg/story/20260121edi014) — Báo cáo ngày 21/1/2026 về thực trạng đầy đủ: "Số lượng sụt giảm mạnh từ đỉnh cao 300 con xuống còn 30 con" do 3 nguyên nhân chính (thiến TNR + lão hóa tự nhiên + du khách cho ăn gây hại) + "đơn vị vận hành Văn phòng Mèo chấm dứt hợp đồng sớm" + "sự đứt gãy trong công tác chăm sóc và lộ trình du lịch".
 
-[^26]: [Bộ bảo vệ động vật Tân Bắc – Văn phòng chuẩn bị Cục mèo Houtong](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — – Năm 2021 thành lập, tiền thân ký túc xá cũ Tàu sắt, tường ngoài màu \"vàng Thuyền Phương\" gợi ý địa phong khai thác nền tảng
+[^26]: [Cục Bảo vệ Động vật thành phố Tân Bắc — Ban chuẩn bị Văn phòng Mèo Hầu Động](https://www.ahiqo.ntpc.gov.tw/cht/index.php?code=list&flag=detail&ids=23&article_id=3901) — Được thành lập năm 2021, tiền thân là ký túc xá cũ của ngành đường sắt, tường ngoài có tông màu "vàng Thụy Phương" tương ứng với bối cảnh cảnh quan ngành mỏ.
 
-[^27]: [Tin tức Trung ương – Cục mèo \"Bánh kếp\" Giám đốc đầu tiên (cùng ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — – Cùng bài bao gồm tường ngoài biển điện tử hiển thị vị trí mèo + kết nối 8 động vật nhà chức năng nhận nuôi thông tin
+[^27]: [CNA — Giám đốc đầu tiên "Đồng La Thiêu" của Văn phòng Mèo (cùng nguồn ^24)](https://www.cna.com.tw/news/aloc/202404290169.aspx) — Tương tự bài viết trên, bao gồm bảng điện tử hiển thị vị trí của mèo trên tường ngoài + liên kết hướng dẫn chức năng nhận nuôi tại 8 mái ấm động vật.
 
-[^28]: [Trang web Du lịch quan sát Tân Bắc – Cầu mèo 2025 sửa chữa khai trương](https://newtaipei.travel/zh-tw/news/detail/3263) — – Ngày 26/3/2025 sửa chữa toàn bộ khai trương, xây dựng ban đêm 01:00-04:00 giờ 3 ghi chép công trình hoàn chỉnh
+[^28]: [Mạng Du lịch Tân Bắc — Tái khởi động sửa chữa Cầu Mèo năm 2025](https://newtaipei.travel/zh-tw/news/detail/3263) — Ghi chép đầy đủ về việc tái khởi động sửa chữa quy mô lớn vào ngày 26/3/2025, thi công ban đêm từ 1 giờ đến 4 giờ sáng với thời gian làm việc 3 tiếng mỗi ngày.
 
-[^29]: [TVBS – 200 chú giờ còn 30 chú](https://news.tvbs.com.tw/local/3104028) — – Năm 2026 tháng 1 tiếp theo báo cáo \"suy giảm số lượng mèo\" khung, bao gồm TVBS / ETtoday / TaiSounds / CTWANT cùng tháng báo cáo tiếp theo
+[^29]: [TVBS — Từ 200 con nay chỉ còn 30 con](https://news.tvbs.com.tw/local/3104028) — Báo cáo theo dõi vào tháng 1/2026 về khung nội dung "số lượng mèo giảm mạnh", bao gồm các báo cáo đồng thời trong cùng tháng của TVBS / ETtoday / TaiSounds / CTWANT.
 
-[^30]: [A Day Magazine – Làng mèo Houtong sắp biến mất](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — – Bình luận sâu lập trường rõ ràng 23/1/2026: \"Động vật thực tế không bao giờ nên là đồ chơi của con người\" khung
+[^30]: [A Day Magazine — Làng mèo Hầu Động sắp biến mất](https://www.adaymag.com/2026/01/23/houtong-cat-village-controversy.html) — Bình luận chuyên sâu với lập trường rõ ràng: Khung quan điểm "Động vật thực sự không bao giờ nên là đồ chơi của con người".
 
-[^31]: [Đề xuất Bộ – Cục mèo nên hay không nên sinh sản](https://ubrand.udn.com/ubrand/story/123652/9276555) — – Chủ tịch Phường Quang Phục Châu Tiến Cấp đề xuất \"Cục mèo nên chịu trách nhiệm sinh sản cấy ghép vi mạch quản lý\" + phản đối của công chúng \"vi phạm mục đích thành lập Cục mèo\" + Phó Bộ trưởng Bộ Nông nghiệp Trần Trung Hưng \"mèo không thể sinh sản tư nhân\" bài để tập hợp tranh cãi hoàn chỉnh
+[^31]: [Người khởi xướng — Trạm mèo có nên cho nhân giống hay không](https://ubrand.udn.com/ubrand/story/123652/9276555) — Tổng hợp đầy đủ các tranh cãi về đề xuất của Lý trưởng khu dân cư Quang Phục Chu Tấn Ức rằng "Trạm mèo nên chịu trách nhiệm nhân giống và quản lý chip" + sự phản bác của người dân rằng điều này "vi phạm mục đích ban đầu khi thành lập Trạm mèo" + tuyên bố của Phó Cục trưởng Bộ Nông nghiệp Trần Trung Hưng rằng "mèo không được phép nhân giống riêng lẻ".
 
-[^32]: [Nụ cười Đài Loan – Bảo tàng Lịch sử Công nhân Houtong](https://smiletaiwan.cw.com.tw/article/8270) — – Báo cáo Nụ cười Đài Loan 2023 của Châu Triều Nam và những công nhân khai thác hưu trí sử dụng hơn 3.000 đô la mỗi tháng hưu trí lão niên tập trung tài chính cho thuê tiền bằng cấp cũ Mỏ Ruì Tam xây dựng, tự mình làm hướng dẫn viên câu chuyện hoàn chỉnh
+[^32]: [Taiwan Smile — Bảo tàng Văn sử Thợ mỏ Hầu Động](https://smiletaiwan.cw.com.tw/article/8270) — Tạp chí quý Taiwan Smile năm 2023 đưa tin về câu chuyện đầy đủ của các thợ mỏ đã nghỉ hưu như Chu Triều Nam, những người đã dùng hơn NT$3.000 tiền lương hưu mỗi tháng để góp vốn thuê lại văn phòng cũ của mỏ Thụy Tam để cải tạo và tự mình làm hướng dẫn viên.
 
-[^33]: [udn – Khai trương lần đầu Nhà máy chế biến than Ruì Tam](https://udn.com/news/story/7323/6424633) — – Tháng 9 năm 2022 khai trương, 3 năm sửa chữa tinh thần \"sửa cũ như cũ\", giải thưởng chất lượng công cộng 2022, năm đầu tiên thu hút gần 500.000 lượt ghi chép hoàn chỉnh
+[^33]: [Thông cáo báo chí Cục Du lịch Tân Bắc (21/10/2024) — Khởi công công trình giai đoạn hai Nhà máy làm sạch than](https://newtaipei.travel/file/2978) — Khởi công giai đoạn hai vào tháng 10 năm 2024 với tổng kinh phí NT$114 triệu; sau khi giai đoạn một khai trương vào năm 2022 đã thu hút gần 500.000 lượt khách và đạt giải Vàng Công trình Công cộng.
 
-[^34]: [udn – Động thổ giai đoạn 2 Nhà máy chế biến than](https://udn.com/news/story/7323/8306882) — – Năm 2025 động thổ sửa chữa giai đoạn 2, tổng kinh phí 114 triệu (trung ương 57 triệu + địa phương 57 triệu), trọng tâm không gian dấu tích máy móc sửa chữa và làm đẹp môi trường ngoài trời quy hoạch
+[^34]: [今周刊 (Weekly Chin) — Nhà máy làm sạch than Thụy Tam Hầu Động giai đoạn hai chính thức đi vào hoạt động](https://www.businesstoday.com.tw/article/category/183031/post/202610120015/) — Chính thức đi vào hoạt động ngày 9 tháng 10 năm 2026, bao gồm các nội dung phục hồi.
 
-[^35]: [Torre Argentina Cat Sanctuary Wikipedia](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — – Khu vực tàn tích Cộng hòa Roma (Largo di Torre Argentina) 1929 khai quật sau mèo hoang tập trung, 1994 tình nguyện viên tiếp quản sterilization/neuter, khoảng 150 chú mèo trú ngụ di tích Cộng hòa cổ đại, mở cửa du lịch tự do 12:00-16:30 hằng ngày sanctuary phạm vi (vs Houtong spectacle phạm vi so sánh)
+[^35]: [Wikipedia — Torre Argentina Cat Sanctuary](https://en.wikipedia.org/wiki/Torre_Argentina_Cat_Sanctuary) — Mô hình khu bảo tồn (sanctuary) tại khu đền thờ Quảng trường Cộng hòa La Mã (Largo di Torre Argentina), nơi mèo hoang tụ tập sau khi khai quật năm 1929, các tình nguyện viên đã tiếp nhận việc triệt sản từ năm 1994, hiện có khoảng 150 con mèo cư ngụ tại di tích La Mã cổ đại và mở cửa miễn phí cho du khách tham quan hàng ngày từ 12:00-16:30 (đối chiếu với mô hình trình diễn spectacle của Hầu Động).
 
-[^36]: [VICE – Chương trình mèo hoang Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — – Disneyland từ năm 2001 vận hành TNVR, năm 2007 trở đi tiếp quản bên trong \"Circle D Ranch\" \"kiểm soát chuột\" thực dụng chủ nghĩa đường, vs Houtong spectacle đường so sánh
+[^36]: [VICE — Chương trình mèo hoang tại Disneyland](https://www.vice.com/en/article/disneyland-has-a-feral-cat-problem-1013/) — Disneyland đã vận hành chương trình TNR từ năm 2001, và từ năm 2007, khu Circle D Ranch nội bộ đã tiếp quản theo lộ trình thực dụng nhằm "kiểm soát chuột", đối chiếu với lộ trình trình diễn spectacle của Hầu Động.
+
+[^37]: [Liberty Times: Hầu Động nổi tiếng đến mức được CNN đưa tin! Truyền thông nước ngoài chỉ ra vấn đề lớn nhất của làng mèo](https://news.ltn.com.tw/news/world/breakingnews/2752019) — Báo cáo vào tháng 4 năm 2019, ghi nhận Hầu Động thu hút khoảng 1 triệu du khách mỗi năm.
+
+[^38]: [UDN: Sự hợp tác của 3 bên tại Trạm mèo Hầu Động, Tân Bắc](https://udn.com/news/story/7470/9337378) — Báo cáo ngày 22 tháng 2 năm 2026, Hiệp hội Phòng chống Ngược đãi Động vật Đài Loan đã bắt đầu vận hành lại Trạm mèo từ ngày 1 tháng 2.
+
+[^39]: [Đại Kỷ Nguyên (Theo nguồn tin Trung ương Xã): Mèo bị bỏ rơi tại phố mèo Hầu Động tăng đột biến, có nguy cơ gây dịch bệnh](https://www.epochtimes.com/b5/10/6/21/n2944070.htm) — Báo cáo ngày 21 tháng 6 năm 2010.
