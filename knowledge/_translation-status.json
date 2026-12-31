@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T03:19:20+08:00",
-    "zhCommitHead": "b05a573831",
+    "lastUpdated": "2027-01-01T03:31:24+08:00",
+    "zhCommitHead": "a99fbacd2a",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -101,8 +101,8 @@
       },
       "ru": {
         "total_zh": 1565,
-        "fresh": 1017,
-        "stale": 313,
+        "fresh": 1018,
+        "stale": 312,
         "metadata_stale": 29,
         "missing": 206,
         "orphan": 0
@@ -117277,8 +117277,8 @@
           "sourceContentHash": "sha256:78908e033760c205",
           "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
           "translatedAt": "2026-12-31T13:41:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a99fbacd",
+          "translationLastModified": "2027-01-01T03:19:21+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 23686,
@@ -275192,8 +275192,8 @@
           "sourceContentHash": "sha256:d1a66215a6c10abd",
           "sourceBodyHash": "sha256:ff996b6796a61f5a",
           "translatedAt": "2026-12-31T18:41:40.752436+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "a99fbacd",
+          "translationLastModified": "2027-01-01T03:19:21+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 57288,
@@ -275273,19 +275273,19 @@
         "ru": {
           "path": "ru/Geography/houtong-cat-village.md",
           "translatedFrom": "Geography/猴硐.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:da37ca4aa7f65da7",
-          "sourceBodyHash": "sha256:e86f8f550c13eab0",
-          "translatedAt": "2026-07-29T19:47:23+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:d1a66215a6c10abd",
+          "sourceBodyHash": "sha256:ff996b6796a61f5a",
+          "translatedAt": "2026-12-31T19:21:55.486252+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 36,
-          "bytes": 62977,
+          "footnoteDefs": 39,
+          "bytes": 75997,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→36)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/houtong-cat-village.md",
