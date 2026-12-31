@@ -43,6 +43,7 @@ export const brandId = {
     'brand.ch.graphics': 'Elemen Grafis',
     'brand.ch.categories': 'Ubin Topik',
     'brand.ch.layout': 'Tata Letak dan Gaya Bahasa',
+    'brand.ch.sources': 'Tingkat Sumber dan Skor Sumber',
     'brand.ch.apps': 'Penerapan',
     'brand.ch.use': 'Pedoman Penggunaan',
     'brand.ch.downloads': 'Unduhan',
@@ -638,6 +639,52 @@ export const brandId = {
       'Sepasang Ketupa flavipes membutuhkan enam kilometer aliran sungai agar bisa bertahan hidup.',
     'brand.layout.voice.no.2':
       'Terus berbenah demi membangun ekosistem pengetahuan yang lebih baik.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Setiap kutipan mendapat satu tingkat dan setiap artikel mendapat skor sumber. Tingkat ditandai sekaligus dengan warna, simbol, dan teks, supaya tetap terbaca bila salah satunya hilang.',
+    'brand.sources.grades.title': 'Empat tingkat',
+    'brand.sources.grades.desc':
+      'Satu keluarga hijau dari gelap ke terang, supaya pembaca buta warna tetap bisa membedakan tingkat lewat terang-gelapnya. Teks selalu berwarna tinta dan lolos WCAG AA. Definisinya mengikuti tabel di SOURCES.md.',
+    'brand.sources.col.sample': 'Contoh',
+    'brand.sources.col.glyph': 'Simbol',
+    'brand.sources.col.color': 'Warna (terang / gelap)',
+    'brand.sources.col.def': 'Definisi',
+    'brand.sources.glyph.h': 'Tiga batang penuh',
+    'brand.sources.glyph.m': 'Dua batang penuh',
+    'brand.sources.glyph.l': 'Satu batang penuh',
+    'brand.sources.glyph.u': 'Tiga batang kosong, garis luar putus-putus',
+    'brand.sources.unrated.title': 'Beda Belum dinilai dan Rendah',
+    'brand.sources.unrated.desc':
+      'Rendah adalah penilaian yang sudah dibuat: blog pribadi, unggahan ulang, dan situs tanpa penanggung jawab yang jelas. Belum dinilai berarti tabel belum memuat situs itu. Untuk sementara bobotnya sama dengan Rendah, tetapi halaman tidak boleh melabelinya Rendah, jadi dipakai batang kosong dan garis putus-putus, bukan satu batang penuh.',
+    'brand.sources.score.title': 'Skor sumber',
+    'brand.sources.score.desc':
+      'Kotak ringkasan menonjolkan skor; batang di sebelahnya menunjukkan komposisi, dan "Cara sumber dinilai" terbuka menjadi satu baris per tingkat. Aturan hitung dan catatan ada di akhir dengan huruf kecil.',
+    'brand.sources.score.color':
+      'Skor selalu berwarna tinta dan tidak berganti warna menurut rentang. Skor merangkum komposisi; merah, kuning, dan hijau akan terbaca sebagai vonis. Untuk tahu asal angkanya, lihat batangnya.',
+    'brand.sources.use.title': 'Penggunaan',
+    'brand.sources.use.1':
+      'Daftar referensi: satu label berbingkai di awal setiap catatan kaki.',
+    'brand.sources.use.2':
+      'Kotak ringkasan: angka tanpa bingkai di samping batang, label berbingkai di keterangan.',
+    'brand.sources.use.3':
+      'Kartu catatan kaki saat diarahkan: label pindah ke baris teratas kartu, judul sumber tetap utuh.',
+    'brand.sources.use.code.before': 'Ketiganya memanggil komponen yang sama, ',
+    'brand.sources.use.code.after': '; jangan menulis label secara manual.',
+    'brand.sources.dont.title': 'Jangan begini',
+    'brand.sources.dont.color.title': 'Hanya warna',
+    'brand.sources.dont.color.desc':
+      'Tanpa simbol dan teks, pembaca buta warna tidak bisa membedakan tingkat.',
+    'brand.sources.dont.traffic.title': 'Skor berwarna lampu lalu lintas',
+    'brand.sources.dont.traffic.desc':
+      'Skor merangkum komposisi; mewarnainya terbaca sebagai vonis.',
+    'brand.sources.dont.bare.title': 'Teks polos menempel di judul',
+    'brand.sources.dont.bare.desc':
+      'Tampilkan tingkat dengan komponen supaya kartu catatan kaki bisa memindahkannya.',
+    'brand.sources.dont.alarm.title':
+      'Rendah atau Belum dinilai sebagai peringatan',
+    'brand.sources.dont.alarm.desc':
+      'Rendah adalah jenis sumber dan Belum dinilai belum diperiksa; keduanya tidak berarti artikelnya salah.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

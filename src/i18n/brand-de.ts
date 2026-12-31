@@ -44,6 +44,7 @@ export const brandDe = {
     'brand.ch.graphics': 'Grafische Elemente',
     'brand.ch.categories': 'Themenfliesen',
     'brand.ch.layout': 'Layout und Tonalität',
+    'brand.ch.sources': 'Quellenstufen und Quellenwert',
     'brand.ch.apps': 'Anwendungen',
     'brand.ch.use': 'Nutzungsregeln',
     'brand.ch.downloads': 'Downloads',
@@ -643,6 +644,54 @@ export const brandDe = {
       'Ein Paar Gelbfuß-Fischuhus braucht sechs Kilometer Bachlauf, um zu überleben.',
     'brand.layout.voice.no.2':
       'Für ein besseres Wissensökosystem entwickeln wir uns stetig weiter.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Jede Quelle bekommt eine Stufe, jeder Artikel einen Quellenwert. Die Stufe wird zugleich mit Farbe, Symbol und Text markiert, damit sie lesbar bleibt, wenn eines davon fehlt.',
+    'brand.sources.grades.title': 'Vier Stufen',
+    'brand.sources.grades.desc':
+      'Eine Grünfamilie von dunkel nach hell, damit farbenblinde Lesende die Stufen an der Helligkeit unterscheiden. Text ist immer in Tinte gesetzt und erfüllt WCAG AA. Die Definitionen folgen der Tabelle in SOURCES.md.',
+    'brand.sources.col.sample': 'Muster',
+    'brand.sources.col.glyph': 'Symbol',
+    'brand.sources.col.color': 'Farbe (hell / dunkel)',
+    'brand.sources.col.def': 'Definition',
+    'brand.sources.glyph.h': 'Drei volle Balken',
+    'brand.sources.glyph.m': 'Zwei volle Balken',
+    'brand.sources.glyph.l': 'Ein voller Balken',
+    'brand.sources.glyph.u': 'Drei leere Balken, gestrichelter Rahmen',
+    'brand.sources.unrated.title':
+      'Wie sich Nicht eingestuft von Niedrig unterscheidet',
+    'brand.sources.unrated.desc':
+      'Niedrig ist ein bereits gefälltes Urteil: private Blogs, Weiterverbreitungen und Websites ohne erkennbare Verantwortliche. Nicht eingestuft heißt, dass die Tabelle die Website noch nicht erfasst. Vorerst zählt sie wie Niedrig, darf auf der Seite aber nicht als Niedrig erscheinen; deshalb leere Balken und ein gestrichelter Rahmen statt eines vollen Balkens.',
+    'brand.sources.score.title': 'Quellenwert',
+    'brand.sources.score.desc':
+      'Der Übersichtskasten stellt den Wert groß heraus; der Balken daneben zeigt die Zusammensetzung, und "Wie Quellen eingestuft werden" öffnet eine Zeile pro Stufe. Zählregeln und Vorbehalte stehen am Ende im Kleingedruckten.',
+    'brand.sources.score.color':
+      'Der Wert steht immer in Tinte und wechselt die Farbe nicht nach Bereichen. Er fasst eine Zusammensetzung zusammen; Rot, Gelb und Grün würden wie ein Urteil wirken. Woher die Zahl kommt, zeigt der Balken.',
+    'brand.sources.use.title': 'Verwendung',
+    'brand.sources.use.1':
+      'Quellenliste: ein umrandetes Etikett am Anfang jeder Fußnote.',
+    'brand.sources.use.2':
+      'Übersichtskasten: Zahlen ohne Rahmen neben dem Balken, umrandete Etiketten in der Legende.',
+    'brand.sources.use.3':
+      'Fußnoten-Hoverkarte: Das Etikett rückt in die oberste Zeile der Karte, der Quellentitel bleibt vollständig.',
+    'brand.sources.use.code.before':
+      'Alle drei rufen dieselbe Komponente auf, ',
+    'brand.sources.use.code.after': '; das Etikett nie von Hand schreiben.',
+    'brand.sources.dont.title': 'So nicht',
+    'brand.sources.dont.color.title': 'Nur Farbe',
+    'brand.sources.dont.color.desc':
+      'Ohne Symbol und Text können farbenblinde Lesende die Stufen nicht unterscheiden.',
+    'brand.sources.dont.traffic.title': 'Wert in Ampelfarben',
+    'brand.sources.dont.traffic.desc':
+      'Der Wert fasst eine Zusammensetzung zusammen; Einfärben wirkt wie ein Urteil.',
+    'brand.sources.dont.bare.title': 'Nackter Text am Titel',
+    'brand.sources.dont.bare.desc':
+      'Die Stufe mit der Komponente rendern, damit die Hoverkarte sie verschieben kann.',
+    'brand.sources.dont.alarm.title':
+      'Niedrig oder Nicht eingestuft als Warnung',
+    'brand.sources.dont.alarm.desc':
+      'Niedrig ist eine Art von Quelle, Nicht eingestuft ist noch ungeprüft; beides heißt nicht, dass der Artikel falsch ist.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

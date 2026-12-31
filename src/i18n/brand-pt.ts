@@ -47,6 +47,7 @@ export const brandPt = {
     'brand.ch.graphics': 'Elementos gráficos',
     'brand.ch.categories': 'Azulejos temáticos',
     'brand.ch.layout': 'Diagramação e tom',
+    'brand.ch.sources': 'Níveis de fonte e pontuação de fontes',
     'brand.ch.apps': 'Aplicações',
     'brand.ch.use': 'Normas de uso',
     'brand.ch.downloads': 'Downloads',
@@ -651,6 +652,51 @@ export const brandPt = {
       'Um casal de corujas-pescadoras-taiwanesas precisa de seis quilômetros de riacho para sobreviver.',
     'brand.layout.voice.no.2':
       'Seguimos aprimorando para construir um ecossistema de conhecimento melhor.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Cada citação recebe um nível e cada artigo uma pontuação de fontes. O nível é marcado ao mesmo tempo por cor, símbolo e texto, para continuar legível se faltar um deles.',
+    'brand.sources.grades.title': 'Quatro níveis',
+    'brand.sources.grades.desc':
+      'Uma mesma família de verdes, do escuro ao claro, para que pessoas com daltonismo distingam os níveis pela luminosidade. O texto é sempre em tinta e atende ao WCAG AA. As definições seguem a tabela do SOURCES.md.',
+    'brand.sources.col.sample': 'Amostra',
+    'brand.sources.col.glyph': 'Símbolo',
+    'brand.sources.col.color': 'Cor (claro / escuro)',
+    'brand.sources.col.def': 'Definição',
+    'brand.sources.glyph.h': 'Três barras cheias',
+    'brand.sources.glyph.m': 'Duas barras cheias',
+    'brand.sources.glyph.l': 'Uma barra cheia',
+    'brand.sources.glyph.u': 'Três barras vazias, contorno tracejado',
+    'brand.sources.unrated.title': 'Como Sem classificação difere de Baixa',
+    'brand.sources.unrated.desc':
+      'Baixa é um julgamento já feito: blogs pessoais, republicações e sites sem responsável visível. Sem classificação significa que a tabela ainda não inclui o site. Por enquanto pesa como Baixa, mas a página não deve rotulá-lo como Baixa; por isso usa barras vazias e contorno tracejado em vez de uma barra cheia.',
+    'brand.sources.score.title': 'Pontuação de fontes',
+    'brand.sources.score.desc':
+      'A caixa de resumo destaca a pontuação; a barra ao lado mostra a composição, e «Como as fontes são classificadas» se abre em uma linha por nível. Regras de cálculo e ressalvas ficam no fim, em letra miúda.',
+    'brand.sources.score.color':
+      'A pontuação é sempre em tinta e não muda de cor por faixa. Ela resume uma composição, e vermelho, âmbar e verde seriam lidos como veredito. Para saber de onde vem o número, veja a barra.',
+    'brand.sources.use.title': 'Uso',
+    'brand.sources.use.1':
+      'Lista de referências: uma etiqueta com contorno no início de cada nota.',
+    'brand.sources.use.2':
+      'Caixa de resumo: números sem contorno ao lado da barra; etiquetas com contorno na legenda.',
+    'brand.sources.use.3':
+      'Cartão flutuante da nota: a etiqueta vai para a primeira linha do cartão e o título da fonte fica inteiro.',
+    'brand.sources.use.code.before': 'Os três usos chamam o mesmo componente, ',
+    'brand.sources.use.code.after': '; nunca escreva a etiqueta à mão.',
+    'brand.sources.dont.title': 'Não faça isso',
+    'brand.sources.dont.color.title': 'Só cor',
+    'brand.sources.dont.color.desc':
+      'Sem símbolo e texto, quem tem daltonismo não distingue os níveis.',
+    'brand.sources.dont.traffic.title': 'Pontuação em semáforo',
+    'brand.sources.dont.traffic.desc':
+      'A pontuação resume uma composição; colori-la é lido como veredito.',
+    'brand.sources.dont.bare.title': 'Texto solto colado ao título',
+    'brand.sources.dont.bare.desc':
+      'Renderize o nível com o componente para que o cartão flutuante consiga movê-lo.',
+    'brand.sources.dont.alarm.title': 'Baixa ou Sem classificação como alerta',
+    'brand.sources.dont.alarm.desc':
+      'Baixa é um tipo de fonte e Sem classificação ainda não foi avaliada; nenhuma das duas quer dizer que o artigo está errado.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

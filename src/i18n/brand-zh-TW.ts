@@ -41,6 +41,7 @@ export const brandZhTW = {
     'brand.ch.graphics': '圖形元素',
     'brand.ch.categories': '主題磚',
     'brand.ch.layout': '版面與語氣',
+    'brand.ch.sources': '來源等級與專業引用分',
     'brand.ch.apps': '應用',
     'brand.ch.use': '使用規範',
     'brand.ch.downloads': '下載',
@@ -580,6 +581,48 @@ export const brandZhTW = {
     'brand.layout.voice.no.1': '歡迎來到美麗的寶島台灣，讓我們一起探索⋯⋯',
     'brand.layout.voice.yes.2': '黃魚鴞一對要六公里的溪流才養得活。',
     'brand.layout.voice.no.2': '為打造更美好的知識生態，持續精進中。',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      '每條引用標一個等級，每篇文章算一個專業引用分。等級同時用顏色、符號、文字標示，少了其中一個也認得出來。',
+    'brand.sources.grades.title': '四個等級',
+    'brand.sources.grades.desc':
+      '同一個綠色系由深到淺，色盲靠明暗也分得出來。文字一律用墨色，對比過 WCAG AA。定義照 SOURCES.md 的分級表。',
+    'brand.sources.col.sample': '樣張',
+    'brand.sources.col.glyph': '符號',
+    'brand.sources.col.color': '色值（淺色／深色）',
+    'brand.sources.col.def': '一句定義',
+    'brand.sources.glyph.h': '三格實心',
+    'brand.sources.glyph.m': '兩格實心',
+    'brand.sources.glyph.l': '一格實心',
+    'brand.sources.glyph.u': '三格空框，外框虛線',
+    'brand.sources.unrated.title': '未分級跟低的差別',
+    'brand.sources.unrated.desc':
+      '低是判過的：個人部落格、轉貼、看不出誰負責的網站。未分級是分級表還沒收這個網站，分數暫時照低的權重算，畫面上卻不能把它標成低。所以未分級用空框和虛線，跟低的一格實心分開。',
+    'brand.sources.score.title': '專業引用分',
+    'brand.sources.score.desc':
+      '統計框以分數為主視覺，旁邊的比例條看組成，「分級怎麼看」展開後每級一列。計算規則和但書放最後的小字。',
+    'brand.sources.score.color':
+      '分數一律用墨色，不依級距換色。分數是組成的摘要，染成紅黃綠會被讀成好壞判決；想知道分數怎麼來，看比例條。',
+    'brand.sources.use.title': '用法',
+    'brand.sources.use.1': '參考資料清單：每條腳註開頭放一顆外框小標。',
+    'brand.sources.use.2':
+      '統計框：比例條旁用無外框的計數，分級說明用外框小標。',
+    'brand.sources.use.3':
+      '腳註 hover 卡：小標移到卡片頂端那一行，來源標題保持完整。',
+    'brand.sources.use.code.before': '三處都呼叫同一個元件 ',
+    'brand.sources.use.code.after': '，不手寫標籤。',
+    'brand.sources.dont.title': '不要這樣用',
+    'brand.sources.dont.color.title': '只用顏色',
+    'brand.sources.dont.color.desc': '拿掉符號和文字，色盲讀者就分不出等級。',
+    'brand.sources.dont.traffic.title': '分數染紅黃綠',
+    'brand.sources.dont.traffic.desc':
+      '分數是組成的摘要，染色會被讀成好壞判決。',
+    'brand.sources.dont.bare.title': '裸字黏在標題前',
+    'brand.sources.dont.bare.desc': '等級要用元件渲染，hover 卡才搬得走。',
+    'brand.sources.dont.alarm.title': '把低或未分級畫成警告',
+    'brand.sources.dont.alarm.desc':
+      '低是來源類型，未分級是還沒判，兩者都不代表文章有錯。',
 
     // ── 10 應用 ──────────────────────────────────────────────────
     'brand.apps.lede':

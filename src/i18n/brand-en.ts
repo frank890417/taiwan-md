@@ -39,6 +39,7 @@ export const brandEn = {
     'brand.ch.graphics': 'Graphic Elements',
     'brand.ch.categories': 'Topic Tiles',
     'brand.ch.layout': 'Layout and Voice',
+    'brand.ch.sources': 'Source Grades and Quality Score',
     'brand.ch.apps': 'Applications',
     'brand.ch.use': 'Usage Guidelines',
     'brand.ch.downloads': 'Downloads',
@@ -634,6 +635,51 @@ export const brandEn = {
       'A pair of tawny fish owls needs six kilometers of stream to survive.',
     'brand.layout.voice.no.2':
       'Continuously improving to build a better knowledge ecosystem.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      'Every citation gets a grade and every article gets a source quality score. Grades are marked with color, symbol and text together, so they stay readable if any one of them is lost.',
+    'brand.sources.grades.title': 'Four grades',
+    'brand.sources.grades.desc':
+      'One green family from dark to light, so color-blind readers can still tell grades apart by lightness. Text is always ink and passes WCAG AA. Definitions follow the grading table in SOURCES.md.',
+    'brand.sources.col.sample': 'Sample',
+    'brand.sources.col.glyph': 'Symbol',
+    'brand.sources.col.color': 'Color (light / dark)',
+    'brand.sources.col.def': 'Definition',
+    'brand.sources.glyph.h': 'Three solid bars',
+    'brand.sources.glyph.m': 'Two solid bars',
+    'brand.sources.glyph.l': 'One solid bar',
+    'brand.sources.glyph.u': 'Three empty bars, dashed outline',
+    'brand.sources.unrated.title': 'How Unrated differs from Low',
+    'brand.sources.unrated.desc':
+      'Low is a judgement already made: personal blogs, reposts, sites where no one is accountable. Unrated means the grading table has not covered the site yet. It is weighted like Low for now, but the page must not label it Low, so Unrated uses empty bars and a dashed outline instead of one solid bar.',
+    'brand.sources.score.title': 'Source quality score',
+    'brand.sources.score.desc':
+      'The summary box leads with the score. The bar beside it shows the mix, and "How sources are graded" opens to one row per grade. Counting rules and caveats sit in small print at the end.',
+    'brand.sources.score.color':
+      'The score is always ink and never changes color by range. It summarizes the mix, and red, amber and green would read as a verdict. To see where the number comes from, read the bar.',
+    'brand.sources.use.title': 'Usage',
+    'brand.sources.use.1':
+      'Reference list: one outlined tag at the start of each footnote.',
+    'brand.sources.use.2':
+      'Summary box: plain counts next to the bar, outlined tags in the grading key.',
+    'brand.sources.use.3':
+      'Footnote hover card: the tag moves to the top line of the card so the source title stays whole.',
+    'brand.sources.use.code.before': 'All three call the same component, ',
+    'brand.sources.use.code.after': '; never hand-write the tag.',
+    'brand.sources.dont.title': "Don't",
+    'brand.sources.dont.color.title': 'Color alone',
+    'brand.sources.dont.color.desc':
+      'Without the symbol and text, color-blind readers cannot tell the grades apart.',
+    'brand.sources.dont.traffic.title': 'Traffic-light score',
+    'brand.sources.dont.traffic.desc':
+      'The score summarizes a mix; coloring it reads as a verdict.',
+    'brand.sources.dont.bare.title': 'Bare text glued to the title',
+    'brand.sources.dont.bare.desc':
+      'Render grades with the component so the hover card can move them.',
+    'brand.sources.dont.alarm.title': 'Low or Unrated as a warning',
+    'brand.sources.dont.alarm.desc':
+      'Low is a type of source and Unrated is not yet judged; neither means the article is wrong.',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

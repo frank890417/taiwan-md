@@ -49,6 +49,7 @@ export const brandJa = {
     'brand.ch.graphics': 'グラフィック要素',
     'brand.ch.categories': 'テーマタイル',
     'brand.ch.layout': 'レイアウトと語り口',
+    'brand.ch.sources': '出典の等級と出典スコア',
     'brand.ch.apps': '展開例',
     'brand.ch.use': '使用規定',
     'brand.ch.downloads': 'ダウンロード',
@@ -634,6 +635,50 @@ export const brandJa = {
       'キバシウオミミズクのつがい一組が生きていくには、六キロメートルの渓流が必要だ。',
     'brand.layout.voice.no.2':
       'よりよい知識のエコシステムをつくるため、日々改善を続けています。',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      '引用ごとに等級を、記事ごとに出典スコアをつけます。等級は色・記号・文字の三つで示し、どれか一つが欠けても読み取れるようにします。',
+    'brand.sources.grades.title': '四つの等級',
+    'brand.sources.grades.desc':
+      '同じ緑系を濃い順に並べ、色覚の違いがあっても明暗で区別できます。文字は常に墨色で、WCAG AA のコントラストを満たします。定義は SOURCES.md の等級表に従います。',
+    'brand.sources.col.sample': '見本',
+    'brand.sources.col.glyph': '記号',
+    'brand.sources.col.color': '色（ライト／ダーク）',
+    'brand.sources.col.def': '定義',
+    'brand.sources.glyph.h': '3本とも塗り',
+    'brand.sources.glyph.m': '2本塗り',
+    'brand.sources.glyph.l': '1本塗り',
+    'brand.sources.glyph.u': '3本とも枠だけ、外枠は破線',
+    'brand.sources.unrated.title': '未評価と低の違い',
+    'brand.sources.unrated.desc':
+      '低は判定済みです。個人ブログ、転載、責任の所在がわからないサイトが入ります。未評価は等級表にまだそのサイトがない状態で、当面は低と同じ重みで数えますが、画面上で低と表示してはいけません。そのため未評価は枠だけの棒と破線で示し、1本塗りの低と区別します。',
+    'brand.sources.score.title': '出典スコア',
+    'brand.sources.score.desc':
+      '集計欄はスコアを主役にし、横の比率バーで内訳を示します。「等級の見かた」を開くと等級ごとに1行ずつ並びます。数え方の規則と注意書きは最後に小さく置きます。',
+    'brand.sources.score.color':
+      'スコアは常に墨色で、範囲によって色を変えません。スコアは内訳の要約で、赤・黄・緑に塗ると良し悪しの判定に見えてしまいます。数字の根拠は比率バーで見せます。',
+    'brand.sources.use.title': '使い方',
+    'brand.sources.use.1': '参考資料の一覧：各脚注の先頭に枠付きのタグを1つ。',
+    'brand.sources.use.2':
+      '集計欄：比率バーの横は枠なしの件数、等級の説明は枠付きのタグ。',
+    'brand.sources.use.3':
+      '脚注のホバーカード：タグはカード最上段の行へ移し、出典タイトルを欠けさせません。',
+    'brand.sources.use.code.before': '3か所とも同じコンポーネント ',
+    'brand.sources.use.code.after': ' を呼び、タグを手書きしません。',
+    'brand.sources.dont.title': 'やってはいけない使い方',
+    'brand.sources.dont.color.title': '色だけで示す',
+    'brand.sources.dont.color.desc':
+      '記号と文字を外すと、色覚の違いがある読者は等級を見分けられません。',
+    'brand.sources.dont.traffic.title': 'スコアを信号色に塗る',
+    'brand.sources.dont.traffic.desc':
+      'スコアは内訳の要約です。色を塗ると良し悪しの判定に見えます。',
+    'brand.sources.dont.bare.title': 'タイトルの前に裸の文字',
+    'brand.sources.dont.bare.desc':
+      '等級はコンポーネントで描画します。そうしないとホバーカードで移せません。',
+    'brand.sources.dont.alarm.title': '低や未評価を警告として描く',
+    'brand.sources.dont.alarm.desc':
+      '低は出典の種類、未評価はまだ判定していない状態で、どちらも記事の誤りを意味しません。',
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':

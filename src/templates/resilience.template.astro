@@ -26,6 +26,7 @@ import Layout from '../layouts/Layout.astro';
 import { CATEGORY_FOLDERS } from '../config/categories.mjs';
 import { renderVizBlock } from '../utils/article-render';
 import { getLangFromUrl } from '../i18n/utils';
+import { QUESTIONS, QUESTIONS_CHECKED } from '../data/resilience/questions';
 import { hubFor, CHECKED } from '../data/resilience/hub';
 
 const lang = getLangFromUrl(Astro.url) === 'en' ? 'en' : 'zh-TW';
@@ -143,6 +144,36 @@ const extras = (
   .map(([file, label]) => ({ label, ...articleInfo(file) }))
   .filter((x) => x.live);
 
+const related: Record<string, string[][]> = {
+  power: [
+    [
+      L(t('/society/電網韌性/', '/society/taiwan-grid-resilience/')),
+      t('電網韌性', 'Grid resilience'),
+    ],
+  ],
+  bus: [
+    [
+      L(t('/lifestyle/台灣的公車系統/', '/lifestyle/taiwan-bus-system/')),
+      t('台灣的公車系統', 'Buses in Taiwan'),
+    ],
+  ],
+  shelter: [
+    [L('/civil-defense/#alert'), t('警報響起時', 'During an alert')],
+    [
+      L(t('/society/防空避難/', '/society/air-raid-shelters-taiwan/')),
+      t('防空避難', 'Air raid shelters'),
+    ],
+  ],
+  cables: [
+    [L('/civil-defense/#family'), t('家庭聯絡卡', 'Family contact card')],
+    [L('/civil-defense/#radio'), t('廣播頻率', 'Radio frequencies')],
+    [
+      L(t('/technology/台灣行動支付/', '/technology/taiwan-mobile-payment/')),
+      t('台灣行動支付', 'Mobile payments'),
+    ],
+  ],
+};
+const questions = QUESTIONS.map((q) => ({ ...q, ...q[en ? 'en' : 'zh'] }));
 const jump = [
   ['axes', t('六項任務', 'Six tasks')],
   ['numbers', t('數字', 'Numbers')],
@@ -164,8 +195,8 @@ const ring = AXES.map((a, i) => {
 });
 
 const title = t(
-  '國防韌性與社會專題：十五篇看台灣遇到衝擊時怎麼撐住',
-  'Defense and Societal Resilience: 15 Articles on How Taiwan Holds Up When a Shock Hits',
+  '國防韌性與社會：從早飯到晚安，台灣人的七個問題',
+  'Defense and Societal Resilience: Seven Questions About Daily Life in Taiwan',
 );
 const description = t(
   '停電、斷纜、天災、封鎖與假訊息來的時候，電、糧食、通訊、醫療和交通怎麼維持？十五篇文章對照委員會的六項任務、八二三到馬太鞍溪的十三次衝擊，以及烏克蘭、芬蘭、以色列與波羅的海三國的經驗，數字都附出處與年份。',
@@ -178,7 +209,7 @@ const description = t(
   description={description}
   lang={lang}
   image="/article-images/society/whole-society-resilience-committee-8th-2026.webp"
-  dateModified={CHECKED}
+  dateModified={QUESTIONS_CHECKED}
   readerSettings={true}
   collectionItems={[...articles.values()].map((a) => ({
     name: a.title,
@@ -204,109 +235,51 @@ const description = t(
               )
             }
           </p>
-          {
-            en ? (
-              <h1 class="rz-title">
-                When a shock hits, <br class="rz-br" />
-                how does daily life in Taiwan keep going?
-              </h1>
-            ) : (
-              <h1 class="rz-title">
-                遇到衝擊時，
-                <br class="rz-br" />
-                台灣的日子怎麼過下去
-              </h1>
-            )
-          }
+          <h1 class="rz-title">
+            {
+              lang === 'zh-TW' ? (
+                <>
+                  <span>從早飯到晚安，</span>台灣人的七個問題
+                </>
+              ) : (
+                'Seven questions about daily life in Taiwan'
+              )
+            }
+          </h1>
           <p class="rz-lede">
             {
               t(
-                '這個專題用十五篇文章回答三件事：衝擊來的時候，電、糧食、通訊、醫療和交通怎麼維持；一則訊息傳到手上，怎麼分辨真假與操弄；台灣面對封鎖、戰爭或天災時有哪些選擇，各要付出什麼代價。',
-                'Fifteen articles answer three questions. When a shock hits, how do power, food, communications, medical care, and transport keep going? When a message reaches you, how do you tell what is true and what is manipulation? Facing a blockade, war, or natural disaster, what choices does Taiwan have, and what does each one cost?',
+                '打開米桶，還夠煮幾餐？挑一件今天會做的事，看看萬一中斷，還能找誰。',
+                'How many meals are left in the rice bin? Choose a question to see what could change and where to turn.',
               )
             }
           </p>
-          <p class="rz-lede rz-lede-soft">
-            {
+          <a class="rz-alert" href={L('/civil-defense/#alert')}
+            >{
               t(
-                '每篇都把政府的宣告、演練與實際復原分開寫，數字附出處與年份；有爭議的題目，各方的論點與證據並列。',
-                "Every article keeps government announcements, drills, and actual recovery apart, and every number comes with a source and a year. On contested topics, each side's arguments and evidence appear side by side.",
+                '防空警報響起，先就近避難。看民防指引 →',
+                'Air raid alert? Take shelter nearby. See the guide →',
               )
-            }
-          </p>
-          <ul class="rz-facts" aria-label={t('專題概況', 'At a glance')}>
-            <li>
-              <b>{articles.size}</b><span>{t('篇文章', 'articles')}</span>
-            </li>
-            <li><b>6</b><span>{t('項民生任務', 'civil tasks')}</span></li>
-            <li>
-              <b>{events.length}</b><span
-                >{t('次衝擊紀錄', 'recorded shocks')}</span
-              >
-            </li>
-            <li>
-              <b>{firstYear}–{lastYear}</b><span
-                >{t('時間跨度', 'years covered')}</span
-              >
-            </li>
-          </ul>
-          <div class="rz-cta">
-            <a class="rz-btn rz-btn-primary" href={art(1).href}>
-              {
-                t(
-                  `從〈${art(1).short}〉開始讀 →`,
-                  `Start with "${art(1).short}" →`,
-                )
-              }
-            </a>
-            <a class="rz-btn" href={L('/civil-defense/')}>
-              {
-                t(
-                  '警報響了怎麼做：民防行動指引 →',
-                  'When the siren sounds: civil defense guide →',
-                )
-              }
-            </a>
-          </div>
+            }</a
+          >
         </div>
-        <figure class="rz-ring" aria-hidden="true">
-          <svg viewBox="0 0 320 320" role="presentation" focusable="false">
-            <circle class="rz-ring-track" cx="160" cy="160" r="112"></circle>
-            <circle class="rz-ring-inner" cx="160" cy="160" r="66"></circle>
-            {
-              ring.map((n) => (
-                <line
-                  class="rz-ring-spoke"
-                  x1="160"
-                  y1="160"
-                  x2={n.x}
-                  y2={n.y}
-                />
-              ))
-            }
-            {
-              ring.map((n) => (
-                <g class={`rz-ring-node rz-c${n.i}`}>
-                  <circle cx={n.x} cy={n.y} r="34" />
-                  <text
-                    x={n.x}
-                    y={n.y + (en ? 4 : 5)}
-                    text-anchor="middle"
-                    class={en ? 'rz-ring-sm' : undefined}
-                  >
-                    {n.short}
-                  </text>
-                </g>
-              ))
-            }
-            <text class="rz-ring-center" x="160" y="153" text-anchor="middle"
-              >{t('全社會', 'Societal')}</text
-            >
-            <text class="rz-ring-center" x="160" y="177" text-anchor="middle"
-              >{t('防衛韌性', 'resilience')}</text
-            >
-          </svg>
-        </figure>
+        <nav
+          class="rz-menu"
+          id="questions"
+          aria-label={t('生活七問', 'Seven questions')}
+        >
+          {
+            questions.map((q, i) => (
+              <a href={'#ask-' + q.id}>
+                <>
+                  <b>{no2(i + 1)}</b>
+                  <span>{q.short}</span>
+                  <span aria-hidden="true">↓</span>
+                </>
+              </a>
+            ))
+          }
+        </nav>
       </div>
       <nav class="rz-wrap rz-jump" aria-label={t('本頁目錄', 'On this page')}>
         <ul>
@@ -321,6 +294,139 @@ const description = t(
       </nav>
     </header>
 
+    <div class="rz-wrap">
+      {
+        questions.map((q, i) => (
+          <article
+            id={'ask-' + q.id}
+            class="rz-answer"
+            aria-labelledby={'q-' + q.id}
+          >
+            <div>
+              <p class="rz-kicker">{no2(i + 1)} / 07</p>
+              <h2 class="rz-h2" id={'q-' + q.id}>
+                {q.question}
+              </h2>
+              <p class="rz-direct">{q.answer}</p>
+              <p>{q.fact}</p>
+              <div class="rz-links rz-sources">
+                <strong>{t('出處', 'Sources')}</strong>
+                {q.sources.map((source) => (
+                  <a href={source.url}>{t(source.zh, source.en)}</a>
+                ))}
+              </div>
+              <p>{q.impact}</p>
+            </div>
+            <div class="rz-action">
+              <h3>{t('今天可以做的事', 'What you can do today')}</h3>
+              <p>{q.action}</p>
+              <h3>{t('接著讀', 'Keep reading')}</h3>
+              {q.articles.map((n) => (
+                <a href={art(n).href}>{art(n).short}</a>
+              ))}
+              {related[q.id]?.map(([href, label]) => (
+                <a href={href}>{label}</a>
+              ))}
+              <a href={'#' + q.target}>
+                {q.target.startsWith('chart')
+                  ? t('看相關圖表', 'See the chart')
+                  : t('看相關任務', 'See the task')}{' '}
+                ↓
+              </a>
+            </div>
+            <a class="rz-return" href="#questions">
+              ↑ {t('回到七問', 'All seven questions')}
+            </a>
+          </article>
+        ))
+      }
+    </div>
+    <div class="rz-wrap rz-hero-grid rz-overview">
+      <div>
+        <h2 class="rz-h2">
+          {
+            t(
+              '從七個問題看六項公共任務',
+              'From seven questions to six public tasks',
+            )
+          }
+        </h2>
+        <p class="rz-lede rz-lede-soft">
+          {
+            t(
+              '每篇都把政府的宣告、演練與實際復原分開寫，數字附出處與年份；有爭議的題目，各方的論點與證據並列。',
+              "Every article keeps government announcements, drills, and actual recovery apart, and every number comes with a source and a year. On contested topics, each side's arguments and evidence appear side by side.",
+            )
+          }
+        </p>
+        <ul class="rz-facts" aria-label={t('專題概況', 'At a glance')}>
+          <li>
+            <b>{articles.size}</b><span>{t('篇文章', 'articles')}</span>
+          </li>
+          <li><b>6</b><span>{t('項民生任務', 'civil tasks')}</span></li>
+          <li>
+            <b>{events.length}</b><span
+              >{t('次衝擊紀錄', 'recorded shocks')}</span
+            >
+          </li>
+          <li>
+            <b>{firstYear}–{lastYear}</b><span
+              >{t('時間跨度', 'years covered')}</span
+            >
+          </li>
+        </ul>
+        <div class="rz-cta">
+          <a class="rz-btn rz-btn-primary" href={art(1).href}>
+            {
+              t(
+                `從〈${art(1).short}〉開始讀 →`,
+                `Start with "${art(1).short}" →`,
+              )
+            }
+          </a>
+          <a class="rz-btn" href={L('/civil-defense/')}>
+            {
+              t(
+                '警報響了怎麼做：民防行動指引 →',
+                'When the siren sounds: civil defense guide →',
+              )
+            }
+          </a>
+        </div>
+      </div>
+      <figure class="rz-ring" aria-hidden="true">
+        <svg viewBox="0 0 320 320" role="presentation" focusable="false">
+          <circle class="rz-ring-track" cx="160" cy="160" r="112"></circle>
+          <circle class="rz-ring-inner" cx="160" cy="160" r="66"></circle>
+          {
+            ring.map((n) => (
+              <line class="rz-ring-spoke" x1="160" y1="160" x2={n.x} y2={n.y} />
+            ))
+          }
+          {
+            ring.map((n) => (
+              <g class={`rz-ring-node rz-c${n.i}`}>
+                <circle cx={n.x} cy={n.y} r="34" />
+                <text
+                  x={n.x}
+                  y={n.y + (en ? 4 : 5)}
+                  text-anchor="middle"
+                  class={en ? 'rz-ring-sm' : undefined}
+                >
+                  {n.short}
+                </text>
+              </g>
+            ))
+          }
+          <text class="rz-ring-center" x="160" y="153" text-anchor="middle"
+            >{t('全社會', 'Societal')}</text
+          >
+          <text class="rz-ring-center" x="160" y="177" text-anchor="middle"
+            >{t('防衛韌性', 'resilience')}</text
+          >
+        </svg>
+      </figure>
+    </div>
     <section id="axes" class="rz-section rz-wrap" aria-labelledby="axes-h">
       <p class="rz-kicker">{t('六項任務', 'Six tasks')}</p>
       <h2 id="axes-h" class="rz-h2">
@@ -711,8 +817,8 @@ const description = t(
           <p>
             {
               t(
-                '本頁的數字都取自十五篇文章的正文與圖表，完整出處在各篇腳註。資料核對日 ',
-                "Every number on this page comes from the text and charts of the fifteen articles, with full sources in each article's footnotes. Data checked on ",
+                `七問逐題附出處，核對日為 ${QUESTIONS_CHECKED}。六項任務、圖表與事件取自十五篇文章，出處見各篇腳註。資料核對日 `,
+                `Each answer cites its sources, checked on ${QUESTIONS_CHECKED}. The six tasks, charts and events draw on the fifteen articles and their footnotes. Data checked on `,
               )
             }<time datetime={CHECKED}>{CHECKED}</time>{
               t(

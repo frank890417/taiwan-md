@@ -21,7 +21,11 @@ concurrency:
   # 群組名沿用 GitHub Pages 時代的 "pages"：改名的那一次，舊群組裡還在跑的部署
   # 不會被取消，較舊的 commit 可能比較晚部署完、蓋掉新的。名字只是標籤，不必改。
   group: "pages"
-  cancel-in-progress: true
+  # 2026-12-31 改成 false：一次部署約 10 分鐘，推送間隔常比這短，設 true 時每次新推送
+  # 都取消正在跑的部署，09:49 之後連續七次全被取消、正式站停在舊版兩個多小時。
+  # false 時正在跑的會跑完；排隊的只留最新一個（較舊的排隊者由 GitHub 自動取消），
+  # 同一群組一次只跑一個，所以不會有舊 commit 晚完成蓋掉新的。要還原就改回 true。
+  cancel-in-progress: false
 
 jobs:
   build:

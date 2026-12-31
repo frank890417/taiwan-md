@@ -1,5 +1,8 @@
 """
-citation_score — 專業引用分的計算核心（SSOT 在根目錄 SOURCES.md §四）。
+citation_score — 專業引用分的計算核心。
+
+尺在兩處：等級、權重、網域名單在 data/sources/registry.json（讀取、格式檢查、最長比對在
+lib/source_registry.py，這裡只 import）；「指定來源」清單在 SOURCES.md §二、§三。
 
 CLI 是 scripts/tools/citation-score.py；普查（article_health/census.py 的 B 級門檻）與
 網站建置（citation-score.py --site-out → src/data/citation-scores.json）都 import 這一份，
@@ -14,30 +17,22 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse
 
-
-class RegistryError(RuntimeError):
-    """SOURCES.md 讀不到或缺表。"""
-
-
-ROOT = Path(__file__).resolve().parents[3]
-SOURCES = ROOT / "SOURCES.md"
+from . import source_registry as sr
+from .source_registry import (  # noqa: F401  舊呼叫端從這裡拿
+    REGISTRY, ROOT, SOURCES, RegistryError, match_domain, match_publisher, norm_host,
+)
 
 PER_UNIT_CAP = 5
 PRIOR_EMPTY = 3
 SELF_HOSTS = {"taiwan.md"}
+UNLISTED = "未列"          # 4.2 表上沒有的網域：等級另記，不混進「低」
+UNLISTED_WEIGHT_AS = "低"  # 未列的權重照這一級算
+GRADES = ("高", "中", "低", UNLISTED)
 
 FOOTNOTE_RE = re.compile(r"^\[\^([^\]]+)\]:\s*(.*)$")
 LINK_RE = re.compile(r"\[([^\]]*)\]\((https?://[^)\s]+)\)")
 BARE_URL_RE = re.compile(r"https?://[^\s)｜>\]]+")
 RESEARCH_RE = re.compile(r"【來源】\s*(https?://[^\s｜]+)\s*(?:[—–-]+\s*)?(.*)$")
-
-
-def norm_host(host: str) -> str:
-    host = host.lower().split(":")[0]
-    for pre in ("www.", "m."):
-        if host.startswith(pre):
-            host = host[len(pre):]
-    return host
 
 
 def norm_url(url: str) -> str:
@@ -54,75 +49,10 @@ def norm_url(url: str) -> str:
     return host + path + (("?" + q) if q else "")
 
 
-def section(text: str, head_prefix: str) -> str:
-    m = re.search(r"^## " + re.escape(head_prefix) + r".*?$(.*?)(?=^## |\Z)", text, re.M | re.S)
-    return m.group(1) if m else ""
-
-
-def table_rows(block: str):
-    for line in block.splitlines():
-        line = line.strip()
-        if not line.startswith("|") or re.match(r"^\|[\s\-|:]+\|$", line):
-            continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        yield cells
-
-
 def load_registry():
-    if not SOURCES.exists():
-        raise RegistryError(f"讀不到 {SOURCES}")
-    text = SOURCES.read_text(encoding="utf-8")
-    sec4 = section(text, "四")
-    weights = {}
-    m41 = re.search(r"### 4\.1.*?(?=^### )", sec4, re.M | re.S)
-    for cells in table_rows(m41.group(0) if m41 else ""):
-        if len(cells) >= 2 and cells[0] in ("高", "中", "低"):
-            try:
-                weights[cells[0]] = float(cells[1])
-            except ValueError:
-                pass
-    domains = []
-    m42 = re.search(r"### 4\.2.*", sec4, re.S)
-    for cells in table_rows(m42.group(0) if m42 else ""):
-        if len(cells) < 4 or cells[0] in ("網域",):
-            continue
-        dom, names, grade = cells[0].lower(), cells[1], cells[2]
-        if grade not in ("高", "中", "低", "平台"):
-            continue
-        aliases = [] if names in ("—", "-", "") else [n.strip() for n in names.split("／") if n.strip()]
-        domains.append({"domain": dom, "name": aliases[0] if aliases else dom,
-                        "aliases": aliases, "grade": grade, "type": cells[3]})
-    listed = set()
-    for head in ("二", "三"):
-        for _t, url in LINK_RE.findall(section(text, head)):
-            h = norm_host(urlparse(url).netloc)
-            if h:
-                listed.add(h)
-    if not weights or not domains:
-        raise RegistryError("SOURCES.md §四 讀不到權重表或網域表")
-    return weights, domains, listed
-
-
-def match_domain(host: str, domains):
-    best = None
-    for d in domains:
-        dom = d["domain"]
-        hit = (host.endswith(dom) and dom.startswith(".")) or host == dom or host.endswith("." + dom)
-        if hit and (best is None or len(dom.lstrip(".")) > len(best["domain"].lstrip("."))):
-            best = d
-    return best
-
-
-def match_publisher(title: str, domains):
-    t = title.strip().lstrip("《〈[").strip()
-    best = None
-    for d in domains:
-        if d["grade"] == "平台":
-            continue
-        for a in d["aliases"]:
-            if t.startswith(a) and (best is None or len(a) > best[1]):
-                best = (d, len(a))
-    return best[0] if best else None
+    """（權重, 網域列, 指定來源網域）。名單檔或 SOURCES.md 讀不到、格式不對就丟 RegistryError。"""
+    data = sr.load()
+    return sr.weights(data), sr.domains(data), sr.designated_hosts()
 
 
 def is_listed(host: str, listed) -> bool:
@@ -202,11 +132,13 @@ def classify(item, weights, domains, listed):
         out.update(grade=d["grade"], unit=unit, unit_name=name,
                    listed_domain=lst, listed_publisher=lst, note=note)
     else:
+        # 表上沒有的網域是「還沒分級」，跟「分過、判定為低」是兩件事：等級另記「未列」，
+        # 網站顯示「未分級」；權重照低算（算法不變，見 SOURCES.md §四 4.2）。
         lst = is_listed(host, listed)
-        out.update(grade="低", unit=host, unit_name=host, listed_domain=lst,
-                   listed_publisher=lst, note="未列，權重照低算，請補進 SOURCES.md §四 4.2")
+        out.update(grade=UNLISTED, unit=host, unit_name=host, listed_domain=lst,
+                   listed_publisher=lst, note="未列，權重照低算，請補進 data/sources/registry.json")
         out["unlisted"] = True
-    out["weight"] = weights.get(out["grade"], 0.0)
+    out["weight"] = weights.get(UNLISTED_WEIGHT_AS if out["grade"] == UNLISTED else out["grade"], 0.0)
     return out
 
 
@@ -241,7 +173,7 @@ def score_file(path, research: bool, weights, domains, listed, text: str | None 
     n = len(scored)
     ld = sum(1 for r in scored if r["listed_domain"])
     lp = sum(1 for r in scored if r["listed_publisher"])
-    grades = {g: sum(1 for r in scored if r["grade"] == g) for g in ("高", "中", "低")}
+    grades = {g: sum(1 for r in scored if r["grade"] == g) for g in GRADES}
     return {
         "file": str(path), "mode": mode, "footnotes": len(items),
         "unique": len(rows), "scored": n, "counted": len(counted),
@@ -257,7 +189,7 @@ def score_file(path, research: bool, weights, domains, listed, text: str | None 
 
 @lru_cache(maxsize=1)
 def registry():
-    """load_registry 的快取版（普查一次跑上千篇，SOURCES.md 只讀一次）。"""
+    """load_registry 的快取版（普查一次跑上千篇，名單只讀一次）。"""
     return load_registry()
 
 

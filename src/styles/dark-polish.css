@@ -2649,31 +2649,7 @@
   background: color-mix(in srgb, var(--color-accent) 16%, transparent);
 }
 
-/* 專業引用分（2026-12-30，src/utils/citation-score.ts）：腳註區開頭總覽與等級小標 */
-:root[data-theme='dark'] .prose .citation-summary {
-  background: color-mix(in srgb, var(--color-accent) 7%, transparent);
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .prose .citation-summary-label,
-:root[data-theme='dark'] .prose .citation-summary-score {
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .prose .citation-summary-how summary {
-  color: var(--color-ink-soft);
-}
-:root[data-theme='dark'] .prose .cite-tag.cite-grade-h {
-  background: color-mix(in srgb, var(--color-accent) 22%, transparent);
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .prose .cite-tag.cite-grade-m {
-  background: color-mix(in srgb, var(--color-ink) 12%, transparent);
-  color: var(--color-ink);
-}
-:root[data-theme='dark'] .prose .cite-tag.cite-grade-l {
-  color: var(--color-ink-soft);
-  box-shadow: inset 0 0 0 1px
-    color-mix(in srgb, var(--color-ink-soft) 40%, transparent);
-}
+/* 專業引用分統計框與來源等級小標：深色值寫在 components/cite-grade/cite-grade.css 的 --cg-* 變數 */
 
 /* ── §curation — 查證狀態分層（2026-08-04）────────────────────────────
  * Light 樣式 inline 在 article.template.astro（Tailwind arbitrary values，

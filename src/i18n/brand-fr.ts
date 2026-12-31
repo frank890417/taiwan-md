@@ -44,6 +44,7 @@ export const brandFr = {
     'brand.ch.graphics': 'Éléments graphiques',
     'brand.ch.categories': 'Carreaux thématiques',
     'brand.ch.layout': 'Mise en page et ton',
+    'brand.ch.sources': 'Niveaux de source et indice des sources',
     'brand.ch.apps': 'Applications',
     'brand.ch.use': "Règles d'usage",
     'brand.ch.downloads': 'Téléchargements',
@@ -645,6 +646,53 @@ export const brandFr = {
       "Un couple de kétoupas roux a besoin de six kilomètres de cours d'eau pour subsister.",
     'brand.layout.voice.no.2':
       'Pour bâtir un écosystème du savoir plus beau, nous progressons sans relâche.',
+
+    // ── 來源等級與專業引用分（/brand/#sources，2026-12-31）──
+    'brand.sources.lede':
+      "Chaque citation reçoit un niveau et chaque article un indice des sources. Le niveau est marqué à la fois par la couleur, un symbole et un texte, pour rester lisible si l'un des trois manque.",
+    'brand.sources.grades.title': 'Quatre niveaux',
+    'brand.sources.grades.desc':
+      "Une même famille de verts, du foncé au clair, pour que les personnes daltoniennes distinguent les niveaux par la luminosité. Le texte est toujours à l'encre et respecte WCAG AA. Les définitions suivent le tableau de SOURCES.md.",
+    'brand.sources.col.sample': 'Échantillon',
+    'brand.sources.col.glyph': 'Symbole',
+    'brand.sources.col.color': 'Couleur (clair / sombre)',
+    'brand.sources.col.def': 'Définition',
+    'brand.sources.glyph.h': 'Trois barres pleines',
+    'brand.sources.glyph.m': 'Deux barres pleines',
+    'brand.sources.glyph.l': 'Une barre pleine',
+    'brand.sources.glyph.u': 'Trois barres vides, contour en pointillé',
+    'brand.sources.unrated.title': 'Ce qui distingue Non classé de Faible',
+    'brand.sources.unrated.desc':
+      "Faible est un jugement déjà rendu : blogs personnels, reprises et sites sans responsable identifiable. Non classé signifie que le tableau ne couvre pas encore ce site. Pour l'instant il compte comme Faible, mais la page ne doit pas l'étiqueter Faible ; il utilise donc des barres vides et un contour en pointillé au lieu d'une barre pleine.",
+    'brand.sources.score.title': 'Indice des sources',
+    'brand.sources.score.desc':
+      "L'encadré de synthèse met l'indice en avant ; la barre voisine montre la composition, et « Comment les sources sont classées » s'ouvre sur une ligne par niveau. Les règles de calcul et les réserves viennent à la fin, en petits caractères.",
+    'brand.sources.score.color':
+      "L'indice est toujours à l'encre et ne change pas de couleur selon les tranches. Il résume une composition, et du rouge, de l'orange ou du vert se liraient comme un verdict. Pour savoir d'où vient le chiffre, lisez la barre.",
+    'brand.sources.use.title': 'Usage',
+    'brand.sources.use.1':
+      'Liste des références : une étiquette à contour au début de chaque note.',
+    'brand.sources.use.2':
+      'Encadré de synthèse : des chiffres sans contour à côté de la barre, des étiquettes à contour dans la légende.',
+    'brand.sources.use.3':
+      "Carte de survol des notes : l'étiquette passe sur la première ligne de la carte et le titre de la source reste entier.",
+    'brand.sources.use.code.before':
+      'Les trois usages appellent le même composant, ',
+    'brand.sources.use.code.after':
+      " ; n'écrivez jamais l'étiquette à la main.",
+    'brand.sources.dont.title': 'À éviter',
+    'brand.sources.dont.color.title': 'La couleur seule',
+    'brand.sources.dont.color.desc':
+      'Sans symbole ni texte, les lecteurs daltoniens ne distinguent pas les niveaux.',
+    'brand.sources.dont.traffic.title': 'Indice en feu tricolore',
+    'brand.sources.dont.traffic.desc':
+      "L'indice résume une composition ; le colorer se lit comme un verdict.",
+    'brand.sources.dont.bare.title': 'Texte nu collé au titre',
+    'brand.sources.dont.bare.desc':
+      'Affichez le niveau avec le composant pour que la carte de survol puisse le déplacer.',
+    'brand.sources.dont.alarm.title': 'Faible ou Non classé en alerte',
+    'brand.sources.dont.alarm.desc':
+      "Faible est un type de source et Non classé n'est pas encore évalué ; aucun des deux ne signifie que l'article est faux.",
 
     // ── 10 Applications ──────────────────────────────────────────
     'brand.apps.lede':
