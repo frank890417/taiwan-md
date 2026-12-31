@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2027-01-01T03:31:24+08:00",
-    "zhCommitHead": "a99fbacd2a",
+    "lastUpdated": "2027-01-01T04:46:21+08:00",
+    "zhCommitHead": "9c49730d37",
     "totalZh": 1565,
     "activeLanguages": [
       "en",
@@ -69,40 +69,40 @@
       },
       "id": {
         "total_zh": 1565,
-        "fresh": 1022,
+        "fresh": 1023,
         "stale": 302,
-        "metadata_stale": 38,
+        "metadata_stale": 37,
         "missing": 203,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1565,
-        "fresh": 1041,
-        "stale": 289,
+        "fresh": 1040,
+        "stale": 290,
         "metadata_stale": 30,
         "missing": 205,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1565,
-        "fresh": 998,
-        "stale": 320,
+        "fresh": 996,
+        "stale": 322,
         "metadata_stale": 34,
         "missing": 213,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1565,
-        "fresh": 993,
-        "stale": 332,
+        "fresh": 992,
+        "stale": 333,
         "metadata_stale": 29,
         "missing": 211,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1565,
-        "fresh": 1018,
-        "stale": 312,
+        "fresh": 1017,
+        "stale": 313,
         "metadata_stale": 29,
         "missing": 206,
         "orphan": 0
@@ -21284,10 +21284,10 @@
     },
     "Economy/台灣企業：台塑集團.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:00c7be1d98e156ab",
-        "bodyHash": "sha256:55c1707afcbd7a73"
+        "lastCommit": "4d6982c3",
+        "lastModified": "2027-01-01T02:55:37+08:00",
+        "contentHash": "sha256:0e4cb067e8952d90",
+        "bodyHash": "sha256:0b94986cf887823c"
       },
       "translations": {
         "en": {
@@ -21304,8 +21304,8 @@
           "bytes": 16066,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "ja": {
           "path": "ja/Economy/formosa-plastics-group.md",
@@ -21321,8 +21321,8 @@
           "bytes": 17117,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "ko": {
           "path": "ko/Economy/formosa-plastics-group.md",
@@ -21338,8 +21338,8 @@
           "bytes": 16263,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "es": {
           "path": "es/Economy/formosa-plastics-group.md",
@@ -21355,8 +21355,8 @@
           "bytes": 17320,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "fr": {
           "path": "fr/Economy/formosa-plastics-group.md",
@@ -21372,8 +21372,8 @@
           "bytes": 18373,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "vi": {
           "path": "vi/Economy/formosa-plastics-group.md",
@@ -21389,8 +21389,8 @@
           "bytes": 20883,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "id": {
           "path": "id/Economy/formosa-plastics-group.md",
@@ -21406,10 +21406,8 @@
           "bytes": 16578,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+3 -1"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "pt": {
           "path": "pt/Economy/formosa-plastics-group.md",
@@ -21425,8 +21423,8 @@
           "bytes": 17031,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "hi": {
           "path": "hi/Economy/formosa-plastics-group.md",
@@ -21442,8 +21440,8 @@
           "bytes": 39143,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "ar": {
           "path": "ar/Economy/formosa-plastics-group.md",
@@ -21459,8 +21457,8 @@
           "bytes": 24160,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "ru": {
           "path": "ru/Economy/formosa-plastics-group.md",
@@ -21476,8 +21474,8 @@
           "bytes": 27358,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "de": {
           "path": "de/Economy/formosa-plastics-group.md",
@@ -21493,8 +21491,8 @@
           "bytes": 16469,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (11→5)"
         },
         "th": {
           "status": "missing"
@@ -42540,21 +42538,19 @@
         "en": {
           "path": "en/Technology/east-asian-input-methods.md",
           "translatedFrom": "Technology/東亞文字輸入法.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:90551a3865db4ef0",
-          "sourceBodyHash": "sha256:2cf976c21e3add32",
-          "translatedAt": "2026-12-18T16:27:58.140913+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:17b8a468e65140a7",
+          "sourceBodyHash": "sha256:ffca95eca4fe4f46",
+          "translatedAt": "2026-12-31T20:18:41.553676+00:00",
           "translationLastCommit": "9cfb2d84",
           "translationLastModified": "2026-12-19T01:21:47+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 20538,
+          "bytes": 22276,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+10 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/east-asian-input-methods.md",
@@ -42597,21 +42593,19 @@
         "es": {
           "path": "es/Technology/east-asian-input-methods.md",
           "translatedFrom": "Technology/東亞文字輸入法.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:90551a3865db4ef0",
-          "sourceBodyHash": "sha256:2cf976c21e3add32",
-          "translatedAt": "2026-12-18T16:50:41.644078+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:17b8a468e65140a7",
+          "sourceBodyHash": "sha256:ffca95eca4fe4f46",
+          "translatedAt": "2026-12-31T20:31:15.581080+00:00",
           "translationLastCommit": "51417645",
           "translationLastModified": "2026-12-19T01:14:28+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 21294,
+          "bytes": 24136,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+10 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/east-asian-input-methods.md",
@@ -42635,21 +42629,19 @@
         "vi": {
           "path": "vi/Technology/east-asian-input-methods.md",
           "translatedFrom": "Technology/東亞文字輸入法.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:90551a3865db4ef0",
-          "sourceBodyHash": "sha256:2cf976c21e3add32",
-          "translatedAt": "2026-12-18T16:57:53.766205+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:17b8a468e65140a7",
+          "sourceBodyHash": "sha256:ffca95eca4fe4f46",
+          "translatedAt": "2026-12-31T19:56:27.994013+00:00",
           "translationLastCommit": "e8976836",
           "translationLastModified": "2026-12-19T01:35:52+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 26750,
+          "bytes": 28858,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+10 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/east-asian-input-methods.md",
@@ -74046,21 +74038,19 @@
         "ja": {
           "path": "ja/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T06:08:41.678403+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2026-12-31T19:41:29.975200+00:00",
           "translationLastCommit": "abc587db",
           "translationLastModified": "2026-12-05T14:34:05+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 25618,
+          "bytes": 26360,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Lifestyle/taiwan-walking-green-man.md",
@@ -74103,21 +74093,19 @@
         "fr": {
           "path": "fr/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T05:57:13.784414+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2026-12-31T19:54:06.219008+00:00",
           "translationLastCommit": "1386d283",
           "translationLastModified": "2026-12-05T14:34:26+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 27820,
+          "bytes": 28327,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Lifestyle/taiwan-walking-green-man.md",
@@ -74141,21 +74129,19 @@
         "id": {
           "path": "id/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T06:00:03.223916+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2026-12-31T19:57:24.186088+00:00",
           "translationLastCommit": "d24a0c09",
           "translationLastModified": "2026-12-05T14:34:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 25847,
+          "bytes": 26137,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-walking-green-man.md",
@@ -74196,40 +74182,36 @@
         "ar": {
           "path": "ar/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T06:11:41.939688+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2026-12-31T20:09:32.334922+00:00",
           "translationLastCommit": "41e2ceb8",
           "translationLastModified": "2026-12-05T14:35:09+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 35829,
+          "bytes": 36424,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Lifestyle/taiwan-walking-green-man.md",
           "translatedFrom": "Lifestyle/小綠人.md",
-          "sourceCommitSha": "1955c074c9",
-          "sourceContentHash": "sha256:f214b9d9d05db4dc",
-          "sourceBodyHash": "sha256:ab70eee97a6c20a9",
-          "translatedAt": "2026-12-05T13:02:50+08:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:3596da4c4f286539",
+          "sourceBodyHash": "sha256:21891805821f96eb",
+          "translatedAt": "2026-12-31T20:10:31.471314+00:00",
           "translationLastCommit": "040e49e7",
           "translationLastModified": "2026-12-05T14:33:17+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 38545,
+          "bytes": 39818,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Lifestyle/taiwan-walking-green-man.md",
@@ -103589,19 +103571,19 @@
         "ko": {
           "path": "ko/Society/taiwan-yuelao-matchmaker-map.md",
           "translatedFrom": "Society/台灣月老地圖.md",
-          "sourceCommitSha": "8996e4eaa2",
-          "sourceContentHash": "sha256:fa3e1618857c531a",
-          "sourceBodyHash": "sha256:b139705eca5e1f54",
-          "translatedAt": "2026-10-10T12:07:01+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:2ed60a0fb314aaf3",
+          "sourceBodyHash": "sha256:d99298ab3b8a2bb9",
+          "translatedAt": "2027-01-01T01:55:57+08:00",
           "translationLastCommit": "5b73869a",
           "translationLastModified": "2026-12-24T22:36:52+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 31900,
+          "footnoteDefs": 24,
+          "bytes": 35706,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwan-yuelao-matchmaker-map.md",
@@ -117372,8 +117354,8 @@
           "sourceContentHash": "sha256:78908e033760c205",
           "sourceBodyHash": "sha256:c5d2f4d3d9af7e87",
           "translatedAt": "2026-12-31T13:42:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5ab248c9",
+          "translationLastModified": "2027-01-01T03:31:24+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 28533,
@@ -214379,19 +214361,19 @@
         "ko": {
           "path": "ko/Food/gua-bao.md",
           "translatedFrom": "Food/刈包.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:6fe952ad9ad0a5fa",
-          "sourceBodyHash": "sha256:6b2255cbc29cf54c",
-          "translatedAt": "2026-11-19T01:12:11+08:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:6ca0513730600e09",
+          "sourceBodyHash": "sha256:3df60f0633e26f8f",
+          "translatedAt": "2027-01-01T01:55:57+08:00",
           "translationLastCommit": "3e89b659",
           "translationLastModified": "2026-11-19T02:43:02+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 36622,
+          "footnoteDefs": 29,
+          "bytes": 39823,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (29→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Food/gua-bao.md",
@@ -266161,10 +266143,10 @@
     },
     "Geography/台灣水庫與水資源管理.md": {
       "zh": {
-        "lastCommit": "22286539",
-        "lastModified": "2026-11-04T08:33:28+08:00",
-        "contentHash": "sha256:58cfc27dba0ac67b",
-        "bodyHash": "sha256:4e6245b3f0401bec"
+        "lastCommit": "4d6982c3",
+        "lastModified": "2027-01-01T02:55:37+08:00",
+        "contentHash": "sha256:df08d80adf4ed161",
+        "bodyHash": "sha256:fbdab970f5cd2851"
       },
       "translations": {
         "en": {
@@ -266181,8 +266163,8 @@
           "bytes": 24075,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "ja": {
           "path": "ja/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266198,8 +266180,8 @@
           "bytes": 26186,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "ko": {
           "path": "ko/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266215,8 +266197,8 @@
           "bytes": 24623,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "es": {
           "path": "es/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266232,8 +266214,8 @@
           "bytes": 22142,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "fr": {
           "path": "fr/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266249,8 +266231,8 @@
           "bytes": 20943,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "vi": {
           "path": "vi/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266266,8 +266248,8 @@
           "bytes": 31045,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "id": {
           "path": "id/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266283,8 +266265,8 @@
           "bytes": 25988,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "pt": {
           "path": "pt/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266300,8 +266282,8 @@
           "bytes": 24219,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "hi": {
           "path": "hi/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266317,8 +266299,8 @@
           "bytes": 59578,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "ar": {
           "path": "ar/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266334,8 +266316,8 @@
           "bytes": 36033,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "ru": {
           "path": "ru/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266351,8 +266333,8 @@
           "bytes": 34746,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "de": {
           "path": "de/Geography/taiwan-reservoirs-and-water-resource-management.md",
@@ -266368,8 +266350,8 @@
           "bytes": 17703,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (9→0)"
         },
         "th": {
           "status": "missing"
@@ -273124,36 +273106,36 @@
         "en": {
           "path": "en/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T16:28:49+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T19:36:02.500128+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 21110,
+          "footnoteDefs": 30,
+          "bytes": 24394,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T16:28:52+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T20:19:09.498657+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 22421,
+          "footnoteDefs": 30,
+          "bytes": 27240,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Geography/taipei-101.md",
@@ -273175,36 +273157,36 @@
         "es": {
           "path": "es/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T16:29:00+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T19:47:59.723612+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 23589,
+          "footnoteDefs": 30,
+          "bytes": 27449,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T22:18:10+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T20:31:41.986875+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 23061,
+          "footnoteDefs": 30,
+          "bytes": 28143,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Geography/taipei-101.md",
@@ -273226,36 +273208,36 @@
         "id": {
           "path": "id/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T22:18:14+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T20:40:20.115588+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 21696,
+          "footnoteDefs": 30,
+          "bytes": 25159,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T16:29:12+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T19:57:42.823423+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 22610,
+          "footnoteDefs": 30,
+          "bytes": 26114,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/taipei-101.md",
@@ -273311,19 +273293,19 @@
         "de": {
           "path": "de/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:a8119284312d2bfb",
-          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
-          "translatedAt": "2026-12-24T16:29:28+08:00",
+          "sourceCommitSha": "e68fab6574",
+          "sourceContentHash": "sha256:3550c782ebcf0761",
+          "sourceBodyHash": "sha256:d8422d518f303764",
+          "translatedAt": "2026-12-31T20:10:51.340052+00:00",
           "translationLastCommit": "ab2c0a95",
           "translationLastModified": "2026-12-31T21:07:39+08:00",
           "inferred": false,
-          "footnoteDefs": 25,
-          "bytes": 23543,
+          "footnoteDefs": 30,
+          "bytes": 27556,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (30→25)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
@@ -275277,8 +275259,8 @@
           "sourceContentHash": "sha256:d1a66215a6c10abd",
           "sourceBodyHash": "sha256:ff996b6796a61f5a",
           "translatedAt": "2026-12-31T19:21:55.486252+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "5ab248c9",
+          "translationLastModified": "2027-01-01T03:31:24+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 75997,
@@ -293095,21 +293077,19 @@
         "vi": {
           "path": "vi/Culture/taiwan-iron-window-grilles.md",
           "translatedFrom": "Culture/鐵窗花.md",
-          "sourceCommitSha": "cc8c43d5f9",
-          "sourceContentHash": "sha256:aba76ea5609c1379",
-          "sourceBodyHash": "sha256:fc143e859b0c1c51",
-          "translatedAt": "2026-12-05T23:50:09.816941+00:00",
+          "sourceCommitSha": "77814eb531",
+          "sourceContentHash": "sha256:4beda9cef3c9ff8f",
+          "sourceBodyHash": "sha256:5c74ac1cc58c020e",
+          "translatedAt": "2026-12-31T20:39:52.364699+00:00",
           "translationLastCommit": "c61ded26",
           "translationLastModified": "2026-12-06T09:21:25+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 27257,
+          "footnoteDefs": 10,
+          "bytes": 28403,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+4 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-iron-window-grilles.md",
@@ -294543,19 +294523,19 @@
         "de": {
           "path": "de/Culture/taiwan-panorama-magazine.md",
           "translatedFrom": "Culture/光華雜誌.md",
-          "sourceCommitSha": "c6a935a7c4",
-          "sourceContentHash": "sha256:76f9feb9b62dd8a1",
-          "sourceBodyHash": "sha256:b0016f60e7fc31e0",
-          "translatedAt": "2026-12-18T16:36:24.173461+00:00",
+          "sourceCommitSha": "f6a4893888",
+          "sourceContentHash": "sha256:a7b613bd9e3ff0a3",
+          "sourceBodyHash": "sha256:ac30f20b14acb1b9",
+          "translatedAt": "2027-01-01T01:56:47+08:00",
           "translationLastCommit": "c9744712",
           "translationLastModified": "2026-12-19T01:00:03+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 31881,
+          "footnoteDefs": 14,
+          "bytes": 34761,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (14→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "th": {
           "status": "missing"
